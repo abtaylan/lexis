@@ -1,0 +1,105 @@
+"""YDS Almanca 10."""
+from authoring import irr, reading, cloze
+from yd06 import V, G, S, D, C, P, T1, T2
+
+
+def build():
+    o = [
+        V(1, "Die Stadt hat beschlossen, mehr Geld in den öffentlichen ------ zu investieren.", "Nahverkehr", ["Kleiderschrank", "Briefkasten", "Geburtstag", "Wortschatz"], "Toplu taşıma."),
+        V(2, "Der Zeuge machte eine ------ Aussage vor Gericht.", "glaubwürdige", ["durstige", "bunte", "weiche", "sonnige"], "Güvenilir ifade."),
+        V(3, "Nach dem langen Winter ------ die Natur im Frühling wieder auf.", "blüht", ["friert", "schläft", "stirbt", "schmilzt"], "Bahar: çiçek açmak."),
+        V(4, "Die Regierung will die Steuern für kleine Unternehmen ------.", "senken", ["schenken", "denken", "lenken", "tränken"], "Düşürmek."),
+        V(5, "Er ist ein ------ Mensch, der jedem gern hilft.", "hilfsbereiter", ["hinterlistiger", "geiziger", "nachlässiger", "gleichgültiger"], "Yardımsever."),
+        V(6, "Die Ergebnisse der Studie sind sehr ------ und lassen keinen Zweifel zu.", "eindeutig", ["verschwommen", "widersprüchlich", "zufällig", "unsicher"], "Net, kesin."),
+        G(7, "Er fragte, ob ich ihm helfen ------.", "könne", ["kann", "konnte", "könnte gewesen", "gekonnt"], "Indirekte Rede."),
+        G(8, "Die Frau, mit ------ ich gesprochen habe, ist Ärztin.", "der", ["die", "den", "dem", "deren"], "Relativpronomen Dativ feminin."),
+        G(9, "Sie interessiert sich ------ moderne Kunst.", "für", ["an", "auf", "über", "von"], "'sich interessieren für'."),
+        G(10, "Wenn es morgen nicht regnet, ------ wir einen Ausflug.", "machen", ["machte", "gemacht", "machten", "gemachen"], "Präsens."),
+        G(11, "Das Kind wurde von seinen Eltern ------.", "gelobt", ["loben", "lobte", "lobend", "gelobte"], "Partizip II."),
+        G(12, "Er hat vergessen, die Tür ------.", "abzuschließen", ["abgeschlossen", "abschließen", "abschloss", "abschließt"], "zu-Infinitiv trennbar."),
+        G(13, "Je mehr er übte, ------ besser spielte er.", "desto", ["als", "wie", "dass", "denn"], "je ... desto."),
+        G(14, "Der Zug ------ um zehn Uhr in Hamburg an.", "kommt", ["kommen", "kommst", "kam an gekommen", "gekommen"], "Trennbares Verb: ankommen."),
+        G(15, "Ich freue mich ------ deinen Besuch.", "auf", ["über", "an", "für", "mit"], "'sich freuen auf' (Zukunft)."),
+        G(16, "Er ist ------ gesund als sein Bruder.", "weniger", ["wenigste", "am wenigsten", "wenig", "wenigem"], "Komparativ."),
+    ]
+    o += cloze(17, "In Deutschland wird immer mehr Wert auf Mülltrennung gelegt. Jeder Haushalt (1) ------ mehrere Tonnen für Papier, Glas, Plastik und Bioabfall. Wer falsch trennt, (2) ------ unter Umständen mit einer Verwarnung rechnen. Pfandflaschen kann man im Supermarkt zurückgeben und erhält dafür Geld (3) ------. Diese Maßnahmen haben dazu beigetragen, dass Deutschland bei der Recyclingquote weltweit (4) ------ den Spitzenreitern gehört. Dennoch bleibt die Vermeidung von Müll das (5) ------ Ziel der Umweltpolitik.", [
+        ("hat", ["haben", "hatte gehabt", "wird", "hast"], "Präsens Sg."),
+        ("muss", ["müssen", "musst", "gemusst", "müsste gehabt"], "Modalverb."),
+        ("zurück", ["vorbei", "heraus", "hinein", "entgegen"], "'Geld zurück'."),
+        ("zu", ["bei", "von", "aus", "für"], "'gehören zu'."),
+        ("wichtigste", ["wichtigere", "wichtiger", "wichtig", "wichtigen"], "Superlativ."),
+    ])
+    o += cloze(22, "Der Fall der Berliner Mauer am 9. November 1989 war ein historischer Moment. Wochenlang hatten Menschen in der DDR (1) ------ mehr Freiheit demonstriert. Als der Regierungssprecher irrtümlich verkündete, die Grenzen (2) ------ ab sofort offen, strömten Tausende zu den Grenzübergängen. Die Grenzer, die (3) ------ keine klaren Anweisungen erhalten hatten, öffneten schließlich die Tore. Menschen fielen sich in die Arme und (4) ------ gemeinsam auf der Mauer. Knapp ein Jahr später (5) ------ Deutschland wiedervereinigt.", [
+        ("für", ["gegen", "über", "nach", "ohne"], "Demonstrieren für."),
+        ("seien", ["sind", "waren gewesen", "wären gewesen", "gewesen"], "Indirekte Rede."),
+        ("jedoch", ["weshalb", "damit", "obwohl", "weil"], "Konnektor."),
+        ("feierten", ["feiern", "gefeiert", "feiert", "feierte gehabt"], "Präteritum Pl."),
+        ("wurde", ["wird", "worden", "werden", "würde sein"], "Vorgangspassiv."),
+    ])
+    o += [
+        S(27, "Da die Preise für Energie gestiegen sind, ------.", "versuchen viele Haushalte, Strom zu sparen", ["lassen alle Lichter die ganze Nacht an", "wird weniger Geld für Heizung ausgegeben als früher gehofft", "sinken auch die Gehälter automatisch", "haben viele Menschen mehr Geld übrig"], "Folge."),
+        S(28, "Obwohl das Wetter schlecht war, ------.", "gingen wir wie geplant wandern", ["blieben wir wegen der Sonne zu Hause", "war es überhaupt nicht regnerisch", "hatten wir keine Lust auf Pizza", "fiel die Wanderung ins Wasser"], "Gegensatz."),
+        S(29, "Wenn ich mehr Zeit hätte, ------.", "würde ich öfter ins Theater gehen", ["bin ich gestern ins Theater gegangen", "ging ich nie ins Theater", "habe ich keine Zeit mehr verloren", "wäre das Theater geschlossen worden"], "Konjunktiv II."),
+        S(30, "Er sprach so schnell, ------.", "dass niemand ihm folgen konnte", ["weil alle ihn gut verstanden", "obwohl er sehr langsam redete", "damit sie lange zuhören", "ob die Leute ihn fragten"], "Konsekutiv."),
+        S(31, "Bevor du das Haus verlässt, ------.", "solltest du das Licht ausschalten", ["hast du das Licht angezündet", "schaltest du das Licht nicht aus", "war das Haus längst dunkel", "bist du schon gegangen"], "Zeit."),
+        S(32, "Sie arbeitet an ihrer Dissertation, ------.", "um nach der Promotion an der Universität zu bleiben", ["ohne das Thema je zu kennen", "obwohl sie nie studiert hat", "weil sie nicht arbeiten möchte", "statt dass sie schreibt"], "Zweck."),
+        S(33, "Je älter er wurde, ------.", "desto ruhiger und gelassener wurde er", ["je jünger wurde sein Bruder", "umso weniger blieb er alt", "als wäre er plötzlich ein Kind", "so schlief er nie mehr"], "je ... desto."),
+        S(34, "Nachdem sie das Studium abgeschlossen hatte, ------.", "begann sie bei einer internationalen Firma zu arbeiten", ["beginnt sie nun mit dem Studium", "studiert sie noch immer täglich", "war sie nie an einer Hochschule", "wird sie wieder Studentin"], "Vorzeitigkeit."),
+        S(35, "Statt sich zu entschuldigen, ------.", "beschuldigte er auch noch die anderen", ["bat er alle um Verzeihung", "umarmte er jeden höflich", "entschuldigte er sich vielmals", "schwieg er bescheiden"], "'statt zu'."),
+        S(36, "Ohne seine Brille ------.", "kann er kaum etwas lesen", ["liest er besonders gut", "war er nie krank gewesen", "spielt er hervorragend Fußball", "sieht er wie ein Adler"], "Bedingung."),
+        T1(37, "Experten warnen davor, dass die Zahl der Hitzetage in den kommenden Jahren weiter zunehmen wird.", "Uzmanlar, önümüzdeki yıllarda sıcak gün sayısının artmaya devam edeceği konusunda uyarıyor.", ["Uzmanlar sıcak günlerin azalacağını müjdeliyor.", "Uzmanlar geçmiş yıllarda sıcak gün sayısının arttığını belirtti.", "Sıcak günler sayesinde uzmanlar uyarıdan vazgeçti.", "Uzmanlar sıcak gün sayısının sabit kalacağını söyledi."], "'zunehmen'."),
+        T1(38, "Hätte ich das gewusst, hätte ich anders entschieden.", "Bunu bilseydim farklı karar verirdim.", ["Bunu bildiğim için farklı karar verdim.", "Bunu bilmediğim için hâlâ karar vermedim.", "Farklı karar verseydim bunu bilirdim.", "Bunu bildiğim hâlde aynı kararı verdim."], "Konjunktiv II."),
+        T1(39, "Die Mitarbeiter wurden darüber informiert, dass das Büro nächste Woche umzieht.", "Çalışanlara ofisin gelecek hafta taşınacağı bildirildi.", ["Çalışanlar ofisi gelecek hafta taşıdı.", "Ofis, çalışanları gelecek hafta bilgilendirecek.", "Çalışanlar ofisten geçen hafta ayrıldı.", "Ofis taşınma hakkında çalışanlardan bilgi aldı."], "Passiv."),
+        T2(40, "Bu yılki enflasyon oranının geçen yılkinden daha düşük olması bekleniyor.", "Es wird erwartet, dass die Inflationsrate in diesem Jahr niedriger ist als im letzten Jahr.", ["Es wird erwartet, dass die Inflation im letzten Jahr höher war als heute.", "Die Inflation hat erwartet, dass das Jahr niedriger wird.", "Man erwartet nichts von der Inflationsrate des Jahres.", "Die Rate dieses Jahres war bereits niedriger gewesen."], "Erwartung."),
+        T2(41, "Daha fazla çalışsaydın sınavı geçerdin.", "Wenn du mehr gelernt hättest, hättest du die Prüfung bestanden.", ["Wenn du mehr lernst, bestehst du die Prüfung gestern.", "Du hast die Prüfung bestanden, weil du weniger gelernt hast.", "Hättest du die Prüfung bestanden, hättest du weniger gelernt.", "Wenn du die Prüfung bestehst, lernst du mehr."], "Konjunktiv II."),
+        T2(42, "Bu kuralın istisnaları da var.", "Diese Regel hat auch Ausnahmen.", ["Diese Regel kennt keine Regeln.", "Auch die Ausnahmen haben diese Regel gemacht.", "Diese Ausnahme ist die einzige Regel.", "Ausnahmen gelten ohne diese Regel."], "Ausnahme."),
+    ]
+    o += reading(43, "Die Wiedervereinigung Deutschlands am 3. Oktober 1990 beendete die vierzigjährige Teilung des Landes. Der Prozess brachte jedoch auch Herausforderungen mit sich. Die Wirtschaft der ehemaligen DDR war weniger leistungsfähig, viele Betriebe mussten schließen, und die Arbeitslosigkeit stieg stark an. Der Bund unterstützte den Aufbau Ost mit Milliardenbeträgen, etwa durch den Solidaritätszuschlag. Heute sind die Unterschiede zwischen Ost und West zwar kleiner geworden, aber noch nicht völlig verschwunden. Viele Experten sehen die Angleichung der Lebensverhältnisse deshalb weiterhin als eine wichtige Aufgabe.", [
+        ("Was beendete die Wiedervereinigung?", "Die vierzigjährige Teilung des Landes", ["Den Zweiten Weltkrieg", "Die Römerzeit", "Das Mittelalter", "Die Industrialisierung"], "Erster Satz."),
+        ("Was geschah mit vielen Betrieben der DDR?", "Sie mussten schließen", ["Sie wurden vergrößert", "Sie bekamen Preise", "Sie wanderten aus", "Sie bauten Schlösser"], "Dritter Satz."),
+        ("Wie unterstützte der Bund den Aufbau Ost?", "Mit Milliardenbeträgen, etwa durch den Solidaritätszuschlag", ["Durch Verbote", "Durch Zölle", "Durch Reisen", "Durch Zahlungen der DDR"], "Vierter Satz."),
+        ("Wie sind die Unterschiede heute?", "Kleiner, aber nicht völlig verschwunden", ["Größer als früher", "Völlig verschwunden", "Noch nie vorhanden", "Unverändert groß"], "Fünfter Satz."),
+        ("Was sehen Experten als wichtige Aufgabe?", "Die Angleichung der Lebensverhältnisse", ["Den Bau neuer Mauern", "Die Teilung des Landes", "Die Senkung aller Steuern", "Die Abschaffung der Betriebe"], "Letzter Satz."),
+    ])
+    o += reading(48, "Das Wetter hat einen großen Einfluss auf unsere Stimmung. An sonnigen Tagen fühlen sich viele Menschen energiegeladener und glücklicher, weil der Körper bei Sonnenlicht Vitamin D bildet und mehr Serotonin produziert. Im Winter hingegen leiden manche Menschen unter einer sogenannten Winterdepression, die durch Lichtmangel ausgelöst werden kann. Ärzte empfehlen in solchen Fällen Spaziergänge bei Tageslicht oder spezielle Tageslichtlampen. Auch regelmäßige Bewegung und eine ausgewogene Ernährung können helfen, die Stimmung zu verbessern.", [
+        ("Wie beeinflusst Sonnenlicht den Körper?", "Er bildet Vitamin D und mehr Serotonin", ["Er verliert Wasser", "Er friert", "Er schläft nur noch", "Er wird schwerer"], "Zweiter Satz."),
+        ("Wodurch kann eine Winterdepression ausgelöst werden?", "Durch Lichtmangel", ["Durch zu viel Sonne", "Durch Hitze", "Durch Lärm", "Durch Süßigkeiten"], "Dritter Satz."),
+        ("Was empfehlen Ärzte?", "Spaziergänge bei Tageslicht oder Tageslichtlampen", ["Tägliche Bettruhe", "Dunkle Räume", "Verzicht auf Bewegung", "Nachtarbeit"], "Vierter Satz."),
+        ("Was kann außerdem helfen?", "Regelmäßige Bewegung und ausgewogene Ernährung", ["Alkohol", "Unregelmäßiger Schlaf", "Fast Food", "Stundenlanges Fernsehen"], "Letzter Satz."),
+        ("Was ist die Hauptaussage des Textes?", "Das Wetter beeinflusst die Stimmung", ["Das Wetter ist unwichtig", "Winter ist gesund", "Vitamin D ist schädlich", "Sonne macht müde"], "Gesamttext."),
+    ])
+    o += reading(53, "Berühmte deutsche Erfinder haben die Welt verändert. Johannes Gutenberg entwickelte im 15. Jahrhundert den Buchdruck mit beweglichen Lettern, wodurch Bücher erstmals günstig und in großer Zahl hergestellt werden konnten. Im 19. Jahrhundert baute Carl Benz das erste Automobil mit Verbrennungsmotor. Wilhelm Conrad Röntgen entdeckte 1895 die nach ihm benannten Strahlen, die bis heute in der Medizin eingesetzt werden. Für diese Entdeckung erhielt er später den ersten Nobelpreis für Physik. Viele dieser Erfindungen wirken bis in unseren Alltag hinein.", [
+        ("Was entwickelte Gutenberg?", "Den Buchdruck mit beweglichen Lettern", ["Das Automobil", "Die Röntgenstrahlen", "Das Telefon", "Das Fernsehen"], "Zweiter Satz."),
+        ("Welche Folge hatte Gutenbergs Erfindung?", "Bücher konnten günstig in großer Zahl hergestellt werden", ["Bücher wurden verboten", "Bücher wurden teurer", "Bücher wurden seltener", "Bücher wurden kürzer"], "Zweiter Satz."),
+        ("Wer baute das erste Automobil mit Verbrennungsmotor?", "Carl Benz", ["Wilhelm Röntgen", "Johannes Gutenberg", "Albert Einstein", "Max Planck"], "Dritter Satz."),
+        ("Wofür werden Röntgenstrahlen eingesetzt?", "In der Medizin", ["In der Landwirtschaft", "Im Straßenbau", "Im Bergbau allein", "In der Küche"], "Vierter Satz."),
+        ("Was erhielt Röntgen?", "Den ersten Nobelpreis für Physik", ["Einen Literaturpreis", "Einen Friedenspreis", "Einen Sportpreis", "Keinen Preis"], "Fünfter Satz."),
+    ])
+    o += reading(58, "In deutschen Städten nimmt der Lieferverkehr stetig zu. Durch den boomenden Online-Handel fahren täglich Tausende Transporter durch die Straßen, die oft in zweiter Reihe halten. Das führt zu Staus und gefährlichen Situationen für Radfahrer. Einige Städte testen deshalb Lastenräder, die Pakete umweltfreundlich zustellen. Außerdem entstehen Mikrodepots, von denen aus die letzte Strecke emissionsfrei zurückgelegt wird. Kritiker bemängeln, dass solche Lösungen nur bei kurzen Distanzen funktionieren. Dennoch gelten sie als wichtiger Baustein für die Stadt der Zukunft.", [
+        ("Warum nimmt der Lieferverkehr zu?", "Wegen des boomenden Online-Handels", ["Wegen weniger Autos", "Wegen neuer Brücken", "Wegen des Winters", "Wegen weniger Einwohner"], "Zweiter Satz."),
+        ("Welche Folgen hat das?", "Staus und gefährliche Situationen für Radfahrer", ["Mehr Parkplätze", "Weniger Lärm", "Saubere Luft", "Leere Straßen"], "Dritter Satz."),
+        ("Was testen einige Städte?", "Lastenräder zur Paketzustellung", ["Fliegende Autos", "Zeppeline", "Schiffe", "Eisenbahnen"], "Vierter Satz."),
+        ("Was sind Mikrodepots?", "Standorte, von denen die letzte Strecke emissionsfrei erfolgt", ["Große Lagerhäuser", "Tankstellen", "Parkhäuser für Lkw", "Postämter im Ausland"], "Fünfter Satz."),
+        ("Was bemängeln Kritiker?", "Die Lösungen funktionieren nur bei kurzen Distanzen", ["Die Lösungen sind zu laut", "Die Lösungen sind verboten", "Die Lösungen sind zu schnell", "Die Lösungen verursachen Abgase"], "Sechster Satz."),
+    ])
+    o += [
+        D(63, "— Haben Sie schon einen Tisch reserviert?\n— ------\n— Dann zeige ich Ihnen gleich Ihren Platz.", "Ja, auf den Namen Schneider, für vier Personen um acht Uhr.", ["Der Tisch ist aus Eichenholz gefertigt.", "Ich habe keine Haustiere.", "Gestern habe ich ein Buch gelesen.", "Das Wetter ist heute schön."], "Restaurant."),
+        D(64, "— Könnten Sie mir bitte den Weg zum Rathaus zeigen?\n— ------\n— Vielen Dank, das ist sehr freundlich.", "Gehen Sie hier geradeaus und dann nach der Ampel links.", ["Das Rathaus wurde im Mittelalter gebaut.", "Ich arbeite als Lehrer.", "Mein Hund ist krank.", "Im Sommer fahre ich nach Spanien."], "Wegbeschreibung."),
+        D(65, "— Wie war dein Urlaub?\n— ------\n— Das klingt wunderbar, ich möchte auch einmal hin.", "Einfach toll, wir waren zwei Wochen an der Ostsee und das Wetter war perfekt.", ["Urlaub ist ein Wort aus dem Deutschen.", "Ich habe meinen Schlüssel verloren.", "Die Prüfung beginnt um neun.", "Mein Bruder wohnt in Bonn."], "Urlaub."),
+        D(66, "— Kann ich Ihnen noch etwas bringen?\n— ------\n— Sehr gern, ich bringe die Rechnung sofort.", "Nein danke, wir würden gern zahlen.", ["Die Suppe war aus Gemüse gekocht.", "Ich lese gern Krimis.", "Morgen fahre ich nach Köln.", "Er hat einen neuen Wagen."], "Zahlen."),
+        D(67, "— Warum bist du heute so müde?\n— ------\n— Dann geh doch früher ins Bett.", "Ich habe die ganze Nacht für die Prüfung gelernt und kaum geschlafen.", ["Müdigkeit ist ein Substantiv.", "Meine Schwester spielt Klavier.", "Der Bus fährt alle zehn Minuten.", "Im Garten blühen die Rosen."], "Müdigkeit."),
+        C(68, "Er hat die Prüfung mit Ach und Krach bestanden.", "Er hat die Prüfung gerade noch geschafft.", ["Er hat sie mit Bestnote bestanden.", "Er hat gar nicht teilgenommen.", "Er hat sie mühelos bestanden.", "Er ist durchgefallen."], "Redewendung."),
+        C(69, "Sie ist mir ans Herz gewachsen.", "Ich habe sie sehr lieb gewonnen.", ["Ich habe sie nie gemocht.", "Sie hat sich am Herzen verletzt.", "Ich habe sie vergessen.", "Sie wohnt weit von mir entfernt."], "Redewendung."),
+        C(70, "Das kommt mir spanisch vor.", "Das erscheint mir seltsam und merkwürdig.", ["Das klingt wie Spanisch.", "Das gefällt mir sehr gut.", "Das habe ich in Spanien gesehen.", "Das ist ganz selbstverständlich."], "Redewendung."),
+        C(71, "Ich bin auf dem Holzweg.", "Ich irre mich in meiner Annahme.", ["Ich gehe im Wald spazieren.", "Ich habe recht.", "Ich baue einen Weg.", "Ich arbeite mit Holz."], "Redewendung."),
+        P(72, "Immer mehr Menschen arbeiten im Homeoffice. ------. Dennoch fehlt vielen der persönliche Kontakt zu den Kollegen.", "Sie sparen den Arbeitsweg und können ihre Zeit flexibler einteilen", ["Sie verlieren dadurch automatisch ihre Arbeitsstelle", "Sie müssen jeden Tag drei Stunden pendeln", "Sie dürfen niemals ihre Wohnung verlassen", "Sie haben keinen Zugang zu Computern"], "'Dennoch'."),
+        P(73, "Der Lebensmittelpreis ist in den letzten Jahren stark gestiegen. ------. Daher achten viele Verbraucher stärker auf Sonderangebote.", "Gründe dafür sind unter anderem höhere Energiekosten und Lieferprobleme", ["Gründe dafür sind niedrige Löhne in der Landwirtschaft allein", "Gründe dafür sind günstige Transportkosten und viele Ernten", "Das liegt daran, dass niemand mehr einkauft", "Das liegt daran, dass Supermärkte verboten wurden"], "'Daher'."),
+        P(74, "Viele Jugendliche verbringen mehrere Stunden täglich am Smartphone. ------. Eltern und Lehrer sind deshalb besorgt.", "Dadurch bleibt oft weniger Zeit für Bewegung, Schlaf und persönliche Treffen", ["Dadurch haben sie viel mehr Zeit für Sport und Schlaf", "Dadurch lesen sie ausschließlich gedruckte Bücher", "Dadurch verlieren sie sofort ihre Handys", "Dadurch sinkt der Stromverbrauch in jedem Haushalt"], "'deshalb'."),
+        P(75, "Die Digitalisierung verändert die Arbeitswelt. ------. Weiterbildung wird daher immer wichtiger.", "Viele einfache Tätigkeiten werden automatisiert, während neue Berufe entstehen", ["Alle Berufe bleiben für immer unverändert bestehen", "Computer werden aus den Büros komplett entfernt", "Es entstehen ausschließlich Jobs ohne Technik", "Niemand muss mehr etwas Neues lernen"], "'daher'."),
+        irr(76, ["Der Rhein ist einer der längsten Flüsse Europas.", "Er entspringt in den Schweizer Alpen.", "Auf seinem Weg zur Nordsee durchquert er mehrere Länder.", "Kaffee wird aus gerösteten Bohnen hergestellt.", "Viele Burgen säumen seine Ufer."], 4, "(IV) kahve."),
+        irr(77, ["Das Oktoberfest findet jedes Jahr in München statt.", "Es lockt Millionen Besucher aus aller Welt an.", "Typisch sind Brezeln, Bier und Blasmusik.", "Wale sind die größten Säugetiere der Erde.", "Viele Gäste tragen Dirndl und Lederhosen."], 4, "(IV) balina."),
+        irr(78, ["Wissenschaftler erforschen die Auswirkungen des Klimawandels.", "Sie messen Temperaturen und Meeresspiegel.", "Ihre Daten zeigen einen deutlichen Trend.", "Das Fahrrad wurde im 19. Jahrhundert erfunden.", "Politiker nutzen diese Ergebnisse für Entscheidungen."], 4, "(IV) bisiklet."),
+        irr(79, ["Die deutsche Sprache hat viele Dialekte.", "Bayerisch und Schwäbisch klingen sehr unterschiedlich.", "Trotzdem verstehen sich die Sprecher meist gut.", "Vulkane entstehen durch Bewegungen der Erdplatten.", "Im Unterricht lernt man das Hochdeutsche."], 4, "(IV) volkan."),
+        irr(80, ["Die Schwarzwälder Kirschtorte besteht aus Biskuit, Sahne und Kirschen.", "Sie gehört zu den bekanntesten deutschen Desserts.", "Viele Touristen probieren sie in einem Café im Schwarzwald.", "Der Mond kreist um die Erde.", "Das Rezept wird meist von Generation zu Generation weitergegeben."], 4, "(IV) ay."),
+    ]
+    return o

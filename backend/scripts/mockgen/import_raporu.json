@@ -3,7 +3,7 @@
     "1": {
       "durum": "atlandı",
       "neden": [
-        "YDS dağılımı şablona uymuyor (bulunan/olması gereken): {'dialogue': '8/5', 'paragraph_completion': '7/4', 'vocab': '8/6', 'close_meaning': '6/4', 'irrelevant_sentence': '8/5', 'reading': '9/20', 'sentence_completion': '8/10'}"
+        "YDS dağılımı şablona uymuyor (bulunan/olması gereken): {'reading': '9/20', 'sentence_completion': '8/10', 'dialogue': '8/5', 'close_meaning': '6/4', 'vocab': '8/6', 'paragraph_completion': '7/4', 'irrelevant_sentence': '8/5'}"
       ],
       "dosyalar": [
         "1.deneme.txt"
@@ -1137,6 +1137,106 @@
       "dosyalar": [
         "5.deneme.txt"
       ]
+    },
+    "6": {
+      "durum": "aktarıldı",
+      "dosya": "yds-de-06.json",
+      "kategoriler": {
+        "vocab": 6,
+        "grammar": 10,
+        "cloze": 10,
+        "sentence_completion": 10,
+        "translation_en_tr": 3,
+        "translation_tr_en": 3,
+        "reading": 20,
+        "dialogue": 5,
+        "close_meaning": 4,
+        "paragraph_completion": 4,
+        "irrelevant_sentence": 5
+      },
+      "dosyalar": [
+        "claude-yazimi"
+      ]
+    },
+    "7": {
+      "durum": "aktarıldı",
+      "dosya": "yds-de-07.json",
+      "kategoriler": {
+        "vocab": 6,
+        "grammar": 10,
+        "cloze": 10,
+        "sentence_completion": 10,
+        "translation_en_tr": 3,
+        "translation_tr_en": 3,
+        "reading": 20,
+        "dialogue": 5,
+        "close_meaning": 4,
+        "paragraph_completion": 4,
+        "irrelevant_sentence": 5
+      },
+      "dosyalar": [
+        "claude-yazimi"
+      ]
+    },
+    "8": {
+      "durum": "aktarıldı",
+      "dosya": "yds-de-08.json",
+      "kategoriler": {
+        "vocab": 6,
+        "grammar": 10,
+        "cloze": 10,
+        "sentence_completion": 10,
+        "translation_en_tr": 3,
+        "translation_tr_en": 3,
+        "reading": 20,
+        "dialogue": 5,
+        "close_meaning": 4,
+        "paragraph_completion": 4,
+        "irrelevant_sentence": 5
+      },
+      "dosyalar": [
+        "claude-yazimi"
+      ]
+    },
+    "9": {
+      "durum": "aktarıldı",
+      "dosya": "yds-de-09.json",
+      "kategoriler": {
+        "vocab": 6,
+        "grammar": 10,
+        "cloze": 10,
+        "sentence_completion": 10,
+        "translation_en_tr": 3,
+        "translation_tr_en": 3,
+        "reading": 20,
+        "dialogue": 5,
+        "close_meaning": 4,
+        "paragraph_completion": 4,
+        "irrelevant_sentence": 5
+      },
+      "dosyalar": [
+        "claude-yazimi"
+      ]
+    },
+    "10": {
+      "durum": "aktarıldı",
+      "dosya": "yds-de-10.json",
+      "kategoriler": {
+        "vocab": 6,
+        "grammar": 10,
+        "cloze": 10,
+        "sentence_completion": 10,
+        "translation_en_tr": 3,
+        "translation_tr_en": 3,
+        "reading": 20,
+        "dialogue": 5,
+        "close_meaning": 4,
+        "paragraph_completion": 4,
+        "irrelevant_sentence": 5
+      },
+      "dosyalar": [
+        "claude-yazimi"
+      ]
     }
   },
   "yds_ar": {
@@ -1238,6 +1338,106 @@
       },
       "dosyalar": [
         "5.deneme.txt"
+      ]
+    },
+    "6": {
+      "durum": "aktarıldı",
+      "dosya": "yds-ar-06.json",
+      "kategoriler": {
+        "vocab": 6,
+        "grammar": 10,
+        "cloze": 10,
+        "sentence_completion": 10,
+        "translation_en_tr": 3,
+        "translation_tr_en": 3,
+        "reading": 20,
+        "dialogue": 5,
+        "close_meaning": 4,
+        "paragraph_completion": 4,
+        "irrelevant_sentence": 5
+      },
+      "dosyalar": [
+        "claude-yazimi"
+      ]
+    },
+    "7": {
+      "durum": "aktarıldı",
+      "dosya": "yds-ar-07.json",
+      "kategoriler": {
+        "vocab": 6,
+        "grammar": 10,
+        "cloze": 10,
+        "sentence_completion": 10,
+        "translation_en_tr": 3,
+        "translation_tr_en": 3,
+        "reading": 20,
+        "dialogue": 5,
+        "close_meaning": 4,
+        "paragraph_completion": 4,
+        "irrelevant_sentence": 5
+      },
+      "dosyalar": [
+        "claude-yazimi"
+      ]
+    },
+    "8": {
+      "durum": "aktarıldı",
+      "dosya": "yds-ar-08.json",
+      "kategoriler": {
+        "vocab": 6,
+        "grammar": 10,
+        "cloze": 10,
+        "sentence_completion": 10,
+        "translation_en_tr": 3,
+        "translation_tr_en": 3,
+        "reading": 20,
+        "dialogue": 5,
+        "close_meaning": 4,
+        "paragraph_completion": 4,
+        "irrelevant_sentence": 5
+      },
+      "dosyalar": [
+        "claude-yazimi"
+      ]
+    },
+    "9": {
+      "durum": "aktarıldı",
+      "dosya": "yds-ar-09.json",
+      "kategoriler": {
+        "vocab": 6,
+        "grammar": 10,
+        "cloze": 10,
+        "sentence_completion": 10,
+        "translation_en_tr": 3,
+        "translation_tr_en": 3,
+        "reading": 20,
+        "dialogue": 5,
+        "close_meaning": 4,
+        "paragraph_completion": 4,
+        "irrelevant_sentence": 5
+      },
+      "dosyalar": [
+        "claude-yazimi"
+      ]
+    },
+    "10": {
+      "durum": "aktarıldı",
+      "dosya": "yds-ar-10.json",
+      "kategoriler": {
+        "vocab": 6,
+        "grammar": 10,
+        "cloze": 10,
+        "sentence_completion": 10,
+        "translation_en_tr": 3,
+        "translation_tr_en": 3,
+        "reading": 20,
+        "dialogue": 5,
+        "close_meaning": 4,
+        "paragraph_completion": 4,
+        "irrelevant_sentence": 5
+      },
+      "dosyalar": [
+        "claude-yazimi"
       ]
     }
   },
@@ -1341,6 +1541,106 @@
       "dosyalar": [
         "5.deneme.txt"
       ]
+    },
+    "6": {
+      "durum": "aktarıldı",
+      "dosya": "yds-fr-06.json",
+      "kategoriler": {
+        "vocab": 6,
+        "grammar": 10,
+        "cloze": 10,
+        "sentence_completion": 10,
+        "translation_en_tr": 3,
+        "translation_tr_en": 3,
+        "reading": 20,
+        "dialogue": 5,
+        "close_meaning": 4,
+        "paragraph_completion": 4,
+        "irrelevant_sentence": 5
+      },
+      "dosyalar": [
+        "claude-yazimi"
+      ]
+    },
+    "7": {
+      "durum": "aktarıldı",
+      "dosya": "yds-fr-07.json",
+      "kategoriler": {
+        "vocab": 6,
+        "grammar": 10,
+        "cloze": 10,
+        "sentence_completion": 10,
+        "translation_en_tr": 3,
+        "translation_tr_en": 3,
+        "reading": 20,
+        "dialogue": 5,
+        "close_meaning": 4,
+        "paragraph_completion": 4,
+        "irrelevant_sentence": 5
+      },
+      "dosyalar": [
+        "claude-yazimi"
+      ]
+    },
+    "8": {
+      "durum": "aktarıldı",
+      "dosya": "yds-fr-08.json",
+      "kategoriler": {
+        "vocab": 6,
+        "grammar": 10,
+        "cloze": 10,
+        "sentence_completion": 10,
+        "translation_en_tr": 3,
+        "translation_tr_en": 3,
+        "reading": 20,
+        "dialogue": 5,
+        "close_meaning": 4,
+        "paragraph_completion": 4,
+        "irrelevant_sentence": 5
+      },
+      "dosyalar": [
+        "claude-yazimi"
+      ]
+    },
+    "9": {
+      "durum": "aktarıldı",
+      "dosya": "yds-fr-09.json",
+      "kategoriler": {
+        "vocab": 6,
+        "grammar": 10,
+        "cloze": 10,
+        "sentence_completion": 10,
+        "translation_en_tr": 3,
+        "translation_tr_en": 3,
+        "reading": 20,
+        "dialogue": 5,
+        "close_meaning": 4,
+        "paragraph_completion": 4,
+        "irrelevant_sentence": 5
+      },
+      "dosyalar": [
+        "claude-yazimi"
+      ]
+    },
+    "10": {
+      "durum": "aktarıldı",
+      "dosya": "yds-fr-10.json",
+      "kategoriler": {
+        "vocab": 6,
+        "grammar": 10,
+        "cloze": 10,
+        "sentence_completion": 10,
+        "translation_en_tr": 3,
+        "translation_tr_en": 3,
+        "reading": 20,
+        "dialogue": 5,
+        "close_meaning": 4,
+        "paragraph_completion": 4,
+        "irrelevant_sentence": 5
+      },
+      "dosyalar": [
+        "claude-yazimi"
+      ]
     }
   },
   "yds_ru": {
@@ -1442,6 +1742,106 @@
       },
       "dosyalar": [
         "5.deneme.txt"
+      ]
+    },
+    "6": {
+      "durum": "aktarıldı",
+      "dosya": "yds-ru-06.json",
+      "kategoriler": {
+        "vocab": 6,
+        "grammar": 10,
+        "cloze": 10,
+        "sentence_completion": 10,
+        "translation_en_tr": 3,
+        "translation_tr_en": 3,
+        "reading": 20,
+        "dialogue": 5,
+        "close_meaning": 4,
+        "paragraph_completion": 4,
+        "irrelevant_sentence": 5
+      },
+      "dosyalar": [
+        "claude-yazimi"
+      ]
+    },
+    "7": {
+      "durum": "aktarıldı",
+      "dosya": "yds-ru-07.json",
+      "kategoriler": {
+        "vocab": 6,
+        "grammar": 10,
+        "cloze": 10,
+        "sentence_completion": 10,
+        "translation_en_tr": 3,
+        "translation_tr_en": 3,
+        "reading": 20,
+        "dialogue": 5,
+        "close_meaning": 4,
+        "paragraph_completion": 4,
+        "irrelevant_sentence": 5
+      },
+      "dosyalar": [
+        "claude-yazimi"
+      ]
+    },
+    "8": {
+      "durum": "aktarıldı",
+      "dosya": "yds-ru-08.json",
+      "kategoriler": {
+        "vocab": 6,
+        "grammar": 10,
+        "cloze": 10,
+        "sentence_completion": 10,
+        "translation_en_tr": 3,
+        "translation_tr_en": 3,
+        "reading": 20,
+        "dialogue": 5,
+        "close_meaning": 4,
+        "paragraph_completion": 4,
+        "irrelevant_sentence": 5
+      },
+      "dosyalar": [
+        "claude-yazimi"
+      ]
+    },
+    "9": {
+      "durum": "aktarıldı",
+      "dosya": "yds-ru-09.json",
+      "kategoriler": {
+        "vocab": 6,
+        "grammar": 10,
+        "cloze": 10,
+        "sentence_completion": 10,
+        "translation_en_tr": 3,
+        "translation_tr_en": 3,
+        "reading": 20,
+        "dialogue": 5,
+        "close_meaning": 4,
+        "paragraph_completion": 4,
+        "irrelevant_sentence": 5
+      },
+      "dosyalar": [
+        "claude-yazimi"
+      ]
+    },
+    "10": {
+      "durum": "aktarıldı",
+      "dosya": "yds-ru-10.json",
+      "kategoriler": {
+        "vocab": 6,
+        "grammar": 10,
+        "cloze": 10,
+        "sentence_completion": 10,
+        "translation_en_tr": 3,
+        "translation_tr_en": 3,
+        "reading": 20,
+        "dialogue": 5,
+        "close_meaning": 4,
+        "paragraph_completion": 4,
+        "irrelevant_sentence": 5
+      },
+      "dosyalar": [
+        "claude-yazimi"
       ]
     }
   },
@@ -1830,6 +2230,701 @@
       },
       "dosyalar": [
         "5.deneme.txt"
+      ]
+    },
+    "6": {
+      "durum": "aktarıldı",
+      "dosya": "yokdil-ar-sosyal-06.json",
+      "kategoriler": {
+        "vocab_grammar": 20,
+        "cloze": 10,
+        "sentence_completion": 11,
+        "translation_en_tr": 3,
+        "translation_tr_en": 3,
+        "reading": 12,
+        "dialogue": 4,
+        "close_meaning": 4,
+        "paragraph_completion": 6,
+        "irrelevant_sentence": 7
+      },
+      "dosyalar": [
+        "claude-yazimi"
+      ]
+    },
+    "7": {
+      "durum": "aktarıldı",
+      "dosya": "yokdil-ar-sosyal-07.json",
+      "kategoriler": {
+        "vocab_grammar": 20,
+        "cloze": 10,
+        "sentence_completion": 11,
+        "translation_en_tr": 3,
+        "translation_tr_en": 3,
+        "reading": 12,
+        "dialogue": 4,
+        "close_meaning": 4,
+        "paragraph_completion": 6,
+        "irrelevant_sentence": 7
+      },
+      "dosyalar": [
+        "claude-yazimi"
+      ]
+    },
+    "8": {
+      "durum": "aktarıldı",
+      "dosya": "yokdil-ar-sosyal-08.json",
+      "kategoriler": {
+        "vocab_grammar": 20,
+        "cloze": 10,
+        "sentence_completion": 11,
+        "translation_en_tr": 3,
+        "translation_tr_en": 3,
+        "reading": 12,
+        "dialogue": 4,
+        "close_meaning": 4,
+        "paragraph_completion": 6,
+        "irrelevant_sentence": 7
+      },
+      "dosyalar": [
+        "claude-yazimi"
+      ]
+    },
+    "9": {
+      "durum": "aktarıldı",
+      "dosya": "yokdil-ar-sosyal-09.json",
+      "kategoriler": {
+        "vocab_grammar": 20,
+        "cloze": 10,
+        "sentence_completion": 11,
+        "translation_en_tr": 3,
+        "translation_tr_en": 3,
+        "reading": 12,
+        "dialogue": 4,
+        "close_meaning": 4,
+        "paragraph_completion": 6,
+        "irrelevant_sentence": 7
+      },
+      "dosyalar": [
+        "claude-yazimi"
+      ]
+    },
+    "10": {
+      "durum": "aktarıldı",
+      "dosya": "yokdil-ar-sosyal-10.json",
+      "kategoriler": {
+        "vocab_grammar": 20,
+        "cloze": 10,
+        "sentence_completion": 11,
+        "translation_en_tr": 3,
+        "translation_tr_en": 3,
+        "reading": 12,
+        "dialogue": 4,
+        "close_meaning": 4,
+        "paragraph_completion": 6,
+        "irrelevant_sentence": 7
+      },
+      "dosyalar": [
+        "claude-yazimi"
+      ]
+    }
+  },
+  "fen_ar": {},
+  "saglik_ar": {},
+  "fen_fr": {},
+  "saglik_fr": {},
+  "sosyal_fr": {
+    "1": {
+      "durum": "aktarıldı",
+      "dosya": "yokdil-fr-sosyal-01.json",
+      "kategoriler": {
+        "vocab_grammar": 20,
+        "cloze": 10,
+        "sentence_completion": 11,
+        "translation_en_tr": 3,
+        "translation_tr_en": 3,
+        "reading": 12,
+        "dialogue": 4,
+        "close_meaning": 4,
+        "paragraph_completion": 6,
+        "irrelevant_sentence": 7
+      },
+      "dosyalar": [
+        "claude-yazimi"
+      ]
+    },
+    "2": {
+      "durum": "aktarıldı",
+      "dosya": "yokdil-fr-sosyal-02.json",
+      "kategoriler": {
+        "vocab_grammar": 20,
+        "cloze": 10,
+        "sentence_completion": 11,
+        "translation_en_tr": 3,
+        "translation_tr_en": 3,
+        "reading": 12,
+        "dialogue": 4,
+        "close_meaning": 4,
+        "paragraph_completion": 6,
+        "irrelevant_sentence": 7
+      },
+      "dosyalar": [
+        "claude-yazimi"
+      ]
+    },
+    "3": {
+      "durum": "aktarıldı",
+      "dosya": "yokdil-fr-sosyal-03.json",
+      "kategoriler": {
+        "vocab_grammar": 20,
+        "cloze": 10,
+        "sentence_completion": 11,
+        "translation_en_tr": 3,
+        "translation_tr_en": 3,
+        "reading": 12,
+        "dialogue": 4,
+        "close_meaning": 4,
+        "paragraph_completion": 6,
+        "irrelevant_sentence": 7
+      },
+      "dosyalar": [
+        "claude-yazimi"
+      ]
+    },
+    "4": {
+      "durum": "aktarıldı",
+      "dosya": "yokdil-fr-sosyal-04.json",
+      "kategoriler": {
+        "vocab_grammar": 20,
+        "cloze": 10,
+        "sentence_completion": 11,
+        "translation_en_tr": 3,
+        "translation_tr_en": 3,
+        "reading": 12,
+        "dialogue": 4,
+        "close_meaning": 4,
+        "paragraph_completion": 6,
+        "irrelevant_sentence": 7
+      },
+      "dosyalar": [
+        "claude-yazimi"
+      ]
+    },
+    "5": {
+      "durum": "aktarıldı",
+      "dosya": "yokdil-fr-sosyal-05.json",
+      "kategoriler": {
+        "vocab_grammar": 20,
+        "cloze": 10,
+        "sentence_completion": 11,
+        "translation_en_tr": 3,
+        "translation_tr_en": 3,
+        "reading": 12,
+        "dialogue": 4,
+        "close_meaning": 4,
+        "paragraph_completion": 6,
+        "irrelevant_sentence": 7
+      },
+      "dosyalar": [
+        "claude-yazimi"
+      ]
+    },
+    "6": {
+      "durum": "aktarıldı",
+      "dosya": "yokdil-fr-sosyal-06.json",
+      "kategoriler": {
+        "vocab_grammar": 20,
+        "cloze": 10,
+        "sentence_completion": 11,
+        "translation_en_tr": 3,
+        "translation_tr_en": 3,
+        "reading": 12,
+        "dialogue": 4,
+        "close_meaning": 4,
+        "paragraph_completion": 6,
+        "irrelevant_sentence": 7
+      },
+      "dosyalar": [
+        "claude-yazimi"
+      ]
+    },
+    "7": {
+      "durum": "aktarıldı",
+      "dosya": "yokdil-fr-sosyal-07.json",
+      "kategoriler": {
+        "vocab_grammar": 20,
+        "cloze": 10,
+        "sentence_completion": 11,
+        "translation_en_tr": 3,
+        "translation_tr_en": 3,
+        "reading": 12,
+        "dialogue": 4,
+        "close_meaning": 4,
+        "paragraph_completion": 6,
+        "irrelevant_sentence": 7
+      },
+      "dosyalar": [
+        "claude-yazimi"
+      ]
+    },
+    "8": {
+      "durum": "aktarıldı",
+      "dosya": "yokdil-fr-sosyal-08.json",
+      "kategoriler": {
+        "vocab_grammar": 20,
+        "cloze": 10,
+        "sentence_completion": 11,
+        "translation_en_tr": 3,
+        "translation_tr_en": 3,
+        "reading": 12,
+        "dialogue": 4,
+        "close_meaning": 4,
+        "paragraph_completion": 6,
+        "irrelevant_sentence": 7
+      },
+      "dosyalar": [
+        "claude-yazimi"
+      ]
+    },
+    "9": {
+      "durum": "aktarıldı",
+      "dosya": "yokdil-fr-sosyal-09.json",
+      "kategoriler": {
+        "vocab_grammar": 20,
+        "cloze": 10,
+        "sentence_completion": 11,
+        "translation_en_tr": 3,
+        "translation_tr_en": 3,
+        "reading": 12,
+        "dialogue": 4,
+        "close_meaning": 4,
+        "paragraph_completion": 6,
+        "irrelevant_sentence": 7
+      },
+      "dosyalar": [
+        "claude-yazimi"
+      ]
+    },
+    "10": {
+      "durum": "aktarıldı",
+      "dosya": "yokdil-fr-sosyal-10.json",
+      "kategoriler": {
+        "vocab_grammar": 20,
+        "cloze": 10,
+        "sentence_completion": 11,
+        "translation_en_tr": 3,
+        "translation_tr_en": 3,
+        "reading": 12,
+        "dialogue": 4,
+        "close_meaning": 4,
+        "paragraph_completion": 6,
+        "irrelevant_sentence": 7
+      },
+      "dosyalar": [
+        "claude-yazimi"
+      ]
+    }
+  },
+  "yds_es": {
+    "1": {
+      "durum": "aktarıldı",
+      "dosya": "yds-es-01.json",
+      "kategoriler": {
+        "vocab": 6,
+        "grammar": 10,
+        "cloze": 10,
+        "sentence_completion": 10,
+        "translation_en_tr": 3,
+        "translation_tr_en": 3,
+        "reading": 20,
+        "dialogue": 5,
+        "close_meaning": 4,
+        "paragraph_completion": 4,
+        "irrelevant_sentence": 5
+      },
+      "dosyalar": [
+        "claude-yazimi"
+      ]
+    },
+    "2": {
+      "durum": "aktarıldı",
+      "dosya": "yds-es-02.json",
+      "kategoriler": {
+        "vocab": 6,
+        "grammar": 10,
+        "cloze": 10,
+        "sentence_completion": 10,
+        "translation_en_tr": 3,
+        "translation_tr_en": 3,
+        "reading": 20,
+        "dialogue": 5,
+        "close_meaning": 4,
+        "paragraph_completion": 4,
+        "irrelevant_sentence": 5
+      },
+      "dosyalar": [
+        "claude-yazimi"
+      ]
+    },
+    "3": {
+      "durum": "aktarıldı",
+      "dosya": "yds-es-03.json",
+      "kategoriler": {
+        "vocab": 6,
+        "grammar": 10,
+        "cloze": 10,
+        "sentence_completion": 10,
+        "translation_en_tr": 3,
+        "translation_tr_en": 3,
+        "reading": 20,
+        "dialogue": 5,
+        "close_meaning": 4,
+        "paragraph_completion": 4,
+        "irrelevant_sentence": 5
+      },
+      "dosyalar": [
+        "claude-yazimi"
+      ]
+    },
+    "4": {
+      "durum": "aktarıldı",
+      "dosya": "yds-es-04.json",
+      "kategoriler": {
+        "vocab": 6,
+        "grammar": 10,
+        "cloze": 10,
+        "sentence_completion": 10,
+        "translation_en_tr": 3,
+        "translation_tr_en": 3,
+        "reading": 20,
+        "dialogue": 5,
+        "close_meaning": 4,
+        "paragraph_completion": 4,
+        "irrelevant_sentence": 5
+      },
+      "dosyalar": [
+        "claude-yazimi"
+      ]
+    },
+    "5": {
+      "durum": "aktarıldı",
+      "dosya": "yds-es-05.json",
+      "kategoriler": {
+        "vocab": 6,
+        "grammar": 10,
+        "cloze": 10,
+        "sentence_completion": 10,
+        "translation_en_tr": 3,
+        "translation_tr_en": 3,
+        "reading": 20,
+        "dialogue": 5,
+        "close_meaning": 4,
+        "paragraph_completion": 4,
+        "irrelevant_sentence": 5
+      },
+      "dosyalar": [
+        "claude-yazimi"
+      ]
+    },
+    "6": {
+      "durum": "aktarıldı",
+      "dosya": "yds-es-06.json",
+      "kategoriler": {
+        "vocab": 6,
+        "grammar": 10,
+        "cloze": 10,
+        "sentence_completion": 10,
+        "translation_en_tr": 3,
+        "translation_tr_en": 3,
+        "reading": 20,
+        "dialogue": 5,
+        "close_meaning": 4,
+        "paragraph_completion": 4,
+        "irrelevant_sentence": 5
+      },
+      "dosyalar": [
+        "claude-yazimi"
+      ]
+    },
+    "7": {
+      "durum": "aktarıldı",
+      "dosya": "yds-es-07.json",
+      "kategoriler": {
+        "vocab": 6,
+        "grammar": 10,
+        "cloze": 10,
+        "sentence_completion": 10,
+        "translation_en_tr": 3,
+        "translation_tr_en": 3,
+        "reading": 20,
+        "dialogue": 5,
+        "close_meaning": 4,
+        "paragraph_completion": 4,
+        "irrelevant_sentence": 5
+      },
+      "dosyalar": [
+        "claude-yazimi"
+      ]
+    },
+    "8": {
+      "durum": "aktarıldı",
+      "dosya": "yds-es-08.json",
+      "kategoriler": {
+        "vocab": 6,
+        "grammar": 10,
+        "cloze": 10,
+        "sentence_completion": 10,
+        "translation_en_tr": 3,
+        "translation_tr_en": 3,
+        "reading": 20,
+        "dialogue": 5,
+        "close_meaning": 4,
+        "paragraph_completion": 4,
+        "irrelevant_sentence": 5
+      },
+      "dosyalar": [
+        "claude-yazimi"
+      ]
+    },
+    "9": {
+      "durum": "aktarıldı",
+      "dosya": "yds-es-09.json",
+      "kategoriler": {
+        "vocab": 6,
+        "grammar": 10,
+        "cloze": 10,
+        "sentence_completion": 10,
+        "translation_en_tr": 3,
+        "translation_tr_en": 3,
+        "reading": 20,
+        "dialogue": 5,
+        "close_meaning": 4,
+        "paragraph_completion": 4,
+        "irrelevant_sentence": 5
+      },
+      "dosyalar": [
+        "claude-yazimi"
+      ]
+    },
+    "10": {
+      "durum": "aktarıldı",
+      "dosya": "yds-es-10.json",
+      "kategoriler": {
+        "vocab": 6,
+        "grammar": 10,
+        "cloze": 10,
+        "sentence_completion": 10,
+        "translation_en_tr": 3,
+        "translation_tr_en": 3,
+        "reading": 20,
+        "dialogue": 5,
+        "close_meaning": 4,
+        "paragraph_completion": 4,
+        "irrelevant_sentence": 5
+      },
+      "dosyalar": [
+        "claude-yazimi"
+      ]
+    }
+  },
+  "yds_it": {
+    "1": {
+      "durum": "aktarıldı",
+      "dosya": "yds-it-01.json",
+      "kategoriler": {
+        "vocab": 6,
+        "grammar": 10,
+        "cloze": 10,
+        "sentence_completion": 10,
+        "translation_en_tr": 3,
+        "translation_tr_en": 3,
+        "reading": 20,
+        "dialogue": 5,
+        "close_meaning": 4,
+        "paragraph_completion": 4,
+        "irrelevant_sentence": 5
+      },
+      "dosyalar": [
+        "claude-yazimi"
+      ]
+    },
+    "2": {
+      "durum": "aktarıldı",
+      "dosya": "yds-it-02.json",
+      "kategoriler": {
+        "vocab": 6,
+        "grammar": 10,
+        "cloze": 10,
+        "sentence_completion": 10,
+        "translation_en_tr": 3,
+        "translation_tr_en": 3,
+        "reading": 20,
+        "dialogue": 5,
+        "close_meaning": 4,
+        "paragraph_completion": 4,
+        "irrelevant_sentence": 5
+      },
+      "dosyalar": [
+        "claude-yazimi"
+      ]
+    },
+    "3": {
+      "durum": "aktarıldı",
+      "dosya": "yds-it-03.json",
+      "kategoriler": {
+        "vocab": 6,
+        "grammar": 10,
+        "cloze": 10,
+        "sentence_completion": 10,
+        "translation_en_tr": 3,
+        "translation_tr_en": 3,
+        "reading": 20,
+        "dialogue": 5,
+        "close_meaning": 4,
+        "paragraph_completion": 4,
+        "irrelevant_sentence": 5
+      },
+      "dosyalar": [
+        "claude-yazimi"
+      ]
+    },
+    "4": {
+      "durum": "aktarıldı",
+      "dosya": "yds-it-04.json",
+      "kategoriler": {
+        "vocab": 6,
+        "grammar": 10,
+        "cloze": 10,
+        "sentence_completion": 10,
+        "translation_en_tr": 3,
+        "translation_tr_en": 3,
+        "reading": 20,
+        "dialogue": 5,
+        "close_meaning": 4,
+        "paragraph_completion": 4,
+        "irrelevant_sentence": 5
+      },
+      "dosyalar": [
+        "claude-yazimi"
+      ]
+    },
+    "5": {
+      "durum": "aktarıldı",
+      "dosya": "yds-it-05.json",
+      "kategoriler": {
+        "vocab": 6,
+        "grammar": 10,
+        "cloze": 10,
+        "sentence_completion": 10,
+        "translation_en_tr": 3,
+        "translation_tr_en": 3,
+        "reading": 20,
+        "dialogue": 5,
+        "close_meaning": 4,
+        "paragraph_completion": 4,
+        "irrelevant_sentence": 5
+      },
+      "dosyalar": [
+        "claude-yazimi"
+      ]
+    },
+    "6": {
+      "durum": "aktarıldı",
+      "dosya": "yds-it-06.json",
+      "kategoriler": {
+        "vocab": 6,
+        "grammar": 10,
+        "cloze": 10,
+        "sentence_completion": 10,
+        "translation_en_tr": 3,
+        "translation_tr_en": 3,
+        "reading": 20,
+        "dialogue": 5,
+        "close_meaning": 4,
+        "paragraph_completion": 4,
+        "irrelevant_sentence": 5
+      },
+      "dosyalar": [
+        "claude-yazimi"
+      ]
+    },
+    "7": {
+      "durum": "aktarıldı",
+      "dosya": "yds-it-07.json",
+      "kategoriler": {
+        "vocab": 6,
+        "grammar": 10,
+        "cloze": 10,
+        "sentence_completion": 10,
+        "translation_en_tr": 3,
+        "translation_tr_en": 3,
+        "reading": 20,
+        "dialogue": 5,
+        "close_meaning": 4,
+        "paragraph_completion": 4,
+        "irrelevant_sentence": 5
+      },
+      "dosyalar": [
+        "claude-yazimi"
+      ]
+    },
+    "8": {
+      "durum": "aktarıldı",
+      "dosya": "yds-it-08.json",
+      "kategoriler": {
+        "vocab": 6,
+        "grammar": 10,
+        "cloze": 10,
+        "sentence_completion": 10,
+        "translation_en_tr": 3,
+        "translation_tr_en": 3,
+        "reading": 20,
+        "dialogue": 5,
+        "close_meaning": 4,
+        "paragraph_completion": 4,
+        "irrelevant_sentence": 5
+      },
+      "dosyalar": [
+        "claude-yazimi"
+      ]
+    },
+    "9": {
+      "durum": "aktarıldı",
+      "dosya": "yds-it-09.json",
+      "kategoriler": {
+        "vocab": 6,
+        "grammar": 10,
+        "cloze": 10,
+        "sentence_completion": 10,
+        "translation_en_tr": 3,
+        "translation_tr_en": 3,
+        "reading": 20,
+        "dialogue": 5,
+        "close_meaning": 4,
+        "paragraph_completion": 4,
+        "irrelevant_sentence": 5
+      },
+      "dosyalar": [
+        "claude-yazimi"
+      ]
+    },
+    "10": {
+      "durum": "aktarıldı",
+      "dosya": "yds-it-10.json",
+      "kategoriler": {
+        "vocab": 6,
+        "grammar": 10,
+        "cloze": 10,
+        "sentence_completion": 10,
+        "translation_en_tr": 3,
+        "translation_tr_en": 3,
+        "reading": 20,
+        "dialogue": 5,
+        "close_meaning": 4,
+        "paragraph_completion": 4,
+        "irrelevant_sentence": 5
+      },
+      "dosyalar": [
+        "claude-yazimi"
       ]
     }
   }

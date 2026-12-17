@@ -1,0 +1,2489 @@
+{
+  "exam_type": "yokdil",
+  "lang": "ar",
+  "field": "sosyal",
+  "mock_no": 7,
+  "source": "gemini-user",
+  "questions": [
+    {
+      "position": 1,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "ازدهرت الحضارة الإسلامية في الأندلس ------ قرون طويلة.",
+      "options": [
+        {
+          "id": "a",
+          "text": "بدلَ"
+        },
+        {
+          "id": "b",
+          "text": "طوالَ"
+        },
+        {
+          "id": "c",
+          "text": "رغمَ"
+        },
+        {
+          "id": "d",
+          "text": "دونَ"
+        },
+        {
+          "id": "e",
+          "text": "لولا"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Tavâle kurûn' = uzun yüzyıllar boyunca."
+    },
+    {
+      "position": 2,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "تسعى الشركات الناشئة إلى ------ حلول مبتكرة لمشكلات النقل في المدن.",
+      "options": [
+        {
+          "id": "a",
+          "text": "نسيانِ"
+        },
+        {
+          "id": "b",
+          "text": "هدمِ"
+        },
+        {
+          "id": "c",
+          "text": "منعِ"
+        },
+        {
+          "id": "d",
+          "text": "إخفاءِ"
+        },
+        {
+          "id": "e",
+          "text": "تقديمِ"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Yenilikçi çözümler sunmak."
+    },
+    {
+      "position": 3,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "يُعرف الفارابي بلقب «المعلم الثاني» ------ إسهامه في شرح فلسفة أرسطو.",
+      "options": [
+        {
+          "id": "a",
+          "text": "دون"
+        },
+        {
+          "id": "b",
+          "text": "رغم"
+        },
+        {
+          "id": "c",
+          "text": "كي"
+        },
+        {
+          "id": "d",
+          "text": "بسبب"
+        },
+        {
+          "id": "e",
+          "text": "ريثما"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Sebep bildiren edat: bi-sebebi."
+    },
+    {
+      "position": 4,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "------ العولمة في انتشار الثقافات عبر الحدود بسرعة غير مسبوقة.",
+      "options": [
+        {
+          "id": "a",
+          "text": "اختفت"
+        },
+        {
+          "id": "b",
+          "text": "أسهمت"
+        },
+        {
+          "id": "c",
+          "text": "اعتذرت"
+        },
+        {
+          "id": "d",
+          "text": "أُغلقت"
+        },
+        {
+          "id": "e",
+          "text": "تغيبت"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Küreselleşme kültürlerin yayılmasına katkıda bulundu."
+    },
+    {
+      "position": 5,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "تفرض الدولة ------ على المنتجات المستوردة لحماية الصناعة المحلية.",
+      "options": [
+        {
+          "id": "a",
+          "text": "أحلامًا جميلة"
+        },
+        {
+          "id": "b",
+          "text": "أشجارًا عالية"
+        },
+        {
+          "id": "c",
+          "text": "نجومًا لامعة"
+        },
+        {
+          "id": "d",
+          "text": "غيومًا ثقيلة"
+        },
+        {
+          "id": "e",
+          "text": "رسومًا جمركية"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Gümrük vergisi uygulamak."
+    },
+    {
+      "position": 6,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "أكدت الدراسة وجود ------ قوية بين مستوى الدخل ومستوى التعليم.",
+      "options": [
+        {
+          "id": "a",
+          "text": "علاقة"
+        },
+        {
+          "id": "b",
+          "text": "عاصفة"
+        },
+        {
+          "id": "c",
+          "text": "مائدة"
+        },
+        {
+          "id": "d",
+          "text": "قصيدة"
+        },
+        {
+          "id": "e",
+          "text": "رحلة"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Gelir ve eğitim arasında ilişki."
+    },
+    {
+      "position": 7,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "يحق للمواطن ------ على قرارات الإدارة أمام القضاء.",
+      "options": [
+        {
+          "id": "a",
+          "text": "السباحةُ"
+        },
+        {
+          "id": "b",
+          "text": "الطبخُ"
+        },
+        {
+          "id": "c",
+          "text": "الطعنُ"
+        },
+        {
+          "id": "d",
+          "text": "الرقصُ"
+        },
+        {
+          "id": "e",
+          "text": "الغناءُ"
+        }
+      ],
+      "correct": "c",
+      "explanation": "İdari kararlara itiraz (et-ta'n)."
+    },
+    {
+      "position": 8,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "ظلت المدينة ------ بموقعها الاستراتيجي على طريق التجارة القديم.",
+      "options": [
+        {
+          "id": "a",
+          "text": "تنتظر"
+        },
+        {
+          "id": "b",
+          "text": "تتمتع"
+        },
+        {
+          "id": "c",
+          "text": "تشتكي"
+        },
+        {
+          "id": "d",
+          "text": "تهرب"
+        },
+        {
+          "id": "e",
+          "text": "تعتذر"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Tetemetteu bi' = ...'den yararlanır, sahiptir."
+    },
+    {
+      "position": 9,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "------ المؤرخون في تحديد سبب سقوط الدولة، فمنهم من يرجعه إلى الفساد ومنهم من يرجعه إلى الغزو.",
+      "options": [
+        {
+          "id": "a",
+          "text": "اتفق"
+        },
+        {
+          "id": "b",
+          "text": "تطابق"
+        },
+        {
+          "id": "c",
+          "text": "اختلف"
+        },
+        {
+          "id": "d",
+          "text": "تشابه"
+        },
+        {
+          "id": "e",
+          "text": "تماثل"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Görüşler farklı olduğu için 'ihtelefe'."
+    },
+    {
+      "position": 10,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "يتطلب الحصول على الإقامة ------ مجموعة من الوثائق الرسمية.",
+      "options": [
+        {
+          "id": "a",
+          "text": "رفضَ"
+        },
+        {
+          "id": "b",
+          "text": "نسيانَ"
+        },
+        {
+          "id": "c",
+          "text": "تقديمَ"
+        },
+        {
+          "id": "d",
+          "text": "إخفاءَ"
+        },
+        {
+          "id": "e",
+          "text": "هدمَ"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Belge sunmak gerekir."
+    },
+    {
+      "position": 11,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "لو لم ------ الحكومة بالإصلاحات لتفاقمت الأزمة.",
+      "options": [
+        {
+          "id": "a",
+          "text": "بدء"
+        },
+        {
+          "id": "b",
+          "text": "تبدأ"
+        },
+        {
+          "id": "c",
+          "text": "ستبدأ"
+        },
+        {
+          "id": "d",
+          "text": "بدأت"
+        },
+        {
+          "id": "e",
+          "text": "تبدئين"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Lev lem' + meczum muzari."
+    },
+    {
+      "position": 12,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "هؤلاء هم الباحثون ------ فازوا بالجائزة.",
+      "options": [
+        {
+          "id": "a",
+          "text": "اللواتي"
+        },
+        {
+          "id": "b",
+          "text": "التي"
+        },
+        {
+          "id": "c",
+          "text": "الذين"
+        },
+        {
+          "id": "d",
+          "text": "اللذان"
+        },
+        {
+          "id": "e",
+          "text": "الذي"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Eril çoğul akıllı için 'ellezîne'."
+    },
+    {
+      "position": 13,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "ليت ------ يعودون إلى أوطانهم قريبًا.",
+      "options": [
+        {
+          "id": "a",
+          "text": "المهاجر"
+        },
+        {
+          "id": "b",
+          "text": "المهاجرون"
+        },
+        {
+          "id": "c",
+          "text": "المهاجرين"
+        },
+        {
+          "id": "d",
+          "text": "مهاجرون"
+        },
+        {
+          "id": "e",
+          "text": "المهاجران"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Leyte'nin ismi mansub: el-muhâcirîne."
+    },
+    {
+      "position": 14,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "لن ------ الشركة أي موظف هذا العام.",
+      "options": [
+        {
+          "id": "a",
+          "text": "ستفصل"
+        },
+        {
+          "id": "b",
+          "text": "تفصل"
+        },
+        {
+          "id": "c",
+          "text": "تفصلين"
+        },
+        {
+          "id": "d",
+          "text": "فصل"
+        },
+        {
+          "id": "e",
+          "text": "فصلت"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Len' + mansub muzari."
+    },
+    {
+      "position": 15,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "ينبغي ------ الطلاب في المناقشة بفعالية.",
+      "options": [
+        {
+          "id": "a",
+          "text": "أن يشارك"
+        },
+        {
+          "id": "b",
+          "text": "أن تشاركان"
+        },
+        {
+          "id": "c",
+          "text": "أن يشاركون"
+        },
+        {
+          "id": "d",
+          "text": "أن سيشارك"
+        },
+        {
+          "id": "e",
+          "text": "أن يشاركان"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Fiil faili öncelediğinde tekil: en yuşârike."
+    },
+    {
+      "position": 16,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "------ المعلمتان في الاجتماع أمس.",
+      "options": [
+        {
+          "id": "a",
+          "text": "يحضرون"
+        },
+        {
+          "id": "b",
+          "text": "حضرت"
+        },
+        {
+          "id": "c",
+          "text": "حضر"
+        },
+        {
+          "id": "d",
+          "text": "حضرن"
+        },
+        {
+          "id": "e",
+          "text": "حضروا"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Müennes fail öncesinde müennes tekil fiil."
+    },
+    {
+      "position": 17,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "مررت بـ ------ مدارس في المدينة.",
+      "options": [
+        {
+          "id": "a",
+          "text": "ثلاثتان"
+        },
+        {
+          "id": "b",
+          "text": "ثالثة"
+        },
+        {
+          "id": "c",
+          "text": "ثلاثون"
+        },
+        {
+          "id": "d",
+          "text": "ثلاث"
+        },
+        {
+          "id": "e",
+          "text": "ثلاثة"
+        }
+      ],
+      "correct": "d",
+      "explanation": "3-10 sayılarında sayı sayılanın tersi cinste: müennes isim için 'selâs'."
+    },
+    {
+      "position": 18,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "لا ------ في أهمية التعليم.",
+      "options": [
+        {
+          "id": "a",
+          "text": "ريبَ"
+        },
+        {
+          "id": "b",
+          "text": "ريبتان"
+        },
+        {
+          "id": "c",
+          "text": "ريبًا"
+        },
+        {
+          "id": "d",
+          "text": "أريب"
+        },
+        {
+          "id": "e",
+          "text": "ريبات"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Lâ en-nâfiye li'l-cins': lâ raybe."
+    },
+    {
+      "position": 19,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "------ يتحسن الاقتصاد، يجب إصلاح القطاع المصرفي.",
+      "options": [
+        {
+          "id": "a",
+          "text": "حيث"
+        },
+        {
+          "id": "b",
+          "text": "لأن"
+        },
+        {
+          "id": "c",
+          "text": "لكي"
+        },
+        {
+          "id": "d",
+          "text": "غير"
+        },
+        {
+          "id": "e",
+          "text": "بل"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Amaç bildiren 'li-keyy'."
+    },
+    {
+      "position": 20,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "كم ------ في القاعة؟",
+      "options": [
+        {
+          "id": "a",
+          "text": "طالبين"
+        },
+        {
+          "id": "b",
+          "text": "طالبًا"
+        },
+        {
+          "id": "c",
+          "text": "الطلاب"
+        },
+        {
+          "id": "d",
+          "text": "طلاب"
+        },
+        {
+          "id": "e",
+          "text": "طالب"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Kem' ayırt edicisi tekil mansub."
+    },
+    {
+      "position": 21,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "شهدت الأندلس في القرن العاشر الميلادي ازدهارًا علميًا وثقافيًا (1) ------ قرطبة التي ضمت مكتبات ضخمة. وقد (2) ------ العلماء من مختلف الأديان في ترجمة العلوم وتطويرها. (3) ------ الحكام يشجعون العلم، ازدهرت الفلسفة والفلك. ومن أشهر فلاسفة تلك الحقبة ابن رشد، (4) ------ ترجمت شروحه إلى اللاتينية. وهكذا كانت الأندلس (5) ------ بين حضارتين.",
+      "question_text": "Blank (1)",
+      "options": [
+        {
+          "id": "a",
+          "text": "ولا سيما"
+        },
+        {
+          "id": "b",
+          "text": "بل"
+        },
+        {
+          "id": "c",
+          "text": "ريثما"
+        },
+        {
+          "id": "d",
+          "text": "كي"
+        },
+        {
+          "id": "e",
+          "text": "بينما"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Velâ siyemâ' = özellikle."
+    },
+    {
+      "position": 22,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "شهدت الأندلس في القرن العاشر الميلادي ازدهارًا علميًا وثقافيًا (1) ------ قرطبة التي ضمت مكتبات ضخمة. وقد (2) ------ العلماء من مختلف الأديان في ترجمة العلوم وتطويرها. (3) ------ الحكام يشجعون العلم، ازدهرت الفلسفة والفلك. ومن أشهر فلاسفة تلك الحقبة ابن رشد، (4) ------ ترجمت شروحه إلى اللاتينية. وهكذا كانت الأندلس (5) ------ بين حضارتين.",
+      "question_text": "Blank (2)",
+      "options": [
+        {
+          "id": "a",
+          "text": "أسهمنا"
+        },
+        {
+          "id": "b",
+          "text": "أسهمت"
+        },
+        {
+          "id": "c",
+          "text": "يسهمون"
+        },
+        {
+          "id": "d",
+          "text": "أسهم"
+        },
+        {
+          "id": "e",
+          "text": "أسهمتا"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Fail önce geldiği için tekil."
+    },
+    {
+      "position": 23,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "شهدت الأندلس في القرن العاشر الميلادي ازدهارًا علميًا وثقافيًا (1) ------ قرطبة التي ضمت مكتبات ضخمة. وقد (2) ------ العلماء من مختلف الأديان في ترجمة العلوم وتطويرها. (3) ------ الحكام يشجعون العلم، ازدهرت الفلسفة والفلك. ومن أشهر فلاسفة تلك الحقبة ابن رشد، (4) ------ ترجمت شروحه إلى اللاتينية. وهكذا كانت الأندلس (5) ------ بين حضارتين.",
+      "question_text": "Blank (3)",
+      "options": [
+        {
+          "id": "a",
+          "text": "مهما كان"
+        },
+        {
+          "id": "b",
+          "text": "لئلا كان"
+        },
+        {
+          "id": "c",
+          "text": "حتى كان"
+        },
+        {
+          "id": "d",
+          "text": "لما كان"
+        },
+        {
+          "id": "e",
+          "text": "لولا كان"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Lemmâ kâne' = ... olduğu için."
+    },
+    {
+      "position": 24,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "شهدت الأندلس في القرن العاشر الميلادي ازدهارًا علميًا وثقافيًا (1) ------ قرطبة التي ضمت مكتبات ضخمة. وقد (2) ------ العلماء من مختلف الأديان في ترجمة العلوم وتطويرها. (3) ------ الحكام يشجعون العلم، ازدهرت الفلسفة والفلك. ومن أشهر فلاسفة تلك الحقبة ابن رشد، (4) ------ ترجمت شروحه إلى اللاتينية. وهكذا كانت الأندلس (5) ------ بين حضارتين.",
+      "question_text": "Blank (4)",
+      "options": [
+        {
+          "id": "a",
+          "text": "اللذان"
+        },
+        {
+          "id": "b",
+          "text": "الذين"
+        },
+        {
+          "id": "c",
+          "text": "التي"
+        },
+        {
+          "id": "d",
+          "text": "اللتان"
+        },
+        {
+          "id": "e",
+          "text": "الذي"
+        }
+      ],
+      "correct": "e",
+      "explanation": "İbn Rüşd eril tekil: ellezî."
+    },
+    {
+      "position": 25,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "شهدت الأندلس في القرن العاشر الميلادي ازدهارًا علميًا وثقافيًا (1) ------ قرطبة التي ضمت مكتبات ضخمة. وقد (2) ------ العلماء من مختلف الأديان في ترجمة العلوم وتطويرها. (3) ------ الحكام يشجعون العلم، ازدهرت الفلسفة والفلك. ومن أشهر فلاسفة تلك الحقبة ابن رشد، (4) ------ ترجمت شروحه إلى اللاتينية. وهكذا كانت الأندلس (5) ------ بين حضارتين.",
+      "question_text": "Blank (5)",
+      "options": [
+        {
+          "id": "a",
+          "text": "جدارًا"
+        },
+        {
+          "id": "b",
+          "text": "بحرًا"
+        },
+        {
+          "id": "c",
+          "text": "جسرًا"
+        },
+        {
+          "id": "d",
+          "text": "سدًا"
+        },
+        {
+          "id": "e",
+          "text": "حاجزًا"
+        }
+      ],
+      "correct": "c",
+      "explanation": "İki medeniyet arasında köprü."
+    },
+    {
+      "position": 26,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "أحدث الاقتصاد الرقمي تحولًا كبيرًا في أنماط العمل. فقد (1) ------ الشركات موظفيها على العمل عن بعد، (2) ------ وفّر عليهم وقت التنقل. غير أن هذا النمط (3) ------ تحديات، منها ضعف التواصل المباشر. (4) ------ ذلك، تؤكد الدراسات أن الإنتاجية لم تتراجع. ويتوقع الخبراء أن (5) ------ العمل المرن أكثر انتشارًا في المستقبل.",
+      "question_text": "Blank (1)",
+      "options": [
+        {
+          "id": "a",
+          "text": "شجع"
+        },
+        {
+          "id": "b",
+          "text": "شجعتا"
+        },
+        {
+          "id": "c",
+          "text": "شجعوا"
+        },
+        {
+          "id": "d",
+          "text": "شجعت"
+        },
+        {
+          "id": "e",
+          "text": "يشجعن"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'eş-şirkât' müennes."
+    },
+    {
+      "position": 27,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "أحدث الاقتصاد الرقمي تحولًا كبيرًا في أنماط العمل. فقد (1) ------ الشركات موظفيها على العمل عن بعد، (2) ------ وفّر عليهم وقت التنقل. غير أن هذا النمط (3) ------ تحديات، منها ضعف التواصل المباشر. (4) ------ ذلك، تؤكد الدراسات أن الإنتاجية لم تتراجع. ويتوقع الخبراء أن (5) ------ العمل المرن أكثر انتشارًا في المستقبل.",
+      "question_text": "Blank (2)",
+      "options": [
+        {
+          "id": "a",
+          "text": "مما"
+        },
+        {
+          "id": "b",
+          "text": "أو"
+        },
+        {
+          "id": "c",
+          "text": "لأن"
+        },
+        {
+          "id": "d",
+          "text": "كي"
+        },
+        {
+          "id": "e",
+          "text": "بل"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Mimmâ' = bu da."
+    },
+    {
+      "position": 28,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "أحدث الاقتصاد الرقمي تحولًا كبيرًا في أنماط العمل. فقد (1) ------ الشركات موظفيها على العمل عن بعد، (2) ------ وفّر عليهم وقت التنقل. غير أن هذا النمط (3) ------ تحديات، منها ضعف التواصل المباشر. (4) ------ ذلك، تؤكد الدراسات أن الإنتاجية لم تتراجع. ويتوقع الخبراء أن (5) ------ العمل المرن أكثر انتشارًا في المستقبل.",
+      "question_text": "Blank (3)",
+      "options": [
+        {
+          "id": "a",
+          "text": "يواجهان"
+        },
+        {
+          "id": "b",
+          "text": "تواجه"
+        },
+        {
+          "id": "c",
+          "text": "يواجهن"
+        },
+        {
+          "id": "d",
+          "text": "يواجه"
+        },
+        {
+          "id": "e",
+          "text": "يواجهون"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Eril tekil isim: 'hâzâ'n-nemat'."
+    },
+    {
+      "position": 29,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "أحدث الاقتصاد الرقمي تحولًا كبيرًا في أنماط العمل. فقد (1) ------ الشركات موظفيها على العمل عن بعد، (2) ------ وفّر عليهم وقت التنقل. غير أن هذا النمط (3) ------ تحديات، منها ضعف التواصل المباشر. (4) ------ ذلك، تؤكد الدراسات أن الإنتاجية لم تتراجع. ويتوقع الخبراء أن (5) ------ العمل المرن أكثر انتشارًا في المستقبل.",
+      "question_text": "Blank (4)",
+      "options": [
+        {
+          "id": "a",
+          "text": "عن"
+        },
+        {
+          "id": "b",
+          "text": "فوق"
+        },
+        {
+          "id": "c",
+          "text": "نحو"
+        },
+        {
+          "id": "d",
+          "text": "مع"
+        },
+        {
+          "id": "e",
+          "text": "تحت"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Maa zâlik' = buna rağmen."
+    },
+    {
+      "position": 30,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "أحدث الاقتصاد الرقمي تحولًا كبيرًا في أنماط العمل. فقد (1) ------ الشركات موظفيها على العمل عن بعد، (2) ------ وفّر عليهم وقت التنقل. غير أن هذا النمط (3) ------ تحديات، منها ضعف التواصل المباشر. (4) ------ ذلك، تؤكد الدراسات أن الإنتاجية لم تتراجع. ويتوقع الخبراء أن (5) ------ العمل المرن أكثر انتشارًا في المستقبل.",
+      "question_text": "Blank (5)",
+      "options": [
+        {
+          "id": "a",
+          "text": "يصبحوا"
+        },
+        {
+          "id": "b",
+          "text": "صار"
+        },
+        {
+          "id": "c",
+          "text": "يصبح"
+        },
+        {
+          "id": "d",
+          "text": "تصبح"
+        },
+        {
+          "id": "e",
+          "text": "يصبحان"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'En yusbiha' mansub, eril tekil."
+    },
+    {
+      "position": 31,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "كلما ازدادت الضغوط على الموارد الطبيعية، ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "انتهى اهتمام الحكومات بالطاقة"
+        },
+        {
+          "id": "b",
+          "text": "قلّت الحاجة إلى حماية البيئة"
+        },
+        {
+          "id": "c",
+          "text": "اختفت المشكلات البيئية تلقائيًا"
+        },
+        {
+          "id": "d",
+          "text": "ازدادت الحاجة إلى سياسات بيئية صارمة"
+        },
+        {
+          "id": "e",
+          "text": "تحسنت جودة الهواء في كل المدن"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Kullemâ' orantılı artış."
+    },
+    {
+      "position": 32,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "لا شك أن الحوار أنجع وسيلة لحل الخلافات، ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "لكنه لا يفيد في أي موقف"
+        },
+        {
+          "id": "b",
+          "text": "لأنه يزيد الخلاف ويؤجج الصراع في معظم الأحوال"
+        },
+        {
+          "id": "c",
+          "text": "غير أنه يمنع الناس من التفاهم"
+        },
+        {
+          "id": "d",
+          "text": "ولذلك ينبغي تجنبه دائمًا"
+        },
+        {
+          "id": "e",
+          "text": "لأنه يقرّب وجهات النظر ويمنع تفاقم النزاع"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Gerekçe: görüşleri yaklaştırır."
+    },
+    {
+      "position": 33,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "لو أن الحكومة استثمرت في النقل العام مبكرًا، ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "لما عانت المدن من هذا الازدحام الخانق"
+        },
+        {
+          "id": "b",
+          "text": "لازداد الازدحام عامًا بعد عام"
+        },
+        {
+          "id": "c",
+          "text": "لعانت المدن من ازدحام أشد"
+        },
+        {
+          "id": "d",
+          "text": "لتضاعف عدد السيارات الخاصة بسبب ذلك"
+        },
+        {
+          "id": "e",
+          "text": "لأُلغيت جميع الطرق السريعة"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Gerçekdışı şart: 'lemâ'."
+    },
+    {
+      "position": 34,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "ليست المشكلة في قلة الموارد، ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "بل في كثرتها الزائدة عن الحاجة فقط"
+        },
+        {
+          "id": "b",
+          "text": "ولذلك يجب تقليل عدد السكان فورًا"
+        },
+        {
+          "id": "c",
+          "text": "كما أنها لا تتعلق بالإدارة إطلاقًا"
+        },
+        {
+          "id": "d",
+          "text": "فقد اختفت المشكلة منذ زمن طويل"
+        },
+        {
+          "id": "e",
+          "text": "وإنما في سوء توزيعها وإدارتها"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Leyse ... ve innemâ' kalıbı."
+    },
+    {
+      "position": 35,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "بينما يرى فريق أن العولمة تثري الثقافات، ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "يخشى فريق آخر أن تذيب الهويات المحلية"
+        },
+        {
+          "id": "b",
+          "text": "يرى الفريق نفسه أنها تثريها فعلًا"
+        },
+        {
+          "id": "c",
+          "text": "يؤيد الفريق الآخر هذا الرأي تمامًا"
+        },
+        {
+          "id": "d",
+          "text": "يتفق الجميع على أنها بلا تأثير"
+        },
+        {
+          "id": "e",
+          "text": "لا يوجد أحد يهتم بالموضوع"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Beynemâ' karşıt görüş."
+    },
+    {
+      "position": 36,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "حتى لو ارتفعت الأجور، ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "فلن يتحسن مستوى المعيشة إذا ارتفعت الأسعار بالوتيرة نفسها"
+        },
+        {
+          "id": "b",
+          "text": "فقد انتهت مشكلة الغلاء نهائيًا"
+        },
+        {
+          "id": "c",
+          "text": "فسيتحسن مستوى المعيشة حتمًا مهما كانت الأسعار في معظم الأحوال"
+        },
+        {
+          "id": "d",
+          "text": "فلا علاقة للأسعار بمستوى المعيشة"
+        },
+        {
+          "id": "e",
+          "text": "فإن الناس سيتوقفون عن الشراء كليًا"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Ücret artışı fiyat artışıyla erirse yaşam düzeyi iyileşmez."
+    },
+    {
+      "position": 37,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "ما دام التعليم حقًا للجميع، ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "فمن واجب الدولة أن توفره بلا تمييز"
+        },
+        {
+          "id": "b",
+          "text": "فلا يحق لأحد أن يطالب به"
+        },
+        {
+          "id": "c",
+          "text": "فلا حاجة إلى المدارس الحكومية"
+        },
+        {
+          "id": "d",
+          "text": "فهو امتياز للأغنياء وحدهم"
+        },
+        {
+          "id": "e",
+          "text": "فعلى الدولة أن تحرم منه الفقراء"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Mâ dâme' = madem ki."
+    },
+    {
+      "position": 38,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "تبدو الأرقام مشجعة في ظاهرها، ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "غير أن التفاصيل تكشف عن مشكلات خفية"
+        },
+        {
+          "id": "b",
+          "text": "لأن التفاصيل تؤكدها دون استثناء"
+        },
+        {
+          "id": "c",
+          "text": "كما أن الأرقام لا وجود لها أصلًا"
+        },
+        {
+          "id": "d",
+          "text": "فهي إذن لا تحتاج إلى أي تحليل"
+        },
+        {
+          "id": "e",
+          "text": "ولذلك لا حاجة إلى دراسة التفاصيل في معظم الأحوال"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Gayra enne' karşıtlık."
+    },
+    {
+      "position": 39,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "أُغلق الطريق الرئيسي بسبب الفيضان، ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "فاضطر السائقون إلى سلوك طرق بديلة أطول"
+        },
+        {
+          "id": "b",
+          "text": "لذلك انخفض منسوب النهر عن مستواه"
+        },
+        {
+          "id": "c",
+          "text": "وبذلك انتهى الازدحام تمامًا"
+        },
+        {
+          "id": "d",
+          "text": "فسار السائقون عليه بكل سهولة"
+        },
+        {
+          "id": "e",
+          "text": "فلم يحتج أحد إلى الوصول إلى المدينة"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Yol kapandığı için alternatif yollar."
+    },
+    {
+      "position": 40,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "لم يكد الوفد يصل إلى المطار ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "إذ لم يسافر أحد من أعضائه"
+        },
+        {
+          "id": "b",
+          "text": "لأن الاجتماعات انتهت قبل سفره"
+        },
+        {
+          "id": "c",
+          "text": "بعدما ألغيت الرحلة منذ شهور"
+        },
+        {
+          "id": "d",
+          "text": "حتى بدأت الاجتماعات التحضيرية للمؤتمر"
+        },
+        {
+          "id": "e",
+          "text": "ليعود إلى بلده في اليوم السابق في معظم الأحوال"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Lem yeked ... hattâ' = ... r ... mez."
+    },
+    {
+      "position": 41,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "على الرغم من أن المشروع حقق أرباحًا، ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "لذا لم يحتاجوا إلى أي تمويل مطلقًا"
+        },
+        {
+          "id": "b",
+          "text": "فإنهم أغلقوه فورًا بسبب كثرة الأرباح"
+        },
+        {
+          "id": "c",
+          "text": "ولهذا خسر المشروع كل أمواله"
+        },
+        {
+          "id": "d",
+          "text": "فإن القائمين عليه لم يتوقفوا عن البحث عن تمويل إضافي"
+        },
+        {
+          "id": "e",
+          "text": "فقد أكدوا أنه لم يحقق أي نتيجة"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Karşıtlık: kâra rağmen ek finansman arayışı."
+    },
+    {
+      "position": 42,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "تلعب الأسرة دورًا محوريًا في تنشئة الأطفال وغرس القيم الأخلاقية فيهم منذ سن مبكرة.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Aile, çocukların yetiştirilmesinde ve onlara erken yaşlardan itibaren ahlaki değerlerin aşılanmasında merkezi bir rol oynar."
+        },
+        {
+          "id": "b",
+          "text": "Ahlaki değerler çocukların yetiştirilmesinde hiçbir rol oynamaz."
+        },
+        {
+          "id": "c",
+          "text": "Çocuklar ailelerine erken yaşta ahlaki değerleri öğretir."
+        },
+        {
+          "id": "d",
+          "text": "Aile, çocukların yetiştirilmesinde yalnızca okulun rolünü üstlenir."
+        },
+        {
+          "id": "e",
+          "text": "Aile ahlaki değerleri çocuklara geç yaşlarda aşılamayı tercih eder."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Ailenin merkezî rolü."
+    },
+    {
+      "position": 43,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "رغم تحسن الأوضاع الاقتصادية، لا تزال نسبة البطالة بين الشباب مرتفعة.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ekonomik koşullar düzelmeden önce gençlerde işsizlik hiç yoktu."
+        },
+        {
+          "id": "b",
+          "text": "Gençler arasında işsizlik, ekonomik koşulların düzelmesiyle tamamen sona ermiştir."
+        },
+        {
+          "id": "c",
+          "text": "Ekonomik koşullar kötüleştiği için gençler arasında işsizlik oranı düşmüştür."
+        },
+        {
+          "id": "d",
+          "text": "İşsizlik oranı düştüğü için ekonomik koşullar kötüleşmiştir."
+        },
+        {
+          "id": "e",
+          "text": "Ekonomik koşulların düzelmesine rağmen gençler arasında işsizlik oranı hâlâ yüksektir."
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Lâ yezâl' = hâlâ."
+    },
+    {
+      "position": 44,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "يجمع الباحثون على أن الاستثمار في البحث العلمي هو أساس التقدم الحضاري.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Araştırmacılar bilimsel araştırmaya yatırım yapılmasına karşı çıkmaktadır."
+        },
+        {
+          "id": "b",
+          "text": "Medeniyetin ilerlemesi araştırmacıların yatırımına engel olmaktadır."
+        },
+        {
+          "id": "c",
+          "text": "Bilimsel araştırma, araştırmacılara yatırım yapmanın temelidir."
+        },
+        {
+          "id": "d",
+          "text": "Araştırmacıların çoğu bilimsel ilerlemenin yatırıma bağlı olmadığını savunur."
+        },
+        {
+          "id": "e",
+          "text": "Araştırmacılar, bilimsel araştırmaya yapılan yatırımın medeniyet ilerlemesinin temeli olduğu konusunda hemfikirdir."
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Yücmiu alâ' = hemfikir olmak."
+    },
+    {
+      "position": 45,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Bu şehir, tarihî çarşıları ve geleneksel el sanatlarıyla turistleri kendine çekiyor.",
+      "options": [
+        {
+          "id": "a",
+          "text": "جذبت الأسواق التاريخية حرف المدينة السياحية"
+        },
+        {
+          "id": "b",
+          "text": "يجذب السياح هذه المدينة بأسواق تاريخية وحرف حديثة"
+        },
+        {
+          "id": "c",
+          "text": "تنتج هذه المدينة سياحًا بحرفها التقليدية"
+        },
+        {
+          "id": "d",
+          "text": "تبتعد هذه المدينة عن السياح بسبب أسواقها التاريخية"
+        },
+        {
+          "id": "e",
+          "text": "تجذب هذه المدينة السياح بأسواقها التاريخية وحرفها اليدوية التقليدية"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Şehir turistleri çeker."
+    },
+    {
+      "position": 46,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Uzmanlara göre eğitimde teknolojinin kullanımı, ancak öğretmenlerin eğitilmesiyle başarılı olabilir.",
+      "options": [
+        {
+          "id": "a",
+          "text": "يرى الخبراء أن التكنولوجيا تنجح في التعليم دون حاجة إلى المعلمين"
+        },
+        {
+          "id": "b",
+          "text": "يرى الخبراء أن استخدام التكنولوجيا في التعليم لا ينجح إلا بتدريب المعلمين"
+        },
+        {
+          "id": "c",
+          "text": "لا يرى الخبراء أن التعليم يحتاج إلى التكنولوجيا مطلقًا"
+        },
+        {
+          "id": "d",
+          "text": "ينجح تدريب المعلمين لأن الخبراء يستخدمون التعليم"
+        },
+        {
+          "id": "e",
+          "text": "يرى المعلمون أن تدريب الخبراء ينجح بالتكنولوجيا"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Lâ ... illâ' = ancak."
+    },
+    {
+      "position": 47,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Su kaynaklarının korunması için yalnızca hükümetlerin değil, bireylerin de sorumluluk alması gerekir.",
+      "options": [
+        {
+          "id": "a",
+          "text": "على الأفراد أن يمنعوا الحكومات من حماية مصادر المياه"
+        },
+        {
+          "id": "b",
+          "text": "تحمي الحكومات الأفراد وحدهم من مصادر المياه"
+        },
+        {
+          "id": "c",
+          "text": "تقع مسؤولية حماية مصادر المياه على الحكومات وحدها دون الأفراد"
+        },
+        {
+          "id": "d",
+          "text": "لا تقع مسؤولية حماية مصادر المياه على الحكومات وحدها، بل على الأفراد أيضًا"
+        },
+        {
+          "id": "e",
+          "text": "لا تقع مسؤولية حماية المياه على الأفراد ولا على الحكومات"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Yalnızca ... değil ... de'."
+    },
+    {
+      "position": 48,
+      "category": "reading",
+      "group": "r1",
+      "passage": "العولمة عملية تتداخل فيها الاقتصادات والثقافات حتى يصبح العالم أشبه بقرية صغيرة. وقد سهّلت التقنيات الحديثة انتقال الأفكار والسلع بسرعة كبيرة، فاستفادت بعض الدول من فتح الأسواق وجذب الاستثمارات. غير أن منتقدي العولمة يرون أنها تعمّق الفجوة بين الدول الغنية والفقيرة، وقد تضعف اللغات والعادات المحلية أمام ثقافة مهيمنة. ولذلك يدعو بعضهم إلى الاستفادة من العولمة مع الحفاظ على الخصوصية الثقافية.",
+      "question_text": "ماذا تعني العولمة في النص؟",
+      "options": [
+        {
+          "id": "a",
+          "text": "اقتصار الثقافة على بلد واحد"
+        },
+        {
+          "id": "b",
+          "text": "زوال الأسواق الدولية"
+        },
+        {
+          "id": "c",
+          "text": "تداخل الاقتصادات والثقافات في العالم"
+        },
+        {
+          "id": "d",
+          "text": "منع انتقال السلع والأفكار"
+        },
+        {
+          "id": "e",
+          "text": "انفصال الدول بعضها عن بعض"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Ekonomi ve kültürlerin iç içe geçmesi."
+    },
+    {
+      "position": 49,
+      "category": "reading",
+      "group": "r1",
+      "passage": "العولمة عملية تتداخل فيها الاقتصادات والثقافات حتى يصبح العالم أشبه بقرية صغيرة. وقد سهّلت التقنيات الحديثة انتقال الأفكار والسلع بسرعة كبيرة، فاستفادت بعض الدول من فتح الأسواق وجذب الاستثمارات. غير أن منتقدي العولمة يرون أنها تعمّق الفجوة بين الدول الغنية والفقيرة، وقد تضعف اللغات والعادات المحلية أمام ثقافة مهيمنة. ولذلك يدعو بعضهم إلى الاستفادة من العولمة مع الحفاظ على الخصوصية الثقافية.",
+      "question_text": "كيف سهّلت التقنيات العولمة؟",
+      "options": [
+        {
+          "id": "a",
+          "text": "بتقليص عدد اللغات في العالم"
+        },
+        {
+          "id": "b",
+          "text": "بإغلاق الأسواق أمام الاستثمار"
+        },
+        {
+          "id": "c",
+          "text": "بمنع التبادل التجاري"
+        },
+        {
+          "id": "d",
+          "text": "ببطء حركة المعلومات"
+        },
+        {
+          "id": "e",
+          "text": "بنقل الأفكار والسلع بسرعة كبيرة"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Fikir ve mal hızla taşınır."
+    },
+    {
+      "position": 50,
+      "category": "reading",
+      "group": "r1",
+      "passage": "العولمة عملية تتداخل فيها الاقتصادات والثقافات حتى يصبح العالم أشبه بقرية صغيرة. وقد سهّلت التقنيات الحديثة انتقال الأفكار والسلع بسرعة كبيرة، فاستفادت بعض الدول من فتح الأسواق وجذب الاستثمارات. غير أن منتقدي العولمة يرون أنها تعمّق الفجوة بين الدول الغنية والفقيرة، وقد تضعف اللغات والعادات المحلية أمام ثقافة مهيمنة. ولذلك يدعو بعضهم إلى الاستفادة من العولمة مع الحفاظ على الخصوصية الثقافية.",
+      "question_text": "ما انتقاد منتقدي العولمة؟",
+      "options": [
+        {
+          "id": "a",
+          "text": "أنها تقرب بين الدول الغنية والفقيرة تلقائيًا"
+        },
+        {
+          "id": "b",
+          "text": "أنها لا تؤثر في الثقافات إطلاقًا"
+        },
+        {
+          "id": "c",
+          "text": "أنها تعمق الفجوة بين الغني والفقير وتضعف الخصوصية المحلية"
+        },
+        {
+          "id": "d",
+          "text": "أنها تقوي اللغات المحلية دائمًا"
+        },
+        {
+          "id": "e",
+          "text": "أنها تمنع الاستثمارات الأجنبية"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Uçurumu derinleştirir."
+    },
+    {
+      "position": 51,
+      "category": "reading",
+      "group": "r1",
+      "passage": "العولمة عملية تتداخل فيها الاقتصادات والثقافات حتى يصبح العالم أشبه بقرية صغيرة. وقد سهّلت التقنيات الحديثة انتقال الأفكار والسلع بسرعة كبيرة، فاستفادت بعض الدول من فتح الأسواق وجذب الاستثمارات. غير أن منتقدي العولمة يرون أنها تعمّق الفجوة بين الدول الغنية والفقيرة، وقد تضعف اللغات والعادات المحلية أمام ثقافة مهيمنة. ولذلك يدعو بعضهم إلى الاستفادة من العولمة مع الحفاظ على الخصوصية الثقافية.",
+      "question_text": "ما الحل الذي يدعو إليه بعضهم؟",
+      "options": [
+        {
+          "id": "a",
+          "text": "رفضها كليًا وإغلاق الحدود"
+        },
+        {
+          "id": "b",
+          "text": "الانصهار الكامل في ثقافة واحدة"
+        },
+        {
+          "id": "c",
+          "text": "الاستفادة منها مع الحفاظ على الخصوصية الثقافية"
+        },
+        {
+          "id": "d",
+          "text": "منع التجارة الدولية"
+        },
+        {
+          "id": "e",
+          "text": "التخلي عن اللغات المحلية"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Kültürel özgünlüğü korumak."
+    },
+    {
+      "position": 52,
+      "category": "reading",
+      "group": "r2",
+      "passage": "ولد الفارابي في بلاد ما وراء النهر، وانتقل إلى بغداد حيث درس المنطق والفلسفة. لُقّب بالمعلم الثاني لأنه شرح كتب أرسطو، الذي لُقّب بالمعلم الأول، وقدّمها بأسلوب مبسط. ومن أهم مؤلفاته «آراء أهل المدينة الفاضلة» الذي صوّر فيه مجتمعًا مثاليًا يحكمه حاكم حكيم يسعى إلى سعادة الجميع. كما كتب في الموسيقى، وتُنسب إليه أفكار مهمة في نظرية الأصوات.",
+      "question_text": "لماذا لُقّب الفارابي بالمعلم الثاني؟",
+      "options": [
+        {
+          "id": "a",
+          "text": "لأنه ترجم كتبه إلى الفارسية فقط"
+        },
+        {
+          "id": "b",
+          "text": "لأنه رفض أفكار أرسطو كلها"
+        },
+        {
+          "id": "c",
+          "text": "لأنه علّم أرسطو في بغداد"
+        },
+        {
+          "id": "d",
+          "text": "لأنه كان أول من كتب في الفلسفة"
+        },
+        {
+          "id": "e",
+          "text": "لأنه شرح كتب أرسطو وقدمها بأسلوب مبسط"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Aristo'yu şerh ettiği için."
+    },
+    {
+      "position": 53,
+      "category": "reading",
+      "group": "r2",
+      "passage": "ولد الفارابي في بلاد ما وراء النهر، وانتقل إلى بغداد حيث درس المنطق والفلسفة. لُقّب بالمعلم الثاني لأنه شرح كتب أرسطو، الذي لُقّب بالمعلم الأول، وقدّمها بأسلوب مبسط. ومن أهم مؤلفاته «آراء أهل المدينة الفاضلة» الذي صوّر فيه مجتمعًا مثاليًا يحكمه حاكم حكيم يسعى إلى سعادة الجميع. كما كتب في الموسيقى، وتُنسب إليه أفكار مهمة في نظرية الأصوات.",
+      "question_text": "ماذا درس في بغداد؟",
+      "options": [
+        {
+          "id": "a",
+          "text": "الزراعة والري"
+        },
+        {
+          "id": "b",
+          "text": "المنطق والفلسفة"
+        },
+        {
+          "id": "c",
+          "text": "القانون والتجارة"
+        },
+        {
+          "id": "d",
+          "text": "الطب والصيدلة"
+        },
+        {
+          "id": "e",
+          "text": "الفلك والملاحة"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Mantık ve felsefe."
+    },
+    {
+      "position": 54,
+      "category": "reading",
+      "group": "r2",
+      "passage": "ولد الفارابي في بلاد ما وراء النهر، وانتقل إلى بغداد حيث درس المنطق والفلسفة. لُقّب بالمعلم الثاني لأنه شرح كتب أرسطو، الذي لُقّب بالمعلم الأول، وقدّمها بأسلوب مبسط. ومن أهم مؤلفاته «آراء أهل المدينة الفاضلة» الذي صوّر فيه مجتمعًا مثاليًا يحكمه حاكم حكيم يسعى إلى سعادة الجميع. كما كتب في الموسيقى، وتُنسب إليه أفكار مهمة في نظرية الأصوات.",
+      "question_text": "كيف صوّر المدينة الفاضلة؟",
+      "options": [
+        {
+          "id": "a",
+          "text": "دولة تحكمها القوة وحدها"
+        },
+        {
+          "id": "b",
+          "text": "مجتمع بلا قوانين ولا حاكم"
+        },
+        {
+          "id": "c",
+          "text": "مجتمع مثالي يحكمه حاكم حكيم يسعى إلى سعادة الجميع"
+        },
+        {
+          "id": "d",
+          "text": "مجتمع يحرم الناس من السعادة"
+        },
+        {
+          "id": "e",
+          "text": "مدينة تهتم بالتجارة فقط"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Bilge yönetici, herkesin mutluluğu."
+    },
+    {
+      "position": 55,
+      "category": "reading",
+      "group": "r2",
+      "passage": "ولد الفارابي في بلاد ما وراء النهر، وانتقل إلى بغداد حيث درس المنطق والفلسفة. لُقّب بالمعلم الثاني لأنه شرح كتب أرسطو، الذي لُقّب بالمعلم الأول، وقدّمها بأسلوب مبسط. ومن أهم مؤلفاته «آراء أهل المدينة الفاضلة» الذي صوّر فيه مجتمعًا مثاليًا يحكمه حاكم حكيم يسعى إلى سعادة الجميع. كما كتب في الموسيقى، وتُنسب إليه أفكار مهمة في نظرية الأصوات.",
+      "question_text": "في أي مجال آخر كتب الفارابي؟",
+      "options": [
+        {
+          "id": "a",
+          "text": "الجغرافيا"
+        },
+        {
+          "id": "b",
+          "text": "الموسيقى"
+        },
+        {
+          "id": "c",
+          "text": "الكيمياء"
+        },
+        {
+          "id": "d",
+          "text": "الفلاحة"
+        },
+        {
+          "id": "e",
+          "text": "العمارة"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Müzik."
+    },
+    {
+      "position": 56,
+      "category": "reading",
+      "group": "r3",
+      "passage": "تُعدّ المساحات الخضراء في المدن رئة تتنفس منها المجتمعات؛ فهي تخفف من تلوث الهواء، وتخفض درجات الحرارة في فصل الصيف، وتوفر أماكن للترفيه والرياضة. وقد أثبتت دراسات أن سكان الأحياء الغنية بالحدائق أكثر رضًا عن حياتهم من غيرهم. ومع ذلك تتراجع هذه المساحات في كثير من المدن بسبب التوسع العمراني وارتفاع أسعار الأراضي. لذلك تطالب جمعيات بيئية بتخصيص نسبة ثابتة من أراضي المدن للحدائق العامة.",
+      "question_text": "لماذا شُبّهت المساحات الخضراء برئة؟",
+      "options": [
+        {
+          "id": "a",
+          "text": "لأنها تقلل عدد سكان المدينة"
+        },
+        {
+          "id": "b",
+          "text": "لأنها تُبنى داخل المستشفيات"
+        },
+        {
+          "id": "c",
+          "text": "لأنها تستهلك كثيرًا من الماء فقط"
+        },
+        {
+          "id": "d",
+          "text": "لأنها تزيد من حرارة الصيف"
+        },
+        {
+          "id": "e",
+          "text": "لأنها تخفف تلوث الهواء في المدينة"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Hava kirliliğini azaltır."
+    },
+    {
+      "position": 57,
+      "category": "reading",
+      "group": "r3",
+      "passage": "تُعدّ المساحات الخضراء في المدن رئة تتنفس منها المجتمعات؛ فهي تخفف من تلوث الهواء، وتخفض درجات الحرارة في فصل الصيف، وتوفر أماكن للترفيه والرياضة. وقد أثبتت دراسات أن سكان الأحياء الغنية بالحدائق أكثر رضًا عن حياتهم من غيرهم. ومع ذلك تتراجع هذه المساحات في كثير من المدن بسبب التوسع العمراني وارتفاع أسعار الأراضي. لذلك تطالب جمعيات بيئية بتخصيص نسبة ثابتة من أراضي المدن للحدائق العامة.",
+      "question_text": "ماذا أثبتت الدراسات؟",
+      "options": [
+        {
+          "id": "a",
+          "text": "أن سكان تلك الأحياء أقل رضًا"
+        },
+        {
+          "id": "b",
+          "text": "أن الأحياء الفقيرة أغنى بالحدائق"
+        },
+        {
+          "id": "c",
+          "text": "أن الحدائق لا أثر لها في الناس"
+        },
+        {
+          "id": "d",
+          "text": "أن الحدائق ترفع أسعار الأراضي فقط"
+        },
+        {
+          "id": "e",
+          "text": "أن سكان الأحياء الغنية بالحدائق أكثر رضًا عن حياتهم"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Daha memnun yaşam."
+    },
+    {
+      "position": 58,
+      "category": "reading",
+      "group": "r3",
+      "passage": "تُعدّ المساحات الخضراء في المدن رئة تتنفس منها المجتمعات؛ فهي تخفف من تلوث الهواء، وتخفض درجات الحرارة في فصل الصيف، وتوفر أماكن للترفيه والرياضة. وقد أثبتت دراسات أن سكان الأحياء الغنية بالحدائق أكثر رضًا عن حياتهم من غيرهم. ومع ذلك تتراجع هذه المساحات في كثير من المدن بسبب التوسع العمراني وارتفاع أسعار الأراضي. لذلك تطالب جمعيات بيئية بتخصيص نسبة ثابتة من أراضي المدن للحدائق العامة.",
+      "question_text": "لماذا تتراجع المساحات الخضراء؟",
+      "options": [
+        {
+          "id": "a",
+          "text": "بسبب قلة الأراضي المتاحة للبناء"
+        },
+        {
+          "id": "b",
+          "text": "بسبب التوسع العمراني وارتفاع أسعار الأراضي"
+        },
+        {
+          "id": "c",
+          "text": "بسبب كثرة الجمعيات البيئية"
+        },
+        {
+          "id": "d",
+          "text": "بسبب رغبة السكان في إزالتها"
+        },
+        {
+          "id": "e",
+          "text": "بسبب انخفاض أسعار الأراضي"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Şehirleşme ve arazi fiyatları."
+    },
+    {
+      "position": 59,
+      "category": "reading",
+      "group": "r3",
+      "passage": "تُعدّ المساحات الخضراء في المدن رئة تتنفس منها المجتمعات؛ فهي تخفف من تلوث الهواء، وتخفض درجات الحرارة في فصل الصيف، وتوفر أماكن للترفيه والرياضة. وقد أثبتت دراسات أن سكان الأحياء الغنية بالحدائق أكثر رضًا عن حياتهم من غيرهم. ومع ذلك تتراجع هذه المساحات في كثير من المدن بسبب التوسع العمراني وارتفاع أسعار الأراضي. لذلك تطالب جمعيات بيئية بتخصيص نسبة ثابتة من أراضي المدن للحدائق العامة.",
+      "question_text": "ما مطلب الجمعيات البيئية؟",
+      "options": [
+        {
+          "id": "a",
+          "text": "تقليص أراضي المدن كلها"
+        },
+        {
+          "id": "b",
+          "text": "بيع الحدائق العامة للمستثمرين"
+        },
+        {
+          "id": "c",
+          "text": "منع الأنشطة الرياضية في الحدائق"
+        },
+        {
+          "id": "d",
+          "text": "إلغاء المساحات الخضراء في الأحياء الغنية"
+        },
+        {
+          "id": "e",
+          "text": "تخصيص نسبة ثابتة من أراضي المدن للحدائق العامة"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Sabit oranda park arazisi."
+    },
+    {
+      "position": 60,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "الطالبة: أود التسجيل في دورة اللغة الإنجليزية، فما الشروط؟\nالموظف: ------\nالطالبة: ممتاز، سأحضر الأوراق غدًا.",
+      "options": [
+        {
+          "id": "a",
+          "text": "تحتاجين إلى صورة من الهوية وإيصال دفع الرسوم"
+        },
+        {
+          "id": "b",
+          "text": "الدورة انتهت قبل مئة عام"
+        },
+        {
+          "id": "c",
+          "text": "سأذهب إلى السوق غدًا مبكرًا"
+        },
+        {
+          "id": "d",
+          "text": "لا أحب اللغة الإنجليزية إطلاقًا في معظم الأحوال"
+        },
+        {
+          "id": "e",
+          "text": "الرسوم تُدفع إلى القمر مباشرة"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Şartlar sorusuna belge listesi."
+    },
+    {
+      "position": 61,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "الصحفي: ما أهم أولويات الحكومة في العام المقبل؟\nالوزير: ------\nالصحفي: شكرًا، هل لديكم جدول زمني لذلك؟",
+      "options": [
+        {
+          "id": "a",
+          "text": "نريد إغلاق جميع المدارس والمستشفيات"
+        },
+        {
+          "id": "b",
+          "text": "نركز على الصحة والتعليم وخلق فرص عمل للشباب"
+        },
+        {
+          "id": "c",
+          "text": "أحب الصيد في أيام الجمعة"
+        },
+        {
+          "id": "d",
+          "text": "لا نملك أي أولويات على الإطلاق"
+        },
+        {
+          "id": "e",
+          "text": "لقد استقلت من الحكومة قبل سنة"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Öncelikler sorusu."
+    },
+    {
+      "position": 62,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "المسافر: متى يغادر القطار المتجه إلى العاصمة؟\nالموظف: ------\nالمسافر: حسنًا، سأنتظر في قاعة الانتظار.",
+      "options": [
+        {
+          "id": "a",
+          "text": "اشتريت تذكرة للطائرة بالأمس"
+        },
+        {
+          "id": "b",
+          "text": "العاصمة بعيدة عن الأرض جدًا"
+        },
+        {
+          "id": "c",
+          "text": "القطار لا يحتاج إلى قضبان ولا محطة في معظم الأحوال"
+        },
+        {
+          "id": "d",
+          "text": "غادر القطار قبل ثلاثة أيام"
+        },
+        {
+          "id": "e",
+          "text": "سيغادر في الساعة الخامسة، أي بعد نصف ساعة تقريبًا"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Kalkış saatine bekleme cevabı."
+    },
+    {
+      "position": 63,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "الأستاذ: لماذا لم تحضر المحاضرة الماضية؟\nالطالب: ------\nالأستاذ: أتفهم ذلك، لكن عليك أخذ الملاحظات من زميلك.",
+      "options": [
+        {
+          "id": "a",
+          "text": "لأن المحاضرة كانت في القمر"
+        },
+        {
+          "id": "b",
+          "text": "كنت مريضًا ولم أستطع مغادرة البيت، وأعتذر عن الغياب"
+        },
+        {
+          "id": "c",
+          "text": "حضرت كل المحاضرات منذ سنة"
+        },
+        {
+          "id": "d",
+          "text": "غيّرت اسمي ولذلك لم أحضر"
+        },
+        {
+          "id": "e",
+          "text": "لا أعرف من أنت أيها الأستاذ"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Atafehhem' mazeret anlayışı."
+    },
+    {
+      "position": 64,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "إن لم تبادر الدولة إلى الإصلاح فلن يتغير الوضع.",
+      "options": [
+        {
+          "id": "a",
+          "text": "الوضع يتغير دون حاجة إلى الدولة"
+        },
+        {
+          "id": "b",
+          "text": "لن يتحسن الوضع ما لم تبدأ الدولة بالإصلاح"
+        },
+        {
+          "id": "c",
+          "text": "الإصلاح يمنع الدولة من التحسن"
+        },
+        {
+          "id": "d",
+          "text": "بدأت الدولة الإصلاح فتحسن الوضع"
+        },
+        {
+          "id": "e",
+          "text": "سيتحسن الوضع حتى لو لم تبدأ الدولة في معظم الأحوال"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Olumsuz şart."
+    },
+    {
+      "position": 65,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "لا يخفى على أحد أهمية الاستثمار في التعليم.",
+      "options": [
+        {
+          "id": "a",
+          "text": "الجميع يدرك أهمية الاستثمار في التعليم"
+        },
+        {
+          "id": "b",
+          "text": "الاستثمار في التعليم أمر سري"
+        },
+        {
+          "id": "c",
+          "text": "لا يعرف أحد أهمية الاستثمار في التعليم"
+        },
+        {
+          "id": "d",
+          "text": "أهمية التعليم لا يعرفها إلا الخبراء"
+        },
+        {
+          "id": "e",
+          "text": "الاستثمار يخفي أهمية التعليم"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Lâ yahfâ alâ ehad' = herkes bilir."
+    },
+    {
+      "position": 66,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "لم يعد في الإمكان تجاهل تأثير التغير المناخي في الزراعة.",
+      "options": [
+        {
+          "id": "a",
+          "text": "التغير المناخي لا علاقة له بالزراعة"
+        },
+        {
+          "id": "b",
+          "text": "الزراعة هي التي تسبب التغير المناخي فقط"
+        },
+        {
+          "id": "c",
+          "text": "صار من الضروري الانتباه إلى أثر التغير المناخي في الزراعة"
+        },
+        {
+          "id": "d",
+          "text": "ما زال بإمكاننا تجاهل أثر التغير المناخي في معظم الأحوال في معظم الأحوال"
+        },
+        {
+          "id": "e",
+          "text": "أصبح تجاهل الزراعة أمرًا مرغوبًا"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Lem ya'ud' = artık ... değil."
+    },
+    {
+      "position": 67,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "ينطوي هذا القرار على مخاطر كبيرة.",
+      "options": [
+        {
+          "id": "a",
+          "text": "هذا القرار يحمل في طياته مخاطر كبيرة"
+        },
+        {
+          "id": "b",
+          "text": "هذا القرار ينتهي بمخاطر صغيرة"
+        },
+        {
+          "id": "c",
+          "text": "لا علاقة للقرار بالمخاطر"
+        },
+        {
+          "id": "d",
+          "text": "القرار يمنع حدوث مخاطر"
+        },
+        {
+          "id": "e",
+          "text": "هذا القرار خالٍ من أي مخاطرة"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Yentavî alâ' = içermek."
+    },
+    {
+      "position": 68,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "تُعدّ القراءة المبكرة أساسًا للنجاح الدراسي. ------ فالأطفال الذين يقرؤون يوميًا يكتسبون مفردات أكثر ويتقنون التعبير بسهولة.",
+      "options": [
+        {
+          "id": "a",
+          "text": "وتضعف قدرة الطفل على الفهم والتعبير"
+        },
+        {
+          "id": "b",
+          "text": "ولا علاقة لها بتنمية لغة الطفل"
+        },
+        {
+          "id": "c",
+          "text": "وتبرز أهميتها في تنمية اللغة والفهم لدى الطفل"
+        },
+        {
+          "id": "d",
+          "text": "وتؤخر نجاح الطفل في الدراسة بالتأكيد في معظم الأحوال"
+        },
+        {
+          "id": "e",
+          "text": "وتقتصر فائدتها على الكبار وحدهم"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Sonraki cümle dil gelişimini açıklar."
+    },
+    {
+      "position": 69,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "تواجه الصحف الورقية تحديات كبيرة في عصر الإنترنت. ------ ولذلك اتجه كثير منها إلى إصدار نسخ رقمية تصل إلى القراء في كل مكان.",
+      "options": [
+        {
+          "id": "a",
+          "text": "فقد توقف القراء عن استخدام الهواتف"
+        },
+        {
+          "id": "b",
+          "text": "فقد ارتفعت مبيعاتها ارتفاعًا كبيرًا"
+        },
+        {
+          "id": "c",
+          "text": "فقد تراجعت مبيعاتها وانخفضت إيرادات الإعلانات فيها"
+        },
+        {
+          "id": "d",
+          "text": "فقد أُلغي الإنترنت من حياة القراء"
+        },
+        {
+          "id": "e",
+          "text": "فقد زادت إيرادات الإعلانات دون سبب"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Satışlar düştüğü için dijitale yöneldiler."
+    },
+    {
+      "position": 70,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "لا تقتصر السياحة الثقافية على زيارة الآثار والمتاحف. ------ فالزائر يتعرف أيضًا إلى الفنون الشعبية والمأكولات والعادات المحلية.",
+      "options": [
+        {
+          "id": "a",
+          "text": "إنها لا تهتم بثقافة الناس وعاداتهم"
+        },
+        {
+          "id": "b",
+          "text": "إنها أقل أهمية من سياحة التسوق"
+        },
+        {
+          "id": "c",
+          "text": "إنها تقتصر على زيارة الأسواق الحديثة في معظم الأحوال"
+        },
+        {
+          "id": "d",
+          "text": "إنها تمنع السائح من زيارة المدن"
+        },
+        {
+          "id": "e",
+          "text": "إنها تجربة أوسع تعرّف السائح بحياة الناس وثقافتهم"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Daha geniş bir deneyim."
+    },
+    {
+      "position": 71,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "ارتفعت أسعار العقارات في المدن الكبرى ارتفاعًا حادًا. ------ ما اضطر كثيرًا من الشباب إلى تأجيل الزواج وشراء المسكن.",
+      "options": [
+        {
+          "id": "a",
+          "text": "فأصبحت تكلفة السكن تلتهم جزءًا كبيرًا من دخل الأسرة"
+        },
+        {
+          "id": "b",
+          "text": "فاختفت مشكلة السكن في المدن"
+        },
+        {
+          "id": "c",
+          "text": "فانخفضت الإيجارات انخفاضًا كبيرًا"
+        },
+        {
+          "id": "d",
+          "text": "فأصبح السكن مجانيًا لكل الأسر"
+        },
+        {
+          "id": "e",
+          "text": "فازداد عدد الشباب الذين اشتروا مساكن"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Konut maliyeti gelirin büyük kısmını yutar."
+    },
+    {
+      "position": 72,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "للمبادرات التطوعية أثر كبير في تماسك المجتمع. ------ فهي تبني الثقة بين الأفراد وتغرس روح المسؤولية لدى الشباب.",
+      "options": [
+        {
+          "id": "a",
+          "text": "إذ لا يشارك فيها أحد من الشباب"
+        },
+        {
+          "id": "b",
+          "text": "إذ يشارك المتطوعون جهدهم ووقتهم دون مقابل مادي"
+        },
+        {
+          "id": "c",
+          "text": "إذ تُفرض على الناس بالقوة"
+        },
+        {
+          "id": "d",
+          "text": "إذ تسبب الخلاف بين أفراد المجتمع في معظم الأحوال"
+        },
+        {
+          "id": "e",
+          "text": "إذ يطالب المتطوعون بأجور مرتفعة"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Karşılıksız katkı güven ve sorumluluk inşa eder."
+    },
+    {
+      "position": 73,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "تتعدد أسباب هجرة الكفاءات من الدول النامية. ------ ومن ثم فإن معالجة الظاهرة تتطلب تحسين ظروف العمل والبحث العلمي.",
+      "options": [
+        {
+          "id": "a",
+          "text": "من أهمها ارتفاع الرواتب ووفرة الفرص"
+        },
+        {
+          "id": "b",
+          "text": "من أهمها ضعف الرواتب وقلة فرص التطور المهني"
+        },
+        {
+          "id": "c",
+          "text": "من أهمها سهولة الحياة في تلك الدول"
+        },
+        {
+          "id": "d",
+          "text": "من أهمها غياب الحدود بين الدول"
+        },
+        {
+          "id": "e",
+          "text": "من أهمها رغبة الدول في طرد الكفاءات"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Çözüm çalışma koşullarını iyileştirmekse, neden zayıf şartlardır."
+    },
+    {
+      "position": 74,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) ازدهرت قرطبة في العصر الأموي وضمت مكتبات ضخمة.\n(II) وقد جذبت العلماء والفلاسفة من مختلف الأقطار.\n(III) يُصنع الزجاج من الرمل بعد صهره في درجات حرارة عالية.\n(IV) ومن أشهر علمائها ابن رشد الذي شرح كتب أرسطو.\n(V) وبذلك صارت جسرًا ينقل المعارف إلى أوروبا.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Cam üretimi cümlesi Kurtuba'yla ilgisizdir."
+    },
+    {
+      "position": 75,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) ازداد الاعتماد على العمل عن بعد خلال السنوات الأخيرة.\n(II) فقد وفر على الموظفين وقت التنقل وتكاليفه.\n(III) كما أتاح للشركات الاستعانة بكفاءات من بلدان مختلفة.\n(IV) يُعد البطريق من الطيور التي لا تستطيع الطيران.\n(V) لكنه يتطلب تنظيمًا جيدًا للتواصل بين أعضاء الفريق.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Penguen cümlesi uzaktan çalışmayla ilgisizdir."
+    },
+    {
+      "position": 76,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) تؤدي المكتبات العامة دورًا مهمًا في نشر الثقافة.\n(II) فهي توفر الكتب مجانًا لمن لا يستطيع شراءها.\n(III) وتنظم أنشطة مثل ورش الكتابة وحلقات القراءة.\n(IV) تتكون السحب من قطرات صغيرة من الماء المتكثف.\n(V) ولذلك أصبحت مراكز مجتمعية تجمع الناس حول المعرفة.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Bulut cümlesi kütüphanelerle ilgisizdir."
+    },
+    {
+      "position": 77,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) يقوم النظام القضائي على مبدأ استقلال القاضي.\n(II) ويعني ذلك ألا يتأثر حكمه بضغوط السلطة أو الأفراد.\n(III) ومن حق المتهم أن يستعين بمحامٍ يدافع عنه.\n(IV) تُزرع الحمضيات في المناطق ذات المناخ المعتدل.\n(V) وهكذا تُصان العدالة ويطمئن الناس إلى القضاء.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Narenciye cümlesi yargı sistemiyle ilgisizdir."
+    },
+    {
+      "position": 78,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) عرف العرب الشعر منذ العصر الجاهلي، وكان ديوان أخبارهم.\n(II) وتميز بالوزن والقافية والصور البلاغية.\n(III) ومن أشهر شعراء ذلك العصر امرؤ القيس وعنترة.\n(IV) تتحرك الصفائح التكتونية ببطء شديد على مدى ملايين السنين.\n(V) ثم تطور الشعر في العصور الإسلامية وتنوعت أغراضه.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Levha tektoniği cümlesi Arap şiiriyle ilgisizdir."
+    },
+    {
+      "position": 79,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) تسهم السياحة في تنشيط الاقتصاد وخلق فرص العمل.\n(II) فالفنادق والمطاعم والنقل تستفيد من حركة الزوار.\n(III) غير أن الإفراط فيها قد يضر بالمواقع الأثرية والبيئة.\n(IV) يتكون الماس من ذرات الكربون المرتبة ترتيبًا خاصًا.\n(V) لذلك تضع بعض الدول حدودًا لعدد الزوار في المواقع الحساسة.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Elmas cümlesi turizmle ilgisizdir."
+    },
+    {
+      "position": 80,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) يُعد الامتحان وسيلة لقياس مدى استيعاب الطلاب للمادة.\n(II) غير أنه لا يعكس بالضرورة قدراتهم الإبداعية.\n(III) لذلك تنادي بعض الأنظمة بتقييم مستمر يشمل المشاريع والمشاركة.\n(IV) ويرى التربويون أن التنوع في وسائل التقييم أعدل للطلاب.\n(V) ينمو النبات بسرعة أكبر في التربة الغنية بالمعادن.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Bitki büyümesi cümlesi ölçme-değerlendirmeyle ilgisizdir."
+    }
+  ]
+}

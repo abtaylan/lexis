@@ -1,0 +1,2489 @@
+{
+  "exam_type": "yds",
+  "lang": "de",
+  "field": null,
+  "mock_no": 10,
+  "source": "gemini-user",
+  "questions": [
+    {
+      "position": 1,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Die Stadt hat beschlossen, mehr Geld in den öffentlichen ------ zu investieren.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Geburtstag"
+        },
+        {
+          "id": "b",
+          "text": "Kleiderschrank"
+        },
+        {
+          "id": "c",
+          "text": "Briefkasten"
+        },
+        {
+          "id": "d",
+          "text": "Nahverkehr"
+        },
+        {
+          "id": "e",
+          "text": "Wortschatz"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Toplu taşıma."
+    },
+    {
+      "position": 2,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Der Zeuge machte eine ------ Aussage vor Gericht.",
+      "options": [
+        {
+          "id": "a",
+          "text": "durstige"
+        },
+        {
+          "id": "b",
+          "text": "bunte"
+        },
+        {
+          "id": "c",
+          "text": "glaubwürdige"
+        },
+        {
+          "id": "d",
+          "text": "sonnige"
+        },
+        {
+          "id": "e",
+          "text": "weiche"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Güvenilir ifade."
+    },
+    {
+      "position": 3,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Nach dem langen Winter ------ die Natur im Frühling wieder auf.",
+      "options": [
+        {
+          "id": "a",
+          "text": "stirbt"
+        },
+        {
+          "id": "b",
+          "text": "schmilzt"
+        },
+        {
+          "id": "c",
+          "text": "schläft"
+        },
+        {
+          "id": "d",
+          "text": "blüht"
+        },
+        {
+          "id": "e",
+          "text": "friert"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Bahar: çiçek açmak."
+    },
+    {
+      "position": 4,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Die Regierung will die Steuern für kleine Unternehmen ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "senken"
+        },
+        {
+          "id": "b",
+          "text": "schenken"
+        },
+        {
+          "id": "c",
+          "text": "tränken"
+        },
+        {
+          "id": "d",
+          "text": "lenken"
+        },
+        {
+          "id": "e",
+          "text": "denken"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Düşürmek."
+    },
+    {
+      "position": 5,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Er ist ein ------ Mensch, der jedem gern hilft.",
+      "options": [
+        {
+          "id": "a",
+          "text": "hinterlistiger"
+        },
+        {
+          "id": "b",
+          "text": "nachlässiger"
+        },
+        {
+          "id": "c",
+          "text": "hilfsbereiter"
+        },
+        {
+          "id": "d",
+          "text": "geiziger"
+        },
+        {
+          "id": "e",
+          "text": "gleichgültiger"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Yardımsever."
+    },
+    {
+      "position": 6,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Die Ergebnisse der Studie sind sehr ------ und lassen keinen Zweifel zu.",
+      "options": [
+        {
+          "id": "a",
+          "text": "unsicher"
+        },
+        {
+          "id": "b",
+          "text": "zufällig"
+        },
+        {
+          "id": "c",
+          "text": "eindeutig"
+        },
+        {
+          "id": "d",
+          "text": "verschwommen"
+        },
+        {
+          "id": "e",
+          "text": "widersprüchlich"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Net, kesin."
+    },
+    {
+      "position": 7,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Er fragte, ob ich ihm helfen ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "kann"
+        },
+        {
+          "id": "b",
+          "text": "könne"
+        },
+        {
+          "id": "c",
+          "text": "könnte gewesen"
+        },
+        {
+          "id": "d",
+          "text": "gekonnt"
+        },
+        {
+          "id": "e",
+          "text": "konnte"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Indirekte Rede."
+    },
+    {
+      "position": 8,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Die Frau, mit ------ ich gesprochen habe, ist Ärztin.",
+      "options": [
+        {
+          "id": "a",
+          "text": "den"
+        },
+        {
+          "id": "b",
+          "text": "der"
+        },
+        {
+          "id": "c",
+          "text": "deren"
+        },
+        {
+          "id": "d",
+          "text": "dem"
+        },
+        {
+          "id": "e",
+          "text": "die"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Relativpronomen Dativ feminin."
+    },
+    {
+      "position": 9,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Sie interessiert sich ------ moderne Kunst.",
+      "options": [
+        {
+          "id": "a",
+          "text": "an"
+        },
+        {
+          "id": "b",
+          "text": "für"
+        },
+        {
+          "id": "c",
+          "text": "auf"
+        },
+        {
+          "id": "d",
+          "text": "über"
+        },
+        {
+          "id": "e",
+          "text": "von"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'sich interessieren für'."
+    },
+    {
+      "position": 10,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Wenn es morgen nicht regnet, ------ wir einen Ausflug.",
+      "options": [
+        {
+          "id": "a",
+          "text": "machte"
+        },
+        {
+          "id": "b",
+          "text": "machen"
+        },
+        {
+          "id": "c",
+          "text": "gemachen"
+        },
+        {
+          "id": "d",
+          "text": "machten"
+        },
+        {
+          "id": "e",
+          "text": "gemacht"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Präsens."
+    },
+    {
+      "position": 11,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Das Kind wurde von seinen Eltern ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "lobte"
+        },
+        {
+          "id": "b",
+          "text": "gelobt"
+        },
+        {
+          "id": "c",
+          "text": "gelobte"
+        },
+        {
+          "id": "d",
+          "text": "lobend"
+        },
+        {
+          "id": "e",
+          "text": "loben"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Partizip II."
+    },
+    {
+      "position": 12,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Er hat vergessen, die Tür ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "abzuschließen"
+        },
+        {
+          "id": "b",
+          "text": "abschloss"
+        },
+        {
+          "id": "c",
+          "text": "abschließt"
+        },
+        {
+          "id": "d",
+          "text": "abschließen"
+        },
+        {
+          "id": "e",
+          "text": "abgeschlossen"
+        }
+      ],
+      "correct": "a",
+      "explanation": "zu-Infinitiv trennbar."
+    },
+    {
+      "position": 13,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Je mehr er übte, ------ besser spielte er.",
+      "options": [
+        {
+          "id": "a",
+          "text": "wie"
+        },
+        {
+          "id": "b",
+          "text": "desto"
+        },
+        {
+          "id": "c",
+          "text": "dass"
+        },
+        {
+          "id": "d",
+          "text": "denn"
+        },
+        {
+          "id": "e",
+          "text": "als"
+        }
+      ],
+      "correct": "b",
+      "explanation": "je ... desto."
+    },
+    {
+      "position": 14,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Der Zug ------ um zehn Uhr in Hamburg an.",
+      "options": [
+        {
+          "id": "a",
+          "text": "kommt"
+        },
+        {
+          "id": "b",
+          "text": "kam an gekommen"
+        },
+        {
+          "id": "c",
+          "text": "kommen"
+        },
+        {
+          "id": "d",
+          "text": "kommst"
+        },
+        {
+          "id": "e",
+          "text": "gekommen"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Trennbares Verb: ankommen."
+    },
+    {
+      "position": 15,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Ich freue mich ------ deinen Besuch.",
+      "options": [
+        {
+          "id": "a",
+          "text": "auf"
+        },
+        {
+          "id": "b",
+          "text": "für"
+        },
+        {
+          "id": "c",
+          "text": "mit"
+        },
+        {
+          "id": "d",
+          "text": "über"
+        },
+        {
+          "id": "e",
+          "text": "an"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'sich freuen auf' (Zukunft)."
+    },
+    {
+      "position": 16,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Er ist ------ gesund als sein Bruder.",
+      "options": [
+        {
+          "id": "a",
+          "text": "wenigem"
+        },
+        {
+          "id": "b",
+          "text": "am wenigsten"
+        },
+        {
+          "id": "c",
+          "text": "wenigste"
+        },
+        {
+          "id": "d",
+          "text": "wenig"
+        },
+        {
+          "id": "e",
+          "text": "weniger"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Komparativ."
+    },
+    {
+      "position": 17,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "In Deutschland wird immer mehr Wert auf Mülltrennung gelegt. Jeder Haushalt (1) ------ mehrere Tonnen für Papier, Glas, Plastik und Bioabfall. Wer falsch trennt, (2) ------ unter Umständen mit einer Verwarnung rechnen. Pfandflaschen kann man im Supermarkt zurückgeben und erhält dafür Geld (3) ------. Diese Maßnahmen haben dazu beigetragen, dass Deutschland bei der Recyclingquote weltweit (4) ------ den Spitzenreitern gehört. Dennoch bleibt die Vermeidung von Müll das (5) ------ Ziel der Umweltpolitik.",
+      "question_text": "Blank (1)",
+      "options": [
+        {
+          "id": "a",
+          "text": "haben"
+        },
+        {
+          "id": "b",
+          "text": "hatte gehabt"
+        },
+        {
+          "id": "c",
+          "text": "hast"
+        },
+        {
+          "id": "d",
+          "text": "hat"
+        },
+        {
+          "id": "e",
+          "text": "wird"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Präsens Sg."
+    },
+    {
+      "position": 18,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "In Deutschland wird immer mehr Wert auf Mülltrennung gelegt. Jeder Haushalt (1) ------ mehrere Tonnen für Papier, Glas, Plastik und Bioabfall. Wer falsch trennt, (2) ------ unter Umständen mit einer Verwarnung rechnen. Pfandflaschen kann man im Supermarkt zurückgeben und erhält dafür Geld (3) ------. Diese Maßnahmen haben dazu beigetragen, dass Deutschland bei der Recyclingquote weltweit (4) ------ den Spitzenreitern gehört. Dennoch bleibt die Vermeidung von Müll das (5) ------ Ziel der Umweltpolitik.",
+      "question_text": "Blank (2)",
+      "options": [
+        {
+          "id": "a",
+          "text": "muss"
+        },
+        {
+          "id": "b",
+          "text": "müssen"
+        },
+        {
+          "id": "c",
+          "text": "müsste gehabt"
+        },
+        {
+          "id": "d",
+          "text": "musst"
+        },
+        {
+          "id": "e",
+          "text": "gemusst"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Modalverb."
+    },
+    {
+      "position": 19,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "In Deutschland wird immer mehr Wert auf Mülltrennung gelegt. Jeder Haushalt (1) ------ mehrere Tonnen für Papier, Glas, Plastik und Bioabfall. Wer falsch trennt, (2) ------ unter Umständen mit einer Verwarnung rechnen. Pfandflaschen kann man im Supermarkt zurückgeben und erhält dafür Geld (3) ------. Diese Maßnahmen haben dazu beigetragen, dass Deutschland bei der Recyclingquote weltweit (4) ------ den Spitzenreitern gehört. Dennoch bleibt die Vermeidung von Müll das (5) ------ Ziel der Umweltpolitik.",
+      "question_text": "Blank (3)",
+      "options": [
+        {
+          "id": "a",
+          "text": "hinein"
+        },
+        {
+          "id": "b",
+          "text": "vorbei"
+        },
+        {
+          "id": "c",
+          "text": "entgegen"
+        },
+        {
+          "id": "d",
+          "text": "zurück"
+        },
+        {
+          "id": "e",
+          "text": "heraus"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Geld zurück'."
+    },
+    {
+      "position": 20,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "In Deutschland wird immer mehr Wert auf Mülltrennung gelegt. Jeder Haushalt (1) ------ mehrere Tonnen für Papier, Glas, Plastik und Bioabfall. Wer falsch trennt, (2) ------ unter Umständen mit einer Verwarnung rechnen. Pfandflaschen kann man im Supermarkt zurückgeben und erhält dafür Geld (3) ------. Diese Maßnahmen haben dazu beigetragen, dass Deutschland bei der Recyclingquote weltweit (4) ------ den Spitzenreitern gehört. Dennoch bleibt die Vermeidung von Müll das (5) ------ Ziel der Umweltpolitik.",
+      "question_text": "Blank (4)",
+      "options": [
+        {
+          "id": "a",
+          "text": "von"
+        },
+        {
+          "id": "b",
+          "text": "bei"
+        },
+        {
+          "id": "c",
+          "text": "aus"
+        },
+        {
+          "id": "d",
+          "text": "für"
+        },
+        {
+          "id": "e",
+          "text": "zu"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'gehören zu'."
+    },
+    {
+      "position": 21,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "In Deutschland wird immer mehr Wert auf Mülltrennung gelegt. Jeder Haushalt (1) ------ mehrere Tonnen für Papier, Glas, Plastik und Bioabfall. Wer falsch trennt, (2) ------ unter Umständen mit einer Verwarnung rechnen. Pfandflaschen kann man im Supermarkt zurückgeben und erhält dafür Geld (3) ------. Diese Maßnahmen haben dazu beigetragen, dass Deutschland bei der Recyclingquote weltweit (4) ------ den Spitzenreitern gehört. Dennoch bleibt die Vermeidung von Müll das (5) ------ Ziel der Umweltpolitik.",
+      "question_text": "Blank (5)",
+      "options": [
+        {
+          "id": "a",
+          "text": "wichtigere"
+        },
+        {
+          "id": "b",
+          "text": "wichtigste"
+        },
+        {
+          "id": "c",
+          "text": "wichtiger"
+        },
+        {
+          "id": "d",
+          "text": "wichtig"
+        },
+        {
+          "id": "e",
+          "text": "wichtigen"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Superlativ."
+    },
+    {
+      "position": 22,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Der Fall der Berliner Mauer am 9. November 1989 war ein historischer Moment. Wochenlang hatten Menschen in der DDR (1) ------ mehr Freiheit demonstriert. Als der Regierungssprecher irrtümlich verkündete, die Grenzen (2) ------ ab sofort offen, strömten Tausende zu den Grenzübergängen. Die Grenzer, die (3) ------ keine klaren Anweisungen erhalten hatten, öffneten schließlich die Tore. Menschen fielen sich in die Arme und (4) ------ gemeinsam auf der Mauer. Knapp ein Jahr später (5) ------ Deutschland wiedervereinigt.",
+      "question_text": "Blank (1)",
+      "options": [
+        {
+          "id": "a",
+          "text": "über"
+        },
+        {
+          "id": "b",
+          "text": "ohne"
+        },
+        {
+          "id": "c",
+          "text": "für"
+        },
+        {
+          "id": "d",
+          "text": "nach"
+        },
+        {
+          "id": "e",
+          "text": "gegen"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Demonstrieren für."
+    },
+    {
+      "position": 23,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Der Fall der Berliner Mauer am 9. November 1989 war ein historischer Moment. Wochenlang hatten Menschen in der DDR (1) ------ mehr Freiheit demonstriert. Als der Regierungssprecher irrtümlich verkündete, die Grenzen (2) ------ ab sofort offen, strömten Tausende zu den Grenzübergängen. Die Grenzer, die (3) ------ keine klaren Anweisungen erhalten hatten, öffneten schließlich die Tore. Menschen fielen sich in die Arme und (4) ------ gemeinsam auf der Mauer. Knapp ein Jahr später (5) ------ Deutschland wiedervereinigt.",
+      "question_text": "Blank (2)",
+      "options": [
+        {
+          "id": "a",
+          "text": "waren gewesen"
+        },
+        {
+          "id": "b",
+          "text": "seien"
+        },
+        {
+          "id": "c",
+          "text": "sind"
+        },
+        {
+          "id": "d",
+          "text": "wären gewesen"
+        },
+        {
+          "id": "e",
+          "text": "gewesen"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Indirekte Rede."
+    },
+    {
+      "position": 24,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Der Fall der Berliner Mauer am 9. November 1989 war ein historischer Moment. Wochenlang hatten Menschen in der DDR (1) ------ mehr Freiheit demonstriert. Als der Regierungssprecher irrtümlich verkündete, die Grenzen (2) ------ ab sofort offen, strömten Tausende zu den Grenzübergängen. Die Grenzer, die (3) ------ keine klaren Anweisungen erhalten hatten, öffneten schließlich die Tore. Menschen fielen sich in die Arme und (4) ------ gemeinsam auf der Mauer. Knapp ein Jahr später (5) ------ Deutschland wiedervereinigt.",
+      "question_text": "Blank (3)",
+      "options": [
+        {
+          "id": "a",
+          "text": "damit"
+        },
+        {
+          "id": "b",
+          "text": "weil"
+        },
+        {
+          "id": "c",
+          "text": "weshalb"
+        },
+        {
+          "id": "d",
+          "text": "obwohl"
+        },
+        {
+          "id": "e",
+          "text": "jedoch"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Konnektor."
+    },
+    {
+      "position": 25,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Der Fall der Berliner Mauer am 9. November 1989 war ein historischer Moment. Wochenlang hatten Menschen in der DDR (1) ------ mehr Freiheit demonstriert. Als der Regierungssprecher irrtümlich verkündete, die Grenzen (2) ------ ab sofort offen, strömten Tausende zu den Grenzübergängen. Die Grenzer, die (3) ------ keine klaren Anweisungen erhalten hatten, öffneten schließlich die Tore. Menschen fielen sich in die Arme und (4) ------ gemeinsam auf der Mauer. Knapp ein Jahr später (5) ------ Deutschland wiedervereinigt.",
+      "question_text": "Blank (4)",
+      "options": [
+        {
+          "id": "a",
+          "text": "feiert"
+        },
+        {
+          "id": "b",
+          "text": "gefeiert"
+        },
+        {
+          "id": "c",
+          "text": "feierte gehabt"
+        },
+        {
+          "id": "d",
+          "text": "feierten"
+        },
+        {
+          "id": "e",
+          "text": "feiern"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Präteritum Pl."
+    },
+    {
+      "position": 26,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Der Fall der Berliner Mauer am 9. November 1989 war ein historischer Moment. Wochenlang hatten Menschen in der DDR (1) ------ mehr Freiheit demonstriert. Als der Regierungssprecher irrtümlich verkündete, die Grenzen (2) ------ ab sofort offen, strömten Tausende zu den Grenzübergängen. Die Grenzer, die (3) ------ keine klaren Anweisungen erhalten hatten, öffneten schließlich die Tore. Menschen fielen sich in die Arme und (4) ------ gemeinsam auf der Mauer. Knapp ein Jahr später (5) ------ Deutschland wiedervereinigt.",
+      "question_text": "Blank (5)",
+      "options": [
+        {
+          "id": "a",
+          "text": "worden"
+        },
+        {
+          "id": "b",
+          "text": "würde sein"
+        },
+        {
+          "id": "c",
+          "text": "wurde"
+        },
+        {
+          "id": "d",
+          "text": "wird"
+        },
+        {
+          "id": "e",
+          "text": "werden"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Vorgangspassiv."
+    },
+    {
+      "position": 27,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Da die Preise für Energie gestiegen sind, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "sinken auch die Gehälter automatisch"
+        },
+        {
+          "id": "b",
+          "text": "versuchen viele Haushalte, Strom zu sparen"
+        },
+        {
+          "id": "c",
+          "text": "wird weniger Geld für Heizung ausgegeben als früher gehofft"
+        },
+        {
+          "id": "d",
+          "text": "haben viele Menschen mehr Geld übrig"
+        },
+        {
+          "id": "e",
+          "text": "lassen alle Lichter die ganze Nacht an"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Folge."
+    },
+    {
+      "position": 28,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Obwohl das Wetter schlecht war, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "hatten wir keine Lust auf Pizza"
+        },
+        {
+          "id": "b",
+          "text": "gingen wir wie geplant wandern"
+        },
+        {
+          "id": "c",
+          "text": "blieben wir wegen der Sonne zu Hause"
+        },
+        {
+          "id": "d",
+          "text": "fiel die Wanderung ins Wasser"
+        },
+        {
+          "id": "e",
+          "text": "war es überhaupt nicht regnerisch"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Gegensatz."
+    },
+    {
+      "position": 29,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Wenn ich mehr Zeit hätte, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "habe ich keine Zeit mehr verloren"
+        },
+        {
+          "id": "b",
+          "text": "bin ich gestern ins Theater gegangen"
+        },
+        {
+          "id": "c",
+          "text": "ging ich nie ins Theater"
+        },
+        {
+          "id": "d",
+          "text": "wäre das Theater geschlossen worden"
+        },
+        {
+          "id": "e",
+          "text": "würde ich öfter ins Theater gehen"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Konjunktiv II."
+    },
+    {
+      "position": 30,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Er sprach so schnell, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "weil alle ihn gut verstanden"
+        },
+        {
+          "id": "b",
+          "text": "dass niemand ihm folgen konnte"
+        },
+        {
+          "id": "c",
+          "text": "ob die Leute ihn fragten"
+        },
+        {
+          "id": "d",
+          "text": "obwohl er sehr langsam redete"
+        },
+        {
+          "id": "e",
+          "text": "damit sie lange zuhören"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Konsekutiv."
+    },
+    {
+      "position": 31,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Bevor du das Haus verlässt, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "bist du schon gegangen"
+        },
+        {
+          "id": "b",
+          "text": "war das Haus längst dunkel"
+        },
+        {
+          "id": "c",
+          "text": "hast du das Licht angezündet"
+        },
+        {
+          "id": "d",
+          "text": "schaltest du das Licht nicht aus seit langer Zeit"
+        },
+        {
+          "id": "e",
+          "text": "solltest du das Licht ausschalten"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Zeit."
+    },
+    {
+      "position": 32,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Sie arbeitet an ihrer Dissertation, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "statt dass sie schreibt"
+        },
+        {
+          "id": "b",
+          "text": "um nach der Promotion an der Universität zu bleiben"
+        },
+        {
+          "id": "c",
+          "text": "obwohl sie nie studiert hat"
+        },
+        {
+          "id": "d",
+          "text": "weil sie nicht arbeiten möchte in den meisten Fällen"
+        },
+        {
+          "id": "e",
+          "text": "ohne das Thema je zu kennen"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Zweck."
+    },
+    {
+      "position": 33,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Je älter er wurde, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "je jünger wurde sein Bruder"
+        },
+        {
+          "id": "b",
+          "text": "umso weniger blieb er alt"
+        },
+        {
+          "id": "c",
+          "text": "als wäre er plötzlich ein Kind"
+        },
+        {
+          "id": "d",
+          "text": "desto ruhiger und gelassener wurde er"
+        },
+        {
+          "id": "e",
+          "text": "so schlief er nie mehr"
+        }
+      ],
+      "correct": "d",
+      "explanation": "je ... desto."
+    },
+    {
+      "position": 34,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Nachdem sie das Studium abgeschlossen hatte, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "begann sie bei einer internationalen Firma zu arbeiten"
+        },
+        {
+          "id": "b",
+          "text": "beginnt sie nun mit dem Studium im Allgemeinen"
+        },
+        {
+          "id": "c",
+          "text": "war sie nie an einer Hochschule"
+        },
+        {
+          "id": "d",
+          "text": "studiert sie noch immer täglich"
+        },
+        {
+          "id": "e",
+          "text": "wird sie wieder Studentin"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Vorzeitigkeit."
+    },
+    {
+      "position": 35,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Statt sich zu entschuldigen, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "umarmte er jeden höflich"
+        },
+        {
+          "id": "b",
+          "text": "entschuldigte er sich vielmals seit langer Zeit"
+        },
+        {
+          "id": "c",
+          "text": "schwieg er bescheiden"
+        },
+        {
+          "id": "d",
+          "text": "bat er alle um Verzeihung"
+        },
+        {
+          "id": "e",
+          "text": "beschuldigte er auch noch die anderen"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'statt zu'."
+    },
+    {
+      "position": 36,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Ohne seine Brille ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "war er nie krank gewesen"
+        },
+        {
+          "id": "b",
+          "text": "liest er besonders gut"
+        },
+        {
+          "id": "c",
+          "text": "kann er kaum etwas lesen"
+        },
+        {
+          "id": "d",
+          "text": "spielt er hervorragend Fußball"
+        },
+        {
+          "id": "e",
+          "text": "sieht er wie ein Adler"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Bedingung."
+    },
+    {
+      "position": 37,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "Experten warnen davor, dass die Zahl der Hitzetage in den kommenden Jahren weiter zunehmen wird.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uzmanlar, önümüzdeki yıllarda sıcak gün sayısının artmaya devam edeceği konusunda uyarıyor."
+        },
+        {
+          "id": "b",
+          "text": "Uzmanlar sıcak gün sayısının sabit kalacağını söyledi."
+        },
+        {
+          "id": "c",
+          "text": "Sıcak günler sayesinde uzmanlar uyarıdan vazgeçti."
+        },
+        {
+          "id": "d",
+          "text": "Uzmanlar sıcak günlerin azalacağını müjdeliyor."
+        },
+        {
+          "id": "e",
+          "text": "Uzmanlar geçmiş yıllarda sıcak gün sayısının arttığını belirtti."
+        }
+      ],
+      "correct": "a",
+      "explanation": "'zunehmen'."
+    },
+    {
+      "position": 38,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "Hätte ich das gewusst, hätte ich anders entschieden.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Bunu bilmediğim için hâlâ karar vermedim."
+        },
+        {
+          "id": "b",
+          "text": "Bunu bildiğim hâlde aynı kararı verdim."
+        },
+        {
+          "id": "c",
+          "text": "Bunu bilseydim farklı karar verirdim."
+        },
+        {
+          "id": "d",
+          "text": "Farklı karar verseydim bunu bilirdim."
+        },
+        {
+          "id": "e",
+          "text": "Bunu bildiğim için farklı karar verdim."
+        }
+      ],
+      "correct": "c",
+      "explanation": "Konjunktiv II."
+    },
+    {
+      "position": 39,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "Die Mitarbeiter wurden darüber informiert, dass das Büro nächste Woche umzieht.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Çalışanlar ofisten geçen hafta ayrıldı."
+        },
+        {
+          "id": "b",
+          "text": "Çalışanlara ofisin gelecek hafta taşınacağı bildirildi."
+        },
+        {
+          "id": "c",
+          "text": "Ofis taşınma hakkında çalışanlardan bilgi aldı."
+        },
+        {
+          "id": "d",
+          "text": "Ofis, çalışanları gelecek hafta bilgilendirecek."
+        },
+        {
+          "id": "e",
+          "text": "Çalışanlar ofisi gelecek hafta taşıdı."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Passiv."
+    },
+    {
+      "position": 40,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Bu yılki enflasyon oranının geçen yılkinden daha düşük olması bekleniyor.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Es wird erwartet, dass die Inflationsrate in diesem Jahr niedriger ist als im letzten Jahr."
+        },
+        {
+          "id": "b",
+          "text": "Die Rate dieses Jahres war bereits niedriger gewesen."
+        },
+        {
+          "id": "c",
+          "text": "Man erwartet nichts von der Inflationsrate des Jahres."
+        },
+        {
+          "id": "d",
+          "text": "Die Inflation hat erwartet, dass das Jahr niedriger wird."
+        },
+        {
+          "id": "e",
+          "text": "Es wird erwartet, dass die Inflation im letzten Jahr höher war als heute."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Erwartung."
+    },
+    {
+      "position": 41,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Daha fazla çalışsaydın sınavı geçerdin.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Du hast die Prüfung bestanden, weil du weniger gelernt hast."
+        },
+        {
+          "id": "b",
+          "text": "Hättest du die Prüfung bestanden, hättest du weniger gelernt."
+        },
+        {
+          "id": "c",
+          "text": "Wenn du die Prüfung bestehst, lernst du mehr."
+        },
+        {
+          "id": "d",
+          "text": "Wenn du mehr lernst, bestehst du die Prüfung gestern."
+        },
+        {
+          "id": "e",
+          "text": "Wenn du mehr gelernt hättest, hättest du die Prüfung bestanden."
+        }
+      ],
+      "correct": "e",
+      "explanation": "Konjunktiv II."
+    },
+    {
+      "position": 42,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Bu kuralın istisnaları da var.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ausnahmen gelten ohne diese Regel."
+        },
+        {
+          "id": "b",
+          "text": "Diese Regel kennt keine Regeln."
+        },
+        {
+          "id": "c",
+          "text": "Diese Regel hat auch Ausnahmen."
+        },
+        {
+          "id": "d",
+          "text": "Auch die Ausnahmen haben diese Regel gemacht."
+        },
+        {
+          "id": "e",
+          "text": "Diese Ausnahme ist die einzige Regel."
+        }
+      ],
+      "correct": "c",
+      "explanation": "Ausnahme."
+    },
+    {
+      "position": 43,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Die Wiedervereinigung Deutschlands am 3. Oktober 1990 beendete die vierzigjährige Teilung des Landes. Der Prozess brachte jedoch auch Herausforderungen mit sich. Die Wirtschaft der ehemaligen DDR war weniger leistungsfähig, viele Betriebe mussten schließen, und die Arbeitslosigkeit stieg stark an. Der Bund unterstützte den Aufbau Ost mit Milliardenbeträgen, etwa durch den Solidaritätszuschlag. Heute sind die Unterschiede zwischen Ost und West zwar kleiner geworden, aber noch nicht völlig verschwunden. Viele Experten sehen die Angleichung der Lebensverhältnisse deshalb weiterhin als eine wichtige Aufgabe.",
+      "question_text": "Was beendete die Wiedervereinigung?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Die Industrialisierung"
+        },
+        {
+          "id": "b",
+          "text": "Den Zweiten Weltkrieg"
+        },
+        {
+          "id": "c",
+          "text": "Die Römerzeit"
+        },
+        {
+          "id": "d",
+          "text": "Die vierzigjährige Teilung des Landes"
+        },
+        {
+          "id": "e",
+          "text": "Das Mittelalter"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Erster Satz."
+    },
+    {
+      "position": 44,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Die Wiedervereinigung Deutschlands am 3. Oktober 1990 beendete die vierzigjährige Teilung des Landes. Der Prozess brachte jedoch auch Herausforderungen mit sich. Die Wirtschaft der ehemaligen DDR war weniger leistungsfähig, viele Betriebe mussten schließen, und die Arbeitslosigkeit stieg stark an. Der Bund unterstützte den Aufbau Ost mit Milliardenbeträgen, etwa durch den Solidaritätszuschlag. Heute sind die Unterschiede zwischen Ost und West zwar kleiner geworden, aber noch nicht völlig verschwunden. Viele Experten sehen die Angleichung der Lebensverhältnisse deshalb weiterhin als eine wichtige Aufgabe.",
+      "question_text": "Was geschah mit vielen Betrieben der DDR?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sie bauten Schlösser"
+        },
+        {
+          "id": "b",
+          "text": "Sie bekamen Preise"
+        },
+        {
+          "id": "c",
+          "text": "Sie wanderten aus"
+        },
+        {
+          "id": "d",
+          "text": "Sie wurden vergrößert"
+        },
+        {
+          "id": "e",
+          "text": "Sie mussten schließen"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Dritter Satz."
+    },
+    {
+      "position": 45,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Die Wiedervereinigung Deutschlands am 3. Oktober 1990 beendete die vierzigjährige Teilung des Landes. Der Prozess brachte jedoch auch Herausforderungen mit sich. Die Wirtschaft der ehemaligen DDR war weniger leistungsfähig, viele Betriebe mussten schließen, und die Arbeitslosigkeit stieg stark an. Der Bund unterstützte den Aufbau Ost mit Milliardenbeträgen, etwa durch den Solidaritätszuschlag. Heute sind die Unterschiede zwischen Ost und West zwar kleiner geworden, aber noch nicht völlig verschwunden. Viele Experten sehen die Angleichung der Lebensverhältnisse deshalb weiterhin als eine wichtige Aufgabe.",
+      "question_text": "Wie unterstützte der Bund den Aufbau Ost?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Durch Zölle"
+        },
+        {
+          "id": "b",
+          "text": "Durch Verbote"
+        },
+        {
+          "id": "c",
+          "text": "Durch Zahlungen der DDR"
+        },
+        {
+          "id": "d",
+          "text": "Durch Reisen"
+        },
+        {
+          "id": "e",
+          "text": "Mit Milliardenbeträgen, etwa durch den Solidaritätszuschlag"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Vierter Satz."
+    },
+    {
+      "position": 46,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Die Wiedervereinigung Deutschlands am 3. Oktober 1990 beendete die vierzigjährige Teilung des Landes. Der Prozess brachte jedoch auch Herausforderungen mit sich. Die Wirtschaft der ehemaligen DDR war weniger leistungsfähig, viele Betriebe mussten schließen, und die Arbeitslosigkeit stieg stark an. Der Bund unterstützte den Aufbau Ost mit Milliardenbeträgen, etwa durch den Solidaritätszuschlag. Heute sind die Unterschiede zwischen Ost und West zwar kleiner geworden, aber noch nicht völlig verschwunden. Viele Experten sehen die Angleichung der Lebensverhältnisse deshalb weiterhin als eine wichtige Aufgabe.",
+      "question_text": "Wie sind die Unterschiede heute?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Noch nie vorhanden"
+        },
+        {
+          "id": "b",
+          "text": "Größer als früher"
+        },
+        {
+          "id": "c",
+          "text": "Unverändert groß"
+        },
+        {
+          "id": "d",
+          "text": "Kleiner, aber nicht völlig verschwunden"
+        },
+        {
+          "id": "e",
+          "text": "Völlig verschwunden"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Fünfter Satz."
+    },
+    {
+      "position": 47,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Die Wiedervereinigung Deutschlands am 3. Oktober 1990 beendete die vierzigjährige Teilung des Landes. Der Prozess brachte jedoch auch Herausforderungen mit sich. Die Wirtschaft der ehemaligen DDR war weniger leistungsfähig, viele Betriebe mussten schließen, und die Arbeitslosigkeit stieg stark an. Der Bund unterstützte den Aufbau Ost mit Milliardenbeträgen, etwa durch den Solidaritätszuschlag. Heute sind die Unterschiede zwischen Ost und West zwar kleiner geworden, aber noch nicht völlig verschwunden. Viele Experten sehen die Angleichung der Lebensverhältnisse deshalb weiterhin als eine wichtige Aufgabe.",
+      "question_text": "Was sehen Experten als wichtige Aufgabe?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Die Abschaffung der Betriebe"
+        },
+        {
+          "id": "b",
+          "text": "Die Angleichung der Lebensverhältnisse"
+        },
+        {
+          "id": "c",
+          "text": "Die Senkung aller Steuern"
+        },
+        {
+          "id": "d",
+          "text": "Die Teilung des Landes"
+        },
+        {
+          "id": "e",
+          "text": "Den Bau neuer Mauern"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Letzter Satz."
+    },
+    {
+      "position": 48,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Das Wetter hat einen großen Einfluss auf unsere Stimmung. An sonnigen Tagen fühlen sich viele Menschen energiegeladener und glücklicher, weil der Körper bei Sonnenlicht Vitamin D bildet und mehr Serotonin produziert. Im Winter hingegen leiden manche Menschen unter einer sogenannten Winterdepression, die durch Lichtmangel ausgelöst werden kann. Ärzte empfehlen in solchen Fällen Spaziergänge bei Tageslicht oder spezielle Tageslichtlampen. Auch regelmäßige Bewegung und eine ausgewogene Ernährung können helfen, die Stimmung zu verbessern.",
+      "question_text": "Wie beeinflusst Sonnenlicht den Körper?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Er wird schwerer"
+        },
+        {
+          "id": "b",
+          "text": "Er schläft nur noch"
+        },
+        {
+          "id": "c",
+          "text": "Er friert"
+        },
+        {
+          "id": "d",
+          "text": "Er verliert Wasser"
+        },
+        {
+          "id": "e",
+          "text": "Er bildet Vitamin D und mehr Serotonin"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Zweiter Satz."
+    },
+    {
+      "position": 49,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Das Wetter hat einen großen Einfluss auf unsere Stimmung. An sonnigen Tagen fühlen sich viele Menschen energiegeladener und glücklicher, weil der Körper bei Sonnenlicht Vitamin D bildet und mehr Serotonin produziert. Im Winter hingegen leiden manche Menschen unter einer sogenannten Winterdepression, die durch Lichtmangel ausgelöst werden kann. Ärzte empfehlen in solchen Fällen Spaziergänge bei Tageslicht oder spezielle Tageslichtlampen. Auch regelmäßige Bewegung und eine ausgewogene Ernährung können helfen, die Stimmung zu verbessern.",
+      "question_text": "Wodurch kann eine Winterdepression ausgelöst werden?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Durch Lichtmangel"
+        },
+        {
+          "id": "b",
+          "text": "Durch Hitze"
+        },
+        {
+          "id": "c",
+          "text": "Durch zu viel Sonne"
+        },
+        {
+          "id": "d",
+          "text": "Durch Süßigkeiten"
+        },
+        {
+          "id": "e",
+          "text": "Durch Lärm"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Dritter Satz."
+    },
+    {
+      "position": 50,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Das Wetter hat einen großen Einfluss auf unsere Stimmung. An sonnigen Tagen fühlen sich viele Menschen energiegeladener und glücklicher, weil der Körper bei Sonnenlicht Vitamin D bildet und mehr Serotonin produziert. Im Winter hingegen leiden manche Menschen unter einer sogenannten Winterdepression, die durch Lichtmangel ausgelöst werden kann. Ärzte empfehlen in solchen Fällen Spaziergänge bei Tageslicht oder spezielle Tageslichtlampen. Auch regelmäßige Bewegung und eine ausgewogene Ernährung können helfen, die Stimmung zu verbessern.",
+      "question_text": "Was empfehlen Ärzte?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Dunkle Räume"
+        },
+        {
+          "id": "b",
+          "text": "Verzicht auf Bewegung"
+        },
+        {
+          "id": "c",
+          "text": "Tägliche Bettruhe"
+        },
+        {
+          "id": "d",
+          "text": "Spaziergänge bei Tageslicht oder Tageslichtlampen"
+        },
+        {
+          "id": "e",
+          "text": "Nachtarbeit"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Vierter Satz."
+    },
+    {
+      "position": 51,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Das Wetter hat einen großen Einfluss auf unsere Stimmung. An sonnigen Tagen fühlen sich viele Menschen energiegeladener und glücklicher, weil der Körper bei Sonnenlicht Vitamin D bildet und mehr Serotonin produziert. Im Winter hingegen leiden manche Menschen unter einer sogenannten Winterdepression, die durch Lichtmangel ausgelöst werden kann. Ärzte empfehlen in solchen Fällen Spaziergänge bei Tageslicht oder spezielle Tageslichtlampen. Auch regelmäßige Bewegung und eine ausgewogene Ernährung können helfen, die Stimmung zu verbessern.",
+      "question_text": "Was kann außerdem helfen?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Alkohol"
+        },
+        {
+          "id": "b",
+          "text": "Stundenlanges Fernsehen"
+        },
+        {
+          "id": "c",
+          "text": "Fast Food"
+        },
+        {
+          "id": "d",
+          "text": "Unregelmäßiger Schlaf"
+        },
+        {
+          "id": "e",
+          "text": "Regelmäßige Bewegung und ausgewogene Ernährung"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Letzter Satz."
+    },
+    {
+      "position": 52,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Das Wetter hat einen großen Einfluss auf unsere Stimmung. An sonnigen Tagen fühlen sich viele Menschen energiegeladener und glücklicher, weil der Körper bei Sonnenlicht Vitamin D bildet und mehr Serotonin produziert. Im Winter hingegen leiden manche Menschen unter einer sogenannten Winterdepression, die durch Lichtmangel ausgelöst werden kann. Ärzte empfehlen in solchen Fällen Spaziergänge bei Tageslicht oder spezielle Tageslichtlampen. Auch regelmäßige Bewegung und eine ausgewogene Ernährung können helfen, die Stimmung zu verbessern.",
+      "question_text": "Was ist die Hauptaussage des Textes?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Das Wetter ist unwichtig"
+        },
+        {
+          "id": "b",
+          "text": "Sonne macht müde"
+        },
+        {
+          "id": "c",
+          "text": "Das Wetter beeinflusst die Stimmung"
+        },
+        {
+          "id": "d",
+          "text": "Winter ist gesund"
+        },
+        {
+          "id": "e",
+          "text": "Vitamin D ist schädlich"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Gesamttext."
+    },
+    {
+      "position": 53,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Berühmte deutsche Erfinder haben die Welt verändert. Johannes Gutenberg entwickelte im 15. Jahrhundert den Buchdruck mit beweglichen Lettern, wodurch Bücher erstmals günstig und in großer Zahl hergestellt werden konnten. Im 19. Jahrhundert baute Carl Benz das erste Automobil mit Verbrennungsmotor. Wilhelm Conrad Röntgen entdeckte 1895 die nach ihm benannten Strahlen, die bis heute in der Medizin eingesetzt werden. Für diese Entdeckung erhielt er später den ersten Nobelpreis für Physik. Viele dieser Erfindungen wirken bis in unseren Alltag hinein.",
+      "question_text": "Was entwickelte Gutenberg?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Das Telefon"
+        },
+        {
+          "id": "b",
+          "text": "Das Automobil"
+        },
+        {
+          "id": "c",
+          "text": "Die Röntgenstrahlen"
+        },
+        {
+          "id": "d",
+          "text": "Das Fernsehen"
+        },
+        {
+          "id": "e",
+          "text": "Den Buchdruck mit beweglichen Lettern"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Zweiter Satz."
+    },
+    {
+      "position": 54,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Berühmte deutsche Erfinder haben die Welt verändert. Johannes Gutenberg entwickelte im 15. Jahrhundert den Buchdruck mit beweglichen Lettern, wodurch Bücher erstmals günstig und in großer Zahl hergestellt werden konnten. Im 19. Jahrhundert baute Carl Benz das erste Automobil mit Verbrennungsmotor. Wilhelm Conrad Röntgen entdeckte 1895 die nach ihm benannten Strahlen, die bis heute in der Medizin eingesetzt werden. Für diese Entdeckung erhielt er später den ersten Nobelpreis für Physik. Viele dieser Erfindungen wirken bis in unseren Alltag hinein.",
+      "question_text": "Welche Folge hatte Gutenbergs Erfindung?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Bücher konnten günstig in großer Zahl hergestellt werden"
+        },
+        {
+          "id": "b",
+          "text": "Bücher wurden verboten"
+        },
+        {
+          "id": "c",
+          "text": "Bücher wurden seltener"
+        },
+        {
+          "id": "d",
+          "text": "Bücher wurden teurer"
+        },
+        {
+          "id": "e",
+          "text": "Bücher wurden kürzer"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Zweiter Satz."
+    },
+    {
+      "position": 55,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Berühmte deutsche Erfinder haben die Welt verändert. Johannes Gutenberg entwickelte im 15. Jahrhundert den Buchdruck mit beweglichen Lettern, wodurch Bücher erstmals günstig und in großer Zahl hergestellt werden konnten. Im 19. Jahrhundert baute Carl Benz das erste Automobil mit Verbrennungsmotor. Wilhelm Conrad Röntgen entdeckte 1895 die nach ihm benannten Strahlen, die bis heute in der Medizin eingesetzt werden. Für diese Entdeckung erhielt er später den ersten Nobelpreis für Physik. Viele dieser Erfindungen wirken bis in unseren Alltag hinein.",
+      "question_text": "Wer baute das erste Automobil mit Verbrennungsmotor?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Carl Benz"
+        },
+        {
+          "id": "b",
+          "text": "Max Planck"
+        },
+        {
+          "id": "c",
+          "text": "Johannes Gutenberg"
+        },
+        {
+          "id": "d",
+          "text": "Wilhelm Röntgen"
+        },
+        {
+          "id": "e",
+          "text": "Albert Einstein"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Dritter Satz."
+    },
+    {
+      "position": 56,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Berühmte deutsche Erfinder haben die Welt verändert. Johannes Gutenberg entwickelte im 15. Jahrhundert den Buchdruck mit beweglichen Lettern, wodurch Bücher erstmals günstig und in großer Zahl hergestellt werden konnten. Im 19. Jahrhundert baute Carl Benz das erste Automobil mit Verbrennungsmotor. Wilhelm Conrad Röntgen entdeckte 1895 die nach ihm benannten Strahlen, die bis heute in der Medizin eingesetzt werden. Für diese Entdeckung erhielt er später den ersten Nobelpreis für Physik. Viele dieser Erfindungen wirken bis in unseren Alltag hinein.",
+      "question_text": "Wofür werden Röntgenstrahlen eingesetzt?",
+      "options": [
+        {
+          "id": "a",
+          "text": "In der Landwirtschaft"
+        },
+        {
+          "id": "b",
+          "text": "In der Küche"
+        },
+        {
+          "id": "c",
+          "text": "In der Medizin"
+        },
+        {
+          "id": "d",
+          "text": "Im Straßenbau"
+        },
+        {
+          "id": "e",
+          "text": "Im Bergbau allein"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Vierter Satz."
+    },
+    {
+      "position": 57,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Berühmte deutsche Erfinder haben die Welt verändert. Johannes Gutenberg entwickelte im 15. Jahrhundert den Buchdruck mit beweglichen Lettern, wodurch Bücher erstmals günstig und in großer Zahl hergestellt werden konnten. Im 19. Jahrhundert baute Carl Benz das erste Automobil mit Verbrennungsmotor. Wilhelm Conrad Röntgen entdeckte 1895 die nach ihm benannten Strahlen, die bis heute in der Medizin eingesetzt werden. Für diese Entdeckung erhielt er später den ersten Nobelpreis für Physik. Viele dieser Erfindungen wirken bis in unseren Alltag hinein.",
+      "question_text": "Was erhielt Röntgen?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Einen Sportpreis"
+        },
+        {
+          "id": "b",
+          "text": "Keinen Preis"
+        },
+        {
+          "id": "c",
+          "text": "Den ersten Nobelpreis für Physik"
+        },
+        {
+          "id": "d",
+          "text": "Einen Literaturpreis"
+        },
+        {
+          "id": "e",
+          "text": "Einen Friedenspreis"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Fünfter Satz."
+    },
+    {
+      "position": 58,
+      "category": "reading",
+      "group": "r4",
+      "passage": "In deutschen Städten nimmt der Lieferverkehr stetig zu. Durch den boomenden Online-Handel fahren täglich Tausende Transporter durch die Straßen, die oft in zweiter Reihe halten. Das führt zu Staus und gefährlichen Situationen für Radfahrer. Einige Städte testen deshalb Lastenräder, die Pakete umweltfreundlich zustellen. Außerdem entstehen Mikrodepots, von denen aus die letzte Strecke emissionsfrei zurückgelegt wird. Kritiker bemängeln, dass solche Lösungen nur bei kurzen Distanzen funktionieren. Dennoch gelten sie als wichtiger Baustein für die Stadt der Zukunft.",
+      "question_text": "Warum nimmt der Lieferverkehr zu?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Wegen des boomenden Online-Handels"
+        },
+        {
+          "id": "b",
+          "text": "Wegen neuer Brücken"
+        },
+        {
+          "id": "c",
+          "text": "Wegen des Winters"
+        },
+        {
+          "id": "d",
+          "text": "Wegen weniger Autos"
+        },
+        {
+          "id": "e",
+          "text": "Wegen weniger Einwohner"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Zweiter Satz."
+    },
+    {
+      "position": 59,
+      "category": "reading",
+      "group": "r4",
+      "passage": "In deutschen Städten nimmt der Lieferverkehr stetig zu. Durch den boomenden Online-Handel fahren täglich Tausende Transporter durch die Straßen, die oft in zweiter Reihe halten. Das führt zu Staus und gefährlichen Situationen für Radfahrer. Einige Städte testen deshalb Lastenräder, die Pakete umweltfreundlich zustellen. Außerdem entstehen Mikrodepots, von denen aus die letzte Strecke emissionsfrei zurückgelegt wird. Kritiker bemängeln, dass solche Lösungen nur bei kurzen Distanzen funktionieren. Dennoch gelten sie als wichtiger Baustein für die Stadt der Zukunft.",
+      "question_text": "Welche Folgen hat das?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Weniger Lärm"
+        },
+        {
+          "id": "b",
+          "text": "Leere Straßen"
+        },
+        {
+          "id": "c",
+          "text": "Saubere Luft"
+        },
+        {
+          "id": "d",
+          "text": "Mehr Parkplätze"
+        },
+        {
+          "id": "e",
+          "text": "Staus und gefährliche Situationen für Radfahrer"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Dritter Satz."
+    },
+    {
+      "position": 60,
+      "category": "reading",
+      "group": "r4",
+      "passage": "In deutschen Städten nimmt der Lieferverkehr stetig zu. Durch den boomenden Online-Handel fahren täglich Tausende Transporter durch die Straßen, die oft in zweiter Reihe halten. Das führt zu Staus und gefährlichen Situationen für Radfahrer. Einige Städte testen deshalb Lastenräder, die Pakete umweltfreundlich zustellen. Außerdem entstehen Mikrodepots, von denen aus die letzte Strecke emissionsfrei zurückgelegt wird. Kritiker bemängeln, dass solche Lösungen nur bei kurzen Distanzen funktionieren. Dennoch gelten sie als wichtiger Baustein für die Stadt der Zukunft.",
+      "question_text": "Was testen einige Städte?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Fliegende Autos"
+        },
+        {
+          "id": "b",
+          "text": "Schiffe"
+        },
+        {
+          "id": "c",
+          "text": "Lastenräder zur Paketzustellung"
+        },
+        {
+          "id": "d",
+          "text": "Eisenbahnen"
+        },
+        {
+          "id": "e",
+          "text": "Zeppeline"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Vierter Satz."
+    },
+    {
+      "position": 61,
+      "category": "reading",
+      "group": "r4",
+      "passage": "In deutschen Städten nimmt der Lieferverkehr stetig zu. Durch den boomenden Online-Handel fahren täglich Tausende Transporter durch die Straßen, die oft in zweiter Reihe halten. Das führt zu Staus und gefährlichen Situationen für Radfahrer. Einige Städte testen deshalb Lastenräder, die Pakete umweltfreundlich zustellen. Außerdem entstehen Mikrodepots, von denen aus die letzte Strecke emissionsfrei zurückgelegt wird. Kritiker bemängeln, dass solche Lösungen nur bei kurzen Distanzen funktionieren. Dennoch gelten sie als wichtiger Baustein für die Stadt der Zukunft.",
+      "question_text": "Was sind Mikrodepots?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Standorte, von denen die letzte Strecke emissionsfrei erfolgt"
+        },
+        {
+          "id": "b",
+          "text": "Postämter im Ausland"
+        },
+        {
+          "id": "c",
+          "text": "Parkhäuser für Lkw"
+        },
+        {
+          "id": "d",
+          "text": "Große Lagerhäuser"
+        },
+        {
+          "id": "e",
+          "text": "Tankstellen"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Fünfter Satz."
+    },
+    {
+      "position": 62,
+      "category": "reading",
+      "group": "r4",
+      "passage": "In deutschen Städten nimmt der Lieferverkehr stetig zu. Durch den boomenden Online-Handel fahren täglich Tausende Transporter durch die Straßen, die oft in zweiter Reihe halten. Das führt zu Staus und gefährlichen Situationen für Radfahrer. Einige Städte testen deshalb Lastenräder, die Pakete umweltfreundlich zustellen. Außerdem entstehen Mikrodepots, von denen aus die letzte Strecke emissionsfrei zurückgelegt wird. Kritiker bemängeln, dass solche Lösungen nur bei kurzen Distanzen funktionieren. Dennoch gelten sie als wichtiger Baustein für die Stadt der Zukunft.",
+      "question_text": "Was bemängeln Kritiker?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Die Lösungen sind zu laut"
+        },
+        {
+          "id": "b",
+          "text": "Die Lösungen funktionieren nur bei kurzen Distanzen"
+        },
+        {
+          "id": "c",
+          "text": "Die Lösungen verursachen Abgase"
+        },
+        {
+          "id": "d",
+          "text": "Die Lösungen sind verboten"
+        },
+        {
+          "id": "e",
+          "text": "Die Lösungen sind zu schnell"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Sechster Satz."
+    },
+    {
+      "position": 63,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "— Haben Sie schon einen Tisch reserviert?\n— ------\n— Dann zeige ich Ihnen gleich Ihren Platz.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ich habe keine Haustiere."
+        },
+        {
+          "id": "b",
+          "text": "Gestern habe ich ein Buch gelesen."
+        },
+        {
+          "id": "c",
+          "text": "Ja, auf den Namen Schneider, für vier Personen um acht Uhr."
+        },
+        {
+          "id": "d",
+          "text": "Das Wetter ist heute schön."
+        },
+        {
+          "id": "e",
+          "text": "Der Tisch ist aus Eichenholz gefertigt."
+        }
+      ],
+      "correct": "c",
+      "explanation": "Restaurant."
+    },
+    {
+      "position": 64,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "— Könnten Sie mir bitte den Weg zum Rathaus zeigen?\n— ------\n— Vielen Dank, das ist sehr freundlich.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Mein Hund ist krank."
+        },
+        {
+          "id": "b",
+          "text": "Das Rathaus wurde im Mittelalter gebaut. in den meisten Fällen"
+        },
+        {
+          "id": "c",
+          "text": "Ich arbeite als Lehrer."
+        },
+        {
+          "id": "d",
+          "text": "Im Sommer fahre ich nach Spanien."
+        },
+        {
+          "id": "e",
+          "text": "Gehen Sie hier geradeaus und dann nach der Ampel links."
+        }
+      ],
+      "correct": "e",
+      "explanation": "Wegbeschreibung."
+    },
+    {
+      "position": 65,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "— Wie war dein Urlaub?\n— ------\n— Das klingt wunderbar, ich möchte auch einmal hin.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ich habe meinen Schlüssel verloren."
+        },
+        {
+          "id": "b",
+          "text": "Die Prüfung beginnt um neun."
+        },
+        {
+          "id": "c",
+          "text": "Mein Bruder wohnt in Bonn."
+        },
+        {
+          "id": "d",
+          "text": "Urlaub ist ein Wort aus dem Deutschen. zu diesem Zeitpunkt"
+        },
+        {
+          "id": "e",
+          "text": "Einfach toll, wir waren zwei Wochen an der Ostsee und das Wetter war perfekt."
+        }
+      ],
+      "correct": "e",
+      "explanation": "Urlaub."
+    },
+    {
+      "position": 66,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "— Kann ich Ihnen noch etwas bringen?\n— ------\n— Sehr gern, ich bringe die Rechnung sofort.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Nein danke, wir würden gern zahlen."
+        },
+        {
+          "id": "b",
+          "text": "Die Suppe war aus Gemüse gekocht."
+        },
+        {
+          "id": "c",
+          "text": "Morgen fahre ich nach Köln."
+        },
+        {
+          "id": "d",
+          "text": "Ich lese gern Krimis."
+        },
+        {
+          "id": "e",
+          "text": "Er hat einen neuen Wagen."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Zahlen."
+    },
+    {
+      "position": 67,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "— Warum bist du heute so müde?\n— ------\n— Dann geh doch früher ins Bett.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ich habe die ganze Nacht für die Prüfung gelernt und kaum geschlafen."
+        },
+        {
+          "id": "b",
+          "text": "Der Bus fährt alle zehn Minuten. seit langer Zeit"
+        },
+        {
+          "id": "c",
+          "text": "Im Garten blühen die Rosen."
+        },
+        {
+          "id": "d",
+          "text": "Meine Schwester spielt Klavier."
+        },
+        {
+          "id": "e",
+          "text": "Müdigkeit ist ein Substantiv."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Müdigkeit."
+    },
+    {
+      "position": 68,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Er hat die Prüfung mit Ach und Krach bestanden.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Er hat gar nicht teilgenommen."
+        },
+        {
+          "id": "b",
+          "text": "Er hat sie mit Bestnote bestanden. in den meisten Fällen"
+        },
+        {
+          "id": "c",
+          "text": "Er hat die Prüfung gerade noch geschafft."
+        },
+        {
+          "id": "d",
+          "text": "Er hat sie mühelos bestanden."
+        },
+        {
+          "id": "e",
+          "text": "Er ist durchgefallen."
+        }
+      ],
+      "correct": "c",
+      "explanation": "Redewendung."
+    },
+    {
+      "position": 69,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Sie ist mir ans Herz gewachsen.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ich habe sie nie gemocht."
+        },
+        {
+          "id": "b",
+          "text": "Ich habe sie vergessen."
+        },
+        {
+          "id": "c",
+          "text": "Sie hat sich am Herzen verletzt."
+        },
+        {
+          "id": "d",
+          "text": "Sie wohnt weit von mir entfernt."
+        },
+        {
+          "id": "e",
+          "text": "Ich habe sie sehr lieb gewonnen."
+        }
+      ],
+      "correct": "e",
+      "explanation": "Redewendung."
+    },
+    {
+      "position": 70,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Das kommt mir spanisch vor.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Das klingt wie Spanisch."
+        },
+        {
+          "id": "b",
+          "text": "Das habe ich in Spanien gesehen. im Allgemeinen"
+        },
+        {
+          "id": "c",
+          "text": "Das ist ganz selbstverständlich."
+        },
+        {
+          "id": "d",
+          "text": "Das erscheint mir seltsam und merkwürdig."
+        },
+        {
+          "id": "e",
+          "text": "Das gefällt mir sehr gut."
+        }
+      ],
+      "correct": "d",
+      "explanation": "Redewendung."
+    },
+    {
+      "position": 71,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Ich bin auf dem Holzweg.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ich habe recht."
+        },
+        {
+          "id": "b",
+          "text": "Ich baue einen Weg."
+        },
+        {
+          "id": "c",
+          "text": "Ich irre mich in meiner Annahme."
+        },
+        {
+          "id": "d",
+          "text": "Ich gehe im Wald spazieren. seit langer Zeit"
+        },
+        {
+          "id": "e",
+          "text": "Ich arbeite mit Holz."
+        }
+      ],
+      "correct": "c",
+      "explanation": "Redewendung."
+    },
+    {
+      "position": 72,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Immer mehr Menschen arbeiten im Homeoffice. ------. Dennoch fehlt vielen der persönliche Kontakt zu den Kollegen.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sie haben keinen Zugang zu Computern"
+        },
+        {
+          "id": "b",
+          "text": "Sie müssen jeden Tag drei Stunden pendeln"
+        },
+        {
+          "id": "c",
+          "text": "Sie verlieren dadurch automatisch ihre Arbeitsstelle"
+        },
+        {
+          "id": "d",
+          "text": "Sie sparen den Arbeitsweg und können ihre Zeit flexibler einteilen"
+        },
+        {
+          "id": "e",
+          "text": "Sie dürfen niemals ihre Wohnung verlassen"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Dennoch'."
+    },
+    {
+      "position": 73,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Der Lebensmittelpreis ist in den letzten Jahren stark gestiegen. ------. Daher achten viele Verbraucher stärker auf Sonderangebote.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Gründe dafür sind niedrige Löhne in der Landwirtschaft allein zu diesem Zeitpunkt"
+        },
+        {
+          "id": "b",
+          "text": "Gründe dafür sind unter anderem höhere Energiekosten und Lieferprobleme"
+        },
+        {
+          "id": "c",
+          "text": "Das liegt daran, dass Supermärkte verboten wurden"
+        },
+        {
+          "id": "d",
+          "text": "Gründe dafür sind günstige Transportkosten und viele Ernten"
+        },
+        {
+          "id": "e",
+          "text": "Das liegt daran, dass niemand mehr einkauft"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Daher'."
+    },
+    {
+      "position": 74,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Viele Jugendliche verbringen mehrere Stunden täglich am Smartphone. ------. Eltern und Lehrer sind deshalb besorgt.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Dadurch bleibt oft weniger Zeit für Bewegung, Schlaf und persönliche Treffen"
+        },
+        {
+          "id": "b",
+          "text": "Dadurch verlieren sie sofort ihre Handys"
+        },
+        {
+          "id": "c",
+          "text": "Dadurch sinkt der Stromverbrauch in jedem Haushalt"
+        },
+        {
+          "id": "d",
+          "text": "Dadurch haben sie viel mehr Zeit für Sport und Schlaf im Allgemeinen"
+        },
+        {
+          "id": "e",
+          "text": "Dadurch lesen sie ausschließlich gedruckte Bücher"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'deshalb'."
+    },
+    {
+      "position": 75,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Die Digitalisierung verändert die Arbeitswelt. ------. Weiterbildung wird daher immer wichtiger.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Alle Berufe bleiben für immer unverändert bestehen"
+        },
+        {
+          "id": "b",
+          "text": "Niemand muss mehr etwas Neues lernen"
+        },
+        {
+          "id": "c",
+          "text": "Viele einfache Tätigkeiten werden automatisiert, während neue Berufe entstehen"
+        },
+        {
+          "id": "d",
+          "text": "Es entstehen ausschließlich Jobs ohne Technik"
+        },
+        {
+          "id": "e",
+          "text": "Computer werden aus den Büros komplett entfernt"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'daher'."
+    },
+    {
+      "position": 76,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Der Rhein ist einer der längsten Flüsse Europas.\n(II) Er entspringt in den Schweizer Alpen.\n(III) Auf seinem Weg zur Nordsee durchquert er mehrere Länder.\n(IV) Kaffee wird aus gerösteten Bohnen hergestellt.\n(V) Viele Burgen säumen seine Ufer.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "d",
+      "explanation": "(IV) kahve."
+    },
+    {
+      "position": 77,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Das Oktoberfest findet jedes Jahr in München statt.\n(II) Es lockt Millionen Besucher aus aller Welt an.\n(III) Typisch sind Brezeln, Bier und Blasmusik.\n(IV) Wale sind die größten Säugetiere der Erde.\n(V) Viele Gäste tragen Dirndl und Lederhosen.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "d",
+      "explanation": "(IV) balina."
+    },
+    {
+      "position": 78,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Wissenschaftler erforschen die Auswirkungen des Klimawandels.\n(II) Sie messen Temperaturen und Meeresspiegel.\n(III) Ihre Daten zeigen einen deutlichen Trend.\n(IV) Das Fahrrad wurde im 19. Jahrhundert erfunden.\n(V) Politiker nutzen diese Ergebnisse für Entscheidungen.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "d",
+      "explanation": "(IV) bisiklet."
+    },
+    {
+      "position": 79,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Die deutsche Sprache hat viele Dialekte.\n(II) Bayerisch und Schwäbisch klingen sehr unterschiedlich.\n(III) Trotzdem verstehen sich die Sprecher meist gut.\n(IV) Vulkane entstehen durch Bewegungen der Erdplatten.\n(V) Im Unterricht lernt man das Hochdeutsche.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "d",
+      "explanation": "(IV) volkan."
+    },
+    {
+      "position": 80,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Die Schwarzwälder Kirschtorte besteht aus Biskuit, Sahne und Kirschen.\n(II) Sie gehört zu den bekanntesten deutschen Desserts.\n(III) Viele Touristen probieren sie in einem Café im Schwarzwald.\n(IV) Der Mond kreist um die Erde.\n(V) Das Rezept wird meist von Generation zu Generation weitergegeben.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "d",
+      "explanation": "(IV) ay."
+    }
+  ]
+}

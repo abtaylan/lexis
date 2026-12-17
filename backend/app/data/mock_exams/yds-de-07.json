@@ -1,0 +1,2489 @@
+{
+  "exam_type": "yds",
+  "lang": "de",
+  "field": null,
+  "mock_no": 7,
+  "source": "gemini-user",
+  "questions": [
+    {
+      "position": 1,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Das Bauhaus in Dessau ------ die moderne Architektur und das Design im 20. Jahrhundert maßgeblich.",
+      "options": [
+        {
+          "id": "a",
+          "text": "verkaufte"
+        },
+        {
+          "id": "b",
+          "text": "verbarg"
+        },
+        {
+          "id": "c",
+          "text": "verlor"
+        },
+        {
+          "id": "d",
+          "text": "vergaß"
+        },
+        {
+          "id": "e",
+          "text": "prägte"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Etkilemek, şekillendirmek."
+    },
+    {
+      "position": 2,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Wegen der anhaltenden Trockenheit ist das Trinkwasser in manchen Regionen ------ geworden.",
+      "options": [
+        {
+          "id": "a",
+          "text": "bunt"
+        },
+        {
+          "id": "b",
+          "text": "süß"
+        },
+        {
+          "id": "c",
+          "text": "knapp"
+        },
+        {
+          "id": "d",
+          "text": "laut"
+        },
+        {
+          "id": "e",
+          "text": "leer"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Kıt hâle gelmek."
+    },
+    {
+      "position": 3,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "In Deutschland engagieren sich Millionen Menschen ehrenamtlich in ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Vereinen"
+        },
+        {
+          "id": "b",
+          "text": "Fenstern"
+        },
+        {
+          "id": "c",
+          "text": "Wolken"
+        },
+        {
+          "id": "d",
+          "text": "Tüten"
+        },
+        {
+          "id": "e",
+          "text": "Särgen"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Dernekler."
+    },
+    {
+      "position": 4,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Ärzte raten dazu, sich ------ zu ernähren und genügend zu trinken.",
+      "options": [
+        {
+          "id": "a",
+          "text": "grundlos"
+        },
+        {
+          "id": "b",
+          "text": "ausgewogen"
+        },
+        {
+          "id": "c",
+          "text": "feindlich"
+        },
+        {
+          "id": "d",
+          "text": "lautlos"
+        },
+        {
+          "id": "e",
+          "text": "fließend"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Dengeli beslenmek."
+    },
+    {
+      "position": 5,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Elektroautos gelten als eine ------ Alternative zu Fahrzeugen mit Verbrennungsmotor.",
+      "options": [
+        {
+          "id": "a",
+          "text": "hungrige"
+        },
+        {
+          "id": "b",
+          "text": "umweltfreundliche"
+        },
+        {
+          "id": "c",
+          "text": "gefährliche Kälte"
+        },
+        {
+          "id": "d",
+          "text": "stumme"
+        },
+        {
+          "id": "e",
+          "text": "pünktliche"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Çevre dostu alternatif."
+    },
+    {
+      "position": 6,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Die Schule will ihre technische Ausstattung ------ und neue Tablets anschaffen.",
+      "options": [
+        {
+          "id": "a",
+          "text": "vermeiden"
+        },
+        {
+          "id": "b",
+          "text": "vergraben"
+        },
+        {
+          "id": "c",
+          "text": "modernisieren"
+        },
+        {
+          "id": "d",
+          "text": "verdampfen"
+        },
+        {
+          "id": "e",
+          "text": "verschlafen"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Modernize etmek."
+    },
+    {
+      "position": 7,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Er arbeitet hart, ------ sein Traum in Erfüllung geht.",
+      "options": [
+        {
+          "id": "a",
+          "text": "damit"
+        },
+        {
+          "id": "b",
+          "text": "weil"
+        },
+        {
+          "id": "c",
+          "text": "obwohl"
+        },
+        {
+          "id": "d",
+          "text": "nachdem"
+        },
+        {
+          "id": "e",
+          "text": "sobald"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Zweck."
+    },
+    {
+      "position": 8,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Die Frau, ------ ich geholfen habe, hat sich bedankt.",
+      "options": [
+        {
+          "id": "a",
+          "text": "dessen"
+        },
+        {
+          "id": "b",
+          "text": "den"
+        },
+        {
+          "id": "c",
+          "text": "die"
+        },
+        {
+          "id": "d",
+          "text": "deren"
+        },
+        {
+          "id": "e",
+          "text": "der"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Dativ: helfen."
+    },
+    {
+      "position": 9,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Wir freuen uns ------ das Wochenende.",
+      "options": [
+        {
+          "id": "a",
+          "text": "auf"
+        },
+        {
+          "id": "b",
+          "text": "an"
+        },
+        {
+          "id": "c",
+          "text": "über"
+        },
+        {
+          "id": "d",
+          "text": "um"
+        },
+        {
+          "id": "e",
+          "text": "von"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'sich freuen auf'."
+    },
+    {
+      "position": 10,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Das Fenster ------ jeden Morgen von der Putzfrau geöffnet.",
+      "options": [
+        {
+          "id": "a",
+          "text": "werden"
+        },
+        {
+          "id": "b",
+          "text": "wird"
+        },
+        {
+          "id": "c",
+          "text": "ist"
+        },
+        {
+          "id": "d",
+          "text": "wurde"
+        },
+        {
+          "id": "e",
+          "text": "hat"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Präsens Passiv."
+    },
+    {
+      "position": 11,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Wenn es nicht regnen ------, würden wir einen Ausflug machen.",
+      "options": [
+        {
+          "id": "a",
+          "text": "wäre geworden"
+        },
+        {
+          "id": "b",
+          "text": "wurde"
+        },
+        {
+          "id": "c",
+          "text": "würde"
+        },
+        {
+          "id": "d",
+          "text": "regnet"
+        },
+        {
+          "id": "e",
+          "text": "wird"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Konjunktiv II."
+    },
+    {
+      "position": 12,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Er interessiert sich ------ Geschichte und Politik.",
+      "options": [
+        {
+          "id": "a",
+          "text": "mit"
+        },
+        {
+          "id": "b",
+          "text": "über"
+        },
+        {
+          "id": "c",
+          "text": "auf"
+        },
+        {
+          "id": "d",
+          "text": "für"
+        },
+        {
+          "id": "e",
+          "text": "an"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'sich interessieren für'."
+    },
+    {
+      "position": 13,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Der Film war ------ als erwartet.",
+      "options": [
+        {
+          "id": "a",
+          "text": "gut"
+        },
+        {
+          "id": "b",
+          "text": "besser"
+        },
+        {
+          "id": "c",
+          "text": "bester"
+        },
+        {
+          "id": "d",
+          "text": "guter"
+        },
+        {
+          "id": "e",
+          "text": "am besten"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Komparativ."
+    },
+    {
+      "position": 14,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Sie ist müde, ------ sie die ganze Nacht gearbeitet hat.",
+      "options": [
+        {
+          "id": "a",
+          "text": "damit"
+        },
+        {
+          "id": "b",
+          "text": "ob"
+        },
+        {
+          "id": "c",
+          "text": "als"
+        },
+        {
+          "id": "d",
+          "text": "obwohl"
+        },
+        {
+          "id": "e",
+          "text": "weil"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Grund."
+    },
+    {
+      "position": 15,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Während ------ Studiums arbeitete er in einem Café.",
+      "options": [
+        {
+          "id": "a",
+          "text": "sein"
+        },
+        {
+          "id": "b",
+          "text": "seine"
+        },
+        {
+          "id": "c",
+          "text": "seines"
+        },
+        {
+          "id": "d",
+          "text": "seinem"
+        },
+        {
+          "id": "e",
+          "text": "seinen"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'während' + Genitiv."
+    },
+    {
+      "position": 16,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Ich habe das Auto ------ lassen, weil es einen Defekt hatte.",
+      "options": [
+        {
+          "id": "a",
+          "text": "reparierte"
+        },
+        {
+          "id": "b",
+          "text": "zu reparieren"
+        },
+        {
+          "id": "c",
+          "text": "reparieren"
+        },
+        {
+          "id": "d",
+          "text": "reparierend"
+        },
+        {
+          "id": "e",
+          "text": "repariert"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'lassen' + Infinitiv."
+    },
+    {
+      "position": 17,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Das Bauhaus wurde 1919 von Walter Gropius in Weimar gegründet. Die Schule wollte Kunst, Handwerk und Technik miteinander (1) ------. Später zog sie nach Dessau um, (2) ------ ein berühmtes neues Gebäude entstand. Die Lehrer und Schüler entwarfen Möbel, Lampen und Gebrauchsgegenstände, (3) ------ schlicht, funktional und günstig herzustellen waren. Als die Nationalsozialisten an die Macht kamen, wurde das Bauhaus 1933 (4) ------. Viele Mitglieder emigrierten daraufhin ins Ausland und verbreiteten dort die Ideen der Schule. Noch heute (5) ------ das Bauhaus als einer der einflussreichsten Stilrichtungen des 20. Jahrhunderts.",
+      "question_text": "Blank (1)",
+      "options": [
+        {
+          "id": "a",
+          "text": "verbindet"
+        },
+        {
+          "id": "b",
+          "text": "verbunden"
+        },
+        {
+          "id": "c",
+          "text": "verbinden"
+        },
+        {
+          "id": "d",
+          "text": "verband"
+        },
+        {
+          "id": "e",
+          "text": "verbindend"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Infinitiv nach Modalverb 'wollte'."
+    },
+    {
+      "position": 18,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Das Bauhaus wurde 1919 von Walter Gropius in Weimar gegründet. Die Schule wollte Kunst, Handwerk und Technik miteinander (1) ------. Später zog sie nach Dessau um, (2) ------ ein berühmtes neues Gebäude entstand. Die Lehrer und Schüler entwarfen Möbel, Lampen und Gebrauchsgegenstände, (3) ------ schlicht, funktional und günstig herzustellen waren. Als die Nationalsozialisten an die Macht kamen, wurde das Bauhaus 1933 (4) ------. Viele Mitglieder emigrierten daraufhin ins Ausland und verbreiteten dort die Ideen der Schule. Noch heute (5) ------ das Bauhaus als einer der einflussreichsten Stilrichtungen des 20. Jahrhunderts.",
+      "question_text": "Blank (2)",
+      "options": [
+        {
+          "id": "a",
+          "text": "wofür"
+        },
+        {
+          "id": "b",
+          "text": "wann"
+        },
+        {
+          "id": "c",
+          "text": "wohin"
+        },
+        {
+          "id": "d",
+          "text": "wo"
+        },
+        {
+          "id": "e",
+          "text": "woher"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Ortsangabe."
+    },
+    {
+      "position": 19,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Das Bauhaus wurde 1919 von Walter Gropius in Weimar gegründet. Die Schule wollte Kunst, Handwerk und Technik miteinander (1) ------. Später zog sie nach Dessau um, (2) ------ ein berühmtes neues Gebäude entstand. Die Lehrer und Schüler entwarfen Möbel, Lampen und Gebrauchsgegenstände, (3) ------ schlicht, funktional und günstig herzustellen waren. Als die Nationalsozialisten an die Macht kamen, wurde das Bauhaus 1933 (4) ------. Viele Mitglieder emigrierten daraufhin ins Ausland und verbreiteten dort die Ideen der Schule. Noch heute (5) ------ das Bauhaus als einer der einflussreichsten Stilrichtungen des 20. Jahrhunderts.",
+      "question_text": "Blank (3)",
+      "options": [
+        {
+          "id": "a",
+          "text": "die"
+        },
+        {
+          "id": "b",
+          "text": "dem"
+        },
+        {
+          "id": "c",
+          "text": "deren"
+        },
+        {
+          "id": "d",
+          "text": "dessen"
+        },
+        {
+          "id": "e",
+          "text": "der"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Relativpronomen Plural."
+    },
+    {
+      "position": 20,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Das Bauhaus wurde 1919 von Walter Gropius in Weimar gegründet. Die Schule wollte Kunst, Handwerk und Technik miteinander (1) ------. Später zog sie nach Dessau um, (2) ------ ein berühmtes neues Gebäude entstand. Die Lehrer und Schüler entwarfen Möbel, Lampen und Gebrauchsgegenstände, (3) ------ schlicht, funktional und günstig herzustellen waren. Als die Nationalsozialisten an die Macht kamen, wurde das Bauhaus 1933 (4) ------. Viele Mitglieder emigrierten daraufhin ins Ausland und verbreiteten dort die Ideen der Schule. Noch heute (5) ------ das Bauhaus als einer der einflussreichsten Stilrichtungen des 20. Jahrhunderts.",
+      "question_text": "Blank (4)",
+      "options": [
+        {
+          "id": "a",
+          "text": "schließen"
+        },
+        {
+          "id": "b",
+          "text": "geschlossen"
+        },
+        {
+          "id": "c",
+          "text": "schließt"
+        },
+        {
+          "id": "d",
+          "text": "zu schließen"
+        },
+        {
+          "id": "e",
+          "text": "schloss"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Passiv Präteritum."
+    },
+    {
+      "position": 21,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Das Bauhaus wurde 1919 von Walter Gropius in Weimar gegründet. Die Schule wollte Kunst, Handwerk und Technik miteinander (1) ------. Später zog sie nach Dessau um, (2) ------ ein berühmtes neues Gebäude entstand. Die Lehrer und Schüler entwarfen Möbel, Lampen und Gebrauchsgegenstände, (3) ------ schlicht, funktional und günstig herzustellen waren. Als die Nationalsozialisten an die Macht kamen, wurde das Bauhaus 1933 (4) ------. Viele Mitglieder emigrierten daraufhin ins Ausland und verbreiteten dort die Ideen der Schule. Noch heute (5) ------ das Bauhaus als einer der einflussreichsten Stilrichtungen des 20. Jahrhunderts.",
+      "question_text": "Blank (5)",
+      "options": [
+        {
+          "id": "a",
+          "text": "galt"
+        },
+        {
+          "id": "b",
+          "text": "gültig"
+        },
+        {
+          "id": "c",
+          "text": "gelten"
+        },
+        {
+          "id": "d",
+          "text": "gilt"
+        },
+        {
+          "id": "e",
+          "text": "gegolten"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Präsens: gilt als."
+    },
+    {
+      "position": 22,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "In Deutschland ist das Vereinsleben tief verwurzelt. Fast jeder dritte Bürger ist Mitglied in mindestens einem Verein. Ob Sport, Musik oder Naturschutz – für fast jedes Hobby gibt es einen passenden Verein. Die Mitglieder treffen sich regelmäßig, (1) ------ gemeinsam zu trainieren oder zu proben. Viele Vereine (2) ------ auf ehrenamtliche Helfer angewiesen. In den letzten Jahren sinkt jedoch die Zahl der Freiwilligen, (3) ------ vor allem junge Menschen weniger Zeit haben. Um neue Mitglieder zu gewinnen, (4) ------ Vereine verstärkt Werbung in sozialen Medien. Außerdem bieten sie flexible Angebote an, (5) ------ die Berufstätigen entgegenzukommen.",
+      "question_text": "Blank (1)",
+      "options": [
+        {
+          "id": "a",
+          "text": "weil"
+        },
+        {
+          "id": "b",
+          "text": "obwohl"
+        },
+        {
+          "id": "c",
+          "text": "ohne"
+        },
+        {
+          "id": "d",
+          "text": "um"
+        },
+        {
+          "id": "e",
+          "text": "damit"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'um ... zu'."
+    },
+    {
+      "position": 23,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "In Deutschland ist das Vereinsleben tief verwurzelt. Fast jeder dritte Bürger ist Mitglied in mindestens einem Verein. Ob Sport, Musik oder Naturschutz – für fast jedes Hobby gibt es einen passenden Verein. Die Mitglieder treffen sich regelmäßig, (1) ------ gemeinsam zu trainieren oder zu proben. Viele Vereine (2) ------ auf ehrenamtliche Helfer angewiesen. In den letzten Jahren sinkt jedoch die Zahl der Freiwilligen, (3) ------ vor allem junge Menschen weniger Zeit haben. Um neue Mitglieder zu gewinnen, (4) ------ Vereine verstärkt Werbung in sozialen Medien. Außerdem bieten sie flexible Angebote an, (5) ------ die Berufstätigen entgegenzukommen.",
+      "question_text": "Blank (2)",
+      "options": [
+        {
+          "id": "a",
+          "text": "wird"
+        },
+        {
+          "id": "b",
+          "text": "ist"
+        },
+        {
+          "id": "c",
+          "text": "bin"
+        },
+        {
+          "id": "d",
+          "text": "sind"
+        },
+        {
+          "id": "e",
+          "text": "seid"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Plural."
+    },
+    {
+      "position": 24,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "In Deutschland ist das Vereinsleben tief verwurzelt. Fast jeder dritte Bürger ist Mitglied in mindestens einem Verein. Ob Sport, Musik oder Naturschutz – für fast jedes Hobby gibt es einen passenden Verein. Die Mitglieder treffen sich regelmäßig, (1) ------ gemeinsam zu trainieren oder zu proben. Viele Vereine (2) ------ auf ehrenamtliche Helfer angewiesen. In den letzten Jahren sinkt jedoch die Zahl der Freiwilligen, (3) ------ vor allem junge Menschen weniger Zeit haben. Um neue Mitglieder zu gewinnen, (4) ------ Vereine verstärkt Werbung in sozialen Medien. Außerdem bieten sie flexible Angebote an, (5) ------ die Berufstätigen entgegenzukommen.",
+      "question_text": "Blank (3)",
+      "options": [
+        {
+          "id": "a",
+          "text": "da"
+        },
+        {
+          "id": "b",
+          "text": "ob"
+        },
+        {
+          "id": "c",
+          "text": "bevor"
+        },
+        {
+          "id": "d",
+          "text": "damit"
+        },
+        {
+          "id": "e",
+          "text": "dass"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Grund."
+    },
+    {
+      "position": 25,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "In Deutschland ist das Vereinsleben tief verwurzelt. Fast jeder dritte Bürger ist Mitglied in mindestens einem Verein. Ob Sport, Musik oder Naturschutz – für fast jedes Hobby gibt es einen passenden Verein. Die Mitglieder treffen sich regelmäßig, (1) ------ gemeinsam zu trainieren oder zu proben. Viele Vereine (2) ------ auf ehrenamtliche Helfer angewiesen. In den letzten Jahren sinkt jedoch die Zahl der Freiwilligen, (3) ------ vor allem junge Menschen weniger Zeit haben. Um neue Mitglieder zu gewinnen, (4) ------ Vereine verstärkt Werbung in sozialen Medien. Außerdem bieten sie flexible Angebote an, (5) ------ die Berufstätigen entgegenzukommen.",
+      "question_text": "Blank (4)",
+      "options": [
+        {
+          "id": "a",
+          "text": "machend"
+        },
+        {
+          "id": "b",
+          "text": "macht"
+        },
+        {
+          "id": "c",
+          "text": "gemacht"
+        },
+        {
+          "id": "d",
+          "text": "machen"
+        },
+        {
+          "id": "e",
+          "text": "machte"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Plural Präsens."
+    },
+    {
+      "position": 26,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "In Deutschland ist das Vereinsleben tief verwurzelt. Fast jeder dritte Bürger ist Mitglied in mindestens einem Verein. Ob Sport, Musik oder Naturschutz – für fast jedes Hobby gibt es einen passenden Verein. Die Mitglieder treffen sich regelmäßig, (1) ------ gemeinsam zu trainieren oder zu proben. Viele Vereine (2) ------ auf ehrenamtliche Helfer angewiesen. In den letzten Jahren sinkt jedoch die Zahl der Freiwilligen, (3) ------ vor allem junge Menschen weniger Zeit haben. Um neue Mitglieder zu gewinnen, (4) ------ Vereine verstärkt Werbung in sozialen Medien. Außerdem bieten sie flexible Angebote an, (5) ------ die Berufstätigen entgegenzukommen.",
+      "question_text": "Blank (5)",
+      "options": [
+        {
+          "id": "a",
+          "text": "ohne"
+        },
+        {
+          "id": "b",
+          "text": "um"
+        },
+        {
+          "id": "c",
+          "text": "damit"
+        },
+        {
+          "id": "d",
+          "text": "weil"
+        },
+        {
+          "id": "e",
+          "text": "statt"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'um ... zu'."
+    },
+    {
+      "position": 27,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Da die Straße wegen eines Unfalls gesperrt war, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "konnten alle Autos schneller durchfahren"
+        },
+        {
+          "id": "b",
+          "text": "mussten die Autofahrer einen großen Umweg nehmen"
+        },
+        {
+          "id": "c",
+          "text": "fuhren die Busse ohne Fahrgäste weiter"
+        },
+        {
+          "id": "d",
+          "text": "hat der Unfall niemals stattgefunden"
+        },
+        {
+          "id": "e",
+          "text": "wurde die Straße am nächsten Tag gebaut"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Folge."
+    },
+    {
+      "position": 28,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Obwohl er sich sehr gut vorbereitet hatte, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "lernte er nichts mehr dazu"
+        },
+        {
+          "id": "b",
+          "text": "wurde die Prüfung auf morgen verschoben worden"
+        },
+        {
+          "id": "c",
+          "text": "war die Prüfung für ihn leicht"
+        },
+        {
+          "id": "d",
+          "text": "bestand er die Prüfung mit Bestnote"
+        },
+        {
+          "id": "e",
+          "text": "fiel er bei der Prüfung durch"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Gegensatz."
+    },
+    {
+      "position": 29,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Wenn ich im Lotto gewinnen würde, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "sollte ich die Reise vergessen"
+        },
+        {
+          "id": "b",
+          "text": "unternahm ich gestern eine Weltreise"
+        },
+        {
+          "id": "c",
+          "text": "würde ich eine lange Weltreise unternehmen"
+        },
+        {
+          "id": "d",
+          "text": "habe ich eine lange Weltreise unternommen zu diesem Zeitpunkt"
+        },
+        {
+          "id": "e",
+          "text": "bin ich nie verreist gewesen"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Konjunktiv II."
+    },
+    {
+      "position": 30,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Die Zahl der Teilnehmer ist so stark gestiegen, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "dass ein größerer Saal gemietet werden musste"
+        },
+        {
+          "id": "b",
+          "text": "bevor die Teilnehmer ankamen"
+        },
+        {
+          "id": "c",
+          "text": "weil kein Saal mehr gebraucht wurde"
+        },
+        {
+          "id": "d",
+          "text": "obwohl der Saal viel zu groß war"
+        },
+        {
+          "id": "e",
+          "text": "damit alle zu Hause bleiben konnten"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Konsekutiv: so ... dass."
+    },
+    {
+      "position": 31,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Nachdem sie das Studium abgeschlossen hatte, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "begann sie bei einem internationalen Unternehmen zu arbeiten"
+        },
+        {
+          "id": "b",
+          "text": "hat sie niemals eine Stelle gesucht"
+        },
+        {
+          "id": "c",
+          "text": "beginnt sie mit dem Studium an der Universität seit langer Zeit"
+        },
+        {
+          "id": "d",
+          "text": "wird sie das Unternehmen verlassen haben"
+        },
+        {
+          "id": "e",
+          "text": "studierte sie noch einmal von vorn"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Vorzeitigkeit."
+    },
+    {
+      "position": 32,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Die Kinder dürfen erst fernsehen, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "weil das Fernsehen kaputt ist"
+        },
+        {
+          "id": "b",
+          "text": "wenn sie ihre Hausaufgaben erledigt haben"
+        },
+        {
+          "id": "c",
+          "text": "als hätten sie nichts zu tun"
+        },
+        {
+          "id": "d",
+          "text": "damit sie früher einschlafen können in den meisten Fällen"
+        },
+        {
+          "id": "e",
+          "text": "obwohl sie nie lernen wollen"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Bedingung."
+    },
+    {
+      "position": 33,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Der Chef bat die Mitarbeiter, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "den Freitag als freien Tag zu nehmen"
+        },
+        {
+          "id": "b",
+          "text": "die Berichte bis Freitag abzugeben"
+        },
+        {
+          "id": "c",
+          "text": "ihn am Wochenende nie zu stören"
+        },
+        {
+          "id": "d",
+          "text": "keine Berichte mehr zu lesen oder zu schreiben"
+        },
+        {
+          "id": "e",
+          "text": "die Berichte gestern abgegeben zu haben"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Infinitivsatz."
+    },
+    {
+      "position": 34,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Je länger wir diskutierten, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "so lange hat niemand mehr geredet"
+        },
+        {
+          "id": "b",
+          "text": "je weniger wurde das Problem sichtbar"
+        },
+        {
+          "id": "c",
+          "text": "umso schlechter hörten wir einander zu"
+        },
+        {
+          "id": "d",
+          "text": "desto mehr vergaßen wir die Frage"
+        },
+        {
+          "id": "e",
+          "text": "desto klarer wurde uns das Problem"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'je ... desto'."
+    },
+    {
+      "position": 35,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Weder die Lehrer noch die Eltern ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "wird ihn jemals ändern wollen"
+        },
+        {
+          "id": "b",
+          "text": "sind mit dem Plan ganz zufrieden gewesen"
+        },
+        {
+          "id": "c",
+          "text": "war mit dem neuen Stundenplan einverstanden seit langer Zeit"
+        },
+        {
+          "id": "d",
+          "text": "hat den Stundenplan gestern gelesen"
+        },
+        {
+          "id": "e",
+          "text": "waren mit dem neuen Stundenplan einverstanden"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'weder ... noch' + Plural."
+    },
+    {
+      "position": 36,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Statt das Auto zu nehmen, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "blieb sie bei der Arbeit im Auto"
+        },
+        {
+          "id": "b",
+          "text": "nahm sie den teuren Wagen und fuhr los"
+        },
+        {
+          "id": "c",
+          "text": "bestellte sie ein Taxi zum Büro"
+        },
+        {
+          "id": "d",
+          "text": "fuhr sie lieber mit dem Fahrrad zur Arbeit"
+        },
+        {
+          "id": "e",
+          "text": "stieg sie erst gar nicht auf das Rad"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'statt ... zu'."
+    },
+    {
+      "position": 37,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "Die Stadt will die Zahl der Parkplätze im Zentrum schrittweise verringern.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Şehir, merkezdeki otopark sayısını adım adım azaltmak istiyor."
+        },
+        {
+          "id": "b",
+          "text": "Şehir merkezindeki park yasağı kaldırılacak."
+        },
+        {
+          "id": "c",
+          "text": "Şehir merkezdeki otopark sayısını bir anda artırmak istiyor."
+        },
+        {
+          "id": "d",
+          "text": "Otoparklar şehrin merkezini adım adım azaltıyor."
+        },
+        {
+          "id": "e",
+          "text": "Şehir, merkezdeki otoparkları bu yıl tamamen genişletti."
+        }
+      ],
+      "correct": "a",
+      "explanation": "'verringern' = azaltmak."
+    },
+    {
+      "position": 38,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "Obwohl das Medikament teuer ist, wird es von den Krankenkassen erstattet.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sigortalar ilacı pahalı olduğu için iade etti."
+        },
+        {
+          "id": "b",
+          "text": "İlaç ucuz olduğundan sigortalar tarafından karşılanmıyor."
+        },
+        {
+          "id": "c",
+          "text": "İlaç pahalı olmasına rağmen sağlık sigortaları tarafından karşılanıyor."
+        },
+        {
+          "id": "d",
+          "text": "İlaç pahalı olduğu için sigorta kapsamı dışında."
+        },
+        {
+          "id": "e",
+          "text": "Pahalı ilaçlar yalnızca eczanelerde satılıyor."
+        }
+      ],
+      "correct": "c",
+      "explanation": "'obwohl'."
+    },
+    {
+      "position": 39,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "Hätte man die Warnungen ernst genommen, wäre das Unglück vermeidbar gewesen.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uyarılar ciddiye alındığı için felaket önlendi."
+        },
+        {
+          "id": "b",
+          "text": "Uyarılar ciddiye alınmadığı halde felaket yaşanmadı."
+        },
+        {
+          "id": "c",
+          "text": "Felaketten sonra uyarılar ciddiye alındı."
+        },
+        {
+          "id": "d",
+          "text": "Uyarılar ciddiye alınsaydı felaket önlenebilirdi."
+        },
+        {
+          "id": "e",
+          "text": "Felaket uyarıları önlemek için yeterliydi."
+        }
+      ],
+      "correct": "d",
+      "explanation": "Konjunktiv II."
+    },
+    {
+      "position": 40,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Belediye, yeni bisiklet yollarının önümüzdeki aylarda tamamlanacağını duyurdu.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Neue Radwege haben die Stadtverwaltung bekannt gegeben."
+        },
+        {
+          "id": "b",
+          "text": "Die Stadtverwaltung gab bekannt, dass die neuen Radwege in den kommenden Monaten fertiggestellt werden."
+        },
+        {
+          "id": "c",
+          "text": "Die Monate werden von den Radwegen fertiggestellt."
+        },
+        {
+          "id": "d",
+          "text": "Die Stadt bekam von den Radwegen die Nachricht."
+        },
+        {
+          "id": "e",
+          "text": "Die Stadtverwaltung gab bekannt, dass die Radwege vor Monaten abgerissen wurden."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Passiv Futur."
+    },
+    {
+      "position": 41,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Eğer bana önceden haber verseydin, seni istasyondan alırdım.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Du hast mir Bescheid gesagt, damit ich dich abholen würde."
+        },
+        {
+          "id": "b",
+          "text": "Wenn ich dich abholte, sagtest du mir Bescheid."
+        },
+        {
+          "id": "c",
+          "text": "Wenn du mir Bescheid gibst, holte ich dich gestern ab."
+        },
+        {
+          "id": "d",
+          "text": "Wenn du mir vorher Bescheid gesagt hättest, hätte ich dich vom Bahnhof abgeholt."
+        },
+        {
+          "id": "e",
+          "text": "Weil ich dich vom Bahnhof abholte, hast du mir geschrieben."
+        }
+      ],
+      "correct": "d",
+      "explanation": "Konjunktiv II der Vergangenheit."
+    },
+    {
+      "position": 42,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Bu kuralın istisnaları yalnızca özel durumlarda geçerlidir.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ausnahmen von dieser Regel gelten nur in besonderen Fällen."
+        },
+        {
+          "id": "b",
+          "text": "Diese Regel gilt nur für Ausnahmen in jedem Fall."
+        },
+        {
+          "id": "c",
+          "text": "Regeln werden von Ausnahmen in Fällen begrenzt."
+        },
+        {
+          "id": "d",
+          "text": "Besondere Fälle gelten niemals für Ausnahmen."
+        },
+        {
+          "id": "e",
+          "text": "Ausnahmen haben diese Regel besonders gemacht."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Genel."
+    },
+    {
+      "position": 43,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Wasser ist die wichtigste Ressource der Menschheit, doch sie wird zunehmend knapp. In vielen Regionen der Erde führen Dürreperioden und der steigende Verbrauch dazu, dass Flüsse und Seen austrocknen. Auch in Deutschland sinken in heißen Sommern die Grundwasserspiegel. Experten raten deshalb, Wasser im Alltag sparsamer zu verwenden, etwa durch kürzeres Duschen oder die Nutzung von Regenwasser im Garten. Landwirte setzen vermehrt auf tröpfchenweise Bewässerung, die deutlich weniger Wasser verbraucht. Zudem fordern Umweltverbände, die Verschmutzung von Gewässern durch Industrie und Landwirtschaft strenger zu kontrollieren.",
+      "question_text": "Was ist die wichtigste Ressource der Menschheit?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Holz"
+        },
+        {
+          "id": "b",
+          "text": "Gold"
+        },
+        {
+          "id": "c",
+          "text": "Kohle"
+        },
+        {
+          "id": "d",
+          "text": "Erdöl"
+        },
+        {
+          "id": "e",
+          "text": "Wasser"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Erster Satz."
+    },
+    {
+      "position": 44,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Wasser ist die wichtigste Ressource der Menschheit, doch sie wird zunehmend knapp. In vielen Regionen der Erde führen Dürreperioden und der steigende Verbrauch dazu, dass Flüsse und Seen austrocknen. Auch in Deutschland sinken in heißen Sommern die Grundwasserspiegel. Experten raten deshalb, Wasser im Alltag sparsamer zu verwenden, etwa durch kürzeres Duschen oder die Nutzung von Regenwasser im Garten. Landwirte setzen vermehrt auf tröpfchenweise Bewässerung, die deutlich weniger Wasser verbraucht. Zudem fordern Umweltverbände, die Verschmutzung von Gewässern durch Industrie und Landwirtschaft strenger zu kontrollieren.",
+      "question_text": "Was führt dazu, dass Flüsse und Seen austrocknen?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Der Bau neuer Straßen"
+        },
+        {
+          "id": "b",
+          "text": "Mehr Schiffsverkehr"
+        },
+        {
+          "id": "c",
+          "text": "Dürreperioden und steigender Verbrauch"
+        },
+        {
+          "id": "d",
+          "text": "Zu viel Regen im Winter"
+        },
+        {
+          "id": "e",
+          "text": "Das Fällen von Bäumen"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Zweiter Satz."
+    },
+    {
+      "position": 45,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Wasser ist die wichtigste Ressource der Menschheit, doch sie wird zunehmend knapp. In vielen Regionen der Erde führen Dürreperioden und der steigende Verbrauch dazu, dass Flüsse und Seen austrocknen. Auch in Deutschland sinken in heißen Sommern die Grundwasserspiegel. Experten raten deshalb, Wasser im Alltag sparsamer zu verwenden, etwa durch kürzeres Duschen oder die Nutzung von Regenwasser im Garten. Landwirte setzen vermehrt auf tröpfchenweise Bewässerung, die deutlich weniger Wasser verbraucht. Zudem fordern Umweltverbände, die Verschmutzung von Gewässern durch Industrie und Landwirtschaft strenger zu kontrollieren.",
+      "question_text": "Was passiert in Deutschland in heißen Sommern?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Die Flüsse steigen stark an"
+        },
+        {
+          "id": "b",
+          "text": "Die Grundwasserspiegel sinken"
+        },
+        {
+          "id": "c",
+          "text": "Die Seen frieren zu"
+        },
+        {
+          "id": "d",
+          "text": "Das Wasser wird süßer"
+        },
+        {
+          "id": "e",
+          "text": "Es gibt keinen Verbrauch"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Dritter Satz."
+    },
+    {
+      "position": 46,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Wasser ist die wichtigste Ressource der Menschheit, doch sie wird zunehmend knapp. In vielen Regionen der Erde führen Dürreperioden und der steigende Verbrauch dazu, dass Flüsse und Seen austrocknen. Auch in Deutschland sinken in heißen Sommern die Grundwasserspiegel. Experten raten deshalb, Wasser im Alltag sparsamer zu verwenden, etwa durch kürzeres Duschen oder die Nutzung von Regenwasser im Garten. Landwirte setzen vermehrt auf tröpfchenweise Bewässerung, die deutlich weniger Wasser verbraucht. Zudem fordern Umweltverbände, die Verschmutzung von Gewässern durch Industrie und Landwirtschaft strenger zu kontrollieren.",
+      "question_text": "Welchen Rat geben Experten?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Nur noch Flaschenwasser zu trinken"
+        },
+        {
+          "id": "b",
+          "text": "Im Alltag sparsamer mit Wasser umzugehen"
+        },
+        {
+          "id": "c",
+          "text": "Gärten zu betonieren"
+        },
+        {
+          "id": "d",
+          "text": "Mehr Wasser zu verbrauchen"
+        },
+        {
+          "id": "e",
+          "text": "Regenwasser wegzuschütten"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Vierter Satz."
+    },
+    {
+      "position": 47,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Wasser ist die wichtigste Ressource der Menschheit, doch sie wird zunehmend knapp. In vielen Regionen der Erde führen Dürreperioden und der steigende Verbrauch dazu, dass Flüsse und Seen austrocknen. Auch in Deutschland sinken in heißen Sommern die Grundwasserspiegel. Experten raten deshalb, Wasser im Alltag sparsamer zu verwenden, etwa durch kürzeres Duschen oder die Nutzung von Regenwasser im Garten. Landwirte setzen vermehrt auf tröpfchenweise Bewässerung, die deutlich weniger Wasser verbraucht. Zudem fordern Umweltverbände, die Verschmutzung von Gewässern durch Industrie und Landwirtschaft strenger zu kontrollieren.",
+      "question_text": "Was fordern Umweltverbände?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Das Verbot von Regenwasser"
+        },
+        {
+          "id": "b",
+          "text": "Weniger Kontrolle der Industrie"
+        },
+        {
+          "id": "c",
+          "text": "Mehr Dünger in Flüssen"
+        },
+        {
+          "id": "d",
+          "text": "Neue Staudämme überall"
+        },
+        {
+          "id": "e",
+          "text": "Strengere Kontrolle der Gewässerverschmutzung"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Letzter Satz."
+    },
+    {
+      "position": 48,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Die Sprache verändert sich ständig. Neue Wörter entstehen, andere verschwinden aus dem Alltag. Besonders stark prägen Technik und Medien den Wortschatz: Begriffe wie „googeln“ oder „streamen“ gehörten vor zwanzig Jahren noch nicht zum Deutschen. Zugleich übernimmt das Deutsche viele englische Ausdrücke, was von Sprachpflegern kritisch gesehen wird. Sprachwissenschaftler hingegen sehen darin eine natürliche Entwicklung, die jede lebendige Sprache durchläuft. Entscheidend sei, dass die Verständigung zwischen den Generationen weiterhin gelingt. Aus diesem Grund werden regelmäßig neue Wörter in den Duden aufgenommen.",
+      "question_text": "Was geschieht mit der Sprache?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sie stirbt aus"
+        },
+        {
+          "id": "b",
+          "text": "Sie wird einfacher"
+        },
+        {
+          "id": "c",
+          "text": "Sie verändert sich ständig"
+        },
+        {
+          "id": "d",
+          "text": "Sie bleibt immer gleich"
+        },
+        {
+          "id": "e",
+          "text": "Sie wird verboten"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Erster Satz."
+    },
+    {
+      "position": 49,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Die Sprache verändert sich ständig. Neue Wörter entstehen, andere verschwinden aus dem Alltag. Besonders stark prägen Technik und Medien den Wortschatz: Begriffe wie „googeln“ oder „streamen“ gehörten vor zwanzig Jahren noch nicht zum Deutschen. Zugleich übernimmt das Deutsche viele englische Ausdrücke, was von Sprachpflegern kritisch gesehen wird. Sprachwissenschaftler hingegen sehen darin eine natürliche Entwicklung, die jede lebendige Sprache durchläuft. Entscheidend sei, dass die Verständigung zwischen den Generationen weiterhin gelingt. Aus diesem Grund werden regelmäßig neue Wörter in den Duden aufgenommen.",
+      "question_text": "Was prägt den Wortschatz besonders stark?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Technik und Medien"
+        },
+        {
+          "id": "b",
+          "text": "Kochkunst"
+        },
+        {
+          "id": "c",
+          "text": "Sportvereine"
+        },
+        {
+          "id": "d",
+          "text": "Wetter und Klima"
+        },
+        {
+          "id": "e",
+          "text": "Gartenarbeit"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Dritter Satz."
+    },
+    {
+      "position": 50,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Die Sprache verändert sich ständig. Neue Wörter entstehen, andere verschwinden aus dem Alltag. Besonders stark prägen Technik und Medien den Wortschatz: Begriffe wie „googeln“ oder „streamen“ gehörten vor zwanzig Jahren noch nicht zum Deutschen. Zugleich übernimmt das Deutsche viele englische Ausdrücke, was von Sprachpflegern kritisch gesehen wird. Sprachwissenschaftler hingegen sehen darin eine natürliche Entwicklung, die jede lebendige Sprache durchläuft. Entscheidend sei, dass die Verständigung zwischen den Generationen weiterhin gelingt. Aus diesem Grund werden regelmäßig neue Wörter in den Duden aufgenommen.",
+      "question_text": "Wie sehen Sprachpfleger die englischen Ausdrücke?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Kritisch"
+        },
+        {
+          "id": "b",
+          "text": "Begeistert"
+        },
+        {
+          "id": "c",
+          "text": "Gleichgültig"
+        },
+        {
+          "id": "d",
+          "text": "Nicht vorhanden"
+        },
+        {
+          "id": "e",
+          "text": "Dankbar"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Vierter Satz."
+    },
+    {
+      "position": 51,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Die Sprache verändert sich ständig. Neue Wörter entstehen, andere verschwinden aus dem Alltag. Besonders stark prägen Technik und Medien den Wortschatz: Begriffe wie „googeln“ oder „streamen“ gehörten vor zwanzig Jahren noch nicht zum Deutschen. Zugleich übernimmt das Deutsche viele englische Ausdrücke, was von Sprachpflegern kritisch gesehen wird. Sprachwissenschaftler hingegen sehen darin eine natürliche Entwicklung, die jede lebendige Sprache durchläuft. Entscheidend sei, dass die Verständigung zwischen den Generationen weiterhin gelingt. Aus diesem Grund werden regelmäßig neue Wörter in den Duden aufgenommen.",
+      "question_text": "Was meinen Sprachwissenschaftler?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Es sei neu in der Geschichte"
+        },
+        {
+          "id": "b",
+          "text": "Es sei bedeutungslos"
+        },
+        {
+          "id": "c",
+          "text": "Es sei ein Fehler der Medien"
+        },
+        {
+          "id": "d",
+          "text": "Es sei strafbar"
+        },
+        {
+          "id": "e",
+          "text": "Es sei eine natürliche Entwicklung"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Fünfter Satz."
+    },
+    {
+      "position": 52,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Die Sprache verändert sich ständig. Neue Wörter entstehen, andere verschwinden aus dem Alltag. Besonders stark prägen Technik und Medien den Wortschatz: Begriffe wie „googeln“ oder „streamen“ gehörten vor zwanzig Jahren noch nicht zum Deutschen. Zugleich übernimmt das Deutsche viele englische Ausdrücke, was von Sprachpflegern kritisch gesehen wird. Sprachwissenschaftler hingegen sehen darin eine natürliche Entwicklung, die jede lebendige Sprache durchläuft. Entscheidend sei, dass die Verständigung zwischen den Generationen weiterhin gelingt. Aus diesem Grund werden regelmäßig neue Wörter in den Duden aufgenommen.",
+      "question_text": "Warum werden neue Wörter in den Duden aufgenommen?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Damit niemand mehr schreibt"
+        },
+        {
+          "id": "b",
+          "text": "Damit der Duden dünner wird"
+        },
+        {
+          "id": "c",
+          "text": "Damit Wörter verboten werden"
+        },
+        {
+          "id": "d",
+          "text": "Damit Lehrer arbeitslos werden"
+        },
+        {
+          "id": "e",
+          "text": "Damit die Verständigung zwischen Generationen gelingt"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Letzter Satz."
+    },
+    {
+      "position": 53,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Die Mülltrennung gehört in Deutschland zum Alltag. In den meisten Haushalten stehen mehrere Behälter für Papier, Glas, Verpackungen und Bioabfälle. Pfandflaschen werden im Supermarkt zurückgegeben, wofür man einige Cent erhält. Dieses System hat dazu beigetragen, dass ein großer Teil der Abfälle wiederverwertet wird. Dennoch fällt pro Kopf immer noch viel Verpackungsmüll an, vor allem durch Online-Bestellungen. Deshalb setzen Politik und Handel zunehmend auf Mehrwegverpackungen und auf die Vermeidung von Plastik. Verbraucher können ebenfalls helfen, indem sie lose Ware kaufen und eigene Taschen mitbringen.",
+      "question_text": "Was gehört in Deutschland zum Alltag?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Die Müllverbrennung im Garten"
+        },
+        {
+          "id": "b",
+          "text": "Das Wegwerfen von Pfandflaschen"
+        },
+        {
+          "id": "c",
+          "text": "Die Mülltrennung"
+        },
+        {
+          "id": "d",
+          "text": "Der Verzicht auf Recycling"
+        },
+        {
+          "id": "e",
+          "text": "Das Sammeln von Plastik"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Erster Satz."
+    },
+    {
+      "position": 54,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Die Mülltrennung gehört in Deutschland zum Alltag. In den meisten Haushalten stehen mehrere Behälter für Papier, Glas, Verpackungen und Bioabfälle. Pfandflaschen werden im Supermarkt zurückgegeben, wofür man einige Cent erhält. Dieses System hat dazu beigetragen, dass ein großer Teil der Abfälle wiederverwertet wird. Dennoch fällt pro Kopf immer noch viel Verpackungsmüll an, vor allem durch Online-Bestellungen. Deshalb setzen Politik und Handel zunehmend auf Mehrwegverpackungen und auf die Vermeidung von Plastik. Verbraucher können ebenfalls helfen, indem sie lose Ware kaufen und eigene Taschen mitbringen.",
+      "question_text": "Was bekommt man bei der Rückgabe von Pfandflaschen?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Einige Cent"
+        },
+        {
+          "id": "b",
+          "text": "Eine Urkunde"
+        },
+        {
+          "id": "c",
+          "text": "Nichts"
+        },
+        {
+          "id": "d",
+          "text": "Hundert Euro"
+        },
+        {
+          "id": "e",
+          "text": "Einen Gutschein für Autos"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Dritter Satz."
+    },
+    {
+      "position": 55,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Die Mülltrennung gehört in Deutschland zum Alltag. In den meisten Haushalten stehen mehrere Behälter für Papier, Glas, Verpackungen und Bioabfälle. Pfandflaschen werden im Supermarkt zurückgegeben, wofür man einige Cent erhält. Dieses System hat dazu beigetragen, dass ein großer Teil der Abfälle wiederverwertet wird. Dennoch fällt pro Kopf immer noch viel Verpackungsmüll an, vor allem durch Online-Bestellungen. Deshalb setzen Politik und Handel zunehmend auf Mehrwegverpackungen und auf die Vermeidung von Plastik. Verbraucher können ebenfalls helfen, indem sie lose Ware kaufen und eigene Taschen mitbringen.",
+      "question_text": "Wodurch entsteht viel Verpackungsmüll?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Durch Pfandflaschen"
+        },
+        {
+          "id": "b",
+          "text": "Durch Bio-Läden"
+        },
+        {
+          "id": "c",
+          "text": "Durch Wochenmärkte"
+        },
+        {
+          "id": "d",
+          "text": "Durch Fahrräder"
+        },
+        {
+          "id": "e",
+          "text": "Vor allem durch Online-Bestellungen"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Fünfter Satz."
+    },
+    {
+      "position": 56,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Die Mülltrennung gehört in Deutschland zum Alltag. In den meisten Haushalten stehen mehrere Behälter für Papier, Glas, Verpackungen und Bioabfälle. Pfandflaschen werden im Supermarkt zurückgegeben, wofür man einige Cent erhält. Dieses System hat dazu beigetragen, dass ein großer Teil der Abfälle wiederverwertet wird. Dennoch fällt pro Kopf immer noch viel Verpackungsmüll an, vor allem durch Online-Bestellungen. Deshalb setzen Politik und Handel zunehmend auf Mehrwegverpackungen und auf die Vermeidung von Plastik. Verbraucher können ebenfalls helfen, indem sie lose Ware kaufen und eigene Taschen mitbringen.",
+      "question_text": "Worauf setzen Politik und Handel?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Auf das Verbot von Papier"
+        },
+        {
+          "id": "b",
+          "text": "Auf mehr Einwegplastik"
+        },
+        {
+          "id": "c",
+          "text": "Auf Mehrwegverpackungen und Plastikvermeidung"
+        },
+        {
+          "id": "d",
+          "text": "Auf weniger Kontrollen"
+        },
+        {
+          "id": "e",
+          "text": "Auf mehr Verpackungen"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Sechster Satz."
+    },
+    {
+      "position": 57,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Die Mülltrennung gehört in Deutschland zum Alltag. In den meisten Haushalten stehen mehrere Behälter für Papier, Glas, Verpackungen und Bioabfälle. Pfandflaschen werden im Supermarkt zurückgegeben, wofür man einige Cent erhält. Dieses System hat dazu beigetragen, dass ein großer Teil der Abfälle wiederverwertet wird. Dennoch fällt pro Kopf immer noch viel Verpackungsmüll an, vor allem durch Online-Bestellungen. Deshalb setzen Politik und Handel zunehmend auf Mehrwegverpackungen und auf die Vermeidung von Plastik. Verbraucher können ebenfalls helfen, indem sie lose Ware kaufen und eigene Taschen mitbringen.",
+      "question_text": "Wie können Verbraucher helfen?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Indem sie kaum noch einkaufen gehen"
+        },
+        {
+          "id": "b",
+          "text": "Indem sie Müll verbrennen"
+        },
+        {
+          "id": "c",
+          "text": "Indem sie lose Ware kaufen und eigene Taschen mitbringen"
+        },
+        {
+          "id": "d",
+          "text": "Indem sie mehr Plastik kaufen"
+        },
+        {
+          "id": "e",
+          "text": "Indem sie alle Behälter verkaufen"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Letzter Satz."
+    },
+    {
+      "position": 58,
+      "category": "reading",
+      "group": "r4",
+      "passage": "Der Berliner Mauerfall am 9. November 1989 gilt als Wendepunkt der deutschen Geschichte. Jahrzehntelang hatte die Mauer die Stadt in Ost und West geteilt. Nachdem Tausende Menschen friedlich für Reisefreiheit demonstriert hatten, öffneten die DDR-Behörden die Grenzübergänge. Noch in derselben Nacht strömten Berliner aus beiden Teilen der Stadt zusammen und feierten. Knapp ein Jahr später, am 3. Oktober 1990, wurde Deutschland wiedervereinigt. Heute erinnern Gedenkstätten und Museen an die Teilung. Ein Teil der Mauer ist als Open-Air-Galerie erhalten geblieben.",
+      "question_text": "Wann fand der Mauerfall statt?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Am 1. Januar 2000"
+        },
+        {
+          "id": "b",
+          "text": "Im Sommer 1961"
+        },
+        {
+          "id": "c",
+          "text": "Am 3. Oktober 1990"
+        },
+        {
+          "id": "d",
+          "text": "Am 9. November 1989"
+        },
+        {
+          "id": "e",
+          "text": "Im Mai 1949"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Erster Satz."
+    },
+    {
+      "position": 59,
+      "category": "reading",
+      "group": "r4",
+      "passage": "Der Berliner Mauerfall am 9. November 1989 gilt als Wendepunkt der deutschen Geschichte. Jahrzehntelang hatte die Mauer die Stadt in Ost und West geteilt. Nachdem Tausende Menschen friedlich für Reisefreiheit demonstriert hatten, öffneten die DDR-Behörden die Grenzübergänge. Noch in derselben Nacht strömten Berliner aus beiden Teilen der Stadt zusammen und feierten. Knapp ein Jahr später, am 3. Oktober 1990, wurde Deutschland wiedervereinigt. Heute erinnern Gedenkstätten und Museen an die Teilung. Ein Teil der Mauer ist als Open-Air-Galerie erhalten geblieben.",
+      "question_text": "Was hatte die Mauer jahrzehntelang getan?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sie teilte die Stadt in Ost und West"
+        },
+        {
+          "id": "b",
+          "text": "Sie verband Berlin mit Paris"
+        },
+        {
+          "id": "c",
+          "text": "Sie bildete ein Stadion"
+        },
+        {
+          "id": "d",
+          "text": "Sie war ein Museum"
+        },
+        {
+          "id": "e",
+          "text": "Sie schützte die Touristen"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Zweiter Satz."
+    },
+    {
+      "position": 60,
+      "category": "reading",
+      "group": "r4",
+      "passage": "Der Berliner Mauerfall am 9. November 1989 gilt als Wendepunkt der deutschen Geschichte. Jahrzehntelang hatte die Mauer die Stadt in Ost und West geteilt. Nachdem Tausende Menschen friedlich für Reisefreiheit demonstriert hatten, öffneten die DDR-Behörden die Grenzübergänge. Noch in derselben Nacht strömten Berliner aus beiden Teilen der Stadt zusammen und feierten. Knapp ein Jahr später, am 3. Oktober 1990, wurde Deutschland wiedervereinigt. Heute erinnern Gedenkstätten und Museen an die Teilung. Ein Teil der Mauer ist als Open-Air-Galerie erhalten geblieben.",
+      "question_text": "Warum öffneten die DDR-Behörden die Grenzübergänge?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Wegen eines Feuers"
+        },
+        {
+          "id": "b",
+          "text": "Wegen eines Erdbebens"
+        },
+        {
+          "id": "c",
+          "text": "Wegen eines Sportfestes"
+        },
+        {
+          "id": "d",
+          "text": "Wegen Touristenmangels"
+        },
+        {
+          "id": "e",
+          "text": "Nach friedlichen Demonstrationen für Reisefreiheit"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Dritter Satz."
+    },
+    {
+      "position": 61,
+      "category": "reading",
+      "group": "r4",
+      "passage": "Der Berliner Mauerfall am 9. November 1989 gilt als Wendepunkt der deutschen Geschichte. Jahrzehntelang hatte die Mauer die Stadt in Ost und West geteilt. Nachdem Tausende Menschen friedlich für Reisefreiheit demonstriert hatten, öffneten die DDR-Behörden die Grenzübergänge. Noch in derselben Nacht strömten Berliner aus beiden Teilen der Stadt zusammen und feierten. Knapp ein Jahr später, am 3. Oktober 1990, wurde Deutschland wiedervereinigt. Heute erinnern Gedenkstätten und Museen an die Teilung. Ein Teil der Mauer ist als Open-Air-Galerie erhalten geblieben.",
+      "question_text": "Wann wurde Deutschland wiedervereinigt?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Im Jahr 2005"
+        },
+        {
+          "id": "b",
+          "text": "Im März 1990"
+        },
+        {
+          "id": "c",
+          "text": "Im Juli 1980"
+        },
+        {
+          "id": "d",
+          "text": "Am 9. November 1989"
+        },
+        {
+          "id": "e",
+          "text": "Am 3. Oktober 1990"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Fünfter Satz."
+    },
+    {
+      "position": 62,
+      "category": "reading",
+      "group": "r4",
+      "passage": "Der Berliner Mauerfall am 9. November 1989 gilt als Wendepunkt der deutschen Geschichte. Jahrzehntelang hatte die Mauer die Stadt in Ost und West geteilt. Nachdem Tausende Menschen friedlich für Reisefreiheit demonstriert hatten, öffneten die DDR-Behörden die Grenzübergänge. Noch in derselben Nacht strömten Berliner aus beiden Teilen der Stadt zusammen und feierten. Knapp ein Jahr später, am 3. Oktober 1990, wurde Deutschland wiedervereinigt. Heute erinnern Gedenkstätten und Museen an die Teilung. Ein Teil der Mauer ist als Open-Air-Galerie erhalten geblieben.",
+      "question_text": "Was erinnert heute an die Teilung?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Nichts mehr"
+        },
+        {
+          "id": "b",
+          "text": "Ein neuer Zaun"
+        },
+        {
+          "id": "c",
+          "text": "Ein Einkaufszentrum"
+        },
+        {
+          "id": "d",
+          "text": "Gedenkstätten, Museen und ein erhaltener Mauerabschnitt"
+        },
+        {
+          "id": "e",
+          "text": "Nur ein Denkmal in Paris"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Letzte Sätze."
+    },
+    {
+      "position": 63,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "— Guten Tag, ich möchte ein Konto eröffnen.\n— ------\n— Hier ist mein Personalausweis.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Konten wachsen im Garten sehr schnell."
+        },
+        {
+          "id": "b",
+          "text": "Das Wetter ist heute besonders schön."
+        },
+        {
+          "id": "c",
+          "text": "Gern, dafür brauche ich nur einen gültigen Ausweis."
+        },
+        {
+          "id": "d",
+          "text": "Die Bank wurde vor zehn Jahren gesperrt."
+        },
+        {
+          "id": "e",
+          "text": "Ich habe gestern Fußball gespielt."
+        }
+      ],
+      "correct": "c",
+      "explanation": "Bank."
+    },
+    {
+      "position": 64,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "— Wie lange dauert die Fahrt nach München?\n— ------\n— Dann nehme ich den Zug um acht.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Mein Hund heißt Bello."
+        },
+        {
+          "id": "b",
+          "text": "München liegt in einem anderen Sonnensystem."
+        },
+        {
+          "id": "c",
+          "text": "Etwa vier Stunden mit dem Schnellzug."
+        },
+        {
+          "id": "d",
+          "text": "Es gibt keinen Zug auf der Erde."
+        },
+        {
+          "id": "e",
+          "text": "Die Kinder spielen im Garten."
+        }
+      ],
+      "correct": "c",
+      "explanation": "Reise."
+    },
+    {
+      "position": 65,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "— Entschuldigung, ist dieser Platz noch frei?\n— ------\n— Vielen Dank, das ist nett.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Das Fenster ist offen."
+        },
+        {
+          "id": "b",
+          "text": "Ich arbeite bei der Post."
+        },
+        {
+          "id": "c",
+          "text": "Platz ist ein Fisch im Meer. zu diesem Zeitpunkt"
+        },
+        {
+          "id": "d",
+          "text": "Nein, ich esse nur Suppe."
+        },
+        {
+          "id": "e",
+          "text": "Ja, bitte setzen Sie sich ruhig."
+        }
+      ],
+      "correct": "e",
+      "explanation": "Platz."
+    },
+    {
+      "position": 66,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "— Mir ist der Akku leer. Hast du ein Ladekabel?\n— ------\n— Super, du rettest mich.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ja, hier, du kannst meins benutzen."
+        },
+        {
+          "id": "b",
+          "text": "Ich war gestern im Zoo."
+        },
+        {
+          "id": "c",
+          "text": "Mein Bruder liebt Käse."
+        },
+        {
+          "id": "d",
+          "text": "Der Akku wächst auf Bäumen."
+        },
+        {
+          "id": "e",
+          "text": "Die Prüfung beginnt morgen."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Handy."
+    },
+    {
+      "position": 67,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "— Was empfehlen Sie mir zum Nachtisch?\n— ------\n— Dann nehme ich davon eine Portion.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Der Nachtisch wurde im Mittelalter erfunden. seit langer Zeit"
+        },
+        {
+          "id": "b",
+          "text": "Unser Apfelstrudel mit Vanillesoße ist sehr beliebt."
+        },
+        {
+          "id": "c",
+          "text": "Ich habe heute früh geduscht."
+        },
+        {
+          "id": "d",
+          "text": "Mein Onkel ist Pilot."
+        },
+        {
+          "id": "e",
+          "text": "Das Restaurant liegt auf dem Berg."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Restaurant."
+    },
+    {
+      "position": 68,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Er hat sich bei seinem Kollegen entschuldigt, weil er ihn versehentlich verletzt hatte.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Der Kollege hat sich bei ihm entschuldigt."
+        },
+        {
+          "id": "b",
+          "text": "Er bat den Kollegen um Verzeihung für ein ungewolltes Missgeschick."
+        },
+        {
+          "id": "c",
+          "text": "Er hat den Kollegen gar nicht gekannt."
+        },
+        {
+          "id": "d",
+          "text": "Er hat seinen Kollegen absichtlich beleidigt. in den meisten Fällen"
+        },
+        {
+          "id": "e",
+          "text": "Er hat dem Kollegen ein Geschenk gekauft."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Entschuldigung."
+    },
+    {
+      "position": 69,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Wären die Preise nicht so hoch, würden mehr Leute reisen.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Die Preise haben mit dem Reisen nichts zu tun."
+        },
+        {
+          "id": "b",
+          "text": "Die Preise sinken, weil viele reisen."
+        },
+        {
+          "id": "c",
+          "text": "Alle Leute reisen trotz der Preise."
+        },
+        {
+          "id": "d",
+          "text": "Wegen der niedrigen Preise reisen viele Leute."
+        },
+        {
+          "id": "e",
+          "text": "Die hohen Preise halten viele Menschen vom Reisen ab."
+        }
+      ],
+      "correct": "e",
+      "explanation": "Irreal."
+    },
+    {
+      "position": 70,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Sie bestand darauf, die Rechnung selbst zu bezahlen.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sie vergaß die Rechnung zu bezahlen."
+        },
+        {
+          "id": "b",
+          "text": "Sie wollte keine Rechnung erhalten."
+        },
+        {
+          "id": "c",
+          "text": "Sie bat den Kellner, die Rechnung zu zahlen. im Allgemeinen"
+        },
+        {
+          "id": "d",
+          "text": "Sie zahlte die Rechnung ihrer Freunde."
+        },
+        {
+          "id": "e",
+          "text": "Sie ließ nicht zu, dass jemand anderes für sie zahlte."
+        }
+      ],
+      "correct": "e",
+      "explanation": "'bestehen auf'."
+    },
+    {
+      "position": 71,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Das Projekt ist ins Stocken geraten.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Das Projekt wird immer schneller."
+        },
+        {
+          "id": "b",
+          "text": "Die Arbeiten am Projekt kommen nicht mehr voran."
+        },
+        {
+          "id": "c",
+          "text": "Das Projekt ist in der Presse erschienen."
+        },
+        {
+          "id": "d",
+          "text": "Das Projekt ist erfolgreich abgeschlossen."
+        },
+        {
+          "id": "e",
+          "text": "Das Projekt wurde zum zweiten Mal gestartet. seit langer Zeit"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'ins Stocken geraten'."
+    },
+    {
+      "position": 72,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Viele Menschen nutzen heute das Smartphone als Wecker, Kamera und Navigationsgerät. ------. Daher sind klassische Kameras und Uhren für viele überflüssig geworden.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Das kleine Gerät vereint also zahlreiche Funktionen, die früher einzelne Geräte erfüllten"
+        },
+        {
+          "id": "b",
+          "text": "Kameras sind seit Jahren teurer und besser geworden als Telefone"
+        },
+        {
+          "id": "c",
+          "text": "Navigationsgeräte wurden gerade erst erfunden worden"
+        },
+        {
+          "id": "d",
+          "text": "Ein Smartphone kann leider nur telefonieren und sonst nichts"
+        },
+        {
+          "id": "e",
+          "text": "Uhren werden nur noch von Kindern getragen und gekauft"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Folgerung."
+    },
+    {
+      "position": 73,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Obst und Gemüse enthalten viele Vitamine und Ballaststoffe. ------. Deshalb empfehlen Ernährungsberater, täglich mehrere Portionen davon zu essen.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sie stärken das Immunsystem und fördern die Verdauung"
+        },
+        {
+          "id": "b",
+          "text": "Sie enthalten ausschließlich Zucker und Fett"
+        },
+        {
+          "id": "c",
+          "text": "Sie schaden dem Körper und sollten gemieden werden zu diesem Zeitpunkt"
+        },
+        {
+          "id": "d",
+          "text": "Sie sind nur im Sommer erhältlich und teuer"
+        },
+        {
+          "id": "e",
+          "text": "Sie machen müde und führen zu Gewichtsproblemen"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Deshalb'."
+    },
+    {
+      "position": 74,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "In den letzten Jahren sind die Mieten in vielen Großstädten stark gestiegen. ------. Allerdings können nicht alle Menschen aufs Land ziehen.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Daher ziehen alle Menschen freiwillig in teurere Stadtteile im Allgemeinen"
+        },
+        {
+          "id": "b",
+          "text": "Daher verzichten alle auf eine eigene Wohnung"
+        },
+        {
+          "id": "c",
+          "text": "Daher suchen immer mehr Familien günstigere Wohnungen am Stadtrand oder im Umland"
+        },
+        {
+          "id": "d",
+          "text": "Daher werden Wohnungen in den Zentren verschenkt"
+        },
+        {
+          "id": "e",
+          "text": "Daher sind Immobilien völlig wertlos geworden"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Allerdings'."
+    },
+    {
+      "position": 75,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Die meisten Jugendlichen verbringen täglich mehrere Stunden in sozialen Netzwerken. ------. Eltern und Lehrer sollten deshalb den bewussten Umgang mit den Medien fördern.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Dabei vermeiden sie jeden Kontakt zur Technik"
+        },
+        {
+          "id": "b",
+          "text": "Dabei besteht die Gefahr, dass Schlaf, Schule und reale Freundschaften leiden"
+        },
+        {
+          "id": "c",
+          "text": "Dabei verbessern sich automatisch Schlaf, Schule und Freundschaften"
+        },
+        {
+          "id": "d",
+          "text": "Dabei lernen sie ausschließlich mathematische Formeln"
+        },
+        {
+          "id": "e",
+          "text": "Dabei sparen sie viel Geld für Bücher"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Folgerung."
+    },
+    {
+      "position": 76,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Der Bodensee liegt im Dreiländereck von Deutschland, Österreich und der Schweiz.\n(II) Er ist ein beliebtes Ziel für Segler und Radfahrer.\n(III) Rund um den See wird Obst und Wein angebaut.\n(IV) Der Mond umkreist die Erde in etwa 27 Tagen.\n(V) Im Sommer finden dort zahlreiche Festivals statt.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "d",
+      "explanation": "(IV) ay."
+    },
+    {
+      "position": 77,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Der Beruf des Lehrers ist anspruchsvoll und vielseitig.\n(II) Lehrer müssen Unterricht vorbereiten und Arbeiten korrigieren.\n(III) Außerdem beraten sie Eltern und begleiten Klassenfahrten.\n(IV) Die Sahara ist die größte Trockenwüste der Erde.\n(V) Trotz der hohen Belastung entscheiden sich viele bewusst für diesen Beruf.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "d",
+      "explanation": "(IV) Sahra."
+    },
+    {
+      "position": 78,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Der Wald ist ein wichtiger Lebensraum für viele Tiere.\n(II) Bäume produzieren Sauerstoff und speichern Kohlendioxid.\n(III) Sie schützen außerdem den Boden vor Erosion.\n(IV) Kaffee wird in tropischen Ländern angebaut.\n(V) Deshalb ist der Schutz der Wälder besonders wichtig.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "d",
+      "explanation": "(IV) kahve."
+    },
+    {
+      "position": 79,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Das Oktoberfest findet jedes Jahr in München statt.\n(II) Es lockt Millionen Besucher aus aller Welt an.\n(III) Typisch sind Bier, Brezeln und Blasmusik.\n(IV) Der Eiffelturm wurde 1889 in Paris eröffnet.\n(V) Viele Gäste tragen traditionelle Trachten.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "d",
+      "explanation": "(IV) Eyfel."
+    },
+    {
+      "position": 80,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Regelmäßige Bewegung stärkt das Herz-Kreislauf-System.\n(II) Schon ein täglicher Spaziergang kann viel bewirken.\n(III) Außerdem hilft Sport, Stress abzubauen.\n(IV) Die Antarktis ist von einer dicken Eisschicht bedeckt.\n(V) Wer sich bewegt, schläft in der Regel auch besser.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "d",
+      "explanation": "(IV) Antarktika."
+    }
+  ]
+}

@@ -1,0 +1,2489 @@
+{
+  "exam_type": "yds",
+  "lang": "it",
+  "field": null,
+  "mock_no": 10,
+  "source": "gemini-user",
+  "questions": [
+    {
+      "position": 1,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "L'accesso all'acqua ------ resta un problema in molte regioni del mondo.",
+      "options": [
+        {
+          "id": "a",
+          "text": "pesante"
+        },
+        {
+          "id": "b",
+          "text": "dorata"
+        },
+        {
+          "id": "c",
+          "text": "sonora"
+        },
+        {
+          "id": "d",
+          "text": "selvaggia"
+        },
+        {
+          "id": "e",
+          "text": "potabile"
+        }
+      ],
+      "correct": "e",
+      "explanation": "İçilebilir su."
+    },
+    {
+      "position": 2,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "I giovani ------ sempre più a creare una propria impresa invece di cercare un posto fisso.",
+      "options": [
+        {
+          "id": "a",
+          "text": "si lavano"
+        },
+        {
+          "id": "b",
+          "text": "si addormentano"
+        },
+        {
+          "id": "c",
+          "text": "si azzardano"
+        },
+        {
+          "id": "d",
+          "text": "si dipingono"
+        },
+        {
+          "id": "e",
+          "text": "si ereditano"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Azzardarsi a' = cesaret etmek."
+    },
+    {
+      "position": 3,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Il sindaco ------ la costruzione di una nuova linea della metropolitana entro l'anno prossimo.",
+      "options": [
+        {
+          "id": "a",
+          "text": "teme"
+        },
+        {
+          "id": "b",
+          "text": "prevede"
+        },
+        {
+          "id": "c",
+          "text": "regala"
+        },
+        {
+          "id": "d",
+          "text": "cancella"
+        },
+        {
+          "id": "e",
+          "text": "nasconde"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Öngörmek."
+    },
+    {
+      "position": 4,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Il tango nacque nei ------ di Buenos Aires alla fine dell'Ottocento.",
+      "options": [
+        {
+          "id": "a",
+          "text": "quaderni"
+        },
+        {
+          "id": "b",
+          "text": "mari"
+        },
+        {
+          "id": "c",
+          "text": "orologi"
+        },
+        {
+          "id": "d",
+          "text": "alberi"
+        },
+        {
+          "id": "e",
+          "text": "quartieri"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Mahalleler."
+    },
+    {
+      "position": 5,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Per ------ il successo della campagna è stato fatto un sondaggio tra i clienti.",
+      "options": [
+        {
+          "id": "a",
+          "text": "seppellire"
+        },
+        {
+          "id": "b",
+          "text": "fabbricare"
+        },
+        {
+          "id": "c",
+          "text": "valutare"
+        },
+        {
+          "id": "d",
+          "text": "regalare"
+        },
+        {
+          "id": "e",
+          "text": "punire"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Değerlendirmek."
+    },
+    {
+      "position": 6,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "È una persona molto ------: dice sempre quello che pensa senza giri di parole.",
+      "options": [
+        {
+          "id": "a",
+          "text": "sincera"
+        },
+        {
+          "id": "b",
+          "text": "avara"
+        },
+        {
+          "id": "c",
+          "text": "goffa"
+        },
+        {
+          "id": "d",
+          "text": "invidiosa"
+        },
+        {
+          "id": "e",
+          "text": "pigra"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Samimi."
+    },
+    {
+      "position": 7,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Da piccolo ------ delle favole ai miei fratelli prima di dormire.",
+      "options": [
+        {
+          "id": "a",
+          "text": "raccontavo"
+        },
+        {
+          "id": "b",
+          "text": "ho raccontato"
+        },
+        {
+          "id": "c",
+          "text": "racconterò"
+        },
+        {
+          "id": "d",
+          "text": "racconti"
+        },
+        {
+          "id": "e",
+          "text": "raccontai"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Geçmiş alışkanlık."
+    },
+    {
+      "position": 8,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "È necessario che tutti ------ le norme di sicurezza.",
+      "options": [
+        {
+          "id": "a",
+          "text": "rispettano"
+        },
+        {
+          "id": "b",
+          "text": "rispetteranno"
+        },
+        {
+          "id": "c",
+          "text": "rispettino"
+        },
+        {
+          "id": "d",
+          "text": "rispettavano"
+        },
+        {
+          "id": "e",
+          "text": "rispettarono"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Congiuntivo."
+    },
+    {
+      "position": 9,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Se ------ più veloce, arriveremmo prima della chiusura del negozio.",
+      "options": [
+        {
+          "id": "a",
+          "text": "guidasti"
+        },
+        {
+          "id": "b",
+          "text": "guidassi"
+        },
+        {
+          "id": "c",
+          "text": "guiderai"
+        },
+        {
+          "id": "d",
+          "text": "guidavi"
+        },
+        {
+          "id": "e",
+          "text": "guidi"
+        }
+      ],
+      "correct": "b",
+      "explanation": "İkinci tip."
+    },
+    {
+      "position": 10,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "La città ------ sono nato è cambiata molto negli ultimi anni.",
+      "options": [
+        {
+          "id": "a",
+          "text": "in cui"
+        },
+        {
+          "id": "b",
+          "text": "cosa"
+        },
+        {
+          "id": "c",
+          "text": "cui di"
+        },
+        {
+          "id": "d",
+          "text": "chi"
+        },
+        {
+          "id": "e",
+          "text": "quale"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'In cui'."
+    },
+    {
+      "position": 11,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Quando ------ di guardare il film, parleremo di quello che ci è sembrato.",
+      "options": [
+        {
+          "id": "a",
+          "text": "avremmo finito"
+        },
+        {
+          "id": "b",
+          "text": "finissimo"
+        },
+        {
+          "id": "c",
+          "text": "finiamo già"
+        },
+        {
+          "id": "d",
+          "text": "finivamo"
+        },
+        {
+          "id": "e",
+          "text": "avremo finito"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Futuro anteriore."
+    },
+    {
+      "position": 12,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Per allora ------ già tre anni da quando si sono trasferiti.",
+      "options": [
+        {
+          "id": "a",
+          "text": "dovranno passare di"
+        },
+        {
+          "id": "b",
+          "text": "passavano"
+        },
+        {
+          "id": "c",
+          "text": "passano"
+        },
+        {
+          "id": "d",
+          "text": "saranno passati"
+        },
+        {
+          "id": "e",
+          "text": "passarono"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Futuro anteriore."
+    },
+    {
+      "position": 13,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "La mostra ------ visitata da più di un milione di persone.",
+      "options": [
+        {
+          "id": "a",
+          "text": "è stata"
+        },
+        {
+          "id": "b",
+          "text": "sarà da"
+        },
+        {
+          "id": "c",
+          "text": "sia"
+        },
+        {
+          "id": "d",
+          "text": "stava"
+        },
+        {
+          "id": "e",
+          "text": "sarebbe da"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Edilgen."
+    },
+    {
+      "position": 14,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Mi ha dato fastidio che tu non ------ al mio compleanno.",
+      "options": [
+        {
+          "id": "a",
+          "text": "venivi già"
+        },
+        {
+          "id": "b",
+          "text": "verrai"
+        },
+        {
+          "id": "c",
+          "text": "sei venuto da"
+        },
+        {
+          "id": "d",
+          "text": "venissi"
+        },
+        {
+          "id": "e",
+          "text": "vieni"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Duygu + congiuntivo imperfetto."
+    },
+    {
+      "position": 15,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Si dedica ------ ricerca sul cambiamento climatico.",
+      "options": [
+        {
+          "id": "a",
+          "text": "con la"
+        },
+        {
+          "id": "b",
+          "text": "per la"
+        },
+        {
+          "id": "c",
+          "text": "nella"
+        },
+        {
+          "id": "d",
+          "text": "alla"
+        },
+        {
+          "id": "e",
+          "text": "della"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Dedicarsi a'."
+    },
+    {
+      "position": 16,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Ha assicurato che ------ la verità il giorno dopo.",
+      "options": [
+        {
+          "id": "a",
+          "text": "dice"
+        },
+        {
+          "id": "b",
+          "text": "disse"
+        },
+        {
+          "id": "c",
+          "text": "dica"
+        },
+        {
+          "id": "d",
+          "text": "dirà"
+        },
+        {
+          "id": "e",
+          "text": "avrebbe detto"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Dolaylı."
+    },
+    {
+      "position": 17,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "La pizza è uno dei piatti più conosciuti al mondo e nacque a Napoli, dove (1) ------ una pietanza semplice e a buon mercato. Nel 1889, secondo la tradizione, un cuoco la preparò per la regina Margherita usando pomodoro, mozzarella e basilico, cioè i colori della bandiera italiana. Con l'emigrazione degli italiani, la pizza (2) ------ in altri paesi e divenne popolare soprattutto negli Stati Uniti. Oggi esistono innumerevoli varianti, (3) ------ la pizza napoletana conserva un posto speciale. Nel 2017 l'arte dei pizzaioli napoletani (4) ------ patrimonio immateriale dell'umanità dall'UNESCO. Si stima che ogni giorno nel mondo se ne (5) ------ milioni.",
+      "question_text": "Blank (1)",
+      "options": [
+        {
+          "id": "a",
+          "text": "sia"
+        },
+        {
+          "id": "b",
+          "text": "fu da"
+        },
+        {
+          "id": "c",
+          "text": "sarà"
+        },
+        {
+          "id": "d",
+          "text": "era"
+        },
+        {
+          "id": "e",
+          "text": "essendo"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Betimleme."
+    },
+    {
+      "position": 18,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "La pizza è uno dei piatti più conosciuti al mondo e nacque a Napoli, dove (1) ------ una pietanza semplice e a buon mercato. Nel 1889, secondo la tradizione, un cuoco la preparò per la regina Margherita usando pomodoro, mozzarella e basilico, cioè i colori della bandiera italiana. Con l'emigrazione degli italiani, la pizza (2) ------ in altri paesi e divenne popolare soprattutto negli Stati Uniti. Oggi esistono innumerevoli varianti, (3) ------ la pizza napoletana conserva un posto speciale. Nel 2017 l'arte dei pizzaioli napoletani (4) ------ patrimonio immateriale dell'umanità dall'UNESCO. Si stima che ogni giorno nel mondo se ne (5) ------ milioni.",
+      "question_text": "Blank (2)",
+      "options": [
+        {
+          "id": "a",
+          "text": "si diffuse"
+        },
+        {
+          "id": "b",
+          "text": "si diffonda"
+        },
+        {
+          "id": "c",
+          "text": "si diffondeva già"
+        },
+        {
+          "id": "d",
+          "text": "si diffonderà"
+        },
+        {
+          "id": "e",
+          "text": "diffuso"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Geçmiş."
+    },
+    {
+      "position": 19,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "La pizza è uno dei piatti più conosciuti al mondo e nacque a Napoli, dove (1) ------ una pietanza semplice e a buon mercato. Nel 1889, secondo la tradizione, un cuoco la preparò per la regina Margherita usando pomodoro, mozzarella e basilico, cioè i colori della bandiera italiana. Con l'emigrazione degli italiani, la pizza (2) ------ in altri paesi e divenne popolare soprattutto negli Stati Uniti. Oggi esistono innumerevoli varianti, (3) ------ la pizza napoletana conserva un posto speciale. Nel 2017 l'arte dei pizzaioli napoletani (4) ------ patrimonio immateriale dell'umanità dall'UNESCO. Si stima che ogni giorno nel mondo se ne (5) ------ milioni.",
+      "question_text": "Blank (3)",
+      "options": [
+        {
+          "id": "a",
+          "text": "affinché"
+        },
+        {
+          "id": "b",
+          "text": "ma"
+        },
+        {
+          "id": "c",
+          "text": "perché"
+        },
+        {
+          "id": "d",
+          "text": "dunque"
+        },
+        {
+          "id": "e",
+          "text": "dove"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Karşıtlık: ama."
+    },
+    {
+      "position": 20,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "La pizza è uno dei piatti più conosciuti al mondo e nacque a Napoli, dove (1) ------ una pietanza semplice e a buon mercato. Nel 1889, secondo la tradizione, un cuoco la preparò per la regina Margherita usando pomodoro, mozzarella e basilico, cioè i colori della bandiera italiana. Con l'emigrazione degli italiani, la pizza (2) ------ in altri paesi e divenne popolare soprattutto negli Stati Uniti. Oggi esistono innumerevoli varianti, (3) ------ la pizza napoletana conserva un posto speciale. Nel 2017 l'arte dei pizzaioli napoletani (4) ------ patrimonio immateriale dell'umanità dall'UNESCO. Si stima che ogni giorno nel mondo se ne (5) ------ milioni.",
+      "question_text": "Blank (4)",
+      "options": [
+        {
+          "id": "a",
+          "text": "sia dichiarata già"
+        },
+        {
+          "id": "b",
+          "text": "dichiarato"
+        },
+        {
+          "id": "c",
+          "text": "veniva dichiarata ieri"
+        },
+        {
+          "id": "d",
+          "text": "sarà dichiarata da"
+        },
+        {
+          "id": "e",
+          "text": "è stata dichiarata"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Edilgen: 'l'arte ... è stata dichiarata'."
+    },
+    {
+      "position": 21,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "La pizza è uno dei piatti più conosciuti al mondo e nacque a Napoli, dove (1) ------ una pietanza semplice e a buon mercato. Nel 1889, secondo la tradizione, un cuoco la preparò per la regina Margherita usando pomodoro, mozzarella e basilico, cioè i colori della bandiera italiana. Con l'emigrazione degli italiani, la pizza (2) ------ in altri paesi e divenne popolare soprattutto negli Stati Uniti. Oggi esistono innumerevoli varianti, (3) ------ la pizza napoletana conserva un posto speciale. Nel 2017 l'arte dei pizzaioli napoletani (4) ------ patrimonio immateriale dell'umanità dall'UNESCO. Si stima che ogni giorno nel mondo se ne (5) ------ milioni.",
+      "question_text": "Blank (5)",
+      "options": [
+        {
+          "id": "a",
+          "text": "mangeranno"
+        },
+        {
+          "id": "b",
+          "text": "mangiarono"
+        },
+        {
+          "id": "c",
+          "text": "mangiano"
+        },
+        {
+          "id": "d",
+          "text": "mangino"
+        },
+        {
+          "id": "e",
+          "text": "mangiavano"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Si stima che' + congiuntivo."
+    },
+    {
+      "position": 22,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "La metropolitana di Milano, inaugurata nel 1964, è una delle più utilizzate d'Italia. La sua prima linea (1) ------ pochi chilometri e collegava il centro con la periferia ovest. Da allora la rete (2) ------ costantemente e oggi conta quattro linee. Milioni di persone la usano ogni giorno (3) ------ andare al lavoro o all'università. Le autorità hanno investito in treni più moderni e accessibili (4) ------ migliorare il servizio. (5) ------ i lavori causino a volte disagi, gli utenti riconoscono i vantaggi a lungo termine.",
+      "question_text": "Blank (1)",
+      "options": [
+        {
+          "id": "a",
+          "text": "misuri"
+        },
+        {
+          "id": "b",
+          "text": "misurò già"
+        },
+        {
+          "id": "c",
+          "text": "misurava"
+        },
+        {
+          "id": "d",
+          "text": "misurato"
+        },
+        {
+          "id": "e",
+          "text": "misurerà"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Geçmiş betimleme."
+    },
+    {
+      "position": 23,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "La metropolitana di Milano, inaugurata nel 1964, è una delle più utilizzate d'Italia. La sua prima linea (1) ------ pochi chilometri e collegava il centro con la periferia ovest. Da allora la rete (2) ------ costantemente e oggi conta quattro linee. Milioni di persone la usano ogni giorno (3) ------ andare al lavoro o all'università. Le autorità hanno investito in treni più moderni e accessibili (4) ------ migliorare il servizio. (5) ------ i lavori causino a volte disagi, gli utenti riconoscono i vantaggi a lungo termine.",
+      "question_text": "Blank (2)",
+      "options": [
+        {
+          "id": "a",
+          "text": "crescerà da"
+        },
+        {
+          "id": "b",
+          "text": "cresca già"
+        },
+        {
+          "id": "c",
+          "text": "è cresciuta"
+        },
+        {
+          "id": "d",
+          "text": "cresciuto"
+        },
+        {
+          "id": "e",
+          "text": "cresceva ieri"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Süregelen."
+    },
+    {
+      "position": 24,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "La metropolitana di Milano, inaugurata nel 1964, è una delle più utilizzate d'Italia. La sua prima linea (1) ------ pochi chilometri e collegava il centro con la periferia ovest. Da allora la rete (2) ------ costantemente e oggi conta quattro linee. Milioni di persone la usano ogni giorno (3) ------ andare al lavoro o all'università. Le autorità hanno investito in treni più moderni e accessibili (4) ------ migliorare il servizio. (5) ------ i lavori causino a volte disagi, gli utenti riconoscono i vantaggi a lungo termine.",
+      "question_text": "Blank (3)",
+      "options": [
+        {
+          "id": "a",
+          "text": "da"
+        },
+        {
+          "id": "b",
+          "text": "per"
+        },
+        {
+          "id": "c",
+          "text": "benché"
+        },
+        {
+          "id": "d",
+          "text": "perché"
+        },
+        {
+          "id": "e",
+          "text": "ma"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Amaç."
+    },
+    {
+      "position": 25,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "La metropolitana di Milano, inaugurata nel 1964, è una delle più utilizzate d'Italia. La sua prima linea (1) ------ pochi chilometri e collegava il centro con la periferia ovest. Da allora la rete (2) ------ costantemente e oggi conta quattro linee. Milioni di persone la usano ogni giorno (3) ------ andare al lavoro o all'università. Le autorità hanno investito in treni più moderni e accessibili (4) ------ migliorare il servizio. (5) ------ i lavori causino a volte disagi, gli utenti riconoscono i vantaggi a lungo termine.",
+      "question_text": "Blank (4)",
+      "options": [
+        {
+          "id": "a",
+          "text": "allo scopo di"
+        },
+        {
+          "id": "b",
+          "text": "a causa di"
+        },
+        {
+          "id": "c",
+          "text": "grazie a"
+        },
+        {
+          "id": "d",
+          "text": "nonostante"
+        },
+        {
+          "id": "e",
+          "text": "invece di"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Amaç."
+    },
+    {
+      "position": 26,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "La metropolitana di Milano, inaugurata nel 1964, è una delle più utilizzate d'Italia. La sua prima linea (1) ------ pochi chilometri e collegava il centro con la periferia ovest. Da allora la rete (2) ------ costantemente e oggi conta quattro linee. Milioni di persone la usano ogni giorno (3) ------ andare al lavoro o all'università. Le autorità hanno investito in treni più moderni e accessibili (4) ------ migliorare il servizio. (5) ------ i lavori causino a volte disagi, gli utenti riconoscono i vantaggi a lungo termine.",
+      "question_text": "Blank (5)",
+      "options": [
+        {
+          "id": "a",
+          "text": "Anche se"
+        },
+        {
+          "id": "b",
+          "text": "Dunque"
+        },
+        {
+          "id": "c",
+          "text": "Affinché"
+        },
+        {
+          "id": "d",
+          "text": "Intanto"
+        },
+        {
+          "id": "e",
+          "text": "Perché"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Karşıtlık."
+    },
+    {
+      "position": 27,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Poiché non c'era abbastanza luce naturale nella sala, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "gli attori si sono rifiutati di entrare in sala al mattino"
+        },
+        {
+          "id": "b",
+          "text": "la scena è stata girata in pieno sole senza fari"
+        },
+        {
+          "id": "c",
+          "text": "nessuno si è accorto che mancava l'illuminazione"
+        },
+        {
+          "id": "d",
+          "text": "i tecnici hanno installato dei fari per poter girare la scena"
+        },
+        {
+          "id": "e",
+          "text": "i tecnici hanno spento tutte le luci per girare meglio"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Işık yetersiz."
+    },
+    {
+      "position": 28,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Anche se viveva a Milano da diversi anni, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "conosceva ogni angolo della città fin dal primo giorno"
+        },
+        {
+          "id": "b",
+          "text": "era nato in un piccolo borgo di Milano"
+        },
+        {
+          "id": "c",
+          "text": "gli abitanti di Milano gli chiedevano spesso indicazioni"
+        },
+        {
+          "id": "d",
+          "text": "non era mai uscito di casa durante quegli anni"
+        },
+        {
+          "id": "e",
+          "text": "si perdeva ancora spesso per le strade del centro"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Karşıtlık."
+    },
+    {
+      "position": 29,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Se avessimo prenotato per tempo, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "trovavamo una camera nell'albergo sulla spiaggia"
+        },
+        {
+          "id": "b",
+          "text": "abbiamo trovato una camera nell'albergo ieri"
+        },
+        {
+          "id": "c",
+          "text": "troveremo una camera nell'albergo sulla spiaggia"
+        },
+        {
+          "id": "d",
+          "text": "avremmo trovato una camera nell'albergo sulla spiaggia"
+        },
+        {
+          "id": "e",
+          "text": "troveremmo una camera nell'albergo adesso"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Üçüncü tip."
+    },
+    {
+      "position": 30,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Le autorità, ------, hanno deciso di chiudere il parco per motivi di sicurezza.",
+      "options": [
+        {
+          "id": "a",
+          "text": "ciò avevano ricevuto diverse proteste dei residenti"
+        },
+        {
+          "id": "b",
+          "text": "le quali avevano ricevuto diverse proteste dei residenti"
+        },
+        {
+          "id": "c",
+          "text": "quando avevano ricevuto diverse proteste dei residenti da molto tempo"
+        },
+        {
+          "id": "d",
+          "text": "cui avevano ricevuto diverse proteste dei residenti"
+        },
+        {
+          "id": "e",
+          "text": "dove avevano ricevuto diverse proteste dei residenti"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Nispi."
+    },
+    {
+      "position": 31,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Ogni mattina, prima che sorgesse il sole, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "mio nonno esca in campagna per curare le sue pecore"
+        },
+        {
+          "id": "b",
+          "text": "mio nonno usciva in campagna per curare le sue pecore"
+        },
+        {
+          "id": "c",
+          "text": "mio nonno uscirà in campagna per curare le sue pecore"
+        },
+        {
+          "id": "d",
+          "text": "mio nonno uscisse domani in campagna per le sue pecore"
+        },
+        {
+          "id": "e",
+          "text": "mio nonno è uscito in campagna per curare le sue pecore"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Geçmiş."
+    },
+    {
+      "position": 32,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Finché non ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "si è chiarito l'equivoco, preferiamo non firmare oggi nella maggior parte dei casi"
+        },
+        {
+          "id": "b",
+          "text": "si chiarisce l'equivoco, preferiremo aver firmato"
+        },
+        {
+          "id": "c",
+          "text": "si chiarì l'equivoco, preferivamo non firmare ieri"
+        },
+        {
+          "id": "d",
+          "text": "si chiarisse l'equivoco, preferiamo aver firmato"
+        },
+        {
+          "id": "e",
+          "text": "si chiarirà l'equivoco, preferiamo non firmare nessun documento"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Finché non'."
+    },
+    {
+      "position": 33,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Era appena ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "uscito dal cinema quando ha cominciato a piovere forte"
+        },
+        {
+          "id": "b",
+          "text": "uscisse dal cinema quando comincia a piovere forte"
+        },
+        {
+          "id": "c",
+          "text": "usciremo dal cinema quando cominciava a piovere forte"
+        },
+        {
+          "id": "d",
+          "text": "sarà uscito dal cinema quando ha cominciato"
+        },
+        {
+          "id": "e",
+          "text": "esca dal cinema quando comincerebbe a piovere"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Era appena ... quando'."
+    },
+    {
+      "position": 34,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Più leggo su questo argomento, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "più mi sembra interessante e più voglio saperne"
+        },
+        {
+          "id": "b",
+          "text": "più noioso mi è sembrato e meno ne vorrò"
+        },
+        {
+          "id": "c",
+          "text": "tanto noioso quanto ieri mi sembra e non leggo"
+        },
+        {
+          "id": "d",
+          "text": "meno interessante mi sembrava e meno ne volevo"
+        },
+        {
+          "id": "e",
+          "text": "l'argomento mi sembra lontano e poco utile sempre"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Più ... più ...'."
+    },
+    {
+      "position": 35,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Per quanto rumore ci sia, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "lei non ha fatto niente finché non è tornato il silenzio"
+        },
+        {
+          "id": "b",
+          "text": "lei riusciva a non concentrarsi e a non finire nulla"
+        },
+        {
+          "id": "c",
+          "text": "lei riesce a concentrarsi e a finire il lavoro"
+        },
+        {
+          "id": "d",
+          "text": "lei è riuscita a concentrarsi e ha finito il lavoro ieri"
+        },
+        {
+          "id": "e",
+          "text": "lei è riuscita a concentrarsi prima che arrivassimo"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Per quanto' + congiuntivo."
+    },
+    {
+      "position": 36,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Affinché i clienti siano soddisfatti, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "i clienti pagano una multa per ogni reso"
+        },
+        {
+          "id": "b",
+          "text": "il negozio vieta qualsiasi tipo di reclamo"
+        },
+        {
+          "id": "c",
+          "text": "i dipendenti non servono più nessuno al banco"
+        },
+        {
+          "id": "d",
+          "text": "il negozio ha chiuso i battenti definitivamente di solito"
+        },
+        {
+          "id": "e",
+          "text": "il negozio offre resi gratuiti entro trenta giorni"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Amaç."
+    },
+    {
+      "position": 37,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "Visto che le condizioni meteorologiche erano avverse, la gara è stata sospesa.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Hava koşullarına rağmen yarışma tamamlandı."
+        },
+        {
+          "id": "b",
+          "text": "Yarışma durdurulduğu için hava koşulları olumsuzlaştı."
+        },
+        {
+          "id": "c",
+          "text": "Hava koşulları olumsuz olduğu için yarışma durduruldu."
+        },
+        {
+          "id": "d",
+          "text": "Hava koşulları olumlu olduğu için yarışma sürdürüldü."
+        },
+        {
+          "id": "e",
+          "text": "Yarışmacılar olumsuz hava için yarışmayı durdurdu."
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Visto che'."
+    },
+    {
+      "position": 38,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "Non solo ha ricevuto il premio, ma è stata anche invitata a tenere una conferenza.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Yalnızca ödül almakla kalmadı, ayrıca bir konferans vermeye davet edildi."
+        },
+        {
+          "id": "b",
+          "text": "Ödülü aldı ama hiçbir davet almadı."
+        },
+        {
+          "id": "c",
+          "text": "Konferans verdiği için ödül almaya hak kazandı."
+        },
+        {
+          "id": "d",
+          "text": "Ödül almadığı için bir konferansa çağrıldı."
+        },
+        {
+          "id": "e",
+          "text": "Ödülü reddedince konferansa davet edildi."
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Non solo ... ma anche'."
+    },
+    {
+      "position": 39,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "Pur avendo provato più volte, non sono riusciti a convincere la giuria.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Birkaç kez denedikleri için jüriyi ikna ettiler."
+        },
+        {
+          "id": "b",
+          "text": "Birkaç kez denemelerine rağmen jüriyi ikna edemediler."
+        },
+        {
+          "id": "c",
+          "text": "Jüriyi ikna ettikleri için bir daha denemediler."
+        },
+        {
+          "id": "d",
+          "text": "Jüriyi ikna etmek için hiç denemediler."
+        },
+        {
+          "id": "e",
+          "text": "Jüri onları birkaç kez denemeye zorladı."
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Pur avendo'."
+    },
+    {
+      "position": 40,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Hükümet, öğretmen maaşlarının artırılacağını açıkladı.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il governo ha negato che gli insegnanti ricevano uno stipendio."
+        },
+        {
+          "id": "b",
+          "text": "Il governo ha annunciato che gli stipendi degli insegnanti saranno aumentati."
+        },
+        {
+          "id": "c",
+          "text": "Gli insegnanti hanno annunciato che il governo aumenterà il loro stipendio."
+        },
+        {
+          "id": "d",
+          "text": "Gli stipendi sono aumentati al governo degli insegnanti."
+        },
+        {
+          "id": "e",
+          "text": "Il governo ha annunciato che gli stipendi degli insegnanti sono stati ridotti."
+        }
+      ],
+      "correct": "b",
+      "explanation": "'aumentare'."
+    },
+    {
+      "position": 41,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Biraz daha çalışsaydın sınavı geçerdin.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Poiché hai studiato, avresti superato l'esame."
+        },
+        {
+          "id": "b",
+          "text": "Se studi un po' di più, supererai l'esame."
+        },
+        {
+          "id": "c",
+          "text": "Se studiassi ieri, superavi l'esame."
+        },
+        {
+          "id": "d",
+          "text": "Se avessi studiato un po' di più, avresti superato l'esame."
+        },
+        {
+          "id": "e",
+          "text": "Se avevi studiato, supereresti l'esame."
+        }
+      ],
+      "correct": "d",
+      "explanation": "Üçüncü tip."
+    },
+    {
+      "position": 42,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Fiyat artışı nedeniyle birçok aile tatile çıkamadı.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Molte famiglie hanno provocato l'aumento dei prezzi viaggiando."
+        },
+        {
+          "id": "b",
+          "text": "Grazie all'aumento dei prezzi, molte famiglie hanno viaggiato."
+        },
+        {
+          "id": "c",
+          "text": "Anche se i prezzi sono aumentati, tutte le famiglie hanno viaggiato."
+        },
+        {
+          "id": "d",
+          "text": "A causa dell'aumento dei prezzi, molte famiglie non sono potute andare in vacanza."
+        },
+        {
+          "id": "e",
+          "text": "Le vacanze hanno fatto aumentare i prezzi di molte famiglie."
+        }
+      ],
+      "correct": "d",
+      "explanation": "'A causa di'."
+    },
+    {
+      "position": 43,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Le città devono affrontare la sfida di garantire acqua potabile a una popolazione in crescita. Secondo gli specialisti, più di due miliardi di persone vivono in zone con scarsità d'acqua. Le cause sono diverse: siccità prolungate, inquinamento dei fiumi e uso inefficiente in agricoltura, che consuma la maggior parte della risorsa. Per affrontare il problema alcune città hanno installato sistemi di riutilizzo delle acque reflue, mentre altre hanno rinnovato le tubature per evitare perdite. Anche i cittadini possono contribuire con misure semplici, come chiudere il rubinetto mentre ci si lava i denti o riparare qualsiasi guasto domestico. Gli esperti concordano sul fatto che, senza una gestione responsabile, l'accesso all'acqua potrebbe diventare fonte di conflitti.",
+      "question_text": "Quante persone vivono in zone con scarsità d'acqua?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Più di due miliardi"
+        },
+        {
+          "id": "b",
+          "text": "Meno di un quarto degli italiani"
+        },
+        {
+          "id": "c",
+          "text": "Esattamente un miliardo"
+        },
+        {
+          "id": "d",
+          "text": "Circa duecentomila"
+        },
+        {
+          "id": "e",
+          "text": "Meno di dieci milioni"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Metin ikinci cümle."
+    },
+    {
+      "position": 44,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Le città devono affrontare la sfida di garantire acqua potabile a una popolazione in crescita. Secondo gli specialisti, più di due miliardi di persone vivono in zone con scarsità d'acqua. Le cause sono diverse: siccità prolungate, inquinamento dei fiumi e uso inefficiente in agricoltura, che consuma la maggior parte della risorsa. Per affrontare il problema alcune città hanno installato sistemi di riutilizzo delle acque reflue, mentre altre hanno rinnovato le tubature per evitare perdite. Anche i cittadini possono contribuire con misure semplici, come chiudere il rubinetto mentre ci si lava i denti o riparare qualsiasi guasto domestico. Gli esperti concordano sul fatto che, senza una gestione responsabile, l'accesso all'acqua potrebbe diventare fonte di conflitti.",
+      "question_text": "Quale causa viene citata?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'eccesso di pioggia durante l'anno"
+        },
+        {
+          "id": "b",
+          "text": "La mancanza di abitanti nelle città"
+        },
+        {
+          "id": "c",
+          "text": "La chiusura delle cartiere"
+        },
+        {
+          "id": "d",
+          "text": "La costruzione di troppi musei"
+        },
+        {
+          "id": "e",
+          "text": "L'uso inefficiente in agricoltura"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Metin üçüncü cümle."
+    },
+    {
+      "position": 45,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Le città devono affrontare la sfida di garantire acqua potabile a una popolazione in crescita. Secondo gli specialisti, più di due miliardi di persone vivono in zone con scarsità d'acqua. Le cause sono diverse: siccità prolungate, inquinamento dei fiumi e uso inefficiente in agricoltura, che consuma la maggior parte della risorsa. Per affrontare il problema alcune città hanno installato sistemi di riutilizzo delle acque reflue, mentre altre hanno rinnovato le tubature per evitare perdite. Anche i cittadini possono contribuire con misure semplici, come chiudere il rubinetto mentre ci si lava i denti o riparare qualsiasi guasto domestico. Gli esperti concordano sul fatto che, senza una gestione responsabile, l'accesso all'acqua potrebbe diventare fonte di conflitti.",
+      "question_text": "Che cosa hanno fatto alcune città?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Vietato ai cittadini di bere acqua"
+        },
+        {
+          "id": "b",
+          "text": "Installato sistemi di riutilizzo delle acque reflue"
+        },
+        {
+          "id": "c",
+          "text": "Fatto pagare tasse sull'aria"
+        },
+        {
+          "id": "d",
+          "text": "Chiuso tutte le fontane pubbliche"
+        },
+        {
+          "id": "e",
+          "text": "Importato ghiaccio da altri paesi"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Metin dördüncü cümle."
+    },
+    {
+      "position": 46,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Le città devono affrontare la sfida di garantire acqua potabile a una popolazione in crescita. Secondo gli specialisti, più di due miliardi di persone vivono in zone con scarsità d'acqua. Le cause sono diverse: siccità prolungate, inquinamento dei fiumi e uso inefficiente in agricoltura, che consuma la maggior parte della risorsa. Per affrontare il problema alcune città hanno installato sistemi di riutilizzo delle acque reflue, mentre altre hanno rinnovato le tubature per evitare perdite. Anche i cittadini possono contribuire con misure semplici, come chiudere il rubinetto mentre ci si lava i denti o riparare qualsiasi guasto domestico. Gli esperti concordano sul fatto che, senza una gestione responsabile, l'accesso all'acqua potrebbe diventare fonte di conflitti.",
+      "question_text": "Quale misura semplice viene suggerita ai cittadini?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Lavare l'auto ogni giorno"
+        },
+        {
+          "id": "b",
+          "text": "Fare bagni molto lunghi"
+        },
+        {
+          "id": "c",
+          "text": "Chiudere il rubinetto mentre ci si lava i denti"
+        },
+        {
+          "id": "d",
+          "text": "Innaffiare le piante a mezzogiorno"
+        },
+        {
+          "id": "e",
+          "text": "Lasciare il rubinetto aperto di notte"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Metin beşinci cümle."
+    },
+    {
+      "position": 47,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Le città devono affrontare la sfida di garantire acqua potabile a una popolazione in crescita. Secondo gli specialisti, più di due miliardi di persone vivono in zone con scarsità d'acqua. Le cause sono diverse: siccità prolungate, inquinamento dei fiumi e uso inefficiente in agricoltura, che consuma la maggior parte della risorsa. Per affrontare il problema alcune città hanno installato sistemi di riutilizzo delle acque reflue, mentre altre hanno rinnovato le tubature per evitare perdite. Anche i cittadini possono contribuire con misure semplici, come chiudere il rubinetto mentre ci si lava i denti o riparare qualsiasi guasto domestico. Gli esperti concordano sul fatto che, senza una gestione responsabile, l'accesso all'acqua potrebbe diventare fonte di conflitti.",
+      "question_text": "Che cosa potrebbe succedere senza una gestione responsabile?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Che l'acqua diventi fonte di conflitti"
+        },
+        {
+          "id": "b",
+          "text": "Che spariscano gli oceani"
+        },
+        {
+          "id": "c",
+          "text": "Che l'acqua diventi gratuita"
+        },
+        {
+          "id": "d",
+          "text": "Che si costruiscano più piscine"
+        },
+        {
+          "id": "e",
+          "text": "Che le città smettano di crescere"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Metin son cümlesi."
+    },
+    {
+      "position": 48,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Avviare un'attività in proprio è un cammino pieno di sfide, ma sempre più persone si decidono a farlo. Gli imprenditori sottolineano spesso la soddisfazione di creare qualcosa di proprio e la libertà di prendere decisioni. Tuttavia riconoscono anche i rischi: la maggior parte delle nuove imprese incontra difficoltà nei primi anni, soprattutto per problemi di finanziamento. Gli specialisti consigliano di elaborare un piano aziendale realistico, conoscere bene il mercato e disporre di una riserva economica per i primi mesi. Inoltre raccomandano di circondarsi di persone esperte e di non temere il fallimento, perché dagli errori si impara. Negli ultimi anni sono nati incubatori e programmi pubblici che offrono formazione e consulenza gratuita ai nuovi imprenditori.",
+      "question_text": "Che cosa sottolineano gli imprenditori?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La facilità di ottenere prestiti"
+        },
+        {
+          "id": "b",
+          "text": "La possibilità di lavorare meno ore"
+        },
+        {
+          "id": "c",
+          "text": "La sicurezza di uno stipendio fisso"
+        },
+        {
+          "id": "d",
+          "text": "La soddisfazione di creare qualcosa di proprio e la libertà di decidere"
+        },
+        {
+          "id": "e",
+          "text": "L'assenza totale di rischi"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Metin ikinci cümle."
+    },
+    {
+      "position": 49,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Avviare un'attività in proprio è un cammino pieno di sfide, ma sempre più persone si decidono a farlo. Gli imprenditori sottolineano spesso la soddisfazione di creare qualcosa di proprio e la libertà di prendere decisioni. Tuttavia riconoscono anche i rischi: la maggior parte delle nuove imprese incontra difficoltà nei primi anni, soprattutto per problemi di finanziamento. Gli specialisti consigliano di elaborare un piano aziendale realistico, conoscere bene il mercato e disporre di una riserva economica per i primi mesi. Inoltre raccomandano di circondarsi di persone esperte e di non temere il fallimento, perché dagli errori si impara. Negli ultimi anni sono nati incubatori e programmi pubblici che offrono formazione e consulenza gratuita ai nuovi imprenditori.",
+      "question_text": "Perché le nuove imprese hanno spesso difficoltà?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Per il divieto di creare imprese"
+        },
+        {
+          "id": "b",
+          "text": "Per la lentezza dei computer"
+        },
+        {
+          "id": "c",
+          "text": "Per eccesso di dipendenti"
+        },
+        {
+          "id": "d",
+          "text": "Per mancanza di clienti stranieri"
+        },
+        {
+          "id": "e",
+          "text": "Soprattutto per problemi di finanziamento"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Metin üçüncü cümle."
+    },
+    {
+      "position": 50,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Avviare un'attività in proprio è un cammino pieno di sfide, ma sempre più persone si decidono a farlo. Gli imprenditori sottolineano spesso la soddisfazione di creare qualcosa di proprio e la libertà di prendere decisioni. Tuttavia riconoscono anche i rischi: la maggior parte delle nuove imprese incontra difficoltà nei primi anni, soprattutto per problemi di finanziamento. Gli specialisti consigliano di elaborare un piano aziendale realistico, conoscere bene il mercato e disporre di una riserva economica per i primi mesi. Inoltre raccomandano di circondarsi di persone esperte e di non temere il fallimento, perché dagli errori si impara. Negli ultimi anni sono nati incubatori e programmi pubblici che offrono formazione e consulenza gratuita ai nuovi imprenditori.",
+      "question_text": "Che cosa consigliano gli specialisti?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ignorare la concorrenza"
+        },
+        {
+          "id": "b",
+          "text": "Evitare le persone esperte"
+        },
+        {
+          "id": "c",
+          "text": "Spendere tutto il denaro il primo mese"
+        },
+        {
+          "id": "d",
+          "text": "Iniziare senza alcun piano"
+        },
+        {
+          "id": "e",
+          "text": "Un piano realistico, conoscenza del mercato e una riserva economica"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Metin dördüncü cümle."
+    },
+    {
+      "position": 51,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Avviare un'attività in proprio è un cammino pieno di sfide, ma sempre più persone si decidono a farlo. Gli imprenditori sottolineano spesso la soddisfazione di creare qualcosa di proprio e la libertà di prendere decisioni. Tuttavia riconoscono anche i rischi: la maggior parte delle nuove imprese incontra difficoltà nei primi anni, soprattutto per problemi di finanziamento. Gli specialisti consigliano di elaborare un piano aziendale realistico, conoscere bene il mercato e disporre di una riserva economica per i primi mesi. Inoltre raccomandano di circondarsi di persone esperte e di non temere il fallimento, perché dagli errori si impara. Negli ultimi anni sono nati incubatori e programmi pubblici che offrono formazione e consulenza gratuita ai nuovi imprenditori.",
+      "question_text": "Quale atteggiamento verso il fallimento viene consigliato?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Nasconderlo ai clienti"
+        },
+        {
+          "id": "b",
+          "text": "Evitarlo a ogni costo"
+        },
+        {
+          "id": "c",
+          "text": "Non temerlo, perché dagli errori si impara"
+        },
+        {
+          "id": "d",
+          "text": "Rinunciare dopo il primo tentativo"
+        },
+        {
+          "id": "e",
+          "text": "Dare sempre la colpa agli altri"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Metin beşinci cümle."
+    },
+    {
+      "position": 52,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Avviare un'attività in proprio è un cammino pieno di sfide, ma sempre più persone si decidono a farlo. Gli imprenditori sottolineano spesso la soddisfazione di creare qualcosa di proprio e la libertà di prendere decisioni. Tuttavia riconoscono anche i rischi: la maggior parte delle nuove imprese incontra difficoltà nei primi anni, soprattutto per problemi di finanziamento. Gli specialisti consigliano di elaborare un piano aziendale realistico, conoscere bene il mercato e disporre di una riserva economica per i primi mesi. Inoltre raccomandano di circondarsi di persone esperte e di non temere il fallimento, perché dagli errori si impara. Negli ultimi anni sono nati incubatori e programmi pubblici che offrono formazione e consulenza gratuita ai nuovi imprenditori.",
+      "question_text": "Che cosa offrono gli incubatori?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Dipendenti senza stipendio"
+        },
+        {
+          "id": "b",
+          "text": "Clienti garantiti"
+        },
+        {
+          "id": "c",
+          "text": "Denaro senza condizioni"
+        },
+        {
+          "id": "d",
+          "text": "Locali di lusso in centro"
+        },
+        {
+          "id": "e",
+          "text": "Formazione e consulenza gratuita"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Metin son cümlesi."
+    },
+    {
+      "position": 53,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Il patrimonio culturale immateriale comprende le tradizioni, le feste e le conoscenze che si tramandano di generazione in generazione. A differenza di un monumento non si può toccare, ma fa parte essenziale dell'identità di una comunità. Esempi di questo patrimonio sono i canti popolari, le tecniche artigianali o le celebrazioni religiose. L'UNESCO elabora liste per proteggere le manifestazioni che rischiano di scomparire. Con la globalizzazione e l'esodo rurale molti mestieri tradizionali perdono praticanti, perché i giovani preferiscono lavori in città. Per evitarlo alcune comunità organizzano laboratori in cui gli anziani insegnano le proprie conoscenze ai più giovani. In questo modo la tradizione resta viva e si adatta ai tempi nuovi.",
+      "question_text": "Che cosa comprende il patrimonio culturale immateriale?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Unicamente oggetti conservati nei musei"
+        },
+        {
+          "id": "b",
+          "text": "Tradizioni, feste e conoscenze tramandate di generazione in generazione"
+        },
+        {
+          "id": "c",
+          "text": "I documenti scritti dai governi"
+        },
+        {
+          "id": "d",
+          "text": "Solo edifici storici e castelli"
+        },
+        {
+          "id": "e",
+          "text": "Le invenzioni dell'era digitale"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Metin ilk cümle."
+    },
+    {
+      "position": 54,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Il patrimonio culturale immateriale comprende le tradizioni, le feste e le conoscenze che si tramandano di generazione in generazione. A differenza di un monumento non si può toccare, ma fa parte essenziale dell'identità di una comunità. Esempi di questo patrimonio sono i canti popolari, le tecniche artigianali o le celebrazioni religiose. L'UNESCO elabora liste per proteggere le manifestazioni che rischiano di scomparire. Con la globalizzazione e l'esodo rurale molti mestieri tradizionali perdono praticanti, perché i giovani preferiscono lavori in città. Per evitarlo alcune comunità organizzano laboratori in cui gli anziani insegnano le proprie conoscenze ai più giovani. In questo modo la tradizione resta viva e si adatta ai tempi nuovi.",
+      "question_text": "In che cosa si differenzia da un monumento?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Nel fatto che è lontano dalle città"
+        },
+        {
+          "id": "b",
+          "text": "Nel fatto che non si può toccare"
+        },
+        {
+          "id": "c",
+          "text": "Nel fatto che costa di più"
+        },
+        {
+          "id": "d",
+          "text": "Nel fatto che è sempre più antico"
+        },
+        {
+          "id": "e",
+          "text": "Nel fatto che non ha valore culturale"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Metin ikinci cümle."
+    },
+    {
+      "position": 55,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Il patrimonio culturale immateriale comprende le tradizioni, le feste e le conoscenze che si tramandano di generazione in generazione. A differenza di un monumento non si può toccare, ma fa parte essenziale dell'identità di una comunità. Esempi di questo patrimonio sono i canti popolari, le tecniche artigianali o le celebrazioni religiose. L'UNESCO elabora liste per proteggere le manifestazioni che rischiano di scomparire. Con la globalizzazione e l'esodo rurale molti mestieri tradizionali perdono praticanti, perché i giovani preferiscono lavori in città. Per evitarlo alcune comunità organizzano laboratori in cui gli anziani insegnano le proprie conoscenze ai più giovani. In questo modo la tradizione resta viva e si adatta ai tempi nuovi.",
+      "question_text": "Che cosa fa l'UNESCO?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Chiude le feste popolari"
+        },
+        {
+          "id": "b",
+          "text": "Fa pagare per visitare le tradizioni"
+        },
+        {
+          "id": "c",
+          "text": "Elabora liste per proteggere le manifestazioni a rischio"
+        },
+        {
+          "id": "d",
+          "text": "Acquista gli oggetti tradizionali"
+        },
+        {
+          "id": "e",
+          "text": "Vieta i mestieri artigianali"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Metin dördüncü cümle."
+    },
+    {
+      "position": 56,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Il patrimonio culturale immateriale comprende le tradizioni, le feste e le conoscenze che si tramandano di generazione in generazione. A differenza di un monumento non si può toccare, ma fa parte essenziale dell'identità di una comunità. Esempi di questo patrimonio sono i canti popolari, le tecniche artigianali o le celebrazioni religiose. L'UNESCO elabora liste per proteggere le manifestazioni che rischiano di scomparire. Con la globalizzazione e l'esodo rurale molti mestieri tradizionali perdono praticanti, perché i giovani preferiscono lavori in città. Per evitarlo alcune comunità organizzano laboratori in cui gli anziani insegnano le proprie conoscenze ai più giovani. In questo modo la tradizione resta viva e si adatta ai tempi nuovi.",
+      "question_text": "Perché molti mestieri tradizionali perdono praticanti?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Perché gli attrezzi sono costosi"
+        },
+        {
+          "id": "b",
+          "text": "Perché i giovani preferiscono lavori in città"
+        },
+        {
+          "id": "c",
+          "text": "Perché nessuno ha bisogno di abiti o cibo"
+        },
+        {
+          "id": "d",
+          "text": "Perché l'UNESCO li ha vietati"
+        },
+        {
+          "id": "e",
+          "text": "Perché gli anziani non vogliono insegnare"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Metin beşinci cümle."
+    },
+    {
+      "position": 57,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Il patrimonio culturale immateriale comprende le tradizioni, le feste e le conoscenze che si tramandano di generazione in generazione. A differenza di un monumento non si può toccare, ma fa parte essenziale dell'identità di una comunità. Esempi di questo patrimonio sono i canti popolari, le tecniche artigianali o le celebrazioni religiose. L'UNESCO elabora liste per proteggere le manifestazioni che rischiano di scomparire. Con la globalizzazione e l'esodo rurale molti mestieri tradizionali perdono praticanti, perché i giovani preferiscono lavori in città. Per evitarlo alcune comunità organizzano laboratori in cui gli anziani insegnano le proprie conoscenze ai più giovani. In questo modo la tradizione resta viva e si adatta ai tempi nuovi.",
+      "question_text": "Che cosa organizzano alcune comunità?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Concorsi di cucina internazionali"
+        },
+        {
+          "id": "b",
+          "text": "Mostre d'arte moderna"
+        },
+        {
+          "id": "c",
+          "text": "Campagne per chiudere i musei"
+        },
+        {
+          "id": "d",
+          "text": "Viaggi di studio all'estero"
+        },
+        {
+          "id": "e",
+          "text": "Laboratori in cui gli anziani insegnano ai giovani"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Metin altıncı cümle."
+    },
+    {
+      "position": 58,
+      "category": "reading",
+      "group": "r4",
+      "passage": "Imparare a gestire lo stress è un'abilità sempre più apprezzata. Viviamo in una società frenetica, con giornate lavorative intense e una connessione costante ai dispositivi digitali. Gli psicologi spiegano che un livello moderato di stress può essere utile, perché ci motiva ad agire, ma che mantenerlo a lungo danneggia la salute. Tra le tecniche più consigliate ci sono la respirazione profonda, l'attività fisica regolare e la meditazione. Aiuta anche stabilire limiti chiari tra lavoro e tempo libero, oltre a dormire le ore necessarie. Alcune aziende hanno cominciato a offrire ai dipendenti laboratori di rilassamento e perfino giorni di riposo aggiuntivi, convinte che una squadra meno stressata sia anche più produttiva.",
+      "question_text": "Com'è la società attuale secondo il testo?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Limitata a piccoli paesi"
+        },
+        {
+          "id": "b",
+          "text": "Frenetica, con giornate intense e connessione costante"
+        },
+        {
+          "id": "c",
+          "text": "Isolata dalla tecnologia"
+        },
+        {
+          "id": "d",
+          "text": "Tranquilla e con poco lavoro"
+        },
+        {
+          "id": "e",
+          "text": "Dedicata solo al riposo"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Metin ikinci cümle."
+    },
+    {
+      "position": 59,
+      "category": "reading",
+      "group": "r4",
+      "passage": "Imparare a gestire lo stress è un'abilità sempre più apprezzata. Viviamo in una società frenetica, con giornate lavorative intense e una connessione costante ai dispositivi digitali. Gli psicologi spiegano che un livello moderato di stress può essere utile, perché ci motiva ad agire, ma che mantenerlo a lungo danneggia la salute. Tra le tecniche più consigliate ci sono la respirazione profonda, l'attività fisica regolare e la meditazione. Aiuta anche stabilire limiti chiari tra lavoro e tempo libero, oltre a dormire le ore necessarie. Alcune aziende hanno cominciato a offrire ai dipendenti laboratori di rilassamento e perfino giorni di riposo aggiuntivi, convinte che una squadra meno stressata sia anche più produttiva.",
+      "question_text": "Che cosa dicono gli psicologi dello stress moderato?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Che è sempre dannoso"
+        },
+        {
+          "id": "b",
+          "text": "Che provoca gioia costante"
+        },
+        {
+          "id": "c",
+          "text": "Che può essere utile perché motiva ad agire"
+        },
+        {
+          "id": "d",
+          "text": "Che sostituisce il sonno"
+        },
+        {
+          "id": "e",
+          "text": "Che riguarda solo i giovani"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Metin üçüncü cümle."
+    },
+    {
+      "position": 60,
+      "category": "reading",
+      "group": "r4",
+      "passage": "Imparare a gestire lo stress è un'abilità sempre più apprezzata. Viviamo in una società frenetica, con giornate lavorative intense e una connessione costante ai dispositivi digitali. Gli psicologi spiegano che un livello moderato di stress può essere utile, perché ci motiva ad agire, ma che mantenerlo a lungo danneggia la salute. Tra le tecniche più consigliate ci sono la respirazione profonda, l'attività fisica regolare e la meditazione. Aiuta anche stabilire limiti chiari tra lavoro e tempo libero, oltre a dormire le ore necessarie. Alcune aziende hanno cominciato a offrire ai dipendenti laboratori di rilassamento e perfino giorni di riposo aggiuntivi, convinte che una squadra meno stressata sia anche più produttiva.",
+      "question_text": "Quali tecniche vengono consigliate?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Usare di più il telefono di notte"
+        },
+        {
+          "id": "b",
+          "text": "Evitare il contatto con la gente"
+        },
+        {
+          "id": "c",
+          "text": "Dormire poco e lavorare di più"
+        },
+        {
+          "id": "d",
+          "text": "Mangiare troppo e bere caffè"
+        },
+        {
+          "id": "e",
+          "text": "Respirazione profonda, attività fisica regolare e meditazione"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Metin dördüncü cümle."
+    },
+    {
+      "position": 61,
+      "category": "reading",
+      "group": "r4",
+      "passage": "Imparare a gestire lo stress è un'abilità sempre più apprezzata. Viviamo in una società frenetica, con giornate lavorative intense e una connessione costante ai dispositivi digitali. Gli psicologi spiegano che un livello moderato di stress può essere utile, perché ci motiva ad agire, ma che mantenerlo a lungo danneggia la salute. Tra le tecniche più consigliate ci sono la respirazione profonda, l'attività fisica regolare e la meditazione. Aiuta anche stabilire limiti chiari tra lavoro e tempo libero, oltre a dormire le ore necessarie. Alcune aziende hanno cominciato a offrire ai dipendenti laboratori di rilassamento e perfino giorni di riposo aggiuntivi, convinte che una squadra meno stressata sia anche più produttiva.",
+      "question_text": "Che cosa aiuta inoltre?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Stabilire limiti chiari tra lavoro e tempo libero"
+        },
+        {
+          "id": "b",
+          "text": "Rispondere alle e-mail a mezzanotte"
+        },
+        {
+          "id": "c",
+          "text": "Lavorare senza riposo nel fine settimana"
+        },
+        {
+          "id": "d",
+          "text": "Evitare le attività all'aperto"
+        },
+        {
+          "id": "e",
+          "text": "Cambiare lavoro ogni mese"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Metin beşinci cümle."
+    },
+    {
+      "position": 62,
+      "category": "reading",
+      "group": "r4",
+      "passage": "Imparare a gestire lo stress è un'abilità sempre più apprezzata. Viviamo in una società frenetica, con giornate lavorative intense e una connessione costante ai dispositivi digitali. Gli psicologi spiegano che un livello moderato di stress può essere utile, perché ci motiva ad agire, ma che mantenerlo a lungo danneggia la salute. Tra le tecniche più consigliate ci sono la respirazione profonda, l'attività fisica regolare e la meditazione. Aiuta anche stabilire limiti chiari tra lavoro e tempo libero, oltre a dormire le ore necessarie. Alcune aziende hanno cominciato a offrire ai dipendenti laboratori di rilassamento e perfino giorni di riposo aggiuntivi, convinte che una squadra meno stressata sia anche più produttiva.",
+      "question_text": "Che cosa hanno cominciato a offrire alcune aziende?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Giornate lavorative più lunghe"
+        },
+        {
+          "id": "b",
+          "text": "Premi per chi lavora più ore"
+        },
+        {
+          "id": "c",
+          "text": "Il divieto di parlare durante il lavoro"
+        },
+        {
+          "id": "d",
+          "text": "Laboratori di rilassamento e giorni di riposo aggiuntivi"
+        },
+        {
+          "id": "e",
+          "text": "Meno ferie"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Metin son cümlesi."
+    },
+    {
+      "position": 63,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "— Scusi, potrebbe dirmi come arrivare al museo d'arte moderna?\n— ------\n— Grazie mille, allora non è lontano.",
+      "options": [
+        {
+          "id": "a",
+          "text": "La piazza fu costruita da un architetto famoso."
+        },
+        {
+          "id": "b",
+          "text": "L'arte moderna è apparsa nel Novecento in Europa."
+        },
+        {
+          "id": "c",
+          "text": "Io non ho mai visitato nessuna città straniera."
+        },
+        {
+          "id": "d",
+          "text": "Vada sempre dritto fino alla piazza e giri a destra; lo vedrà subito."
+        },
+        {
+          "id": "e",
+          "text": "I musei chiudono il lunedì nella maggior parte delle città."
+        }
+      ],
+      "correct": "d",
+      "explanation": "Yön tarifi."
+    },
+    {
+      "position": 64,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "— Vuoi che ti accompagni dal medico domani?\n— ------\n— D'accordo, passo a prenderti alle nove.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il medico abita in una casa con un giardino enorme."
+        },
+        {
+          "id": "b",
+          "text": "Sì, per favore; così mi sentirò più tranquillo durante la visita."
+        },
+        {
+          "id": "c",
+          "text": "Domani è il giorno più lungo dell'anno in questa regione. nella maggior parte dei casi"
+        },
+        {
+          "id": "d",
+          "text": "Lo studio ha le pareti dipinte di azzurro chiaro."
+        },
+        {
+          "id": "e",
+          "text": "No, i medici lavorano più in inverno che in estate."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Eşlik teklifi."
+    },
+    {
+      "position": 65,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "— Buonasera, avete questa giacca in un altro colore?\n— ------\n— Il nero mi sembra perfetto, grazie.",
+      "options": [
+        {
+          "id": "a",
+          "text": "La mia giacca preferita è appesa nell'armadio."
+        },
+        {
+          "id": "b",
+          "text": "Oggi c'è una bella giornata per passeggiare in spiaggia."
+        },
+        {
+          "id": "c",
+          "text": "Il negozio fu fondato da una famiglia di calzolai."
+        },
+        {
+          "id": "d",
+          "text": "Le giacche furono inventate molti secoli fa in Asia."
+        },
+        {
+          "id": "e",
+          "text": "Sì, l'abbiamo anche in nero e in blu marino."
+        }
+      ],
+      "correct": "e",
+      "explanation": "Renk."
+    },
+    {
+      "position": 66,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "— Scusa, credo che tu abbia sbagliato tavolo.\n— ------\n— Non fa niente, capita a tutti ogni tanto.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Hai ragione, mi dispiace molto; ho confuso il numero."
+        },
+        {
+          "id": "b",
+          "text": "Questo tavolo è stato fabbricato in una falegnameria di Siena."
+        },
+        {
+          "id": "c",
+          "text": "Il numero dei tavoli dipende dalle dimensioni del ristorante."
+        },
+        {
+          "id": "d",
+          "text": "Non ho sbagliato, il tavolo è un pezzo di legno pregiato."
+        },
+        {
+          "id": "e",
+          "text": "Preferisco mangiare a casa piuttosto che in ristorante."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Özür."
+    },
+    {
+      "position": 67,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "— Che programmi hai per le vacanze estive?\n— ------\n— Che invidia, sono sicuro che ti divertirai tantissimo.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le auto moderne consumano meno di quelle vecchie."
+        },
+        {
+          "id": "b",
+          "text": "L'estate è la stagione che segue la primavera."
+        },
+        {
+          "id": "c",
+          "text": "Le vacanze scolastiche durano tre mesi in alcuni paesi."
+        },
+        {
+          "id": "d",
+          "text": "Girerò la Sicilia in auto con alcuni amici per due settimane."
+        },
+        {
+          "id": "e",
+          "text": "I miei amici lavorano in una fabbrica di mobili."
+        }
+      ],
+      "correct": "d",
+      "explanation": "Tatil planı."
+    },
+    {
+      "position": 68,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "A meno che non ci sia un cambiamento drastico, la situazione resterà uguale.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Nessuno sa quale situazione si sia vissuta finora."
+        },
+        {
+          "id": "b",
+          "text": "Se non avviene una trasformazione importante, tutto continuerà come adesso."
+        },
+        {
+          "id": "c",
+          "text": "La situazione cambierà anche senza alcun cambiamento."
+        },
+        {
+          "id": "d",
+          "text": "La situazione è già cambiata del tutto."
+        },
+        {
+          "id": "e",
+          "text": "Un cambiamento drastico manterrà la situazione com'era. di solito"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'A meno che'."
+    },
+    {
+      "position": 69,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Va sottolineato che nessuno dei partecipanti ha abbandonato la prova.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Occorre evidenziare che tutti i concorrenti hanno completato l'esame."
+        },
+        {
+          "id": "b",
+          "text": "Non si può sottolineare nulla sui partecipanti."
+        },
+        {
+          "id": "c",
+          "text": "Nessuno ha partecipato all'esame per motivi di salute."
+        },
+        {
+          "id": "d",
+          "text": "Tutti i partecipanti hanno abbandonato la prova a metà."
+        },
+        {
+          "id": "e",
+          "text": "Alcuni concorrenti hanno lasciato l'esame senza finire."
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Nessuno ha abbandonato'."
+    },
+    {
+      "position": 70,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Non c'è modo di fargli cambiare idea una volta che ha deciso qualcosa.",
+      "options": [
+        {
+          "id": "a",
+          "text": "È impossibile convincerlo del contrario quando ha già preso una decisione."
+        },
+        {
+          "id": "b",
+          "text": "Cambia sempre idea dopo aver deciso qualcosa."
+        },
+        {
+          "id": "c",
+          "text": "Decide sempre ciò che decidono gli altri senza pensare."
+        },
+        {
+          "id": "d",
+          "text": "È facile convincerlo del contrario in qualsiasi momento. da molto tempo"
+        },
+        {
+          "id": "e",
+          "text": "Non prende mai nessuna decisione perché dubita sempre."
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Non c'è modo di'."
+    },
+    {
+      "position": 71,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "A prescindere dalle differenze, i due paesi collaborano strettamente in materia di sicurezza.",
+      "options": [
+        {
+          "id": "a",
+          "text": "A causa delle differenze, i due paesi hanno rotto le relazioni."
+        },
+        {
+          "id": "b",
+          "text": "Anche se hanno divergenze, le due nazioni cooperano molto in questioni di protezione."
+        },
+        {
+          "id": "c",
+          "text": "I paesi restano fuori da qualsiasi accordo."
+        },
+        {
+          "id": "d",
+          "text": "Nessuno collabora con nessuno in sicurezza in quella regione."
+        },
+        {
+          "id": "e",
+          "text": "Le due nazioni hanno le stesse opinioni su tutto."
+        }
+      ],
+      "correct": "b",
+      "explanation": "'A prescindere da'."
+    },
+    {
+      "position": 72,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "I monopattini elettrici si sono moltiplicati nelle città. ------. Tuttavia il loro uso ha anche suscitato un dibattito sulla sicurezza dei pedoni.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sono più inquinanti delle automobili a benzina"
+        },
+        {
+          "id": "b",
+          "text": "Sono inutili perché quasi nessuno può usarli"
+        },
+        {
+          "id": "c",
+          "text": "Sono indispensabili per attraversare oceani e deserti"
+        },
+        {
+          "id": "d",
+          "text": "Sono costosi perché consumano grandi quantità di petrolio nella maggior parte dei casi"
+        },
+        {
+          "id": "e",
+          "text": "Sono pratici per i tragitti brevi e non emettono gas inquinanti"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Tuttavia' güvenlik; önce yarar."
+    },
+    {
+      "position": 73,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Le foreste immagazzinano grandi quantità di carbonio. ------. Per questo la deforestazione contribuisce al riscaldamento globale.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Quando sono protette, spariscono del tutto dal paesaggio"
+        },
+        {
+          "id": "b",
+          "text": "Quando vengono piantate, producono più carbonio di quanto ne assorbano"
+        },
+        {
+          "id": "c",
+          "text": "Quando crescono, liberano tutto il carbonio in una volta"
+        },
+        {
+          "id": "d",
+          "text": "Quando vengono abbattute o bruciate, quel carbonio torna nell'atmosfera sotto forma di anidride carbonica"
+        },
+        {
+          "id": "e",
+          "text": "Quando piove, il carbonio si trasforma in oro"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Per questo'."
+    },
+    {
+      "position": 74,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "La musica classica resta popolare tra alcuni giovani. ------. Tuttavia la maggior parte preferisce generi più attuali come il pop o il rap.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Molti si rifiutano di ascoltare qualsiasi suono"
+        },
+        {
+          "id": "b",
+          "text": "Molti credono che la musica classica non sia mai esistita"
+        },
+        {
+          "id": "c",
+          "text": "Molti vanno ai concerti e usano le piattaforme digitali per scoprire nuovi compositori"
+        },
+        {
+          "id": "d",
+          "text": "Molti la vietano in casa per ragioni politiche"
+        },
+        {
+          "id": "e",
+          "text": "Molti hanno distrutto i propri strumenti per non studiare musica in quel momento"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Tuttavia'."
+    },
+    {
+      "position": 75,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "La lettura dei giornali è cambiata con la tecnologia. ------. Per esempio, molti lettori consultano oggi le notizie dal telefono in qualsiasi momento della giornata.",
+      "options": [
+        {
+          "id": "a",
+          "text": "I giornali di carta hanno guadagnato lettori e non esistono edizioni digitali"
+        },
+        {
+          "id": "b",
+          "text": "Le notizie si pubblicano solo in lingue antiche"
+        },
+        {
+          "id": "c",
+          "text": "I telefoni sono stati vietati in tutte le redazioni"
+        },
+        {
+          "id": "d",
+          "text": "I giornali di carta hanno perso lettori mentre crescono le edizioni digitali"
+        },
+        {
+          "id": "e",
+          "text": "I lettori non si interessano più di nessuna notizia"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Per esempio'."
+    },
+    {
+      "position": 76,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Il panda gigante vive nelle foreste di bambù della Cina centrale.\n(II) Trascorre gran parte della giornata mangiando foglie e fusti di questa pianta.\n(III) Il teorema di Pitagora mette in relazione i lati di un triangolo rettangolo.\n(IV) Pur essendo carnivoro di origine, la sua dieta è quasi interamente vegetale.\n(V) Grazie agli sforzi di conservazione la sua popolazione è aumentata.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "c",
+      "explanation": "(III) Pisagor."
+    },
+    {
+      "position": 77,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Il caffè è una delle bevande più consumate del pianeta.\n(II) Si coltiva soprattutto nelle regioni tropicali dell'America e dell'Africa.\n(III) I semafori regolano il traffico agli incroci.\n(IV) I chicchi vengono tostati prima di essere macinati e preparati.\n(V) In molti paesi fa parte della vita sociale quotidiana.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "c",
+      "explanation": "(III) trafik ışıkları."
+    },
+    {
+      "position": 78,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Le api comunicano tra loro attraverso una danza speciale.\n(II) Con essa indicano alle compagne dove si trovano i fiori.\n(III) Il primo telefono fu brevettato da Graham Bell nel 1876.\n(IV) La direzione e la durata del ballo informano sulla distanza.\n(V) Questo sistema permette all'alveare di lavorare in modo molto efficace.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "c",
+      "explanation": "(III) telefon."
+    },
+    {
+      "position": 79,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) La ginnastica ritmica unisce elementi di danza, acrobazia e musica.\n(II) Le atlete usano attrezzi come il nastro, il cerchio o la palla.\n(III) La capitale del Canada è Ottawa e non Toronto.\n(IV) Le gare valutano l'eleganza e la difficoltà dei movimenti.\n(V) È una disciplina olimpica dal 1984.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "c",
+      "explanation": "(III) Kanada başkenti."
+    },
+    {
+      "position": 80,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Gli incendi boschivi si propagano più rapidamente quando c'è vento.\n(II) Le alte temperature e la siccità favoriscono il fuoco.\n(III) Molti sono provocati da distrazioni umane, come i mozziconi.\n(IV) Il violino ha quattro corde accordate per quinte.\n(V) Per questo le autorità chiedono di fare molta attenzione in estate.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "d",
+      "explanation": "(IV) keman."
+    }
+  ]
+}

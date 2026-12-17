@@ -1,0 +1,2489 @@
+{
+  "exam_type": "yds",
+  "lang": "es",
+  "field": null,
+  "mock_no": 3,
+  "source": "gemini-user",
+  "questions": [
+    {
+      "position": 1,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "El ayuntamiento va a ------ un nuevo carril bici para fomentar el transporte sostenible.",
+      "options": [
+        {
+          "id": "a",
+          "text": "regalar"
+        },
+        {
+          "id": "b",
+          "text": "tragar"
+        },
+        {
+          "id": "c",
+          "text": "olvidar"
+        },
+        {
+          "id": "d",
+          "text": "ensuciar"
+        },
+        {
+          "id": "e",
+          "text": "construir"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Bisiklet yolu 'construir' (inşa etmek) ile kullanılır."
+    },
+    {
+      "position": 2,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Tras la crisis económica, muchas familias tuvieron que ------ sus gastos para llegar a fin de mes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "presumir"
+        },
+        {
+          "id": "b",
+          "text": "reducir"
+        },
+        {
+          "id": "c",
+          "text": "aumentar"
+        },
+        {
+          "id": "d",
+          "text": "heredar"
+        },
+        {
+          "id": "e",
+          "text": "celebrar"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Kriz sonrası harcamalar 'reducir' (azaltmak)."
+    },
+    {
+      "position": 3,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "El testigo declaró que no había visto nada ------ en el momento del accidente.",
+      "options": [
+        {
+          "id": "a",
+          "text": "caluroso"
+        },
+        {
+          "id": "b",
+          "text": "afortunado"
+        },
+        {
+          "id": "c",
+          "text": "delicioso"
+        },
+        {
+          "id": "d",
+          "text": "sospechoso"
+        },
+        {
+          "id": "e",
+          "text": "orgulloso"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Nada sospechoso' = şüpheli hiçbir şey."
+    },
+    {
+      "position": 4,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Es muy ------ que los niños aprendan desde pequeños a cuidar el medio ambiente.",
+      "options": [
+        {
+          "id": "a",
+          "text": "imposible"
+        },
+        {
+          "id": "b",
+          "text": "gracioso"
+        },
+        {
+          "id": "c",
+          "text": "conveniente"
+        },
+        {
+          "id": "d",
+          "text": "lejano"
+        },
+        {
+          "id": "e",
+          "text": "peligroso"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Es conveniente que' = ... yararlıdır/uygundur."
+    },
+    {
+      "position": 5,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "La empresa decidió ------ a tres nuevos empleados para atender la creciente demanda.",
+      "options": [
+        {
+          "id": "a",
+          "text": "mezclar"
+        },
+        {
+          "id": "b",
+          "text": "despedir"
+        },
+        {
+          "id": "c",
+          "text": "perdonar"
+        },
+        {
+          "id": "d",
+          "text": "contratar"
+        },
+        {
+          "id": "e",
+          "text": "deber"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Talep artışı nedeniyle işe alma: 'contratar'."
+    },
+    {
+      "position": 6,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Los vecinos se quejaron del ------ de las obras, que empezaban cada día a las siete de la mañana.",
+      "options": [
+        {
+          "id": "a",
+          "text": "sabor"
+        },
+        {
+          "id": "b",
+          "text": "ruido"
+        },
+        {
+          "id": "c",
+          "text": "brillo"
+        },
+        {
+          "id": "d",
+          "text": "olor a flores"
+        },
+        {
+          "id": "e",
+          "text": "peso"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Sabah erken inşaat şikâyeti: 'ruido' (gürültü)."
+    },
+    {
+      "position": 7,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Cuando llegué a la estación, el tren ya ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "salió"
+        },
+        {
+          "id": "b",
+          "text": "salga"
+        },
+        {
+          "id": "c",
+          "text": "saldrá"
+        },
+        {
+          "id": "d",
+          "text": "sale"
+        },
+        {
+          "id": "e",
+          "text": "había salido"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Geçmişteki bir olaydan önce tamamlanan eylem: pluscuamperfecto."
+    },
+    {
+      "position": 8,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Ojalá ------ más tiempo libre para dedicarme a mis aficiones.",
+      "options": [
+        {
+          "id": "a",
+          "text": "tuviera"
+        },
+        {
+          "id": "b",
+          "text": "tenía"
+        },
+        {
+          "id": "c",
+          "text": "tengo"
+        },
+        {
+          "id": "d",
+          "text": "tendré"
+        },
+        {
+          "id": "e",
+          "text": "tuve"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Ojalá' + imperfecto de subjuntivo: şimdiki gerçek dışı dilek."
+    },
+    {
+      "position": 9,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "La película ------ me recomendaste ayer es realmente emocionante.",
+      "options": [
+        {
+          "id": "a",
+          "text": "donde"
+        },
+        {
+          "id": "b",
+          "text": "quien"
+        },
+        {
+          "id": "c",
+          "text": "lo cual"
+        },
+        {
+          "id": "d",
+          "text": "que"
+        },
+        {
+          "id": "e",
+          "text": "cuyo"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Nesne konumunda nispi zamir: 'la película que'."
+    },
+    {
+      "position": 10,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Se lo explicaré tan pronto como ------ a casa.",
+      "options": [
+        {
+          "id": "a",
+          "text": "llego"
+        },
+        {
+          "id": "b",
+          "text": "llegue"
+        },
+        {
+          "id": "c",
+          "text": "llegué"
+        },
+        {
+          "id": "d",
+          "text": "llegaba"
+        },
+        {
+          "id": "e",
+          "text": "llegaré"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Tan pronto como' + gelecek anlamında subjuntivo."
+    },
+    {
+      "position": 11,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Mis padres siempre me aconsejaron que ------ mucho para conseguir un buen trabajo.",
+      "options": [
+        {
+          "id": "a",
+          "text": "estudiaré"
+        },
+        {
+          "id": "b",
+          "text": "estudiaría"
+        },
+        {
+          "id": "c",
+          "text": "estudié"
+        },
+        {
+          "id": "d",
+          "text": "estudio"
+        },
+        {
+          "id": "e",
+          "text": "estudiara"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Geçmiş ana cümle + 'aconsejar que' → imperfecto de subjuntivo."
+    },
+    {
+      "position": 12,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Este es el parque ------ jugábamos de pequeños.",
+      "options": [
+        {
+          "id": "a",
+          "text": "cuyo"
+        },
+        {
+          "id": "b",
+          "text": "cuando"
+        },
+        {
+          "id": "c",
+          "text": "quien"
+        },
+        {
+          "id": "d",
+          "text": "cual"
+        },
+        {
+          "id": "e",
+          "text": "donde"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Yer bildiren nispi zarf: 'donde'."
+    },
+    {
+      "position": 13,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "No encuentro mis llaves; las ------ dejar en la oficina.",
+      "options": [
+        {
+          "id": "a",
+          "text": "debí"
+        },
+        {
+          "id": "b",
+          "text": "debo de haber"
+        },
+        {
+          "id": "c",
+          "text": "deberé"
+        },
+        {
+          "id": "d",
+          "text": "debería de"
+        },
+        {
+          "id": "e",
+          "text": "debía de"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Geçmişe dönük çıkarım: deber de + haber + participio."
+    },
+    {
+      "position": 14,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "El nuevo hospital ------ inaugurado el próximo mes por el presidente.",
+      "options": [
+        {
+          "id": "a",
+          "text": "ha sido"
+        },
+        {
+          "id": "b",
+          "text": "es"
+        },
+        {
+          "id": "c",
+          "text": "había sido"
+        },
+        {
+          "id": "d",
+          "text": "será"
+        },
+        {
+          "id": "e",
+          "text": "fue"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Gelecek zamanlı edilgen: será inaugurado."
+    },
+    {
+      "position": 15,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Si hubiéramos salido antes, no ------ el vuelo.",
+      "options": [
+        {
+          "id": "a",
+          "text": "habríamos perdido"
+        },
+        {
+          "id": "b",
+          "text": "hemos perdido"
+        },
+        {
+          "id": "c",
+          "text": "perdiéramos"
+        },
+        {
+          "id": "d",
+          "text": "perdimos"
+        },
+        {
+          "id": "e",
+          "text": "perderíamos ayer"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Üçüncü tip koşul sonucu: habríamos + participio."
+    },
+    {
+      "position": 16,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Estoy harto ------ tener que esperar tanto tiempo en las colas.",
+      "options": [
+        {
+          "id": "a",
+          "text": "con"
+        },
+        {
+          "id": "b",
+          "text": "en"
+        },
+        {
+          "id": "c",
+          "text": "de"
+        },
+        {
+          "id": "d",
+          "text": "por"
+        },
+        {
+          "id": "e",
+          "text": "a"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Estar harto de' kalıbı."
+    },
+    {
+      "position": 17,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Los museos digitales (1) ------ cada vez más populares en todo el mundo. Gracias a ellos, cualquier persona (2) ------ acceder a obras de arte sin necesidad de viajar. Sin embargo, algunos críticos opinan que una pantalla nunca (3) ------ la experiencia de ver una pintura en persona. (4) ------ estas dudas, la mayoría de las instituciones seguirán ampliando sus colecciones en línea, (5) ------ el público lo demanda.",
+      "question_text": "Blank (1)",
+      "options": [
+        {
+          "id": "a",
+          "text": "estaban"
+        },
+        {
+          "id": "b",
+          "text": "sean"
+        },
+        {
+          "id": "c",
+          "text": "serían"
+        },
+        {
+          "id": "d",
+          "text": "fueron"
+        },
+        {
+          "id": "e",
+          "text": "son"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Genel güncel durum: presente."
+    },
+    {
+      "position": 18,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Los museos digitales (1) ------ cada vez más populares en todo el mundo. Gracias a ellos, cualquier persona (2) ------ acceder a obras de arte sin necesidad de viajar. Sin embargo, algunos críticos opinan que una pantalla nunca (3) ------ la experiencia de ver una pintura en persona. (4) ------ estas dudas, la mayoría de las instituciones seguirán ampliando sus colecciones en línea, (5) ------ el público lo demanda.",
+      "question_text": "Blank (2)",
+      "options": [
+        {
+          "id": "a",
+          "text": "pueda de"
+        },
+        {
+          "id": "b",
+          "text": "podía de"
+        },
+        {
+          "id": "c",
+          "text": "podría haber"
+        },
+        {
+          "id": "d",
+          "text": "pudo"
+        },
+        {
+          "id": "e",
+          "text": "puede"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Genel olgu: puede acceder."
+    },
+    {
+      "position": 19,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Los museos digitales (1) ------ cada vez más populares en todo el mundo. Gracias a ellos, cualquier persona (2) ------ acceder a obras de arte sin necesidad de viajar. Sin embargo, algunos críticos opinan que una pantalla nunca (3) ------ la experiencia de ver una pintura en persona. (4) ------ estas dudas, la mayoría de las instituciones seguirán ampliando sus colecciones en línea, (5) ------ el público lo demanda.",
+      "question_text": "Blank (3)",
+      "options": [
+        {
+          "id": "a",
+          "text": "podría sustituyendo"
+        },
+        {
+          "id": "b",
+          "text": "podrá sustituir"
+        },
+        {
+          "id": "c",
+          "text": "pudiera sustituido"
+        },
+        {
+          "id": "d",
+          "text": "puede sustituyó"
+        },
+        {
+          "id": "e",
+          "text": "pudo sustituir"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Nunca podrá sustituir' gelecek/genel çıkarım."
+    },
+    {
+      "position": 20,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Los museos digitales (1) ------ cada vez más populares en todo el mundo. Gracias a ellos, cualquier persona (2) ------ acceder a obras de arte sin necesidad de viajar. Sin embargo, algunos críticos opinan que una pantalla nunca (3) ------ la experiencia de ver una pintura en persona. (4) ------ estas dudas, la mayoría de las instituciones seguirán ampliando sus colecciones en línea, (5) ------ el público lo demanda.",
+      "question_text": "Blank (4)",
+      "options": [
+        {
+          "id": "a",
+          "text": "A pesar de"
+        },
+        {
+          "id": "b",
+          "text": "Gracias a"
+        },
+        {
+          "id": "c",
+          "text": "En lugar de"
+        },
+        {
+          "id": "d",
+          "text": "Con respecto a de"
+        },
+        {
+          "id": "e",
+          "text": "Debido a"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Karşıtlık: şüphelere rağmen."
+    },
+    {
+      "position": 21,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Los museos digitales (1) ------ cada vez más populares en todo el mundo. Gracias a ellos, cualquier persona (2) ------ acceder a obras de arte sin necesidad de viajar. Sin embargo, algunos críticos opinan que una pantalla nunca (3) ------ la experiencia de ver una pintura en persona. (4) ------ estas dudas, la mayoría de las instituciones seguirán ampliando sus colecciones en línea, (5) ------ el público lo demanda.",
+      "question_text": "Blank (5)",
+      "options": [
+        {
+          "id": "a",
+          "text": "aunque"
+        },
+        {
+          "id": "b",
+          "text": "si bien no"
+        },
+        {
+          "id": "c",
+          "text": "mientras tanto"
+        },
+        {
+          "id": "d",
+          "text": "sino"
+        },
+        {
+          "id": "e",
+          "text": "porque"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Neden: halk talep ettiği için."
+    },
+    {
+      "position": 22,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "El ciclismo urbano ha crecido de forma notable en los últimos años. Muchas ciudades han creado carriles especiales (1) ------ proteger a los ciclistas del tráfico. Los expertos señalan que usar la bici (2) ------ el estrés y mejora la salud. (3) ------, todavía existen obstáculos, como la falta de aparcamientos seguros. Si las autoridades (4) ------ más en infraestructuras, el número de ciclistas (5) ------ aún más.",
+      "question_text": "Blank (1)",
+      "options": [
+        {
+          "id": "a",
+          "text": "para"
+        },
+        {
+          "id": "b",
+          "text": "hasta"
+        },
+        {
+          "id": "c",
+          "text": "según"
+        },
+        {
+          "id": "d",
+          "text": "por"
+        },
+        {
+          "id": "e",
+          "text": "con"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Amaç: korumak için."
+    },
+    {
+      "position": 23,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "El ciclismo urbano ha crecido de forma notable en los últimos años. Muchas ciudades han creado carriles especiales (1) ------ proteger a los ciclistas del tráfico. Los expertos señalan que usar la bici (2) ------ el estrés y mejora la salud. (3) ------, todavía existen obstáculos, como la falta de aparcamientos seguros. Si las autoridades (4) ------ más en infraestructuras, el número de ciclistas (5) ------ aún más.",
+      "question_text": "Blank (2)",
+      "options": [
+        {
+          "id": "a",
+          "text": "reducirá de"
+        },
+        {
+          "id": "b",
+          "text": "redujera"
+        },
+        {
+          "id": "c",
+          "text": "reduciendo"
+        },
+        {
+          "id": "d",
+          "text": "reducía ya"
+        },
+        {
+          "id": "e",
+          "text": "reduce"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Genel doğru: presente."
+    },
+    {
+      "position": 24,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "El ciclismo urbano ha crecido de forma notable en los últimos años. Muchas ciudades han creado carriles especiales (1) ------ proteger a los ciclistas del tráfico. Los expertos señalan que usar la bici (2) ------ el estrés y mejora la salud. (3) ------, todavía existen obstáculos, como la falta de aparcamientos seguros. Si las autoridades (4) ------ más en infraestructuras, el número de ciclistas (5) ------ aún más.",
+      "question_text": "Blank (3)",
+      "options": [
+        {
+          "id": "a",
+          "text": "Es decir"
+        },
+        {
+          "id": "b",
+          "text": "Sin embargo"
+        },
+        {
+          "id": "c",
+          "text": "En primer lugar"
+        },
+        {
+          "id": "d",
+          "text": "Por eso"
+        },
+        {
+          "id": "e",
+          "text": "Además"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Karşıtlık: yine de engeller var."
+    },
+    {
+      "position": 25,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "El ciclismo urbano ha crecido de forma notable en los últimos años. Muchas ciudades han creado carriles especiales (1) ------ proteger a los ciclistas del tráfico. Los expertos señalan que usar la bici (2) ------ el estrés y mejora la salud. (3) ------, todavía existen obstáculos, como la falta de aparcamientos seguros. Si las autoridades (4) ------ más en infraestructuras, el número de ciclistas (5) ------ aún más.",
+      "question_text": "Blank (4)",
+      "options": [
+        {
+          "id": "a",
+          "text": "han invertido"
+        },
+        {
+          "id": "b",
+          "text": "invertirán"
+        },
+        {
+          "id": "c",
+          "text": "invirtieran"
+        },
+        {
+          "id": "d",
+          "text": "invirtieron"
+        },
+        {
+          "id": "e",
+          "text": "invierten"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Gerçek dışı/olası koşul: si + imperfecto de subjuntivo."
+    },
+    {
+      "position": 26,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "El ciclismo urbano ha crecido de forma notable en los últimos años. Muchas ciudades han creado carriles especiales (1) ------ proteger a los ciclistas del tráfico. Los expertos señalan que usar la bici (2) ------ el estrés y mejora la salud. (3) ------, todavía existen obstáculos, como la falta de aparcamientos seguros. Si las autoridades (4) ------ más en infraestructuras, el número de ciclistas (5) ------ aún más.",
+      "question_text": "Blank (5)",
+      "options": [
+        {
+          "id": "a",
+          "text": "aumenta"
+        },
+        {
+          "id": "b",
+          "text": "aumentaría"
+        },
+        {
+          "id": "c",
+          "text": "aumentando"
+        },
+        {
+          "id": "d",
+          "text": "aumentara"
+        },
+        {
+          "id": "e",
+          "text": "aumentó"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Koşul cümlesinin sonucu: condicional."
+    },
+    {
+      "position": 27,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Aunque llovía a cántaros, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "nadie quiso salir de la casa en todo el día"
+        },
+        {
+          "id": "b",
+          "text": "las calles estaban llenas de polvo y calor"
+        },
+        {
+          "id": "c",
+          "text": "los niños salieron a jugar al jardín"
+        },
+        {
+          "id": "d",
+          "text": "todos se quedaron secos dentro del coche"
+        },
+        {
+          "id": "e",
+          "text": "el cielo estaba completamente despejado y soleado"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Aunque' karşıtlık: yağmura rağmen çocuklar dışarı çıktı."
+    },
+    {
+      "position": 28,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Debido a que la carretera estaba cortada por la nieve, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "todos los coches pasaron por allí sin detenerse"
+        },
+        {
+          "id": "b",
+          "text": "llegamos antes de lo previsto a nuestro destino"
+        },
+        {
+          "id": "c",
+          "text": "tuvimos que tomar un camino alternativo mucho más largo"
+        },
+        {
+          "id": "d",
+          "text": "la nieve nos permitió avanzar sin problemas"
+        },
+        {
+          "id": "e",
+          "text": "el viaje resultó más rápido que nunca"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Yol kapalı → alternatif yol."
+    },
+    {
+      "position": 29,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Si tuviera más tiempo, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "aprenderé a tocar el piano ayer"
+        },
+        {
+          "id": "b",
+          "text": "aprendí a tocar el piano"
+        },
+        {
+          "id": "c",
+          "text": "aprendería a tocar el piano"
+        },
+        {
+          "id": "d",
+          "text": "habré aprendido a tocar el piano"
+        },
+        {
+          "id": "e",
+          "text": "aprendiera a tocar el piano"
+        }
+      ],
+      "correct": "c",
+      "explanation": "İkinci tip koşul: imperfecto de subjuntivo → condicional."
+    },
+    {
+      "position": 30,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "La ciudad, ------, es famosa por su arquitectura medieval.",
+      "options": [
+        {
+          "id": "a",
+          "text": "quien se encuentra al norte del país"
+        },
+        {
+          "id": "b",
+          "text": "que se encuentra al norte del país"
+        },
+        {
+          "id": "c",
+          "text": "cuya se encuentra al norte del país"
+        },
+        {
+          "id": "d",
+          "text": "lo que se encuentra al norte del país"
+        },
+        {
+          "id": "e",
+          "text": "donde se encuentra al norte del país"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Açıklayıcı nispi cümle: 'que'."
+    },
+    {
+      "position": 31,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "De pequeño, mi hermano ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "tenía miedo a la oscuridad y dormía con la luz encendida"
+        },
+        {
+          "id": "b",
+          "text": "tuvo miedo mañana a la oscuridad y dormirá"
+        },
+        {
+          "id": "c",
+          "text": "tendría miedo a la oscuridad mañana por la noche"
+        },
+        {
+          "id": "d",
+          "text": "tiene miedo a la oscuridad y duerme siempre bien"
+        },
+        {
+          "id": "e",
+          "text": "habrá tenido miedo a la oscuridad siempre"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Geçmişte alışkanlık: imperfecto."
+    },
+    {
+      "position": 32,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "En cuanto me den los resultados, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "te avisaré para que lo sepas"
+        },
+        {
+          "id": "b",
+          "text": "te aviso para que lo supieras ayer"
+        },
+        {
+          "id": "c",
+          "text": "te habría avisado para que lo sepas"
+        },
+        {
+          "id": "d",
+          "text": "te avisé para que lo supieras"
+        },
+        {
+          "id": "e",
+          "text": "te avisaba para que lo sabes"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'En cuanto' + subjuntivo → gelecek."
+    },
+    {
+      "position": 33,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "No solo es un buen médico, sino ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "que tampoco es una persona generosa"
+        },
+        {
+          "id": "b",
+          "text": "pero es una persona muy generosa"
+        },
+        {
+          "id": "c",
+          "text": "aunque es una persona muy mezquina"
+        },
+        {
+          "id": "d",
+          "text": "que además es una persona muy generosa"
+        },
+        {
+          "id": "e",
+          "text": "y por eso no es una persona generosa"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'No solo..., sino que además' yapısı."
+    },
+    {
+      "position": 34,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Cuanto más practicas, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "más difícil era hablar el idioma"
+        },
+        {
+          "id": "b",
+          "text": "mejor habrías hablado el idioma"
+        },
+        {
+          "id": "c",
+          "text": "mejor hablas el idioma"
+        },
+        {
+          "id": "d",
+          "text": "menos puedes aprender el idioma"
+        },
+        {
+          "id": "e",
+          "text": "peor hablarás el idioma ayer"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Cuanto más..., mejor...' paralel yapı."
+    },
+    {
+      "position": 35,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Por muy cansado que esté, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "su cansancio le impide trabajar ahora"
+        },
+        {
+          "id": "b",
+          "text": "siempre encuentra tiempo para ayudar a sus amigos"
+        },
+        {
+          "id": "c",
+          "text": "nunca encontró tiempo para su familia ayer"
+        },
+        {
+          "id": "d",
+          "text": "no ha podido ayudar a nadie nunca"
+        },
+        {
+          "id": "e",
+          "text": "se duerme antes de poder hacer nada"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Por muy..., que esté' karşıtlık."
+    },
+    {
+      "position": 36,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Dado que el presupuesto era limitado, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "se contrataron más empleados de lo previsto"
+        },
+        {
+          "id": "b",
+          "text": "los gastos se duplicaron en pocos meses"
+        },
+        {
+          "id": "c",
+          "text": "el proyecto se redujo a la mitad de lo previsto"
+        },
+        {
+          "id": "d",
+          "text": "se compró el material más caro del mercado"
+        },
+        {
+          "id": "e",
+          "text": "la obra se amplió con nuevas instalaciones"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Bütçe sınırlı → proje küçültüldü."
+    },
+    {
+      "position": 37,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "Aunque el precio de la vivienda ha subido considerablemente, la demanda sigue siendo muy alta en las grandes ciudades.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Konut fiyatları ciddi biçimde artmış olsa da büyük şehirlerde talep hâlâ çok yüksek."
+        },
+        {
+          "id": "b",
+          "text": "Büyük şehirlerde talep yüksek olduğundan konut fiyatları ciddi biçimde düştü."
+        },
+        {
+          "id": "c",
+          "text": "Konut fiyatları düşmesine rağmen büyük şehirlerde talep hâlâ yüksek."
+        },
+        {
+          "id": "d",
+          "text": "Konut fiyatları arttığı için büyük şehirlerde talep tamamen düştü."
+        },
+        {
+          "id": "e",
+          "text": "Konut fiyatlarının artması, büyük şehirlerdeki talebi artıran tek nedendir."
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Aunque' = -se de/ -e rağmen."
+    },
+    {
+      "position": 38,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "Cuanto antes se tomen medidas, menos graves serán las consecuencias del cambio climático.",
+      "options": [
+        {
+          "id": "a",
+          "text": "İklim değişikliğinin sonuçları ağırlaştığı için önlemler daha erken alındı."
+        },
+        {
+          "id": "b",
+          "text": "İklim değişikliği önlemlerin erken alınmasıyla tamamen ortadan kalkacaktır."
+        },
+        {
+          "id": "c",
+          "text": "Önlem alınmadan önce iklim değişikliğinin sonuçlarını bilmek gerekir."
+        },
+        {
+          "id": "d",
+          "text": "Ne kadar erken önlem alınırsa iklim değişikliğinin sonuçları o kadar az ağır olacaktır."
+        },
+        {
+          "id": "e",
+          "text": "Önlemler ne kadar geç alınırsa iklim değişikliğinin sonuçları o kadar hafif olur."
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Cuanto antes..., menos...' = ne kadar erken..., o kadar az..."
+    },
+    {
+      "position": 39,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "Según un estudio reciente, casi la mitad de los jóvenes duerme menos de siete horas durante la semana.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Yakın tarihli bir araştırmaya göre gençlerin neredeyse yarısı hafta içi yedi saatten az uyuyor."
+        },
+        {
+          "id": "b",
+          "text": "Gençlerin neredeyse yarısı, yakın tarihli araştırmayı yedi saat boyunca incelemiştir."
+        },
+        {
+          "id": "c",
+          "text": "Araştırmacılara göre gençler hafta içinde yedi saatten fazla uyumak zorundadır."
+        },
+        {
+          "id": "d",
+          "text": "Bir araştırma, gençlerin yedide birinin hafta içi hiç uyumadığını gösteriyor."
+        },
+        {
+          "id": "e",
+          "text": "Yakın tarihli bir araştırmaya göre gençlerin yarısından fazlası hafta sonu yedi saatten fazla uyuyor."
+        }
+      ],
+      "correct": "a",
+      "explanation": "'casi la mitad' = neredeyse yarısı; 'menos de siete horas' = yedi saatten az."
+    },
+    {
+      "position": 40,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Toplantı, yöneticilerden biri hastalandığı için ertelendi.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Los directivos se pusieron enfermos porque se aplazó la reunión."
+        },
+        {
+          "id": "b",
+          "text": "La reunión se aplazó porque uno de los directivos se puso enfermo."
+        },
+        {
+          "id": "c",
+          "text": "La reunión se aplazó para que uno de los directivos se pusiera enfermo."
+        },
+        {
+          "id": "d",
+          "text": "La reunión fue cancelada aunque los directivos estaban sanos."
+        },
+        {
+          "id": "e",
+          "text": "Uno de los directivos aplazó la enfermedad hasta después de la reunión."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Neden-sonuç: 'se aplazó porque ...'."
+    },
+    {
+      "position": 41,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Eğer o gün erken kalksaydım, otobüsü kaçırmazdım.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Como me levanté temprano, no habría perdido el autobús ese día."
+        },
+        {
+          "id": "b",
+          "text": "Si me levantara temprano ese día, no he perdido el autobús."
+        },
+        {
+          "id": "c",
+          "text": "Si me hubiera levantado temprano ese día, no habría perdido el autobús."
+        },
+        {
+          "id": "d",
+          "text": "Si me levanto temprano ese día, no perderé el autobús."
+        },
+        {
+          "id": "e",
+          "text": "Si me había levantado temprano, no perdería el autobús ese día."
+        }
+      ],
+      "correct": "c",
+      "explanation": "Geçmişe yönelik gerçek dışı koşul."
+    },
+    {
+      "position": 42,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Bu proje sayesinde birçok genç ilk kez bir şirkette staj yapma imkânı buldu.",
+      "options": [
+        {
+          "id": "a",
+          "text": "A causa de este proyecto, muchos jóvenes perdieron la oportunidad de trabajar en una empresa."
+        },
+        {
+          "id": "b",
+          "text": "Este proyecto obligó a los jóvenes a abandonar las prácticas en una empresa."
+        },
+        {
+          "id": "c",
+          "text": "Aunque este proyecto fue difícil, ningún joven pudo hacer prácticas."
+        },
+        {
+          "id": "d",
+          "text": "Gracias a muchos jóvenes, este proyecto hizo prácticas en una empresa por primera vez."
+        },
+        {
+          "id": "e",
+          "text": "Gracias a este proyecto, muchos jóvenes tuvieron la oportunidad de hacer prácticas en una empresa por primera vez."
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Gracias a' = sayesinde."
+    },
+    {
+      "position": 43,
+      "category": "reading",
+      "group": "r1",
+      "passage": "La dieta mediterránea se ha asociado durante décadas con una vida más larga y saludable. Su base son las verduras, las legumbres, el pescado, el aceite de oliva y los cereales integrales, mientras que la carne roja y los dulces se consumen con moderación. Un amplio estudio realizado en varios países europeos concluyó que quienes seguían este modelo tenían un menor riesgo de enfermedades cardiovasculares. Los investigadores subrayan, sin embargo, que no se trata solo de qué se come, sino también de cómo: compartir la comida en familia y comer sin prisa forman parte de la tradición. En los últimos años, el consumo de productos procesados ha aumentado incluso en los países mediterráneos, lo que preocupa a los médicos. Por ello, varias campañas educativas intentan que los jóvenes vuelvan a valorar la cocina tradicional.",
+      "question_text": "¿Qué alimentos son la base de la dieta mediterránea según el texto?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Verduras, legumbres, pescado, aceite de oliva y cereales integrales"
+        },
+        {
+          "id": "b",
+          "text": "Frutas tropicales y cereales refinados"
+        },
+        {
+          "id": "c",
+          "text": "Platos precocinados y bebidas azucaradas"
+        },
+        {
+          "id": "d",
+          "text": "Carne roja, dulces y productos procesados"
+        },
+        {
+          "id": "e",
+          "text": "Solo pescado y productos lácteos"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Metnin ikinci cümlesi."
+    },
+    {
+      "position": 44,
+      "category": "reading",
+      "group": "r1",
+      "passage": "La dieta mediterránea se ha asociado durante décadas con una vida más larga y saludable. Su base son las verduras, las legumbres, el pescado, el aceite de oliva y los cereales integrales, mientras que la carne roja y los dulces se consumen con moderación. Un amplio estudio realizado en varios países europeos concluyó que quienes seguían este modelo tenían un menor riesgo de enfermedades cardiovasculares. Los investigadores subrayan, sin embargo, que no se trata solo de qué se come, sino también de cómo: compartir la comida en familia y comer sin prisa forman parte de la tradición. En los últimos años, el consumo de productos procesados ha aumentado incluso en los países mediterráneos, lo que preocupa a los médicos. Por ello, varias campañas educativas intentan que los jóvenes vuelvan a valorar la cocina tradicional.",
+      "question_text": "¿Qué concluyó el estudio realizado en varios países europeos?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Que la dieta no influye en la salud del corazón"
+        },
+        {
+          "id": "b",
+          "text": "Que la carne roja es imprescindible para vivir más"
+        },
+        {
+          "id": "c",
+          "text": "Que solo los jóvenes obtienen beneficios de la dieta"
+        },
+        {
+          "id": "d",
+          "text": "Que quienes seguían este modelo tenían menos riesgo de enfermedades cardiovasculares"
+        },
+        {
+          "id": "e",
+          "text": "Que los dulces reducen el riesgo de enfermedades"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Metin: 'menor riesgo de enfermedades cardiovasculares'."
+    },
+    {
+      "position": 45,
+      "category": "reading",
+      "group": "r1",
+      "passage": "La dieta mediterránea se ha asociado durante décadas con una vida más larga y saludable. Su base son las verduras, las legumbres, el pescado, el aceite de oliva y los cereales integrales, mientras que la carne roja y los dulces se consumen con moderación. Un amplio estudio realizado en varios países europeos concluyó que quienes seguían este modelo tenían un menor riesgo de enfermedades cardiovasculares. Los investigadores subrayan, sin embargo, que no se trata solo de qué se come, sino también de cómo: compartir la comida en familia y comer sin prisa forman parte de la tradición. En los últimos años, el consumo de productos procesados ha aumentado incluso en los países mediterráneos, lo que preocupa a los médicos. Por ello, varias campañas educativas intentan que los jóvenes vuelvan a valorar la cocina tradicional.",
+      "question_text": "Según los investigadores, ¿qué más importa además de lo que se come?",
+      "options": [
+        {
+          "id": "a",
+          "text": "El número de comidas que se hacen fuera de casa"
+        },
+        {
+          "id": "b",
+          "text": "La marca de los productos que se compran"
+        },
+        {
+          "id": "c",
+          "text": "La forma de comer, como compartir la mesa y no tener prisa"
+        },
+        {
+          "id": "d",
+          "text": "El tiempo que se dedica a cocinar en solitario"
+        },
+        {
+          "id": "e",
+          "text": "La cantidad de dinero que se gasta en comida"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Metin: 'cómo: compartir la comida en familia y comer sin prisa'."
+    },
+    {
+      "position": 46,
+      "category": "reading",
+      "group": "r1",
+      "passage": "La dieta mediterránea se ha asociado durante décadas con una vida más larga y saludable. Su base son las verduras, las legumbres, el pescado, el aceite de oliva y los cereales integrales, mientras que la carne roja y los dulces se consumen con moderación. Un amplio estudio realizado en varios países europeos concluyó que quienes seguían este modelo tenían un menor riesgo de enfermedades cardiovasculares. Los investigadores subrayan, sin embargo, que no se trata solo de qué se come, sino también de cómo: compartir la comida en familia y comer sin prisa forman parte de la tradición. En los últimos años, el consumo de productos procesados ha aumentado incluso en los países mediterráneos, lo que preocupa a los médicos. Por ello, varias campañas educativas intentan que los jóvenes vuelvan a valorar la cocina tradicional.",
+      "question_text": "¿Qué preocupa a los médicos en los últimos años?",
+      "options": [
+        {
+          "id": "a",
+          "text": "El abandono del pescado por parte de los ancianos"
+        },
+        {
+          "id": "b",
+          "text": "El aumento del precio del aceite de oliva"
+        },
+        {
+          "id": "c",
+          "text": "El aumento del consumo de productos procesados incluso en países mediterráneos"
+        },
+        {
+          "id": "d",
+          "text": "La falta de verduras en los mercados europeos"
+        },
+        {
+          "id": "e",
+          "text": "La desaparición de las familias numerosas"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Metin: 'el consumo de productos procesados ha aumentado'."
+    },
+    {
+      "position": 47,
+      "category": "reading",
+      "group": "r1",
+      "passage": "La dieta mediterránea se ha asociado durante décadas con una vida más larga y saludable. Su base son las verduras, las legumbres, el pescado, el aceite de oliva y los cereales integrales, mientras que la carne roja y los dulces se consumen con moderación. Un amplio estudio realizado en varios países europeos concluyó que quienes seguían este modelo tenían un menor riesgo de enfermedades cardiovasculares. Los investigadores subrayan, sin embargo, que no se trata solo de qué se come, sino también de cómo: compartir la comida en familia y comer sin prisa forman parte de la tradición. En los últimos años, el consumo de productos procesados ha aumentado incluso en los países mediterráneos, lo que preocupa a los médicos. Por ello, varias campañas educativas intentan que los jóvenes vuelvan a valorar la cocina tradicional.",
+      "question_text": "¿Para qué sirven las campañas educativas mencionadas?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Para que los jóvenes vuelvan a valorar la cocina tradicional"
+        },
+        {
+          "id": "b",
+          "text": "Para prohibir la venta de productos procesados"
+        },
+        {
+          "id": "c",
+          "text": "Para vender más aceite de oliva en el extranjero"
+        },
+        {
+          "id": "d",
+          "text": "Para enseñar a los médicos a cocinar"
+        },
+        {
+          "id": "e",
+          "text": "Para reducir el número de horas de trabajo"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Metin son cümlesi."
+    },
+    {
+      "position": 48,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Frida Kahlo nació en 1907 en Coyoacán, México, y pasó gran parte de su vida marcada por problemas de salud. A los seis años contrajo poliomielitis, que dejó secuelas en una de sus piernas, y a los dieciocho sufrió un grave accidente de autobús que le causó múltiples fracturas. Durante la larga recuperación empezó a pintar, y sus primeros autorretratos nacieron de la necesidad de mirarse en un espejo colocado sobre su cama. Su obra mezcla elementos de la cultura popular mexicana con temas como el dolor, la identidad y el cuerpo. Aunque en vida fue más conocida por su matrimonio con el muralista Diego Rivera que por su propio trabajo, hoy es considerada una de las artistas más influyentes del siglo XX. Su casa natal, conocida como la Casa Azul, es actualmente un museo muy visitado.",
+      "question_text": "¿Dónde nació Frida Kahlo?",
+      "options": [
+        {
+          "id": "a",
+          "text": "En la ciudad de Madrid, España"
+        },
+        {
+          "id": "b",
+          "text": "En un pequeño pueblo de Guatemala"
+        },
+        {
+          "id": "c",
+          "text": "En la Casa Azul de Buenos Aires"
+        },
+        {
+          "id": "d",
+          "text": "En un hospital de Nueva York"
+        },
+        {
+          "id": "e",
+          "text": "En Coyoacán, México"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Metin ilk cümle."
+    },
+    {
+      "position": 49,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Frida Kahlo nació en 1907 en Coyoacán, México, y pasó gran parte de su vida marcada por problemas de salud. A los seis años contrajo poliomielitis, que dejó secuelas en una de sus piernas, y a los dieciocho sufrió un grave accidente de autobús que le causó múltiples fracturas. Durante la larga recuperación empezó a pintar, y sus primeros autorretratos nacieron de la necesidad de mirarse en un espejo colocado sobre su cama. Su obra mezcla elementos de la cultura popular mexicana con temas como el dolor, la identidad y el cuerpo. Aunque en vida fue más conocida por su matrimonio con el muralista Diego Rivera que por su propio trabajo, hoy es considerada una de las artistas más influyentes del siglo XX. Su casa natal, conocida como la Casa Azul, es actualmente un museo muy visitado.",
+      "question_text": "¿Qué la llevó a empezar a pintar?",
+      "options": [
+        {
+          "id": "a",
+          "text": "El éxito de sus primeras exposiciones"
+        },
+        {
+          "id": "b",
+          "text": "Una beca para estudiar arte en Europa"
+        },
+        {
+          "id": "c",
+          "text": "El consejo de su marido, el muralista"
+        },
+        {
+          "id": "d",
+          "text": "El deseo de ganar dinero para su familia"
+        },
+        {
+          "id": "e",
+          "text": "La larga recuperación tras un grave accidente de autobús"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Metin: 'durante la larga recuperación empezó a pintar'."
+    },
+    {
+      "position": 50,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Frida Kahlo nació en 1907 en Coyoacán, México, y pasó gran parte de su vida marcada por problemas de salud. A los seis años contrajo poliomielitis, que dejó secuelas en una de sus piernas, y a los dieciocho sufrió un grave accidente de autobús que le causó múltiples fracturas. Durante la larga recuperación empezó a pintar, y sus primeros autorretratos nacieron de la necesidad de mirarse en un espejo colocado sobre su cama. Su obra mezcla elementos de la cultura popular mexicana con temas como el dolor, la identidad y el cuerpo. Aunque en vida fue más conocida por su matrimonio con el muralista Diego Rivera que por su propio trabajo, hoy es considerada una de las artistas más influyentes del siglo XX. Su casa natal, conocida como la Casa Azul, es actualmente un museo muy visitado.",
+      "question_text": "¿Por qué pintó muchos autorretratos?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Porque no tenía dinero para pagar modelos"
+        },
+        {
+          "id": "b",
+          "text": "Porque quería que su familia la recordara"
+        },
+        {
+          "id": "c",
+          "text": "Porque era la costumbre de su escuela de arte"
+        },
+        {
+          "id": "d",
+          "text": "Porque tenía un espejo colocado sobre su cama"
+        },
+        {
+          "id": "e",
+          "text": "Porque su marido le prohibió pintar paisajes"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Metin: 'espejo colocado sobre su cama'."
+    },
+    {
+      "position": 51,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Frida Kahlo nació en 1907 en Coyoacán, México, y pasó gran parte de su vida marcada por problemas de salud. A los seis años contrajo poliomielitis, que dejó secuelas en una de sus piernas, y a los dieciocho sufrió un grave accidente de autobús que le causó múltiples fracturas. Durante la larga recuperación empezó a pintar, y sus primeros autorretratos nacieron de la necesidad de mirarse en un espejo colocado sobre su cama. Su obra mezcla elementos de la cultura popular mexicana con temas como el dolor, la identidad y el cuerpo. Aunque en vida fue más conocida por su matrimonio con el muralista Diego Rivera que por su propio trabajo, hoy es considerada una de las artistas más influyentes del siglo XX. Su casa natal, conocida como la Casa Azul, es actualmente un museo muy visitado.",
+      "question_text": "¿Qué temas aborda su obra?",
+      "options": [
+        {
+          "id": "a",
+          "text": "El dolor, la identidad y el cuerpo, con elementos populares mexicanos"
+        },
+        {
+          "id": "b",
+          "text": "La historia de los pintores del Renacimiento"
+        },
+        {
+          "id": "c",
+          "text": "Los paisajes del norte de México"
+        },
+        {
+          "id": "d",
+          "text": "La vida de los campesinos europeos"
+        },
+        {
+          "id": "e",
+          "text": "La política internacional de su época"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Metin dördüncü cümle."
+    },
+    {
+      "position": 52,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Frida Kahlo nació en 1907 en Coyoacán, México, y pasó gran parte de su vida marcada por problemas de salud. A los seis años contrajo poliomielitis, que dejó secuelas en una de sus piernas, y a los dieciocho sufrió un grave accidente de autobús que le causó múltiples fracturas. Durante la larga recuperación empezó a pintar, y sus primeros autorretratos nacieron de la necesidad de mirarse en un espejo colocado sobre su cama. Su obra mezcla elementos de la cultura popular mexicana con temas como el dolor, la identidad y el cuerpo. Aunque en vida fue más conocida por su matrimonio con el muralista Diego Rivera que por su propio trabajo, hoy es considerada una de las artistas más influyentes del siglo XX. Su casa natal, conocida como la Casa Azul, es actualmente un museo muy visitado.",
+      "question_text": "¿Qué se afirma sobre su fama?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Dejó de pintar al casarse con Rivera"
+        },
+        {
+          "id": "b",
+          "text": "En vida era más conocida por su marido, pero hoy es muy influyente"
+        },
+        {
+          "id": "c",
+          "text": "Solo se hizo famosa por su Casa Azul"
+        },
+        {
+          "id": "d",
+          "text": "Siempre fue más famosa que Diego Rivera"
+        },
+        {
+          "id": "e",
+          "text": "Nunca llegó a ser conocida fuera de México"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Metin beşinci cümle."
+    },
+    {
+      "position": 53,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Los océanos absorben aproximadamente una cuarta parte del dióxido de carbono que emiten los seres humanos, lo que ayuda a frenar el calentamiento global. Sin embargo, este proceso tiene un coste: al disolverse en el agua, el gas aumenta su acidez. Los científicos han comprobado que la acidificación dificulta que moluscos y corales formen sus esqueletos y conchas. Como estos organismos son la base de muchas cadenas alimentarias, los efectos podrían extenderse a numerosas especies, incluidas las que consumimos. Algunas investigaciones sugieren que ciertos arrecifes podrían desaparecer antes de final de siglo si las emisiones no disminuyen. Por ello, los expertos insisten en que reducir las emisiones es más eficaz que intentar corregir sus consecuencias en el mar.",
+      "question_text": "¿Qué proporción del dióxido de carbono absorben los océanos?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Casi la totalidad de las emisiones"
+        },
+        {
+          "id": "b",
+          "text": "La mitad de lo que emiten las industrias"
+        },
+        {
+          "id": "c",
+          "text": "Una tercera parte de las lluvias"
+        },
+        {
+          "id": "d",
+          "text": "Menos de una décima parte"
+        },
+        {
+          "id": "e",
+          "text": "Aproximadamente una cuarta parte"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Metin ilk cümle."
+    },
+    {
+      "position": 54,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Los océanos absorben aproximadamente una cuarta parte del dióxido de carbono que emiten los seres humanos, lo que ayuda a frenar el calentamiento global. Sin embargo, este proceso tiene un coste: al disolverse en el agua, el gas aumenta su acidez. Los científicos han comprobado que la acidificación dificulta que moluscos y corales formen sus esqueletos y conchas. Como estos organismos son la base de muchas cadenas alimentarias, los efectos podrían extenderse a numerosas especies, incluidas las que consumimos. Algunas investigaciones sugieren que ciertos arrecifes podrían desaparecer antes de final de siglo si las emisiones no disminuyen. Por ello, los expertos insisten en que reducir las emisiones es más eficaz que intentar corregir sus consecuencias en el mar.",
+      "question_text": "¿Qué consecuencia tiene que el gas se disuelva en el agua?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Disminuye la temperatura de los océanos"
+        },
+        {
+          "id": "b",
+          "text": "Se multiplica el número de corales"
+        },
+        {
+          "id": "c",
+          "text": "Aumenta la acidez del mar"
+        },
+        {
+          "id": "d",
+          "text": "Se vuelve más transparente el agua marina"
+        },
+        {
+          "id": "e",
+          "text": "Se reduce la cantidad de sal del agua"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Metin: 'aumenta su acidez'."
+    },
+    {
+      "position": 55,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Los océanos absorben aproximadamente una cuarta parte del dióxido de carbono que emiten los seres humanos, lo que ayuda a frenar el calentamiento global. Sin embargo, este proceso tiene un coste: al disolverse en el agua, el gas aumenta su acidez. Los científicos han comprobado que la acidificación dificulta que moluscos y corales formen sus esqueletos y conchas. Como estos organismos son la base de muchas cadenas alimentarias, los efectos podrían extenderse a numerosas especies, incluidas las que consumimos. Algunas investigaciones sugieren que ciertos arrecifes podrían desaparecer antes de final de siglo si las emisiones no disminuyen. Por ello, los expertos insisten en que reducir las emisiones es más eficaz que intentar corregir sus consecuencias en el mar.",
+      "question_text": "¿Qué organismos se ven afectados directamente?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Moluscos y corales, que forman esqueletos y conchas con dificultad"
+        },
+        {
+          "id": "b",
+          "text": "Los mamíferos marinos de gran tamaño"
+        },
+        {
+          "id": "c",
+          "text": "Las aves que se alimentan en las costas"
+        },
+        {
+          "id": "d",
+          "text": "Los peces que viven en aguas dulces"
+        },
+        {
+          "id": "e",
+          "text": "Las algas que producen oxígeno en la superficie"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Metin üçüncü cümle."
+    },
+    {
+      "position": 56,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Los océanos absorben aproximadamente una cuarta parte del dióxido de carbono que emiten los seres humanos, lo que ayuda a frenar el calentamiento global. Sin embargo, este proceso tiene un coste: al disolverse en el agua, el gas aumenta su acidez. Los científicos han comprobado que la acidificación dificulta que moluscos y corales formen sus esqueletos y conchas. Como estos organismos son la base de muchas cadenas alimentarias, los efectos podrían extenderse a numerosas especies, incluidas las que consumimos. Algunas investigaciones sugieren que ciertos arrecifes podrían desaparecer antes de final de siglo si las emisiones no disminuyen. Por ello, los expertos insisten en que reducir las emisiones es más eficaz que intentar corregir sus consecuencias en el mar.",
+      "question_text": "¿Por qué podrían extenderse los efectos a otras especies?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Porque esos organismos son la base de muchas cadenas alimentarias"
+        },
+        {
+          "id": "b",
+          "text": "Porque los moluscos se alimentan de otros peces"
+        },
+        {
+          "id": "c",
+          "text": "Porque los corales producen sustancias tóxicas"
+        },
+        {
+          "id": "d",
+          "text": "Porque el aumento de acidez elimina el oxígeno"
+        },
+        {
+          "id": "e",
+          "text": "Porque las especies migran hacia aguas más cálidas"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Metin: 'base de muchas cadenas alimentarias'."
+    },
+    {
+      "position": 57,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Los océanos absorben aproximadamente una cuarta parte del dióxido de carbono que emiten los seres humanos, lo que ayuda a frenar el calentamiento global. Sin embargo, este proceso tiene un coste: al disolverse en el agua, el gas aumenta su acidez. Los científicos han comprobado que la acidificación dificulta que moluscos y corales formen sus esqueletos y conchas. Como estos organismos son la base de muchas cadenas alimentarias, los efectos podrían extenderse a numerosas especies, incluidas las que consumimos. Algunas investigaciones sugieren que ciertos arrecifes podrían desaparecer antes de final de siglo si las emisiones no disminuyen. Por ello, los expertos insisten en que reducir las emisiones es más eficaz que intentar corregir sus consecuencias en el mar.",
+      "question_text": "¿Qué recomiendan los expertos?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Aumentar la cantidad de dióxido de carbono absorbido"
+        },
+        {
+          "id": "b",
+          "text": "Esperar a que los arrecifes se recuperen solos"
+        },
+        {
+          "id": "c",
+          "text": "Prohibir la pesca en todos los océanos"
+        },
+        {
+          "id": "d",
+          "text": "Reducir las emisiones en lugar de corregir sus consecuencias en el mar"
+        },
+        {
+          "id": "e",
+          "text": "Fabricar corales artificiales en grandes cantidades"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Metin son cümlesi."
+    },
+    {
+      "position": 58,
+      "category": "reading",
+      "group": "r4",
+      "passage": "En muchos países, el sistema educativo está replanteándose el papel de los deberes escolares. Algunos estudios indican que, en la educación primaria, las tareas para casa apenas mejoran el rendimiento y, en cambio, reducen el tiempo de juego y descanso de los niños. En secundaria, la relación es más compleja: unos deberes breves y bien diseñados pueden consolidar lo aprendido, pero una carga excesiva produce estrés. Por ello, varios colegios han optado por sustituir las tareas rutinarias por actividades de lectura o proyectos en grupo. Los defensores de los deberes tradicionales sostienen que enseñan disciplina y responsabilidad, valores que consideran difíciles de adquirir de otro modo. El debate continúa abierto, y muchos expertos piden evaluar cada caso en lugar de aplicar normas generales.",
+      "question_text": "¿Qué indican algunos estudios sobre los deberes en primaria?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Que ayudan a los niños a dormir más horas"
+        },
+        {
+          "id": "b",
+          "text": "Que apenas mejoran el rendimiento y reducen el tiempo de juego"
+        },
+        {
+          "id": "c",
+          "text": "Que los padres los consideran muy útiles"
+        },
+        {
+          "id": "d",
+          "text": "Que solo funcionan en colegios privados"
+        },
+        {
+          "id": "e",
+          "text": "Que mejoran mucho las notas de los alumnos"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Metin ikinci cümle."
+    },
+    {
+      "position": 59,
+      "category": "reading",
+      "group": "r4",
+      "passage": "En muchos países, el sistema educativo está replanteándose el papel de los deberes escolares. Algunos estudios indican que, en la educación primaria, las tareas para casa apenas mejoran el rendimiento y, en cambio, reducen el tiempo de juego y descanso de los niños. En secundaria, la relación es más compleja: unos deberes breves y bien diseñados pueden consolidar lo aprendido, pero una carga excesiva produce estrés. Por ello, varios colegios han optado por sustituir las tareas rutinarias por actividades de lectura o proyectos en grupo. Los defensores de los deberes tradicionales sostienen que enseñan disciplina y responsabilidad, valores que consideran difíciles de adquirir de otro modo. El debate continúa abierto, y muchos expertos piden evaluar cada caso en lugar de aplicar normas generales.",
+      "question_text": "¿Cómo es la relación en secundaria?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Irrelevante porque los alumnos no hacen tareas"
+        },
+        {
+          "id": "b",
+          "text": "Siempre positiva, sin importar la cantidad"
+        },
+        {
+          "id": "c",
+          "text": "Siempre negativa porque los alumnos no estudian"
+        },
+        {
+          "id": "d",
+          "text": "Más compleja: los deberes breves ayudan, pero la carga excesiva causa estrés"
+        },
+        {
+          "id": "e",
+          "text": "Igual que en primaria, sin ninguna diferencia"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Metin üçüncü cümle."
+    },
+    {
+      "position": 60,
+      "category": "reading",
+      "group": "r4",
+      "passage": "En muchos países, el sistema educativo está replanteándose el papel de los deberes escolares. Algunos estudios indican que, en la educación primaria, las tareas para casa apenas mejoran el rendimiento y, en cambio, reducen el tiempo de juego y descanso de los niños. En secundaria, la relación es más compleja: unos deberes breves y bien diseñados pueden consolidar lo aprendido, pero una carga excesiva produce estrés. Por ello, varios colegios han optado por sustituir las tareas rutinarias por actividades de lectura o proyectos en grupo. Los defensores de los deberes tradicionales sostienen que enseñan disciplina y responsabilidad, valores que consideran difíciles de adquirir de otro modo. El debate continúa abierto, y muchos expertos piden evaluar cada caso en lugar de aplicar normas generales.",
+      "question_text": "¿Qué han hecho varios colegios?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Contratar profesores para vigilar a los alumnos"
+        },
+        {
+          "id": "b",
+          "text": "Prohibir cualquier actividad fuera del horario"
+        },
+        {
+          "id": "c",
+          "text": "Cerrar las bibliotecas por la tarde"
+        },
+        {
+          "id": "d",
+          "text": "Sustituir las tareas rutinarias por lecturas o proyectos en grupo"
+        },
+        {
+          "id": "e",
+          "text": "Aumentar el número de tareas para casa"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Metin dördüncü cümle."
+    },
+    {
+      "position": 61,
+      "category": "reading",
+      "group": "r4",
+      "passage": "En muchos países, el sistema educativo está replanteándose el papel de los deberes escolares. Algunos estudios indican que, en la educación primaria, las tareas para casa apenas mejoran el rendimiento y, en cambio, reducen el tiempo de juego y descanso de los niños. En secundaria, la relación es más compleja: unos deberes breves y bien diseñados pueden consolidar lo aprendido, pero una carga excesiva produce estrés. Por ello, varios colegios han optado por sustituir las tareas rutinarias por actividades de lectura o proyectos en grupo. Los defensores de los deberes tradicionales sostienen que enseñan disciplina y responsabilidad, valores que consideran difíciles de adquirir de otro modo. El debate continúa abierto, y muchos expertos piden evaluar cada caso en lugar de aplicar normas generales.",
+      "question_text": "¿Qué defienden los partidarios de los deberes tradicionales?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Que dejan más tiempo libre a las familias"
+        },
+        {
+          "id": "b",
+          "text": "Que sustituyen a las clases del colegio"
+        },
+        {
+          "id": "c",
+          "text": "Que mejoran la relación con los profesores"
+        },
+        {
+          "id": "d",
+          "text": "Que reducen el estrés de los alumnos"
+        },
+        {
+          "id": "e",
+          "text": "Que enseñan disciplina y responsabilidad"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Metin beşinci cümle."
+    },
+    {
+      "position": 62,
+      "category": "reading",
+      "group": "r4",
+      "passage": "En muchos países, el sistema educativo está replanteándose el papel de los deberes escolares. Algunos estudios indican que, en la educación primaria, las tareas para casa apenas mejoran el rendimiento y, en cambio, reducen el tiempo de juego y descanso de los niños. En secundaria, la relación es más compleja: unos deberes breves y bien diseñados pueden consolidar lo aprendido, pero una carga excesiva produce estrés. Por ello, varios colegios han optado por sustituir las tareas rutinarias por actividades de lectura o proyectos en grupo. Los defensores de los deberes tradicionales sostienen que enseñan disciplina y responsabilidad, valores que consideran difíciles de adquirir de otro modo. El debate continúa abierto, y muchos expertos piden evaluar cada caso en lugar de aplicar normas generales.",
+      "question_text": "¿Qué piden muchos expertos?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ampliar la jornada escolar por la tarde"
+        },
+        {
+          "id": "b",
+          "text": "Aplicar la misma norma en todos los colegios"
+        },
+        {
+          "id": "c",
+          "text": "Dejar el debate en manos de los padres"
+        },
+        {
+          "id": "d",
+          "text": "Eliminar todos los deberes del sistema educativo"
+        },
+        {
+          "id": "e",
+          "text": "Evaluar cada caso en lugar de aplicar normas generales"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Metin son cümlesi."
+    },
+    {
+      "position": 63,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "— ¿Te importa que abra la ventana? Hace mucho calor aquí dentro.\n— ------\n— Gracias, así se respira mejor.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Mi casa tiene tres ventanas y un balcón."
+        },
+        {
+          "id": "b",
+          "text": "Claro que no, ábrela sin problema."
+        },
+        {
+          "id": "c",
+          "text": "Sí, el calor es insoportable en agosto."
+        },
+        {
+          "id": "d",
+          "text": "Tampoco abrí la puerta del jardín ayer."
+        },
+        {
+          "id": "e",
+          "text": "No, la ventana es de madera y está rota."
+        }
+      ],
+      "correct": "b",
+      "explanation": "'¿Te importa que...?' sorusuna 'Claro que no' = izin."
+    },
+    {
+      "position": 64,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "— ¿Has terminado ya el informe para el jefe?\n— ------\n— Vale, entonces lo reviso yo mañana por la mañana.",
+      "options": [
+        {
+          "id": "a",
+          "text": "El informe pesa más de lo que esperaba."
+        },
+        {
+          "id": "b",
+          "text": "Sí, el jefe ya no trabaja en esta empresa."
+        },
+        {
+          "id": "c",
+          "text": "Tampoco sé quién es el jefe del departamento."
+        },
+        {
+          "id": "d",
+          "text": "No, el informe era sobre mi viaje a Roma."
+        },
+        {
+          "id": "e",
+          "text": "Casi, solo me falta añadir las conclusiones y los gráficos."
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Entonces lo reviso yo mañana' → henüz tamamen bitmedi."
+    },
+    {
+      "position": 65,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "— Perdone, ¿sabe si hay una farmacia por aquí cerca?\n— ------\n— Muchas gracias, es muy amable.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sí, al final de esta calle, justo al lado del banco."
+        },
+        {
+          "id": "b",
+          "text": "La farmacia tiene un letrero verde muy grande."
+        },
+        {
+          "id": "c",
+          "text": "Yo suelo ir a pie porque no tengo coche."
+        },
+        {
+          "id": "d",
+          "text": "No, ayer me dolía mucho la cabeza por la tarde."
+        },
+        {
+          "id": "e",
+          "text": "Me gusta comprar medicinas en el supermercado."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Yol tarifi cevabı gerekir."
+    },
+    {
+      "position": 66,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "— Vaya, se me ha olvidado el paraguas y parece que va a llover.\n— ------\n— Qué detalle, te lo devolveré mañana.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Yo nunca uso paraguas aunque llueva todo el día."
+        },
+        {
+          "id": "b",
+          "text": "Mañana saldrá el sol y no lloverá nada."
+        },
+        {
+          "id": "c",
+          "text": "Llovió mucho el año pasado en esta ciudad."
+        },
+        {
+          "id": "d",
+          "text": "No te preocupes, puedes llevarte el mío; yo tengo otro en el coche."
+        },
+        {
+          "id": "e",
+          "text": "El paraguas se rompió porque era muy viejo."
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Te lo devolveré mañana' → şemsiye ödünç verilmiş."
+    },
+    {
+      "position": 67,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "— ¿Qué te pareció la conferencia de ayer?\n— ------\n— Opino igual, esperaba algo más profundo.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Llegué tarde porque el tráfico estaba fatal."
+        },
+        {
+          "id": "b",
+          "text": "El ponente nació en Chile hace cuarenta años."
+        },
+        {
+          "id": "c",
+          "text": "Compré un libro del ponente en la entrada."
+        },
+        {
+          "id": "d",
+          "text": "Voy a ir a la conferencia del próximo mes."
+        },
+        {
+          "id": "e",
+          "text": "Me resultó algo superficial, aunque el ponente hablaba con claridad."
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Opino igual, esperaba algo más profundo' → eleştirel görüş."
+    },
+    {
+      "position": 68,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Pese a que estaba lesionado, el delantero decidió jugar el partido final.",
+      "options": [
+        {
+          "id": "a",
+          "text": "El delantero se lesionó durante la final del torneo."
+        },
+        {
+          "id": "b",
+          "text": "El delantero ganó la final gracias a su lesión."
+        },
+        {
+          "id": "c",
+          "text": "El delantero se recuperó antes de la final por completo."
+        },
+        {
+          "id": "d",
+          "text": "El delantero jugó la final aunque no estaba en condiciones físicas ideales."
+        },
+        {
+          "id": "e",
+          "text": "El delantero no jugó la final porque estaba lesionado."
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Pese a que' = -e rağmen."
+    },
+    {
+      "position": 69,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Siempre y cuando termines los deberes, podrás salir a jugar con tus amigos.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Tus amigos jugarán mientras tú terminas los deberes."
+        },
+        {
+          "id": "b",
+          "text": "Saldrás a jugar cuando tus amigos terminen los deberes."
+        },
+        {
+          "id": "c",
+          "text": "Solo podrás salir a jugar si antes terminas los deberes."
+        },
+        {
+          "id": "d",
+          "text": "No podrás jugar nunca porque tienes muchos deberes."
+        },
+        {
+          "id": "e",
+          "text": "Podrás salir a jugar sin importar si terminas los deberes."
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Siempre y cuando' = yeter ki / şartıyla."
+    },
+    {
+      "position": 70,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Apenas había empezado la película cuando se fue la luz en todo el edificio.",
+      "options": [
+        {
+          "id": "a",
+          "text": "La película terminó antes de que se fuera la luz."
+        },
+        {
+          "id": "b",
+          "text": "Justo después de comenzar la película, se cortó la electricidad del edificio."
+        },
+        {
+          "id": "c",
+          "text": "La luz siguió funcionando durante toda la película."
+        },
+        {
+          "id": "d",
+          "text": "Se fue la luz mucho antes de que empezara la película."
+        },
+        {
+          "id": "e",
+          "text": "La película empezó cuando volvió la luz al edificio."
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Apenas ... cuando' = tam ... -ken."
+    },
+    {
+      "position": 71,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Nadie sabe a ciencia cierta cuándo se construyó este monumento.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Todos conocen la fecha exacta de su construcción."
+        },
+        {
+          "id": "b",
+          "text": "No se conoce con exactitud la fecha de construcción de este monumento."
+        },
+        {
+          "id": "c",
+          "text": "Este monumento fue construido hace muy poco tiempo."
+        },
+        {
+          "id": "d",
+          "text": "Los científicos construyeron el monumento sin saberlo."
+        },
+        {
+          "id": "e",
+          "text": "Nadie quiere visitar este monumento por su antigüedad."
+        }
+      ],
+      "correct": "b",
+      "explanation": "'A ciencia cierta' = kesin olarak."
+    },
+    {
+      "position": 72,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "El turismo de masas ha transformado muchos pueblos costeros. ------. Esto ha provocado que los habitantes locales tengan dificultades para encontrar vivienda asequible.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Los alquileres han subido porque cada vez más viviendas se destinan a visitantes"
+        },
+        {
+          "id": "b",
+          "text": "Los pueblos han perdido todo su interés para los visitantes"
+        },
+        {
+          "id": "c",
+          "text": "Las autoridades han prohibido la construcción de hoteles"
+        },
+        {
+          "id": "d",
+          "text": "Los precios de los alquileres han bajado de manera considerable"
+        },
+        {
+          "id": "e",
+          "text": "Los turistas prefieren alojarse en tiendas de campaña"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Sonraki cümle konut sorununu sonuç olarak verir."
+    },
+    {
+      "position": 73,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Aprender un idioma es más fácil cuando se practica a diario. ------. Por eso, los profesores recomiendan dedicar al menos quince minutos cada día.",
+      "options": [
+        {
+          "id": "a",
+          "text": "La constancia es más eficaz que estudiar muchas horas de golpe una vez por semana"
+        },
+        {
+          "id": "b",
+          "text": "Estudiar solo antes de los exámenes es la mejor estrategia posible"
+        },
+        {
+          "id": "c",
+          "text": "Practicar a diario cansa demasiado y no ofrece resultados"
+        },
+        {
+          "id": "d",
+          "text": "Los adultos no pueden aprender idiomas, solo los niños"
+        },
+        {
+          "id": "e",
+          "text": "Los idiomas se aprenden mejor sin repetir nunca el vocabulario"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Por eso ... quince minutos cada día' → süreklilik vurgusu."
+    },
+    {
+      "position": 74,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Los robots ya se utilizan en muchas fábricas para tareas repetitivas. ------. Sin embargo, la creatividad y la empatía siguen siendo cualidades exclusivamente humanas.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Por esta razón, las fábricas han decidido cerrar definitivamente"
+        },
+        {
+          "id": "b",
+          "text": "De este modo, las máquinas realizan los trabajos más monótonos y peligrosos"
+        },
+        {
+          "id": "c",
+          "text": "Al contrario, los robots no pueden realizar ninguna tarea"
+        },
+        {
+          "id": "d",
+          "text": "En consecuencia, los trabajadores deben abandonar sus ciudades"
+        },
+        {
+          "id": "e",
+          "text": "Así, los robots han sustituido a los artistas y a los médicos"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Sin embargo' karşıtlığı: makineler monoton işleri yapar."
+    },
+    {
+      "position": 75,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "La lectura en voz alta con los niños fortalece el vínculo familiar. ------. Además, amplía su vocabulario y despierta su curiosidad.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Los niños prefieren las pantallas a cualquier otra actividad"
+        },
+        {
+          "id": "b",
+          "text": "Los libros infantiles son mucho más caros que los juguetes"
+        },
+        {
+          "id": "c",
+          "text": "Los pequeños asocian los libros con momentos agradables junto a sus padres"
+        },
+        {
+          "id": "d",
+          "text": "Leer en silencio es la única forma de aprender a leer"
+        },
+        {
+          "id": "e",
+          "text": "Los padres evitan leer porque no tienen tiempo ni ganas"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Además' ile eklenen yarar öncekine bağlanır."
+    },
+    {
+      "position": 76,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) El ajedrez es uno de los juegos de estrategia más antiguos del mundo.\n(II) Se originó en la India y se extendió a Persia y a Europa.\n(III) El cacao es un producto originario de América Central y del Sur.\n(IV) Hoy se juegan torneos internacionales con millones de seguidores.\n(V) Este juego estimula la memoria y la capacidad de concentración.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "c",
+      "explanation": "(III) kakao ile ilgilidir; paragraf satranç hakkındadır."
+    },
+    {
+      "position": 77,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Los castores construyen presas para crear estanques seguros donde vivir.\n(II) Utilizan ramas, barro y piedras para levantar sus estructuras.\n(III) Estas presas modifican el curso de los ríos y generan nuevos hábitats.\n(IV) Los aviones modernos pueden transportar a más de trescientos pasajeros.\n(V) Muchas especies de peces y aves se benefician de estos ecosistemas.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "d",
+      "explanation": "(IV) uçaklarla ilgilidir; paragraf kunduzlar hakkındadır."
+    },
+    {
+      "position": 78,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) La fotografía digital ha cambiado la forma de recordar los viajes.\n(II) Hoy casi todo el mundo lleva una cámara en el bolsillo.\n(III) Los glaciares de montaña se forman tras siglos de acumulación de nieve.\n(IV) Esto permite compartir imágenes de forma inmediata con amigos lejanos.\n(V) Sin embargo, muchas fotos nunca llegan a imprimirse.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "c",
+      "explanation": "(III) buzullarla ilgilidir; paragraf dijital fotoğrafçılık hakkındadır."
+    },
+    {
+      "position": 79,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Las abejas desempeñan un papel esencial en la polinización de las plantas.\n(II) Gracias a ellas se producen frutas, verduras y semillas.\n(III) En los últimos años, su población ha disminuido por el uso de pesticidas.\n(IV) El primer ordenador personal se comercializó en la década de 1970.\n(V) Por eso, muchos países protegen a estos insectos mediante leyes especiales.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "d",
+      "explanation": "(IV) bilgisayarla ilgilidir; paragraf arılar hakkındadır."
+    },
+    {
+      "position": 80,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) El Camino de Santiago es una ruta de peregrinación muy conocida en Europa.\n(II) Cada año lo recorren cientos de miles de personas de todo el mundo.\n(III) Muchos caminantes buscan reflexionar, hacer ejercicio o conocer gente nueva.\n(IV) La energía solar se aprovecha cada vez más en los países mediterráneos.\n(V) La ruta atraviesa pueblos históricos con una rica oferta gastronómica.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "d",
+      "explanation": "(IV) güneş enerjisiyle ilgilidir; paragraf Santiago Yolu hakkındadır."
+    }
+  ]
+}

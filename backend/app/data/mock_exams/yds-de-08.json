@@ -1,0 +1,2489 @@
+{
+  "exam_type": "yds",
+  "lang": "de",
+  "field": null,
+  "mock_no": 8,
+  "source": "gemini-user",
+  "questions": [
+    {
+      "position": 1,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Durch die Erderwärmung ------ die Gletscher in den Alpen immer schneller.",
+      "options": [
+        {
+          "id": "a",
+          "text": "singen"
+        },
+        {
+          "id": "b",
+          "text": "schmelzen"
+        },
+        {
+          "id": "c",
+          "text": "lachen"
+        },
+        {
+          "id": "d",
+          "text": "wachsen"
+        },
+        {
+          "id": "e",
+          "text": "tanzen"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Erimek."
+    },
+    {
+      "position": 2,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Immer mehr Frauen entscheiden sich für ein Studium in einem technischen ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Fachgebiet"
+        },
+        {
+          "id": "b",
+          "text": "Feiertag"
+        },
+        {
+          "id": "c",
+          "text": "Kleiderschrank"
+        },
+        {
+          "id": "d",
+          "text": "Spaziergang"
+        },
+        {
+          "id": "e",
+          "text": "Wohnzimmer"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Alan."
+    },
+    {
+      "position": 3,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Brot gehört in Deutschland zu den wichtigsten ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Verkehrsmitteln"
+        },
+        {
+          "id": "b",
+          "text": "Wochentagen"
+        },
+        {
+          "id": "c",
+          "text": "Rechtsanwälten"
+        },
+        {
+          "id": "d",
+          "text": "Sehenswürdigkeiten"
+        },
+        {
+          "id": "e",
+          "text": "Grundnahrungsmitteln"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Temel gıda maddeleri."
+    },
+    {
+      "position": 4,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Beethoven komponierte seine berühmtesten Werke, ------ er fast taub war.",
+      "options": [
+        {
+          "id": "a",
+          "text": "weil"
+        },
+        {
+          "id": "b",
+          "text": "obwohl"
+        },
+        {
+          "id": "c",
+          "text": "damit"
+        },
+        {
+          "id": "d",
+          "text": "bevor"
+        },
+        {
+          "id": "e",
+          "text": "sobald"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Gegensatz (grammatik/vokabel)."
+    },
+    {
+      "position": 5,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Der Online-Handel hat in den letzten Jahren stark an ------ gewonnen.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Gewicht aus Eisen"
+        },
+        {
+          "id": "b",
+          "text": "Dunkelheit"
+        },
+        {
+          "id": "c",
+          "text": "Sauberkeit"
+        },
+        {
+          "id": "d",
+          "text": "Bedeutung"
+        },
+        {
+          "id": "e",
+          "text": "Kälte"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Önem kazanmak."
+    },
+    {
+      "position": 6,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Schlafmangel kann zu Konzentrationsproblemen und ------ führen.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Höflichkeit"
+        },
+        {
+          "id": "b",
+          "text": "Pünktlichkeit"
+        },
+        {
+          "id": "c",
+          "text": "Sparsamkeit"
+        },
+        {
+          "id": "d",
+          "text": "Gereiztheit"
+        },
+        {
+          "id": "e",
+          "text": "Sauberkeit"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Sinirlilik."
+    },
+    {
+      "position": 7,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Er tat so, ------ er nichts gehört hätte.",
+      "options": [
+        {
+          "id": "a",
+          "text": "nachdem"
+        },
+        {
+          "id": "b",
+          "text": "damit"
+        },
+        {
+          "id": "c",
+          "text": "als ob"
+        },
+        {
+          "id": "d",
+          "text": "obwohl"
+        },
+        {
+          "id": "e",
+          "text": "weil"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Irreal vergleich."
+    },
+    {
+      "position": 8,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Das ist der Mann, ------ Auto gestohlen wurde.",
+      "options": [
+        {
+          "id": "a",
+          "text": "dessen Sohn"
+        },
+        {
+          "id": "b",
+          "text": "der"
+        },
+        {
+          "id": "c",
+          "text": "den"
+        },
+        {
+          "id": "d",
+          "text": "dessen"
+        },
+        {
+          "id": "e",
+          "text": "dem"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Genitiv-Relativpronomen."
+    },
+    {
+      "position": 9,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Sie träumt ------ einer Karriere als Musikerin.",
+      "options": [
+        {
+          "id": "a",
+          "text": "für"
+        },
+        {
+          "id": "b",
+          "text": "bei"
+        },
+        {
+          "id": "c",
+          "text": "über"
+        },
+        {
+          "id": "d",
+          "text": "um"
+        },
+        {
+          "id": "e",
+          "text": "von"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'träumen von'."
+    },
+    {
+      "position": 10,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Die Hausaufgaben ------ bis morgen erledigt werden.",
+      "options": [
+        {
+          "id": "a",
+          "text": "müssten"
+        },
+        {
+          "id": "b",
+          "text": "musste"
+        },
+        {
+          "id": "c",
+          "text": "gemusst"
+        },
+        {
+          "id": "d",
+          "text": "muss"
+        },
+        {
+          "id": "e",
+          "text": "müssen"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Modalverb Plural."
+    },
+    {
+      "position": 11,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Obwohl er krank ------, ging er zur Arbeit.",
+      "options": [
+        {
+          "id": "a",
+          "text": "war"
+        },
+        {
+          "id": "b",
+          "text": "sei"
+        },
+        {
+          "id": "c",
+          "text": "ist"
+        },
+        {
+          "id": "d",
+          "text": "wäre"
+        },
+        {
+          "id": "e",
+          "text": "wurde"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Präteritum."
+    },
+    {
+      "position": 12,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Es ist wichtig, ------ man pünktlich zum Termin kommt.",
+      "options": [
+        {
+          "id": "a",
+          "text": "obwohl"
+        },
+        {
+          "id": "b",
+          "text": "weil"
+        },
+        {
+          "id": "c",
+          "text": "damit"
+        },
+        {
+          "id": "d",
+          "text": "ob"
+        },
+        {
+          "id": "e",
+          "text": "dass"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Subjektsatz mit dass."
+    },
+    {
+      "position": 13,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Er sprach so leise, dass man ihn kaum ------ konnte.",
+      "options": [
+        {
+          "id": "a",
+          "text": "zu verstehen"
+        },
+        {
+          "id": "b",
+          "text": "verstehend"
+        },
+        {
+          "id": "c",
+          "text": "verstanden"
+        },
+        {
+          "id": "d",
+          "text": "versteht"
+        },
+        {
+          "id": "e",
+          "text": "verstehen"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Modalverb + Infinitiv."
+    },
+    {
+      "position": 14,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Die Kinder sind ------ als ihre Eltern.",
+      "options": [
+        {
+          "id": "a",
+          "text": "größte"
+        },
+        {
+          "id": "b",
+          "text": "am größten"
+        },
+        {
+          "id": "c",
+          "text": "größer"
+        },
+        {
+          "id": "d",
+          "text": "größeren"
+        },
+        {
+          "id": "e",
+          "text": "groß"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Komparativ."
+    },
+    {
+      "position": 15,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Wir haben uns ------ einer Stunde getroffen.",
+      "options": [
+        {
+          "id": "a",
+          "text": "über"
+        },
+        {
+          "id": "b",
+          "text": "seit"
+        },
+        {
+          "id": "c",
+          "text": "bis"
+        },
+        {
+          "id": "d",
+          "text": "für"
+        },
+        {
+          "id": "e",
+          "text": "vor"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Zeitangabe: 'vor einer Stunde' (Dativ)."
+    },
+    {
+      "position": 16,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Sie bat ihn, ------ Hilfe zu leisten.",
+      "options": [
+        {
+          "id": "a",
+          "text": "ihr"
+        },
+        {
+          "id": "b",
+          "text": "ihres"
+        },
+        {
+          "id": "c",
+          "text": "ihrer"
+        },
+        {
+          "id": "d",
+          "text": "sie"
+        },
+        {
+          "id": "e",
+          "text": "ihren"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'helfen/Hilfe leisten' + Dativ."
+    },
+    {
+      "position": 17,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Der Klimawandel macht sich auch in den Alpen deutlich bemerkbar. Die Gletscher (1) ------ in den letzten hundert Jahren mehr als die Hälfte ihrer Masse verloren. Wissenschaftler befürchten, (2) ------ viele von ihnen bis zum Ende des Jahrhunderts ganz verschwinden. Für die Region hat das gravierende Folgen: Die Wasserversorgung in den Tälern hängt (3) ------ dem Schmelzwasser ab. Außerdem (4) ------ der Wintertourismus unter dem fehlenden Schnee. Viele Skigebiete setzen daher (5) ------ künstliche Beschneiung, was jedoch viel Energie verbraucht.",
+      "question_text": "Blank (1)",
+      "options": [
+        {
+          "id": "a",
+          "text": "haben"
+        },
+        {
+          "id": "b",
+          "text": "hat"
+        },
+        {
+          "id": "c",
+          "text": "haben sich"
+        },
+        {
+          "id": "d",
+          "text": "gehabt"
+        },
+        {
+          "id": "e",
+          "text": "hatten"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Perfekt, Plural."
+    },
+    {
+      "position": 18,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Der Klimawandel macht sich auch in den Alpen deutlich bemerkbar. Die Gletscher (1) ------ in den letzten hundert Jahren mehr als die Hälfte ihrer Masse verloren. Wissenschaftler befürchten, (2) ------ viele von ihnen bis zum Ende des Jahrhunderts ganz verschwinden. Für die Region hat das gravierende Folgen: Die Wasserversorgung in den Tälern hängt (3) ------ dem Schmelzwasser ab. Außerdem (4) ------ der Wintertourismus unter dem fehlenden Schnee. Viele Skigebiete setzen daher (5) ------ künstliche Beschneiung, was jedoch viel Energie verbraucht.",
+      "question_text": "Blank (2)",
+      "options": [
+        {
+          "id": "a",
+          "text": "ob"
+        },
+        {
+          "id": "b",
+          "text": "obwohl"
+        },
+        {
+          "id": "c",
+          "text": "bevor"
+        },
+        {
+          "id": "d",
+          "text": "damit"
+        },
+        {
+          "id": "e",
+          "text": "dass"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'befürchten, dass'."
+    },
+    {
+      "position": 19,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Der Klimawandel macht sich auch in den Alpen deutlich bemerkbar. Die Gletscher (1) ------ in den letzten hundert Jahren mehr als die Hälfte ihrer Masse verloren. Wissenschaftler befürchten, (2) ------ viele von ihnen bis zum Ende des Jahrhunderts ganz verschwinden. Für die Region hat das gravierende Folgen: Die Wasserversorgung in den Tälern hängt (3) ------ dem Schmelzwasser ab. Außerdem (4) ------ der Wintertourismus unter dem fehlenden Schnee. Viele Skigebiete setzen daher (5) ------ künstliche Beschneiung, was jedoch viel Energie verbraucht.",
+      "question_text": "Blank (3)",
+      "options": [
+        {
+          "id": "a",
+          "text": "von"
+        },
+        {
+          "id": "b",
+          "text": "für"
+        },
+        {
+          "id": "c",
+          "text": "mit"
+        },
+        {
+          "id": "d",
+          "text": "zu"
+        },
+        {
+          "id": "e",
+          "text": "an"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'abhängen von'."
+    },
+    {
+      "position": 20,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Der Klimawandel macht sich auch in den Alpen deutlich bemerkbar. Die Gletscher (1) ------ in den letzten hundert Jahren mehr als die Hälfte ihrer Masse verloren. Wissenschaftler befürchten, (2) ------ viele von ihnen bis zum Ende des Jahrhunderts ganz verschwinden. Für die Region hat das gravierende Folgen: Die Wasserversorgung in den Tälern hängt (3) ------ dem Schmelzwasser ab. Außerdem (4) ------ der Wintertourismus unter dem fehlenden Schnee. Viele Skigebiete setzen daher (5) ------ künstliche Beschneiung, was jedoch viel Energie verbraucht.",
+      "question_text": "Blank (4)",
+      "options": [
+        {
+          "id": "a",
+          "text": "leiden"
+        },
+        {
+          "id": "b",
+          "text": "litt"
+        },
+        {
+          "id": "c",
+          "text": "leidest"
+        },
+        {
+          "id": "d",
+          "text": "gelitten"
+        },
+        {
+          "id": "e",
+          "text": "leidet"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Präsens, 3. Sg."
+    },
+    {
+      "position": 21,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Der Klimawandel macht sich auch in den Alpen deutlich bemerkbar. Die Gletscher (1) ------ in den letzten hundert Jahren mehr als die Hälfte ihrer Masse verloren. Wissenschaftler befürchten, (2) ------ viele von ihnen bis zum Ende des Jahrhunderts ganz verschwinden. Für die Region hat das gravierende Folgen: Die Wasserversorgung in den Tälern hängt (3) ------ dem Schmelzwasser ab. Außerdem (4) ------ der Wintertourismus unter dem fehlenden Schnee. Viele Skigebiete setzen daher (5) ------ künstliche Beschneiung, was jedoch viel Energie verbraucht.",
+      "question_text": "Blank (5)",
+      "options": [
+        {
+          "id": "a",
+          "text": "zu"
+        },
+        {
+          "id": "b",
+          "text": "von"
+        },
+        {
+          "id": "c",
+          "text": "bei"
+        },
+        {
+          "id": "d",
+          "text": "für"
+        },
+        {
+          "id": "e",
+          "text": "auf"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'setzen auf'."
+    },
+    {
+      "position": 22,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Ludwig van Beethoven wurde 1770 in Bonn geboren. Schon als Kind (1) ------ er von seinem Vater im Klavierspiel unterrichtet. Später zog er nach Wien, (2) ------ er bei berühmten Komponisten studierte. Bereits mit Ende zwanzig bemerkte er die ersten Anzeichen eines Gehörleidens. (3) ------ komponierte er weiter und schuf Werke wie die „Neunte Sinfonie“. Die Uraufführung dieses Werkes konnte er nur noch sehen, nicht aber hören. Seine Musik (4) ------ bis heute weltweit gespielt und (5) ------ als Symbol für Freiheit und Brüderlichkeit.",
+      "question_text": "Blank (1)",
+      "options": [
+        {
+          "id": "a",
+          "text": "wurde"
+        },
+        {
+          "id": "b",
+          "text": "wird"
+        },
+        {
+          "id": "c",
+          "text": "worden"
+        },
+        {
+          "id": "d",
+          "text": "werden"
+        },
+        {
+          "id": "e",
+          "text": "wäre"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Passiv Präteritum."
+    },
+    {
+      "position": 23,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Ludwig van Beethoven wurde 1770 in Bonn geboren. Schon als Kind (1) ------ er von seinem Vater im Klavierspiel unterrichtet. Später zog er nach Wien, (2) ------ er bei berühmten Komponisten studierte. Bereits mit Ende zwanzig bemerkte er die ersten Anzeichen eines Gehörleidens. (3) ------ komponierte er weiter und schuf Werke wie die „Neunte Sinfonie“. Die Uraufführung dieses Werkes konnte er nur noch sehen, nicht aber hören. Seine Musik (4) ------ bis heute weltweit gespielt und (5) ------ als Symbol für Freiheit und Brüderlichkeit.",
+      "question_text": "Blank (2)",
+      "options": [
+        {
+          "id": "a",
+          "text": "woher"
+        },
+        {
+          "id": "b",
+          "text": "wo"
+        },
+        {
+          "id": "c",
+          "text": "wann"
+        },
+        {
+          "id": "d",
+          "text": "womit"
+        },
+        {
+          "id": "e",
+          "text": "wohin"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Ort."
+    },
+    {
+      "position": 24,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Ludwig van Beethoven wurde 1770 in Bonn geboren. Schon als Kind (1) ------ er von seinem Vater im Klavierspiel unterrichtet. Später zog er nach Wien, (2) ------ er bei berühmten Komponisten studierte. Bereits mit Ende zwanzig bemerkte er die ersten Anzeichen eines Gehörleidens. (3) ------ komponierte er weiter und schuf Werke wie die „Neunte Sinfonie“. Die Uraufführung dieses Werkes konnte er nur noch sehen, nicht aber hören. Seine Musik (4) ------ bis heute weltweit gespielt und (5) ------ als Symbol für Freiheit und Brüderlichkeit.",
+      "question_text": "Blank (3)",
+      "options": [
+        {
+          "id": "a",
+          "text": "Folglich"
+        },
+        {
+          "id": "b",
+          "text": "Sonst"
+        },
+        {
+          "id": "c",
+          "text": "Dennoch"
+        },
+        {
+          "id": "d",
+          "text": "Deshalb"
+        },
+        {
+          "id": "e",
+          "text": "Außerdem"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Gegensatz."
+    },
+    {
+      "position": 25,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Ludwig van Beethoven wurde 1770 in Bonn geboren. Schon als Kind (1) ------ er von seinem Vater im Klavierspiel unterrichtet. Später zog er nach Wien, (2) ------ er bei berühmten Komponisten studierte. Bereits mit Ende zwanzig bemerkte er die ersten Anzeichen eines Gehörleidens. (3) ------ komponierte er weiter und schuf Werke wie die „Neunte Sinfonie“. Die Uraufführung dieses Werkes konnte er nur noch sehen, nicht aber hören. Seine Musik (4) ------ bis heute weltweit gespielt und (5) ------ als Symbol für Freiheit und Brüderlichkeit.",
+      "question_text": "Blank (4)",
+      "options": [
+        {
+          "id": "a",
+          "text": "wird"
+        },
+        {
+          "id": "b",
+          "text": "wurde"
+        },
+        {
+          "id": "c",
+          "text": "werden"
+        },
+        {
+          "id": "d",
+          "text": "würde"
+        },
+        {
+          "id": "e",
+          "text": "worden"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Passiv Präsens."
+    },
+    {
+      "position": 26,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Ludwig van Beethoven wurde 1770 in Bonn geboren. Schon als Kind (1) ------ er von seinem Vater im Klavierspiel unterrichtet. Später zog er nach Wien, (2) ------ er bei berühmten Komponisten studierte. Bereits mit Ende zwanzig bemerkte er die ersten Anzeichen eines Gehörleidens. (3) ------ komponierte er weiter und schuf Werke wie die „Neunte Sinfonie“. Die Uraufführung dieses Werkes konnte er nur noch sehen, nicht aber hören. Seine Musik (4) ------ bis heute weltweit gespielt und (5) ------ als Symbol für Freiheit und Brüderlichkeit.",
+      "question_text": "Blank (5)",
+      "options": [
+        {
+          "id": "a",
+          "text": "verstand"
+        },
+        {
+          "id": "b",
+          "text": "verstehen"
+        },
+        {
+          "id": "c",
+          "text": "versteht"
+        },
+        {
+          "id": "d",
+          "text": "verstanden"
+        },
+        {
+          "id": "e",
+          "text": "verstehend"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Partizip II im Passiv."
+    },
+    {
+      "position": 27,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Da immer mehr Menschen online einkaufen, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "kaufen die Kunden nur noch beim Bäcker"
+        },
+        {
+          "id": "b",
+          "text": "gibt es keine Pakete mehr in Deutschland"
+        },
+        {
+          "id": "c",
+          "text": "eröffnen kaum noch Online-Shops im Internet"
+        },
+        {
+          "id": "d",
+          "text": "schließen viele kleine Geschäfte in den Innenstädten"
+        },
+        {
+          "id": "e",
+          "text": "steigt die Zahl der Verkäufer im Laden"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Folge."
+    },
+    {
+      "position": 28,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Obwohl sie wenig Zeit hatte, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "schlief sie bis zum Mittag friedlich"
+        },
+        {
+          "id": "b",
+          "text": "lehnte sie jedes Gespräch strikt ab"
+        },
+        {
+          "id": "c",
+          "text": "nahm sie sich die Zeit für ein langes Gespräch"
+        },
+        {
+          "id": "d",
+          "text": "hatte sie zu viel Freizeit zur Verfügung in den meisten Fällen"
+        },
+        {
+          "id": "e",
+          "text": "ging sie gar nicht zu der Besprechung"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Gegensatz."
+    },
+    {
+      "position": 29,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Wenn er früher aufgestanden wäre, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "verpasst er heute den nächsten Bus"
+        },
+        {
+          "id": "b",
+          "text": "hat er den Bus nicht verpasst"
+        },
+        {
+          "id": "c",
+          "text": "würde er jeden Tag zu spät kommen"
+        },
+        {
+          "id": "d",
+          "text": "wäre der Bus ohne ihn gefahren worden"
+        },
+        {
+          "id": "e",
+          "text": "hätte er den Bus nicht verpasst"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Konjunktiv II der Vergangenheit."
+    },
+    {
+      "position": 30,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Die Prüfung war so schwierig, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "damit niemand sie besteht"
+        },
+        {
+          "id": "b",
+          "text": "obwohl sie sehr leicht gewesen war"
+        },
+        {
+          "id": "c",
+          "text": "ob die Kandidaten zum Termin kamen"
+        },
+        {
+          "id": "d",
+          "text": "dass nur wenige Kandidaten sie bestanden"
+        },
+        {
+          "id": "e",
+          "text": "weil alle sie mit Bestnote bestanden"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Konsekutiv."
+    },
+    {
+      "position": 31,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Sobald die Sonne untergegangen ist, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "wird es in der Wüste sehr schnell kalt"
+        },
+        {
+          "id": "b",
+          "text": "fängt der Tag erst richtig an"
+        },
+        {
+          "id": "c",
+          "text": "war es in der Wüste unglaublich heiß seit langer Zeit"
+        },
+        {
+          "id": "d",
+          "text": "ging die Sonne vorher nicht unter"
+        },
+        {
+          "id": "e",
+          "text": "schien die Sonne am hellsten"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Zeit."
+    },
+    {
+      "position": 32,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Ich wäre dir sehr dankbar, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "als du gestern gekommen warst"
+        },
+        {
+          "id": "b",
+          "text": "wenn du mir bei dem Umzug helfen könntest"
+        },
+        {
+          "id": "c",
+          "text": "obwohl du schon lange hier bist in den meisten Fällen"
+        },
+        {
+          "id": "d",
+          "text": "damit du das Zimmer verlässt"
+        },
+        {
+          "id": "e",
+          "text": "weil du mir nie geholfen hast"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Bitte, Konjunktiv."
+    },
+    {
+      "position": 33,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Er arbeitet viel, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "weil er überhaupt nicht arbeiten will"
+        },
+        {
+          "id": "b",
+          "text": "statt seiner Familie Geld zu geben"
+        },
+        {
+          "id": "c",
+          "text": "ohne irgendein Ziel vor Augen zu haben"
+        },
+        {
+          "id": "d",
+          "text": "um seiner Familie ein besseres Leben zu ermöglichen"
+        },
+        {
+          "id": "e",
+          "text": "damit die Familie ihn nie sieht"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Zweck."
+    },
+    {
+      "position": 34,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Je weniger Zeit man hat, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "desto wichtiger ist eine gute Planung"
+        },
+        {
+          "id": "b",
+          "text": "je mehr Freizeit steht zur Verfügung im Allgemeinen"
+        },
+        {
+          "id": "c",
+          "text": "als ob niemand arbeiten müsste"
+        },
+        {
+          "id": "d",
+          "text": "umso häufiger schläft man am Tag"
+        },
+        {
+          "id": "e",
+          "text": "desto länger dauert der Urlaub"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'je ... desto'."
+    },
+    {
+      "position": 35,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Entweder bleiben wir zu Hause, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "sondern wir gehen nicht aus"
+        },
+        {
+          "id": "b",
+          "text": "aber wir bleiben doch draußen seit langer Zeit"
+        },
+        {
+          "id": "c",
+          "text": "oder wir gehen bei diesem Wetter spazieren"
+        },
+        {
+          "id": "d",
+          "text": "denn wir haben keine Zeit"
+        },
+        {
+          "id": "e",
+          "text": "sowie wir den Hund mitnehmen"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'entweder ... oder'."
+    },
+    {
+      "position": 36,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Ohne dass jemand es bemerkte, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "betrat er laut den Saal"
+        },
+        {
+          "id": "b",
+          "text": "verließ er leise den Raum"
+        },
+        {
+          "id": "c",
+          "text": "hielt er eine lange Rede"
+        },
+        {
+          "id": "d",
+          "text": "klatschten alle Anwesenden"
+        },
+        {
+          "id": "e",
+          "text": "rief er alle Kollegen zusammen"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'ohne dass'."
+    },
+    {
+      "position": 37,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "Immer mehr Unternehmen bieten ihren Mitarbeitern flexible Arbeitszeitmodelle an.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Esnek modeller yalnızca yöneticilere sunuluyor."
+        },
+        {
+          "id": "b",
+          "text": "Çalışanlar şirketlere esnek modeller önerdi."
+        },
+        {
+          "id": "c",
+          "text": "Giderek daha fazla şirket çalışanlarına esnek çalışma saati modelleri sunuyor."
+        },
+        {
+          "id": "d",
+          "text": "Giderek daha az şirket esnek çalışma saatleri sunuyor."
+        },
+        {
+          "id": "e",
+          "text": "Şirketler çalışanlarından esnek davranmalarını istemiyor."
+        }
+      ],
+      "correct": "c",
+      "explanation": "'flexible Arbeitszeitmodelle'."
+    },
+    {
+      "position": 38,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "Hätte die Regierung rechtzeitig gehandelt, wären die Schäden geringer gewesen.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Hasarlar azaldığı için hükümet harekete geçti."
+        },
+        {
+          "id": "b",
+          "text": "Hükümet zamanında harekete geçtiği için hasarlar az oldu."
+        },
+        {
+          "id": "c",
+          "text": "Hükümet zamanında harekete geçti ama hasar yine büyüktü."
+        },
+        {
+          "id": "d",
+          "text": "Hükümet zamanında harekete geçseydi hasarlar daha az olurdu."
+        },
+        {
+          "id": "e",
+          "text": "Hükümet harekete geçmeyince hasarlar arttı."
+        }
+      ],
+      "correct": "d",
+      "explanation": "Konjunktiv II."
+    },
+    {
+      "position": 39,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "Die Verhandlungen sind gescheitert, weil sich beide Seiten nicht einigen konnten.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Müzakereler yalnızca bir taraf istediği için sürdü."
+        },
+        {
+          "id": "b",
+          "text": "Müzakereler, iki taraf anlaşamadığı için başarısız oldu."
+        },
+        {
+          "id": "c",
+          "text": "Müzakereler iki taraf anlaştığı için başarılı oldu."
+        },
+        {
+          "id": "d",
+          "text": "İki taraf müzakerelerden sonra anlaşamadı."
+        },
+        {
+          "id": "e",
+          "text": "Taraflar anlaştı ve müzakereler sona erdi."
+        }
+      ],
+      "correct": "b",
+      "explanation": "'weil'."
+    },
+    {
+      "position": 40,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Yeni bir spor salonunun şehir merkezinde açılacağı bildirildi.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Im Zentrum wurde das Fitnessstudio nicht mehr eröffnet."
+        },
+        {
+          "id": "b",
+          "text": "Das Stadtzentrum wird in einem neuen Fitnessstudio eröffnet."
+        },
+        {
+          "id": "c",
+          "text": "Es wurde mitgeteilt, dass das Fitnessstudio gestern geschlossen wurde."
+        },
+        {
+          "id": "d",
+          "text": "Es wurde mitgeteilt, dass im Stadtzentrum ein neues Fitnessstudio eröffnet wird."
+        },
+        {
+          "id": "e",
+          "text": "Ein Fitnessstudio hat die Stadtmitte mitgeteilt."
+        }
+      ],
+      "correct": "d",
+      "explanation": "Passiv."
+    },
+    {
+      "position": 41,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Daha fazla param olsaydı yeni bir bilgisayar alırdım.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Wenn ich mehr Geld hätte, würde ich mir einen neuen Computer kaufen."
+        },
+        {
+          "id": "b",
+          "text": "Weil ich Geld hatte, würde ich mir einen Computer kaufen."
+        },
+        {
+          "id": "c",
+          "text": "Wenn ich Geld habe, kaufte ich mir gestern einen Computer."
+        },
+        {
+          "id": "d",
+          "text": "Hätte ich einen Computer, hätte ich mehr Geld gehabt."
+        },
+        {
+          "id": "e",
+          "text": "Ich habe mir einen Computer gekauft, damit ich Geld habe."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Konjunktiv II."
+    },
+    {
+      "position": 42,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Bu soruna kalıcı bir çözüm bulunması gerekiyor.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Dieses Problem hat eine dauerhafte Lösung gefunden."
+        },
+        {
+          "id": "b",
+          "text": "Man hat für die Lösung kein Problem gefunden."
+        },
+        {
+          "id": "c",
+          "text": "Dauerhaft wurde das Problem von der Lösung gelöst."
+        },
+        {
+          "id": "d",
+          "text": "Für dieses Problem muss eine dauerhafte Lösung gefunden werden."
+        },
+        {
+          "id": "e",
+          "text": "Eine Lösung muss dieses Problem dauerhaft gefunden haben."
+        }
+      ],
+      "correct": "d",
+      "explanation": "Passiv mit Modalverb."
+    },
+    {
+      "position": 43,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Frauen sind in technischen Berufen nach wie vor unterrepräsentiert. Nur rund jeder fünfte Studierende in Ingenieurfächern ist weiblich. Als Gründe nennen Fachleute Rollenklischees, fehlende Vorbilder und mangelnde Förderung in der Schule. Seit einigen Jahren versuchen Universitäten und Unternehmen gegenzusteuern: Sie organisieren Schnuppertage für Schülerinnen und bieten Mentoring-Programme an. Außerdem werben Kampagnen dafür, technische Berufe nicht länger als reine Männerdomäne zu betrachten. Erste Erfolge sind sichtbar, denn die Zahl der Studentinnen steigt langsam an.",
+      "question_text": "Wie groß ist der Frauenanteil in Ingenieurfächern?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Nahezu alle"
+        },
+        {
+          "id": "b",
+          "text": "Kein einziger"
+        },
+        {
+          "id": "c",
+          "text": "Etwa jeder fünfte Studierende ist weiblich"
+        },
+        {
+          "id": "d",
+          "text": "Etwa die Hälfte"
+        },
+        {
+          "id": "e",
+          "text": "Rund neunzig Prozent"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Zweiter Satz."
+    },
+    {
+      "position": 44,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Frauen sind in technischen Berufen nach wie vor unterrepräsentiert. Nur rund jeder fünfte Studierende in Ingenieurfächern ist weiblich. Als Gründe nennen Fachleute Rollenklischees, fehlende Vorbilder und mangelnde Förderung in der Schule. Seit einigen Jahren versuchen Universitäten und Unternehmen gegenzusteuern: Sie organisieren Schnuppertage für Schülerinnen und bieten Mentoring-Programme an. Außerdem werben Kampagnen dafür, technische Berufe nicht länger als reine Männerdomäne zu betrachten. Erste Erfolge sind sichtbar, denn die Zahl der Studentinnen steigt langsam an.",
+      "question_text": "Welche Gründe nennen Fachleute?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Zu hohe Gehälter"
+        },
+        {
+          "id": "b",
+          "text": "Zu wenig Studiengebühren"
+        },
+        {
+          "id": "c",
+          "text": "Zu kurze Studienzeiten"
+        },
+        {
+          "id": "d",
+          "text": "Rollenklischees und fehlende Vorbilder"
+        },
+        {
+          "id": "e",
+          "text": "Zu viele Frauen im Beruf"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Dritter Satz."
+    },
+    {
+      "position": 45,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Frauen sind in technischen Berufen nach wie vor unterrepräsentiert. Nur rund jeder fünfte Studierende in Ingenieurfächern ist weiblich. Als Gründe nennen Fachleute Rollenklischees, fehlende Vorbilder und mangelnde Förderung in der Schule. Seit einigen Jahren versuchen Universitäten und Unternehmen gegenzusteuern: Sie organisieren Schnuppertage für Schülerinnen und bieten Mentoring-Programme an. Außerdem werben Kampagnen dafür, technische Berufe nicht länger als reine Männerdomäne zu betrachten. Erste Erfolge sind sichtbar, denn die Zahl der Studentinnen steigt langsam an.",
+      "question_text": "Was bieten Universitäten und Unternehmen an?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Höhere Studiengebühren"
+        },
+        {
+          "id": "b",
+          "text": "Zwangspraktika"
+        },
+        {
+          "id": "c",
+          "text": "Schnuppertage und Mentoring-Programme"
+        },
+        {
+          "id": "d",
+          "text": "Nachtschichten"
+        },
+        {
+          "id": "e",
+          "text": "Verbote für Männer"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Vierter Satz."
+    },
+    {
+      "position": 46,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Frauen sind in technischen Berufen nach wie vor unterrepräsentiert. Nur rund jeder fünfte Studierende in Ingenieurfächern ist weiblich. Als Gründe nennen Fachleute Rollenklischees, fehlende Vorbilder und mangelnde Förderung in der Schule. Seit einigen Jahren versuchen Universitäten und Unternehmen gegenzusteuern: Sie organisieren Schnuppertage für Schülerinnen und bieten Mentoring-Programme an. Außerdem werben Kampagnen dafür, technische Berufe nicht länger als reine Männerdomäne zu betrachten. Erste Erfolge sind sichtbar, denn die Zahl der Studentinnen steigt langsam an.",
+      "question_text": "Wofür werben Kampagnen?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Technische Berufe nicht als Männerdomäne zu sehen"
+        },
+        {
+          "id": "b",
+          "text": "Für weniger Technik"
+        },
+        {
+          "id": "c",
+          "text": "Für den Verzicht auf Studium"
+        },
+        {
+          "id": "d",
+          "text": "Für kürzere Schultage"
+        },
+        {
+          "id": "e",
+          "text": "Für mehr Männer in der Pflege"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Fünfter Satz."
+    },
+    {
+      "position": 47,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Frauen sind in technischen Berufen nach wie vor unterrepräsentiert. Nur rund jeder fünfte Studierende in Ingenieurfächern ist weiblich. Als Gründe nennen Fachleute Rollenklischees, fehlende Vorbilder und mangelnde Förderung in der Schule. Seit einigen Jahren versuchen Universitäten und Unternehmen gegenzusteuern: Sie organisieren Schnuppertage für Schülerinnen und bieten Mentoring-Programme an. Außerdem werben Kampagnen dafür, technische Berufe nicht länger als reine Männerdomäne zu betrachten. Erste Erfolge sind sichtbar, denn die Zahl der Studentinnen steigt langsam an.",
+      "question_text": "Was zeigt sich laut Text?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Die Zahl sinkt rapide"
+        },
+        {
+          "id": "b",
+          "text": "Alle Frauen studieren Technik"
+        },
+        {
+          "id": "c",
+          "text": "Es gibt keine Veränderung"
+        },
+        {
+          "id": "d",
+          "text": "Männer verlassen die Universität"
+        },
+        {
+          "id": "e",
+          "text": "Die Zahl der Studentinnen steigt langsam an"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Letzter Satz."
+    },
+    {
+      "position": 48,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Schlaf ist für die Gesundheit unverzichtbar. Während wir schlafen, regeneriert sich der Körper, und das Gehirn verarbeitet die Eindrücke des Tages. Erwachsene brauchen im Durchschnitt sieben bis neun Stunden Schlaf. Wer dauerhaft weniger schläft, riskiert nicht nur Müdigkeit, sondern auch Herz-Kreislauf-Erkrankungen und Stimmungsschwankungen. Um besser einzuschlafen, empfehlen Schlafforscher feste Zubettgehzeiten, ein kühles, dunkles Schlafzimmer und den Verzicht auf Bildschirme vor dem Einschlafen. Koffein sollte man am späten Nachmittag und Abend meiden.",
+      "question_text": "Was geschieht im Schlaf?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Der Körper regeneriert sich und das Gehirn verarbeitet Eindrücke"
+        },
+        {
+          "id": "b",
+          "text": "Der Mensch lernt Fremdsprachen perfekt"
+        },
+        {
+          "id": "c",
+          "text": "Das Herz hört auf zu schlagen"
+        },
+        {
+          "id": "d",
+          "text": "Die Muskeln wachsen nicht mehr"
+        },
+        {
+          "id": "e",
+          "text": "Der Körper wird kälter und das Gehirn stirbt"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Zweiter Satz."
+    },
+    {
+      "position": 49,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Schlaf ist für die Gesundheit unverzichtbar. Während wir schlafen, regeneriert sich der Körper, und das Gehirn verarbeitet die Eindrücke des Tages. Erwachsene brauchen im Durchschnitt sieben bis neun Stunden Schlaf. Wer dauerhaft weniger schläft, riskiert nicht nur Müdigkeit, sondern auch Herz-Kreislauf-Erkrankungen und Stimmungsschwankungen. Um besser einzuschlafen, empfehlen Schlafforscher feste Zubettgehzeiten, ein kühles, dunkles Schlafzimmer und den Verzicht auf Bildschirme vor dem Einschlafen. Koffein sollte man am späten Nachmittag und Abend meiden.",
+      "question_text": "Wie viel Schlaf brauchen Erwachsene durchschnittlich?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sieben bis neun Stunden"
+        },
+        {
+          "id": "b",
+          "text": "Zehn bis zwölf Stunden"
+        },
+        {
+          "id": "c",
+          "text": "Zwei Stunden"
+        },
+        {
+          "id": "d",
+          "text": "Drei bis vier Stunden"
+        },
+        {
+          "id": "e",
+          "text": "Genau fünf Stunden"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Dritter Satz."
+    },
+    {
+      "position": 50,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Schlaf ist für die Gesundheit unverzichtbar. Während wir schlafen, regeneriert sich der Körper, und das Gehirn verarbeitet die Eindrücke des Tages. Erwachsene brauchen im Durchschnitt sieben bis neun Stunden Schlaf. Wer dauerhaft weniger schläft, riskiert nicht nur Müdigkeit, sondern auch Herz-Kreislauf-Erkrankungen und Stimmungsschwankungen. Um besser einzuschlafen, empfehlen Schlafforscher feste Zubettgehzeiten, ein kühles, dunkles Schlafzimmer und den Verzicht auf Bildschirme vor dem Einschlafen. Koffein sollte man am späten Nachmittag und Abend meiden.",
+      "question_text": "Welche Folgen hat dauerhafter Schlafmangel?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Kleineres Gehirn"
+        },
+        {
+          "id": "b",
+          "text": "Mehr Energie"
+        },
+        {
+          "id": "c",
+          "text": "Herz-Kreislauf-Erkrankungen und Stimmungsschwankungen"
+        },
+        {
+          "id": "d",
+          "text": "Bessere Konzentration"
+        },
+        {
+          "id": "e",
+          "text": "Stärkere Muskeln"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Vierter Satz."
+    },
+    {
+      "position": 51,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Schlaf ist für die Gesundheit unverzichtbar. Während wir schlafen, regeneriert sich der Körper, und das Gehirn verarbeitet die Eindrücke des Tages. Erwachsene brauchen im Durchschnitt sieben bis neun Stunden Schlaf. Wer dauerhaft weniger schläft, riskiert nicht nur Müdigkeit, sondern auch Herz-Kreislauf-Erkrankungen und Stimmungsschwankungen. Um besser einzuschlafen, empfehlen Schlafforscher feste Zubettgehzeiten, ein kühles, dunkles Schlafzimmer und den Verzicht auf Bildschirme vor dem Einschlafen. Koffein sollte man am späten Nachmittag und Abend meiden.",
+      "question_text": "Was empfehlen Schlafforscher?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Feste Zubettgehzeiten und ein kühles, dunkles Schlafzimmer"
+        },
+        {
+          "id": "b",
+          "text": "Ein helles Zimmer"
+        },
+        {
+          "id": "c",
+          "text": "Fernsehen im Bett"
+        },
+        {
+          "id": "d",
+          "text": "Wechselnde Schlafzeiten"
+        },
+        {
+          "id": "e",
+          "text": "Spätes Essen und Kaffee"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Fünfter Satz."
+    },
+    {
+      "position": 52,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Schlaf ist für die Gesundheit unverzichtbar. Während wir schlafen, regeneriert sich der Körper, und das Gehirn verarbeitet die Eindrücke des Tages. Erwachsene brauchen im Durchschnitt sieben bis neun Stunden Schlaf. Wer dauerhaft weniger schläft, riskiert nicht nur Müdigkeit, sondern auch Herz-Kreislauf-Erkrankungen und Stimmungsschwankungen. Um besser einzuschlafen, empfehlen Schlafforscher feste Zubettgehzeiten, ein kühles, dunkles Schlafzimmer und den Verzicht auf Bildschirme vor dem Einschlafen. Koffein sollte man am späten Nachmittag und Abend meiden.",
+      "question_text": "Was sollte man am späten Nachmittag meiden?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Wasser"
+        },
+        {
+          "id": "b",
+          "text": "Koffein"
+        },
+        {
+          "id": "c",
+          "text": "Spaziergänge"
+        },
+        {
+          "id": "d",
+          "text": "Bücher"
+        },
+        {
+          "id": "e",
+          "text": "Obst"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Letzter Satz."
+    },
+    {
+      "position": 53,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Deutsche Wälder erfüllen vielfältige Funktionen: Sie liefern Holz, bieten Erholungsraum und schützen das Klima. Allerdings leiden sie zunehmend unter Hitze, Trockenheit und Schädlingen wie dem Borkenkäfer. Besonders betroffen sind Fichtenwälder, die vielerorts großflächig abgestorben sind. Förster pflanzen deshalb verstärkt Mischwälder aus Laub- und Nadelbäumen, die widerstandsfähiger gelten. Der Umbau dauert jedoch Jahrzehnte und ist teuer. Naturschützer fordern, dass der Staat die Waldbesitzer dabei finanziell stärker unterstützt.",
+      "question_text": "Welche Funktionen erfüllen Wälder?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sie bauen Straßen"
+        },
+        {
+          "id": "b",
+          "text": "Sie liefern Holz, bieten Erholung und schützen das Klima"
+        },
+        {
+          "id": "c",
+          "text": "Sie verursachen Hochwasser"
+        },
+        {
+          "id": "d",
+          "text": "Sie fördern Industrie allein"
+        },
+        {
+          "id": "e",
+          "text": "Sie vergrößern Städte"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Erster Satz."
+    },
+    {
+      "position": 54,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Deutsche Wälder erfüllen vielfältige Funktionen: Sie liefern Holz, bieten Erholungsraum und schützen das Klima. Allerdings leiden sie zunehmend unter Hitze, Trockenheit und Schädlingen wie dem Borkenkäfer. Besonders betroffen sind Fichtenwälder, die vielerorts großflächig abgestorben sind. Förster pflanzen deshalb verstärkt Mischwälder aus Laub- und Nadelbäumen, die widerstandsfähiger gelten. Der Umbau dauert jedoch Jahrzehnte und ist teuer. Naturschützer fordern, dass der Staat die Waldbesitzer dabei finanziell stärker unterstützt.",
+      "question_text": "Wodurch leiden Wälder?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Durch Wanderer allein"
+        },
+        {
+          "id": "b",
+          "text": "Durch Hitze, Trockenheit und Schädlinge"
+        },
+        {
+          "id": "c",
+          "text": "Durch zu viel Regen"
+        },
+        {
+          "id": "d",
+          "text": "Durch Fahrräder"
+        },
+        {
+          "id": "e",
+          "text": "Durch Straßenlaternen"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Zweiter Satz."
+    },
+    {
+      "position": 55,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Deutsche Wälder erfüllen vielfältige Funktionen: Sie liefern Holz, bieten Erholungsraum und schützen das Klima. Allerdings leiden sie zunehmend unter Hitze, Trockenheit und Schädlingen wie dem Borkenkäfer. Besonders betroffen sind Fichtenwälder, die vielerorts großflächig abgestorben sind. Förster pflanzen deshalb verstärkt Mischwälder aus Laub- und Nadelbäumen, die widerstandsfähiger gelten. Der Umbau dauert jedoch Jahrzehnte und ist teuer. Naturschützer fordern, dass der Staat die Waldbesitzer dabei finanziell stärker unterstützt.",
+      "question_text": "Welche Wälder sind besonders betroffen?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Fichtenwälder"
+        },
+        {
+          "id": "b",
+          "text": "Obstgärten"
+        },
+        {
+          "id": "c",
+          "text": "Palmenwälder"
+        },
+        {
+          "id": "d",
+          "text": "Eichenwälder"
+        },
+        {
+          "id": "e",
+          "text": "Buchenwälder"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Dritter Satz."
+    },
+    {
+      "position": 56,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Deutsche Wälder erfüllen vielfältige Funktionen: Sie liefern Holz, bieten Erholungsraum und schützen das Klima. Allerdings leiden sie zunehmend unter Hitze, Trockenheit und Schädlingen wie dem Borkenkäfer. Besonders betroffen sind Fichtenwälder, die vielerorts großflächig abgestorben sind. Förster pflanzen deshalb verstärkt Mischwälder aus Laub- und Nadelbäumen, die widerstandsfähiger gelten. Der Umbau dauert jedoch Jahrzehnte und ist teuer. Naturschützer fordern, dass der Staat die Waldbesitzer dabei finanziell stärker unterstützt.",
+      "question_text": "Was pflanzen Förster verstärkt?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Mischwälder aus Laub- und Nadelbäumen"
+        },
+        {
+          "id": "b",
+          "text": "Nur Gras"
+        },
+        {
+          "id": "c",
+          "text": "Nur Sträucher"
+        },
+        {
+          "id": "d",
+          "text": "Nur Kakteen"
+        },
+        {
+          "id": "e",
+          "text": "Nur Fichten"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Vierter Satz."
+    },
+    {
+      "position": 57,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Deutsche Wälder erfüllen vielfältige Funktionen: Sie liefern Holz, bieten Erholungsraum und schützen das Klima. Allerdings leiden sie zunehmend unter Hitze, Trockenheit und Schädlingen wie dem Borkenkäfer. Besonders betroffen sind Fichtenwälder, die vielerorts großflächig abgestorben sind. Förster pflanzen deshalb verstärkt Mischwälder aus Laub- und Nadelbäumen, die widerstandsfähiger gelten. Der Umbau dauert jedoch Jahrzehnte und ist teuer. Naturschützer fordern, dass der Staat die Waldbesitzer dabei finanziell stärker unterstützt.",
+      "question_text": "Was fordern Naturschützer?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Weniger Bäume"
+        },
+        {
+          "id": "b",
+          "text": "Mehr staatliche Unterstützung für Waldbesitzer"
+        },
+        {
+          "id": "c",
+          "text": "Eine Steuer für Spaziergänger"
+        },
+        {
+          "id": "d",
+          "text": "Abholzung aller Wälder"
+        },
+        {
+          "id": "e",
+          "text": "Mehr Borkenkäfer"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Letzter Satz."
+    },
+    {
+      "position": 58,
+      "category": "reading",
+      "group": "r4",
+      "passage": "Das deutsche Gesundheitssystem beruht auf dem Prinzip der Solidarität. Wer gesetzlich versichert ist, zahlt einen Beitrag, der sich nach dem Einkommen richtet, und erhält dafür die notwendigen medizinischen Leistungen. Familienmitglieder ohne eigenes Einkommen sind oft kostenlos mitversichert. Neben der gesetzlichen Krankenversicherung gibt es die private, die vor allem für Selbstständige und Beamte interessant ist. Kritiker bemängeln lange Wartezeiten auf Facharzttermine. Die Politik diskutiert daher über Reformen, die die Versorgung verbessern und die Kosten im Griff behalten sollen.",
+      "question_text": "Worauf beruht das deutsche Gesundheitssystem?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Auf Spenden"
+        },
+        {
+          "id": "b",
+          "text": "Auf Lotterien"
+        },
+        {
+          "id": "c",
+          "text": "Auf dem Prinzip der Solidarität"
+        },
+        {
+          "id": "d",
+          "text": "Auf dem Prinzip der Konkurrenz allein"
+        },
+        {
+          "id": "e",
+          "text": "Auf dem Zufall"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Erster Satz."
+    },
+    {
+      "position": 59,
+      "category": "reading",
+      "group": "r4",
+      "passage": "Das deutsche Gesundheitssystem beruht auf dem Prinzip der Solidarität. Wer gesetzlich versichert ist, zahlt einen Beitrag, der sich nach dem Einkommen richtet, und erhält dafür die notwendigen medizinischen Leistungen. Familienmitglieder ohne eigenes Einkommen sind oft kostenlos mitversichert. Neben der gesetzlichen Krankenversicherung gibt es die private, die vor allem für Selbstständige und Beamte interessant ist. Kritiker bemängeln lange Wartezeiten auf Facharzttermine. Die Politik diskutiert daher über Reformen, die die Versorgung verbessern und die Kosten im Griff behalten sollen.",
+      "question_text": "Wonach richtet sich der Beitrag?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Nach dem Wohnort der Ärzte"
+        },
+        {
+          "id": "b",
+          "text": "Nach der Schuhgröße"
+        },
+        {
+          "id": "c",
+          "text": "Nach dem Einkommen"
+        },
+        {
+          "id": "d",
+          "text": "Nach dem Alter allein"
+        },
+        {
+          "id": "e",
+          "text": "Nach der Anzahl der Arztbesuche"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Zweiter Satz."
+    },
+    {
+      "position": 60,
+      "category": "reading",
+      "group": "r4",
+      "passage": "Das deutsche Gesundheitssystem beruht auf dem Prinzip der Solidarität. Wer gesetzlich versichert ist, zahlt einen Beitrag, der sich nach dem Einkommen richtet, und erhält dafür die notwendigen medizinischen Leistungen. Familienmitglieder ohne eigenes Einkommen sind oft kostenlos mitversichert. Neben der gesetzlichen Krankenversicherung gibt es die private, die vor allem für Selbstständige und Beamte interessant ist. Kritiker bemängeln lange Wartezeiten auf Facharzttermine. Die Politik diskutiert daher über Reformen, die die Versorgung verbessern und die Kosten im Griff behalten sollen.",
+      "question_text": "Wer ist oft kostenlos mitversichert?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Alle Ärzte"
+        },
+        {
+          "id": "b",
+          "text": "Familienmitglieder ohne eigenes Einkommen"
+        },
+        {
+          "id": "c",
+          "text": "Alle Beamten"
+        },
+        {
+          "id": "d",
+          "text": "Alle Touristen"
+        },
+        {
+          "id": "e",
+          "text": "Alle Selbstständigen"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Dritter Satz."
+    },
+    {
+      "position": 61,
+      "category": "reading",
+      "group": "r4",
+      "passage": "Das deutsche Gesundheitssystem beruht auf dem Prinzip der Solidarität. Wer gesetzlich versichert ist, zahlt einen Beitrag, der sich nach dem Einkommen richtet, und erhält dafür die notwendigen medizinischen Leistungen. Familienmitglieder ohne eigenes Einkommen sind oft kostenlos mitversichert. Neben der gesetzlichen Krankenversicherung gibt es die private, die vor allem für Selbstständige und Beamte interessant ist. Kritiker bemängeln lange Wartezeiten auf Facharzttermine. Die Politik diskutiert daher über Reformen, die die Versorgung verbessern und die Kosten im Griff behalten sollen.",
+      "question_text": "Für wen ist die private Versicherung interessant?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Nur für Rentner"
+        },
+        {
+          "id": "b",
+          "text": "Vor allem für Selbstständige und Beamte"
+        },
+        {
+          "id": "c",
+          "text": "Nur für Schüler"
+        },
+        {
+          "id": "d",
+          "text": "Nur für Kinder"
+        },
+        {
+          "id": "e",
+          "text": "Nur für Touristen"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Vierter Satz."
+    },
+    {
+      "position": 62,
+      "category": "reading",
+      "group": "r4",
+      "passage": "Das deutsche Gesundheitssystem beruht auf dem Prinzip der Solidarität. Wer gesetzlich versichert ist, zahlt einen Beitrag, der sich nach dem Einkommen richtet, und erhält dafür die notwendigen medizinischen Leistungen. Familienmitglieder ohne eigenes Einkommen sind oft kostenlos mitversichert. Neben der gesetzlichen Krankenversicherung gibt es die private, die vor allem für Selbstständige und Beamte interessant ist. Kritiker bemängeln lange Wartezeiten auf Facharzttermine. Die Politik diskutiert daher über Reformen, die die Versorgung verbessern und die Kosten im Griff behalten sollen.",
+      "question_text": "Was bemängeln Kritiker?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Zu billige Medikamente"
+        },
+        {
+          "id": "b",
+          "text": "Zu niedrige Beiträge"
+        },
+        {
+          "id": "c",
+          "text": "Zu kurze Öffnungszeiten der Apotheken"
+        },
+        {
+          "id": "d",
+          "text": "Zu viele Ärzte"
+        },
+        {
+          "id": "e",
+          "text": "Lange Wartezeiten auf Facharzttermine"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Fünfter Satz."
+    },
+    {
+      "position": 63,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "— Guten Morgen, ich habe einen Termin bei Dr. Weber.\n— ------\n— Danke, ich warte dort.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ich trinke gern grünen Tee."
+        },
+        {
+          "id": "b",
+          "text": "Das Wartezimmer wurde im Mittelalter gebaut."
+        },
+        {
+          "id": "c",
+          "text": "Bitte nehmen Sie im Wartezimmer Platz, der Arzt kommt gleich."
+        },
+        {
+          "id": "d",
+          "text": "Dr. Weber ist ein bekannter Schriftsteller."
+        },
+        {
+          "id": "e",
+          "text": "Der Sommer ist meine Lieblingsjahreszeit."
+        }
+      ],
+      "correct": "c",
+      "explanation": "Arzt."
+    },
+    {
+      "position": 64,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "— Kann ich Ihnen helfen?\n— ------\n— Dann gehe ich zur Kasse.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Der Zug fährt gleich ab."
+        },
+        {
+          "id": "b",
+          "text": "Mein Auto steht in der Garage. in den meisten Fällen"
+        },
+        {
+          "id": "c",
+          "text": "Ich suche eine warme Jacke für den Winter in Größe M."
+        },
+        {
+          "id": "d",
+          "text": "Gestern war ich im Schwimmbad."
+        },
+        {
+          "id": "e",
+          "text": "Das Kind hat Fieber."
+        }
+      ],
+      "correct": "c",
+      "explanation": "Laden."
+    },
+    {
+      "position": 65,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "— Wie finden Sie das neue Büro?\n— ------\n— Schön, das freut mich zu hören.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Der Schlüssel liegt auf dem Tisch."
+        },
+        {
+          "id": "b",
+          "text": "Das Konzert beginnt um acht."
+        },
+        {
+          "id": "c",
+          "text": "Büros werden aus Holz gebaut."
+        },
+        {
+          "id": "d",
+          "text": "Ich wohne in der Nähe eines Flusses. zu diesem Zeitpunkt"
+        },
+        {
+          "id": "e",
+          "text": "Es ist hell und modern, und die Kollegen sind auch sehr nett."
+        }
+      ],
+      "correct": "e",
+      "explanation": "Büro."
+    },
+    {
+      "position": 66,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "— Hast du schon gehört, dass das Konzert abgesagt wurde?\n— ------\n— Schade, ich hatte mich so darauf gefreut.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Konzerte finden nur im Winter statt."
+        },
+        {
+          "id": "b",
+          "text": "Nein, was ist passiert? Der Sänger ist doch krank geworden?"
+        },
+        {
+          "id": "c",
+          "text": "Das Brot ist alt."
+        },
+        {
+          "id": "d",
+          "text": "Der Zug ist gestern gefahren."
+        },
+        {
+          "id": "e",
+          "text": "Ich trage gern blaue Hemden."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Absage."
+    },
+    {
+      "position": 67,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "— Wie komme ich am schnellsten zum Flughafen?\n— ------\n— Vielen Dank für den Tipp.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Heute ist Mittwoch."
+        },
+        {
+          "id": "b",
+          "text": "Der Flughafen liegt in einem Wald. seit langer Zeit"
+        },
+        {
+          "id": "c",
+          "text": "Flugzeuge sind sehr groß."
+        },
+        {
+          "id": "d",
+          "text": "Ich trinke Kaffee ohne Zucker."
+        },
+        {
+          "id": "e",
+          "text": "Am besten nehmen Sie die S-Bahn, sie fährt alle zehn Minuten."
+        }
+      ],
+      "correct": "e",
+      "explanation": "Flughafen."
+    },
+    {
+      "position": 68,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Sie hat die Stelle bekommen, obwohl sie nur wenig Berufserfahrung hatte.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Wegen großer Erfahrung wurde sie abgelehnt."
+        },
+        {
+          "id": "b",
+          "text": "Sie bekam die Stelle ohne Bewerbung."
+        },
+        {
+          "id": "c",
+          "text": "Trotz geringer Erfahrung wurde sie eingestellt."
+        },
+        {
+          "id": "d",
+          "text": "Sie hat sich nie beworben."
+        },
+        {
+          "id": "e",
+          "text": "Sie wurde wegen zu viel Erfahrung gekündigt. in den meisten Fällen"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'obwohl'."
+    },
+    {
+      "position": 69,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Man sollte keine voreiligen Schlüsse ziehen.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Man soll alles glauben."
+        },
+        {
+          "id": "b",
+          "text": "Es ist besser, nicht zu schnell zu urteilen."
+        },
+        {
+          "id": "c",
+          "text": "Man sollte nur die Presse lesen."
+        },
+        {
+          "id": "d",
+          "text": "Man muss immer sofort entscheiden."
+        },
+        {
+          "id": "e",
+          "text": "Man darf nie eine Meinung haben."
+        }
+      ],
+      "correct": "b",
+      "explanation": "'voreilig'."
+    },
+    {
+      "position": 70,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Er hat sich mit dem Gedanken abgefunden, umzuziehen.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Er hat den Gedanken verdrängt."
+        },
+        {
+          "id": "b",
+          "text": "Er hat den Umzug schon abgesagt."
+        },
+        {
+          "id": "c",
+          "text": "Er hat akzeptiert, dass er umziehen muss."
+        },
+        {
+          "id": "d",
+          "text": "Er freut sich nicht auf die Heimat."
+        },
+        {
+          "id": "e",
+          "text": "Er weigert sich, den Umzug zu planen. im Allgemeinen"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'sich abfinden mit'."
+    },
+    {
+      "position": 71,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Sie ist über beide Ohren verliebt.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sie hat kein Interesse an ihm."
+        },
+        {
+          "id": "b",
+          "text": "Sie ist unsterblich in ihn verliebt."
+        },
+        {
+          "id": "c",
+          "text": "Sie hört nichts mit ihren Ohren. seit langer Zeit"
+        },
+        {
+          "id": "d",
+          "text": "Sie hat gestern geheiratet."
+        },
+        {
+          "id": "e",
+          "text": "Sie mag ihn nur ein wenig."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Redewendung."
+    },
+    {
+      "position": 72,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Digitale Medien sind aus dem Schulalltag nicht mehr wegzudenken. ------. Gleichzeitig müssen Lehrer lernen, sie sinnvoll einzusetzen.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Bücher stehen in keiner Schule mehr bereit"
+        },
+        {
+          "id": "b",
+          "text": "Schüler lernen mit Medien grundsätzlich weniger"
+        },
+        {
+          "id": "c",
+          "text": "Tablets und Lernprogramme ermöglichen individuelles Lernen im eigenen Tempo"
+        },
+        {
+          "id": "d",
+          "text": "Computer dürfen nur in den Ferien benutzt werden"
+        },
+        {
+          "id": "e",
+          "text": "Tafeln und Kreide sind inzwischen gesetzlich verboten"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Gleichzeitig'."
+    },
+    {
+      "position": 73,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Der Klimawandel verändert die Landwirtschaft. ------. Daher passen Landwirte ihre Anbaumethoden an.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Obst wächst nur noch im Gewächshaus im Winter"
+        },
+        {
+          "id": "b",
+          "text": "Längere Trockenperioden und Starkregen gefährden die Ernte vieler Betriebe"
+        },
+        {
+          "id": "c",
+          "text": "Mildere Winter lassen alle Pflanzen sofort erfrieren zu diesem Zeitpunkt"
+        },
+        {
+          "id": "d",
+          "text": "Bauern haben keine Probleme mit dem Wetter"
+        },
+        {
+          "id": "e",
+          "text": "Die Ernten werden jedes Jahr automatisch größer"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Daher'."
+    },
+    {
+      "position": 74,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Viele Menschen engagieren sich ehrenamtlich. ------. Dennoch wünschen sich Vereine mehr jüngere Freiwillige.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sie haben nie Zeit für andere Menschen"
+        },
+        {
+          "id": "b",
+          "text": "Sie arbeiten ausschließlich im Ausland"
+        },
+        {
+          "id": "c",
+          "text": "Sie vermeiden jede Form von Gemeinschaft"
+        },
+        {
+          "id": "d",
+          "text": "Sie bekommen dafür ein hohes monatliches Gehalt im Allgemeinen"
+        },
+        {
+          "id": "e",
+          "text": "Sie helfen in Sportvereinen, bei der Feuerwehr oder in sozialen Einrichtungen"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Dennoch'."
+    },
+    {
+      "position": 75,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Die Zahl der Radfahrer in Städten steigt. ------. Deshalb planen Städte neue Radwege und Abstellmöglichkeiten.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Das Rad ist teurer als jedes Auto und deshalb beliebt"
+        },
+        {
+          "id": "b",
+          "text": "Fußgänger benutzen nur noch Rolltreppen"
+        },
+        {
+          "id": "c",
+          "text": "Radwege sind auf dem Land überflüssig"
+        },
+        {
+          "id": "d",
+          "text": "Autos werden nach und nach in allen Städten verboten"
+        },
+        {
+          "id": "e",
+          "text": "Das Rad ist günstig, umweltfreundlich und oft schneller als das Auto im Stau"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Deshalb'."
+    },
+    {
+      "position": 76,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Die Mosel ist ein Nebenfluss des Rheins.\n(II) Sie fließt durch Frankreich, Luxemburg und Deutschland.\n(III) An ihren Hängen wird Wein angebaut.\n(IV) Delfine sind sehr intelligente Meeressäuger.\n(V) Viele Touristen unternehmen Schifffahrten auf dem Fluss.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "d",
+      "explanation": "(IV) yunuslar."
+    },
+    {
+      "position": 77,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Der Weihnachtsmarkt in Nürnberg ist weltberühmt.\n(II) Er findet jedes Jahr in der Adventszeit statt.\n(III) Besucher können Lebkuchen und Glühwein probieren.\n(IV) Die Erde dreht sich einmal am Tag um ihre eigene Achse.\n(V) Typisch sind auch handgefertigte Holzfiguren.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "d",
+      "explanation": "(IV) dünya."
+    },
+    {
+      "position": 78,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Der Bundestag ist das Parlament der Bundesrepublik Deutschland.\n(II) Er wird alle vier Jahre vom Volk gewählt.\n(III) Die Abgeordneten beschließen Gesetze.\n(IV) Pinguine leben auf der Südhalbkugel.\n(V) Der Kanzler wird vom Bundestag gewählt.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "d",
+      "explanation": "(IV) penguen."
+    },
+    {
+      "position": 79,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Das Studium an einer deutschen Universität ist meist gebührenfrei.\n(II) Studierende müssen nur einen kleinen Semesterbeitrag zahlen.\n(III) Dafür erhalten sie oft ein Semesterticket für den Nahverkehr.\n(IV) Ein Würfel hat sechs Seiten.\n(V) Viele internationale Studierende schätzen diese Bedingungen.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "d",
+      "explanation": "(IV) zar."
+    },
+    {
+      "position": 80,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Der Hamburger Hafen ist einer der größten Häfen Europas.\n(II) Täglich laufen dort zahlreiche Containerschiffe ein.\n(III) Er schafft Arbeitsplätze für viele Menschen.\n(IV) Rosen blühen meist im Frühsommer.\n(V) Der Hafen ist auch bei Touristen sehr beliebt.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "d",
+      "explanation": "(IV) gül."
+    }
+  ]
+}

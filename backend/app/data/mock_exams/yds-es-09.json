@@ -1,0 +1,2489 @@
+{
+  "exam_type": "yds",
+  "lang": "es",
+  "field": null,
+  "mock_no": 9,
+  "source": "gemini-user",
+  "questions": [
+    {
+      "position": 1,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Las aves ------ cada año hacia zonas más cálidas cuando llega el invierno.",
+      "options": [
+        {
+          "id": "a",
+          "text": "migran"
+        },
+        {
+          "id": "b",
+          "text": "pintan"
+        },
+        {
+          "id": "c",
+          "text": "cosen"
+        },
+        {
+          "id": "d",
+          "text": "ladran"
+        },
+        {
+          "id": "e",
+          "text": "heredan"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Kuşlar göç eder: migrar."
+    },
+    {
+      "position": 2,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "El gobierno anunció un plan para ------ el consumo de energía en los edificios públicos.",
+      "options": [
+        {
+          "id": "a",
+          "text": "premiar"
+        },
+        {
+          "id": "b",
+          "text": "multiplicar de"
+        },
+        {
+          "id": "c",
+          "text": "adivinar"
+        },
+        {
+          "id": "d",
+          "text": "reducir"
+        },
+        {
+          "id": "e",
+          "text": "bailar"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Enerji tüketimini azaltmak."
+    },
+    {
+      "position": 3,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "La directora de la escuela pidió a los padres que ------ en las actividades del curso.",
+      "options": [
+        {
+          "id": "a",
+          "text": "destruyeran"
+        },
+        {
+          "id": "b",
+          "text": "vendieran"
+        },
+        {
+          "id": "c",
+          "text": "robaran"
+        },
+        {
+          "id": "d",
+          "text": "olvidaran"
+        },
+        {
+          "id": "e",
+          "text": "colaboraran"
+        }
+      ],
+      "correct": "e",
+      "explanation": "İş birliği yapmak."
+    },
+    {
+      "position": 4,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Fue una decisión muy ------, porque nadie había previsto las consecuencias.",
+      "options": [
+        {
+          "id": "a",
+          "text": "arriesgada"
+        },
+        {
+          "id": "b",
+          "text": "limpia"
+        },
+        {
+          "id": "c",
+          "text": "lenta"
+        },
+        {
+          "id": "d",
+          "text": "antigua"
+        },
+        {
+          "id": "e",
+          "text": "barata"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Riskli karar: arriesgada."
+    },
+    {
+      "position": 5,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "El pintor expuso por primera vez sus ------ en una galería de Madrid.",
+      "options": [
+        {
+          "id": "a",
+          "text": "sillas"
+        },
+        {
+          "id": "b",
+          "text": "nubes"
+        },
+        {
+          "id": "c",
+          "text": "botas"
+        },
+        {
+          "id": "d",
+          "text": "obras"
+        },
+        {
+          "id": "e",
+          "text": "ruedas"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Eserler: obras."
+    },
+    {
+      "position": 6,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Tras la operación, el médico le recomendó ------ de hacer esfuerzos físicos durante un mes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "enterarse"
+        },
+        {
+          "id": "b",
+          "text": "abstenerse"
+        },
+        {
+          "id": "c",
+          "text": "burlarse"
+        },
+        {
+          "id": "d",
+          "text": "encargarse"
+        },
+        {
+          "id": "e",
+          "text": "quejarse"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Abstenerse de' = kaçınmak."
+    },
+    {
+      "position": 7,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Anoche, mientras ------ la tele, se fue la luz en todo el barrio.",
+      "options": [
+        {
+          "id": "a",
+          "text": "veremos"
+        },
+        {
+          "id": "b",
+          "text": "veíamos"
+        },
+        {
+          "id": "c",
+          "text": "vimos"
+        },
+        {
+          "id": "d",
+          "text": "hemos visto"
+        },
+        {
+          "id": "e",
+          "text": "veamos"
+        }
+      ],
+      "correct": "b",
+      "explanation": "İmperfecto: süregelen eylem."
+    },
+    {
+      "position": 8,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "No es cierto que los precios ------ bajado este año.",
+      "options": [
+        {
+          "id": "a",
+          "text": "hayan"
+        },
+        {
+          "id": "b",
+          "text": "habían"
+        },
+        {
+          "id": "c",
+          "text": "habrán"
+        },
+        {
+          "id": "d",
+          "text": "han"
+        },
+        {
+          "id": "e",
+          "text": "hubieron"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'No es cierto que' + subjuntivo."
+    },
+    {
+      "position": 9,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Si ------ lo que iba a pasar, habría tomado otras precauciones.",
+      "options": [
+        {
+          "id": "a",
+          "text": "sé"
+        },
+        {
+          "id": "b",
+          "text": "hubiera sabido"
+        },
+        {
+          "id": "c",
+          "text": "sabré"
+        },
+        {
+          "id": "d",
+          "text": "sepa"
+        },
+        {
+          "id": "e",
+          "text": "sabía"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Üçüncü tip koşul."
+    },
+    {
+      "position": 10,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "La empresa ------ director acaba de dimitir fue fundada en 1980.",
+      "options": [
+        {
+          "id": "a",
+          "text": "quien"
+        },
+        {
+          "id": "b",
+          "text": "cuyo"
+        },
+        {
+          "id": "c",
+          "text": "que su"
+        },
+        {
+          "id": "d",
+          "text": "cuya"
+        },
+        {
+          "id": "e",
+          "text": "donde su"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Sahiplik: cuyo director (eril)."
+    },
+    {
+      "position": 11,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Aunque ------ mucho, nunca llegó a rendirse.",
+      "options": [
+        {
+          "id": "a",
+          "text": "sufra"
+        },
+        {
+          "id": "b",
+          "text": "sufrirá"
+        },
+        {
+          "id": "c",
+          "text": "sufrió"
+        },
+        {
+          "id": "d",
+          "text": "sufrir"
+        },
+        {
+          "id": "e",
+          "text": "sufriera ya"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Gerçek karşıtlık: indefinido."
+    },
+    {
+      "position": 12,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Cuando lleguemos, ellos ya ------ la comida.",
+      "options": [
+        {
+          "id": "a",
+          "text": "habían de preparar"
+        },
+        {
+          "id": "b",
+          "text": "preparaban"
+        },
+        {
+          "id": "c",
+          "text": "prepararon"
+        },
+        {
+          "id": "d",
+          "text": "habrán preparado"
+        },
+        {
+          "id": "e",
+          "text": "preparan"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Futuro perfecto."
+    },
+    {
+      "position": 13,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Los resultados ------ presentados en una rueda de prensa el lunes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "estarían"
+        },
+        {
+          "id": "b",
+          "text": "han sido de"
+        },
+        {
+          "id": "c",
+          "text": "sean"
+        },
+        {
+          "id": "d",
+          "text": "serán"
+        },
+        {
+          "id": "e",
+          "text": "fueron"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Gelecek edilgen: serán presentados."
+    },
+    {
+      "position": 14,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Temía que ------ tarde y perdiera el avión.",
+      "options": [
+        {
+          "id": "a",
+          "text": "llegara"
+        },
+        {
+          "id": "b",
+          "text": "ha llegado"
+        },
+        {
+          "id": "c",
+          "text": "llegó"
+        },
+        {
+          "id": "d",
+          "text": "llegará"
+        },
+        {
+          "id": "e",
+          "text": "llega"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Geçmişte korku: imperfecto de subjuntivo."
+    },
+    {
+      "position": 15,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Se enfadó ------ nosotros por no avisarle a tiempo.",
+      "options": [
+        {
+          "id": "a",
+          "text": "a"
+        },
+        {
+          "id": "b",
+          "text": "de"
+        },
+        {
+          "id": "c",
+          "text": "en"
+        },
+        {
+          "id": "d",
+          "text": "por"
+        },
+        {
+          "id": "e",
+          "text": "con"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Enfadarse con'."
+    },
+    {
+      "position": 16,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Me dijo que ------ más tarde, porque ahora estaba ocupado.",
+      "options": [
+        {
+          "id": "a",
+          "text": "llame"
+        },
+        {
+          "id": "b",
+          "text": "llamó"
+        },
+        {
+          "id": "c",
+          "text": "llamaría"
+        },
+        {
+          "id": "d",
+          "text": "llama"
+        },
+        {
+          "id": "e",
+          "text": "llamará"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Dolaylı anlatım."
+    },
+    {
+      "position": 17,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "La migración de las aves es uno de los fenómenos más sorprendentes de la naturaleza. Cada otoño, millones de aves (1) ------ largas distancias para escapar del frío y encontrar alimento. Algunas especies recorren más de diez mil kilómetros sin detenerse. Los científicos han descubierto que se orientan gracias al sol, a las estrellas y (2) ------ al campo magnético de la Tierra. Sin embargo, la contaminación luminosa y el cambio climático (3) ------ sus rutas tradicionales. Por eso, muchos países (4) ------ reservas naturales donde las aves pueden descansar. Se espera que estas medidas (5) ------ las poblaciones migratorias.",
+      "question_text": "Blank (1)",
+      "options": [
+        {
+          "id": "a",
+          "text": "recorrerán de"
+        },
+        {
+          "id": "b",
+          "text": "recorran ya"
+        },
+        {
+          "id": "c",
+          "text": "recorrido"
+        },
+        {
+          "id": "d",
+          "text": "recorren"
+        },
+        {
+          "id": "e",
+          "text": "recorrían ayer"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Genel gerçek: presente."
+    },
+    {
+      "position": 18,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "La migración de las aves es uno de los fenómenos más sorprendentes de la naturaleza. Cada otoño, millones de aves (1) ------ largas distancias para escapar del frío y encontrar alimento. Algunas especies recorren más de diez mil kilómetros sin detenerse. Los científicos han descubierto que se orientan gracias al sol, a las estrellas y (2) ------ al campo magnético de la Tierra. Sin embargo, la contaminación luminosa y el cambio climático (3) ------ sus rutas tradicionales. Por eso, muchos países (4) ------ reservas naturales donde las aves pueden descansar. Se espera que estas medidas (5) ------ las poblaciones migratorias.",
+      "question_text": "Blank (2)",
+      "options": [
+        {
+          "id": "a",
+          "text": "jamás"
+        },
+        {
+          "id": "b",
+          "text": "también"
+        },
+        {
+          "id": "c",
+          "text": "tampoco"
+        },
+        {
+          "id": "d",
+          "text": "apenas"
+        },
+        {
+          "id": "e",
+          "text": "todavía no"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Ek: ayrıca."
+    },
+    {
+      "position": 19,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "La migración de las aves es uno de los fenómenos más sorprendentes de la naturaleza. Cada otoño, millones de aves (1) ------ largas distancias para escapar del frío y encontrar alimento. Algunas especies recorren más de diez mil kilómetros sin detenerse. Los científicos han descubierto que se orientan gracias al sol, a las estrellas y (2) ------ al campo magnético de la Tierra. Sin embargo, la contaminación luminosa y el cambio climático (3) ------ sus rutas tradicionales. Por eso, muchos países (4) ------ reservas naturales donde las aves pueden descansar. Se espera que estas medidas (5) ------ las poblaciones migratorias.",
+      "question_text": "Blank (3)",
+      "options": [
+        {
+          "id": "a",
+          "text": "alterarán de"
+        },
+        {
+          "id": "b",
+          "text": "alteren ya"
+        },
+        {
+          "id": "c",
+          "text": "están alterando"
+        },
+        {
+          "id": "d",
+          "text": "alterado"
+        },
+        {
+          "id": "e",
+          "text": "alteraron ayer"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Süregelen: presente progresivo."
+    },
+    {
+      "position": 20,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "La migración de las aves es uno de los fenómenos más sorprendentes de la naturaleza. Cada otoño, millones de aves (1) ------ largas distancias para escapar del frío y encontrar alimento. Algunas especies recorren más de diez mil kilómetros sin detenerse. Los científicos han descubierto que se orientan gracias al sol, a las estrellas y (2) ------ al campo magnético de la Tierra. Sin embargo, la contaminación luminosa y el cambio climático (3) ------ sus rutas tradicionales. Por eso, muchos países (4) ------ reservas naturales donde las aves pueden descansar. Se espera que estas medidas (5) ------ las poblaciones migratorias.",
+      "question_text": "Blank (4)",
+      "options": [
+        {
+          "id": "a",
+          "text": "creado"
+        },
+        {
+          "id": "b",
+          "text": "crearían de"
+        },
+        {
+          "id": "c",
+          "text": "crearon ayer"
+        },
+        {
+          "id": "d",
+          "text": "han creado"
+        },
+        {
+          "id": "e",
+          "text": "creen ya"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Sonuç: pretérito perfecto."
+    },
+    {
+      "position": 21,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "La migración de las aves es uno de los fenómenos más sorprendentes de la naturaleza. Cada otoño, millones de aves (1) ------ largas distancias para escapar del frío y encontrar alimento. Algunas especies recorren más de diez mil kilómetros sin detenerse. Los científicos han descubierto que se orientan gracias al sol, a las estrellas y (2) ------ al campo magnético de la Tierra. Sin embargo, la contaminación luminosa y el cambio climático (3) ------ sus rutas tradicionales. Por eso, muchos países (4) ------ reservas naturales donde las aves pueden descansar. Se espera que estas medidas (5) ------ las poblaciones migratorias.",
+      "question_text": "Blank (5)",
+      "options": [
+        {
+          "id": "a",
+          "text": "protegieron"
+        },
+        {
+          "id": "b",
+          "text": "protejan"
+        },
+        {
+          "id": "c",
+          "text": "protegían"
+        },
+        {
+          "id": "d",
+          "text": "protegerán"
+        },
+        {
+          "id": "e",
+          "text": "protegen"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Se espera que' + subjuntivo."
+    },
+    {
+      "position": 22,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Pablo Picasso nació en Málaga en 1881 y mostró su talento para el dibujo desde niño. A los catorce años (1) ------ en la Escuela de Bellas Artes de Barcelona. Más tarde se trasladó a París, donde (2) ------ una nueva forma de pintar que más tarde se conocería como cubismo. Su cuadro Guernica, pintado en 1937, denuncia los horrores de la guerra y (3) ------ uno de los símbolos más importantes del siglo veinte. A lo largo de su vida, Picasso produjo miles de obras, (4) ------ pinturas, esculturas y cerámicas. Su influencia (5) ------ presente en el arte contemporáneo.",
+      "question_text": "Blank (1)",
+      "options": [
+        {
+          "id": "a",
+          "text": "ingresado"
+        },
+        {
+          "id": "b",
+          "text": "ingresó"
+        },
+        {
+          "id": "c",
+          "text": "ingresará"
+        },
+        {
+          "id": "d",
+          "text": "ingresaba ya"
+        },
+        {
+          "id": "e",
+          "text": "ingrese"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Geçmiş tek olay."
+    },
+    {
+      "position": 23,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Pablo Picasso nació en Málaga en 1881 y mostró su talento para el dibujo desde niño. A los catorce años (1) ------ en la Escuela de Bellas Artes de Barcelona. Más tarde se trasladó a París, donde (2) ------ una nueva forma de pintar que más tarde se conocería como cubismo. Su cuadro Guernica, pintado en 1937, denuncia los horrores de la guerra y (3) ------ uno de los símbolos más importantes del siglo veinte. A lo largo de su vida, Picasso produjo miles de obras, (4) ------ pinturas, esculturas y cerámicas. Su influencia (5) ------ presente en el arte contemporáneo.",
+      "question_text": "Blank (2)",
+      "options": [
+        {
+          "id": "a",
+          "text": "desarrollaría de"
+        },
+        {
+          "id": "b",
+          "text": "desarrolle"
+        },
+        {
+          "id": "c",
+          "text": "desarrollado"
+        },
+        {
+          "id": "d",
+          "text": "desarrolló"
+        },
+        {
+          "id": "e",
+          "text": "desarrollará"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Geçmiş olay."
+    },
+    {
+      "position": 24,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Pablo Picasso nació en Málaga en 1881 y mostró su talento para el dibujo desde niño. A los catorce años (1) ------ en la Escuela de Bellas Artes de Barcelona. Más tarde se trasladó a París, donde (2) ------ una nueva forma de pintar que más tarde se conocería como cubismo. Su cuadro Guernica, pintado en 1937, denuncia los horrores de la guerra y (3) ------ uno de los símbolos más importantes del siglo veinte. A lo largo de su vida, Picasso produjo miles de obras, (4) ------ pinturas, esculturas y cerámicas. Su influencia (5) ------ presente en el arte contemporáneo.",
+      "question_text": "Blank (3)",
+      "options": [
+        {
+          "id": "a",
+          "text": "se convertía ayer"
+        },
+        {
+          "id": "b",
+          "text": "se convertirá de"
+        },
+        {
+          "id": "c",
+          "text": "se convierta ya"
+        },
+        {
+          "id": "d",
+          "text": "se ha convertido en"
+        },
+        {
+          "id": "e",
+          "text": "convertido de"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Güncel sonuç."
+    },
+    {
+      "position": 25,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Pablo Picasso nació en Málaga en 1881 y mostró su talento para el dibujo desde niño. A los catorce años (1) ------ en la Escuela de Bellas Artes de Barcelona. Más tarde se trasladó a París, donde (2) ------ una nueva forma de pintar que más tarde se conocería como cubismo. Su cuadro Guernica, pintado en 1937, denuncia los horrores de la guerra y (3) ------ uno de los símbolos más importantes del siglo veinte. A lo largo de su vida, Picasso produjo miles de obras, (4) ------ pinturas, esculturas y cerámicas. Su influencia (5) ------ presente en el arte contemporáneo.",
+      "question_text": "Blank (4)",
+      "options": [
+        {
+          "id": "a",
+          "text": "entre ellas"
+        },
+        {
+          "id": "b",
+          "text": "a no ser"
+        },
+        {
+          "id": "c",
+          "text": "con tal de"
+        },
+        {
+          "id": "d",
+          "text": "a pesar de"
+        },
+        {
+          "id": "e",
+          "text": "en vez de"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Entre ellas' = bunların arasında."
+    },
+    {
+      "position": 26,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Pablo Picasso nació en Málaga en 1881 y mostró su talento para el dibujo desde niño. A los catorce años (1) ------ en la Escuela de Bellas Artes de Barcelona. Más tarde se trasladó a París, donde (2) ------ una nueva forma de pintar que más tarde se conocería como cubismo. Su cuadro Guernica, pintado en 1937, denuncia los horrores de la guerra y (3) ------ uno de los símbolos más importantes del siglo veinte. A lo largo de su vida, Picasso produjo miles de obras, (4) ------ pinturas, esculturas y cerámicas. Su influencia (5) ------ presente en el arte contemporáneo.",
+      "question_text": "Blank (5)",
+      "options": [
+        {
+          "id": "a",
+          "text": "seguido"
+        },
+        {
+          "id": "b",
+          "text": "seguía ayer"
+        },
+        {
+          "id": "c",
+          "text": "sigue"
+        },
+        {
+          "id": "d",
+          "text": "siga ya"
+        },
+        {
+          "id": "e",
+          "text": "seguirá de"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Hâlâ: seguir presente."
+    },
+    {
+      "position": 27,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Como el ascensor estaba averiado, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "el ascensor funcionó mejor que nunca esa mañana"
+        },
+        {
+          "id": "b",
+          "text": "las escaleras estaban cerradas desde hacía años enteros"
+        },
+        {
+          "id": "c",
+          "text": "tuvimos que subir las maletas por las escaleras hasta el quinto piso"
+        },
+        {
+          "id": "d",
+          "text": "nadie quiso entrar en el edificio ese día"
+        },
+        {
+          "id": "e",
+          "text": "subimos las maletas en el ascensor sin ninguna dificultad"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Asansör bozuk → merdiven."
+    },
+    {
+      "position": 28,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Aunque era la primera vez que hablaba en público, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "lo hizo con tanta seguridad que todos lo felicitaron"
+        },
+        {
+          "id": "b",
+          "text": "el público se marchó antes de que empezara a hablar"
+        },
+        {
+          "id": "c",
+          "text": "nadie pudo escuchar lo que dijo en toda la sala"
+        },
+        {
+          "id": "d",
+          "text": "decidió cancelar su discurso un día antes de empezar"
+        },
+        {
+          "id": "e",
+          "text": "se puso tan nervioso que no pudo pronunciar ni una palabra"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Aunque' karşıtlık."
+    },
+    {
+      "position": 29,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Si hubiéramos salido antes, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "no habríamos encontrado tanto tráfico en la carretera"
+        },
+        {
+          "id": "b",
+          "text": "no encontraremos tanto tráfico en la carretera"
+        },
+        {
+          "id": "c",
+          "text": "no encontramos tanto tráfico mañana por la mañana"
+        },
+        {
+          "id": "d",
+          "text": "no encontrábamos tanto tráfico en la carretera"
+        },
+        {
+          "id": "e",
+          "text": "no hemos encontrado tanto tráfico nunca antes"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Üçüncü tip koşul."
+    },
+    {
+      "position": 30,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Los estudiantes, ------, recibieron una beca para estudiar en el extranjero.",
+      "options": [
+        {
+          "id": "a",
+          "text": "quienes habían obtenido las mejores calificaciones del curso"
+        },
+        {
+          "id": "b",
+          "text": "cuyo habían obtenido las mejores calificaciones del curso"
+        },
+        {
+          "id": "c",
+          "text": "lo cual habían obtenido las mejores calificaciones"
+        },
+        {
+          "id": "d",
+          "text": "cuando habían obtenido las mejores calificaciones"
+        },
+        {
+          "id": "e",
+          "text": "donde habían obtenido las mejores calificaciones del curso desde hace tiempo"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Nispi: quienes."
+    },
+    {
+      "position": 31,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Siempre que podía, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "irá a pasear por el parque antes de empezar a trabajar"
+        },
+        {
+          "id": "b",
+          "text": "ha ido a pasear por el parque cuando empezara"
+        },
+        {
+          "id": "c",
+          "text": "vaya a pasear por el parque antes de empezar a trabajar"
+        },
+        {
+          "id": "d",
+          "text": "iría a pasear por el parque mañana antes de trabajar"
+        },
+        {
+          "id": "e",
+          "text": "iba a pasear por el parque antes de empezar a trabajar"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Geçmiş alışkanlık."
+    },
+    {
+      "position": 32,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Después de que ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "terminarán las obras, pudimos volver a usar la calle"
+        },
+        {
+          "id": "b",
+          "text": "terminaran las obras, podemos volver a usar la calle ayer"
+        },
+        {
+          "id": "c",
+          "text": "terminaron las obras, podíamos volver a usar la calle"
+        },
+        {
+          "id": "d",
+          "text": "terminan las obras, hemos podido usar la calle mañana"
+        },
+        {
+          "id": "e",
+          "text": "terminen las obras, podremos volver a usar la calle"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Después de que' + subjuntivo."
+    },
+    {
+      "position": 33,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "No bien ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "abrirá la puerta cuando el perro salió corriendo a la calle"
+        },
+        {
+          "id": "b",
+          "text": "abriera la puerta cuando el perro sale corriendo"
+        },
+        {
+          "id": "c",
+          "text": "abre la puerta cuando el perro saldría a la calle"
+        },
+        {
+          "id": "d",
+          "text": "abrió la puerta cuando el perro salió corriendo a la calle"
+        },
+        {
+          "id": "e",
+          "text": "habrá abierto la puerta cuando el perro salió"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'No bien ... cuando'."
+    },
+    {
+      "position": 34,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Cuanto más te esfuerces, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "peores resultados obtuviste en los exámenes finales en ese momento"
+        },
+        {
+          "id": "b",
+          "text": "mejores resultados obtendrás en los exámenes finales"
+        },
+        {
+          "id": "c",
+          "text": "ningún resultado obtendrá nadie en los exámenes"
+        },
+        {
+          "id": "d",
+          "text": "tan malos resultados como ayer obtuviste hoy"
+        },
+        {
+          "id": "e",
+          "text": "los exámenes finales se anularán de inmediato"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Cuanto más ... mejores ...'."
+    },
+    {
+      "position": 35,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Por muy difícil que parezca, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "creyera que merece la pena intentarlo antes"
+        },
+        {
+          "id": "b",
+          "text": "creí que merecía la pena intentarlo ayer"
+        },
+        {
+          "id": "c",
+          "text": "no creo en ningún caso que merezca la pena nada"
+        },
+        {
+          "id": "d",
+          "text": "creo que merece la pena intentarlo una vez más"
+        },
+        {
+          "id": "e",
+          "text": "he creído que merecerá la pena intentarlo ya"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Por muy ... que' + subjuntivo."
+    },
+    {
+      "position": 36,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Con el objetivo de proteger a los ciclistas, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "el ayuntamiento ha prohibido el uso de bicicletas en la ciudad por lo general"
+        },
+        {
+          "id": "b",
+          "text": "los ciclistas han destruido los carriles del centro urbano"
+        },
+        {
+          "id": "c",
+          "text": "los coches han dejado de circular por las calles principales"
+        },
+        {
+          "id": "d",
+          "text": "el ayuntamiento ha vendido todos los semáforos de la zona"
+        },
+        {
+          "id": "e",
+          "text": "el ayuntamiento ha construido nuevos carriles bici en el centro"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Amaç: bisikletlileri korumak."
+    },
+    {
+      "position": 37,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "Según el informe publicado ayer, el número de turistas ha aumentado un diez por ciento.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Rapor yayımlanınca turist sayısı yüzde on arttı."
+        },
+        {
+          "id": "b",
+          "text": "Dün yayımlanan rapora göre turist sayısı yüzde on azaldı."
+        },
+        {
+          "id": "c",
+          "text": "Turist sayısı arttığı için rapor dün yayımlandı."
+        },
+        {
+          "id": "d",
+          "text": "Rapora göre turistlerin yüzde onu dün geldi."
+        },
+        {
+          "id": "e",
+          "text": "Dün yayımlanan rapora göre turist sayısı yüzde on arttı."
+        }
+      ],
+      "correct": "e",
+      "explanation": "'aumentar' = artmak."
+    },
+    {
+      "position": 38,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "No solo es un excelente médico, sino también una persona muy generosa.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Mükemmel doktor olup cömert bir insan değildir."
+        },
+        {
+          "id": "b",
+          "text": "O yalnızca mükemmel bir doktor değil, aynı zamanda çok cömert bir insan."
+        },
+        {
+          "id": "c",
+          "text": "O cömert olmasına rağmen iyi bir doktor sayılmıyor."
+        },
+        {
+          "id": "d",
+          "text": "O hem doktor hem de cömert insanların gözdesi."
+        },
+        {
+          "id": "e",
+          "text": "O mükemmel bir doktor olmadığı için çok cömert."
+        }
+      ],
+      "correct": "b",
+      "explanation": "'No solo..., sino también'."
+    },
+    {
+      "position": 39,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "A pesar de que el plan parecía perfecto, surgieron varios problemas imprevistos.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Plan kusursuz görünse de hiçbir sorun yaşanmadı."
+        },
+        {
+          "id": "b",
+          "text": "Beklenmedik sorunlar çıktığı için plan kusursuz görünmedi."
+        },
+        {
+          "id": "c",
+          "text": "Sorunlar ortaya çıkınca plan kusursuz hale geldi."
+        },
+        {
+          "id": "d",
+          "text": "Plan kusursuz olduğu için beklenmedik sorunlar çıkmadı."
+        },
+        {
+          "id": "e",
+          "text": "Plan kusursuz görünmesine rağmen beklenmedik birkaç sorun ortaya çıktı."
+        }
+      ],
+      "correct": "e",
+      "explanation": "'A pesar de que'."
+    },
+    {
+      "position": 40,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Belediye, parkın önümüzdeki ay yeniden açılacağını duyurdu.",
+      "options": [
+        {
+          "id": "a",
+          "text": "El ayuntamiento anunció que el parque volverá a abrir el mes próximo."
+        },
+        {
+          "id": "b",
+          "text": "El parque anunció que el ayuntamiento abrirá el mes próximo."
+        },
+        {
+          "id": "c",
+          "text": "El ayuntamiento negó que el parque fuese a abrirse."
+        },
+        {
+          "id": "d",
+          "text": "El ayuntamiento anunció que el parque se cerró el mes pasado."
+        },
+        {
+          "id": "e",
+          "text": "El mes próximo se anunció que el ayuntamiento cerrará el parque."
+        }
+      ],
+      "correct": "a",
+      "explanation": "'volver a + mastar' = yeniden."
+    },
+    {
+      "position": 41,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Daha erken uyansaydım treni kaçırmazdım.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Si me despierto antes, no perderé el tren."
+        },
+        {
+          "id": "b",
+          "text": "Si me había despertado, no perdería el tren."
+        },
+        {
+          "id": "c",
+          "text": "Si me hubiera despertado antes, no habría perdido el tren."
+        },
+        {
+          "id": "d",
+          "text": "Como me desperté, no habría perdido el tren."
+        },
+        {
+          "id": "e",
+          "text": "Si me despertara ayer, no perdía el tren."
+        }
+      ],
+      "correct": "c",
+      "explanation": "Üçüncü tip koşul."
+    },
+    {
+      "position": 42,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Yeni düzenleme sayesinde çalışanlar esnek saatlerle çalışabilecek.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Aunque hay normativa nueva, los horarios serán más rígidos."
+        },
+        {
+          "id": "b",
+          "text": "Gracias a la nueva normativa, los empleados podrán trabajar con horarios flexibles."
+        },
+        {
+          "id": "c",
+          "text": "Los empleados crearon la normativa para tener horarios fijos."
+        },
+        {
+          "id": "d",
+          "text": "A causa de la nueva normativa, los empleados no podrán trabajar."
+        },
+        {
+          "id": "e",
+          "text": "La nueva normativa trabajó con los empleados a tiempo."
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Gracias a' = sayesinde."
+    },
+    {
+      "position": 43,
+      "category": "reading",
+      "group": "r1",
+      "passage": "La Patagonia, situada en el extremo sur de Argentina y Chile, es una región de paisajes extraordinarios. Sus glaciares, montañas y lagos atraen cada año a miles de viajeros que buscan aventura y naturaleza. El glaciar Perito Moreno es famoso porque, a diferencia de otros, no retrocede de forma continua, aunque sufre ciclos de avance y ruptura. Además, la región alberga especies como el guanaco, el cóndor andino y numerosas colonias de pingüinos. A pesar de su belleza, la Patagonia enfrenta desafíos: el turismo masivo, la minería y el cambio climático amenazan su equilibrio. Por ello, se han creado parques nacionales para conservar sus ecosistemas, y los visitantes deben respetar normas estrictas, como no abandonar los senderos marcados.",
+      "question_text": "¿Dónde se encuentra la Patagonia?",
+      "options": [
+        {
+          "id": "a",
+          "text": "En el extremo sur de Argentina y Chile"
+        },
+        {
+          "id": "b",
+          "text": "En la costa de Perú"
+        },
+        {
+          "id": "c",
+          "text": "En el sur de Estados Unidos"
+        },
+        {
+          "id": "d",
+          "text": "En el norte de México"
+        },
+        {
+          "id": "e",
+          "text": "En el centro de España"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Metin ilk cümle."
+    },
+    {
+      "position": 44,
+      "category": "reading",
+      "group": "r1",
+      "passage": "La Patagonia, situada en el extremo sur de Argentina y Chile, es una región de paisajes extraordinarios. Sus glaciares, montañas y lagos atraen cada año a miles de viajeros que buscan aventura y naturaleza. El glaciar Perito Moreno es famoso porque, a diferencia de otros, no retrocede de forma continua, aunque sufre ciclos de avance y ruptura. Además, la región alberga especies como el guanaco, el cóndor andino y numerosas colonias de pingüinos. A pesar de su belleza, la Patagonia enfrenta desafíos: el turismo masivo, la minería y el cambio climático amenazan su equilibrio. Por ello, se han creado parques nacionales para conservar sus ecosistemas, y los visitantes deben respetar normas estrictas, como no abandonar los senderos marcados.",
+      "question_text": "¿Por qué es famoso el glaciar Perito Moreno?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Porque desapareció hace pocos años"
+        },
+        {
+          "id": "b",
+          "text": "Porque nunca cambia su tamaño"
+        },
+        {
+          "id": "c",
+          "text": "Porque se encuentra dentro de una ciudad"
+        },
+        {
+          "id": "d",
+          "text": "Porque no retrocede de forma continua"
+        },
+        {
+          "id": "e",
+          "text": "Porque es el más pequeño del planeta"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Metin üçüncü cümle."
+    },
+    {
+      "position": 45,
+      "category": "reading",
+      "group": "r1",
+      "passage": "La Patagonia, situada en el extremo sur de Argentina y Chile, es una región de paisajes extraordinarios. Sus glaciares, montañas y lagos atraen cada año a miles de viajeros que buscan aventura y naturaleza. El glaciar Perito Moreno es famoso porque, a diferencia de otros, no retrocede de forma continua, aunque sufre ciclos de avance y ruptura. Además, la región alberga especies como el guanaco, el cóndor andino y numerosas colonias de pingüinos. A pesar de su belleza, la Patagonia enfrenta desafíos: el turismo masivo, la minería y el cambio climático amenazan su equilibrio. Por ello, se han creado parques nacionales para conservar sus ecosistemas, y los visitantes deben respetar normas estrictas, como no abandonar los senderos marcados.",
+      "question_text": "¿Qué animales se mencionan?",
+      "options": [
+        {
+          "id": "a",
+          "text": "El oso polar y el zorro ártico"
+        },
+        {
+          "id": "b",
+          "text": "El tigre y el leopardo"
+        },
+        {
+          "id": "c",
+          "text": "El canguro y el koala"
+        },
+        {
+          "id": "d",
+          "text": "El elefante y la jirafa"
+        },
+        {
+          "id": "e",
+          "text": "El guanaco, el cóndor andino y los pingüinos"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Metin dördüncü cümle."
+    },
+    {
+      "position": 46,
+      "category": "reading",
+      "group": "r1",
+      "passage": "La Patagonia, situada en el extremo sur de Argentina y Chile, es una región de paisajes extraordinarios. Sus glaciares, montañas y lagos atraen cada año a miles de viajeros que buscan aventura y naturaleza. El glaciar Perito Moreno es famoso porque, a diferencia de otros, no retrocede de forma continua, aunque sufre ciclos de avance y ruptura. Además, la región alberga especies como el guanaco, el cóndor andino y numerosas colonias de pingüinos. A pesar de su belleza, la Patagonia enfrenta desafíos: el turismo masivo, la minería y el cambio climático amenazan su equilibrio. Por ello, se han creado parques nacionales para conservar sus ecosistemas, y los visitantes deben respetar normas estrictas, como no abandonar los senderos marcados.",
+      "question_text": "¿Qué amenaza el equilibrio de la región?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La desaparición de los senderos"
+        },
+        {
+          "id": "b",
+          "text": "La construcción de rascacielos en los lagos"
+        },
+        {
+          "id": "c",
+          "text": "El exceso de parques nacionales"
+        },
+        {
+          "id": "d",
+          "text": "La falta de visitantes y de lluvia"
+        },
+        {
+          "id": "e",
+          "text": "El turismo masivo, la minería y el cambio climático"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Metin beşinci cümle."
+    },
+    {
+      "position": 47,
+      "category": "reading",
+      "group": "r1",
+      "passage": "La Patagonia, situada en el extremo sur de Argentina y Chile, es una región de paisajes extraordinarios. Sus glaciares, montañas y lagos atraen cada año a miles de viajeros que buscan aventura y naturaleza. El glaciar Perito Moreno es famoso porque, a diferencia de otros, no retrocede de forma continua, aunque sufre ciclos de avance y ruptura. Además, la región alberga especies como el guanaco, el cóndor andino y numerosas colonias de pingüinos. A pesar de su belleza, la Patagonia enfrenta desafíos: el turismo masivo, la minería y el cambio climático amenazan su equilibrio. Por ello, se han creado parques nacionales para conservar sus ecosistemas, y los visitantes deben respetar normas estrictas, como no abandonar los senderos marcados.",
+      "question_text": "¿Qué deben hacer los visitantes?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Llevar animales de compañía"
+        },
+        {
+          "id": "b",
+          "text": "Alimentar a los pingüinos"
+        },
+        {
+          "id": "c",
+          "text": "Respetar normas como no abandonar los senderos marcados"
+        },
+        {
+          "id": "d",
+          "text": "Recoger plantas como recuerdo"
+        },
+        {
+          "id": "e",
+          "text": "Acampar en cualquier lugar"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Metin son cümlesi."
+    },
+    {
+      "position": 48,
+      "category": "reading",
+      "group": "r2",
+      "passage": "La robótica está cambiando la industria y la vida cotidiana. En las fábricas, los robots realizan tareas repetitivas y peligrosas con gran precisión, lo que reduce los accidentes laborales. En los hogares, aspiradoras autónomas y asistentes de voz facilitan las tareas domésticas. También en la medicina se utilizan robots para realizar operaciones delicadas con mínima invasión. Sin embargo, esta transformación genera inquietud: algunas personas temen que la automatización destruya empleos. Los economistas señalan que, aunque algunos puestos desaparecerán, surgirán otros nuevos relacionados con el diseño y el mantenimiento de las máquinas. Por eso, defienden que la formación continua es la mejor defensa ante el cambio. Los gobiernos, por su parte, discuten cómo repartir los beneficios de esta revolución tecnológica.",
+      "question_text": "¿Qué hacen los robots en las fábricas?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Diseñan nuevos edificios industriales"
+        },
+        {
+          "id": "b",
+          "text": "Dirigen a los empleados de la fábrica"
+        },
+        {
+          "id": "c",
+          "text": "Fabrican robots en el extranjero"
+        },
+        {
+          "id": "d",
+          "text": "Venden los productos a los clientes"
+        },
+        {
+          "id": "e",
+          "text": "Realizan tareas repetitivas y peligrosas con precisión"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Metin ikinci cümle."
+    },
+    {
+      "position": 49,
+      "category": "reading",
+      "group": "r2",
+      "passage": "La robótica está cambiando la industria y la vida cotidiana. En las fábricas, los robots realizan tareas repetitivas y peligrosas con gran precisión, lo que reduce los accidentes laborales. En los hogares, aspiradoras autónomas y asistentes de voz facilitan las tareas domésticas. También en la medicina se utilizan robots para realizar operaciones delicadas con mínima invasión. Sin embargo, esta transformación genera inquietud: algunas personas temen que la automatización destruya empleos. Los economistas señalan que, aunque algunos puestos desaparecerán, surgirán otros nuevos relacionados con el diseño y el mantenimiento de las máquinas. Por eso, defienden que la formación continua es la mejor defensa ante el cambio. Los gobiernos, por su parte, discuten cómo repartir los beneficios de esta revolución tecnológica.",
+      "question_text": "¿Qué ejemplos se dan en los hogares?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Televisores en blanco y negro"
+        },
+        {
+          "id": "b",
+          "text": "Cocinas que funcionan con leña"
+        },
+        {
+          "id": "c",
+          "text": "Ventanas que se abren con llaves"
+        },
+        {
+          "id": "d",
+          "text": "Bicicletas sin ruedas"
+        },
+        {
+          "id": "e",
+          "text": "Aspiradoras autónomas y asistentes de voz"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Metin üçüncü cümle."
+    },
+    {
+      "position": 50,
+      "category": "reading",
+      "group": "r2",
+      "passage": "La robótica está cambiando la industria y la vida cotidiana. En las fábricas, los robots realizan tareas repetitivas y peligrosas con gran precisión, lo que reduce los accidentes laborales. En los hogares, aspiradoras autónomas y asistentes de voz facilitan las tareas domésticas. También en la medicina se utilizan robots para realizar operaciones delicadas con mínima invasión. Sin embargo, esta transformación genera inquietud: algunas personas temen que la automatización destruya empleos. Los economistas señalan que, aunque algunos puestos desaparecerán, surgirán otros nuevos relacionados con el diseño y el mantenimiento de las máquinas. Por eso, defienden que la formación continua es la mejor defensa ante el cambio. Los gobiernos, por su parte, discuten cómo repartir los beneficios de esta revolución tecnológica.",
+      "question_text": "¿Para qué se usan robots en la medicina?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Para diagnosticar enfermedades sin análisis"
+        },
+        {
+          "id": "b",
+          "text": "Para operaciones delicadas con mínima invasión"
+        },
+        {
+          "id": "c",
+          "text": "Para sustituir a todos los enfermeros"
+        },
+        {
+          "id": "d",
+          "text": "Para atender llamadas telefónicas"
+        },
+        {
+          "id": "e",
+          "text": "Para fabricar medicinas en casa"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Metin dördüncü cümle."
+    },
+    {
+      "position": 51,
+      "category": "reading",
+      "group": "r2",
+      "passage": "La robótica está cambiando la industria y la vida cotidiana. En las fábricas, los robots realizan tareas repetitivas y peligrosas con gran precisión, lo que reduce los accidentes laborales. En los hogares, aspiradoras autónomas y asistentes de voz facilitan las tareas domésticas. También en la medicina se utilizan robots para realizar operaciones delicadas con mínima invasión. Sin embargo, esta transformación genera inquietud: algunas personas temen que la automatización destruya empleos. Los economistas señalan que, aunque algunos puestos desaparecerán, surgirán otros nuevos relacionados con el diseño y el mantenimiento de las máquinas. Por eso, defienden que la formación continua es la mejor defensa ante el cambio. Los gobiernos, por su parte, discuten cómo repartir los beneficios de esta revolución tecnológica.",
+      "question_text": "¿Qué temen algunas personas?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Que la automatización destruya empleos"
+        },
+        {
+          "id": "b",
+          "text": "Que los robots dejen de funcionar"
+        },
+        {
+          "id": "c",
+          "text": "Que los asistentes de voz hablen demasiado"
+        },
+        {
+          "id": "d",
+          "text": "Que las fábricas cierren por falta de robots"
+        },
+        {
+          "id": "e",
+          "text": "Que los médicos olviden operar"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Metin beşinci cümle."
+    },
+    {
+      "position": 52,
+      "category": "reading",
+      "group": "r2",
+      "passage": "La robótica está cambiando la industria y la vida cotidiana. En las fábricas, los robots realizan tareas repetitivas y peligrosas con gran precisión, lo que reduce los accidentes laborales. En los hogares, aspiradoras autónomas y asistentes de voz facilitan las tareas domésticas. También en la medicina se utilizan robots para realizar operaciones delicadas con mínima invasión. Sin embargo, esta transformación genera inquietud: algunas personas temen que la automatización destruya empleos. Los economistas señalan que, aunque algunos puestos desaparecerán, surgirán otros nuevos relacionados con el diseño y el mantenimiento de las máquinas. Por eso, defienden que la formación continua es la mejor defensa ante el cambio. Los gobiernos, por su parte, discuten cómo repartir los beneficios de esta revolución tecnológica.",
+      "question_text": "¿Cuál es la mejor defensa ante el cambio, según los economistas?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La reducción de los salarios"
+        },
+        {
+          "id": "b",
+          "text": "La prohibición de los robots"
+        },
+        {
+          "id": "c",
+          "text": "La formación continua"
+        },
+        {
+          "id": "d",
+          "text": "El cierre de las fábricas"
+        },
+        {
+          "id": "e",
+          "text": "El aumento del número de máquinas"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Metin yedinci cümle."
+    },
+    {
+      "position": 53,
+      "category": "reading",
+      "group": "r3",
+      "passage": "El ahorro energético en los hogares empieza con pequeños gestos cotidianos. Apagar las luces cuando no se necesitan, desenchufar los aparatos que no se usan y regular la temperatura de la calefacción pueden reducir de forma notable la factura. Otra medida eficaz es sustituir las bombillas tradicionales por otras de bajo consumo, que duran más y consumen hasta un ochenta por ciento menos. Asimismo, el aislamiento de ventanas y paredes evita que se pierda el calor en invierno y que entre en verano. Aunque algunas de estas mejoras requieren una inversión inicial, se amortizan en pocos años. Los expertos recuerdan que ahorrar energía no solo beneficia al bolsillo, sino que también contribuye a reducir las emisiones de gases contaminantes.",
+      "question_text": "¿Cómo empieza el ahorro energético?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Con la prohibición de usar luz"
+        },
+        {
+          "id": "b",
+          "text": "Con pequeños gestos cotidianos"
+        },
+        {
+          "id": "c",
+          "text": "Con la subida de los precios"
+        },
+        {
+          "id": "d",
+          "text": "Con grandes obras en el edificio"
+        },
+        {
+          "id": "e",
+          "text": "Con la compra de aparatos nuevos"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Metin ilk cümle."
+    },
+    {
+      "position": 54,
+      "category": "reading",
+      "group": "r3",
+      "passage": "El ahorro energético en los hogares empieza con pequeños gestos cotidianos. Apagar las luces cuando no se necesitan, desenchufar los aparatos que no se usan y regular la temperatura de la calefacción pueden reducir de forma notable la factura. Otra medida eficaz es sustituir las bombillas tradicionales por otras de bajo consumo, que duran más y consumen hasta un ochenta por ciento menos. Asimismo, el aislamiento de ventanas y paredes evita que se pierda el calor en invierno y que entre en verano. Aunque algunas de estas mejoras requieren una inversión inicial, se amortizan en pocos años. Los expertos recuerdan que ahorrar energía no solo beneficia al bolsillo, sino que también contribuye a reducir las emisiones de gases contaminantes.",
+      "question_text": "¿Qué se menciona como medida eficaz?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sustituir las bombillas tradicionales por otras de bajo consumo"
+        },
+        {
+          "id": "b",
+          "text": "Usar la calefacción al máximo"
+        },
+        {
+          "id": "c",
+          "text": "Instalar ventanas más grandes"
+        },
+        {
+          "id": "d",
+          "text": "Comprar más lámparas decorativas"
+        },
+        {
+          "id": "e",
+          "text": "Dejar encendidos los aparatos toda la noche"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Metin üçüncü cümle."
+    },
+    {
+      "position": 55,
+      "category": "reading",
+      "group": "r3",
+      "passage": "El ahorro energético en los hogares empieza con pequeños gestos cotidianos. Apagar las luces cuando no se necesitan, desenchufar los aparatos que no se usan y regular la temperatura de la calefacción pueden reducir de forma notable la factura. Otra medida eficaz es sustituir las bombillas tradicionales por otras de bajo consumo, que duran más y consumen hasta un ochenta por ciento menos. Asimismo, el aislamiento de ventanas y paredes evita que se pierda el calor en invierno y que entre en verano. Aunque algunas de estas mejoras requieren una inversión inicial, se amortizan en pocos años. Los expertos recuerdan que ahorrar energía no solo beneficia al bolsillo, sino que también contribuye a reducir las emisiones de gases contaminantes.",
+      "question_text": "¿Qué ventaja tienen las bombillas de bajo consumo?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Son más baratas que cualquier otra"
+        },
+        {
+          "id": "b",
+          "text": "Duran más y consumen mucho menos"
+        },
+        {
+          "id": "c",
+          "text": "Producen más calor en invierno"
+        },
+        {
+          "id": "d",
+          "text": "No necesitan electricidad"
+        },
+        {
+          "id": "e",
+          "text": "Se rompen con facilidad"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Metin üçüncü cümle."
+    },
+    {
+      "position": 56,
+      "category": "reading",
+      "group": "r3",
+      "passage": "El ahorro energético en los hogares empieza con pequeños gestos cotidianos. Apagar las luces cuando no se necesitan, desenchufar los aparatos que no se usan y regular la temperatura de la calefacción pueden reducir de forma notable la factura. Otra medida eficaz es sustituir las bombillas tradicionales por otras de bajo consumo, que duran más y consumen hasta un ochenta por ciento menos. Asimismo, el aislamiento de ventanas y paredes evita que se pierda el calor en invierno y que entre en verano. Aunque algunas de estas mejoras requieren una inversión inicial, se amortizan en pocos años. Los expertos recuerdan que ahorrar energía no solo beneficia al bolsillo, sino que también contribuye a reducir las emisiones de gases contaminantes.",
+      "question_text": "¿Para qué sirve el aislamiento de ventanas y paredes?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Para impedir la entrada de visitantes"
+        },
+        {
+          "id": "b",
+          "text": "Para almacenar agua de lluvia"
+        },
+        {
+          "id": "c",
+          "text": "Para aumentar el ruido exterior"
+        },
+        {
+          "id": "d",
+          "text": "Para evitar que se pierda calor en invierno y entre en verano"
+        },
+        {
+          "id": "e",
+          "text": "Para hacer la casa más oscura"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Metin dördüncü cümle."
+    },
+    {
+      "position": 57,
+      "category": "reading",
+      "group": "r3",
+      "passage": "El ahorro energético en los hogares empieza con pequeños gestos cotidianos. Apagar las luces cuando no se necesitan, desenchufar los aparatos que no se usan y regular la temperatura de la calefacción pueden reducir de forma notable la factura. Otra medida eficaz es sustituir las bombillas tradicionales por otras de bajo consumo, que duran más y consumen hasta un ochenta por ciento menos. Asimismo, el aislamiento de ventanas y paredes evita que se pierda el calor en invierno y que entre en verano. Aunque algunas de estas mejoras requieren una inversión inicial, se amortizan en pocos años. Los expertos recuerdan que ahorrar energía no solo beneficia al bolsillo, sino que también contribuye a reducir las emisiones de gases contaminantes.",
+      "question_text": "¿Qué recuerdan los expertos?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Que las inversiones nunca se recuperan"
+        },
+        {
+          "id": "b",
+          "text": "Que los gestos cotidianos no sirven"
+        },
+        {
+          "id": "c",
+          "text": "Que la energía es gratis en invierno"
+        },
+        {
+          "id": "d",
+          "text": "Que ahorrar energía también ayuda a reducir las emisiones contaminantes"
+        },
+        {
+          "id": "e",
+          "text": "Que el ahorro solo importa en verano"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Metin son cümlesi."
+    },
+    {
+      "position": 58,
+      "category": "reading",
+      "group": "r4",
+      "passage": "El voluntariado ambiental ha ganado popularidad entre los jóvenes. Cada año, miles de personas participan en limpiezas de playas, plantaciones de árboles y campañas de concienciación. Estas actividades no solo mejoran el entorno, sino que también ayudan a crear una comunidad comprometida. Muchos participantes aseguran que, tras la experiencia, cambian sus hábitos de consumo y reducen el uso de plásticos. Las organizaciones destacan que cada acción cuenta, aunque los problemas sean globales. Sin embargo, advierten de que el voluntariado no puede reemplazar la responsabilidad de empresas y gobiernos, que deben adoptar políticas ambiciosas. Por ello, animan a los voluntarios a exigir cambios estructurales además de actuar a nivel personal.",
+      "question_text": "¿Qué actividades se mencionan?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Cenas benéficas en restaurantes"
+        },
+        {
+          "id": "b",
+          "text": "Torneos deportivos entre empresas"
+        },
+        {
+          "id": "c",
+          "text": "Visitas a museos y galerías"
+        },
+        {
+          "id": "d",
+          "text": "Limpiezas de playas, plantaciones de árboles y campañas"
+        },
+        {
+          "id": "e",
+          "text": "Concursos de belleza y maratones"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Metin ikinci cümle."
+    },
+    {
+      "position": 59,
+      "category": "reading",
+      "group": "r4",
+      "passage": "El voluntariado ambiental ha ganado popularidad entre los jóvenes. Cada año, miles de personas participan en limpiezas de playas, plantaciones de árboles y campañas de concienciación. Estas actividades no solo mejoran el entorno, sino que también ayudan a crear una comunidad comprometida. Muchos participantes aseguran que, tras la experiencia, cambian sus hábitos de consumo y reducen el uso de plásticos. Las organizaciones destacan que cada acción cuenta, aunque los problemas sean globales. Sin embargo, advierten de que el voluntariado no puede reemplazar la responsabilidad de empresas y gobiernos, que deben adoptar políticas ambiciosas. Por ello, animan a los voluntarios a exigir cambios estructurales además de actuar a nivel personal.",
+      "question_text": "¿Qué consiguen estas actividades además de mejorar el entorno?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Disminuir el número de turistas"
+        },
+        {
+          "id": "b",
+          "text": "Cerrar playas al público"
+        },
+        {
+          "id": "c",
+          "text": "Crear una comunidad comprometida"
+        },
+        {
+          "id": "d",
+          "text": "Aumentar el precio de los terrenos"
+        },
+        {
+          "id": "e",
+          "text": "Eliminar los residuos del planeta"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Metin üçüncü cümle."
+    },
+    {
+      "position": 60,
+      "category": "reading",
+      "group": "r4",
+      "passage": "El voluntariado ambiental ha ganado popularidad entre los jóvenes. Cada año, miles de personas participan en limpiezas de playas, plantaciones de árboles y campañas de concienciación. Estas actividades no solo mejoran el entorno, sino que también ayudan a crear una comunidad comprometida. Muchos participantes aseguran que, tras la experiencia, cambian sus hábitos de consumo y reducen el uso de plásticos. Las organizaciones destacan que cada acción cuenta, aunque los problemas sean globales. Sin embargo, advierten de que el voluntariado no puede reemplazar la responsabilidad de empresas y gobiernos, que deben adoptar políticas ambiciosas. Por ello, animan a los voluntarios a exigir cambios estructurales además de actuar a nivel personal.",
+      "question_text": "¿Qué aseguran muchos participantes?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Que cambian sus hábitos de consumo y reducen el plástico"
+        },
+        {
+          "id": "b",
+          "text": "Que prefieren no volver a participar"
+        },
+        {
+          "id": "c",
+          "text": "Que abandonan sus estudios"
+        },
+        {
+          "id": "d",
+          "text": "Que compran más productos envasados"
+        },
+        {
+          "id": "e",
+          "text": "Que dejan de salir de casa"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Metin dördüncü cümle."
+    },
+    {
+      "position": 61,
+      "category": "reading",
+      "group": "r4",
+      "passage": "El voluntariado ambiental ha ganado popularidad entre los jóvenes. Cada año, miles de personas participan en limpiezas de playas, plantaciones de árboles y campañas de concienciación. Estas actividades no solo mejoran el entorno, sino que también ayudan a crear una comunidad comprometida. Muchos participantes aseguran que, tras la experiencia, cambian sus hábitos de consumo y reducen el uso de plásticos. Las organizaciones destacan que cada acción cuenta, aunque los problemas sean globales. Sin embargo, advierten de que el voluntariado no puede reemplazar la responsabilidad de empresas y gobiernos, que deben adoptar políticas ambiciosas. Por ello, animan a los voluntarios a exigir cambios estructurales además de actuar a nivel personal.",
+      "question_text": "¿De qué advierten las organizaciones?",
+      "options": [
+        {
+          "id": "a",
+          "text": "De que los jóvenes no quieren participar"
+        },
+        {
+          "id": "b",
+          "text": "De que los gobiernos no existen"
+        },
+        {
+          "id": "c",
+          "text": "De que los voluntarios cobran demasiado"
+        },
+        {
+          "id": "d",
+          "text": "De que las playas ya están limpias"
+        },
+        {
+          "id": "e",
+          "text": "De que el voluntariado no sustituye la responsabilidad de empresas y gobiernos"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Metin altıncı cümle."
+    },
+    {
+      "position": 62,
+      "category": "reading",
+      "group": "r4",
+      "passage": "El voluntariado ambiental ha ganado popularidad entre los jóvenes. Cada año, miles de personas participan en limpiezas de playas, plantaciones de árboles y campañas de concienciación. Estas actividades no solo mejoran el entorno, sino que también ayudan a crear una comunidad comprometida. Muchos participantes aseguran que, tras la experiencia, cambian sus hábitos de consumo y reducen el uso de plásticos. Las organizaciones destacan que cada acción cuenta, aunque los problemas sean globales. Sin embargo, advierten de que el voluntariado no puede reemplazar la responsabilidad de empresas y gobiernos, que deben adoptar políticas ambiciosas. Por ello, animan a los voluntarios a exigir cambios estructurales además de actuar a nivel personal.",
+      "question_text": "¿Qué animan a hacer a los voluntarios?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A exigir cambios estructurales además de actuar a nivel personal"
+        },
+        {
+          "id": "b",
+          "text": "A cobrar por su trabajo"
+        },
+        {
+          "id": "c",
+          "text": "A evitar cualquier debate político"
+        },
+        {
+          "id": "d",
+          "text": "A abandonar sus actividades locales"
+        },
+        {
+          "id": "e",
+          "text": "A dejar de reciclar en casa"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Metin son cümlesi."
+    },
+    {
+      "position": 63,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "— ¿Dónde puedo comprar un billete para el tren de las seis?\n— ------\n— Muchas gracias, voy a comprarlo ahora mismo.",
+      "options": [
+        {
+          "id": "a",
+          "text": "El vestíbulo está pintado de color gris y amarillo."
+        },
+        {
+          "id": "b",
+          "text": "Yo nunca he viajado a ninguna ciudad grande."
+        },
+        {
+          "id": "c",
+          "text": "En las máquinas del vestíbulo o en la taquilla del andén uno."
+        },
+        {
+          "id": "d",
+          "text": "El andén uno se reformó hace veinte años."
+        },
+        {
+          "id": "e",
+          "text": "Los trenes de alta velocidad son más rápidos que los autobuses."
+        }
+      ],
+      "correct": "c",
+      "explanation": "Bilet nereden sorusu."
+    },
+    {
+      "position": 64,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "— ¿Te importaría cuidar de mi gato este fin de semana?\n— ------\n— Eres un amor, te debo una.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Mi casa está pintada de blanco y tiene un jardín."
+        },
+        {
+          "id": "b",
+          "text": "Claro que no, me encantan los gatos; tráemelo el viernes por la tarde."
+        },
+        {
+          "id": "c",
+          "text": "No, los gatos no saben nadar en ningún río."
+        },
+        {
+          "id": "d",
+          "text": "El fin de semana tiene dos días y los dos son cortos. en la mayoría de los casos"
+        },
+        {
+          "id": "e",
+          "text": "Los gatos se alimentan de pescado y de leche fresca."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Rica kabul."
+    },
+    {
+      "position": 65,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "— Buenas noches, tenemos una reserva a nombre de Ortega.\n— ------\n— Perfecto, muchas gracias.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sí, su mesa está lista; síganme, por favor."
+        },
+        {
+          "id": "b",
+          "text": "Mi hermana trabaja en una oficina de turismo."
+        },
+        {
+          "id": "c",
+          "text": "Este restaurante fue fundado por un cocinero francés."
+        },
+        {
+          "id": "d",
+          "text": "Hoy hay una oferta especial en los zapatos de piel."
+        },
+        {
+          "id": "e",
+          "text": "Las mesas se limpian con un paño ligeramente húmedo."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Rezervasyon diyaloğu."
+    },
+    {
+      "position": 66,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "— ¿Crees que lloverá mañana? Tenemos una excursión programada.\n— ------\n— Entonces llevaremos los impermeables por si acaso.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Mi paraguas es de color verde y bastante grande."
+        },
+        {
+          "id": "b",
+          "text": "Los guías hablan cuatro idiomas en esta región."
+        },
+        {
+          "id": "c",
+          "text": "Según el pronóstico, hay un cincuenta por ciento de probabilidad de lluvia por la tarde."
+        },
+        {
+          "id": "d",
+          "text": "La excursión empezó hace diez años con un guía."
+        },
+        {
+          "id": "e",
+          "text": "La lluvia es un fenómeno que ocurre cuando el agua se evapora. en ese momento"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Entonces llevaremos' → belirsiz tahmin."
+    },
+    {
+      "position": 67,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "— ¿Has probado alguna vez la comida india?\n— ------\n— Pues habrá que ir a probarla juntos un día de estos.",
+      "options": [
+        {
+          "id": "a",
+          "text": "No, nunca; aunque me han dicho que es muy picante y sabrosa."
+        },
+        {
+          "id": "b",
+          "text": "Mi madre cocina siempre con aceite de oliva virgen."
+        },
+        {
+          "id": "c",
+          "text": "La India es un país grande con muchos habitantes."
+        },
+        {
+          "id": "d",
+          "text": "El picante se mide en una escala especial de grados."
+        },
+        {
+          "id": "e",
+          "text": "Los restaurantes cierran a las once todas las noches."
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Habrá que ir a probarla' → hiç denemedim."
+    },
+    {
+      "position": 68,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Siempre y cuando se respeten las normas, no habrá sanciones.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Habrá sanciones aunque se respeten las normas."
+        },
+        {
+          "id": "b",
+          "text": "Con la condición de cumplir las reglas, nadie será castigado."
+        },
+        {
+          "id": "c",
+          "text": "Nadie conoce las normas ni las sanciones."
+        },
+        {
+          "id": "d",
+          "text": "Las normas se respetarán cuando haya sanciones."
+        },
+        {
+          "id": "e",
+          "text": "Se impondrán sanciones a quienes respeten las normas. por lo general"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Siempre y cuando' = şartıyla."
+    },
+    {
+      "position": 69,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Cabe señalar que el estudio se limitó a una muestra reducida.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Nadie ha señalado nada sobre el estudio."
+        },
+        {
+          "id": "b",
+          "text": "La investigación no tuvo ningún tipo de limitaciones."
+        },
+        {
+          "id": "c",
+          "text": "El estudio incluyó a millones de personas distintas."
+        },
+        {
+          "id": "d",
+          "text": "Es imposible señalar el tamaño de la muestra del estudio."
+        },
+        {
+          "id": "e",
+          "text": "Hay que indicar que la investigación solo incluyó a pocas personas."
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Cabe señalar' = belirtmek gerekir."
+    },
+    {
+      "position": 70,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "En lo que respecta a los costes, todavía no hay una cifra definitiva.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Los costes ya están perfectamente determinados. desde hace tiempo"
+        },
+        {
+          "id": "b",
+          "text": "No hay interés alguno por conocer los gastos."
+        },
+        {
+          "id": "c",
+          "text": "El importe final se fijó hace varios años."
+        },
+        {
+          "id": "d",
+          "text": "Los gastos se han reducido hasta desaparecer."
+        },
+        {
+          "id": "e",
+          "text": "Por lo que se refiere al gasto, aún no se ha fijado un importe final."
+        }
+      ],
+      "correct": "e",
+      "explanation": "'En lo que respecta a' = ile ilgili olarak."
+    },
+    {
+      "position": 71,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Pese a su aparente sencillez, la receta exige mucha práctica para salir bien.",
+      "options": [
+        {
+          "id": "a",
+          "text": "La receta es difícil porque parece sencilla a todos."
+        },
+        {
+          "id": "b",
+          "text": "Este plato no exige ninguna experiencia previa."
+        },
+        {
+          "id": "c",
+          "text": "Aunque parece fácil, preparar este plato requiere bastante experiencia."
+        },
+        {
+          "id": "d",
+          "text": "La sencillez de la receta impide que salga bien."
+        },
+        {
+          "id": "e",
+          "text": "Como es tan sencilla, cualquiera la prepara sin entrenar."
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Pese a' = -e rağmen."
+    },
+    {
+      "position": 72,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Los museos virtuales permiten visitar colecciones de todo el mundo desde casa. ------. Además, muchos ofrecen visitas guiadas en varios idiomas.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Los museos virtuales están prohibidos en la mayoría de países"
+        },
+        {
+          "id": "b",
+          "text": "Basta con conectarse a internet para recorrer salas y contemplar las obras con detalle"
+        },
+        {
+          "id": "c",
+          "text": "Solo se pueden visitar tras pagar un alquiler anual elevado"
+        },
+        {
+          "id": "d",
+          "text": "Es imprescindible viajar al país de origen para ver cada obra en la mayoría de los casos"
+        },
+        {
+          "id": "e",
+          "text": "Las obras desaparecen cuando el visitante cierra la ventana"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Además' ile ek yarar."
+    },
+    {
+      "position": 73,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "El consumo excesivo de azúcar se asocia con diversos problemas de salud. ------. Por eso, varios países han introducido impuestos sobre las bebidas azucaradas.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Entre ellos destacan la longevidad, la fuerza y la agilidad"
+        },
+        {
+          "id": "b",
+          "text": "Entre ellos están la falta de apetito y el exceso de sueño"
+        },
+        {
+          "id": "c",
+          "text": "Entre ellos no figura ninguna enfermedad conocida hasta hoy"
+        },
+        {
+          "id": "d",
+          "text": "Todos ellos desaparecen cuando se bebe más refresco"
+        },
+        {
+          "id": "e",
+          "text": "Entre ellos destacan la obesidad, la diabetes y las caries dentales"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Por eso' vergi gerekçesi."
+    },
+    {
+      "position": 74,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "El teatro sigue atrayendo a un público fiel en las grandes ciudades. ------. Sin embargo, los precios de las entradas limitan la asistencia de algunas personas.",
+      "options": [
+        {
+          "id": "a",
+          "text": "El cine ha prohibido las películas con teatro en todos los países"
+        },
+        {
+          "id": "b",
+          "text": "La experiencia de ver actores en directo se puede reemplazar por la radio en ese momento"
+        },
+        {
+          "id": "c",
+          "text": "Los teatros han eliminado a los actores de sus escenarios"
+        },
+        {
+          "id": "d",
+          "text": "La experiencia de ver actores en directo ofrece una emoción que no proporciona el cine"
+        },
+        {
+          "id": "e",
+          "text": "Los espectadores prefieren ver obras sin ningún actor"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Sin embargo' fiyat engeli; önce teatro çekiciliği."
+    },
+    {
+      "position": 75,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "El español es hablado por más de quinientos millones de personas. ------. Por ejemplo, en Estados Unidos hay ya más de cuarenta millones de hispanohablantes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Su presencia disminuye en los países donde es lengua oficial"
+        },
+        {
+          "id": "b",
+          "text": "Su uso está limitado únicamente a los libros antiguos"
+        },
+        {
+          "id": "c",
+          "text": "Su enseñanza ha desaparecido en las escuelas del mundo"
+        },
+        {
+          "id": "d",
+          "text": "Su origen se encuentra en un continente sin hablantes"
+        },
+        {
+          "id": "e",
+          "text": "Su presencia crece también fuera de los países donde es lengua oficial"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Por ejemplo' → ABD."
+    },
+    {
+      "position": 76,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) El lince ibérico es uno de los felinos más amenazados del mundo.\n(II) Vive en zonas de matorral mediterráneo en el sur de la península.\n(III) La Torre Eiffel se inauguró en París con motivo de la Exposición Universal de 1889.\n(IV) Su principal alimento es el conejo, cuya población ha disminuido.\n(V) Gracias a los programas de cría, su número se ha recuperado.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "c",
+      "explanation": "(III) Eyfel Kulesi ile ilgilidir."
+    },
+    {
+      "position": 77,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) La seda es una fibra natural producida por el gusano de seda.\n(II) Su origen se sitúa en China hace más de cuatro mil años.\n(III) El Everest es la montaña más alta del planeta sobre el nivel del mar.\n(IV) Durante siglos, su fabricación fue un secreto celosamente guardado.\n(V) La famosa Ruta de la Seda debe su nombre a este comercio.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "c",
+      "explanation": "(III) Everest ile ilgilidir."
+    },
+    {
+      "position": 78,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Los cactus son plantas adaptadas a climas muy secos.\n(II) Almacenan agua en sus tallos gruesos para sobrevivir durante meses.\n(III) El violonchelo es un instrumento de cuerda que se toca sentado.\n(IV) Sus espinas reducen la pérdida de agua y los protegen de los animales.\n(V) Muchos de ellos florecen una vez al año con flores vistosas.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "c",
+      "explanation": "(III) çelloyla ilgilidir."
+    },
+    {
+      "position": 79,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Los mercados navideños son una tradición en muchas ciudades europeas.\n(II) En ellos se venden adornos, dulces típicos y artesanía local.\n(III) El agua hierve a cien grados al nivel del mar.\n(IV) Las familias los visitan para disfrutar del ambiente festivo.\n(V) Además, muchos incluyen pistas de patinaje y conciertos.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "c",
+      "explanation": "(III) suyun kaynamasıyla ilgilidir."
+    },
+    {
+      "position": 80,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) La fotografía digital ha cambiado por completo la forma de capturar imágenes.\n(II) Ya no es necesario revelar los carretes para ver el resultado.\n(III) Los móviles incorporan cámaras de gran calidad.\n(IV) El cacao es el ingrediente principal del chocolate.\n(V) Gracias a ello, millones de personas comparten fotos cada día.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "d",
+      "explanation": "(IV) kakaoyla ilgilidir."
+    }
+  ]
+}

@@ -1,0 +1,2489 @@
+{
+  "exam_type": "yds",
+  "lang": "de",
+  "field": null,
+  "mock_no": 6,
+  "source": "gemini-user",
+  "questions": [
+    {
+      "position": 1,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Die Regierung will den Anteil erneuerbarer Energien in den nächsten Jahren deutlich ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "verstecken"
+        },
+        {
+          "id": "b",
+          "text": "verschenken"
+        },
+        {
+          "id": "c",
+          "text": "verlieren"
+        },
+        {
+          "id": "d",
+          "text": "vergessen"
+        },
+        {
+          "id": "e",
+          "text": "erhöhen"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Den Anteil erhöhen' = payı artırmak."
+    },
+    {
+      "position": 2,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Viele Beschäftigte schätzen die ------ des Homeoffice, weil sie ihre Arbeitszeit freier einteilen können.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Flexibilität"
+        },
+        {
+          "id": "b",
+          "text": "Müdigkeit"
+        },
+        {
+          "id": "c",
+          "text": "Verspätung"
+        },
+        {
+          "id": "d",
+          "text": "Dunkelheit"
+        },
+        {
+          "id": "e",
+          "text": "Feuchtigkeit"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Esneklik."
+    },
+    {
+      "position": 3,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Goethe gilt als einer der bedeutendsten ------ der deutschen Literatur.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Dichter"
+        },
+        {
+          "id": "b",
+          "text": "Tischler"
+        },
+        {
+          "id": "c",
+          "text": "Bäcker"
+        },
+        {
+          "id": "d",
+          "text": "Schneider"
+        },
+        {
+          "id": "e",
+          "text": "Händler"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Şair/yazar."
+    },
+    {
+      "position": 4,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Um die Umwelt zu schonen, sollte man Abfälle konsequent ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "trennen"
+        },
+        {
+          "id": "b",
+          "text": "bauen"
+        },
+        {
+          "id": "c",
+          "text": "kochen"
+        },
+        {
+          "id": "d",
+          "text": "lieben"
+        },
+        {
+          "id": "e",
+          "text": "singen"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Çöpü ayrıştırmak."
+    },
+    {
+      "position": 5,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Der Schwarzwald ist wegen seiner ------ Landschaft bei Wanderern sehr beliebt.",
+      "options": [
+        {
+          "id": "a",
+          "text": "feindlichen"
+        },
+        {
+          "id": "b",
+          "text": "abwechslungsreichen"
+        },
+        {
+          "id": "c",
+          "text": "gleichgültigen"
+        },
+        {
+          "id": "d",
+          "text": "stummen"
+        },
+        {
+          "id": "e",
+          "text": "nutzlosen"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Çeşitli manzara."
+    },
+    {
+      "position": 6,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Experten ------ vor den Risiken einer unkontrollierten Nutzung künstlicher Intelligenz.",
+      "options": [
+        {
+          "id": "a",
+          "text": "backen"
+        },
+        {
+          "id": "b",
+          "text": "gratulieren"
+        },
+        {
+          "id": "c",
+          "text": "warnen"
+        },
+        {
+          "id": "d",
+          "text": "schlafen"
+        },
+        {
+          "id": "e",
+          "text": "danken"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Uyarmak."
+    },
+    {
+      "position": 7,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Wenn ich mehr Zeit ------, würde ich öfter ins Theater gehen.",
+      "options": [
+        {
+          "id": "a",
+          "text": "hätte"
+        },
+        {
+          "id": "b",
+          "text": "gehabt"
+        },
+        {
+          "id": "c",
+          "text": "habe"
+        },
+        {
+          "id": "d",
+          "text": "hatte"
+        },
+        {
+          "id": "e",
+          "text": "haben"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Konjunktiv II."
+    },
+    {
+      "position": 8,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Das Gebäude, ------ Fassade renoviert wurde, steht im Stadtzentrum.",
+      "options": [
+        {
+          "id": "a",
+          "text": "das"
+        },
+        {
+          "id": "b",
+          "text": "dem"
+        },
+        {
+          "id": "c",
+          "text": "deren"
+        },
+        {
+          "id": "d",
+          "text": "den"
+        },
+        {
+          "id": "e",
+          "text": "dessen"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Genitiv-Relativpronomen, maskulin/neutral."
+    },
+    {
+      "position": 9,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Die Studenten warten ------ den Beginn der Vorlesung.",
+      "options": [
+        {
+          "id": "a",
+          "text": "für"
+        },
+        {
+          "id": "b",
+          "text": "an"
+        },
+        {
+          "id": "c",
+          "text": "mit"
+        },
+        {
+          "id": "d",
+          "text": "auf"
+        },
+        {
+          "id": "e",
+          "text": "zu"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'warten auf + Akk.'."
+    },
+    {
+      "position": 10,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Der Bericht ------ gestern von der Kommission veröffentlicht.",
+      "options": [
+        {
+          "id": "a",
+          "text": "werden"
+        },
+        {
+          "id": "b",
+          "text": "worden"
+        },
+        {
+          "id": "c",
+          "text": "wurden"
+        },
+        {
+          "id": "d",
+          "text": "wird"
+        },
+        {
+          "id": "e",
+          "text": "wurde"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Präteritum Passiv."
+    },
+    {
+      "position": 11,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Sie hat sich ------ ihren Erfolg sehr gefreut.",
+      "options": [
+        {
+          "id": "a",
+          "text": "an"
+        },
+        {
+          "id": "b",
+          "text": "gegen"
+        },
+        {
+          "id": "c",
+          "text": "auf"
+        },
+        {
+          "id": "d",
+          "text": "vor"
+        },
+        {
+          "id": "e",
+          "text": "über"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'sich freuen über' (Vergangenes)."
+    },
+    {
+      "position": 12,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Ich weiß nicht, ------ er morgen kommt.",
+      "options": [
+        {
+          "id": "a",
+          "text": "damit"
+        },
+        {
+          "id": "b",
+          "text": "ob"
+        },
+        {
+          "id": "c",
+          "text": "wenn"
+        },
+        {
+          "id": "d",
+          "text": "weil"
+        },
+        {
+          "id": "e",
+          "text": "dass"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Indirekte Ja/Nein-Frage."
+    },
+    {
+      "position": 13,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Er ist der ------ Schüler der Klasse.",
+      "options": [
+        {
+          "id": "a",
+          "text": "fleißigste"
+        },
+        {
+          "id": "b",
+          "text": "fleißigsten"
+        },
+        {
+          "id": "c",
+          "text": "fleißig"
+        },
+        {
+          "id": "d",
+          "text": "fleißiger"
+        },
+        {
+          "id": "e",
+          "text": "fleißiges"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Superlativ, Nominativ."
+    },
+    {
+      "position": 14,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Trotz ------ Regens fand das Konzert statt.",
+      "options": [
+        {
+          "id": "a",
+          "text": "dessen"
+        },
+        {
+          "id": "b",
+          "text": "des"
+        },
+        {
+          "id": "c",
+          "text": "der"
+        },
+        {
+          "id": "d",
+          "text": "den"
+        },
+        {
+          "id": "e",
+          "text": "dem"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'trotz' + Genitiv."
+    },
+    {
+      "position": 15,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Sie fragte mich, ------ ich Zeit hätte.",
+      "options": [
+        {
+          "id": "a",
+          "text": "was"
+        },
+        {
+          "id": "b",
+          "text": "dass"
+        },
+        {
+          "id": "c",
+          "text": "als"
+        },
+        {
+          "id": "d",
+          "text": "ob"
+        },
+        {
+          "id": "e",
+          "text": "wie"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Indirekte Frage."
+    },
+    {
+      "position": 16,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Nachdem er das Buch ------ hatte, gab er es zurück.",
+      "options": [
+        {
+          "id": "a",
+          "text": "liest"
+        },
+        {
+          "id": "b",
+          "text": "gelesen"
+        },
+        {
+          "id": "c",
+          "text": "lesen"
+        },
+        {
+          "id": "d",
+          "text": "las"
+        },
+        {
+          "id": "e",
+          "text": "lesend"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Plusquamperfekt."
+    },
+    {
+      "position": 17,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Die Energiewende gehört zu den größten Projekten der deutschen Politik. Ziel ist es, (1) ------ Atomkraft als auch Kohle durch Sonne, Wind und Wasser zu ersetzen. Dafür müssen neue Stromnetze gebaut werden, (2) ------ die erzeugte Energie in alle Regionen gelangt. Viele Bürger unterstützen den Plan, (3) ------ sie fürchten höhere Strompreise. Die Regierung fördert deshalb Solaranlagen auf Privathäusern. (4) ------ der Ausbau der Windparks gestaltet sich schwierig, weil Anwohner oft dagegen protestieren. Experten sind sich einig, dass die Wende nur gelingt, (5) ------ alle Beteiligten zusammenarbeiten.",
+      "question_text": "Blank (1)",
+      "options": [
+        {
+          "id": "a",
+          "text": "zwar"
+        },
+        {
+          "id": "b",
+          "text": "sowohl"
+        },
+        {
+          "id": "c",
+          "text": "weder"
+        },
+        {
+          "id": "d",
+          "text": "je"
+        },
+        {
+          "id": "e",
+          "text": "entweder"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'sowohl ... als auch' hier verkürzt; 'sowohl Atomkraft als auch Kohle'."
+    },
+    {
+      "position": 18,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Die Energiewende gehört zu den größten Projekten der deutschen Politik. Ziel ist es, (1) ------ Atomkraft als auch Kohle durch Sonne, Wind und Wasser zu ersetzen. Dafür müssen neue Stromnetze gebaut werden, (2) ------ die erzeugte Energie in alle Regionen gelangt. Viele Bürger unterstützen den Plan, (3) ------ sie fürchten höhere Strompreise. Die Regierung fördert deshalb Solaranlagen auf Privathäusern. (4) ------ der Ausbau der Windparks gestaltet sich schwierig, weil Anwohner oft dagegen protestieren. Experten sind sich einig, dass die Wende nur gelingt, (5) ------ alle Beteiligten zusammenarbeiten.",
+      "question_text": "Blank (2)",
+      "options": [
+        {
+          "id": "a",
+          "text": "bevor"
+        },
+        {
+          "id": "b",
+          "text": "weil"
+        },
+        {
+          "id": "c",
+          "text": "damit"
+        },
+        {
+          "id": "d",
+          "text": "sobald"
+        },
+        {
+          "id": "e",
+          "text": "obwohl"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Zweck: damit."
+    },
+    {
+      "position": 19,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Die Energiewende gehört zu den größten Projekten der deutschen Politik. Ziel ist es, (1) ------ Atomkraft als auch Kohle durch Sonne, Wind und Wasser zu ersetzen. Dafür müssen neue Stromnetze gebaut werden, (2) ------ die erzeugte Energie in alle Regionen gelangt. Viele Bürger unterstützen den Plan, (3) ------ sie fürchten höhere Strompreise. Die Regierung fördert deshalb Solaranlagen auf Privathäusern. (4) ------ der Ausbau der Windparks gestaltet sich schwierig, weil Anwohner oft dagegen protestieren. Experten sind sich einig, dass die Wende nur gelingt, (5) ------ alle Beteiligten zusammenarbeiten.",
+      "question_text": "Blank (3)",
+      "options": [
+        {
+          "id": "a",
+          "text": "daher"
+        },
+        {
+          "id": "b",
+          "text": "aber"
+        },
+        {
+          "id": "c",
+          "text": "sodass"
+        },
+        {
+          "id": "d",
+          "text": "also"
+        },
+        {
+          "id": "e",
+          "text": "denn"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Gegensatz."
+    },
+    {
+      "position": 20,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Die Energiewende gehört zu den größten Projekten der deutschen Politik. Ziel ist es, (1) ------ Atomkraft als auch Kohle durch Sonne, Wind und Wasser zu ersetzen. Dafür müssen neue Stromnetze gebaut werden, (2) ------ die erzeugte Energie in alle Regionen gelangt. Viele Bürger unterstützen den Plan, (3) ------ sie fürchten höhere Strompreise. Die Regierung fördert deshalb Solaranlagen auf Privathäusern. (4) ------ der Ausbau der Windparks gestaltet sich schwierig, weil Anwohner oft dagegen protestieren. Experten sind sich einig, dass die Wende nur gelingt, (5) ------ alle Beteiligten zusammenarbeiten.",
+      "question_text": "Blank (4)",
+      "options": [
+        {
+          "id": "a",
+          "text": "Kaum"
+        },
+        {
+          "id": "b",
+          "text": "Weder"
+        },
+        {
+          "id": "c",
+          "text": "Nie"
+        },
+        {
+          "id": "d",
+          "text": "Auch"
+        },
+        {
+          "id": "e",
+          "text": "Statt"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Zusätzlich."
+    },
+    {
+      "position": 21,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Die Energiewende gehört zu den größten Projekten der deutschen Politik. Ziel ist es, (1) ------ Atomkraft als auch Kohle durch Sonne, Wind und Wasser zu ersetzen. Dafür müssen neue Stromnetze gebaut werden, (2) ------ die erzeugte Energie in alle Regionen gelangt. Viele Bürger unterstützen den Plan, (3) ------ sie fürchten höhere Strompreise. Die Regierung fördert deshalb Solaranlagen auf Privathäusern. (4) ------ der Ausbau der Windparks gestaltet sich schwierig, weil Anwohner oft dagegen protestieren. Experten sind sich einig, dass die Wende nur gelingt, (5) ------ alle Beteiligten zusammenarbeiten.",
+      "question_text": "Blank (5)",
+      "options": [
+        {
+          "id": "a",
+          "text": "wenn"
+        },
+        {
+          "id": "b",
+          "text": "obwohl"
+        },
+        {
+          "id": "c",
+          "text": "ob"
+        },
+        {
+          "id": "d",
+          "text": "damit"
+        },
+        {
+          "id": "e",
+          "text": "dass"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Bedingung."
+    },
+    {
+      "position": 22,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Johann Wolfgang von Goethe wurde 1749 in Frankfurt geboren. Nach dem Jurastudium (1) ------ er zunächst als Anwalt, widmete sich aber bald der Literatur. Mit dem Roman „Die Leiden des jungen Werthers“ wurde er in ganz Europa berühmt. Später zog er nach Weimar, (2) ------ er am Hof des Herzogs arbeitete. Dort entstanden Werke, (3) ------ bis heute gelesen werden. Besonders bekannt ist das Drama „Faust“, an dem er fast sein ganzes Leben (4) ------. Goethe starb 1832, doch sein Einfluss auf die deutsche Kultur (5) ------ bis heute spürbar.",
+      "question_text": "Blank (1)",
+      "options": [
+        {
+          "id": "a",
+          "text": "arbeitet"
+        },
+        {
+          "id": "b",
+          "text": "arbeitete"
+        },
+        {
+          "id": "c",
+          "text": "gearbeitet"
+        },
+        {
+          "id": "d",
+          "text": "arbeiten"
+        },
+        {
+          "id": "e",
+          "text": "arbeite"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Präteritum."
+    },
+    {
+      "position": 23,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Johann Wolfgang von Goethe wurde 1749 in Frankfurt geboren. Nach dem Jurastudium (1) ------ er zunächst als Anwalt, widmete sich aber bald der Literatur. Mit dem Roman „Die Leiden des jungen Werthers“ wurde er in ganz Europa berühmt. Später zog er nach Weimar, (2) ------ er am Hof des Herzogs arbeitete. Dort entstanden Werke, (3) ------ bis heute gelesen werden. Besonders bekannt ist das Drama „Faust“, an dem er fast sein ganzes Leben (4) ------. Goethe starb 1832, doch sein Einfluss auf die deutsche Kultur (5) ------ bis heute spürbar.",
+      "question_text": "Blank (2)",
+      "options": [
+        {
+          "id": "a",
+          "text": "womit"
+        },
+        {
+          "id": "b",
+          "text": "wohin"
+        },
+        {
+          "id": "c",
+          "text": "woher"
+        },
+        {
+          "id": "d",
+          "text": "wann"
+        },
+        {
+          "id": "e",
+          "text": "wo"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Ortsangabe."
+    },
+    {
+      "position": 24,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Johann Wolfgang von Goethe wurde 1749 in Frankfurt geboren. Nach dem Jurastudium (1) ------ er zunächst als Anwalt, widmete sich aber bald der Literatur. Mit dem Roman „Die Leiden des jungen Werthers“ wurde er in ganz Europa berühmt. Später zog er nach Weimar, (2) ------ er am Hof des Herzogs arbeitete. Dort entstanden Werke, (3) ------ bis heute gelesen werden. Besonders bekannt ist das Drama „Faust“, an dem er fast sein ganzes Leben (4) ------. Goethe starb 1832, doch sein Einfluss auf die deutsche Kultur (5) ------ bis heute spürbar.",
+      "question_text": "Blank (3)",
+      "options": [
+        {
+          "id": "a",
+          "text": "denen"
+        },
+        {
+          "id": "b",
+          "text": "der"
+        },
+        {
+          "id": "c",
+          "text": "dessen"
+        },
+        {
+          "id": "d",
+          "text": "dem"
+        },
+        {
+          "id": "e",
+          "text": "die"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Relativpronomen Nom. Plural."
+    },
+    {
+      "position": 25,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Johann Wolfgang von Goethe wurde 1749 in Frankfurt geboren. Nach dem Jurastudium (1) ------ er zunächst als Anwalt, widmete sich aber bald der Literatur. Mit dem Roman „Die Leiden des jungen Werthers“ wurde er in ganz Europa berühmt. Später zog er nach Weimar, (2) ------ er am Hof des Herzogs arbeitete. Dort entstanden Werke, (3) ------ bis heute gelesen werden. Besonders bekannt ist das Drama „Faust“, an dem er fast sein ganzes Leben (4) ------. Goethe starb 1832, doch sein Einfluss auf die deutsche Kultur (5) ------ bis heute spürbar.",
+      "question_text": "Blank (4)",
+      "options": [
+        {
+          "id": "a",
+          "text": "arbeitete"
+        },
+        {
+          "id": "b",
+          "text": "arbeiten"
+        },
+        {
+          "id": "c",
+          "text": "arbeite"
+        },
+        {
+          "id": "d",
+          "text": "arbeitend"
+        },
+        {
+          "id": "e",
+          "text": "gearbeitet"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Präteritum."
+    },
+    {
+      "position": 26,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Johann Wolfgang von Goethe wurde 1749 in Frankfurt geboren. Nach dem Jurastudium (1) ------ er zunächst als Anwalt, widmete sich aber bald der Literatur. Mit dem Roman „Die Leiden des jungen Werthers“ wurde er in ganz Europa berühmt. Später zog er nach Weimar, (2) ------ er am Hof des Herzogs arbeitete. Dort entstanden Werke, (3) ------ bis heute gelesen werden. Besonders bekannt ist das Drama „Faust“, an dem er fast sein ganzes Leben (4) ------. Goethe starb 1832, doch sein Einfluss auf die deutsche Kultur (5) ------ bis heute spürbar.",
+      "question_text": "Blank (5)",
+      "options": [
+        {
+          "id": "a",
+          "text": "war"
+        },
+        {
+          "id": "b",
+          "text": "hat"
+        },
+        {
+          "id": "c",
+          "text": "ist"
+        },
+        {
+          "id": "d",
+          "text": "wäre"
+        },
+        {
+          "id": "e",
+          "text": "wird"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Präsens."
+    },
+    {
+      "position": 27,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Weil die Temperaturen in diesem Sommer ungewöhnlich hoch waren, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "sind die Preise für Heizöl gesunken"
+        },
+        {
+          "id": "b",
+          "text": "konnten die Mitarbeiter im Winter frieren"
+        },
+        {
+          "id": "c",
+          "text": "mussten viele Betriebe ihre Arbeitszeiten verkürzen"
+        },
+        {
+          "id": "d",
+          "text": "hat man die Klimaanlagen gestohlen"
+        },
+        {
+          "id": "e",
+          "text": "wurden die Straßen komplett gesperrt"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Folge."
+    },
+    {
+      "position": 28,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Obwohl das Wetter schlecht war, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "blieb niemand zu Hause bei dem Regen"
+        },
+        {
+          "id": "b",
+          "text": "hat die Sonne den ganzen Tag geschienen"
+        },
+        {
+          "id": "c",
+          "text": "fand das Fest wie geplant im Freien statt"
+        },
+        {
+          "id": "d",
+          "text": "wurde das Fest wegen des guten Wetters abgesagt"
+        },
+        {
+          "id": "e",
+          "text": "kam am Ende doch keine einzige Person"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Gegensatz."
+    },
+    {
+      "position": 29,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Hätte er rechtzeitig angerufen, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "hat er es am nächsten Tag vergessen zu diesem Zeitpunkt"
+        },
+        {
+          "id": "b",
+          "text": "gab es kein Telefon in der Firma"
+        },
+        {
+          "id": "c",
+          "text": "ist das Missverständnis entstanden"
+        },
+        {
+          "id": "d",
+          "text": "würde er nie wieder anrufen müssen"
+        },
+        {
+          "id": "e",
+          "text": "wäre das Missverständnis nicht entstanden"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Konjunktiv II der Vergangenheit."
+    },
+    {
+      "position": 30,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Je mehr man übt, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "je schlechter wird das Gedächtnis"
+        },
+        {
+          "id": "b",
+          "text": "desto besser beherrscht man eine Fremdsprache"
+        },
+        {
+          "id": "c",
+          "text": "so weniger spricht man darüber"
+        },
+        {
+          "id": "d",
+          "text": "umso schlechter versteht man alles"
+        },
+        {
+          "id": "e",
+          "text": "desto weniger lernt man dazu"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'je ... desto'."
+    },
+    {
+      "position": 31,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Sobald die Prüfungsergebnisse vorliegen, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "werden die Studierenden per E-Mail informiert"
+        },
+        {
+          "id": "b",
+          "text": "ist die Universität lange geschlossen"
+        },
+        {
+          "id": "c",
+          "text": "wurden die Studierenden gestern informiert seit langer Zeit"
+        },
+        {
+          "id": "d",
+          "text": "informierte man niemanden im letzten Jahr"
+        },
+        {
+          "id": "e",
+          "text": "haben die Studierenden nie etwas erfahren"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Zeitliche Abfolge."
+    },
+    {
+      "position": 32,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Der Zug hatte Verspätung, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "weil wir pünktlich ankamen"
+        },
+        {
+          "id": "b",
+          "text": "damit alle früher zu Hause waren in den meisten Fällen"
+        },
+        {
+          "id": "c",
+          "text": "obwohl die Schienen leer waren"
+        },
+        {
+          "id": "d",
+          "text": "da der Bahnhof im Urlaub war"
+        },
+        {
+          "id": "e",
+          "text": "sodass wir den Anschluss verpassten"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Folge: 'sodass'."
+    },
+    {
+      "position": 33,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Man sollte regelmäßig Sport treiben, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "statt sich ausreichend zu bewegen"
+        },
+        {
+          "id": "b",
+          "text": "damit man den ganzen Tag im Bett liegt"
+        },
+        {
+          "id": "c",
+          "text": "ohne dabei auf seine Gesundheit zu achten"
+        },
+        {
+          "id": "d",
+          "text": "um gesund und leistungsfähig zu bleiben"
+        },
+        {
+          "id": "e",
+          "text": "weil Bewegung dem Körper nur schadet"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Zweck: um ... zu."
+    },
+    {
+      "position": 34,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Während die Kinder im Garten spielten, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "ging die Nachbarin nicht zur Arbeit"
+        },
+        {
+          "id": "b",
+          "text": "bereiten die Eltern gestern das Frühstück zu"
+        },
+        {
+          "id": "c",
+          "text": "bereiteten die Eltern das Abendessen vor"
+        },
+        {
+          "id": "d",
+          "text": "werden die Kinder morgen schlafen gehen"
+        },
+        {
+          "id": "e",
+          "text": "hatten die Kinder keinen Garten"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Gleichzeitigkeit."
+    },
+    {
+      "position": 35,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Wer in Deutschland ein Auto fahren möchte, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "darf nie eine Prüfung ablegen"
+        },
+        {
+          "id": "b",
+          "text": "braucht nur ein Fahrrad zu besitzen"
+        },
+        {
+          "id": "c",
+          "text": "kann das ohne Führerschein jederzeit seit langer Zeit"
+        },
+        {
+          "id": "d",
+          "text": "muss zuerst eine Fahrprüfung bestehen"
+        },
+        {
+          "id": "e",
+          "text": "sollte lieber nur zu Fuß gehen"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Relativsatz/Pflicht."
+    },
+    {
+      "position": 36,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Anstatt die Hausaufgaben zu machen, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "half er seiner Schwester beim Lernen"
+        },
+        {
+          "id": "b",
+          "text": "spielte er den ganzen Nachmittag am Computer"
+        },
+        {
+          "id": "c",
+          "text": "lernte er gewissenhaft für die Prüfung"
+        },
+        {
+          "id": "d",
+          "text": "schrieb er alle Aufgaben fehlerfrei auf"
+        },
+        {
+          "id": "e",
+          "text": "ging er rechtzeitig zum Unterricht"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'anstatt ... zu'."
+    },
+    {
+      "position": 37,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "Obwohl die Verhandlungen wochenlang dauerten, konnte keine Einigung erzielt werden.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Görüşmeler haftalarca sürdüğü için uzlaşıya varıldı."
+        },
+        {
+          "id": "b",
+          "text": "Görüşmeler haftalarca sürmesine rağmen bir uzlaşıya varılamadı."
+        },
+        {
+          "id": "c",
+          "text": "Uzlaşı sağlandığı için görüşmeler sona erdi."
+        },
+        {
+          "id": "d",
+          "text": "Görüşmeler kısa sürdüğünden bir sonuca varılamadı."
+        },
+        {
+          "id": "e",
+          "text": "Görüşmeler başlamadan önce uzlaşı sağlandı."
+        }
+      ],
+      "correct": "b",
+      "explanation": "'obwohl'."
+    },
+    {
+      "position": 38,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "Die Zahl der Studierenden, die ein Auslandssemester absolvieren, steigt seit Jahren.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Yurt dışında okuyan öğrenciler yıllar önce çoğunluktaydı."
+        },
+        {
+          "id": "b",
+          "text": "Yurt dışında dönem geçiren öğrencilerin sayısı yıllardır azalıyor."
+        },
+        {
+          "id": "c",
+          "text": "Öğrenciler yıllardır yurt dışına çıkmak istemiyor."
+        },
+        {
+          "id": "d",
+          "text": "Öğrenci sayısı artınca yurt dışı dönem uygulaması kaldırıldı."
+        },
+        {
+          "id": "e",
+          "text": "Yurt dışında bir dönem geçiren öğrencilerin sayısı yıllardır artıyor."
+        }
+      ],
+      "correct": "e",
+      "explanation": "'steigt seit Jahren'."
+    },
+    {
+      "position": 39,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "Wäre der Weg nicht so weit gewesen, hätten wir zu Fuß gehen können.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Yol uzak olduğu için yürüyerek gittik."
+        },
+        {
+          "id": "b",
+          "text": "Yolu bildiğimiz için yürüyebilirdik."
+        },
+        {
+          "id": "c",
+          "text": "Yol bu kadar uzak olmasaydı yürüyerek gidebilirdik."
+        },
+        {
+          "id": "d",
+          "text": "Yürüyerek gittiğimiz için yol uzak değildi."
+        },
+        {
+          "id": "e",
+          "text": "Yol uzak olsa da yürüyemedik."
+        }
+      ],
+      "correct": "c",
+      "explanation": "Konjunktiv II."
+    },
+    {
+      "position": 40,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Yeni yasanın önümüzdeki yıl yürürlüğe gireceği açıklandı.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Das neue Gesetz hat bekannt gegeben, dass es kommt."
+        },
+        {
+          "id": "b",
+          "text": "Man gab bekannt, dass das Gesetz nie gelten wird."
+        },
+        {
+          "id": "c",
+          "text": "Es wurde bekannt gegeben, dass das neue Gesetz im nächsten Jahr in Kraft tritt."
+        },
+        {
+          "id": "d",
+          "text": "Das Jahr wurde bekannt gegeben, in dem das Gesetz endete."
+        },
+        {
+          "id": "e",
+          "text": "Es wurde bekannt gegeben, dass das neue Gesetz im letzten Jahr in Kraft trat."
+        }
+      ],
+      "correct": "c",
+      "explanation": "'in Kraft treten'."
+    },
+    {
+      "position": 41,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Biraz daha dikkatli olsaydın bu hatayı yapmazdın.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Obwohl du aufmerksam bist, hättest du Fehler gemacht."
+        },
+        {
+          "id": "b",
+          "text": "Wenn du aufmerksam bist, machst du diesen Fehler nicht gestern."
+        },
+        {
+          "id": "c",
+          "text": "Wenn du etwas aufmerksamer gewesen wärst, hättest du diesen Fehler nicht gemacht."
+        },
+        {
+          "id": "d",
+          "text": "Du hast den Fehler gemacht, weil du aufmerksam warst."
+        },
+        {
+          "id": "e",
+          "text": "Wärst du den Fehler gewesen, wärst du aufmerksamer gewesen."
+        }
+      ],
+      "correct": "c",
+      "explanation": "Konjunktiv II."
+    },
+    {
+      "position": 42,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Toplantıya katılamayanlara tutanak e-postayla gönderilecektir.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Das Protokoll hat denjenigen per E-Mail geschickt, die teilnahmen."
+        },
+        {
+          "id": "b",
+          "text": "Per E-Mail wird die Teilnahme von dem Protokoll verhindert."
+        },
+        {
+          "id": "c",
+          "text": "Wer an der Sitzung teilnahm, schickte das Protokoll weg."
+        },
+        {
+          "id": "d",
+          "text": "Das Protokoll wird denjenigen, die nicht an der Sitzung teilnehmen konnten, per E-Mail geschickt."
+        },
+        {
+          "id": "e",
+          "text": "Die Sitzung wird per E-Mail an die Nichtteilnehmer verschickt."
+        }
+      ],
+      "correct": "d",
+      "explanation": "Passiv Futur."
+    },
+    {
+      "position": 43,
+      "category": "reading",
+      "group": "r1",
+      "passage": "In vielen deutschen Städten wird das Fahrrad immer wichtiger. Die Stadtverwaltungen bauen neue Radwege und richten Fahrradstraßen ein, auf denen Autos nur zu Gast sind. Wer täglich mit dem Rad zur Arbeit fährt, spart nicht nur Geld für Benzin, sondern tut auch etwas für seine Gesundheit. Außerdem trägt der Radverkehr dazu bei, den Lärm und die Abgase in den Innenstädten zu verringern. Allerdings beklagen viele Radfahrer, dass es noch zu wenig sichere Abstellplätze gibt. Fahrraddiebstähle gehören deshalb weiterhin zu den häufigsten Delikten. Immer mehr Städte planen daher bewachte Fahrradparkhäuser an den Bahnhöfen.",
+      "question_text": "Was bauen die Stadtverwaltungen?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Fußgängerzonen ohne Radverkehr"
+        },
+        {
+          "id": "b",
+          "text": "Tunnel für Züge"
+        },
+        {
+          "id": "c",
+          "text": "Nur neue Parkplätze für Autos"
+        },
+        {
+          "id": "d",
+          "text": "Größere Straßen für Lastwagen"
+        },
+        {
+          "id": "e",
+          "text": "Neue Radwege und Fahrradstraßen"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Zweiter Satz."
+    },
+    {
+      "position": 44,
+      "category": "reading",
+      "group": "r1",
+      "passage": "In vielen deutschen Städten wird das Fahrrad immer wichtiger. Die Stadtverwaltungen bauen neue Radwege und richten Fahrradstraßen ein, auf denen Autos nur zu Gast sind. Wer täglich mit dem Rad zur Arbeit fährt, spart nicht nur Geld für Benzin, sondern tut auch etwas für seine Gesundheit. Außerdem trägt der Radverkehr dazu bei, den Lärm und die Abgase in den Innenstädten zu verringern. Allerdings beklagen viele Radfahrer, dass es noch zu wenig sichere Abstellplätze gibt. Fahrraddiebstähle gehören deshalb weiterhin zu den häufigsten Delikten. Immer mehr Städte planen daher bewachte Fahrradparkhäuser an den Bahnhöfen.",
+      "question_text": "Welchen Vorteil hat tägliches Radfahren?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Man muss nie bremsen"
+        },
+        {
+          "id": "b",
+          "text": "Man kommt später an"
+        },
+        {
+          "id": "c",
+          "text": "Man spart Geld und tut etwas für die Gesundheit"
+        },
+        {
+          "id": "d",
+          "text": "Man zahlt weniger Steuern"
+        },
+        {
+          "id": "e",
+          "text": "Man braucht keinen Helm"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Dritter Satz."
+    },
+    {
+      "position": 45,
+      "category": "reading",
+      "group": "r1",
+      "passage": "In vielen deutschen Städten wird das Fahrrad immer wichtiger. Die Stadtverwaltungen bauen neue Radwege und richten Fahrradstraßen ein, auf denen Autos nur zu Gast sind. Wer täglich mit dem Rad zur Arbeit fährt, spart nicht nur Geld für Benzin, sondern tut auch etwas für seine Gesundheit. Außerdem trägt der Radverkehr dazu bei, den Lärm und die Abgase in den Innenstädten zu verringern. Allerdings beklagen viele Radfahrer, dass es noch zu wenig sichere Abstellplätze gibt. Fahrraddiebstähle gehören deshalb weiterhin zu den häufigsten Delikten. Immer mehr Städte planen daher bewachte Fahrradparkhäuser an den Bahnhöfen.",
+      "question_text": "Wozu trägt der Radverkehr bei?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Er verteuert die Mieten"
+        },
+        {
+          "id": "b",
+          "text": "Er verlängert die Arbeitszeit"
+        },
+        {
+          "id": "c",
+          "text": "Er verringert Lärm und Abgase"
+        },
+        {
+          "id": "d",
+          "text": "Er erzeugt mehr Staus"
+        },
+        {
+          "id": "e",
+          "text": "Er erhöht den Autoverkehr"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Vierter Satz."
+    },
+    {
+      "position": 46,
+      "category": "reading",
+      "group": "r1",
+      "passage": "In vielen deutschen Städten wird das Fahrrad immer wichtiger. Die Stadtverwaltungen bauen neue Radwege und richten Fahrradstraßen ein, auf denen Autos nur zu Gast sind. Wer täglich mit dem Rad zur Arbeit fährt, spart nicht nur Geld für Benzin, sondern tut auch etwas für seine Gesundheit. Außerdem trägt der Radverkehr dazu bei, den Lärm und die Abgase in den Innenstädten zu verringern. Allerdings beklagen viele Radfahrer, dass es noch zu wenig sichere Abstellplätze gibt. Fahrraddiebstähle gehören deshalb weiterhin zu den häufigsten Delikten. Immer mehr Städte planen daher bewachte Fahrradparkhäuser an den Bahnhöfen.",
+      "question_text": "Worüber klagen viele Radfahrer?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Über zu wenige sichere Abstellplätze"
+        },
+        {
+          "id": "b",
+          "text": "Über zu leere Bahnhöfe"
+        },
+        {
+          "id": "c",
+          "text": "Über zu günstige Fahrräder"
+        },
+        {
+          "id": "d",
+          "text": "Über zu viele Radwege"
+        },
+        {
+          "id": "e",
+          "text": "Über fehlende Fahrradhändler"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Fünfter Satz."
+    },
+    {
+      "position": 47,
+      "category": "reading",
+      "group": "r1",
+      "passage": "In vielen deutschen Städten wird das Fahrrad immer wichtiger. Die Stadtverwaltungen bauen neue Radwege und richten Fahrradstraßen ein, auf denen Autos nur zu Gast sind. Wer täglich mit dem Rad zur Arbeit fährt, spart nicht nur Geld für Benzin, sondern tut auch etwas für seine Gesundheit. Außerdem trägt der Radverkehr dazu bei, den Lärm und die Abgase in den Innenstädten zu verringern. Allerdings beklagen viele Radfahrer, dass es noch zu wenig sichere Abstellplätze gibt. Fahrraddiebstähle gehören deshalb weiterhin zu den häufigsten Delikten. Immer mehr Städte planen daher bewachte Fahrradparkhäuser an den Bahnhöfen.",
+      "question_text": "Was planen immer mehr Städte?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Höhere Steuern auf Räder"
+        },
+        {
+          "id": "b",
+          "text": "Abschaffung der Radwege"
+        },
+        {
+          "id": "c",
+          "text": "Neue Autobahnen"
+        },
+        {
+          "id": "d",
+          "text": "Bewachte Fahrradparkhäuser an Bahnhöfen"
+        },
+        {
+          "id": "e",
+          "text": "Verbot von Fahrrädern"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Letzter Satz."
+    },
+    {
+      "position": 48,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Die Bienen spielen für die Landwirtschaft eine unverzichtbare Rolle. Rund ein Drittel der Nahrungsmittel, die wir essen, hängt von der Bestäubung durch Insekten ab. In den letzten Jahrzehnten ist die Zahl der Bienenvölker jedoch in vielen Regionen stark zurückgegangen. Als Gründe nennen Forscher den Einsatz von Pestiziden, den Verlust von Blühwiesen und eingeschleppte Parasiten. Imker und Naturschutzverbände fordern deshalb strengere Regeln für Pflanzenschutzmittel. Auch jeder Einzelne kann helfen, indem er auf Balkon oder Terrasse bienenfreundliche Pflanzen anbaut. Schon kleine Maßnahmen können dazu beitragen, die Artenvielfalt zu erhalten.",
+      "question_text": "Wovon hängt rund ein Drittel unserer Nahrung ab?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Vom Preis der Maschinen"
+        },
+        {
+          "id": "b",
+          "text": "Vom Alter der Bauern"
+        },
+        {
+          "id": "c",
+          "text": "Von der Größe der Felder"
+        },
+        {
+          "id": "d",
+          "text": "Von der Bestäubung durch Insekten"
+        },
+        {
+          "id": "e",
+          "text": "Von der Menge an Regen"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Zweiter Satz."
+    },
+    {
+      "position": 49,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Die Bienen spielen für die Landwirtschaft eine unverzichtbare Rolle. Rund ein Drittel der Nahrungsmittel, die wir essen, hängt von der Bestäubung durch Insekten ab. In den letzten Jahrzehnten ist die Zahl der Bienenvölker jedoch in vielen Regionen stark zurückgegangen. Als Gründe nennen Forscher den Einsatz von Pestiziden, den Verlust von Blühwiesen und eingeschleppte Parasiten. Imker und Naturschutzverbände fordern deshalb strengere Regeln für Pflanzenschutzmittel. Auch jeder Einzelne kann helfen, indem er auf Balkon oder Terrasse bienenfreundliche Pflanzen anbaut. Schon kleine Maßnahmen können dazu beitragen, die Artenvielfalt zu erhalten.",
+      "question_text": "Was ist in vielen Regionen passiert?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Die Wälder sind gewachsen"
+        },
+        {
+          "id": "b",
+          "text": "Es gibt keine Imker mehr"
+        },
+        {
+          "id": "c",
+          "text": "Die Bienen haben Honig verloren"
+        },
+        {
+          "id": "d",
+          "text": "Die Zahl der Bienenvölker hat sich verdoppelt"
+        },
+        {
+          "id": "e",
+          "text": "Die Zahl der Bienenvölker ist stark gesunken"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Dritter Satz."
+    },
+    {
+      "position": 50,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Die Bienen spielen für die Landwirtschaft eine unverzichtbare Rolle. Rund ein Drittel der Nahrungsmittel, die wir essen, hängt von der Bestäubung durch Insekten ab. In den letzten Jahrzehnten ist die Zahl der Bienenvölker jedoch in vielen Regionen stark zurückgegangen. Als Gründe nennen Forscher den Einsatz von Pestiziden, den Verlust von Blühwiesen und eingeschleppte Parasiten. Imker und Naturschutzverbände fordern deshalb strengere Regeln für Pflanzenschutzmittel. Auch jeder Einzelne kann helfen, indem er auf Balkon oder Terrasse bienenfreundliche Pflanzen anbaut. Schon kleine Maßnahmen können dazu beitragen, die Artenvielfalt zu erhalten.",
+      "question_text": "Welcher Grund wird genannt?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Zu kleine Bienenkästen"
+        },
+        {
+          "id": "b",
+          "text": "Zu viel Honigproduktion"
+        },
+        {
+          "id": "c",
+          "text": "Zu wenig Sonne"
+        },
+        {
+          "id": "d",
+          "text": "Der Einsatz von Pestiziden"
+        },
+        {
+          "id": "e",
+          "text": "Zu viele Blühwiesen"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Vierter Satz."
+    },
+    {
+      "position": 51,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Die Bienen spielen für die Landwirtschaft eine unverzichtbare Rolle. Rund ein Drittel der Nahrungsmittel, die wir essen, hängt von der Bestäubung durch Insekten ab. In den letzten Jahrzehnten ist die Zahl der Bienenvölker jedoch in vielen Regionen stark zurückgegangen. Als Gründe nennen Forscher den Einsatz von Pestiziden, den Verlust von Blühwiesen und eingeschleppte Parasiten. Imker und Naturschutzverbände fordern deshalb strengere Regeln für Pflanzenschutzmittel. Auch jeder Einzelne kann helfen, indem er auf Balkon oder Terrasse bienenfreundliche Pflanzen anbaut. Schon kleine Maßnahmen können dazu beitragen, die Artenvielfalt zu erhalten.",
+      "question_text": "Was fordern Imker und Verbände?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Weniger Naturschutz"
+        },
+        {
+          "id": "b",
+          "text": "Neue Autobahnen"
+        },
+        {
+          "id": "c",
+          "text": "Mehr Pestizide"
+        },
+        {
+          "id": "d",
+          "text": "Verbot von Honig"
+        },
+        {
+          "id": "e",
+          "text": "Strengere Regeln für Pflanzenschutzmittel"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Fünfter Satz."
+    },
+    {
+      "position": 52,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Die Bienen spielen für die Landwirtschaft eine unverzichtbare Rolle. Rund ein Drittel der Nahrungsmittel, die wir essen, hängt von der Bestäubung durch Insekten ab. In den letzten Jahrzehnten ist die Zahl der Bienenvölker jedoch in vielen Regionen stark zurückgegangen. Als Gründe nennen Forscher den Einsatz von Pestiziden, den Verlust von Blühwiesen und eingeschleppte Parasiten. Imker und Naturschutzverbände fordern deshalb strengere Regeln für Pflanzenschutzmittel. Auch jeder Einzelne kann helfen, indem er auf Balkon oder Terrasse bienenfreundliche Pflanzen anbaut. Schon kleine Maßnahmen können dazu beitragen, die Artenvielfalt zu erhalten.",
+      "question_text": "Wie kann jeder Einzelne helfen?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Durch den Anbau bienenfreundlicher Pflanzen"
+        },
+        {
+          "id": "b",
+          "text": "Durch den Verzicht auf Wasser"
+        },
+        {
+          "id": "c",
+          "text": "Durch den Kauf von Pestiziden"
+        },
+        {
+          "id": "d",
+          "text": "Durch das Fällen von Bäumen"
+        },
+        {
+          "id": "e",
+          "text": "Durch das Einsperren der Bienen"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Sechster Satz."
+    },
+    {
+      "position": 53,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Das deutsche Schulsystem unterscheidet sich von dem vieler anderer Länder. Nach der Grundschule, die in den meisten Bundesländern vier Jahre dauert, wechseln die Kinder auf unterschiedliche weiterführende Schulen. Zur Wahl stehen zum Beispiel das Gymnasium, die Realschule und die Gesamtschule. Je nach Schulform erreichen die Schüler den Hauptschulabschluss, die mittlere Reife oder das Abitur. Kritiker bemängeln, dass diese frühe Aufteilung die Chancengleichheit beeinträchtigt. Befürworter hingegen betonen, dass die verschiedenen Schultypen den Fähigkeiten der Kinder besser gerecht werden. Reformen versuchen deshalb, die Übergänge zwischen den Schularten durchlässiger zu machen.",
+      "question_text": "Wie lange dauert die Grundschule in den meisten Bundesländern?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Vier Jahre"
+        },
+        {
+          "id": "b",
+          "text": "Zwei Jahre"
+        },
+        {
+          "id": "c",
+          "text": "Sechs Jahre"
+        },
+        {
+          "id": "d",
+          "text": "Acht Jahre"
+        },
+        {
+          "id": "e",
+          "text": "Zehn Jahre"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Zweiter Satz."
+    },
+    {
+      "position": 54,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Das deutsche Schulsystem unterscheidet sich von dem vieler anderer Länder. Nach der Grundschule, die in den meisten Bundesländern vier Jahre dauert, wechseln die Kinder auf unterschiedliche weiterführende Schulen. Zur Wahl stehen zum Beispiel das Gymnasium, die Realschule und die Gesamtschule. Je nach Schulform erreichen die Schüler den Hauptschulabschluss, die mittlere Reife oder das Abitur. Kritiker bemängeln, dass diese frühe Aufteilung die Chancengleichheit beeinträchtigt. Befürworter hingegen betonen, dass die verschiedenen Schultypen den Fähigkeiten der Kinder besser gerecht werden. Reformen versuchen deshalb, die Übergänge zwischen den Schularten durchlässiger zu machen.",
+      "question_text": "Welche Schulform wird im Text genannt?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Das Internat"
+        },
+        {
+          "id": "b",
+          "text": "Die Waldorfuniversität"
+        },
+        {
+          "id": "c",
+          "text": "Die Abendkolleg"
+        },
+        {
+          "id": "d",
+          "text": "Die Gesamtschule"
+        },
+        {
+          "id": "e",
+          "text": "Die Berufsakademie"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Dritter Satz."
+    },
+    {
+      "position": 55,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Das deutsche Schulsystem unterscheidet sich von dem vieler anderer Länder. Nach der Grundschule, die in den meisten Bundesländern vier Jahre dauert, wechseln die Kinder auf unterschiedliche weiterführende Schulen. Zur Wahl stehen zum Beispiel das Gymnasium, die Realschule und die Gesamtschule. Je nach Schulform erreichen die Schüler den Hauptschulabschluss, die mittlere Reife oder das Abitur. Kritiker bemängeln, dass diese frühe Aufteilung die Chancengleichheit beeinträchtigt. Befürworter hingegen betonen, dass die verschiedenen Schultypen den Fähigkeiten der Kinder besser gerecht werden. Reformen versuchen deshalb, die Übergänge zwischen den Schularten durchlässiger zu machen.",
+      "question_text": "Was bemängeln Kritiker?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Das Abitur ist zu leicht"
+        },
+        {
+          "id": "b",
+          "text": "Die Schulen sind zu groß"
+        },
+        {
+          "id": "c",
+          "text": "Es gibt zu wenig Ferien"
+        },
+        {
+          "id": "d",
+          "text": "Die frühe Aufteilung beeinträchtigt die Chancengleichheit"
+        },
+        {
+          "id": "e",
+          "text": "Die Lehrer sind zu jung"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Fünfter Satz."
+    },
+    {
+      "position": 56,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Das deutsche Schulsystem unterscheidet sich von dem vieler anderer Länder. Nach der Grundschule, die in den meisten Bundesländern vier Jahre dauert, wechseln die Kinder auf unterschiedliche weiterführende Schulen. Zur Wahl stehen zum Beispiel das Gymnasium, die Realschule und die Gesamtschule. Je nach Schulform erreichen die Schüler den Hauptschulabschluss, die mittlere Reife oder das Abitur. Kritiker bemängeln, dass diese frühe Aufteilung die Chancengleichheit beeinträchtigt. Befürworter hingegen betonen, dass die verschiedenen Schultypen den Fähigkeiten der Kinder besser gerecht werden. Reformen versuchen deshalb, die Übergänge zwischen den Schularten durchlässiger zu machen.",
+      "question_text": "Was betonen die Befürworter?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Schule ist nicht wichtig"
+        },
+        {
+          "id": "b",
+          "text": "Der Unterricht ist kostenlos"
+        },
+        {
+          "id": "c",
+          "text": "Es gibt keine Abschlüsse"
+        },
+        {
+          "id": "d",
+          "text": "Alle Kinder lernen gleich viel"
+        },
+        {
+          "id": "e",
+          "text": "Die Schultypen werden den Fähigkeiten der Kinder besser gerecht"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Sechster Satz."
+    },
+    {
+      "position": 57,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Das deutsche Schulsystem unterscheidet sich von dem vieler anderer Länder. Nach der Grundschule, die in den meisten Bundesländern vier Jahre dauert, wechseln die Kinder auf unterschiedliche weiterführende Schulen. Zur Wahl stehen zum Beispiel das Gymnasium, die Realschule und die Gesamtschule. Je nach Schulform erreichen die Schüler den Hauptschulabschluss, die mittlere Reife oder das Abitur. Kritiker bemängeln, dass diese frühe Aufteilung die Chancengleichheit beeinträchtigt. Befürworter hingegen betonen, dass die verschiedenen Schultypen den Fähigkeiten der Kinder besser gerecht werden. Reformen versuchen deshalb, die Übergänge zwischen den Schularten durchlässiger zu machen.",
+      "question_text": "Was versuchen Reformen?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Die Übergänge zwischen Schularten durchlässiger zu machen"
+        },
+        {
+          "id": "b",
+          "text": "Die Gymnasien zu verbieten"
+        },
+        {
+          "id": "c",
+          "text": "Alle Schulen zu schließen"
+        },
+        {
+          "id": "d",
+          "text": "Die Grundschule zu verlängern"
+        },
+        {
+          "id": "e",
+          "text": "Das Abitur abzuschaffen"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Letzter Satz."
+    },
+    {
+      "position": 58,
+      "category": "reading",
+      "group": "r4",
+      "passage": "Künstliche Intelligenz verändert die Arbeitswelt in rasantem Tempo. Programme übernehmen heute Aufgaben, die früher Menschen vorbehalten waren, etwa das Übersetzen von Texten oder die Auswertung großer Datenmengen. Dadurch entstehen einerseits neue Berufe, andererseits fürchten viele Beschäftigte um ihre Stellen. Wissenschaftler betonen, dass vor allem Routinetätigkeiten automatisiert werden, während kreative und soziale Fähigkeiten gefragt bleiben. Unternehmen investieren deshalb verstärkt in die Weiterbildung ihrer Mitarbeiter. Politik und Gewerkschaften diskutieren zudem darüber, wie der technische Fortschritt sozial gerecht gestaltet werden kann.",
+      "question_text": "Was übernehmen Programme heute?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Keine einzige Arbeit"
+        },
+        {
+          "id": "b",
+          "text": "Aufgaben, die früher Menschen vorbehalten waren"
+        },
+        {
+          "id": "c",
+          "text": "Nur Reinigungsarbeiten"
+        },
+        {
+          "id": "d",
+          "text": "Nur das Kaffeekochen"
+        },
+        {
+          "id": "e",
+          "text": "Ausschließlich handwerkliche Berufe"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Zweiter Satz."
+    },
+    {
+      "position": 59,
+      "category": "reading",
+      "group": "r4",
+      "passage": "Künstliche Intelligenz verändert die Arbeitswelt in rasantem Tempo. Programme übernehmen heute Aufgaben, die früher Menschen vorbehalten waren, etwa das Übersetzen von Texten oder die Auswertung großer Datenmengen. Dadurch entstehen einerseits neue Berufe, andererseits fürchten viele Beschäftigte um ihre Stellen. Wissenschaftler betonen, dass vor allem Routinetätigkeiten automatisiert werden, während kreative und soziale Fähigkeiten gefragt bleiben. Unternehmen investieren deshalb verstärkt in die Weiterbildung ihrer Mitarbeiter. Politik und Gewerkschaften diskutieren zudem darüber, wie der technische Fortschritt sozial gerecht gestaltet werden kann.",
+      "question_text": "Welche Folge wird genannt?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Alle Berufe verschwinden sofort"
+        },
+        {
+          "id": "b",
+          "text": "Neue Berufe entstehen, doch viele fürchten um ihre Stellen"
+        },
+        {
+          "id": "c",
+          "text": "Es gibt keine Veränderung"
+        },
+        {
+          "id": "d",
+          "text": "Die Löhne steigen für alle"
+        },
+        {
+          "id": "e",
+          "text": "Die Arbeitszeit wird verdoppelt"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Dritter Satz."
+    },
+    {
+      "position": 60,
+      "category": "reading",
+      "group": "r4",
+      "passage": "Künstliche Intelligenz verändert die Arbeitswelt in rasantem Tempo. Programme übernehmen heute Aufgaben, die früher Menschen vorbehalten waren, etwa das Übersetzen von Texten oder die Auswertung großer Datenmengen. Dadurch entstehen einerseits neue Berufe, andererseits fürchten viele Beschäftigte um ihre Stellen. Wissenschaftler betonen, dass vor allem Routinetätigkeiten automatisiert werden, während kreative und soziale Fähigkeiten gefragt bleiben. Unternehmen investieren deshalb verstärkt in die Weiterbildung ihrer Mitarbeiter. Politik und Gewerkschaften diskutieren zudem darüber, wie der technische Fortschritt sozial gerecht gestaltet werden kann.",
+      "question_text": "Was wird laut Wissenschaftlern automatisiert?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Alle Führungspositionen"
+        },
+        {
+          "id": "b",
+          "text": "Soziale Berufe"
+        },
+        {
+          "id": "c",
+          "text": "Nur Bauarbeiten"
+        },
+        {
+          "id": "d",
+          "text": "Kreative Berufe"
+        },
+        {
+          "id": "e",
+          "text": "Vor allem Routinetätigkeiten"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Vierter Satz."
+    },
+    {
+      "position": 61,
+      "category": "reading",
+      "group": "r4",
+      "passage": "Künstliche Intelligenz verändert die Arbeitswelt in rasantem Tempo. Programme übernehmen heute Aufgaben, die früher Menschen vorbehalten waren, etwa das Übersetzen von Texten oder die Auswertung großer Datenmengen. Dadurch entstehen einerseits neue Berufe, andererseits fürchten viele Beschäftigte um ihre Stellen. Wissenschaftler betonen, dass vor allem Routinetätigkeiten automatisiert werden, während kreative und soziale Fähigkeiten gefragt bleiben. Unternehmen investieren deshalb verstärkt in die Weiterbildung ihrer Mitarbeiter. Politik und Gewerkschaften diskutieren zudem darüber, wie der technische Fortschritt sozial gerecht gestaltet werden kann.",
+      "question_text": "Wie reagieren Unternehmen?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sie entlassen alle Mitarbeiter"
+        },
+        {
+          "id": "b",
+          "text": "Sie verbieten Computer"
+        },
+        {
+          "id": "c",
+          "text": "Sie investieren in die Weiterbildung ihrer Mitarbeiter"
+        },
+        {
+          "id": "d",
+          "text": "Sie schließen die Büros"
+        },
+        {
+          "id": "e",
+          "text": "Sie stoppen jede Neuerung"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Fünfter Satz."
+    },
+    {
+      "position": 62,
+      "category": "reading",
+      "group": "r4",
+      "passage": "Künstliche Intelligenz verändert die Arbeitswelt in rasantem Tempo. Programme übernehmen heute Aufgaben, die früher Menschen vorbehalten waren, etwa das Übersetzen von Texten oder die Auswertung großer Datenmengen. Dadurch entstehen einerseits neue Berufe, andererseits fürchten viele Beschäftigte um ihre Stellen. Wissenschaftler betonen, dass vor allem Routinetätigkeiten automatisiert werden, während kreative und soziale Fähigkeiten gefragt bleiben. Unternehmen investieren deshalb verstärkt in die Weiterbildung ihrer Mitarbeiter. Politik und Gewerkschaften diskutieren zudem darüber, wie der technische Fortschritt sozial gerecht gestaltet werden kann.",
+      "question_text": "Worüber diskutieren Politik und Gewerkschaften?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Wie man Büros abschafft"
+        },
+        {
+          "id": "b",
+          "text": "Wie der Fortschritt sozial gerecht gestaltet werden kann"
+        },
+        {
+          "id": "c",
+          "text": "Wie man Löhne senkt"
+        },
+        {
+          "id": "d",
+          "text": "Wie man Computer verbietet"
+        },
+        {
+          "id": "e",
+          "text": "Wie man Bildung beendet"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Letzter Satz."
+    },
+    {
+      "position": 63,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "— Entschuldigung, wo finde ich den Hauptbahnhof?\n— ------\n— Vielen Dank, dann gehe ich gleich los.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Heute scheint die Sonne den ganzen Tag."
+        },
+        {
+          "id": "b",
+          "text": "Meine Schwester arbeitet in einer Bank."
+        },
+        {
+          "id": "c",
+          "text": "Der Bahnhof wurde vor hundert Jahren gebaut."
+        },
+        {
+          "id": "d",
+          "text": "Ich fahre am liebsten mit dem Flugzeug."
+        },
+        {
+          "id": "e",
+          "text": "Gehen Sie hier geradeaus und dann die zweite Straße links."
+        }
+      ],
+      "correct": "e",
+      "explanation": "Wegbeschreibung."
+    },
+    {
+      "position": 64,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "— Haben Sie noch ein Zimmer für zwei Nächte frei?\n— ------\n— Gut, dann nehme ich es.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Das Frühstück ist die wichtigste Mahlzeit."
+        },
+        {
+          "id": "b",
+          "text": "Die Nacht hat vierundzwanzig Stunden."
+        },
+        {
+          "id": "c",
+          "text": "Ich habe meinen Schlüssel verloren."
+        },
+        {
+          "id": "d",
+          "text": "Nein, wir verkaufen nur Schuhe und Mäntel. in den meisten Fällen"
+        },
+        {
+          "id": "e",
+          "text": "Ja, ein Doppelzimmer mit Frühstück für achtzig Euro pro Nacht."
+        }
+      ],
+      "correct": "e",
+      "explanation": "Hotel."
+    },
+    {
+      "position": 65,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "— Wie war dein Wochenende?\n— ------\n— Das klingt schön, ich war nur zu Hause.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sehr erholsam, wir waren wandern und haben abends gegrillt."
+        },
+        {
+          "id": "b",
+          "text": "Ich kenne den neuen Chef noch nicht. zu diesem Zeitpunkt"
+        },
+        {
+          "id": "c",
+          "text": "Mein Auto ist leider kaputt."
+        },
+        {
+          "id": "d",
+          "text": "Die Prüfung beginnt um neun Uhr."
+        },
+        {
+          "id": "e",
+          "text": "Es gibt keine Wochenenden im Winter."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Smalltalk."
+    },
+    {
+      "position": 66,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "— Könnten Sie mir bitte beim Ausfüllen des Formulars helfen?\n— ------\n— Danke, das ist sehr freundlich.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Die Post hat heute geschlossen, leider."
+        },
+        {
+          "id": "b",
+          "text": "Formulare stammen aus dem Mittelalter."
+        },
+        {
+          "id": "c",
+          "text": "Selbstverständlich, zeigen Sie mir bitte, wo Sie Schwierigkeiten haben."
+        },
+        {
+          "id": "d",
+          "text": "Das Wetter war gestern viel besser."
+        },
+        {
+          "id": "e",
+          "text": "Ich trinke lieber Tee als Kaffee."
+        }
+      ],
+      "correct": "c",
+      "explanation": "Hilfe."
+    },
+    {
+      "position": 67,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "— Hast du Lust, heute Abend ins Kino zu gehen?\n— ------\n— Schade, dann vielleicht nächste Woche.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ich esse keine Süßigkeiten mehr."
+        },
+        {
+          "id": "b",
+          "text": "Er hat ein neues Fahrrad gekauft. seit langer Zeit"
+        },
+        {
+          "id": "c",
+          "text": "Leider nicht, ich muss noch für eine Prüfung lernen."
+        },
+        {
+          "id": "d",
+          "text": "Das Kino liegt auf dem Mond."
+        },
+        {
+          "id": "e",
+          "text": "Der Zug fährt um zwölf Uhr ab."
+        }
+      ],
+      "correct": "c",
+      "explanation": "Absage."
+    },
+    {
+      "position": 68,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Er hat die Frist nur knapp verpasst.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Er war eine Woche vor der Frist fertig. in den meisten Fällen"
+        },
+        {
+          "id": "b",
+          "text": "Er war ein wenig zu spät und hat die Frist nicht eingehalten."
+        },
+        {
+          "id": "c",
+          "text": "Er hat die Frist sogar verlängert."
+        },
+        {
+          "id": "d",
+          "text": "Er hat die Frist weit überschritten."
+        },
+        {
+          "id": "e",
+          "text": "Er hat die Frist gar nicht gekannt."
+        }
+      ],
+      "correct": "b",
+      "explanation": "'knapp verpassen'."
+    },
+    {
+      "position": 69,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Dem Bericht zufolge sind die Preise weiter gestiegen.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Laut dem Bericht haben sich die Preise weiter erhöht."
+        },
+        {
+          "id": "b",
+          "text": "Der Bericht sagt, dass die Preise fallen."
+        },
+        {
+          "id": "c",
+          "text": "Dem Bericht widersprechen die Preise."
+        },
+        {
+          "id": "d",
+          "text": "Der Bericht erscheint bei steigenden Preisen nicht."
+        },
+        {
+          "id": "e",
+          "text": "Die Preise sind laut Bericht stabil geblieben."
+        }
+      ],
+      "correct": "a",
+      "explanation": "'zufolge'."
+    },
+    {
+      "position": 70,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Sie ließ sich nicht von ihrem Plan abbringen.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sie ließ andere ihren Plan machen."
+        },
+        {
+          "id": "b",
+          "text": "Sie hielt trotz aller Einwände an ihrem Plan fest."
+        },
+        {
+          "id": "c",
+          "text": "Sie änderte ihren Plan nach jedem Gespräch. im Allgemeinen"
+        },
+        {
+          "id": "d",
+          "text": "Sie gab ihren Plan sofort auf."
+        },
+        {
+          "id": "e",
+          "text": "Sie hatte gar keinen Plan."
+        }
+      ],
+      "correct": "b",
+      "explanation": "'sich abbringen lassen'."
+    },
+    {
+      "position": 71,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Es kommt darauf an, wie man die Sache betrachtet.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Man muss die Sache nicht betrachten."
+        },
+        {
+          "id": "b",
+          "text": "Die Bewertung hängt vom jeweiligen Blickwinkel ab."
+        },
+        {
+          "id": "c",
+          "text": "Es kommt nur auf das Ergebnis an."
+        },
+        {
+          "id": "d",
+          "text": "Alle betrachten die Sache gleich."
+        },
+        {
+          "id": "e",
+          "text": "Die Sache hat eine einzige Bedeutung. seit langer Zeit"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'es kommt an auf'."
+    },
+    {
+      "position": 72,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Immer mehr Menschen verzichten auf Fleisch. ------. Außerdem spielen Aspekte des Tierschutzes eine wichtige Rolle.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Viele wollen damit ihren ökologischen Fußabdruck verringern"
+        },
+        {
+          "id": "b",
+          "text": "Fleisch wird in Deutschland überhaupt nicht verkauft"
+        },
+        {
+          "id": "c",
+          "text": "Die Landwirte haben alle Tiere abgeschafft"
+        },
+        {
+          "id": "d",
+          "text": "Viele essen jetzt täglich mehr Fleisch als früher"
+        },
+        {
+          "id": "e",
+          "text": "Gemüse ist seit Jahren aus den Supermärkten verschwunden"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Außerdem'."
+    },
+    {
+      "position": 73,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Das Lesen von Büchern wird in der digitalen Welt oft vernachlässigt. ------. Deshalb empfehlen Pädagogen, schon Kinder frühzeitig ans Lesen heranzuführen.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Studien zeigen jedoch, dass regelmäßiges Lesen Wortschatz und Konzentration fördert"
+        },
+        {
+          "id": "b",
+          "text": "Kinder verlernen durch Bücher das Sprechen"
+        },
+        {
+          "id": "c",
+          "text": "Studien zeigen, dass Lesen die Konzentration zerstört zu diesem Zeitpunkt"
+        },
+        {
+          "id": "d",
+          "text": "Bücher sind seit Jahren unverkäuflich"
+        },
+        {
+          "id": "e",
+          "text": "Pädagogen raten vom Lernen ab"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Gegensatz."
+    },
+    {
+      "position": 74,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Viele Städte kämpfen mit Wohnungsnot. ------. Dennoch sind die Mieten in Großstädten in den letzten Jahren stark gestiegen.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Niemand möchte in der Stadt leben"
+        },
+        {
+          "id": "b",
+          "text": "Alle Häuser werden abgerissen"
+        },
+        {
+          "id": "c",
+          "text": "Die Bevölkerung wächst, während zu wenige neue Wohnungen gebaut werden"
+        },
+        {
+          "id": "d",
+          "text": "Es gibt mehr Wohnungen als Einwohner"
+        },
+        {
+          "id": "e",
+          "text": "Die Bevölkerung schrumpft und Wohnungen stehen leer im Allgemeinen"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Dennoch'."
+    },
+    {
+      "position": 75,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Ein ausgewogener Tagesablauf ist wichtig für das Wohlbefinden. ------. Wer dauerhaft zu wenig schläft, wird anfälliger für Krankheiten.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Dazu gehört ständiger Stress im Büro"
+        },
+        {
+          "id": "b",
+          "text": "Dazu gehören möglichst wenig Schlaf und viel Arbeit"
+        },
+        {
+          "id": "c",
+          "text": "Dazu gehören ausreichend Schlaf, Bewegung und gesunde Ernährung"
+        },
+        {
+          "id": "d",
+          "text": "Dazu gehört, nie das Haus zu verlassen"
+        },
+        {
+          "id": "e",
+          "text": "Dazu zählt das Weglassen aller Mahlzeiten"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Aufzählung."
+    },
+    {
+      "position": 76,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Die Zugspitze ist mit 2962 Metern der höchste Berg Deutschlands.\n(II) Sie liegt in den Bayerischen Alpen an der Grenze zu Österreich.\n(III) Im Winter kommen viele Skifahrer in die Region.\n(IV) Der Euro wurde im Jahr 2002 als Bargeld eingeführt.\n(V) Eine Seilbahn bringt Besucher bis zum Gipfel.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "d",
+      "explanation": "(IV) Euro; Zugspitze ile ilgisiz."
+    },
+    {
+      "position": 77,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Viele Menschen lernen heute Fremdsprachen mit Hilfe von Apps.\n(II) Diese Programme bieten kurze Übungen für zwischendurch.\n(III) Ein Vorteil ist, dass man jederzeit und überall lernen kann.\n(IV) Die Alpen sind das höchste Gebirge Europas.\n(V) Allerdings ersetzen sie nicht den Kontakt mit Muttersprachlern.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "d",
+      "explanation": "(IV) Alpler; dil uygulamalarıyla ilgisiz."
+    },
+    {
+      "position": 78,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Der Rhein ist einer der wichtigsten Flüsse Europas.\n(II) Er entspringt in der Schweiz und mündet in die Nordsee.\n(III) Auf dem Fluss werden viele Güter transportiert.\n(IV) Pandas ernähren sich hauptsächlich von Bambus.\n(V) Entlang des Ufers liegen zahlreiche Burgen und Weinberge.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "d",
+      "explanation": "(IV) panda."
+    },
+    {
+      "position": 79,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Der Karneval wird in vielen deutschen Städten gefeiert.\n(II) Besonders bekannt sind die Umzüge in Köln und Mainz.\n(III) Die Teilnehmer tragen bunte Kostüme und werfen Süßigkeiten.\n(IV) Wasser besteht aus Wasserstoff und Sauerstoff.\n(V) Die Feierlichkeiten enden am Aschermittwoch.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "d",
+      "explanation": "(IV) su formülü."
+    },
+    {
+      "position": 80,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Das Brandenburger Tor ist ein Wahrzeichen Berlins.\n(II) Es wurde im 18. Jahrhundert erbaut.\n(III) Heute ist es ein Symbol der deutschen Einheit.\n(IV) Giraffen haben einen besonders langen Hals.\n(V) Jedes Jahr besuchen Millionen Touristen das Bauwerk.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "d",
+      "explanation": "(IV) zürafa."
+    }
+  ]
+}

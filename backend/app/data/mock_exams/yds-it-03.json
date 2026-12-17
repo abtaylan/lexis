@@ -1,0 +1,2489 @@
+{
+  "exam_type": "yds",
+  "lang": "it",
+  "field": null,
+  "mock_no": 3,
+  "source": "gemini-user",
+  "questions": [
+    {
+      "position": 1,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "La nuova legge intende ------ le disuguaglianze tra le regioni più ricche e quelle più povere.",
+      "options": [
+        {
+          "id": "a",
+          "text": "nascondere"
+        },
+        {
+          "id": "b",
+          "text": "premiare"
+        },
+        {
+          "id": "c",
+          "text": "inventare"
+        },
+        {
+          "id": "d",
+          "text": "attenuare"
+        },
+        {
+          "id": "e",
+          "text": "collezionare"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Eşitsizlikleri 'attenuare' (hafifletmek)."
+    },
+    {
+      "position": 2,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Per ottenere la cittadinanza è necessario ------ un esame di lingua italiana.",
+      "options": [
+        {
+          "id": "a",
+          "text": "versare"
+        },
+        {
+          "id": "b",
+          "text": "dimenticare"
+        },
+        {
+          "id": "c",
+          "text": "tagliare"
+        },
+        {
+          "id": "d",
+          "text": "cantare"
+        },
+        {
+          "id": "e",
+          "text": "superare"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Sınavı 'superare' (geçmek)."
+    },
+    {
+      "position": 3,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Il pubblico ha ------ a lungo l'orchestra al termine del concerto.",
+      "options": [
+        {
+          "id": "a",
+          "text": "venduto"
+        },
+        {
+          "id": "b",
+          "text": "perso"
+        },
+        {
+          "id": "c",
+          "text": "lavato"
+        },
+        {
+          "id": "d",
+          "text": "morso"
+        },
+        {
+          "id": "e",
+          "text": "applaudito"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Konser sonrası 'applaudire'."
+    },
+    {
+      "position": 4,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "I prezzi delle materie prime sono ------ in modo preoccupante negli ultimi mesi.",
+      "options": [
+        {
+          "id": "a",
+          "text": "dipinti"
+        },
+        {
+          "id": "b",
+          "text": "saliti"
+        },
+        {
+          "id": "c",
+          "text": "scesi in picchiata"
+        },
+        {
+          "id": "d",
+          "text": "cucinati"
+        },
+        {
+          "id": "e",
+          "text": "perdonati"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Fiyatlar 'salire' (yükselmek); endişe verici artış."
+    },
+    {
+      "position": 5,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "L'azienda ha deciso di ------ la produzione in un nuovo stabilimento nel Sud Italia.",
+      "options": [
+        {
+          "id": "a",
+          "text": "trasferire"
+        },
+        {
+          "id": "b",
+          "text": "incollare"
+        },
+        {
+          "id": "c",
+          "text": "mordere"
+        },
+        {
+          "id": "d",
+          "text": "dimenticare"
+        },
+        {
+          "id": "e",
+          "text": "salutare"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Üretimi başka tesise 'trasferire' (taşımak)."
+    },
+    {
+      "position": 6,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Il testimone ha dichiarato di non aver notato nulla di ------ prima dell'incidente.",
+      "options": [
+        {
+          "id": "a",
+          "text": "gustoso"
+        },
+        {
+          "id": "b",
+          "text": "spazioso"
+        },
+        {
+          "id": "c",
+          "text": "insolito"
+        },
+        {
+          "id": "d",
+          "text": "festoso"
+        },
+        {
+          "id": "e",
+          "text": "profumato"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Nulla di insolito' = olağandışı hiçbir şey."
+    },
+    {
+      "position": 7,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Quando ------ a casa, i bambini stavano già dormendo.",
+      "options": [
+        {
+          "id": "a",
+          "text": "arriverei"
+        },
+        {
+          "id": "b",
+          "text": "sono arrivato"
+        },
+        {
+          "id": "c",
+          "text": "arrivi"
+        },
+        {
+          "id": "d",
+          "text": "ero arrivando"
+        },
+        {
+          "id": "e",
+          "text": "arrivassi"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Geçmişte tek olay: passato prossimo."
+    },
+    {
+      "position": 8,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Spero che il tempo ------ buono per la gita di domenica.",
+      "options": [
+        {
+          "id": "a",
+          "text": "fosse stato"
+        },
+        {
+          "id": "b",
+          "text": "è"
+        },
+        {
+          "id": "c",
+          "text": "sarebbe stato"
+        },
+        {
+          "id": "d",
+          "text": "era"
+        },
+        {
+          "id": "e",
+          "text": "sia"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Sperare che' + congiuntivo presente."
+    },
+    {
+      "position": 9,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Se non ------ così tardi, saremmo riusciti a prendere il treno.",
+      "options": [
+        {
+          "id": "a",
+          "text": "usciremo"
+        },
+        {
+          "id": "b",
+          "text": "siamo usciti"
+        },
+        {
+          "id": "c",
+          "text": "usciamo"
+        },
+        {
+          "id": "d",
+          "text": "fossimo usciti"
+        },
+        {
+          "id": "e",
+          "text": "uscivamo"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Karma koşul: congiuntivo trapassato + condizionale passato."
+    },
+    {
+      "position": 10,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Il film di ------ tutti parlano è uscito la settimana scorsa.",
+      "options": [
+        {
+          "id": "a",
+          "text": "dove"
+        },
+        {
+          "id": "b",
+          "text": "cui"
+        },
+        {
+          "id": "c",
+          "text": "quanto di"
+        },
+        {
+          "id": "d",
+          "text": "che"
+        },
+        {
+          "id": "e",
+          "text": "quale di"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Parlare di' + nispi: di cui."
+    },
+    {
+      "position": 11,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Ti presto il libro a condizione che me lo ------ entro lunedì.",
+      "options": [
+        {
+          "id": "a",
+          "text": "restituisci"
+        },
+        {
+          "id": "b",
+          "text": "hai restituito"
+        },
+        {
+          "id": "c",
+          "text": "restituivi"
+        },
+        {
+          "id": "d",
+          "text": "restituisca"
+        },
+        {
+          "id": "e",
+          "text": "restituirai"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'A condizione che' + congiuntivo."
+    },
+    {
+      "position": 12,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Dopo che ------ la lezione, gli studenti sono usciti in cortile.",
+      "options": [
+        {
+          "id": "a",
+          "text": "finirà"
+        },
+        {
+          "id": "b",
+          "text": "finisse"
+        },
+        {
+          "id": "c",
+          "text": "finirebbe"
+        },
+        {
+          "id": "d",
+          "text": "finiva ormai"
+        },
+        {
+          "id": "e",
+          "text": "ebbe finito"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Dopo che' + trapassato remoto/prossimo; burada ana özne 'il professore'."
+    },
+    {
+      "position": 13,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "La mostra ------ visitata da migliaia di persone la scorsa settimana.",
+      "options": [
+        {
+          "id": "a",
+          "text": "è stata"
+        },
+        {
+          "id": "b",
+          "text": "fosse"
+        },
+        {
+          "id": "c",
+          "text": "sarà"
+        },
+        {
+          "id": "d",
+          "text": "era da"
+        },
+        {
+          "id": "e",
+          "text": "sia"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Edilgen geçmiş: è stata visitata."
+    },
+    {
+      "position": 14,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Mi sembra che lei ------ molto stanca ultimamente.",
+      "options": [
+        {
+          "id": "a",
+          "text": "sia"
+        },
+        {
+          "id": "b",
+          "text": "è"
+        },
+        {
+          "id": "c",
+          "text": "sarà ormai"
+        },
+        {
+          "id": "d",
+          "text": "fosse sempre"
+        },
+        {
+          "id": "e",
+          "text": "era"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Mi sembra che' + congiuntivo."
+    },
+    {
+      "position": 15,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Non è venuto alla riunione ------ fosse stato invitato.",
+      "options": [
+        {
+          "id": "a",
+          "text": "quando"
+        },
+        {
+          "id": "b",
+          "text": "dopo"
+        },
+        {
+          "id": "c",
+          "text": "benché"
+        },
+        {
+          "id": "d",
+          "text": "mentre non"
+        },
+        {
+          "id": "e",
+          "text": "perché"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Benché' + congiuntivo imperfetto: karşıtlık."
+    },
+    {
+      "position": 16,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Sono interessato ------ questo corso di fotografia.",
+      "options": [
+        {
+          "id": "a",
+          "text": "con"
+        },
+        {
+          "id": "b",
+          "text": "da"
+        },
+        {
+          "id": "c",
+          "text": "per"
+        },
+        {
+          "id": "d",
+          "text": "di"
+        },
+        {
+          "id": "e",
+          "text": "a"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Interessato a'."
+    },
+    {
+      "position": 17,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "L'olio d'oliva è uno dei prodotti più importanti dell'agricoltura italiana. Gli ulivi (1) ------ coltivati sin dall'antichità, soprattutto nelle regioni del Sud. La raccolta delle olive (2) ------ in autunno e richiede un lavoro attento, perché i frutti devono essere spremuti entro poche ore. (3) ------ la qualità dell'olio dipende anche dal clima e dal terreno. (4) ------ l'aumento dei costi, molti produttori continuano a seguire metodi tradizionali. I consumatori, (5) ------ sono sempre più attenti all'origine dei prodotti, apprezzano questa scelta.",
+      "question_text": "Blank (1)",
+      "options": [
+        {
+          "id": "a",
+          "text": "fossero"
+        },
+        {
+          "id": "b",
+          "text": "saranno da"
+        },
+        {
+          "id": "c",
+          "text": "essere"
+        },
+        {
+          "id": "d",
+          "text": "siano stati"
+        },
+        {
+          "id": "e",
+          "text": "sono"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Genel olgu, çoğul özne: sono coltivati."
+    },
+    {
+      "position": 18,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "L'olio d'oliva è uno dei prodotti più importanti dell'agricoltura italiana. Gli ulivi (1) ------ coltivati sin dall'antichità, soprattutto nelle regioni del Sud. La raccolta delle olive (2) ------ in autunno e richiede un lavoro attento, perché i frutti devono essere spremuti entro poche ore. (3) ------ la qualità dell'olio dipende anche dal clima e dal terreno. (4) ------ l'aumento dei costi, molti produttori continuano a seguire metodi tradizionali. I consumatori, (5) ------ sono sempre più attenti all'origine dei prodotti, apprezzano questa scelta.",
+      "question_text": "Blank (2)",
+      "options": [
+        {
+          "id": "a",
+          "text": "avverrebbe"
+        },
+        {
+          "id": "b",
+          "text": "avviene"
+        },
+        {
+          "id": "c",
+          "text": "avvenisse"
+        },
+        {
+          "id": "d",
+          "text": "avvenga"
+        },
+        {
+          "id": "e",
+          "text": "è avvenuto"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Genel olgu: presente."
+    },
+    {
+      "position": 19,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "L'olio d'oliva è uno dei prodotti più importanti dell'agricoltura italiana. Gli ulivi (1) ------ coltivati sin dall'antichità, soprattutto nelle regioni del Sud. La raccolta delle olive (2) ------ in autunno e richiede un lavoro attento, perché i frutti devono essere spremuti entro poche ore. (3) ------ la qualità dell'olio dipende anche dal clima e dal terreno. (4) ------ l'aumento dei costi, molti produttori continuano a seguire metodi tradizionali. I consumatori, (5) ------ sono sempre più attenti all'origine dei prodotti, apprezzano questa scelta.",
+      "question_text": "Blank (3)",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sebbene"
+        },
+        {
+          "id": "b",
+          "text": "Eppure"
+        },
+        {
+          "id": "c",
+          "text": "Inoltre"
+        },
+        {
+          "id": "d",
+          "text": "Altrimenti"
+        },
+        {
+          "id": "e",
+          "text": "Perciò no"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Ek bilgi."
+    },
+    {
+      "position": 20,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "L'olio d'oliva è uno dei prodotti più importanti dell'agricoltura italiana. Gli ulivi (1) ------ coltivati sin dall'antichità, soprattutto nelle regioni del Sud. La raccolta delle olive (2) ------ in autunno e richiede un lavoro attento, perché i frutti devono essere spremuti entro poche ore. (3) ------ la qualità dell'olio dipende anche dal clima e dal terreno. (4) ------ l'aumento dei costi, molti produttori continuano a seguire metodi tradizionali. I consumatori, (5) ------ sono sempre più attenti all'origine dei prodotti, apprezzano questa scelta.",
+      "question_text": "Blank (4)",
+      "options": [
+        {
+          "id": "a",
+          "text": "Per via di"
+        },
+        {
+          "id": "b",
+          "text": "Grazie a"
+        },
+        {
+          "id": "c",
+          "text": "Poiché"
+        },
+        {
+          "id": "d",
+          "text": "Dato che"
+        },
+        {
+          "id": "e",
+          "text": "Nonostante"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Karşıtlık: maliyet artışına rağmen."
+    },
+    {
+      "position": 21,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "L'olio d'oliva è uno dei prodotti più importanti dell'agricoltura italiana. Gli ulivi (1) ------ coltivati sin dall'antichità, soprattutto nelle regioni del Sud. La raccolta delle olive (2) ------ in autunno e richiede un lavoro attento, perché i frutti devono essere spremuti entro poche ore. (3) ------ la qualità dell'olio dipende anche dal clima e dal terreno. (4) ------ l'aumento dei costi, molti produttori continuano a seguire metodi tradizionali. I consumatori, (5) ------ sono sempre più attenti all'origine dei prodotti, apprezzano questa scelta.",
+      "question_text": "Blank (5)",
+      "options": [
+        {
+          "id": "a",
+          "text": "i quali di"
+        },
+        {
+          "id": "b",
+          "text": "dove"
+        },
+        {
+          "id": "c",
+          "text": "che"
+        },
+        {
+          "id": "d",
+          "text": "quale"
+        },
+        {
+          "id": "e",
+          "text": "cui"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Özne nispi zamiri."
+    },
+    {
+      "position": 22,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Il calcio è lo sport più seguito in Italia. Il campionato nazionale, (1) ------ prima edizione risale al 1898, attira ogni settimana milioni di spettatori. Le squadre più titolate, come la Juventus e il Milan, (2) ------ molti trofei anche a livello internazionale. (3) ------ la passione dei tifosi, negli ultimi anni gli stadi italiani hanno registrato presenze inferiori rispetto ad altri paesi europei. Molti esperti ritengono che gli impianti, spesso vecchi, (4) ------ rinnovati per attirare più famiglie. Solo così il calcio italiano (5) ------ tornare ai livelli del passato.",
+      "question_text": "Blank (1)",
+      "options": [
+        {
+          "id": "a",
+          "text": "il cui"
+        },
+        {
+          "id": "b",
+          "text": "la cui"
+        },
+        {
+          "id": "c",
+          "text": "di cui la"
+        },
+        {
+          "id": "d",
+          "text": "dove la"
+        },
+        {
+          "id": "e",
+          "text": "che la"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Sahiplik: la cui prima edizione."
+    },
+    {
+      "position": 23,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Il calcio è lo sport più seguito in Italia. Il campionato nazionale, (1) ------ prima edizione risale al 1898, attira ogni settimana milioni di spettatori. Le squadre più titolate, come la Juventus e il Milan, (2) ------ molti trofei anche a livello internazionale. (3) ------ la passione dei tifosi, negli ultimi anni gli stadi italiani hanno registrato presenze inferiori rispetto ad altri paesi europei. Molti esperti ritengono che gli impianti, spesso vecchi, (4) ------ rinnovati per attirare più famiglie. Solo così il calcio italiano (5) ------ tornare ai livelli del passato.",
+      "question_text": "Blank (2)",
+      "options": [
+        {
+          "id": "a",
+          "text": "hanno vinto"
+        },
+        {
+          "id": "b",
+          "text": "avessero vinto ormai"
+        },
+        {
+          "id": "c",
+          "text": "vincessero"
+        },
+        {
+          "id": "d",
+          "text": "vinceranno"
+        },
+        {
+          "id": "e",
+          "text": "vincano"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Geçmiş başarı: passato prossimo."
+    },
+    {
+      "position": 24,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Il calcio è lo sport più seguito in Italia. Il campionato nazionale, (1) ------ prima edizione risale al 1898, attira ogni settimana milioni di spettatori. Le squadre più titolate, come la Juventus e il Milan, (2) ------ molti trofei anche a livello internazionale. (3) ------ la passione dei tifosi, negli ultimi anni gli stadi italiani hanno registrato presenze inferiori rispetto ad altri paesi europei. Molti esperti ritengono che gli impianti, spesso vecchi, (4) ------ rinnovati per attirare più famiglie. Solo così il calcio italiano (5) ------ tornare ai livelli del passato.",
+      "question_text": "Blank (3)",
+      "options": [
+        {
+          "id": "a",
+          "text": "Nonostante"
+        },
+        {
+          "id": "b",
+          "text": "Grazie a"
+        },
+        {
+          "id": "c",
+          "text": "Dopo"
+        },
+        {
+          "id": "d",
+          "text": "Secondo"
+        },
+        {
+          "id": "e",
+          "text": "A causa di"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Karşıtlık: tutkuya rağmen."
+    },
+    {
+      "position": 25,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Il calcio è lo sport più seguito in Italia. Il campionato nazionale, (1) ------ prima edizione risale al 1898, attira ogni settimana milioni di spettatori. Le squadre più titolate, come la Juventus e il Milan, (2) ------ molti trofei anche a livello internazionale. (3) ------ la passione dei tifosi, negli ultimi anni gli stadi italiani hanno registrato presenze inferiori rispetto ad altri paesi europei. Molti esperti ritengono che gli impianti, spesso vecchi, (4) ------ rinnovati per attirare più famiglie. Solo così il calcio italiano (5) ------ tornare ai livelli del passato.",
+      "question_text": "Blank (4)",
+      "options": [
+        {
+          "id": "a",
+          "text": "vengono"
+        },
+        {
+          "id": "b",
+          "text": "venissero ieri"
+        },
+        {
+          "id": "c",
+          "text": "venivano"
+        },
+        {
+          "id": "d",
+          "text": "vengano"
+        },
+        {
+          "id": "e",
+          "text": "verrebbero da"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Ritenere che' + congiuntivo: vengano rinnovati."
+    },
+    {
+      "position": 26,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Il calcio è lo sport più seguito in Italia. Il campionato nazionale, (1) ------ prima edizione risale al 1898, attira ogni settimana milioni di spettatori. Le squadre più titolate, come la Juventus e il Milan, (2) ------ molti trofei anche a livello internazionale. (3) ------ la passione dei tifosi, negli ultimi anni gli stadi italiani hanno registrato presenze inferiori rispetto ad altri paesi europei. Molti esperti ritengono che gli impianti, spesso vecchi, (4) ------ rinnovati per attirare più famiglie. Solo così il calcio italiano (5) ------ tornare ai livelli del passato.",
+      "question_text": "Blank (5)",
+      "options": [
+        {
+          "id": "a",
+          "text": "avrebbe potuto già"
+        },
+        {
+          "id": "b",
+          "text": "potrebbe"
+        },
+        {
+          "id": "c",
+          "text": "possa ieri"
+        },
+        {
+          "id": "d",
+          "text": "può stato"
+        },
+        {
+          "id": "e",
+          "text": "poteva"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Koşullu olasılık: potrebbe."
+    },
+    {
+      "position": 27,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Benché fosse molto stanco, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "ha deciso di partire per le vacanze subito"
+        },
+        {
+          "id": "b",
+          "text": "ha lasciato il lavoro agli altri colleghi"
+        },
+        {
+          "id": "c",
+          "text": "ha continuato a lavorare fino a notte fonda"
+        },
+        {
+          "id": "d",
+          "text": "si è addormentato appena arrivato a casa"
+        },
+        {
+          "id": "e",
+          "text": "non ha fatto nulla per tutta la giornata"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Benché' karşıtlık."
+    },
+    {
+      "position": 28,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Poiché il volo era stato cancellato, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "i passeggeri hanno dovuto aspettare il giorno seguente"
+        },
+        {
+          "id": "b",
+          "text": "tutti sono arrivati a destinazione in orario"
+        },
+        {
+          "id": "c",
+          "text": "nessuno ha avuto problemi con i bagagli"
+        },
+        {
+          "id": "d",
+          "text": "l'aereo è partito prima del previsto"
+        },
+        {
+          "id": "e",
+          "text": "la compagnia ha aggiunto altri voli quella sera"
+        }
+      ],
+      "correct": "a",
+      "explanation": "İptal → ertesi gün beklemek."
+    },
+    {
+      "position": 29,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Se tu fossi stato più attento, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "non commetterai quell'errore"
+        },
+        {
+          "id": "b",
+          "text": "non avresti commesso quell'errore"
+        },
+        {
+          "id": "c",
+          "text": "non avevi commesso quell'errore"
+        },
+        {
+          "id": "d",
+          "text": "non commetteresti quell'errore domani"
+        },
+        {
+          "id": "e",
+          "text": "non hai commesso quell'errore ieri"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Üçüncü tip koşul."
+    },
+    {
+      "position": 30,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "La città, ------, è famosa per i suoi mercati.",
+      "options": [
+        {
+          "id": "a",
+          "text": "quanto si trova sulla costa adriatica"
+        },
+        {
+          "id": "b",
+          "text": "il cui si trova sulla costa adriatica"
+        },
+        {
+          "id": "c",
+          "text": "dove si trova sulla costa adriatica di"
+        },
+        {
+          "id": "d",
+          "text": "cui si trova sulla costa adriatica"
+        },
+        {
+          "id": "e",
+          "text": "che si trova sulla costa adriatica"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Açıklayıcı 'che' cümlesi."
+    },
+    {
+      "position": 31,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Da ragazzo, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "andavo a scuola a piedi ogni mattina"
+        },
+        {
+          "id": "b",
+          "text": "vado a scuola a piedi ogni mattina ora"
+        },
+        {
+          "id": "c",
+          "text": "andrò a scuola a piedi ogni mattina"
+        },
+        {
+          "id": "d",
+          "text": "andrei a scuola a piedi domani mattina"
+        },
+        {
+          "id": "e",
+          "text": "sia andato a scuola a piedi ogni mattina"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Geçmiş alışkanlık: imperfetto."
+    },
+    {
+      "position": 32,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Una volta che avrai finito il lavoro, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "potrai uscire con i tuoi amici"
+        },
+        {
+          "id": "b",
+          "text": "potevi uscire con i tuoi amici ieri"
+        },
+        {
+          "id": "c",
+          "text": "potessi uscire con i tuoi amici ieri"
+        },
+        {
+          "id": "d",
+          "text": "hai potuto uscire con i tuoi amici"
+        },
+        {
+          "id": "e",
+          "text": "avresti potuto uscire con i tuoi amici allora"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Futuro anteriore + futuro."
+    },
+    {
+      "position": 33,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Non soltanto ha vinto il premio, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "e quindi non ha ottenuto nulla"
+        },
+        {
+          "id": "b",
+          "text": "anzi non ha partecipato alla gara"
+        },
+        {
+          "id": "c",
+          "text": "ma ha anche ricevuto un invito a un festival internazionale"
+        },
+        {
+          "id": "d",
+          "text": "però ha perso la finale"
+        },
+        {
+          "id": "e",
+          "text": "ma non ha ricevuto alcun invito"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Non soltanto..., ma anche'."
+    },
+    {
+      "position": 34,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Via via che si avvicinava la fine dell'anno, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "gli uffici chiudevano per sempre le porte"
+        },
+        {
+          "id": "b",
+          "text": "i negozi si riempivano sempre più di clienti"
+        },
+        {
+          "id": "c",
+          "text": "le strade si svuotavano di ogni persona"
+        },
+        {
+          "id": "d",
+          "text": "i prezzi sparivano da tutti i cartelli"
+        },
+        {
+          "id": "e",
+          "text": "i negozi restavano completamente vuoti"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Yıl sonu yaklaştıkça mağazalar dolar."
+    },
+    {
+      "position": 35,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Per quanto sia ricco, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "è riuscito a comprare la felicità ieri"
+        },
+        {
+          "id": "b",
+          "text": "non riesce a essere veramente felice"
+        },
+        {
+          "id": "c",
+          "text": "ha comprato una casa grande per le vacanze"
+        },
+        {
+          "id": "d",
+          "text": "ha speso tutto il suo denaro in beneficenza"
+        },
+        {
+          "id": "e",
+          "text": "si è arricchito ancora di più"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Per quanto' karşıtlık."
+    },
+    {
+      "position": 36,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Visto che il negozio chiude alle otto, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "conviene aspettare che il negozio riapra"
+        },
+        {
+          "id": "b",
+          "text": "è meglio fermarci a cena prima di uscire"
+        },
+        {
+          "id": "c",
+          "text": "non c'è nessun problema se arriviamo tardi"
+        },
+        {
+          "id": "d",
+          "text": "faremmo meglio a sbrigarci per arrivare in tempo"
+        },
+        {
+          "id": "e",
+          "text": "possiamo andarci domani mattina senza fretta"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Kapanış saatine göre acele etmek."
+    },
+    {
+      "position": 37,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "Pur non avendo esperienza, il giovane è riuscito a ottenere il posto grazie alla sua determinazione.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Deneyimi olmayan genç, işi reddetmek zorunda kaldı."
+        },
+        {
+          "id": "b",
+          "text": "Genç adam kararlılığı olmasa da işi almayı başardı."
+        },
+        {
+          "id": "c",
+          "text": "Genç adam deneyimi olmamasına rağmen kararlılığı sayesinde işi almayı başardı."
+        },
+        {
+          "id": "d",
+          "text": "Genç adam deneyimli olduğu için işi kolayca aldı."
+        },
+        {
+          "id": "e",
+          "text": "Genç adam işi aldıktan sonra deneyim kazandı."
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Pur non avendo' = -mamasına rağmen."
+    },
+    {
+      "position": 38,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "Più leggi, più amplii il tuo vocabolario e più diventa facile esprimerti.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Kendini ifade edebiliyorsan okumaya gerek yoktur."
+        },
+        {
+          "id": "b",
+          "text": "Çok okuyan kişiler kelime öğrenmekte zorlanır."
+        },
+        {
+          "id": "c",
+          "text": "Kendini ifade etmek kolaylaştıkça daha az okursun."
+        },
+        {
+          "id": "d",
+          "text": "Ne kadar çok okursan kelime dağarcığın o kadar genişler ve kendini ifade etmek o kadar kolaylaşır."
+        },
+        {
+          "id": "e",
+          "text": "Kelime dağarcığın genişledikçe okuman zorlaşır."
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Più..., più...' yapısı."
+    },
+    {
+      "position": 39,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "Secondo i dati pubblicati ieri, la disoccupazione giovanile è scesa sotto il venti per cento per la prima volta in dieci anni.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Dün yayımlanan veriler genç işsizliğinin yüzde yirmide kalacağını öngörüyor."
+        },
+        {
+          "id": "b",
+          "text": "Dün yayımlanan verilere göre genç işsizliği on yıl içinde ilk kez yüzde yirminin altına düştü."
+        },
+        {
+          "id": "c",
+          "text": "Dün yayımlanan verilere göre genç işsizliği on yıldır yüzde yirmiyi aşıyor."
+        },
+        {
+          "id": "d",
+          "text": "Verilere göre genç işsizliği on yıl içinde yüzde yirmi arttı."
+        },
+        {
+          "id": "e",
+          "text": "Genç işsizliği, on yıl önce ilk kez yüzde yirminin altına düşmüştü."
+        }
+      ],
+      "correct": "b",
+      "explanation": "'è scesa sotto il venti per cento' = yüzde yirminin altına düştü."
+    },
+    {
+      "position": 40,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Yetkililer, kazanın nedeninin henüz bilinmediğini açıkladı.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le autorità hanno provocato l'incidente e non l'hanno ancora spiegato."
+        },
+        {
+          "id": "b",
+          "text": "Le autorità hanno annunciato che la causa dell'incidente è ormai nota a tutti."
+        },
+        {
+          "id": "c",
+          "text": "Le autorità hanno annunciato che la causa dell'incidente non è ancora nota."
+        },
+        {
+          "id": "d",
+          "text": "La causa ha annunciato che le autorità non sono ancora note."
+        },
+        {
+          "id": "e",
+          "text": "L'incidente ha annunciato alle autorità che la causa non è nota."
+        }
+      ],
+      "correct": "c",
+      "explanation": "'non è ancora nota' = henüz bilinmiyor."
+    },
+    {
+      "position": 41,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Eğer trafik olmasaydı, toplantıya zamanında yetişirdik.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Poiché non c'era traffico, saremmo arrivati in tempo."
+        },
+        {
+          "id": "b",
+          "text": "Se non c'è traffico, arriveremo in tempo alla riunione."
+        },
+        {
+          "id": "c",
+          "text": "Se non ci fosse stato traffico, saremmo arrivati in tempo alla riunione."
+        },
+        {
+          "id": "d",
+          "text": "Se non ci fosse traffico ieri, arrivavamo in tempo alla riunione."
+        },
+        {
+          "id": "e",
+          "text": "Se non c'era stato traffico, arriveremmo in tempo alla riunione."
+        }
+      ],
+      "correct": "c",
+      "explanation": "Üçüncü tip koşul."
+    },
+    {
+      "position": 42,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Bu bölgedeki çiftçiler yağmursuz geçen yıldan dolayı büyük zarar gördü.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Gli agricoltori hanno provocato un anno senza piogge in questa zona."
+        },
+        {
+          "id": "b",
+          "text": "Gli agricoltori di questa zona hanno guadagnato molto grazie all'anno senza piogge."
+        },
+        {
+          "id": "c",
+          "text": "Benché fosse un anno senza piogge, gli agricoltori non hanno avuto danni."
+        },
+        {
+          "id": "d",
+          "text": "Gli agricoltori di questa zona hanno subito gravi danni a causa dell'anno senza piogge."
+        },
+        {
+          "id": "e",
+          "text": "L'anno senza piogge ha subito gravi danni a causa degli agricoltori."
+        }
+      ],
+      "correct": "d",
+      "explanation": "'a causa di' = nedeniyle."
+    },
+    {
+      "position": 43,
+      "category": "reading",
+      "group": "r1",
+      "passage": "La pizza napoletana è nata a Napoli nel Settecento come cibo economico per i lavoratori della città. Gli ingredienti erano semplici: pasta lievitata, pomodoro, olio e, più tardi, mozzarella. La leggenda racconta che nel 1889 il pizzaiolo Raffaele Esposito abbia preparato una pizza con pomodoro, mozzarella e basilico, in onore della regina Margherita, per ricordare i colori della bandiera italiana. Da allora la ricetta è diventata un simbolo nazionale. Oggi la pizza è conosciuta in tutto il mondo, ma i napoletani difendono con orgoglio la tradizione: per essere considerata autentica, la pizza deve rispettare regole precise riguardo agli ingredienti, all'impasto e al forno a legna. Nel 2017 l'arte del pizzaiolo napoletano è stata riconosciuta dall'UNESCO come patrimonio culturale immateriale dell'umanità.",
+      "question_text": "Come nacque la pizza napoletana?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Come piatto riservato ai nobili"
+        },
+        {
+          "id": "b",
+          "text": "Come cibo per i marinai stranieri"
+        },
+        {
+          "id": "c",
+          "text": "Come dolce per le feste religiose"
+        },
+        {
+          "id": "d",
+          "text": "Come cibo economico per i lavoratori di Napoli"
+        },
+        {
+          "id": "e",
+          "text": "Come ricetta importata dall'estero"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Metin ilk cümle."
+    },
+    {
+      "position": 44,
+      "category": "reading",
+      "group": "r1",
+      "passage": "La pizza napoletana è nata a Napoli nel Settecento come cibo economico per i lavoratori della città. Gli ingredienti erano semplici: pasta lievitata, pomodoro, olio e, più tardi, mozzarella. La leggenda racconta che nel 1889 il pizzaiolo Raffaele Esposito abbia preparato una pizza con pomodoro, mozzarella e basilico, in onore della regina Margherita, per ricordare i colori della bandiera italiana. Da allora la ricetta è diventata un simbolo nazionale. Oggi la pizza è conosciuta in tutto il mondo, ma i napoletani difendono con orgoglio la tradizione: per essere considerata autentica, la pizza deve rispettare regole precise riguardo agli ingredienti, all'impasto e al forno a legna. Nel 2017 l'arte del pizzaiolo napoletano è stata riconosciuta dall'UNESCO come patrimonio culturale immateriale dell'umanità.",
+      "question_text": "Quali erano gli ingredienti originari?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Farina, burro e zucchero"
+        },
+        {
+          "id": "b",
+          "text": "Patate, uova e cipolle"
+        },
+        {
+          "id": "c",
+          "text": "Formaggio, carne e peperoni"
+        },
+        {
+          "id": "d",
+          "text": "Riso, pesce e spezie"
+        },
+        {
+          "id": "e",
+          "text": "Pasta lievitata, pomodoro e olio"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Metin ikinci cümle."
+    },
+    {
+      "position": 45,
+      "category": "reading",
+      "group": "r1",
+      "passage": "La pizza napoletana è nata a Napoli nel Settecento come cibo economico per i lavoratori della città. Gli ingredienti erano semplici: pasta lievitata, pomodoro, olio e, più tardi, mozzarella. La leggenda racconta che nel 1889 il pizzaiolo Raffaele Esposito abbia preparato una pizza con pomodoro, mozzarella e basilico, in onore della regina Margherita, per ricordare i colori della bandiera italiana. Da allora la ricetta è diventata un simbolo nazionale. Oggi la pizza è conosciuta in tutto il mondo, ma i napoletani difendono con orgoglio la tradizione: per essere considerata autentica, la pizza deve rispettare regole precise riguardo agli ingredienti, all'impasto e al forno a legna. Nel 2017 l'arte del pizzaiolo napoletano è stata riconosciuta dall'UNESCO come patrimonio culturale immateriale dell'umanità.",
+      "question_text": "Che cosa racconta la leggenda sulla pizza Margherita?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Fu creata per il primo ministro"
+        },
+        {
+          "id": "b",
+          "text": "Fu preparata nel 1889 in onore della regina, con i colori della bandiera"
+        },
+        {
+          "id": "c",
+          "text": "Fu inventata da un cuoco francese"
+        },
+        {
+          "id": "d",
+          "text": "Fu preparata per un matrimonio"
+        },
+        {
+          "id": "e",
+          "text": "Fu inventata da un re di Napoli"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Metin üçüncü cümle."
+    },
+    {
+      "position": 46,
+      "category": "reading",
+      "group": "r1",
+      "passage": "La pizza napoletana è nata a Napoli nel Settecento come cibo economico per i lavoratori della città. Gli ingredienti erano semplici: pasta lievitata, pomodoro, olio e, più tardi, mozzarella. La leggenda racconta che nel 1889 il pizzaiolo Raffaele Esposito abbia preparato una pizza con pomodoro, mozzarella e basilico, in onore della regina Margherita, per ricordare i colori della bandiera italiana. Da allora la ricetta è diventata un simbolo nazionale. Oggi la pizza è conosciuta in tutto il mondo, ma i napoletani difendono con orgoglio la tradizione: per essere considerata autentica, la pizza deve rispettare regole precise riguardo agli ingredienti, all'impasto e al forno a legna. Nel 2017 l'arte del pizzaiolo napoletano è stata riconosciuta dall'UNESCO come patrimonio culturale immateriale dell'umanità.",
+      "question_text": "Che cosa richiede una pizza autentica?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il rispetto di regole su ingredienti, impasto e forno a legna"
+        },
+        {
+          "id": "b",
+          "text": "La cottura nel forno elettrico"
+        },
+        {
+          "id": "c",
+          "text": "Una forma perfettamente quadrata"
+        },
+        {
+          "id": "d",
+          "text": "L'uso di ingredienti industriali"
+        },
+        {
+          "id": "e",
+          "text": "L'aggiunta di molte salse"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Metin beşinci cümle."
+    },
+    {
+      "position": 47,
+      "category": "reading",
+      "group": "r1",
+      "passage": "La pizza napoletana è nata a Napoli nel Settecento come cibo economico per i lavoratori della città. Gli ingredienti erano semplici: pasta lievitata, pomodoro, olio e, più tardi, mozzarella. La leggenda racconta che nel 1889 il pizzaiolo Raffaele Esposito abbia preparato una pizza con pomodoro, mozzarella e basilico, in onore della regina Margherita, per ricordare i colori della bandiera italiana. Da allora la ricetta è diventata un simbolo nazionale. Oggi la pizza è conosciuta in tutto il mondo, ma i napoletani difendono con orgoglio la tradizione: per essere considerata autentica, la pizza deve rispettare regole precise riguardo agli ingredienti, all'impasto e al forno a legna. Nel 2017 l'arte del pizzaiolo napoletano è stata riconosciuta dall'UNESCO come patrimonio culturale immateriale dell'umanità.",
+      "question_text": "Che cosa è successo nel 2017?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il governo ha cambiato il nome della pizza"
+        },
+        {
+          "id": "b",
+          "text": "La ricetta è stata modificata ufficialmente"
+        },
+        {
+          "id": "c",
+          "text": "L'UNESCO ha riconosciuto l'arte del pizzaiolo napoletano"
+        },
+        {
+          "id": "d",
+          "text": "Napoli ha aperto il primo museo della pizza"
+        },
+        {
+          "id": "e",
+          "text": "La pizza è stata vietata in alcuni paesi"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Metin son cümlesi."
+    },
+    {
+      "position": 48,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Maria Montessori, nata nel 1870 a Chiaravalle, fu la prima donna in Italia a laurearsi in medicina. Lavorando con bambini con difficoltà di apprendimento, osservò che molti di loro miglioravano quando potevano manipolare materiali concreti invece di ascoltare soltanto spiegazioni. Su queste osservazioni costruì un metodo educativo basato sulla libertà guidata: il bambino sceglie le attività, ma in un ambiente preparato con cura dall'insegnante. Nelle classi Montessori, i banchi sono piccoli, i materiali sono alla portata dei bambini e l'insegnante interviene il meno possibile. Il metodo si diffuse rapidamente in molti paesi e oggi esistono migliaia di scuole Montessori nel mondo. Alcuni critici sostengono che la mancanza di una struttura rigida possa essere problematica, mentre i sostenitori ricordano che la disciplina nasce dalla concentrazione.",
+      "question_text": "Che cosa fu Maria Montessori in Italia?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La direttrice di un ospedale"
+        },
+        {
+          "id": "b",
+          "text": "La prima ministra dell'istruzione"
+        },
+        {
+          "id": "c",
+          "text": "La prima insegnante di una scuola pubblica"
+        },
+        {
+          "id": "d",
+          "text": "La prima donna a laurearsi in medicina"
+        },
+        {
+          "id": "e",
+          "text": "La fondatrice di una università"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Metin ilk cümle."
+    },
+    {
+      "position": 49,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Maria Montessori, nata nel 1870 a Chiaravalle, fu la prima donna in Italia a laurearsi in medicina. Lavorando con bambini con difficoltà di apprendimento, osservò che molti di loro miglioravano quando potevano manipolare materiali concreti invece di ascoltare soltanto spiegazioni. Su queste osservazioni costruì un metodo educativo basato sulla libertà guidata: il bambino sceglie le attività, ma in un ambiente preparato con cura dall'insegnante. Nelle classi Montessori, i banchi sono piccoli, i materiali sono alla portata dei bambini e l'insegnante interviene il meno possibile. Il metodo si diffuse rapidamente in molti paesi e oggi esistono migliaia di scuole Montessori nel mondo. Alcuni critici sostengono che la mancanza di una struttura rigida possa essere problematica, mentre i sostenitori ricordano che la disciplina nasce dalla concentrazione.",
+      "question_text": "Che cosa osservò lavorando con i bambini?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Che miglioravano manipolando materiali concreti"
+        },
+        {
+          "id": "b",
+          "text": "Che preferivano stare da soli"
+        },
+        {
+          "id": "c",
+          "text": "Che non avevano bisogno di materiali"
+        },
+        {
+          "id": "d",
+          "text": "Che imparavano soltanto con i giochi elettronici"
+        },
+        {
+          "id": "e",
+          "text": "Che imparavano meglio ascoltando a lungo"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Metin ikinci cümle."
+    },
+    {
+      "position": 50,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Maria Montessori, nata nel 1870 a Chiaravalle, fu la prima donna in Italia a laurearsi in medicina. Lavorando con bambini con difficoltà di apprendimento, osservò che molti di loro miglioravano quando potevano manipolare materiali concreti invece di ascoltare soltanto spiegazioni. Su queste osservazioni costruì un metodo educativo basato sulla libertà guidata: il bambino sceglie le attività, ma in un ambiente preparato con cura dall'insegnante. Nelle classi Montessori, i banchi sono piccoli, i materiali sono alla portata dei bambini e l'insegnante interviene il meno possibile. Il metodo si diffuse rapidamente in molti paesi e oggi esistono migliaia di scuole Montessori nel mondo. Alcuni critici sostengono che la mancanza di una struttura rigida possa essere problematica, mentre i sostenitori ricordano che la disciplina nasce dalla concentrazione.",
+      "question_text": "In che cosa consiste la libertà guidata?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I bambini lavorano soltanto in gruppo"
+        },
+        {
+          "id": "b",
+          "text": "I bambini restano senza alcuna regola"
+        },
+        {
+          "id": "c",
+          "text": "L'insegnante sceglie ogni attività del giorno"
+        },
+        {
+          "id": "d",
+          "text": "Il bambino sceglie le attività in un ambiente preparato dall'insegnante"
+        },
+        {
+          "id": "e",
+          "text": "L'insegnante non entra mai in classe"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Metin üçüncü cümle."
+    },
+    {
+      "position": 51,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Maria Montessori, nata nel 1870 a Chiaravalle, fu la prima donna in Italia a laurearsi in medicina. Lavorando con bambini con difficoltà di apprendimento, osservò che molti di loro miglioravano quando potevano manipolare materiali concreti invece di ascoltare soltanto spiegazioni. Su queste osservazioni costruì un metodo educativo basato sulla libertà guidata: il bambino sceglie le attività, ma in un ambiente preparato con cura dall'insegnante. Nelle classi Montessori, i banchi sono piccoli, i materiali sono alla portata dei bambini e l'insegnante interviene il meno possibile. Il metodo si diffuse rapidamente in molti paesi e oggi esistono migliaia di scuole Montessori nel mondo. Alcuni critici sostengono che la mancanza di una struttura rigida possa essere problematica, mentre i sostenitori ricordano che la disciplina nasce dalla concentrazione.",
+      "question_text": "Come sono le classi Montessori?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Con pochi materiali scelti dagli adulti"
+        },
+        {
+          "id": "b",
+          "text": "Con molti schermi e computer"
+        },
+        {
+          "id": "c",
+          "text": "Con banchi alti e file ordinate"
+        },
+        {
+          "id": "d",
+          "text": "Con banchi piccoli e materiali alla portata dei bambini"
+        },
+        {
+          "id": "e",
+          "text": "Senza alcun arredamento"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Metin dördüncü cümle."
+    },
+    {
+      "position": 52,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Maria Montessori, nata nel 1870 a Chiaravalle, fu la prima donna in Italia a laurearsi in medicina. Lavorando con bambini con difficoltà di apprendimento, osservò che molti di loro miglioravano quando potevano manipolare materiali concreti invece di ascoltare soltanto spiegazioni. Su queste osservazioni costruì un metodo educativo basato sulla libertà guidata: il bambino sceglie le attività, ma in un ambiente preparato con cura dall'insegnante. Nelle classi Montessori, i banchi sono piccoli, i materiali sono alla portata dei bambini e l'insegnante interviene il meno possibile. Il metodo si diffuse rapidamente in molti paesi e oggi esistono migliaia di scuole Montessori nel mondo. Alcuni critici sostengono che la mancanza di una struttura rigida possa essere problematica, mentre i sostenitori ricordano che la disciplina nasce dalla concentrazione.",
+      "question_text": "Che cosa sostengono i critici?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Che il metodo sia troppo severo"
+        },
+        {
+          "id": "b",
+          "text": "Che il metodo sia troppo costoso per tutti"
+        },
+        {
+          "id": "c",
+          "text": "Che la mancanza di struttura rigida possa essere problematica"
+        },
+        {
+          "id": "d",
+          "text": "Che i bambini non possano scegliere"
+        },
+        {
+          "id": "e",
+          "text": "Che le scuole Montessori siano troppo poche"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Metin son cümlesi."
+    },
+    {
+      "position": 53,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Il lavoro stagionale in agricoltura è fondamentale per l'economia di molte regioni italiane, in particolare durante la vendemmia e la raccolta delle olive. Ogni anno migliaia di lavoratori, spesso stranieri, si spostano da una zona all'altra per seguire le diverse raccolte. Questo lavoro è pesante e talvolta mal pagato, e in alcuni casi sono stati denunciati episodi di sfruttamento. Le autorità hanno introdotto controlli più severi e contratti obbligatori per contrastare il fenomeno. Alcune aziende hanno anche scelto di adottare certificazioni etiche, per dimostrare ai consumatori che i loro prodotti sono frutto di un lavoro equo. Gli esperti sottolineano che servono ancora molti passi avanti, soprattutto nelle zone più isolate dove i controlli sono più difficili.",
+      "question_text": "Perché il lavoro stagionale è importante?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Non richiede alcuna fatica fisica"
+        },
+        {
+          "id": "b",
+          "text": "È fondamentale per l'economia di molte regioni italiane"
+        },
+        {
+          "id": "c",
+          "text": "È sempre ben retribuito"
+        },
+        {
+          "id": "d",
+          "text": "Riguarda soltanto le grandi città"
+        },
+        {
+          "id": "e",
+          "text": "Serve soltanto a creare turismo in estate"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Metin ilk cümle."
+    },
+    {
+      "position": 54,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Il lavoro stagionale in agricoltura è fondamentale per l'economia di molte regioni italiane, in particolare durante la vendemmia e la raccolta delle olive. Ogni anno migliaia di lavoratori, spesso stranieri, si spostano da una zona all'altra per seguire le diverse raccolte. Questo lavoro è pesante e talvolta mal pagato, e in alcuni casi sono stati denunciati episodi di sfruttamento. Le autorità hanno introdotto controlli più severi e contratti obbligatori per contrastare il fenomeno. Alcune aziende hanno anche scelto di adottare certificazioni etiche, per dimostrare ai consumatori che i loro prodotti sono frutto di un lavoro equo. Gli esperti sottolineano che servono ancora molti passi avanti, soprattutto nelle zone più isolate dove i controlli sono più difficili.",
+      "question_text": "Chi svolge spesso questi lavori?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Soltanto gli abitanti delle città"
+        },
+        {
+          "id": "b",
+          "text": "Dipendenti pubblici in ferie"
+        },
+        {
+          "id": "c",
+          "text": "Pensionati in cerca di svago"
+        },
+        {
+          "id": "d",
+          "text": "Studenti universitari italiani"
+        },
+        {
+          "id": "e",
+          "text": "Lavoratori, spesso stranieri, che si spostano seguendo le raccolte"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Metin ikinci cümle."
+    },
+    {
+      "position": 55,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Il lavoro stagionale in agricoltura è fondamentale per l'economia di molte regioni italiane, in particolare durante la vendemmia e la raccolta delle olive. Ogni anno migliaia di lavoratori, spesso stranieri, si spostano da una zona all'altra per seguire le diverse raccolte. Questo lavoro è pesante e talvolta mal pagato, e in alcuni casi sono stati denunciati episodi di sfruttamento. Le autorità hanno introdotto controlli più severi e contratti obbligatori per contrastare il fenomeno. Alcune aziende hanno anche scelto di adottare certificazioni etiche, per dimostrare ai consumatori che i loro prodotti sono frutto di un lavoro equo. Gli esperti sottolineano che servono ancora molti passi avanti, soprattutto nelle zone più isolate dove i controlli sono più difficili.",
+      "question_text": "Quale problema è stato denunciato?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Episodi di sfruttamento dei lavoratori"
+        },
+        {
+          "id": "b",
+          "text": "L'eccesso di macchine agricole"
+        },
+        {
+          "id": "c",
+          "text": "La chiusura delle banche locali"
+        },
+        {
+          "id": "d",
+          "text": "La mancanza di terreni coltivabili"
+        },
+        {
+          "id": "e",
+          "text": "L'assenza di clienti nei mercati"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Metin üçüncü cümle."
+    },
+    {
+      "position": 56,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Il lavoro stagionale in agricoltura è fondamentale per l'economia di molte regioni italiane, in particolare durante la vendemmia e la raccolta delle olive. Ogni anno migliaia di lavoratori, spesso stranieri, si spostano da una zona all'altra per seguire le diverse raccolte. Questo lavoro è pesante e talvolta mal pagato, e in alcuni casi sono stati denunciati episodi di sfruttamento. Le autorità hanno introdotto controlli più severi e contratti obbligatori per contrastare il fenomeno. Alcune aziende hanno anche scelto di adottare certificazioni etiche, per dimostrare ai consumatori che i loro prodotti sono frutto di un lavoro equo. Gli esperti sottolineano che servono ancora molti passi avanti, soprattutto nelle zone più isolate dove i controlli sono più difficili.",
+      "question_text": "Che cosa hanno fatto le autorità?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Hanno abbassato i salari minimi"
+        },
+        {
+          "id": "b",
+          "text": "Hanno introdotto controlli più severi e contratti obbligatori"
+        },
+        {
+          "id": "c",
+          "text": "Hanno ridotto le ore di lavoro a zero"
+        },
+        {
+          "id": "d",
+          "text": "Hanno vietato il lavoro stagionale"
+        },
+        {
+          "id": "e",
+          "text": "Hanno chiuso le aziende agricole"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Metin dördüncü cümle."
+    },
+    {
+      "position": 57,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Il lavoro stagionale in agricoltura è fondamentale per l'economia di molte regioni italiane, in particolare durante la vendemmia e la raccolta delle olive. Ogni anno migliaia di lavoratori, spesso stranieri, si spostano da una zona all'altra per seguire le diverse raccolte. Questo lavoro è pesante e talvolta mal pagato, e in alcuni casi sono stati denunciati episodi di sfruttamento. Le autorità hanno introdotto controlli più severi e contratti obbligatori per contrastare il fenomeno. Alcune aziende hanno anche scelto di adottare certificazioni etiche, per dimostrare ai consumatori che i loro prodotti sono frutto di un lavoro equo. Gli esperti sottolineano che servono ancora molti passi avanti, soprattutto nelle zone più isolate dove i controlli sono più difficili.",
+      "question_text": "Che cosa sottolineano gli esperti?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Servono ancora molti passi avanti, soprattutto nelle zone isolate"
+        },
+        {
+          "id": "b",
+          "text": "Le aziende non vogliono cambiare"
+        },
+        {
+          "id": "c",
+          "text": "Il problema è stato risolto completamente"
+        },
+        {
+          "id": "d",
+          "text": "I controlli sono ormai inutili"
+        },
+        {
+          "id": "e",
+          "text": "Le certificazioni etiche sono state abolite"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Metin son cümlesi."
+    },
+    {
+      "position": 58,
+      "category": "reading",
+      "group": "r4",
+      "passage": "L'invenzione della stampa a caratteri mobili, attribuita a Johannes Gutenberg intorno al 1450, ebbe effetti profondi anche in Italia. Venezia divenne presto uno dei principali centri tipografici d'Europa: nel giro di pochi decenni vi si stampavano migliaia di libri. Aldo Manuzio, uno dei più celebri stampatori veneziani, introdusse formati più piccoli e maneggevoli, che resero i libri più facili da trasportare e meno costosi. Grazie a queste innovazioni, la cultura smise di essere un privilegio di pochi e si diffuse a un pubblico più vasto. Tuttavia, la diffusione dei libri preoccupava le autorità, che istituirono sistemi di controllo e di censura per limitare la circolazione di idee considerate pericolose. Nonostante ciò, la stampa contribuì in modo decisivo alla circolazione del sapere scientifico e letterario.",
+      "question_text": "A chi è attribuita l'invenzione della stampa a caratteri mobili?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A un commerciante di Firenze"
+        },
+        {
+          "id": "b",
+          "text": "A un monaco veneziano nel Medioevo"
+        },
+        {
+          "id": "c",
+          "text": "A Leonardo da Vinci"
+        },
+        {
+          "id": "d",
+          "text": "A Johannes Gutenberg, intorno al 1450"
+        },
+        {
+          "id": "e",
+          "text": "A Aldo Manuzio, nel 1500"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Metin ilk cümle."
+    },
+    {
+      "position": 59,
+      "category": "reading",
+      "group": "r4",
+      "passage": "L'invenzione della stampa a caratteri mobili, attribuita a Johannes Gutenberg intorno al 1450, ebbe effetti profondi anche in Italia. Venezia divenne presto uno dei principali centri tipografici d'Europa: nel giro di pochi decenni vi si stampavano migliaia di libri. Aldo Manuzio, uno dei più celebri stampatori veneziani, introdusse formati più piccoli e maneggevoli, che resero i libri più facili da trasportare e meno costosi. Grazie a queste innovazioni, la cultura smise di essere un privilegio di pochi e si diffuse a un pubblico più vasto. Tuttavia, la diffusione dei libri preoccupava le autorità, che istituirono sistemi di controllo e di censura per limitare la circolazione di idee considerate pericolose. Nonostante ciò, la stampa contribuì in modo decisivo alla circolazione del sapere scientifico e letterario.",
+      "question_text": "Quale ruolo ebbe Venezia?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Fu un centro soltanto per la vendita della carta"
+        },
+        {
+          "id": "b",
+          "text": "Divenne uno dei principali centri tipografici d'Europa"
+        },
+        {
+          "id": "c",
+          "text": "Fu la prima città a vietare la stampa"
+        },
+        {
+          "id": "d",
+          "text": "Fu abbandonata dai tipografi"
+        },
+        {
+          "id": "e",
+          "text": "Fu la sede dei censori ufficiali"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Metin ikinci cümle."
+    },
+    {
+      "position": 60,
+      "category": "reading",
+      "group": "r4",
+      "passage": "L'invenzione della stampa a caratteri mobili, attribuita a Johannes Gutenberg intorno al 1450, ebbe effetti profondi anche in Italia. Venezia divenne presto uno dei principali centri tipografici d'Europa: nel giro di pochi decenni vi si stampavano migliaia di libri. Aldo Manuzio, uno dei più celebri stampatori veneziani, introdusse formati più piccoli e maneggevoli, che resero i libri più facili da trasportare e meno costosi. Grazie a queste innovazioni, la cultura smise di essere un privilegio di pochi e si diffuse a un pubblico più vasto. Tuttavia, la diffusione dei libri preoccupava le autorità, che istituirono sistemi di controllo e di censura per limitare la circolazione di idee considerate pericolose. Nonostante ciò, la stampa contribuì in modo decisivo alla circolazione del sapere scientifico e letterario.",
+      "question_text": "Che cosa introdusse Aldo Manuzio?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Una macchina per rilegare i volumi"
+        },
+        {
+          "id": "b",
+          "text": "Formati più piccoli e maneggevoli"
+        },
+        {
+          "id": "c",
+          "text": "Libri più grandi e pesanti"
+        },
+        {
+          "id": "d",
+          "text": "Un sistema di prestito pubblico"
+        },
+        {
+          "id": "e",
+          "text": "Un nuovo tipo di inchiostro rosso"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Metin üçüncü cümle."
+    },
+    {
+      "position": 61,
+      "category": "reading",
+      "group": "r4",
+      "passage": "L'invenzione della stampa a caratteri mobili, attribuita a Johannes Gutenberg intorno al 1450, ebbe effetti profondi anche in Italia. Venezia divenne presto uno dei principali centri tipografici d'Europa: nel giro di pochi decenni vi si stampavano migliaia di libri. Aldo Manuzio, uno dei più celebri stampatori veneziani, introdusse formati più piccoli e maneggevoli, che resero i libri più facili da trasportare e meno costosi. Grazie a queste innovazioni, la cultura smise di essere un privilegio di pochi e si diffuse a un pubblico più vasto. Tuttavia, la diffusione dei libri preoccupava le autorità, che istituirono sistemi di controllo e di censura per limitare la circolazione di idee considerate pericolose. Nonostante ciò, la stampa contribuì in modo decisivo alla circolazione del sapere scientifico e letterario.",
+      "question_text": "Che effetto ebbero queste innovazioni?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Si ridusse il numero di lettori"
+        },
+        {
+          "id": "b",
+          "text": "La cultura si diffuse a un pubblico più vasto"
+        },
+        {
+          "id": "c",
+          "text": "Si abbandonò la scrittura a mano per sempre"
+        },
+        {
+          "id": "d",
+          "text": "Le biblioteche chiusero le porte"
+        },
+        {
+          "id": "e",
+          "text": "I libri diventarono più costosi"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Metin dördüncü cümle."
+    },
+    {
+      "position": 62,
+      "category": "reading",
+      "group": "r4",
+      "passage": "L'invenzione della stampa a caratteri mobili, attribuita a Johannes Gutenberg intorno al 1450, ebbe effetti profondi anche in Italia. Venezia divenne presto uno dei principali centri tipografici d'Europa: nel giro di pochi decenni vi si stampavano migliaia di libri. Aldo Manuzio, uno dei più celebri stampatori veneziani, introdusse formati più piccoli e maneggevoli, che resero i libri più facili da trasportare e meno costosi. Grazie a queste innovazioni, la cultura smise di essere un privilegio di pochi e si diffuse a un pubblico più vasto. Tuttavia, la diffusione dei libri preoccupava le autorità, che istituirono sistemi di controllo e di censura per limitare la circolazione di idee considerate pericolose. Nonostante ciò, la stampa contribuì in modo decisivo alla circolazione del sapere scientifico e letterario.",
+      "question_text": "Perché le autorità istituirono la censura?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Per promuovere la stampa all'estero"
+        },
+        {
+          "id": "b",
+          "text": "Per proteggere i diritti dei tipografi"
+        },
+        {
+          "id": "c",
+          "text": "Per favorire la lettura nelle scuole"
+        },
+        {
+          "id": "d",
+          "text": "Per limitare la circolazione di idee considerate pericolose"
+        },
+        {
+          "id": "e",
+          "text": "Per ridurre il prezzo dei libri"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Metin beşinci cümle."
+    },
+    {
+      "position": 63,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "— Hai finito di preparare il rapporto per il capo?\n— ------\n— Va bene, allora lo rivedo io domattina.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Quasi, mi mancano soltanto le conclusioni e i grafici."
+        },
+        {
+          "id": "b",
+          "text": "Non so nemmeno chi sia il capo del reparto."
+        },
+        {
+          "id": "c",
+          "text": "No, il rapporto riguardava il mio viaggio a Roma."
+        },
+        {
+          "id": "d",
+          "text": "Sì, il capo non lavora più in questa azienda."
+        },
+        {
+          "id": "e",
+          "text": "Il rapporto pesa più di quanto pensassi."
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Allora lo rivedo io' → henüz bitmedi."
+    },
+    {
+      "position": 64,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "— Mi scusi, c'è una farmacia qui vicino?\n— ------\n— La ringrazio, è molto gentile.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sì, in fondo a questa via, proprio accanto alla banca."
+        },
+        {
+          "id": "b",
+          "text": "No, ieri avevo un forte mal di testa."
+        },
+        {
+          "id": "c",
+          "text": "La farmacia ha un'insegna verde molto grande."
+        },
+        {
+          "id": "d",
+          "text": "Io di solito vado a piedi perché non ho la macchina."
+        },
+        {
+          "id": "e",
+          "text": "Mi piace comprare le medicine al supermercato."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Yol tarifi."
+    },
+    {
+      "position": 65,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "— Accidenti, ho dimenticato l'ombrello e sembra che stia per piovere.\n— ------\n— Che gentile, te lo restituisco domani.",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'ombrello si è rotto perché era molto vecchio."
+        },
+        {
+          "id": "b",
+          "text": "L'anno scorso è piovuto molto in questa città."
+        },
+        {
+          "id": "c",
+          "text": "Io non uso mai l'ombrello anche se piove tutto il giorno."
+        },
+        {
+          "id": "d",
+          "text": "Domani uscirà il sole e non pioverà affatto."
+        },
+        {
+          "id": "e",
+          "text": "Non preoccuparti, prendi il mio; io ne ho un altro in macchina."
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Te lo restituisco domani' → şemsiye ödünç verilmiş."
+    },
+    {
+      "position": 66,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "— Che cosa ne pensi della conferenza di ieri?\n— ------\n— Sono d'accordo, mi aspettavo qualcosa di più approfondito.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Mi è sembrata un po' superficiale, anche se il relatore parlava in modo chiaro."
+        },
+        {
+          "id": "b",
+          "text": "Ho comprato un libro del relatore all'ingresso."
+        },
+        {
+          "id": "c",
+          "text": "Sono arrivato tardi perché c'era un traffico terribile."
+        },
+        {
+          "id": "d",
+          "text": "Il relatore è nato in Cile quarant'anni fa."
+        },
+        {
+          "id": "e",
+          "text": "Andrò alla conferenza del prossimo mese."
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Sono d'accordo, mi aspettavo di più' → eleştirel görüş."
+    },
+    {
+      "position": 67,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "— Hai già provato il nuovo bar all'angolo?\n— ------\n— Allora andiamoci insieme sabato.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Non ancora, ma mi hanno detto che fa dei dolci buonissimi."
+        },
+        {
+          "id": "b",
+          "text": "I dolci si trovano in tutte le pasticcerie del quartiere."
+        },
+        {
+          "id": "c",
+          "text": "Il caffè si coltiva soprattutto in Colombia."
+        },
+        {
+          "id": "d",
+          "text": "Non mi piace quell'angolo perché c'è vento."
+        },
+        {
+          "id": "e",
+          "text": "Sì, ieri ho comprato una macchina in quell'angolo."
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Allora andiamoci insieme' → henüz denememiş."
+    },
+    {
+      "position": 68,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Chi la fa l'aspetti, dice il proverbio, e così è successo al truffatore.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il proverbio dice che i truffatori vincono sempre."
+        },
+        {
+          "id": "b",
+          "text": "Il truffatore ha aspettato un amico per anni."
+        },
+        {
+          "id": "c",
+          "text": "Il truffatore è stato premiato per la sua onestà."
+        },
+        {
+          "id": "d",
+          "text": "Nessuno ha mai punito il truffatore per i suoi errori."
+        },
+        {
+          "id": "e",
+          "text": "Il truffatore ha subito a sua volta le conseguenze delle sue azioni."
+        }
+      ],
+      "correct": "e",
+      "explanation": "Atasözü: yapan yapılanı bekler."
+    },
+    {
+      "position": 69,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "A meno che non mi chiami prima delle dieci, andrò direttamente all'aeroporto.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Andrò all'aeroporto anche se mi chiami prima delle dieci."
+        },
+        {
+          "id": "b",
+          "text": "Mi chiamerai dall'aeroporto dopo le dieci."
+        },
+        {
+          "id": "c",
+          "text": "Non andrò all'aeroporto perché mi chiamerai prima."
+        },
+        {
+          "id": "d",
+          "text": "Ti chiamerò prima delle dieci per andare insieme."
+        },
+        {
+          "id": "e",
+          "text": "Se non mi chiami entro le dieci, andrò all'aeroporto senza fermarmi altrove."
+        }
+      ],
+      "correct": "e",
+      "explanation": "'A meno che' = aksi halde."
+    },
+    {
+      "position": 70,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Lungi dal migliorare, la situazione economica del paese è peggiorata nel secondo semestre.",
+      "options": [
+        {
+          "id": "a",
+          "text": "La situazione economica è rimasta uguale a prima."
+        },
+        {
+          "id": "b",
+          "text": "Gli economisti sono riusciti a migliorare il secondo semestre."
+        },
+        {
+          "id": "c",
+          "text": "Il paese era lontano da altri con un'economia migliore."
+        },
+        {
+          "id": "d",
+          "text": "La situazione economica è migliorata molto nel semestre."
+        },
+        {
+          "id": "e",
+          "text": "La situazione economica è diventata più difficile invece di migliorare."
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Lungi dal' = ... yerine."
+    },
+    {
+      "position": 71,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Mia nonna era solita raccontarci storie della sua infanzia, mentre bevevamo la cioccolata calda.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Mia nonna non ci ha mai raccontato storie della sua infanzia."
+        },
+        {
+          "id": "b",
+          "text": "Mia nonna ha scritto un libro sulla sua infanzia."
+        },
+        {
+          "id": "c",
+          "text": "Mia nonna aveva l'abitudine di raccontarci episodi della sua infanzia."
+        },
+        {
+          "id": "d",
+          "text": "Mia nonna racconta storie soltanto quando beve cioccolata."
+        },
+        {
+          "id": "e",
+          "text": "Mia nonna ha smesso di bere cioccolata da bambina."
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Era solita' = alışkanlık."
+    },
+    {
+      "position": 72,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "I paesi di montagna si stanno spopolando. ------. Di conseguenza, molti servizi essenziali, come scuole o ambulatori, hanno dovuto chiudere.",
+      "options": [
+        {
+          "id": "a",
+          "text": "I giovani tornano nei paesi per lavorare nei campi"
+        },
+        {
+          "id": "b",
+          "text": "I servizi pubblici sono migliori nei piccoli paesi"
+        },
+        {
+          "id": "c",
+          "text": "Le città si svuotano perché nessuno vuole viverci"
+        },
+        {
+          "id": "d",
+          "text": "La popolazione rurale aumenta ogni anno in modo evidente"
+        },
+        {
+          "id": "e",
+          "text": "Molti giovani si trasferiscono in città in cerca di lavoro e di opportunità"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Di conseguenza' kapanan hizmetlerin nedeni nüfus kaybı."
+    },
+    {
+      "position": 73,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "La musica classica viene usata in alcuni ospedali come terapia. ------. Per questo alcuni medici la consigliano come complemento ai trattamenti.",
+      "options": [
+        {
+          "id": "a",
+          "text": "La musica classica è stata composta dai medici stessi"
+        },
+        {
+          "id": "b",
+          "text": "La musica peggiora lo stato d'animo dei malati"
+        },
+        {
+          "id": "c",
+          "text": "I pazienti preferiscono sempre il silenzio assoluto"
+        },
+        {
+          "id": "d",
+          "text": "Vari studi indicano che aiuta a ridurre l'ansia dei pazienti"
+        },
+        {
+          "id": "e",
+          "text": "Gli ospedali hanno vietato tutti gli strumenti musicali"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Per questo' → olumlu bulgular."
+    },
+    {
+      "position": 74,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "L'acqua del rubinetto è sicura da bere nella maggior parte delle città europee. ------. Ciò comporta un risparmio per le famiglie e una riduzione dei rifiuti di plastica.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Tuttavia, si può bere solo dopo averla bollita per ore"
+        },
+        {
+          "id": "b",
+          "text": "Inoltre, l'acqua in bottiglia è stata vietata in tutto il continente"
+        },
+        {
+          "id": "c",
+          "text": "Quindi le bottiglie di plastica costano sempre di meno"
+        },
+        {
+          "id": "d",
+          "text": "Al contrario, nessuno la usa per cucinare né per bere"
+        },
+        {
+          "id": "e",
+          "text": "Per questo sempre più persone la preferiscono all'acqua in bottiglia"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Sonraki cümle tasarruf ve plastik azalması."
+    },
+    {
+      "position": 75,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Chi pratica regolarmente uno sport tende a dormire meglio. ------. Tuttavia, è consigliabile evitare l'esercizio intenso poco prima di coricarsi.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Gli atleti professionisti dormono meno di quattro ore"
+        },
+        {
+          "id": "b",
+          "text": "L'esercizio serve soltanto a chi dorme già bene"
+        },
+        {
+          "id": "c",
+          "text": "Lo sport aumenta la stanchezza in modo permanente"
+        },
+        {
+          "id": "d",
+          "text": "L'attività fisica aiuta a ridurre lo stress e a regolare il ritmo del sonno"
+        },
+        {
+          "id": "e",
+          "text": "Dormire molto elimina il bisogno di fare esercizio"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Tuttavia' öncesi olumlu etki."
+    },
+    {
+      "position": 76,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) L'ulivo è un albero tipico del bacino del Mediterraneo.\n(II) Dalle sue olive si ricava un olio apprezzato in tutto il mondo.\n(III) Le automobili elettriche stanno diventando sempre più diffuse.\n(IV) Molti ulivi secolari sono considerati veri e propri monumenti naturali.\n(V) La loro coltivazione richiede cura e conoscenze tramandate nel tempo.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "c",
+      "explanation": "(III) elektrikli arabalarla ilgilidir; paragraf zeytin ağacı hakkındadır."
+    },
+    {
+      "position": 77,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Le tartarughe marine tornano a deporre le uova sulla spiaggia dove sono nate.\n(II) Dopo la schiusa, i piccoli corrono verso il mare per sfuggire ai predatori.\n(III) I telefoni cellulari hanno cambiato il modo di comunicare nel mondo.\n(IV) Soltanto pochissimi di loro riescono a raggiungere l'età adulta.\n(V) Per questo molti paesi proteggono i siti di nidificazione.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "c",
+      "explanation": "(III) cep telefonlarıyla ilgilidir; paragraf deniz kaplumbağaları hakkındadır."
+    },
+    {
+      "position": 78,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Il Po è il fiume più lungo d'Italia.\n(II) Nasce sulle Alpi e attraversa tutta la pianura padana.\n(III) La pasta si prepara con farina di grano duro e acqua.\n(IV) Sfocia nel mare Adriatico formando un grande delta.\n(V) Le sue acque irrigano alcune delle terre più fertili del paese.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "c",
+      "explanation": "(III) makarnayla ilgilidir; paragraf Po nehri hakkındadır."
+    },
+    {
+      "position": 79,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Gli elefanti sono tra gli animali più intelligenti del regno animale.\n(II) Vivono in gruppi guidati dalla femmina più anziana.\n(III) Il basket è nato negli Stati Uniti alla fine dell'Ottocento.\n(IV) Riconoscono i membri della famiglia anche dopo molti anni.\n(V) Purtroppo il bracconaggio minaccia la loro sopravvivenza.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "c",
+      "explanation": "(III) basketbolla ilgilidir; paragraf filler hakkındadır."
+    },
+    {
+      "position": 80,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Il sonno è essenziale per la salute fisica e mentale.\n(II) Durante la notte il cervello elabora le informazioni raccolte durante il giorno.\n(III) Gli adulti dovrebbero dormire in media dalle sette alle nove ore.\n(IV) L'invenzione della ruota risale a oltre cinquemila anni fa.\n(V) La mancanza di sonno riduce la concentrazione e la memoria.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "d",
+      "explanation": "(IV) tekerleğin icadıyla ilgilidir; paragraf uyku hakkındadır."
+    }
+  ]
+}

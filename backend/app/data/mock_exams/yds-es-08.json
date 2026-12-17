@@ -1,0 +1,2489 @@
+{
+  "exam_type": "yds",
+  "lang": "es",
+  "field": null,
+  "mock_no": 8,
+  "source": "gemini-user",
+  "questions": [
+    {
+      "position": 1,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "La selva amazónica ------ una enorme variedad de especies animales y vegetales.",
+      "options": [
+        {
+          "id": "a",
+          "text": "rechaza"
+        },
+        {
+          "id": "b",
+          "text": "alberga"
+        },
+        {
+          "id": "c",
+          "text": "olvida"
+        },
+        {
+          "id": "d",
+          "text": "borra"
+        },
+        {
+          "id": "e",
+          "text": "vende"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Barındırmak: albergar."
+    },
+    {
+      "position": 2,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Los precios de los alimentos ------ de forma notable durante el último trimestre.",
+      "options": [
+        {
+          "id": "a",
+          "text": "durmieron"
+        },
+        {
+          "id": "b",
+          "text": "pintaron"
+        },
+        {
+          "id": "c",
+          "text": "subieron"
+        },
+        {
+          "id": "d",
+          "text": "bailaron"
+        },
+        {
+          "id": "e",
+          "text": "cantaron"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Fiyatlar yükseldi."
+    },
+    {
+      "position": 3,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "El entrenador decidió ------ al joven delantero en el equipo titular.",
+      "options": [
+        {
+          "id": "a",
+          "text": "lavar"
+        },
+        {
+          "id": "b",
+          "text": "temer"
+        },
+        {
+          "id": "c",
+          "text": "incluir"
+        },
+        {
+          "id": "d",
+          "text": "heredar"
+        },
+        {
+          "id": "e",
+          "text": "ignorar"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Kadroya dahil etmek."
+    },
+    {
+      "position": 4,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Para obtener el permiso, es ------ presentar una copia del pasaporte.",
+      "options": [
+        {
+          "id": "a",
+          "text": "inútil"
+        },
+        {
+          "id": "b",
+          "text": "gracioso"
+        },
+        {
+          "id": "c",
+          "text": "opcional"
+        },
+        {
+          "id": "d",
+          "text": "imprescindible"
+        },
+        {
+          "id": "e",
+          "text": "reciente"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Zorunlu: imprescindible."
+    },
+    {
+      "position": 5,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "La ------ entre los dos países duró varios años antes de firmarse el tratado.",
+      "options": [
+        {
+          "id": "a",
+          "text": "negociación"
+        },
+        {
+          "id": "b",
+          "text": "estación"
+        },
+        {
+          "id": "c",
+          "text": "ventana"
+        },
+        {
+          "id": "d",
+          "text": "bicicleta"
+        },
+        {
+          "id": "e",
+          "text": "cocina"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Anlaşma öncesi müzakere."
+    },
+    {
+      "position": 6,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Nunca se rindió y ------ sus objetivos a pesar de las dificultades.",
+      "options": [
+        {
+          "id": "a",
+          "text": "alcanzó"
+        },
+        {
+          "id": "b",
+          "text": "temió"
+        },
+        {
+          "id": "c",
+          "text": "rompió"
+        },
+        {
+          "id": "d",
+          "text": "borró"
+        },
+        {
+          "id": "e",
+          "text": "regaló"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Hedeflere ulaşmak."
+    },
+    {
+      "position": 7,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Mi padre siempre ------ el periódico antes de desayunar.",
+      "options": [
+        {
+          "id": "a",
+          "text": "lea"
+        },
+        {
+          "id": "b",
+          "text": "leía"
+        },
+        {
+          "id": "c",
+          "text": "leerá"
+        },
+        {
+          "id": "d",
+          "text": "leyó"
+        },
+        {
+          "id": "e",
+          "text": "ha leído ayer"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Geçmiş alışkanlık."
+    },
+    {
+      "position": 8,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Dudo que ------ a tiempo para la inauguración de la exposición.",
+      "options": [
+        {
+          "id": "a",
+          "text": "llegaremos"
+        },
+        {
+          "id": "b",
+          "text": "llegamos ya"
+        },
+        {
+          "id": "c",
+          "text": "lleguemos"
+        },
+        {
+          "id": "d",
+          "text": "llegábamos"
+        },
+        {
+          "id": "e",
+          "text": "llegamos"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Dudar que' + subjuntivo."
+    },
+    {
+      "position": 9,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Si ------ dinero, compraría una casa cerca del mar.",
+      "options": [
+        {
+          "id": "a",
+          "text": "tendré"
+        },
+        {
+          "id": "b",
+          "text": "tuviera"
+        },
+        {
+          "id": "c",
+          "text": "tenía"
+        },
+        {
+          "id": "d",
+          "text": "tuve"
+        },
+        {
+          "id": "e",
+          "text": "tengo"
+        }
+      ],
+      "correct": "b",
+      "explanation": "İkinci tip koşul."
+    },
+    {
+      "position": 10,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "El libro ------ me prestaste ayer es fascinante.",
+      "options": [
+        {
+          "id": "a",
+          "text": "quien"
+        },
+        {
+          "id": "b",
+          "text": "donde"
+        },
+        {
+          "id": "c",
+          "text": "cuando"
+        },
+        {
+          "id": "d",
+          "text": "cuyo"
+        },
+        {
+          "id": "e",
+          "text": "que"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Nesne konumunda nispi zamir."
+    },
+    {
+      "position": 11,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "En cuanto ------ la noticia, llamó a su familia.",
+      "options": [
+        {
+          "id": "a",
+          "text": "supo"
+        },
+        {
+          "id": "b",
+          "text": "sepa"
+        },
+        {
+          "id": "c",
+          "text": "sabía"
+        },
+        {
+          "id": "d",
+          "text": "sabe"
+        },
+        {
+          "id": "e",
+          "text": "sabrá"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Geçmiş tek olay: indefinido."
+    },
+    {
+      "position": 12,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Para el año que viene, ya ------ la carrera.",
+      "options": [
+        {
+          "id": "a",
+          "text": "habré terminado"
+        },
+        {
+          "id": "b",
+          "text": "terminaba"
+        },
+        {
+          "id": "c",
+          "text": "había terminado"
+        },
+        {
+          "id": "d",
+          "text": "terminé"
+        },
+        {
+          "id": "e",
+          "text": "termino"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Futuro perfecto."
+    },
+    {
+      "position": 13,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "La casa ------ pintada de blanco el verano pasado.",
+      "options": [
+        {
+          "id": "a",
+          "text": "fue"
+        },
+        {
+          "id": "b",
+          "text": "ha de"
+        },
+        {
+          "id": "c",
+          "text": "estaría"
+        },
+        {
+          "id": "d",
+          "text": "será"
+        },
+        {
+          "id": "e",
+          "text": "sea"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Edilgen: fue pintada."
+    },
+    {
+      "position": 14,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Esperaba que ------ más amable con los clientes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "es"
+        },
+        {
+          "id": "b",
+          "text": "fuera"
+        },
+        {
+          "id": "c",
+          "text": "será"
+        },
+        {
+          "id": "d",
+          "text": "sea"
+        },
+        {
+          "id": "e",
+          "text": "ha sido"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Geçmişte beklenti: imperfecto de subjuntivo."
+    },
+    {
+      "position": 15,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Depende ------ el tiempo que haga mañana.",
+      "options": [
+        {
+          "id": "a",
+          "text": "de"
+        },
+        {
+          "id": "b",
+          "text": "por"
+        },
+        {
+          "id": "c",
+          "text": "con"
+        },
+        {
+          "id": "d",
+          "text": "a"
+        },
+        {
+          "id": "e",
+          "text": "en"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Depender de'."
+    },
+    {
+      "position": 16,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Prometió que no ------ a hacerlo nunca más.",
+      "options": [
+        {
+          "id": "a",
+          "text": "volverá"
+        },
+        {
+          "id": "b",
+          "text": "volvió"
+        },
+        {
+          "id": "c",
+          "text": "vuelve"
+        },
+        {
+          "id": "d",
+          "text": "volvería"
+        },
+        {
+          "id": "e",
+          "text": "vuelva"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Dolaylı anlatım: condicional."
+    },
+    {
+      "position": 17,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "El comercio electrónico ha crecido de forma espectacular en la última década. Hoy, muchas personas (1) ------ sus compras desde el móvil sin salir de casa. Los comerciantes pequeños, (2) ------, han tenido que adaptarse para no perder clientes. Algunos han creado sus propias tiendas en línea; otros se han unido a plataformas que reúnen a diferentes vendedores. Pese a las ventajas, los consumidores se quejan a veces de que los productos (3) ------ distintos de lo que esperaban. Por eso, es importante que las tiendas (4) ------ descripciones claras y permitan devolver los artículos. Se prevé que (5) ------ aún más en los próximos años.",
+      "question_text": "Blank (1)",
+      "options": [
+        {
+          "id": "a",
+          "text": "realizan"
+        },
+        {
+          "id": "b",
+          "text": "realizaban ayer"
+        },
+        {
+          "id": "c",
+          "text": "realizado"
+        },
+        {
+          "id": "d",
+          "text": "realizarán de"
+        },
+        {
+          "id": "e",
+          "text": "realicen ya"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Güncel genel durum."
+    },
+    {
+      "position": 18,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "El comercio electrónico ha crecido de forma espectacular en la última década. Hoy, muchas personas (1) ------ sus compras desde el móvil sin salir de casa. Los comerciantes pequeños, (2) ------, han tenido que adaptarse para no perder clientes. Algunos han creado sus propias tiendas en línea; otros se han unido a plataformas que reúnen a diferentes vendedores. Pese a las ventajas, los consumidores se quejan a veces de que los productos (3) ------ distintos de lo que esperaban. Por eso, es importante que las tiendas (4) ------ descripciones claras y permitan devolver los artículos. Se prevé que (5) ------ aún más en los próximos años.",
+      "question_text": "Blank (2)",
+      "options": [
+        {
+          "id": "a",
+          "text": "en vez de"
+        },
+        {
+          "id": "b",
+          "text": "por su parte"
+        },
+        {
+          "id": "c",
+          "text": "hasta ahora"
+        },
+        {
+          "id": "d",
+          "text": "con tal de"
+        },
+        {
+          "id": "e",
+          "text": "de ningún modo"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Por su parte' = ise."
+    },
+    {
+      "position": 19,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "El comercio electrónico ha crecido de forma espectacular en la última década. Hoy, muchas personas (1) ------ sus compras desde el móvil sin salir de casa. Los comerciantes pequeños, (2) ------, han tenido que adaptarse para no perder clientes. Algunos han creado sus propias tiendas en línea; otros se han unido a plataformas que reúnen a diferentes vendedores. Pese a las ventajas, los consumidores se quejan a veces de que los productos (3) ------ distintos de lo que esperaban. Por eso, es importante que las tiendas (4) ------ descripciones claras y permitan devolver los artículos. Se prevé que (5) ------ aún más en los próximos años.",
+      "question_text": "Blank (3)",
+      "options": [
+        {
+          "id": "a",
+          "text": "resultarán"
+        },
+        {
+          "id": "b",
+          "text": "resulten"
+        },
+        {
+          "id": "c",
+          "text": "resultaron"
+        },
+        {
+          "id": "d",
+          "text": "resultado"
+        },
+        {
+          "id": "e",
+          "text": "resultan ya"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Se quejan de que' + subjuntivo."
+    },
+    {
+      "position": 20,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "El comercio electrónico ha crecido de forma espectacular en la última década. Hoy, muchas personas (1) ------ sus compras desde el móvil sin salir de casa. Los comerciantes pequeños, (2) ------, han tenido que adaptarse para no perder clientes. Algunos han creado sus propias tiendas en línea; otros se han unido a plataformas que reúnen a diferentes vendedores. Pese a las ventajas, los consumidores se quejan a veces de que los productos (3) ------ distintos de lo que esperaban. Por eso, es importante que las tiendas (4) ------ descripciones claras y permitan devolver los artículos. Se prevé que (5) ------ aún más en los próximos años.",
+      "question_text": "Blank (4)",
+      "options": [
+        {
+          "id": "a",
+          "text": "ofrecen"
+        },
+        {
+          "id": "b",
+          "text": "ofrecieron"
+        },
+        {
+          "id": "c",
+          "text": "ofrecían"
+        },
+        {
+          "id": "d",
+          "text": "ofrezcan"
+        },
+        {
+          "id": "e",
+          "text": "ofrecerán"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Es importante que' + subjuntivo."
+    },
+    {
+      "position": 21,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "El comercio electrónico ha crecido de forma espectacular en la última década. Hoy, muchas personas (1) ------ sus compras desde el móvil sin salir de casa. Los comerciantes pequeños, (2) ------, han tenido que adaptarse para no perder clientes. Algunos han creado sus propias tiendas en línea; otros se han unido a plataformas que reúnen a diferentes vendedores. Pese a las ventajas, los consumidores se quejan a veces de que los productos (3) ------ distintos de lo que esperaban. Por eso, es importante que las tiendas (4) ------ descripciones claras y permitan devolver los artículos. Se prevé que (5) ------ aún más en los próximos años.",
+      "question_text": "Blank (5)",
+      "options": [
+        {
+          "id": "a",
+          "text": "crezca"
+        },
+        {
+          "id": "b",
+          "text": "crecía"
+        },
+        {
+          "id": "c",
+          "text": "creció"
+        },
+        {
+          "id": "d",
+          "text": "crecerá"
+        },
+        {
+          "id": "e",
+          "text": "crece"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Se prevé que' + subjuntivo."
+    },
+    {
+      "position": 22,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Simón Bolívar, conocido como el Libertador, nació en Caracas en 1783. De joven viajó a Europa, donde (1) ------ las ideas de la Ilustración. A su regreso, se unió al movimiento independentista y (2) ------ varias campañas militares que liberaron a gran parte de Sudamérica del dominio español. Soñaba con (3) ------ una gran unión de naciones, pero sus planes no se hicieron realidad. Murió en 1830, (4) ------ su sueño de unidad se había desvanecido. Hoy es considerado un héroe en varios países, (5) ------ su figura sigue generando debates entre los historiadores.",
+      "question_text": "Blank (1)",
+      "options": [
+        {
+          "id": "a",
+          "text": "conocía ya"
+        },
+        {
+          "id": "b",
+          "text": "conocido"
+        },
+        {
+          "id": "c",
+          "text": "conozca"
+        },
+        {
+          "id": "d",
+          "text": "conocerá"
+        },
+        {
+          "id": "e",
+          "text": "conoció"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Geçmiş olay."
+    },
+    {
+      "position": 23,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Simón Bolívar, conocido como el Libertador, nació en Caracas en 1783. De joven viajó a Europa, donde (1) ------ las ideas de la Ilustración. A su regreso, se unió al movimiento independentista y (2) ------ varias campañas militares que liberaron a gran parte de Sudamérica del dominio español. Soñaba con (3) ------ una gran unión de naciones, pero sus planes no se hicieron realidad. Murió en 1830, (4) ------ su sueño de unidad se había desvanecido. Hoy es considerado un héroe en varios países, (5) ------ su figura sigue generando debates entre los historiadores.",
+      "question_text": "Blank (2)",
+      "options": [
+        {
+          "id": "a",
+          "text": "dirija"
+        },
+        {
+          "id": "b",
+          "text": "dirigirá"
+        },
+        {
+          "id": "c",
+          "text": "dirigió"
+        },
+        {
+          "id": "d",
+          "text": "dirigiría de"
+        },
+        {
+          "id": "e",
+          "text": "dirigido"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Geçmiş: indefinido."
+    },
+    {
+      "position": 24,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Simón Bolívar, conocido como el Libertador, nació en Caracas en 1783. De joven viajó a Europa, donde (1) ------ las ideas de la Ilustración. A su regreso, se unió al movimiento independentista y (2) ------ varias campañas militares que liberaron a gran parte de Sudamérica del dominio español. Soñaba con (3) ------ una gran unión de naciones, pero sus planes no se hicieron realidad. Murió en 1830, (4) ------ su sueño de unidad se había desvanecido. Hoy es considerado un héroe en varios países, (5) ------ su figura sigue generando debates entre los historiadores.",
+      "question_text": "Blank (3)",
+      "options": [
+        {
+          "id": "a",
+          "text": "cree"
+        },
+        {
+          "id": "b",
+          "text": "crear"
+        },
+        {
+          "id": "c",
+          "text": "creando ya"
+        },
+        {
+          "id": "d",
+          "text": "creó"
+        },
+        {
+          "id": "e",
+          "text": "creado"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Soñar con + mastar'."
+    },
+    {
+      "position": 25,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Simón Bolívar, conocido como el Libertador, nació en Caracas en 1783. De joven viajó a Europa, donde (1) ------ las ideas de la Ilustración. A su regreso, se unió al movimiento independentista y (2) ------ varias campañas militares que liberaron a gran parte de Sudamérica del dominio español. Soñaba con (3) ------ una gran unión de naciones, pero sus planes no se hicieron realidad. Murió en 1830, (4) ------ su sueño de unidad se había desvanecido. Hoy es considerado un héroe en varios países, (5) ------ su figura sigue generando debates entre los historiadores.",
+      "question_text": "Blank (4)",
+      "options": [
+        {
+          "id": "a",
+          "text": "donde"
+        },
+        {
+          "id": "b",
+          "text": "quien"
+        },
+        {
+          "id": "c",
+          "text": "como si no"
+        },
+        {
+          "id": "d",
+          "text": "cuyo"
+        },
+        {
+          "id": "e",
+          "text": "cuando"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Zaman: cuando."
+    },
+    {
+      "position": 26,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Simón Bolívar, conocido como el Libertador, nació en Caracas en 1783. De joven viajó a Europa, donde (1) ------ las ideas de la Ilustración. A su regreso, se unió al movimiento independentista y (2) ------ varias campañas militares que liberaron a gran parte de Sudamérica del dominio español. Soñaba con (3) ------ una gran unión de naciones, pero sus planes no se hicieron realidad. Murió en 1830, (4) ------ su sueño de unidad se había desvanecido. Hoy es considerado un héroe en varios países, (5) ------ su figura sigue generando debates entre los historiadores.",
+      "question_text": "Blank (5)",
+      "options": [
+        {
+          "id": "a",
+          "text": "para que"
+        },
+        {
+          "id": "b",
+          "text": "así que"
+        },
+        {
+          "id": "c",
+          "text": "sino que"
+        },
+        {
+          "id": "d",
+          "text": "porque"
+        },
+        {
+          "id": "e",
+          "text": "aunque"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Karşıtlık: yine de tartışılıyor."
+    },
+    {
+      "position": 27,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Como el servicio de trenes estaba interrumpido, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "viajamos en tren sin ninguna dificultad y llegamos antes"
+        },
+        {
+          "id": "b",
+          "text": "no hubo ningún pasajero en la estación aquella noche"
+        },
+        {
+          "id": "c",
+          "text": "el autobús dejó de circular antes de que saliéramos"
+        },
+        {
+          "id": "d",
+          "text": "tuvimos que viajar en autobús y llegamos mucho más tarde"
+        },
+        {
+          "id": "e",
+          "text": "los trenes funcionaron con normalidad durante todo el día"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Tren kesinti → otobüs."
+    },
+    {
+      "position": 28,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Aunque la película tenía un presupuesto enorme, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "el director ganó un premio antes de empezar el rodaje por lo general"
+        },
+        {
+          "id": "b",
+          "text": "no consiguió atraer al público ni obtener buenas críticas"
+        },
+        {
+          "id": "c",
+          "text": "se convirtió en un gran éxito de taquilla mundial"
+        },
+        {
+          "id": "d",
+          "text": "el público hizo largas colas para verla en el estreno"
+        },
+        {
+          "id": "e",
+          "text": "todos los críticos la elogiaron durante meses enteros"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Aunque' karşıtlık."
+    },
+    {
+      "position": 29,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Si no hubiera llovido tanto, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "la cosecha de este año habría sido mucho mejor"
+        },
+        {
+          "id": "b",
+          "text": "las cosechas mejoran cuando llueve poco cada año"
+        },
+        {
+          "id": "c",
+          "text": "la cosecha fue mejor sin que lloviera nada"
+        },
+        {
+          "id": "d",
+          "text": "la cosecha de este año es mucho mejor siempre"
+        },
+        {
+          "id": "e",
+          "text": "la cosecha de este año será mucho mejor"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Üçüncü tip koşul."
+    },
+    {
+      "position": 30,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "El edificio, ------, fue declarado monumento nacional hace diez años.",
+      "options": [
+        {
+          "id": "a",
+          "text": "donde fachada es una joya del barroco español"
+        },
+        {
+          "id": "b",
+          "text": "cuya fachada es una joya del barroco español"
+        },
+        {
+          "id": "c",
+          "text": "quien fachada es una joya del barroco español"
+        },
+        {
+          "id": "d",
+          "text": "cuando fachada es una joya del barroco español"
+        },
+        {
+          "id": "e",
+          "text": "cuyo fachada es una joya del barroco español"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'cuya fachada' dişil tekil."
+    },
+    {
+      "position": 31,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Cuando era niño, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "pase todos los veranos en el pueblo de mis abuelos"
+        },
+        {
+          "id": "b",
+          "text": "pasaba todos los veranos en el pueblo de mis abuelos"
+        },
+        {
+          "id": "c",
+          "text": "paso todos los veranos en el pueblo de mis abuelos"
+        },
+        {
+          "id": "d",
+          "text": "he pasado ayer los veranos en el pueblo de mis abuelos"
+        },
+        {
+          "id": "e",
+          "text": "pasaré todos los veranos en el pueblo de mis abuelos"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Geçmiş alışkanlık."
+    },
+    {
+      "position": 32,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Hasta que no ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "se resolverá el problema, no podremos haber reanudado"
+        },
+        {
+          "id": "b",
+          "text": "se resolviera el problema, no podemos reanudar el trabajo"
+        },
+        {
+          "id": "c",
+          "text": "se resuelva el problema, no podremos reanudar el trabajo"
+        },
+        {
+          "id": "d",
+          "text": "se resolvió el problema, no podíamos reanudar el trabajo"
+        },
+        {
+          "id": "e",
+          "text": "se resuelve el problema, no pudimos reanudar el trabajo"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Hasta que no' + subjuntivo."
+    },
+    {
+      "position": 33,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Ni el director ni los empleados ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "sabía algo sobre el cambio de horario anunciado"
+        },
+        {
+          "id": "b",
+          "text": "sepan nada sobre el cambio de horario ayer"
+        },
+        {
+          "id": "c",
+          "text": "saben algo sobre el cambio de horario mañana"
+        },
+        {
+          "id": "d",
+          "text": "sabían nada sobre el cambio de horario anunciado"
+        },
+        {
+          "id": "e",
+          "text": "sabrá nada sobre el cambio de horario anunciado"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Ni ... ni' + çoğul fiil."
+    },
+    {
+      "position": 34,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Cuanto antes ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "empezamos el trabajo, más tarde lo terminábamos"
+        },
+        {
+          "id": "b",
+          "text": "empezaremos el trabajo, tarde lo terminábamos"
+        },
+        {
+          "id": "c",
+          "text": "empezamos el trabajo, nunca lo terminaremos más"
+        },
+        {
+          "id": "d",
+          "text": "empezáramos el trabajo, jamás lo terminamos"
+        },
+        {
+          "id": "e",
+          "text": "empecemos el trabajo, antes lo terminaremos"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Cuanto antes ... antes ...'."
+    },
+    {
+      "position": 35,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Por más que lo intentó, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "no consiguió abrir la puerta que estaba atascada"
+        },
+        {
+          "id": "b",
+          "text": "nadie intentó abrir la puerta en toda la tarde"
+        },
+        {
+          "id": "c",
+          "text": "consiguió abrir la puerta con facilidad"
+        },
+        {
+          "id": "d",
+          "text": "la puerta se abrió sola antes de que llegara"
+        },
+        {
+          "id": "e",
+          "text": "abrirá la puerta mañana a primera hora"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Por más que' + indefinido."
+    },
+    {
+      "position": 36,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Con el propósito de mejorar el servicio, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "la empresa ha despedido a todos sus empleados"
+        },
+        {
+          "id": "b",
+          "text": "los clientes han dejado de pedir ayuda a la empresa por lo general"
+        },
+        {
+          "id": "c",
+          "text": "la empresa ha cerrado todas sus oficinas"
+        },
+        {
+          "id": "d",
+          "text": "el servicio ha empeorado por razones desconocidas"
+        },
+        {
+          "id": "e",
+          "text": "la empresa ha contratado a cincuenta nuevos empleados"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Amaç: servisi iyileştirmek."
+    },
+    {
+      "position": 37,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "Los resultados, que fueron publicados ayer, confirman las sospechas de los investigadores.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Dün yayımlanan sonuçlar şüphelerin tamamen yersiz olduğunu gösteriyor."
+        },
+        {
+          "id": "b",
+          "text": "Araştırmacılar sonuçları yayımladıktan sonra şüphelerini geri çekti."
+        },
+        {
+          "id": "c",
+          "text": "Sonuçlar yayımlanmadığı için araştırmacıların şüpheleri sürüyor."
+        },
+        {
+          "id": "d",
+          "text": "Dün yayımlanan sonuçlar araştırmacıların şüphelerini doğruluyor."
+        },
+        {
+          "id": "e",
+          "text": "Sonuçları yayımlayan kişi araştırmacıların şüphelerini reddetti."
+        }
+      ],
+      "correct": "d",
+      "explanation": "'confirmar' = doğrulamak."
+    },
+    {
+      "position": 38,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "Cuanto más lo pienso, menos entiendo por qué tomó esa decisión.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Düşündükçe aldığı kararı daha doğru buluyorum."
+        },
+        {
+          "id": "b",
+          "text": "Ne kadar çok düşünürsem, o kararı neden aldığını o kadar az anlıyorum."
+        },
+        {
+          "id": "c",
+          "text": "Kararı düşünmeden aldığı için anlamak istemiyorum."
+        },
+        {
+          "id": "d",
+          "text": "Onun kararını anladıkça daha çok düşünüyorum."
+        },
+        {
+          "id": "e",
+          "text": "Ne kadar az düşünürsem o kararı o kadar iyi anlıyorum."
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Cuanto más ... menos ...'."
+    },
+    {
+      "position": 39,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "En caso de que surjan problemas, no dude en ponerse en contacto con nosotros.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sorun çıkmasın diye bizimle iletişime geçmeyin."
+        },
+        {
+          "id": "b",
+          "text": "Sorunlar çözüldüğünde bize haber vermeniz yeterli."
+        },
+        {
+          "id": "c",
+          "text": "Sorun çıkması durumunda bizimle iletişime geçmekten çekinmeyin."
+        },
+        {
+          "id": "d",
+          "text": "Sorun çıkarsa bizimle iletişim kurmanız yasaktır."
+        },
+        {
+          "id": "e",
+          "text": "Sorunlar için bizimle iletişime geçmeniz gerekmedi."
+        }
+      ],
+      "correct": "c",
+      "explanation": "'No dude en' = çekinmeyin."
+    },
+    {
+      "position": 40,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Okul yönetimi, öğrencilerin telefon kullanımını kısıtlamaya karar verdi.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Los teléfonos restringieron la decisión del colegio ayer."
+        },
+        {
+          "id": "b",
+          "text": "El colegio prohibió a la dirección usar teléfonos con alumnos."
+        },
+        {
+          "id": "c",
+          "text": "Los alumnos decidieron restringir la dirección del colegio."
+        },
+        {
+          "id": "d",
+          "text": "La dirección del colegio decidió regalar teléfonos a los alumnos."
+        },
+        {
+          "id": "e",
+          "text": "La dirección del colegio decidió restringir el uso de teléfonos por parte de los alumnos."
+        }
+      ],
+      "correct": "e",
+      "explanation": "'restringir' = kısıtlamak."
+    },
+    {
+      "position": 41,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Bu kadar yorgun olmasaydım seninle sinemaya gelirdim.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Como no estaba cansado, iría contigo al cine ayer."
+        },
+        {
+          "id": "b",
+          "text": "Si no estaba cansado, habría ido contigo al cine."
+        },
+        {
+          "id": "c",
+          "text": "Si no hubiera estado cansado, voy contigo al cine."
+        },
+        {
+          "id": "d",
+          "text": "Si no estuviera tan cansado, iría contigo al cine."
+        },
+        {
+          "id": "e",
+          "text": "Si no estoy tan cansado, iré contigo al cine."
+        }
+      ],
+      "correct": "d",
+      "explanation": "İkinci tip koşul."
+    },
+    {
+      "position": 42,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Hava muhalefeti yüzünden birçok uçuş iptal edildi.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Debido al mal tiempo, se cancelaron muchos vuelos."
+        },
+        {
+          "id": "b",
+          "text": "Muchos vuelos provocaron el mal tiempo al cancelarse."
+        },
+        {
+          "id": "c",
+          "text": "Gracias al mal tiempo, se programaron muchos vuelos."
+        },
+        {
+          "id": "d",
+          "text": "Aunque hizo buen tiempo, se cancelaron los vuelos."
+        },
+        {
+          "id": "e",
+          "text": "El mal tiempo canceló a muchos pasajeros en el aeropuerto."
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Debido a' = nedeniyle."
+    },
+    {
+      "position": 43,
+      "category": "reading",
+      "group": "r1",
+      "passage": "La selva amazónica es el bosque tropical más extenso del planeta y se reparte entre nueve países. Se la suele llamar el pulmón del mundo porque produce una parte importante del oxígeno que respiramos, aunque en realidad gran parte de ese oxígeno es consumido por la propia selva. Más importante es su papel como regulador del clima: absorbe enormes cantidades de dióxido de carbono y genera lluvias que alimentan los cultivos de la región. Sin embargo, la deforestación avanza a causa de la ganadería, la agricultura y la tala ilegal. Los científicos advierten de que, si se supera cierto límite, el bosque podría transformarse en una sabana. Las organizaciones ambientales piden que se refuercen los controles y que se apoye a las comunidades indígenas, que son sus mejores protectoras.",
+      "question_text": "¿Cuántos países comparten la selva amazónica?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Nueve"
+        },
+        {
+          "id": "b",
+          "text": "Veinte"
+        },
+        {
+          "id": "c",
+          "text": "Cinco"
+        },
+        {
+          "id": "d",
+          "text": "Tres"
+        },
+        {
+          "id": "e",
+          "text": "Doce"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Metin ilk cümle."
+    },
+    {
+      "position": 44,
+      "category": "reading",
+      "group": "r1",
+      "passage": "La selva amazónica es el bosque tropical más extenso del planeta y se reparte entre nueve países. Se la suele llamar el pulmón del mundo porque produce una parte importante del oxígeno que respiramos, aunque en realidad gran parte de ese oxígeno es consumido por la propia selva. Más importante es su papel como regulador del clima: absorbe enormes cantidades de dióxido de carbono y genera lluvias que alimentan los cultivos de la región. Sin embargo, la deforestación avanza a causa de la ganadería, la agricultura y la tala ilegal. Los científicos advierten de que, si se supera cierto límite, el bosque podría transformarse en una sabana. Las organizaciones ambientales piden que se refuercen los controles y que se apoye a las comunidades indígenas, que son sus mejores protectoras.",
+      "question_text": "¿Por qué se la llama el pulmón del mundo?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Porque almacena todo el oxígeno del planeta"
+        },
+        {
+          "id": "b",
+          "text": "Porque sus árboles respiran aire contaminado"
+        },
+        {
+          "id": "c",
+          "text": "Porque está situada en el centro del continente"
+        },
+        {
+          "id": "d",
+          "text": "Porque produce una parte importante del oxígeno"
+        },
+        {
+          "id": "e",
+          "text": "Porque tiene forma de pulmón"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Metin ikinci cümle."
+    },
+    {
+      "position": 45,
+      "category": "reading",
+      "group": "r1",
+      "passage": "La selva amazónica es el bosque tropical más extenso del planeta y se reparte entre nueve países. Se la suele llamar el pulmón del mundo porque produce una parte importante del oxígeno que respiramos, aunque en realidad gran parte de ese oxígeno es consumido por la propia selva. Más importante es su papel como regulador del clima: absorbe enormes cantidades de dióxido de carbono y genera lluvias que alimentan los cultivos de la región. Sin embargo, la deforestación avanza a causa de la ganadería, la agricultura y la tala ilegal. Los científicos advierten de que, si se supera cierto límite, el bosque podría transformarse en una sabana. Las organizaciones ambientales piden que se refuercen los controles y que se apoye a las comunidades indígenas, que son sus mejores protectoras.",
+      "question_text": "¿Qué papel es más importante, según el texto?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Servir de pista para el transporte aéreo"
+        },
+        {
+          "id": "b",
+          "text": "Producir energía eléctrica barata"
+        },
+        {
+          "id": "c",
+          "text": "Atraer turistas de todo el mundo"
+        },
+        {
+          "id": "d",
+          "text": "Fabricar papel para los países vecinos"
+        },
+        {
+          "id": "e",
+          "text": "Regular el clima y absorber dióxido de carbono"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Metin üçüncü cümle."
+    },
+    {
+      "position": 46,
+      "category": "reading",
+      "group": "r1",
+      "passage": "La selva amazónica es el bosque tropical más extenso del planeta y se reparte entre nueve países. Se la suele llamar el pulmón del mundo porque produce una parte importante del oxígeno que respiramos, aunque en realidad gran parte de ese oxígeno es consumido por la propia selva. Más importante es su papel como regulador del clima: absorbe enormes cantidades de dióxido de carbono y genera lluvias que alimentan los cultivos de la región. Sin embargo, la deforestación avanza a causa de la ganadería, la agricultura y la tala ilegal. Los científicos advierten de que, si se supera cierto límite, el bosque podría transformarse en una sabana. Las organizaciones ambientales piden que se refuercen los controles y que se apoye a las comunidades indígenas, que son sus mejores protectoras.",
+      "question_text": "¿Qué causa la deforestación?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La ganadería, la agricultura y la tala ilegal"
+        },
+        {
+          "id": "b",
+          "text": "Los incendios provocados por la luna"
+        },
+        {
+          "id": "c",
+          "text": "La falta de animales en la selva"
+        },
+        {
+          "id": "d",
+          "text": "Las lluvias excesivas y las tormentas"
+        },
+        {
+          "id": "e",
+          "text": "El turismo de aventura y el senderismo"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Metin dördüncü cümle."
+    },
+    {
+      "position": 47,
+      "category": "reading",
+      "group": "r1",
+      "passage": "La selva amazónica es el bosque tropical más extenso del planeta y se reparte entre nueve países. Se la suele llamar el pulmón del mundo porque produce una parte importante del oxígeno que respiramos, aunque en realidad gran parte de ese oxígeno es consumido por la propia selva. Más importante es su papel como regulador del clima: absorbe enormes cantidades de dióxido de carbono y genera lluvias que alimentan los cultivos de la región. Sin embargo, la deforestación avanza a causa de la ganadería, la agricultura y la tala ilegal. Los científicos advierten de que, si se supera cierto límite, el bosque podría transformarse en una sabana. Las organizaciones ambientales piden que se refuercen los controles y que se apoye a las comunidades indígenas, que son sus mejores protectoras.",
+      "question_text": "¿Quiénes son los mejores protectores del bosque?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Las empresas madereras extranjeras"
+        },
+        {
+          "id": "b",
+          "text": "Los visitantes de los parques"
+        },
+        {
+          "id": "c",
+          "text": "Las comunidades indígenas"
+        },
+        {
+          "id": "d",
+          "text": "Los gobiernos de países vecinos"
+        },
+        {
+          "id": "e",
+          "text": "Los ganaderos de la región"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Metin son cümlesi."
+    },
+    {
+      "position": 48,
+      "category": "reading",
+      "group": "r2",
+      "passage": "El ajedrez es un juego de estrategia que se practica desde hace más de mil quinientos años. Se cree que se originó en la India y que llegó a Europa a través de Persia y el mundo árabe. Cada jugador dispone de dieciséis piezas y el objetivo es dar jaque mate al rey del adversario. Aunque las reglas son sencillas, el número de partidas posibles es prácticamente infinito. En 1997, un ordenador derrotó por primera vez a un campeón mundial, lo que abrió un amplio debate sobre las capacidades de las máquinas. Hoy, el ajedrez se enseña en muchos colegios porque se considera que mejora la concentración y el razonamiento lógico. Además, internet ha permitido que personas de países distintos jueguen entre sí a cualquier hora.",
+      "question_text": "¿Dónde se cree que se originó el ajedrez?",
+      "options": [
+        {
+          "id": "a",
+          "text": "En Francia"
+        },
+        {
+          "id": "b",
+          "text": "En México"
+        },
+        {
+          "id": "c",
+          "text": "En Rusia"
+        },
+        {
+          "id": "d",
+          "text": "En Egipto"
+        },
+        {
+          "id": "e",
+          "text": "En la India"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Metin ikinci cümle."
+    },
+    {
+      "position": 49,
+      "category": "reading",
+      "group": "r2",
+      "passage": "El ajedrez es un juego de estrategia que se practica desde hace más de mil quinientos años. Se cree que se originó en la India y que llegó a Europa a través de Persia y el mundo árabe. Cada jugador dispone de dieciséis piezas y el objetivo es dar jaque mate al rey del adversario. Aunque las reglas son sencillas, el número de partidas posibles es prácticamente infinito. En 1997, un ordenador derrotó por primera vez a un campeón mundial, lo que abrió un amplio debate sobre las capacidades de las máquinas. Hoy, el ajedrez se enseña en muchos colegios porque se considera que mejora la concentración y el razonamiento lógico. Además, internet ha permitido que personas de países distintos jueguen entre sí a cualquier hora.",
+      "question_text": "¿Cuál es el objetivo del juego?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Capturar todas las piezas del contrario"
+        },
+        {
+          "id": "b",
+          "text": "Cambiar de lugar las piezas cada turno"
+        },
+        {
+          "id": "c",
+          "text": "Llegar primero al otro lado del tablero"
+        },
+        {
+          "id": "d",
+          "text": "Dar jaque mate al rey del adversario"
+        },
+        {
+          "id": "e",
+          "text": "Conseguir más puntos en diez minutos"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Metin üçüncü cümle."
+    },
+    {
+      "position": 50,
+      "category": "reading",
+      "group": "r2",
+      "passage": "El ajedrez es un juego de estrategia que se practica desde hace más de mil quinientos años. Se cree que se originó en la India y que llegó a Europa a través de Persia y el mundo árabe. Cada jugador dispone de dieciséis piezas y el objetivo es dar jaque mate al rey del adversario. Aunque las reglas son sencillas, el número de partidas posibles es prácticamente infinito. En 1997, un ordenador derrotó por primera vez a un campeón mundial, lo que abrió un amplio debate sobre las capacidades de las máquinas. Hoy, el ajedrez se enseña en muchos colegios porque se considera que mejora la concentración y el razonamiento lógico. Además, internet ha permitido que personas de países distintos jueguen entre sí a cualquier hora.",
+      "question_text": "¿Qué ocurrió en 1997?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Se prohibió el ajedrez en los colegios"
+        },
+        {
+          "id": "b",
+          "text": "Un niño ganó el campeonato mundial"
+        },
+        {
+          "id": "c",
+          "text": "Se inventó el tablero de ajedrez moderno"
+        },
+        {
+          "id": "d",
+          "text": "Un ordenador derrotó por primera vez a un campeón mundial"
+        },
+        {
+          "id": "e",
+          "text": "Se publicó el primer manual del juego"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Metin beşinci cümle."
+    },
+    {
+      "position": 51,
+      "category": "reading",
+      "group": "r2",
+      "passage": "El ajedrez es un juego de estrategia que se practica desde hace más de mil quinientos años. Se cree que se originó en la India y que llegó a Europa a través de Persia y el mundo árabe. Cada jugador dispone de dieciséis piezas y el objetivo es dar jaque mate al rey del adversario. Aunque las reglas son sencillas, el número de partidas posibles es prácticamente infinito. En 1997, un ordenador derrotó por primera vez a un campeón mundial, lo que abrió un amplio debate sobre las capacidades de las máquinas. Hoy, el ajedrez se enseña en muchos colegios porque se considera que mejora la concentración y el razonamiento lógico. Además, internet ha permitido que personas de países distintos jueguen entre sí a cualquier hora.",
+      "question_text": "¿Por qué se enseña en muchos colegios?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Porque es más barato que el deporte"
+        },
+        {
+          "id": "b",
+          "text": "Porque sustituye a la asignatura de música"
+        },
+        {
+          "id": "c",
+          "text": "Porque lo exige la ley en cada país"
+        },
+        {
+          "id": "d",
+          "text": "Porque mejora la concentración y el razonamiento lógico"
+        },
+        {
+          "id": "e",
+          "text": "Porque no necesita ningún material"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Metin altıncı cümle."
+    },
+    {
+      "position": 52,
+      "category": "reading",
+      "group": "r2",
+      "passage": "El ajedrez es un juego de estrategia que se practica desde hace más de mil quinientos años. Se cree que se originó en la India y que llegó a Europa a través de Persia y el mundo árabe. Cada jugador dispone de dieciséis piezas y el objetivo es dar jaque mate al rey del adversario. Aunque las reglas son sencillas, el número de partidas posibles es prácticamente infinito. En 1997, un ordenador derrotó por primera vez a un campeón mundial, lo que abrió un amplio debate sobre las capacidades de las máquinas. Hoy, el ajedrez se enseña en muchos colegios porque se considera que mejora la concentración y el razonamiento lógico. Además, internet ha permitido que personas de países distintos jueguen entre sí a cualquier hora.",
+      "question_text": "¿Qué ha permitido internet?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Que el juego dure solo un minuto"
+        },
+        {
+          "id": "b",
+          "text": "Que personas de países distintos jueguen entre sí a cualquier hora"
+        },
+        {
+          "id": "c",
+          "text": "Que se jueguen partidas sin reglas"
+        },
+        {
+          "id": "d",
+          "text": "Que las piezas se fabriquen en casa"
+        },
+        {
+          "id": "e",
+          "text": "Que los ordenadores nunca pierdan"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Metin son cümlesi."
+    },
+    {
+      "position": 53,
+      "category": "reading",
+      "group": "r3",
+      "passage": "En muchos países se debate si los colegios deberían empezar más tarde por la mañana. Diversos estudios indican que los adolescentes necesitan dormir más horas y que su reloj biológico los hace sentirse activos por la noche. Por eso, cuando las clases comienzan a las ocho, muchos acuden somnolientos y rinden menos. En algunas ciudades que retrasaron el horario una hora se observó una mejora en las notas y una disminución del absentismo. No obstante, los cambios plantean dificultades: las familias deben reorganizar sus rutinas, y las actividades extraescolares terminarían más tarde. Los expertos sugieren que cada centro estudie su situación antes de decidir. En cualquier caso, coinciden en que el descanso adecuado es esencial para el aprendizaje.",
+      "question_text": "¿Qué se debate en muchos países?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Si los alumnos deben tener más deberes"
+        },
+        {
+          "id": "b",
+          "text": "Si las clases deben durar menos tiempo"
+        },
+        {
+          "id": "c",
+          "text": "Si los colegios deberían empezar más tarde"
+        },
+        {
+          "id": "d",
+          "text": "Si se deben eliminar los recreos"
+        },
+        {
+          "id": "e",
+          "text": "Si los adolescentes pueden trabajar"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Metin ilk cümle."
+    },
+    {
+      "position": 54,
+      "category": "reading",
+      "group": "r3",
+      "passage": "En muchos países se debate si los colegios deberían empezar más tarde por la mañana. Diversos estudios indican que los adolescentes necesitan dormir más horas y que su reloj biológico los hace sentirse activos por la noche. Por eso, cuando las clases comienzan a las ocho, muchos acuden somnolientos y rinden menos. En algunas ciudades que retrasaron el horario una hora se observó una mejora en las notas y una disminución del absentismo. No obstante, los cambios plantean dificultades: las familias deben reorganizar sus rutinas, y las actividades extraescolares terminarían más tarde. Los expertos sugieren que cada centro estudie su situación antes de decidir. En cualquier caso, coinciden en que el descanso adecuado es esencial para el aprendizaje.",
+      "question_text": "¿Qué indican los estudios sobre los adolescentes?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Rinden más con menos horas de sueño"
+        },
+        {
+          "id": "b",
+          "text": "Se levantan antes que los adultos"
+        },
+        {
+          "id": "c",
+          "text": "No necesitan descansar durante el día"
+        },
+        {
+          "id": "d",
+          "text": "Necesitan dormir más y su reloj biológico los activa por la noche"
+        },
+        {
+          "id": "e",
+          "text": "Duermen demasiado durante la semana"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Metin ikinci cümle."
+    },
+    {
+      "position": 55,
+      "category": "reading",
+      "group": "r3",
+      "passage": "En muchos países se debate si los colegios deberían empezar más tarde por la mañana. Diversos estudios indican que los adolescentes necesitan dormir más horas y que su reloj biológico los hace sentirse activos por la noche. Por eso, cuando las clases comienzan a las ocho, muchos acuden somnolientos y rinden menos. En algunas ciudades que retrasaron el horario una hora se observó una mejora en las notas y una disminución del absentismo. No obstante, los cambios plantean dificultades: las familias deben reorganizar sus rutinas, y las actividades extraescolares terminarían más tarde. Los expertos sugieren que cada centro estudie su situación antes de decidir. En cualquier caso, coinciden en que el descanso adecuado es esencial para el aprendizaje.",
+      "question_text": "¿Qué ocurrió en algunas ciudades que retrasaron el horario?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Los profesores abandonaron sus puestos"
+        },
+        {
+          "id": "b",
+          "text": "Se cerraron varios colegios"
+        },
+        {
+          "id": "c",
+          "text": "Los alumnos dejaron de ir a clase"
+        },
+        {
+          "id": "d",
+          "text": "Mejoraron las notas y disminuyó el absentismo"
+        },
+        {
+          "id": "e",
+          "text": "Aumentó el número de suspensos"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Metin dördüncü cümle."
+    },
+    {
+      "position": 56,
+      "category": "reading",
+      "group": "r3",
+      "passage": "En muchos países se debate si los colegios deberían empezar más tarde por la mañana. Diversos estudios indican que los adolescentes necesitan dormir más horas y que su reloj biológico los hace sentirse activos por la noche. Por eso, cuando las clases comienzan a las ocho, muchos acuden somnolientos y rinden menos. En algunas ciudades que retrasaron el horario una hora se observó una mejora en las notas y una disminución del absentismo. No obstante, los cambios plantean dificultades: las familias deben reorganizar sus rutinas, y las actividades extraescolares terminarían más tarde. Los expertos sugieren que cada centro estudie su situación antes de decidir. En cualquier caso, coinciden en que el descanso adecuado es esencial para el aprendizaje.",
+      "question_text": "¿Qué dificultades plantea el cambio?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Las clases se hacen demasiado cortas"
+        },
+        {
+          "id": "b",
+          "text": "Las familias deben reorganizar sus rutinas y las actividades terminan más tarde"
+        },
+        {
+          "id": "c",
+          "text": "Los profesores cobran menos dinero"
+        },
+        {
+          "id": "d",
+          "text": "Los alumnos olvidan lo aprendido"
+        },
+        {
+          "id": "e",
+          "text": "Los colegios deben comprar más libros"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Metin beşinci cümle."
+    },
+    {
+      "position": 57,
+      "category": "reading",
+      "group": "r3",
+      "passage": "En muchos países se debate si los colegios deberían empezar más tarde por la mañana. Diversos estudios indican que los adolescentes necesitan dormir más horas y que su reloj biológico los hace sentirse activos por la noche. Por eso, cuando las clases comienzan a las ocho, muchos acuden somnolientos y rinden menos. En algunas ciudades que retrasaron el horario una hora se observó una mejora en las notas y una disminución del absentismo. No obstante, los cambios plantean dificultades: las familias deben reorganizar sus rutinas, y las actividades extraescolares terminarían más tarde. Los expertos sugieren que cada centro estudie su situación antes de decidir. En cualquier caso, coinciden en que el descanso adecuado es esencial para el aprendizaje.",
+      "question_text": "¿En qué coinciden los expertos?",
+      "options": [
+        {
+          "id": "a",
+          "text": "En que el descanso adecuado es esencial para aprender"
+        },
+        {
+          "id": "b",
+          "text": "En que el absentismo es inevitable"
+        },
+        {
+          "id": "c",
+          "text": "En que los adolescentes deben acostarse tarde"
+        },
+        {
+          "id": "d",
+          "text": "En que las notas no dependen del sueño"
+        },
+        {
+          "id": "e",
+          "text": "En que todos los colegios deben cambiar"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Metin son cümlesi."
+    },
+    {
+      "position": 58,
+      "category": "reading",
+      "group": "r4",
+      "passage": "El deporte profesional mueve cifras enormes de dinero en todo el mundo. Los clubes obtienen ingresos de la venta de entradas, los derechos de televisión, el patrocinio y la venta de camisetas. Algunos futbolistas famosos ganan en una semana lo que muchos trabajadores ganan en toda su vida. Esto genera críticas: hay quien opina que los salarios son desproporcionados. Los defensores del sistema responden que los deportistas generan enormes beneficios y que su carrera es corta. Por otro lado, el deporte tiene un valor social innegable: fomenta la salud, la convivencia y la superación personal. Por esa razón, muchas instituciones apuestan por programas de deporte base, que permiten a los niños de todos los entornos practicar una actividad física de forma gratuita o a bajo coste.",
+      "question_text": "¿De dónde obtienen ingresos los clubes?",
+      "options": [
+        {
+          "id": "a",
+          "text": "De la publicación de libros de texto"
+        },
+        {
+          "id": "b",
+          "text": "De la venta de terrenos agrícolas"
+        },
+        {
+          "id": "c",
+          "text": "De la fabricación de coches deportivos"
+        },
+        {
+          "id": "d",
+          "text": "De los impuestos pagados por los aficionados"
+        },
+        {
+          "id": "e",
+          "text": "De entradas, televisión, patrocinio y camisetas"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Metin ikinci cümle."
+    },
+    {
+      "position": 59,
+      "category": "reading",
+      "group": "r4",
+      "passage": "El deporte profesional mueve cifras enormes de dinero en todo el mundo. Los clubes obtienen ingresos de la venta de entradas, los derechos de televisión, el patrocinio y la venta de camisetas. Algunos futbolistas famosos ganan en una semana lo que muchos trabajadores ganan en toda su vida. Esto genera críticas: hay quien opina que los salarios son desproporcionados. Los defensores del sistema responden que los deportistas generan enormes beneficios y que su carrera es corta. Por otro lado, el deporte tiene un valor social innegable: fomenta la salud, la convivencia y la superación personal. Por esa razón, muchas instituciones apuestan por programas de deporte base, que permiten a los niños de todos los entornos practicar una actividad física de forma gratuita o a bajo coste.",
+      "question_text": "¿Qué crítica se menciona?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Que los aficionados no compran entradas"
+        },
+        {
+          "id": "b",
+          "text": "Que los partidos duran demasiado"
+        },
+        {
+          "id": "c",
+          "text": "Que los salarios de algunos deportistas son desproporcionados"
+        },
+        {
+          "id": "d",
+          "text": "Que los deportistas no trabajan nunca"
+        },
+        {
+          "id": "e",
+          "text": "Que los clubes pagan muy poco"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Metin üçüncü ve dördüncü cümle."
+    },
+    {
+      "position": 60,
+      "category": "reading",
+      "group": "r4",
+      "passage": "El deporte profesional mueve cifras enormes de dinero en todo el mundo. Los clubes obtienen ingresos de la venta de entradas, los derechos de televisión, el patrocinio y la venta de camisetas. Algunos futbolistas famosos ganan en una semana lo que muchos trabajadores ganan en toda su vida. Esto genera críticas: hay quien opina que los salarios son desproporcionados. Los defensores del sistema responden que los deportistas generan enormes beneficios y que su carrera es corta. Por otro lado, el deporte tiene un valor social innegable: fomenta la salud, la convivencia y la superación personal. Por esa razón, muchas instituciones apuestan por programas de deporte base, que permiten a los niños de todos los entornos practicar una actividad física de forma gratuita o a bajo coste.",
+      "question_text": "¿Qué responden los defensores del sistema?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Que nadie debería ganar dinero con el deporte"
+        },
+        {
+          "id": "b",
+          "text": "Que los deportistas generan grandes beneficios y su carrera es corta"
+        },
+        {
+          "id": "c",
+          "text": "Que los salarios son siempre bajos"
+        },
+        {
+          "id": "d",
+          "text": "Que las críticas no tienen ningún fundamento"
+        },
+        {
+          "id": "e",
+          "text": "Que los deportistas son voluntarios"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Metin beşinci cümle."
+    },
+    {
+      "position": 61,
+      "category": "reading",
+      "group": "r4",
+      "passage": "El deporte profesional mueve cifras enormes de dinero en todo el mundo. Los clubes obtienen ingresos de la venta de entradas, los derechos de televisión, el patrocinio y la venta de camisetas. Algunos futbolistas famosos ganan en una semana lo que muchos trabajadores ganan en toda su vida. Esto genera críticas: hay quien opina que los salarios son desproporcionados. Los defensores del sistema responden que los deportistas generan enormes beneficios y que su carrera es corta. Por otro lado, el deporte tiene un valor social innegable: fomenta la salud, la convivencia y la superación personal. Por esa razón, muchas instituciones apuestan por programas de deporte base, que permiten a los niños de todos los entornos practicar una actividad física de forma gratuita o a bajo coste.",
+      "question_text": "¿Qué valor tiene el deporte según el texto?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Evita cualquier tipo de lesión"
+        },
+        {
+          "id": "b",
+          "text": "Sustituye a los estudios escolares"
+        },
+        {
+          "id": "c",
+          "text": "Elimina las diferencias económicas"
+        },
+        {
+          "id": "d",
+          "text": "Garantiza un trabajo para toda la vida"
+        },
+        {
+          "id": "e",
+          "text": "Fomenta la salud, la convivencia y la superación personal"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Metin altıncı cümle."
+    },
+    {
+      "position": 62,
+      "category": "reading",
+      "group": "r4",
+      "passage": "El deporte profesional mueve cifras enormes de dinero en todo el mundo. Los clubes obtienen ingresos de la venta de entradas, los derechos de televisión, el patrocinio y la venta de camisetas. Algunos futbolistas famosos ganan en una semana lo que muchos trabajadores ganan en toda su vida. Esto genera críticas: hay quien opina que los salarios son desproporcionados. Los defensores del sistema responden que los deportistas generan enormes beneficios y que su carrera es corta. Por otro lado, el deporte tiene un valor social innegable: fomenta la salud, la convivencia y la superación personal. Por esa razón, muchas instituciones apuestan por programas de deporte base, que permiten a los niños de todos los entornos practicar una actividad física de forma gratuita o a bajo coste.",
+      "question_text": "¿Qué permiten los programas de deporte base?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Que los aficionados compren entradas baratas"
+        },
+        {
+          "id": "b",
+          "text": "Que los profesionales cobren más"
+        },
+        {
+          "id": "c",
+          "text": "Que los niños abandonen la escuela"
+        },
+        {
+          "id": "d",
+          "text": "Que los clubes vendan más camisetas"
+        },
+        {
+          "id": "e",
+          "text": "Que niños de todos los entornos practiquen deporte gratis o a bajo coste"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Metin son cümlesi."
+    },
+    {
+      "position": 63,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "— ¿Te importa si abro la ventana? Aquí hace mucho calor.\n— ------\n— Gracias, ahora se respira mucho mejor.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sí, la ventana es de madera y está pintada de verde."
+        },
+        {
+          "id": "b",
+          "text": "El calor se mide con un aparato llamado termómetro."
+        },
+        {
+          "id": "c",
+          "text": "Mañana lloverá bastante en toda la región norte."
+        },
+        {
+          "id": "d",
+          "text": "No, adelante; yo también estaba pensando en hacerlo."
+        },
+        {
+          "id": "e",
+          "text": "Las ventanas se inventaron hace muchísimos siglos."
+        }
+      ],
+      "correct": "d",
+      "explanation": "İzin sorusuna cevap."
+    },
+    {
+      "position": 64,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "— ¿Podrías recomendarme una buena librería por esta zona?\n— ------\n— Muchas gracias, iré mañana por la mañana.",
+      "options": [
+        {
+          "id": "a",
+          "text": "No me gusta leer porque me duele la cabeza siempre."
+        },
+        {
+          "id": "b",
+          "text": "La zona se llama así porque antes había un río."
+        },
+        {
+          "id": "c",
+          "text": "Los libros antiguos suelen ser más caros que los nuevos. en la mayoría de los casos"
+        },
+        {
+          "id": "d",
+          "text": "Mi vecino colecciona sellos de todos los países."
+        },
+        {
+          "id": "e",
+          "text": "Claro, hay una muy buena a dos calles de aquí, junto a la plaza."
+        }
+      ],
+      "correct": "e",
+      "explanation": "Öneri isteği."
+    },
+    {
+      "position": 65,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "— Quisiera cancelar mi suscripción a la revista, por favor.\n— ------\n— Sí, me gustaría hacerlo hoy mismo, si es posible.",
+      "options": [
+        {
+          "id": "a",
+          "text": "No tenemos ninguna oficina en toda la ciudad."
+        },
+        {
+          "id": "b",
+          "text": "Por supuesto, ¿desea que tramitemos la cancelación ahora?"
+        },
+        {
+          "id": "c",
+          "text": "Las revistas se publican el primer lunes de cada mes."
+        },
+        {
+          "id": "d",
+          "text": "Esta revista se imprime en papel de color rosa."
+        },
+        {
+          "id": "e",
+          "text": "La suscripción es una palabra de origen latino."
+        }
+      ],
+      "correct": "b",
+      "explanation": "İptal talebi."
+    },
+    {
+      "position": 66,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "— Me han dicho que vas a cambiar de trabajo. ¿Es cierto?\n— ------\n— Enhorabuena, te lo mereces de verdad.",
+      "options": [
+        {
+          "id": "a",
+          "text": "La empresa donde trabajo fue fundada por un ingeniero."
+        },
+        {
+          "id": "b",
+          "text": "Mi oficina está situada en la tercera planta del edificio. en ese momento"
+        },
+        {
+          "id": "c",
+          "text": "Sí, me han ofrecido un puesto mejor en una empresa de tecnología."
+        },
+        {
+          "id": "d",
+          "text": "No, los trabajos cambian de color en primavera."
+        },
+        {
+          "id": "e",
+          "text": "El cambio de hora ocurre dos veces al año."
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Enhorabuena' → iyi haber."
+    },
+    {
+      "position": 67,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "— ¿Qué te pareció la conferencia de esta mañana?\n— ------\n— Totalmente de acuerdo, aprendí muchas cosas nuevas.",
+      "options": [
+        {
+          "id": "a",
+          "text": "El ponente vive en una casa con tres perros."
+        },
+        {
+          "id": "b",
+          "text": "Nunca he visto un edificio tan alto en mi vida."
+        },
+        {
+          "id": "c",
+          "text": "La mañana empezó con lluvia y terminó con sol."
+        },
+        {
+          "id": "d",
+          "text": "Las conferencias son más largas en los países fríos."
+        },
+        {
+          "id": "e",
+          "text": "Muy interesante; el ponente explicó los conceptos con ejemplos claros."
+        }
+      ],
+      "correct": "e",
+      "explanation": "Konferans yorumu."
+    },
+    {
+      "position": 68,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "A no ser que haya un cambio de última hora, el evento se celebrará el sábado.",
+      "options": [
+        {
+          "id": "a",
+          "text": "El evento se celebrará aunque se cancele el sábado. por lo general"
+        },
+        {
+          "id": "b",
+          "text": "Nadie sabe si el evento se celebrará algún día."
+        },
+        {
+          "id": "c",
+          "text": "El sábado ocurrirá algo inesperado en el evento."
+        },
+        {
+          "id": "d",
+          "text": "El evento ya se celebró el sábado pasado."
+        },
+        {
+          "id": "e",
+          "text": "Si no sucede nada inesperado, la actividad tendrá lugar el sábado."
+        }
+      ],
+      "correct": "e",
+      "explanation": "'A no ser que' = olmadıkça."
+    },
+    {
+      "position": 69,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Huelga decir que todos los participantes recibirán un certificado.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Hay que decir muchas cosas antes de dar diplomas."
+        },
+        {
+          "id": "b",
+          "text": "Solo algunos participantes recibirán certificado alguno."
+        },
+        {
+          "id": "c",
+          "text": "No hace falta explicar que cada asistente obtendrá un diploma."
+        },
+        {
+          "id": "d",
+          "text": "Es imposible que los asistentes reciban un diploma."
+        },
+        {
+          "id": "e",
+          "text": "Los participantes deben hacer huelga para recibir diplomas."
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Huelga decir' = söylemeye gerek yok."
+    },
+    {
+      "position": 70,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "A lo largo de la historia, la humanidad ha tenido que superar numerosas epidemias.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Las epidemias han tenido que superar la historia de la humanidad. desde hace tiempo"
+        },
+        {
+          "id": "b",
+          "text": "Durante los siglos pasados, el ser humano ha afrontado muchas enfermedades graves."
+        },
+        {
+          "id": "c",
+          "text": "En el pasado, las enfermedades nunca afectaron a la humanidad."
+        },
+        {
+          "id": "d",
+          "text": "La humanidad evitó todas las epidemias desde el inicio."
+        },
+        {
+          "id": "e",
+          "text": "La historia ha superado numerosas epidemias por su cuenta."
+        }
+      ],
+      "correct": "b",
+      "explanation": "'A lo largo de' = boyunca."
+    },
+    {
+      "position": 71,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Dado que nadie se opuso, la propuesta se aprobó por unanimidad.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Al no haber ninguna objeción, todos votaron a favor de la propuesta."
+        },
+        {
+          "id": "b",
+          "text": "La propuesta se aprobó después de mucha discusión."
+        },
+        {
+          "id": "c",
+          "text": "Varias personas se opusieron y la propuesta fue rechazada."
+        },
+        {
+          "id": "d",
+          "text": "Nadie votó la propuesta porque todos se opusieron."
+        },
+        {
+          "id": "e",
+          "text": "La unanimidad impidió que la propuesta se presentara."
+        }
+      ],
+      "correct": "a",
+      "explanation": "'por unanimidad' = oybirliğiyle."
+    },
+    {
+      "position": 72,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "El Camino Inca es una de las rutas de senderismo más famosas del mundo. ------. Además, el recorrido permite visitar varios yacimientos arqueológicos antes de llegar a Machu Picchu.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Está prohibido caminar por él durante todo el año"
+        },
+        {
+          "id": "b",
+          "text": "Se puede recorrer en coche durante una sola tarde de verano"
+        },
+        {
+          "id": "c",
+          "text": "Se encuentra en una isla del océano Pacífico norte"
+        },
+        {
+          "id": "d",
+          "text": "Atraviesa paisajes de montaña, valles y bosques nubosos en unos cuatro días de marcha"
+        },
+        {
+          "id": "e",
+          "text": "Atraviesa solo ciudades modernas con grandes avenidas y centros comerciales en la mayoría de los casos"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Además' ile arkeolojik alanlar; önce rota tanımı."
+    },
+    {
+      "position": 73,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Los pulpos son animales sorprendentemente inteligentes. ------. Por eso, muchos científicos los estudian para comprender mejor la evolución de la inteligencia.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Viven más de cien años y no necesitan alimentarse nunca"
+        },
+        {
+          "id": "b",
+          "text": "Son incapaces de resolver cualquier problema que se les plantea"
+        },
+        {
+          "id": "c",
+          "text": "Se comunican exclusivamente mediante palabras de varios idiomas"
+        },
+        {
+          "id": "d",
+          "text": "Son capaces de resolver problemas, abrir frascos y recordar experiencias pasadas"
+        },
+        {
+          "id": "e",
+          "text": "Solo reaccionan cuando están fuera del agua durante horas"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Por eso' bilimsel ilgi."
+    },
+    {
+      "position": 74,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "El número de personas que viven solas ha aumentado en las últimas décadas. ------. Sin embargo, algunos estudios advierten de que la soledad no deseada puede afectar a la salud.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Los gobiernos han prohibido vivir solo en las ciudades en ese momento"
+        },
+        {
+          "id": "b",
+          "text": "Todas las personas viven con al menos diez familiares"
+        },
+        {
+          "id": "c",
+          "text": "Nadie elige vivir solo por ninguna razón concreta"
+        },
+        {
+          "id": "d",
+          "text": "Las casas ya no tienen espacio para una sola persona"
+        },
+        {
+          "id": "e",
+          "text": "Muchos eligen esta forma de vida por independencia o por motivos laborales"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Sin embargo' karşıtlık: seçim nedenleri."
+    },
+    {
+      "position": 75,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "La música tiene un efecto positivo en el estado de ánimo. ------. Por ejemplo, escuchar canciones tranquilas antes de dormir ayuda a relajarse.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Distintos estilos pueden provocar emociones muy diferentes en los oyentes"
+        },
+        {
+          "id": "b",
+          "text": "La música solo puede escucharse en grandes teatros"
+        },
+        {
+          "id": "c",
+          "text": "Ningún estilo musical provoca emociones en las personas"
+        },
+        {
+          "id": "d",
+          "text": "Los instrumentos han dejado de utilizarse en el mundo entero"
+        },
+        {
+          "id": "e",
+          "text": "Todos los oyentes reaccionan siempre de la misma manera"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Por ejemplo' sakin şarkılar."
+    },
+    {
+      "position": 76,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Las tortugas marinas regresan a la misma playa donde nacieron para poner sus huevos.\n(II) Realizan viajes de miles de kilómetros a través del océano.\n(III) La Revolución francesa comenzó en 1789 con la toma de la Bastilla.\n(IV) Los huevos se entierran en la arena y eclosionan semanas después.\n(V) Hoy muchas especies están en peligro por la contaminación.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "c",
+      "explanation": "(III) Fransız Devrimi ile ilgilidir."
+    },
+    {
+      "position": 77,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) La lavanda es una planta aromática muy apreciada en perfumería.\n(II) Crece en climas soleados y suelos secos del Mediterráneo.\n(III) Los submarinos pueden permanecer sumergidos durante semanas.\n(IV) Sus flores se utilizan para elaborar aceites y jabones.\n(V) Además, su aroma se emplea para favorecer la relajación.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "c",
+      "explanation": "(III) denizaltılarla ilgilidir."
+    },
+    {
+      "position": 78,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) El teatro griego nació como parte de las fiestas en honor al dios Dioniso.\n(II) Los actores llevaban máscaras para que el público distinguiera a los personajes.\n(III) El hierro se oxida cuando entra en contacto con el agua y el aire.\n(IV) Las obras se representaban al aire libre en grandes anfiteatros.\n(V) Autores como Sófocles dejaron tragedias que aún se estudian.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "c",
+      "explanation": "(III) demirin paslanmasıyla ilgilidir."
+    },
+    {
+      "position": 79,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Las ciudades inteligentes utilizan la tecnología para mejorar la vida de sus habitantes.\n(II) Por ejemplo, sensores instalados en las calles controlan el tráfico y la iluminación.\n(III) El baloncesto fue inventado en 1891 por James Naismith.\n(IV) De este modo se ahorra energía y se reducen los atascos.\n(V) Además, las aplicaciones permiten a los ciudadanos informar de averías.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "c",
+      "explanation": "(III) basketbolla ilgilidir."
+    },
+    {
+      "position": 80,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) La paciencia es una virtud que se desarrolla con la práctica.\n(II) Quienes saben esperar suelen tomar decisiones más acertadas.\n(III) Los diamantes se forman a gran profundidad bajo la superficie terrestre.\n(IV) Además, afrontan los problemas con mayor serenidad.\n(V) Por eso, muchos educadores intentan fomentarla desde la infancia.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "c",
+      "explanation": "(III) elmaslarla ilgilidir."
+    }
+  ]
+}

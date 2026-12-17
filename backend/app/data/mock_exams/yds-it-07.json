@@ -1,0 +1,2489 @@
+{
+  "exam_type": "yds",
+  "lang": "it",
+  "field": null,
+  "mock_no": 7,
+  "source": "gemini-user",
+  "questions": [
+    {
+      "position": 1,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Il sindaco ha annunciato un piano per ------ il traffico nel centro storico.",
+      "options": [
+        {
+          "id": "a",
+          "text": "ridurre"
+        },
+        {
+          "id": "b",
+          "text": "indovinare"
+        },
+        {
+          "id": "c",
+          "text": "ballare"
+        },
+        {
+          "id": "d",
+          "text": "premiare"
+        },
+        {
+          "id": "e",
+          "text": "dipingere"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Trafiği azaltmak."
+    },
+    {
+      "position": 2,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "L'azienda ha dovuto ------ duecento dipendenti a causa della crisi economica.",
+      "options": [
+        {
+          "id": "a",
+          "text": "adottare di"
+        },
+        {
+          "id": "b",
+          "text": "premiare"
+        },
+        {
+          "id": "c",
+          "text": "licenziare"
+        },
+        {
+          "id": "d",
+          "text": "invitare"
+        },
+        {
+          "id": "e",
+          "text": "salutare"
+        }
+      ],
+      "correct": "c",
+      "explanation": "İşten çıkarmak."
+    },
+    {
+      "position": 3,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Il paziente è guarito in fretta grazie alla ------ che ha ricevuto in ospedale.",
+      "options": [
+        {
+          "id": "a",
+          "text": "bandiera"
+        },
+        {
+          "id": "b",
+          "text": "terapia"
+        },
+        {
+          "id": "c",
+          "text": "cravatta"
+        },
+        {
+          "id": "d",
+          "text": "finestra"
+        },
+        {
+          "id": "e",
+          "text": "valigia"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Tedavi: terapia."
+    },
+    {
+      "position": 4,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Gli scienziati cercano di ------ le cause del fenomeno con nuovi esperimenti.",
+      "options": [
+        {
+          "id": "a",
+          "text": "sporcare"
+        },
+        {
+          "id": "b",
+          "text": "chiarire"
+        },
+        {
+          "id": "c",
+          "text": "regalare"
+        },
+        {
+          "id": "d",
+          "text": "spegnere"
+        },
+        {
+          "id": "e",
+          "text": "moltiplicare"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Nedenleri aydınlatmak."
+    },
+    {
+      "position": 5,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "La ------ del film è così avvincente che tiene il pubblico con il fiato sospeso.",
+      "options": [
+        {
+          "id": "a",
+          "text": "frontiera"
+        },
+        {
+          "id": "b",
+          "text": "scarpa"
+        },
+        {
+          "id": "c",
+          "text": "guancia"
+        },
+        {
+          "id": "d",
+          "text": "trama"
+        },
+        {
+          "id": "e",
+          "text": "cucina"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Film kurgusu."
+    },
+    {
+      "position": 6,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Dopo tanti anni di sacrifici, ha finalmente ------ il suo sogno di diventare medico.",
+      "options": [
+        {
+          "id": "a",
+          "text": "venduto"
+        },
+        {
+          "id": "b",
+          "text": "scordato"
+        },
+        {
+          "id": "c",
+          "text": "rotto"
+        },
+        {
+          "id": "d",
+          "text": "realizzato"
+        },
+        {
+          "id": "e",
+          "text": "perso"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Hayali gerçekleştirmek."
+    },
+    {
+      "position": 7,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Da bambino ------ ogni estate dai nonni in campagna.",
+      "options": [
+        {
+          "id": "a",
+          "text": "sono andato"
+        },
+        {
+          "id": "b",
+          "text": "andai"
+        },
+        {
+          "id": "c",
+          "text": "andrò"
+        },
+        {
+          "id": "d",
+          "text": "andavo"
+        },
+        {
+          "id": "e",
+          "text": "vada"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Geçmiş alışkanlık."
+    },
+    {
+      "position": 8,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "È necessario che tutti ------ le regole di sicurezza.",
+      "options": [
+        {
+          "id": "a",
+          "text": "rispettavano"
+        },
+        {
+          "id": "b",
+          "text": "rispetteranno"
+        },
+        {
+          "id": "c",
+          "text": "rispettarono"
+        },
+        {
+          "id": "d",
+          "text": "rispettino"
+        },
+        {
+          "id": "e",
+          "text": "rispettano"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'È necessario che' + congiuntivo."
+    },
+    {
+      "position": 9,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Se ------ più veloce, arriveremmo prima della chiusura del negozio.",
+      "options": [
+        {
+          "id": "a",
+          "text": "guiderai"
+        },
+        {
+          "id": "b",
+          "text": "guidassi"
+        },
+        {
+          "id": "c",
+          "text": "guidi"
+        },
+        {
+          "id": "d",
+          "text": "guidavi"
+        },
+        {
+          "id": "e",
+          "text": "guidasti"
+        }
+      ],
+      "correct": "b",
+      "explanation": "İkinci tip."
+    },
+    {
+      "position": 10,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "La città ------ vivo adesso è molto più tranquilla della precedente.",
+      "options": [
+        {
+          "id": "a",
+          "text": "quale"
+        },
+        {
+          "id": "b",
+          "text": "dove"
+        },
+        {
+          "id": "c",
+          "text": "chi"
+        },
+        {
+          "id": "d",
+          "text": "cosa"
+        },
+        {
+          "id": "e",
+          "text": "cui di"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Yer: dove."
+    },
+    {
+      "position": 11,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Quando ------ il film, parleremo di quello che ci è sembrato.",
+      "options": [
+        {
+          "id": "a",
+          "text": "avremmo finito di vedere"
+        },
+        {
+          "id": "b",
+          "text": "finissimo di vedere"
+        },
+        {
+          "id": "c",
+          "text": "avremo finito di vedere"
+        },
+        {
+          "id": "d",
+          "text": "finivamo di vedere"
+        },
+        {
+          "id": "e",
+          "text": "finiamo di vedere"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Zaman cümlesi: futuro anteriore."
+    },
+    {
+      "position": 12,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Credo che i prezzi ------ aumentati quest'anno.",
+      "options": [
+        {
+          "id": "a",
+          "text": "siano"
+        },
+        {
+          "id": "b",
+          "text": "erano"
+        },
+        {
+          "id": "c",
+          "text": "saranno"
+        },
+        {
+          "id": "d",
+          "text": "sono"
+        },
+        {
+          "id": "e",
+          "text": "furono"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Credo che' + congiuntivo."
+    },
+    {
+      "position": 13,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Le finestre ------ rotte dal vento durante il temporale di ieri notte.",
+      "options": [
+        {
+          "id": "a",
+          "text": "stavano"
+        },
+        {
+          "id": "b",
+          "text": "sarebbero da"
+        },
+        {
+          "id": "c",
+          "text": "sono state"
+        },
+        {
+          "id": "d",
+          "text": "sia"
+        },
+        {
+          "id": "e",
+          "text": "saranno da"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Edilgen: sono state rotte."
+    },
+    {
+      "position": 14,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Mi ha sorpreso che ------ così poche persone all'inaugurazione.",
+      "options": [
+        {
+          "id": "a",
+          "text": "c'erano da"
+        },
+        {
+          "id": "b",
+          "text": "ci saranno"
+        },
+        {
+          "id": "c",
+          "text": "ci sono state"
+        },
+        {
+          "id": "d",
+          "text": "ci sono"
+        },
+        {
+          "id": "e",
+          "text": "ci fossero"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Sorprendere che' + congiuntivo imperfetto."
+    },
+    {
+      "position": 15,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Non sono d'accordo ------ la tua opinione su questo argomento.",
+      "options": [
+        {
+          "id": "a",
+          "text": "per"
+        },
+        {
+          "id": "b",
+          "text": "con"
+        },
+        {
+          "id": "c",
+          "text": "a"
+        },
+        {
+          "id": "d",
+          "text": "in"
+        },
+        {
+          "id": "e",
+          "text": "di"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Essere d'accordo con'."
+    },
+    {
+      "position": 16,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Aveva promesso che ------ a tutti la verità il giorno dopo.",
+      "options": [
+        {
+          "id": "a",
+          "text": "dirà"
+        },
+        {
+          "id": "b",
+          "text": "disse"
+        },
+        {
+          "id": "c",
+          "text": "dica"
+        },
+        {
+          "id": "d",
+          "text": "dice"
+        },
+        {
+          "id": "e",
+          "text": "avrebbe detto"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Dolaylı anlatım."
+    },
+    {
+      "position": 17,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Il tango è una musica e una danza nata alla fine dell'Ottocento nell'area del Río de la Plata. I primi interpreti (1) ------ immigrati e gente umile dei quartieri del porto. Col tempo il tango (2) ------ i salotti d'Europa e divenne una moda internazionale. Carlos Gardel, nato nel 1890, (3) ------ il suo massimo esponente grazie a una voce inconfondibile. Nel 2009 l'UNESCO lo ha dichiarato patrimonio culturale immateriale dell'umanità. Oggi, (4) ------ Buenos Aires a Tokyo, migliaia di persone (5) ------ questo ballo nelle scuole.",
+      "question_text": "Blank (1)",
+      "options": [
+        {
+          "id": "a",
+          "text": "furono da"
+        },
+        {
+          "id": "b",
+          "text": "siano"
+        },
+        {
+          "id": "c",
+          "text": "essendo"
+        },
+        {
+          "id": "d",
+          "text": "saranno"
+        },
+        {
+          "id": "e",
+          "text": "erano"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Geçmiş betimleme."
+    },
+    {
+      "position": 18,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Il tango è una musica e una danza nata alla fine dell'Ottocento nell'area del Río de la Plata. I primi interpreti (1) ------ immigrati e gente umile dei quartieri del porto. Col tempo il tango (2) ------ i salotti d'Europa e divenne una moda internazionale. Carlos Gardel, nato nel 1890, (3) ------ il suo massimo esponente grazie a una voce inconfondibile. Nel 2009 l'UNESCO lo ha dichiarato patrimonio culturale immateriale dell'umanità. Oggi, (4) ------ Buenos Aires a Tokyo, migliaia di persone (5) ------ questo ballo nelle scuole.",
+      "question_text": "Blank (2)",
+      "options": [
+        {
+          "id": "a",
+          "text": "raggiunga"
+        },
+        {
+          "id": "b",
+          "text": "raggiungeva ieri"
+        },
+        {
+          "id": "c",
+          "text": "raggiunto"
+        },
+        {
+          "id": "d",
+          "text": "raggiunse"
+        },
+        {
+          "id": "e",
+          "text": "raggiungerà"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Geçmiş olay."
+    },
+    {
+      "position": 19,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Il tango è una musica e una danza nata alla fine dell'Ottocento nell'area del Río de la Plata. I primi interpreti (1) ------ immigrati e gente umile dei quartieri del porto. Col tempo il tango (2) ------ i salotti d'Europa e divenne una moda internazionale. Carlos Gardel, nato nel 1890, (3) ------ il suo massimo esponente grazie a una voce inconfondibile. Nel 2009 l'UNESCO lo ha dichiarato patrimonio culturale immateriale dell'umanità. Oggi, (4) ------ Buenos Aires a Tokyo, migliaia di persone (5) ------ questo ballo nelle scuole.",
+      "question_text": "Blank (3)",
+      "options": [
+        {
+          "id": "a",
+          "text": "fu"
+        },
+        {
+          "id": "b",
+          "text": "sia"
+        },
+        {
+          "id": "c",
+          "text": "è già"
+        },
+        {
+          "id": "d",
+          "text": "sarebbe"
+        },
+        {
+          "id": "e",
+          "text": "sarà"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Geçmiş."
+    },
+    {
+      "position": 20,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Il tango è una musica e una danza nata alla fine dell'Ottocento nell'area del Río de la Plata. I primi interpreti (1) ------ immigrati e gente umile dei quartieri del porto. Col tempo il tango (2) ------ i salotti d'Europa e divenne una moda internazionale. Carlos Gardel, nato nel 1890, (3) ------ il suo massimo esponente grazie a una voce inconfondibile. Nel 2009 l'UNESCO lo ha dichiarato patrimonio culturale immateriale dell'umanità. Oggi, (4) ------ Buenos Aires a Tokyo, migliaia di persone (5) ------ questo ballo nelle scuole.",
+      "question_text": "Blank (4)",
+      "options": [
+        {
+          "id": "a",
+          "text": "verso"
+        },
+        {
+          "id": "b",
+          "text": "da"
+        },
+        {
+          "id": "c",
+          "text": "su"
+        },
+        {
+          "id": "d",
+          "text": "contro"
+        },
+        {
+          "id": "e",
+          "text": "durante"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Da ... a ...'."
+    },
+    {
+      "position": 21,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Il tango è una musica e una danza nata alla fine dell'Ottocento nell'area del Río de la Plata. I primi interpreti (1) ------ immigrati e gente umile dei quartieri del porto. Col tempo il tango (2) ------ i salotti d'Europa e divenne una moda internazionale. Carlos Gardel, nato nel 1890, (3) ------ il suo massimo esponente grazie a una voce inconfondibile. Nel 2009 l'UNESCO lo ha dichiarato patrimonio culturale immateriale dell'umanità. Oggi, (4) ------ Buenos Aires a Tokyo, migliaia di persone (5) ------ questo ballo nelle scuole.",
+      "question_text": "Blank (5)",
+      "options": [
+        {
+          "id": "a",
+          "text": "praticano"
+        },
+        {
+          "id": "b",
+          "text": "pratichino già"
+        },
+        {
+          "id": "c",
+          "text": "praticavano ieri"
+        },
+        {
+          "id": "d",
+          "text": "praticato"
+        },
+        {
+          "id": "e",
+          "text": "praticheranno da"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Güncel."
+    },
+    {
+      "position": 22,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Il Vesuvio è uno dei vulcani più pericolosi del mondo perché si trova vicino a una grande città. La sua eruzione più famosa (1) ------ nel 79 dopo Cristo e distrusse Pompei ed Ercolano. Le ceneri (2) ------ le due città per quasi duemila anni, conservandole in modo straordinario. Oggi gli scienziati controllano il vulcano (3) ------ giorno sia di notte con strumenti molto sensibili. Le autorità hanno preparato un piano di evacuazione (4) ------ proteggere centinaia di migliaia di abitanti. (5) ------ si tratti di un rischio reale, molte persone continuano a vivere nella zona.",
+      "question_text": "Blank (1)",
+      "options": [
+        {
+          "id": "a",
+          "text": "avveniva da"
+        },
+        {
+          "id": "b",
+          "text": "avvenne"
+        },
+        {
+          "id": "c",
+          "text": "avvenuto"
+        },
+        {
+          "id": "d",
+          "text": "avverrà"
+        },
+        {
+          "id": "e",
+          "text": "avvenga"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Geçmiş olay."
+    },
+    {
+      "position": 23,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Il Vesuvio è uno dei vulcani più pericolosi del mondo perché si trova vicino a una grande città. La sua eruzione più famosa (1) ------ nel 79 dopo Cristo e distrusse Pompei ed Ercolano. Le ceneri (2) ------ le due città per quasi duemila anni, conservandole in modo straordinario. Oggi gli scienziati controllano il vulcano (3) ------ giorno sia di notte con strumenti molto sensibili. Le autorità hanno preparato un piano di evacuazione (4) ------ proteggere centinaia di migliaia di abitanti. (5) ------ si tratti di un rischio reale, molte persone continuano a vivere nella zona.",
+      "question_text": "Blank (2)",
+      "options": [
+        {
+          "id": "a",
+          "text": "hanno sepolto"
+        },
+        {
+          "id": "b",
+          "text": "seppellivano ieri"
+        },
+        {
+          "id": "c",
+          "text": "seppellito"
+        },
+        {
+          "id": "d",
+          "text": "seppelliranno da"
+        },
+        {
+          "id": "e",
+          "text": "seppelliscano già"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Sonuç."
+    },
+    {
+      "position": 24,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Il Vesuvio è uno dei vulcani più pericolosi del mondo perché si trova vicino a una grande città. La sua eruzione più famosa (1) ------ nel 79 dopo Cristo e distrusse Pompei ed Ercolano. Le ceneri (2) ------ le due città per quasi duemila anni, conservandole in modo straordinario. Oggi gli scienziati controllano il vulcano (3) ------ giorno sia di notte con strumenti molto sensibili. Le autorità hanno preparato un piano di evacuazione (4) ------ proteggere centinaia di migliaia di abitanti. (5) ------ si tratti di un rischio reale, molte persone continuano a vivere nella zona.",
+      "question_text": "Blank (3)",
+      "options": [
+        {
+          "id": "a",
+          "text": "né di"
+        },
+        {
+          "id": "b",
+          "text": "sia di"
+        },
+        {
+          "id": "c",
+          "text": "o pure di"
+        },
+        {
+          "id": "d",
+          "text": "ma anche di"
+        },
+        {
+          "id": "e",
+          "text": "oppure di"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Sia di giorno sia di notte' kalıbı."
+    },
+    {
+      "position": 25,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Il Vesuvio è uno dei vulcani più pericolosi del mondo perché si trova vicino a una grande città. La sua eruzione più famosa (1) ------ nel 79 dopo Cristo e distrusse Pompei ed Ercolano. Le ceneri (2) ------ le due città per quasi duemila anni, conservandole in modo straordinario. Oggi gli scienziati controllano il vulcano (3) ------ giorno sia di notte con strumenti molto sensibili. Le autorità hanno preparato un piano di evacuazione (4) ------ proteggere centinaia di migliaia di abitanti. (5) ------ si tratti di un rischio reale, molte persone continuano a vivere nella zona.",
+      "question_text": "Blank (4)",
+      "options": [
+        {
+          "id": "a",
+          "text": "per"
+        },
+        {
+          "id": "b",
+          "text": "ma"
+        },
+        {
+          "id": "c",
+          "text": "benché"
+        },
+        {
+          "id": "d",
+          "text": "perché"
+        },
+        {
+          "id": "e",
+          "text": "da"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Amaç."
+    },
+    {
+      "position": 26,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Il Vesuvio è uno dei vulcani più pericolosi del mondo perché si trova vicino a una grande città. La sua eruzione più famosa (1) ------ nel 79 dopo Cristo e distrusse Pompei ed Ercolano. Le ceneri (2) ------ le due città per quasi duemila anni, conservandole in modo straordinario. Oggi gli scienziati controllano il vulcano (3) ------ giorno sia di notte con strumenti molto sensibili. Le autorità hanno preparato un piano di evacuazione (4) ------ proteggere centinaia di migliaia di abitanti. (5) ------ si tratti di un rischio reale, molte persone continuano a vivere nella zona.",
+      "question_text": "Blank (5)",
+      "options": [
+        {
+          "id": "a",
+          "text": "Perché"
+        },
+        {
+          "id": "b",
+          "text": "Affinché"
+        },
+        {
+          "id": "c",
+          "text": "Dunque"
+        },
+        {
+          "id": "d",
+          "text": "Poiché"
+        },
+        {
+          "id": "e",
+          "text": "Benché"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Karşıtlık."
+    },
+    {
+      "position": 27,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Dato che l'ascensore era rotto, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "le scale erano chiuse da anni interi"
+        },
+        {
+          "id": "b",
+          "text": "l'ascensore ha funzionato meglio che mai quel mattino"
+        },
+        {
+          "id": "c",
+          "text": "abbiamo dovuto portare le valigie a piedi fino al quinto piano"
+        },
+        {
+          "id": "d",
+          "text": "abbiamo portato le valigie con l'ascensore senza problemi"
+        },
+        {
+          "id": "e",
+          "text": "nessuno ha voluto entrare nel palazzo quel giorno"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Asansör bozuk."
+    },
+    {
+      "position": 28,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Anche se era la prima volta che parlava in pubblico, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "ha deciso di annullare il discorso un giorno prima"
+        },
+        {
+          "id": "b",
+          "text": "lo ha fatto con tanta sicurezza che tutti si sono complimentati"
+        },
+        {
+          "id": "c",
+          "text": "il pubblico se ne è andato prima che iniziasse a parlare"
+        },
+        {
+          "id": "d",
+          "text": "nessuno ha potuto ascoltare ciò che ha detto in sala"
+        },
+        {
+          "id": "e",
+          "text": "era così nervoso che non è riuscito a dire neppure una parola di solito"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Karşıtlık."
+    },
+    {
+      "position": 29,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Se fossimo partiti prima, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "non abbiamo trovato tanto traffico mai prima"
+        },
+        {
+          "id": "b",
+          "text": "non avremmo trovato tanto traffico sulla strada"
+        },
+        {
+          "id": "c",
+          "text": "non troveremo tanto traffico sulla strada"
+        },
+        {
+          "id": "d",
+          "text": "non troviamo tanto traffico domani mattina"
+        },
+        {
+          "id": "e",
+          "text": "non trovavamo tanto traffico sulla strada"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Üçüncü tip."
+    },
+    {
+      "position": 30,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Gli studenti, ------, hanno ottenuto una borsa di studio per studiare all'estero.",
+      "options": [
+        {
+          "id": "a",
+          "text": "cui avevano ottenuto i migliori voti del corso"
+        },
+        {
+          "id": "b",
+          "text": "i quali avevano ottenuto i migliori voti del corso"
+        },
+        {
+          "id": "c",
+          "text": "dove avevano ottenuto i migliori voti del corso"
+        },
+        {
+          "id": "d",
+          "text": "ciò avevano ottenuto i migliori voti del corso"
+        },
+        {
+          "id": "e",
+          "text": "quando avevano ottenuto i migliori voti del corso da molto tempo"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Nispi: i quali."
+    },
+    {
+      "position": 31,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Ogni volta che poteva, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "andava a passeggiare nel parco prima di cominciare a lavorare"
+        },
+        {
+          "id": "b",
+          "text": "andrà a passeggiare nel parco prima di cominciare a lavorare"
+        },
+        {
+          "id": "c",
+          "text": "vada a passeggiare nel parco prima di cominciare a lavorare"
+        },
+        {
+          "id": "d",
+          "text": "è andato a passeggiare nel parco quando cominciasse"
+        },
+        {
+          "id": "e",
+          "text": "andrebbe a passeggiare domani nel parco prima di lavorare"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Geçmiş alışkanlık."
+    },
+    {
+      "position": 32,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Dopo che ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "finissero i lavori, possiamo tornare a usare la strada ieri"
+        },
+        {
+          "id": "b",
+          "text": "finiscono i lavori, abbiamo potuto usare la strada domani"
+        },
+        {
+          "id": "c",
+          "text": "finirono i lavori, potevamo tornare a usare la strada"
+        },
+        {
+          "id": "d",
+          "text": "saranno finiti i lavori, potremo tornare a usare la strada"
+        },
+        {
+          "id": "e",
+          "text": "finiranno i lavori, abbiamo potuto usare la strada"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Dopo che' + futuro anteriore."
+    },
+    {
+      "position": 33,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Non aveva ancora ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "aperto la porta quando il cane è corso fuori in strada"
+        },
+        {
+          "id": "b",
+          "text": "aprirà la porta quando il cane correva fuori in strada"
+        },
+        {
+          "id": "c",
+          "text": "avrà aperto la porta quando il cane è corso fuori"
+        },
+        {
+          "id": "d",
+          "text": "aprisse la porta quando il cane corre fuori"
+        },
+        {
+          "id": "e",
+          "text": "apre la porta quando il cane correrebbe in strada"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Non aveva ancora ... quando'."
+    },
+    {
+      "position": 34,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Più ti impegni, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "tanto pessimi quanto ieri otterrai oggi"
+        },
+        {
+          "id": "b",
+          "text": "gli esami finali saranno annullati subito"
+        },
+        {
+          "id": "c",
+          "text": "nessun risultato otterrà nessuno agli esami"
+        },
+        {
+          "id": "d",
+          "text": "peggiori risultati otterrai agli esami finali"
+        },
+        {
+          "id": "e",
+          "text": "migliori risultati otterrai agli esami finali"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Più ... migliori'."
+    },
+    {
+      "position": 35,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Per quanto difficile sembri, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "ho creduto che valesse la pena riprovarci ieri"
+        },
+        {
+          "id": "b",
+          "text": "ho creduto che varrà la pena riprovarci già"
+        },
+        {
+          "id": "c",
+          "text": "credo che valga la pena di riprovarci ancora una volta"
+        },
+        {
+          "id": "d",
+          "text": "credessi che vale la pena riprovarci prima"
+        },
+        {
+          "id": "e",
+          "text": "non credo in nessun caso che valga la pena di niente"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Per quanto' + congiuntivo."
+    },
+    {
+      "position": 36,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Allo scopo di proteggere i ciclisti, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "il comune ha vietato l'uso delle biciclette in città"
+        },
+        {
+          "id": "b",
+          "text": "il comune ha venduto tutti i semafori della zona"
+        },
+        {
+          "id": "c",
+          "text": "le auto hanno smesso di circolare nelle vie principali di solito"
+        },
+        {
+          "id": "d",
+          "text": "i ciclisti hanno distrutto le piste del centro urbano"
+        },
+        {
+          "id": "e",
+          "text": "il comune ha realizzato nuove piste ciclabili nel centro"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Amaç."
+    },
+    {
+      "position": 37,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "Secondo il rapporto pubblicato ieri, il numero dei turisti è aumentato del dieci per cento.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Turist sayısı arttığı için rapor dün yayımlandı."
+        },
+        {
+          "id": "b",
+          "text": "Rapora göre turistlerin yüzde onu dün geldi."
+        },
+        {
+          "id": "c",
+          "text": "Rapor yayımlanınca turist sayısı yüzde on arttı."
+        },
+        {
+          "id": "d",
+          "text": "Dün yayımlanan rapora göre turist sayısı yüzde on azaldı."
+        },
+        {
+          "id": "e",
+          "text": "Dün yayımlanan rapora göre turist sayısı yüzde on arttı."
+        }
+      ],
+      "correct": "e",
+      "explanation": "'aumentare' = artmak."
+    },
+    {
+      "position": 38,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "Non solo è un ottimo medico, ma è anche una persona molto generosa.",
+      "options": [
+        {
+          "id": "a",
+          "text": "O yalnızca mükemmel bir doktor değil, aynı zamanda çok cömert bir insan."
+        },
+        {
+          "id": "b",
+          "text": "Cömert olmasına rağmen iyi doktor sayılmıyor."
+        },
+        {
+          "id": "c",
+          "text": "Mükemmel doktor olup cömert bir insan değildir."
+        },
+        {
+          "id": "d",
+          "text": "O hem doktor hem de cömert kişilerin gözdesidir."
+        },
+        {
+          "id": "e",
+          "text": "O mükemmel bir doktor olmadığı için çok cömert."
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Non solo ... ma anche'."
+    },
+    {
+      "position": 39,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "Sebbene il piano sembrasse perfetto, sono sorti diversi problemi imprevisti.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Plan kusursuz görünmesine rağmen beklenmedik birkaç sorun ortaya çıktı."
+        },
+        {
+          "id": "b",
+          "text": "Plan kusursuz görünse de hiçbir sorun yaşanmadı."
+        },
+        {
+          "id": "c",
+          "text": "Beklenmedik sorunlar çıktığı için plan kusursuz görünmedi."
+        },
+        {
+          "id": "d",
+          "text": "Plan kusursuz olduğu için beklenmedik sorunlar çıkmadı."
+        },
+        {
+          "id": "e",
+          "text": "Sorunlar çıkınca plan kusursuz hale geldi."
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Sebbene'."
+    },
+    {
+      "position": 40,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Belediye parkın önümüzdeki ay yeniden açılacağını duyurdu.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il mese prossimo si annuncia che il comune chiuderà il parco."
+        },
+        {
+          "id": "b",
+          "text": "Il comune ha annunciato che il parco riaprirà il mese prossimo."
+        },
+        {
+          "id": "c",
+          "text": "Il comune ha negato che il parco riaprirà."
+        },
+        {
+          "id": "d",
+          "text": "Il parco ha annunciato che il comune riaprirà il mese prossimo."
+        },
+        {
+          "id": "e",
+          "text": "Il comune ha annunciato che il parco è stato chiuso il mese scorso."
+        }
+      ],
+      "correct": "b",
+      "explanation": "'riaprire' = yeniden açmak."
+    },
+    {
+      "position": 41,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Daha erken uyansaydım treni kaçırmazdım.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Poiché mi svegliai, non avrei perso il treno."
+        },
+        {
+          "id": "b",
+          "text": "Se mi ero svegliato, non perderei il treno."
+        },
+        {
+          "id": "c",
+          "text": "Se mi fossi svegliato prima, non avrei perso il treno."
+        },
+        {
+          "id": "d",
+          "text": "Se mi svegliassi ieri, non perdevo il treno."
+        },
+        {
+          "id": "e",
+          "text": "Se mi sveglio prima, non perderò il treno."
+        }
+      ],
+      "correct": "c",
+      "explanation": "Üçüncü tip."
+    },
+    {
+      "position": 42,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Yeni düzenleme sayesinde çalışanlar esnek saatlerle çalışabilecek.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Grazie alla nuova normativa, i dipendenti potranno lavorare con orari flessibili."
+        },
+        {
+          "id": "b",
+          "text": "Nonostante la nuova normativa, gli orari saranno più rigidi."
+        },
+        {
+          "id": "c",
+          "text": "La nuova normativa ha lavorato con i dipendenti in orario."
+        },
+        {
+          "id": "d",
+          "text": "I dipendenti hanno creato la normativa per avere orari fissi."
+        },
+        {
+          "id": "e",
+          "text": "A causa della nuova normativa, i dipendenti non potranno lavorare."
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Grazie a'."
+    },
+    {
+      "position": 43,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Venezia è una delle città più singolari al mondo: costruita su un insieme di isole in una laguna, non ha strade per le automobili e si percorre a piedi o in barca. Ogni anno attira milioni di turisti, che ammirano i palazzi, i canali e i ponti, tra cui il celebre Ponte di Rialto. Tuttavia il turismo di massa pone seri problemi: i prezzi delle case salgono e molti abitanti si trasferiscono sulla terraferma. A ciò si aggiunge il rischio dell'acqua alta, il fenomeno per cui in autunno e in inverno la marea invade le strade. Per proteggere la città è stato realizzato un sistema di barriere mobili, che si alzano quando la marea supera un certo livello. Le autorità hanno inoltre introdotto un biglietto d'ingresso per i visitatori giornalieri.",
+      "question_text": "Come ci si sposta a Venezia?",
+      "options": [
+        {
+          "id": "a",
+          "text": "In treno sotterraneo"
+        },
+        {
+          "id": "b",
+          "text": "A piedi o in barca"
+        },
+        {
+          "id": "c",
+          "text": "In bicicletta lungo i canali"
+        },
+        {
+          "id": "d",
+          "text": "In automobile o in autobus"
+        },
+        {
+          "id": "e",
+          "text": "In metropolitana"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Metin ilk cümle."
+    },
+    {
+      "position": 44,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Venezia è una delle città più singolari al mondo: costruita su un insieme di isole in una laguna, non ha strade per le automobili e si percorre a piedi o in barca. Ogni anno attira milioni di turisti, che ammirano i palazzi, i canali e i ponti, tra cui il celebre Ponte di Rialto. Tuttavia il turismo di massa pone seri problemi: i prezzi delle case salgono e molti abitanti si trasferiscono sulla terraferma. A ciò si aggiunge il rischio dell'acqua alta, il fenomeno per cui in autunno e in inverno la marea invade le strade. Per proteggere la città è stato realizzato un sistema di barriere mobili, che si alzano quando la marea supera un certo livello. Le autorità hanno inoltre introdotto un biglietto d'ingresso per i visitatori giornalieri.",
+      "question_text": "Quale problema crea il turismo di massa?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'aumento dei prezzi delle case e il trasferimento degli abitanti"
+        },
+        {
+          "id": "b",
+          "text": "L'eccesso di strade per auto"
+        },
+        {
+          "id": "c",
+          "text": "L'assenza di palazzi storici"
+        },
+        {
+          "id": "d",
+          "text": "La mancanza di ponti e di canali"
+        },
+        {
+          "id": "e",
+          "text": "Il calo del numero dei visitatori"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Metin üçüncü cümle."
+    },
+    {
+      "position": 45,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Venezia è una delle città più singolari al mondo: costruita su un insieme di isole in una laguna, non ha strade per le automobili e si percorre a piedi o in barca. Ogni anno attira milioni di turisti, che ammirano i palazzi, i canali e i ponti, tra cui il celebre Ponte di Rialto. Tuttavia il turismo di massa pone seri problemi: i prezzi delle case salgono e molti abitanti si trasferiscono sulla terraferma. A ciò si aggiunge il rischio dell'acqua alta, il fenomeno per cui in autunno e in inverno la marea invade le strade. Per proteggere la città è stato realizzato un sistema di barriere mobili, che si alzano quando la marea supera un certo livello. Le autorità hanno inoltre introdotto un biglietto d'ingresso per i visitatori giornalieri.",
+      "question_text": "Che cos'è l'acqua alta?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La marea che invade le strade in autunno e in inverno"
+        },
+        {
+          "id": "b",
+          "text": "Un ponte molto antico"
+        },
+        {
+          "id": "c",
+          "text": "Una festa tradizionale"
+        },
+        {
+          "id": "d",
+          "text": "Una tassa sui visitatori"
+        },
+        {
+          "id": "e",
+          "text": "Una gara di barche in laguna"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Metin dördüncü cümle."
+    },
+    {
+      "position": 46,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Venezia è una delle città più singolari al mondo: costruita su un insieme di isole in una laguna, non ha strade per le automobili e si percorre a piedi o in barca. Ogni anno attira milioni di turisti, che ammirano i palazzi, i canali e i ponti, tra cui il celebre Ponte di Rialto. Tuttavia il turismo di massa pone seri problemi: i prezzi delle case salgono e molti abitanti si trasferiscono sulla terraferma. A ciò si aggiunge il rischio dell'acqua alta, il fenomeno per cui in autunno e in inverno la marea invade le strade. Per proteggere la città è stato realizzato un sistema di barriere mobili, che si alzano quando la marea supera un certo livello. Le autorità hanno inoltre introdotto un biglietto d'ingresso per i visitatori giornalieri.",
+      "question_text": "Come è stata protetta la città?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Con lo spostamento dei palazzi"
+        },
+        {
+          "id": "b",
+          "text": "Con la costruzione di nuove autostrade"
+        },
+        {
+          "id": "c",
+          "text": "Con barriere mobili che si alzano con la marea alta"
+        },
+        {
+          "id": "d",
+          "text": "Con la chiusura di tutti i canali"
+        },
+        {
+          "id": "e",
+          "text": "Con muri di cemento sulle isole"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Metin beşinci cümle."
+    },
+    {
+      "position": 47,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Venezia è una delle città più singolari al mondo: costruita su un insieme di isole in una laguna, non ha strade per le automobili e si percorre a piedi o in barca. Ogni anno attira milioni di turisti, che ammirano i palazzi, i canali e i ponti, tra cui il celebre Ponte di Rialto. Tuttavia il turismo di massa pone seri problemi: i prezzi delle case salgono e molti abitanti si trasferiscono sulla terraferma. A ciò si aggiunge il rischio dell'acqua alta, il fenomeno per cui in autunno e in inverno la marea invade le strade. Per proteggere la città è stato realizzato un sistema di barriere mobili, che si alzano quando la marea supera un certo livello. Le autorità hanno inoltre introdotto un biglietto d'ingresso per i visitatori giornalieri.",
+      "question_text": "Che cosa hanno introdotto le autorità?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Una tassa per gli abitanti"
+        },
+        {
+          "id": "b",
+          "text": "Un limite di velocità per le barche"
+        },
+        {
+          "id": "c",
+          "text": "Un biglietto d'ingresso per i visitatori giornalieri"
+        },
+        {
+          "id": "d",
+          "text": "Il divieto di visitare i ponti"
+        },
+        {
+          "id": "e",
+          "text": "Una legge contro le foto"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Metin son cümlesi."
+    },
+    {
+      "position": 48,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Il lavoro dei volontari è fondamentale per molte organizzazioni sociali italiane. Ogni anno milioni di persone dedicano parte del loro tempo libero ad assistere anziani, a raccogliere cibo per le famiglie in difficoltà o a salvare animali abbandonati. Secondo alcune ricerche, chi fa volontariato si sente più soddisfatto della propria vita e meno solo. Inoltre l'esperienza permette di acquisire competenze utili anche nel lavoro, come la capacità di comunicare e di collaborare. Le associazioni, tuttavia, avvertono che il volontariato non deve sostituire i lavori retribuiti. Per questo chiedono alle istituzioni di continuare a finanziare i servizi sociali di base, mentre i volontari restano un valido complemento.",
+      "question_text": "Che cosa fanno i volontari?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Lavorano soltanto all'estero"
+        },
+        {
+          "id": "b",
+          "text": "Assistono anziani, raccolgono cibo e salvano animali"
+        },
+        {
+          "id": "c",
+          "text": "Dirigono le aziende pubbliche"
+        },
+        {
+          "id": "d",
+          "text": "Costruiscono strade e ponti"
+        },
+        {
+          "id": "e",
+          "text": "Insegnano solo all'università"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Metin ikinci cümle."
+    },
+    {
+      "position": 49,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Il lavoro dei volontari è fondamentale per molte organizzazioni sociali italiane. Ogni anno milioni di persone dedicano parte del loro tempo libero ad assistere anziani, a raccogliere cibo per le famiglie in difficoltà o a salvare animali abbandonati. Secondo alcune ricerche, chi fa volontariato si sente più soddisfatto della propria vita e meno solo. Inoltre l'esperienza permette di acquisire competenze utili anche nel lavoro, come la capacità di comunicare e di collaborare. Le associazioni, tuttavia, avvertono che il volontariato non deve sostituire i lavori retribuiti. Per questo chiedono alle istituzioni di continuare a finanziare i servizi sociali di base, mentre i volontari restano un valido complemento.",
+      "question_text": "Che cosa indicano alcune ricerche?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Che chi fa volontariato è più stanco"
+        },
+        {
+          "id": "b",
+          "text": "Che hanno meno amici di prima"
+        },
+        {
+          "id": "c",
+          "text": "Che i volontari perdono interesse per il lavoro"
+        },
+        {
+          "id": "d",
+          "text": "Che chi fa volontariato si sente più soddisfatto e meno solo"
+        },
+        {
+          "id": "e",
+          "text": "Che i volontari guadagnano più degli altri"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Metin üçüncü cümle."
+    },
+    {
+      "position": 50,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Il lavoro dei volontari è fondamentale per molte organizzazioni sociali italiane. Ogni anno milioni di persone dedicano parte del loro tempo libero ad assistere anziani, a raccogliere cibo per le famiglie in difficoltà o a salvare animali abbandonati. Secondo alcune ricerche, chi fa volontariato si sente più soddisfatto della propria vita e meno solo. Inoltre l'esperienza permette di acquisire competenze utili anche nel lavoro, come la capacità di comunicare e di collaborare. Le associazioni, tuttavia, avvertono che il volontariato non deve sostituire i lavori retribuiti. Per questo chiedono alle istituzioni di continuare a finanziare i servizi sociali di base, mentre i volontari restano un valido complemento.",
+      "question_text": "Quali competenze si acquisiscono?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Padronanza di molte lingue straniere"
+        },
+        {
+          "id": "b",
+          "text": "Tecniche di cucina professionale"
+        },
+        {
+          "id": "c",
+          "text": "Capacità di comunicare e di collaborare"
+        },
+        {
+          "id": "d",
+          "text": "Conoscenze avanzate di medicina"
+        },
+        {
+          "id": "e",
+          "text": "Capacità di gestire grandi aziende"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Metin dördüncü cümle."
+    },
+    {
+      "position": 51,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Il lavoro dei volontari è fondamentale per molte organizzazioni sociali italiane. Ogni anno milioni di persone dedicano parte del loro tempo libero ad assistere anziani, a raccogliere cibo per le famiglie in difficoltà o a salvare animali abbandonati. Secondo alcune ricerche, chi fa volontariato si sente più soddisfatto della propria vita e meno solo. Inoltre l'esperienza permette di acquisire competenze utili anche nel lavoro, come la capacità di comunicare e di collaborare. Le associazioni, tuttavia, avvertono che il volontariato non deve sostituire i lavori retribuiti. Per questo chiedono alle istituzioni di continuare a finanziare i servizi sociali di base, mentre i volontari restano un valido complemento.",
+      "question_text": "Di che cosa avvertono le associazioni?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Che il volontariato non deve sostituire i lavori retribuiti"
+        },
+        {
+          "id": "b",
+          "text": "Che i servizi sociali sono inutili"
+        },
+        {
+          "id": "c",
+          "text": "Che i volontari hanno troppo potere"
+        },
+        {
+          "id": "d",
+          "text": "Che pochi vogliono aiutare"
+        },
+        {
+          "id": "e",
+          "text": "Che i volontari guadagnano troppo"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Metin beşinci cümle."
+    },
+    {
+      "position": 52,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Il lavoro dei volontari è fondamentale per molte organizzazioni sociali italiane. Ogni anno milioni di persone dedicano parte del loro tempo libero ad assistere anziani, a raccogliere cibo per le famiglie in difficoltà o a salvare animali abbandonati. Secondo alcune ricerche, chi fa volontariato si sente più soddisfatto della propria vita e meno solo. Inoltre l'esperienza permette di acquisire competenze utili anche nel lavoro, come la capacità di comunicare e di collaborare. Le associazioni, tuttavia, avvertono che il volontariato non deve sostituire i lavori retribuiti. Per questo chiedono alle istituzioni di continuare a finanziare i servizi sociali di base, mentre i volontari restano un valido complemento.",
+      "question_text": "Che cosa chiedono alle istituzioni?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Di ridurre il tempo libero dei cittadini"
+        },
+        {
+          "id": "b",
+          "text": "Di chiudere le mense"
+        },
+        {
+          "id": "c",
+          "text": "Di continuare a finanziare i servizi sociali di base"
+        },
+        {
+          "id": "d",
+          "text": "Di pagare tutti i volontari"
+        },
+        {
+          "id": "e",
+          "text": "Di vietare il volontariato"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Metin son cümlesi."
+    },
+    {
+      "position": 53,
+      "category": "reading",
+      "group": "r3",
+      "passage": "L'apprendimento lungo tutto l'arco della vita è diventato una necessità nel mercato del lavoro attuale. Con il progresso della tecnologia molte professioni cambiano rapidamente e i lavoratori devono aggiornare le proprie conoscenze per restare competitivi. Per questo sempre più persone frequentano corsi online, laboratori in presenza o programmi di formazione offerti dalle aziende. Gli esperti sottolineano che chi continua a imparare ha più opportunità di carriera e si adatta meglio ai cambiamenti. Tuttavia non tutti hanno lo stesso accesso alla formazione: il costo, la mancanza di tempo e l'assenza di connessione a internet in alcune zone limitano molte persone. Per correggere questa disuguaglianza alcuni governi finanziano corsi destinati a chi dispone di meno risorse.",
+      "question_text": "Perché i lavoratori devono aggiornarsi?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Perché le professioni diventano più semplici"
+        },
+        {
+          "id": "b",
+          "text": "Perché la tecnologia non avanza più"
+        },
+        {
+          "id": "c",
+          "text": "Perché i corsi sono sempre obbligatori"
+        },
+        {
+          "id": "d",
+          "text": "Perché le aziende chiedono titoli antichi"
+        },
+        {
+          "id": "e",
+          "text": "Perché molte professioni cambiano rapidamente"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Metin ikinci cümle."
+    },
+    {
+      "position": 54,
+      "category": "reading",
+      "group": "r3",
+      "passage": "L'apprendimento lungo tutto l'arco della vita è diventato una necessità nel mercato del lavoro attuale. Con il progresso della tecnologia molte professioni cambiano rapidamente e i lavoratori devono aggiornare le proprie conoscenze per restare competitivi. Per questo sempre più persone frequentano corsi online, laboratori in presenza o programmi di formazione offerti dalle aziende. Gli esperti sottolineano che chi continua a imparare ha più opportunità di carriera e si adatta meglio ai cambiamenti. Tuttavia non tutti hanno lo stesso accesso alla formazione: il costo, la mancanza di tempo e l'assenza di connessione a internet in alcune zone limitano molte persone. Per correggere questa disuguaglianza alcuni governi finanziano corsi destinati a chi dispone di meno risorse.",
+      "question_text": "Quali opzioni formative vengono citate?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Esclusivamente studi all'estero"
+        },
+        {
+          "id": "b",
+          "text": "Solo lauree lunghe"
+        },
+        {
+          "id": "c",
+          "text": "Corsi online, laboratori in presenza e programmi aziendali"
+        },
+        {
+          "id": "d",
+          "text": "Soltanto lezioni private"
+        },
+        {
+          "id": "e",
+          "text": "Solo programmi della televisione pubblica"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Metin üçüncü cümle."
+    },
+    {
+      "position": 55,
+      "category": "reading",
+      "group": "r3",
+      "passage": "L'apprendimento lungo tutto l'arco della vita è diventato una necessità nel mercato del lavoro attuale. Con il progresso della tecnologia molte professioni cambiano rapidamente e i lavoratori devono aggiornare le proprie conoscenze per restare competitivi. Per questo sempre più persone frequentano corsi online, laboratori in presenza o programmi di formazione offerti dalle aziende. Gli esperti sottolineano che chi continua a imparare ha più opportunità di carriera e si adatta meglio ai cambiamenti. Tuttavia non tutti hanno lo stesso accesso alla formazione: il costo, la mancanza di tempo e l'assenza di connessione a internet in alcune zone limitano molte persone. Per correggere questa disuguaglianza alcuni governi finanziano corsi destinati a chi dispone di meno risorse.",
+      "question_text": "Quale vantaggio hanno chi continua a imparare?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Meno ore di lavoro settimanali"
+        },
+        {
+          "id": "b",
+          "text": "La certezza di non perdere mai il lavoro"
+        },
+        {
+          "id": "c",
+          "text": "Più opportunità di carriera e migliore adattamento ai cambiamenti"
+        },
+        {
+          "id": "d",
+          "text": "Uno stipendio fisso a vita"
+        },
+        {
+          "id": "e",
+          "text": "Una laurea gratuita"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Metin dördüncü cümle."
+    },
+    {
+      "position": 56,
+      "category": "reading",
+      "group": "r3",
+      "passage": "L'apprendimento lungo tutto l'arco della vita è diventato una necessità nel mercato del lavoro attuale. Con il progresso della tecnologia molte professioni cambiano rapidamente e i lavoratori devono aggiornare le proprie conoscenze per restare competitivi. Per questo sempre più persone frequentano corsi online, laboratori in presenza o programmi di formazione offerti dalle aziende. Gli esperti sottolineano che chi continua a imparare ha più opportunità di carriera e si adatta meglio ai cambiamenti. Tuttavia non tutti hanno lo stesso accesso alla formazione: il costo, la mancanza di tempo e l'assenza di connessione a internet in alcune zone limitano molte persone. Per correggere questa disuguaglianza alcuni governi finanziano corsi destinati a chi dispone di meno risorse.",
+      "question_text": "Che cosa limita l'accesso alla formazione?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il divieto di studiare da adulti"
+        },
+        {
+          "id": "b",
+          "text": "La dimensione delle aule"
+        },
+        {
+          "id": "c",
+          "text": "Il disinteresse dei governi"
+        },
+        {
+          "id": "d",
+          "text": "L'eccesso di corsi disponibili"
+        },
+        {
+          "id": "e",
+          "text": "Il costo, la mancanza di tempo e l'assenza di internet"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Metin beşinci cümle."
+    },
+    {
+      "position": 57,
+      "category": "reading",
+      "group": "r3",
+      "passage": "L'apprendimento lungo tutto l'arco della vita è diventato una necessità nel mercato del lavoro attuale. Con il progresso della tecnologia molte professioni cambiano rapidamente e i lavoratori devono aggiornare le proprie conoscenze per restare competitivi. Per questo sempre più persone frequentano corsi online, laboratori in presenza o programmi di formazione offerti dalle aziende. Gli esperti sottolineano che chi continua a imparare ha più opportunità di carriera e si adatta meglio ai cambiamenti. Tuttavia non tutti hanno lo stesso accesso alla formazione: il costo, la mancanza di tempo e l'assenza di connessione a internet in alcune zone limitano molte persone. Per correggere questa disuguaglianza alcuni governi finanziano corsi destinati a chi dispone di meno risorse.",
+      "question_text": "Che cosa fanno alcuni governi?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Chiudono le università pubbliche"
+        },
+        {
+          "id": "b",
+          "text": "Obbligano tutti a lavorare di più"
+        },
+        {
+          "id": "c",
+          "text": "Eliminano i corsi online"
+        },
+        {
+          "id": "d",
+          "text": "Finanziano corsi per chi ha meno risorse"
+        },
+        {
+          "id": "e",
+          "text": "Fanno pagare di più alle piccole aziende"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Metin son cümlesi."
+    },
+    {
+      "position": 58,
+      "category": "reading",
+      "group": "r4",
+      "passage": "Le biblioteche pubbliche si stanno reinventando nell'era digitale. Sebbene molti ne avessero previsto la scomparsa, oggi offrono servizi che vanno ben oltre il prestito dei libri: accesso gratuito a internet, corsi di informatica, gruppi di lettura e perfino spazi dove i giovani possono studiare insieme. Molte biblioteche hanno inoltre creato cataloghi digitali che permettono di scaricare libri elettronici da casa. I bibliotecari, dal canto loro, agiscono sempre più come guide che aiutano gli utenti a trovare informazioni affidabili tra l'enorme quantità di dati presenti in rete. Restano però i problemi di bilancio. Per questo alcune città collaborano con associazioni e imprese per finanziare nuove attività.",
+      "question_text": "Che cosa avevano previsto molti sulle biblioteche?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Un ingresso a pagamento"
+        },
+        {
+          "id": "b",
+          "text": "La sostituzione con librerie"
+        },
+        {
+          "id": "c",
+          "text": "Una moltiplicazione in pochi anni"
+        },
+        {
+          "id": "d",
+          "text": "La loro scomparsa"
+        },
+        {
+          "id": "e",
+          "text": "Il divieto dei libri digitali"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Metin ikinci cümle."
+    },
+    {
+      "position": 59,
+      "category": "reading",
+      "group": "r4",
+      "passage": "Le biblioteche pubbliche si stanno reinventando nell'era digitale. Sebbene molti ne avessero previsto la scomparsa, oggi offrono servizi che vanno ben oltre il prestito dei libri: accesso gratuito a internet, corsi di informatica, gruppi di lettura e perfino spazi dove i giovani possono studiare insieme. Molte biblioteche hanno inoltre creato cataloghi digitali che permettono di scaricare libri elettronici da casa. I bibliotecari, dal canto loro, agiscono sempre più come guide che aiutano gli utenti a trovare informazioni affidabili tra l'enorme quantità di dati presenti in rete. Restano però i problemi di bilancio. Per questo alcune città collaborano con associazioni e imprese per finanziare nuove attività.",
+      "question_text": "Che cosa offrono oggi oltre al prestito?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Vendita di abiti e cibo"
+        },
+        {
+          "id": "b",
+          "text": "Cure mediche gratuite"
+        },
+        {
+          "id": "c",
+          "text": "Servizi bancari"
+        },
+        {
+          "id": "d",
+          "text": "Corsi di guida"
+        },
+        {
+          "id": "e",
+          "text": "Internet gratuito, corsi, gruppi di lettura e spazi di studio"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Metin ikinci cümle."
+    },
+    {
+      "position": 60,
+      "category": "reading",
+      "group": "r4",
+      "passage": "Le biblioteche pubbliche si stanno reinventando nell'era digitale. Sebbene molti ne avessero previsto la scomparsa, oggi offrono servizi che vanno ben oltre il prestito dei libri: accesso gratuito a internet, corsi di informatica, gruppi di lettura e perfino spazi dove i giovani possono studiare insieme. Molte biblioteche hanno inoltre creato cataloghi digitali che permettono di scaricare libri elettronici da casa. I bibliotecari, dal canto loro, agiscono sempre più come guide che aiutano gli utenti a trovare informazioni affidabili tra l'enorme quantità di dati presenti in rete. Restano però i problemi di bilancio. Per questo alcune città collaborano con associazioni e imprese per finanziare nuove attività.",
+      "question_text": "Che cosa permettono i cataloghi digitali?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Comprare libri scontati"
+        },
+        {
+          "id": "b",
+          "text": "Scambiare libri usati"
+        },
+        {
+          "id": "c",
+          "text": "Stampare libri in biblioteca"
+        },
+        {
+          "id": "d",
+          "text": "Ascoltare musica offline"
+        },
+        {
+          "id": "e",
+          "text": "Scaricare libri elettronici da casa"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Metin üçüncü cümle."
+    },
+    {
+      "position": 61,
+      "category": "reading",
+      "group": "r4",
+      "passage": "Le biblioteche pubbliche si stanno reinventando nell'era digitale. Sebbene molti ne avessero previsto la scomparsa, oggi offrono servizi che vanno ben oltre il prestito dei libri: accesso gratuito a internet, corsi di informatica, gruppi di lettura e perfino spazi dove i giovani possono studiare insieme. Molte biblioteche hanno inoltre creato cataloghi digitali che permettono di scaricare libri elettronici da casa. I bibliotecari, dal canto loro, agiscono sempre più come guide che aiutano gli utenti a trovare informazioni affidabili tra l'enorme quantità di dati presenti in rete. Restano però i problemi di bilancio. Per questo alcune città collaborano con associazioni e imprese per finanziare nuove attività.",
+      "question_text": "Qual è il ruolo dei bibliotecari oggi?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Scrivere i libri prestati"
+        },
+        {
+          "id": "b",
+          "text": "Riparare i computer"
+        },
+        {
+          "id": "c",
+          "text": "Vigilare perché nessuno parli forte"
+        },
+        {
+          "id": "d",
+          "text": "Guidare gli utenti a trovare informazioni affidabili"
+        },
+        {
+          "id": "e",
+          "text": "Riscuotere le multe"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Metin dördüncü cümle."
+    },
+    {
+      "position": 62,
+      "category": "reading",
+      "group": "r4",
+      "passage": "Le biblioteche pubbliche si stanno reinventando nell'era digitale. Sebbene molti ne avessero previsto la scomparsa, oggi offrono servizi che vanno ben oltre il prestito dei libri: accesso gratuito a internet, corsi di informatica, gruppi di lettura e perfino spazi dove i giovani possono studiare insieme. Molte biblioteche hanno inoltre creato cataloghi digitali che permettono di scaricare libri elettronici da casa. I bibliotecari, dal canto loro, agiscono sempre più come guide che aiutano gli utenti a trovare informazioni affidabili tra l'enorme quantità di dati presenti in rete. Restano però i problemi di bilancio. Per questo alcune città collaborano con associazioni e imprese per finanziare nuove attività.",
+      "question_text": "Quale problema resta?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'assenza di internet"
+        },
+        {
+          "id": "b",
+          "text": "I problemi di bilancio"
+        },
+        {
+          "id": "c",
+          "text": "L'eccesso di libri sugli scaffali"
+        },
+        {
+          "id": "d",
+          "text": "La scomparsa dei bibliotecari"
+        },
+        {
+          "id": "e",
+          "text": "La mancanza di giovani lettori"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Metin beşinci cümle."
+    },
+    {
+      "position": 63,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "— Scusa, questo posto è libero?\n— ------\n— Grazie, il mio treno parte tra poco.",
+      "options": [
+        {
+          "id": "a",
+          "text": "I biglietti costano meno se si comprano su internet."
+        },
+        {
+          "id": "b",
+          "text": "No, i treni di questa linea sono molto moderni e silenziosi."
+        },
+        {
+          "id": "c",
+          "text": "Il posto è dipinto di blu e di bianco."
+        },
+        {
+          "id": "d",
+          "text": "Sì, siediti pure; il mio amico è andato via poco fa."
+        },
+        {
+          "id": "e",
+          "text": "Mio fratello lavora in stazione ogni giorno."
+        }
+      ],
+      "correct": "d",
+      "explanation": "Boş mu."
+    },
+    {
+      "position": 64,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "— Ti andrebbe di iscriverti a un corso di cucina quest'autunno?\n— ------\n— Allora guardo gli orari e ti faccio sapere.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Mi sembra un'idea ottima; ho sempre voluto imparare a fare la pasta."
+        },
+        {
+          "id": "b",
+          "text": "L'anno scorso si è perso il diploma di mio fratello."
+        },
+        {
+          "id": "c",
+          "text": "No, l'autunno è la stagione in cui cadono le foglie."
+        },
+        {
+          "id": "d",
+          "text": "Le verdure fresche si vendono al mercato del sabato."
+        },
+        {
+          "id": "e",
+          "text": "La cucina di casa mia ha delle finestre molto grandi. nella maggior parte dei casi"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Kabul."
+    },
+    {
+      "position": 65,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "— Buonasera, come posso aiutarla?\n— ------\n— Subito le porto il catalogo dei modelli disponibili.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Volevo ringraziarla per aver chiuso il negozio ieri sera."
+        },
+        {
+          "id": "b",
+          "text": "La settimana scorsa ha fatto un freddo terribile sulla costa."
+        },
+        {
+          "id": "c",
+          "text": "Mia nonna abita in una città piena di musei."
+        },
+        {
+          "id": "d",
+          "text": "Il lunedì mi alzo sempre alle sette del mattino."
+        },
+        {
+          "id": "e",
+          "text": "Sto cercando un portatile leggero per viaggiare e lavorare."
+        }
+      ],
+      "correct": "e",
+      "explanation": "Satış."
+    },
+    {
+      "position": 66,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "— Mi dispiace, mi sono dimenticato di portarti il libro che avevo promesso.\n— ------\n— Domani senza fallo te lo porto, davvero.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il libro parlava della storia delle macchine a vapore."
+        },
+        {
+          "id": "b",
+          "text": "Il tuo libro era scritto in una lingua che non esiste."
+        },
+        {
+          "id": "c",
+          "text": "È incredibile, non avevi mai prestato un libro in vita tua."
+        },
+        {
+          "id": "d",
+          "text": "Non preoccuparti, non ho nessuna fretta di averlo."
+        },
+        {
+          "id": "e",
+          "text": "La mia biblioteca chiude alle sette di sera oggi."
+        }
+      ],
+      "correct": "d",
+      "explanation": "Özür."
+    },
+    {
+      "position": 67,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "— Che cosa hai fatto nel fine settimana?\n— ------\n— Che bella idea, vorrei andarci anch'io un giorno.",
+      "options": [
+        {
+          "id": "a",
+          "text": "La montagna si è formata milioni di anni fa nel nord."
+        },
+        {
+          "id": "b",
+          "text": "Il fine settimana ha un solo giorno sul calendario."
+        },
+        {
+          "id": "c",
+          "text": "I paesi piccoli hanno meno abitanti delle città."
+        },
+        {
+          "id": "d",
+          "text": "Casa mia ha tre camere e una grande terrazza."
+        },
+        {
+          "id": "e",
+          "text": "Siamo andati a visitare un paesino di montagna e abbiamo pranzato in un agriturismo."
+        }
+      ],
+      "correct": "e",
+      "explanation": "Hafta sonu."
+    },
+    {
+      "position": 68,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Pur di risparmiare tempo, ha preferito non consultare il manuale e ha provato l'apparecchio direttamente.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Non ha voluto usare l'apparecchio perché non aveva tempo."
+        },
+        {
+          "id": "b",
+          "text": "Ha perso molto tempo a leggere tutto il manuale."
+        },
+        {
+          "id": "c",
+          "text": "L'apparecchio ha fatto risparmiare tempo grazie alla lettura del manuale. di solito"
+        },
+        {
+          "id": "d",
+          "text": "Per guadagnare tempo, ha deciso di usare l'apparecchio senza leggere le istruzioni."
+        },
+        {
+          "id": "e",
+          "text": "Ha consultato il manuale due volte prima di toccare l'apparecchio."
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Pur di'."
+    },
+    {
+      "position": 69,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Non c'è dubbio che il provvedimento contribuirà a migliorare la sicurezza stradale.",
+      "options": [
+        {
+          "id": "a",
+          "text": "La sicurezza stradale non ha niente a che vedere con la misura."
+        },
+        {
+          "id": "b",
+          "text": "È certo che questa misura aiuterà a rendere le strade più sicure."
+        },
+        {
+          "id": "c",
+          "text": "Ci sono molti dubbi sull'efficacia del provvedimento."
+        },
+        {
+          "id": "d",
+          "text": "La misura ridurrà la quantità di strade sicure."
+        },
+        {
+          "id": "e",
+          "text": "Il dubbio è sparito perché la misura è fallita."
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Non c'è dubbio'."
+    },
+    {
+      "position": 70,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Nel giro di pochi mesi, il negozio ha dovuto chiudere per mancanza di clienti.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il negozio è rimasto chiuso alcuni mesi per ristrutturazione. da molto tempo"
+        },
+        {
+          "id": "b",
+          "text": "Dopo alcuni mesi, il negozio ha avuto più clienti che mai."
+        },
+        {
+          "id": "c",
+          "text": "Prima di alcuni mesi, il negozio ha aperto con molti clienti."
+        },
+        {
+          "id": "d",
+          "text": "La mancanza di clienti è cominciata con l'apertura."
+        },
+        {
+          "id": "e",
+          "text": "Dopo alcuni mesi, l'esercizio ha cessato l'attività perché quasi nessuno comprava."
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Nel giro di'."
+    },
+    {
+      "position": 71,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "In nessun modo intendo accettare condizioni così sfavorevoli.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Intendo accettare volentieri condizioni favorevoli."
+        },
+        {
+          "id": "b",
+          "text": "Nessuno pensa che le condizioni siano sfavorevoli."
+        },
+        {
+          "id": "c",
+          "text": "Accetterò le condizioni quando miglioreranno un poco."
+        },
+        {
+          "id": "d",
+          "text": "Non ho intenzione di accogliere in nessuna circostanza queste condizioni così cattive."
+        },
+        {
+          "id": "e",
+          "text": "Le condizioni favorevoli non si possono mai accettare."
+        }
+      ],
+      "correct": "d",
+      "explanation": "'In nessun modo'."
+    },
+    {
+      "position": 72,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "L'uso delle biciclette condivise è cresciuto nelle grandi città. ------. Inoltre questa forma di trasporto contribuisce a ridurre le emissioni inquinanti.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Gli utenti devono comprare una bici nuova per ogni tragitto nella maggior parte dei casi"
+        },
+        {
+          "id": "b",
+          "text": "Le città hanno vietato le biciclette sulle strade"
+        },
+        {
+          "id": "c",
+          "text": "Gli utenti possono noleggiare una bici per pochi minuti e lasciarla in una stazione qualsiasi"
+        },
+        {
+          "id": "d",
+          "text": "Le biciclette si possono usare solo nei fine settimana"
+        },
+        {
+          "id": "e",
+          "text": "Le biciclette condivise inquinano più delle automobili"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Inoltre' ek yarar."
+    },
+    {
+      "position": 73,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Dormire bene è fondamentale per il rendimento degli studenti. ------. Per questo gli esperti consigliano di coricarsi a un'ora regolare ed evitare gli schermi prima di dormire.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Durante il sonno il cervello consolida le informazioni apprese durante la giornata"
+        },
+        {
+          "id": "b",
+          "text": "Gli studenti che dormono poco prendono voti migliori"
+        },
+        {
+          "id": "c",
+          "text": "Dormire troppo impedisce di ricordare ciò che si è studiato"
+        },
+        {
+          "id": "d",
+          "text": "Gli schermi sono il miglior rimedio per addormentarsi"
+        },
+        {
+          "id": "e",
+          "text": "Il cervello resta completamente inattivo mentre dormiamo"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Per questo'."
+    },
+    {
+      "position": 74,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Negli ultimi anni è cresciuto l'interesse per la cucina vegetariana. ------. Tuttavia alcuni nutrizionisti consigliano di pianificare bene la dieta per evitare carenze.",
+      "options": [
+        {
+          "id": "a",
+          "text": "I nutrizionisti vietano di mangiare frutta e ortaggi"
+        },
+        {
+          "id": "b",
+          "text": "I vegetariani hanno smesso di mangiare cereali e legumi"
+        },
+        {
+          "id": "c",
+          "text": "Quasi nessuno in Italia ha mai assaggiato un piatto senza carne in quel momento"
+        },
+        {
+          "id": "d",
+          "text": "I ristoranti hanno eliminato le verdure dai loro menu"
+        },
+        {
+          "id": "e",
+          "text": "Sempre più ristoranti inseriscono nei menu piatti senza carne né pesce"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Tuttavia'."
+    },
+    {
+      "position": 75,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Le lingue evolvono continuamente. ------. Per esempio, l'italiano di oggi include molti termini inglesi legati alla tecnologia.",
+      "options": [
+        {
+          "id": "a",
+          "text": "La tecnologia ha fatto smettere le lingue di cambiare"
+        },
+        {
+          "id": "b",
+          "text": "I parlanti hanno smesso di usare tutti i termini antichi"
+        },
+        {
+          "id": "c",
+          "text": "I dizionari si pubblicano senza parole nuove"
+        },
+        {
+          "id": "d",
+          "text": "Le lingue restano identiche per secoli"
+        },
+        {
+          "id": "e",
+          "text": "Nascono parole nuove per indicare realtà che prima non esistevano"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Per esempio'."
+    },
+    {
+      "position": 76,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) I pinguini sono uccelli che hanno perso la capacità di volare.\n(II) Tuttavia sono ottimi nuotatori grazie alle pinne.\n(III) Molti vivono sulle coste fredde dell'emisfero australe.\n(IV) Il petrolio è una risorsa fondamentale per l'industria chimica.\n(V) Si nutrono soprattutto di pesci e piccoli crostacei.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "d",
+      "explanation": "(IV) petrol."
+    },
+    {
+      "position": 77,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) La paella è uno dei piatti più rappresentativi della cucina spagnola.\n(II) Nacque nella regione di Valencia, dove si preparava nei campi.\n(III) Le piramidi d'Egitto furono costruite come tombe dei faraoni.\n(IV) Gli ingredienti principali sono riso, zafferano e verdure.\n(V) Oggi viene servita in ristoranti di tutto il mondo.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "c",
+      "explanation": "(III) piramitler."
+    },
+    {
+      "position": 78,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Imparare a nuotare è un'abilità essenziale fin dall'infanzia.\n(II) Oltre a essere uno sport completo, può salvare la vita.\n(III) Il violino si suona appoggiandolo sulla spalla sinistra.\n(IV) Molte scuole includono lezioni di nuoto nel programma.\n(V) Gli esperti consigliano di cominciare prima dei sei anni.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "c",
+      "explanation": "(III) keman."
+    },
+    {
+      "position": 79,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) I vulcani sottomarini possono creare nuove isole nel corso del tempo.\n(II) Quando la lava si raffredda, si forma roccia solida che emerge dal mare.\n(III) Il Parlamento europeo si riunisce a Strasburgo e a Bruxelles.\n(IV) Così sono nate alcune isole dell'arcipelago delle Hawaii.\n(V) Con i secoli queste isole si riempiono di vegetazione e di vita.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "c",
+      "explanation": "(III) Avrupa Parlamentosu."
+    },
+    {
+      "position": 80,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) La fotosintesi è il processo con cui le piante producono il loro nutrimento.\n(II) Usano la luce del sole, l'acqua e l'anidride carbonica.\n(III) Come risultato, liberano ossigeno nell'atmosfera.\n(IV) I gelati al cioccolato sono molto popolari in estate.\n(V) Senza questo processo la vita sulla Terra non sarebbe possibile.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "d",
+      "explanation": "(IV) dondurma."
+    }
+  ]
+}

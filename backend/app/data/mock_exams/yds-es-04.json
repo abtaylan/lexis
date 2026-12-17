@@ -1,0 +1,2489 @@
+{
+  "exam_type": "yds",
+  "lang": "es",
+  "field": null,
+  "mock_no": 4,
+  "source": "gemini-user",
+  "questions": [
+    {
+      "position": 1,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "El médico le aconsejó ------ el consumo de sal para controlar la tensión arterial.",
+      "options": [
+        {
+          "id": "a",
+          "text": "limitar"
+        },
+        {
+          "id": "b",
+          "text": "heredar"
+        },
+        {
+          "id": "c",
+          "text": "prestar"
+        },
+        {
+          "id": "d",
+          "text": "adornar"
+        },
+        {
+          "id": "e",
+          "text": "ofender"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Tansiyon kontrolü için tuzu 'limitar' (sınırlamak)."
+    },
+    {
+      "position": 2,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "La profesora nos pidió que ------ un resumen del capítulo antes del viernes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "pintáramos"
+        },
+        {
+          "id": "b",
+          "text": "cocináramos"
+        },
+        {
+          "id": "c",
+          "text": "mojáramos"
+        },
+        {
+          "id": "d",
+          "text": "pisáramos"
+        },
+        {
+          "id": "e",
+          "text": "entregáramos"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Özet 'entregar' (teslim etmek) ile kullanılır."
+    },
+    {
+      "position": 3,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Después de la tormenta, el río se ------ y varias calles quedaron bajo el agua.",
+      "options": [
+        {
+          "id": "a",
+          "text": "desbordó"
+        },
+        {
+          "id": "b",
+          "text": "aplaudió"
+        },
+        {
+          "id": "c",
+          "text": "durmió"
+        },
+        {
+          "id": "d",
+          "text": "casó"
+        },
+        {
+          "id": "e",
+          "text": "vendió"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Desbordarse' = taşmak; sokakları su basması ile uyumlu."
+    },
+    {
+      "position": 4,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Es una persona muy ------: nunca llega tarde y siempre cumple lo que promete.",
+      "options": [
+        {
+          "id": "a",
+          "text": "tímida y enfadada"
+        },
+        {
+          "id": "b",
+          "text": "avara y cansada"
+        },
+        {
+          "id": "c",
+          "text": "perezosa y descuidada"
+        },
+        {
+          "id": "d",
+          "text": "ruidosa y ocupada"
+        },
+        {
+          "id": "e",
+          "text": "puntual y fiable"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Geç kalmama ve sözünü tutma 'fiable' bir kişiyi tanımlar."
+    },
+    {
+      "position": 5,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "El gobierno anunció que va a ------ ayudas económicas a las familias más afectadas.",
+      "options": [
+        {
+          "id": "a",
+          "text": "hundir"
+        },
+        {
+          "id": "b",
+          "text": "conceder"
+        },
+        {
+          "id": "c",
+          "text": "rechazar"
+        },
+        {
+          "id": "d",
+          "text": "cobrar"
+        },
+        {
+          "id": "e",
+          "text": "temer"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Conceder ayudas' = yardım vermek."
+    },
+    {
+      "position": 6,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Los científicos intentan ------ el origen del brote antes de que se extienda a otras regiones.",
+      "options": [
+        {
+          "id": "a",
+          "text": "ofrecer"
+        },
+        {
+          "id": "b",
+          "text": "aplaudir"
+        },
+        {
+          "id": "c",
+          "text": "disfrazar"
+        },
+        {
+          "id": "d",
+          "text": "cantar"
+        },
+        {
+          "id": "e",
+          "text": "determinar"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Salgının kaynağını 'determinar' (belirlemek)."
+    },
+    {
+      "position": 7,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Mientras ------ la cena, sonó el teléfono y tuve que contestar.",
+      "options": [
+        {
+          "id": "a",
+          "text": "preparé"
+        },
+        {
+          "id": "b",
+          "text": "prepare"
+        },
+        {
+          "id": "c",
+          "text": "había preparado"
+        },
+        {
+          "id": "d",
+          "text": "preparaba"
+        },
+        {
+          "id": "e",
+          "text": "prepararé"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Süren eylem + araya giren olay: imperfecto."
+    },
+    {
+      "position": 8,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Dudo que ------ a tiempo si el tráfico sigue así de denso.",
+      "options": [
+        {
+          "id": "a",
+          "text": "llegaremos"
+        },
+        {
+          "id": "b",
+          "text": "lleguemos"
+        },
+        {
+          "id": "c",
+          "text": "llegábamos"
+        },
+        {
+          "id": "d",
+          "text": "llegamos"
+        },
+        {
+          "id": "e",
+          "text": "llegamos ya"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Dudar que' subjuntivo ister."
+    },
+    {
+      "position": 9,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Me gustaría que ------ conmigo a la fiesta de mañana.",
+      "options": [
+        {
+          "id": "a",
+          "text": "vengas ayer"
+        },
+        {
+          "id": "b",
+          "text": "vienes"
+        },
+        {
+          "id": "c",
+          "text": "vendrás"
+        },
+        {
+          "id": "d",
+          "text": "viniste"
+        },
+        {
+          "id": "e",
+          "text": "vinieras"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Me gustaría que' + imperfecto de subjuntivo."
+    },
+    {
+      "position": 10,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Los estudiantes ------ trabajos fueron premiados recibirán una beca.",
+      "options": [
+        {
+          "id": "a",
+          "text": "cuyas"
+        },
+        {
+          "id": "b",
+          "text": "cuyos"
+        },
+        {
+          "id": "c",
+          "text": "cuyo"
+        },
+        {
+          "id": "d",
+          "text": "que sus"
+        },
+        {
+          "id": "e",
+          "text": "quienes"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Sahiplik: cuyos trabajos (çoğul eril)."
+    },
+    {
+      "position": 11,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Si estudias con constancia, seguramente ------ el examen.",
+      "options": [
+        {
+          "id": "a",
+          "text": "aprobabas"
+        },
+        {
+          "id": "b",
+          "text": "apruebes ya"
+        },
+        {
+          "id": "c",
+          "text": "aprobaras"
+        },
+        {
+          "id": "d",
+          "text": "aprobarás"
+        },
+        {
+          "id": "e",
+          "text": "aprobaste"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Gerçek koşul: si + presente → futuro."
+    },
+    {
+      "position": 12,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Me encanta la casa ------ vivieron mis abuelos durante muchos años.",
+      "options": [
+        {
+          "id": "a",
+          "text": "en la que"
+        },
+        {
+          "id": "b",
+          "text": "lo que"
+        },
+        {
+          "id": "c",
+          "text": "cuya"
+        },
+        {
+          "id": "d",
+          "text": "a quien"
+        },
+        {
+          "id": "e",
+          "text": "la que"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Yer ilgi cümlesi: en la que."
+    },
+    {
+      "position": 13,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Ayer ------ un accidente en la autopista y se formó una gran retención.",
+      "options": [
+        {
+          "id": "a",
+          "text": "haya"
+        },
+        {
+          "id": "b",
+          "text": "había"
+        },
+        {
+          "id": "c",
+          "text": "ha habido ya"
+        },
+        {
+          "id": "d",
+          "text": "habrá"
+        },
+        {
+          "id": "e",
+          "text": "hubo"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Geçmişte tek olay: pretérito indefinido de haber → hubo."
+    },
+    {
+      "position": 14,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Los alumnos ------ obligados a llevar uniforme en este colegio.",
+      "options": [
+        {
+          "id": "a",
+          "text": "están"
+        },
+        {
+          "id": "b",
+          "text": "serán por"
+        },
+        {
+          "id": "c",
+          "text": "estén a"
+        },
+        {
+          "id": "d",
+          "text": "estarán por"
+        },
+        {
+          "id": "e",
+          "text": "son de"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Durum bildiren: están obligados."
+    },
+    {
+      "position": 15,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "No sabía que ------ tan lejos de aquí.",
+      "options": [
+        {
+          "id": "a",
+          "text": "vivieras"
+        },
+        {
+          "id": "b",
+          "text": "vivías ya"
+        },
+        {
+          "id": "c",
+          "text": "vivirás"
+        },
+        {
+          "id": "d",
+          "text": "has vivido"
+        },
+        {
+          "id": "e",
+          "text": "vives"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Geçmiş zamanlı dolaylı yapı."
+    },
+    {
+      "position": 16,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Insistió ------ pagar la cuenta, aunque todos queríamos compartirla.",
+      "options": [
+        {
+          "id": "a",
+          "text": "por"
+        },
+        {
+          "id": "b",
+          "text": "de"
+        },
+        {
+          "id": "c",
+          "text": "con"
+        },
+        {
+          "id": "d",
+          "text": "en"
+        },
+        {
+          "id": "e",
+          "text": "a"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Insistir en' kalıbı."
+    },
+    {
+      "position": 17,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Las redes sociales han cambiado la forma de comunicarnos. Antes, mantener el contacto con un amigo que vivía lejos (1) ------ cartas y llamadas costosas. Hoy, basta un mensaje para que la distancia (2) ------ casi desapareciendo. No obstante, algunos psicólogos advierten (3) ------ el uso excesivo puede generar ansiedad. (4) ------ los jóvenes, que pasan varias horas al día en estas plataformas, son los más vulnerables. Por eso, se recomienda (5) ------ momentos sin pantallas.",
+      "question_text": "Blank (1)",
+      "options": [
+        {
+          "id": "a",
+          "text": "exigirá"
+        },
+        {
+          "id": "b",
+          "text": "exigía"
+        },
+        {
+          "id": "c",
+          "text": "exija"
+        },
+        {
+          "id": "d",
+          "text": "exigiendo"
+        },
+        {
+          "id": "e",
+          "text": "exigiera"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Geçmişte alışkanlık/durum: imperfecto."
+    },
+    {
+      "position": 18,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Las redes sociales han cambiado la forma de comunicarnos. Antes, mantener el contacto con un amigo que vivía lejos (1) ------ cartas y llamadas costosas. Hoy, basta un mensaje para que la distancia (2) ------ casi desapareciendo. No obstante, algunos psicólogos advierten (3) ------ el uso excesivo puede generar ansiedad. (4) ------ los jóvenes, que pasan varias horas al día en estas plataformas, son los más vulnerables. Por eso, se recomienda (5) ------ momentos sin pantallas.",
+      "question_text": "Blank (2)",
+      "options": [
+        {
+          "id": "a",
+          "text": "irá ya"
+        },
+        {
+          "id": "b",
+          "text": "vaya"
+        },
+        {
+          "id": "c",
+          "text": "va"
+        },
+        {
+          "id": "d",
+          "text": "iba"
+        },
+        {
+          "id": "e",
+          "text": "fue"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Basta ... para que' + subjuntivo."
+    },
+    {
+      "position": 19,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Las redes sociales han cambiado la forma de comunicarnos. Antes, mantener el contacto con un amigo que vivía lejos (1) ------ cartas y llamadas costosas. Hoy, basta un mensaje para que la distancia (2) ------ casi desapareciendo. No obstante, algunos psicólogos advierten (3) ------ el uso excesivo puede generar ansiedad. (4) ------ los jóvenes, que pasan varias horas al día en estas plataformas, son los más vulnerables. Por eso, se recomienda (5) ------ momentos sin pantallas.",
+      "question_text": "Blank (3)",
+      "options": [
+        {
+          "id": "a",
+          "text": "de que"
+        },
+        {
+          "id": "b",
+          "text": "aunque"
+        },
+        {
+          "id": "c",
+          "text": "mientras"
+        },
+        {
+          "id": "d",
+          "text": "para"
+        },
+        {
+          "id": "e",
+          "text": "sino"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Advertir de que' kalıbı."
+    },
+    {
+      "position": 20,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Las redes sociales han cambiado la forma de comunicarnos. Antes, mantener el contacto con un amigo que vivía lejos (1) ------ cartas y llamadas costosas. Hoy, basta un mensaje para que la distancia (2) ------ casi desapareciendo. No obstante, algunos psicólogos advierten (3) ------ el uso excesivo puede generar ansiedad. (4) ------ los jóvenes, que pasan varias horas al día en estas plataformas, son los más vulnerables. Por eso, se recomienda (5) ------ momentos sin pantallas.",
+      "question_text": "Blank (4)",
+      "options": [
+        {
+          "id": "a",
+          "text": "A menos que"
+        },
+        {
+          "id": "b",
+          "text": "En lugar de"
+        },
+        {
+          "id": "c",
+          "text": "Así que no"
+        },
+        {
+          "id": "d",
+          "text": "Por ejemplo no"
+        },
+        {
+          "id": "e",
+          "text": "Sobre todo"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Vurgu: özellikle gençler."
+    },
+    {
+      "position": 21,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Las redes sociales han cambiado la forma de comunicarnos. Antes, mantener el contacto con un amigo que vivía lejos (1) ------ cartas y llamadas costosas. Hoy, basta un mensaje para que la distancia (2) ------ casi desapareciendo. No obstante, algunos psicólogos advierten (3) ------ el uso excesivo puede generar ansiedad. (4) ------ los jóvenes, que pasan varias horas al día en estas plataformas, son los más vulnerables. Por eso, se recomienda (5) ------ momentos sin pantallas.",
+      "question_text": "Blank (5)",
+      "options": [
+        {
+          "id": "a",
+          "text": "reservan"
+        },
+        {
+          "id": "b",
+          "text": "reservado"
+        },
+        {
+          "id": "c",
+          "text": "reservaré"
+        },
+        {
+          "id": "d",
+          "text": "reservara"
+        },
+        {
+          "id": "e",
+          "text": "reservar"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Se recomienda + mastar'."
+    },
+    {
+      "position": 22,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "El flamenco, originario de Andalucía, (1) ------ declarado Patrimonio Inmaterial de la Humanidad en 2010. Este arte combina cante, baile y guitarra, y sus raíces (2) ------ en la mezcla de culturas que convivieron en el sur de España. (3) ------ lo que mucha gente cree, no se trata solo de espectáculo: es también una forma de expresar emociones profundas. Hoy, escuelas de todo el mundo (4) ------ clases de flamenco, y cada vez más extranjeros viajan a Andalucía (5) ------ aprenderlo en su lugar de origen.",
+      "question_text": "Blank (1)",
+      "options": [
+        {
+          "id": "a",
+          "text": "será"
+        },
+        {
+          "id": "b",
+          "text": "fue"
+        },
+        {
+          "id": "c",
+          "text": "ha sido ya"
+        },
+        {
+          "id": "d",
+          "text": "sería"
+        },
+        {
+          "id": "e",
+          "text": "estaba"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Geçmişte tarih belli: pretérito indefinido."
+    },
+    {
+      "position": 23,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "El flamenco, originario de Andalucía, (1) ------ declarado Patrimonio Inmaterial de la Humanidad en 2010. Este arte combina cante, baile y guitarra, y sus raíces (2) ------ en la mezcla de culturas que convivieron en el sur de España. (3) ------ lo que mucha gente cree, no se trata solo de espectáculo: es también una forma de expresar emociones profundas. Hoy, escuelas de todo el mundo (4) ------ clases de flamenco, y cada vez más extranjeros viajan a Andalucía (5) ------ aprenderlo en su lugar de origen.",
+      "question_text": "Blank (2)",
+      "options": [
+        {
+          "id": "a",
+          "text": "se encontraran"
+        },
+        {
+          "id": "b",
+          "text": "se encontrarán"
+        },
+        {
+          "id": "c",
+          "text": "se encontrarían"
+        },
+        {
+          "id": "d",
+          "text": "encontrando"
+        },
+        {
+          "id": "e",
+          "text": "se encuentran"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Genel olgu: presente."
+    },
+    {
+      "position": 24,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "El flamenco, originario de Andalucía, (1) ------ declarado Patrimonio Inmaterial de la Humanidad en 2010. Este arte combina cante, baile y guitarra, y sus raíces (2) ------ en la mezcla de culturas que convivieron en el sur de España. (3) ------ lo que mucha gente cree, no se trata solo de espectáculo: es también una forma de expresar emociones profundas. Hoy, escuelas de todo el mundo (4) ------ clases de flamenco, y cada vez más extranjeros viajan a Andalucía (5) ------ aprenderlo en su lugar de origen.",
+      "question_text": "Blank (3)",
+      "options": [
+        {
+          "id": "a",
+          "text": "Gracias a"
+        },
+        {
+          "id": "b",
+          "text": "Según el"
+        },
+        {
+          "id": "c",
+          "text": "Al contrario de"
+        },
+        {
+          "id": "d",
+          "text": "A causa de"
+        },
+        {
+          "id": "e",
+          "text": "Debido a"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Al contrario de lo que...' = ...in aksine."
+    },
+    {
+      "position": 25,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "El flamenco, originario de Andalucía, (1) ------ declarado Patrimonio Inmaterial de la Humanidad en 2010. Este arte combina cante, baile y guitarra, y sus raíces (2) ------ en la mezcla de culturas que convivieron en el sur de España. (3) ------ lo que mucha gente cree, no se trata solo de espectáculo: es también una forma de expresar emociones profundas. Hoy, escuelas de todo el mundo (4) ------ clases de flamenco, y cada vez más extranjeros viajan a Andalucía (5) ------ aprenderlo en su lugar de origen.",
+      "question_text": "Blank (4)",
+      "options": [
+        {
+          "id": "a",
+          "text": "ofrecieran"
+        },
+        {
+          "id": "b",
+          "text": "ofrecerían"
+        },
+        {
+          "id": "c",
+          "text": "ofrecerán"
+        },
+        {
+          "id": "d",
+          "text": "ofrecen"
+        },
+        {
+          "id": "e",
+          "text": "ofreciendo"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Güncel durum: presente."
+    },
+    {
+      "position": 26,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "El flamenco, originario de Andalucía, (1) ------ declarado Patrimonio Inmaterial de la Humanidad en 2010. Este arte combina cante, baile y guitarra, y sus raíces (2) ------ en la mezcla de culturas que convivieron en el sur de España. (3) ------ lo que mucha gente cree, no se trata solo de espectáculo: es también una forma de expresar emociones profundas. Hoy, escuelas de todo el mundo (4) ------ clases de flamenco, y cada vez más extranjeros viajan a Andalucía (5) ------ aprenderlo en su lugar de origen.",
+      "question_text": "Blank (5)",
+      "options": [
+        {
+          "id": "a",
+          "text": "sin"
+        },
+        {
+          "id": "b",
+          "text": "para"
+        },
+        {
+          "id": "c",
+          "text": "bajo"
+        },
+        {
+          "id": "d",
+          "text": "tras"
+        },
+        {
+          "id": "e",
+          "text": "por"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Amaç: öğrenmek için."
+    },
+    {
+      "position": 27,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Aunque el examen fue difícil, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "los alumnos abandonaron la sala antes de empezar"
+        },
+        {
+          "id": "b",
+          "text": "el aula estaba completamente vacía durante la mañana"
+        },
+        {
+          "id": "c",
+          "text": "todos los profesores decidieron anular la prueba completa"
+        },
+        {
+          "id": "d",
+          "text": "ningún estudiante pudo terminar ni una sola pregunta"
+        },
+        {
+          "id": "e",
+          "text": "la mayoría de los alumnos consiguió aprobarlo con buena nota"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Aunque' karşıtlık: zor sınava rağmen çoğu geçti."
+    },
+    {
+      "position": 28,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Puesto que no tenía dinero suficiente, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "compró billetes de primera clase para toda su familia"
+        },
+        {
+          "id": "b",
+          "text": "invitó a todos sus amigos a un hotel de lujo"
+        },
+        {
+          "id": "c",
+          "text": "decidió posponer el viaje hasta el verano siguiente"
+        },
+        {
+          "id": "d",
+          "text": "pagó la cuenta de todos en el restaurante"
+        },
+        {
+          "id": "e",
+          "text": "se mudó a una casa más grande y más cara"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Para yetersiz → ertleme."
+    },
+    {
+      "position": 29,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Si me hubieran avisado antes, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "prepararé mejor la presentación pronto"
+        },
+        {
+          "id": "b",
+          "text": "preparé mejor la presentación ayer"
+        },
+        {
+          "id": "c",
+          "text": "podría preparar mejor la presentación mañana"
+        },
+        {
+          "id": "d",
+          "text": "habría podido preparar mejor la presentación"
+        },
+        {
+          "id": "e",
+          "text": "había preparado mejor la presentación entonces"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Üçüncü tip koşul."
+    },
+    {
+      "position": 30,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "El entrenador, ------, anunció su retirada tras el campeonato.",
+      "options": [
+        {
+          "id": "a",
+          "text": "que llevaba veinte años en el club"
+        },
+        {
+          "id": "b",
+          "text": "lo cual llevaba veinte años en el club"
+        },
+        {
+          "id": "c",
+          "text": "donde llevaba veinte años en el club"
+        },
+        {
+          "id": "d",
+          "text": "cuyo llevaba veinte años en el club"
+        },
+        {
+          "id": "e",
+          "text": "quien llevaba veinte años en el club para"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Açıklayıcı 'que' cümlesi."
+    },
+    {
+      "position": 31,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Cuando vivía en el campo, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "me levantaba muy temprano para ayudar con los animales"
+        },
+        {
+          "id": "b",
+          "text": "me levanto muy temprano para ayudar con los animales ahora"
+        },
+        {
+          "id": "c",
+          "text": "me levantaría ayer muy temprano para ayudar"
+        },
+        {
+          "id": "d",
+          "text": "me haya levantado muy temprano para ayudar con los animales"
+        },
+        {
+          "id": "e",
+          "text": "me levantaré muy temprano para ayudar con los animales"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Geçmiş alışkanlık: imperfecto."
+    },
+    {
+      "position": 32,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "A menos que llueva, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "celebraríamos la fiesta en el jardín si hubiera llovido"
+        },
+        {
+          "id": "b",
+          "text": "celebré la fiesta en el jardín el año anterior"
+        },
+        {
+          "id": "c",
+          "text": "celebramos la fiesta en el jardín ayer por la tarde"
+        },
+        {
+          "id": "d",
+          "text": "celebrábamos la fiesta en el jardín cada verano pasado"
+        },
+        {
+          "id": "e",
+          "text": "celebraremos la fiesta en el jardín como estaba previsto"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'A menos que' + subjuntivo → gelecek."
+    },
+    {
+      "position": 33,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Tanto los profesores como los alumnos ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "estaban preocupados por los resultados de la evaluación"
+        },
+        {
+          "id": "b",
+          "text": "estuviera preocupada por los resultados de la evaluación"
+        },
+        {
+          "id": "c",
+          "text": "estaba preocupado por los resultados de la evaluación"
+        },
+        {
+          "id": "d",
+          "text": "estarán preocupados por los resultados ayer de la evaluación"
+        },
+        {
+          "id": "e",
+          "text": "esté preocupado por los resultados de la evaluación"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Çoğul özne: estaban preocupados."
+    },
+    {
+      "position": 34,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "A medida que se acercaba el invierno, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "los árboles perdían sus flores en pleno verano"
+        },
+        {
+          "id": "b",
+          "text": "las flores comenzaban a abrirse en todos los jardines"
+        },
+        {
+          "id": "c",
+          "text": "los días se hacían más largos y las noches más cálidas"
+        },
+        {
+          "id": "d",
+          "text": "los días se hacían más cortos y las noches más frías"
+        },
+        {
+          "id": "e",
+          "text": "los turistas llegaban a la playa en grandes cantidades"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Kış yaklaştıkça günler kısalır."
+    },
+    {
+      "position": 35,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Por más que insistas, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "cambiaba de opinión sobre este asunto cada semana"
+        },
+        {
+          "id": "b",
+          "text": "no voy a cambiar de opinión sobre este asunto"
+        },
+        {
+          "id": "c",
+          "text": "cambié de opinión sobre este asunto ayer mismo"
+        },
+        {
+          "id": "d",
+          "text": "he cambiado de opinión sobre este asunto hace un rato"
+        },
+        {
+          "id": "e",
+          "text": "habría cambiado de opinión sobre este asunto entonces"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Por más que' + subjuntivo → olumsuz sonuç."
+    },
+    {
+      "position": 36,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Teniendo en cuenta que el museo cierra a las seis, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "nos conviene dejar la visita para el día anterior"
+        },
+        {
+          "id": "b",
+          "text": "deberíamos llegar antes de las cinco para verlo con calma"
+        },
+        {
+          "id": "c",
+          "text": "podemos llegar a las ocho sin ningún problema"
+        },
+        {
+          "id": "d",
+          "text": "no hace falta darse prisa para visitar las salas"
+        },
+        {
+          "id": "e",
+          "text": "es mejor entrar cuando el museo ya esté cerrado"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Kapanış saati dikkate alınır."
+    },
+    {
+      "position": 37,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "A pesar de las críticas recibidas, el director insistió en que la reforma era necesaria para modernizar la empresa.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Eleştirileri alan şirket, müdürün ısrarı üzerine modern bir bina yaptı."
+        },
+        {
+          "id": "b",
+          "text": "Müdür, reformun gereksiz olduğunu ancak eleştirilere uyduğunu söyledi."
+        },
+        {
+          "id": "c",
+          "text": "Müdür, aldığı eleştiriler yüzünden reformdan vazgeçtiğini açıkladı."
+        },
+        {
+          "id": "d",
+          "text": "Aldığı eleştirilere rağmen müdür, reformun şirketi modernleştirmek için gerekli olduğunda ısrar etti."
+        },
+        {
+          "id": "e",
+          "text": "Eleştirilerden dolayı şirket modernleşme planını tamamen iptal etti."
+        }
+      ],
+      "correct": "d",
+      "explanation": "'A pesar de' = -e rağmen; 'insistió en que' = ısrar etti."
+    },
+    {
+      "position": 38,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "Cuanto menos se contamine, más rápido se recuperarán los ecosistemas dañados.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ne kadar az kirletilirse zarar görmüş ekosistemler o kadar hızlı iyileşecektir."
+        },
+        {
+          "id": "b",
+          "text": "Ekosistemlerin iyileşmesi, kirliliğin artmasına bağlı olacaktır."
+        },
+        {
+          "id": "c",
+          "text": "Ekosistemler ne kadar zarar görürse o kadar çok kirlenecektir."
+        },
+        {
+          "id": "d",
+          "text": "Zarar gören ekosistemler hızla iyileşirse kirlilik hiç azalmayacaktır."
+        },
+        {
+          "id": "e",
+          "text": "Kirlilik azaldıkça zarar görmüş ekosistemler daha da yavaş iyileşecektir."
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Cuanto menos..., más...' = ne kadar az..., o kadar çok..."
+    },
+    {
+      "position": 39,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "Se espera que la economía crezca un dos por ciento el año próximo, siempre que no haya nuevas crisis.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Gelecek yıl ekonomi yüzde iki büyüdüğü için yeni kriz çıkmayacaktır."
+        },
+        {
+          "id": "b",
+          "text": "Yeni krizler yüzünden ekonominin gelecek yıl yüzde iki büyümesi beklenmiyor."
+        },
+        {
+          "id": "c",
+          "text": "Yeni bir kriz yaşanmaması koşuluyla ekonominin gelecek yıl yüzde iki büyümesi bekleniyor."
+        },
+        {
+          "id": "d",
+          "text": "Ekonominin gelecek yıl yüzde iki küçülmesi, yeni krizlerin sonucu olarak bekleniyor."
+        },
+        {
+          "id": "e",
+          "text": "Ekonomi, yüzde iki büyüdükten sonra yeni krizlere girecektir."
+        }
+      ],
+      "correct": "c",
+      "explanation": "'siempre que' + subjuntivo = koşuluyla."
+    },
+    {
+      "position": 40,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Yetkililer, yangının nedeninin henüz bilinmediğini açıkladı.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Las autoridades informaron de que ya se conoce la causa del incendio."
+        },
+        {
+          "id": "b",
+          "text": "Las autoridades causaron el incendio y todavía no lo han explicado."
+        },
+        {
+          "id": "c",
+          "text": "Todavía se informó de que las autoridades desconocen el incendio."
+        },
+        {
+          "id": "d",
+          "text": "Las autoridades informaron de que todavía se desconoce la causa del incendio."
+        },
+        {
+          "id": "e",
+          "text": "El incendio informó a las autoridades de que se desconoce la causa."
+        }
+      ],
+      "correct": "d",
+      "explanation": "'se desconoce la causa' = nedeni bilinmiyor."
+    },
+    {
+      "position": 41,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Daha çok çalışsaydı, sınavdan daha yüksek bir not alabilirdi.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Si estudia más, podrá sacar una nota más alta en el examen."
+        },
+        {
+          "id": "b",
+          "text": "Si había estudiado más, sacó una nota más alta en el examen."
+        },
+        {
+          "id": "c",
+          "text": "Si hubiera estudiado más, habría podido sacar una nota más alta en el examen."
+        },
+        {
+          "id": "d",
+          "text": "Si estudiara más ayer, sacaría una nota más alta en el examen."
+        },
+        {
+          "id": "e",
+          "text": "Como estudió más, habría sacado una nota más alta en el examen."
+        }
+      ],
+      "correct": "c",
+      "explanation": "Üçüncü tip koşul."
+    },
+    {
+      "position": 42,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Bu bölgede yağmur o kadar nadir yağar ki çiftçiler suyu dikkatle kullanmak zorundadır.",
+      "options": [
+        {
+          "id": "a",
+          "text": "En esta región llueve tanto que los agricultores no necesitan regar los campos."
+        },
+        {
+          "id": "b",
+          "text": "Los agricultores usan el agua con cuidado porque llueve mucho en esta región."
+        },
+        {
+          "id": "c",
+          "text": "En esta región llueve tan poco que los agricultores abandonaron el agua."
+        },
+        {
+          "id": "d",
+          "text": "En esta región llueve tan poco que los agricultores tienen que usar el agua con cuidado."
+        },
+        {
+          "id": "e",
+          "text": "Llueve tan poco en esta región que los agricultores no usan el agua."
+        }
+      ],
+      "correct": "d",
+      "explanation": "'tan ... que' = o kadar ki."
+    },
+    {
+      "position": 43,
+      "category": "reading",
+      "group": "r1",
+      "passage": "El idioma español es hablado por más de quinientos millones de personas y es la lengua oficial de veintiún países. Su origen se remonta al latín vulgar que se hablaba en la península ibérica durante el Imperio romano. A lo largo de los siglos, recibió la influencia de otras lenguas, especialmente del árabe, del que provienen miles de palabras como 'azúcar' o 'aceituna'. Con la llegada de los españoles a América en el siglo XV, el idioma se extendió por un enorme territorio y adoptó vocablos indígenas, como 'chocolate' o 'tomate'. Hoy existen diferencias de vocabulario y pronunciación entre las distintas regiones, pero los hablantes se entienden sin dificultad. La Real Academia Española trabaja junto con otras academias para mantener la unidad del idioma sin ignorar su diversidad.",
+      "question_text": "¿Cuántos países tienen el español como lengua oficial, según el texto?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Quince países de Europa"
+        },
+        {
+          "id": "b",
+          "text": "Tres países de América"
+        },
+        {
+          "id": "c",
+          "text": "Veintiún países"
+        },
+        {
+          "id": "d",
+          "text": "Solo los países de la península ibérica"
+        },
+        {
+          "id": "e",
+          "text": "Más de quinientos países"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Metin ilk cümle."
+    },
+    {
+      "position": 44,
+      "category": "reading",
+      "group": "r1",
+      "passage": "El idioma español es hablado por más de quinientos millones de personas y es la lengua oficial de veintiún países. Su origen se remonta al latín vulgar que se hablaba en la península ibérica durante el Imperio romano. A lo largo de los siglos, recibió la influencia de otras lenguas, especialmente del árabe, del que provienen miles de palabras como 'azúcar' o 'aceituna'. Con la llegada de los españoles a América en el siglo XV, el idioma se extendió por un enorme territorio y adoptó vocablos indígenas, como 'chocolate' o 'tomate'. Hoy existen diferencias de vocabulario y pronunciación entre las distintas regiones, pero los hablantes se entienden sin dificultad. La Real Academia Española trabaja junto con otras academias para mantener la unidad del idioma sin ignorar su diversidad.",
+      "question_text": "¿De dónde procede el origen del español?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Del idioma de los antiguos griegos"
+        },
+        {
+          "id": "b",
+          "text": "De una lengua creada por una academia"
+        },
+        {
+          "id": "c",
+          "text": "Del latín vulgar hablado en la península ibérica"
+        },
+        {
+          "id": "d",
+          "text": "Del árabe que llegó con los comerciantes"
+        },
+        {
+          "id": "e",
+          "text": "De las lenguas indígenas de América"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Metin ikinci cümle."
+    },
+    {
+      "position": 45,
+      "category": "reading",
+      "group": "r1",
+      "passage": "El idioma español es hablado por más de quinientos millones de personas y es la lengua oficial de veintiún países. Su origen se remonta al latín vulgar que se hablaba en la península ibérica durante el Imperio romano. A lo largo de los siglos, recibió la influencia de otras lenguas, especialmente del árabe, del que provienen miles de palabras como 'azúcar' o 'aceituna'. Con la llegada de los españoles a América en el siglo XV, el idioma se extendió por un enorme territorio y adoptó vocablos indígenas, como 'chocolate' o 'tomate'. Hoy existen diferencias de vocabulario y pronunciación entre las distintas regiones, pero los hablantes se entienden sin dificultad. La Real Academia Española trabaja junto con otras academias para mantener la unidad del idioma sin ignorar su diversidad.",
+      "question_text": "¿Qué aportó el árabe al español?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Todos los nombres de los países americanos"
+        },
+        {
+          "id": "b",
+          "text": "Los sonidos más difíciles de pronunciar"
+        },
+        {
+          "id": "c",
+          "text": "La estructura gramatical completa del idioma"
+        },
+        {
+          "id": "d",
+          "text": "Miles de palabras, como 'azúcar' o 'aceituna'"
+        },
+        {
+          "id": "e",
+          "text": "Una escritura propia que aún se usa"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Metin üçüncü cümle."
+    },
+    {
+      "position": 46,
+      "category": "reading",
+      "group": "r1",
+      "passage": "El idioma español es hablado por más de quinientos millones de personas y es la lengua oficial de veintiún países. Su origen se remonta al latín vulgar que se hablaba en la península ibérica durante el Imperio romano. A lo largo de los siglos, recibió la influencia de otras lenguas, especialmente del árabe, del que provienen miles de palabras como 'azúcar' o 'aceituna'. Con la llegada de los españoles a América en el siglo XV, el idioma se extendió por un enorme territorio y adoptó vocablos indígenas, como 'chocolate' o 'tomate'. Hoy existen diferencias de vocabulario y pronunciación entre las distintas regiones, pero los hablantes se entienden sin dificultad. La Real Academia Española trabaja junto con otras academias para mantener la unidad del idioma sin ignorar su diversidad.",
+      "question_text": "¿Qué ocurrió con la llegada de los españoles a América?",
+      "options": [
+        {
+          "id": "a",
+          "text": "El idioma se extendió y adoptó vocablos indígenas"
+        },
+        {
+          "id": "b",
+          "text": "Se prohibió el uso del latín vulgar"
+        },
+        {
+          "id": "c",
+          "text": "El español dejó de hablarse en España"
+        },
+        {
+          "id": "d",
+          "text": "Se creó un idioma completamente nuevo"
+        },
+        {
+          "id": "e",
+          "text": "Las lenguas indígenas desaparecieron por completo"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Metin dördüncü cümle."
+    },
+    {
+      "position": 47,
+      "category": "reading",
+      "group": "r1",
+      "passage": "El idioma español es hablado por más de quinientos millones de personas y es la lengua oficial de veintiún países. Su origen se remonta al latín vulgar que se hablaba en la península ibérica durante el Imperio romano. A lo largo de los siglos, recibió la influencia de otras lenguas, especialmente del árabe, del que provienen miles de palabras como 'azúcar' o 'aceituna'. Con la llegada de los españoles a América en el siglo XV, el idioma se extendió por un enorme territorio y adoptó vocablos indígenas, como 'chocolate' o 'tomate'. Hoy existen diferencias de vocabulario y pronunciación entre las distintas regiones, pero los hablantes se entienden sin dificultad. La Real Academia Española trabaja junto con otras academias para mantener la unidad del idioma sin ignorar su diversidad.",
+      "question_text": "¿Cuál es la función de la Real Academia Española, según el texto?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Enseñar español a los extranjeros en América"
+        },
+        {
+          "id": "b",
+          "text": "Mantener la unidad del idioma sin ignorar su diversidad"
+        },
+        {
+          "id": "c",
+          "text": "Sustituir el vocabulario de origen árabe"
+        },
+        {
+          "id": "d",
+          "text": "Crear palabras nuevas cada año para los jóvenes"
+        },
+        {
+          "id": "e",
+          "text": "Eliminar las diferencias entre regiones"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Metin son cümlesi."
+    },
+    {
+      "position": 48,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Los cuentos tradicionales suelen transmitirse de generación en generación a través de la oralidad. Antes de que existiera la imprenta, las historias se contaban junto al fuego, y cada narrador introducía pequeños cambios según su público. Por eso, de un mismo cuento existen decenas de versiones. Los hermanos Grimm, a principios del siglo XIX, recopilaron muchas de estas historias en Alemania para conservarlas por escrito. Sin embargo, sus primeras ediciones eran más crudas y violentas que las que conocemos hoy; con el tiempo, fueron suavizadas para adaptarse a los lectores infantiles. Los estudiosos señalan que estos relatos no solo entretienen: también reflejan los miedos y los valores de la sociedad que los creó.",
+      "question_text": "¿Cómo se transmitían los cuentos antes de la imprenta?",
+      "options": [
+        {
+          "id": "a",
+          "text": "De forma oral, contados junto al fuego"
+        },
+        {
+          "id": "b",
+          "text": "Por medio de cartas enviadas a los reyes"
+        },
+        {
+          "id": "c",
+          "text": "A través de obras de teatro en las plazas"
+        },
+        {
+          "id": "d",
+          "text": "En libros que se vendían en los mercados"
+        },
+        {
+          "id": "e",
+          "text": "Mediante canciones escritas en las iglesias"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Metin ikinci cümle."
+    },
+    {
+      "position": 49,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Los cuentos tradicionales suelen transmitirse de generación en generación a través de la oralidad. Antes de que existiera la imprenta, las historias se contaban junto al fuego, y cada narrador introducía pequeños cambios según su público. Por eso, de un mismo cuento existen decenas de versiones. Los hermanos Grimm, a principios del siglo XIX, recopilaron muchas de estas historias en Alemania para conservarlas por escrito. Sin embargo, sus primeras ediciones eran más crudas y violentas que las que conocemos hoy; con el tiempo, fueron suavizadas para adaptarse a los lectores infantiles. Los estudiosos señalan que estos relatos no solo entretienen: también reflejan los miedos y los valores de la sociedad que los creó.",
+      "question_text": "¿Por qué existen muchas versiones del mismo cuento?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Porque los escritores copiaban mal los textos"
+        },
+        {
+          "id": "b",
+          "text": "Porque cada narrador introducía cambios según su público"
+        },
+        {
+          "id": "c",
+          "text": "Porque los cuentos se tradujeron a muchos idiomas"
+        },
+        {
+          "id": "d",
+          "text": "Porque los niños inventaban finales nuevos"
+        },
+        {
+          "id": "e",
+          "text": "Porque los reyes pedían versiones distintas"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Metin: 'cada narrador introducía pequeños cambios'."
+    },
+    {
+      "position": 50,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Los cuentos tradicionales suelen transmitirse de generación en generación a través de la oralidad. Antes de que existiera la imprenta, las historias se contaban junto al fuego, y cada narrador introducía pequeños cambios según su público. Por eso, de un mismo cuento existen decenas de versiones. Los hermanos Grimm, a principios del siglo XIX, recopilaron muchas de estas historias en Alemania para conservarlas por escrito. Sin embargo, sus primeras ediciones eran más crudas y violentas que las que conocemos hoy; con el tiempo, fueron suavizadas para adaptarse a los lectores infantiles. Los estudiosos señalan que estos relatos no solo entretienen: también reflejan los miedos y los valores de la sociedad que los creó.",
+      "question_text": "¿Qué hicieron los hermanos Grimm?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Recopilaron cuentos por escrito para conservarlos"
+        },
+        {
+          "id": "b",
+          "text": "Tradujeron los cuentos al español"
+        },
+        {
+          "id": "c",
+          "text": "Fundaron la primera imprenta del país"
+        },
+        {
+          "id": "d",
+          "text": "Prohibieron la tradición oral en Alemania"
+        },
+        {
+          "id": "e",
+          "text": "Inventaron todos los cuentos desde cero"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Metin dördüncü cümle."
+    },
+    {
+      "position": 51,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Los cuentos tradicionales suelen transmitirse de generación en generación a través de la oralidad. Antes de que existiera la imprenta, las historias se contaban junto al fuego, y cada narrador introducía pequeños cambios según su público. Por eso, de un mismo cuento existen decenas de versiones. Los hermanos Grimm, a principios del siglo XIX, recopilaron muchas de estas historias en Alemania para conservarlas por escrito. Sin embargo, sus primeras ediciones eran más crudas y violentas que las que conocemos hoy; con el tiempo, fueron suavizadas para adaptarse a los lectores infantiles. Los estudiosos señalan que estos relatos no solo entretienen: también reflejan los miedos y los valores de la sociedad que los creó.",
+      "question_text": "¿Cómo eran las primeras ediciones de los cuentos?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Más crudas y violentas que las actuales"
+        },
+        {
+          "id": "b",
+          "text": "Idénticas a las versiones modernas"
+        },
+        {
+          "id": "c",
+          "text": "Ilustradas con dibujos de gran tamaño"
+        },
+        {
+          "id": "d",
+          "text": "Más cortas y menos conocidas que las actuales"
+        },
+        {
+          "id": "e",
+          "text": "Escritas solo para el público adulto de la nobleza"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Metin: 'más crudas y violentas'."
+    },
+    {
+      "position": 52,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Los cuentos tradicionales suelen transmitirse de generación en generación a través de la oralidad. Antes de que existiera la imprenta, las historias se contaban junto al fuego, y cada narrador introducía pequeños cambios según su público. Por eso, de un mismo cuento existen decenas de versiones. Los hermanos Grimm, a principios del siglo XIX, recopilaron muchas de estas historias en Alemania para conservarlas por escrito. Sin embargo, sus primeras ediciones eran más crudas y violentas que las que conocemos hoy; con el tiempo, fueron suavizadas para adaptarse a los lectores infantiles. Los estudiosos señalan que estos relatos no solo entretienen: también reflejan los miedos y los valores de la sociedad que los creó.",
+      "question_text": "¿Qué reflejan los cuentos, según los estudiosos?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La opinión personal de cada narrador sobre los niños"
+        },
+        {
+          "id": "b",
+          "text": "Los miedos y los valores de la sociedad que los creó"
+        },
+        {
+          "id": "c",
+          "text": "Las diferencias entre idiomas europeos"
+        },
+        {
+          "id": "d",
+          "text": "Las ideas políticas de los hermanos Grimm"
+        },
+        {
+          "id": "e",
+          "text": "Los inventos de cada época histórica"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Metin son cümlesi."
+    },
+    {
+      "position": 53,
+      "category": "reading",
+      "group": "r3",
+      "passage": "El teléfono móvil ha dejado de ser un simple aparato para hablar. Hoy sirve como cámara, mapa, cartera y oficina portátil. Esta versatilidad explica que muchos usuarios lo consulten decenas de veces al día, a veces de forma casi automática. Diversos estudios han relacionado este hábito con una menor capacidad de concentración, aunque los especialistas advierten de que la causa no es el dispositivo en sí, sino la forma de usarlo. Las notificaciones constantes interrumpen las tareas y hacen que cueste más retomar el hilo. Algunas personas han optado por desactivar los avisos o por dejar el teléfono en otra habitación mientras trabajan, y aseguran que su productividad ha mejorado. Otros, en cambio, defienden que el problema se resolvería con una mejor educación digital desde la infancia.",
+      "question_text": "¿Para qué sirve hoy el teléfono móvil, según el texto?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Para reemplazar los ordenadores de las empresas"
+        },
+        {
+          "id": "b",
+          "text": "Como cámara, mapa, cartera y oficina portátil"
+        },
+        {
+          "id": "c",
+          "text": "Solo para escuchar música y ver vídeos"
+        },
+        {
+          "id": "d",
+          "text": "Como reloj de pared en las oficinas"
+        },
+        {
+          "id": "e",
+          "text": "Únicamente para llamar a familiares"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Metin ikinci cümle."
+    },
+    {
+      "position": 54,
+      "category": "reading",
+      "group": "r3",
+      "passage": "El teléfono móvil ha dejado de ser un simple aparato para hablar. Hoy sirve como cámara, mapa, cartera y oficina portátil. Esta versatilidad explica que muchos usuarios lo consulten decenas de veces al día, a veces de forma casi automática. Diversos estudios han relacionado este hábito con una menor capacidad de concentración, aunque los especialistas advierten de que la causa no es el dispositivo en sí, sino la forma de usarlo. Las notificaciones constantes interrumpen las tareas y hacen que cueste más retomar el hilo. Algunas personas han optado por desactivar los avisos o por dejar el teléfono en otra habitación mientras trabajan, y aseguran que su productividad ha mejorado. Otros, en cambio, defienden que el problema se resolvería con una mejor educación digital desde la infancia.",
+      "question_text": "¿Con qué se ha relacionado la consulta frecuente del móvil?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Con una mayor cantidad de horas de sueño"
+        },
+        {
+          "id": "b",
+          "text": "Con el aumento de la actividad física"
+        },
+        {
+          "id": "c",
+          "text": "Con un mejor rendimiento escolar"
+        },
+        {
+          "id": "d",
+          "text": "Con una menor capacidad de concentración"
+        },
+        {
+          "id": "e",
+          "text": "Con la mejora de la memoria a largo plazo"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Metin dördüncü cümle."
+    },
+    {
+      "position": 55,
+      "category": "reading",
+      "group": "r3",
+      "passage": "El teléfono móvil ha dejado de ser un simple aparato para hablar. Hoy sirve como cámara, mapa, cartera y oficina portátil. Esta versatilidad explica que muchos usuarios lo consulten decenas de veces al día, a veces de forma casi automática. Diversos estudios han relacionado este hábito con una menor capacidad de concentración, aunque los especialistas advierten de que la causa no es el dispositivo en sí, sino la forma de usarlo. Las notificaciones constantes interrumpen las tareas y hacen que cueste más retomar el hilo. Algunas personas han optado por desactivar los avisos o por dejar el teléfono en otra habitación mientras trabajan, y aseguran que su productividad ha mejorado. Otros, en cambio, defienden que el problema se resolvería con una mejor educación digital desde la infancia.",
+      "question_text": "¿Qué señalan los especialistas sobre la causa del problema?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Que se debe a la mala calidad de las pantallas"
+        },
+        {
+          "id": "b",
+          "text": "Que los fabricantes lo diseñan para dañar la mente"
+        },
+        {
+          "id": "c",
+          "text": "Que solo afecta a las personas mayores"
+        },
+        {
+          "id": "d",
+          "text": "Que no es el dispositivo, sino la forma de usarlo"
+        },
+        {
+          "id": "e",
+          "text": "Que el dispositivo es peligroso por sí mismo"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Metin: 'la causa no es el dispositivo en sí'."
+    },
+    {
+      "position": 56,
+      "category": "reading",
+      "group": "r3",
+      "passage": "El teléfono móvil ha dejado de ser un simple aparato para hablar. Hoy sirve como cámara, mapa, cartera y oficina portátil. Esta versatilidad explica que muchos usuarios lo consulten decenas de veces al día, a veces de forma casi automática. Diversos estudios han relacionado este hábito con una menor capacidad de concentración, aunque los especialistas advierten de que la causa no es el dispositivo en sí, sino la forma de usarlo. Las notificaciones constantes interrumpen las tareas y hacen que cueste más retomar el hilo. Algunas personas han optado por desactivar los avisos o por dejar el teléfono en otra habitación mientras trabajan, y aseguran que su productividad ha mejorado. Otros, en cambio, defienden que el problema se resolvería con una mejor educación digital desde la infancia.",
+      "question_text": "¿Qué efecto tienen las notificaciones constantes?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Aceleran el ritmo de trabajo de las personas"
+        },
+        {
+          "id": "b",
+          "text": "Aumentan la duración de la batería del aparato"
+        },
+        {
+          "id": "c",
+          "text": "Reducen el número de llamadas innecesarias"
+        },
+        {
+          "id": "d",
+          "text": "Ayudan a organizar mejor el tiempo libre"
+        },
+        {
+          "id": "e",
+          "text": "Interrumpen las tareas y dificultan retomar el hilo"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Metin altıncı cümle."
+    },
+    {
+      "position": 57,
+      "category": "reading",
+      "group": "r3",
+      "passage": "El teléfono móvil ha dejado de ser un simple aparato para hablar. Hoy sirve como cámara, mapa, cartera y oficina portátil. Esta versatilidad explica que muchos usuarios lo consulten decenas de veces al día, a veces de forma casi automática. Diversos estudios han relacionado este hábito con una menor capacidad de concentración, aunque los especialistas advierten de que la causa no es el dispositivo en sí, sino la forma de usarlo. Las notificaciones constantes interrumpen las tareas y hacen que cueste más retomar el hilo. Algunas personas han optado por desactivar los avisos o por dejar el teléfono en otra habitación mientras trabajan, y aseguran que su productividad ha mejorado. Otros, en cambio, defienden que el problema se resolvería con una mejor educación digital desde la infancia.",
+      "question_text": "¿Qué proponen quienes defienden una mejor educación digital?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Retirar las notificaciones de los dispositivos"
+        },
+        {
+          "id": "b",
+          "text": "Fabricar móviles sin acceso a internet"
+        },
+        {
+          "id": "c",
+          "text": "Dejar el teléfono en otra habitación siempre"
+        },
+        {
+          "id": "d",
+          "text": "Prohibir los móviles en todos los colegios"
+        },
+        {
+          "id": "e",
+          "text": "Resolver el problema enseñando desde la infancia a usar la tecnología"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Metin son cümlesi."
+    },
+    {
+      "position": 58,
+      "category": "reading",
+      "group": "r4",
+      "passage": "En los últimos años, las ciudades han empezado a plantar árboles en calles y azoteas para combatir el calor. Los árboles proporcionan sombra y, además, liberan vapor de agua que refresca el ambiente. Un estudio en varias capitales europeas calculó que las zonas con abundante vegetación pueden ser hasta cinco grados más frescas que las zonas de asfalto. Pero la jardinería urbana también presenta retos: los árboles necesitan agua y espacio para las raíces, y en calles estrechas es difícil encontrar ese espacio. Por ello, algunos arquitectos proponen jardines verticales en las fachadas, que ocupan poco suelo y mejoran el aislamiento térmico de los edificios. Aunque su coste inicial es elevado, defienden que el ahorro de energía compensa la inversión a largo plazo.",
+      "question_text": "¿Para qué plantan árboles las ciudades?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Para reducir el ruido de los aeropuertos"
+        },
+        {
+          "id": "b",
+          "text": "Para aumentar el tráfico en las calles"
+        },
+        {
+          "id": "c",
+          "text": "Para combatir el calor"
+        },
+        {
+          "id": "d",
+          "text": "Para crear nuevos espacios de aparcamiento"
+        },
+        {
+          "id": "e",
+          "text": "Para vender madera a otros países"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Metin ilk cümle."
+    },
+    {
+      "position": 59,
+      "category": "reading",
+      "group": "r4",
+      "passage": "En los últimos años, las ciudades han empezado a plantar árboles en calles y azoteas para combatir el calor. Los árboles proporcionan sombra y, además, liberan vapor de agua que refresca el ambiente. Un estudio en varias capitales europeas calculó que las zonas con abundante vegetación pueden ser hasta cinco grados más frescas que las zonas de asfalto. Pero la jardinería urbana también presenta retos: los árboles necesitan agua y espacio para las raíces, y en calles estrechas es difícil encontrar ese espacio. Por ello, algunos arquitectos proponen jardines verticales en las fachadas, que ocupan poco suelo y mejoran el aislamiento térmico de los edificios. Aunque su coste inicial es elevado, defienden que el ahorro de energía compensa la inversión a largo plazo.",
+      "question_text": "¿Cómo refrescan los árboles el ambiente?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Absorben todo el calor del asfalto"
+        },
+        {
+          "id": "b",
+          "text": "Producen viento al mover las hojas"
+        },
+        {
+          "id": "c",
+          "text": "Evitan que llueva en verano"
+        },
+        {
+          "id": "d",
+          "text": "Congelan el aire con sus raíces"
+        },
+        {
+          "id": "e",
+          "text": "Dan sombra y liberan vapor de agua"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Metin ikinci cümle."
+    },
+    {
+      "position": 60,
+      "category": "reading",
+      "group": "r4",
+      "passage": "En los últimos años, las ciudades han empezado a plantar árboles en calles y azoteas para combatir el calor. Los árboles proporcionan sombra y, además, liberan vapor de agua que refresca el ambiente. Un estudio en varias capitales europeas calculó que las zonas con abundante vegetación pueden ser hasta cinco grados más frescas que las zonas de asfalto. Pero la jardinería urbana también presenta retos: los árboles necesitan agua y espacio para las raíces, y en calles estrechas es difícil encontrar ese espacio. Por ello, algunos arquitectos proponen jardines verticales en las fachadas, que ocupan poco suelo y mejoran el aislamiento térmico de los edificios. Aunque su coste inicial es elevado, defienden que el ahorro de energía compensa la inversión a largo plazo.",
+      "question_text": "¿Qué calculó el estudio en capitales europeas?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Que el calor se reduce solo en las azoteas"
+        },
+        {
+          "id": "b",
+          "text": "Que las capitales tienen cinco veces más árboles"
+        },
+        {
+          "id": "c",
+          "text": "Que los árboles aumentan cinco grados la temperatura"
+        },
+        {
+          "id": "d",
+          "text": "Que el asfalto es más fresco que los parques"
+        },
+        {
+          "id": "e",
+          "text": "Que las zonas verdes pueden ser hasta cinco grados más frescas que las de asfalto"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Metin üçüncü cümle."
+    },
+    {
+      "position": 61,
+      "category": "reading",
+      "group": "r4",
+      "passage": "En los últimos años, las ciudades han empezado a plantar árboles en calles y azoteas para combatir el calor. Los árboles proporcionan sombra y, además, liberan vapor de agua que refresca el ambiente. Un estudio en varias capitales europeas calculó que las zonas con abundante vegetación pueden ser hasta cinco grados más frescas que las zonas de asfalto. Pero la jardinería urbana también presenta retos: los árboles necesitan agua y espacio para las raíces, y en calles estrechas es difícil encontrar ese espacio. Por ello, algunos arquitectos proponen jardines verticales en las fachadas, que ocupan poco suelo y mejoran el aislamiento térmico de los edificios. Aunque su coste inicial es elevado, defienden que el ahorro de energía compensa la inversión a largo plazo.",
+      "question_text": "¿Qué dificultad presentan los árboles en calles estrechas?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Falta de espacio para sus raíces"
+        },
+        {
+          "id": "b",
+          "text": "Escasez de insectos que los polinicen"
+        },
+        {
+          "id": "c",
+          "text": "Falta de luz durante los meses de invierno"
+        },
+        {
+          "id": "d",
+          "text": "Exceso de sombra para los peatones"
+        },
+        {
+          "id": "e",
+          "text": "Demasiado ruido para su crecimiento"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Metin dördüncü cümle."
+    },
+    {
+      "position": 62,
+      "category": "reading",
+      "group": "r4",
+      "passage": "En los últimos años, las ciudades han empezado a plantar árboles en calles y azoteas para combatir el calor. Los árboles proporcionan sombra y, además, liberan vapor de agua que refresca el ambiente. Un estudio en varias capitales europeas calculó que las zonas con abundante vegetación pueden ser hasta cinco grados más frescas que las zonas de asfalto. Pero la jardinería urbana también presenta retos: los árboles necesitan agua y espacio para las raíces, y en calles estrechas es difícil encontrar ese espacio. Por ello, algunos arquitectos proponen jardines verticales en las fachadas, que ocupan poco suelo y mejoran el aislamiento térmico de los edificios. Aunque su coste inicial es elevado, defienden que el ahorro de energía compensa la inversión a largo plazo.",
+      "question_text": "¿Qué ventaja defienden los arquitectos de los jardines verticales?",
+      "options": [
+        {
+          "id": "a",
+          "text": "No necesitan ningún tipo de mantenimiento"
+        },
+        {
+          "id": "b",
+          "text": "Sustituyen por completo a los árboles"
+        },
+        {
+          "id": "c",
+          "text": "Aumentan la superficie de las calles"
+        },
+        {
+          "id": "d",
+          "text": "Su coste inicial es muy bajo"
+        },
+        {
+          "id": "e",
+          "text": "El ahorro de energía compensa el coste inicial a largo plazo"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Metin son cümlesi."
+    },
+    {
+      "position": 63,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "— ¿Quieres que te ayude a preparar la cena?\n— ------\n— Entonces corta tú las verduras y yo pongo la mesa.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Mi hermano cocina mejor que todos nosotros."
+        },
+        {
+          "id": "b",
+          "text": "No, el supermercado cierra a las ocho."
+        },
+        {
+          "id": "c",
+          "text": "Sí, por favor, así terminamos más rápido."
+        },
+        {
+          "id": "d",
+          "text": "Prefiero el postre antes que la ensalada siempre."
+        },
+        {
+          "id": "e",
+          "text": "La cena fue estupenda, gracias por invitarme."
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Entonces corta tú las verduras' → yardımı kabul etti."
+    },
+    {
+      "position": 64,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "— Perdona, ¿está libre este asiento?\n— ------\n— Gracias, es que el tren va lleno.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Viajo todos los días a Valencia por trabajo."
+        },
+        {
+          "id": "b",
+          "text": "Sí, puedes sentarte; solo había dejado mi abrigo."
+        },
+        {
+          "id": "c",
+          "text": "No, el tren sale mañana a las nueve."
+        },
+        {
+          "id": "d",
+          "text": "Este asiento es de cuero marrón oscuro."
+        },
+        {
+          "id": "e",
+          "text": "El revisor ya ha pasado hace unos minutos."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Boş koltuk sorusuna olumlu cevap."
+    },
+    {
+      "position": 65,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "— ¿Cuánto cuesta una habitación doble para dos noches?\n— ------\n— De acuerdo, la reservo entonces.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Dos noches son más cortas que dos semanas."
+        },
+        {
+          "id": "b",
+          "text": "Son ciento veinte euros por noche, con desayuno incluido."
+        },
+        {
+          "id": "c",
+          "text": "Tenemos una piscina enorme en la azotea."
+        },
+        {
+          "id": "d",
+          "text": "Mi habitación favorita tiene vistas al mar."
+        },
+        {
+          "id": "e",
+          "text": "El hotel está cerca de la estación de tren."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Fiyat sorusu → fiyat bilgisi."
+    },
+    {
+      "position": 66,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "— Hoy llego tarde a casa; tengo una reunión que no puedo cancelar.\n— ------\n— Gracias, te lo agradezco mucho.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Los niños están en la escuela desde las ocho."
+        },
+        {
+          "id": "b",
+          "text": "La reunión no es tan importante como creía."
+        },
+        {
+          "id": "c",
+          "text": "Mañana hay clase de música a primera hora."
+        },
+        {
+          "id": "d",
+          "text": "No te preocupes, yo recojo a los niños del colegio."
+        },
+        {
+          "id": "e",
+          "text": "Yo nunca tengo reuniones por las tardes."
+        }
+      ],
+      "correct": "d",
+      "explanation": "Geç kalma durumuna yardım teklifi."
+    },
+    {
+      "position": 67,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "— ¿Has probado ya el nuevo café de la esquina?\n— ------\n— Entonces vamos juntos el sábado.",
+      "options": [
+        {
+          "id": "a",
+          "text": "No me gusta la esquina porque hace viento."
+        },
+        {
+          "id": "b",
+          "text": "Pasteles hay en todas las panaderías del barrio."
+        },
+        {
+          "id": "c",
+          "text": "Todavía no, pero me han dicho que tiene muy buenos pasteles."
+        },
+        {
+          "id": "d",
+          "text": "El café se cultiva sobre todo en Colombia."
+        },
+        {
+          "id": "e",
+          "text": "Sí, ayer compré un coche en esa esquina."
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Entonces vamos juntos el sábado' → henüz denememiş."
+    },
+    {
+      "position": 68,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "No hay mal que por bien no venga, dice el refrán, y así resultó cuando perdió aquel empleo.",
+      "options": [
+        {
+          "id": "a",
+          "text": "El refrán dice que siempre debemos evitar perder el empleo."
+        },
+        {
+          "id": "b",
+          "text": "Perder aquel trabajo arruinó definitivamente su vida."
+        },
+        {
+          "id": "c",
+          "text": "Perder aquel trabajo acabó trayéndole algo bueno."
+        },
+        {
+          "id": "d",
+          "text": "Su empleo era malo desde el principio de su carrera."
+        },
+        {
+          "id": "e",
+          "text": "Nunca llegó a perder aquel trabajo por su esfuerzo."
+        }
+      ],
+      "correct": "c",
+      "explanation": "Atasözü: her kötülükte bir hayır vardır."
+    },
+    {
+      "position": 69,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "A no ser que me llames antes de las diez, iré directamente al aeropuerto.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Te llamaré antes de las diez para ir al aeropuerto juntos."
+        },
+        {
+          "id": "b",
+          "text": "No iré al aeropuerto porque tú me llamarás antes."
+        },
+        {
+          "id": "c",
+          "text": "Si no me llamas antes de las diez, iré al aeropuerto sin pasar por otro sitio."
+        },
+        {
+          "id": "d",
+          "text": "Me llamarás desde el aeropuerto a partir de las diez."
+        },
+        {
+          "id": "e",
+          "text": "Iré al aeropuerto aunque me llames antes de las diez."
+        }
+      ],
+      "correct": "c",
+      "explanation": "'A no ser que' = -mediği sürece/aksi halde."
+    },
+    {
+      "position": 70,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Lejos de mejorar, la situación económica del país empeoró durante el segundo semestre.",
+      "options": [
+        {
+          "id": "a",
+          "text": "La situación económica mejoró notablemente durante el semestre."
+        },
+        {
+          "id": "b",
+          "text": "La situación económica se mantuvo igual que antes."
+        },
+        {
+          "id": "c",
+          "text": "El país estaba lejos de otros países con mejor economía."
+        },
+        {
+          "id": "d",
+          "text": "Los economistas lograron mejorar el segundo semestre."
+        },
+        {
+          "id": "e",
+          "text": "La situación económica se hizo peor en lugar de mejorar."
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Lejos de' = ... yerine/aksine."
+    },
+    {
+      "position": 71,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Mi abuela solía contarnos historias de cuando era niña, mientras tomábamos chocolate caliente.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Mi abuela nunca nos contó historias de su infancia."
+        },
+        {
+          "id": "b",
+          "text": "Mi abuela tenía la costumbre de contarnos historias de su infancia."
+        },
+        {
+          "id": "c",
+          "text": "Mi abuela escribió un libro sobre su infancia."
+        },
+        {
+          "id": "d",
+          "text": "Mi abuela cuenta historias solo cuando toma chocolate."
+        },
+        {
+          "id": "e",
+          "text": "Mi abuela dejó de tomar chocolate porque era niña."
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Solía' = alışkanlık."
+    },
+    {
+      "position": 72,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Los pueblos de montaña se están quedando sin habitantes. ------. Como consecuencia, muchos servicios básicos, como escuelas o consultorios, han tenido que cerrar.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Muchos jóvenes se marchan a las ciudades en busca de trabajo y mejores oportunidades"
+        },
+        {
+          "id": "b",
+          "text": "Los servicios públicos son mejores en los pueblos pequeños"
+        },
+        {
+          "id": "c",
+          "text": "La población rural aumenta cada año de forma muy notable"
+        },
+        {
+          "id": "d",
+          "text": "Los jóvenes regresan a los pueblos para trabajar en el campo"
+        },
+        {
+          "id": "e",
+          "text": "Las ciudades se vacían porque nadie quiere vivir en ellas"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Como consecuencia' ile kapanan hizmetler, nüfus kaybının sonucudur."
+    },
+    {
+      "position": 73,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "La música clásica se ha utilizado en algunos hospitales como terapia. ------. Por ello, algunos médicos la recomiendan como complemento de los tratamientos.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Los pacientes prefieren siempre el silencio absoluto en las salas"
+        },
+        {
+          "id": "b",
+          "text": "La música empeora el estado de ánimo de los enfermos"
+        },
+        {
+          "id": "c",
+          "text": "Los hospitales han prohibido todos los instrumentos musicales"
+        },
+        {
+          "id": "d",
+          "text": "Diversos estudios señalan que ayuda a reducir la ansiedad de los pacientes"
+        },
+        {
+          "id": "e",
+          "text": "La música clásica fue compuesta originalmente por los médicos"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Por ello ... recomiendan' → olumlu bulgular."
+    },
+    {
+      "position": 74,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "El agua del grifo es segura para beber en la mayoría de las ciudades europeas. ------. Esto supone un ahorro para las familias y una reducción de residuos plásticos.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Por tanto, las botellas de plástico son cada vez más baratas"
+        },
+        {
+          "id": "b",
+          "text": "Sin embargo, solo se puede beber después de hervirla durante horas"
+        },
+        {
+          "id": "c",
+          "text": "Por eso, cada vez más personas prefieren beberla en lugar de comprar agua embotellada"
+        },
+        {
+          "id": "d",
+          "text": "En cambio, nadie la utiliza para cocinar ni para beber"
+        },
+        {
+          "id": "e",
+          "text": "Asimismo, el agua embotellada se ha prohibido en todo el continente"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Sonraki cümle tasarruf ve plastik atık azalmasıdır."
+    },
+    {
+      "position": 75,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Las personas que practican algún deporte con regularidad suelen dormir mejor. ------. No obstante, conviene evitar el ejercicio intenso justo antes de acostarse.",
+      "options": [
+        {
+          "id": "a",
+          "text": "El deporte aumenta el cansancio de forma permanente"
+        },
+        {
+          "id": "b",
+          "text": "El ejercicio solo es útil para quienes ya duermen bien"
+        },
+        {
+          "id": "c",
+          "text": "Los deportistas profesionales duermen menos de cuatro horas"
+        },
+        {
+          "id": "d",
+          "text": "La actividad física ayuda a reducir el estrés y a regular el ritmo del sueño"
+        },
+        {
+          "id": "e",
+          "text": "Dormir mucho elimina la necesidad de hacer ejercicio"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'No obstante' öncesinde olumlu etki vardır."
+    },
+    {
+      "position": 76,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) El té es una de las infusiones más consumidas del planeta.\n(II) Se prepara con las hojas de la planta Camellia sinensis.\n(III) Los trenes de alta velocidad conectan hoy muchas ciudades europeas.\n(IV) Existen variedades como el té verde, el negro y el blanco.\n(V) En muchos países forma parte de rituales sociales y de hospitalidad.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "c",
+      "explanation": "(III) hızlı trenlerle ilgilidir; paragraf çay hakkındadır."
+    },
+    {
+      "position": 77,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) La Antártida es el continente más frío y seco de la Tierra.\n(II) Está cubierta casi por completo por una capa de hielo de gran grosor.\n(III) La literatura barroca española alcanzó su mayor esplendor en el siglo XVII.\n(IV) No tiene habitantes permanentes, solo científicos que viven en bases.\n(V) Allí se estudian el clima del pasado y los efectos del calentamiento global.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "c",
+      "explanation": "(III) Barok edebiyatla ilgilidir; paragraf Antarktika hakkındadır."
+    },
+    {
+      "position": 78,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Las bibliotecas escolares fomentan el hábito de la lectura desde pequeños.\n(II) Además, ofrecen un espacio tranquilo para estudiar y hacer trabajos.\n(III) El precio de la gasolina varía según el país y la época del año.\n(IV) Los bibliotecarios orientan a los alumnos en la elección de libros.\n(V) Estudios recientes muestran que mejoran el rendimiento académico.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "c",
+      "explanation": "(III) benzin fiyatıyla ilgilidir; paragraf okul kütüphaneleri hakkındadır."
+    },
+    {
+      "position": 79,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Los camellos están perfectamente adaptados a la vida en el desierto.\n(II) Pueden pasar varios días sin beber agua gracias a su capacidad de almacenamiento.\n(III) Sus patas anchas evitan que se hundan en la arena.\n(IV) La mayoría de los relojes modernos funcionan con pilas de pequeño tamaño.\n(V) Durante siglos fueron esenciales para el transporte de personas y mercancías.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "d",
+      "explanation": "(IV) saatlerle ilgilidir; paragraf develer hakkındadır."
+    },
+    {
+      "position": 80,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) El reciclaje de vidrio permite reutilizarlo indefinidamente sin perder calidad.\n(II) Cada tonelada reciclada ahorra materias primas y energía.\n(III) El estilo gótico se caracteriza por sus arcos apuntados y sus vidrieras.\n(IV) Por eso, muchas ciudades han instalado contenedores especiales en las calles.\n(V) La participación ciudadana es clave para el éxito de estos programas.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "c",
+      "explanation": "(III) Gotik mimariyle ilgilidir; paragraf cam geri dönüşümü hakkındadır."
+    }
+  ]
+}

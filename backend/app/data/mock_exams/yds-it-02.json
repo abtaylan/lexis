@@ -1,0 +1,2489 @@
+{
+  "exam_type": "yds",
+  "lang": "it",
+  "field": null,
+  "mock_no": 2,
+  "source": "gemini-user",
+  "questions": [
+    {
+      "position": 1,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Il sindaco ha promesso di ------ il traffico nel centro storico entro la fine dell'anno.",
+      "options": [
+        {
+          "id": "a",
+          "text": "festeggiare"
+        },
+        {
+          "id": "b",
+          "text": "ridurre"
+        },
+        {
+          "id": "c",
+          "text": "temere"
+        },
+        {
+          "id": "d",
+          "text": "cucinare"
+        },
+        {
+          "id": "e",
+          "text": "imitare"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Trafik 'ridurre' (azaltmak) ile kullanılır."
+    },
+    {
+      "position": 2,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Il medico gli ha consigliato di ------ il fumo per proteggere la salute dei polmoni.",
+      "options": [
+        {
+          "id": "a",
+          "text": "evitare"
+        },
+        {
+          "id": "b",
+          "text": "ereditare"
+        },
+        {
+          "id": "c",
+          "text": "premiare"
+        },
+        {
+          "id": "d",
+          "text": "inventare"
+        },
+        {
+          "id": "e",
+          "text": "vendere"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Sigara 'evitare' (kaçınmak) ile."
+    },
+    {
+      "position": 3,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Dopo la tempesta, il fiume è ------ e ha invaso i campi vicini.",
+      "options": [
+        {
+          "id": "a",
+          "text": "sorriso"
+        },
+        {
+          "id": "b",
+          "text": "straripato"
+        },
+        {
+          "id": "c",
+          "text": "dormito"
+        },
+        {
+          "id": "d",
+          "text": "cantato"
+        },
+        {
+          "id": "e",
+          "text": "sposato"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Straripare' = taşmak."
+    },
+    {
+      "position": 4,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "È una persona molto ------: mantiene sempre le promesse e non arriva mai in ritardo.",
+      "options": [
+        {
+          "id": "a",
+          "text": "timida e arrabbiata"
+        },
+        {
+          "id": "b",
+          "text": "pigra e distratta"
+        },
+        {
+          "id": "c",
+          "text": "rumorosa e stanca"
+        },
+        {
+          "id": "d",
+          "text": "avara e annoiata"
+        },
+        {
+          "id": "e",
+          "text": "affidabile"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Sözünü tutan kişi 'affidabile' (güvenilir)."
+    },
+    {
+      "position": 5,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Il governo ha deciso di ------ aiuti economici alle famiglie più colpite dalla crisi.",
+      "options": [
+        {
+          "id": "a",
+          "text": "affondare"
+        },
+        {
+          "id": "b",
+          "text": "incassare"
+        },
+        {
+          "id": "c",
+          "text": "concedere"
+        },
+        {
+          "id": "d",
+          "text": "temere"
+        },
+        {
+          "id": "e",
+          "text": "rifiutare"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Concedere aiuti' = yardım vermek."
+    },
+    {
+      "position": 6,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Gli scienziati cercano di ------ la causa dell'epidemia prima che si diffonda in altre regioni.",
+      "options": [
+        {
+          "id": "a",
+          "text": "cantare"
+        },
+        {
+          "id": "b",
+          "text": "applaudire"
+        },
+        {
+          "id": "c",
+          "text": "travestire"
+        },
+        {
+          "id": "d",
+          "text": "offrire"
+        },
+        {
+          "id": "e",
+          "text": "individuare"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Nedeni 'individuare' (tespit etmek)."
+    },
+    {
+      "position": 7,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Mentre ------ la cena, è squillato il telefono e ho dovuto rispondere.",
+      "options": [
+        {
+          "id": "a",
+          "text": "prepari"
+        },
+        {
+          "id": "b",
+          "text": "preparai"
+        },
+        {
+          "id": "c",
+          "text": "avevo preparato"
+        },
+        {
+          "id": "d",
+          "text": "preparavo"
+        },
+        {
+          "id": "e",
+          "text": "preparerò"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Süren eylem + araya giren olay: imperfetto."
+    },
+    {
+      "position": 8,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Dubito che ------ in tempo se il traffico continua così.",
+      "options": [
+        {
+          "id": "a",
+          "text": "arrivavamo"
+        },
+        {
+          "id": "b",
+          "text": "siamo arrivati ieri"
+        },
+        {
+          "id": "c",
+          "text": "arriviamo"
+        },
+        {
+          "id": "d",
+          "text": "arriviamo ormai"
+        },
+        {
+          "id": "e",
+          "text": "arriveremo"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Dubitare che' + congiuntivo presente."
+    },
+    {
+      "position": 9,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Vorrei che tu ------ con me alla festa di domani.",
+      "options": [
+        {
+          "id": "a",
+          "text": "venissi"
+        },
+        {
+          "id": "b",
+          "text": "venga ieri"
+        },
+        {
+          "id": "c",
+          "text": "verrai"
+        },
+        {
+          "id": "d",
+          "text": "sei venuto"
+        },
+        {
+          "id": "e",
+          "text": "vieni"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Vorrei che' + congiuntivo imperfetto."
+    },
+    {
+      "position": 10,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Gli studenti i ------ lavori sono stati premiati riceveranno una borsa di studio.",
+      "options": [
+        {
+          "id": "a",
+          "text": "quali di"
+        },
+        {
+          "id": "b",
+          "text": "che i"
+        },
+        {
+          "id": "c",
+          "text": "dove"
+        },
+        {
+          "id": "d",
+          "text": "quelli"
+        },
+        {
+          "id": "e",
+          "text": "cui"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Sahiplik: i cui lavori."
+    },
+    {
+      "position": 11,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Se studierai con costanza, sicuramente ------ l'esame.",
+      "options": [
+        {
+          "id": "a",
+          "text": "superavi"
+        },
+        {
+          "id": "b",
+          "text": "supererai"
+        },
+        {
+          "id": "c",
+          "text": "superassi"
+        },
+        {
+          "id": "d",
+          "text": "hai superato"
+        },
+        {
+          "id": "e",
+          "text": "supereresti"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Gerçek koşul: se + futuro → futuro."
+    },
+    {
+      "position": 12,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Mi piace la casa ------ hanno vissuto i miei nonni per tanti anni.",
+      "options": [
+        {
+          "id": "a",
+          "text": "in cui"
+        },
+        {
+          "id": "b",
+          "text": "la quale di"
+        },
+        {
+          "id": "c",
+          "text": "cui di"
+        },
+        {
+          "id": "d",
+          "text": "che in"
+        },
+        {
+          "id": "e",
+          "text": "dove cui"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Yer ilgi cümlesi: in cui."
+    },
+    {
+      "position": 13,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Ieri ------ un incidente sull'autostrada e si è formata una lunga coda.",
+      "options": [
+        {
+          "id": "a",
+          "text": "c'è"
+        },
+        {
+          "id": "b",
+          "text": "c'è stato"
+        },
+        {
+          "id": "c",
+          "text": "ci sia"
+        },
+        {
+          "id": "d",
+          "text": "c'era ormai"
+        },
+        {
+          "id": "e",
+          "text": "ci sarà"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Geçmişte tek olay: passato prossimo (c'è stato)."
+    },
+    {
+      "position": 14,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Gli alunni ------ obbligati a indossare la divisa in questa scuola.",
+      "options": [
+        {
+          "id": "a",
+          "text": "siano di"
+        },
+        {
+          "id": "b",
+          "text": "erano per"
+        },
+        {
+          "id": "c",
+          "text": "saranno da"
+        },
+        {
+          "id": "d",
+          "text": "sono"
+        },
+        {
+          "id": "e",
+          "text": "fossero a"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Durum bildiren: sono obbligati."
+    },
+    {
+      "position": 15,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Non sapevo che ------ così lontano da qui.",
+      "options": [
+        {
+          "id": "a",
+          "text": "abiti"
+        },
+        {
+          "id": "b",
+          "text": "abitavi già"
+        },
+        {
+          "id": "c",
+          "text": "hai abitato"
+        },
+        {
+          "id": "d",
+          "text": "abitassi"
+        },
+        {
+          "id": "e",
+          "text": "abiterai"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Geçmiş zamanlı dolaylı yapı: congiuntivo imperfetto."
+    },
+    {
+      "position": 16,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Ha insistito ------ pagare il conto, anche se volevamo dividerlo.",
+      "options": [
+        {
+          "id": "a",
+          "text": "a"
+        },
+        {
+          "id": "b",
+          "text": "con"
+        },
+        {
+          "id": "c",
+          "text": "su di"
+        },
+        {
+          "id": "d",
+          "text": "per"
+        },
+        {
+          "id": "e",
+          "text": "di"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Insistere per + mastar'."
+    },
+    {
+      "position": 17,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "I social network hanno cambiato il modo di comunicare. Un tempo, mantenere i contatti con un amico lontano (1) ------ lettere e telefonate costose. Oggi basta un messaggio perché la distanza (2) ------ quasi annullata. Tuttavia, alcuni psicologi avvertono (3) ------ un uso eccessivo può provocare ansia. (4) ------ i giovani, che passano molte ore al giorno su queste piattaforme, sono i più vulnerabili. Per questo si consiglia di (5) ------ momenti senza schermi.",
+      "question_text": "Blank (1)",
+      "options": [
+        {
+          "id": "a",
+          "text": "richiedendo ormai"
+        },
+        {
+          "id": "b",
+          "text": "richiedesse"
+        },
+        {
+          "id": "c",
+          "text": "richiederà"
+        },
+        {
+          "id": "d",
+          "text": "richiedeva"
+        },
+        {
+          "id": "e",
+          "text": "richieda"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Geçmiş durum: imperfetto."
+    },
+    {
+      "position": 18,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "I social network hanno cambiato il modo di comunicare. Un tempo, mantenere i contatti con un amico lontano (1) ------ lettere e telefonate costose. Oggi basta un messaggio perché la distanza (2) ------ quasi annullata. Tuttavia, alcuni psicologi avvertono (3) ------ un uso eccessivo può provocare ansia. (4) ------ i giovani, che passano molte ore al giorno su queste piattaforme, sono i più vulnerabili. Per questo si consiglia di (5) ------ momenti senza schermi.",
+      "question_text": "Blank (2)",
+      "options": [
+        {
+          "id": "a",
+          "text": "viene"
+        },
+        {
+          "id": "b",
+          "text": "veniva"
+        },
+        {
+          "id": "c",
+          "text": "verrà ormai"
+        },
+        {
+          "id": "d",
+          "text": "venga"
+        },
+        {
+          "id": "e",
+          "text": "venisse ieri"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Basta ... perché' + congiuntivo; edilgen: venga annullata."
+    },
+    {
+      "position": 19,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "I social network hanno cambiato il modo di comunicare. Un tempo, mantenere i contatti con un amico lontano (1) ------ lettere e telefonate costose. Oggi basta un messaggio perché la distanza (2) ------ quasi annullata. Tuttavia, alcuni psicologi avvertono (3) ------ un uso eccessivo può provocare ansia. (4) ------ i giovani, che passano molte ore al giorno su queste piattaforme, sono i più vulnerabili. Per questo si consiglia di (5) ------ momenti senza schermi.",
+      "question_text": "Blank (3)",
+      "options": [
+        {
+          "id": "a",
+          "text": "perché"
+        },
+        {
+          "id": "b",
+          "text": "di cui"
+        },
+        {
+          "id": "c",
+          "text": "che"
+        },
+        {
+          "id": "d",
+          "text": "come"
+        },
+        {
+          "id": "e",
+          "text": "mentre"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Avvertire che' = uyarmak."
+    },
+    {
+      "position": 20,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "I social network hanno cambiato il modo di comunicare. Un tempo, mantenere i contatti con un amico lontano (1) ------ lettere e telefonate costose. Oggi basta un messaggio perché la distanza (2) ------ quasi annullata. Tuttavia, alcuni psicologi avvertono (3) ------ un uso eccessivo può provocare ansia. (4) ------ i giovani, che passano molte ore al giorno su queste piattaforme, sono i più vulnerabili. Per questo si consiglia di (5) ------ momenti senza schermi.",
+      "question_text": "Blank (4)",
+      "options": [
+        {
+          "id": "a",
+          "text": "Quindi non"
+        },
+        {
+          "id": "b",
+          "text": "Prima che"
+        },
+        {
+          "id": "c",
+          "text": "Soprattutto"
+        },
+        {
+          "id": "d",
+          "text": "Invece di"
+        },
+        {
+          "id": "e",
+          "text": "A meno che"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Vurgu: özellikle gençler."
+    },
+    {
+      "position": 21,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "I social network hanno cambiato il modo di comunicare. Un tempo, mantenere i contatti con un amico lontano (1) ------ lettere e telefonate costose. Oggi basta un messaggio perché la distanza (2) ------ quasi annullata. Tuttavia, alcuni psicologi avvertono (3) ------ un uso eccessivo può provocare ansia. (4) ------ i giovani, che passano molte ore al giorno su queste piattaforme, sono i più vulnerabili. Per questo si consiglia di (5) ------ momenti senza schermi.",
+      "question_text": "Blank (5)",
+      "options": [
+        {
+          "id": "a",
+          "text": "riservare"
+        },
+        {
+          "id": "b",
+          "text": "riservano"
+        },
+        {
+          "id": "c",
+          "text": "riservasse"
+        },
+        {
+          "id": "d",
+          "text": "riserverò"
+        },
+        {
+          "id": "e",
+          "text": "riservato"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Si consiglia di + mastar'."
+    },
+    {
+      "position": 22,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Il Carnevale di Venezia è una delle feste più famose d'Italia. La sua tradizione (1) ------ al Medioevo, quando i cittadini indossavano maschere per nascondere la propria identità sociale. Durante queste settimane la città (2) ------ in un grande teatro all'aperto. (3) ------ quanto molti pensano, le maschere non servivano soltanto a divertirsi: permettevano a persone di classi diverse di mescolarsi. Oggi il Carnevale (4) ------ migliaia di visitatori, e molti artigiani continuano a produrre maschere (5) ------ i metodi tradizionali.",
+      "question_text": "Blank (1)",
+      "options": [
+        {
+          "id": "a",
+          "text": "risale"
+        },
+        {
+          "id": "b",
+          "text": "è risalito"
+        },
+        {
+          "id": "c",
+          "text": "risalirà"
+        },
+        {
+          "id": "d",
+          "text": "risalga"
+        },
+        {
+          "id": "e",
+          "text": "risaliva ieri"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Risalire a' = ...e dayanmak, presente."
+    },
+    {
+      "position": 23,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Il Carnevale di Venezia è una delle feste più famose d'Italia. La sua tradizione (1) ------ al Medioevo, quando i cittadini indossavano maschere per nascondere la propria identità sociale. Durante queste settimane la città (2) ------ in un grande teatro all'aperto. (3) ------ quanto molti pensano, le maschere non servivano soltanto a divertirsi: permettevano a persone di classi diverse di mescolarsi. Oggi il Carnevale (4) ------ migliaia di visitatori, e molti artigiani continuano a produrre maschere (5) ------ i metodi tradizionali.",
+      "question_text": "Blank (2)",
+      "options": [
+        {
+          "id": "a",
+          "text": "trasformandosi di"
+        },
+        {
+          "id": "b",
+          "text": "si trasformasse"
+        },
+        {
+          "id": "c",
+          "text": "si trasformerebbe"
+        },
+        {
+          "id": "d",
+          "text": "si sia trasformata"
+        },
+        {
+          "id": "e",
+          "text": "si trasforma"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Genel olgu: presente."
+    },
+    {
+      "position": 24,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Il Carnevale di Venezia è una delle feste più famose d'Italia. La sua tradizione (1) ------ al Medioevo, quando i cittadini indossavano maschere per nascondere la propria identità sociale. Durante queste settimane la città (2) ------ in un grande teatro all'aperto. (3) ------ quanto molti pensano, le maschere non servivano soltanto a divertirsi: permettevano a persone di classi diverse di mescolarsi. Oggi il Carnevale (4) ------ migliaia di visitatori, e molti artigiani continuano a produrre maschere (5) ------ i metodi tradizionali.",
+      "question_text": "Blank (3)",
+      "options": [
+        {
+          "id": "a",
+          "text": "A causa di"
+        },
+        {
+          "id": "b",
+          "text": "Contrariamente a"
+        },
+        {
+          "id": "c",
+          "text": "In base a"
+        },
+        {
+          "id": "d",
+          "text": "Grazie a"
+        },
+        {
+          "id": "e",
+          "text": "Rispetto di"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Contrariamente a quanto' = ...in aksine."
+    },
+    {
+      "position": 25,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Il Carnevale di Venezia è una delle feste più famose d'Italia. La sua tradizione (1) ------ al Medioevo, quando i cittadini indossavano maschere per nascondere la propria identità sociale. Durante queste settimane la città (2) ------ in un grande teatro all'aperto. (3) ------ quanto molti pensano, le maschere non servivano soltanto a divertirsi: permettevano a persone di classi diverse di mescolarsi. Oggi il Carnevale (4) ------ migliaia di visitatori, e molti artigiani continuano a produrre maschere (5) ------ i metodi tradizionali.",
+      "question_text": "Blank (4)",
+      "options": [
+        {
+          "id": "a",
+          "text": "avesse attirato"
+        },
+        {
+          "id": "b",
+          "text": "attirasse"
+        },
+        {
+          "id": "c",
+          "text": "attirando"
+        },
+        {
+          "id": "d",
+          "text": "attira"
+        },
+        {
+          "id": "e",
+          "text": "attirerebbe"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Güncel durum: presente."
+    },
+    {
+      "position": 26,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Il Carnevale di Venezia è una delle feste più famose d'Italia. La sua tradizione (1) ------ al Medioevo, quando i cittadini indossavano maschere per nascondere la propria identità sociale. Durante queste settimane la città (2) ------ in un grande teatro all'aperto. (3) ------ quanto molti pensano, le maschere non servivano soltanto a divertirsi: permettevano a persone di classi diverse di mescolarsi. Oggi il Carnevale (4) ------ migliaia di visitatori, e molti artigiani continuano a produrre maschere (5) ------ i metodi tradizionali.",
+      "question_text": "Blank (5)",
+      "options": [
+        {
+          "id": "a",
+          "text": "seguendo"
+        },
+        {
+          "id": "b",
+          "text": "seguiranno"
+        },
+        {
+          "id": "c",
+          "text": "seguito"
+        },
+        {
+          "id": "d",
+          "text": "seguire"
+        },
+        {
+          "id": "e",
+          "text": "segua"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Gerund: yöntemleri izleyerek."
+    },
+    {
+      "position": 27,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Sebbene l'esame fosse difficile, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "l'aula era completamente vuota per tutta la mattina"
+        },
+        {
+          "id": "b",
+          "text": "nessuno studente è riuscito a rispondere a una domanda"
+        },
+        {
+          "id": "c",
+          "text": "la maggior parte degli studenti è riuscita a superarlo con un buon voto"
+        },
+        {
+          "id": "d",
+          "text": "gli studenti sono usciti prima ancora di cominciare"
+        },
+        {
+          "id": "e",
+          "text": "tutti i professori hanno deciso di annullare la prova"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Sebbene' karşıtlık."
+    },
+    {
+      "position": 28,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Dal momento che non aveva abbastanza soldi, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "ha comprato biglietti di prima classe per tutta la famiglia"
+        },
+        {
+          "id": "b",
+          "text": "si è trasferito in una casa più grande e più costosa"
+        },
+        {
+          "id": "c",
+          "text": "ha invitato tutti gli amici in un albergo di lusso"
+        },
+        {
+          "id": "d",
+          "text": "ha pagato il conto di tutti al ristorante"
+        },
+        {
+          "id": "e",
+          "text": "ha deciso di rimandare il viaggio all'estate successiva"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Para yetersiz → erteleme."
+    },
+    {
+      "position": 29,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Se mi avessero avvisato prima, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "potrei preparare meglio la presentazione domani"
+        },
+        {
+          "id": "b",
+          "text": "preparerò meglio la presentazione presto"
+        },
+        {
+          "id": "c",
+          "text": "avrei potuto preparare meglio la presentazione"
+        },
+        {
+          "id": "d",
+          "text": "avevo preparato meglio la presentazione allora"
+        },
+        {
+          "id": "e",
+          "text": "preparai meglio la presentazione ieri"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Üçüncü tip koşul."
+    },
+    {
+      "position": 30,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "L'allenatore, ------, ha annunciato il ritiro dopo il campionato.",
+      "options": [
+        {
+          "id": "a",
+          "text": "dove era al club da vent'anni"
+        },
+        {
+          "id": "b",
+          "text": "che era al club da vent'anni"
+        },
+        {
+          "id": "c",
+          "text": "il quale al club da vent'anni di"
+        },
+        {
+          "id": "d",
+          "text": "quanto era al club da vent'anni"
+        },
+        {
+          "id": "e",
+          "text": "cui era al club da vent'anni"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Açıklayıcı 'che' cümlesi."
+    },
+    {
+      "position": 31,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Quando vivevo in campagna, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "mi alzerei ieri molto presto per aiutare"
+        },
+        {
+          "id": "b",
+          "text": "mi alzavo molto presto per aiutare con gli animali"
+        },
+        {
+          "id": "c",
+          "text": "mi sia alzato molto presto per aiutare con gli animali"
+        },
+        {
+          "id": "d",
+          "text": "mi alzerò molto presto per aiutare con gli animali"
+        },
+        {
+          "id": "e",
+          "text": "mi alzo molto presto per aiutare con gli animali ora"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Geçmiş alışkanlık: imperfetto."
+    },
+    {
+      "position": 32,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Prima che scada il termine, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "dovevamo presentare tutti i documenti già"
+        },
+        {
+          "id": "b",
+          "text": "abbiamo dovuto presentarli un mese fa"
+        },
+        {
+          "id": "c",
+          "text": "avremmo dovuto presentare i documenti allora"
+        },
+        {
+          "id": "d",
+          "text": "abbiamo dovuto presentare tutti i documenti ieri"
+        },
+        {
+          "id": "e",
+          "text": "dobbiamo presentare tutti i documenti necessari"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Prima che' + congiuntivo → gelecek yükümlülük."
+    },
+    {
+      "position": 33,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Sia i professori sia gli studenti ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "sia preoccupato per i risultati della valutazione"
+        },
+        {
+          "id": "b",
+          "text": "erano preoccupati per i risultati della valutazione"
+        },
+        {
+          "id": "c",
+          "text": "era preoccupato per i risultati della valutazione"
+        },
+        {
+          "id": "d",
+          "text": "fosse preoccupata per i risultati della valutazione"
+        },
+        {
+          "id": "e",
+          "text": "saranno preoccupati per i risultati di ieri"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Çoğul özne: erano preoccupati."
+    },
+    {
+      "position": 34,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Man mano che si avvicinava la notte, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "il freddo diventava sempre più intenso"
+        },
+        {
+          "id": "b",
+          "text": "le strade si riempivano di gente a mezzogiorno"
+        },
+        {
+          "id": "c",
+          "text": "gli uccelli cominciavano a cantare a mezzanotte"
+        },
+        {
+          "id": "d",
+          "text": "la luce del sole illuminava tutta la città"
+        },
+        {
+          "id": "e",
+          "text": "il caldo diventava sempre più intenso"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Gece yaklaştıkça soğuk artar."
+    },
+    {
+      "position": 35,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Per quanto tu insista, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "ho cambiato idea su questa faccenda poco fa"
+        },
+        {
+          "id": "b",
+          "text": "cambiavo idea su questa faccenda ogni settimana"
+        },
+        {
+          "id": "c",
+          "text": "avrei cambiato idea su questa faccenda allora"
+        },
+        {
+          "id": "d",
+          "text": "ho cambiato idea su questa faccenda ieri stesso"
+        },
+        {
+          "id": "e",
+          "text": "non cambierò idea su questa faccenda"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Per quanto' + congiuntivo → karşıtlık."
+    },
+    {
+      "position": 36,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Per evitare malintesi, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "è meglio non parlare con nessuno della faccenda"
+        },
+        {
+          "id": "b",
+          "text": "è preferibile cambiare idea ogni giorno"
+        },
+        {
+          "id": "c",
+          "text": "è consigliabile dimenticare ciò che si è promesso"
+        },
+        {
+          "id": "d",
+          "text": "è meglio mettere per iscritto tutti gli accordi"
+        },
+        {
+          "id": "e",
+          "text": "è normale che tutti si arrabbino alla riunione"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Per evitare' = önlemek için."
+    },
+    {
+      "position": 37,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "Nonostante le difficoltà, il progetto è stato completato nei tempi previsti e con un costo inferiore al preventivo.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Zorluklara rağmen proje iptal edildi ve bütçe iade edildi."
+        },
+        {
+          "id": "b",
+          "text": "Proje tamamlandığı için zorluklar ortadan kalktı."
+        },
+        {
+          "id": "c",
+          "text": "Zorluklar nedeniyle proje öngörülen sürenin çok ötesinde tamamlandı."
+        },
+        {
+          "id": "d",
+          "text": "Proje, bütçenin üstünde bir maliyetle ve gecikmeyle tamamlandı."
+        },
+        {
+          "id": "e",
+          "text": "Zorluklara rağmen proje öngörülen sürede ve bütçenin altında bir maliyetle tamamlandı."
+        }
+      ],
+      "correct": "e",
+      "explanation": "'nei tempi previsti' = öngörülen sürede."
+    },
+    {
+      "position": 38,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "Quanto prima si interviene, tanto minori saranno i danni all'ambiente.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ne kadar geç müdahale edilirse zarar o kadar az olur."
+        },
+        {
+          "id": "b",
+          "text": "Müdahale edildikten sonra çevre zarar görmeye başlayacaktır."
+        },
+        {
+          "id": "c",
+          "text": "Ne kadar erken müdahale edilirse çevreye verilen zarar o kadar az olacaktır."
+        },
+        {
+          "id": "d",
+          "text": "Müdahale edilmezse çevreye hiçbir zarar verilmeyecektir."
+        },
+        {
+          "id": "e",
+          "text": "Çevreye zarar arttıkça müdahale daha erken yapılacaktır."
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Quanto prima..., tanto minori...' = ne kadar erken..., o kadar az..."
+    },
+    {
+      "position": 39,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "Secondo un recente sondaggio, quasi la metà degli italiani legge meno di tre libri all'anno.",
+      "options": [
+        {
+          "id": "a",
+          "text": "İtalyanların neredeyse yarısı anketi üç yıl boyunca incelemiştir."
+        },
+        {
+          "id": "b",
+          "text": "Yakın tarihli bir ankete göre İtalyanların yarısından fazlası yılda üçten fazla kitap okuyor."
+        },
+        {
+          "id": "c",
+          "text": "Yakın tarihli bir ankete göre İtalyanların neredeyse yarısı yılda üç kitaptan az okuyor."
+        },
+        {
+          "id": "d",
+          "text": "Anketi yapanlara göre İtalyanlar yılda üç kitap okumak zorundadır."
+        },
+        {
+          "id": "e",
+          "text": "Bir ankete göre İtalyanların üçte biri hiç kitap okumuyor."
+        }
+      ],
+      "correct": "c",
+      "explanation": "'quasi la metà' = neredeyse yarısı."
+    },
+    {
+      "position": 40,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Toplantı, yöneticilerden biri hastalandığı için ertelendi.",
+      "options": [
+        {
+          "id": "a",
+          "text": "I dirigenti si sono ammalati perché la riunione è stata rinviata."
+        },
+        {
+          "id": "b",
+          "text": "La riunione è stata rinviata affinché uno dei dirigenti si ammalasse."
+        },
+        {
+          "id": "c",
+          "text": "La riunione è stata annullata benché i dirigenti stessero bene."
+        },
+        {
+          "id": "d",
+          "text": "Uno dei dirigenti ha rinviato la malattia dopo la riunione."
+        },
+        {
+          "id": "e",
+          "text": "La riunione è stata rinviata perché uno dei dirigenti si è ammalato."
+        }
+      ],
+      "correct": "e",
+      "explanation": "Neden-sonuç: 'rinviata perché'."
+    },
+    {
+      "position": 41,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Daha çok çalışsaydı, sınavdan daha yüksek not alabilirdi.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Poiché ha studiato di più, avrebbe ottenuto un voto più alto."
+        },
+        {
+          "id": "b",
+          "text": "Se aveva studiato di più, otterrebbe un voto più alto all'esame."
+        },
+        {
+          "id": "c",
+          "text": "Se studiasse di più ieri, otteneva un voto più alto all'esame."
+        },
+        {
+          "id": "d",
+          "text": "Se studierà di più, potrà ottenere un voto più alto all'esame."
+        },
+        {
+          "id": "e",
+          "text": "Se avesse studiato di più, avrebbe potuto ottenere un voto più alto all'esame."
+        }
+      ],
+      "correct": "e",
+      "explanation": "Üçüncü tip koşul."
+    },
+    {
+      "position": 42,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Bu projeye teşekkür ederiz; birçok genç ilk kez bir şirkette staj yapma imkânı buldu.",
+      "options": [
+        {
+          "id": "a",
+          "text": "A causa di questo progetto, molti giovani hanno perso l'opportunità di lavorare in un'azienda."
+        },
+        {
+          "id": "b",
+          "text": "Sebbene il progetto fosse difficile, nessun giovane ha potuto fare uno stage."
+        },
+        {
+          "id": "c",
+          "text": "Grazie ai molti giovani, questo progetto ha fatto uno stage in un'azienda per la prima volta."
+        },
+        {
+          "id": "d",
+          "text": "Grazie a questo progetto, molti giovani hanno avuto per la prima volta l'opportunità di fare uno stage in un'azienda."
+        },
+        {
+          "id": "e",
+          "text": "Questo progetto ha costretto i giovani ad abbandonare lo stage in azienda."
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Grazie a' = sayesinde."
+    },
+    {
+      "position": 43,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Il caffè espresso è un simbolo dell'Italia, ma la sua storia è più recente di quanto si pensi. La prima macchina per preparare il caffè sotto pressione fu brevettata a Torino nel 1884 da Angelo Moriondo, ma si diffuse soltanto all'inizio del Novecento, quando Luigi Bezzera la perfezionò per ridurre i tempi di preparazione negli uffici e nei bar. Per gli italiani il caffè non è soltanto una bevanda: è un rito sociale. Si beve in piedi al bancone, in pochi minuti, scambiando due parole con il barista. Esistono regole non scritte: ad esempio, il cappuccino si beve di solito solo al mattino, e chi lo ordina dopo un pasto può suscitare sorpresa. Nel 2022 la richiesta di inserire la cultura dell'espresso nel patrimonio dell'umanità è stata avviata ufficialmente, a conferma del valore simbolico di questa tradizione.",
+      "question_text": "Dove fu brevettata la prima macchina per il caffè sotto pressione?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A Milano, all'inizio del Novecento"
+        },
+        {
+          "id": "b",
+          "text": "A Venezia, nel Seicento"
+        },
+        {
+          "id": "c",
+          "text": "A Napoli, nel 1950"
+        },
+        {
+          "id": "d",
+          "text": "A Roma, nel Medioevo"
+        },
+        {
+          "id": "e",
+          "text": "A Torino, nel 1884"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Metin ikinci cümle."
+    },
+    {
+      "position": 44,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Il caffè espresso è un simbolo dell'Italia, ma la sua storia è più recente di quanto si pensi. La prima macchina per preparare il caffè sotto pressione fu brevettata a Torino nel 1884 da Angelo Moriondo, ma si diffuse soltanto all'inizio del Novecento, quando Luigi Bezzera la perfezionò per ridurre i tempi di preparazione negli uffici e nei bar. Per gli italiani il caffè non è soltanto una bevanda: è un rito sociale. Si beve in piedi al bancone, in pochi minuti, scambiando due parole con il barista. Esistono regole non scritte: ad esempio, il cappuccino si beve di solito solo al mattino, e chi lo ordina dopo un pasto può suscitare sorpresa. Nel 2022 la richiesta di inserire la cultura dell'espresso nel patrimonio dell'umanità è stata avviata ufficialmente, a conferma del valore simbolico di questa tradizione.",
+      "question_text": "Perché Bezzera perfezionò la macchina?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Per ridurre i tempi di preparazione negli uffici e nei bar"
+        },
+        {
+          "id": "b",
+          "text": "Per aumentare il prezzo del caffè nei locali"
+        },
+        {
+          "id": "c",
+          "text": "Per portare la macchina nelle case private"
+        },
+        {
+          "id": "d",
+          "text": "Per sostituire i baristi con operai"
+        },
+        {
+          "id": "e",
+          "text": "Per ottenere un caffè più amaro"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Metin ikinci cümle."
+    },
+    {
+      "position": 45,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Il caffè espresso è un simbolo dell'Italia, ma la sua storia è più recente di quanto si pensi. La prima macchina per preparare il caffè sotto pressione fu brevettata a Torino nel 1884 da Angelo Moriondo, ma si diffuse soltanto all'inizio del Novecento, quando Luigi Bezzera la perfezionò per ridurre i tempi di preparazione negli uffici e nei bar. Per gli italiani il caffè non è soltanto una bevanda: è un rito sociale. Si beve in piedi al bancone, in pochi minuti, scambiando due parole con il barista. Esistono regole non scritte: ad esempio, il cappuccino si beve di solito solo al mattino, e chi lo ordina dopo un pasto può suscitare sorpresa. Nel 2022 la richiesta di inserire la cultura dell'espresso nel patrimonio dell'umanità è stata avviata ufficialmente, a conferma del valore simbolico di questa tradizione.",
+      "question_text": "Che cosa rappresenta il caffè per gli italiani?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Soltanto un modo per svegliarsi"
+        },
+        {
+          "id": "b",
+          "text": "Un rito sociale oltre che una bevanda"
+        },
+        {
+          "id": "c",
+          "text": "Un prodotto di lusso per pochi"
+        },
+        {
+          "id": "d",
+          "text": "Un'abitudine nata di recente"
+        },
+        {
+          "id": "e",
+          "text": "Una bevanda da consumare soltanto a casa"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Metin üçüncü cümle."
+    },
+    {
+      "position": 46,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Il caffè espresso è un simbolo dell'Italia, ma la sua storia è più recente di quanto si pensi. La prima macchina per preparare il caffè sotto pressione fu brevettata a Torino nel 1884 da Angelo Moriondo, ma si diffuse soltanto all'inizio del Novecento, quando Luigi Bezzera la perfezionò per ridurre i tempi di preparazione negli uffici e nei bar. Per gli italiani il caffè non è soltanto una bevanda: è un rito sociale. Si beve in piedi al bancone, in pochi minuti, scambiando due parole con il barista. Esistono regole non scritte: ad esempio, il cappuccino si beve di solito solo al mattino, e chi lo ordina dopo un pasto può suscitare sorpresa. Nel 2022 la richiesta di inserire la cultura dell'espresso nel patrimonio dell'umanità è stata avviata ufficialmente, a conferma del valore simbolico di questa tradizione.",
+      "question_text": "Come si beve di solito il caffè al bar?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Con molto zucchero e panna"
+        },
+        {
+          "id": "b",
+          "text": "In piedi al bancone, in pochi minuti"
+        },
+        {
+          "id": "c",
+          "text": "Seduti al tavolo per oltre un'ora"
+        },
+        {
+          "id": "d",
+          "text": "Da soli, senza parlare con nessuno"
+        },
+        {
+          "id": "e",
+          "text": "Soltanto dopo cena"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Metin dördüncü cümle."
+    },
+    {
+      "position": 47,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Il caffè espresso è un simbolo dell'Italia, ma la sua storia è più recente di quanto si pensi. La prima macchina per preparare il caffè sotto pressione fu brevettata a Torino nel 1884 da Angelo Moriondo, ma si diffuse soltanto all'inizio del Novecento, quando Luigi Bezzera la perfezionò per ridurre i tempi di preparazione negli uffici e nei bar. Per gli italiani il caffè non è soltanto una bevanda: è un rito sociale. Si beve in piedi al bancone, in pochi minuti, scambiando due parole con il barista. Esistono regole non scritte: ad esempio, il cappuccino si beve di solito solo al mattino, e chi lo ordina dopo un pasto può suscitare sorpresa. Nel 2022 la richiesta di inserire la cultura dell'espresso nel patrimonio dell'umanità è stata avviata ufficialmente, a conferma del valore simbolico di questa tradizione.",
+      "question_text": "Che cosa è stato richiesto nel 2022?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Di vietare il cappuccino dopo i pasti"
+        },
+        {
+          "id": "b",
+          "text": "Di cambiare la ricetta del caffè"
+        },
+        {
+          "id": "c",
+          "text": "Di chiudere i bar più antichi"
+        },
+        {
+          "id": "d",
+          "text": "Di inserire la cultura dell'espresso nel patrimonio dell'umanità"
+        },
+        {
+          "id": "e",
+          "text": "Di esportare le macchine in tutto il mondo"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Metin son cümlesi."
+    },
+    {
+      "position": 48,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Dante Alighieri nacque a Firenze nel 1265 e partecipò attivamente alla vita politica della città. Nel 1302, in seguito a una lotta tra fazioni, fu condannato all'esilio e non tornò mai più nella sua città natale. Fu durante gli anni dell'esilio che compose la sua opera più celebre, la Divina Commedia, un lungo poema diviso in tre parti: Inferno, Purgatorio e Paradiso. Il poema racconta un viaggio immaginario nell'aldilà, guidato prima dal poeta Virgilio e poi da Beatrice, la donna amata da Dante. L'opera non fu scritta in latino, la lingua colta del tempo, ma nel volgare fiorentino, e ciò contribuì in modo decisivo alla nascita della lingua italiana. Dante morì a Ravenna nel 1321, dove è ancora sepolto.",
+      "question_text": "Dove nacque Dante?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A Pisa, nel 1265"
+        },
+        {
+          "id": "b",
+          "text": "A Firenze, nel 1265"
+        },
+        {
+          "id": "c",
+          "text": "A Ravenna, nel 1321"
+        },
+        {
+          "id": "d",
+          "text": "A Venezia, nel Trecento"
+        },
+        {
+          "id": "e",
+          "text": "A Roma, nel 1302"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Metin ilk cümle."
+    },
+    {
+      "position": 49,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Dante Alighieri nacque a Firenze nel 1265 e partecipò attivamente alla vita politica della città. Nel 1302, in seguito a una lotta tra fazioni, fu condannato all'esilio e non tornò mai più nella sua città natale. Fu durante gli anni dell'esilio che compose la sua opera più celebre, la Divina Commedia, un lungo poema diviso in tre parti: Inferno, Purgatorio e Paradiso. Il poema racconta un viaggio immaginario nell'aldilà, guidato prima dal poeta Virgilio e poi da Beatrice, la donna amata da Dante. L'opera non fu scritta in latino, la lingua colta del tempo, ma nel volgare fiorentino, e ciò contribuì in modo decisivo alla nascita della lingua italiana. Dante morì a Ravenna nel 1321, dove è ancora sepolto.",
+      "question_text": "Perché Dante lasciò Firenze?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Non voleva più fare politica"
+        },
+        {
+          "id": "b",
+          "text": "Fu condannato all'esilio dopo una lotta tra fazioni"
+        },
+        {
+          "id": "c",
+          "text": "Fu invitato dal re di Francia"
+        },
+        {
+          "id": "d",
+          "text": "Cercava un maestro di latino"
+        },
+        {
+          "id": "e",
+          "text": "Voleva viaggiare in tutta Europa"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Metin ikinci cümle."
+    },
+    {
+      "position": 50,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Dante Alighieri nacque a Firenze nel 1265 e partecipò attivamente alla vita politica della città. Nel 1302, in seguito a una lotta tra fazioni, fu condannato all'esilio e non tornò mai più nella sua città natale. Fu durante gli anni dell'esilio che compose la sua opera più celebre, la Divina Commedia, un lungo poema diviso in tre parti: Inferno, Purgatorio e Paradiso. Il poema racconta un viaggio immaginario nell'aldilà, guidato prima dal poeta Virgilio e poi da Beatrice, la donna amata da Dante. L'opera non fu scritta in latino, la lingua colta del tempo, ma nel volgare fiorentino, e ciò contribuì in modo decisivo alla nascita della lingua italiana. Dante morì a Ravenna nel 1321, dove è ancora sepolto.",
+      "question_text": "In quali parti è diviso il poema?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Inferno, Purgatorio e Paradiso"
+        },
+        {
+          "id": "b",
+          "text": "Amore, Odio e Pace"
+        },
+        {
+          "id": "c",
+          "text": "Passato, Presente e Futuro"
+        },
+        {
+          "id": "d",
+          "text": "Terra, Mare e Cielo"
+        },
+        {
+          "id": "e",
+          "text": "Prima, Seconda e Terza Guerra"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Metin üçüncü cümle."
+    },
+    {
+      "position": 51,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Dante Alighieri nacque a Firenze nel 1265 e partecipò attivamente alla vita politica della città. Nel 1302, in seguito a una lotta tra fazioni, fu condannato all'esilio e non tornò mai più nella sua città natale. Fu durante gli anni dell'esilio che compose la sua opera più celebre, la Divina Commedia, un lungo poema diviso in tre parti: Inferno, Purgatorio e Paradiso. Il poema racconta un viaggio immaginario nell'aldilà, guidato prima dal poeta Virgilio e poi da Beatrice, la donna amata da Dante. L'opera non fu scritta in latino, la lingua colta del tempo, ma nel volgare fiorentino, e ciò contribuì in modo decisivo alla nascita della lingua italiana. Dante morì a Ravenna nel 1321, dove è ancora sepolto.",
+      "question_text": "Chi guida Dante nel suo viaggio?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Soltanto Beatrice in tutte le parti"
+        },
+        {
+          "id": "b",
+          "text": "Soltanto Virgilio dall'inizio alla fine"
+        },
+        {
+          "id": "c",
+          "text": "Un monaco e un soldato"
+        },
+        {
+          "id": "d",
+          "text": "Un angelo e un re fiorentino"
+        },
+        {
+          "id": "e",
+          "text": "Prima Virgilio e poi Beatrice"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Metin dördüncü cümle."
+    },
+    {
+      "position": 52,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Dante Alighieri nacque a Firenze nel 1265 e partecipò attivamente alla vita politica della città. Nel 1302, in seguito a una lotta tra fazioni, fu condannato all'esilio e non tornò mai più nella sua città natale. Fu durante gli anni dell'esilio che compose la sua opera più celebre, la Divina Commedia, un lungo poema diviso in tre parti: Inferno, Purgatorio e Paradiso. Il poema racconta un viaggio immaginario nell'aldilà, guidato prima dal poeta Virgilio e poi da Beatrice, la donna amata da Dante. L'opera non fu scritta in latino, la lingua colta del tempo, ma nel volgare fiorentino, e ciò contribuì in modo decisivo alla nascita della lingua italiana. Dante morì a Ravenna nel 1321, dove è ancora sepolto.",
+      "question_text": "Perché l'opera contribuì alla nascita dell'italiano?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Perché fu scritta da un re"
+        },
+        {
+          "id": "b",
+          "text": "Perché fu tradotta in molte lingue"
+        },
+        {
+          "id": "c",
+          "text": "Perché fu censurata a lungo"
+        },
+        {
+          "id": "d",
+          "text": "Perché fu scritta nel volgare fiorentino e non in latino"
+        },
+        {
+          "id": "e",
+          "text": "Perché fu letta soltanto da studiosi stranieri"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Metin beşinci cümle."
+    },
+    {
+      "position": 53,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Le Dolomiti, nel nord-est dell'Italia, sono considerate tra le montagne più belle del mondo e dal 2009 fanno parte del patrimonio dell'umanità. Il loro colore pallido, che al tramonto diventa rosato, deriva dalla composizione della roccia, formata in origine da antichi fondali marini. Ogni anno attraggono escursionisti d'estate e sciatori d'inverno, e questo flusso costante di visitatori porta un beneficio economico importante alle valli. Tuttavia, la crescita del turismo ha anche creato problemi di traffico e di sovraffollamento sui sentieri più famosi. Alcune località hanno introdotto limiti di accesso e servizi di navetta per ridurre l'uso delle auto. Gli esperti sottolineano che proteggere queste montagne significa trovare un equilibrio tra sviluppo economico e tutela dell'ambiente.",
+      "question_text": "Dove si trovano le Dolomiti?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Nel nord-est dell'Italia"
+        },
+        {
+          "id": "b",
+          "text": "Sulla costa occidentale"
+        },
+        {
+          "id": "c",
+          "text": "Nella pianura padana"
+        },
+        {
+          "id": "d",
+          "text": "Al centro della Sardegna"
+        },
+        {
+          "id": "e",
+          "text": "Nel sud della Sicilia"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Metin ilk cümle."
+    },
+    {
+      "position": 54,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Le Dolomiti, nel nord-est dell'Italia, sono considerate tra le montagne più belle del mondo e dal 2009 fanno parte del patrimonio dell'umanità. Il loro colore pallido, che al tramonto diventa rosato, deriva dalla composizione della roccia, formata in origine da antichi fondali marini. Ogni anno attraggono escursionisti d'estate e sciatori d'inverno, e questo flusso costante di visitatori porta un beneficio economico importante alle valli. Tuttavia, la crescita del turismo ha anche creato problemi di traffico e di sovraffollamento sui sentieri più famosi. Alcune località hanno introdotto limiti di accesso e servizi di navetta per ridurre l'uso delle auto. Gli esperti sottolineano che proteggere queste montagne significa trovare un equilibrio tra sviluppo economico e tutela dell'ambiente.",
+      "question_text": "Da che cosa deriva il loro colore pallido?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Dalla composizione della roccia, nata da antichi fondali marini"
+        },
+        {
+          "id": "b",
+          "text": "Dai minerali portati dal vento"
+        },
+        {
+          "id": "c",
+          "text": "Dall'inquinamento delle valli"
+        },
+        {
+          "id": "d",
+          "text": "Dai ghiacciai sul versante nord"
+        },
+        {
+          "id": "e",
+          "text": "Dalla neve che le ricopre tutto l'anno"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Metin ikinci cümle."
+    },
+    {
+      "position": 55,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Le Dolomiti, nel nord-est dell'Italia, sono considerate tra le montagne più belle del mondo e dal 2009 fanno parte del patrimonio dell'umanità. Il loro colore pallido, che al tramonto diventa rosato, deriva dalla composizione della roccia, formata in origine da antichi fondali marini. Ogni anno attraggono escursionisti d'estate e sciatori d'inverno, e questo flusso costante di visitatori porta un beneficio economico importante alle valli. Tuttavia, la crescita del turismo ha anche creato problemi di traffico e di sovraffollamento sui sentieri più famosi. Alcune località hanno introdotto limiti di accesso e servizi di navetta per ridurre l'uso delle auto. Gli esperti sottolineano che proteggere queste montagne significa trovare un equilibrio tra sviluppo economico e tutela dell'ambiente.",
+      "question_text": "Quale beneficio porta il turismo alle valli?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Una diminuzione dei prezzi"
+        },
+        {
+          "id": "b",
+          "text": "Un importante beneficio economico"
+        },
+        {
+          "id": "c",
+          "text": "Una riduzione dei turisti in estate"
+        },
+        {
+          "id": "d",
+          "text": "Un aumento dei ghiacciai"
+        },
+        {
+          "id": "e",
+          "text": "Una riduzione del traffico"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Metin üçüncü cümle."
+    },
+    {
+      "position": 56,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Le Dolomiti, nel nord-est dell'Italia, sono considerate tra le montagne più belle del mondo e dal 2009 fanno parte del patrimonio dell'umanità. Il loro colore pallido, che al tramonto diventa rosato, deriva dalla composizione della roccia, formata in origine da antichi fondali marini. Ogni anno attraggono escursionisti d'estate e sciatori d'inverno, e questo flusso costante di visitatori porta un beneficio economico importante alle valli. Tuttavia, la crescita del turismo ha anche creato problemi di traffico e di sovraffollamento sui sentieri più famosi. Alcune località hanno introdotto limiti di accesso e servizi di navetta per ridurre l'uso delle auto. Gli esperti sottolineano che proteggere queste montagne significa trovare un equilibrio tra sviluppo economico e tutela dell'ambiente.",
+      "question_text": "Quale problema ha creato la crescita del turismo?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Traffico e sovraffollamento sui sentieri più famosi"
+        },
+        {
+          "id": "b",
+          "text": "La scomparsa delle valli"
+        },
+        {
+          "id": "c",
+          "text": "L'aumento del numero di rifugi"
+        },
+        {
+          "id": "d",
+          "text": "La chiusura di tutte le strade"
+        },
+        {
+          "id": "e",
+          "text": "La mancanza di neve in inverno"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Metin dördüncü cümle."
+    },
+    {
+      "position": 57,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Le Dolomiti, nel nord-est dell'Italia, sono considerate tra le montagne più belle del mondo e dal 2009 fanno parte del patrimonio dell'umanità. Il loro colore pallido, che al tramonto diventa rosato, deriva dalla composizione della roccia, formata in origine da antichi fondali marini. Ogni anno attraggono escursionisti d'estate e sciatori d'inverno, e questo flusso costante di visitatori porta un beneficio economico importante alle valli. Tuttavia, la crescita del turismo ha anche creato problemi di traffico e di sovraffollamento sui sentieri più famosi. Alcune località hanno introdotto limiti di accesso e servizi di navetta per ridurre l'uso delle auto. Gli esperti sottolineano che proteggere queste montagne significa trovare un equilibrio tra sviluppo economico e tutela dell'ambiente.",
+      "question_text": "Che cosa hanno introdotto alcune località?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Limiti di accesso e servizi di navetta"
+        },
+        {
+          "id": "b",
+          "text": "Un aumento dei parcheggi"
+        },
+        {
+          "id": "c",
+          "text": "Il divieto totale di escursioni"
+        },
+        {
+          "id": "d",
+          "text": "Nuove strade per le auto"
+        },
+        {
+          "id": "e",
+          "text": "Pedaggi per i soli abitanti"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Metin beşinci cümle."
+    },
+    {
+      "position": 58,
+      "category": "reading",
+      "group": "r4",
+      "passage": "Il Rinascimento italiano ha prodotto un'enorme varietà di opere d'arte, ma ha anche trasformato il modo in cui si concepiva il ruolo dell'artista. Nel Medioevo i pittori e gli scultori erano considerati artigiani che lavoravano all'interno di botteghe. Con il Rinascimento, invece, cominciarono a essere visti come intellettuali, capaci di unire creatività e conoscenza scientifica. Lo studio della prospettiva, ad esempio, permise di rappresentare lo spazio in modo più realistico. I ricchi mecenati, come la famiglia dei Medici a Firenze, sostenevano economicamente gli artisti e commissionavano loro opere per palazzi e chiese. Questo sistema, tuttavia, creava anche una forte dipendenza dai committenti. Alcuni studiosi ritengono che proprio questo rapporto abbia stimolato la competizione e, di conseguenza, l'innovazione.",
+      "question_text": "Come erano considerati gli artisti nel Medioevo?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Come medici e scienziati"
+        },
+        {
+          "id": "b",
+          "text": "Come nobili e ricchi mecenati"
+        },
+        {
+          "id": "c",
+          "text": "Come artigiani che lavoravano nelle botteghe"
+        },
+        {
+          "id": "d",
+          "text": "Come filosofi e matematici"
+        },
+        {
+          "id": "e",
+          "text": "Come sacerdoti e monaci"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Metin ikinci cümle."
+    },
+    {
+      "position": 59,
+      "category": "reading",
+      "group": "r4",
+      "passage": "Il Rinascimento italiano ha prodotto un'enorme varietà di opere d'arte, ma ha anche trasformato il modo in cui si concepiva il ruolo dell'artista. Nel Medioevo i pittori e gli scultori erano considerati artigiani che lavoravano all'interno di botteghe. Con il Rinascimento, invece, cominciarono a essere visti come intellettuali, capaci di unire creatività e conoscenza scientifica. Lo studio della prospettiva, ad esempio, permise di rappresentare lo spazio in modo più realistico. I ricchi mecenati, come la famiglia dei Medici a Firenze, sostenevano economicamente gli artisti e commissionavano loro opere per palazzi e chiese. Questo sistema, tuttavia, creava anche una forte dipendenza dai committenti. Alcuni studiosi ritengono che proprio questo rapporto abbia stimolato la competizione e, di conseguenza, l'innovazione.",
+      "question_text": "Che cosa cambiò con il Rinascimento?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Gli artisti non studiarono più la scienza"
+        },
+        {
+          "id": "b",
+          "text": "Gli artisti furono visti come intellettuali"
+        },
+        {
+          "id": "c",
+          "text": "Gli artisti furono considerati soldati"
+        },
+        {
+          "id": "d",
+          "text": "Gli artisti smisero di lavorare nelle chiese"
+        },
+        {
+          "id": "e",
+          "text": "Gli artisti persero ogni sostegno economico"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Metin üçüncü cümle."
+    },
+    {
+      "position": 60,
+      "category": "reading",
+      "group": "r4",
+      "passage": "Il Rinascimento italiano ha prodotto un'enorme varietà di opere d'arte, ma ha anche trasformato il modo in cui si concepiva il ruolo dell'artista. Nel Medioevo i pittori e gli scultori erano considerati artigiani che lavoravano all'interno di botteghe. Con il Rinascimento, invece, cominciarono a essere visti come intellettuali, capaci di unire creatività e conoscenza scientifica. Lo studio della prospettiva, ad esempio, permise di rappresentare lo spazio in modo più realistico. I ricchi mecenati, come la famiglia dei Medici a Firenze, sostenevano economicamente gli artisti e commissionavano loro opere per palazzi e chiese. Questo sistema, tuttavia, creava anche una forte dipendenza dai committenti. Alcuni studiosi ritengono che proprio questo rapporto abbia stimolato la competizione e, di conseguenza, l'innovazione.",
+      "question_text": "Che cosa permise lo studio della prospettiva?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Di rappresentare lo spazio in modo più realistico"
+        },
+        {
+          "id": "b",
+          "text": "Di dipingere soltanto ritratti"
+        },
+        {
+          "id": "c",
+          "text": "Di usare colori più economici"
+        },
+        {
+          "id": "d",
+          "text": "Di costruire edifici più alti"
+        },
+        {
+          "id": "e",
+          "text": "Di copiare le opere antiche"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Metin dördüncü cümle."
+    },
+    {
+      "position": 61,
+      "category": "reading",
+      "group": "r4",
+      "passage": "Il Rinascimento italiano ha prodotto un'enorme varietà di opere d'arte, ma ha anche trasformato il modo in cui si concepiva il ruolo dell'artista. Nel Medioevo i pittori e gli scultori erano considerati artigiani che lavoravano all'interno di botteghe. Con il Rinascimento, invece, cominciarono a essere visti come intellettuali, capaci di unire creatività e conoscenza scientifica. Lo studio della prospettiva, ad esempio, permise di rappresentare lo spazio in modo più realistico. I ricchi mecenati, come la famiglia dei Medici a Firenze, sostenevano economicamente gli artisti e commissionavano loro opere per palazzi e chiese. Questo sistema, tuttavia, creava anche una forte dipendenza dai committenti. Alcuni studiosi ritengono che proprio questo rapporto abbia stimolato la competizione e, di conseguenza, l'innovazione.",
+      "question_text": "Quale ruolo avevano i Medici?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Insegnavano la prospettiva nelle botteghe"
+        },
+        {
+          "id": "b",
+          "text": "Costruivano i palazzi senza artisti"
+        },
+        {
+          "id": "c",
+          "text": "Compravano le opere all'estero"
+        },
+        {
+          "id": "d",
+          "text": "Vietavano le commissioni private"
+        },
+        {
+          "id": "e",
+          "text": "Sostenevano gli artisti e commissionavano loro opere"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Metin beşinci cümle."
+    },
+    {
+      "position": 62,
+      "category": "reading",
+      "group": "r4",
+      "passage": "Il Rinascimento italiano ha prodotto un'enorme varietà di opere d'arte, ma ha anche trasformato il modo in cui si concepiva il ruolo dell'artista. Nel Medioevo i pittori e gli scultori erano considerati artigiani che lavoravano all'interno di botteghe. Con il Rinascimento, invece, cominciarono a essere visti come intellettuali, capaci di unire creatività e conoscenza scientifica. Lo studio della prospettiva, ad esempio, permise di rappresentare lo spazio in modo più realistico. I ricchi mecenati, come la famiglia dei Medici a Firenze, sostenevano economicamente gli artisti e commissionavano loro opere per palazzi e chiese. Questo sistema, tuttavia, creava anche una forte dipendenza dai committenti. Alcuni studiosi ritengono che proprio questo rapporto abbia stimolato la competizione e, di conseguenza, l'innovazione.",
+      "question_text": "Quale svantaggio aveva il sistema dei mecenati?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Riduceva il numero di opere prodotte"
+        },
+        {
+          "id": "b",
+          "text": "Rendeva tutti gli artisti ricchi"
+        },
+        {
+          "id": "c",
+          "text": "Creava una forte dipendenza dai committenti"
+        },
+        {
+          "id": "d",
+          "text": "Impediva agli artisti di viaggiare"
+        },
+        {
+          "id": "e",
+          "text": "Faceva aumentare le tasse a Firenze"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Metin altıncı cümle."
+    },
+    {
+      "position": 63,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "— Puoi aiutarmi a spostare questo armadio? È pesantissimo.\n— ------\n— Grazie mille, sei un vero amico.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Certo, dimmi dove vuoi metterlo e lo spostiamo insieme."
+        },
+        {
+          "id": "b",
+          "text": "Sì, l'armadio è di legno e ha tre ante."
+        },
+        {
+          "id": "c",
+          "text": "Pesa più di quanto pensassi, ma non l'ho comprato io."
+        },
+        {
+          "id": "d",
+          "text": "No, l'armadio è in sala da pranzo da molto tempo."
+        },
+        {
+          "id": "e",
+          "text": "Mi dispiace, non ho nessun armadio in casa mia."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Yardım isteğine olumlu yanıt."
+    },
+    {
+      "position": 64,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "— Che ne dici di una gita in montagna questo weekend?\n— ------\n— Fantastico, allora prenoto un rifugio per sabato notte.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Mi sembra un'ottima idea, le previsioni parlano di bel tempo."
+        },
+        {
+          "id": "b",
+          "text": "Il weekend scorso ha piovuto moltissimo in città."
+        },
+        {
+          "id": "c",
+          "text": "No, la montagna è un attrezzo per tagliare il legno."
+        },
+        {
+          "id": "d",
+          "text": "Mio fratello lavora in un ufficio in centro."
+        },
+        {
+          "id": "e",
+          "text": "Le gite scolastiche sono molto economiche in Italia."
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Fantastico, allora prenoto' → kabul."
+    },
+    {
+      "position": 65,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "— Buongiorno, vorrei cambiare questa camicia perché mi sta grande.\n— ------\n— Perfetto, vado a cercarla subito.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Qui vendiamo solo scarpe e accessori in pelle."
+        },
+        {
+          "id": "b",
+          "text": "La camicia di seta costa più di quella di cotone."
+        },
+        {
+          "id": "c",
+          "text": "Le camicie bianche vanno di moda questa stagione."
+        },
+        {
+          "id": "d",
+          "text": "Certo, preferisce la stessa in una taglia più piccola?"
+        },
+        {
+          "id": "e",
+          "text": "No, oggi il negozio non apre nel pomeriggio."
+        }
+      ],
+      "correct": "d",
+      "explanation": "Beden değiştirme → küçük beden."
+    },
+    {
+      "position": 66,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "— Scusa il ritardo, c'era un traffico terribile in tangenziale.\n— ------\n— Grazie per la comprensione, non succederà più.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Te l'avevo detto di non prendere la tangenziale ieri."
+        },
+        {
+          "id": "b",
+          "text": "Domani ci sarà di nuovo traffico per i lavori."
+        },
+        {
+          "id": "c",
+          "text": "È la terza volta questa settimana che arrivi tardi, vero?"
+        },
+        {
+          "id": "d",
+          "text": "La riunione è cominciata due ore fa ed è già finita."
+        },
+        {
+          "id": "e",
+          "text": "Non preoccuparti, abbiamo appena iniziato e non ti sei perso nulla di importante."
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Grazie per la comprensione' → anlayışlı cevap."
+    },
+    {
+      "position": 67,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "— Sai se danno qualche bel film al cinema questo weekend?\n— ------\n— Allora guardiamo gli orari e compriamo i biglietti.",
+      "options": [
+        {
+          "id": "a",
+          "text": "La sala numero tre ha le poltrone più comode."
+        },
+        {
+          "id": "b",
+          "text": "Il cinema ha chiuso definitivamente qualche anno fa."
+        },
+        {
+          "id": "c",
+          "text": "I popcorn costano troppo in questo cinema."
+        },
+        {
+          "id": "d",
+          "text": "Ho sentito che esce una commedia italiana con ottime recensioni."
+        },
+        {
+          "id": "e",
+          "text": "Mio nonno preferiva guardare film in bianco e nero."
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Allora guardiamo gli orari' → film önerisi."
+    },
+    {
+      "position": 68,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Date le circostanze, la cosa più sensata è aspettare che gli animi si calmino prima di decidere.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Tutti devono farsi coraggio e decidere al più presto."
+        },
+        {
+          "id": "b",
+          "text": "Bisogna decidere in fretta per evitare che tutti si calmino."
+        },
+        {
+          "id": "c",
+          "text": "Conviene attendere che gli animi si tranquillizzino prima di prendere una decisione."
+        },
+        {
+          "id": "d",
+          "text": "È meglio non aspettare per prendere la decisione finale."
+        },
+        {
+          "id": "e",
+          "text": "La situazione è così sensata che non serve decidere."
+        }
+      ],
+      "correct": "c",
+      "explanation": "'La cosa più sensata è aspettare' = beklemek makul."
+    },
+    {
+      "position": 69,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Purché mi avvisi per tempo, non ci saranno problemi a cambiare l'appuntamento.",
+      "options": [
+        {
+          "id": "a",
+          "text": "È impossibile avvisarmi in tempo per cambiare l'appuntamento."
+        },
+        {
+          "id": "b",
+          "text": "Ti avviserò quando avrò cambiato l'appuntamento da solo."
+        },
+        {
+          "id": "c",
+          "text": "Non potremo cambiare l'appuntamento anche se mi avvisi."
+        },
+        {
+          "id": "d",
+          "text": "Se mi informi in anticipo, potremo spostare l'appuntamento senza difficoltà."
+        },
+        {
+          "id": "e",
+          "text": "Cambierò l'appuntamento senza avvisarti quando avrò tempo."
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Purché' = koşuluyla."
+    },
+    {
+      "position": 70,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Il cantante non solo ha composto le canzoni, ma le ha anche interpretate personalmente.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il cantante ha scritto le canzoni ma non ha voluto cantarle."
+        },
+        {
+          "id": "b",
+          "text": "Il cantante ha scritto i brani e li ha anche cantati di persona."
+        },
+        {
+          "id": "c",
+          "text": "Altre persone hanno composto e interpretato le canzoni."
+        },
+        {
+          "id": "d",
+          "text": "Il cantante ha interpretato soltanto brani scritti da altri."
+        },
+        {
+          "id": "e",
+          "text": "Il cantante ha smesso di cantare per comporre musica."
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Non solo..., ma anche' = hem ... hem de."
+    },
+    {
+      "position": 71,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Per quanto ci pensasse, non riusciva a trovare una soluzione ragionevole.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ha girato a lungo per la città per trovare una soluzione."
+        },
+        {
+          "id": "b",
+          "text": "Altre persone hanno trovato la soluzione senza pensarci."
+        },
+        {
+          "id": "c",
+          "text": "Ha trovato rapidamente una soluzione ragionevole al problema."
+        },
+        {
+          "id": "d",
+          "text": "Anche se rifletteva molto sul problema, non riusciva a trovare una buona soluzione."
+        },
+        {
+          "id": "e",
+          "text": "Non ha voluto pensarci finché non ha trovato la soluzione."
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Per quanto ci pensasse' = ne kadar düşünse de."
+    },
+    {
+      "position": 72,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Il turismo di massa ha trasformato molti borghi costieri. ------. Questo ha reso difficile per i residenti trovare una casa a un prezzo accessibile.",
+      "options": [
+        {
+          "id": "a",
+          "text": "I prezzi degli affitti sono diminuiti in modo considerevole"
+        },
+        {
+          "id": "b",
+          "text": "Le autorità hanno vietato la costruzione di alberghi"
+        },
+        {
+          "id": "c",
+          "text": "I turisti preferiscono alloggiare in tenda"
+        },
+        {
+          "id": "d",
+          "text": "I borghi hanno perso ogni interesse per i visitatori"
+        },
+        {
+          "id": "e",
+          "text": "Gli affitti sono aumentati perché sempre più abitazioni sono destinate ai visitatori"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Sonraki cümle konut sorununu sonuç olarak verir."
+    },
+    {
+      "position": 73,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Imparare una lingua è più facile quando si pratica ogni giorno. ------. Per questo gli insegnanti consigliano di dedicare almeno quindici minuti al giorno.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le lingue si imparano meglio senza ripetere mai il vocabolario"
+        },
+        {
+          "id": "b",
+          "text": "La costanza è più efficace che studiare molte ore di seguito una volta alla settimana"
+        },
+        {
+          "id": "c",
+          "text": "Studiare soltanto prima degli esami è la strategia migliore"
+        },
+        {
+          "id": "d",
+          "text": "Esercitarsi ogni giorno stanca troppo e non dà risultati"
+        },
+        {
+          "id": "e",
+          "text": "Gli adulti non possono imparare le lingue, solo i bambini"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Per questo ... quindici minuti' → süreklilik."
+    },
+    {
+      "position": 74,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "I robot sono già utilizzati in molte fabbriche per compiti ripetitivi. ------. Tuttavia, la creatività e l'empatia restano qualità esclusivamente umane.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Così i robot hanno sostituito gli artisti e i medici"
+        },
+        {
+          "id": "b",
+          "text": "Al contrario, i robot non possono svolgere alcun compito"
+        },
+        {
+          "id": "c",
+          "text": "In questo modo le macchine svolgono i lavori più monotoni e pericolosi"
+        },
+        {
+          "id": "d",
+          "text": "Di conseguenza i lavoratori devono lasciare le loro città"
+        },
+        {
+          "id": "e",
+          "text": "Per questo motivo le fabbriche hanno deciso di chiudere"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Tuttavia' karşıtlığı: makineler monoton işleri yapar."
+    },
+    {
+      "position": 75,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "La lettura ad alta voce con i bambini rafforza il legame familiare. ------. Inoltre, amplia il loro vocabolario e stimola la curiosità.",
+      "options": [
+        {
+          "id": "a",
+          "text": "I bambini preferiscono gli schermi a qualsiasi altra attività"
+        },
+        {
+          "id": "b",
+          "text": "Leggere in silenzio è l'unico modo di imparare a leggere"
+        },
+        {
+          "id": "c",
+          "text": "I libri per bambini costano molto più dei giocattoli"
+        },
+        {
+          "id": "d",
+          "text": "I genitori evitano di leggere perché non hanno tempo"
+        },
+        {
+          "id": "e",
+          "text": "I piccoli associano i libri a momenti piacevoli trascorsi con i genitori"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Inoltre' ile eklenen yarar öncekine bağlanır."
+    },
+    {
+      "position": 76,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Il tè è una delle bevande più consumate al mondo.\n(II) Si prepara con le foglie della pianta Camellia sinensis.\n(III) I treni ad alta velocità collegano oggi molte città europee.\n(IV) Esistono varietà come il tè verde, il nero e il bianco.\n(V) In molti paesi fa parte dei riti sociali e dell'ospitalità.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "c",
+      "explanation": "(III) hızlı trenlerle ilgilidir; paragraf çay hakkındadır."
+    },
+    {
+      "position": 77,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) L'Antartide è il continente più freddo e secco della Terra.\n(II) È coperto quasi interamente da un grosso strato di ghiaccio.\n(III) La letteratura barocca italiana raggiunse il suo apice nel Seicento.\n(IV) Non ha abitanti permanenti, soltanto scienziati nelle basi.\n(V) Lì si studiano il clima del passato e gli effetti del riscaldamento globale.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "c",
+      "explanation": "(III) Barok edebiyatıyla ilgilidir; paragraf Antarktika hakkındadır."
+    },
+    {
+      "position": 78,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Le biblioteche scolastiche incoraggiano l'abitudine alla lettura fin da piccoli.\n(II) Offrono inoltre uno spazio tranquillo per studiare e fare ricerche.\n(III) Il prezzo della benzina varia a seconda del paese e della stagione.\n(IV) I bibliotecari guidano gli alunni nella scelta dei libri.\n(V) Studi recenti mostrano che migliorano il rendimento scolastico.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "c",
+      "explanation": "(III) benzin fiyatıyla ilgilidir; paragraf okul kütüphaneleri hakkındadır."
+    },
+    {
+      "position": 79,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) I cammelli sono perfettamente adattati alla vita nel deserto.\n(II) Possono restare giorni senza bere grazie alle riserve del loro corpo.\n(III) Le zampe larghe impediscono loro di affondare nella sabbia.\n(IV) La maggior parte degli orologi moderni funziona con piccole pile.\n(V) Per secoli sono stati essenziali per il trasporto di persone e merci.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "d",
+      "explanation": "(IV) saatlerle ilgilidir; paragraf develer hakkındadır."
+    },
+    {
+      "position": 80,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Il riciclaggio del vetro permette di riutilizzarlo all'infinito senza perdere qualità.\n(II) Ogni tonnellata riciclata fa risparmiare materie prime ed energia.\n(III) Lo stile gotico si caratterizza per gli archi a sesto acuto e le vetrate.\n(IV) Per questo molte città hanno installato contenitori speciali nelle strade.\n(V) La partecipazione dei cittadini è fondamentale per il successo di questi programmi.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "c",
+      "explanation": "(III) Gotik üslupla ilgilidir; paragraf cam geri dönüşümü hakkındadır."
+    }
+  ]
+}

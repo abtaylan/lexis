@@ -1,0 +1,2489 @@
+{
+  "exam_type": "yds",
+  "lang": "it",
+  "field": null,
+  "mock_no": 5,
+  "source": "gemini-user",
+  "questions": [
+    {
+      "position": 1,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Il comune ha deciso di ------ un nuovo parco giochi nel quartiere per le famiglie con bambini.",
+      "options": [
+        {
+          "id": "a",
+          "text": "realizzare"
+        },
+        {
+          "id": "b",
+          "text": "spegnere"
+        },
+        {
+          "id": "c",
+          "text": "mordere"
+        },
+        {
+          "id": "d",
+          "text": "vendemmiare"
+        },
+        {
+          "id": "e",
+          "text": "dimenticare"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Park 'realizzare' (yapmak) ile."
+    },
+    {
+      "position": 2,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Dopo il terremoto, i volontari hanno ------ aiuto alle persone rimaste senza casa.",
+      "options": [
+        {
+          "id": "a",
+          "text": "rifiutato"
+        },
+        {
+          "id": "b",
+          "text": "cantato"
+        },
+        {
+          "id": "c",
+          "text": "nascosto"
+        },
+        {
+          "id": "d",
+          "text": "dipinto"
+        },
+        {
+          "id": "e",
+          "text": "prestato"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Prestare aiuto' = yardım etmek."
+    },
+    {
+      "position": 3,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Il giornalista ha ------ la notizia dopo aver controllato più fonti indipendenti.",
+      "options": [
+        {
+          "id": "a",
+          "text": "assaggiato"
+        },
+        {
+          "id": "b",
+          "text": "regalato"
+        },
+        {
+          "id": "c",
+          "text": "confermato"
+        },
+        {
+          "id": "d",
+          "text": "inventato di nuovo"
+        },
+        {
+          "id": "e",
+          "text": "dimenticato"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Kaynakları kontrol → haberi 'confermare'."
+    },
+    {
+      "position": 4,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Il clima della regione è molto ------: le estati sono calde e gli inverni piuttosto miti.",
+      "options": [
+        {
+          "id": "a",
+          "text": "temperato"
+        },
+        {
+          "id": "b",
+          "text": "gelido"
+        },
+        {
+          "id": "c",
+          "text": "tempestoso e ventoso"
+        },
+        {
+          "id": "d",
+          "text": "desertico"
+        },
+        {
+          "id": "e",
+          "text": "piovoso e freddo tutto l'anno"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Ilık kışlar, sıcak yazlar → 'temperato'."
+    },
+    {
+      "position": 5,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "L'azienda ha ------ un nuovo software per gestire in modo più efficiente gli ordini dei clienti.",
+      "options": [
+        {
+          "id": "a",
+          "text": "perdonato"
+        },
+        {
+          "id": "b",
+          "text": "bevuto"
+        },
+        {
+          "id": "c",
+          "text": "adottato"
+        },
+        {
+          "id": "d",
+          "text": "stirato"
+        },
+        {
+          "id": "e",
+          "text": "tagliato"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Yazılımı 'adottare' (benimsemek)."
+    },
+    {
+      "position": 6,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Il paziente deve ------ le istruzioni del medico per guarire completamente.",
+      "options": [
+        {
+          "id": "a",
+          "text": "inventare"
+        },
+        {
+          "id": "b",
+          "text": "versare"
+        },
+        {
+          "id": "c",
+          "text": "ereditare"
+        },
+        {
+          "id": "d",
+          "text": "tradurre"
+        },
+        {
+          "id": "e",
+          "text": "rispettare"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Talimatlara 'rispettare' (uymak)."
+    },
+    {
+      "position": 7,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Quando eravamo piccoli, ------ spesso a giocare nel cortile dei nonni.",
+      "options": [
+        {
+          "id": "a",
+          "text": "andremo"
+        },
+        {
+          "id": "b",
+          "text": "siamo andati ieri"
+        },
+        {
+          "id": "c",
+          "text": "andremmo"
+        },
+        {
+          "id": "d",
+          "text": "andavamo"
+        },
+        {
+          "id": "e",
+          "text": "andassimo"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Geçmiş alışkanlık: imperfetto."
+    },
+    {
+      "position": 8,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Mi dispiace che tu non ------ venire alla mia festa.",
+      "options": [
+        {
+          "id": "a",
+          "text": "potrai"
+        },
+        {
+          "id": "b",
+          "text": "potevi"
+        },
+        {
+          "id": "c",
+          "text": "possa"
+        },
+        {
+          "id": "d",
+          "text": "potresti da"
+        },
+        {
+          "id": "e",
+          "text": "puoi"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Mi dispiace che' + congiuntivo."
+    },
+    {
+      "position": 9,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Se avessi saputo la verità, non ------ quella decisione.",
+      "options": [
+        {
+          "id": "a",
+          "text": "prendo"
+        },
+        {
+          "id": "b",
+          "text": "avrei preso"
+        },
+        {
+          "id": "c",
+          "text": "prendessi"
+        },
+        {
+          "id": "d",
+          "text": "prenderò"
+        },
+        {
+          "id": "e",
+          "text": "prendevo"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Üçüncü tip koşul."
+    },
+    {
+      "position": 10,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "La città in ------ sono nato è famosa per le sue ceramiche.",
+      "options": [
+        {
+          "id": "a",
+          "text": "cui di"
+        },
+        {
+          "id": "b",
+          "text": "dove"
+        },
+        {
+          "id": "c",
+          "text": "che"
+        },
+        {
+          "id": "d",
+          "text": "quale"
+        },
+        {
+          "id": "e",
+          "text": "cui"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'In cui' nispi."
+    },
+    {
+      "position": 11,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Resterò qui finché non ------ il tuo messaggio.",
+      "options": [
+        {
+          "id": "a",
+          "text": "avrei ricevuto"
+        },
+        {
+          "id": "b",
+          "text": "riceverò"
+        },
+        {
+          "id": "c",
+          "text": "ricevevo"
+        },
+        {
+          "id": "d",
+          "text": "ricevessi"
+        },
+        {
+          "id": "e",
+          "text": "ricevo"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Finché non' + indicativo/futuro."
+    },
+    {
+      "position": 12,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Prima che ------ la lezione, il professore ha distribuito il materiale.",
+      "options": [
+        {
+          "id": "a",
+          "text": "iniziasse"
+        },
+        {
+          "id": "b",
+          "text": "inizia"
+        },
+        {
+          "id": "c",
+          "text": "è iniziata"
+        },
+        {
+          "id": "d",
+          "text": "inizierà"
+        },
+        {
+          "id": "e",
+          "text": "iniziava"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Prima che' + congiuntivo."
+    },
+    {
+      "position": 13,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Il ponte ------ costruito più di cento anni fa dagli ingegneri locali.",
+      "options": [
+        {
+          "id": "a",
+          "text": "fosse da"
+        },
+        {
+          "id": "b",
+          "text": "fu"
+        },
+        {
+          "id": "c",
+          "text": "è di"
+        },
+        {
+          "id": "d",
+          "text": "sarà"
+        },
+        {
+          "id": "e",
+          "text": "sia"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Geçmiş edilgen: fu costruito."
+    },
+    {
+      "position": 14,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Pensavo che lui ------ già partito per le vacanze.",
+      "options": [
+        {
+          "id": "a",
+          "text": "sia"
+        },
+        {
+          "id": "b",
+          "text": "era da"
+        },
+        {
+          "id": "c",
+          "text": "sarà"
+        },
+        {
+          "id": "d",
+          "text": "è"
+        },
+        {
+          "id": "e",
+          "text": "fosse"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Pensavo che' + congiuntivo imperfetto."
+    },
+    {
+      "position": 15,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Siamo stati costretti a rimandare la partita ------ la pioggia.",
+      "options": [
+        {
+          "id": "a",
+          "text": "a causa della"
+        },
+        {
+          "id": "b",
+          "text": "secondo la"
+        },
+        {
+          "id": "c",
+          "text": "grazie alla"
+        },
+        {
+          "id": "d",
+          "text": "invece della"
+        },
+        {
+          "id": "e",
+          "text": "nonostante la"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Neden: yağmur yüzünden."
+    },
+    {
+      "position": 16,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Si è abituato ------ svegliarsi molto presto la mattina.",
+      "options": [
+        {
+          "id": "a",
+          "text": "da"
+        },
+        {
+          "id": "b",
+          "text": "su"
+        },
+        {
+          "id": "c",
+          "text": "per"
+        },
+        {
+          "id": "d",
+          "text": "a"
+        },
+        {
+          "id": "e",
+          "text": "di"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Abituarsi a'."
+    },
+    {
+      "position": 17,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Negli ultimi anni, la raccolta differenziata dei rifiuti (1) ------ in quasi tutte le città italiane. Le famiglie devono separare carta, plastica, vetro e rifiuti organici, (2) ------ la quantità di rifiuti da smaltire diminuisca. Alcuni comuni hanno introdotto sistemi di tariffazione, (3) ------ chi produce meno rifiuti paga meno. (4) ------ qualche resistenza iniziale, i cittadini si sono abituati a questa abitudine. Secondo gli esperti, per migliorare ancora i risultati (5) ------ investire di più nell'educazione ambientale.",
+      "question_text": "Blank (1)",
+      "options": [
+        {
+          "id": "a",
+          "text": "sarebbe diventata da"
+        },
+        {
+          "id": "b",
+          "text": "diventasse obbligatoria"
+        },
+        {
+          "id": "c",
+          "text": "è diventata obbligatoria"
+        },
+        {
+          "id": "d",
+          "text": "diventi obbligatoria"
+        },
+        {
+          "id": "e",
+          "text": "diventando di"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Güncel sonuç: passato prossimo."
+    },
+    {
+      "position": 18,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Negli ultimi anni, la raccolta differenziata dei rifiuti (1) ------ in quasi tutte le città italiane. Le famiglie devono separare carta, plastica, vetro e rifiuti organici, (2) ------ la quantità di rifiuti da smaltire diminuisca. Alcuni comuni hanno introdotto sistemi di tariffazione, (3) ------ chi produce meno rifiuti paga meno. (4) ------ qualche resistenza iniziale, i cittadini si sono abituati a questa abitudine. Secondo gli esperti, per migliorare ancora i risultati (5) ------ investire di più nell'educazione ambientale.",
+      "question_text": "Blank (2)",
+      "options": [
+        {
+          "id": "a",
+          "text": "perché non"
+        },
+        {
+          "id": "b",
+          "text": "dopo che"
+        },
+        {
+          "id": "c",
+          "text": "benché"
+        },
+        {
+          "id": "d",
+          "text": "a meno che"
+        },
+        {
+          "id": "e",
+          "text": "affinché"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Amaç: 'affinché' + congiuntivo."
+    },
+    {
+      "position": 19,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Negli ultimi anni, la raccolta differenziata dei rifiuti (1) ------ in quasi tutte le città italiane. Le famiglie devono separare carta, plastica, vetro e rifiuti organici, (2) ------ la quantità di rifiuti da smaltire diminuisca. Alcuni comuni hanno introdotto sistemi di tariffazione, (3) ------ chi produce meno rifiuti paga meno. (4) ------ qualche resistenza iniziale, i cittadini si sono abituati a questa abitudine. Secondo gli esperti, per migliorare ancora i risultati (5) ------ investire di più nell'educazione ambientale.",
+      "question_text": "Blank (3)",
+      "options": [
+        {
+          "id": "a",
+          "text": "quanto"
+        },
+        {
+          "id": "b",
+          "text": "dove cui"
+        },
+        {
+          "id": "c",
+          "text": "che in"
+        },
+        {
+          "id": "d",
+          "text": "di cui"
+        },
+        {
+          "id": "e",
+          "text": "secondo i quali"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Secondo i quali' = ... uyarınca."
+    },
+    {
+      "position": 20,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Negli ultimi anni, la raccolta differenziata dei rifiuti (1) ------ in quasi tutte le città italiane. Le famiglie devono separare carta, plastica, vetro e rifiuti organici, (2) ------ la quantità di rifiuti da smaltire diminuisca. Alcuni comuni hanno introdotto sistemi di tariffazione, (3) ------ chi produce meno rifiuti paga meno. (4) ------ qualche resistenza iniziale, i cittadini si sono abituati a questa abitudine. Secondo gli esperti, per migliorare ancora i risultati (5) ------ investire di più nell'educazione ambientale.",
+      "question_text": "Blank (4)",
+      "options": [
+        {
+          "id": "a",
+          "text": "Anziché"
+        },
+        {
+          "id": "b",
+          "text": "Invece di"
+        },
+        {
+          "id": "c",
+          "text": "Prima di"
+        },
+        {
+          "id": "d",
+          "text": "Dopo"
+        },
+        {
+          "id": "e",
+          "text": "Durante"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Zaman: ilk dirençten sonra."
+    },
+    {
+      "position": 21,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Negli ultimi anni, la raccolta differenziata dei rifiuti (1) ------ in quasi tutte le città italiane. Le famiglie devono separare carta, plastica, vetro e rifiuti organici, (2) ------ la quantità di rifiuti da smaltire diminuisca. Alcuni comuni hanno introdotto sistemi di tariffazione, (3) ------ chi produce meno rifiuti paga meno. (4) ------ qualche resistenza iniziale, i cittadini si sono abituati a questa abitudine. Secondo gli esperti, per migliorare ancora i risultati (5) ------ investire di più nell'educazione ambientale.",
+      "question_text": "Blank (5)",
+      "options": [
+        {
+          "id": "a",
+          "text": "bisognasse"
+        },
+        {
+          "id": "b",
+          "text": "bisognerà già"
+        },
+        {
+          "id": "c",
+          "text": "avrebbe bisogno da"
+        },
+        {
+          "id": "d",
+          "text": "bisogna ieri"
+        },
+        {
+          "id": "e",
+          "text": "bisognerebbe"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Öneri: condizionale."
+    },
+    {
+      "position": 22,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Il Carnevale di Viareggio è famoso per i suoi carri allegorici in cartapesta. (1) ------ ogni anno, a febbraio, centinaia di costruttori lavorano per mesi per realizzare strutture alte fino a venti metri. I carri rappresentano personaggi della politica e dello spettacolo, spesso con un tono ironico. La sfilata, (2) ------ si svolge sul lungomare, attira centinaia di migliaia di visitatori. (3) ------ le dimensioni dei carri, i movimenti sono comandati da complessi sistemi meccanici. Il Carnevale (4) ------ nel 1873 come protesta di un gruppo di cittadini contro le tasse. Ancora oggi molti dei partecipanti (5) ------ che questa festa rappresenti l'identità della città.",
+      "question_text": "Blank (1)",
+      "options": [
+        {
+          "id": "a",
+          "text": "Mentre non"
+        },
+        {
+          "id": "b",
+          "text": "Né"
+        },
+        {
+          "id": "c",
+          "text": "Ma"
+        },
+        {
+          "id": "d",
+          "text": "Come"
+        },
+        {
+          "id": "e",
+          "text": "Anche se"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Başlangıç bağlacı: Come ogni anno."
+    },
+    {
+      "position": 23,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Il Carnevale di Viareggio è famoso per i suoi carri allegorici in cartapesta. (1) ------ ogni anno, a febbraio, centinaia di costruttori lavorano per mesi per realizzare strutture alte fino a venti metri. I carri rappresentano personaggi della politica e dello spettacolo, spesso con un tono ironico. La sfilata, (2) ------ si svolge sul lungomare, attira centinaia di migliaia di visitatori. (3) ------ le dimensioni dei carri, i movimenti sono comandati da complessi sistemi meccanici. Il Carnevale (4) ------ nel 1873 come protesta di un gruppo di cittadini contro le tasse. Ancora oggi molti dei partecipanti (5) ------ che questa festa rappresenti l'identità della città.",
+      "question_text": "Blank (2)",
+      "options": [
+        {
+          "id": "a",
+          "text": "dove di"
+        },
+        {
+          "id": "b",
+          "text": "quanto"
+        },
+        {
+          "id": "c",
+          "text": "che"
+        },
+        {
+          "id": "d",
+          "text": "quale"
+        },
+        {
+          "id": "e",
+          "text": "cui"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Özne nispi zamiri."
+    },
+    {
+      "position": 24,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Il Carnevale di Viareggio è famoso per i suoi carri allegorici in cartapesta. (1) ------ ogni anno, a febbraio, centinaia di costruttori lavorano per mesi per realizzare strutture alte fino a venti metri. I carri rappresentano personaggi della politica e dello spettacolo, spesso con un tono ironico. La sfilata, (2) ------ si svolge sul lungomare, attira centinaia di migliaia di visitatori. (3) ------ le dimensioni dei carri, i movimenti sono comandati da complessi sistemi meccanici. Il Carnevale (4) ------ nel 1873 come protesta di un gruppo di cittadini contro le tasse. Ancora oggi molti dei partecipanti (5) ------ che questa festa rappresenti l'identità della città.",
+      "question_text": "Blank (3)",
+      "options": [
+        {
+          "id": "a",
+          "text": "Dopo"
+        },
+        {
+          "id": "b",
+          "text": "Secondo"
+        },
+        {
+          "id": "c",
+          "text": "Nonostante"
+        },
+        {
+          "id": "d",
+          "text": "Poiché"
+        },
+        {
+          "id": "e",
+          "text": "Grazie a"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Karşıtlık: boyutlarına rağmen."
+    },
+    {
+      "position": 25,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Il Carnevale di Viareggio è famoso per i suoi carri allegorici in cartapesta. (1) ------ ogni anno, a febbraio, centinaia di costruttori lavorano per mesi per realizzare strutture alte fino a venti metri. I carri rappresentano personaggi della politica e dello spettacolo, spesso con un tono ironico. La sfilata, (2) ------ si svolge sul lungomare, attira centinaia di migliaia di visitatori. (3) ------ le dimensioni dei carri, i movimenti sono comandati da complessi sistemi meccanici. Il Carnevale (4) ------ nel 1873 come protesta di un gruppo di cittadini contro le tasse. Ancora oggi molti dei partecipanti (5) ------ che questa festa rappresenti l'identità della città.",
+      "question_text": "Blank (4)",
+      "options": [
+        {
+          "id": "a",
+          "text": "nacque"
+        },
+        {
+          "id": "b",
+          "text": "nasca"
+        },
+        {
+          "id": "c",
+          "text": "nascesse"
+        },
+        {
+          "id": "d",
+          "text": "nascerà"
+        },
+        {
+          "id": "e",
+          "text": "è nato da"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Tarihi olay: passato remoto."
+    },
+    {
+      "position": 26,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Il Carnevale di Viareggio è famoso per i suoi carri allegorici in cartapesta. (1) ------ ogni anno, a febbraio, centinaia di costruttori lavorano per mesi per realizzare strutture alte fino a venti metri. I carri rappresentano personaggi della politica e dello spettacolo, spesso con un tono ironico. La sfilata, (2) ------ si svolge sul lungomare, attira centinaia di migliaia di visitatori. (3) ------ le dimensioni dei carri, i movimenti sono comandati da complessi sistemi meccanici. Il Carnevale (4) ------ nel 1873 come protesta di un gruppo di cittadini contro le tasse. Ancora oggi molti dei partecipanti (5) ------ che questa festa rappresenti l'identità della città.",
+      "question_text": "Blank (5)",
+      "options": [
+        {
+          "id": "a",
+          "text": "ritenessero"
+        },
+        {
+          "id": "b",
+          "text": "ritengano ieri"
+        },
+        {
+          "id": "c",
+          "text": "ritengono"
+        },
+        {
+          "id": "d",
+          "text": "avrebbero ritenuto"
+        },
+        {
+          "id": "e",
+          "text": "riterrebbero da"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Genel durum: presente."
+    },
+    {
+      "position": 27,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Sebbene avesse molti impegni, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "ha lasciato la città senza avvisare nessuno"
+        },
+        {
+          "id": "b",
+          "text": "ha rifiutato di aiutare chiunque nel quartiere"
+        },
+        {
+          "id": "c",
+          "text": "ha trovato il tempo per aiutare i suoi vicini di casa"
+        },
+        {
+          "id": "d",
+          "text": "ha chiuso tutte le finestre per non sentire richieste"
+        },
+        {
+          "id": "e",
+          "text": "non ha fatto nulla per tutto il pomeriggio"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Sebbene' karşıtlık."
+    },
+    {
+      "position": 28,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Dal momento che il museo era chiuso per lavori, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "il biglietto ci è costato il doppio per vedere le opere"
+        },
+        {
+          "id": "b",
+          "text": "la guida ci ha spiegato la storia delle sale aperte"
+        },
+        {
+          "id": "c",
+          "text": "siamo entrati nelle sale principali con la guida"
+        },
+        {
+          "id": "d",
+          "text": "i visitatori hanno potuto vedere tutti i quadri nuovi"
+        },
+        {
+          "id": "e",
+          "text": "abbiamo deciso di visitare il giardino che si trovava lì vicino"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Müze kapalı → alternatif plan."
+    },
+    {
+      "position": 29,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Se avessi più tempo libero, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "frequenterei un corso di fotografia presso la scuola del quartiere"
+        },
+        {
+          "id": "b",
+          "text": "frequentai un corso di fotografia presso la scuola"
+        },
+        {
+          "id": "c",
+          "text": "frequenterò un corso ieri presso la scuola"
+        },
+        {
+          "id": "d",
+          "text": "frequentavo un corso di fotografia presso la scuola"
+        },
+        {
+          "id": "e",
+          "text": "ho frequentato un corso di fotografia sempre"
+        }
+      ],
+      "correct": "a",
+      "explanation": "İkinci tip koşul."
+    },
+    {
+      "position": 30,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "L'attrice, ------, ha ricevuto un premio per la sua ultima interpretazione.",
+      "options": [
+        {
+          "id": "a",
+          "text": "di cui film molto popolari in Europa"
+        },
+        {
+          "id": "b",
+          "text": "dove film sono molto popolari in Europa"
+        },
+        {
+          "id": "c",
+          "text": "le cui film sono molto popolari in Europa"
+        },
+        {
+          "id": "d",
+          "text": "i cui film sono molto popolari in Europa"
+        },
+        {
+          "id": "e",
+          "text": "che i film sono molto popolari in Europa"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Sahiplik: i cui film."
+    },
+    {
+      "position": 31,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Quando abitavamo in campagna, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "ci svegliamo al canto del gallo da piccoli"
+        },
+        {
+          "id": "b",
+          "text": "ci svegliavamo al canto del gallo ogni mattina"
+        },
+        {
+          "id": "c",
+          "text": "ci sveglieremmo al canto del gallo ieri"
+        },
+        {
+          "id": "d",
+          "text": "ci sveglieremo al canto del gallo ogni mattina"
+        },
+        {
+          "id": "e",
+          "text": "ci siamo svegliati al canto del gallo domani"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Geçmiş alışkanlık: imperfetto."
+    },
+    {
+      "position": 32,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Prima che arrivi l'inverno, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "avremmo dovuto controllare tutto l'anno scorso"
+        },
+        {
+          "id": "b",
+          "text": "dobbiamo controllare l'impianto di riscaldamento della casa"
+        },
+        {
+          "id": "c",
+          "text": "dovevamo controllare l'impianto da tempo"
+        },
+        {
+          "id": "d",
+          "text": "abbiamo dovuto controllare l'impianto ieri mattina"
+        },
+        {
+          "id": "e",
+          "text": "controlliamo l'impianto da qualche anno"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Prima che' + gelecek yükümlülük."
+    },
+    {
+      "position": 33,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Sia gli insegnanti sia i genitori ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "ha apprezzato la nuova iniziativa della scuola"
+        },
+        {
+          "id": "b",
+          "text": "apprezzerà la nuova iniziativa di ieri"
+        },
+        {
+          "id": "c",
+          "text": "abbia apprezzato la nuova iniziativa da tempo"
+        },
+        {
+          "id": "d",
+          "text": "hanno apprezzato la nuova iniziativa della scuola"
+        },
+        {
+          "id": "e",
+          "text": "apprezzasse la nuova iniziativa della scuola"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Çoğul özne: hanno apprezzato."
+    },
+    {
+      "position": 34,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "A mano a mano che il sole tramontava, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "gli uccelli cominciavano a cantare in coro"
+        },
+        {
+          "id": "b",
+          "text": "il cielo diventava sempre più chiaro e azzurro"
+        },
+        {
+          "id": "c",
+          "text": "le nuvole si trasformavano in grandi cascate"
+        },
+        {
+          "id": "d",
+          "text": "le stelle sparivano da ogni parte dell'orizzonte"
+        },
+        {
+          "id": "e",
+          "text": "il cielo si colorava di tonalità sempre più rosse"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Gün batarken gökyüzü kızarır."
+    },
+    {
+      "position": 35,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Per quanto sia difficile, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "ho rinunciato al mio obiettivo ieri sera"
+        },
+        {
+          "id": "b",
+          "text": "ho smesso di lottare qualche anno fa"
+        },
+        {
+          "id": "c",
+          "text": "rinunciavo sempre al mio obiettivo da piccolo"
+        },
+        {
+          "id": "d",
+          "text": "rinuncerei al mio obiettivo se potessi"
+        },
+        {
+          "id": "e",
+          "text": "continuerò a lottare per raggiungere il mio obiettivo"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Per quanto' karşıtlık."
+    },
+    {
+      "position": 36,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Dato che la riunione è stata anticipata, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "nessuno deve occuparsi dei documenti"
+        },
+        {
+          "id": "b",
+          "text": "possiamo rimandare il lavoro alla prossima settimana"
+        },
+        {
+          "id": "c",
+          "text": "conviene arrivare più tardi del solito"
+        },
+        {
+          "id": "d",
+          "text": "è inutile prepararsi in anticipo"
+        },
+        {
+          "id": "e",
+          "text": "dobbiamo preparare i documenti entro stasera"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Toplantı öne alındı → hazırlık acil."
+    },
+    {
+      "position": 37,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "Nonostante le previsioni negative, il turismo ha registrato quest'anno un aumento del cinque per cento rispetto al 2023.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Tahminler 2023'te yüzde beş artış öngörüyordu."
+        },
+        {
+          "id": "b",
+          "text": "Olumsuz tahminlere rağmen turizm bu yıl 2023'e kıyasla yüzde beş artış kaydetti."
+        },
+        {
+          "id": "c",
+          "text": "Olumsuz tahminler nedeniyle turizm bu yıl yüzde beş geriledi."
+        },
+        {
+          "id": "d",
+          "text": "Turizmin yüzde beş artması olumsuz tahminlere yol açtı."
+        },
+        {
+          "id": "e",
+          "text": "Turizm, olumlu tahminler sayesinde yüzde beş arttı."
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Nonostante' = -e rağmen."
+    },
+    {
+      "position": 38,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "Meno si spreca, più si risparmia: è questa la regola che molte famiglie hanno imparato negli anni difficili.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Tasarruf arttıkça israf da artar."
+        },
+        {
+          "id": "b",
+          "text": "Zor yıllarda aileler israf etmeyi öğrendi."
+        },
+        {
+          "id": "c",
+          "text": "Ne kadar çok israf edilirse o kadar çok tasarruf edilir."
+        },
+        {
+          "id": "d",
+          "text": "Ne kadar az israf edilirse o kadar çok tasarruf edilir; birçok ailenin zor yıllarda öğrendiği kural budur."
+        },
+        {
+          "id": "e",
+          "text": "Aileler tasarrufun işe yaramadığını öğrendi."
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Meno..., più...' = ne kadar az..., o kadar çok..."
+    },
+    {
+      "position": 39,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "Gli esperti avvertono che, se non si adotteranno misure urgenti, la situazione potrebbe peggiorare nel giro di pochi anni.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uzmanlar, acil önlemler alınmazsa durumun birkaç yıl içinde kötüleşebileceği uyarısında bulunuyor."
+        },
+        {
+          "id": "b",
+          "text": "Uzmanlara göre önlemler alınmasa bile durum düzelecektir."
+        },
+        {
+          "id": "c",
+          "text": "Uzmanlar acil önlemler alındığı için durumun düzeleceğini söylüyor."
+        },
+        {
+          "id": "d",
+          "text": "Uzmanlar durumun kötüleşmesi için acil önlemlerin şart olduğunu savunuyor."
+        },
+        {
+          "id": "e",
+          "text": "Acil önlemler almak birkaç yıl içinde durumu kötüleştirmiştir."
+        }
+      ],
+      "correct": "a",
+      "explanation": "'se non si adotteranno' = alınmazsa."
+    },
+    {
+      "position": 40,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Şirket yönetimi, çalışanların önerilerini dikkate almaya söz verdi.",
+      "options": [
+        {
+          "id": "a",
+          "text": "La direzione dell'azienda ha rifiutato di ascoltare i suggerimenti dei dipendenti."
+        },
+        {
+          "id": "b",
+          "text": "I suggerimenti dell'azienda sono stati presi in considerazione dalla direzione."
+        },
+        {
+          "id": "c",
+          "text": "La direzione dell'azienda si è impegnata a tenere conto dei suggerimenti dei dipendenti."
+        },
+        {
+          "id": "d",
+          "text": "La direzione ha promesso ai dipendenti di licenziare chi dà suggerimenti."
+        },
+        {
+          "id": "e",
+          "text": "I dipendenti si sono impegnati a tenere conto della direzione dell'azienda."
+        }
+      ],
+      "correct": "c",
+      "explanation": "'impegnarsi a' = söz vermek."
+    },
+    {
+      "position": 41,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Daha dikkatli olsaydın, bu hatayı yapmazdın.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Se fossi stato più attento, non avresti commesso questo errore."
+        },
+        {
+          "id": "b",
+          "text": "Poiché eri più attento, non avresti commesso questo errore."
+        },
+        {
+          "id": "c",
+          "text": "Se fossi più attento ieri, non commettevi questo errore."
+        },
+        {
+          "id": "d",
+          "text": "Se eri stato più attento, non commetteresti questo errore."
+        },
+        {
+          "id": "e",
+          "text": "Se sei più attento, non commetterai questo errore."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Üçüncü tip koşul."
+    },
+    {
+      "position": 42,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Kuraklık nedeniyle birçok çiftçi bu yıl ürünlerinin büyük bölümünü kaybetti.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Molti agricoltori hanno provocato la siccità perdendo i raccolti."
+        },
+        {
+          "id": "b",
+          "text": "Benché ci fosse siccità, gli agricoltori non hanno perso alcun raccolto."
+        },
+        {
+          "id": "c",
+          "text": "La siccità ha perso molti agricoltori a causa dei raccolti quest'anno."
+        },
+        {
+          "id": "d",
+          "text": "Grazie alla siccità, molti agricoltori hanno guadagnato gran parte dei raccolti."
+        },
+        {
+          "id": "e",
+          "text": "A causa della siccità, molti agricoltori hanno perso quest'anno gran parte dei raccolti."
+        }
+      ],
+      "correct": "e",
+      "explanation": "'a causa di' = nedeniyle."
+    },
+    {
+      "position": 43,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Il Mezzogiorno d'Italia, cioè l'area meridionale del paese, ha una lunga storia di divario economico rispetto al Nord. Dopo l'unificazione del 1861, il Sud rimase prevalentemente agricolo, mentre al Nord si sviluppava l'industria. Nel dopoguerra, lo Stato istituì la Cassa per il Mezzogiorno, un ente che finanziò opere pubbliche, strade e industrie. Tuttavia, molti progetti non produssero i risultati sperati e lo squilibrio rimase. Oggi il Sud presenta tassi di disoccupazione più elevati e un reddito medio inferiore, anche se alcune aree si sono sviluppate grazie al turismo, all'agroalimentare e alle energie rinnovabili. Gli economisti sottolineano che per ridurre il divario servono servizi pubblici più efficienti e infrastrutture moderne, non soltanto trasferimenti di denaro.",
+      "question_text": "Che cosa si intende per Mezzogiorno?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Un'antica regione della Grecia"
+        },
+        {
+          "id": "b",
+          "text": "L'area meridionale del paese"
+        },
+        {
+          "id": "c",
+          "text": "Le isole del Nord Europa"
+        },
+        {
+          "id": "d",
+          "text": "Il centro di Roma"
+        },
+        {
+          "id": "e",
+          "text": "La parte più settentrionale dell'Italia"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Metin ilk cümle."
+    },
+    {
+      "position": 44,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Il Mezzogiorno d'Italia, cioè l'area meridionale del paese, ha una lunga storia di divario economico rispetto al Nord. Dopo l'unificazione del 1861, il Sud rimase prevalentemente agricolo, mentre al Nord si sviluppava l'industria. Nel dopoguerra, lo Stato istituì la Cassa per il Mezzogiorno, un ente che finanziò opere pubbliche, strade e industrie. Tuttavia, molti progetti non produssero i risultati sperati e lo squilibrio rimase. Oggi il Sud presenta tassi di disoccupazione più elevati e un reddito medio inferiore, anche se alcune aree si sono sviluppate grazie al turismo, all'agroalimentare e alle energie rinnovabili. Gli economisti sottolineano che per ridurre il divario servono servizi pubblici più efficienti e infrastrutture moderne, non soltanto trasferimenti di denaro.",
+      "question_text": "Come era il Sud dopo l'unificazione?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ricco di imprese tecnologiche"
+        },
+        {
+          "id": "b",
+          "text": "Vuoto e spopolato"
+        },
+        {
+          "id": "c",
+          "text": "Fortemente industrializzato"
+        },
+        {
+          "id": "d",
+          "text": "Prevalentemente agricolo"
+        },
+        {
+          "id": "e",
+          "text": "Dominato da grandi porti commerciali"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Metin ikinci cümle."
+    },
+    {
+      "position": 45,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Il Mezzogiorno d'Italia, cioè l'area meridionale del paese, ha una lunga storia di divario economico rispetto al Nord. Dopo l'unificazione del 1861, il Sud rimase prevalentemente agricolo, mentre al Nord si sviluppava l'industria. Nel dopoguerra, lo Stato istituì la Cassa per il Mezzogiorno, un ente che finanziò opere pubbliche, strade e industrie. Tuttavia, molti progetti non produssero i risultati sperati e lo squilibrio rimase. Oggi il Sud presenta tassi di disoccupazione più elevati e un reddito medio inferiore, anche se alcune aree si sono sviluppate grazie al turismo, all'agroalimentare e alle energie rinnovabili. Gli economisti sottolineano che per ridurre il divario servono servizi pubblici più efficienti e infrastrutture moderne, non soltanto trasferimenti di denaro.",
+      "question_text": "Che cosa fece la Cassa per il Mezzogiorno?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Finanziò opere pubbliche, strade e industrie"
+        },
+        {
+          "id": "b",
+          "text": "Ridusse le tasse soltanto ai grandi proprietari"
+        },
+        {
+          "id": "c",
+          "text": "Trasferì le imprese al Nord"
+        },
+        {
+          "id": "d",
+          "text": "Vietò la costruzione di nuove strade"
+        },
+        {
+          "id": "e",
+          "text": "Chiuse molte fabbriche nel Sud"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Metin üçüncü cümle."
+    },
+    {
+      "position": 46,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Il Mezzogiorno d'Italia, cioè l'area meridionale del paese, ha una lunga storia di divario economico rispetto al Nord. Dopo l'unificazione del 1861, il Sud rimase prevalentemente agricolo, mentre al Nord si sviluppava l'industria. Nel dopoguerra, lo Stato istituì la Cassa per il Mezzogiorno, un ente che finanziò opere pubbliche, strade e industrie. Tuttavia, molti progetti non produssero i risultati sperati e lo squilibrio rimase. Oggi il Sud presenta tassi di disoccupazione più elevati e un reddito medio inferiore, anche se alcune aree si sono sviluppate grazie al turismo, all'agroalimentare e alle energie rinnovabili. Gli economisti sottolineano che per ridurre il divario servono servizi pubblici più efficienti e infrastrutture moderne, non soltanto trasferimenti di denaro.",
+      "question_text": "Quale settore ha favorito lo sviluppo di alcune aree?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'industria pesante e il carbone"
+        },
+        {
+          "id": "b",
+          "text": "Il commercio di automobili usate"
+        },
+        {
+          "id": "c",
+          "text": "La produzione di microchip"
+        },
+        {
+          "id": "d",
+          "text": "Il settore delle telecomunicazioni spaziali"
+        },
+        {
+          "id": "e",
+          "text": "Il turismo, l'agroalimentare e le energie rinnovabili"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Metin beşinci cümle."
+    },
+    {
+      "position": 47,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Il Mezzogiorno d'Italia, cioè l'area meridionale del paese, ha una lunga storia di divario economico rispetto al Nord. Dopo l'unificazione del 1861, il Sud rimase prevalentemente agricolo, mentre al Nord si sviluppava l'industria. Nel dopoguerra, lo Stato istituì la Cassa per il Mezzogiorno, un ente che finanziò opere pubbliche, strade e industrie. Tuttavia, molti progetti non produssero i risultati sperati e lo squilibrio rimase. Oggi il Sud presenta tassi di disoccupazione più elevati e un reddito medio inferiore, anche se alcune aree si sono sviluppate grazie al turismo, all'agroalimentare e alle energie rinnovabili. Gli economisti sottolineano che per ridurre il divario servono servizi pubblici più efficienti e infrastrutture moderne, non soltanto trasferimenti di denaro.",
+      "question_text": "Che cosa servirebbe secondo gli economisti?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Servizi pubblici più efficienti e infrastrutture moderne"
+        },
+        {
+          "id": "b",
+          "text": "La chiusura dei servizi pubblici esistenti"
+        },
+        {
+          "id": "c",
+          "text": "Il trasferimento di tutti i giovani al Nord"
+        },
+        {
+          "id": "d",
+          "text": "La costruzione di nuovi porti militari"
+        },
+        {
+          "id": "e",
+          "text": "Soltanto trasferimenti di denaro dallo Stato"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Metin son cümlesi."
+    },
+    {
+      "position": 48,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Giuseppe Verdi, nato nel 1813 a Busseto, è considerato uno dei più grandi compositori di opera lirica. Dopo i primi successi con opere come 'Nabucco', composta nel 1842, il suo nome fu associato al movimento per l'unità d'Italia: il coro 'Va, pensiero' venne letto da molti come un simbolo di libertà. Tra le sue opere più note vi sono 'Rigoletto', 'La traviata' e 'Aida'. Nonostante la fama, Verdi condusse una vita piuttosto riservata e dedicò gran parte del suo patrimonio alla beneficenza: fondò a Milano una casa di riposo per musicisti anziani e senza risorse. Morì nel 1901 e al suo funerale partecipò una folla immensa. Le sue opere sono ancora oggi tra le più rappresentate nei teatri di tutto il mondo.",
+      "question_text": "Dove nacque Giuseppe Verdi?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A Napoli, nel 1842"
+        },
+        {
+          "id": "b",
+          "text": "A Milano, nel 1901"
+        },
+        {
+          "id": "c",
+          "text": "A Parma, nel 1900"
+        },
+        {
+          "id": "d",
+          "text": "A Busseto, nel 1813"
+        },
+        {
+          "id": "e",
+          "text": "A Roma, nel 1861"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Metin ilk cümle."
+    },
+    {
+      "position": 49,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Giuseppe Verdi, nato nel 1813 a Busseto, è considerato uno dei più grandi compositori di opera lirica. Dopo i primi successi con opere come 'Nabucco', composta nel 1842, il suo nome fu associato al movimento per l'unità d'Italia: il coro 'Va, pensiero' venne letto da molti come un simbolo di libertà. Tra le sue opere più note vi sono 'Rigoletto', 'La traviata' e 'Aida'. Nonostante la fama, Verdi condusse una vita piuttosto riservata e dedicò gran parte del suo patrimonio alla beneficenza: fondò a Milano una casa di riposo per musicisti anziani e senza risorse. Morì nel 1901 e al suo funerale partecipò una folla immensa. Le sue opere sono ancora oggi tra le più rappresentate nei teatri di tutto il mondo.",
+      "question_text": "Quale opera fu composta nel 1842?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Nabucco"
+        },
+        {
+          "id": "b",
+          "text": "Rigoletto"
+        },
+        {
+          "id": "c",
+          "text": "Otello"
+        },
+        {
+          "id": "d",
+          "text": "La traviata"
+        },
+        {
+          "id": "e",
+          "text": "Aida"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Metin ikinci cümle."
+    },
+    {
+      "position": 50,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Giuseppe Verdi, nato nel 1813 a Busseto, è considerato uno dei più grandi compositori di opera lirica. Dopo i primi successi con opere come 'Nabucco', composta nel 1842, il suo nome fu associato al movimento per l'unità d'Italia: il coro 'Va, pensiero' venne letto da molti come un simbolo di libertà. Tra le sue opere più note vi sono 'Rigoletto', 'La traviata' e 'Aida'. Nonostante la fama, Verdi condusse una vita piuttosto riservata e dedicò gran parte del suo patrimonio alla beneficenza: fondò a Milano una casa di riposo per musicisti anziani e senza risorse. Morì nel 1901 e al suo funerale partecipò una folla immensa. Le sue opere sono ancora oggi tra le più rappresentate nei teatri di tutto il mondo.",
+      "question_text": "Che cosa rappresentò il coro 'Va, pensiero' per molti?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Un simbolo di libertà"
+        },
+        {
+          "id": "b",
+          "text": "Un inno religioso"
+        },
+        {
+          "id": "c",
+          "text": "Una canzone da ballo"
+        },
+        {
+          "id": "d",
+          "text": "Una ninna nanna"
+        },
+        {
+          "id": "e",
+          "text": "Una marcia militare"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Metin ikinci cümle."
+    },
+    {
+      "position": 51,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Giuseppe Verdi, nato nel 1813 a Busseto, è considerato uno dei più grandi compositori di opera lirica. Dopo i primi successi con opere come 'Nabucco', composta nel 1842, il suo nome fu associato al movimento per l'unità d'Italia: il coro 'Va, pensiero' venne letto da molti come un simbolo di libertà. Tra le sue opere più note vi sono 'Rigoletto', 'La traviata' e 'Aida'. Nonostante la fama, Verdi condusse una vita piuttosto riservata e dedicò gran parte del suo patrimonio alla beneficenza: fondò a Milano una casa di riposo per musicisti anziani e senza risorse. Morì nel 1901 e al suo funerale partecipò una folla immensa. Le sue opere sono ancora oggi tra le più rappresentate nei teatri di tutto il mondo.",
+      "question_text": "Come visse Verdi, nonostante la fama?",
+      "options": [
+        {
+          "id": "a",
+          "text": "In modo molto sfarzoso e pubblico"
+        },
+        {
+          "id": "b",
+          "text": "In modo riservato, dedicando molto patrimonio alla beneficenza"
+        },
+        {
+          "id": "c",
+          "text": "Senza mai comporre altre opere"
+        },
+        {
+          "id": "d",
+          "text": "Come direttore di un teatro a Parigi"
+        },
+        {
+          "id": "e",
+          "text": "Lontano dall'Italia per tutta la vita"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Metin dördüncü cümle."
+    },
+    {
+      "position": 52,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Giuseppe Verdi, nato nel 1813 a Busseto, è considerato uno dei più grandi compositori di opera lirica. Dopo i primi successi con opere come 'Nabucco', composta nel 1842, il suo nome fu associato al movimento per l'unità d'Italia: il coro 'Va, pensiero' venne letto da molti come un simbolo di libertà. Tra le sue opere più note vi sono 'Rigoletto', 'La traviata' e 'Aida'. Nonostante la fama, Verdi condusse una vita piuttosto riservata e dedicò gran parte del suo patrimonio alla beneficenza: fondò a Milano una casa di riposo per musicisti anziani e senza risorse. Morì nel 1901 e al suo funerale partecipò una folla immensa. Le sue opere sono ancora oggi tra le più rappresentate nei teatri di tutto il mondo.",
+      "question_text": "Che cosa fondò a Milano?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Una biblioteca di spartiti"
+        },
+        {
+          "id": "b",
+          "text": "Un conservatorio per giovani cantanti"
+        },
+        {
+          "id": "c",
+          "text": "Una casa di riposo per musicisti anziani e senza risorse"
+        },
+        {
+          "id": "d",
+          "text": "Una fabbrica di strumenti musicali"
+        },
+        {
+          "id": "e",
+          "text": "Un teatro per le opere liriche"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Metin dördüncü cümle."
+    },
+    {
+      "position": 53,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Negli ultimi anni, il consumo di prodotti biologici è aumentato in modo significativo in Italia. I consumatori cercano cibi coltivati senza pesticidi chimici e fertilizzanti sintetici, convinti che siano più sani e rispettosi dell'ambiente. Il settore biologico, che oggi occupa circa il quindici per cento dei terreni agricoli, è uno dei più estesi d'Europa. Tuttavia, i prodotti biologici costano generalmente di più, perché la produzione richiede più lavoro e dà rese inferiori. Alcuni studi mostrano che le differenze nutrizionali rispetto ai prodotti convenzionali sono limitate, mentre i vantaggi ambientali, come la tutela del suolo e della biodiversità, sono più evidenti. Gli esperti consigliano comunque di leggere con attenzione le etichette e di acquistare prodotti di stagione e locali.",
+      "question_text": "Che cosa è aumentato in Italia?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il consumo di prodotti biologici"
+        },
+        {
+          "id": "b",
+          "text": "Il prezzo dei terreni di montagna"
+        },
+        {
+          "id": "c",
+          "text": "Il numero di aziende agricole tradizionali"
+        },
+        {
+          "id": "d",
+          "text": "L'uso dei pesticidi chimici"
+        },
+        {
+          "id": "e",
+          "text": "Le importazioni di cibo dall'estero"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Metin ilk cümle."
+    },
+    {
+      "position": 54,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Negli ultimi anni, il consumo di prodotti biologici è aumentato in modo significativo in Italia. I consumatori cercano cibi coltivati senza pesticidi chimici e fertilizzanti sintetici, convinti che siano più sani e rispettosi dell'ambiente. Il settore biologico, che oggi occupa circa il quindici per cento dei terreni agricoli, è uno dei più estesi d'Europa. Tuttavia, i prodotti biologici costano generalmente di più, perché la produzione richiede più lavoro e dà rese inferiori. Alcuni studi mostrano che le differenze nutrizionali rispetto ai prodotti convenzionali sono limitate, mentre i vantaggi ambientali, come la tutela del suolo e della biodiversità, sono più evidenti. Gli esperti consigliano comunque di leggere con attenzione le etichette e di acquistare prodotti di stagione e locali.",
+      "question_text": "Che cosa cercano i consumatori?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Cibi provenienti soltanto dall'estero"
+        },
+        {
+          "id": "b",
+          "text": "Cibi coltivati senza pesticidi chimici e fertilizzanti sintetici"
+        },
+        {
+          "id": "c",
+          "text": "Cibi con coloranti artificiali"
+        },
+        {
+          "id": "d",
+          "text": "Cibi precotti e conservati a lungo"
+        },
+        {
+          "id": "e",
+          "text": "Cibi a prezzo molto basso"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Metin ikinci cümle."
+    },
+    {
+      "position": 55,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Negli ultimi anni, il consumo di prodotti biologici è aumentato in modo significativo in Italia. I consumatori cercano cibi coltivati senza pesticidi chimici e fertilizzanti sintetici, convinti che siano più sani e rispettosi dell'ambiente. Il settore biologico, che oggi occupa circa il quindici per cento dei terreni agricoli, è uno dei più estesi d'Europa. Tuttavia, i prodotti biologici costano generalmente di più, perché la produzione richiede più lavoro e dà rese inferiori. Alcuni studi mostrano che le differenze nutrizionali rispetto ai prodotti convenzionali sono limitate, mentre i vantaggi ambientali, come la tutela del suolo e della biodiversità, sono più evidenti. Gli esperti consigliano comunque di leggere con attenzione le etichette e di acquistare prodotti di stagione e locali.",
+      "question_text": "Quanta parte dei terreni agricoli è dedicata al biologico?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Più della metà"
+        },
+        {
+          "id": "b",
+          "text": "Circa il cinque per cento"
+        },
+        {
+          "id": "c",
+          "text": "Meno dell'uno per cento"
+        },
+        {
+          "id": "d",
+          "text": "Circa il quindici per cento"
+        },
+        {
+          "id": "e",
+          "text": "Circa il novanta per cento"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Metin üçüncü cümle."
+    },
+    {
+      "position": 56,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Negli ultimi anni, il consumo di prodotti biologici è aumentato in modo significativo in Italia. I consumatori cercano cibi coltivati senza pesticidi chimici e fertilizzanti sintetici, convinti che siano più sani e rispettosi dell'ambiente. Il settore biologico, che oggi occupa circa il quindici per cento dei terreni agricoli, è uno dei più estesi d'Europa. Tuttavia, i prodotti biologici costano generalmente di più, perché la produzione richiede più lavoro e dà rese inferiori. Alcuni studi mostrano che le differenze nutrizionali rispetto ai prodotti convenzionali sono limitate, mentre i vantaggi ambientali, come la tutela del suolo e della biodiversità, sono più evidenti. Gli esperti consigliano comunque di leggere con attenzione le etichette e di acquistare prodotti di stagione e locali.",
+      "question_text": "Perché i prodotti biologici costano di più?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Perché sono prodotti con macchine costose"
+        },
+        {
+          "id": "b",
+          "text": "Perché richiedono più lavoro e danno rese inferiori"
+        },
+        {
+          "id": "c",
+          "text": "Perché contengono più vitamine"
+        },
+        {
+          "id": "d",
+          "text": "Perché sono importati da paesi lontani"
+        },
+        {
+          "id": "e",
+          "text": "Perché non hanno concorrenti"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Metin dördüncü cümle."
+    },
+    {
+      "position": 57,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Negli ultimi anni, il consumo di prodotti biologici è aumentato in modo significativo in Italia. I consumatori cercano cibi coltivati senza pesticidi chimici e fertilizzanti sintetici, convinti che siano più sani e rispettosi dell'ambiente. Il settore biologico, che oggi occupa circa il quindici per cento dei terreni agricoli, è uno dei più estesi d'Europa. Tuttavia, i prodotti biologici costano generalmente di più, perché la produzione richiede più lavoro e dà rese inferiori. Alcuni studi mostrano che le differenze nutrizionali rispetto ai prodotti convenzionali sono limitate, mentre i vantaggi ambientali, come la tutela del suolo e della biodiversità, sono più evidenti. Gli esperti consigliano comunque di leggere con attenzione le etichette e di acquistare prodotti di stagione e locali.",
+      "question_text": "Quale vantaggio è più evidente secondo alcuni studi?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La tutela del suolo e della biodiversità"
+        },
+        {
+          "id": "b",
+          "text": "Un sapore sempre più dolce"
+        },
+        {
+          "id": "c",
+          "text": "Una conservazione più lunga"
+        },
+        {
+          "id": "d",
+          "text": "Un prezzo più basso"
+        },
+        {
+          "id": "e",
+          "text": "Una maggiore quantità di proteine"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Metin beşinci cümle."
+    },
+    {
+      "position": 58,
+      "category": "reading",
+      "group": "r4",
+      "passage": "Il design italiano è conosciuto in tutto il mondo per la sua eleganza e per la capacità di unire funzionalità ed estetica. Nel Novecento, designer come Gio Ponti e Achille Castiglioni trasformarono oggetti d'uso quotidiano, come lampade, sedie e macchine da scrivere, in vere opere d'arte. A Milano si svolge ogni anno il Salone del Mobile, uno degli eventi più importanti del settore, che richiama migliaia di professionisti da ogni paese. Il successo del design italiano si basa anche su una lunga tradizione artigianale: molte aziende nacquero come piccole botteghe e hanno saputo integrare le tecniche tradizionali con i nuovi materiali. Oggi, tuttavia, la concorrenza internazionale è forte e molte imprese cercano di distinguersi puntando sulla sostenibilità e sull'innovazione tecnologica.",
+      "question_text": "Per che cosa è conosciuto il design italiano?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Per i prezzi molto bassi"
+        },
+        {
+          "id": "b",
+          "text": "Per l'uso esclusivo di plastica"
+        },
+        {
+          "id": "c",
+          "text": "Per gli oggetti poco pratici"
+        },
+        {
+          "id": "d",
+          "text": "Per la produzione di massa"
+        },
+        {
+          "id": "e",
+          "text": "Per l'eleganza e l'unione di funzionalità ed estetica"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Metin ilk cümle."
+    },
+    {
+      "position": 59,
+      "category": "reading",
+      "group": "r4",
+      "passage": "Il design italiano è conosciuto in tutto il mondo per la sua eleganza e per la capacità di unire funzionalità ed estetica. Nel Novecento, designer come Gio Ponti e Achille Castiglioni trasformarono oggetti d'uso quotidiano, come lampade, sedie e macchine da scrivere, in vere opere d'arte. A Milano si svolge ogni anno il Salone del Mobile, uno degli eventi più importanti del settore, che richiama migliaia di professionisti da ogni paese. Il successo del design italiano si basa anche su una lunga tradizione artigianale: molte aziende nacquero come piccole botteghe e hanno saputo integrare le tecniche tradizionali con i nuovi materiali. Oggi, tuttavia, la concorrenza internazionale è forte e molte imprese cercano di distinguersi puntando sulla sostenibilità e sull'innovazione tecnologica.",
+      "question_text": "Che cosa fecero Gio Ponti e Achille Castiglioni?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Dipinsero affreschi nelle chiese"
+        },
+        {
+          "id": "b",
+          "text": "Fondarono scuole di cucina"
+        },
+        {
+          "id": "c",
+          "text": "Scrissero libri di storia"
+        },
+        {
+          "id": "d",
+          "text": "Costruirono grandi ponti e stazioni"
+        },
+        {
+          "id": "e",
+          "text": "Trasformarono oggetti quotidiani in vere opere d'arte"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Metin ikinci cümle."
+    },
+    {
+      "position": 60,
+      "category": "reading",
+      "group": "r4",
+      "passage": "Il design italiano è conosciuto in tutto il mondo per la sua eleganza e per la capacità di unire funzionalità ed estetica. Nel Novecento, designer come Gio Ponti e Achille Castiglioni trasformarono oggetti d'uso quotidiano, come lampade, sedie e macchine da scrivere, in vere opere d'arte. A Milano si svolge ogni anno il Salone del Mobile, uno degli eventi più importanti del settore, che richiama migliaia di professionisti da ogni paese. Il successo del design italiano si basa anche su una lunga tradizione artigianale: molte aziende nacquero come piccole botteghe e hanno saputo integrare le tecniche tradizionali con i nuovi materiali. Oggi, tuttavia, la concorrenza internazionale è forte e molte imprese cercano di distinguersi puntando sulla sostenibilità e sull'innovazione tecnologica.",
+      "question_text": "Che cosa è il Salone del Mobile?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Un museo permanente a Roma"
+        },
+        {
+          "id": "b",
+          "text": "Una scuola per designer a Torino"
+        },
+        {
+          "id": "c",
+          "text": "Una fiera di antiquariato a Venezia"
+        },
+        {
+          "id": "d",
+          "text": "Un importante evento annuale del settore a Milano"
+        },
+        {
+          "id": "e",
+          "text": "Un concorso musicale a Firenze"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Metin üçüncü cümle."
+    },
+    {
+      "position": 61,
+      "category": "reading",
+      "group": "r4",
+      "passage": "Il design italiano è conosciuto in tutto il mondo per la sua eleganza e per la capacità di unire funzionalità ed estetica. Nel Novecento, designer come Gio Ponti e Achille Castiglioni trasformarono oggetti d'uso quotidiano, come lampade, sedie e macchine da scrivere, in vere opere d'arte. A Milano si svolge ogni anno il Salone del Mobile, uno degli eventi più importanti del settore, che richiama migliaia di professionisti da ogni paese. Il successo del design italiano si basa anche su una lunga tradizione artigianale: molte aziende nacquero come piccole botteghe e hanno saputo integrare le tecniche tradizionali con i nuovi materiali. Oggi, tuttavia, la concorrenza internazionale è forte e molte imprese cercano di distinguersi puntando sulla sostenibilità e sull'innovazione tecnologica.",
+      "question_text": "Su che cosa si basa il successo del design italiano?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sulla copia di modelli americani"
+        },
+        {
+          "id": "b",
+          "text": "Sulla riduzione della qualità"
+        },
+        {
+          "id": "c",
+          "text": "Sull'importazione di oggetti stranieri"
+        },
+        {
+          "id": "d",
+          "text": "Anche su una lunga tradizione artigianale"
+        },
+        {
+          "id": "e",
+          "text": "Sull'uso esclusivo di macchinari"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Metin dördüncü cümle."
+    },
+    {
+      "position": 62,
+      "category": "reading",
+      "group": "r4",
+      "passage": "Il design italiano è conosciuto in tutto il mondo per la sua eleganza e per la capacità di unire funzionalità ed estetica. Nel Novecento, designer come Gio Ponti e Achille Castiglioni trasformarono oggetti d'uso quotidiano, come lampade, sedie e macchine da scrivere, in vere opere d'arte. A Milano si svolge ogni anno il Salone del Mobile, uno degli eventi più importanti del settore, che richiama migliaia di professionisti da ogni paese. Il successo del design italiano si basa anche su una lunga tradizione artigianale: molte aziende nacquero come piccole botteghe e hanno saputo integrare le tecniche tradizionali con i nuovi materiali. Oggi, tuttavia, la concorrenza internazionale è forte e molte imprese cercano di distinguersi puntando sulla sostenibilità e sull'innovazione tecnologica.",
+      "question_text": "Come cercano di distinguersi oggi molte imprese?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Riducendo la gamma dei prodotti"
+        },
+        {
+          "id": "b",
+          "text": "Smettendo di partecipare alle fiere"
+        },
+        {
+          "id": "c",
+          "text": "Chiudendo le botteghe tradizionali"
+        },
+        {
+          "id": "d",
+          "text": "Puntando sulla sostenibilità e sull'innovazione tecnologica"
+        },
+        {
+          "id": "e",
+          "text": "Abbassando al minimo i prezzi"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Metin son cümlesi."
+    },
+    {
+      "position": 63,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "— Scusi, posso pagare con la carta?\n— ------\n— Va bene, allora pago in contanti.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Può lasciare la borsa all'ingresso del locale."
+        },
+        {
+          "id": "b",
+          "text": "Mi dispiace, il lettore di carte non funziona oggi."
+        },
+        {
+          "id": "c",
+          "text": "Le carte da gioco si trovano al terzo piano."
+        },
+        {
+          "id": "d",
+          "text": "Il negozio apre alle nove e chiude alle sette."
+        },
+        {
+          "id": "e",
+          "text": "Certo, il caffè si fa con la macchina nuova."
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Allora pago in contanti' → kart geçmiyor."
+    },
+    {
+      "position": 64,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "— Come è andato il colloquio di lavoro di ieri?\n— ------\n— Fantastico, incrociamo le dita!",
+      "options": [
+        {
+          "id": "a",
+          "text": "Io non ho mai fatto un colloquio in vita mia."
+        },
+        {
+          "id": "b",
+          "text": "Ho preso l'autobus perché la macchina era dal meccanico."
+        },
+        {
+          "id": "c",
+          "text": "Direi bene, mi hanno detto che mi faranno sapere entro una settimana."
+        },
+        {
+          "id": "d",
+          "text": "L'azienda produce mobili da giardino in legno."
+        },
+        {
+          "id": "e",
+          "text": "Il colloquio si è svolto in una stanza al terzo piano."
+        }
+      ],
+      "correct": "c",
+      "explanation": "'incrociamo le dita' → sonuç bekleniyor."
+    },
+    {
+      "position": 65,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "— Mi puoi dare una mano a tradurre questa lettera dall'inglese?\n— ------\n— Grazie mille, mi salvi la giornata.",
+      "options": [
+        {
+          "id": "a",
+          "text": "No, la lettera è stata spedita ieri a Londra."
+        },
+        {
+          "id": "b",
+          "text": "Certo, appena finisco questa email mi siedo con te e la guardiamo insieme."
+        },
+        {
+          "id": "c",
+          "text": "Io preferisco scrivere a mano piuttosto che al computer."
+        },
+        {
+          "id": "d",
+          "text": "La posta arriva di solito intorno a mezzogiorno."
+        },
+        {
+          "id": "e",
+          "text": "L'inglese è una lingua parlata in molti paesi."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Yardım isteğine olumlu yanıt."
+    },
+    {
+      "position": 66,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "— Hai già deciso dove passare le vacanze?\n— ------\n— Ottima idea, potremmo organizzarci insieme.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le vacanze scolastiche durano più di due mesi."
+        },
+        {
+          "id": "b",
+          "text": "Ho appena rinnovato il passaporto di mio fratello."
+        },
+        {
+          "id": "c",
+          "text": "Preferisco viaggiare con una valigia piccola."
+        },
+        {
+          "id": "d",
+          "text": "Stavo pensando di andare in Sicilia, magari a settembre quando fa meno caldo."
+        },
+        {
+          "id": "e",
+          "text": "La Sicilia è la più grande isola del Mediterraneo."
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Ottima idea, potremmo organizzarci' → öneri bekler."
+    },
+    {
+      "position": 67,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "— Che ne diresti di una passeggiata dopo cena?\n— ------\n— Perfetto, prendo la giacca e usciamo.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Domani devo svegliarmi alle cinque per il lavoro."
+        },
+        {
+          "id": "b",
+          "text": "Mi sembra un'ottima idea, così facciamo anche un po' di movimento."
+        },
+        {
+          "id": "c",
+          "text": "La giacca costa più di quanto potessi immaginare."
+        },
+        {
+          "id": "d",
+          "text": "Questo quartiere è molto tranquillo la domenica."
+        },
+        {
+          "id": "e",
+          "text": "La cena era troppo salata per i miei gusti."
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Perfetto, prendo la giacca' → kabul."
+    },
+    {
+      "position": 68,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Pur essendo giovane, ha dimostrato una grande maturità nel gestire la situazione.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Nonostante la sua età, ha affrontato la situazione con molta serietà."
+        },
+        {
+          "id": "b",
+          "text": "Ha avuto bisogno di tutti i colleghi per decidere."
+        },
+        {
+          "id": "c",
+          "text": "Ha rifiutato di gestire la situazione a causa dell'età."
+        },
+        {
+          "id": "d",
+          "text": "È diventato maturo dopo aver evitato la situazione."
+        },
+        {
+          "id": "e",
+          "text": "Ha affrontato la situazione in modo infantile perché giovane."
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Pur essendo' = -e rağmen."
+    },
+    {
+      "position": 69,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Ti presterò la macchina a condizione che tu la riporti entro sera.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ti darò la macchina solo se me la restituirai prima di notte."
+        },
+        {
+          "id": "b",
+          "text": "Non ti presterò mai la macchina per nessun motivo."
+        },
+        {
+          "id": "c",
+          "text": "Mi porterai la macchina quando avrai tempo."
+        },
+        {
+          "id": "d",
+          "text": "Ti darò la macchina anche se la tieni per un mese."
+        },
+        {
+          "id": "e",
+          "text": "Mi restituirai la macchina prima che io te la dia."
+        }
+      ],
+      "correct": "a",
+      "explanation": "'A condizione che' = şartıyla."
+    },
+    {
+      "position": 70,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Non appena ebbe finito di parlare, il pubblico scoppiò in un lungo applauso.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Dopo il discorso, nessuno applaudì per molto tempo."
+        },
+        {
+          "id": "b",
+          "text": "Subito dopo il suo discorso, la sala applaudì a lungo."
+        },
+        {
+          "id": "c",
+          "text": "Il pubblico applaudì prima che lui cominciasse a parlare."
+        },
+        {
+          "id": "d",
+          "text": "Il pubblico aspettò a lungo prima di entrare in sala."
+        },
+        {
+          "id": "e",
+          "text": "Mentre parlava, il pubblico lasciò la sala in silenzio."
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Non appena ebbe finito' = biter bitmez."
+    },
+    {
+      "position": 71,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Non c'è da meravigliarsi se la gente protesta, visto che i prezzi sono raddoppiati.",
+      "options": [
+        {
+          "id": "a",
+          "text": "La gente non protesta perché i prezzi sono stabili."
+        },
+        {
+          "id": "b",
+          "text": "È comprensibile che la gente protesti, dato che i prezzi sono molto saliti."
+        },
+        {
+          "id": "c",
+          "text": "I prezzi sono raddoppiati perché la gente protesta."
+        },
+        {
+          "id": "d",
+          "text": "È strano che la gente protesti quando i prezzi sono bassi."
+        },
+        {
+          "id": "e",
+          "text": "Nessuno protesta perché i prezzi sono diminuiti di molto."
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Non c'è da meravigliarsi' = şaşırtıcı değil."
+    },
+    {
+      "position": 72,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Il lavoro a distanza ha cambiato le abitudini di molte persone. ------. Di conseguenza, alcune città hanno visto diminuire il numero di pendolari nelle ore di punta.",
+      "options": [
+        {
+          "id": "a",
+          "text": "I treni sono pieni a ogni ora del giorno e della notte"
+        },
+        {
+          "id": "b",
+          "text": "Tutti i lavoratori sono tornati in ufficio a tempo pieno"
+        },
+        {
+          "id": "c",
+          "text": "Le aziende hanno vietato qualsiasi forma di lavoro da casa"
+        },
+        {
+          "id": "d",
+          "text": "Molti dipendenti non devono più andare in ufficio tutti i giorni"
+        },
+        {
+          "id": "e",
+          "text": "Gli uffici sono diventati più affollati rispetto al passato"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Di conseguenza' → pendolari azalması; çünkü ofise gitmiyorlar."
+    },
+    {
+      "position": 73,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Camminare mezz'ora al giorno è un'abitudine semplice ma efficace. ------. Per questo i medici raccomandano di muoversi regolarmente, anche con piccoli gesti quotidiani.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Camminare troppo può far perdere sempre la salute"
+        },
+        {
+          "id": "b",
+          "text": "Il movimento fisico rende inutili i controlli medici"
+        },
+        {
+          "id": "c",
+          "text": "Questa attività migliora la circolazione e riduce il rischio di molte malattie"
+        },
+        {
+          "id": "d",
+          "text": "Chi cammina non ha più bisogno di dormire"
+        },
+        {
+          "id": "e",
+          "text": "I medici sconsigliano qualsiasi forma di attività"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Per questo' → sağlık yararı."
+    },
+    {
+      "position": 74,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Il numero di turisti nelle città d'arte è cresciuto molto. ------. Tuttavia, i residenti lamentano a volte disagi legati al traffico e ai prezzi.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Questo ha fatto chiudere la maggior parte dei negozi del centro"
+        },
+        {
+          "id": "b",
+          "text": "Questo ha portato benefici economici alle attività commerciali locali"
+        },
+        {
+          "id": "c",
+          "text": "Questo ha costretto tutti i musei a chiudere definitivamente"
+        },
+        {
+          "id": "d",
+          "text": "Questo ha ridotto di molto i ricavi dei ristoranti"
+        },
+        {
+          "id": "e",
+          "text": "Questo ha impedito ai residenti di uscire di casa"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Tuttavia' karşıtlığı: önce ekonomik yarar."
+    },
+    {
+      "position": 75,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Imparare a suonare uno strumento richiede tempo e costanza. ------. Chi persevera, tuttavia, ottiene grandi soddisfazioni personali.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Nessuno riesce mai a suonare uno strumento da adulto"
+        },
+        {
+          "id": "b",
+          "text": "Bastano pochi minuti per diventare un musicista esperto"
+        },
+        {
+          "id": "c",
+          "text": "Gli strumenti musicali sono tutti molto facili da usare"
+        },
+        {
+          "id": "d",
+          "text": "I bambini non possono imparare nessuno strumento"
+        },
+        {
+          "id": "e",
+          "text": "I primi mesi sono spesso i più difficili, perché i progressi sembrano lenti"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Tuttavia' karşıtlığı: önce zorluk."
+    },
+    {
+      "position": 76,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Il Colosseo è uno dei monumenti più visitati di Roma.\n(II) Fu costruito nel primo secolo dopo Cristo.\n(III) Il basilico è un'erba aromatica molto usata in cucina.\n(IV) Poteva ospitare decine di migliaia di spettatori.\n(V) Oggi attira milioni di turisti ogni anno.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "c",
+      "explanation": "(III) fesleğenle ilgilidir; paragraf Kolezyum hakkındadır."
+    },
+    {
+      "position": 77,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) La fotosintesi permette alle piante di produrre energia dalla luce.\n(II) Avviene principalmente nelle foglie, ricche di clorofilla.\n(III) Il pianoforte fu inventato in Italia all'inizio del Settecento.\n(IV) Durante il processo viene rilasciato ossigeno nell'atmosfera.\n(V) Senza questo meccanismo la vita sulla Terra non sarebbe possibile.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "c",
+      "explanation": "(III) piyanoyla ilgilidir; paragraf fotosentez hakkındadır."
+    },
+    {
+      "position": 78,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) I ghiacciai alpini si stanno ritirando a causa dell'aumento delle temperature.\n(II) Gli scienziati monitorano questo fenomeno da molti decenni.\n(III) Alcuni sport invernali sono nati in Scandinavia.\n(IV) La perdita di ghiaccio influisce sulle riserve d'acqua dei fiumi.\n(V) Per questo molti paesi stanno cercando di ridurre le emissioni.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "c",
+      "explanation": "(III) kış sporlarıyla ilgilidir; paragraf buzullar hakkındadır."
+    },
+    {
+      "position": 79,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Gli ulivi possono vivere per molti secoli.\n(II) Alcuni esemplari in Puglia hanno più di mille anni.\n(III) Il formaggio parmigiano si produce in alcune province dell'Emilia.\n(IV) Il loro legno è molto resistente e viene usato per oggetti d'artigianato.\n(V) Per questo molti di essi sono protetti come monumenti naturali.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "c",
+      "explanation": "(III) parmesan peyniriyle ilgilidir; paragraf zeytin ağaçları hakkındadır."
+    },
+    {
+      "position": 80,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Il Mediterraneo è un mare quasi completamente chiuso tra Europa, Asia e Africa.\n(II) Ospita una grande varietà di specie marine, molte delle quali endemiche.\n(III) L'inquinamento da plastica rappresenta una grave minaccia per queste specie.\n(IV) Il calcio è lo sport più popolare in molti paesi europei.\n(V) Per proteggerlo, molti stati hanno creato aree marine protette.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "d",
+      "explanation": "(IV) futbolla ilgilidir; paragraf Akdeniz hakkındadır."
+    }
+  ]
+}

@@ -1,0 +1,2489 @@
+{
+  "exam_type": "yokdil",
+  "lang": "fr",
+  "field": "sosyal",
+  "mock_no": 9,
+  "source": "gemini-user",
+  "questions": [
+    {
+      "position": 1,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Les instituts de sondage ------ un échantillon représentatif de la population avant chaque enquête.",
+      "options": [
+        {
+          "id": "a",
+          "text": "constituent"
+        },
+        {
+          "id": "b",
+          "text": "pèsent"
+        },
+        {
+          "id": "c",
+          "text": "repassent"
+        },
+        {
+          "id": "d",
+          "text": "avalent"
+        },
+        {
+          "id": "e",
+          "text": "tricotent"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Temsil edici örneklem oluşturmak: 'constituer'."
+    },
+    {
+      "position": 2,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Selon Rousseau, les citoyens ------ librement au contrat social qui fonde la société.",
+      "options": [
+        {
+          "id": "a",
+          "text": "arrosent"
+        },
+        {
+          "id": "b",
+          "text": "oublient"
+        },
+        {
+          "id": "c",
+          "text": "fuient"
+        },
+        {
+          "id": "d",
+          "text": "adhèrent"
+        },
+        {
+          "id": "e",
+          "text": "dessinent"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Sosyal sözleşmeye 'adhérer' (katılmak)."
+    },
+    {
+      "position": 3,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "La monnaie unique a ------ les échanges entre les pays de la zone euro.",
+      "options": [
+        {
+          "id": "a",
+          "text": "taxé"
+        },
+        {
+          "id": "b",
+          "text": "interdit"
+        },
+        {
+          "id": "c",
+          "text": "gelé"
+        },
+        {
+          "id": "d",
+          "text": "puni"
+        },
+        {
+          "id": "e",
+          "text": "facilité"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Tek para değişimi 'faciliter' etti."
+    },
+    {
+      "position": 4,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Le service public audiovisuel doit ------ un accès équitable à l'information.",
+      "options": [
+        {
+          "id": "a",
+          "text": "garantir"
+        },
+        {
+          "id": "b",
+          "text": "découper"
+        },
+        {
+          "id": "c",
+          "text": "gaspiller"
+        },
+        {
+          "id": "d",
+          "text": "refuser"
+        },
+        {
+          "id": "e",
+          "text": "oublier"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Bilgiye adil erişimi 'garantir' (güvence altına almak)."
+    },
+    {
+      "position": 5,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "La consultation des habitants a ------ plusieurs modifications du projet initial.",
+      "options": [
+        {
+          "id": "a",
+          "text": "entraîné"
+        },
+        {
+          "id": "b",
+          "text": "empêché"
+        },
+        {
+          "id": "c",
+          "text": "caché"
+        },
+        {
+          "id": "d",
+          "text": "peint"
+        },
+        {
+          "id": "e",
+          "text": "versé"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Projede değişikliklere yol açmak: 'entraîner'."
+    },
+    {
+      "position": 6,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Les dialectes ------ souvent des différences de prononciation d'une région à l'autre.",
+      "options": [
+        {
+          "id": "a",
+          "text": "avalent"
+        },
+        {
+          "id": "b",
+          "text": "chantent"
+        },
+        {
+          "id": "c",
+          "text": "tordent"
+        },
+        {
+          "id": "d",
+          "text": "présentent"
+        },
+        {
+          "id": "e",
+          "text": "plient"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Bölgeden bölgeye farklar sunmak: 'présenter'."
+    },
+    {
+      "position": 7,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Le prix du blé a ------ à la suite d'une mauvaise récolte.",
+      "options": [
+        {
+          "id": "a",
+          "text": "flambé"
+        },
+        {
+          "id": "b",
+          "text": "sommeillé"
+        },
+        {
+          "id": "c",
+          "text": "blanchi"
+        },
+        {
+          "id": "d",
+          "text": "mûri"
+        },
+        {
+          "id": "e",
+          "text": "fleuri"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Kötü hasat sonrası fiyat fırladı: 'flamber'."
+    },
+    {
+      "position": 8,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Le gouvernement envisage d'------ une nouvelle taxe sur les emballages plastiques.",
+      "options": [
+        {
+          "id": "a",
+          "text": "instaurer"
+        },
+        {
+          "id": "b",
+          "text": "tisser"
+        },
+        {
+          "id": "c",
+          "text": "effacer"
+        },
+        {
+          "id": "d",
+          "text": "gonfler"
+        },
+        {
+          "id": "e",
+          "text": "digérer"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Yeni bir vergi 'instaurer' (getirmek)."
+    },
+    {
+      "position": 9,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Les écarts de salaires entre les régions ont tendance à se ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "tisser"
+        },
+        {
+          "id": "b",
+          "text": "parfumer"
+        },
+        {
+          "id": "c",
+          "text": "couver"
+        },
+        {
+          "id": "d",
+          "text": "creuser"
+        },
+        {
+          "id": "e",
+          "text": "peigner"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Ücret farkları 'se creuser' (derinleşmek)."
+    },
+    {
+      "position": 10,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "La cuisine d'un pays est étroitement liée à son ------ et à son histoire.",
+      "options": [
+        {
+          "id": "a",
+          "text": "orage"
+        },
+        {
+          "id": "b",
+          "text": "silence"
+        },
+        {
+          "id": "c",
+          "text": "territoire"
+        },
+        {
+          "id": "d",
+          "text": "cadeau"
+        },
+        {
+          "id": "e",
+          "text": "ombrage"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Mutfak ülkenin toprağı ve tarihiyle bağlantılıdır."
+    },
+    {
+      "position": 11,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Je ne pense pas que ce sondage ------ fiable.",
+      "options": [
+        {
+          "id": "a",
+          "text": "est"
+        },
+        {
+          "id": "b",
+          "text": "était"
+        },
+        {
+          "id": "c",
+          "text": "serait"
+        },
+        {
+          "id": "d",
+          "text": "soit"
+        },
+        {
+          "id": "e",
+          "text": "sera"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Olumsuz 'penser que' + subjonctif."
+    },
+    {
+      "position": 12,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Il a fallu que le gouvernement ------ ses prévisions.",
+      "options": [
+        {
+          "id": "a",
+          "text": "révisé"
+        },
+        {
+          "id": "b",
+          "text": "révise"
+        },
+        {
+          "id": "c",
+          "text": "révisait"
+        },
+        {
+          "id": "d",
+          "text": "révisera"
+        },
+        {
+          "id": "e",
+          "text": "reviserait"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Il a fallu que' + subjonctif."
+    },
+    {
+      "position": 13,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Les habitants ------ le quartier a été rénové sont satisfaits.",
+      "options": [
+        {
+          "id": "a",
+          "text": "qui"
+        },
+        {
+          "id": "b",
+          "text": "où"
+        },
+        {
+          "id": "c",
+          "text": "dont"
+        },
+        {
+          "id": "d",
+          "text": "lesquels"
+        },
+        {
+          "id": "e",
+          "text": "que"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Dont le quartier' = mahallesi ... olan."
+    },
+    {
+      "position": 14,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Elle s'est mise à ------ avant même la fin du discours.",
+      "options": [
+        {
+          "id": "a",
+          "text": "applaudir"
+        },
+        {
+          "id": "b",
+          "text": "applaudie"
+        },
+        {
+          "id": "c",
+          "text": "applaudissant"
+        },
+        {
+          "id": "d",
+          "text": "applaudit"
+        },
+        {
+          "id": "e",
+          "text": "applaudi"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Se mettre à' + infinitif."
+    },
+    {
+      "position": 15,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Il parle ------ s'il connaissait le sujet depuis toujours.",
+      "options": [
+        {
+          "id": "a",
+          "text": "quand"
+        },
+        {
+          "id": "b",
+          "text": "tant"
+        },
+        {
+          "id": "c",
+          "text": "comme"
+        },
+        {
+          "id": "d",
+          "text": "dont"
+        },
+        {
+          "id": "e",
+          "text": "aussi"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Comme si' kalıbı."
+    },
+    {
+      "position": 16,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Nous nous sommes ------ à une conclusion différente.",
+      "options": [
+        {
+          "id": "a",
+          "text": "arrêtent"
+        },
+        {
+          "id": "b",
+          "text": "arrêtés"
+        },
+        {
+          "id": "c",
+          "text": "arrêter"
+        },
+        {
+          "id": "d",
+          "text": "arrête"
+        },
+        {
+          "id": "e",
+          "text": "arrêtant"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Dönüşlü fiil passé composé: nous sommes arrêtés."
+    },
+    {
+      "position": 17,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Les économistes ne s'accordent ------ sur les causes de la crise.",
+      "options": [
+        {
+          "id": "a",
+          "text": "pas"
+        },
+        {
+          "id": "b",
+          "text": "personne"
+        },
+        {
+          "id": "c",
+          "text": "aucun"
+        },
+        {
+          "id": "d",
+          "text": "nul"
+        },
+        {
+          "id": "e",
+          "text": "rien"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Ne ... pas' olumsuzluğu."
+    },
+    {
+      "position": 18,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Le témoin dit ------ vu un homme sortir de la maison.",
+      "options": [
+        {
+          "id": "a",
+          "text": "a"
+        },
+        {
+          "id": "b",
+          "text": "avoir"
+        },
+        {
+          "id": "c",
+          "text": "être"
+        },
+        {
+          "id": "d",
+          "text": "ayant"
+        },
+        {
+          "id": "e",
+          "text": "eu"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Dire' + infinitif passé: avoir vu."
+    },
+    {
+      "position": 19,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Bien ------ il soit fatigué, il a continué à travailler.",
+      "options": [
+        {
+          "id": "a",
+          "text": "dont"
+        },
+        {
+          "id": "b",
+          "text": "qu'"
+        },
+        {
+          "id": "c",
+          "text": "quoi"
+        },
+        {
+          "id": "d",
+          "text": "que"
+        },
+        {
+          "id": "e",
+          "text": "où"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Bien qu'il soit' = ... olmasına rağmen."
+    },
+    {
+      "position": 20,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "La loi ------ on parle a été adoptée l'an dernier.",
+      "options": [
+        {
+          "id": "a",
+          "text": "lequel"
+        },
+        {
+          "id": "b",
+          "text": "qui"
+        },
+        {
+          "id": "c",
+          "text": "où"
+        },
+        {
+          "id": "d",
+          "text": "que"
+        },
+        {
+          "id": "e",
+          "text": "dont"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Parler de' → dont."
+    },
+    {
+      "position": 21,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "La monnaie a connu une longue évolution. À l'origine, les échanges (1) ------ sur le troc : on échangeait directement des biens contre d'autres biens. Mais ce système présentait un inconvénient majeur, (2) ------ il fallait que deux personnes désirent mutuellement ce que l'autre possédait. L'apparition de la monnaie métallique a (3) ------ cette difficulté. Plus tard, le papier-monnaie et les cartes bancaires ont encore simplifié les paiements. Aujourd'hui, les monnaies numériques (4) ------ de nouvelles questions sur le contrôle de la création monétaire, (5) ------ les États craignent de perdre.",
+      "question_text": "Blank (1)",
+      "options": [
+        {
+          "id": "a",
+          "text": "reposaient"
+        },
+        {
+          "id": "b",
+          "text": "reposer"
+        },
+        {
+          "id": "c",
+          "text": "reposeront"
+        },
+        {
+          "id": "d",
+          "text": "reposent"
+        },
+        {
+          "id": "e",
+          "text": "reposé"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Geçmişteki durum: imparfait."
+    },
+    {
+      "position": 22,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "La monnaie a connu une longue évolution. À l'origine, les échanges (1) ------ sur le troc : on échangeait directement des biens contre d'autres biens. Mais ce système présentait un inconvénient majeur, (2) ------ il fallait que deux personnes désirent mutuellement ce que l'autre possédait. L'apparition de la monnaie métallique a (3) ------ cette difficulté. Plus tard, le papier-monnaie et les cartes bancaires ont encore simplifié les paiements. Aujourd'hui, les monnaies numériques (4) ------ de nouvelles questions sur le contrôle de la création monétaire, (5) ------ les États craignent de perdre.",
+      "question_text": "Blank (2)",
+      "options": [
+        {
+          "id": "a",
+          "text": "avant que"
+        },
+        {
+          "id": "b",
+          "text": "car"
+        },
+        {
+          "id": "c",
+          "text": "bien que"
+        },
+        {
+          "id": "d",
+          "text": "pourvu que"
+        },
+        {
+          "id": "e",
+          "text": "afin que"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Gerekçe: 'car'."
+    },
+    {
+      "position": 23,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "La monnaie a connu une longue évolution. À l'origine, les échanges (1) ------ sur le troc : on échangeait directement des biens contre d'autres biens. Mais ce système présentait un inconvénient majeur, (2) ------ il fallait que deux personnes désirent mutuellement ce que l'autre possédait. L'apparition de la monnaie métallique a (3) ------ cette difficulté. Plus tard, le papier-monnaie et les cartes bancaires ont encore simplifié les paiements. Aujourd'hui, les monnaies numériques (4) ------ de nouvelles questions sur le contrôle de la création monétaire, (5) ------ les États craignent de perdre.",
+      "question_text": "Blank (3)",
+      "options": [
+        {
+          "id": "a",
+          "text": "multiplié"
+        },
+        {
+          "id": "b",
+          "text": "résolu"
+        },
+        {
+          "id": "c",
+          "text": "oublié"
+        },
+        {
+          "id": "d",
+          "text": "ignoré"
+        },
+        {
+          "id": "e",
+          "text": "aggravé"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Metal para sorunu çözdü."
+    },
+    {
+      "position": 24,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "La monnaie a connu une longue évolution. À l'origine, les échanges (1) ------ sur le troc : on échangeait directement des biens contre d'autres biens. Mais ce système présentait un inconvénient majeur, (2) ------ il fallait que deux personnes désirent mutuellement ce que l'autre possédait. L'apparition de la monnaie métallique a (3) ------ cette difficulté. Plus tard, le papier-monnaie et les cartes bancaires ont encore simplifié les paiements. Aujourd'hui, les monnaies numériques (4) ------ de nouvelles questions sur le contrôle de la création monétaire, (5) ------ les États craignent de perdre.",
+      "question_text": "Blank (4)",
+      "options": [
+        {
+          "id": "a",
+          "text": "soulevé"
+        },
+        {
+          "id": "b",
+          "text": "soulèvent"
+        },
+        {
+          "id": "c",
+          "text": "soulever"
+        },
+        {
+          "id": "d",
+          "text": "soulevait"
+        },
+        {
+          "id": "e",
+          "text": "soulève"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Özne çoğul: les monnaies numériques."
+    },
+    {
+      "position": 25,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "La monnaie a connu une longue évolution. À l'origine, les échanges (1) ------ sur le troc : on échangeait directement des biens contre d'autres biens. Mais ce système présentait un inconvénient majeur, (2) ------ il fallait que deux personnes désirent mutuellement ce que l'autre possédait. L'apparition de la monnaie métallique a (3) ------ cette difficulté. Plus tard, le papier-monnaie et les cartes bancaires ont encore simplifié les paiements. Aujourd'hui, les monnaies numériques (4) ------ de nouvelles questions sur le contrôle de la création monétaire, (5) ------ les États craignent de perdre.",
+      "question_text": "Blank (5)",
+      "options": [
+        {
+          "id": "a",
+          "text": "qui"
+        },
+        {
+          "id": "b",
+          "text": "quoi"
+        },
+        {
+          "id": "c",
+          "text": "que"
+        },
+        {
+          "id": "d",
+          "text": "où"
+        },
+        {
+          "id": "e",
+          "text": "dont"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Perdre' geçişli fiil; nesne konumunda 'que'."
+    },
+    {
+      "position": 26,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "La démocratie participative cherche à associer les citoyens aux décisions publiques. Des réunions de quartier, des budgets participatifs et des consultations en ligne permettent aux habitants de (1) ------ leurs préférences. Ces dispositifs, (2) ------ certains jugent encore trop limités, contribuent à rapprocher les élus et la population. Toutefois, la participation reste souvent (3) ------ : ce sont généralement les citoyens les plus diplômés qui s'expriment. Pour (4) ------ ce biais, plusieurs villes tirent au sort des participants. (5) ------, l'enjeu consiste à rendre la délibération accessible à tous.",
+      "question_text": "Blank (1)",
+      "options": [
+        {
+          "id": "a",
+          "text": "cacher"
+        },
+        {
+          "id": "b",
+          "text": "exprimer"
+        },
+        {
+          "id": "c",
+          "text": "oublier"
+        },
+        {
+          "id": "d",
+          "text": "perdre"
+        },
+        {
+          "id": "e",
+          "text": "effacer"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Tercihleri ifade etmek."
+    },
+    {
+      "position": 27,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "La démocratie participative cherche à associer les citoyens aux décisions publiques. Des réunions de quartier, des budgets participatifs et des consultations en ligne permettent aux habitants de (1) ------ leurs préférences. Ces dispositifs, (2) ------ certains jugent encore trop limités, contribuent à rapprocher les élus et la population. Toutefois, la participation reste souvent (3) ------ : ce sont généralement les citoyens les plus diplômés qui s'expriment. Pour (4) ------ ce biais, plusieurs villes tirent au sort des participants. (5) ------, l'enjeu consiste à rendre la délibération accessible à tous.",
+      "question_text": "Blank (2)",
+      "options": [
+        {
+          "id": "a",
+          "text": "que"
+        },
+        {
+          "id": "b",
+          "text": "qui"
+        },
+        {
+          "id": "c",
+          "text": "quoi"
+        },
+        {
+          "id": "d",
+          "text": "où"
+        },
+        {
+          "id": "e",
+          "text": "dont"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Que certains jugent' nesne ilgi zamiri."
+    },
+    {
+      "position": 28,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "La démocratie participative cherche à associer les citoyens aux décisions publiques. Des réunions de quartier, des budgets participatifs et des consultations en ligne permettent aux habitants de (1) ------ leurs préférences. Ces dispositifs, (2) ------ certains jugent encore trop limités, contribuent à rapprocher les élus et la population. Toutefois, la participation reste souvent (3) ------ : ce sont généralement les citoyens les plus diplômés qui s'expriment. Pour (4) ------ ce biais, plusieurs villes tirent au sort des participants. (5) ------, l'enjeu consiste à rendre la délibération accessible à tous.",
+      "question_text": "Blank (3)",
+      "options": [
+        {
+          "id": "a",
+          "text": "égale"
+        },
+        {
+          "id": "b",
+          "text": "inégale"
+        },
+        {
+          "id": "c",
+          "text": "obligatoire"
+        },
+        {
+          "id": "d",
+          "text": "silencieuse"
+        },
+        {
+          "id": "e",
+          "text": "totale"
+        }
+      ],
+      "correct": "b",
+      "explanation": "En eğitimliler konuştuğu için katılım eşit değil."
+    },
+    {
+      "position": 29,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "La démocratie participative cherche à associer les citoyens aux décisions publiques. Des réunions de quartier, des budgets participatifs et des consultations en ligne permettent aux habitants de (1) ------ leurs préférences. Ces dispositifs, (2) ------ certains jugent encore trop limités, contribuent à rapprocher les élus et la population. Toutefois, la participation reste souvent (3) ------ : ce sont généralement les citoyens les plus diplômés qui s'expriment. Pour (4) ------ ce biais, plusieurs villes tirent au sort des participants. (5) ------, l'enjeu consiste à rendre la délibération accessible à tous.",
+      "question_text": "Blank (4)",
+      "options": [
+        {
+          "id": "a",
+          "text": "créer"
+        },
+        {
+          "id": "b",
+          "text": "renforcer"
+        },
+        {
+          "id": "c",
+          "text": "financer"
+        },
+        {
+          "id": "d",
+          "text": "corriger"
+        },
+        {
+          "id": "e",
+          "text": "ignorer"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Önyargıyı düzeltmek."
+    },
+    {
+      "position": 30,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "La démocratie participative cherche à associer les citoyens aux décisions publiques. Des réunions de quartier, des budgets participatifs et des consultations en ligne permettent aux habitants de (1) ------ leurs préférences. Ces dispositifs, (2) ------ certains jugent encore trop limités, contribuent à rapprocher les élus et la population. Toutefois, la participation reste souvent (3) ------ : ce sont généralement les citoyens les plus diplômés qui s'expriment. Pour (4) ------ ce biais, plusieurs villes tirent au sort des participants. (5) ------, l'enjeu consiste à rendre la délibération accessible à tous.",
+      "question_text": "Blank (5)",
+      "options": [
+        {
+          "id": "a",
+          "text": "Au fond"
+        },
+        {
+          "id": "b",
+          "text": "Avant que"
+        },
+        {
+          "id": "c",
+          "text": "Parce que"
+        },
+        {
+          "id": "d",
+          "text": "Sans que"
+        },
+        {
+          "id": "e",
+          "text": "Puisque"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Au fond' = özünde."
+    },
+    {
+      "position": 31,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Dans l'hypothèse où le texte serait rejeté, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "le gouvernement avait dû présenter une version"
+        },
+        {
+          "id": "b",
+          "text": "le gouvernement présente toujours une nouvelle version"
+        },
+        {
+          "id": "c",
+          "text": "le gouvernement devrait en présenter une nouvelle version"
+        },
+        {
+          "id": "d",
+          "text": "le gouvernement a présenté une nouvelle version hier"
+        },
+        {
+          "id": "e",
+          "text": "le gouvernement présentait déjà une nouvelle version"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Dans l'hypothèse où' + conditionnel."
+    },
+    {
+      "position": 32,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Il a démissionné ------ qu'on lui ait demandé de le faire.",
+      "options": [
+        {
+          "id": "a",
+          "text": "sans"
+        },
+        {
+          "id": "b",
+          "text": "tandis"
+        },
+        {
+          "id": "c",
+          "text": "puisque"
+        },
+        {
+          "id": "d",
+          "text": "dès"
+        },
+        {
+          "id": "e",
+          "text": "parce"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Sans que' + subjonctif; blank 'sans' ('sans qu'on')."
+    },
+    {
+      "position": 33,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Bien que les études soient nombreuses, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "les experts n'ont rien étudié"
+        },
+        {
+          "id": "b",
+          "text": "les experts publient un seul chiffre commun"
+        },
+        {
+          "id": "c",
+          "text": "les études ont tous été supprimées"
+        },
+        {
+          "id": "d",
+          "text": "les experts sont toujours d'accord"
+        },
+        {
+          "id": "e",
+          "text": "les experts ne parviennent pas à un consensus"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Bien que' karşıtlık."
+    },
+    {
+      "position": 34,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Les conditions de travail se sont dégradées, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "ce où explique la multiplication des arrêts"
+        },
+        {
+          "id": "b",
+          "text": "ce que explique la multiplication des arrêts"
+        },
+        {
+          "id": "c",
+          "text": "ce quoi explique la multiplication des arrêts"
+        },
+        {
+          "id": "d",
+          "text": "ce dont explique la multiplication des arrêts"
+        },
+        {
+          "id": "e",
+          "text": "ce qui explique la multiplication des arrêts maladie"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Ce qui' önceki cümlenin tamamına gönderme yapar."
+    },
+    {
+      "position": 35,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Ce n'est pas parce qu'il est jeune ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "que il ne peut diriger l'équipe"
+        },
+        {
+          "id": "b",
+          "text": "qu'il ne peut pas diriger l'équipe"
+        },
+        {
+          "id": "c",
+          "text": "dont il ne peut diriger l'équipe"
+        },
+        {
+          "id": "d",
+          "text": "qui il ne peut pas diriger l'équipe"
+        },
+        {
+          "id": "e",
+          "text": "où il ne peut pas diriger"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Ce n'est pas parce que ... que ...' kalıbı."
+    },
+    {
+      "position": 36,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Le directeur a exigé que les employés ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "respecteront strictement les consignes de sécurité"
+        },
+        {
+          "id": "b",
+          "text": "respecteraient strictement les consignes"
+        },
+        {
+          "id": "c",
+          "text": "respectaient strictement les consignes de sécurité"
+        },
+        {
+          "id": "d",
+          "text": "ont respecté strictement les consignes"
+        },
+        {
+          "id": "e",
+          "text": "respectent strictement les consignes de sécurité"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Exiger que' + subjonctif."
+    },
+    {
+      "position": 37,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Plutôt que de contester la décision, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "il a refusé tout arrangement possible"
+        },
+        {
+          "id": "b",
+          "text": "la décision a préféré un arrangement"
+        },
+        {
+          "id": "c",
+          "text": "il a cherché à contester un arrangement"
+        },
+        {
+          "id": "d",
+          "text": "il a contesté la décision jusqu'au bout"
+        },
+        {
+          "id": "e",
+          "text": "il a préféré chercher un arrangement"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Plutôt que de' = -mek yerine."
+    },
+    {
+      "position": 38,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Si la participation avait été plus forte, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "le résultat du référendum sera peut-être différent"
+        },
+        {
+          "id": "b",
+          "text": "le résultat du référendum peut être différent demain"
+        },
+        {
+          "id": "c",
+          "text": "le résultat a pu être différent hier"
+        },
+        {
+          "id": "d",
+          "text": "le résultat du référendum est différent"
+        },
+        {
+          "id": "e",
+          "text": "le résultat du référendum aurait pu être différent"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Üçüncü tip koşul."
+    },
+    {
+      "position": 39,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "On ne saurait comprendre cette crise ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "ni tenant compte l'origine historique"
+        },
+        {
+          "id": "b",
+          "text": "sans que tenir compte des origines"
+        },
+        {
+          "id": "c",
+          "text": "avec tenir compte de ses origines"
+        },
+        {
+          "id": "d",
+          "text": "sans de tenir compte ses origines historiques"
+        },
+        {
+          "id": "e",
+          "text": "sans tenir compte de ses origines historiques"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Sans' + infinitif."
+    },
+    {
+      "position": 40,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Les ventes ont chuté, ------ la hausse des prix.",
+      "options": [
+        {
+          "id": "a",
+          "text": "notamment sans"
+        },
+        {
+          "id": "b",
+          "text": "notamment avant"
+        },
+        {
+          "id": "c",
+          "text": "notamment grâce à"
+        },
+        {
+          "id": "d",
+          "text": "notamment pour"
+        },
+        {
+          "id": "e",
+          "text": "notamment à cause de"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Olumsuz neden: 'à cause de'."
+    },
+    {
+      "position": 41,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Autant il est difficile de prévoir l'avenir, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "moins il est nécessaire de s'y préparer"
+        },
+        {
+          "id": "b",
+          "text": "plus il est facile de s'en moquer"
+        },
+        {
+          "id": "c",
+          "text": "autant il est nécessaire de s'y préparer"
+        },
+        {
+          "id": "d",
+          "text": "tant il n'est jamais préparé"
+        },
+        {
+          "id": "e",
+          "text": "aussi il est nécessaire de prévoir"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Autant ... autant ...' kalıbı."
+    },
+    {
+      "position": 42,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "Les enquêtes d'opinion sont de plus en plus critiquées pour leur manque de transparence.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Kamuoyu araştırmaları şeffaflıkları sayesinde giderek daha fazla övülmektedir."
+        },
+        {
+          "id": "b",
+          "text": "Kamuoyu araştırmalarını eleştirenler giderek şeffaflaşmaktadır."
+        },
+        {
+          "id": "c",
+          "text": "Şeffaflık eksikliği, kamuoyu araştırmalarını giderek azaltmıştır."
+        },
+        {
+          "id": "d",
+          "text": "Kamuoyu araştırmaları şeffaflık eksiklikleri nedeniyle giderek daha fazla eleştirilmektedir."
+        },
+        {
+          "id": "e",
+          "text": "Kamuoyu araştırmaları eleştirilmediği için şeffaf kalmaktadır."
+        }
+      ],
+      "correct": "d",
+      "explanation": "'De plus en plus' = giderek daha fazla."
+    },
+    {
+      "position": 43,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "Faute d'un accord entre les partis, le scrutin a dû être repoussé.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Anlaşma olmadığından partiler seçimi öne çekti."
+        },
+        {
+          "id": "b",
+          "text": "Partiler anlaştığı hâlde seçim ertelenmek zorunda kaldı."
+        },
+        {
+          "id": "c",
+          "text": "Partiler arasında anlaşma sağlandığı için seçim öne alındı."
+        },
+        {
+          "id": "d",
+          "text": "Seçim ertelendiği için partiler anlaşmaya vardı."
+        },
+        {
+          "id": "e",
+          "text": "Partiler arasında anlaşma olmadığı için seçim ertelenmek zorunda kaldı."
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Faute de' = ... olmadığı için."
+    },
+    {
+      "position": 44,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "Il n'est pas rare que les décisions politiques soient influencées par l'opinion publique.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Kamuoyu siyasi kararlardan hiç etkilenmez."
+        },
+        {
+          "id": "b",
+          "text": "Siyasi kararların kamuoyundan etkilenmesi nadir değildir."
+        },
+        {
+          "id": "c",
+          "text": "Kamuoyu çoğu zaman siyasi kararlara karşı çıkar."
+        },
+        {
+          "id": "d",
+          "text": "Siyasi kararların kamuoyundan etkilenmesi çok nadirdir."
+        },
+        {
+          "id": "e",
+          "text": "Siyasi kararlar kamuoyu etkilenince nadir alınır."
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Il n'est pas rare que' = nadir değildir."
+    },
+    {
+      "position": 45,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Kamuoyu yoklamaları, seçmenlerin eğilimlerini anlamaya yardımcı olur.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Les électeurs aident à comprendre les tendances des sondages d'opinion."
+        },
+        {
+          "id": "b",
+          "text": "Les sondages d'opinion empêchent de comprendre les tendances des électeurs."
+        },
+        {
+          "id": "c",
+          "text": "Les sondages d'opinion comprennent les électeurs pour les tendances."
+        },
+        {
+          "id": "d",
+          "text": "Les sondages d'opinion aident à comprendre les tendances des électeurs."
+        },
+        {
+          "id": "e",
+          "text": "Les tendances des sondages aident à comprendre les électeurs d'opinion."
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Aider à' + infinitif."
+    },
+    {
+      "position": 46,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Eğer daha fazla yatırım yapılsaydı, bölge bugün çok daha gelişmiş olurdu.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Si l'on avait investi davantage, la région sera aujourd'hui plus développée."
+        },
+        {
+          "id": "b",
+          "text": "Si l'on investit davantage, la région serait aujourd'hui beaucoup plus développée."
+        },
+        {
+          "id": "c",
+          "text": "Si l'on avait investi davantage, la région serait aujourd'hui beaucoup plus développée."
+        },
+        {
+          "id": "d",
+          "text": "Si la région était plus développée, l'on avait investi davantage hier."
+        },
+        {
+          "id": "e",
+          "text": "Si l'on investissait davantage, la région a été beaucoup plus développée."
+        }
+      ],
+      "correct": "c",
+      "explanation": "Karma koşul: plus-que-parfait + conditionnel présent."
+    },
+    {
+      "position": 47,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Bu istatistikler, işsizliğin gençler arasında arttığını gösteriyor.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ces statistiques montrent que les jeunes augmentent chez le chômage."
+        },
+        {
+          "id": "b",
+          "text": "Le chômage montre que ces statistiques augmentent chez les jeunes."
+        },
+        {
+          "id": "c",
+          "text": "Les jeunes montrent ces statistiques de l'augmentation du chômage."
+        },
+        {
+          "id": "d",
+          "text": "Ces statistiques cachent que le chômage diminue chez les jeunes."
+        },
+        {
+          "id": "e",
+          "text": "Ces statistiques montrent que le chômage augmente chez les jeunes."
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Montrer que' + 'augmenter'."
+    },
+    {
+      "position": 48,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Les prix Nobel, créés en 1901 à partir du testament d'Alfred Nobel, récompensent chaque année des personnes ayant rendu des services éminents à l'humanité. Ils couvrent la physique, la chimie, la médecine, la littérature et la paix ; un prix d'économie, créé en 1968, s'y est ajouté. Les lauréats sont désignés par des comités spécialisés qui travaillent dans la plus grande discrétion. Ces distinctions suscitent régulièrement des débats : certains regrettent qu'elles reviennent surtout à des hommes issus de quelques pays, d'autres jugent que le travail collectif des équipes scientifiques est mal reconnu, puisque le prix ne peut être partagé qu'entre trois personnes au maximum.",
+      "question_text": "Que récompensent les prix Nobel ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Des entreprises rentables"
+        },
+        {
+          "id": "b",
+          "text": "Des personnes ayant rendu des services éminents à l'humanité"
+        },
+        {
+          "id": "c",
+          "text": "Uniquement des sportifs"
+        },
+        {
+          "id": "d",
+          "text": "Des étudiants de première année"
+        },
+        {
+          "id": "e",
+          "text": "Des journalistes de la presse locale"
+        }
+      ],
+      "correct": "b",
+      "explanation": "İnsanlığa üstün hizmet."
+    },
+    {
+      "position": 49,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Les prix Nobel, créés en 1901 à partir du testament d'Alfred Nobel, récompensent chaque année des personnes ayant rendu des services éminents à l'humanité. Ils couvrent la physique, la chimie, la médecine, la littérature et la paix ; un prix d'économie, créé en 1968, s'y est ajouté. Les lauréats sont désignés par des comités spécialisés qui travaillent dans la plus grande discrétion. Ces distinctions suscitent régulièrement des débats : certains regrettent qu'elles reviennent surtout à des hommes issus de quelques pays, d'autres jugent que le travail collectif des équipes scientifiques est mal reconnu, puisque le prix ne peut être partagé qu'entre trois personnes au maximum.",
+      "question_text": "Quel prix a été ajouté en 1968 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le prix d'économie"
+        },
+        {
+          "id": "b",
+          "text": "Le prix de chimie"
+        },
+        {
+          "id": "c",
+          "text": "Le prix de physique"
+        },
+        {
+          "id": "d",
+          "text": "Le prix de littérature"
+        },
+        {
+          "id": "e",
+          "text": "Le prix de la paix"
+        }
+      ],
+      "correct": "a",
+      "explanation": "1968'de ekonomi ödülü eklendi."
+    },
+    {
+      "position": 50,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Les prix Nobel, créés en 1901 à partir du testament d'Alfred Nobel, récompensent chaque année des personnes ayant rendu des services éminents à l'humanité. Ils couvrent la physique, la chimie, la médecine, la littérature et la paix ; un prix d'économie, créé en 1968, s'y est ajouté. Les lauréats sont désignés par des comités spécialisés qui travaillent dans la plus grande discrétion. Ces distinctions suscitent régulièrement des débats : certains regrettent qu'elles reviennent surtout à des hommes issus de quelques pays, d'autres jugent que le travail collectif des équipes scientifiques est mal reconnu, puisque le prix ne peut être partagé qu'entre trois personnes au maximum.",
+      "question_text": "Comment travaillent les comités qui désignent les lauréats ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "En organisant un vote populaire"
+        },
+        {
+          "id": "b",
+          "text": "En public, devant la presse"
+        },
+        {
+          "id": "c",
+          "text": "Sans aucun critère"
+        },
+        {
+          "id": "d",
+          "text": "Dans la plus grande discrétion"
+        },
+        {
+          "id": "e",
+          "text": "Avec l'aide des lauréats précédents"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Büyük bir gizlilik içinde."
+    },
+    {
+      "position": 51,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Les prix Nobel, créés en 1901 à partir du testament d'Alfred Nobel, récompensent chaque année des personnes ayant rendu des services éminents à l'humanité. Ils couvrent la physique, la chimie, la médecine, la littérature et la paix ; un prix d'économie, créé en 1968, s'y est ajouté. Les lauréats sont désignés par des comités spécialisés qui travaillent dans la plus grande discrétion. Ces distinctions suscitent régulièrement des débats : certains regrettent qu'elles reviennent surtout à des hommes issus de quelques pays, d'autres jugent que le travail collectif des équipes scientifiques est mal reconnu, puisque le prix ne peut être partagé qu'entre trois personnes au maximum.",
+      "question_text": "Quelle critique concernant le travail collectif est mentionnée ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le prix ne peut être partagé qu'entre trois personnes au maximum"
+        },
+        {
+          "id": "b",
+          "text": "Les équipes refusent le prix"
+        },
+        {
+          "id": "c",
+          "text": "Le prix est réservé aux entreprises"
+        },
+        {
+          "id": "d",
+          "text": "Le prix n'est jamais décerné aux scientifiques"
+        },
+        {
+          "id": "e",
+          "text": "Le prix est trop souvent partagé"
+        }
+      ],
+      "correct": "a",
+      "explanation": "En fazla üç kişi paylaşabilir."
+    },
+    {
+      "position": 52,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Au Moyen Âge, les foires de Champagne ont joué un rôle majeur dans le commerce européen. Plusieurs fois par an, des marchands venus d'Italie, de Flandre et d'Allemagne s'y retrouvaient pour échanger des draps, des épices et des produits de luxe. Les comtes de Champagne garantissaient la sécurité des routes et le respect des contrats, ce qui attirait les négociants. Ces rencontres ont aussi favorisé l'essor de techniques financières, comme les lettres de change, qui évitaient de transporter de grandes quantités d'argent. Le déclin des foires, à la fin du XIIIe siècle, s'explique notamment par le développement du commerce maritime, qui offrait de nouvelles routes plus directes entre le nord et le sud de l'Europe.",
+      "question_text": "Qui se retrouvait aux foires de Champagne ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Des marchands venus d'Italie, de Flandre et d'Allemagne"
+        },
+        {
+          "id": "b",
+          "text": "Des savants et des poètes"
+        },
+        {
+          "id": "c",
+          "text": "Des pèlerins d'Orient"
+        },
+        {
+          "id": "d",
+          "text": "Uniquement des paysans locaux"
+        },
+        {
+          "id": "e",
+          "text": "Des soldats du roi"
+        }
+      ],
+      "correct": "a",
+      "explanation": "İtalya, Flandre ve Almanya'dan tüccarlar."
+    },
+    {
+      "position": 53,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Au Moyen Âge, les foires de Champagne ont joué un rôle majeur dans le commerce européen. Plusieurs fois par an, des marchands venus d'Italie, de Flandre et d'Allemagne s'y retrouvaient pour échanger des draps, des épices et des produits de luxe. Les comtes de Champagne garantissaient la sécurité des routes et le respect des contrats, ce qui attirait les négociants. Ces rencontres ont aussi favorisé l'essor de techniques financières, comme les lettres de change, qui évitaient de transporter de grandes quantités d'argent. Le déclin des foires, à la fin du XIIIe siècle, s'explique notamment par le développement du commerce maritime, qui offrait de nouvelles routes plus directes entre le nord et le sud de l'Europe.",
+      "question_text": "Pourquoi les foires attiraient-elles les négociants ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Les produits y étaient gratuits"
+        },
+        {
+          "id": "b",
+          "text": "Les marchands n'y payaient aucun impôt"
+        },
+        {
+          "id": "c",
+          "text": "Les comtes garantissaient la sécurité des routes et le respect des contrats"
+        },
+        {
+          "id": "d",
+          "text": "Les contrats y étaient interdits"
+        },
+        {
+          "id": "e",
+          "text": "Les routes y étaient toujours fermées"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Güvenlik ve sözleşmelere saygı."
+    },
+    {
+      "position": 54,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Au Moyen Âge, les foires de Champagne ont joué un rôle majeur dans le commerce européen. Plusieurs fois par an, des marchands venus d'Italie, de Flandre et d'Allemagne s'y retrouvaient pour échanger des draps, des épices et des produits de luxe. Les comtes de Champagne garantissaient la sécurité des routes et le respect des contrats, ce qui attirait les négociants. Ces rencontres ont aussi favorisé l'essor de techniques financières, comme les lettres de change, qui évitaient de transporter de grandes quantités d'argent. Le déclin des foires, à la fin du XIIIe siècle, s'explique notamment par le développement du commerce maritime, qui offrait de nouvelles routes plus directes entre le nord et le sud de l'Europe.",
+      "question_text": "Que sont les lettres de change ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Des lettres envoyées aux comtes"
+        },
+        {
+          "id": "b",
+          "text": "Des techniques financières évitant de transporter beaucoup d'argent"
+        },
+        {
+          "id": "c",
+          "text": "Des cartes des routes commerciales"
+        },
+        {
+          "id": "d",
+          "text": "Des marchandises de luxe"
+        },
+        {
+          "id": "e",
+          "text": "Des taxes sur les draps"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Büyük miktarda para taşımayı önleyen mali araç."
+    },
+    {
+      "position": 55,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Au Moyen Âge, les foires de Champagne ont joué un rôle majeur dans le commerce européen. Plusieurs fois par an, des marchands venus d'Italie, de Flandre et d'Allemagne s'y retrouvaient pour échanger des draps, des épices et des produits de luxe. Les comtes de Champagne garantissaient la sécurité des routes et le respect des contrats, ce qui attirait les négociants. Ces rencontres ont aussi favorisé l'essor de techniques financières, comme les lettres de change, qui évitaient de transporter de grandes quantités d'argent. Le déclin des foires, à la fin du XIIIe siècle, s'explique notamment par le développement du commerce maritime, qui offrait de nouvelles routes plus directes entre le nord et le sud de l'Europe.",
+      "question_text": "Pourquoi les foires ont-elles décliné ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "À cause de l'interdiction des marchands"
+        },
+        {
+          "id": "b",
+          "text": "À cause de l'absence de routes"
+        },
+        {
+          "id": "c",
+          "text": "À cause de la disparition des draps"
+        },
+        {
+          "id": "d",
+          "text": "À cause du développement du commerce maritime"
+        },
+        {
+          "id": "e",
+          "text": "À cause de l'abolition des contrats"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Denizcilik ticaretinin gelişmesi."
+    },
+    {
+      "position": 56,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Le droit à la déconnexion, entré en vigueur en France en 2017, permet aux salariés de ne pas répondre aux courriels professionnels en dehors de leurs heures de travail. Il répond à une évolution des pratiques : avec les smartphones, la frontière entre vie professionnelle et vie privée est devenue plus floue. De nombreuses entreprises ont négocié des chartes précisant les règles d'usage de la messagerie. Les syndicats se félicitent de cette avancée, mais regrettent que son application dépende largement de la bonne volonté des employeurs. Dans certains secteurs, la pression des clients ou des délais rend en pratique difficile de couper complètement le contact.",
+      "question_text": "Que permet le droit à la déconnexion ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Dormir pendant les heures de travail"
+        },
+        {
+          "id": "b",
+          "text": "Travailler sans aucun contrat"
+        },
+        {
+          "id": "c",
+          "text": "Refuser toute mission"
+        },
+        {
+          "id": "d",
+          "text": "Supprimer la messagerie des entreprises"
+        },
+        {
+          "id": "e",
+          "text": "Ne pas répondre aux courriels professionnels hors des heures de travail"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Mesai dışı e-postalara yanıt vermemek."
+    },
+    {
+      "position": 57,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Le droit à la déconnexion, entré en vigueur en France en 2017, permet aux salariés de ne pas répondre aux courriels professionnels en dehors de leurs heures de travail. Il répond à une évolution des pratiques : avec les smartphones, la frontière entre vie professionnelle et vie privée est devenue plus floue. De nombreuses entreprises ont négocié des chartes précisant les règles d'usage de la messagerie. Les syndicats se félicitent de cette avancée, mais regrettent que son application dépende largement de la bonne volonté des employeurs. Dans certains secteurs, la pression des clients ou des délais rend en pratique difficile de couper complètement le contact.",
+      "question_text": "Pourquoi ce droit a-t-il été instauré ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Parce que les syndicats l'exigeaient depuis 1900"
+        },
+        {
+          "id": "b",
+          "text": "Parce que les entreprises ont disparu"
+        },
+        {
+          "id": "c",
+          "text": "Parce que la frontière entre vie professionnelle et vie privée s'est brouillée"
+        },
+        {
+          "id": "d",
+          "text": "Parce que les smartphones sont interdits"
+        },
+        {
+          "id": "e",
+          "text": "Parce que les courriels ont été supprimés"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Sınır bulanıklaştı."
+    },
+    {
+      "position": 58,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Le droit à la déconnexion, entré en vigueur en France en 2017, permet aux salariés de ne pas répondre aux courriels professionnels en dehors de leurs heures de travail. Il répond à une évolution des pratiques : avec les smartphones, la frontière entre vie professionnelle et vie privée est devenue plus floue. De nombreuses entreprises ont négocié des chartes précisant les règles d'usage de la messagerie. Les syndicats se félicitent de cette avancée, mais regrettent que son application dépende largement de la bonne volonté des employeurs. Dans certains secteurs, la pression des clients ou des délais rend en pratique difficile de couper complètement le contact.",
+      "question_text": "Que contiennent les chartes négociées par de nombreuses entreprises ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Les tarifs des clients"
+        },
+        {
+          "id": "b",
+          "text": "Les règles d'usage de la messagerie"
+        },
+        {
+          "id": "c",
+          "text": "Les horaires des transports"
+        },
+        {
+          "id": "d",
+          "text": "Les noms des syndicats"
+        },
+        {
+          "id": "e",
+          "text": "La liste des salariés absents"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Mesajlaşma kullanım kuralları."
+    },
+    {
+      "position": 59,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Le droit à la déconnexion, entré en vigueur en France en 2017, permet aux salariés de ne pas répondre aux courriels professionnels en dehors de leurs heures de travail. Il répond à une évolution des pratiques : avec les smartphones, la frontière entre vie professionnelle et vie privée est devenue plus floue. De nombreuses entreprises ont négocié des chartes précisant les règles d'usage de la messagerie. Les syndicats se félicitent de cette avancée, mais regrettent que son application dépende largement de la bonne volonté des employeurs. Dans certains secteurs, la pression des clients ou des délais rend en pratique difficile de couper complètement le contact.",
+      "question_text": "Quel regret les syndicats expriment-ils ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'application dépend largement de la bonne volonté des employeurs"
+        },
+        {
+          "id": "b",
+          "text": "Le droit est trop strict"
+        },
+        {
+          "id": "c",
+          "text": "Le droit n'existe pas encore"
+        },
+        {
+          "id": "d",
+          "text": "Les clients ont disparu"
+        },
+        {
+          "id": "e",
+          "text": "Les salariés refusent d'y recourir"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Uygulama işverenin iyi niyetine bağlı."
+    },
+    {
+      "position": 60,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "— Que pensez-vous de ce sondage ?\n— ------\n— C'est un point important, il faudrait vérifier la méthode.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il parle de la couleur des nuages."
+        },
+        {
+          "id": "b",
+          "text": "Il est né le même jour que moi."
+        },
+        {
+          "id": "c",
+          "text": "Il me paraît délicieux avec un peu de sel."
+        },
+        {
+          "id": "d",
+          "text": "Je ne l'ai pas lu parce qu'il n'existe pas."
+        },
+        {
+          "id": "e",
+          "text": "Il me paraît peu fiable, car l'échantillon est très restreint."
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Vérifier la méthode' güvenilirlik eleştirisine uyar."
+    },
+    {
+      "position": 61,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "— Vous avez prévu de déménager cette année ?\n— ------\n— Je comprends, le marché immobilier est difficile.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Nous avons acheté la ville entière hier."
+        },
+        {
+          "id": "b",
+          "text": "Nous ne savons pas ce que veut dire une maison."
+        },
+        {
+          "id": "c",
+          "text": "Nous y pensons, mais les prix nous font hésiter."
+        },
+        {
+          "id": "d",
+          "text": "Nous avons déjà tout oublié."
+        },
+        {
+          "id": "e",
+          "text": "Nous déménageons chaque jour sur la lune."
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Marché immobilier' fiyat tereddüdüne işaret eder."
+    },
+    {
+      "position": 62,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "— Pourquoi ce quartier est-il si animé le soir ?\n— ------\n— Voilà qui explique l'affluence.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il n'a pas de rues du tout."
+        },
+        {
+          "id": "b",
+          "text": "Il compte beaucoup de théâtres, de cinémas et de restaurants."
+        },
+        {
+          "id": "c",
+          "text": "Il ferme à midi tous les jours."
+        },
+        {
+          "id": "d",
+          "text": "Il est vide depuis de longues années."
+        },
+        {
+          "id": "e",
+          "text": "Il est interdit aux habitants."
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Affluence' kalabalığı anlatır."
+    },
+    {
+      "position": 63,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "— Cette réforme est-elle vraiment nécessaire ?\n— ------\n— Je ne partage pas tout à fait votre avis.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Non, car elle est née hier à Paris."
+        },
+        {
+          "id": "b",
+          "text": "Oui, car le système actuel ne répond plus aux besoins des usagers."
+        },
+        {
+          "id": "c",
+          "text": "Oui, parce qu'elle pousse comme un arbre."
+        },
+        {
+          "id": "d",
+          "text": "Non, je ne sais jamais ce qui est nécessaire."
+        },
+        {
+          "id": "e",
+          "text": "Oui, mais seulement pour les chats."
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Avis' görüş farkını gösterir."
+    },
+    {
+      "position": 64,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Il n'empêche que cette mesure reste contestée.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Cette mesure n'est plus contestée."
+        },
+        {
+          "id": "b",
+          "text": "Cette mesure a été supprimée."
+        },
+        {
+          "id": "c",
+          "text": "Malgré cela, cette mesure continue d'être contestée."
+        },
+        {
+          "id": "d",
+          "text": "Personne ne parle de cette mesure."
+        },
+        {
+          "id": "e",
+          "text": "Cette mesure empêche toute contestation."
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Il n'empêche que' = buna rağmen."
+    },
+    {
+      "position": 65,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Il est loin d'être convaincu par cet argument.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il habite loin de cet argument."
+        },
+        {
+          "id": "b",
+          "text": "Il a convaincu les autres avec cet argument."
+        },
+        {
+          "id": "c",
+          "text": "Il est entièrement convaincu par cet argument."
+        },
+        {
+          "id": "d",
+          "text": "Il n'est pas du tout convaincu par cet argument."
+        },
+        {
+          "id": "e",
+          "text": "Il est déjà convaincu depuis longtemps."
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Être loin d'être' = hiç ... değil."
+    },
+    {
+      "position": 66,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Les négociations se sont enlisées faute de volonté politique.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Les négociations n'ont pas avancé parce que la volonté politique manquait."
+        },
+        {
+          "id": "b",
+          "text": "La volonté politique a provoqué un accord."
+        },
+        {
+          "id": "c",
+          "text": "Les négociations ont été terminées rapidement."
+        },
+        {
+          "id": "d",
+          "text": "Les négociations n'ont jamais commencé."
+        },
+        {
+          "id": "e",
+          "text": "Les négociations ont avancé grâce à la volonté politique."
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Faute de' = ... eksikliğinden."
+    },
+    {
+      "position": 67,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Rien ne l'empêche de poser sa candidature.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il ne peut plus candidater."
+        },
+        {
+          "id": "b",
+          "text": "Il lui est interdit de poser sa candidature."
+        },
+        {
+          "id": "c",
+          "text": "Il doit retirer sa candidature."
+        },
+        {
+          "id": "d",
+          "text": "Il est libre de poser sa candidature."
+        },
+        {
+          "id": "e",
+          "text": "Tout l'empêche de poser sa candidature."
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Rien ne l'empêche' = hiçbir engel yok."
+    },
+    {
+      "position": 68,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Les langues ne sont pas figées. ------ Chaque génération y introduit de nouveaux mots, tandis que d'autres tombent en désuétude.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elles sont fixées par un seul auteur."
+        },
+        {
+          "id": "b",
+          "text": "Elles disparaissent chaque matin."
+        },
+        {
+          "id": "c",
+          "text": "Elles n'ont aucun rapport avec les usages."
+        },
+        {
+          "id": "d",
+          "text": "Elles évoluent en permanence sous l'effet des usages."
+        },
+        {
+          "id": "e",
+          "text": "Elles ne changent jamais au fil du temps."
+        }
+      ],
+      "correct": "d",
+      "explanation": "Yeni kelimeler eklenir: diller sürekli evrilir."
+    },
+    {
+      "position": 69,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Le conseil municipal a décidé de piétonniser le centre-ville. ------ Les commerçants craignent en effet une baisse de fréquentation, tandis que les habitants espèrent un air plus pur.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Cette décision n'a jamais été discutée."
+        },
+        {
+          "id": "b",
+          "text": "Cette décision n'intéresse personne."
+        },
+        {
+          "id": "c",
+          "text": "Cette décision fait l'unanimité."
+        },
+        {
+          "id": "d",
+          "text": "Cette décision divise l'opinion locale."
+        },
+        {
+          "id": "e",
+          "text": "Cette décision a été annulée hier."
+        }
+      ],
+      "correct": "d",
+      "explanation": "İki farklı tepki: kamuoyu bölünmüş."
+    },
+    {
+      "position": 70,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Les statistiques permettent de décrire la société de façon chiffrée. ------ Elles ne doivent cependant pas être interprétées sans précaution.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elles sont toujours exactes à cent pour cent."
+        },
+        {
+          "id": "b",
+          "text": "Elles remplacent toute réflexion."
+        },
+        {
+          "id": "c",
+          "text": "Elles fournissent aux décideurs des repères essentiels."
+        },
+        {
+          "id": "d",
+          "text": "Elles n'ont aucune utilité publique."
+        },
+        {
+          "id": "e",
+          "text": "Elles interdisent toute analyse."
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Cependant' öncesi olumlu işlev: karar vericilere dayanak."
+    },
+    {
+      "position": 71,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Beaucoup de jeunes diplômés peinent à trouver un premier emploi. ------ Les employeurs réclament de l'expérience à des candidats qui n'ont pas encore eu l'occasion d'en acquérir.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ce paradoxe a été supprimé par la loi."
+        },
+        {
+          "id": "b",
+          "text": "Ce paradoxe réjouit les employeurs."
+        },
+        {
+          "id": "c",
+          "text": "Ce paradoxe n'existe pas dans la réalité."
+        },
+        {
+          "id": "d",
+          "text": "Ce paradoxe profite à tous les candidats."
+        },
+        {
+          "id": "e",
+          "text": "Ce paradoxe alimente la frustration de toute une génération."
+        }
+      ],
+      "correct": "e",
+      "explanation": "Deneyim paradoksu hayal kırıklığı doğurur."
+    },
+    {
+      "position": 72,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "La gastronomie française est inscrite au patrimoine immatériel de l'humanité. ------ Elle ne se limite pas aux recettes : elle inclut aussi l'art de la table et les rituels du repas.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Cette reconnaissance n'a aucun lien avec le repas."
+        },
+        {
+          "id": "b",
+          "text": "Cette reconnaissance interdit les repas en famille."
+        },
+        {
+          "id": "c",
+          "text": "Cette reconnaissance supprime les traditions."
+        },
+        {
+          "id": "d",
+          "text": "Cette reconnaissance concerne uniquement les restaurants."
+        },
+        {
+          "id": "e",
+          "text": "Cette reconnaissance valorise une manière de vivre ensemble autour de la nourriture."
+        }
+      ],
+      "correct": "e",
+      "explanation": "Yaşam biçimi değer görür."
+    },
+    {
+      "position": 73,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "La vitesse des échanges d'informations a considérablement augmenté. ------ Une nouvelle diffusée à Tokyo est connue à Paris en quelques secondes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Les distances ont été multipliées."
+        },
+        {
+          "id": "b",
+          "text": "La notion de distance est restée inchangée."
+        },
+        {
+          "id": "c",
+          "text": "Les informations n'ont plus aucune valeur."
+        },
+        {
+          "id": "d",
+          "text": "Les nouvelles circulent plus lentement qu'avant."
+        },
+        {
+          "id": "e",
+          "text": "La notion même de distance a ainsi été profondément bouleversée."
+        }
+      ],
+      "correct": "e",
+      "explanation": "Saniyeler içinde yayılan haber mesafe kavramını değiştirdi."
+    },
+    {
+      "position": 74,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) La Révolution française a transformé les institutions du pays.\n(II) La Déclaration des droits de l'homme et du citoyen a été adoptée en août 1789.\n(III) Elle proclame notamment la liberté, l'égalité devant la loi et la souveraineté de la nation.\n(IV) La baguette de pain est composée de farine, d'eau, de sel et de levure.\n(V) Ce texte a inspiré de nombreux mouvements dans le monde.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Baget cümlesi Fransız Devrimi metniyle ilgisizdir."
+    },
+    {
+      "position": 75,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Le chômage de longue durée fragilise les liens sociaux des personnes concernées.\n(II) Il diminue leurs ressources et affecte leur confiance en elles.\n(III) Le saumon fumé est une spécialité très appréciée dans les pays nordiques.\n(IV) Plusieurs dispositifs d'accompagnement existent pour faciliter le retour à l'emploi.\n(V) Leur efficacité dépend toutefois des offres disponibles sur le marché du travail.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Somon cümlesi uzun süreli işsizlikle ilgisizdir."
+    },
+    {
+      "position": 76,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) La préservation des forêts tropicales est un enjeu environnemental majeur.\n(II) Elles abritent une grande partie de la biodiversité mondiale.\n(III) Elles jouent aussi un rôle essentiel dans la régulation du climat.\n(IV) Le premier ordinateur personnel est apparu à la fin des années 1970.\n(V) La déforestation menace pourtant leur équilibre.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Bilgisayar cümlesi tropikal ormanlarla ilgisizdir."
+    },
+    {
+      "position": 77,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Les villes médiévales étaient souvent entourées de remparts.\n(II) Ces murailles protégeaient les habitants et marquaient les limites de la cité.\n(III) Les portes de la ville étaient fermées chaque soir par des gardes.\n(IV) Le lait de chèvre contient moins de lactose que le lait de vache.\n(V) Avec la croissance urbaine, beaucoup de remparts ont été détruits.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Süt cümlesi ortaçağ şehirleriyle ilgisizdir."
+    },
+    {
+      "position": 78,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) L'éducation civique vise à former des citoyens responsables.\n(II) Elle enseigne le fonctionnement des institutions et les droits fondamentaux.\n(III) Elle encourage aussi le débat respectueux entre élèves aux opinions différentes.\n(IV) La Lune exerce une influence sur les marées des océans.\n(V) Son efficacité dépend de la formation des enseignants.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Ay cümlesi yurttaşlık eğitimiyle ilgisizdir."
+    },
+    {
+      "position": 79,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) La publicité influence les comportements d'achat de manière souvent discrète.\n(II) Elle associe des produits à des valeurs ou à des émotions positives.\n(III) Des organismes de contrôle veillent à ce qu'elle ne soit pas mensongère.\n(IV) Le chant des baleines peut se propager sur plusieurs centaines de kilomètres.\n(V) Les enfants sont particulièrement sensibles à ces messages.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Balina cümlesi reklamla ilgisizdir."
+    },
+    {
+      "position": 80,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Les musées ont longtemps été réservés à un public cultivé.\n(II) Aujourd'hui, ils multiplient les actions pour attirer de nouveaux visiteurs.\n(III) La tarte Tatin a été créée par deux sœurs dans le Loiret.\n(IV) Visites guidées, ateliers pour enfants et gratuité certains jours en font partie.\n(V) Cette ouverture transforme progressivement leur rôle dans la société.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Tart cümlesi müzelerle ilgisizdir."
+    }
+  ]
+}

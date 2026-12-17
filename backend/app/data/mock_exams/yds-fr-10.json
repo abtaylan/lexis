@@ -1,0 +1,2489 @@
+{
+  "exam_type": "yds",
+  "lang": "fr",
+  "field": null,
+  "mock_no": 10,
+  "source": "gemini-user",
+  "questions": [
+    {
+      "position": 1,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "La mairie a décidé d'investir davantage dans les ------ en commun.",
+      "options": [
+        {
+          "id": "a",
+          "text": "placards"
+        },
+        {
+          "id": "b",
+          "text": "anniversaires"
+        },
+        {
+          "id": "c",
+          "text": "boîtes aux lettres"
+        },
+        {
+          "id": "d",
+          "text": "transports"
+        },
+        {
+          "id": "e",
+          "text": "vocabulaires"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Toplu taşıma."
+    },
+    {
+      "position": 2,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Le témoin a fait une déclaration ------ devant le tribunal.",
+      "options": [
+        {
+          "id": "a",
+          "text": "molle"
+        },
+        {
+          "id": "b",
+          "text": "colorée"
+        },
+        {
+          "id": "c",
+          "text": "ensoleillée"
+        },
+        {
+          "id": "d",
+          "text": "assoiffée"
+        },
+        {
+          "id": "e",
+          "text": "crédible"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Güvenilir."
+    },
+    {
+      "position": 3,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Après le long hiver, la nature ------ au printemps.",
+      "options": [
+        {
+          "id": "a",
+          "text": "meurt"
+        },
+        {
+          "id": "b",
+          "text": "dort"
+        },
+        {
+          "id": "c",
+          "text": "renaît"
+        },
+        {
+          "id": "d",
+          "text": "fond"
+        },
+        {
+          "id": "e",
+          "text": "gèle"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Canlanmak."
+    },
+    {
+      "position": 4,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Le gouvernement veut ------ les impôts des petites entreprises.",
+      "options": [
+        {
+          "id": "a",
+          "text": "réduire"
+        },
+        {
+          "id": "b",
+          "text": "offrir"
+        },
+        {
+          "id": "c",
+          "text": "abreuver"
+        },
+        {
+          "id": "d",
+          "text": "diriger"
+        },
+        {
+          "id": "e",
+          "text": "penser"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Azaltmak."
+    },
+    {
+      "position": 5,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "C'est une personne très ------ qui aide volontiers tout le monde.",
+      "options": [
+        {
+          "id": "a",
+          "text": "négligente"
+        },
+        {
+          "id": "b",
+          "text": "serviable"
+        },
+        {
+          "id": "c",
+          "text": "avare"
+        },
+        {
+          "id": "d",
+          "text": "sournoise"
+        },
+        {
+          "id": "e",
+          "text": "indifférente"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Yardımsever."
+    },
+    {
+      "position": 6,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Les résultats de l'étude sont très ------ et ne laissent aucun doute.",
+      "options": [
+        {
+          "id": "a",
+          "text": "aléatoires"
+        },
+        {
+          "id": "b",
+          "text": "contradictoires"
+        },
+        {
+          "id": "c",
+          "text": "clairs"
+        },
+        {
+          "id": "d",
+          "text": "flous"
+        },
+        {
+          "id": "e",
+          "text": "incertains"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Net."
+    },
+    {
+      "position": 7,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Il a demandé si je ------ l'aider.",
+      "options": [
+        {
+          "id": "a",
+          "text": "ai pu avoir"
+        },
+        {
+          "id": "b",
+          "text": "pu"
+        },
+        {
+          "id": "c",
+          "text": "peux"
+        },
+        {
+          "id": "d",
+          "text": "pourrai"
+        },
+        {
+          "id": "e",
+          "text": "pouvais"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Discours indirect."
+    },
+    {
+      "position": 8,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "La femme avec ------ j'ai parlé est médecin.",
+      "options": [
+        {
+          "id": "a",
+          "text": "dont"
+        },
+        {
+          "id": "b",
+          "text": "laquelle de"
+        },
+        {
+          "id": "c",
+          "text": "que"
+        },
+        {
+          "id": "d",
+          "text": "où"
+        },
+        {
+          "id": "e",
+          "text": "qui"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Relatif."
+    },
+    {
+      "position": 9,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Elle s'intéresse ------ l'art moderne.",
+      "options": [
+        {
+          "id": "a",
+          "text": "à"
+        },
+        {
+          "id": "b",
+          "text": "de"
+        },
+        {
+          "id": "c",
+          "text": "sur"
+        },
+        {
+          "id": "d",
+          "text": "pour"
+        },
+        {
+          "id": "e",
+          "text": "en"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'s'intéresser à'."
+    },
+    {
+      "position": 10,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "S'il ne pleut pas demain, nous ------ une excursion.",
+      "options": [
+        {
+          "id": "a",
+          "text": "avons fait"
+        },
+        {
+          "id": "b",
+          "text": "ferons"
+        },
+        {
+          "id": "c",
+          "text": "faisons fait"
+        },
+        {
+          "id": "d",
+          "text": "fassions"
+        },
+        {
+          "id": "e",
+          "text": "ferions"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Futur."
+    },
+    {
+      "position": 11,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "L'enfant a été ------ par ses parents.",
+      "options": [
+        {
+          "id": "a",
+          "text": "félicitait"
+        },
+        {
+          "id": "b",
+          "text": "féliciter"
+        },
+        {
+          "id": "c",
+          "text": "félicitant"
+        },
+        {
+          "id": "d",
+          "text": "félicite"
+        },
+        {
+          "id": "e",
+          "text": "félicité"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Participe passé."
+    },
+    {
+      "position": 12,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Il a oublié ------ la porte à clé.",
+      "options": [
+        {
+          "id": "a",
+          "text": "fermé"
+        },
+        {
+          "id": "b",
+          "text": "ferme"
+        },
+        {
+          "id": "c",
+          "text": "fermer"
+        },
+        {
+          "id": "d",
+          "text": "à fermer"
+        },
+        {
+          "id": "e",
+          "text": "de fermer"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Oublier de."
+    },
+    {
+      "position": 13,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Plus il s'entraînait, ------ il jouait bien.",
+      "options": [
+        {
+          "id": "a",
+          "text": "plus bien"
+        },
+        {
+          "id": "b",
+          "text": "mieux"
+        },
+        {
+          "id": "c",
+          "text": "meilleur"
+        },
+        {
+          "id": "d",
+          "text": "beaucoup"
+        },
+        {
+          "id": "e",
+          "text": "bon"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Plus... mieux."
+    },
+    {
+      "position": 14,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Le train ------ à Lyon à dix heures.",
+      "options": [
+        {
+          "id": "a",
+          "text": "arrivent"
+        },
+        {
+          "id": "b",
+          "text": "arriver"
+        },
+        {
+          "id": "c",
+          "text": "arrivais"
+        },
+        {
+          "id": "d",
+          "text": "arrive"
+        },
+        {
+          "id": "e",
+          "text": "arrivant"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Présent."
+    },
+    {
+      "position": 15,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Je me réjouis ------ ta visite.",
+      "options": [
+        {
+          "id": "a",
+          "text": "à"
+        },
+        {
+          "id": "b",
+          "text": "sur"
+        },
+        {
+          "id": "c",
+          "text": "pour"
+        },
+        {
+          "id": "d",
+          "text": "dans"
+        },
+        {
+          "id": "e",
+          "text": "de"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'se réjouir de'."
+    },
+    {
+      "position": 16,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Il est ------ en forme que son frère.",
+      "options": [
+        {
+          "id": "a",
+          "text": "plus que"
+        },
+        {
+          "id": "b",
+          "text": "moins"
+        },
+        {
+          "id": "c",
+          "text": "très"
+        },
+        {
+          "id": "d",
+          "text": "le moins"
+        },
+        {
+          "id": "e",
+          "text": "peu"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Comparatif."
+    },
+    {
+      "position": 17,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "En France, le tri des déchets est de plus en plus important. Chaque foyer (1) ------ plusieurs poubelles pour le papier, le verre, le plastique et les déchets organiques. Celui qui trie mal (2) ------ risquer un avertissement. Les bouteilles consignées peuvent être rapportées au magasin et l'on récupère de l'argent (3) ------. Ces mesures ont contribué à ce que la France (4) ------ les pays qui recyclent le plus. Néanmoins, réduire les déchets reste (5) ------ objectif de la politique environnementale.",
+      "question_text": "Blank (1)",
+      "options": [
+        {
+          "id": "a",
+          "text": "disposent"
+        },
+        {
+          "id": "b",
+          "text": "disposait pour"
+        },
+        {
+          "id": "c",
+          "text": "disposant"
+        },
+        {
+          "id": "d",
+          "text": "dispose de"
+        },
+        {
+          "id": "e",
+          "text": "dispose en"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Disposer de."
+    },
+    {
+      "position": 18,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "En France, le tri des déchets est de plus en plus important. Chaque foyer (1) ------ plusieurs poubelles pour le papier, le verre, le plastique et les déchets organiques. Celui qui trie mal (2) ------ risquer un avertissement. Les bouteilles consignées peuvent être rapportées au magasin et l'on récupère de l'argent (3) ------. Ces mesures ont contribué à ce que la France (4) ------ les pays qui recyclent le plus. Néanmoins, réduire les déchets reste (5) ------ objectif de la politique environnementale.",
+      "question_text": "Blank (2)",
+      "options": [
+        {
+          "id": "a",
+          "text": "pouvons"
+        },
+        {
+          "id": "b",
+          "text": "puisse"
+        },
+        {
+          "id": "c",
+          "text": "peut"
+        },
+        {
+          "id": "d",
+          "text": "pouvaient"
+        },
+        {
+          "id": "e",
+          "text": "pu"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Pouvoir."
+    },
+    {
+      "position": 19,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "En France, le tri des déchets est de plus en plus important. Chaque foyer (1) ------ plusieurs poubelles pour le papier, le verre, le plastique et les déchets organiques. Celui qui trie mal (2) ------ risquer un avertissement. Les bouteilles consignées peuvent être rapportées au magasin et l'on récupère de l'argent (3) ------. Ces mesures ont contribué à ce que la France (4) ------ les pays qui recyclent le plus. Néanmoins, réduire les déchets reste (5) ------ objectif de la politique environnementale.",
+      "question_text": "Blank (3)",
+      "options": [
+        {
+          "id": "a",
+          "text": "en bas"
+        },
+        {
+          "id": "b",
+          "text": "en haut"
+        },
+        {
+          "id": "c",
+          "text": "au loin"
+        },
+        {
+          "id": "d",
+          "text": "en retour"
+        },
+        {
+          "id": "e",
+          "text": "à côté"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Retour."
+    },
+    {
+      "position": 20,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "En France, le tri des déchets est de plus en plus important. Chaque foyer (1) ------ plusieurs poubelles pour le papier, le verre, le plastique et les déchets organiques. Celui qui trie mal (2) ------ risquer un avertissement. Les bouteilles consignées peuvent être rapportées au magasin et l'on récupère de l'argent (3) ------. Ces mesures ont contribué à ce que la France (4) ------ les pays qui recyclent le plus. Néanmoins, réduire les déchets reste (5) ------ objectif de la politique environnementale.",
+      "question_text": "Blank (4)",
+      "options": [
+        {
+          "id": "a",
+          "text": "faisait en"
+        },
+        {
+          "id": "b",
+          "text": "fasse partie de"
+        },
+        {
+          "id": "c",
+          "text": "fait de"
+        },
+        {
+          "id": "d",
+          "text": "fassent"
+        },
+        {
+          "id": "e",
+          "text": "fait à"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Faire partie de."
+    },
+    {
+      "position": 21,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "En France, le tri des déchets est de plus en plus important. Chaque foyer (1) ------ plusieurs poubelles pour le papier, le verre, le plastique et les déchets organiques. Celui qui trie mal (2) ------ risquer un avertissement. Les bouteilles consignées peuvent être rapportées au magasin et l'on récupère de l'argent (3) ------. Ces mesures ont contribué à ce que la France (4) ------ les pays qui recyclent le plus. Néanmoins, réduire les déchets reste (5) ------ objectif de la politique environnementale.",
+      "question_text": "Blank (5)",
+      "options": [
+        {
+          "id": "a",
+          "text": "plus principal"
+        },
+        {
+          "id": "b",
+          "text": "le principal"
+        },
+        {
+          "id": "c",
+          "text": "les principaux"
+        },
+        {
+          "id": "d",
+          "text": "la principale"
+        },
+        {
+          "id": "e",
+          "text": "principal"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Accord."
+    },
+    {
+      "position": 22,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "La chute du mur de Berlin, le 9 novembre 1989, est un moment historique. Pendant des semaines, des habitants de l'Allemagne de l'Est (1) ------ réclamé davantage de liberté. Quand le porte-parole du gouvernement annonça par erreur que les frontières (2) ------ ouvertes immédiatement, des milliers de personnes se précipitèrent aux postes-frontières. Les gardes, qui n'avaient (3) ------ reçu d'instructions claires, ouvrirent finalement les barrières. Les gens se prirent dans les bras et (4) ------ ensemble sur le mur. Moins d'un an plus tard, l'Allemagne (5) ------ réunifiée.",
+      "question_text": "Blank (1)",
+      "options": [
+        {
+          "id": "a",
+          "text": "avaient"
+        },
+        {
+          "id": "b",
+          "text": "ayant"
+        },
+        {
+          "id": "c",
+          "text": "auront"
+        },
+        {
+          "id": "d",
+          "text": "ont eu"
+        },
+        {
+          "id": "e",
+          "text": "avait"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Plus-que-parfait."
+    },
+    {
+      "position": 23,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "La chute du mur de Berlin, le 9 novembre 1989, est un moment historique. Pendant des semaines, des habitants de l'Allemagne de l'Est (1) ------ réclamé davantage de liberté. Quand le porte-parole du gouvernement annonça par erreur que les frontières (2) ------ ouvertes immédiatement, des milliers de personnes se précipitèrent aux postes-frontières. Les gardes, qui n'avaient (3) ------ reçu d'instructions claires, ouvrirent finalement les barrières. Les gens se prirent dans les bras et (4) ------ ensemble sur le mur. Moins d'un an plus tard, l'Allemagne (5) ------ réunifiée.",
+      "question_text": "Blank (2)",
+      "options": [
+        {
+          "id": "a",
+          "text": "étant"
+        },
+        {
+          "id": "b",
+          "text": "serait"
+        },
+        {
+          "id": "c",
+          "text": "étaient"
+        },
+        {
+          "id": "d",
+          "text": "soient"
+        },
+        {
+          "id": "e",
+          "text": "seraient été"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Discours indirect."
+    },
+    {
+      "position": 24,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "La chute du mur de Berlin, le 9 novembre 1989, est un moment historique. Pendant des semaines, des habitants de l'Allemagne de l'Est (1) ------ réclamé davantage de liberté. Quand le porte-parole du gouvernement annonça par erreur que les frontières (2) ------ ouvertes immédiatement, des milliers de personnes se précipitèrent aux postes-frontières. Les gardes, qui n'avaient (3) ------ reçu d'instructions claires, ouvrirent finalement les barrières. Les gens se prirent dans les bras et (4) ------ ensemble sur le mur. Moins d'un an plus tard, l'Allemagne (5) ------ réunifiée.",
+      "question_text": "Blank (3)",
+      "options": [
+        {
+          "id": "a",
+          "text": "assez"
+        },
+        {
+          "id": "b",
+          "text": "jamais"
+        },
+        {
+          "id": "c",
+          "text": "plutôt"
+        },
+        {
+          "id": "d",
+          "text": "pourtant"
+        },
+        {
+          "id": "e",
+          "text": "bientôt de"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Adverbe."
+    },
+    {
+      "position": 25,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "La chute du mur de Berlin, le 9 novembre 1989, est un moment historique. Pendant des semaines, des habitants de l'Allemagne de l'Est (1) ------ réclamé davantage de liberté. Quand le porte-parole du gouvernement annonça par erreur que les frontières (2) ------ ouvertes immédiatement, des milliers de personnes se précipitèrent aux postes-frontières. Les gardes, qui n'avaient (3) ------ reçu d'instructions claires, ouvrirent finalement les barrières. Les gens se prirent dans les bras et (4) ------ ensemble sur le mur. Moins d'un an plus tard, l'Allemagne (5) ------ réunifiée.",
+      "question_text": "Blank (4)",
+      "options": [
+        {
+          "id": "a",
+          "text": "fêtèrent"
+        },
+        {
+          "id": "b",
+          "text": "fête"
+        },
+        {
+          "id": "c",
+          "text": "fêtant"
+        },
+        {
+          "id": "d",
+          "text": "fêter"
+        },
+        {
+          "id": "e",
+          "text": "fêtés"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Passé simple."
+    },
+    {
+      "position": 26,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "La chute du mur de Berlin, le 9 novembre 1989, est un moment historique. Pendant des semaines, des habitants de l'Allemagne de l'Est (1) ------ réclamé davantage de liberté. Quand le porte-parole du gouvernement annonça par erreur que les frontières (2) ------ ouvertes immédiatement, des milliers de personnes se précipitèrent aux postes-frontières. Les gardes, qui n'avaient (3) ------ reçu d'instructions claires, ouvrirent finalement les barrières. Les gens se prirent dans les bras et (4) ------ ensemble sur le mur. Moins d'un an plus tard, l'Allemagne (5) ------ réunifiée.",
+      "question_text": "Blank (5)",
+      "options": [
+        {
+          "id": "a",
+          "text": "fut"
+        },
+        {
+          "id": "b",
+          "text": "est"
+        },
+        {
+          "id": "c",
+          "text": "sera"
+        },
+        {
+          "id": "d",
+          "text": "serait"
+        },
+        {
+          "id": "e",
+          "text": "étant"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Passé simple."
+    },
+    {
+      "position": 27,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Puisque les prix de l'énergie ont augmenté, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "de nombreux foyers essaient d'économiser l'électricité"
+        },
+        {
+          "id": "b",
+          "text": "on dépense moins pour le chauffage qu'avant"
+        },
+        {
+          "id": "c",
+          "text": "les salaires baissent automatiquement"
+        },
+        {
+          "id": "d",
+          "text": "tous laissent les lampes allumées la nuit"
+        },
+        {
+          "id": "e",
+          "text": "les gens ont plus d'argent disponible"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Conséquence."
+    },
+    {
+      "position": 28,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Bien qu'il ait fait mauvais, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "nous avons fait la randonnée comme prévu"
+        },
+        {
+          "id": "b",
+          "text": "la randonnée est tombée dans l'eau"
+        },
+        {
+          "id": "c",
+          "text": "il ne pleuvait pas du tout"
+        },
+        {
+          "id": "d",
+          "text": "nous sommes restés à cause du soleil dans la plupart des cas"
+        },
+        {
+          "id": "e",
+          "text": "nous n'avions pas envie de pizza"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Concession."
+    },
+    {
+      "position": 29,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Si j'avais plus de temps, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "j'irais plus souvent au théâtre"
+        },
+        {
+          "id": "b",
+          "text": "je n'allais jamais au théâtre"
+        },
+        {
+          "id": "c",
+          "text": "le théâtre aurait fermé"
+        },
+        {
+          "id": "d",
+          "text": "je suis allé hier au théâtre"
+        },
+        {
+          "id": "e",
+          "text": "je n'aurais plus de temps du tout"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Conditionnel."
+    },
+    {
+      "position": 30,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Il parlait si vite que ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "les gens lui demandaient de continuer"
+        },
+        {
+          "id": "b",
+          "text": "personne ne pouvait le suivre"
+        },
+        {
+          "id": "c",
+          "text": "ses amis l'écoutaient très longtemps"
+        },
+        {
+          "id": "d",
+          "text": "tout le monde le comprenait bien"
+        },
+        {
+          "id": "e",
+          "text": "il avait pourtant parlé lentement"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Conséquence."
+    },
+    {
+      "position": 31,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Avant de quitter la maison, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "tu n'éteins jamais la lumière depuis longtemps"
+        },
+        {
+          "id": "b",
+          "text": "la maison était déjà sombre"
+        },
+        {
+          "id": "c",
+          "text": "il vaut mieux éteindre la lumière"
+        },
+        {
+          "id": "d",
+          "text": "tu as déjà allumé la lumière"
+        },
+        {
+          "id": "e",
+          "text": "tu es déjà parti"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Temps."
+    },
+    {
+      "position": 32,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Elle travaille à sa thèse ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "parce qu'elle ne veut pas travailler dans la plupart des cas"
+        },
+        {
+          "id": "b",
+          "text": "pour rester à l'université après son doctorat"
+        },
+        {
+          "id": "c",
+          "text": "sans connaître son sujet"
+        },
+        {
+          "id": "d",
+          "text": "bien qu'elle n'ait jamais étudié"
+        },
+        {
+          "id": "e",
+          "text": "au lieu d'écrire"
+        }
+      ],
+      "correct": "b",
+      "explanation": "But."
+    },
+    {
+      "position": 33,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Plus il vieillissait, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "comme s'il était redevenu bébé"
+        },
+        {
+          "id": "b",
+          "text": "plus il restait un enfant"
+        },
+        {
+          "id": "c",
+          "text": "moins son frère était jeune"
+        },
+        {
+          "id": "d",
+          "text": "moins il se réveillait"
+        },
+        {
+          "id": "e",
+          "text": "plus il devenait calme et serein"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Plus... plus."
+    },
+    {
+      "position": 34,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Après avoir terminé ses études, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "elle redevient étudiante"
+        },
+        {
+          "id": "b",
+          "text": "elle étudie toujours chaque jour"
+        },
+        {
+          "id": "c",
+          "text": "elle n'a jamais été à l'université"
+        },
+        {
+          "id": "d",
+          "text": "elle commence maintenant ses études en général"
+        },
+        {
+          "id": "e",
+          "text": "elle a commencé à travailler dans une entreprise internationale"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Antériorité."
+    },
+    {
+      "position": 35,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Au lieu de présenter ses excuses, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "il a prié tout le monde de lui pardonner"
+        },
+        {
+          "id": "b",
+          "text": "il a embrassé chacun poliment"
+        },
+        {
+          "id": "c",
+          "text": "il a accusé en plus les autres"
+        },
+        {
+          "id": "d",
+          "text": "il est resté modestement silencieux"
+        },
+        {
+          "id": "e",
+          "text": "il s'est excusé plusieurs fois"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Au lieu de."
+    },
+    {
+      "position": 36,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Sans ses lunettes, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "il lit particulièrement bien"
+        },
+        {
+          "id": "b",
+          "text": "il n'a jamais été malade"
+        },
+        {
+          "id": "c",
+          "text": "il ne peut presque rien lire"
+        },
+        {
+          "id": "d",
+          "text": "il joue très bien au football"
+        },
+        {
+          "id": "e",
+          "text": "il voit comme un aigle"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Condition."
+    },
+    {
+      "position": 37,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "Les experts préviennent que le nombre de jours de forte chaleur continuera d'augmenter.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uzmanlar sıcak gün sayısının sabit kalacağını söyledi."
+        },
+        {
+          "id": "b",
+          "text": "Uzmanlar sıcak gün sayısının arttığını geçmişte belirtti."
+        },
+        {
+          "id": "c",
+          "text": "Uzmanlar, aşırı sıcak gün sayısının artmaya devam edeceği konusunda uyarıyor."
+        },
+        {
+          "id": "d",
+          "text": "Uzmanlar sıcak günlerin azalacağını müjdeliyor."
+        },
+        {
+          "id": "e",
+          "text": "Sıcak günler yüzünden uzmanlar uyarıdan vazgeçti."
+        }
+      ],
+      "correct": "c",
+      "explanation": "'continuer à'."
+    },
+    {
+      "position": 38,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "Si j'avais su cela, j'aurais décidé autrement.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Bunu bilseydim farklı karar verirdim."
+        },
+        {
+          "id": "b",
+          "text": "Farklı karar verseydim bunu bilirdim."
+        },
+        {
+          "id": "c",
+          "text": "Bunu bildiğim hâlde aynı kararı verdim."
+        },
+        {
+          "id": "d",
+          "text": "Bunu bilmediğim için hâlâ karar vermedim."
+        },
+        {
+          "id": "e",
+          "text": "Bunu bildiğim için farklı karar verdim."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Irréel."
+    },
+    {
+      "position": 39,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "On a informé les employés que le bureau déménagerait la semaine suivante.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Çalışanlar ofisi ertesi hafta taşıdı."
+        },
+        {
+          "id": "b",
+          "text": "Ofis çalışanları ertesi hafta bilgilendirecek."
+        },
+        {
+          "id": "c",
+          "text": "Çalışanlara ofisin ertesi hafta taşınacağı bildirildi."
+        },
+        {
+          "id": "d",
+          "text": "Çalışanlar geçen hafta ofisten ayrıldı."
+        },
+        {
+          "id": "e",
+          "text": "Ofis taşınma konusunda çalışanlardan bilgi aldı."
+        }
+      ],
+      "correct": "c",
+      "explanation": "Discours indirect."
+    },
+    {
+      "position": 40,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Bu yılın enflasyon oranının geçen yıldan düşük olması bekleniyor.",
+      "options": [
+        {
+          "id": "a",
+          "text": "On s'attend à ce que l'inflation ait été plus haute hier."
+        },
+        {
+          "id": "b",
+          "text": "On s'attend à ce que le taux d'inflation soit plus bas cette année que l'an dernier."
+        },
+        {
+          "id": "c",
+          "text": "Le taux de cette année était déjà plus bas qu'avant."
+        },
+        {
+          "id": "d",
+          "text": "L'inflation attend que l'année soit plus basse."
+        },
+        {
+          "id": "e",
+          "text": "On n'attend rien du taux de cette année."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Attente."
+    },
+    {
+      "position": 41,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Daha çok çalışsaydın sınavı geçerdin.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Si tu réussis l'examen, tu travailleras plus."
+        },
+        {
+          "id": "b",
+          "text": "Tu as réussi l'examen parce que tu as moins travaillé."
+        },
+        {
+          "id": "c",
+          "text": "Si tu avais plus travaillé, tu aurais réussi l'examen."
+        },
+        {
+          "id": "d",
+          "text": "Si tu travailles plus, tu réussis l'examen hier."
+        },
+        {
+          "id": "e",
+          "text": "Si tu avais réussi l'examen, tu aurais moins travaillé."
+        }
+      ],
+      "correct": "c",
+      "explanation": "Irréel."
+    },
+    {
+      "position": 42,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Bu kuralın istisnaları da var.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Les exceptions ont aussi fait cette règle."
+        },
+        {
+          "id": "b",
+          "text": "Cette règle a aussi des exceptions."
+        },
+        {
+          "id": "c",
+          "text": "Cette exception est la seule règle."
+        },
+        {
+          "id": "d",
+          "text": "Les exceptions valent sans cette règle."
+        },
+        {
+          "id": "e",
+          "text": "Cette règle ignore toutes les règles."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Exception."
+    },
+    {
+      "position": 43,
+      "category": "reading",
+      "group": "r1",
+      "passage": "La réunification de l'Allemagne, le 3 octobre 1990, a mis fin à quarante ans de division. Ce processus a toutefois apporté des défis. L'économie de l'ex-RDA était moins performante, de nombreuses entreprises ont dû fermer et le chômage a fortement augmenté. L'État fédéral a soutenu la reconstruction de l'Est avec des milliards d'euros. Aujourd'hui, les écarts entre l'Est et l'Ouest se sont réduits, mais n'ont pas complètement disparu. De nombreux experts voient donc dans l'égalisation des conditions de vie une tâche toujours importante.",
+      "question_text": "Qu'a mis fin la réunification ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'époque romaine"
+        },
+        {
+          "id": "b",
+          "text": "L'industrialisation"
+        },
+        {
+          "id": "c",
+          "text": "Le Moyen Âge"
+        },
+        {
+          "id": "d",
+          "text": "La Seconde Guerre mondiale"
+        },
+        {
+          "id": "e",
+          "text": "Quarante ans de division du pays"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Première phrase."
+    },
+    {
+      "position": 44,
+      "category": "reading",
+      "group": "r1",
+      "passage": "La réunification de l'Allemagne, le 3 octobre 1990, a mis fin à quarante ans de division. Ce processus a toutefois apporté des défis. L'économie de l'ex-RDA était moins performante, de nombreuses entreprises ont dû fermer et le chômage a fortement augmenté. L'État fédéral a soutenu la reconstruction de l'Est avec des milliards d'euros. Aujourd'hui, les écarts entre l'Est et l'Ouest se sont réduits, mais n'ont pas complètement disparu. De nombreux experts voient donc dans l'égalisation des conditions de vie une tâche toujours importante.",
+      "question_text": "Qu'est-il arrivé à beaucoup d'entreprises de la RDA ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elles ont construit des châteaux"
+        },
+        {
+          "id": "b",
+          "text": "Elles ont été agrandies"
+        },
+        {
+          "id": "c",
+          "text": "Elles ont dû fermer"
+        },
+        {
+          "id": "d",
+          "text": "Elles ont reçu des prix"
+        },
+        {
+          "id": "e",
+          "text": "Elles ont déménagé"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Troisième phrase."
+    },
+    {
+      "position": 45,
+      "category": "reading",
+      "group": "r1",
+      "passage": "La réunification de l'Allemagne, le 3 octobre 1990, a mis fin à quarante ans de division. Ce processus a toutefois apporté des défis. L'économie de l'ex-RDA était moins performante, de nombreuses entreprises ont dû fermer et le chômage a fortement augmenté. L'État fédéral a soutenu la reconstruction de l'Est avec des milliards d'euros. Aujourd'hui, les écarts entre l'Est et l'Ouest se sont réduits, mais n'ont pas complètement disparu. De nombreux experts voient donc dans l'égalisation des conditions de vie une tâche toujours importante.",
+      "question_text": "Comment l'État fédéral a-t-il soutenu l'Est ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Avec des interdictions"
+        },
+        {
+          "id": "b",
+          "text": "Avec des voyages"
+        },
+        {
+          "id": "c",
+          "text": "Avec des paiements de la RDA"
+        },
+        {
+          "id": "d",
+          "text": "Avec des milliards d'euros"
+        },
+        {
+          "id": "e",
+          "text": "Avec des droits de douane"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Quatrième phrase."
+    },
+    {
+      "position": 46,
+      "category": "reading",
+      "group": "r1",
+      "passage": "La réunification de l'Allemagne, le 3 octobre 1990, a mis fin à quarante ans de division. Ce processus a toutefois apporté des défis. L'économie de l'ex-RDA était moins performante, de nombreuses entreprises ont dû fermer et le chômage a fortement augmenté. L'État fédéral a soutenu la reconstruction de l'Est avec des milliards d'euros. Aujourd'hui, les écarts entre l'Est et l'Ouest se sont réduits, mais n'ont pas complètement disparu. De nombreux experts voient donc dans l'égalisation des conditions de vie une tâche toujours importante.",
+      "question_text": "Où en sont les écarts aujourd'hui ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Réduits, mais pas disparus"
+        },
+        {
+          "id": "b",
+          "text": "Complètement disparus"
+        },
+        {
+          "id": "c",
+          "text": "Plus grands qu'avant"
+        },
+        {
+          "id": "d",
+          "text": "Toujours aussi grands"
+        },
+        {
+          "id": "e",
+          "text": "Jamais existé"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Cinquième phrase."
+    },
+    {
+      "position": 47,
+      "category": "reading",
+      "group": "r1",
+      "passage": "La réunification de l'Allemagne, le 3 octobre 1990, a mis fin à quarante ans de division. Ce processus a toutefois apporté des défis. L'économie de l'ex-RDA était moins performante, de nombreuses entreprises ont dû fermer et le chômage a fortement augmenté. L'État fédéral a soutenu la reconstruction de l'Est avec des milliards d'euros. Aujourd'hui, les écarts entre l'Est et l'Ouest se sont réduits, mais n'ont pas complètement disparu. De nombreux experts voient donc dans l'égalisation des conditions de vie une tâche toujours importante.",
+      "question_text": "Que voient les experts comme une tâche importante ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La baisse de tous les impôts"
+        },
+        {
+          "id": "b",
+          "text": "L'égalisation des conditions de vie"
+        },
+        {
+          "id": "c",
+          "text": "La construction de nouveaux murs"
+        },
+        {
+          "id": "d",
+          "text": "La suppression des entreprises"
+        },
+        {
+          "id": "e",
+          "text": "La division du pays"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Dernière phrase."
+    },
+    {
+      "position": 48,
+      "category": "reading",
+      "group": "r2",
+      "passage": "La météo influence beaucoup notre humeur. Par temps ensoleillé, beaucoup de gens se sentent plus énergiques et plus heureux, car le corps fabrique de la vitamine D et davantage de sérotonine. En hiver, au contraire, certains souffrent d'une dépression saisonnière causée par le manque de lumière. Les médecins conseillent alors des promenades en plein jour ou des lampes de luminothérapie. Une activité physique régulière et une alimentation équilibrée aident aussi à améliorer l'humeur.",
+      "question_text": "Comment le soleil agit-il sur le corps ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il le fait geler"
+        },
+        {
+          "id": "b",
+          "text": "Il fait perdre de l'eau"
+        },
+        {
+          "id": "c",
+          "text": "Il le rend plus lourd"
+        },
+        {
+          "id": "d",
+          "text": "Il produit de la vitamine D et plus de sérotonine"
+        },
+        {
+          "id": "e",
+          "text": "Il le fait dormir"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Deuxième phrase."
+    },
+    {
+      "position": 49,
+      "category": "reading",
+      "group": "r2",
+      "passage": "La météo influence beaucoup notre humeur. Par temps ensoleillé, beaucoup de gens se sentent plus énergiques et plus heureux, car le corps fabrique de la vitamine D et davantage de sérotonine. En hiver, au contraire, certains souffrent d'une dépression saisonnière causée par le manque de lumière. Les médecins conseillent alors des promenades en plein jour ou des lampes de luminothérapie. Une activité physique régulière et une alimentation équilibrée aident aussi à améliorer l'humeur.",
+      "question_text": "Qu'est-ce qui peut provoquer une dépression saisonnière ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Les sucreries"
+        },
+        {
+          "id": "b",
+          "text": "La chaleur"
+        },
+        {
+          "id": "c",
+          "text": "Trop de soleil"
+        },
+        {
+          "id": "d",
+          "text": "Le manque de lumière"
+        },
+        {
+          "id": "e",
+          "text": "Le bruit"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Troisième phrase."
+    },
+    {
+      "position": 50,
+      "category": "reading",
+      "group": "r2",
+      "passage": "La météo influence beaucoup notre humeur. Par temps ensoleillé, beaucoup de gens se sentent plus énergiques et plus heureux, car le corps fabrique de la vitamine D et davantage de sérotonine. En hiver, au contraire, certains souffrent d'une dépression saisonnière causée par le manque de lumière. Les médecins conseillent alors des promenades en plein jour ou des lampes de luminothérapie. Une activité physique régulière et une alimentation équilibrée aident aussi à améliorer l'humeur.",
+      "question_text": "Que conseillent les médecins ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Rester couché toute la journée"
+        },
+        {
+          "id": "b",
+          "text": "Des promenades en plein jour ou des lampes de luminothérapie"
+        },
+        {
+          "id": "c",
+          "text": "Travailler la nuit"
+        },
+        {
+          "id": "d",
+          "text": "Éviter tout mouvement"
+        },
+        {
+          "id": "e",
+          "text": "Rester dans le noir"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Quatrième phrase."
+    },
+    {
+      "position": 51,
+      "category": "reading",
+      "group": "r2",
+      "passage": "La météo influence beaucoup notre humeur. Par temps ensoleillé, beaucoup de gens se sentent plus énergiques et plus heureux, car le corps fabrique de la vitamine D et davantage de sérotonine. En hiver, au contraire, certains souffrent d'une dépression saisonnière causée par le manque de lumière. Les médecins conseillent alors des promenades en plein jour ou des lampes de luminothérapie. Une activité physique régulière et une alimentation équilibrée aident aussi à améliorer l'humeur.",
+      "question_text": "Qu'est-ce qui aide aussi ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Un sommeil irrégulier"
+        },
+        {
+          "id": "b",
+          "text": "L'alcool"
+        },
+        {
+          "id": "c",
+          "text": "Les repas rapides"
+        },
+        {
+          "id": "d",
+          "text": "L'activité physique et une alimentation équilibrée"
+        },
+        {
+          "id": "e",
+          "text": "La télévision pendant des heures"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Dernière phrase."
+    },
+    {
+      "position": 52,
+      "category": "reading",
+      "group": "r2",
+      "passage": "La météo influence beaucoup notre humeur. Par temps ensoleillé, beaucoup de gens se sentent plus énergiques et plus heureux, car le corps fabrique de la vitamine D et davantage de sérotonine. En hiver, au contraire, certains souffrent d'une dépression saisonnière causée par le manque de lumière. Les médecins conseillent alors des promenades en plein jour ou des lampes de luminothérapie. Une activité physique régulière et une alimentation équilibrée aident aussi à améliorer l'humeur.",
+      "question_text": "Quelle est l'idée principale du texte ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le soleil fatigue"
+        },
+        {
+          "id": "b",
+          "text": "La vitamine D est nuisible"
+        },
+        {
+          "id": "c",
+          "text": "L'hiver est sain"
+        },
+        {
+          "id": "d",
+          "text": "La météo est sans importance"
+        },
+        {
+          "id": "e",
+          "text": "La météo influence l'humeur"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Texte entier."
+    },
+    {
+      "position": 53,
+      "category": "reading",
+      "group": "r3",
+      "passage": "De célèbres inventeurs ont changé le monde. Louis Braille a mis au point au dix-neuvième siècle un système d'écriture en relief qui permet aux aveugles de lire. Les frères Lumière ont présenté en 1895 le premier film projeté devant un public payant. Louis Pasteur a développé des vaccins et montré l'importance de l'hygiène. Marie Curie a découvert le radium et le polonium, et reçu deux prix Nobel. Beaucoup de ces découvertes influencent encore notre vie quotidienne.",
+      "question_text": "Qu'a mis au point Louis Braille ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Un système d'écriture en relief"
+        },
+        {
+          "id": "b",
+          "text": "L'automobile"
+        },
+        {
+          "id": "c",
+          "text": "Le cinéma"
+        },
+        {
+          "id": "d",
+          "text": "Le téléphone"
+        },
+        {
+          "id": "e",
+          "text": "Le vaccin"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Deuxième phrase."
+    },
+    {
+      "position": 54,
+      "category": "reading",
+      "group": "r3",
+      "passage": "De célèbres inventeurs ont changé le monde. Louis Braille a mis au point au dix-neuvième siècle un système d'écriture en relief qui permet aux aveugles de lire. Les frères Lumière ont présenté en 1895 le premier film projeté devant un public payant. Louis Pasteur a développé des vaccins et montré l'importance de l'hygiène. Marie Curie a découvert le radium et le polonium, et reçu deux prix Nobel. Beaucoup de ces découvertes influencent encore notre vie quotidienne.",
+      "question_text": "À quoi sert ce système ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "À permettre aux aveugles de lire"
+        },
+        {
+          "id": "b",
+          "text": "À dessiner"
+        },
+        {
+          "id": "c",
+          "text": "À cuisiner"
+        },
+        {
+          "id": "d",
+          "text": "À voyager"
+        },
+        {
+          "id": "e",
+          "text": "À naviguer"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Deuxième phrase."
+    },
+    {
+      "position": 55,
+      "category": "reading",
+      "group": "r3",
+      "passage": "De célèbres inventeurs ont changé le monde. Louis Braille a mis au point au dix-neuvième siècle un système d'écriture en relief qui permet aux aveugles de lire. Les frères Lumière ont présenté en 1895 le premier film projeté devant un public payant. Louis Pasteur a développé des vaccins et montré l'importance de l'hygiène. Marie Curie a découvert le radium et le polonium, et reçu deux prix Nobel. Beaucoup de ces découvertes influencent encore notre vie quotidienne.",
+      "question_text": "Que présentent les frères Lumière en 1895 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Un vaccin"
+        },
+        {
+          "id": "b",
+          "text": "Un satellite"
+        },
+        {
+          "id": "c",
+          "text": "Le premier avion"
+        },
+        {
+          "id": "d",
+          "text": "Le premier téléphone"
+        },
+        {
+          "id": "e",
+          "text": "Le premier film projeté devant un public payant"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Troisième phrase."
+    },
+    {
+      "position": 56,
+      "category": "reading",
+      "group": "r3",
+      "passage": "De célèbres inventeurs ont changé le monde. Louis Braille a mis au point au dix-neuvième siècle un système d'écriture en relief qui permet aux aveugles de lire. Les frères Lumière ont présenté en 1895 le premier film projeté devant un public payant. Louis Pasteur a développé des vaccins et montré l'importance de l'hygiène. Marie Curie a découvert le radium et le polonium, et reçu deux prix Nobel. Beaucoup de ces découvertes influencent encore notre vie quotidienne.",
+      "question_text": "Que développe Louis Pasteur ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Des livres"
+        },
+        {
+          "id": "b",
+          "text": "Des fusées"
+        },
+        {
+          "id": "c",
+          "text": "Des trains"
+        },
+        {
+          "id": "d",
+          "text": "Des ponts"
+        },
+        {
+          "id": "e",
+          "text": "Des vaccins"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Quatrième phrase."
+    },
+    {
+      "position": 57,
+      "category": "reading",
+      "group": "r3",
+      "passage": "De célèbres inventeurs ont changé le monde. Louis Braille a mis au point au dix-neuvième siècle un système d'écriture en relief qui permet aux aveugles de lire. Les frères Lumière ont présenté en 1895 le premier film projeté devant un public payant. Louis Pasteur a développé des vaccins et montré l'importance de l'hygiène. Marie Curie a découvert le radium et le polonium, et reçu deux prix Nobel. Beaucoup de ces découvertes influencent encore notre vie quotidienne.",
+      "question_text": "Qu'a reçu Marie Curie ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Un prix de cuisine"
+        },
+        {
+          "id": "b",
+          "text": "Aucun prix"
+        },
+        {
+          "id": "c",
+          "text": "Deux prix Nobel"
+        },
+        {
+          "id": "d",
+          "text": "Un prix de sport"
+        },
+        {
+          "id": "e",
+          "text": "Un seul prix de musique"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Cinquième phrase."
+    },
+    {
+      "position": 58,
+      "category": "reading",
+      "group": "r4",
+      "passage": "Dans les villes françaises, le trafic de livraison ne cesse de croître. Avec l'essor du commerce en ligne, des milliers de camionnettes circulent chaque jour et s'arrêtent souvent en double file. Cela provoque des embouteillages et des situations dangereuses pour les cyclistes. Plusieurs villes testent donc des vélos cargos qui livrent les colis sans polluer. Des micro-dépôts apparaissent aussi, d'où le dernier trajet se fait sans émissions. Les critiques soulignent que ces solutions ne fonctionnent que sur de courtes distances. Elles sont néanmoins considérées comme un élément important de la ville de demain.",
+      "question_text": "Pourquoi le trafic de livraison augmente-t-il ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "À cause de moins de voitures"
+        },
+        {
+          "id": "b",
+          "text": "À cause de nouveaux ponts"
+        },
+        {
+          "id": "c",
+          "text": "À cause de l'essor du commerce en ligne"
+        },
+        {
+          "id": "d",
+          "text": "À cause de l'hiver"
+        },
+        {
+          "id": "e",
+          "text": "À cause de moins d'habitants"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Deuxième phrase."
+    },
+    {
+      "position": 59,
+      "category": "reading",
+      "group": "r4",
+      "passage": "Dans les villes françaises, le trafic de livraison ne cesse de croître. Avec l'essor du commerce en ligne, des milliers de camionnettes circulent chaque jour et s'arrêtent souvent en double file. Cela provoque des embouteillages et des situations dangereuses pour les cyclistes. Plusieurs villes testent donc des vélos cargos qui livrent les colis sans polluer. Des micro-dépôts apparaissent aussi, d'où le dernier trajet se fait sans émissions. Les critiques soulignent que ces solutions ne fonctionnent que sur de courtes distances. Elles sont néanmoins considérées comme un élément important de la ville de demain.",
+      "question_text": "Quelles en sont les conséquences ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Plus de places de parking"
+        },
+        {
+          "id": "b",
+          "text": "Moins de bruit"
+        },
+        {
+          "id": "c",
+          "text": "Un air pur"
+        },
+        {
+          "id": "d",
+          "text": "Des rues vides"
+        },
+        {
+          "id": "e",
+          "text": "Embouteillages et situations dangereuses pour les cyclistes"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Troisième phrase."
+    },
+    {
+      "position": 60,
+      "category": "reading",
+      "group": "r4",
+      "passage": "Dans les villes françaises, le trafic de livraison ne cesse de croître. Avec l'essor du commerce en ligne, des milliers de camionnettes circulent chaque jour et s'arrêtent souvent en double file. Cela provoque des embouteillages et des situations dangereuses pour les cyclistes. Plusieurs villes testent donc des vélos cargos qui livrent les colis sans polluer. Des micro-dépôts apparaissent aussi, d'où le dernier trajet se fait sans émissions. Les critiques soulignent que ces solutions ne fonctionnent que sur de courtes distances. Elles sont néanmoins considérées comme un élément important de la ville de demain.",
+      "question_text": "Que testent plusieurs villes ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Des vélos cargos pour livrer les colis"
+        },
+        {
+          "id": "b",
+          "text": "Des bateaux"
+        },
+        {
+          "id": "c",
+          "text": "Des trains"
+        },
+        {
+          "id": "d",
+          "text": "Des voitures volantes"
+        },
+        {
+          "id": "e",
+          "text": "Des zeppelins"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Quatrième phrase."
+    },
+    {
+      "position": 61,
+      "category": "reading",
+      "group": "r4",
+      "passage": "Dans les villes françaises, le trafic de livraison ne cesse de croître. Avec l'essor du commerce en ligne, des milliers de camionnettes circulent chaque jour et s'arrêtent souvent en double file. Cela provoque des embouteillages et des situations dangereuses pour les cyclistes. Plusieurs villes testent donc des vélos cargos qui livrent les colis sans polluer. Des micro-dépôts apparaissent aussi, d'où le dernier trajet se fait sans émissions. Les critiques soulignent que ces solutions ne fonctionnent que sur de courtes distances. Elles sont néanmoins considérées comme un élément important de la ville de demain.",
+      "question_text": "Que sont les micro-dépôts ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Des stations-service"
+        },
+        {
+          "id": "b",
+          "text": "De grands entrepôts"
+        },
+        {
+          "id": "c",
+          "text": "Des bureaux de poste à l'étranger"
+        },
+        {
+          "id": "d",
+          "text": "Des lieux d'où le dernier trajet se fait sans émissions"
+        },
+        {
+          "id": "e",
+          "text": "Des parkings pour camions"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Cinquième phrase."
+    },
+    {
+      "position": 62,
+      "category": "reading",
+      "group": "r4",
+      "passage": "Dans les villes françaises, le trafic de livraison ne cesse de croître. Avec l'essor du commerce en ligne, des milliers de camionnettes circulent chaque jour et s'arrêtent souvent en double file. Cela provoque des embouteillages et des situations dangereuses pour les cyclistes. Plusieurs villes testent donc des vélos cargos qui livrent les colis sans polluer. Des micro-dépôts apparaissent aussi, d'où le dernier trajet se fait sans émissions. Les critiques soulignent que ces solutions ne fonctionnent que sur de courtes distances. Elles sont néanmoins considérées comme un élément important de la ville de demain.",
+      "question_text": "Que critiquent les détracteurs ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ces solutions ne marchent que sur de courtes distances"
+        },
+        {
+          "id": "b",
+          "text": "Elles sont trop bruyantes"
+        },
+        {
+          "id": "c",
+          "text": "Elles polluent beaucoup"
+        },
+        {
+          "id": "d",
+          "text": "Elles sont trop rapides"
+        },
+        {
+          "id": "e",
+          "text": "Elles sont interdites"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Sixième phrase."
+    },
+    {
+      "position": 63,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "— Avez-vous déjà réservé une table ?\n— ------\n— Alors je vous montre votre place.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Hier, j'ai lu un livre."
+        },
+        {
+          "id": "b",
+          "text": "La table est en chêne massif."
+        },
+        {
+          "id": "c",
+          "text": "Il fait beau aujourd'hui."
+        },
+        {
+          "id": "d",
+          "text": "Je n'ai pas d'animal."
+        },
+        {
+          "id": "e",
+          "text": "Oui, au nom de Martin, pour quatre personnes à vingt heures."
+        }
+      ],
+      "correct": "e",
+      "explanation": "Restaurant."
+    },
+    {
+      "position": 64,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "— Pourriez-vous m'indiquer la mairie, s'il vous plaît ?\n— ------\n— Merci, c'est très aimable.",
+      "options": [
+        {
+          "id": "a",
+          "text": "En été, je pars en Espagne."
+        },
+        {
+          "id": "b",
+          "text": "Allez tout droit, puis tournez à gauche après le feu."
+        },
+        {
+          "id": "c",
+          "text": "Mon chien est malade."
+        },
+        {
+          "id": "d",
+          "text": "Je suis enseignant."
+        },
+        {
+          "id": "e",
+          "text": "La mairie date du Moyen Âge. dans la plupart des cas"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Direction."
+    },
+    {
+      "position": 65,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "— Comment étaient tes vacances ?\n— ------\n— Ça a l'air merveilleux, j'aimerais y aller aussi.",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'examen commence à neuf heures. à ce moment-là"
+        },
+        {
+          "id": "b",
+          "text": "Vacances est un mot français."
+        },
+        {
+          "id": "c",
+          "text": "Formidables, deux semaines au bord de la mer avec un temps parfait."
+        },
+        {
+          "id": "d",
+          "text": "J'ai perdu ma clé."
+        },
+        {
+          "id": "e",
+          "text": "Mon frère habite à Bordeaux."
+        }
+      ],
+      "correct": "c",
+      "explanation": "Vacances."
+    },
+    {
+      "position": 66,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "— Puis-je vous apporter autre chose ?\n— ------\n— Avec plaisir, je vous apporte l'addition tout de suite.",
+      "options": [
+        {
+          "id": "a",
+          "text": "J'aime les romans policiers."
+        },
+        {
+          "id": "b",
+          "text": "Il a une nouvelle voiture."
+        },
+        {
+          "id": "c",
+          "text": "Demain, je vais à Lille."
+        },
+        {
+          "id": "d",
+          "text": "La soupe était à base de légumes."
+        },
+        {
+          "id": "e",
+          "text": "Non merci, nous voudrions payer."
+        }
+      ],
+      "correct": "e",
+      "explanation": "Addition."
+    },
+    {
+      "position": 67,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "— Pourquoi es-tu si fatigué ?\n— ------\n— Alors couche-toi plus tôt.",
+      "options": [
+        {
+          "id": "a",
+          "text": "J'ai travaillé toute la nuit pour l'examen et je n'ai presque pas dormi."
+        },
+        {
+          "id": "b",
+          "text": "Ma sœur joue du piano."
+        },
+        {
+          "id": "c",
+          "text": "Les roses fleurissent au jardin."
+        },
+        {
+          "id": "d",
+          "text": "Le bus passe toutes les dix minutes. depuis longtemps"
+        },
+        {
+          "id": "e",
+          "text": "La fatigue est un nom féminin."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Fatigue."
+    },
+    {
+      "position": 68,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Il a réussi son examen de justesse.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il l'a réussi sans effort."
+        },
+        {
+          "id": "b",
+          "text": "Il a réussi son examen, mais de très peu."
+        },
+        {
+          "id": "c",
+          "text": "Il a eu la meilleure note. dans la plupart des cas"
+        },
+        {
+          "id": "d",
+          "text": "Il n'a pas passé l'examen."
+        },
+        {
+          "id": "e",
+          "text": "Il a échoué."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Expression."
+    },
+    {
+      "position": 69,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Elle m'est devenue très chère.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elle habite très loin."
+        },
+        {
+          "id": "b",
+          "text": "Je l'ai oubliée."
+        },
+        {
+          "id": "c",
+          "text": "Elle coûte très cher."
+        },
+        {
+          "id": "d",
+          "text": "Je ne l'ai jamais aimée."
+        },
+        {
+          "id": "e",
+          "text": "Je me suis beaucoup attaché à elle."
+        }
+      ],
+      "correct": "e",
+      "explanation": "Expression."
+    },
+    {
+      "position": 70,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Ça me paraît louche.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Cela me rend heureux."
+        },
+        {
+          "id": "b",
+          "text": "Cela est très simple."
+        },
+        {
+          "id": "c",
+          "text": "Cela me plaît beaucoup. en général"
+        },
+        {
+          "id": "d",
+          "text": "Cela me semble étrange et suspect."
+        },
+        {
+          "id": "e",
+          "text": "Cela est évident."
+        }
+      ],
+      "correct": "d",
+      "explanation": "Expression."
+    },
+    {
+      "position": 71,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Je fais fausse route.",
+      "options": [
+        {
+          "id": "a",
+          "text": "J'ai raison."
+        },
+        {
+          "id": "b",
+          "text": "Je construis une route."
+        },
+        {
+          "id": "c",
+          "text": "Je me trompe dans mon raisonnement."
+        },
+        {
+          "id": "d",
+          "text": "Je roule sur l'autoroute."
+        },
+        {
+          "id": "e",
+          "text": "Je travaille dans une mine. depuis longtemps"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Expression."
+    },
+    {
+      "position": 72,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Beaucoup de gens travaillent aujourd'hui à domicile. ------. Pourtant, le contact personnel avec les collègues manque à beaucoup.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ils n'ont pas le droit de quitter leur logement"
+        },
+        {
+          "id": "b",
+          "text": "Ils n'ont pas accès à des ordinateurs"
+        },
+        {
+          "id": "c",
+          "text": "Ils économisent le trajet et organisent leur temps plus librement"
+        },
+        {
+          "id": "d",
+          "text": "Ils perdent ainsi automatiquement leur emploi"
+        },
+        {
+          "id": "e",
+          "text": "Ils doivent voyager trois heures par jour"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Pourtant'."
+    },
+    {
+      "position": 73,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Les prix des denrées alimentaires ont fortement augmenté. ------. C'est pourquoi les consommateurs font davantage attention aux promotions.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Parmi les causes figurent la hausse des coûts d'énergie et les difficultés de livraison"
+        },
+        {
+          "id": "b",
+          "text": "Plus personne ne fait ses courses"
+        },
+        {
+          "id": "c",
+          "text": "Parmi les causes figurent les bas salaires agricoles seulement"
+        },
+        {
+          "id": "d",
+          "text": "Les supermarchés ont été interdits"
+        },
+        {
+          "id": "e",
+          "text": "Parmi les causes figurent des transports bon marché et de bonnes récoltes à ce moment-là"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'C'est pourquoi'."
+    },
+    {
+      "position": 74,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Beaucoup d'adolescents passent plusieurs heures par jour sur leur smartphone. ------. Parents et enseignants s'en inquiètent donc.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ils perdent aussitôt leurs téléphones"
+        },
+        {
+          "id": "b",
+          "text": "Il leur reste moins de temps pour le sport, le sommeil et les rencontres"
+        },
+        {
+          "id": "c",
+          "text": "Ils ne lisent désormais que des livres imprimés"
+        },
+        {
+          "id": "d",
+          "text": "Ils ont alors beaucoup plus de temps pour le sport et le sommeil en général"
+        },
+        {
+          "id": "e",
+          "text": "La consommation d'électricité baisse partout"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'donc'."
+    },
+    {
+      "position": 75,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "La numérisation transforme le monde du travail. ------. C'est pourquoi la formation continue gagne en importance.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il n'apparaît que des emplois sans technologie"
+        },
+        {
+          "id": "b",
+          "text": "De nombreuses tâches simples sont automatisées alors que de nouveaux métiers apparaissent"
+        },
+        {
+          "id": "c",
+          "text": "Tous les métiers restent inchangés pour toujours"
+        },
+        {
+          "id": "d",
+          "text": "Plus personne n'a besoin d'apprendre"
+        },
+        {
+          "id": "e",
+          "text": "Les ordinateurs sont retirés des bureaux"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'C'est pourquoi'."
+    },
+    {
+      "position": 76,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Le Danube est le deuxième plus long fleuve d'Europe.\n(II) Il prend sa source en Forêt-Noire.\n(III) Il traverse plusieurs capitales avant la mer Noire.\n(IV) Le café est fabriqué à partir de grains torréfiés.\n(V) Beaucoup de châteaux bordent ses rives.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "d",
+      "explanation": "(IV) kahve."
+    },
+    {
+      "position": 77,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Le Carnaval de Nice est célèbre dans le monde entier.\n(II) Il a lieu chaque année en février.\n(III) Des chars fleuris défilent dans les rues.\n(IV) Les baleines sont les plus grands mammifères.\n(V) Des milliers de spectateurs assistent aux défilés.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "d",
+      "explanation": "(IV) balina."
+    },
+    {
+      "position": 78,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Les climatologues étudient les effets du réchauffement.\n(II) Ils mesurent les températures et le niveau de la mer.\n(III) Leurs données montrent une tendance claire.\n(IV) Le vélo a été inventé au dix-neuvième siècle.\n(V) Les responsables politiques s'appuient sur ces résultats.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "d",
+      "explanation": "(IV) bisiklet."
+    },
+    {
+      "position": 79,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) La langue française compte de nombreux dialectes régionaux.\n(II) Le provençal et le breton sont très différents.\n(III) Malgré cela, les locuteurs se comprennent bien.\n(IV) Les volcans naissent du mouvement des plaques.\n(V) À l'école, on enseigne le français standard.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "d",
+      "explanation": "(IV) volkan."
+    },
+    {
+      "position": 80,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Le gâteau basque est une pâtisserie traditionnelle du sud-ouest.\n(II) Il est garni de crème ou de confiture de cerises.\n(III) De nombreux touristes le goûtent dans les boulangeries locales.\n(IV) La Lune tourne autour de la Terre.\n(V) La recette se transmet de génération en génération.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "d",
+      "explanation": "(IV) ay."
+    }
+  ]
+}

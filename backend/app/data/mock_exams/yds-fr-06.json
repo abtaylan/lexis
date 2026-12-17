@@ -1,0 +1,2489 @@
+{
+  "exam_type": "yds",
+  "lang": "fr",
+  "field": null,
+  "mock_no": 6,
+  "source": "gemini-user",
+  "questions": [
+    {
+      "position": 1,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Le gouvernement souhaite ------ la part des énergies renouvelables dans les prochaines années.",
+      "options": [
+        {
+          "id": "a",
+          "text": "augmenter"
+        },
+        {
+          "id": "b",
+          "text": "perdre"
+        },
+        {
+          "id": "c",
+          "text": "oublier"
+        },
+        {
+          "id": "d",
+          "text": "offrir"
+        },
+        {
+          "id": "e",
+          "text": "cacher"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Artırmak."
+    },
+    {
+      "position": 2,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Beaucoup de salariés apprécient la ------ du télétravail, car ils organisent librement leur temps.",
+      "options": [
+        {
+          "id": "a",
+          "text": "lenteur"
+        },
+        {
+          "id": "b",
+          "text": "fatigue"
+        },
+        {
+          "id": "c",
+          "text": "obscurité"
+        },
+        {
+          "id": "d",
+          "text": "flexibilité"
+        },
+        {
+          "id": "e",
+          "text": "humidité"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Esneklik."
+    },
+    {
+      "position": 3,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Victor Hugo est l'un des plus grands ------ de la littérature française.",
+      "options": [
+        {
+          "id": "a",
+          "text": "tailleurs"
+        },
+        {
+          "id": "b",
+          "text": "écrivains"
+        },
+        {
+          "id": "c",
+          "text": "boulangers"
+        },
+        {
+          "id": "d",
+          "text": "menuisiers"
+        },
+        {
+          "id": "e",
+          "text": "marchands"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Yazarlar."
+    },
+    {
+      "position": 4,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Pour protéger l'environnement, il faut ------ ses déchets avec soin.",
+      "options": [
+        {
+          "id": "a",
+          "text": "aimer"
+        },
+        {
+          "id": "b",
+          "text": "trier"
+        },
+        {
+          "id": "c",
+          "text": "bâtir"
+        },
+        {
+          "id": "d",
+          "text": "cuire"
+        },
+        {
+          "id": "e",
+          "text": "chanter"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Çöpü ayrıştırmak."
+    },
+    {
+      "position": 5,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "La Bretagne attire de nombreux visiteurs grâce à ses paysages ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "variés"
+        },
+        {
+          "id": "b",
+          "text": "inutiles"
+        },
+        {
+          "id": "c",
+          "text": "indifférents"
+        },
+        {
+          "id": "d",
+          "text": "hostiles"
+        },
+        {
+          "id": "e",
+          "text": "muets"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Çeşitli."
+    },
+    {
+      "position": 6,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Les experts ------ contre les risques d'une utilisation incontrôlée de l'intelligence artificielle.",
+      "options": [
+        {
+          "id": "a",
+          "text": "mettent en garde"
+        },
+        {
+          "id": "b",
+          "text": "cuisent"
+        },
+        {
+          "id": "c",
+          "text": "remercient"
+        },
+        {
+          "id": "d",
+          "text": "dorment"
+        },
+        {
+          "id": "e",
+          "text": "félicitent"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Uyarmak."
+    },
+    {
+      "position": 7,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Si j'avais plus de temps, j'------ plus souvent au théâtre.",
+      "options": [
+        {
+          "id": "a",
+          "text": "aille"
+        },
+        {
+          "id": "b",
+          "text": "irai"
+        },
+        {
+          "id": "c",
+          "text": "allais"
+        },
+        {
+          "id": "d",
+          "text": "irais"
+        },
+        {
+          "id": "e",
+          "text": "suis allé"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Conditionnel présent."
+    },
+    {
+      "position": 8,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Le bâtiment ------ la façade a été rénovée se trouve au centre-ville.",
+      "options": [
+        {
+          "id": "a",
+          "text": "que"
+        },
+        {
+          "id": "b",
+          "text": "qui"
+        },
+        {
+          "id": "c",
+          "text": "dont"
+        },
+        {
+          "id": "d",
+          "text": "où"
+        },
+        {
+          "id": "e",
+          "text": "quoi"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Relatif 'dont'."
+    },
+    {
+      "position": 9,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Les étudiants attendent ------ début du cours.",
+      "options": [
+        {
+          "id": "a",
+          "text": "au"
+        },
+        {
+          "id": "b",
+          "text": "à"
+        },
+        {
+          "id": "c",
+          "text": "de"
+        },
+        {
+          "id": "d",
+          "text": "le"
+        },
+        {
+          "id": "e",
+          "text": "pour le"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'attendre' + COD."
+    },
+    {
+      "position": 10,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Le rapport ------ publié hier par la commission.",
+      "options": [
+        {
+          "id": "a",
+          "text": "est"
+        },
+        {
+          "id": "b",
+          "text": "a été"
+        },
+        {
+          "id": "c",
+          "text": "serait"
+        },
+        {
+          "id": "d",
+          "text": "sera"
+        },
+        {
+          "id": "e",
+          "text": "avait"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Passé composé passif."
+    },
+    {
+      "position": 11,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Elle s'est réjouie ------ son succès.",
+      "options": [
+        {
+          "id": "a",
+          "text": "par"
+        },
+        {
+          "id": "b",
+          "text": "de"
+        },
+        {
+          "id": "c",
+          "text": "sur"
+        },
+        {
+          "id": "d",
+          "text": "à"
+        },
+        {
+          "id": "e",
+          "text": "contre"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'se réjouir de'."
+    },
+    {
+      "position": 12,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Je ne sais pas ------ il viendra demain.",
+      "options": [
+        {
+          "id": "a",
+          "text": "si il"
+        },
+        {
+          "id": "b",
+          "text": "que"
+        },
+        {
+          "id": "c",
+          "text": "qu'"
+        },
+        {
+          "id": "d",
+          "text": "ce qu'"
+        },
+        {
+          "id": "e",
+          "text": "s'"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'si' + il → s'il."
+    },
+    {
+      "position": 13,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "C'est l'élève ------ sérieux de la classe.",
+      "options": [
+        {
+          "id": "a",
+          "text": "aussi"
+        },
+        {
+          "id": "b",
+          "text": "le moins que"
+        },
+        {
+          "id": "c",
+          "text": "très"
+        },
+        {
+          "id": "d",
+          "text": "le plus"
+        },
+        {
+          "id": "e",
+          "text": "plus"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Superlatif."
+    },
+    {
+      "position": 14,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Malgré ------ pluie, le concert a eu lieu.",
+      "options": [
+        {
+          "id": "a",
+          "text": "une de"
+        },
+        {
+          "id": "b",
+          "text": "de la"
+        },
+        {
+          "id": "c",
+          "text": "à la"
+        },
+        {
+          "id": "d",
+          "text": "des"
+        },
+        {
+          "id": "e",
+          "text": "la"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'malgré' + nom."
+    },
+    {
+      "position": 15,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Elle m'a demandé ------ j'avais le temps.",
+      "options": [
+        {
+          "id": "a",
+          "text": "ce que"
+        },
+        {
+          "id": "b",
+          "text": "que"
+        },
+        {
+          "id": "c",
+          "text": "comme"
+        },
+        {
+          "id": "d",
+          "text": "quand où"
+        },
+        {
+          "id": "e",
+          "text": "si"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Interrogation indirecte."
+    },
+    {
+      "position": 16,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Après ------ lu le livre, il l'a rendu.",
+      "options": [
+        {
+          "id": "a",
+          "text": "avait"
+        },
+        {
+          "id": "b",
+          "text": "être"
+        },
+        {
+          "id": "c",
+          "text": "ayant"
+        },
+        {
+          "id": "d",
+          "text": "a"
+        },
+        {
+          "id": "e",
+          "text": "avoir"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Infinitif passé."
+    },
+    {
+      "position": 17,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "La transition énergétique est l'un des plus grands chantiers de la politique européenne. L'objectif est de remplacer peu à peu le charbon (1) ------ le pétrole par le soleil, le vent et l'eau. Il faut (2) ------ construire de nouveaux réseaux électriques. Beaucoup de citoyens soutiennent ce projet, (3) ------ certains craignent une hausse des prix. Les entreprises, (4) ------ elles, investissent dans la recherche. (5) ------ ces efforts continuent, la part du renouvelable augmentera.",
+      "question_text": "Blank (1)",
+      "options": [
+        {
+          "id": "a",
+          "text": "donc"
+        },
+        {
+          "id": "b",
+          "text": "mais"
+        },
+        {
+          "id": "c",
+          "text": "car"
+        },
+        {
+          "id": "d",
+          "text": "ou bien"
+        },
+        {
+          "id": "e",
+          "text": "et"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Coordination."
+    },
+    {
+      "position": 18,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "La transition énergétique est l'un des plus grands chantiers de la politique européenne. L'objectif est de remplacer peu à peu le charbon (1) ------ le pétrole par le soleil, le vent et l'eau. Il faut (2) ------ construire de nouveaux réseaux électriques. Beaucoup de citoyens soutiennent ce projet, (3) ------ certains craignent une hausse des prix. Les entreprises, (4) ------ elles, investissent dans la recherche. (5) ------ ces efforts continuent, la part du renouvelable augmentera.",
+      "question_text": "Blank (2)",
+      "options": [
+        {
+          "id": "a",
+          "text": "donc"
+        },
+        {
+          "id": "b",
+          "text": "or"
+        },
+        {
+          "id": "c",
+          "text": "puisque"
+        },
+        {
+          "id": "d",
+          "text": "ni"
+        },
+        {
+          "id": "e",
+          "text": "pourtant"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Conséquence."
+    },
+    {
+      "position": 19,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "La transition énergétique est l'un des plus grands chantiers de la politique européenne. L'objectif est de remplacer peu à peu le charbon (1) ------ le pétrole par le soleil, le vent et l'eau. Il faut (2) ------ construire de nouveaux réseaux électriques. Beaucoup de citoyens soutiennent ce projet, (3) ------ certains craignent une hausse des prix. Les entreprises, (4) ------ elles, investissent dans la recherche. (5) ------ ces efforts continuent, la part du renouvelable augmentera.",
+      "question_text": "Blank (3)",
+      "options": [
+        {
+          "id": "a",
+          "text": "ainsi"
+        },
+        {
+          "id": "b",
+          "text": "car"
+        },
+        {
+          "id": "c",
+          "text": "mais"
+        },
+        {
+          "id": "d",
+          "text": "donc"
+        },
+        {
+          "id": "e",
+          "text": "alors"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Opposition."
+    },
+    {
+      "position": 20,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "La transition énergétique est l'un des plus grands chantiers de la politique européenne. L'objectif est de remplacer peu à peu le charbon (1) ------ le pétrole par le soleil, le vent et l'eau. Il faut (2) ------ construire de nouveaux réseaux électriques. Beaucoup de citoyens soutiennent ce projet, (3) ------ certains craignent une hausse des prix. Les entreprises, (4) ------ elles, investissent dans la recherche. (5) ------ ces efforts continuent, la part du renouvelable augmentera.",
+      "question_text": "Blank (4)",
+      "options": [
+        {
+          "id": "a",
+          "text": "quant à"
+        },
+        {
+          "id": "b",
+          "text": "à cause de"
+        },
+        {
+          "id": "c",
+          "text": "sauf à"
+        },
+        {
+          "id": "d",
+          "text": "grâce à"
+        },
+        {
+          "id": "e",
+          "text": "afin de"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'quant à elles'."
+    },
+    {
+      "position": 21,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "La transition énergétique est l'un des plus grands chantiers de la politique européenne. L'objectif est de remplacer peu à peu le charbon (1) ------ le pétrole par le soleil, le vent et l'eau. Il faut (2) ------ construire de nouveaux réseaux électriques. Beaucoup de citoyens soutiennent ce projet, (3) ------ certains craignent une hausse des prix. Les entreprises, (4) ------ elles, investissent dans la recherche. (5) ------ ces efforts continuent, la part du renouvelable augmentera.",
+      "question_text": "Blank (5)",
+      "options": [
+        {
+          "id": "a",
+          "text": "Avant que"
+        },
+        {
+          "id": "b",
+          "text": "Si"
+        },
+        {
+          "id": "c",
+          "text": "Bien que"
+        },
+        {
+          "id": "d",
+          "text": "Quoique"
+        },
+        {
+          "id": "e",
+          "text": "Sans que"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Condition."
+    },
+    {
+      "position": 22,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Victor Hugo est né en 1802 à Besançon. Après ses études, il (1) ------ la poésie et le théâtre. Avec « Notre-Dame de Paris », (2) ------ il publia en 1831, il connut un grand succès. Opposé à Napoléon III, il dut (3) ------ en exil pendant près de vingt ans. C'est (4) ------ qu'il écrivit « Les Misérables ». Il (5) ------ en 1885 et fut honoré par des funérailles nationales.",
+      "question_text": "Blank (1)",
+      "options": [
+        {
+          "id": "a",
+          "text": "se consacrer"
+        },
+        {
+          "id": "b",
+          "text": "se consacrait pour"
+        },
+        {
+          "id": "c",
+          "text": "se consacra à"
+        },
+        {
+          "id": "d",
+          "text": "se consacre à"
+        },
+        {
+          "id": "e",
+          "text": "s'est consacré"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Passé simple."
+    },
+    {
+      "position": 23,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Victor Hugo est né en 1802 à Besançon. Après ses études, il (1) ------ la poésie et le théâtre. Avec « Notre-Dame de Paris », (2) ------ il publia en 1831, il connut un grand succès. Opposé à Napoléon III, il dut (3) ------ en exil pendant près de vingt ans. C'est (4) ------ qu'il écrivit « Les Misérables ». Il (5) ------ en 1885 et fut honoré par des funérailles nationales.",
+      "question_text": "Blank (2)",
+      "options": [
+        {
+          "id": "a",
+          "text": "dont"
+        },
+        {
+          "id": "b",
+          "text": "ce que"
+        },
+        {
+          "id": "c",
+          "text": "où"
+        },
+        {
+          "id": "d",
+          "text": "qu'"
+        },
+        {
+          "id": "e",
+          "text": "lequel"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Relatif COD."
+    },
+    {
+      "position": 24,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Victor Hugo est né en 1802 à Besançon. Après ses études, il (1) ------ la poésie et le théâtre. Avec « Notre-Dame de Paris », (2) ------ il publia en 1831, il connut un grand succès. Opposé à Napoléon III, il dut (3) ------ en exil pendant près de vingt ans. C'est (4) ------ qu'il écrivit « Les Misérables ». Il (5) ------ en 1885 et fut honoré par des funérailles nationales.",
+      "question_text": "Blank (3)",
+      "options": [
+        {
+          "id": "a",
+          "text": "parti"
+        },
+        {
+          "id": "b",
+          "text": "part"
+        },
+        {
+          "id": "c",
+          "text": "partant"
+        },
+        {
+          "id": "d",
+          "text": "partit"
+        },
+        {
+          "id": "e",
+          "text": "partir"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'devoir' + infinitif."
+    },
+    {
+      "position": 25,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Victor Hugo est né en 1802 à Besançon. Après ses études, il (1) ------ la poésie et le théâtre. Avec « Notre-Dame de Paris », (2) ------ il publia en 1831, il connut un grand succès. Opposé à Napoléon III, il dut (3) ------ en exil pendant près de vingt ans. C'est (4) ------ qu'il écrivit « Les Misérables ». Il (5) ------ en 1885 et fut honoré par des funérailles nationales.",
+      "question_text": "Blank (4)",
+      "options": [
+        {
+          "id": "a",
+          "text": "dessus"
+        },
+        {
+          "id": "b",
+          "text": "avant"
+        },
+        {
+          "id": "c",
+          "text": "là"
+        },
+        {
+          "id": "d",
+          "text": "ici"
+        },
+        {
+          "id": "e",
+          "text": "ailleurs"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'c'est là que'."
+    },
+    {
+      "position": 26,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Victor Hugo est né en 1802 à Besançon. Après ses études, il (1) ------ la poésie et le théâtre. Avec « Notre-Dame de Paris », (2) ------ il publia en 1831, il connut un grand succès. Opposé à Napoléon III, il dut (3) ------ en exil pendant près de vingt ans. C'est (4) ------ qu'il écrivit « Les Misérables ». Il (5) ------ en 1885 et fut honoré par des funérailles nationales.",
+      "question_text": "Blank (5)",
+      "options": [
+        {
+          "id": "a",
+          "text": "meurt"
+        },
+        {
+          "id": "b",
+          "text": "mourut"
+        },
+        {
+          "id": "c",
+          "text": "mourir"
+        },
+        {
+          "id": "d",
+          "text": "mourant"
+        },
+        {
+          "id": "e",
+          "text": "mort"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Passé simple."
+    },
+    {
+      "position": 27,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Comme les températures ont été très élevées cet été, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "la neige est tombée en abondance"
+        },
+        {
+          "id": "b",
+          "text": "les écoles ont ouvert plus tôt"
+        },
+        {
+          "id": "c",
+          "text": "les gens ont eu froid dans les bureaux"
+        },
+        {
+          "id": "d",
+          "text": "les prix du chauffage ont fortement augmenté"
+        },
+        {
+          "id": "e",
+          "text": "de nombreuses entreprises ont réduit leurs horaires de travail"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Conséquence."
+    },
+    {
+      "position": 28,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Bien qu'il ait plu toute la journée, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "la fête a eu lieu comme prévu en plein air"
+        },
+        {
+          "id": "b",
+          "text": "la fête a été annulée à cause du beau temps"
+        },
+        {
+          "id": "c",
+          "text": "personne n'est resté à la maison par hasard"
+        },
+        {
+          "id": "d",
+          "text": "le soleil n'a jamais cessé de briller"
+        },
+        {
+          "id": "e",
+          "text": "les invités sont arrivés avant le déluge"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Concession."
+    },
+    {
+      "position": 29,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Si tu avais révisé davantage, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "tu as réussi cet examen"
+        },
+        {
+          "id": "b",
+          "text": "tu réussiras cet examen"
+        },
+        {
+          "id": "c",
+          "text": "tu réussis cet examen demain"
+        },
+        {
+          "id": "d",
+          "text": "tu réussissais cet examen"
+        },
+        {
+          "id": "e",
+          "text": "tu aurais réussi cet examen"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Irréel du passé."
+    },
+    {
+      "position": 30,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Il parlait si vite que ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "personne ne pouvait le comprendre"
+        },
+        {
+          "id": "b",
+          "text": "ses amis étaient ravis de l'entendre"
+        },
+        {
+          "id": "c",
+          "text": "il s'arrêtait toutes les minutes"
+        },
+        {
+          "id": "d",
+          "text": "le public s'endormait paisiblement"
+        },
+        {
+          "id": "e",
+          "text": "tout le monde l'écoutait tranquillement"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Conséquence."
+    },
+    {
+      "position": 31,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Dès que le soleil se couche, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "la chaleur devient insupportable en plein jour depuis longtemps"
+        },
+        {
+          "id": "b",
+          "text": "les nuits sont les plus brûlantes de l'année"
+        },
+        {
+          "id": "c",
+          "text": "il fait toujours plus chaud qu'à midi"
+        },
+        {
+          "id": "d",
+          "text": "la température baisse rapidement dans le désert"
+        },
+        {
+          "id": "e",
+          "text": "le soleil se lève de nouveau aussitôt"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Temps."
+    },
+    {
+      "position": 32,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Elle apprend le français afin de ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "rester chez elle sans étudier"
+        },
+        {
+          "id": "b",
+          "text": "oublier ses études à Paris"
+        },
+        {
+          "id": "c",
+          "text": "poursuivre ses études à Paris"
+        },
+        {
+          "id": "d",
+          "text": "fuir tous les cours de langue"
+        },
+        {
+          "id": "e",
+          "text": "perdre son diplôme de lycée"
+        }
+      ],
+      "correct": "c",
+      "explanation": "But."
+    },
+    {
+      "position": 33,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Plus on commence tôt à réviser, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "moins on réussit au moment de l'examen"
+        },
+        {
+          "id": "b",
+          "text": "plus l'examen devient une corvée"
+        },
+        {
+          "id": "c",
+          "text": "moins on dort la veille de l'examen"
+        },
+        {
+          "id": "d",
+          "text": "plus on est serein le jour de l'examen"
+        },
+        {
+          "id": "e",
+          "text": "plus on oublie la date de l'examen"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Plus... plus."
+    },
+    {
+      "position": 34,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Après avoir terminé ses études, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "elle s'inscrit pour la première fois à l'université en général"
+        },
+        {
+          "id": "b",
+          "text": "elle n'a jamais cherché de travail"
+        },
+        {
+          "id": "c",
+          "text": "elle a trouvé un emploi dans une entreprise internationale"
+        },
+        {
+          "id": "d",
+          "text": "elle devient étudiante pour la deuxième fois"
+        },
+        {
+          "id": "e",
+          "text": "elle commence tout juste son premier cours"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Antériorité."
+    },
+    {
+      "position": 35,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Au lieu de s'excuser, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "il a embrassé tous ses collègues"
+        },
+        {
+          "id": "b",
+          "text": "il est resté poli et silencieux"
+        },
+        {
+          "id": "c",
+          "text": "il a présenté ses excuses à tout le monde"
+        },
+        {
+          "id": "d",
+          "text": "il a accusé les autres de l'erreur"
+        },
+        {
+          "id": "e",
+          "text": "il a remercié chaleureusement le public"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'au lieu de'."
+    },
+    {
+      "position": 36,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Sans ses lunettes, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "il ne peut presque rien lire"
+        },
+        {
+          "id": "b",
+          "text": "il voit comme un aigle"
+        },
+        {
+          "id": "c",
+          "text": "il est toujours en pleine forme"
+        },
+        {
+          "id": "d",
+          "text": "il lit parfaitement tous les livres"
+        },
+        {
+          "id": "e",
+          "text": "il joue très bien au football"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Condition."
+    },
+    {
+      "position": 37,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "Les experts préviennent que le nombre de jours de canicule continuera d'augmenter dans les années à venir.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uzmanlar sıcak gün sayısının sabit kalacağını açıkladı."
+        },
+        {
+          "id": "b",
+          "text": "Uzmanlar geçen yıl sıcak gün sayısının arttığını söyledi."
+        },
+        {
+          "id": "c",
+          "text": "Uzmanlar sıcak günlerin azalacağını müjdeliyor."
+        },
+        {
+          "id": "d",
+          "text": "Aşırı sıcaklar sayesinde uzmanlar uyarıyı bıraktı."
+        },
+        {
+          "id": "e",
+          "text": "Uzmanlar, önümüzdeki yıllarda aşırı sıcak gün sayısının artmaya devam edeceği konusunda uyarıyor."
+        }
+      ],
+      "correct": "e",
+      "explanation": "'continuer à augmenter'."
+    },
+    {
+      "position": 38,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "Si j'avais su cela, j'aurais décidé autrement.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Bunu bilseydim farklı karar verirdim."
+        },
+        {
+          "id": "b",
+          "text": "Bunu bildiğim için farklı karar verdim."
+        },
+        {
+          "id": "c",
+          "text": "Bunu bilmediğim için hâlâ karar vermedim."
+        },
+        {
+          "id": "d",
+          "text": "Bunu bildiğim hâlde aynı kararı verdim."
+        },
+        {
+          "id": "e",
+          "text": "Farklı karar verseydim bunu bilirdim."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Irréel."
+    },
+    {
+      "position": 39,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "On a informé les employés que le bureau déménagerait la semaine suivante.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Çalışanlar geçen hafta ofisten ayrıldı."
+        },
+        {
+          "id": "b",
+          "text": "Çalışanlara ofisin ertesi hafta taşınacağı bildirildi."
+        },
+        {
+          "id": "c",
+          "text": "Ofis, taşınma konusunda çalışanlardan bilgi aldı."
+        },
+        {
+          "id": "d",
+          "text": "Çalışanlar ofisi ertesi hafta taşıdı."
+        },
+        {
+          "id": "e",
+          "text": "Ofis çalışanları ertesi hafta bilgilendirecek."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Discours indirect."
+    },
+    {
+      "position": 40,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Bu yılki enflasyon oranının geçen yıldan daha düşük olması bekleniyor.",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'inflation attend que l'année soit plus basse."
+        },
+        {
+          "id": "b",
+          "text": "On s'attend à ce que le taux d'inflation soit plus bas cette année que l'année dernière."
+        },
+        {
+          "id": "c",
+          "text": "On n'attend rien du taux de cette année."
+        },
+        {
+          "id": "d",
+          "text": "On s'attend à ce que l'inflation ait été plus haute hier."
+        },
+        {
+          "id": "e",
+          "text": "Le taux de cette année était déjà plus bas qu'avant."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Attente."
+    },
+    {
+      "position": 41,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Daha çok çalışsaydın sınavı geçerdin.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Tu as réussi l'examen parce que tu as moins travaillé."
+        },
+        {
+          "id": "b",
+          "text": "Si tu réussis l'examen, tu travailleras plus."
+        },
+        {
+          "id": "c",
+          "text": "Si tu avais réussi l'examen, tu aurais moins travaillé."
+        },
+        {
+          "id": "d",
+          "text": "Si tu avais plus travaillé, tu aurais réussi l'examen."
+        },
+        {
+          "id": "e",
+          "text": "Si tu travailles plus, tu réussis l'examen hier."
+        }
+      ],
+      "correct": "d",
+      "explanation": "Irréel."
+    },
+    {
+      "position": 42,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Bu kuralın istisnaları da var.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Cette règle a aussi des exceptions."
+        },
+        {
+          "id": "b",
+          "text": "Cette exception est la seule règle."
+        },
+        {
+          "id": "c",
+          "text": "Cette règle ignore toutes les règles."
+        },
+        {
+          "id": "d",
+          "text": "Les exceptions valent sans cette règle."
+        },
+        {
+          "id": "e",
+          "text": "Les exceptions ont aussi fait cette règle."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Exception."
+    },
+    {
+      "position": 43,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Le télétravail s'est fortement développé depuis quelques années. Il permet aux salariés de gagner du temps de transport et de mieux organiser leur journée. Beaucoup affirment aussi être plus concentrés chez eux qu'au bureau. Cependant, certains souffrent de l'isolement et de la difficulté à séparer vie privée et vie professionnelle. Les entreprises tentent donc de trouver un équilibre en proposant deux ou trois jours de présence par semaine. Les spécialistes estiment que ce modèle hybride deviendra la norme.",
+      "question_text": "Qu'est-ce que le télétravail permet de gagner ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Des collègues"
+        },
+        {
+          "id": "b",
+          "text": "De nouveaux bureaux"
+        },
+        {
+          "id": "c",
+          "text": "Du temps de transport"
+        },
+        {
+          "id": "d",
+          "text": "Des vacances"
+        },
+        {
+          "id": "e",
+          "text": "De l'argent de poche"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Deuxième phrase."
+    },
+    {
+      "position": 44,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Le télétravail s'est fortement développé depuis quelques années. Il permet aux salariés de gagner du temps de transport et de mieux organiser leur journée. Beaucoup affirment aussi être plus concentrés chez eux qu'au bureau. Cependant, certains souffrent de l'isolement et de la difficulté à séparer vie privée et vie professionnelle. Les entreprises tentent donc de trouver un équilibre en proposant deux ou trois jours de présence par semaine. Les spécialistes estiment que ce modèle hybride deviendra la norme.",
+      "question_text": "Que disent beaucoup de salariés ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Qu'ils préfèrent le bruit"
+        },
+        {
+          "id": "b",
+          "text": "Qu'ils sont plus concentrés chez eux"
+        },
+        {
+          "id": "c",
+          "text": "Qu'ils détestent les ordinateurs"
+        },
+        {
+          "id": "d",
+          "text": "Qu'ils ne peuvent pas travailler"
+        },
+        {
+          "id": "e",
+          "text": "Qu'ils dorment au travail"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Troisième phrase."
+    },
+    {
+      "position": 45,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Le télétravail s'est fortement développé depuis quelques années. Il permet aux salariés de gagner du temps de transport et de mieux organiser leur journée. Beaucoup affirment aussi être plus concentrés chez eux qu'au bureau. Cependant, certains souffrent de l'isolement et de la difficulté à séparer vie privée et vie professionnelle. Les entreprises tentent donc de trouver un équilibre en proposant deux ou trois jours de présence par semaine. Les spécialistes estiment que ce modèle hybride deviendra la norme.",
+      "question_text": "De quoi souffrent certains télétravailleurs ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "De manque d'ordinateurs"
+        },
+        {
+          "id": "b",
+          "text": "De trop de réunions"
+        },
+        {
+          "id": "c",
+          "text": "De salaires trop hauts"
+        },
+        {
+          "id": "d",
+          "text": "De trop de bruit"
+        },
+        {
+          "id": "e",
+          "text": "D'isolement"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Quatrième phrase."
+    },
+    {
+      "position": 46,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Le télétravail s'est fortement développé depuis quelques années. Il permet aux salariés de gagner du temps de transport et de mieux organiser leur journée. Beaucoup affirment aussi être plus concentrés chez eux qu'au bureau. Cependant, certains souffrent de l'isolement et de la difficulté à séparer vie privée et vie professionnelle. Les entreprises tentent donc de trouver un équilibre en proposant deux ou trois jours de présence par semaine. Les spécialistes estiment que ce modèle hybride deviendra la norme.",
+      "question_text": "Que proposent les entreprises ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Cinq jours au bureau"
+        },
+        {
+          "id": "b",
+          "text": "Un deuxième emploi"
+        },
+        {
+          "id": "c",
+          "text": "Deux ou trois jours de présence par semaine"
+        },
+        {
+          "id": "d",
+          "text": "Aucun jour au bureau"
+        },
+        {
+          "id": "e",
+          "text": "Un mois de congé"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Cinquième phrase."
+    },
+    {
+      "position": 47,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Le télétravail s'est fortement développé depuis quelques années. Il permet aux salariés de gagner du temps de transport et de mieux organiser leur journée. Beaucoup affirment aussi être plus concentrés chez eux qu'au bureau. Cependant, certains souffrent de l'isolement et de la difficulté à séparer vie privée et vie professionnelle. Les entreprises tentent donc de trouver un équilibre en proposant deux ou trois jours de présence par semaine. Les spécialistes estiment que ce modèle hybride deviendra la norme.",
+      "question_text": "Que pensent les spécialistes ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Que le travail sera interdit"
+        },
+        {
+          "id": "b",
+          "text": "Que le modèle hybride deviendra la norme"
+        },
+        {
+          "id": "c",
+          "text": "Que tous iront au bureau"
+        },
+        {
+          "id": "d",
+          "text": "Que le télétravail disparaîtra"
+        },
+        {
+          "id": "e",
+          "text": "Que les bureaux seront vendus"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Dernière phrase."
+    },
+    {
+      "position": 48,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Les abeilles jouent un rôle essentiel dans la nature. En butinant, elles transportent le pollen d'une fleur à l'autre et permettent ainsi la reproduction de nombreuses plantes. On estime qu'une grande partie de notre alimentation dépend de cette pollinisation. Malheureusement, leur nombre diminue à cause des pesticides, de la perte d'habitats et du changement climatique. Pour les protéger, des apiculteurs et des associations plantent des fleurs sauvages et réclament des règles plus strictes sur les produits chimiques. Chacun peut aussi agir en installant un jardin accueillant sur son balcon.",
+      "question_text": "Que font les abeilles en butinant ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elles fabriquent du plastique"
+        },
+        {
+          "id": "b",
+          "text": "Elles détruisent les plantes"
+        },
+        {
+          "id": "c",
+          "text": "Elles dorment sur les feuilles"
+        },
+        {
+          "id": "d",
+          "text": "Elles transportent le pollen d'une fleur à l'autre"
+        },
+        {
+          "id": "e",
+          "text": "Elles mangent les fleurs"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Deuxième phrase."
+    },
+    {
+      "position": 49,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Les abeilles jouent un rôle essentiel dans la nature. En butinant, elles transportent le pollen d'une fleur à l'autre et permettent ainsi la reproduction de nombreuses plantes. On estime qu'une grande partie de notre alimentation dépend de cette pollinisation. Malheureusement, leur nombre diminue à cause des pesticides, de la perte d'habitats et du changement climatique. Pour les protéger, des apiculteurs et des associations plantent des fleurs sauvages et réclament des règles plus strictes sur les produits chimiques. Chacun peut aussi agir en installant un jardin accueillant sur son balcon.",
+      "question_text": "De quoi dépend une grande partie de notre alimentation ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "De la pollinisation"
+        },
+        {
+          "id": "b",
+          "text": "De la pluie seule"
+        },
+        {
+          "id": "c",
+          "text": "Du bruit des insectes"
+        },
+        {
+          "id": "d",
+          "text": "Des routes"
+        },
+        {
+          "id": "e",
+          "text": "Des machines"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Troisième phrase."
+    },
+    {
+      "position": 50,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Les abeilles jouent un rôle essentiel dans la nature. En butinant, elles transportent le pollen d'une fleur à l'autre et permettent ainsi la reproduction de nombreuses plantes. On estime qu'une grande partie de notre alimentation dépend de cette pollinisation. Malheureusement, leur nombre diminue à cause des pesticides, de la perte d'habitats et du changement climatique. Pour les protéger, des apiculteurs et des associations plantent des fleurs sauvages et réclament des règles plus strictes sur les produits chimiques. Chacun peut aussi agir en installant un jardin accueillant sur son balcon.",
+      "question_text": "Pourquoi leur nombre diminue-t-il ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "À cause du miel"
+        },
+        {
+          "id": "b",
+          "text": "À cause de trop de fleurs"
+        },
+        {
+          "id": "c",
+          "text": "À cause des apiculteurs"
+        },
+        {
+          "id": "d",
+          "text": "À cause du froid seulement"
+        },
+        {
+          "id": "e",
+          "text": "À cause des pesticides, de la perte d'habitats et du climat"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Quatrième phrase."
+    },
+    {
+      "position": 51,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Les abeilles jouent un rôle essentiel dans la nature. En butinant, elles transportent le pollen d'une fleur à l'autre et permettent ainsi la reproduction de nombreuses plantes. On estime qu'une grande partie de notre alimentation dépend de cette pollinisation. Malheureusement, leur nombre diminue à cause des pesticides, de la perte d'habitats et du changement climatique. Pour les protéger, des apiculteurs et des associations plantent des fleurs sauvages et réclament des règles plus strictes sur les produits chimiques. Chacun peut aussi agir en installant un jardin accueillant sur son balcon.",
+      "question_text": "Que font des associations pour les protéger ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elles ferment les jardins"
+        },
+        {
+          "id": "b",
+          "text": "Elles coupent les arbres"
+        },
+        {
+          "id": "c",
+          "text": "Elles vendent du miel pas cher"
+        },
+        {
+          "id": "d",
+          "text": "Elles plantent des fleurs sauvages"
+        },
+        {
+          "id": "e",
+          "text": "Elles construisent des routes"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Cinquième phrase."
+    },
+    {
+      "position": 52,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Les abeilles jouent un rôle essentiel dans la nature. En butinant, elles transportent le pollen d'une fleur à l'autre et permettent ainsi la reproduction de nombreuses plantes. On estime qu'une grande partie de notre alimentation dépend de cette pollinisation. Malheureusement, leur nombre diminue à cause des pesticides, de la perte d'habitats et du changement climatique. Pour les protéger, des apiculteurs et des associations plantent des fleurs sauvages et réclament des règles plus strictes sur les produits chimiques. Chacun peut aussi agir en installant un jardin accueillant sur son balcon.",
+      "question_text": "Que peut faire chacun ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Éviter toutes les fleurs"
+        },
+        {
+          "id": "b",
+          "text": "Installer un jardin accueillant sur son balcon"
+        },
+        {
+          "id": "c",
+          "text": "Acheter plus de pesticides"
+        },
+        {
+          "id": "d",
+          "text": "Chasser les insectes"
+        },
+        {
+          "id": "e",
+          "text": "Fermer ses fenêtres"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Dernière phrase."
+    },
+    {
+      "position": 53,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Le système scolaire français est organisé en trois grands niveaux : l'école primaire, le collège et le lycée. L'école est obligatoire de trois à seize ans. À la fin du lycée, les élèves passent le baccalauréat, un examen national qui ouvre l'accès à l'université. L'enseignement public est gratuit, ce qui garantit à tous le droit à l'éducation. Toutefois, des inégalités persistent entre les territoires. Le gouvernement cherche donc à renforcer l'aide aux écoles des quartiers défavorisés.",
+      "question_text": "Combien de niveaux comporte le système scolaire ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Trois grands niveaux"
+        },
+        {
+          "id": "b",
+          "text": "Un seul niveau"
+        },
+        {
+          "id": "c",
+          "text": "Dix niveaux"
+        },
+        {
+          "id": "d",
+          "text": "Cinq niveaux"
+        },
+        {
+          "id": "e",
+          "text": "Deux niveaux"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Première phrase."
+    },
+    {
+      "position": 54,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Le système scolaire français est organisé en trois grands niveaux : l'école primaire, le collège et le lycée. L'école est obligatoire de trois à seize ans. À la fin du lycée, les élèves passent le baccalauréat, un examen national qui ouvre l'accès à l'université. L'enseignement public est gratuit, ce qui garantit à tous le droit à l'éducation. Toutefois, des inégalités persistent entre les territoires. Le gouvernement cherche donc à renforcer l'aide aux écoles des quartiers défavorisés.",
+      "question_text": "À quel âge l'école est-elle obligatoire ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "De dix à vingt ans"
+        },
+        {
+          "id": "b",
+          "text": "Jusqu'à six ans"
+        },
+        {
+          "id": "c",
+          "text": "Seulement à sept ans"
+        },
+        {
+          "id": "d",
+          "text": "À partir de dix-huit ans"
+        },
+        {
+          "id": "e",
+          "text": "De trois à seize ans"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Deuxième phrase."
+    },
+    {
+      "position": 55,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Le système scolaire français est organisé en trois grands niveaux : l'école primaire, le collège et le lycée. L'école est obligatoire de trois à seize ans. À la fin du lycée, les élèves passent le baccalauréat, un examen national qui ouvre l'accès à l'université. L'enseignement public est gratuit, ce qui garantit à tous le droit à l'éducation. Toutefois, des inégalités persistent entre les territoires. Le gouvernement cherche donc à renforcer l'aide aux écoles des quartiers défavorisés.",
+      "question_text": "À quoi sert le baccalauréat ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "À quitter le pays"
+        },
+        {
+          "id": "b",
+          "text": "À entrer à l'école maternelle"
+        },
+        {
+          "id": "c",
+          "text": "À trouver un logement"
+        },
+        {
+          "id": "d",
+          "text": "À obtenir un permis"
+        },
+        {
+          "id": "e",
+          "text": "À ouvrir l'accès à l'université"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Troisième phrase."
+    },
+    {
+      "position": 56,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Le système scolaire français est organisé en trois grands niveaux : l'école primaire, le collège et le lycée. L'école est obligatoire de trois à seize ans. À la fin du lycée, les élèves passent le baccalauréat, un examen national qui ouvre l'accès à l'université. L'enseignement public est gratuit, ce qui garantit à tous le droit à l'éducation. Toutefois, des inégalités persistent entre les territoires. Le gouvernement cherche donc à renforcer l'aide aux écoles des quartiers défavorisés.",
+      "question_text": "Que garantit l'enseignement public gratuit ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Des salaires élevés"
+        },
+        {
+          "id": "b",
+          "text": "Des examens supprimés"
+        },
+        {
+          "id": "c",
+          "text": "Des vacances sans fin"
+        },
+        {
+          "id": "d",
+          "text": "Des écoles privées seulement"
+        },
+        {
+          "id": "e",
+          "text": "Le droit à l'éducation pour tous"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Quatrième phrase."
+    },
+    {
+      "position": 57,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Le système scolaire français est organisé en trois grands niveaux : l'école primaire, le collège et le lycée. L'école est obligatoire de trois à seize ans. À la fin du lycée, les élèves passent le baccalauréat, un examen national qui ouvre l'accès à l'université. L'enseignement public est gratuit, ce qui garantit à tous le droit à l'éducation. Toutefois, des inégalités persistent entre les territoires. Le gouvernement cherche donc à renforcer l'aide aux écoles des quartiers défavorisés.",
+      "question_text": "Que cherche le gouvernement ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Fermer ces écoles"
+        },
+        {
+          "id": "b",
+          "text": "Supprimer le baccalauréat"
+        },
+        {
+          "id": "c",
+          "text": "Augmenter les inégalités"
+        },
+        {
+          "id": "d",
+          "text": "Réduire l'école obligatoire"
+        },
+        {
+          "id": "e",
+          "text": "Renforcer l'aide aux écoles défavorisées"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Dernière phrase."
+    },
+    {
+      "position": 58,
+      "category": "reading",
+      "group": "r4",
+      "passage": "L'intelligence artificielle transforme de nombreux secteurs. En médecine, elle aide à détecter plus tôt certaines maladies grâce à l'analyse d'images. Dans l'industrie, elle permet d'optimiser la production et de réduire les pannes. Cependant, cette évolution inquiète : certains métiers pourraient disparaître et les données personnelles doivent être mieux protégées. L'Union européenne prépare donc des règles pour encadrer son usage. Les experts insistent sur la nécessité de former les citoyens afin qu'ils comprennent ces outils.",
+      "question_text": "À quoi sert l'IA en médecine ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "À détecter plus tôt certaines maladies"
+        },
+        {
+          "id": "b",
+          "text": "À fermer les cliniques"
+        },
+        {
+          "id": "c",
+          "text": "À remplacer les hôpitaux"
+        },
+        {
+          "id": "d",
+          "text": "À vendre des images"
+        },
+        {
+          "id": "e",
+          "text": "À fabriquer des médicaments seuls"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Deuxième phrase."
+    },
+    {
+      "position": 59,
+      "category": "reading",
+      "group": "r4",
+      "passage": "L'intelligence artificielle transforme de nombreux secteurs. En médecine, elle aide à détecter plus tôt certaines maladies grâce à l'analyse d'images. Dans l'industrie, elle permet d'optimiser la production et de réduire les pannes. Cependant, cette évolution inquiète : certains métiers pourraient disparaître et les données personnelles doivent être mieux protégées. L'Union européenne prépare donc des règles pour encadrer son usage. Les experts insistent sur la nécessité de former les citoyens afin qu'ils comprennent ces outils.",
+      "question_text": "Que permet-elle dans l'industrie ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Augmenter les pannes"
+        },
+        {
+          "id": "b",
+          "text": "Optimiser la production et réduire les pannes"
+        },
+        {
+          "id": "c",
+          "text": "Arrêter la production"
+        },
+        {
+          "id": "d",
+          "text": "Éviter tout contrôle"
+        },
+        {
+          "id": "e",
+          "text": "Supprimer les usines"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Troisième phrase."
+    },
+    {
+      "position": 60,
+      "category": "reading",
+      "group": "r4",
+      "passage": "L'intelligence artificielle transforme de nombreux secteurs. En médecine, elle aide à détecter plus tôt certaines maladies grâce à l'analyse d'images. Dans l'industrie, elle permet d'optimiser la production et de réduire les pannes. Cependant, cette évolution inquiète : certains métiers pourraient disparaître et les données personnelles doivent être mieux protégées. L'Union européenne prépare donc des règles pour encadrer son usage. Les experts insistent sur la nécessité de former les citoyens afin qu'ils comprennent ces outils.",
+      "question_text": "Qu'est-ce qui inquiète ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le nombre de touristes"
+        },
+        {
+          "id": "b",
+          "text": "La disparition de métiers et la protection des données"
+        },
+        {
+          "id": "c",
+          "text": "La longueur des journées"
+        },
+        {
+          "id": "d",
+          "text": "Le prix du pain"
+        },
+        {
+          "id": "e",
+          "text": "La météo"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Quatrième phrase."
+    },
+    {
+      "position": 61,
+      "category": "reading",
+      "group": "r4",
+      "passage": "L'intelligence artificielle transforme de nombreux secteurs. En médecine, elle aide à détecter plus tôt certaines maladies grâce à l'analyse d'images. Dans l'industrie, elle permet d'optimiser la production et de réduire les pannes. Cependant, cette évolution inquiète : certains métiers pourraient disparaître et les données personnelles doivent être mieux protégées. L'Union européenne prépare donc des règles pour encadrer son usage. Les experts insistent sur la nécessité de former les citoyens afin qu'ils comprennent ces outils.",
+      "question_text": "Que prépare l'Union européenne ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Une monnaie unique"
+        },
+        {
+          "id": "b",
+          "text": "Des règles pour encadrer l'usage de l'IA"
+        },
+        {
+          "id": "c",
+          "text": "Un voyage spatial"
+        },
+        {
+          "id": "d",
+          "text": "Un parc d'attractions"
+        },
+        {
+          "id": "e",
+          "text": "Un nouveau sport"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Cinquième phrase."
+    },
+    {
+      "position": 62,
+      "category": "reading",
+      "group": "r4",
+      "passage": "L'intelligence artificielle transforme de nombreux secteurs. En médecine, elle aide à détecter plus tôt certaines maladies grâce à l'analyse d'images. Dans l'industrie, elle permet d'optimiser la production et de réduire les pannes. Cependant, cette évolution inquiète : certains métiers pourraient disparaître et les données personnelles doivent être mieux protégées. L'Union européenne prépare donc des règles pour encadrer son usage. Les experts insistent sur la nécessité de former les citoyens afin qu'ils comprennent ces outils.",
+      "question_text": "Sur quoi insistent les experts ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sur la vente de robots"
+        },
+        {
+          "id": "b",
+          "text": "Sur la fermeture des écoles"
+        },
+        {
+          "id": "c",
+          "text": "Sur la formation des citoyens"
+        },
+        {
+          "id": "d",
+          "text": "Sur la baisse des salaires"
+        },
+        {
+          "id": "e",
+          "text": "Sur l'interdiction de l'IA"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Dernière phrase."
+    },
+    {
+      "position": 63,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "— Bonjour, j'ai rendez-vous avec le docteur Martin.\n— ------\n— Merci, je patienterai là-bas.",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'été est ma saison préférée."
+        },
+        {
+          "id": "b",
+          "text": "La salle a été construite au Moyen Âge."
+        },
+        {
+          "id": "c",
+          "text": "Veuillez vous asseoir dans la salle d'attente, il vous recevra dans quelques minutes."
+        },
+        {
+          "id": "d",
+          "text": "J'aime boire du thé vert."
+        },
+        {
+          "id": "e",
+          "text": "Le docteur Martin est un écrivain célèbre."
+        }
+      ],
+      "correct": "c",
+      "explanation": "Médecin."
+    },
+    {
+      "position": 64,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "— Puis-je vous aider ?\n— ------\n— Alors je vais à la caisse.",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'enfant a de la fièvre."
+        },
+        {
+          "id": "b",
+          "text": "Le train va partir."
+        },
+        {
+          "id": "c",
+          "text": "Je cherche une veste chaude pour l'hiver, en taille M."
+        },
+        {
+          "id": "d",
+          "text": "Hier, j'étais à la piscine."
+        },
+        {
+          "id": "e",
+          "text": "Ma voiture est dans le garage. dans la plupart des cas"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Magasin."
+    },
+    {
+      "position": 65,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "— Comment trouvez-vous votre nouveau bureau ?\n— ------\n— Tant mieux, ça me fait plaisir.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le concert commence à huit heures."
+        },
+        {
+          "id": "b",
+          "text": "Il est lumineux et moderne, et les collègues sont très sympathiques."
+        },
+        {
+          "id": "c",
+          "text": "La clé est sur la table."
+        },
+        {
+          "id": "d",
+          "text": "J'habite près d'une rivière."
+        },
+        {
+          "id": "e",
+          "text": "Les bureaux sont construits en bois. à ce moment-là"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Bureau."
+    },
+    {
+      "position": 66,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "— Tu as appris que le concert est annulé ?\n— ------\n— Dommage, je m'en faisais une joie.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Non, que s'est-il passé ? Le chanteur est tombé malade ?"
+        },
+        {
+          "id": "b",
+          "text": "Je porte volontiers des chemises bleues."
+        },
+        {
+          "id": "c",
+          "text": "Le pain est rassis."
+        },
+        {
+          "id": "d",
+          "text": "Les concerts ont lieu seulement l'hiver."
+        },
+        {
+          "id": "e",
+          "text": "Le train est parti hier."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Annulation."
+    },
+    {
+      "position": 67,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "— Quel est le moyen le plus rapide pour aller à l'aéroport ?\n— ------\n— Merci pour le conseil.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Je bois mon café sans sucre."
+        },
+        {
+          "id": "b",
+          "text": "Les avions sont très grands."
+        },
+        {
+          "id": "c",
+          "text": "Aujourd'hui, c'est mercredi."
+        },
+        {
+          "id": "d",
+          "text": "L'aéroport est situé dans une forêt. depuis longtemps"
+        },
+        {
+          "id": "e",
+          "text": "Prenez le RER, il passe toutes les dix minutes."
+        }
+      ],
+      "correct": "e",
+      "explanation": "Transport."
+    },
+    {
+      "position": 68,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Elle a obtenu le poste bien qu'elle ait peu d'expérience.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elle a obtenu le poste sans candidature."
+        },
+        {
+          "id": "b",
+          "text": "Elle n'a jamais postulé."
+        },
+        {
+          "id": "c",
+          "text": "Malgré son manque d'expérience, elle a été engagée."
+        },
+        {
+          "id": "d",
+          "text": "Elle a été licenciée pour trop d'expérience."
+        },
+        {
+          "id": "e",
+          "text": "À cause de sa grande expérience, elle a été refusée."
+        }
+      ],
+      "correct": "c",
+      "explanation": "Concession."
+    },
+    {
+      "position": 69,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Il ne faut pas tirer de conclusions hâtives.",
+      "options": [
+        {
+          "id": "a",
+          "text": "On n'a jamais le droit d'avoir une opinion."
+        },
+        {
+          "id": "b",
+          "text": "Il vaut mieux ne pas juger trop vite."
+        },
+        {
+          "id": "c",
+          "text": "Il faut tout croire."
+        },
+        {
+          "id": "d",
+          "text": "On ne doit lire que la presse."
+        },
+        {
+          "id": "e",
+          "text": "Il faut toujours décider immédiatement."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Prudence."
+    },
+    {
+      "position": 70,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Il s'est fait à l'idée de déménager.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il ne se réjouit pas de rentrer."
+        },
+        {
+          "id": "b",
+          "text": "Il refuse de préparer le déménagement."
+        },
+        {
+          "id": "c",
+          "text": "Il a accepté de devoir déménager."
+        },
+        {
+          "id": "d",
+          "text": "Il a chassé cette idée."
+        },
+        {
+          "id": "e",
+          "text": "Il a déjà annulé le déménagement."
+        }
+      ],
+      "correct": "c",
+      "explanation": "Acceptation."
+    },
+    {
+      "position": 71,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Elle est amoureuse jusqu'aux oreilles.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elle n'a aucun intérêt pour lui."
+        },
+        {
+          "id": "b",
+          "text": "Elle n'entend rien avec ses oreilles."
+        },
+        {
+          "id": "c",
+          "text": "Elle est éperdument amoureuse de lui."
+        },
+        {
+          "id": "d",
+          "text": "Elle l'aime un tout petit peu."
+        },
+        {
+          "id": "e",
+          "text": "Elle s'est mariée hier."
+        }
+      ],
+      "correct": "c",
+      "explanation": "Expression."
+    },
+    {
+      "position": 72,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Les médias numériques font désormais partie du quotidien scolaire. ------. En même temps, les enseignants doivent apprendre à les utiliser intelligemment.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Les tablettes et les logiciels permettent d'apprendre à son propre rythme"
+        },
+        {
+          "id": "b",
+          "text": "Les élèves apprennent toujours moins avec les écrans"
+        },
+        {
+          "id": "c",
+          "text": "Les tableaux et la craie sont interdits par la loi"
+        },
+        {
+          "id": "d",
+          "text": "Les ordinateurs ne s'utilisent que pendant les vacances"
+        },
+        {
+          "id": "e",
+          "text": "Il n'y a plus de livres dans aucune école"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'En même temps'."
+    },
+    {
+      "position": 73,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Le changement climatique transforme l'agriculture. ------. C'est pourquoi les agriculteurs adaptent leurs méthodes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Les récoltes augmentent automatiquement chaque année à ce moment-là"
+        },
+        {
+          "id": "b",
+          "text": "Les agriculteurs n'ont aucun souci avec la météo"
+        },
+        {
+          "id": "c",
+          "text": "Les sécheresses prolongées et les pluies violentes menacent les récoltes"
+        },
+        {
+          "id": "d",
+          "text": "Les fruits poussent seulement en hiver sous serre"
+        },
+        {
+          "id": "e",
+          "text": "Les hivers doux font geler toutes les plantes"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'C'est pourquoi'."
+    },
+    {
+      "position": 74,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Beaucoup de personnes s'engagent comme bénévoles. ------. Pourtant, les associations souhaitent davantage de jeunes volontaires.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elles aident dans des clubs sportifs, chez les pompiers ou dans des structures sociales"
+        },
+        {
+          "id": "b",
+          "text": "Elles évitent toute forme de vie collective"
+        },
+        {
+          "id": "c",
+          "text": "Elles reçoivent pour cela un salaire élevé chaque mois en général"
+        },
+        {
+          "id": "d",
+          "text": "Elles n'ont jamais de temps pour les autres"
+        },
+        {
+          "id": "e",
+          "text": "Elles travaillent uniquement à l'étranger"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Pourtant'."
+    },
+    {
+      "position": 75,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Le nombre de cyclistes augmente dans les villes. ------. Les municipalités prévoient donc de nouvelles pistes cyclables.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le vélo coûte plus cher que n'importe quelle voiture"
+        },
+        {
+          "id": "b",
+          "text": "Les voitures seront bientôt interdites partout"
+        },
+        {
+          "id": "c",
+          "text": "Le vélo est économique, écologique et souvent plus rapide que la voiture dans les embouteillages"
+        },
+        {
+          "id": "d",
+          "text": "Les piétons n'utilisent plus que des escalators"
+        },
+        {
+          "id": "e",
+          "text": "Les pistes cyclables sont inutiles à la campagne"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'donc'."
+    },
+    {
+      "position": 76,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) La Loire est le plus long fleuve de France.\n(II) Elle prend sa source dans le Massif central.\n(III) Ses rives sont ponctuées de nombreux châteaux.\n(IV) Les dauphins sont des mammifères marins très intelligents.\n(V) Beaucoup de touristes y font des croisières.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "d",
+      "explanation": "(IV) yunus."
+    },
+    {
+      "position": 77,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Le marché de Noël de Strasbourg est célèbre dans toute l'Europe.\n(II) Il a lieu chaque année pendant l'Avent.\n(III) On peut y déguster du vin chaud et des biscuits.\n(IV) La Terre tourne sur elle-même en vingt-quatre heures.\n(V) On y trouve aussi de l'artisanat en bois.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "d",
+      "explanation": "(IV) dünya."
+    },
+    {
+      "position": 78,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) L'Assemblée nationale est l'une des deux chambres du Parlement français.\n(II) Ses députés sont élus pour cinq ans.\n(III) Ils votent les lois.\n(IV) Les manchots vivent dans l'hémisphère sud.\n(V) Le gouvernement doit avoir leur confiance.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "d",
+      "explanation": "(IV) penguen."
+    },
+    {
+      "position": 79,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Les études à l'université publique en France sont peu coûteuses.\n(II) Les étudiants paient seulement des frais d'inscription modestes.\n(III) Ils bénéficient souvent de tarifs réduits dans les transports.\n(IV) Un cube possède six faces.\n(V) Beaucoup d'étudiants étrangers apprécient ces conditions.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "d",
+      "explanation": "(IV) küp."
+    },
+    {
+      "position": 80,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Le port du Havre est l'un des plus grands ports de France.\n(II) De nombreux porte-conteneurs y font escale chaque jour.\n(III) Il offre des emplois à beaucoup de personnes.\n(IV) Les roses fleurissent surtout au début de l'été.\n(V) Il est aussi apprécié des touristes.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "d",
+      "explanation": "(IV) gül."
+    }
+  ]
+}

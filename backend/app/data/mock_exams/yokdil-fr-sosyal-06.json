@@ -1,0 +1,2489 @@
+{
+  "exam_type": "yokdil",
+  "lang": "fr",
+  "field": "sosyal",
+  "mock_no": 6,
+  "source": "gemini-user",
+  "questions": [
+    {
+      "position": 1,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Les philosophes des Lumières ont ------ le pouvoir absolu des monarques.",
+      "options": [
+        {
+          "id": "a",
+          "text": "mis en scène"
+        },
+        {
+          "id": "b",
+          "text": "mis à l'abri"
+        },
+        {
+          "id": "c",
+          "text": "mis en bouteille"
+        },
+        {
+          "id": "d",
+          "text": "remis en cause"
+        },
+        {
+          "id": "e",
+          "text": "mis en pot"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Mutlak iktidarı sorgulamak: 'remettre en cause'."
+    },
+    {
+      "position": 2,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "L'Union européenne cherche à ------ les politiques économiques de ses États membres.",
+      "options": [
+        {
+          "id": "a",
+          "text": "dessiner"
+        },
+        {
+          "id": "b",
+          "text": "coordonner"
+        },
+        {
+          "id": "c",
+          "text": "peigner"
+        },
+        {
+          "id": "d",
+          "text": "morceler"
+        },
+        {
+          "id": "e",
+          "text": "alourdir"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Politikaları koordine etmek: 'coordonner'."
+    },
+    {
+      "position": 3,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Les publicitaires ------ souvent sur les émotions des consommateurs.",
+      "options": [
+        {
+          "id": "a",
+          "text": "jouent"
+        },
+        {
+          "id": "b",
+          "text": "tissent"
+        },
+        {
+          "id": "c",
+          "text": "pleuvent"
+        },
+        {
+          "id": "d",
+          "text": "dorment"
+        },
+        {
+          "id": "e",
+          "text": "mangent"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Jouer sur les émotions' = duygulara oynamak."
+    },
+    {
+      "position": 4,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "La bibliothèque municipale a ------ ses horaires d'ouverture pour accueillir plus d'étudiants.",
+      "options": [
+        {
+          "id": "a",
+          "text": "plié"
+        },
+        {
+          "id": "b",
+          "text": "gelé"
+        },
+        {
+          "id": "c",
+          "text": "rétréci"
+        },
+        {
+          "id": "d",
+          "text": "élargi"
+        },
+        {
+          "id": "e",
+          "text": "caché"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Çalışma saatlerini genişletmek: 'élargir'."
+    },
+    {
+      "position": 5,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Les agriculteurs biologiques ------ l'usage de produits chimiques de synthèse.",
+      "options": [
+        {
+          "id": "a",
+          "text": "plantent"
+        },
+        {
+          "id": "b",
+          "text": "chantent"
+        },
+        {
+          "id": "c",
+          "text": "bannissent"
+        },
+        {
+          "id": "d",
+          "text": "goûtent"
+        },
+        {
+          "id": "e",
+          "text": "dessinent"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Kimyasalları yasaklamak: 'bannir'."
+    },
+    {
+      "position": 6,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "La pauvreté ------ plus fortement les familles monoparentales.",
+      "options": [
+        {
+          "id": "a",
+          "text": "salue"
+        },
+        {
+          "id": "b",
+          "text": "bénit"
+        },
+        {
+          "id": "c",
+          "text": "berce"
+        },
+        {
+          "id": "d",
+          "text": "dore"
+        },
+        {
+          "id": "e",
+          "text": "frappe"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Yoksulluk tek ebeveynli aileleri 'frapper' (vurmak/etkilemek)."
+    },
+    {
+      "position": 7,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Le musée a ------ une exposition consacrée aux arts de l'Islam.",
+      "options": [
+        {
+          "id": "a",
+          "text": "avalé"
+        },
+        {
+          "id": "b",
+          "text": "vendangé"
+        },
+        {
+          "id": "c",
+          "text": "organisé"
+        },
+        {
+          "id": "d",
+          "text": "gonflé"
+        },
+        {
+          "id": "e",
+          "text": "tordu"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Sergi düzenlemek: 'organiser une exposition'."
+    },
+    {
+      "position": 8,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Les ministres ont ------ un accord après deux jours de négociations intenses.",
+      "options": [
+        {
+          "id": "a",
+          "text": "lavé"
+        },
+        {
+          "id": "b",
+          "text": "chanté"
+        },
+        {
+          "id": "c",
+          "text": "conclu"
+        },
+        {
+          "id": "d",
+          "text": "perdu de vue"
+        },
+        {
+          "id": "e",
+          "text": "épluché"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Anlaşma imzalamak/sonuçlandırmak: 'conclure'."
+    },
+    {
+      "position": 9,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "L'abstention reste ------ chez les jeunes électeurs de moins de vingt-cinq ans.",
+      "options": [
+        {
+          "id": "a",
+          "text": "rugueuse"
+        },
+        {
+          "id": "b",
+          "text": "épaisse"
+        },
+        {
+          "id": "c",
+          "text": "fleurie"
+        },
+        {
+          "id": "d",
+          "text": "salée"
+        },
+        {
+          "id": "e",
+          "text": "élevée"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Çekimserlik oranı yüksek: 'abstention élevée'."
+    },
+    {
+      "position": 10,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "La mode rapide ------ de graves problèmes sociaux et environnementaux.",
+      "options": [
+        {
+          "id": "a",
+          "text": "caresse"
+        },
+        {
+          "id": "b",
+          "text": "soulève"
+        },
+        {
+          "id": "c",
+          "text": "dessèche"
+        },
+        {
+          "id": "d",
+          "text": "applaudit"
+        },
+        {
+          "id": "e",
+          "text": "sommeille"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Sorunlar doğurmak/gündeme getirmek: 'soulever des problèmes'."
+    },
+    {
+      "position": 11,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Les spectateurs, ------ certains étaient venus de loin, ont attendu des heures.",
+      "options": [
+        {
+          "id": "a",
+          "text": "dont"
+        },
+        {
+          "id": "b",
+          "text": "que"
+        },
+        {
+          "id": "c",
+          "text": "où"
+        },
+        {
+          "id": "d",
+          "text": "lequel"
+        },
+        {
+          "id": "e",
+          "text": "quoi"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Dont certains' = bunlardan bazıları."
+    },
+    {
+      "position": 12,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Je souhaiterais que cette question ------ traitée en priorité.",
+      "options": [
+        {
+          "id": "a",
+          "text": "soit"
+        },
+        {
+          "id": "b",
+          "text": "était"
+        },
+        {
+          "id": "c",
+          "text": "est"
+        },
+        {
+          "id": "d",
+          "text": "sera"
+        },
+        {
+          "id": "e",
+          "text": "serait"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Souhaiter que' + subjonctif."
+    },
+    {
+      "position": 13,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Elle ne cesse de répéter ------ elle a raison.",
+      "options": [
+        {
+          "id": "a",
+          "text": "quoi"
+        },
+        {
+          "id": "b",
+          "text": "qu'"
+        },
+        {
+          "id": "c",
+          "text": "dont"
+        },
+        {
+          "id": "d",
+          "text": "lequel"
+        },
+        {
+          "id": "e",
+          "text": "où"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Répéter que' + cümle."
+    },
+    {
+      "position": 14,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Pas un seul élève ------ absent ce jour-là.",
+      "options": [
+        {
+          "id": "a",
+          "text": "serait ne"
+        },
+        {
+          "id": "b",
+          "text": "était"
+        },
+        {
+          "id": "c",
+          "text": "n'était"
+        },
+        {
+          "id": "d",
+          "text": "ne fut pas"
+        },
+        {
+          "id": "e",
+          "text": "a été que"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Pas un seul' + ne: n'était."
+    },
+    {
+      "position": 15,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Nous avons discuté ------ plusieurs heures avant de conclure.",
+      "options": [
+        {
+          "id": "a",
+          "text": "avant que"
+        },
+        {
+          "id": "b",
+          "text": "depuis que"
+        },
+        {
+          "id": "c",
+          "text": "jusque"
+        },
+        {
+          "id": "d",
+          "text": "dès"
+        },
+        {
+          "id": "e",
+          "text": "pendant"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Süre bildiren 'pendant'."
+    },
+    {
+      "position": 16,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Les lois ------ le Parlement a votées entreront en vigueur en juin.",
+      "options": [
+        {
+          "id": "a",
+          "text": "qui"
+        },
+        {
+          "id": "b",
+          "text": "où"
+        },
+        {
+          "id": "c",
+          "text": "dont"
+        },
+        {
+          "id": "d",
+          "text": "que"
+        },
+        {
+          "id": "e",
+          "text": "quoi"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Voter' doğrudan nesne alır: que."
+    },
+    {
+      "position": 17,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Il est indispensable que chacun ------ ses responsabilités.",
+      "options": [
+        {
+          "id": "a",
+          "text": "assumé"
+        },
+        {
+          "id": "b",
+          "text": "assumait"
+        },
+        {
+          "id": "c",
+          "text": "assumera"
+        },
+        {
+          "id": "d",
+          "text": "assumerait"
+        },
+        {
+          "id": "e",
+          "text": "assume"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Il est indispensable que' + subjonctif présent."
+    },
+    {
+      "position": 18,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "On dirait que la situation ------ s'améliorer.",
+      "options": [
+        {
+          "id": "a",
+          "text": "commence à"
+        },
+        {
+          "id": "b",
+          "text": "commence pour"
+        },
+        {
+          "id": "c",
+          "text": "commence sur"
+        },
+        {
+          "id": "d",
+          "text": "commence de"
+        },
+        {
+          "id": "e",
+          "text": "commence en"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Commencer à' + infinitif."
+    },
+    {
+      "position": 19,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Elle a refusé le poste, ------ le salaire était élevé.",
+      "options": [
+        {
+          "id": "a",
+          "text": "bien que"
+        },
+        {
+          "id": "b",
+          "text": "afin que"
+        },
+        {
+          "id": "c",
+          "text": "parce que"
+        },
+        {
+          "id": "d",
+          "text": "dès que"
+        },
+        {
+          "id": "e",
+          "text": "puisque"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Karşıtlık."
+    },
+    {
+      "position": 20,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Il y a ------ de monde que la rue est impraticable.",
+      "options": [
+        {
+          "id": "a",
+          "text": "autant"
+        },
+        {
+          "id": "b",
+          "text": "tellement"
+        },
+        {
+          "id": "c",
+          "text": "assez de"
+        },
+        {
+          "id": "d",
+          "text": "si peu"
+        },
+        {
+          "id": "e",
+          "text": "moins"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Tellement de monde que' sonuç yapısı."
+    },
+    {
+      "position": 21,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Le commerce en ligne a considérablement modifié les habitudes de consommation. Les acheteurs peuvent désormais comparer les prix en quelques secondes et (1) ------ leurs achats directement à domicile. Cette évolution a (2) ------ la fermeture de nombreux petits commerces, incapables de faire face à la concurrence. Les grandes plateformes, (3) ------, imposent parfois des conditions difficiles à leurs fournisseurs. Pour (4) ------ leur activité, certains commerçants ont créé leur propre site ou se sont regroupés en coopératives. Il est (5) ------ que les consommateurs prennent conscience de l'impact de leurs choix.",
+      "question_text": "Blank (1)",
+      "options": [
+        {
+          "id": "a",
+          "text": "se faisant livrer à"
+        },
+        {
+          "id": "b",
+          "text": "livrer se faire"
+        },
+        {
+          "id": "c",
+          "text": "se faire livrant"
+        },
+        {
+          "id": "d",
+          "text": "faire se livrer"
+        },
+        {
+          "id": "e",
+          "text": "se faire livrer"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Se faire livrer' = teslim ettirmek."
+    },
+    {
+      "position": 22,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Le commerce en ligne a considérablement modifié les habitudes de consommation. Les acheteurs peuvent désormais comparer les prix en quelques secondes et (1) ------ leurs achats directement à domicile. Cette évolution a (2) ------ la fermeture de nombreux petits commerces, incapables de faire face à la concurrence. Les grandes plateformes, (3) ------, imposent parfois des conditions difficiles à leurs fournisseurs. Pour (4) ------ leur activité, certains commerçants ont créé leur propre site ou se sont regroupés en coopératives. Il est (5) ------ que les consommateurs prennent conscience de l'impact de leurs choix.",
+      "question_text": "Blank (2)",
+      "options": [
+        {
+          "id": "a",
+          "text": "retardé"
+        },
+        {
+          "id": "b",
+          "text": "oublié"
+        },
+        {
+          "id": "c",
+          "text": "évité"
+        },
+        {
+          "id": "d",
+          "text": "empêché"
+        },
+        {
+          "id": "e",
+          "text": "entraîné"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Kapanışlara yol açmak: 'entraîner'."
+    },
+    {
+      "position": 23,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Le commerce en ligne a considérablement modifié les habitudes de consommation. Les acheteurs peuvent désormais comparer les prix en quelques secondes et (1) ------ leurs achats directement à domicile. Cette évolution a (2) ------ la fermeture de nombreux petits commerces, incapables de faire face à la concurrence. Les grandes plateformes, (3) ------, imposent parfois des conditions difficiles à leurs fournisseurs. Pour (4) ------ leur activité, certains commerçants ont créé leur propre site ou se sont regroupés en coopératives. Il est (5) ------ que les consommateurs prennent conscience de l'impact de leurs choix.",
+      "question_text": "Blank (3)",
+      "options": [
+        {
+          "id": "a",
+          "text": "puisque"
+        },
+        {
+          "id": "b",
+          "text": "ainsi que"
+        },
+        {
+          "id": "c",
+          "text": "car"
+        },
+        {
+          "id": "d",
+          "text": "avant"
+        },
+        {
+          "id": "e",
+          "text": "en revanche"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Karşıtlık: 'en revanche' (buna karşılık)."
+    },
+    {
+      "position": 24,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Le commerce en ligne a considérablement modifié les habitudes de consommation. Les acheteurs peuvent désormais comparer les prix en quelques secondes et (1) ------ leurs achats directement à domicile. Cette évolution a (2) ------ la fermeture de nombreux petits commerces, incapables de faire face à la concurrence. Les grandes plateformes, (3) ------, imposent parfois des conditions difficiles à leurs fournisseurs. Pour (4) ------ leur activité, certains commerçants ont créé leur propre site ou se sont regroupés en coopératives. Il est (5) ------ que les consommateurs prennent conscience de l'impact de leurs choix.",
+      "question_text": "Blank (4)",
+      "options": [
+        {
+          "id": "a",
+          "text": "préserver"
+        },
+        {
+          "id": "b",
+          "text": "ignorer"
+        },
+        {
+          "id": "c",
+          "text": "diviser"
+        },
+        {
+          "id": "d",
+          "text": "abandonner"
+        },
+        {
+          "id": "e",
+          "text": "supprimer"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Faaliyetlerini korumak."
+    },
+    {
+      "position": 25,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Le commerce en ligne a considérablement modifié les habitudes de consommation. Les acheteurs peuvent désormais comparer les prix en quelques secondes et (1) ------ leurs achats directement à domicile. Cette évolution a (2) ------ la fermeture de nombreux petits commerces, incapables de faire face à la concurrence. Les grandes plateformes, (3) ------, imposent parfois des conditions difficiles à leurs fournisseurs. Pour (4) ------ leur activité, certains commerçants ont créé leur propre site ou se sont regroupés en coopératives. Il est (5) ------ que les consommateurs prennent conscience de l'impact de leurs choix.",
+      "question_text": "Blank (5)",
+      "options": [
+        {
+          "id": "a",
+          "text": "souhaitable"
+        },
+        {
+          "id": "b",
+          "text": "poli"
+        },
+        {
+          "id": "c",
+          "text": "douillet"
+        },
+        {
+          "id": "d",
+          "text": "sonore"
+        },
+        {
+          "id": "e",
+          "text": "gratuit"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Il est souhaitable que' + subjonctif."
+    },
+    {
+      "position": 26,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Les cathédrales gothiques ont été construites pendant plusieurs générations. Leur édification exigeait des (1) ------ considérables : des centaines d'ouvriers, des carrières de pierre et des machines complexes. Les maîtres d'œuvre, (2) ------ le savoir se transmettait de maître à apprenti, ne voyaient souvent pas l'achèvement de l'édifice. Ces monuments (3) ------ à la fois de lieux de culte et de symboles de la puissance d'une ville. Leurs vitraux, (4) ------ lumière colorée remplit la nef, racontaient des histoires bibliques aux fidèles qui ne savaient pas lire. (5) ------ leur âge, ils continuent d'attirer des millions de visiteurs.",
+      "question_text": "Blank (1)",
+      "options": [
+        {
+          "id": "a",
+          "text": "oublis"
+        },
+        {
+          "id": "b",
+          "text": "rêves"
+        },
+        {
+          "id": "c",
+          "text": "silences"
+        },
+        {
+          "id": "d",
+          "text": "moyens"
+        },
+        {
+          "id": "e",
+          "text": "souvenirs"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Büyük 'moyens' (kaynaklar) gerekliydi."
+    },
+    {
+      "position": 27,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Les cathédrales gothiques ont été construites pendant plusieurs générations. Leur édification exigeait des (1) ------ considérables : des centaines d'ouvriers, des carrières de pierre et des machines complexes. Les maîtres d'œuvre, (2) ------ le savoir se transmettait de maître à apprenti, ne voyaient souvent pas l'achèvement de l'édifice. Ces monuments (3) ------ à la fois de lieux de culte et de symboles de la puissance d'une ville. Leurs vitraux, (4) ------ lumière colorée remplit la nef, racontaient des histoires bibliques aux fidèles qui ne savaient pas lire. (5) ------ leur âge, ils continuent d'attirer des millions de visiteurs.",
+      "question_text": "Blank (2)",
+      "options": [
+        {
+          "id": "a",
+          "text": "quoi"
+        },
+        {
+          "id": "b",
+          "text": "qui"
+        },
+        {
+          "id": "c",
+          "text": "que"
+        },
+        {
+          "id": "d",
+          "text": "où"
+        },
+        {
+          "id": "e",
+          "text": "dont"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Dont le savoir' = bilgisi ... olan."
+    },
+    {
+      "position": 28,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Les cathédrales gothiques ont été construites pendant plusieurs générations. Leur édification exigeait des (1) ------ considérables : des centaines d'ouvriers, des carrières de pierre et des machines complexes. Les maîtres d'œuvre, (2) ------ le savoir se transmettait de maître à apprenti, ne voyaient souvent pas l'achèvement de l'édifice. Ces monuments (3) ------ à la fois de lieux de culte et de symboles de la puissance d'une ville. Leurs vitraux, (4) ------ lumière colorée remplit la nef, racontaient des histoires bibliques aux fidèles qui ne savaient pas lire. (5) ------ leur âge, ils continuent d'attirer des millions de visiteurs.",
+      "question_text": "Blank (3)",
+      "options": [
+        {
+          "id": "a",
+          "text": "servirent hier"
+        },
+        {
+          "id": "b",
+          "text": "servir"
+        },
+        {
+          "id": "c",
+          "text": "servi"
+        },
+        {
+          "id": "d",
+          "text": "servaient"
+        },
+        {
+          "id": "e",
+          "text": "serviront"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Geçmiş bir durum: imparfait."
+    },
+    {
+      "position": 29,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Les cathédrales gothiques ont été construites pendant plusieurs générations. Leur édification exigeait des (1) ------ considérables : des centaines d'ouvriers, des carrières de pierre et des machines complexes. Les maîtres d'œuvre, (2) ------ le savoir se transmettait de maître à apprenti, ne voyaient souvent pas l'achèvement de l'édifice. Ces monuments (3) ------ à la fois de lieux de culte et de symboles de la puissance d'une ville. Leurs vitraux, (4) ------ lumière colorée remplit la nef, racontaient des histoires bibliques aux fidèles qui ne savaient pas lire. (5) ------ leur âge, ils continuent d'attirer des millions de visiteurs.",
+      "question_text": "Blank (4)",
+      "options": [
+        {
+          "id": "a",
+          "text": "lequel la"
+        },
+        {
+          "id": "b",
+          "text": "dont la"
+        },
+        {
+          "id": "c",
+          "text": "que la"
+        },
+        {
+          "id": "d",
+          "text": "où la"
+        },
+        {
+          "id": "e",
+          "text": "qui la"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Dont la lumière' = ışığı ... olan."
+    },
+    {
+      "position": 30,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Les cathédrales gothiques ont été construites pendant plusieurs générations. Leur édification exigeait des (1) ------ considérables : des centaines d'ouvriers, des carrières de pierre et des machines complexes. Les maîtres d'œuvre, (2) ------ le savoir se transmettait de maître à apprenti, ne voyaient souvent pas l'achèvement de l'édifice. Ces monuments (3) ------ à la fois de lieux de culte et de symboles de la puissance d'une ville. Leurs vitraux, (4) ------ lumière colorée remplit la nef, racontaient des histoires bibliques aux fidèles qui ne savaient pas lire. (5) ------ leur âge, ils continuent d'attirer des millions de visiteurs.",
+      "question_text": "Blank (5)",
+      "options": [
+        {
+          "id": "a",
+          "text": "Depuis"
+        },
+        {
+          "id": "b",
+          "text": "Grâce à"
+        },
+        {
+          "id": "c",
+          "text": "Malgré"
+        },
+        {
+          "id": "d",
+          "text": "À cause de"
+        },
+        {
+          "id": "e",
+          "text": "Faute de"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Karşıtlık: 'malgré leur âge'."
+    },
+    {
+      "position": 31,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "S'il avait mieux préparé son discours, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "il aurait convainquent davantage"
+        },
+        {
+          "id": "b",
+          "text": "il convainquait davantage d'électeurs"
+        },
+        {
+          "id": "c",
+          "text": "il aurait convaincu davantage d'électeurs"
+        },
+        {
+          "id": "d",
+          "text": "il convaincra davantage d'électeurs"
+        },
+        {
+          "id": "e",
+          "text": "il a convaincu davantage d'électeurs hier"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Üçüncü tip koşul."
+    },
+    {
+      "position": 32,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Le gouvernement a promis de ne pas augmenter les impôts ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "pour les élections avoir lieu"
+        },
+        {
+          "id": "b",
+          "text": "avant que les élections aient lieu"
+        },
+        {
+          "id": "c",
+          "text": "sans que les élections auront lieu"
+        },
+        {
+          "id": "d",
+          "text": "après que les élections aient eu hier"
+        },
+        {
+          "id": "e",
+          "text": "avant que les élections ont lieu"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Avant que' + subjonctif."
+    },
+    {
+      "position": 33,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "À force de travailler tard, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "il a fini à tomber malade"
+        },
+        {
+          "id": "b",
+          "text": "il a fini par tomber malade"
+        },
+        {
+          "id": "c",
+          "text": "il finira par tombé malade"
+        },
+        {
+          "id": "d",
+          "text": "il finit par tomber malade demain"
+        },
+        {
+          "id": "e",
+          "text": "il est fini de tomber malade"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'À force de' + 'finir par'."
+    },
+    {
+      "position": 34,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Non seulement le projet a pris du retard, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "donc le projet ne coûte plus"
+        },
+        {
+          "id": "b",
+          "text": "mais il a aussi coûté plus cher que prévu"
+        },
+        {
+          "id": "c",
+          "text": "alors il aussi coûté plus"
+        },
+        {
+          "id": "d",
+          "text": "mais il a aussi coûté moins cher"
+        },
+        {
+          "id": "e",
+          "text": "car il coûte plus cher que prévu hier"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Non seulement ... mais aussi ...' paralelliği."
+    },
+    {
+      "position": 35,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Le directeur a demandé aux employés ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "de ne pas quitter le bâtiment avant midi"
+        },
+        {
+          "id": "b",
+          "text": "ne pas quitter de le bâtiment"
+        },
+        {
+          "id": "c",
+          "text": "qu'ils ne pas quittent le bâtiment"
+        },
+        {
+          "id": "d",
+          "text": "de pas ne quitter le bâtiment"
+        },
+        {
+          "id": "e",
+          "text": "à ne quitter pas le bâtiment"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Demander à qqn de ne pas + infinitif'."
+    },
+    {
+      "position": 36,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Malgré l'opposition de plusieurs maires, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "la loi a été refusée sans aucun vote"
+        },
+        {
+          "id": "b",
+          "text": "la loi n'a pas été promulguée à cause d'eux hier"
+        },
+        {
+          "id": "c",
+          "text": "les maires ont obtenu tout ce qu'ils voulaient"
+        },
+        {
+          "id": "d",
+          "text": "la loi a été promulguée sans modification"
+        },
+        {
+          "id": "e",
+          "text": "les maires ont promulgué eux-mêmes la loi hier"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Malgré' karşıtlık: yasa yine de çıktı."
+    },
+    {
+      "position": 37,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Ce n'est qu'en examinant les archives ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "dont l'historien a compris les causes"
+        },
+        {
+          "id": "b",
+          "text": "où l'historien comprendre les causes"
+        },
+        {
+          "id": "c",
+          "text": "que l'historien comprenait demain les causes"
+        },
+        {
+          "id": "d",
+          "text": "que l'historien a compris les causes du conflit"
+        },
+        {
+          "id": "e",
+          "text": "qui l'historien a compris les causes"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Ce n'est qu'en ... que ...' kalıbı."
+    },
+    {
+      "position": 38,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Les ressources sont limitées, ------ il faut les utiliser avec soin.",
+      "options": [
+        {
+          "id": "a",
+          "text": "c'est pourquoi"
+        },
+        {
+          "id": "b",
+          "text": "tandis que"
+        },
+        {
+          "id": "c",
+          "text": "pourvu que"
+        },
+        {
+          "id": "d",
+          "text": "bien que"
+        },
+        {
+          "id": "e",
+          "text": "à moins que"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Sonuç: 'c'est pourquoi'."
+    },
+    {
+      "position": 39,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "On ne peut accuser personne ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "avec disposer de preuves solides"
+        },
+        {
+          "id": "b",
+          "text": "sans de disposer preuves solides"
+        },
+        {
+          "id": "c",
+          "text": "sans disposer de preuves solides"
+        },
+        {
+          "id": "d",
+          "text": "ni disposant de preuve solides"
+        },
+        {
+          "id": "e",
+          "text": "pour sans preuves solides"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Sans' + infinitif."
+    },
+    {
+      "position": 40,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Le film, ------ le scénario est très original, a été primé à Cannes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "que"
+        },
+        {
+          "id": "b",
+          "text": "qui"
+        },
+        {
+          "id": "c",
+          "text": "dont"
+        },
+        {
+          "id": "d",
+          "text": "lequel"
+        },
+        {
+          "id": "e",
+          "text": "où"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Dont le scénario' = senaryosu ... olan."
+    },
+    {
+      "position": 41,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Il vaut mieux que tu ------ cette occasion.",
+      "options": [
+        {
+          "id": "a",
+          "text": "saisis"
+        },
+        {
+          "id": "b",
+          "text": "saisissais"
+        },
+        {
+          "id": "c",
+          "text": "saisiras"
+        },
+        {
+          "id": "d",
+          "text": "saisisses"
+        },
+        {
+          "id": "e",
+          "text": "saisirais"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Il vaut mieux que' + subjonctif."
+    },
+    {
+      "position": 42,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "Le recours massif aux énergies fossiles est la principale cause du réchauffement climatique.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Fosil enerjiler yalnızca küçük ölçekte küresel ısınmaya katkı sağlar."
+        },
+        {
+          "id": "b",
+          "text": "Küresel ısınma, fosil enerjilerin yoğun biçimde kullanılmasına son vermiştir."
+        },
+        {
+          "id": "c",
+          "text": "Fosil enerjilerden vazgeçmek, küresel ısınmanın başlıca nedenidir."
+        },
+        {
+          "id": "d",
+          "text": "Küresel ısınma, fosil enerjilerin başlıca nedenidir."
+        },
+        {
+          "id": "e",
+          "text": "Fosil enerjilere yoğun biçimde başvurulması, küresel ısınmanın başlıca nedenidir."
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Principale cause' = başlıca neden; 'recours massif' = yoğun başvuru."
+    },
+    {
+      "position": 43,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "Bien que les salaires aient augmenté, le pouvoir d'achat des ménages continue de reculer.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Hanelerin satın alma gücü geriledikçe maaşlar artıyor."
+        },
+        {
+          "id": "b",
+          "text": "Maaşlar artmış olsa da hanelerin satın alma gücü gerilemeye devam ediyor."
+        },
+        {
+          "id": "c",
+          "text": "Satın alma gücü arttığından maaşlar geriliyor."
+        },
+        {
+          "id": "d",
+          "text": "Maaşlar artmadığı hâlde satın alma gücü yükselmeye devam ediyor."
+        },
+        {
+          "id": "e",
+          "text": "Maaşlar arttığı için hanelerin satın alma gücü de artıyor."
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Bien que' + subjonctif: karşıtlık."
+    },
+    {
+      "position": 44,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "À défaut d'accord, les négociations reprendront dès la semaine prochaine.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Müzakereler yeniden başladıktan sonra anlaşma sağlanacak."
+        },
+        {
+          "id": "b",
+          "text": "Anlaşma sağlanamazsa müzakereler gelecek hafta yeniden başlayacak."
+        },
+        {
+          "id": "c",
+          "text": "Anlaşma sağlandığı için müzakereler gelecek hafta sona erecek."
+        },
+        {
+          "id": "d",
+          "text": "Anlaşma bulunana kadar müzakereler hiç yapılmayacak."
+        },
+        {
+          "id": "e",
+          "text": "Müzakereler geçen hafta anlaşmasız sona erdi."
+        }
+      ],
+      "correct": "b",
+      "explanation": "'À défaut de' = ... olmazsa."
+    },
+    {
+      "position": 45,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Eğitim, toplumsal eşitsizlikleri azaltmanın en etkili yollarından biridir.",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'éducation est l'un des moyens les plus efficaces de réduire les inégalités sociales."
+        },
+        {
+          "id": "b",
+          "text": "Les moyens efficaces réduisent l'éducation des inégalités."
+        },
+        {
+          "id": "c",
+          "text": "L'éducation est l'un des moyens les moins efficaces de réduire les inégalités sociales."
+        },
+        {
+          "id": "d",
+          "text": "L'éducation réduit un moyen des inégalités sociales les plus efficaces."
+        },
+        {
+          "id": "e",
+          "text": "Les inégalités sociales sont l'un des moyens les plus efficaces de réduire l'éducation."
+        }
+      ],
+      "correct": "a",
+      "explanation": "'L'un des moyens les plus efficaces' = en etkili yollardan biri."
+    },
+    {
+      "position": 46,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Başbakan açıklama yapmadan önce uzmanlara danıştı.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le Premier ministre fera consulter les experts avant de faire sa déclaration passée."
+        },
+        {
+          "id": "b",
+          "text": "Le Premier ministre a consulté des experts après avoir fait une déclaration hier."
+        },
+        {
+          "id": "c",
+          "text": "Le Premier ministre consulte des experts avant qu'il fait une déclaration hier."
+        },
+        {
+          "id": "d",
+          "text": "Le Premier ministre a consulté des experts avant de faire une déclaration."
+        },
+        {
+          "id": "e",
+          "text": "Les experts ont consulté le Premier ministre avant de faire une déclaration."
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Avant de' + infinitif."
+    },
+    {
+      "position": 47,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Bu sorunun çözümü, tüm tarafların işbirliğine bağlıdır.",
+      "options": [
+        {
+          "id": "a",
+          "text": "La solution à ce problème dépend de la coopération de toutes les parties."
+        },
+        {
+          "id": "b",
+          "text": "La coopération résout toutes les parties de ce problème dépendant."
+        },
+        {
+          "id": "c",
+          "text": "Toutes les parties dépendent de la solution de ce problème de coopération."
+        },
+        {
+          "id": "d",
+          "text": "Ce problème coopère avec la solution de toutes les parties."
+        },
+        {
+          "id": "e",
+          "text": "La solution à ce problème dépend de la coopération d'aucune partie."
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Dépendre de' = bağlı olmak."
+    },
+    {
+      "position": 48,
+      "category": "reading",
+      "group": "r1",
+      "passage": "L'agriculture biologique connaît une croissance régulière depuis une vingtaine d'années. Elle repose sur un cahier des charges strict : pas de pesticides de synthèse, pas d'engrais chimiques, et un respect du bien-être animal. Les consommateurs sont prêts à payer plus cher pour ces produits, qu'ils jugent meilleurs pour la santé et pour l'environnement. Pourtant, les rendements sont généralement inférieurs à ceux de l'agriculture conventionnelle, ce qui pose la question de la capacité du bio à nourrir une population mondiale en croissance. Pour certains experts, le véritable enjeu ne serait pas de choisir entre les deux modèles, mais de réduire le gaspillage alimentaire, qui concerne près d'un tiers de la production mondiale.",
+      "question_text": "Qu'implique le cahier des charges de l'agriculture biologique ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'augmentation des rendements à tout prix"
+        },
+        {
+          "id": "b",
+          "text": "La vente à prix réduit"
+        },
+        {
+          "id": "c",
+          "text": "L'absence de pesticides et d'engrais de synthèse et le respect du bien-être animal"
+        },
+        {
+          "id": "d",
+          "text": "L'abandon de l'élevage"
+        },
+        {
+          "id": "e",
+          "text": "L'usage massif de produits chimiques"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Sentetik pestisit ve gübre yok, hayvan refahı var."
+    },
+    {
+      "position": 49,
+      "category": "reading",
+      "group": "r1",
+      "passage": "L'agriculture biologique connaît une croissance régulière depuis une vingtaine d'années. Elle repose sur un cahier des charges strict : pas de pesticides de synthèse, pas d'engrais chimiques, et un respect du bien-être animal. Les consommateurs sont prêts à payer plus cher pour ces produits, qu'ils jugent meilleurs pour la santé et pour l'environnement. Pourtant, les rendements sont généralement inférieurs à ceux de l'agriculture conventionnelle, ce qui pose la question de la capacité du bio à nourrir une population mondiale en croissance. Pour certains experts, le véritable enjeu ne serait pas de choisir entre les deux modèles, mais de réduire le gaspillage alimentaire, qui concerne près d'un tiers de la production mondiale.",
+      "question_text": "Pourquoi les consommateurs acceptent-ils de payer plus cher ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Parce que les agriculteurs l'exigent"
+        },
+        {
+          "id": "b",
+          "text": "Parce que les prix sont réglementés"
+        },
+        {
+          "id": "c",
+          "text": "Parce que les produits sont plus gros"
+        },
+        {
+          "id": "d",
+          "text": "Parce que les produits sont moins nombreux"
+        },
+        {
+          "id": "e",
+          "text": "Parce qu'ils jugent ces produits meilleurs pour la santé et l'environnement"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Daha sağlıklı ve çevreci olduklarını düşünüyorlar."
+    },
+    {
+      "position": 50,
+      "category": "reading",
+      "group": "r1",
+      "passage": "L'agriculture biologique connaît une croissance régulière depuis une vingtaine d'années. Elle repose sur un cahier des charges strict : pas de pesticides de synthèse, pas d'engrais chimiques, et un respect du bien-être animal. Les consommateurs sont prêts à payer plus cher pour ces produits, qu'ils jugent meilleurs pour la santé et pour l'environnement. Pourtant, les rendements sont généralement inférieurs à ceux de l'agriculture conventionnelle, ce qui pose la question de la capacité du bio à nourrir une population mondiale en croissance. Pour certains experts, le véritable enjeu ne serait pas de choisir entre les deux modèles, mais de réduire le gaspillage alimentaire, qui concerne près d'un tiers de la production mondiale.",
+      "question_text": "Quelle limite du bio le texte mentionne-t-il ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ses rendements généralement inférieurs"
+        },
+        {
+          "id": "b",
+          "text": "Sa disparition prochaine"
+        },
+        {
+          "id": "c",
+          "text": "Son goût moins agréable"
+        },
+        {
+          "id": "d",
+          "text": "Son manque de contrôle"
+        },
+        {
+          "id": "e",
+          "text": "Son coût de transport"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Verimlilik düşüktür."
+    },
+    {
+      "position": 51,
+      "category": "reading",
+      "group": "r1",
+      "passage": "L'agriculture biologique connaît une croissance régulière depuis une vingtaine d'années. Elle repose sur un cahier des charges strict : pas de pesticides de synthèse, pas d'engrais chimiques, et un respect du bien-être animal. Les consommateurs sont prêts à payer plus cher pour ces produits, qu'ils jugent meilleurs pour la santé et pour l'environnement. Pourtant, les rendements sont généralement inférieurs à ceux de l'agriculture conventionnelle, ce qui pose la question de la capacité du bio à nourrir une population mondiale en croissance. Pour certains experts, le véritable enjeu ne serait pas de choisir entre les deux modèles, mais de réduire le gaspillage alimentaire, qui concerne près d'un tiers de la production mondiale.",
+      "question_text": "Selon certains experts, quel est le véritable enjeu ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Réduire le gaspillage alimentaire"
+        },
+        {
+          "id": "b",
+          "text": "Interdire l'agriculture conventionnelle"
+        },
+        {
+          "id": "c",
+          "text": "Importer plus de produits"
+        },
+        {
+          "id": "d",
+          "text": "Supprimer les cahiers des charges"
+        },
+        {
+          "id": "e",
+          "text": "Augmenter les prix du bio"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Asıl mesele gıda israfını azaltmak."
+    },
+    {
+      "position": 52,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Au XVIIIe siècle, le mouvement des Lumières a défendu l'idée que la raison permet d'améliorer la condition humaine. Ses penseurs critiquaient l'intolérance religieuse, l'arbitraire du pouvoir et les inégalités de naissance. Ils ont diffusé leurs idées par des livres, des journaux et surtout par l'Encyclopédie, vaste entreprise collective destinée à rassembler tous les savoirs. Beaucoup de souverains, tout en s'en inspirant, ont refusé de renoncer à leur autorité : on parle alors de « despotisme éclairé ». Les historiens discutent encore de l'influence réelle des Lumières sur la Révolution française, certains y voyant une cause directe, d'autres une simple source d'inspiration parmi d'autres.",
+      "question_text": "Quelle idée défendaient les Lumières ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Que la tradition doit tout décider"
+        },
+        {
+          "id": "b",
+          "text": "Que le pouvoir doit être absolu"
+        },
+        {
+          "id": "c",
+          "text": "Que les inégalités de naissance sont naturelles"
+        },
+        {
+          "id": "d",
+          "text": "Que la religion remplace la science"
+        },
+        {
+          "id": "e",
+          "text": "Que la raison peut améliorer la condition humaine"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Aklın insan koşullarını iyileştirebileceği."
+    },
+    {
+      "position": 53,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Au XVIIIe siècle, le mouvement des Lumières a défendu l'idée que la raison permet d'améliorer la condition humaine. Ses penseurs critiquaient l'intolérance religieuse, l'arbitraire du pouvoir et les inégalités de naissance. Ils ont diffusé leurs idées par des livres, des journaux et surtout par l'Encyclopédie, vaste entreprise collective destinée à rassembler tous les savoirs. Beaucoup de souverains, tout en s'en inspirant, ont refusé de renoncer à leur autorité : on parle alors de « despotisme éclairé ». Les historiens discutent encore de l'influence réelle des Lumières sur la Révolution française, certains y voyant une cause directe, d'autres une simple source d'inspiration parmi d'autres.",
+      "question_text": "Qu'est-ce que l'Encyclopédie ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Une entreprise collective destinée à rassembler tous les savoirs"
+        },
+        {
+          "id": "b",
+          "text": "Un roman philosophique"
+        },
+        {
+          "id": "c",
+          "text": "Un traité de droit religieux"
+        },
+        {
+          "id": "d",
+          "text": "Un journal de la cour"
+        },
+        {
+          "id": "e",
+          "text": "Une assemblée de souverains"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Bilgiyi toplamayı amaçlayan ortak proje."
+    },
+    {
+      "position": 54,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Au XVIIIe siècle, le mouvement des Lumières a défendu l'idée que la raison permet d'améliorer la condition humaine. Ses penseurs critiquaient l'intolérance religieuse, l'arbitraire du pouvoir et les inégalités de naissance. Ils ont diffusé leurs idées par des livres, des journaux et surtout par l'Encyclopédie, vaste entreprise collective destinée à rassembler tous les savoirs. Beaucoup de souverains, tout en s'en inspirant, ont refusé de renoncer à leur autorité : on parle alors de « despotisme éclairé ». Les historiens discutent encore de l'influence réelle des Lumières sur la Révolution française, certains y voyant une cause directe, d'autres une simple source d'inspiration parmi d'autres.",
+      "question_text": "Que signifie « despotisme éclairé » selon le contexte ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Un système sans souverain"
+        },
+        {
+          "id": "b",
+          "text": "Un pouvoir qui disparaît aussitôt"
+        },
+        {
+          "id": "c",
+          "text": "Un gouvernement choisi par le peuple"
+        },
+        {
+          "id": "d",
+          "text": "Un mouvement religieux"
+        },
+        {
+          "id": "e",
+          "text": "Des souverains inspirés par les Lumières qui gardent leur autorité"
+        }
+      ],
+      "correct": "e",
+      "explanation": "İlham alan ama otoriteden vazgeçmeyen hükümdarlar."
+    },
+    {
+      "position": 55,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Au XVIIIe siècle, le mouvement des Lumières a défendu l'idée que la raison permet d'améliorer la condition humaine. Ses penseurs critiquaient l'intolérance religieuse, l'arbitraire du pouvoir et les inégalités de naissance. Ils ont diffusé leurs idées par des livres, des journaux et surtout par l'Encyclopédie, vaste entreprise collective destinée à rassembler tous les savoirs. Beaucoup de souverains, tout en s'en inspirant, ont refusé de renoncer à leur autorité : on parle alors de « despotisme éclairé ». Les historiens discutent encore de l'influence réelle des Lumières sur la Révolution française, certains y voyant une cause directe, d'autres une simple source d'inspiration parmi d'autres.",
+      "question_text": "Que discutent encore les historiens ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La langue utilisée par les rois"
+        },
+        {
+          "id": "b",
+          "text": "Le coût des journaux"
+        },
+        {
+          "id": "c",
+          "text": "La date de naissance des philosophes"
+        },
+        {
+          "id": "d",
+          "text": "L'influence réelle des Lumières sur la Révolution française"
+        },
+        {
+          "id": "e",
+          "text": "Le nombre de volumes de l'Encyclopédie"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Fransız Devrimi üzerindeki etkisi tartışılıyor."
+    },
+    {
+      "position": 56,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Les bibliothèques publiques ont longtemps été perçues comme de simples lieux de prêt de livres. Or, face à la numérisation, elles se réinventent. Elles proposent désormais des ateliers d'informatique, des espaces de travail partagés, des expositions et des rencontres avec des auteurs. Dans les quartiers défavorisés, elles jouent un rôle social majeur : on y vient pour lire, mais aussi pour remplir des formulaires administratifs ou rencontrer d'autres habitants. Certains élus jugent toutefois ces missions trop coûteuses et envisagent de réduire les horaires d'ouverture. Les professionnels du secteur y voient une erreur, car, selon eux, la fréquentation augmente dès que les horaires s'élargissent.",
+      "question_text": "Comment les bibliothèques étaient-elles perçues autrefois ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Comme des musées d'art"
+        },
+        {
+          "id": "b",
+          "text": "Comme des écoles"
+        },
+        {
+          "id": "c",
+          "text": "Comme des centres sportifs"
+        },
+        {
+          "id": "d",
+          "text": "Comme de simples lieux de prêt de livres"
+        },
+        {
+          "id": "e",
+          "text": "Comme des lieux de commerce"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Eskiden kitap ödünç verme yeri."
+    },
+    {
+      "position": 57,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Les bibliothèques publiques ont longtemps été perçues comme de simples lieux de prêt de livres. Or, face à la numérisation, elles se réinventent. Elles proposent désormais des ateliers d'informatique, des espaces de travail partagés, des expositions et des rencontres avec des auteurs. Dans les quartiers défavorisés, elles jouent un rôle social majeur : on y vient pour lire, mais aussi pour remplir des formulaires administratifs ou rencontrer d'autres habitants. Certains élus jugent toutefois ces missions trop coûteuses et envisagent de réduire les horaires d'ouverture. Les professionnels du secteur y voient une erreur, car, selon eux, la fréquentation augmente dès que les horaires s'élargissent.",
+      "question_text": "Que proposent-elles désormais ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Des billets de train"
+        },
+        {
+          "id": "b",
+          "text": "Uniquement des livres anciens"
+        },
+        {
+          "id": "c",
+          "text": "Des ateliers d'informatique, des espaces partagés et des rencontres"
+        },
+        {
+          "id": "d",
+          "text": "Des vêtements à prix réduit"
+        },
+        {
+          "id": "e",
+          "text": "Des cours de cuisine obligatoires"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Atölyeler, ortak çalışma alanları, yazar buluşmaları."
+    },
+    {
+      "position": 58,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Les bibliothèques publiques ont longtemps été perçues comme de simples lieux de prêt de livres. Or, face à la numérisation, elles se réinventent. Elles proposent désormais des ateliers d'informatique, des espaces de travail partagés, des expositions et des rencontres avec des auteurs. Dans les quartiers défavorisés, elles jouent un rôle social majeur : on y vient pour lire, mais aussi pour remplir des formulaires administratifs ou rencontrer d'autres habitants. Certains élus jugent toutefois ces missions trop coûteuses et envisagent de réduire les horaires d'ouverture. Les professionnels du secteur y voient une erreur, car, selon eux, la fréquentation augmente dès que les horaires s'élargissent.",
+      "question_text": "Quel rôle jouent-elles dans les quartiers défavorisés ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Aucun rôle particulier"
+        },
+        {
+          "id": "b",
+          "text": "Un rôle purement économique"
+        },
+        {
+          "id": "c",
+          "text": "Un rôle exclusivement scolaire"
+        },
+        {
+          "id": "d",
+          "text": "Un rôle social majeur"
+        },
+        {
+          "id": "e",
+          "text": "Un rôle de tribunal"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Önemli bir sosyal rol."
+    },
+    {
+      "position": 59,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Les bibliothèques publiques ont longtemps été perçues comme de simples lieux de prêt de livres. Or, face à la numérisation, elles se réinventent. Elles proposent désormais des ateliers d'informatique, des espaces de travail partagés, des expositions et des rencontres avec des auteurs. Dans les quartiers défavorisés, elles jouent un rôle social majeur : on y vient pour lire, mais aussi pour remplir des formulaires administratifs ou rencontrer d'autres habitants. Certains élus jugent toutefois ces missions trop coûteuses et envisagent de réduire les horaires d'ouverture. Les professionnels du secteur y voient une erreur, car, selon eux, la fréquentation augmente dès que les horaires s'élargissent.",
+      "question_text": "Pourquoi les professionnels critiquent-ils la réduction des horaires ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Parce que les livres disparaissent"
+        },
+        {
+          "id": "b",
+          "text": "Parce que la fréquentation augmente quand les horaires s'élargissent"
+        },
+        {
+          "id": "c",
+          "text": "Parce que les élus refusent de payer"
+        },
+        {
+          "id": "d",
+          "text": "Parce que les formulaires sont supprimés"
+        },
+        {
+          "id": "e",
+          "text": "Parce que les quartiers se vident"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Saatler genişleyince ziyaretçi sayısı artıyor."
+    },
+    {
+      "position": 60,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "— Tu as visité l'exposition sur l'impressionnisme ?\n— ------\n— Alors, il faut que j'y aille avant la fin du mois.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Non, car elle a déjà fermé en 1800."
+        },
+        {
+          "id": "b",
+          "text": "Oui, et elle a lieu dans ma cuisine."
+        },
+        {
+          "id": "c",
+          "text": "Oui, elle est magnifique, surtout les paysages de Monet."
+        },
+        {
+          "id": "d",
+          "text": "Oui, mais je n'ai vu aucune œuvre."
+        },
+        {
+          "id": "e",
+          "text": "Non, car je déteste les musées vides."
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Il faut que j'y aille' olumlu bir tavsiye sonrası gelir."
+    },
+    {
+      "position": 61,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "— Vous pouvez m'indiquer le chemin de la mairie ?\n— ------\n— Merci beaucoup, c'est très aimable.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Bien sûr, c'est la deuxième rue à droite après la place."
+        },
+        {
+          "id": "b",
+          "text": "Je ne parle à personne de ma vie."
+        },
+        {
+          "id": "c",
+          "text": "Non, la mairie n'a jamais été construite."
+        },
+        {
+          "id": "d",
+          "text": "La mairie est dans mon sac de voyage."
+        },
+        {
+          "id": "e",
+          "text": "Vous êtes déjà arrivé hier soir."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Yol sorusuna yön tarifi."
+    },
+    {
+      "position": 62,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "— Pourquoi as-tu changé d'université ?\n— ------\n— Je comprends, la qualité de l'enseignement compte beaucoup.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Parce que j'adore perdre mon temps."
+        },
+        {
+          "id": "b",
+          "text": "Parce que l'autre proposait des cours mieux adaptés à mon projet."
+        },
+        {
+          "id": "c",
+          "text": "Parce que j'ai fini mes études hier."
+        },
+        {
+          "id": "d",
+          "text": "Parce que l'université est un fruit."
+        },
+        {
+          "id": "e",
+          "text": "Parce que je n'ai jamais étudié."
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Qualité de l'enseignement' gerekçeye işaret eder."
+    },
+    {
+      "position": 63,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "— Qu'est-ce qui vous inquiète le plus dans cette réforme ?\n— ------\n— Effectivement, c'est un point qu'il ne faut pas négliger.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le fait qu'elle parle de poissons rouges."
+        },
+        {
+          "id": "b",
+          "text": "Le fait qu'elle ne prévoie aucun financement pour les petites communes."
+        },
+        {
+          "id": "c",
+          "text": "Le fait qu'elle ait lieu dans un zoo."
+        },
+        {
+          "id": "d",
+          "text": "Le fait qu'elle soit écrite en trois couleurs."
+        },
+        {
+          "id": "e",
+          "text": "Le fait qu'elle soit mangée par les élus."
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Point à ne pas négliger' ciddi bir kaygıyı karşılar."
+    },
+    {
+      "position": 64,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Il n'y a que lui pour penser ainsi.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Tout le monde pense ainsi."
+        },
+        {
+          "id": "b",
+          "text": "Personne ne pense jamais."
+        },
+        {
+          "id": "c",
+          "text": "Il ne pense jamais ainsi."
+        },
+        {
+          "id": "d",
+          "text": "Il est le seul à penser ainsi."
+        },
+        {
+          "id": "e",
+          "text": "Il pense comme tout le monde."
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Il n'y a que lui pour' = yalnızca o ... düşünür."
+    },
+    {
+      "position": 65,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Il n'a pas hésité à dénoncer les abus.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il a hésité longtemps avant de dénoncer les abus."
+        },
+        {
+          "id": "b",
+          "text": "Il a dénoncé les abus sans hésiter."
+        },
+        {
+          "id": "c",
+          "text": "Il a refusé de dénoncer les abus."
+        },
+        {
+          "id": "d",
+          "text": "Il a hésité mais il s'est tu."
+        },
+        {
+          "id": "e",
+          "text": "Il a ignoré les abus."
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Ne pas hésiter à' = tereddüt etmeden."
+    },
+    {
+      "position": 66,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Que cela te plaise ou non, la décision est prise.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Que tu sois d'accord ou pas, la décision est définitive."
+        },
+        {
+          "id": "b",
+          "text": "La décision n'est pas encore prise."
+        },
+        {
+          "id": "c",
+          "text": "La décision sera prise quand cela te plaira."
+        },
+        {
+          "id": "d",
+          "text": "Si tu es d'accord, la décision sera prise."
+        },
+        {
+          "id": "e",
+          "text": "Tu choisis librement la décision."
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Que ... ou non' = ... olsa da olmasa da."
+    },
+    {
+      "position": 67,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "C'est à lui qu'il revient de trancher.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Les autres décident à sa place."
+        },
+        {
+          "id": "b",
+          "text": "Il refuse de décider."
+        },
+        {
+          "id": "c",
+          "text": "Il n'a aucun rôle dans la décision."
+        },
+        {
+          "id": "d",
+          "text": "Il revient d'un voyage pour trancher."
+        },
+        {
+          "id": "e",
+          "text": "C'est à lui de prendre la décision finale."
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Il revient à qqn de' = ... kişinin görevidir."
+    },
+    {
+      "position": 68,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Les premiers États ont émergé dans des régions fertiles. ------ L'irrigation des champs exigeait une organisation collective, qui a favorisé l'apparition de chefs et d'administrations.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Les chefs ont toujours refusé de s'organiser."
+        },
+        {
+          "id": "b",
+          "text": "Les champs n'avaient pas besoin d'irrigation."
+        },
+        {
+          "id": "c",
+          "text": "Les administrations ont précédé l'agriculture."
+        },
+        {
+          "id": "d",
+          "text": "L'eau n'avait aucune importance dans ces régions."
+        },
+        {
+          "id": "e",
+          "text": "Le contrôle de l'eau y a joué un rôle déterminant."
+        }
+      ],
+      "correct": "e",
+      "explanation": "Sulama ve örgütlenme vurgusu: suyun kontrolü."
+    },
+    {
+      "position": 69,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Le débat public suppose que chacun puisse s'exprimer librement. ------ Sans information fiable, les citoyens ne peuvent pas se forger une opinion éclairée.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il fonctionne sans aucun citoyen."
+        },
+        {
+          "id": "b",
+          "text": "Il dépend donc aussi de la qualité de l'information disponible."
+        },
+        {
+          "id": "c",
+          "text": "Il est inutile dans les démocraties."
+        },
+        {
+          "id": "d",
+          "text": "Il est réservé aux journalistes."
+        },
+        {
+          "id": "e",
+          "text": "Il ne dépend jamais des informations."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Güvenilir bilgi olmadan bilinçli görüş oluşmaz."
+    },
+    {
+      "position": 70,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "L'urbanisation modifie la manière dont les gens se rencontrent. ------ Dans les grandes villes, les relations de voisinage sont souvent plus distantes qu'au village.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Les relations y sont toujours plus profondes."
+        },
+        {
+          "id": "b",
+          "text": "Il n'y a aucun contact social."
+        },
+        {
+          "id": "c",
+          "text": "Tout le monde y connaît son voisin depuis l'enfance."
+        },
+        {
+          "id": "d",
+          "text": "L'anonymat y est généralement plus fort que dans les petites communes."
+        },
+        {
+          "id": "e",
+          "text": "Les habitants s'y rencontrent chaque jour sur la place."
+        }
+      ],
+      "correct": "d",
+      "explanation": "Şehirde komşuluk ilişkileri daha mesafelidir."
+    },
+    {
+      "position": 71,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "La photographie a changé notre rapport à l'histoire. ------ Elle a permis de conserver des images fidèles d'événements, de lieux et de personnes disparus.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elle a rendu les archives inutiles."
+        },
+        {
+          "id": "b",
+          "text": "Elle est devenue une source essentielle pour les historiens."
+        },
+        {
+          "id": "c",
+          "text": "Elle est interdite dans les musées."
+        },
+        {
+          "id": "d",
+          "text": "Elle a empêché toute recherche historique."
+        },
+        {
+          "id": "e",
+          "text": "Elle n'a laissé aucune trace."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Fotoğraf tarihçiler için temel kaynak oldu."
+    },
+    {
+      "position": 72,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Les langues sont étroitement liées à l'identité des peuples. ------ Beaucoup de minorités luttent pour que leur langue soit enseignée à l'école.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Les peuples n'ont pas besoin de langue."
+        },
+        {
+          "id": "b",
+          "text": "Les minorités refusent d'apprendre leur langue."
+        },
+        {
+          "id": "c",
+          "text": "L'école interdit toute langue étrangère."
+        },
+        {
+          "id": "d",
+          "text": "Une langue n'a aucun lien avec la culture."
+        },
+        {
+          "id": "e",
+          "text": "Perdre sa langue, c'est souvent perdre une partie de sa culture."
+        }
+      ],
+      "correct": "e",
+      "explanation": "Dil kaybı kültür kaybıdır."
+    },
+    {
+      "position": 73,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Le commerce international a permis à de nombreux pays de se développer. ------ Les pays qui se sont spécialisés dans certaines productions ont pu exporter davantage et accroître leurs revenus.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Les exportations ont baissé dans tous les pays."
+        },
+        {
+          "id": "b",
+          "text": "La spécialisation a toujours empêché la croissance."
+        },
+        {
+          "id": "c",
+          "text": "Les pays ont cessé de commercer."
+        },
+        {
+          "id": "d",
+          "text": "Les revenus n'ont jamais augmenté."
+        },
+        {
+          "id": "e",
+          "text": "La spécialisation a souvent été un moteur de croissance."
+        }
+      ],
+      "correct": "e",
+      "explanation": "Uzmanlaşma büyümeyi sürükledi."
+    },
+    {
+      "position": 74,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) La presse quotidienne régionale joue un rôle important dans la vie locale.\n(II) Elle relaie les décisions des municipalités et les initiatives des associations.\n(III) La baleine bleue est le plus grand animal connu ayant jamais vécu sur Terre.\n(IV) Ses lecteurs sont souvent attachés à ses rubriques sur la vie des quartiers.\n(V) Elle doit cependant s'adapter à la concurrence des sites d'information en ligne.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Mavi balina cümlesi bölgesel basınla ilgisizdir."
+    },
+    {
+      "position": 75,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Le concept d'identité nationale est souvent débattu dans les sociétés modernes.\n(II) Il repose sur une histoire, une langue et des valeurs partagées.\n(III) Les frontières peuvent toutefois traverser des communautés qui se sentent unies.\n(IV) Le fer à repasser a été inventé pour défroisser le linge.\n(V) Certains chercheurs parlent d'« identités multiples » pour décrire cette réalité.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Ütü cümlesi ulusal kimlik konusundan bağımsızdır."
+    },
+    {
+      "position": 76,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Les inégalités salariales entre les femmes et les hommes persistent dans de nombreux secteurs.\n(II) Elles s'expliquent en partie par des carrières plus souvent interrompues.\n(III) La girafe possède un cou très long qui lui permet d'atteindre le feuillage des arbres.\n(IV) Des lois imposent désormais aux entreprises de publier leurs écarts de rémunération.\n(V) L'objectif est de rendre ces différences plus visibles et donc plus faciles à réduire.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Zürafa cümlesi ücret eşitsizliğiyle ilgisizdir."
+    },
+    {
+      "position": 77,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Les politiques de la ville visent à réduire les écarts entre les quartiers.\n(II) Elles financent des projets éducatifs, culturels et sociaux.\n(III) Le saxophone est un instrument à vent inventé par Adolphe Sax en 1840.\n(IV) Elles cherchent aussi à améliorer le logement et les transports.\n(V) Leur évaluation reste cependant un sujet de débat.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Saksafon cümlesi şehir politikalarıyla ilgisizdir."
+    },
+    {
+      "position": 78,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Le marché de l'art est devenu un secteur économique de premier plan.\n(II) Les prix de certaines œuvres atteignent des sommes considérables.\n(III) Les galeries et les maisons de vente jouent un rôle d'intermédiaire entre artistes et collectionneurs.\n(IV) Le cycle de l'eau comprend l'évaporation, la condensation et les précipitations.\n(V) Certains critiques déplorent que l'argent détermine désormais la valeur artistique.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Su döngüsü cümlesi sanat piyasasıyla ilgisizdir."
+    },
+    {
+      "position": 79,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Les syndicats défendent les intérêts des salariés dans les négociations.\n(II) Ils interviennent sur les salaires, les conditions de travail et la durée du travail.\n(III) Le mont Fuji est le plus haut sommet du Japon et un symbole du pays.\n(IV) Leur influence varie fortement d'un pays à l'autre.\n(V) Leur rôle évolue avec la montée des emplois précaires.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Fuji Dağı cümlesi sendikalarla ilgisizdir."
+    },
+    {
+      "position": 80,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) La mémoire collective désigne les souvenirs partagés par un groupe social.\n(II) Elle se construit à travers les commémorations, les monuments et les récits transmis.\n(III) Le chat domestique descend probablement d'un félin sauvage d'Afrique du Nord.\n(IV) Ses contours peuvent changer selon les époques et les besoins du présent.\n(V) Elle diffère de l'histoire, qui s'appuie sur des méthodes scientifiques.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Kedi cümlesi kolektif bellek konusundan kopuktur."
+    }
+  ]
+}

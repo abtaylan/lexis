@@ -1,0 +1,2489 @@
+{
+  "exam_type": "yokdil",
+  "lang": "fr",
+  "field": "sosyal",
+  "mock_no": 7,
+  "source": "gemini-user",
+  "questions": [
+    {
+      "position": 1,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Plusieurs musées européens ont accepté de ------ des objets d'art à leur pays d'origine.",
+      "options": [
+        {
+          "id": "a",
+          "text": "emballer"
+        },
+        {
+          "id": "b",
+          "text": "fabriquer"
+        },
+        {
+          "id": "c",
+          "text": "vernir"
+        },
+        {
+          "id": "d",
+          "text": "restituer"
+        },
+        {
+          "id": "e",
+          "text": "oublier"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Eserleri kendi ülkesine iade etmek: 'restituer'."
+    },
+    {
+      "position": 2,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Le philosophe estime que la liberté individuelle doit être ------ par la loi.",
+      "options": [
+        {
+          "id": "a",
+          "text": "encadrée"
+        },
+        {
+          "id": "b",
+          "text": "récoltée"
+        },
+        {
+          "id": "c",
+          "text": "bercée"
+        },
+        {
+          "id": "d",
+          "text": "nourrie"
+        },
+        {
+          "id": "e",
+          "text": "adoucie"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Özgürlüğün yasayla çerçevelenmesi: 'encadrer'."
+    },
+    {
+      "position": 3,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Les ménages les plus modestes consacrent une large ------ de leur budget à l'alimentation.",
+      "options": [
+        {
+          "id": "a",
+          "text": "saveur"
+        },
+        {
+          "id": "b",
+          "text": "part"
+        },
+        {
+          "id": "c",
+          "text": "marche"
+        },
+        {
+          "id": "d",
+          "text": "veille"
+        },
+        {
+          "id": "e",
+          "text": "lueur"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Bütçenin büyük payı: 'une large part'."
+    },
+    {
+      "position": 4,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Le financement participatif permet de ------ des fonds auprès d'un grand nombre de particuliers.",
+      "options": [
+        {
+          "id": "a",
+          "text": "geler"
+        },
+        {
+          "id": "b",
+          "text": "verser"
+        },
+        {
+          "id": "c",
+          "text": "peigner"
+        },
+        {
+          "id": "d",
+          "text": "lever"
+        },
+        {
+          "id": "e",
+          "text": "creuser"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Fon toplamak: 'lever des fonds'."
+    },
+    {
+      "position": 5,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "La haussmannisation a profondément ------ le visage de Paris au XIXe siècle.",
+      "options": [
+        {
+          "id": "a",
+          "text": "effacé"
+        },
+        {
+          "id": "b",
+          "text": "remodelé"
+        },
+        {
+          "id": "c",
+          "text": "oublié"
+        },
+        {
+          "id": "d",
+          "text": "tricoté"
+        },
+        {
+          "id": "e",
+          "text": "bercé"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Paris'in yüzünü yeniden biçimlendirmek: 'remodeler'."
+    },
+    {
+      "position": 6,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Les députés ont ------ longuement avant d'adopter le texte.",
+      "options": [
+        {
+          "id": "a",
+          "text": "chanté"
+        },
+        {
+          "id": "b",
+          "text": "dormi"
+        },
+        {
+          "id": "c",
+          "text": "récolté"
+        },
+        {
+          "id": "d",
+          "text": "débattu"
+        },
+        {
+          "id": "e",
+          "text": "voyagé"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Meclis üyeleri uzun süre tartıştı: 'débattre'."
+    },
+    {
+      "position": 7,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Les experts mettent en garde contre une ------ excessive aux écrans chez les jeunes enfants.",
+      "options": [
+        {
+          "id": "a",
+          "text": "traduction"
+        },
+        {
+          "id": "b",
+          "text": "fabrication"
+        },
+        {
+          "id": "c",
+          "text": "exposition"
+        },
+        {
+          "id": "d",
+          "text": "récolte"
+        },
+        {
+          "id": "e",
+          "text": "occupation d'espace"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Ekranlara aşırı maruz kalma: 'exposition'."
+    },
+    {
+      "position": 8,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Le gouvernement veut ------ la fraude fiscale en renforçant les contrôles.",
+      "options": [
+        {
+          "id": "a",
+          "text": "enrayer"
+        },
+        {
+          "id": "b",
+          "text": "féliciter"
+        },
+        {
+          "id": "c",
+          "text": "nourrir"
+        },
+        {
+          "id": "d",
+          "text": "ranger"
+        },
+        {
+          "id": "e",
+          "text": "cultiver"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Vergi kaçağını durdurmak: 'enrayer'."
+    },
+    {
+      "position": 9,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Les travailleurs saisonniers vivent souvent dans des conditions ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "confortables"
+        },
+        {
+          "id": "b",
+          "text": "prospères"
+        },
+        {
+          "id": "c",
+          "text": "stables"
+        },
+        {
+          "id": "d",
+          "text": "luxueuses"
+        },
+        {
+          "id": "e",
+          "text": "précaires"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Mevsimlik işçilerin güvencesiz koşulları: 'précaires'."
+    },
+    {
+      "position": 10,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Ce roman a été ------ en plus de trente langues depuis sa parution.",
+      "options": [
+        {
+          "id": "a",
+          "text": "gelé"
+        },
+        {
+          "id": "b",
+          "text": "lavé"
+        },
+        {
+          "id": "c",
+          "text": "étiré"
+        },
+        {
+          "id": "d",
+          "text": "creusé"
+        },
+        {
+          "id": "e",
+          "text": "traduit"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Otuzdan fazla dile çevrildi: 'traduit'."
+    },
+    {
+      "position": 11,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Plus on lit, ------ on apprend.",
+      "options": [
+        {
+          "id": "a",
+          "text": "plus"
+        },
+        {
+          "id": "b",
+          "text": "autant"
+        },
+        {
+          "id": "c",
+          "text": "aussi"
+        },
+        {
+          "id": "d",
+          "text": "si"
+        },
+        {
+          "id": "e",
+          "text": "tant"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Plus ... plus ...' yapısı."
+    },
+    {
+      "position": 12,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Il faut que nous ------ une solution avant la fin de la semaine.",
+      "options": [
+        {
+          "id": "a",
+          "text": "trouvions"
+        },
+        {
+          "id": "b",
+          "text": "trouverons"
+        },
+        {
+          "id": "c",
+          "text": "trouverions"
+        },
+        {
+          "id": "d",
+          "text": "trouvons"
+        },
+        {
+          "id": "e",
+          "text": "trouvions-nous"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Il faut que' + subjonctif présent (nous): trouvions."
+    },
+    {
+      "position": 13,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Les ouvriers ------ l'usine a fermé cherchent un nouvel emploi.",
+      "options": [
+        {
+          "id": "a",
+          "text": "que"
+        },
+        {
+          "id": "b",
+          "text": "lesquels"
+        },
+        {
+          "id": "c",
+          "text": "dont"
+        },
+        {
+          "id": "d",
+          "text": "qui"
+        },
+        {
+          "id": "e",
+          "text": "où"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Dont l'usine' = fabrikası ... olan."
+    },
+    {
+      "position": 14,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Elle a toujours rêvé ------ voyager en Afrique.",
+      "options": [
+        {
+          "id": "a",
+          "text": "pour"
+        },
+        {
+          "id": "b",
+          "text": "en"
+        },
+        {
+          "id": "c",
+          "text": "de"
+        },
+        {
+          "id": "d",
+          "text": "à"
+        },
+        {
+          "id": "e",
+          "text": "sur"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Rêver de' + infinitif."
+    },
+    {
+      "position": 15,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Si le prix du pétrole baisse, la croissance ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "est repartie"
+        },
+        {
+          "id": "b",
+          "text": "repartirait"
+        },
+        {
+          "id": "c",
+          "text": "serait repartie"
+        },
+        {
+          "id": "d",
+          "text": "repartait"
+        },
+        {
+          "id": "e",
+          "text": "repartira"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Gerçekleşebilir koşul: si + présent, ana cümle futur."
+    },
+    {
+      "position": 16,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Les enfants ont ------ leurs devoirs avant de jouer.",
+      "options": [
+        {
+          "id": "a",
+          "text": "faire"
+        },
+        {
+          "id": "b",
+          "text": "fais"
+        },
+        {
+          "id": "c",
+          "text": "faite"
+        },
+        {
+          "id": "d",
+          "text": "fait"
+        },
+        {
+          "id": "e",
+          "text": "faisant"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Passé composé: ont fait."
+    },
+    {
+      "position": 17,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Je veux bien t'aider, ------ que tu me dises ce dont tu as besoin.",
+      "options": [
+        {
+          "id": "a",
+          "text": "à condition"
+        },
+        {
+          "id": "b",
+          "text": "après"
+        },
+        {
+          "id": "c",
+          "text": "à moins"
+        },
+        {
+          "id": "d",
+          "text": "avant"
+        },
+        {
+          "id": "e",
+          "text": "sans"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'À condition que' + subjonctif."
+    },
+    {
+      "position": 18,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Les résultats ------ elle était la plus fière sont ceux de l'équipe.",
+      "options": [
+        {
+          "id": "a",
+          "text": "quoi"
+        },
+        {
+          "id": "b",
+          "text": "dont"
+        },
+        {
+          "id": "c",
+          "text": "que"
+        },
+        {
+          "id": "d",
+          "text": "qui"
+        },
+        {
+          "id": "e",
+          "text": "où"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Être fier de' → dont."
+    },
+    {
+      "position": 19,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Quelqu'un doit ------ cette erreur avant qu'elle ne s'aggrave.",
+      "options": [
+        {
+          "id": "a",
+          "text": "corrigeons"
+        },
+        {
+          "id": "b",
+          "text": "corriger"
+        },
+        {
+          "id": "c",
+          "text": "corrige"
+        },
+        {
+          "id": "d",
+          "text": "corrigé"
+        },
+        {
+          "id": "e",
+          "text": "corrigeant"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Devoir' + infinitif."
+    },
+    {
+      "position": 20,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Elle semble ------ tout à fait consciente des risques.",
+      "options": [
+        {
+          "id": "a",
+          "text": "été"
+        },
+        {
+          "id": "b",
+          "text": "est"
+        },
+        {
+          "id": "c",
+          "text": "sois"
+        },
+        {
+          "id": "d",
+          "text": "étant"
+        },
+        {
+          "id": "e",
+          "text": "être"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Sembler' + infinitif."
+    },
+    {
+      "position": 21,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "L'éducation des enfants à l'ère numérique soulève de nombreuses questions. Les parents s'interrogent sur le temps qu'ils peuvent (1) ------ à leurs enfants devant les écrans. Les spécialistes recommandent de (2) ------ des règles claires, adaptées à l'âge de chacun. Il ne s'agit pas d'interdire entièrement les outils numériques, qui offrent aussi des (3) ------ éducatives intéressantes, mais d'en encadrer l'usage. Les enseignants, (4) ------, doivent former les élèves à reconnaître les sources fiables. Enfin, il est (5) ------ que les familles dialoguent régulièrement sur ces sujets.",
+      "question_text": "Blank (1)",
+      "options": [
+        {
+          "id": "a",
+          "text": "refuser"
+        },
+        {
+          "id": "b",
+          "text": "retirer"
+        },
+        {
+          "id": "c",
+          "text": "cacher"
+        },
+        {
+          "id": "d",
+          "text": "empêcher"
+        },
+        {
+          "id": "e",
+          "text": "accorder"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Accorder du temps à' = zaman ayırmak."
+    },
+    {
+      "position": 22,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "L'éducation des enfants à l'ère numérique soulève de nombreuses questions. Les parents s'interrogent sur le temps qu'ils peuvent (1) ------ à leurs enfants devant les écrans. Les spécialistes recommandent de (2) ------ des règles claires, adaptées à l'âge de chacun. Il ne s'agit pas d'interdire entièrement les outils numériques, qui offrent aussi des (3) ------ éducatives intéressantes, mais d'en encadrer l'usage. Les enseignants, (4) ------, doivent former les élèves à reconnaître les sources fiables. Enfin, il est (5) ------ que les familles dialoguent régulièrement sur ces sujets.",
+      "question_text": "Blank (2)",
+      "options": [
+        {
+          "id": "a",
+          "text": "fixer"
+        },
+        {
+          "id": "b",
+          "text": "froisser"
+        },
+        {
+          "id": "c",
+          "text": "oublier"
+        },
+        {
+          "id": "d",
+          "text": "déchirer"
+        },
+        {
+          "id": "e",
+          "text": "effacer"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Fixer des règles' = kurallar koymak."
+    },
+    {
+      "position": 23,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "L'éducation des enfants à l'ère numérique soulève de nombreuses questions. Les parents s'interrogent sur le temps qu'ils peuvent (1) ------ à leurs enfants devant les écrans. Les spécialistes recommandent de (2) ------ des règles claires, adaptées à l'âge de chacun. Il ne s'agit pas d'interdire entièrement les outils numériques, qui offrent aussi des (3) ------ éducatives intéressantes, mais d'en encadrer l'usage. Les enseignants, (4) ------, doivent former les élèves à reconnaître les sources fiables. Enfin, il est (5) ------ que les familles dialoguent régulièrement sur ces sujets.",
+      "question_text": "Blank (3)",
+      "options": [
+        {
+          "id": "a",
+          "text": "ressources"
+        },
+        {
+          "id": "b",
+          "text": "douleurs"
+        },
+        {
+          "id": "c",
+          "text": "pannes"
+        },
+        {
+          "id": "d",
+          "text": "erreurs"
+        },
+        {
+          "id": "e",
+          "text": "menaces"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Eğitsel kaynaklar sunar."
+    },
+    {
+      "position": 24,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "L'éducation des enfants à l'ère numérique soulève de nombreuses questions. Les parents s'interrogent sur le temps qu'ils peuvent (1) ------ à leurs enfants devant les écrans. Les spécialistes recommandent de (2) ------ des règles claires, adaptées à l'âge de chacun. Il ne s'agit pas d'interdire entièrement les outils numériques, qui offrent aussi des (3) ------ éducatives intéressantes, mais d'en encadrer l'usage. Les enseignants, (4) ------, doivent former les élèves à reconnaître les sources fiables. Enfin, il est (5) ------ que les familles dialoguent régulièrement sur ces sujets.",
+      "question_text": "Blank (4)",
+      "options": [
+        {
+          "id": "a",
+          "text": "alors que"
+        },
+        {
+          "id": "b",
+          "text": "autant que"
+        },
+        {
+          "id": "c",
+          "text": "donc ainsi"
+        },
+        {
+          "id": "d",
+          "text": "mais encore"
+        },
+        {
+          "id": "e",
+          "text": "quant à eux"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Quant à eux' = onlara gelince."
+    },
+    {
+      "position": 25,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "L'éducation des enfants à l'ère numérique soulève de nombreuses questions. Les parents s'interrogent sur le temps qu'ils peuvent (1) ------ à leurs enfants devant les écrans. Les spécialistes recommandent de (2) ------ des règles claires, adaptées à l'âge de chacun. Il ne s'agit pas d'interdire entièrement les outils numériques, qui offrent aussi des (3) ------ éducatives intéressantes, mais d'en encadrer l'usage. Les enseignants, (4) ------, doivent former les élèves à reconnaître les sources fiables. Enfin, il est (5) ------ que les familles dialoguent régulièrement sur ces sujets.",
+      "question_text": "Blank (5)",
+      "options": [
+        {
+          "id": "a",
+          "text": "sonore"
+        },
+        {
+          "id": "b",
+          "text": "gratuit"
+        },
+        {
+          "id": "c",
+          "text": "douillet"
+        },
+        {
+          "id": "d",
+          "text": "poli"
+        },
+        {
+          "id": "e",
+          "text": "souhaitable"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Il est souhaitable que' + subjonctif."
+    },
+    {
+      "position": 26,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "L'histoire du cinéma commence à la fin du XIXe siècle, lorsque les frères Lumière organisent les premières projections publiques. D'abord (1) ------ comme une simple curiosité technique, le cinéma devient rapidement un divertissement populaire. Les films, (2) ------ étaient alors muets, étaient accompagnés par un pianiste. L'arrivée du son, à la fin des années 1920, (3) ------ le langage cinématographique en profondeur. Le cinéma est aussi devenu un outil de propagande, (4) ------ il a été utilisé par plusieurs régimes pour influencer l'opinion. Aujourd'hui, les plateformes de diffusion en ligne (5) ------ les habitudes des spectateurs.",
+      "question_text": "Blank (1)",
+      "options": [
+        {
+          "id": "a",
+          "text": "percevant"
+        },
+        {
+          "id": "b",
+          "text": "perçoivent"
+        },
+        {
+          "id": "c",
+          "text": "perçu"
+        },
+        {
+          "id": "d",
+          "text": "percevoir"
+        },
+        {
+          "id": "e",
+          "text": "perçoit"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Participe passé: perçu comme une curiosité."
+    },
+    {
+      "position": 27,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "L'histoire du cinéma commence à la fin du XIXe siècle, lorsque les frères Lumière organisent les premières projections publiques. D'abord (1) ------ comme une simple curiosité technique, le cinéma devient rapidement un divertissement populaire. Les films, (2) ------ étaient alors muets, étaient accompagnés par un pianiste. L'arrivée du son, à la fin des années 1920, (3) ------ le langage cinématographique en profondeur. Le cinéma est aussi devenu un outil de propagande, (4) ------ il a été utilisé par plusieurs régimes pour influencer l'opinion. Aujourd'hui, les plateformes de diffusion en ligne (5) ------ les habitudes des spectateurs.",
+      "question_text": "Blank (2)",
+      "options": [
+        {
+          "id": "a",
+          "text": "dont"
+        },
+        {
+          "id": "b",
+          "text": "où"
+        },
+        {
+          "id": "c",
+          "text": "que"
+        },
+        {
+          "id": "d",
+          "text": "quoi"
+        },
+        {
+          "id": "e",
+          "text": "qui"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Özne konumunda 'qui'."
+    },
+    {
+      "position": 28,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "L'histoire du cinéma commence à la fin du XIXe siècle, lorsque les frères Lumière organisent les premières projections publiques. D'abord (1) ------ comme une simple curiosité technique, le cinéma devient rapidement un divertissement populaire. Les films, (2) ------ étaient alors muets, étaient accompagnés par un pianiste. L'arrivée du son, à la fin des années 1920, (3) ------ le langage cinématographique en profondeur. Le cinéma est aussi devenu un outil de propagande, (4) ------ il a été utilisé par plusieurs régimes pour influencer l'opinion. Aujourd'hui, les plateformes de diffusion en ligne (5) ------ les habitudes des spectateurs.",
+      "question_text": "Blank (3)",
+      "options": [
+        {
+          "id": "a",
+          "text": "a transformé"
+        },
+        {
+          "id": "b",
+          "text": "transformé hier"
+        },
+        {
+          "id": "c",
+          "text": "transformer"
+        },
+        {
+          "id": "d",
+          "text": "transformera"
+        },
+        {
+          "id": "e",
+          "text": "transformait demain"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Geçmişte tamamlanmış etki: passé composé."
+    },
+    {
+      "position": 29,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "L'histoire du cinéma commence à la fin du XIXe siècle, lorsque les frères Lumière organisent les premières projections publiques. D'abord (1) ------ comme une simple curiosité technique, le cinéma devient rapidement un divertissement populaire. Les films, (2) ------ étaient alors muets, étaient accompagnés par un pianiste. L'arrivée du son, à la fin des années 1920, (3) ------ le langage cinématographique en profondeur. Le cinéma est aussi devenu un outil de propagande, (4) ------ il a été utilisé par plusieurs régimes pour influencer l'opinion. Aujourd'hui, les plateformes de diffusion en ligne (5) ------ les habitudes des spectateurs.",
+      "question_text": "Blank (4)",
+      "options": [
+        {
+          "id": "a",
+          "text": "avant que"
+        },
+        {
+          "id": "b",
+          "text": "afin que"
+        },
+        {
+          "id": "c",
+          "text": "pourvu que"
+        },
+        {
+          "id": "d",
+          "text": "bien que"
+        },
+        {
+          "id": "e",
+          "text": "car"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Gerekçe bildiren 'car'."
+    },
+    {
+      "position": 30,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "L'histoire du cinéma commence à la fin du XIXe siècle, lorsque les frères Lumière organisent les premières projections publiques. D'abord (1) ------ comme une simple curiosité technique, le cinéma devient rapidement un divertissement populaire. Les films, (2) ------ étaient alors muets, étaient accompagnés par un pianiste. L'arrivée du son, à la fin des années 1920, (3) ------ le langage cinématographique en profondeur. Le cinéma est aussi devenu un outil de propagande, (4) ------ il a été utilisé par plusieurs régimes pour influencer l'opinion. Aujourd'hui, les plateformes de diffusion en ligne (5) ------ les habitudes des spectateurs.",
+      "question_text": "Blank (5)",
+      "options": [
+        {
+          "id": "a",
+          "text": "bouleversent"
+        },
+        {
+          "id": "b",
+          "text": "bouleversé"
+        },
+        {
+          "id": "c",
+          "text": "bouleverser"
+        },
+        {
+          "id": "d",
+          "text": "bouleverse"
+        },
+        {
+          "id": "e",
+          "text": "bouleversaient"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Özne çoğul, güncel durum."
+    },
+    {
+      "position": 31,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Le projet de loi a été critiqué par l'opposition, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "puisque la majorité l'a critiqué avant son adoption"
+        },
+        {
+          "id": "b",
+          "text": "mais il a finalement été adopté par la majorité des députés"
+        },
+        {
+          "id": "c",
+          "text": "donc il a finalement été adopté par la majorité de l'opposition"
+        },
+        {
+          "id": "d",
+          "text": "mais il a finalement été refusé par la majorité des députés"
+        },
+        {
+          "id": "e",
+          "text": "alors il a été critiqué par la majorité des députés"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Mais' karşıtlık: eleştirilmesine rağmen kabul."
+    },
+    {
+      "position": 32,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Elle aurait pu réussir, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "si elle bénéficie d'un meilleur accompagnement"
+        },
+        {
+          "id": "b",
+          "text": "si elle aura bénéficié d'un meilleur accompagnement"
+        },
+        {
+          "id": "c",
+          "text": "si elle bénéficiait d'un meilleur accompagnement hier"
+        },
+        {
+          "id": "d",
+          "text": "si elle aurait bénéficié d'un meilleur accompagnement"
+        },
+        {
+          "id": "e",
+          "text": "si elle avait bénéficié d'un meilleur accompagnement"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Üçüncü tip koşul: si + plus-que-parfait."
+    },
+    {
+      "position": 33,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Les prix ont baissé, ------ les ventes ont fortement augmenté.",
+      "options": [
+        {
+          "id": "a",
+          "text": "bien que"
+        },
+        {
+          "id": "b",
+          "text": "avant que"
+        },
+        {
+          "id": "c",
+          "text": "si bien que"
+        },
+        {
+          "id": "d",
+          "text": "à moins que"
+        },
+        {
+          "id": "e",
+          "text": "afin que"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Sonuç: 'si bien que' + indicatif."
+    },
+    {
+      "position": 34,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Il se peut que la réforme ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "serait votée avant hier"
+        },
+        {
+          "id": "b",
+          "text": "votent avant l'été"
+        },
+        {
+          "id": "c",
+          "text": "a été votée avant l'été prochain"
+        },
+        {
+          "id": "d",
+          "text": "sera votée avant l'été dernier"
+        },
+        {
+          "id": "e",
+          "text": "soit votée avant l'été"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Il se peut que' + subjonctif: soit votée."
+    },
+    {
+      "position": 35,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Dès qu'il aura terminé son rapport, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "il l'a transmis au directeur hier"
+        },
+        {
+          "id": "b",
+          "text": "il l'avait transmis au directeur"
+        },
+        {
+          "id": "c",
+          "text": "il le transmettra au directeur"
+        },
+        {
+          "id": "d",
+          "text": "il le transmettait au directeur"
+        },
+        {
+          "id": "e",
+          "text": "il le transmettrait au directeur hier"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Dès que' + futur antérieur → ana cümle futur."
+    },
+    {
+      "position": 36,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Les manifestants réclament que le gouvernement ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "a retiré immédiatement le projet de loi"
+        },
+        {
+          "id": "b",
+          "text": "retirera immédiatement le projet de loi"
+        },
+        {
+          "id": "c",
+          "text": "retirait immédiatement le projet de loi hier"
+        },
+        {
+          "id": "d",
+          "text": "retirerait immédiatement le projet"
+        },
+        {
+          "id": "e",
+          "text": "retire immédiatement le projet de loi"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Réclamer que' + subjonctif."
+    },
+    {
+      "position": 37,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Les chercheurs n'ont pas pu confirmer l'hypothèse, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "faute de données suffisantes sur la période étudiée"
+        },
+        {
+          "id": "b",
+          "text": "afin que les données soient confirmées ensuite"
+        },
+        {
+          "id": "c",
+          "text": "bien que les données soient très suffisantes ici"
+        },
+        {
+          "id": "d",
+          "text": "grâce à des données suffisantes sur la période étudiée"
+        },
+        {
+          "id": "e",
+          "text": "malgré des données suffisantes sur cette période"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Faute de' eksiklik nedeniyle."
+    },
+    {
+      "position": 38,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Il a insisté pour que nous ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "sommes restés jusqu'à la fin de la réunion"
+        },
+        {
+          "id": "b",
+          "text": "restions jusqu'à la fin de la réunion"
+        },
+        {
+          "id": "c",
+          "text": "restons jusqu'à la fin de la réunion hier"
+        },
+        {
+          "id": "d",
+          "text": "resterons jusqu'à la fin"
+        },
+        {
+          "id": "e",
+          "text": "resterions jusqu'à la fin de la réunion"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Insister pour que' + subjonctif."
+    },
+    {
+      "position": 39,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "La mesure aurait été plus efficace ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "si elle serait appliquée plus tôt"
+        },
+        {
+          "id": "b",
+          "text": "si elle avait été appliquée plus tôt"
+        },
+        {
+          "id": "c",
+          "text": "si elle est appliquée plus tôt"
+        },
+        {
+          "id": "d",
+          "text": "si elle avait appliquée plus tôt"
+        },
+        {
+          "id": "e",
+          "text": "si elle appliquait plus tôt"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Plus-que-parfait pasif: avait été appliquée."
+    },
+    {
+      "position": 40,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Le médiateur a rappelé qu'un compromis ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "restait possible si chacun faisait un effort"
+        },
+        {
+          "id": "b",
+          "text": "resterait possible si chacun fera un effort"
+        },
+        {
+          "id": "c",
+          "text": "reste possible si chacun avait fait"
+        },
+        {
+          "id": "d",
+          "text": "restait possibles si chacun faisait un efforts"
+        },
+        {
+          "id": "e",
+          "text": "restera possible si chacun fait un effort hier"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Dolaylı anlatımda uyum: restait / faisait."
+    },
+    {
+      "position": 41,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Quoi qu'on en dise, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "cette théorie a été ignorée par les sciences sociales"
+        },
+        {
+          "id": "b",
+          "text": "cette théorie a profondément influencé les sciences sociales"
+        },
+        {
+          "id": "c",
+          "text": "on dit que cette théorie est fausse depuis longtemps"
+        },
+        {
+          "id": "d",
+          "text": "les sciences sociales ont influencé profondément cette théorie hier"
+        },
+        {
+          "id": "e",
+          "text": "cette théorie n'a jamais été étudiée sérieusement"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Quoi qu'on en dise' = ne denirse denilsin; kesin bir tespit gelir."
+    },
+    {
+      "position": 42,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "Les inégalités de patrimoine sont bien plus marquées que celles de revenus.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Servet eşitsizlikleri ile gelir eşitsizlikleri aynı derecede belirgindir."
+        },
+        {
+          "id": "b",
+          "text": "Servet eşitsizlikleri, gelir eşitsizliklerinden çok daha belirgindir."
+        },
+        {
+          "id": "c",
+          "text": "Gelir eşitsizlikleri, servet eşitsizliklerini açıklayan tek etkendir."
+        },
+        {
+          "id": "d",
+          "text": "Gelir eşitsizlikleri, servet eşitsizliklerinden çok daha belirgindir."
+        },
+        {
+          "id": "e",
+          "text": "Servet eşitsizlikleri, gelirlerin artması sayesinde azalmıştır."
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Bien plus marquées que' = çok daha belirgin."
+    },
+    {
+      "position": 43,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "Il aurait fallu consulter les habitants avant de lancer ce projet d'envergure.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Bu proje sakinlere danışılmadan başarıyla tamamlanabilirdi."
+        },
+        {
+          "id": "b",
+          "text": "Projeyi başlatmak için sakinlere danışmak yeterli olacaktı."
+        },
+        {
+          "id": "c",
+          "text": "Bu büyük ölçekli proje başlatıldıktan sonra sakinlere danışılması gerekiyor."
+        },
+        {
+          "id": "d",
+          "text": "Bu büyük ölçekli projeyi başlatmadan önce sakinlere danışmak gerekirdi."
+        },
+        {
+          "id": "e",
+          "text": "Sakinlere danışıldığı için proje büyük ölçekli bir hâle geldi."
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Il aurait fallu' = ... gerekirdi (yapılmadı)."
+    },
+    {
+      "position": 44,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "Si les conditions météorologiques le permettent, la traversée aura lieu demain matin.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Hava koşulları izin vermediği için geçiş yarın sabah yapıldı."
+        },
+        {
+          "id": "b",
+          "text": "Hava koşulları izin verirse geçiş yarın sabah yapılacak."
+        },
+        {
+          "id": "c",
+          "text": "Geçiş yarın sabah yapılırsa hava koşulları iyileşecek."
+        },
+        {
+          "id": "d",
+          "text": "Hava koşulları izin verse bile geçiş yarın yapılmayacak."
+        },
+        {
+          "id": "e",
+          "text": "Geçiş dün sabah, hava koşullarına rağmen yapıldı."
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Si' + présent → futur."
+    },
+    {
+      "position": 45,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Çocukların okula devam etmesi, ailelerin gelirine doğrudan bağlıdır.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Les familles scolarisent les revenus des enfants directement."
+        },
+        {
+          "id": "b",
+          "text": "La scolarisation des enfants dépend directement des revenus des familles."
+        },
+        {
+          "id": "c",
+          "text": "Les enfants dépendent directement de la famille de l'école."
+        },
+        {
+          "id": "d",
+          "text": "Les revenus des familles dépendent directement de la scolarisation des enfants."
+        },
+        {
+          "id": "e",
+          "text": "La scolarisation des enfants ne dépend nullement des revenus."
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Dépendre de' + 'scolarisation'."
+    },
+    {
+      "position": 46,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Keşke daha erken karar verseydik; şimdi çok geç.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Si seulement nous avons décidé plus tôt ; maintenant, il serait trop tard."
+        },
+        {
+          "id": "b",
+          "text": "Si seulement nous avions décidé plus tôt ; maintenant, il est trop tard."
+        },
+        {
+          "id": "c",
+          "text": "Quand nous avions décidé plus tôt, maintenant il est trop tôt."
+        },
+        {
+          "id": "d",
+          "text": "Si seulement nous déciderons plus tôt ; maintenant, il est trop tard."
+        },
+        {
+          "id": "e",
+          "text": "Si seulement nous déciderions plus tôt ; maintenant, c'est trop tôt."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Pişmanlık: si seulement + plus-que-parfait."
+    },
+    {
+      "position": 47,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Bu araştırma, genç işsizliğinin bölgesel farklılıklarını gözler önüne seriyor.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Les disparités régionales mettent en évidence cette enquête sur les jeunes."
+        },
+        {
+          "id": "b",
+          "text": "Cette enquête met en évidence les disparités des jeunes du chômage régional."
+        },
+        {
+          "id": "c",
+          "text": "Cette enquête cache les disparités régionales du chômage des jeunes."
+        },
+        {
+          "id": "d",
+          "text": "Ce chômage met en évidence les enquêtes des disparités régionales."
+        },
+        {
+          "id": "e",
+          "text": "Cette enquête met en évidence les disparités régionales du chômage des jeunes."
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Mettre en évidence' = gözler önüne sermek."
+    },
+    {
+      "position": 48,
+      "category": "reading",
+      "group": "r1",
+      "passage": "L'urbaniste Georges-Eugène Haussmann a dirigé, entre 1853 et 1870, une transformation radicale de Paris. Sous l'autorité de Napoléon III, il a fait percer de larges avenues, créer des parcs et moderniser les réseaux d'eau et d'égouts. Ces travaux avaient plusieurs objectifs : améliorer l'hygiène, faciliter la circulation et, selon certains historiens, permettre à l'armée de maintenir plus aisément l'ordre en cas de soulèvement. Ils ont toutefois entraîné la démolition de quartiers entiers et le déplacement de nombreux habitants modestes vers la périphérie. Aujourd'hui, les immeubles de style haussmannien font partie de l'image de la capitale, mais leur prix les rend inaccessibles à une grande partie de la population.",
+      "question_text": "Quel était l'un des objectifs des travaux d'Haussmann ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Améliorer l'hygiène et faciliter la circulation"
+        },
+        {
+          "id": "b",
+          "text": "Réduire la largeur des avenues"
+        },
+        {
+          "id": "c",
+          "text": "Construire des châteaux royaux"
+        },
+        {
+          "id": "d",
+          "text": "Déplacer l'armée vers la province"
+        },
+        {
+          "id": "e",
+          "text": "Supprimer les parcs de la capitale"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Hijyen ve dolaşım amaçlanmıştı."
+    },
+    {
+      "position": 49,
+      "category": "reading",
+      "group": "r1",
+      "passage": "L'urbaniste Georges-Eugène Haussmann a dirigé, entre 1853 et 1870, une transformation radicale de Paris. Sous l'autorité de Napoléon III, il a fait percer de larges avenues, créer des parcs et moderniser les réseaux d'eau et d'égouts. Ces travaux avaient plusieurs objectifs : améliorer l'hygiène, faciliter la circulation et, selon certains historiens, permettre à l'armée de maintenir plus aisément l'ordre en cas de soulèvement. Ils ont toutefois entraîné la démolition de quartiers entiers et le déplacement de nombreux habitants modestes vers la périphérie. Aujourd'hui, les immeubles de style haussmannien font partie de l'image de la capitale, mais leur prix les rend inaccessibles à une grande partie de la population.",
+      "question_text": "Que suggèrent certains historiens à propos de ces travaux ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Qu'ils étaient décidés par les habitants"
+        },
+        {
+          "id": "b",
+          "text": "Qu'ils étaient financés par l'armée seule"
+        },
+        {
+          "id": "c",
+          "text": "Qu'ils facilitaient aussi le maintien de l'ordre par l'armée"
+        },
+        {
+          "id": "d",
+          "text": "Qu'ils servaient à construire des usines"
+        },
+        {
+          "id": "e",
+          "text": "Qu'ils n'avaient aucun but précis"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Orduya düzeni sağlama kolaylığı tezi."
+    },
+    {
+      "position": 50,
+      "category": "reading",
+      "group": "r1",
+      "passage": "L'urbaniste Georges-Eugène Haussmann a dirigé, entre 1853 et 1870, une transformation radicale de Paris. Sous l'autorité de Napoléon III, il a fait percer de larges avenues, créer des parcs et moderniser les réseaux d'eau et d'égouts. Ces travaux avaient plusieurs objectifs : améliorer l'hygiène, faciliter la circulation et, selon certains historiens, permettre à l'armée de maintenir plus aisément l'ordre en cas de soulèvement. Ils ont toutefois entraîné la démolition de quartiers entiers et le déplacement de nombreux habitants modestes vers la périphérie. Aujourd'hui, les immeubles de style haussmannien font partie de l'image de la capitale, mais leur prix les rend inaccessibles à une grande partie de la population.",
+      "question_text": "Quelle conséquence sociale les travaux ont-ils eue ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La fermeture des parcs"
+        },
+        {
+          "id": "b",
+          "text": "La disparition de l'armée"
+        },
+        {
+          "id": "c",
+          "text": "La baisse générale des loyers"
+        },
+        {
+          "id": "d",
+          "text": "Le déplacement de nombreux habitants modestes vers la périphérie"
+        },
+        {
+          "id": "e",
+          "text": "L'arrivée massive de paysans au centre"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Mütevazı sakinler çevreye kaydı."
+    },
+    {
+      "position": 51,
+      "category": "reading",
+      "group": "r1",
+      "passage": "L'urbaniste Georges-Eugène Haussmann a dirigé, entre 1853 et 1870, une transformation radicale de Paris. Sous l'autorité de Napoléon III, il a fait percer de larges avenues, créer des parcs et moderniser les réseaux d'eau et d'égouts. Ces travaux avaient plusieurs objectifs : améliorer l'hygiène, faciliter la circulation et, selon certains historiens, permettre à l'armée de maintenir plus aisément l'ordre en cas de soulèvement. Ils ont toutefois entraîné la démolition de quartiers entiers et le déplacement de nombreux habitants modestes vers la périphérie. Aujourd'hui, les immeubles de style haussmannien font partie de l'image de la capitale, mais leur prix les rend inaccessibles à une grande partie de la population.",
+      "question_text": "Que souligne la fin du texte ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le style a été interdit récemment"
+        },
+        {
+          "id": "b",
+          "text": "Le style haussmannien est emblématique de Paris mais son prix reste élevé"
+        },
+        {
+          "id": "c",
+          "text": "Les immeubles haussmanniens sont gratuits"
+        },
+        {
+          "id": "d",
+          "text": "Les Parisiens refusent ce style"
+        },
+        {
+          "id": "e",
+          "text": "Les parcs ont été détruits"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Sembolik ama pahalı."
+    },
+    {
+      "position": 52,
+      "category": "reading",
+      "group": "r2",
+      "passage": "La morale d'Emmanuel Kant repose sur l'idée que certaines actions sont des devoirs, indépendamment de leurs conséquences. Selon lui, pour savoir si un acte est moralement acceptable, il faut se demander si l'on voudrait que tout le monde agisse de la même manière : c'est ce qu'il appelle l'impératif catégorique. Mentir, par exemple, ne pourrait pas devenir une règle universelle, car la confiance entre les personnes disparaîtrait. Cette conception a été critiquée pour sa rigidité : peut-on vraiment refuser de mentir pour sauver une vie ? Ses défenseurs répondent que le véritable apport de Kant est de rappeler que la dignité humaine n'est jamais un simple moyen.",
+      "question_text": "Sur quoi repose la morale kantienne selon le texte ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sur l'idée que certaines actions sont des devoirs, quelles que soient leurs conséquences"
+        },
+        {
+          "id": "b",
+          "text": "Sur le résultat de chaque action"
+        },
+        {
+          "id": "c",
+          "text": "Sur la recherche du plaisir maximal"
+        },
+        {
+          "id": "d",
+          "text": "Sur l'obéissance aux souverains"
+        },
+        {
+          "id": "e",
+          "text": "Sur les habitudes de chaque société"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Sonuçlardan bağımsız ödev fikri."
+    },
+    {
+      "position": 53,
+      "category": "reading",
+      "group": "r2",
+      "passage": "La morale d'Emmanuel Kant repose sur l'idée que certaines actions sont des devoirs, indépendamment de leurs conséquences. Selon lui, pour savoir si un acte est moralement acceptable, il faut se demander si l'on voudrait que tout le monde agisse de la même manière : c'est ce qu'il appelle l'impératif catégorique. Mentir, par exemple, ne pourrait pas devenir une règle universelle, car la confiance entre les personnes disparaîtrait. Cette conception a été critiquée pour sa rigidité : peut-on vraiment refuser de mentir pour sauver une vie ? Ses défenseurs répondent que le véritable apport de Kant est de rappeler que la dignité humaine n'est jamais un simple moyen.",
+      "question_text": "Que signifie l'impératif catégorique ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Se demander si l'on voudrait que tout le monde agisse de la même manière"
+        },
+        {
+          "id": "b",
+          "text": "Obéir à la loi sans la comprendre"
+        },
+        {
+          "id": "c",
+          "text": "Éviter toute action risquée"
+        },
+        {
+          "id": "d",
+          "text": "Imiter les autres sans réfléchir"
+        },
+        {
+          "id": "e",
+          "text": "Choisir l'acte le plus avantageux"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Herkesin aynı şekilde davranmasını isteyip istemeyeceğini sormak."
+    },
+    {
+      "position": 54,
+      "category": "reading",
+      "group": "r2",
+      "passage": "La morale d'Emmanuel Kant repose sur l'idée que certaines actions sont des devoirs, indépendamment de leurs conséquences. Selon lui, pour savoir si un acte est moralement acceptable, il faut se demander si l'on voudrait que tout le monde agisse de la même manière : c'est ce qu'il appelle l'impératif catégorique. Mentir, par exemple, ne pourrait pas devenir une règle universelle, car la confiance entre les personnes disparaîtrait. Cette conception a été critiquée pour sa rigidité : peut-on vraiment refuser de mentir pour sauver une vie ? Ses défenseurs répondent que le véritable apport de Kant est de rappeler que la dignité humaine n'est jamais un simple moyen.",
+      "question_text": "Pourquoi le mensonge ne peut-il pas devenir une règle universelle ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Parce que la confiance entre les personnes disparaîtrait"
+        },
+        {
+          "id": "b",
+          "text": "Parce que les menteurs sont punis"
+        },
+        {
+          "id": "c",
+          "text": "Parce que la loi l'interdit"
+        },
+        {
+          "id": "d",
+          "text": "Parce qu'il est difficile à pratiquer"
+        },
+        {
+          "id": "e",
+          "text": "Parce que personne n'ose mentir"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Güven ortadan kalkar."
+    },
+    {
+      "position": 55,
+      "category": "reading",
+      "group": "r2",
+      "passage": "La morale d'Emmanuel Kant repose sur l'idée que certaines actions sont des devoirs, indépendamment de leurs conséquences. Selon lui, pour savoir si un acte est moralement acceptable, il faut se demander si l'on voudrait que tout le monde agisse de la même manière : c'est ce qu'il appelle l'impératif catégorique. Mentir, par exemple, ne pourrait pas devenir une règle universelle, car la confiance entre les personnes disparaîtrait. Cette conception a été critiquée pour sa rigidité : peut-on vraiment refuser de mentir pour sauver une vie ? Ses défenseurs répondent que le véritable apport de Kant est de rappeler que la dignité humaine n'est jamais un simple moyen.",
+      "question_text": "Quelle critique est adressée à cette conception ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elle est trop permissive"
+        },
+        {
+          "id": "b",
+          "text": "Elle est trop récente"
+        },
+        {
+          "id": "c",
+          "text": "Elle concerne uniquement les juges"
+        },
+        {
+          "id": "d",
+          "text": "Elle est trop rigide, par exemple lorsqu'il s'agit de sauver une vie"
+        },
+        {
+          "id": "e",
+          "text": "Elle ignore la dignité humaine"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Katılık eleştirisi."
+    },
+    {
+      "position": 56,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Le travail des enfants a longtemps été une réalité ordinaire en Europe. Au XIXe siècle, des enfants de huit ou dix ans travaillaient dans les mines et les usines, souvent plus de douze heures par jour. Face aux dénonciations des médecins et des réformateurs, les États ont progressivement adopté des lois limitant l'âge et la durée du travail, puis rendu l'école obligatoire. Aujourd'hui, selon les organisations internationales, environ un enfant sur dix dans le monde travaille encore, principalement dans l'agriculture. Les spécialistes soulignent que l'interdiction seule ne suffit pas : tant que les familles vivent dans la pauvreté, le revenu de l'enfant peut paraître indispensable.",
+      "question_text": "Que faisaient les enfants au XIXe siècle selon le texte ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ils voyageaient avec leurs parents"
+        },
+        {
+          "id": "b",
+          "text": "Ils gardaient les enfants des riches"
+        },
+        {
+          "id": "c",
+          "text": "Ils étudiaient dans de grandes universités"
+        },
+        {
+          "id": "d",
+          "text": "Ils travaillaient dans les mines et les usines, souvent plus de douze heures par jour"
+        },
+        {
+          "id": "e",
+          "text": "Ils jouaient dans les parcs publics"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Madenlerde ve fabrikalarda uzun saat çalışıyorlardı."
+    },
+    {
+      "position": 57,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Le travail des enfants a longtemps été une réalité ordinaire en Europe. Au XIXe siècle, des enfants de huit ou dix ans travaillaient dans les mines et les usines, souvent plus de douze heures par jour. Face aux dénonciations des médecins et des réformateurs, les États ont progressivement adopté des lois limitant l'âge et la durée du travail, puis rendu l'école obligatoire. Aujourd'hui, selon les organisations internationales, environ un enfant sur dix dans le monde travaille encore, principalement dans l'agriculture. Les spécialistes soulignent que l'interdiction seule ne suffit pas : tant que les familles vivent dans la pauvreté, le revenu de l'enfant peut paraître indispensable.",
+      "question_text": "Comment les États ont-ils réagi ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Par une hausse des salaires des enfants"
+        },
+        {
+          "id": "b",
+          "text": "Par un abandon des réformes"
+        },
+        {
+          "id": "c",
+          "text": "Par des lois limitant l'âge et la durée du travail puis l'école obligatoire"
+        },
+        {
+          "id": "d",
+          "text": "Par la fermeture des usines"
+        },
+        {
+          "id": "e",
+          "text": "Par une interdiction de l'école"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Yasalar ve zorunlu eğitim."
+    },
+    {
+      "position": 58,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Le travail des enfants a longtemps été une réalité ordinaire en Europe. Au XIXe siècle, des enfants de huit ou dix ans travaillaient dans les mines et les usines, souvent plus de douze heures par jour. Face aux dénonciations des médecins et des réformateurs, les États ont progressivement adopté des lois limitant l'âge et la durée du travail, puis rendu l'école obligatoire. Aujourd'hui, selon les organisations internationales, environ un enfant sur dix dans le monde travaille encore, principalement dans l'agriculture. Les spécialistes soulignent que l'interdiction seule ne suffit pas : tant que les familles vivent dans la pauvreté, le revenu de l'enfant peut paraître indispensable.",
+      "question_text": "Où travaillent surtout les enfants aujourd'hui ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Dans l'administration"
+        },
+        {
+          "id": "b",
+          "text": "Dans l'agriculture"
+        },
+        {
+          "id": "c",
+          "text": "Dans les mines européennes"
+        },
+        {
+          "id": "d",
+          "text": "Dans les banques"
+        },
+        {
+          "id": "e",
+          "text": "Dans les musées"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Çoğunlukla tarımda."
+    },
+    {
+      "position": 59,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Le travail des enfants a longtemps été une réalité ordinaire en Europe. Au XIXe siècle, des enfants de huit ou dix ans travaillaient dans les mines et les usines, souvent plus de douze heures par jour. Face aux dénonciations des médecins et des réformateurs, les États ont progressivement adopté des lois limitant l'âge et la durée du travail, puis rendu l'école obligatoire. Aujourd'hui, selon les organisations internationales, environ un enfant sur dix dans le monde travaille encore, principalement dans l'agriculture. Les spécialistes soulignent que l'interdiction seule ne suffit pas : tant que les familles vivent dans la pauvreté, le revenu de l'enfant peut paraître indispensable.",
+      "question_text": "Pourquoi l'interdiction seule est-elle insuffisante ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Parce que les médecins s'y opposent"
+        },
+        {
+          "id": "b",
+          "text": "Parce que les lois ne sont pas écrites"
+        },
+        {
+          "id": "c",
+          "text": "Parce que les usines ont disparu"
+        },
+        {
+          "id": "d",
+          "text": "Parce que les enfants refusent d'étudier"
+        },
+        {
+          "id": "e",
+          "text": "Parce que la pauvreté rend le revenu de l'enfant indispensable pour certaines familles"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Yoksulluk çocuğun gelirini gerekli kılar."
+    },
+    {
+      "position": 60,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "— Tu as pensé à acheter les billets de train ?\n— ------\n— Heureusement, sinon nous aurions dû voyager debout.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Oui, et le train est parti avant ma naissance."
+        },
+        {
+          "id": "b",
+          "text": "Non, je les ai perdus avant d'en avoir."
+        },
+        {
+          "id": "c",
+          "text": "Oui, je les ai réservés hier soir, avant que les prix n'augmentent."
+        },
+        {
+          "id": "d",
+          "text": "Oui, mais je les ai mangés à midi."
+        },
+        {
+          "id": "e",
+          "text": "Non, car il n'existe pas de gare dans le pays."
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Heureusement' onaylayıcı bir cevabı izler."
+    },
+    {
+      "position": 61,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "— Votre dossier est incomplet, il manque un justificatif.\n— ------\n— Dans ce cas, je vous le transmets avant vendredi.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Je ne parle jamais aux administrations."
+        },
+        {
+          "id": "b",
+          "text": "Pardon, je pensais l'avoir joint ; quel document faut-il ajouter ?"
+        },
+        {
+          "id": "c",
+          "text": "Quel dossier ? Je n'ai jamais rien déposé de ma vie."
+        },
+        {
+          "id": "d",
+          "text": "Vous n'avez pas le droit de lire mon dossier."
+        },
+        {
+          "id": "e",
+          "text": "Ce justificatif a été mangé par mon chien hier."
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Je vous le transmets' sonraki adımı gösterir."
+    },
+    {
+      "position": 62,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "— Que penses-tu du nouveau règlement intérieur ?\n— ------\n— Tu as raison, il faudrait l'assouplir.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il pleut depuis le début de la semaine."
+        },
+        {
+          "id": "b",
+          "text": "Il n'y a jamais eu de règlement ici."
+        },
+        {
+          "id": "c",
+          "text": "Je préfère le chocolat noir."
+        },
+        {
+          "id": "d",
+          "text": "Je l'ai écrit hier sans le lire."
+        },
+        {
+          "id": "e",
+          "text": "Je le trouve un peu trop strict, surtout pour les horaires."
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Assouplir' sertlik eleştirisine uyar."
+    },
+    {
+      "position": 63,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "— Pourquoi les enfants refusent-ils d'aller à la bibliothèque ?\n— ------\n— Alors il faudrait leur proposer des activités plus attrayantes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ils n'ont jamais vu de livre."
+        },
+        {
+          "id": "b",
+          "text": "Ils y vont tous les jours en secret."
+        },
+        {
+          "id": "c",
+          "text": "Ils la trouvent ennuyeuse, ils préfèrent leurs écrans."
+        },
+        {
+          "id": "d",
+          "text": "Ils pensent que c'est un restaurant."
+        },
+        {
+          "id": "e",
+          "text": "Ils l'aiment tellement qu'ils y dorment."
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Activités plus attrayantes' sıkıcılığa karşı bir çözüm."
+    },
+    {
+      "position": 64,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Nul ne saurait nier l'importance de ce débat.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ce débat est nié par tout le monde."
+        },
+        {
+          "id": "b",
+          "text": "L'importance de ce débat est niée par beaucoup."
+        },
+        {
+          "id": "c",
+          "text": "Nul n'a jamais débattu de ce sujet."
+        },
+        {
+          "id": "d",
+          "text": "Tout le monde reconnaît l'importance de ce débat."
+        },
+        {
+          "id": "e",
+          "text": "Personne ne s'intéresse à l'importance de ce débat."
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Nul ne saurait nier' = kimse inkâr edemez."
+    },
+    {
+      "position": 65,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Les réformes se sont succédé sans que la situation s'améliore.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Les réformes ont attendu que la situation s'améliore."
+        },
+        {
+          "id": "b",
+          "text": "Il n'y a eu qu'une seule réforme."
+        },
+        {
+          "id": "c",
+          "text": "Malgré les réformes successives, la situation n'a pas progressé."
+        },
+        {
+          "id": "d",
+          "text": "La situation s'est améliorée avant chaque réforme."
+        },
+        {
+          "id": "e",
+          "text": "Grâce aux réformes successives, la situation a progressé."
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Sans que' + subjonctif: sonuçsuzluk."
+    },
+    {
+      "position": 66,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Elle n'a de cesse de réclamer plus de transparence.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elle a cessé de réclamer de la transparence."
+        },
+        {
+          "id": "b",
+          "text": "Elle n'a jamais réclamé de transparence."
+        },
+        {
+          "id": "c",
+          "text": "Elle réclame sans arrêt plus de transparence."
+        },
+        {
+          "id": "d",
+          "text": "Elle réclame rarement de la transparence."
+        },
+        {
+          "id": "e",
+          "text": "Elle refuse toute transparence."
+        }
+      ],
+      "correct": "c",
+      "explanation": "'N'avoir de cesse de' = durmadan."
+    },
+    {
+      "position": 67,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Il n'en reste pas moins que ces résultats sont décevants.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ces résultats ne sont pas du tout décevants."
+        },
+        {
+          "id": "b",
+          "text": "Il ne reste plus aucun résultat."
+        },
+        {
+          "id": "c",
+          "text": "Personne n'a étudié ces résultats."
+        },
+        {
+          "id": "d",
+          "text": "Quoi qu'on dise, ces résultats restent décevants."
+        },
+        {
+          "id": "e",
+          "text": "Ces résultats sont devenus excellents."
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Il n'en reste pas moins que' = yine de ... geçerli."
+    },
+    {
+      "position": 68,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Le tourisme culturel attire chaque année des millions de visiteurs vers les sites historiques. ------ Cette fréquentation massive entraîne toutefois l'usure des monuments et exige de nouvelles mesures de protection.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il ne rapporte rien aux régions touristiques."
+        },
+        {
+          "id": "b",
+          "text": "Il se limite aux visiteurs d'un seul pays."
+        },
+        {
+          "id": "c",
+          "text": "Il a entraîné la fermeture de tous les sites historiques."
+        },
+        {
+          "id": "d",
+          "text": "Il est interdit par la plupart des États."
+        },
+        {
+          "id": "e",
+          "text": "Il constitue une source de revenus importante pour les régions concernées."
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Toutefois' öncesinde olumlu bir etki gerekir."
+    },
+    {
+      "position": 69,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "L'engagement associatif est souvent présenté comme un pilier de la vie démocratique. ------ Les citoyens y apprennent à débattre, à s'organiser et à défendre des causes communes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Les associations n'ont aucun lien avec la démocratie."
+        },
+        {
+          "id": "b",
+          "text": "Les associations jouent ainsi le rôle d'écoles de citoyenneté."
+        },
+        {
+          "id": "c",
+          "text": "L'engagement associatif a disparu."
+        },
+        {
+          "id": "d",
+          "text": "Les citoyens y apprennent à se désintéresser."
+        },
+        {
+          "id": "e",
+          "text": "Les associations sont interdites en démocratie."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Öğrenme alanı: vatandaşlık okulları."
+    },
+    {
+      "position": 70,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Les océans régulent le climat de la planète. ------ Leur réchauffement modifie les courants marins et fragilise de nombreux écosystèmes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le réchauffement profite à tous les océans."
+        },
+        {
+          "id": "b",
+          "text": "Leur état n'a aucune influence sur le climat."
+        },
+        {
+          "id": "c",
+          "text": "Les courants marins sont immuables."
+        },
+        {
+          "id": "d",
+          "text": "Toute modification de leur équilibre a donc des conséquences à l'échelle mondiale."
+        },
+        {
+          "id": "e",
+          "text": "Les écosystèmes marins sont indifférents à la température."
+        }
+      ],
+      "correct": "d",
+      "explanation": "Çıkarım cümlesi: dengedeki değişim küresel sonuçlar doğurur."
+    },
+    {
+      "position": 71,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Dans de nombreuses sociétés, les contes oraux transmettent des valeurs et des savoirs. ------ Les grands-parents racontaient autrefois ces histoires aux enfants lors des veillées.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Les contes n'avaient aucun rôle social."
+        },
+        {
+          "id": "b",
+          "text": "Les veillées avaient lieu sans personne."
+        },
+        {
+          "id": "c",
+          "text": "Les enfants refusaient d'écouter les contes."
+        },
+        {
+          "id": "d",
+          "text": "Cette tradition participe à la cohésion entre les générations."
+        },
+        {
+          "id": "e",
+          "text": "Cette tradition a toujours été écrite."
+        }
+      ],
+      "correct": "d",
+      "explanation": "Veillées anlatımı kuşaklar arası uyumu gösterir."
+    },
+    {
+      "position": 72,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "L'accès au crédit est essentiel pour lancer une activité. ------ Pourtant, de nombreux entrepreneurs n'ont pas de garanties à offrir aux banques.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sans financement initial, beaucoup de projets restent à l'état d'idée."
+        },
+        {
+          "id": "b",
+          "text": "Les entrepreneurs n'ont jamais besoin d'argent."
+        },
+        {
+          "id": "c",
+          "text": "Tous les projets sont financés sans demande."
+        },
+        {
+          "id": "d",
+          "text": "Les garanties sont inutiles pour les banques."
+        },
+        {
+          "id": "e",
+          "text": "Les banques acceptent toujours tous les projets."
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Pourtant' sonrası garanti sorunu: finansman olmadan projeler fikir kalır."
+    },
+    {
+      "position": 73,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Les nouvelles technologies modifient profondément les métiers. ------ Certaines tâches répétitives sont désormais automatisées, tandis que d'autres compétences deviennent indispensables.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Les technologies n'ont aucun effet sur les emplois."
+        },
+        {
+          "id": "b",
+          "text": "Les compétences anciennes sont toujours suffisantes."
+        },
+        {
+          "id": "c",
+          "text": "De nombreux salariés doivent donc se former tout au long de leur vie."
+        },
+        {
+          "id": "d",
+          "text": "Les salariés n'ont plus besoin d'apprendre."
+        },
+        {
+          "id": "e",
+          "text": "Les métiers ne changent jamais."
+        }
+      ],
+      "correct": "c",
+      "explanation": "Otomasyon sürekli eğitim gerektirir."
+    },
+    {
+      "position": 74,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Le microcrédit a été popularisé par l'économiste Muhammad Yunus au Bangladesh.\n(II) Il permet à de petits entrepreneurs d'obtenir un prêt sans garanties importantes.\n(III) Les prêts sont souvent accordés à des groupes de femmes solidaires.\n(IV) Le vin rouge se conserve mieux dans une cave fraîche et à l'abri de la lumière.\n(V) Cette méthode a été reprise dans de nombreux pays en développement.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Şarap muhafazası cümlesi mikro kredi konusundan bağımsızdır."
+    },
+    {
+      "position": 75,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) La Déclaration universelle des droits de l'homme a été adoptée en 1948.\n(II) Elle affirme que tous les êtres humains naissent libres et égaux en dignité.\n(III) Le ski alpin est une discipline olympique depuis les Jeux de 1936.\n(IV) Elle sert de référence à de nombreuses constitutions et conventions internationales.\n(V) Son application reste cependant inégale selon les pays.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Alp disiplini cümlesi insan hakları bildirgesiyle ilgisizdir."
+    },
+    {
+      "position": 76,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Les paysages ruraux ont été façonnés par des siècles d'activité agricole.\n(II) Les haies, les terrasses et les canaux d'irrigation en sont des exemples.\n(III) Le cheval de Przewalski est considéré comme la dernière espèce de cheval sauvage.\n(IV) Ces aménagements participent à la biodiversité et à la beauté des campagnes.\n(V) Leur entretien devient difficile à cause du départ des agriculteurs.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "c",
+      "explanation": "At türü cümlesi kırsal peyzajla ilgisizdir."
+    },
+    {
+      "position": 77,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) La profession d'instituteur a profondément évolué depuis le XIXe siècle.\n(II) Les maîtres devaient alors enseigner à des classes très nombreuses.\n(III) L'orgue est un instrument à tuyaux que l'on joue souvent dans les églises.\n(IV) Leur formation s'est allongée et professionnalisée au fil des décennies.\n(V) Aujourd'hui, ils sont confrontés à de nouveaux défis, comme l'hétérogénéité des classes.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Org cümlesi öğretmenlik mesleğiyle ilgisizdir."
+    },
+    {
+      "position": 78,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Le droit de propriété est l'un des fondements de l'économie de marché.\n(II) Il garantit à chacun l'usage et la libre disposition de ses biens.\n(III) Il peut cependant être limité pour des raisons d'utilité publique.\n(IV) La cuisson à basse température préserve mieux la tendreté des viandes.\n(V) Dans ce cas, le propriétaire a droit à une juste indemnité.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Yemek pişirme cümlesi mülkiyet hakkıyla ilgisizdir."
+    },
+    {
+      "position": 79,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) La société de consommation s'est développée après la Seconde Guerre mondiale.\n(II) La publicité a encouragé l'achat de biens de plus en plus nombreux.\n(III) Le crédit a permis à de larges catégories sociales d'accéder à de nouveaux produits.\n(IV) Les coraux sont des animaux marins qui vivent en colonies.\n(V) Certains critiques dénoncent aujourd'hui les effets de la surconsommation sur l'environnement.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Mercan cümlesi tüketim toplumuyla ilgisizdir."
+    },
+    {
+      "position": 80,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Les cartes géographiques reflètent toujours le point de vue de ceux qui les dessinent.\n(II) Au Moyen Âge, Jérusalem était souvent placée au centre du monde.\n(III) La projection de Mercator déforme les surfaces proches des pôles.\n(IV) Le saxo ténor est plus grave que le saxo alto dans la même famille d'instruments.\n(V) Choisir une projection revient donc à faire un choix politique et culturel.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Saksafon cümlesi haritacılık konusuyla ilgisizdir."
+    }
+  ]
+}

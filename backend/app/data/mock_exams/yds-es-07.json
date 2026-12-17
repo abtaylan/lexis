@@ -1,0 +1,2489 @@
+{
+  "exam_type": "yds",
+  "lang": "es",
+  "field": null,
+  "mock_no": 7,
+  "source": "gemini-user",
+  "questions": [
+    {
+      "position": 1,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "El alcalde prometió ------ el transporte público para reducir el tráfico en el centro.",
+      "options": [
+        {
+          "id": "a",
+          "text": "esconder"
+        },
+        {
+          "id": "b",
+          "text": "lavar"
+        },
+        {
+          "id": "c",
+          "text": "olvidar"
+        },
+        {
+          "id": "d",
+          "text": "potenciar"
+        },
+        {
+          "id": "e",
+          "text": "prohibir"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Toplu taşımayı güçlendirmek."
+    },
+    {
+      "position": 2,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "La empresa tuvo que ------ a doscientos empleados debido a la crisis económica.",
+      "options": [
+        {
+          "id": "a",
+          "text": "invitar"
+        },
+        {
+          "id": "b",
+          "text": "felicitar"
+        },
+        {
+          "id": "c",
+          "text": "adoptar"
+        },
+        {
+          "id": "d",
+          "text": "despedir"
+        },
+        {
+          "id": "e",
+          "text": "premiar"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Kriz nedeniyle işten çıkarma."
+    },
+    {
+      "position": 3,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "El paciente se recuperó con rapidez gracias al ------ médico que recibió en el hospital.",
+      "options": [
+        {
+          "id": "a",
+          "text": "paisaje"
+        },
+        {
+          "id": "b",
+          "text": "equipaje"
+        },
+        {
+          "id": "c",
+          "text": "calendario"
+        },
+        {
+          "id": "d",
+          "text": "aplauso"
+        },
+        {
+          "id": "e",
+          "text": "tratamiento"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Tedavi: tratamiento."
+    },
+    {
+      "position": 4,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Los científicos intentan ------ las causas del fenómeno mediante nuevos experimentos.",
+      "options": [
+        {
+          "id": "a",
+          "text": "multiplicar"
+        },
+        {
+          "id": "b",
+          "text": "ensuciar"
+        },
+        {
+          "id": "c",
+          "text": "regalar"
+        },
+        {
+          "id": "d",
+          "text": "esclarecer"
+        },
+        {
+          "id": "e",
+          "text": "apagar"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Nedenleri aydınlatmak."
+    },
+    {
+      "position": 5,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "La ------ de la película es tan emocionante que mantiene al público en tensión hasta el final.",
+      "options": [
+        {
+          "id": "a",
+          "text": "trama"
+        },
+        {
+          "id": "b",
+          "text": "alfombra"
+        },
+        {
+          "id": "c",
+          "text": "mejilla"
+        },
+        {
+          "id": "d",
+          "text": "cocina"
+        },
+        {
+          "id": "e",
+          "text": "frontera"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Filmin kurgusu: trama."
+    },
+    {
+      "position": 6,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Después de tantos años de esfuerzo, por fin ------ su sueño de ser médico.",
+      "options": [
+        {
+          "id": "a",
+          "text": "cumplió"
+        },
+        {
+          "id": "b",
+          "text": "perdió"
+        },
+        {
+          "id": "c",
+          "text": "olvidó"
+        },
+        {
+          "id": "d",
+          "text": "rompió"
+        },
+        {
+          "id": "e",
+          "text": "vendió"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Cumplir un sueño' = hayali gerçekleştirmek."
+    },
+    {
+      "position": 7,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Mientras ------ la cena, sonó el teléfono dos veces.",
+      "options": [
+        {
+          "id": "a",
+          "text": "prepare"
+        },
+        {
+          "id": "b",
+          "text": "preparaba"
+        },
+        {
+          "id": "c",
+          "text": "preparaste"
+        },
+        {
+          "id": "d",
+          "text": "prepararé"
+        },
+        {
+          "id": "e",
+          "text": "he preparado"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Süregelen eylem: imperfecto."
+    },
+    {
+      "position": 8,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Ojalá ------ más tiempo libre para viajar por el mundo.",
+      "options": [
+        {
+          "id": "a",
+          "text": "tendré"
+        },
+        {
+          "id": "b",
+          "text": "tuve"
+        },
+        {
+          "id": "c",
+          "text": "tenía"
+        },
+        {
+          "id": "d",
+          "text": "tuviera"
+        },
+        {
+          "id": "e",
+          "text": "tengo"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Ojalá' + imperfecto de subjuntivo: gerçekdışı dilek."
+    },
+    {
+      "position": 9,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Cuando ------ a Madrid, te llamaré para quedar a tomar un café.",
+      "options": [
+        {
+          "id": "a",
+          "text": "llegué"
+        },
+        {
+          "id": "b",
+          "text": "llegaba"
+        },
+        {
+          "id": "c",
+          "text": "llego"
+        },
+        {
+          "id": "d",
+          "text": "llegaré"
+        },
+        {
+          "id": "e",
+          "text": "llegue"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Cuando' + subjuntivo (gelecek)."
+    },
+    {
+      "position": 10,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "La persona ------ hablé ayer trabaja en el departamento de ventas.",
+      "options": [
+        {
+          "id": "a",
+          "text": "donde"
+        },
+        {
+          "id": "b",
+          "text": "con quien"
+        },
+        {
+          "id": "c",
+          "text": "lo cual"
+        },
+        {
+          "id": "d",
+          "text": "que de"
+        },
+        {
+          "id": "e",
+          "text": "cuyo"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Edat + quien."
+    },
+    {
+      "position": 11,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Es importante que los alumnos ------ todos los días un poco de lectura.",
+      "options": [
+        {
+          "id": "a",
+          "text": "dediquen"
+        },
+        {
+          "id": "b",
+          "text": "dedicarán"
+        },
+        {
+          "id": "c",
+          "text": "dedican"
+        },
+        {
+          "id": "d",
+          "text": "dedicaban"
+        },
+        {
+          "id": "e",
+          "text": "dedicaron"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Es importante que' + subjuntivo."
+    },
+    {
+      "position": 12,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Hace tres meses que ------ en esta empresa.",
+      "options": [
+        {
+          "id": "a",
+          "text": "trabajaba"
+        },
+        {
+          "id": "b",
+          "text": "trabajé"
+        },
+        {
+          "id": "c",
+          "text": "trabajara"
+        },
+        {
+          "id": "d",
+          "text": "trabajo"
+        },
+        {
+          "id": "e",
+          "text": "trabajaré"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Hace ... que' + presente."
+    },
+    {
+      "position": 13,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Las ventanas ------ rotas por el viento durante la tormenta de anoche.",
+      "options": [
+        {
+          "id": "a",
+          "text": "estaría"
+        },
+        {
+          "id": "b",
+          "text": "fueron"
+        },
+        {
+          "id": "c",
+          "text": "han de"
+        },
+        {
+          "id": "d",
+          "text": "sean"
+        },
+        {
+          "id": "e",
+          "text": "serán"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Edilgen geçmiş: fueron rotas."
+    },
+    {
+      "position": 14,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Si no ------ tan tarde, habrías llegado a tiempo al tren.",
+      "options": [
+        {
+          "id": "a",
+          "text": "hubieras salido"
+        },
+        {
+          "id": "b",
+          "text": "salías"
+        },
+        {
+          "id": "c",
+          "text": "salieras"
+        },
+        {
+          "id": "d",
+          "text": "salgas"
+        },
+        {
+          "id": "e",
+          "text": "sales"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Üçüncü tip koşul: pluscuamperfecto de subjuntivo."
+    },
+    {
+      "position": 15,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "No estoy de acuerdo ------ tu opinión sobre este tema.",
+      "options": [
+        {
+          "id": "a",
+          "text": "en"
+        },
+        {
+          "id": "b",
+          "text": "por"
+        },
+        {
+          "id": "c",
+          "text": "a"
+        },
+        {
+          "id": "d",
+          "text": "con"
+        },
+        {
+          "id": "e",
+          "text": "de"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Estar de acuerdo con'."
+    },
+    {
+      "position": 16,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Dijo que ------ el informe antes del lunes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "entregue"
+        },
+        {
+          "id": "b",
+          "text": "entregará"
+        },
+        {
+          "id": "c",
+          "text": "entrega"
+        },
+        {
+          "id": "d",
+          "text": "entregó"
+        },
+        {
+          "id": "e",
+          "text": "entregaría"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Dolaylı anlatımda gelecek: condicional."
+    },
+    {
+      "position": 17,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Frida Kahlo es una de las pintoras más conocidas del siglo veinte. Nació en México en 1907 y, a los dieciocho años, (1) ------ un grave accidente de autobús que marcó el resto de su vida. Durante la larga recuperación, empezó a (2) ------ para distraerse. Muchos de sus cuadros son autorretratos, (3) ------ le permitían expresar su dolor y su identidad. Su obra, que mezcla elementos del arte popular mexicano con el surrealismo, (4) ------ reconocida en todo el mundo después de su muerte. Hoy, su casa en Ciudad de México se (5) ------ en un museo muy visitado.",
+      "question_text": "Blank (1)",
+      "options": [
+        {
+          "id": "a",
+          "text": "sufría ya"
+        },
+        {
+          "id": "b",
+          "text": "sufrido"
+        },
+        {
+          "id": "c",
+          "text": "sufrió"
+        },
+        {
+          "id": "d",
+          "text": "sufra"
+        },
+        {
+          "id": "e",
+          "text": "sufrirá"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Geçmiş tek olay: indefinido."
+    },
+    {
+      "position": 18,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Frida Kahlo es una de las pintoras más conocidas del siglo veinte. Nació en México en 1907 y, a los dieciocho años, (1) ------ un grave accidente de autobús que marcó el resto de su vida. Durante la larga recuperación, empezó a (2) ------ para distraerse. Muchos de sus cuadros son autorretratos, (3) ------ le permitían expresar su dolor y su identidad. Su obra, que mezcla elementos del arte popular mexicano con el surrealismo, (4) ------ reconocida en todo el mundo después de su muerte. Hoy, su casa en Ciudad de México se (5) ------ en un museo muy visitado.",
+      "question_text": "Blank (2)",
+      "options": [
+        {
+          "id": "a",
+          "text": "pintaría"
+        },
+        {
+          "id": "b",
+          "text": "pintar"
+        },
+        {
+          "id": "c",
+          "text": "pintó"
+        },
+        {
+          "id": "d",
+          "text": "pinte"
+        },
+        {
+          "id": "e",
+          "text": "pintando ya"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Empezar a + mastar'."
+    },
+    {
+      "position": 19,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Frida Kahlo es una de las pintoras más conocidas del siglo veinte. Nació en México en 1907 y, a los dieciocho años, (1) ------ un grave accidente de autobús que marcó el resto de su vida. Durante la larga recuperación, empezó a (2) ------ para distraerse. Muchos de sus cuadros son autorretratos, (3) ------ le permitían expresar su dolor y su identidad. Su obra, que mezcla elementos del arte popular mexicano con el surrealismo, (4) ------ reconocida en todo el mundo después de su muerte. Hoy, su casa en Ciudad de México se (5) ------ en un museo muy visitado.",
+      "question_text": "Blank (3)",
+      "options": [
+        {
+          "id": "a",
+          "text": "cuyo"
+        },
+        {
+          "id": "b",
+          "text": "que"
+        },
+        {
+          "id": "c",
+          "text": "donde"
+        },
+        {
+          "id": "d",
+          "text": "quien de"
+        },
+        {
+          "id": "e",
+          "text": "cuando"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Nispi zamir: autorretratos que le permitían."
+    },
+    {
+      "position": 20,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Frida Kahlo es una de las pintoras más conocidas del siglo veinte. Nació en México en 1907 y, a los dieciocho años, (1) ------ un grave accidente de autobús que marcó el resto de su vida. Durante la larga recuperación, empezó a (2) ------ para distraerse. Muchos de sus cuadros son autorretratos, (3) ------ le permitían expresar su dolor y su identidad. Su obra, que mezcla elementos del arte popular mexicano con el surrealismo, (4) ------ reconocida en todo el mundo después de su muerte. Hoy, su casa en Ciudad de México se (5) ------ en un museo muy visitado.",
+      "question_text": "Blank (4)",
+      "options": [
+        {
+          "id": "a",
+          "text": "fue"
+        },
+        {
+          "id": "b",
+          "text": "estaría"
+        },
+        {
+          "id": "c",
+          "text": "será"
+        },
+        {
+          "id": "d",
+          "text": "sea"
+        },
+        {
+          "id": "e",
+          "text": "había de"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Ölümünden sonra tanındı: geçmiş edilgen."
+    },
+    {
+      "position": 21,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Frida Kahlo es una de las pintoras más conocidas del siglo veinte. Nació en México en 1907 y, a los dieciocho años, (1) ------ un grave accidente de autobús que marcó el resto de su vida. Durante la larga recuperación, empezó a (2) ------ para distraerse. Muchos de sus cuadros son autorretratos, (3) ------ le permitían expresar su dolor y su identidad. Su obra, que mezcla elementos del arte popular mexicano con el surrealismo, (4) ------ reconocida en todo el mundo después de su muerte. Hoy, su casa en Ciudad de México se (5) ------ en un museo muy visitado.",
+      "question_text": "Blank (5)",
+      "options": [
+        {
+          "id": "a",
+          "text": "ha convertido"
+        },
+        {
+          "id": "b",
+          "text": "convertido"
+        },
+        {
+          "id": "c",
+          "text": "convertía ayer"
+        },
+        {
+          "id": "d",
+          "text": "convertirá de"
+        },
+        {
+          "id": "e",
+          "text": "convierta ya"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Güncel sonuç: pretérito perfecto."
+    },
+    {
+      "position": 22,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Los glaciares de todo el mundo se están derritiendo a un ritmo alarmante. Según los últimos informes, algunos de ellos (1) ------ más de la mitad de su volumen desde 1990. Este fenómeno no solo afecta a los paisajes de montaña, (2) ------ también al nivel del mar y al suministro de agua de millones de personas. Los científicos advierten de que, si no se reducen las emisiones, (3) ------ pocas décadas muchos glaciares habrán desaparecido por completo. Por ello, los gobiernos (4) ------ acuerdos internacionales para limitar el calentamiento global. (5) ------ estos esfuerzos, los expertos creen que el tiempo se agota.",
+      "question_text": "Blank (1)",
+      "options": [
+        {
+          "id": "a",
+          "text": "perdiendo"
+        },
+        {
+          "id": "b",
+          "text": "perderán"
+        },
+        {
+          "id": "c",
+          "text": "perdían ya"
+        },
+        {
+          "id": "d",
+          "text": "pierdan"
+        },
+        {
+          "id": "e",
+          "text": "han perdido"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Süregelen sonuç: pretérito perfecto."
+    },
+    {
+      "position": 23,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Los glaciares de todo el mundo se están derritiendo a un ritmo alarmante. Según los últimos informes, algunos de ellos (1) ------ más de la mitad de su volumen desde 1990. Este fenómeno no solo afecta a los paisajes de montaña, (2) ------ también al nivel del mar y al suministro de agua de millones de personas. Los científicos advierten de que, si no se reducen las emisiones, (3) ------ pocas décadas muchos glaciares habrán desaparecido por completo. Por ello, los gobiernos (4) ------ acuerdos internacionales para limitar el calentamiento global. (5) ------ estos esfuerzos, los expertos creen que el tiempo se agota.",
+      "question_text": "Blank (2)",
+      "options": [
+        {
+          "id": "a",
+          "text": "pero"
+        },
+        {
+          "id": "b",
+          "text": "así que"
+        },
+        {
+          "id": "c",
+          "text": "sino"
+        },
+        {
+          "id": "d",
+          "text": "ya que"
+        },
+        {
+          "id": "e",
+          "text": "aunque"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'No solo ..., sino también ...'."
+    },
+    {
+      "position": 24,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Los glaciares de todo el mundo se están derritiendo a un ritmo alarmante. Según los últimos informes, algunos de ellos (1) ------ más de la mitad de su volumen desde 1990. Este fenómeno no solo afecta a los paisajes de montaña, (2) ------ también al nivel del mar y al suministro de agua de millones de personas. Los científicos advierten de que, si no se reducen las emisiones, (3) ------ pocas décadas muchos glaciares habrán desaparecido por completo. Por ello, los gobiernos (4) ------ acuerdos internacionales para limitar el calentamiento global. (5) ------ estos esfuerzos, los expertos creen que el tiempo se agota.",
+      "question_text": "Blank (3)",
+      "options": [
+        {
+          "id": "a",
+          "text": "a"
+        },
+        {
+          "id": "b",
+          "text": "con"
+        },
+        {
+          "id": "c",
+          "text": "de"
+        },
+        {
+          "id": "d",
+          "text": "en"
+        },
+        {
+          "id": "e",
+          "text": "por"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'En pocas décadas' = birkaç on yıl içinde."
+    },
+    {
+      "position": 25,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Los glaciares de todo el mundo se están derritiendo a un ritmo alarmante. Según los últimos informes, algunos de ellos (1) ------ más de la mitad de su volumen desde 1990. Este fenómeno no solo afecta a los paisajes de montaña, (2) ------ también al nivel del mar y al suministro de agua de millones de personas. Los científicos advierten de que, si no se reducen las emisiones, (3) ------ pocas décadas muchos glaciares habrán desaparecido por completo. Por ello, los gobiernos (4) ------ acuerdos internacionales para limitar el calentamiento global. (5) ------ estos esfuerzos, los expertos creen que el tiempo se agota.",
+      "question_text": "Blank (4)",
+      "options": [
+        {
+          "id": "a",
+          "text": "firmaban ayer"
+        },
+        {
+          "id": "b",
+          "text": "firmen ya"
+        },
+        {
+          "id": "c",
+          "text": "firmarían de"
+        },
+        {
+          "id": "d",
+          "text": "firmado"
+        },
+        {
+          "id": "e",
+          "text": "han firmado"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Sonuç: pretérito perfecto."
+    },
+    {
+      "position": 26,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Los glaciares de todo el mundo se están derritiendo a un ritmo alarmante. Según los últimos informes, algunos de ellos (1) ------ más de la mitad de su volumen desde 1990. Este fenómeno no solo afecta a los paisajes de montaña, (2) ------ también al nivel del mar y al suministro de agua de millones de personas. Los científicos advierten de que, si no se reducen las emisiones, (3) ------ pocas décadas muchos glaciares habrán desaparecido por completo. Por ello, los gobiernos (4) ------ acuerdos internacionales para limitar el calentamiento global. (5) ------ estos esfuerzos, los expertos creen que el tiempo se agota.",
+      "question_text": "Blank (5)",
+      "options": [
+        {
+          "id": "a",
+          "text": "Gracias a"
+        },
+        {
+          "id": "b",
+          "text": "En lugar de"
+        },
+        {
+          "id": "c",
+          "text": "A pesar de"
+        },
+        {
+          "id": "d",
+          "text": "A causa de"
+        },
+        {
+          "id": "e",
+          "text": "Con motivo de"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Karşıtlık: çabalara rağmen."
+    },
+    {
+      "position": 27,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Dado que el vuelo se había retrasado más de tres horas, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "los pasajeros recibieron una compensación económica de la aerolínea"
+        },
+        {
+          "id": "b",
+          "text": "la aerolínea canceló todas las reclamaciones sin explicación"
+        },
+        {
+          "id": "c",
+          "text": "el vuelo aterrizó dos horas antes de lo previsto"
+        },
+        {
+          "id": "d",
+          "text": "nadie notó que el avión no había despegado todavía"
+        },
+        {
+          "id": "e",
+          "text": "los pasajeros llegaron al destino antes de salir del aeropuerto"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Gecikme → tazminat."
+    },
+    {
+      "position": 28,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Aunque el restaurante tenía muy buena fama, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "la comida que nos sirvieron resultó bastante decepcionante"
+        },
+        {
+          "id": "b",
+          "text": "el restaurante cerró el mismo día de su inauguración"
+        },
+        {
+          "id": "c",
+          "text": "todos los clientes pidieron repetir el menú completo"
+        },
+        {
+          "id": "d",
+          "text": "los camareros nos regalaron la cuenta sin motivo alguno"
+        },
+        {
+          "id": "e",
+          "text": "la comida que nos sirvieron fue la mejor de nuestra vida por lo general"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Aunque' karşıtlık."
+    },
+    {
+      "position": 29,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Si hubieras estudiado un poco más, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "habrías aprobado el examen sin muchos problemas"
+        },
+        {
+          "id": "b",
+          "text": "aprueban el examen sin muchos problemas siempre"
+        },
+        {
+          "id": "c",
+          "text": "apruebas el examen sin muchos problemas ahora"
+        },
+        {
+          "id": "d",
+          "text": "aprobarás el examen sin muchos problemas mañana"
+        },
+        {
+          "id": "e",
+          "text": "aprobabas el examen sin muchos problemas ayer"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Üçüncü tip koşul."
+    },
+    {
+      "position": 30,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Los vecinos, ------, organizaron una fiesta para despedir al conserje.",
+      "options": [
+        {
+          "id": "a",
+          "text": "cuyos llevaban años agradecidos por su ayuda"
+        },
+        {
+          "id": "b",
+          "text": "donde llevaban años agradecidos por su ayuda"
+        },
+        {
+          "id": "c",
+          "text": "cuando llevaban años agradecidos por su ayuda"
+        },
+        {
+          "id": "d",
+          "text": "lo cual llevaban años agradecidos por su ayuda"
+        },
+        {
+          "id": "e",
+          "text": "quienes llevaban años agradecidos por su ayuda"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Nispi: quienes + çoğul."
+    },
+    {
+      "position": 31,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Cada vez que ganaba su equipo, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "el abuelo sacaría la bandera y la cuelgue hoy"
+        },
+        {
+          "id": "b",
+          "text": "el abuelo saque la bandera y la colgara en el balcón"
+        },
+        {
+          "id": "c",
+          "text": "el abuelo sacará la bandera y la cuelga en el balcón"
+        },
+        {
+          "id": "d",
+          "text": "el abuelo sacaba la bandera y la colgaba en el balcón"
+        },
+        {
+          "id": "e",
+          "text": "el abuelo ha sacado la bandera y la colgará ayer"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Geçmiş alışkanlık."
+    },
+    {
+      "position": 32,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Tan pronto como lleguen los resultados, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "los publicábamos en la página web de la universidad"
+        },
+        {
+          "id": "b",
+          "text": "los publicaremos en la página web de la universidad"
+        },
+        {
+          "id": "c",
+          "text": "los hemos publicado en la página web hace años"
+        },
+        {
+          "id": "d",
+          "text": "los publicáramos en la página web de la universidad"
+        },
+        {
+          "id": "e",
+          "text": "los publicamos en la página web de la universidad ayer"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Tan pronto como' + subjuntivo → gelecek."
+    },
+    {
+      "position": 33,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Apenas ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "había terminado de hablar cuando todos empezaron a aplaudir"
+        },
+        {
+          "id": "b",
+          "text": "habrá terminado de hablar cuando todos aplaudieron"
+        },
+        {
+          "id": "c",
+          "text": "terminará de hablar cuando todos empezaron a aplaudir"
+        },
+        {
+          "id": "d",
+          "text": "terminara de hablar cuando todos empiezan a aplaudir"
+        },
+        {
+          "id": "e",
+          "text": "termina de hablar cuando todos empezarían a aplaudir"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Apenas ... cuando' kalıbı."
+    },
+    {
+      "position": 34,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Cuanto más practicas, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "menos fácil te resultará la guitarra mañana"
+        },
+        {
+          "id": "b",
+          "text": "la guitarra se toca sola sin que practiques"
+        },
+        {
+          "id": "c",
+          "text": "tan fácil como ayer te resulta tocarla"
+        },
+        {
+          "id": "d",
+          "text": "más difícil te resultó la guitarra ayer"
+        },
+        {
+          "id": "e",
+          "text": "más fácil te resulta tocar la guitarra"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Cuanto más ... más ...'."
+    },
+    {
+      "position": 35,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Por mucho que insistas, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "cambié de opinión sobre este asunto ayer mismo"
+        },
+        {
+          "id": "b",
+          "text": "voy a cambiar de opinión sobre este asunto en seguida"
+        },
+        {
+          "id": "c",
+          "text": "cambiaba de opinión sobre este asunto cada día"
+        },
+        {
+          "id": "d",
+          "text": "he cambiado de opinión sobre este asunto siempre"
+        },
+        {
+          "id": "e",
+          "text": "no voy a cambiar de opinión sobre este asunto"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Por mucho que' + subjuntivo."
+    },
+    {
+      "position": 36,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "A fin de que todos puedan participar, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "la organización decidió cobrar una inscripción enorme"
+        },
+        {
+          "id": "b",
+          "text": "la organización ha decidido no cobrar la inscripción"
+        },
+        {
+          "id": "c",
+          "text": "la inscripción se cobra solo a quienes no participan"
+        },
+        {
+          "id": "d",
+          "text": "la organización ha cerrado las inscripciones hoy mismo"
+        },
+        {
+          "id": "e",
+          "text": "los participantes no podrán inscribirse nunca más"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Amaç: herkes katılabilsin."
+    },
+    {
+      "position": 37,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "Pese a los esfuerzos de los bomberos, el incendio destruyó gran parte del bosque.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Yangın, itfaiyeciler gelmeden önce kendi kendine söndü."
+        },
+        {
+          "id": "b",
+          "text": "Ormanın büyük bölümü yandığı için itfaiyeciler çaba göstermedi."
+        },
+        {
+          "id": "c",
+          "text": "İtfaiyeciler yangını çıkardıkları için orman büyük ölçüde yandı."
+        },
+        {
+          "id": "d",
+          "text": "İtfaiyecilerin çabalarına rağmen yangın ormanın büyük bölümünü yok etti."
+        },
+        {
+          "id": "e",
+          "text": "İtfaiyecilerin çabaları sayesinde yangın ormanın büyük bölümünü kurtardı."
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Pese a' = -e rağmen."
+    },
+    {
+      "position": 38,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "No solo se negó a pagar la multa, sino que además amenazó con denunciar a los agentes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Para cezasını ödemeyi reddettiği için polisler onu şikâyet etti."
+        },
+        {
+          "id": "b",
+          "text": "Para cezasını ödedi ve ayrıca polislere teşekkür etti."
+        },
+        {
+          "id": "c",
+          "text": "Polisleri şikâyet etti ama para cezasını ödemekten kaçınmadı."
+        },
+        {
+          "id": "d",
+          "text": "Yalnızca para cezasını ödemeyi reddetmekle kalmadı, ayrıca polisleri şikâyet etmekle tehdit etti."
+        },
+        {
+          "id": "e",
+          "text": "Hem para cezasını ödedi hem de tüm suçlamaları kabul etti."
+        }
+      ],
+      "correct": "d",
+      "explanation": "'No solo..., sino que además...'."
+    },
+    {
+      "position": 39,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "De no ser por tu ayuda, no habríamos terminado el proyecto a tiempo.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Senin yardımın olmasaydı projeyi zamanında bitiremezdik."
+        },
+        {
+          "id": "b",
+          "text": "Yardım etseydin projeyi daha da geç bitirirdik."
+        },
+        {
+          "id": "c",
+          "text": "Yardım etmediğin için projeyi hiç bitirmedik."
+        },
+        {
+          "id": "d",
+          "text": "Yardımın sayesinde projeyi zamanından önce bitirdik."
+        },
+        {
+          "id": "e",
+          "text": "Projeyi zamanında bitirdiğimiz için sana yardım ettik."
+        }
+      ],
+      "correct": "a",
+      "explanation": "'De no ser por' = olmasaydı."
+    },
+    {
+      "position": 40,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Başkan, toplantının önümüzdeki hafta yapılacağını açıkladı.",
+      "options": [
+        {
+          "id": "a",
+          "text": "El presidente negó que se celebre la reunión alguna vez."
+        },
+        {
+          "id": "b",
+          "text": "La reunión anunció al presidente la semana próxima."
+        },
+        {
+          "id": "c",
+          "text": "El presidente anunció que la reunión se celebrará la semana próxima."
+        },
+        {
+          "id": "d",
+          "text": "El presidente anunció que la reunión se celebró la semana pasada."
+        },
+        {
+          "id": "e",
+          "text": "La semana próxima celebraron al presidente en la reunión."
+        }
+      ],
+      "correct": "c",
+      "explanation": "'celebrarse' = yapılmak."
+    },
+    {
+      "position": 41,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Bana daha önce haber verseydin, seni havaalanından alırdım.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Como me avisaste, te habría recogido en el aeropuerto."
+        },
+        {
+          "id": "b",
+          "text": "Si me hubieras avisado antes, te habría recogido en el aeropuerto."
+        },
+        {
+          "id": "c",
+          "text": "Si me habías avisado, te recogería en el aeropuerto."
+        },
+        {
+          "id": "d",
+          "text": "Si me avisas antes, te recogeré en el aeropuerto."
+        },
+        {
+          "id": "e",
+          "text": "Si me avisaras ayer, te recogía en el aeropuerto."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Üçüncü tip koşul."
+    },
+    {
+      "position": 42,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Yeni yasa sayesinde birçok aile daha ucuz konut bulabilecek.",
+      "options": [
+        {
+          "id": "a",
+          "text": "La nueva ley encontró muchas familias gracias a una vivienda."
+        },
+        {
+          "id": "b",
+          "text": "Muchas familias crearon la nueva ley para abaratar viviendas."
+        },
+        {
+          "id": "c",
+          "text": "Aunque hay una nueva ley, las viviendas son más caras ahora."
+        },
+        {
+          "id": "d",
+          "text": "A causa de la nueva ley, muchas familias no encontrarán vivienda."
+        },
+        {
+          "id": "e",
+          "text": "Gracias a la nueva ley, muchas familias podrán encontrar una vivienda más barata."
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Gracias a' = sayesinde."
+    },
+    {
+      "position": 43,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Los coches eléctricos se han convertido en una alternativa cada vez más popular a los vehículos de gasolina. Su principal ventaja es que no emiten gases contaminantes mientras circulan, lo que mejora la calidad del aire en las ciudades. Además, el coste de mantenimiento suele ser menor, ya que tienen menos piezas móviles. Sin embargo, todavía existen obstáculos: el precio de compra sigue siendo elevado y la red de puntos de recarga resulta insuficiente en muchas zonas. Otro aspecto discutido es el origen de la electricidad: si procede de centrales de carbón, el beneficio ambiental se reduce considerablemente. Por eso, los expertos defienden que el desarrollo del coche eléctrico debe ir acompañado de un impulso a las energías renovables.",
+      "question_text": "¿Cuál es la principal ventaja de los coches eléctricos?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Son más rápidos que cualquier otro vehículo"
+        },
+        {
+          "id": "b",
+          "text": "Funcionan sin necesidad de baterías"
+        },
+        {
+          "id": "c",
+          "text": "No emiten gases contaminantes mientras circulan"
+        },
+        {
+          "id": "d",
+          "text": "Cuestan menos que los coches de gasolina"
+        },
+        {
+          "id": "e",
+          "text": "Se pueden cargar en cualquier gasolinera"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Metin ikinci cümle."
+    },
+    {
+      "position": 44,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Los coches eléctricos se han convertido en una alternativa cada vez más popular a los vehículos de gasolina. Su principal ventaja es que no emiten gases contaminantes mientras circulan, lo que mejora la calidad del aire en las ciudades. Además, el coste de mantenimiento suele ser menor, ya que tienen menos piezas móviles. Sin embargo, todavía existen obstáculos: el precio de compra sigue siendo elevado y la red de puntos de recarga resulta insuficiente en muchas zonas. Otro aspecto discutido es el origen de la electricidad: si procede de centrales de carbón, el beneficio ambiental se reduce considerablemente. Por eso, los expertos defienden que el desarrollo del coche eléctrico debe ir acompañado de un impulso a las energías renovables.",
+      "question_text": "¿Por qué suele ser menor su coste de mantenimiento?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Porque tienen menos piezas móviles"
+        },
+        {
+          "id": "b",
+          "text": "Porque no necesitan ningún tipo de revisión"
+        },
+        {
+          "id": "c",
+          "text": "Porque las baterías duran toda la vida"
+        },
+        {
+          "id": "d",
+          "text": "Porque usan ruedas de otro material"
+        },
+        {
+          "id": "e",
+          "text": "Porque las ciudades pagan las reparaciones"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Metin üçüncü cümle."
+    },
+    {
+      "position": 45,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Los coches eléctricos se han convertido en una alternativa cada vez más popular a los vehículos de gasolina. Su principal ventaja es que no emiten gases contaminantes mientras circulan, lo que mejora la calidad del aire en las ciudades. Además, el coste de mantenimiento suele ser menor, ya que tienen menos piezas móviles. Sin embargo, todavía existen obstáculos: el precio de compra sigue siendo elevado y la red de puntos de recarga resulta insuficiente en muchas zonas. Otro aspecto discutido es el origen de la electricidad: si procede de centrales de carbón, el beneficio ambiental se reduce considerablemente. Por eso, los expertos defienden que el desarrollo del coche eléctrico debe ir acompañado de un impulso a las energías renovables.",
+      "question_text": "¿Qué obstáculos menciona el texto?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La prohibición de circular en las ciudades"
+        },
+        {
+          "id": "b",
+          "text": "El precio elevado y la falta de puntos de recarga"
+        },
+        {
+          "id": "c",
+          "text": "La escasez de conductores con licencia"
+        },
+        {
+          "id": "d",
+          "text": "El exceso de gasolineras en las carreteras"
+        },
+        {
+          "id": "e",
+          "text": "La ausencia de baterías en el mercado"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Metin dördüncü cümle."
+    },
+    {
+      "position": 46,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Los coches eléctricos se han convertido en una alternativa cada vez más popular a los vehículos de gasolina. Su principal ventaja es que no emiten gases contaminantes mientras circulan, lo que mejora la calidad del aire en las ciudades. Además, el coste de mantenimiento suele ser menor, ya que tienen menos piezas móviles. Sin embargo, todavía existen obstáculos: el precio de compra sigue siendo elevado y la red de puntos de recarga resulta insuficiente en muchas zonas. Otro aspecto discutido es el origen de la electricidad: si procede de centrales de carbón, el beneficio ambiental se reduce considerablemente. Por eso, los expertos defienden que el desarrollo del coche eléctrico debe ir acompañado de un impulso a las energías renovables.",
+      "question_text": "¿Cuándo se reduce el beneficio ambiental?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Cuando se recarga durante la noche"
+        },
+        {
+          "id": "b",
+          "text": "Cuando la electricidad procede de centrales de carbón"
+        },
+        {
+          "id": "c",
+          "text": "Cuando se usa una batería nueva"
+        },
+        {
+          "id": "d",
+          "text": "Cuando el conductor es muy joven"
+        },
+        {
+          "id": "e",
+          "text": "Cuando el coche circula por la ciudad"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Metin beşinci cümle."
+    },
+    {
+      "position": 47,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Los coches eléctricos se han convertido en una alternativa cada vez más popular a los vehículos de gasolina. Su principal ventaja es que no emiten gases contaminantes mientras circulan, lo que mejora la calidad del aire en las ciudades. Además, el coste de mantenimiento suele ser menor, ya que tienen menos piezas móviles. Sin embargo, todavía existen obstáculos: el precio de compra sigue siendo elevado y la red de puntos de recarga resulta insuficiente en muchas zonas. Otro aspecto discutido es el origen de la electricidad: si procede de centrales de carbón, el beneficio ambiental se reduce considerablemente. Por eso, los expertos defienden que el desarrollo del coche eléctrico debe ir acompañado de un impulso a las energías renovables.",
+      "question_text": "¿Qué defienden los expertos?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Que se prohíban todos los coches de gasolina hoy"
+        },
+        {
+          "id": "b",
+          "text": "Que se construyan más centrales de carbón"
+        },
+        {
+          "id": "c",
+          "text": "Que se aumente el precio de la electricidad"
+        },
+        {
+          "id": "d",
+          "text": "Que se eliminen los puntos de recarga"
+        },
+        {
+          "id": "e",
+          "text": "Que se impulsen a la vez las energías renovables"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Metin son cümlesi."
+    },
+    {
+      "position": 48,
+      "category": "reading",
+      "group": "r2",
+      "passage": "La Alhambra de Granada es uno de los monumentos más visitados de España. Fue construida principalmente durante el siglo catorce por los reyes nazaríes, la última dinastía musulmana de la península ibérica. El conjunto incluye palacios, jardines, fortificaciones y una pequeña ciudad. Destaca por sus delicadas decoraciones de yeso y azulejos, así como por el ingenioso sistema de agua que alimenta las fuentes y los patios. Tras la conquista de Granada en 1492, los Reyes Católicos se instalaron en el recinto y añadieron algunas construcciones. Declarada Patrimonio de la Humanidad en 1984, recibe millones de visitantes cada año. Para evitar aglomeraciones, las entradas se limitan y es recomendable reservarlas con meses de antelación.",
+      "question_text": "¿Quiénes construyeron principalmente la Alhambra?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Los romanos en la antigüedad"
+        },
+        {
+          "id": "b",
+          "text": "Los reyes franceses en el siglo diecinueve"
+        },
+        {
+          "id": "c",
+          "text": "Los visigodos en el siglo quinto"
+        },
+        {
+          "id": "d",
+          "text": "Los reyes nazaríes en el siglo catorce"
+        },
+        {
+          "id": "e",
+          "text": "Los Reyes Católicos en el siglo quince"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Metin ikinci cümle."
+    },
+    {
+      "position": 49,
+      "category": "reading",
+      "group": "r2",
+      "passage": "La Alhambra de Granada es uno de los monumentos más visitados de España. Fue construida principalmente durante el siglo catorce por los reyes nazaríes, la última dinastía musulmana de la península ibérica. El conjunto incluye palacios, jardines, fortificaciones y una pequeña ciudad. Destaca por sus delicadas decoraciones de yeso y azulejos, así como por el ingenioso sistema de agua que alimenta las fuentes y los patios. Tras la conquista de Granada en 1492, los Reyes Católicos se instalaron en el recinto y añadieron algunas construcciones. Declarada Patrimonio de la Humanidad en 1984, recibe millones de visitantes cada año. Para evitar aglomeraciones, las entradas se limitan y es recomendable reservarlas con meses de antelación.",
+      "question_text": "¿Qué incluye el conjunto?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Un único castillo militar"
+        },
+        {
+          "id": "b",
+          "text": "Un puerto y varios mercados"
+        },
+        {
+          "id": "c",
+          "text": "Palacios, jardines, fortificaciones y una pequeña ciudad"
+        },
+        {
+          "id": "d",
+          "text": "Una universidad y un teatro"
+        },
+        {
+          "id": "e",
+          "text": "Solo una iglesia y un cementerio"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Metin üçüncü cümle."
+    },
+    {
+      "position": 50,
+      "category": "reading",
+      "group": "r2",
+      "passage": "La Alhambra de Granada es uno de los monumentos más visitados de España. Fue construida principalmente durante el siglo catorce por los reyes nazaríes, la última dinastía musulmana de la península ibérica. El conjunto incluye palacios, jardines, fortificaciones y una pequeña ciudad. Destaca por sus delicadas decoraciones de yeso y azulejos, así como por el ingenioso sistema de agua que alimenta las fuentes y los patios. Tras la conquista de Granada en 1492, los Reyes Católicos se instalaron en el recinto y añadieron algunas construcciones. Declarada Patrimonio de la Humanidad en 1984, recibe millones de visitantes cada año. Para evitar aglomeraciones, las entradas se limitan y es recomendable reservarlas con meses de antelación.",
+      "question_text": "¿Qué destaca del monumento?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sus enormes torres de acero"
+        },
+        {
+          "id": "b",
+          "text": "Sus decoraciones de yeso y azulejos y su sistema de agua"
+        },
+        {
+          "id": "c",
+          "text": "Su cercanía al mar Mediterráneo"
+        },
+        {
+          "id": "d",
+          "text": "Sus rascacielos de cristal"
+        },
+        {
+          "id": "e",
+          "text": "Sus museos de arte moderno"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Metin dördüncü cümle."
+    },
+    {
+      "position": 51,
+      "category": "reading",
+      "group": "r2",
+      "passage": "La Alhambra de Granada es uno de los monumentos más visitados de España. Fue construida principalmente durante el siglo catorce por los reyes nazaríes, la última dinastía musulmana de la península ibérica. El conjunto incluye palacios, jardines, fortificaciones y una pequeña ciudad. Destaca por sus delicadas decoraciones de yeso y azulejos, así como por el ingenioso sistema de agua que alimenta las fuentes y los patios. Tras la conquista de Granada en 1492, los Reyes Católicos se instalaron en el recinto y añadieron algunas construcciones. Declarada Patrimonio de la Humanidad en 1984, recibe millones de visitantes cada año. Para evitar aglomeraciones, las entradas se limitan y es recomendable reservarlas con meses de antelación.",
+      "question_text": "¿Qué ocurrió tras 1492?",
+      "options": [
+        {
+          "id": "a",
+          "text": "El monumento quedó abandonado cien años"
+        },
+        {
+          "id": "b",
+          "text": "Los Reyes Católicos se instalaron en el recinto y añadieron construcciones"
+        },
+        {
+          "id": "c",
+          "text": "Se cerró al público para siempre"
+        },
+        {
+          "id": "d",
+          "text": "La Alhambra fue destruida por completo"
+        },
+        {
+          "id": "e",
+          "text": "Los nazaríes regresaron a Granada"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Metin beşinci cümle."
+    },
+    {
+      "position": 52,
+      "category": "reading",
+      "group": "r2",
+      "passage": "La Alhambra de Granada es uno de los monumentos más visitados de España. Fue construida principalmente durante el siglo catorce por los reyes nazaríes, la última dinastía musulmana de la península ibérica. El conjunto incluye palacios, jardines, fortificaciones y una pequeña ciudad. Destaca por sus delicadas decoraciones de yeso y azulejos, así como por el ingenioso sistema de agua que alimenta las fuentes y los patios. Tras la conquista de Granada en 1492, los Reyes Católicos se instalaron en el recinto y añadieron algunas construcciones. Declarada Patrimonio de la Humanidad en 1984, recibe millones de visitantes cada año. Para evitar aglomeraciones, las entradas se limitan y es recomendable reservarlas con meses de antelación.",
+      "question_text": "¿Qué se recomienda a los visitantes?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Llegar sin entrada y esperar en la puerta"
+        },
+        {
+          "id": "b",
+          "text": "Evitar los jardines por razones de seguridad"
+        },
+        {
+          "id": "c",
+          "text": "Visitarla únicamente en invierno"
+        },
+        {
+          "id": "d",
+          "text": "Reservar las entradas con meses de antelación"
+        },
+        {
+          "id": "e",
+          "text": "Pagar un guía obligatorio en cada sala"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Metin son cümlesi."
+    },
+    {
+      "position": 53,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Las bibliotecas públicas están reinventándose en la era digital. Aunque muchos pronosticaron su desaparición, hoy ofrecen servicios que van mucho más allá del préstamo de libros: acceso gratuito a internet, talleres de informática, clubes de lectura e incluso espacios para que los jóvenes estudien en grupo. Además, numerosas bibliotecas han creado catálogos digitales que permiten descargar libros electrónicos desde casa. Los bibliotecarios, por su parte, actúan cada vez más como guías que ayudan a los usuarios a encontrar información fiable entre la enorme cantidad de datos disponibles en la red. No obstante, los presupuestos limitados siguen siendo un problema. Por eso, algunas ciudades han optado por colaborar con asociaciones y empresas para financiar nuevas actividades.",
+      "question_text": "¿Qué pronosticaron muchos sobre las bibliotecas?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Que desaparecerían"
+        },
+        {
+          "id": "b",
+          "text": "Que se multiplicarían en pocos años"
+        },
+        {
+          "id": "c",
+          "text": "Que cobrarían entrada a los usuarios"
+        },
+        {
+          "id": "d",
+          "text": "Que serían sustituidas por librerías"
+        },
+        {
+          "id": "e",
+          "text": "Que prohibirían los libros digitales"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Metin ikinci cümle."
+    },
+    {
+      "position": 54,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Las bibliotecas públicas están reinventándose en la era digital. Aunque muchos pronosticaron su desaparición, hoy ofrecen servicios que van mucho más allá del préstamo de libros: acceso gratuito a internet, talleres de informática, clubes de lectura e incluso espacios para que los jóvenes estudien en grupo. Además, numerosas bibliotecas han creado catálogos digitales que permiten descargar libros electrónicos desde casa. Los bibliotecarios, por su parte, actúan cada vez más como guías que ayudan a los usuarios a encontrar información fiable entre la enorme cantidad de datos disponibles en la red. No obstante, los presupuestos limitados siguen siendo un problema. Por eso, algunas ciudades han optado por colaborar con asociaciones y empresas para financiar nuevas actividades.",
+      "question_text": "¿Qué ofrecen hoy además del préstamo de libros?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Servicios bancarios para los ciudadanos"
+        },
+        {
+          "id": "b",
+          "text": "Acceso a internet, talleres, clubes de lectura y espacios de estudio"
+        },
+        {
+          "id": "c",
+          "text": "Clases de conducción para adultos"
+        },
+        {
+          "id": "d",
+          "text": "Atención médica gratuita en cada sala"
+        },
+        {
+          "id": "e",
+          "text": "Venta de ropa y de comida rápida"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Metin üçüncü cümle."
+    },
+    {
+      "position": 55,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Las bibliotecas públicas están reinventándose en la era digital. Aunque muchos pronosticaron su desaparición, hoy ofrecen servicios que van mucho más allá del préstamo de libros: acceso gratuito a internet, talleres de informática, clubes de lectura e incluso espacios para que los jóvenes estudien en grupo. Además, numerosas bibliotecas han creado catálogos digitales que permiten descargar libros electrónicos desde casa. Los bibliotecarios, por su parte, actúan cada vez más como guías que ayudan a los usuarios a encontrar información fiable entre la enorme cantidad de datos disponibles en la red. No obstante, los presupuestos limitados siguen siendo un problema. Por eso, algunas ciudades han optado por colaborar con asociaciones y empresas para financiar nuevas actividades.",
+      "question_text": "¿Qué permiten los catálogos digitales?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Comprar libros con descuento"
+        },
+        {
+          "id": "b",
+          "text": "Imprimir libros en la biblioteca"
+        },
+        {
+          "id": "c",
+          "text": "Descargar libros electrónicos desde casa"
+        },
+        {
+          "id": "d",
+          "text": "Cambiar libros por otros usados"
+        },
+        {
+          "id": "e",
+          "text": "Escuchar música sin conexión"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Metin dördüncü cümle."
+    },
+    {
+      "position": 56,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Las bibliotecas públicas están reinventándose en la era digital. Aunque muchos pronosticaron su desaparición, hoy ofrecen servicios que van mucho más allá del préstamo de libros: acceso gratuito a internet, talleres de informática, clubes de lectura e incluso espacios para que los jóvenes estudien en grupo. Además, numerosas bibliotecas han creado catálogos digitales que permiten descargar libros electrónicos desde casa. Los bibliotecarios, por su parte, actúan cada vez más como guías que ayudan a los usuarios a encontrar información fiable entre la enorme cantidad de datos disponibles en la red. No obstante, los presupuestos limitados siguen siendo un problema. Por eso, algunas ciudades han optado por colaborar con asociaciones y empresas para financiar nuevas actividades.",
+      "question_text": "¿Cuál es el papel de los bibliotecarios hoy?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Reparar los ordenadores de los usuarios"
+        },
+        {
+          "id": "b",
+          "text": "Vigilar que nadie hable en voz alta"
+        },
+        {
+          "id": "c",
+          "text": "Guiar a los usuarios para encontrar información fiable"
+        },
+        {
+          "id": "d",
+          "text": "Cobrar las multas por retrasos"
+        },
+        {
+          "id": "e",
+          "text": "Escribir los libros que se prestan"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Metin beşinci cümle."
+    },
+    {
+      "position": 57,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Las bibliotecas públicas están reinventándose en la era digital. Aunque muchos pronosticaron su desaparición, hoy ofrecen servicios que van mucho más allá del préstamo de libros: acceso gratuito a internet, talleres de informática, clubes de lectura e incluso espacios para que los jóvenes estudien en grupo. Además, numerosas bibliotecas han creado catálogos digitales que permiten descargar libros electrónicos desde casa. Los bibliotecarios, por su parte, actúan cada vez más como guías que ayudan a los usuarios a encontrar información fiable entre la enorme cantidad de datos disponibles en la red. No obstante, los presupuestos limitados siguen siendo un problema. Por eso, algunas ciudades han optado por colaborar con asociaciones y empresas para financiar nuevas actividades.",
+      "question_text": "¿Qué problema persiste?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La falta de lectores jóvenes"
+        },
+        {
+          "id": "b",
+          "text": "El exceso de libros en los estantes"
+        },
+        {
+          "id": "c",
+          "text": "Los presupuestos limitados"
+        },
+        {
+          "id": "d",
+          "text": "La ausencia de acceso a internet"
+        },
+        {
+          "id": "e",
+          "text": "La desaparición de los bibliotecarios"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Metin altıncı cümle."
+    },
+    {
+      "position": 58,
+      "category": "reading",
+      "group": "r4",
+      "passage": "El aprendizaje a lo largo de la vida se ha convertido en una necesidad en el mercado laboral actual. Con el avance de la tecnología, muchas profesiones cambian con rapidez y los trabajadores deben actualizar sus conocimientos para mantenerse competitivos. Por ello, cada vez más personas asisten a cursos en línea, talleres presenciales o programas de formación ofrecidos por sus empresas. Los expertos señalan que quienes continúan aprendiendo tienen más oportunidades de promoción y se adaptan mejor a los cambios. Pese a ello, no todos disponen del mismo acceso a la formación: el coste, la falta de tiempo y la ausencia de conexión a internet en algunas zonas limitan las posibilidades de muchos. Para corregir esta desigualdad, algunos gobiernos subvencionan cursos destinados a los colectivos con menos recursos.",
+      "question_text": "¿Por qué deben actualizar sus conocimientos los trabajadores?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Porque los cursos son siempre obligatorios"
+        },
+        {
+          "id": "b",
+          "text": "Porque las profesiones se vuelven más sencillas"
+        },
+        {
+          "id": "c",
+          "text": "Porque la tecnología ya no avanza"
+        },
+        {
+          "id": "d",
+          "text": "Porque muchas profesiones cambian con rapidez"
+        },
+        {
+          "id": "e",
+          "text": "Porque las empresas exigen títulos antiguos"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Metin ikinci cümle."
+    },
+    {
+      "position": 59,
+      "category": "reading",
+      "group": "r4",
+      "passage": "El aprendizaje a lo largo de la vida se ha convertido en una necesidad en el mercado laboral actual. Con el avance de la tecnología, muchas profesiones cambian con rapidez y los trabajadores deben actualizar sus conocimientos para mantenerse competitivos. Por ello, cada vez más personas asisten a cursos en línea, talleres presenciales o programas de formación ofrecidos por sus empresas. Los expertos señalan que quienes continúan aprendiendo tienen más oportunidades de promoción y se adaptan mejor a los cambios. Pese a ello, no todos disponen del mismo acceso a la formación: el coste, la falta de tiempo y la ausencia de conexión a internet en algunas zonas limitan las posibilidades de muchos. Para corregir esta desigualdad, algunos gobiernos subvencionan cursos destinados a los colectivos con menos recursos.",
+      "question_text": "¿Qué opciones de formación se mencionan?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Cursos en línea, talleres presenciales y programas de las empresas"
+        },
+        {
+          "id": "b",
+          "text": "Exclusivamente clases particulares"
+        },
+        {
+          "id": "c",
+          "text": "Solo carreras universitarias largas"
+        },
+        {
+          "id": "d",
+          "text": "Únicamente estudios en el extranjero"
+        },
+        {
+          "id": "e",
+          "text": "Solo programas de la televisión pública"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Metin üçüncü cümle."
+    },
+    {
+      "position": 60,
+      "category": "reading",
+      "group": "r4",
+      "passage": "El aprendizaje a lo largo de la vida se ha convertido en una necesidad en el mercado laboral actual. Con el avance de la tecnología, muchas profesiones cambian con rapidez y los trabajadores deben actualizar sus conocimientos para mantenerse competitivos. Por ello, cada vez más personas asisten a cursos en línea, talleres presenciales o programas de formación ofrecidos por sus empresas. Los expertos señalan que quienes continúan aprendiendo tienen más oportunidades de promoción y se adaptan mejor a los cambios. Pese a ello, no todos disponen del mismo acceso a la formación: el coste, la falta de tiempo y la ausencia de conexión a internet en algunas zonas limitan las posibilidades de muchos. Para corregir esta desigualdad, algunos gobiernos subvencionan cursos destinados a los colectivos con menos recursos.",
+      "question_text": "¿Qué ventaja tienen quienes siguen aprendiendo?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La seguridad de no perder nunca su empleo"
+        },
+        {
+          "id": "b",
+          "text": "Un salario fijo garantizado de por vida"
+        },
+        {
+          "id": "c",
+          "text": "Menos horas de trabajo semanales"
+        },
+        {
+          "id": "d",
+          "text": "Un título universitario gratuito"
+        },
+        {
+          "id": "e",
+          "text": "Más oportunidades de promoción y mejor adaptación a los cambios"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Metin dördüncü cümle."
+    },
+    {
+      "position": 61,
+      "category": "reading",
+      "group": "r4",
+      "passage": "El aprendizaje a lo largo de la vida se ha convertido en una necesidad en el mercado laboral actual. Con el avance de la tecnología, muchas profesiones cambian con rapidez y los trabajadores deben actualizar sus conocimientos para mantenerse competitivos. Por ello, cada vez más personas asisten a cursos en línea, talleres presenciales o programas de formación ofrecidos por sus empresas. Los expertos señalan que quienes continúan aprendiendo tienen más oportunidades de promoción y se adaptan mejor a los cambios. Pese a ello, no todos disponen del mismo acceso a la formación: el coste, la falta de tiempo y la ausencia de conexión a internet en algunas zonas limitan las posibilidades de muchos. Para corregir esta desigualdad, algunos gobiernos subvencionan cursos destinados a los colectivos con menos recursos.",
+      "question_text": "¿Qué limita el acceso a la formación?",
+      "options": [
+        {
+          "id": "a",
+          "text": "El tamaño de las aulas de formación"
+        },
+        {
+          "id": "b",
+          "text": "La falta de interés de los gobiernos"
+        },
+        {
+          "id": "c",
+          "text": "La prohibición legal de estudiar de adulto"
+        },
+        {
+          "id": "d",
+          "text": "El exceso de cursos disponibles"
+        },
+        {
+          "id": "e",
+          "text": "El coste, la falta de tiempo y la ausencia de internet"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Metin beşinci cümle."
+    },
+    {
+      "position": 62,
+      "category": "reading",
+      "group": "r4",
+      "passage": "El aprendizaje a lo largo de la vida se ha convertido en una necesidad en el mercado laboral actual. Con el avance de la tecnología, muchas profesiones cambian con rapidez y los trabajadores deben actualizar sus conocimientos para mantenerse competitivos. Por ello, cada vez más personas asisten a cursos en línea, talleres presenciales o programas de formación ofrecidos por sus empresas. Los expertos señalan que quienes continúan aprendiendo tienen más oportunidades de promoción y se adaptan mejor a los cambios. Pese a ello, no todos disponen del mismo acceso a la formación: el coste, la falta de tiempo y la ausencia de conexión a internet en algunas zonas limitan las posibilidades de muchos. Para corregir esta desigualdad, algunos gobiernos subvencionan cursos destinados a los colectivos con menos recursos.",
+      "question_text": "¿Qué hacen algunos gobiernos para corregir la desigualdad?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Subvencionar cursos para colectivos con menos recursos"
+        },
+        {
+          "id": "b",
+          "text": "Eliminar los cursos en línea"
+        },
+        {
+          "id": "c",
+          "text": "Cobrar más a las empresas pequeñas"
+        },
+        {
+          "id": "d",
+          "text": "Cerrar las universidades públicas"
+        },
+        {
+          "id": "e",
+          "text": "Obligar a todos a trabajar más horas"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Metin son cümlesi."
+    },
+    {
+      "position": 63,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "— Disculpa, ¿está libre este asiento?\n— ------\n— Gracias, es que mi tren sale dentro de poco.",
+      "options": [
+        {
+          "id": "a",
+          "text": "No, los trenes de esta línea son muy modernos y silenciosos."
+        },
+        {
+          "id": "b",
+          "text": "Sí, puedes sentarte; mi amigo se ha ido hace un momento."
+        },
+        {
+          "id": "c",
+          "text": "Mi hermano trabaja en la estación todos los días."
+        },
+        {
+          "id": "d",
+          "text": "El asiento está pintado de azul y de blanco."
+        },
+        {
+          "id": "e",
+          "text": "Los billetes son más baratos si se compran por internet."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Boş mu sorusu."
+    },
+    {
+      "position": 64,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "— ¿Te gustaría apuntarte a un curso de cocina este otoño?\n— ------\n— Entonces miro los horarios y te digo algo.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Las verduras frescas se venden en el mercado de los sábados. en la mayoría de los casos"
+        },
+        {
+          "id": "b",
+          "text": "La cocina de mi casa tiene unas ventanas muy grandes."
+        },
+        {
+          "id": "c",
+          "text": "Me parece una idea excelente; siempre he querido aprender a hacer pasta."
+        },
+        {
+          "id": "d",
+          "text": "El curso pasado se perdió el diploma de mi hermana."
+        },
+        {
+          "id": "e",
+          "text": "No, el otoño es la estación en la que caen las hojas."
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Entonces miro los horarios' → kabul."
+    },
+    {
+      "position": 65,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "— Buenas tardes, ¿en qué puedo ayudarle?\n— ------\n— Enseguida le traigo el catálogo de modelos disponibles.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Los lunes siempre me levanto a las siete de la mañana."
+        },
+        {
+          "id": "b",
+          "text": "La semana pasada hizo un frío terrible en la costa."
+        },
+        {
+          "id": "c",
+          "text": "Quería agradecerle que cerrara la tienda ayer por la noche."
+        },
+        {
+          "id": "d",
+          "text": "Mi abuela vive en una ciudad con muchos museos."
+        },
+        {
+          "id": "e",
+          "text": "Estoy buscando un portátil ligero para viajar y trabajar con él."
+        }
+      ],
+      "correct": "e",
+      "explanation": "Satış diyaloğu: istek belirtilir."
+    },
+    {
+      "position": 66,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "— Lo siento, se me ha olvidado traerte el libro que te prometí.\n— ------\n— Mañana sin falta te lo doy, de verdad.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Mi biblioteca cierra a las siete de la tarde hoy."
+        },
+        {
+          "id": "b",
+          "text": "Tu libro estaba escrito en una lengua que no existe."
+        },
+        {
+          "id": "c",
+          "text": "El libro era sobre la historia de las máquinas de vapor."
+        },
+        {
+          "id": "d",
+          "text": "Es increíble, nunca habías prestado un libro en tu vida."
+        },
+        {
+          "id": "e",
+          "text": "No te preocupes, no tengo ninguna prisa para devolverlo."
+        }
+      ],
+      "correct": "e",
+      "explanation": "Özür kabul edilir."
+    },
+    {
+      "position": 67,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "— ¿Qué hiciste el fin de semana?\n— ------\n— Qué buena idea, yo también quiero ir algún día.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Los pueblos pequeños tienen menos habitantes que las ciudades."
+        },
+        {
+          "id": "b",
+          "text": "Mi casa tiene tres habitaciones y una terraza grande."
+        },
+        {
+          "id": "c",
+          "text": "Fuimos a visitar un pueblo en la montaña y comimos en una casa rural."
+        },
+        {
+          "id": "d",
+          "text": "La montaña se formó hace millones de años en el norte."
+        },
+        {
+          "id": "e",
+          "text": "El fin de semana tiene solo un día en el calendario."
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Qué buena idea' → gezi anlatımı."
+    },
+    {
+      "position": 68,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Con tal de ahorrar tiempo, prefirió no consultar el manual y probó el aparato directamente.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Perdió mucho tiempo leyendo todo el manual del aparato."
+        },
+        {
+          "id": "b",
+          "text": "Para ganar tiempo, decidió utilizar el aparato sin leer las instrucciones."
+        },
+        {
+          "id": "c",
+          "text": "No quiso usar el aparato porque no tenía tiempo."
+        },
+        {
+          "id": "d",
+          "text": "Consultó el manual dos veces antes de tocar el aparato."
+        },
+        {
+          "id": "e",
+          "text": "El aparato ahorró tiempo gracias a la lectura del manual. por lo general"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Con tal de' = -mek için."
+    },
+    {
+      "position": 69,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "No cabe duda de que la medida contribuirá a mejorar la seguridad vial.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Hay muchas dudas sobre si la medida tendrá algún efecto."
+        },
+        {
+          "id": "b",
+          "text": "La seguridad vial no tiene relación con la medida."
+        },
+        {
+          "id": "c",
+          "text": "La duda desapareció porque la medida fracasó."
+        },
+        {
+          "id": "d",
+          "text": "La medida reducirá la cantidad de carreteras seguras."
+        },
+        {
+          "id": "e",
+          "text": "Es seguro que esta medida ayudará a que las carreteras sean más seguras."
+        }
+      ],
+      "correct": "e",
+      "explanation": "'No cabe duda de que' = kuşku yok ki."
+    },
+    {
+      "position": 70,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Al cabo de unos meses, la tienda tuvo que cerrar por falta de clientes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "La tienda cerró durante unos meses para reformar el local."
+        },
+        {
+          "id": "b",
+          "text": "Después de unos meses, la tienda recibió más clientes que nunca. desde hace tiempo"
+        },
+        {
+          "id": "c",
+          "text": "Antes de unos meses, la tienda abrió con muchos clientes."
+        },
+        {
+          "id": "d",
+          "text": "Pasados unos meses, el comercio dejó de abrir porque casi nadie compraba."
+        },
+        {
+          "id": "e",
+          "text": "La falta de clientes empezó cuando se abrió la tienda."
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Al cabo de' = -dan sonra."
+    },
+    {
+      "position": 71,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "De ningún modo pienso aceptar unas condiciones tan desfavorables.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Las condiciones favorables no se pueden aceptar nunca."
+        },
+        {
+          "id": "b",
+          "text": "Pienso aceptar encantado condiciones tan favorables."
+        },
+        {
+          "id": "c",
+          "text": "No voy a admitir bajo ninguna circunstancia estas condiciones tan malas."
+        },
+        {
+          "id": "d",
+          "text": "Nadie piensa que las condiciones sean desfavorables."
+        },
+        {
+          "id": "e",
+          "text": "Aceptaré las condiciones cuando mejoren un poco más."
+        }
+      ],
+      "correct": "c",
+      "explanation": "'De ningún modo' = asla."
+    },
+    {
+      "position": 72,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "El ciclismo urbano gana adeptos en las grandes ciudades. ------. Además, es una forma de ejercicio que mejora la salud cardiovascular.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Las ciudades han prohibido por completo el uso de la bici"
+        },
+        {
+          "id": "b",
+          "text": "Las bicicletas permiten desplazarse con rapidez y evitan los atascos del centro"
+        },
+        {
+          "id": "c",
+          "text": "Las bicicletas obligan a pagar una tasa muy cara cada día en la mayoría de los casos"
+        },
+        {
+          "id": "d",
+          "text": "Los atascos han aumentado porque hay muchas bicicletas"
+        },
+        {
+          "id": "e",
+          "text": "Los ciclistas deben circular siempre por las autopistas"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Además' ile eklenen yarar."
+    },
+    {
+      "position": 73,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Las redes sociales han cambiado la forma de comunicarnos. ------. Por eso, algunos psicólogos recomiendan limitar el tiempo que pasamos conectados.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Un uso excesivo puede provocar ansiedad y reducir la calidad de las relaciones personales"
+        },
+        {
+          "id": "b",
+          "text": "Nadie utiliza ya las redes sociales para hablar con amigos"
+        },
+        {
+          "id": "c",
+          "text": "Las redes sociales han desaparecido de la mayoría de los móviles"
+        },
+        {
+          "id": "d",
+          "text": "Un uso excesivo mejora siempre el rendimiento de los estudiantes"
+        },
+        {
+          "id": "e",
+          "text": "El tiempo conectado no tiene ningún efecto en las personas"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Por eso' öneriyi gerekçelendirir."
+    },
+    {
+      "position": 74,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "La dieta mediterránea es considerada una de las más saludables del mundo. ------. Sin embargo, el consumo de comida rápida está desplazándola entre los más jóvenes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Se basa únicamente en los productos congelados importados"
+        },
+        {
+          "id": "b",
+          "text": "Se basa en la carne roja, los embutidos y los dulces industriales"
+        },
+        {
+          "id": "c",
+          "text": "Se basa en las comidas rápidas, la sal y los refrescos"
+        },
+        {
+          "id": "d",
+          "text": "Se basa en el azúcar refinado, los fritos y las bebidas energéticas en ese momento"
+        },
+        {
+          "id": "e",
+          "text": "Se basa en el aceite de oliva, las verduras, el pescado y los cereales integrales"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Sin embargo' karşıtlık: önce Akdeniz diyeti tanımı."
+    },
+    {
+      "position": 75,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "El flamenco ha traspasado las fronteras de España. ------. Por ejemplo, en Japón existen más academias de flamenco que en algunas regiones españolas.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Hoy solo se practica en una pequeña zona de Andalucía"
+        },
+        {
+          "id": "b",
+          "text": "Hoy está prohibido en la mayoría de los países europeos"
+        },
+        {
+          "id": "c",
+          "text": "Hoy se baila y se enseña en muchos países de todos los continentes"
+        },
+        {
+          "id": "d",
+          "text": "Hoy ya nadie recuerda su origen ni su música"
+        },
+        {
+          "id": "e",
+          "text": "Hoy se considera un baile reservado a los extranjeros"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Por ejemplo' → Japonya."
+    },
+    {
+      "position": 76,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) La Gran Muralla china fue construida a lo largo de muchos siglos.\n(II) Su objetivo era proteger el territorio de las invasiones del norte.\n(III) El oro es un metal precioso muy utilizado en joyería.\n(IV) Se extiende a lo largo de miles de kilómetros por montañas y desiertos.\n(V) Hoy es uno de los destinos turísticos más visitados del mundo.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "c",
+      "explanation": "(III) altınla ilgilidir."
+    },
+    {
+      "position": 77,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) El café es una de las bebidas más consumidas del planeta.\n(II) Se cultiva sobre todo en regiones tropicales de América y África.\n(III) Los semáforos regulan el tráfico en las intersecciones.\n(IV) Los granos se tuestan antes de molerse y prepararse.\n(V) En muchos países forma parte de la vida social cotidiana.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "c",
+      "explanation": "(III) trafik ışıklarıyla ilgilidir."
+    },
+    {
+      "position": 78,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Los camellos están perfectamente adaptados a la vida en el desierto.\n(II) Pueden pasar varios días sin beber agua.\n(III) La imprenta fue inventada por Gutenberg en el siglo quince.\n(IV) Sus jorobas almacenan grasa que les sirve de reserva de energía.\n(V) Además, sus largas pestañas protegen los ojos de la arena.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "c",
+      "explanation": "(III) matbaayla ilgilidir."
+    },
+    {
+      "position": 79,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Los trenes de alta velocidad han transformado los viajes en España.\n(II) Conectan en pocas horas ciudades que antes estaban muy alejadas.\n(III) Muchos viajeros los prefieren al avión por su comodidad.\n(IV) Las ballenas azules son los animales más grandes que existen.\n(V) Además, emiten menos gases contaminantes que otros medios de transporte.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "d",
+      "explanation": "(IV) balinalarla ilgilidir."
+    },
+    {
+      "position": 80,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) El yoga es una práctica que combina posturas, respiración y meditación.\n(II) Se originó en la India hace miles de años.\n(III) Hoy millones de personas lo practican para relajarse y mejorar su flexibilidad.\n(IV) La luna tarda unos veintisiete días en dar una vuelta alrededor de la Tierra.\n(V) Muchos estudios afirman que ayuda a reducir el estrés.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "d",
+      "explanation": "(IV) ayın yörüngesiyle ilgilidir."
+    }
+  ]
+}

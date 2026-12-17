@@ -1,0 +1,2489 @@
+{
+  "exam_type": "yds",
+  "lang": "fr",
+  "field": null,
+  "mock_no": 9,
+  "source": "gemini-user",
+  "questions": [
+    {
+      "position": 1,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "La ville de Strasbourg est connue pour sa ------ cathédrale et son centre historique.",
+      "options": [
+        {
+          "id": "a",
+          "text": "cassée"
+        },
+        {
+          "id": "b",
+          "text": "assoiffée"
+        },
+        {
+          "id": "c",
+          "text": "impressionnante"
+        },
+        {
+          "id": "d",
+          "text": "humide"
+        },
+        {
+          "id": "e",
+          "text": "silencieuse"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Etkileyici."
+    },
+    {
+      "position": 2,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Pour améliorer la qualité de l'air, plusieurs villes ont créé des ------ à faibles émissions.",
+      "options": [
+        {
+          "id": "a",
+          "text": "recettes"
+        },
+        {
+          "id": "b",
+          "text": "anniversaires"
+        },
+        {
+          "id": "c",
+          "text": "lunettes"
+        },
+        {
+          "id": "d",
+          "text": "zones"
+        },
+        {
+          "id": "e",
+          "text": "contes"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Bölge."
+    },
+    {
+      "position": 3,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Le patron a ------ ses employés pour leur excellent travail.",
+      "options": [
+        {
+          "id": "a",
+          "text": "interdit"
+        },
+        {
+          "id": "b",
+          "text": "brûlé"
+        },
+        {
+          "id": "c",
+          "text": "félicité"
+        },
+        {
+          "id": "d",
+          "text": "quitté"
+        },
+        {
+          "id": "e",
+          "text": "confondu"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Tebrik."
+    },
+    {
+      "position": 4,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Faute de pluie, la récolte de cette année a été très ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "mauvaise"
+        },
+        {
+          "id": "b",
+          "text": "bruyante"
+        },
+        {
+          "id": "c",
+          "text": "joyeuse"
+        },
+        {
+          "id": "d",
+          "text": "ronde"
+        },
+        {
+          "id": "e",
+          "text": "fraîche"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Kötü."
+    },
+    {
+      "position": 5,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Le chercheur a fait une ------ qui pourrait faire avancer la médecine.",
+      "options": [
+        {
+          "id": "a",
+          "text": "livraison"
+        },
+        {
+          "id": "b",
+          "text": "décoration"
+        },
+        {
+          "id": "c",
+          "text": "absence"
+        },
+        {
+          "id": "d",
+          "text": "habitude"
+        },
+        {
+          "id": "e",
+          "text": "découverte"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Keşif."
+    },
+    {
+      "position": 6,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "L'entreprise a enregistré de fortes ------ et a dû réduire ses effectifs.",
+      "options": [
+        {
+          "id": "a",
+          "text": "récompenses"
+        },
+        {
+          "id": "b",
+          "text": "cadeaux"
+        },
+        {
+          "id": "c",
+          "text": "vacances"
+        },
+        {
+          "id": "d",
+          "text": "fêtes"
+        },
+        {
+          "id": "e",
+          "text": "pertes"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Zarar."
+    },
+    {
+      "position": 7,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Elle a dit qu'elle ------ au cinéma la veille.",
+      "options": [
+        {
+          "id": "a",
+          "text": "était allée"
+        },
+        {
+          "id": "b",
+          "text": "ira"
+        },
+        {
+          "id": "c",
+          "text": "serait allée"
+        },
+        {
+          "id": "d",
+          "text": "va"
+        },
+        {
+          "id": "e",
+          "text": "allait aller"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Discours indirect."
+    },
+    {
+      "position": 8,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Il attend l'autobus ------ deux heures.",
+      "options": [
+        {
+          "id": "a",
+          "text": "il y a"
+        },
+        {
+          "id": "b",
+          "text": "depuis"
+        },
+        {
+          "id": "c",
+          "text": "dans"
+        },
+        {
+          "id": "d",
+          "text": "pendant que"
+        },
+        {
+          "id": "e",
+          "text": "pour que"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Depuis."
+    },
+    {
+      "position": 9,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Le film ------ nous avons vu hier était excellent.",
+      "options": [
+        {
+          "id": "a",
+          "text": "quoi"
+        },
+        {
+          "id": "b",
+          "text": "qui"
+        },
+        {
+          "id": "c",
+          "text": "où"
+        },
+        {
+          "id": "d",
+          "text": "dont"
+        },
+        {
+          "id": "e",
+          "text": "que"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Relatif."
+    },
+    {
+      "position": 10,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Si tu me l'avais dit, je t'------ aidé.",
+      "options": [
+        {
+          "id": "a",
+          "text": "aurai"
+        },
+        {
+          "id": "b",
+          "text": "aie"
+        },
+        {
+          "id": "c",
+          "text": "ai"
+        },
+        {
+          "id": "d",
+          "text": "avais"
+        },
+        {
+          "id": "e",
+          "text": "aurais"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Irréel."
+    },
+    {
+      "position": 11,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Le bâtiment ------ construit en 1900.",
+      "options": [
+        {
+          "id": "a",
+          "text": "serait"
+        },
+        {
+          "id": "b",
+          "text": "a"
+        },
+        {
+          "id": "c",
+          "text": "a été"
+        },
+        {
+          "id": "d",
+          "text": "avait"
+        },
+        {
+          "id": "e",
+          "text": "est eu"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Passif."
+    },
+    {
+      "position": 12,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Il se plaint toujours ------ la chaleur.",
+      "options": [
+        {
+          "id": "a",
+          "text": "sur"
+        },
+        {
+          "id": "b",
+          "text": "contre"
+        },
+        {
+          "id": "c",
+          "text": "de"
+        },
+        {
+          "id": "d",
+          "text": "pour de"
+        },
+        {
+          "id": "e",
+          "text": "à"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'se plaindre de'."
+    },
+    {
+      "position": 13,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Ce sont les ------ résultats de l'année.",
+      "options": [
+        {
+          "id": "a",
+          "text": "mieux"
+        },
+        {
+          "id": "b",
+          "text": "meilleur"
+        },
+        {
+          "id": "c",
+          "text": "meilleurs"
+        },
+        {
+          "id": "d",
+          "text": "plus bons"
+        },
+        {
+          "id": "e",
+          "text": "bons"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Superlatif."
+    },
+    {
+      "position": 14,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Je me demande ------ elle a fait hier soir.",
+      "options": [
+        {
+          "id": "a",
+          "text": "ce qu'"
+        },
+        {
+          "id": "b",
+          "text": "quoi"
+        },
+        {
+          "id": "c",
+          "text": "qui"
+        },
+        {
+          "id": "d",
+          "text": "que"
+        },
+        {
+          "id": "e",
+          "text": "où que"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Interrogation indirecte."
+    },
+    {
+      "position": 15,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Elle a discuté ------ ses amis de ce projet.",
+      "options": [
+        {
+          "id": "a",
+          "text": "chez"
+        },
+        {
+          "id": "b",
+          "text": "sur"
+        },
+        {
+          "id": "c",
+          "text": "par"
+        },
+        {
+          "id": "d",
+          "text": "vers de"
+        },
+        {
+          "id": "e",
+          "text": "avec"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Préposition."
+    },
+    {
+      "position": 16,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Il fait si chaud ------ je n'arrive pas à dormir.",
+      "options": [
+        {
+          "id": "a",
+          "text": "que"
+        },
+        {
+          "id": "b",
+          "text": "mais"
+        },
+        {
+          "id": "c",
+          "text": "donc"
+        },
+        {
+          "id": "d",
+          "text": "car"
+        },
+        {
+          "id": "e",
+          "text": "ni"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Si... que."
+    },
+    {
+      "position": 17,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Strasbourg se situe en Alsace, près de la frontière allemande. La ville abrite le Parlement européen, (1) ------ attire de nombreux visiteurs. La cathédrale, construite au Moyen Âge, (2) ------ l'un des plus beaux édifices gothiques. Chaque hiver, le marché de Noël (3) ------ des millions de personnes. Pour (4) ------ la ville autrement, on peut faire une promenade en bateau sur l'Ill. Malgré le tourisme, Strasbourg (5) ------ une ville agréable à vivre.",
+      "question_text": "Blank (1)",
+      "options": [
+        {
+          "id": "a",
+          "text": "ce qui"
+        },
+        {
+          "id": "b",
+          "text": "où"
+        },
+        {
+          "id": "c",
+          "text": "qui que"
+        },
+        {
+          "id": "d",
+          "text": "ce que"
+        },
+        {
+          "id": "e",
+          "text": "dont"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Relatif."
+    },
+    {
+      "position": 18,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Strasbourg se situe en Alsace, près de la frontière allemande. La ville abrite le Parlement européen, (1) ------ attire de nombreux visiteurs. La cathédrale, construite au Moyen Âge, (2) ------ l'un des plus beaux édifices gothiques. Chaque hiver, le marché de Noël (3) ------ des millions de personnes. Pour (4) ------ la ville autrement, on peut faire une promenade en bateau sur l'Ill. Malgré le tourisme, Strasbourg (5) ------ une ville agréable à vivre.",
+      "question_text": "Blank (2)",
+      "options": [
+        {
+          "id": "a",
+          "text": "passant"
+        },
+        {
+          "id": "b",
+          "text": "passer"
+        },
+        {
+          "id": "c",
+          "text": "passe pour"
+        },
+        {
+          "id": "d",
+          "text": "passait de"
+        },
+        {
+          "id": "e",
+          "text": "passent"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Présent."
+    },
+    {
+      "position": 19,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Strasbourg se situe en Alsace, près de la frontière allemande. La ville abrite le Parlement européen, (1) ------ attire de nombreux visiteurs. La cathédrale, construite au Moyen Âge, (2) ------ l'un des plus beaux édifices gothiques. Chaque hiver, le marché de Noël (3) ------ des millions de personnes. Pour (4) ------ la ville autrement, on peut faire une promenade en bateau sur l'Ill. Malgré le tourisme, Strasbourg (5) ------ une ville agréable à vivre.",
+      "question_text": "Blank (3)",
+      "options": [
+        {
+          "id": "a",
+          "text": "attirent"
+        },
+        {
+          "id": "b",
+          "text": "attire"
+        },
+        {
+          "id": "c",
+          "text": "attiré"
+        },
+        {
+          "id": "d",
+          "text": "attirer"
+        },
+        {
+          "id": "e",
+          "text": "attirant"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Présent."
+    },
+    {
+      "position": 20,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Strasbourg se situe en Alsace, près de la frontière allemande. La ville abrite le Parlement européen, (1) ------ attire de nombreux visiteurs. La cathédrale, construite au Moyen Âge, (2) ------ l'un des plus beaux édifices gothiques. Chaque hiver, le marché de Noël (3) ------ des millions de personnes. Pour (4) ------ la ville autrement, on peut faire une promenade en bateau sur l'Ill. Malgré le tourisme, Strasbourg (5) ------ une ville agréable à vivre.",
+      "question_text": "Blank (4)",
+      "options": [
+        {
+          "id": "a",
+          "text": "découvrait"
+        },
+        {
+          "id": "b",
+          "text": "découvre"
+        },
+        {
+          "id": "c",
+          "text": "découvrir"
+        },
+        {
+          "id": "d",
+          "text": "découvert"
+        },
+        {
+          "id": "e",
+          "text": "découvrant"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Infinitif."
+    },
+    {
+      "position": 21,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Strasbourg se situe en Alsace, près de la frontière allemande. La ville abrite le Parlement européen, (1) ------ attire de nombreux visiteurs. La cathédrale, construite au Moyen Âge, (2) ------ l'un des plus beaux édifices gothiques. Chaque hiver, le marché de Noël (3) ------ des millions de personnes. Pour (4) ------ la ville autrement, on peut faire une promenade en bateau sur l'Ill. Malgré le tourisme, Strasbourg (5) ------ une ville agréable à vivre.",
+      "question_text": "Blank (5)",
+      "options": [
+        {
+          "id": "a",
+          "text": "reste"
+        },
+        {
+          "id": "b",
+          "text": "restent"
+        },
+        {
+          "id": "c",
+          "text": "restant"
+        },
+        {
+          "id": "d",
+          "text": "restait être"
+        },
+        {
+          "id": "e",
+          "text": "rester"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Présent."
+    },
+    {
+      "position": 22,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Le nombre de voitures électriques augmente en France chaque année. L'État (1) ------ l'achat avec un bonus. Parallèlement, on (2) ------ de plus en plus de bornes de recharge. Pourtant, l'autonomie reste souvent (3) ------. Les voitures électriques coûtent aussi plus cher à l'achat (4) ------ les modèles essence. Mais sur le long terme, elles reviennent moins cher, (5) ------ le coût de l'électricité est inférieur à celui du carburant.",
+      "question_text": "Blank (1)",
+      "options": [
+        {
+          "id": "a",
+          "text": "soutenu"
+        },
+        {
+          "id": "b",
+          "text": "soutient"
+        },
+        {
+          "id": "c",
+          "text": "soutiennent"
+        },
+        {
+          "id": "d",
+          "text": "soutenir"
+        },
+        {
+          "id": "e",
+          "text": "soutenait de"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Présent."
+    },
+    {
+      "position": 23,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Le nombre de voitures électriques augmente en France chaque année. L'État (1) ------ l'achat avec un bonus. Parallèlement, on (2) ------ de plus en plus de bornes de recharge. Pourtant, l'autonomie reste souvent (3) ------. Les voitures électriques coûtent aussi plus cher à l'achat (4) ------ les modèles essence. Mais sur le long terme, elles reviennent moins cher, (5) ------ le coût de l'électricité est inférieur à celui du carburant.",
+      "question_text": "Blank (2)",
+      "options": [
+        {
+          "id": "a",
+          "text": "installant"
+        },
+        {
+          "id": "b",
+          "text": "est installe"
+        },
+        {
+          "id": "c",
+          "text": "installent"
+        },
+        {
+          "id": "d",
+          "text": "installer"
+        },
+        {
+          "id": "e",
+          "text": "installe"
+        }
+      ],
+      "correct": "e",
+      "explanation": "On + présent."
+    },
+    {
+      "position": 24,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Le nombre de voitures électriques augmente en France chaque année. L'État (1) ------ l'achat avec un bonus. Parallèlement, on (2) ------ de plus en plus de bornes de recharge. Pourtant, l'autonomie reste souvent (3) ------. Les voitures électriques coûtent aussi plus cher à l'achat (4) ------ les modèles essence. Mais sur le long terme, elles reviennent moins cher, (5) ------ le coût de l'électricité est inférieur à celui du carburant.",
+      "question_text": "Blank (3)",
+      "options": [
+        {
+          "id": "a",
+          "text": "limitent"
+        },
+        {
+          "id": "b",
+          "text": "limitée"
+        },
+        {
+          "id": "c",
+          "text": "limiter"
+        },
+        {
+          "id": "d",
+          "text": "limitant"
+        },
+        {
+          "id": "e",
+          "text": "limité"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Accord."
+    },
+    {
+      "position": 25,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Le nombre de voitures électriques augmente en France chaque année. L'État (1) ------ l'achat avec un bonus. Parallèlement, on (2) ------ de plus en plus de bornes de recharge. Pourtant, l'autonomie reste souvent (3) ------. Les voitures électriques coûtent aussi plus cher à l'achat (4) ------ les modèles essence. Mais sur le long terme, elles reviennent moins cher, (5) ------ le coût de l'électricité est inférieur à celui du carburant.",
+      "question_text": "Blank (4)",
+      "options": [
+        {
+          "id": "a",
+          "text": "où"
+        },
+        {
+          "id": "b",
+          "text": "comme"
+        },
+        {
+          "id": "c",
+          "text": "que"
+        },
+        {
+          "id": "d",
+          "text": "de"
+        },
+        {
+          "id": "e",
+          "text": "dont"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Comparatif."
+    },
+    {
+      "position": 26,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Le nombre de voitures électriques augmente en France chaque année. L'État (1) ------ l'achat avec un bonus. Parallèlement, on (2) ------ de plus en plus de bornes de recharge. Pourtant, l'autonomie reste souvent (3) ------. Les voitures électriques coûtent aussi plus cher à l'achat (4) ------ les modèles essence. Mais sur le long terme, elles reviennent moins cher, (5) ------ le coût de l'électricité est inférieur à celui du carburant.",
+      "question_text": "Blank (5)",
+      "options": [
+        {
+          "id": "a",
+          "text": "parce que"
+        },
+        {
+          "id": "b",
+          "text": "bien que"
+        },
+        {
+          "id": "c",
+          "text": "avant que"
+        },
+        {
+          "id": "d",
+          "text": "pour que"
+        },
+        {
+          "id": "e",
+          "text": "sans que"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Cause."
+    },
+    {
+      "position": 27,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Comme le prix de l'énergie a augmenté, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "tous laissent les lumières allumées toute la nuit"
+        },
+        {
+          "id": "b",
+          "text": "les salaires baissent automatiquement"
+        },
+        {
+          "id": "c",
+          "text": "les gens ont plus d'argent disponible"
+        },
+        {
+          "id": "d",
+          "text": "beaucoup de ménages essaient d'économiser l'électricité"
+        },
+        {
+          "id": "e",
+          "text": "on dépense moins pour le chauffage qu'avant"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Conséquence."
+    },
+    {
+      "position": 28,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Bien qu'il fît mauvais temps, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "nous n'avions pas envie de pizza"
+        },
+        {
+          "id": "b",
+          "text": "il ne pleuvait pas du tout"
+        },
+        {
+          "id": "c",
+          "text": "la randonnée a été remise à l'an dernier dans la plupart des cas"
+        },
+        {
+          "id": "d",
+          "text": "nous sommes restés à cause du soleil"
+        },
+        {
+          "id": "e",
+          "text": "nous sommes partis en randonnée comme prévu"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Concession."
+    },
+    {
+      "position": 29,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Si j'avais plus de temps, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "je suis allé au théâtre hier"
+        },
+        {
+          "id": "b",
+          "text": "j'irais plus souvent au théâtre"
+        },
+        {
+          "id": "c",
+          "text": "je n'ai plus de temps du tout"
+        },
+        {
+          "id": "d",
+          "text": "je n'allais jamais au théâtre à ce moment-là"
+        },
+        {
+          "id": "e",
+          "text": "le théâtre aurait été fermé"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Conditionnel."
+    },
+    {
+      "position": 30,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Il parlait si vite que ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "tous le comprenaient parfaitement"
+        },
+        {
+          "id": "b",
+          "text": "personne ne pouvait le suivre"
+        },
+        {
+          "id": "c",
+          "text": "les gens lui demandaient de parler"
+        },
+        {
+          "id": "d",
+          "text": "il avait pourtant parlé lentement"
+        },
+        {
+          "id": "e",
+          "text": "ses auditeurs l'écoutaient longtemps"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Conséquence."
+    },
+    {
+      "position": 31,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Avant de quitter la maison, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "tu as allumé la lumière"
+        },
+        {
+          "id": "b",
+          "text": "tu devrais éteindre la lumière"
+        },
+        {
+          "id": "c",
+          "text": "tu n'éteins pas la lumière"
+        },
+        {
+          "id": "d",
+          "text": "tu es déjà parti"
+        },
+        {
+          "id": "e",
+          "text": "la maison était déjà sombre depuis longtemps"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Temps."
+    },
+    {
+      "position": 32,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Elle prépare sa thèse ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "bien qu'elle n'ait jamais étudié"
+        },
+        {
+          "id": "b",
+          "text": "au lieu d'écrire"
+        },
+        {
+          "id": "c",
+          "text": "parce qu'elle ne veut pas travailler dans la plupart des cas"
+        },
+        {
+          "id": "d",
+          "text": "sans connaître son sujet"
+        },
+        {
+          "id": "e",
+          "text": "pour rester à l'université après le doctorat"
+        }
+      ],
+      "correct": "e",
+      "explanation": "But."
+    },
+    {
+      "position": 33,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Plus il vieillissait, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "plus il restait enfant"
+        },
+        {
+          "id": "b",
+          "text": "plus il devenait calme et serein"
+        },
+        {
+          "id": "c",
+          "text": "moins il dormait jamais"
+        },
+        {
+          "id": "d",
+          "text": "comme s'il était un enfant"
+        },
+        {
+          "id": "e",
+          "text": "moins son frère était jeune"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Plus... plus."
+    },
+    {
+      "position": 34,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Après avoir fini ses études, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "elle n'a jamais été à l'université"
+        },
+        {
+          "id": "b",
+          "text": "elle commence maintenant ses études en général"
+        },
+        {
+          "id": "c",
+          "text": "elle redevient étudiante"
+        },
+        {
+          "id": "d",
+          "text": "elle étudie toujours tous les jours"
+        },
+        {
+          "id": "e",
+          "text": "elle a commencé à travailler dans une société internationale"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Antériorité."
+    },
+    {
+      "position": 35,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Au lieu de s'excuser, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "il s'est excusé plusieurs fois"
+        },
+        {
+          "id": "b",
+          "text": "il a prié tout le monde de lui pardonner"
+        },
+        {
+          "id": "c",
+          "text": "il a poliment embrassé chacun"
+        },
+        {
+          "id": "d",
+          "text": "il est resté modestement silencieux"
+        },
+        {
+          "id": "e",
+          "text": "il a en plus accusé les autres"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Au lieu de."
+    },
+    {
+      "position": 36,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Sans son manteau, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "il aurait eu très froid ce soir-là"
+        },
+        {
+          "id": "b",
+          "text": "il ne sort jamais au printemps"
+        },
+        {
+          "id": "c",
+          "text": "il joue très bien au tennis"
+        },
+        {
+          "id": "d",
+          "text": "il vole comme un oiseau"
+        },
+        {
+          "id": "e",
+          "text": "il avait trop chaud tout l'hiver"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Condition."
+    },
+    {
+      "position": 37,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "Les experts avertissent que le nombre de jours de forte chaleur continuera d'augmenter dans les années à venir.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uzmanlar, önümüzdeki yıllarda aşırı sıcak gün sayısının artmaya devam edeceği konusunda uyarıyor."
+        },
+        {
+          "id": "b",
+          "text": "Uzmanlar sıcak günlerin azalacağını söylüyor."
+        },
+        {
+          "id": "c",
+          "text": "Uzmanlar sıcak gün sayısının sabit kalacağını açıkladı."
+        },
+        {
+          "id": "d",
+          "text": "Uzmanlar geçmişte sıcak günlerin arttığını belirtti."
+        },
+        {
+          "id": "e",
+          "text": "Sıcak günler yüzünden uzmanlar uyarıdan vazgeçti."
+        }
+      ],
+      "correct": "a",
+      "explanation": "'avertir'."
+    },
+    {
+      "position": 38,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "Bien qu'elle habite ici depuis dix ans, elle ne connaît toujours pas ses voisins.",
+      "options": [
+        {
+          "id": "a",
+          "text": "On yıldır burada oturduğu için komşularını çok iyi tanıyor."
+        },
+        {
+          "id": "b",
+          "text": "Buraya yeni taşındığı için komşularını tanımıyor."
+        },
+        {
+          "id": "c",
+          "text": "On yıl önce komşularını tanıyordu, şimdi tanımıyor."
+        },
+        {
+          "id": "d",
+          "text": "Komşularını tanıdığından on yıldır burada oturuyor."
+        },
+        {
+          "id": "e",
+          "text": "On yıldır burada oturmasına rağmen komşularını hâlâ tanımıyor."
+        }
+      ],
+      "correct": "e",
+      "explanation": "'bien que'."
+    },
+    {
+      "position": 39,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "Si j'avais accepté l'offre, je serais riche maintenant.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Teklifi kabul ettiğim için şimdi zenginim."
+        },
+        {
+          "id": "b",
+          "text": "Teklifi reddettiğim hâlde şimdi zenginim."
+        },
+        {
+          "id": "c",
+          "text": "Teklif şimdi kabul edilecek."
+        },
+        {
+          "id": "d",
+          "text": "Zengin olmasaydım teklifi kabul ederdim."
+        },
+        {
+          "id": "e",
+          "text": "Teklifi kabul etseydim şimdi zengin olurdum."
+        }
+      ],
+      "correct": "e",
+      "explanation": "Irréel."
+    },
+    {
+      "position": 40,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Yeni müfredatın gelecek yıl uygulanacağı duyuruldu.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le programme a annoncé l'année prochaine."
+        },
+        {
+          "id": "b",
+          "text": "L'année prochaine applique le programme annoncé."
+        },
+        {
+          "id": "c",
+          "text": "On a annoncé que le nouveau programme serait appliqué l'année prochaine."
+        },
+        {
+          "id": "d",
+          "text": "Le nouveau programme n'est plus appliqué."
+        },
+        {
+          "id": "e",
+          "text": "On a annoncé que le programme était appliqué l'an dernier."
+        }
+      ],
+      "correct": "c",
+      "explanation": "Passif."
+    },
+    {
+      "position": 41,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Daha erken çıksaydın treni kaçırmazdın.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Si tu étais parti plus tôt, tu n'aurais pas manqué le train."
+        },
+        {
+          "id": "b",
+          "text": "Si tu manques le train, tu partiras plus tôt."
+        },
+        {
+          "id": "c",
+          "text": "Si tu pars plus tôt, tu manques le train hier."
+        },
+        {
+          "id": "d",
+          "text": "Si tu avais manqué le train, tu serais parti plus tôt."
+        },
+        {
+          "id": "e",
+          "text": "Tu as manqué le train parce que tu es parti plus tôt."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Irréel."
+    },
+    {
+      "position": 42,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Herkesin görüşünü almamız gerekiyor.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Nous devons recueillir l'avis de tout le monde."
+        },
+        {
+          "id": "b",
+          "text": "Nous avons perdu tous les avis."
+        },
+        {
+          "id": "c",
+          "text": "Tout le monde doit nous recueillir."
+        },
+        {
+          "id": "d",
+          "text": "Nous ne devons recueillir l'avis de personne."
+        },
+        {
+          "id": "e",
+          "text": "L'avis ne nous est pas nécessaire."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Obligation."
+    },
+    {
+      "position": 43,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Strasbourg est à la fois une ville française et un symbole de l'Europe. Elle accueille le Parlement européen et le Conseil de l'Europe. La Grande-Île, son centre historique, est classée au patrimoine mondial. La ville est aussi réputée pour sa gastronomie alsacienne, comme la choucroute et la tarte flambée. Beaucoup d'étudiants étrangers y viennent grâce à son université. Cependant, le logement y devient de plus en plus cher.",
+      "question_text": "Quelles institutions européennes y siègent ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La FIFA"
+        },
+        {
+          "id": "b",
+          "text": "L'OTAN"
+        },
+        {
+          "id": "c",
+          "text": "La Banque mondiale"
+        },
+        {
+          "id": "d",
+          "text": "Le Parlement européen et le Conseil de l'Europe"
+        },
+        {
+          "id": "e",
+          "text": "L'ONU"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Deuxième phrase."
+    },
+    {
+      "position": 44,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Strasbourg est à la fois une ville française et un symbole de l'Europe. Elle accueille le Parlement européen et le Conseil de l'Europe. La Grande-Île, son centre historique, est classée au patrimoine mondial. La ville est aussi réputée pour sa gastronomie alsacienne, comme la choucroute et la tarte flambée. Beaucoup d'étudiants étrangers y viennent grâce à son université. Cependant, le logement y devient de plus en plus cher.",
+      "question_text": "Qu'est-ce qui est classé au patrimoine mondial ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La gare"
+        },
+        {
+          "id": "b",
+          "text": "L'aéroport"
+        },
+        {
+          "id": "c",
+          "text": "Le stade"
+        },
+        {
+          "id": "d",
+          "text": "La Grande-Île"
+        },
+        {
+          "id": "e",
+          "text": "Le pont seul"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Troisième phrase."
+    },
+    {
+      "position": 45,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Strasbourg est à la fois une ville française et un symbole de l'Europe. Elle accueille le Parlement européen et le Conseil de l'Europe. La Grande-Île, son centre historique, est classée au patrimoine mondial. La ville est aussi réputée pour sa gastronomie alsacienne, comme la choucroute et la tarte flambée. Beaucoup d'étudiants étrangers y viennent grâce à son université. Cependant, le logement y devient de plus en plus cher.",
+      "question_text": "Pour quoi la ville est-elle réputée ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Pour ses glaciers"
+        },
+        {
+          "id": "b",
+          "text": "Pour sa gastronomie alsacienne"
+        },
+        {
+          "id": "c",
+          "text": "Pour ses volcans"
+        },
+        {
+          "id": "d",
+          "text": "Pour ses déserts"
+        },
+        {
+          "id": "e",
+          "text": "Pour ses plages"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Quatrième phrase."
+    },
+    {
+      "position": 46,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Strasbourg est à la fois une ville française et un symbole de l'Europe. Elle accueille le Parlement européen et le Conseil de l'Europe. La Grande-Île, son centre historique, est classée au patrimoine mondial. La ville est aussi réputée pour sa gastronomie alsacienne, comme la choucroute et la tarte flambée. Beaucoup d'étudiants étrangers y viennent grâce à son université. Cependant, le logement y devient de plus en plus cher.",
+      "question_text": "Pourquoi beaucoup d'étudiants étrangers y viennent-ils ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Grâce à sa mer"
+        },
+        {
+          "id": "b",
+          "text": "Grâce à ses montagnes"
+        },
+        {
+          "id": "c",
+          "text": "Grâce à son université"
+        },
+        {
+          "id": "d",
+          "text": "Grâce à ses taxes basses"
+        },
+        {
+          "id": "e",
+          "text": "Grâce à son climat chaud"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Cinquième phrase."
+    },
+    {
+      "position": 47,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Strasbourg est à la fois une ville française et un symbole de l'Europe. Elle accueille le Parlement européen et le Conseil de l'Europe. La Grande-Île, son centre historique, est classée au patrimoine mondial. La ville est aussi réputée pour sa gastronomie alsacienne, comme la choucroute et la tarte flambée. Beaucoup d'étudiants étrangers y viennent grâce à son université. Cependant, le logement y devient de plus en plus cher.",
+      "question_text": "Quel problème est mentionné ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Les universités ferment"
+        },
+        {
+          "id": "b",
+          "text": "Le logement devient gratuit"
+        },
+        {
+          "id": "c",
+          "text": "Le logement devient plus cher"
+        },
+        {
+          "id": "d",
+          "text": "Les trains s'arrêtent"
+        },
+        {
+          "id": "e",
+          "text": "La ville est vide"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Dernière phrase."
+    },
+    {
+      "position": 48,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Les cafés jouent un rôle important dans la vie sociale française. On s'y retrouve pour discuter, lire le journal ou travailler. Depuis le dix-septième siècle, les écrivains et les artistes y trouvent l'inspiration. Aujourd'hui, la plupart des cafés proposent aussi la connexion internet gratuite. Cependant, beaucoup de petits cafés de village ont fermé ces dernières années. Pour les sauver, certaines communes les rachètent et les gèrent elles-mêmes.",
+      "question_text": "Pourquoi va-t-on au café ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Pour faire du sport"
+        },
+        {
+          "id": "b",
+          "text": "Pour dormir"
+        },
+        {
+          "id": "c",
+          "text": "Pour prendre l'avion"
+        },
+        {
+          "id": "d",
+          "text": "Pour discuter, lire ou travailler"
+        },
+        {
+          "id": "e",
+          "text": "Pour voter"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Deuxième phrase."
+    },
+    {
+      "position": 49,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Les cafés jouent un rôle important dans la vie sociale française. On s'y retrouve pour discuter, lire le journal ou travailler. Depuis le dix-septième siècle, les écrivains et les artistes y trouvent l'inspiration. Aujourd'hui, la plupart des cafés proposent aussi la connexion internet gratuite. Cependant, beaucoup de petits cafés de village ont fermé ces dernières années. Pour les sauver, certaines communes les rachètent et les gèrent elles-mêmes.",
+      "question_text": "Qui y trouve l'inspiration depuis le XVIIe siècle ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Les pompiers"
+        },
+        {
+          "id": "b",
+          "text": "Les pilotes"
+        },
+        {
+          "id": "c",
+          "text": "Les facteurs"
+        },
+        {
+          "id": "d",
+          "text": "Les juges"
+        },
+        {
+          "id": "e",
+          "text": "Les écrivains et les artistes"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Troisième phrase."
+    },
+    {
+      "position": 50,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Les cafés jouent un rôle important dans la vie sociale française. On s'y retrouve pour discuter, lire le journal ou travailler. Depuis le dix-septième siècle, les écrivains et les artistes y trouvent l'inspiration. Aujourd'hui, la plupart des cafés proposent aussi la connexion internet gratuite. Cependant, beaucoup de petits cafés de village ont fermé ces dernières années. Pour les sauver, certaines communes les rachètent et les gèrent elles-mêmes.",
+      "question_text": "Que proposent la plupart des cafés aujourd'hui ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Des voitures"
+        },
+        {
+          "id": "b",
+          "text": "Internet gratuit"
+        },
+        {
+          "id": "c",
+          "text": "Des cours de danse"
+        },
+        {
+          "id": "d",
+          "text": "Des billets d'avion"
+        },
+        {
+          "id": "e",
+          "text": "Des chambres"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Quatrième phrase."
+    },
+    {
+      "position": 51,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Les cafés jouent un rôle important dans la vie sociale française. On s'y retrouve pour discuter, lire le journal ou travailler. Depuis le dix-septième siècle, les écrivains et les artistes y trouvent l'inspiration. Aujourd'hui, la plupart des cafés proposent aussi la connexion internet gratuite. Cependant, beaucoup de petits cafés de village ont fermé ces dernières années. Pour les sauver, certaines communes les rachètent et les gèrent elles-mêmes.",
+      "question_text": "Qu'est-ce qui s'est passé ces dernières années ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Les cafés sont devenus gratuits"
+        },
+        {
+          "id": "b",
+          "text": "Les cafés ont doublé de taille"
+        },
+        {
+          "id": "c",
+          "text": "Beaucoup de petits cafés de village ont fermé"
+        },
+        {
+          "id": "d",
+          "text": "Tous les cafés ont ouvert"
+        },
+        {
+          "id": "e",
+          "text": "Les villages ont disparu"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Cinquième phrase."
+    },
+    {
+      "position": 52,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Les cafés jouent un rôle important dans la vie sociale française. On s'y retrouve pour discuter, lire le journal ou travailler. Depuis le dix-septième siècle, les écrivains et les artistes y trouvent l'inspiration. Aujourd'hui, la plupart des cafés proposent aussi la connexion internet gratuite. Cependant, beaucoup de petits cafés de village ont fermé ces dernières années. Pour les sauver, certaines communes les rachètent et les gèrent elles-mêmes.",
+      "question_text": "Que font certaines communes ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elles rachètent des cafés et les gèrent"
+        },
+        {
+          "id": "b",
+          "text": "Elles les interdisent"
+        },
+        {
+          "id": "c",
+          "text": "Elles les transforment en routes"
+        },
+        {
+          "id": "d",
+          "text": "Elles les détruisent"
+        },
+        {
+          "id": "e",
+          "text": "Elles les vendent à l'étranger"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Dernière phrase."
+    },
+    {
+      "position": 53,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Le Festival de Cannes est l'un des événements cinématographiques les plus célèbres du monde. Il a lieu chaque année en mai sur la Côte d'Azur. Des films du monde entier y sont présentés et un jury décerne la Palme d'or. Les acteurs et réalisateurs montent les marches du Palais des festivals devant les photographes. Le festival est aussi un lieu où les producteurs négocient des contrats. Pour le public ordinaire, l'accès aux projections est toutefois très limité.",
+      "question_text": "Quand a lieu le Festival de Cannes ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Chaque année en mai"
+        },
+        {
+          "id": "b",
+          "text": "Chaque hiver"
+        },
+        {
+          "id": "c",
+          "text": "Chaque dimanche"
+        },
+        {
+          "id": "d",
+          "text": "Tous les dix ans"
+        },
+        {
+          "id": "e",
+          "text": "En septembre seulement"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Deuxième phrase."
+    },
+    {
+      "position": 54,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Le Festival de Cannes est l'un des événements cinématographiques les plus célèbres du monde. Il a lieu chaque année en mai sur la Côte d'Azur. Des films du monde entier y sont présentés et un jury décerne la Palme d'or. Les acteurs et réalisateurs montent les marches du Palais des festivals devant les photographes. Le festival est aussi un lieu où les producteurs négocient des contrats. Pour le public ordinaire, l'accès aux projections est toutefois très limité.",
+      "question_text": "Que décerne le jury ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La Coupe du monde"
+        },
+        {
+          "id": "b",
+          "text": "Le Tour de France"
+        },
+        {
+          "id": "c",
+          "text": "Le Prix Nobel"
+        },
+        {
+          "id": "d",
+          "text": "La Palme d'or"
+        },
+        {
+          "id": "e",
+          "text": "Le Ballon d'or"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Troisième phrase."
+    },
+    {
+      "position": 55,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Le Festival de Cannes est l'un des événements cinématographiques les plus célèbres du monde. Il a lieu chaque année en mai sur la Côte d'Azur. Des films du monde entier y sont présentés et un jury décerne la Palme d'or. Les acteurs et réalisateurs montent les marches du Palais des festivals devant les photographes. Le festival est aussi un lieu où les producteurs négocient des contrats. Pour le public ordinaire, l'accès aux projections est toutefois très limité.",
+      "question_text": "Qui monte les marches ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Les facteurs"
+        },
+        {
+          "id": "b",
+          "text": "Les agriculteurs"
+        },
+        {
+          "id": "c",
+          "text": "Les pêcheurs"
+        },
+        {
+          "id": "d",
+          "text": "Les acteurs et les réalisateurs"
+        },
+        {
+          "id": "e",
+          "text": "Les boulangers"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Quatrième phrase."
+    },
+    {
+      "position": 56,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Le Festival de Cannes est l'un des événements cinématographiques les plus célèbres du monde. Il a lieu chaque année en mai sur la Côte d'Azur. Des films du monde entier y sont présentés et un jury décerne la Palme d'or. Les acteurs et réalisateurs montent les marches du Palais des festivals devant les photographes. Le festival est aussi un lieu où les producteurs négocient des contrats. Pour le public ordinaire, l'accès aux projections est toutefois très limité.",
+      "question_text": "Que négocient les producteurs ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Des fruits"
+        },
+        {
+          "id": "b",
+          "text": "Des voitures"
+        },
+        {
+          "id": "c",
+          "text": "Des maisons"
+        },
+        {
+          "id": "d",
+          "text": "Des contrats"
+        },
+        {
+          "id": "e",
+          "text": "Des vêtements"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Cinquième phrase."
+    },
+    {
+      "position": 57,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Le Festival de Cannes est l'un des événements cinématographiques les plus célèbres du monde. Il a lieu chaque année en mai sur la Côte d'Azur. Des films du monde entier y sont présentés et un jury décerne la Palme d'or. Les acteurs et réalisateurs montent les marches du Palais des festivals devant les photographes. Le festival est aussi un lieu où les producteurs négocient des contrats. Pour le public ordinaire, l'accès aux projections est toutefois très limité.",
+      "question_text": "Que dit le texte du public ordinaire ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il décerne la Palme"
+        },
+        {
+          "id": "b",
+          "text": "Il entre partout librement"
+        },
+        {
+          "id": "c",
+          "text": "Son accès aux projections est très limité"
+        },
+        {
+          "id": "d",
+          "text": "Il organise le festival"
+        },
+        {
+          "id": "e",
+          "text": "Il juge les films"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Dernière phrase."
+    },
+    {
+      "position": 58,
+      "category": "reading",
+      "group": "r4",
+      "passage": "Le marathon est une course de plus de quarante kilomètres qui attire des millions de passionnés. Pour s'y préparer, les spécialistes conseillent un entraînement progressif de plusieurs mois. Il faut aussi soigner son alimentation et son sommeil. Les coureurs débutants sous-estiment souvent l'importance du repos. Les blessures, notamment aux genoux, sont fréquentes quand on augmente trop vite la distance. Un bon équipement, et surtout de bonnes chaussures, réduit nettement ces risques.",
+      "question_text": "Quelle est la distance d'un marathon ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Cent kilomètres"
+        },
+        {
+          "id": "b",
+          "text": "Cinq kilomètres"
+        },
+        {
+          "id": "c",
+          "text": "Dix kilomètres"
+        },
+        {
+          "id": "d",
+          "text": "Mille mètres"
+        },
+        {
+          "id": "e",
+          "text": "Plus de quarante kilomètres"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Première phrase."
+    },
+    {
+      "position": 59,
+      "category": "reading",
+      "group": "r4",
+      "passage": "Le marathon est une course de plus de quarante kilomètres qui attire des millions de passionnés. Pour s'y préparer, les spécialistes conseillent un entraînement progressif de plusieurs mois. Il faut aussi soigner son alimentation et son sommeil. Les coureurs débutants sous-estiment souvent l'importance du repos. Les blessures, notamment aux genoux, sont fréquentes quand on augmente trop vite la distance. Un bon équipement, et surtout de bonnes chaussures, réduit nettement ces risques.",
+      "question_text": "Que conseillent les spécialistes ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Courir sans repos"
+        },
+        {
+          "id": "b",
+          "text": "Manger beaucoup de sucre"
+        },
+        {
+          "id": "c",
+          "text": "Un entraînement progressif de plusieurs mois"
+        },
+        {
+          "id": "d",
+          "text": "Aucun entraînement"
+        },
+        {
+          "id": "e",
+          "text": "Une préparation d'un jour"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Deuxième phrase."
+    },
+    {
+      "position": 60,
+      "category": "reading",
+      "group": "r4",
+      "passage": "Le marathon est une course de plus de quarante kilomètres qui attire des millions de passionnés. Pour s'y préparer, les spécialistes conseillent un entraînement progressif de plusieurs mois. Il faut aussi soigner son alimentation et son sommeil. Les coureurs débutants sous-estiment souvent l'importance du repos. Les blessures, notamment aux genoux, sont fréquentes quand on augmente trop vite la distance. Un bon équipement, et surtout de bonnes chaussures, réduit nettement ces risques.",
+      "question_text": "Qu'est-ce qu'il faut aussi soigner ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Les vacances"
+        },
+        {
+          "id": "b",
+          "text": "Les lunettes"
+        },
+        {
+          "id": "c",
+          "text": "Les voisins"
+        },
+        {
+          "id": "d",
+          "text": "Les voitures"
+        },
+        {
+          "id": "e",
+          "text": "L'alimentation et le sommeil"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Troisième phrase."
+    },
+    {
+      "position": 61,
+      "category": "reading",
+      "group": "r4",
+      "passage": "Le marathon est une course de plus de quarante kilomètres qui attire des millions de passionnés. Pour s'y préparer, les spécialistes conseillent un entraînement progressif de plusieurs mois. Il faut aussi soigner son alimentation et son sommeil. Les coureurs débutants sous-estiment souvent l'importance du repos. Les blessures, notamment aux genoux, sont fréquentes quand on augmente trop vite la distance. Un bon équipement, et surtout de bonnes chaussures, réduit nettement ces risques.",
+      "question_text": "Que sous-estiment les débutants ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La longueur du ruban"
+        },
+        {
+          "id": "b",
+          "text": "La météo"
+        },
+        {
+          "id": "c",
+          "text": "Leur nom"
+        },
+        {
+          "id": "d",
+          "text": "L'importance du repos"
+        },
+        {
+          "id": "e",
+          "text": "Le prix du billet"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Quatrième phrase."
+    },
+    {
+      "position": 62,
+      "category": "reading",
+      "group": "r4",
+      "passage": "Le marathon est une course de plus de quarante kilomètres qui attire des millions de passionnés. Pour s'y préparer, les spécialistes conseillent un entraînement progressif de plusieurs mois. Il faut aussi soigner son alimentation et son sommeil. Les coureurs débutants sous-estiment souvent l'importance du repos. Les blessures, notamment aux genoux, sont fréquentes quand on augmente trop vite la distance. Un bon équipement, et surtout de bonnes chaussures, réduit nettement ces risques.",
+      "question_text": "Qu'est-ce qui réduit les risques de blessure ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Des chaussettes mouillées"
+        },
+        {
+          "id": "b",
+          "text": "Un sac lourd"
+        },
+        {
+          "id": "c",
+          "text": "Un vélo"
+        },
+        {
+          "id": "d",
+          "text": "Un bon équipement, surtout de bonnes chaussures"
+        },
+        {
+          "id": "e",
+          "text": "Un casque"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Dernière phrase."
+    },
+    {
+      "position": 63,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "— Excusez-moi, où se trouve la poste, s'il vous plaît ?\n— ------\n— Merci, c'est très aimable.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Mon chien est malade."
+        },
+        {
+          "id": "b",
+          "text": "Continuez tout droit, puis prenez la deuxième rue à gauche."
+        },
+        {
+          "id": "c",
+          "text": "Je suis professeur."
+        },
+        {
+          "id": "d",
+          "text": "L'été, je pars en Espagne."
+        },
+        {
+          "id": "e",
+          "text": "La poste a été fondée au Moyen Âge."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Direction."
+    },
+    {
+      "position": 64,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "— Vous avez réservé une table ?\n— ------\n— Je vous montre votre place tout de suite.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Je n'ai pas d'animaux."
+        },
+        {
+          "id": "b",
+          "text": "Hier, j'ai lu un livre."
+        },
+        {
+          "id": "c",
+          "text": "La table est en chêne."
+        },
+        {
+          "id": "d",
+          "text": "Oui, au nom de Durand, pour quatre personnes à vingt heures."
+        },
+        {
+          "id": "e",
+          "text": "Il fait beau aujourd'hui. dans la plupart des cas"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Restaurant."
+    },
+    {
+      "position": 65,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "— Comment se sont passées tes vacances ?\n— ------\n— Ça a l'air superbe, j'aimerais y aller aussi.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Formidables, nous avons passé deux semaines en Bretagne et il a fait un temps magnifique."
+        },
+        {
+          "id": "b",
+          "text": "J'ai perdu ma clé."
+        },
+        {
+          "id": "c",
+          "text": "Mon frère habite à Lyon."
+        },
+        {
+          "id": "d",
+          "text": "Vacances est un mot français."
+        },
+        {
+          "id": "e",
+          "text": "L'examen commence à neuf heures. à ce moment-là"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Vacances."
+    },
+    {
+      "position": 66,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "— Désirez-vous autre chose ?\n— ------\n— Avec plaisir, je vous apporte l'addition.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il a une nouvelle voiture."
+        },
+        {
+          "id": "b",
+          "text": "La soupe était faite avec des légumes."
+        },
+        {
+          "id": "c",
+          "text": "Non merci, nous voudrions régler."
+        },
+        {
+          "id": "d",
+          "text": "Demain, je vais à Lille."
+        },
+        {
+          "id": "e",
+          "text": "J'aime lire des polars."
+        }
+      ],
+      "correct": "c",
+      "explanation": "Addition."
+    },
+    {
+      "position": 67,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "— Pourquoi es-tu si fatigué aujourd'hui ?\n— ------\n— Alors couche-toi plus tôt.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le bus passe toutes les dix minutes. depuis longtemps"
+        },
+        {
+          "id": "b",
+          "text": "J'ai révisé toute la nuit pour l'examen et j'ai à peine dormi."
+        },
+        {
+          "id": "c",
+          "text": "Ma sœur joue du piano."
+        },
+        {
+          "id": "d",
+          "text": "Les roses fleurissent au jardin."
+        },
+        {
+          "id": "e",
+          "text": "La fatigue est un nom."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Fatigue."
+    },
+    {
+      "position": 68,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Il a réussi l'examen de justesse.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il a réussi l'examen mais de très peu."
+        },
+        {
+          "id": "b",
+          "text": "Il l'a réussi avec la meilleure note. dans la plupart des cas"
+        },
+        {
+          "id": "c",
+          "text": "Il a échoué."
+        },
+        {
+          "id": "d",
+          "text": "Il l'a réussi sans effort."
+        },
+        {
+          "id": "e",
+          "text": "Il n'a pas passé l'examen."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Expression."
+    },
+    {
+      "position": 69,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Cette fille m'est devenue très chère.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elle habite très loin."
+        },
+        {
+          "id": "b",
+          "text": "Je me suis beaucoup attaché à elle."
+        },
+        {
+          "id": "c",
+          "text": "Elle coûte très cher."
+        },
+        {
+          "id": "d",
+          "text": "Je l'ai oubliée."
+        },
+        {
+          "id": "e",
+          "text": "Je ne l'ai jamais aimée."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Expression."
+    },
+    {
+      "position": 70,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Cela me paraît louche.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Cela me semble suspect."
+        },
+        {
+          "id": "b",
+          "text": "Cela me rend heureux."
+        },
+        {
+          "id": "c",
+          "text": "Cela est très simple."
+        },
+        {
+          "id": "d",
+          "text": "Cela me plaît beaucoup."
+        },
+        {
+          "id": "e",
+          "text": "Cela est évident."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Expression."
+    },
+    {
+      "position": 71,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Je fais fausse route.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Je travaille dans une mine. depuis longtemps"
+        },
+        {
+          "id": "b",
+          "text": "J'ai raison."
+        },
+        {
+          "id": "c",
+          "text": "Je construis une route."
+        },
+        {
+          "id": "d",
+          "text": "Je roule sur l'autoroute."
+        },
+        {
+          "id": "e",
+          "text": "Je me trompe dans mon raisonnement."
+        }
+      ],
+      "correct": "e",
+      "explanation": "Expression."
+    },
+    {
+      "position": 72,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Beaucoup de personnes travaillent désormais à domicile. ------. Pourtant, le contact avec les collègues manque à beaucoup.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elles n'ont pas le droit de quitter leur logement"
+        },
+        {
+          "id": "b",
+          "text": "Elles gagnent du temps de transport et organisent plus librement leur journée"
+        },
+        {
+          "id": "c",
+          "text": "Elles doivent voyager trois heures par jour"
+        },
+        {
+          "id": "d",
+          "text": "Elles n'ont pas accès à l'ordinateur"
+        },
+        {
+          "id": "e",
+          "text": "Elles perdent automatiquement leur emploi"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Pourtant'."
+    },
+    {
+      "position": 73,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Le prix des aliments a nettement augmenté ces dernières années. ------. Aussi, beaucoup de consommateurs surveillent davantage les promotions.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Cela vient du fait que les supermarchés sont interdits"
+        },
+        {
+          "id": "b",
+          "text": "Parmi les causes figurent la hausse des coûts d'énergie et les difficultés d'approvisionnement"
+        },
+        {
+          "id": "c",
+          "text": "Cela vient du fait que plus personne ne fait ses courses"
+        },
+        {
+          "id": "d",
+          "text": "Parmi les causes figurent des transports bon marché et de bonnes récoltes à ce moment-là"
+        },
+        {
+          "id": "e",
+          "text": "Parmi les causes figurent les bas salaires agricoles seulement"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Aussi'."
+    },
+    {
+      "position": 74,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "De nombreux adolescents passent plusieurs heures par jour sur leur téléphone. ------. Parents et enseignants s'inquiètent donc.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ils perdent immédiatement leurs téléphones"
+        },
+        {
+          "id": "b",
+          "text": "La consommation d'électricité baisse partout"
+        },
+        {
+          "id": "c",
+          "text": "Il leur reste ainsi moins de temps pour le sport, le sommeil et les rencontres"
+        },
+        {
+          "id": "d",
+          "text": "Ils ne lisent plus que des livres imprimés"
+        },
+        {
+          "id": "e",
+          "text": "Ils ont ainsi beaucoup plus de temps pour le sport et le sommeil en général"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'donc'."
+    },
+    {
+      "position": 75,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "La numérisation transforme le monde du travail. ------. C'est pourquoi la formation continue prend de l'importance.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Les ordinateurs sont retirés des bureaux"
+        },
+        {
+          "id": "b",
+          "text": "De nombreuses tâches simples sont automatisées tandis que de nouveaux métiers apparaissent"
+        },
+        {
+          "id": "c",
+          "text": "Il n'apparaît que des emplois sans technologie"
+        },
+        {
+          "id": "d",
+          "text": "Tous les métiers restent éternellement inchangés"
+        },
+        {
+          "id": "e",
+          "text": "Personne n'a plus besoin d'apprendre"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'C'est pourquoi'."
+    },
+    {
+      "position": 76,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Le Rhin est l'un des plus longs fleuves d'Europe.\n(II) Il prend sa source dans les Alpes suisses.\n(III) Il traverse plusieurs pays avant la mer du Nord.\n(IV) Le café est fait de grains torréfiés.\n(V) Beaucoup de châteaux bordent ses rives.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "d",
+      "explanation": "(IV) kahve."
+    },
+    {
+      "position": 77,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) La Fête de la musique a lieu le 21 juin dans toute la France.\n(II) Des concerts gratuits se tiennent dans les rues et les parcs.\n(III) Musiciens amateurs et professionnels s'y retrouvent.\n(IV) Les baleines sont les plus grands mammifères.\n(V) Elle a été créée en 1982.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "d",
+      "explanation": "(IV) balina."
+    },
+    {
+      "position": 78,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Les scientifiques étudient les effets du changement climatique.\n(II) Ils mesurent les températures et le niveau des mers.\n(III) Leurs données montrent une tendance nette.\n(IV) Le vélo a été inventé au dix-neuvième siècle.\n(V) Les responsables politiques s'en servent pour décider.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "d",
+      "explanation": "(IV) bisiklet."
+    },
+    {
+      "position": 79,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) La cathédrale de Chartres est un chef-d'œuvre de l'art gothique.\n(II) Sa construction a pris plusieurs décennies.\n(III) Elle est inscrite au patrimoine mondial de l'UNESCO.\n(IV) Les requins sont des poissons carnivores.\n(V) Chaque année, des milliers de visiteurs la découvrent.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "d",
+      "explanation": "(IV) köpekbalığı."
+    },
+    {
+      "position": 80,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Un petit-déjeuner équilibré donne de l'énergie pour la journée.\n(II) Pain complet, fruits et yaourt sont de bons choix.\n(III) Beaucoup de gens prennent aussi du café ou du thé.\n(IV) Le premier avion a volé en 1903.\n(V) Celui qui ne déjeune pas se fatigue souvent plus vite.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "d",
+      "explanation": "(IV) uçak."
+    }
+  ]
+}

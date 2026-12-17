@@ -1,0 +1,2489 @@
+{
+  "exam_type": "yds",
+  "lang": "es",
+  "field": null,
+  "mock_no": 5,
+  "source": "gemini-user",
+  "questions": [
+    {
+      "position": 1,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "El equipo de investigación logró ------ una vacuna eficaz en menos de un año.",
+      "options": [
+        {
+          "id": "a",
+          "text": "desarrollar"
+        },
+        {
+          "id": "b",
+          "text": "fregar"
+        },
+        {
+          "id": "c",
+          "text": "apagar"
+        },
+        {
+          "id": "d",
+          "text": "heredar"
+        },
+        {
+          "id": "e",
+          "text": "envidiar"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Aşı 'desarrollar' (geliştirmek) ile kullanılır."
+    },
+    {
+      "position": 2,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Los sindicatos exigen que se ------ los salarios para compensar la subida de los precios.",
+      "options": [
+        {
+          "id": "a",
+          "text": "encojan"
+        },
+        {
+          "id": "b",
+          "text": "aumenten"
+        },
+        {
+          "id": "c",
+          "text": "sirvan"
+        },
+        {
+          "id": "d",
+          "text": "olviden"
+        },
+        {
+          "id": "e",
+          "text": "pinten"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Fiyat artışını telafi için maaşların 'aumentar'ı."
+    },
+    {
+      "position": 3,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Tras el terremoto, los equipos de rescate trabajaron sin ------ para encontrar supervivientes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "sabor"
+        },
+        {
+          "id": "b",
+          "text": "sombrero"
+        },
+        {
+          "id": "c",
+          "text": "descanso"
+        },
+        {
+          "id": "d",
+          "text": "color"
+        },
+        {
+          "id": "e",
+          "text": "permiso de aire"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Sin descanso' = ara vermeden."
+    },
+    {
+      "position": 4,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "La biblioteca ofrece un servicio de ------ de libros que permite llevarse hasta cinco títulos a casa.",
+      "options": [
+        {
+          "id": "a",
+          "text": "silencio"
+        },
+        {
+          "id": "b",
+          "text": "regalo caro"
+        },
+        {
+          "id": "c",
+          "text": "préstamo"
+        },
+        {
+          "id": "d",
+          "text": "nacimiento"
+        },
+        {
+          "id": "e",
+          "text": "castigo"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Kütüphanede 'préstamo' ödünç verme."
+    },
+    {
+      "position": 5,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Es un trabajo muy ------, ya que exige estar de pie durante ocho horas seguidas.",
+      "options": [
+        {
+          "id": "a",
+          "text": "relajante"
+        },
+        {
+          "id": "b",
+          "text": "agotador"
+        },
+        {
+          "id": "c",
+          "text": "efímero"
+        },
+        {
+          "id": "d",
+          "text": "gratuito"
+        },
+        {
+          "id": "e",
+          "text": "cómodo"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Sekiz saat ayakta kalmak 'agotador' (yorucu)."
+    },
+    {
+      "position": 6,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "El abogado trató de ------ al jurado de que su cliente era inocente.",
+      "options": [
+        {
+          "id": "a",
+          "text": "ignorar"
+        },
+        {
+          "id": "b",
+          "text": "adivinar"
+        },
+        {
+          "id": "c",
+          "text": "convencer"
+        },
+        {
+          "id": "d",
+          "text": "alquilar"
+        },
+        {
+          "id": "e",
+          "text": "sacudir"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Convencer de que' = ikna etmek."
+    },
+    {
+      "position": 7,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Cuando era joven, ------ en bicicleta al trabajo todos los días.",
+      "options": [
+        {
+          "id": "a",
+          "text": "iba"
+        },
+        {
+          "id": "b",
+          "text": "vaya"
+        },
+        {
+          "id": "c",
+          "text": "había ido"
+        },
+        {
+          "id": "d",
+          "text": "iré"
+        },
+        {
+          "id": "e",
+          "text": "fui"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Geçmiş alışkanlık: imperfecto."
+    },
+    {
+      "position": 8,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Es posible que mañana ------ más frío que hoy.",
+      "options": [
+        {
+          "id": "a",
+          "text": "hacía"
+        },
+        {
+          "id": "b",
+          "text": "hizo"
+        },
+        {
+          "id": "c",
+          "text": "hace"
+        },
+        {
+          "id": "d",
+          "text": "hará"
+        },
+        {
+          "id": "e",
+          "text": "haga"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Es posible que' subjuntivo ister."
+    },
+    {
+      "position": 9,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Si ------ más joven, me iría a vivir al extranjero.",
+      "options": [
+        {
+          "id": "a",
+          "text": "he sido"
+        },
+        {
+          "id": "b",
+          "text": "soy"
+        },
+        {
+          "id": "c",
+          "text": "era"
+        },
+        {
+          "id": "d",
+          "text": "fuera"
+        },
+        {
+          "id": "e",
+          "text": "seré"
+        }
+      ],
+      "correct": "d",
+      "explanation": "İkinci tip koşul: si + imperfecto de subjuntivo."
+    },
+    {
+      "position": 10,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "El hombre ------ hablaba con mi madre es nuestro vecino de arriba.",
+      "options": [
+        {
+          "id": "a",
+          "text": "cual de"
+        },
+        {
+          "id": "b",
+          "text": "quienes"
+        },
+        {
+          "id": "c",
+          "text": "cuyo"
+        },
+        {
+          "id": "d",
+          "text": "donde"
+        },
+        {
+          "id": "e",
+          "text": "que"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Özne konumunda nispi zamir: que."
+    },
+    {
+      "position": 11,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Hasta que no ------ tus notas, no sabremos si puedes entrar en la universidad.",
+      "options": [
+        {
+          "id": "a",
+          "text": "recibíamos"
+        },
+        {
+          "id": "b",
+          "text": "recibimos"
+        },
+        {
+          "id": "c",
+          "text": "recibiremos"
+        },
+        {
+          "id": "d",
+          "text": "recibiéramos ya"
+        },
+        {
+          "id": "e",
+          "text": "recibamos"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Hasta que' + subjuntivo (gelecek anlamı)."
+    },
+    {
+      "position": 12,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Ya ------ el postre cuando llegaron los invitados que faltaban.",
+      "options": [
+        {
+          "id": "a",
+          "text": "habíamos terminado"
+        },
+        {
+          "id": "b",
+          "text": "terminaremos"
+        },
+        {
+          "id": "c",
+          "text": "terminamos mañana"
+        },
+        {
+          "id": "d",
+          "text": "terminábamos ya"
+        },
+        {
+          "id": "e",
+          "text": "hayamos terminado"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Geçmişte daha önce tamamlanan eylem: pluscuamperfecto."
+    },
+    {
+      "position": 13,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Los documentos ------ firmados por ambas partes la semana pasada.",
+      "options": [
+        {
+          "id": "a",
+          "text": "fueron"
+        },
+        {
+          "id": "b",
+          "text": "serán"
+        },
+        {
+          "id": "c",
+          "text": "estarían"
+        },
+        {
+          "id": "d",
+          "text": "han de ser"
+        },
+        {
+          "id": "e",
+          "text": "son de"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Geçmiş edilgen: fueron firmados."
+    },
+    {
+      "position": 14,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Me sorprendió que ------ tan pocas personas en la inauguración.",
+      "options": [
+        {
+          "id": "a",
+          "text": "habrá"
+        },
+        {
+          "id": "b",
+          "text": "hay"
+        },
+        {
+          "id": "c",
+          "text": "ha habido"
+        },
+        {
+          "id": "d",
+          "text": "hubiera"
+        },
+        {
+          "id": "e",
+          "text": "había ya"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Sorprender que' + imperfecto de subjuntivo."
+    },
+    {
+      "position": 15,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Me acuerdo ------ aquel verano en la playa como si fuera ayer.",
+      "options": [
+        {
+          "id": "a",
+          "text": "por"
+        },
+        {
+          "id": "b",
+          "text": "de"
+        },
+        {
+          "id": "c",
+          "text": "con"
+        },
+        {
+          "id": "d",
+          "text": "en"
+        },
+        {
+          "id": "e",
+          "text": "a"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Acordarse de' kalıbı."
+    },
+    {
+      "position": 16,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Nadie ------ que la tormenta fuera a ser tan violenta.",
+      "options": [
+        {
+          "id": "a",
+          "text": "esperaba"
+        },
+        {
+          "id": "b",
+          "text": "esperase de"
+        },
+        {
+          "id": "c",
+          "text": "esperarán"
+        },
+        {
+          "id": "d",
+          "text": "espere"
+        },
+        {
+          "id": "e",
+          "text": "esperó ya"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Geçmişte beklenti: imperfecto."
+    },
+    {
+      "position": 17,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "El aprendizaje de idiomas en la infancia (1) ------ ventajas que se mantienen durante toda la vida. Los niños que crecen en un entorno bilingüe suelen (2) ------ una mayor flexibilidad mental. (3) ------, el hecho de conocer dos lenguas facilita aprender una tercera. Los especialistas aconsejan (4) ------ el contacto con el nuevo idioma lo antes posible, sin forzar a los pequeños. Lo más importante es que (5) ------ la experiencia como algo divertido.",
+      "question_text": "Blank (1)",
+      "options": [
+        {
+          "id": "a",
+          "text": "ofrecerá de"
+        },
+        {
+          "id": "b",
+          "text": "ofrece"
+        },
+        {
+          "id": "c",
+          "text": "ofreció ya"
+        },
+        {
+          "id": "d",
+          "text": "ofreciera"
+        },
+        {
+          "id": "e",
+          "text": "ofrecería"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Genel doğru: presente."
+    },
+    {
+      "position": 18,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "El aprendizaje de idiomas en la infancia (1) ------ ventajas que se mantienen durante toda la vida. Los niños que crecen en un entorno bilingüe suelen (2) ------ una mayor flexibilidad mental. (3) ------, el hecho de conocer dos lenguas facilita aprender una tercera. Los especialistas aconsejan (4) ------ el contacto con el nuevo idioma lo antes posible, sin forzar a los pequeños. Lo más importante es que (5) ------ la experiencia como algo divertido.",
+      "question_text": "Blank (2)",
+      "options": [
+        {
+          "id": "a",
+          "text": "desarrollar"
+        },
+        {
+          "id": "b",
+          "text": "desarrollará"
+        },
+        {
+          "id": "c",
+          "text": "desarrolle"
+        },
+        {
+          "id": "d",
+          "text": "desarrollen"
+        },
+        {
+          "id": "e",
+          "text": "desarrollado"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Suelen + mastar'."
+    },
+    {
+      "position": 19,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "El aprendizaje de idiomas en la infancia (1) ------ ventajas que se mantienen durante toda la vida. Los niños que crecen en un entorno bilingüe suelen (2) ------ una mayor flexibilidad mental. (3) ------, el hecho de conocer dos lenguas facilita aprender una tercera. Los especialistas aconsejan (4) ------ el contacto con el nuevo idioma lo antes posible, sin forzar a los pequeños. Lo más importante es que (5) ------ la experiencia como algo divertido.",
+      "question_text": "Blank (3)",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sino"
+        },
+        {
+          "id": "b",
+          "text": "Antes de que"
+        },
+        {
+          "id": "c",
+          "text": "A menos que"
+        },
+        {
+          "id": "d",
+          "text": "Aunque"
+        },
+        {
+          "id": "e",
+          "text": "Además"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Ek bilgi: ayrıca."
+    },
+    {
+      "position": 20,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "El aprendizaje de idiomas en la infancia (1) ------ ventajas que se mantienen durante toda la vida. Los niños que crecen en un entorno bilingüe suelen (2) ------ una mayor flexibilidad mental. (3) ------, el hecho de conocer dos lenguas facilita aprender una tercera. Los especialistas aconsejan (4) ------ el contacto con el nuevo idioma lo antes posible, sin forzar a los pequeños. Lo más importante es que (5) ------ la experiencia como algo divertido.",
+      "question_text": "Blank (4)",
+      "options": [
+        {
+          "id": "a",
+          "text": "iniciado"
+        },
+        {
+          "id": "b",
+          "text": "iniciaría"
+        },
+        {
+          "id": "c",
+          "text": "inicien"
+        },
+        {
+          "id": "d",
+          "text": "iniciaron"
+        },
+        {
+          "id": "e",
+          "text": "iniciar"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Aconsejan + mastar'."
+    },
+    {
+      "position": 21,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "El aprendizaje de idiomas en la infancia (1) ------ ventajas que se mantienen durante toda la vida. Los niños que crecen en un entorno bilingüe suelen (2) ------ una mayor flexibilidad mental. (3) ------, el hecho de conocer dos lenguas facilita aprender una tercera. Los especialistas aconsejan (4) ------ el contacto con el nuevo idioma lo antes posible, sin forzar a los pequeños. Lo más importante es que (5) ------ la experiencia como algo divertido.",
+      "question_text": "Blank (5)",
+      "options": [
+        {
+          "id": "a",
+          "text": "viven"
+        },
+        {
+          "id": "b",
+          "text": "vivieron"
+        },
+        {
+          "id": "c",
+          "text": "vivirán"
+        },
+        {
+          "id": "d",
+          "text": "vivían ya"
+        },
+        {
+          "id": "e",
+          "text": "vivan"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Lo más importante es que' + subjuntivo."
+    },
+    {
+      "position": 22,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "La Sagrada Familia, en Barcelona, es una de las obras más famosas de Antoni Gaudí. Su construcción (1) ------ en 1882 y todavía no ha terminado. Gaudí dedicó (2) ------ de su vida a este proyecto, hasta su muerte en 1926. (3) ------ la lentitud de las obras, el templo recibe cada año millones de visitantes. Se espera que (4) ------ completo en 2026, coincidiendo con el centenario de la muerte del arquitecto, (5) ------ no todos los expertos lo consideran realista.",
+      "question_text": "Blank (1)",
+      "options": [
+        {
+          "id": "a",
+          "text": "comenzará"
+        },
+        {
+          "id": "b",
+          "text": "comenzó"
+        },
+        {
+          "id": "c",
+          "text": "comience"
+        },
+        {
+          "id": "d",
+          "text": "comenzando ya"
+        },
+        {
+          "id": "e",
+          "text": "comenzaría"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Geçmişte başlangıç: indefinido."
+    },
+    {
+      "position": 23,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "La Sagrada Familia, en Barcelona, es una de las obras más famosas de Antoni Gaudí. Su construcción (1) ------ en 1882 y todavía no ha terminado. Gaudí dedicó (2) ------ de su vida a este proyecto, hasta su muerte en 1926. (3) ------ la lentitud de las obras, el templo recibe cada año millones de visitantes. Se espera que (4) ------ completo en 2026, coincidiendo con el centenario de la muerte del arquitecto, (5) ------ no todos los expertos lo consideran realista.",
+      "question_text": "Blank (2)",
+      "options": [
+        {
+          "id": "a",
+          "text": "gran parte"
+        },
+        {
+          "id": "b",
+          "text": "grande parte"
+        },
+        {
+          "id": "c",
+          "text": "mucha de partes"
+        },
+        {
+          "id": "d",
+          "text": "gran partes"
+        },
+        {
+          "id": "e",
+          "text": "grandes parte"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Gran parte de su vida' kalıbı."
+    },
+    {
+      "position": 24,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "La Sagrada Familia, en Barcelona, es una de las obras más famosas de Antoni Gaudí. Su construcción (1) ------ en 1882 y todavía no ha terminado. Gaudí dedicó (2) ------ de su vida a este proyecto, hasta su muerte en 1926. (3) ------ la lentitud de las obras, el templo recibe cada año millones de visitantes. Se espera que (4) ------ completo en 2026, coincidiendo con el centenario de la muerte del arquitecto, (5) ------ no todos los expertos lo consideran realista.",
+      "question_text": "Blank (3)",
+      "options": [
+        {
+          "id": "a",
+          "text": "Debido a"
+        },
+        {
+          "id": "b",
+          "text": "Según"
+        },
+        {
+          "id": "c",
+          "text": "Gracias a"
+        },
+        {
+          "id": "d",
+          "text": "En lugar de"
+        },
+        {
+          "id": "e",
+          "text": "A pesar de"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Karşıtlık: yavaşlığa rağmen."
+    },
+    {
+      "position": 25,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "La Sagrada Familia, en Barcelona, es una de las obras más famosas de Antoni Gaudí. Su construcción (1) ------ en 1882 y todavía no ha terminado. Gaudí dedicó (2) ------ de su vida a este proyecto, hasta su muerte en 1926. (3) ------ la lentitud de las obras, el templo recibe cada año millones de visitantes. Se espera que (4) ------ completo en 2026, coincidiendo con el centenario de la muerte del arquitecto, (5) ------ no todos los expertos lo consideran realista.",
+      "question_text": "Blank (4)",
+      "options": [
+        {
+          "id": "a",
+          "text": "estuviera ya"
+        },
+        {
+          "id": "b",
+          "text": "está"
+        },
+        {
+          "id": "c",
+          "text": "estará"
+        },
+        {
+          "id": "d",
+          "text": "estaba"
+        },
+        {
+          "id": "e",
+          "text": "esté"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Se espera que' + subjuntivo."
+    },
+    {
+      "position": 26,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "La Sagrada Familia, en Barcelona, es una de las obras más famosas de Antoni Gaudí. Su construcción (1) ------ en 1882 y todavía no ha terminado. Gaudí dedicó (2) ------ de su vida a este proyecto, hasta su muerte en 1926. (3) ------ la lentitud de las obras, el templo recibe cada año millones de visitantes. Se espera que (4) ------ completo en 2026, coincidiendo con el centenario de la muerte del arquitecto, (5) ------ no todos los expertos lo consideran realista.",
+      "question_text": "Blank (5)",
+      "options": [
+        {
+          "id": "a",
+          "text": "así que"
+        },
+        {
+          "id": "b",
+          "text": "mientras que no"
+        },
+        {
+          "id": "c",
+          "text": "para que"
+        },
+        {
+          "id": "d",
+          "text": "porque"
+        },
+        {
+          "id": "e",
+          "text": "aunque"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Karşıtlık: yine de herkes gerçekçi bulmuyor."
+    },
+    {
+      "position": 27,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Como no encontraba las llaves por ningún sitio, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "abrió la puerta con ellas sin ningún problema"
+        },
+        {
+          "id": "b",
+          "text": "tuvo que llamar a un cerrajero para poder entrar"
+        },
+        {
+          "id": "c",
+          "text": "compró un coche nuevo para viajar al campo"
+        },
+        {
+          "id": "d",
+          "text": "guardó las llaves en el cajón de la cocina"
+        },
+        {
+          "id": "e",
+          "text": "decidió que no hacía falta entrar a casa"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Anahtar yok → çilingir çağırmak."
+    },
+    {
+      "position": 28,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Aunque había mucho tráfico, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "no pudimos salir de casa por la mañana"
+        },
+        {
+          "id": "b",
+          "text": "llegamos a la reunión justo a tiempo"
+        },
+        {
+          "id": "c",
+          "text": "los semáforos estaban apagados todo el día"
+        },
+        {
+          "id": "d",
+          "text": "nadie quiso ir a la reunión de hoy"
+        },
+        {
+          "id": "e",
+          "text": "el tráfico desapareció cuando salimos"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Aunque' karşıtlık: trafiğe rağmen zamanında."
+    },
+    {
+      "position": 29,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Si hubiera sabido que estabas enfermo, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "te visito en el hospital cada semana"
+        },
+        {
+          "id": "b",
+          "text": "te visité en el hospital ahora"
+        },
+        {
+          "id": "c",
+          "text": "te visitara en el hospital ayer"
+        },
+        {
+          "id": "d",
+          "text": "te habría visitado en el hospital"
+        },
+        {
+          "id": "e",
+          "text": "te visitaré en el hospital mañana"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Üçüncü tip koşul."
+    },
+    {
+      "position": 30,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "La actriz, ------, recibió un premio por su último trabajo.",
+      "options": [
+        {
+          "id": "a",
+          "text": "quien películas son muy populares en Europa"
+        },
+        {
+          "id": "b",
+          "text": "lo que películas son muy populares en Europa"
+        },
+        {
+          "id": "c",
+          "text": "cuyas películas son muy populares en Europa"
+        },
+        {
+          "id": "d",
+          "text": "donde películas son muy populares en Europa"
+        },
+        {
+          "id": "e",
+          "text": "cuyos películas son muy populares en Europa"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Sahiplik: cuyas películas (dişil çoğul)."
+    },
+    {
+      "position": 31,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Cada vez que visitábamos a mis abuelos, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "mi abuela nos preparaba su famoso pastel de manzana"
+        },
+        {
+          "id": "b",
+          "text": "mi abuela nos prepare su famoso pastel de manzana"
+        },
+        {
+          "id": "c",
+          "text": "mi abuela nos preparará su famoso pastel de manzana"
+        },
+        {
+          "id": "d",
+          "text": "mi abuela nos prepararía mañana su famoso pastel"
+        },
+        {
+          "id": "e",
+          "text": "mi abuela nos ha preparado su famoso pastel mañana"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Geçmişte tekrarlanan eylem: imperfecto."
+    },
+    {
+      "position": 32,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Antes de que termine el plazo, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "debemos presentar todos los documentos necesarios"
+        },
+        {
+          "id": "b",
+          "text": "debimos presentar todos los documentos ayer mismo"
+        },
+        {
+          "id": "c",
+          "text": "deberíamos haber presentado los documentos entonces"
+        },
+        {
+          "id": "d",
+          "text": "hemos debido presentar los documentos hace un mes"
+        },
+        {
+          "id": "e",
+          "text": "debíamos presentar todos los documentos ya"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Antes de que' + subjuntivo → gelecek yükümlülük."
+    },
+    {
+      "position": 33,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Ni siquiera ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "se molestase en saludarnos cuando nos haya visto"
+        },
+        {
+          "id": "b",
+          "text": "se molestó en saludarnos cuando nos vio en el pasillo"
+        },
+        {
+          "id": "c",
+          "text": "se molesta en saludarnos cuando nos viera mañana"
+        },
+        {
+          "id": "d",
+          "text": "se molestará en saludarnos cuando nos ve ayer"
+        },
+        {
+          "id": "e",
+          "text": "se molesta en saludarnos cuando nos vio"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Geçmiş tek olay: pretérito."
+    },
+    {
+      "position": 34,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Conforme avanzaba la noche, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "la luz del sol iluminaba toda la ciudad"
+        },
+        {
+          "id": "b",
+          "text": "el calor se hacía cada vez más intenso"
+        },
+        {
+          "id": "c",
+          "text": "las calles se llenaban de gente al mediodía"
+        },
+        {
+          "id": "d",
+          "text": "los pájaros empezaban a cantar a las doce"
+        },
+        {
+          "id": "e",
+          "text": "el frío se hacía cada vez más intenso"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Gece ilerledikçe soğuk artar."
+    },
+    {
+      "position": 35,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Por poco que ganes, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "gastarás todo el dinero antes de enero"
+        },
+        {
+          "id": "b",
+          "text": "ahorraste una pequeña parte ayer"
+        },
+        {
+          "id": "c",
+          "text": "no necesitas ahorrar nada en absoluto"
+        },
+        {
+          "id": "d",
+          "text": "conviene ahorrar una pequeña parte cada mes"
+        },
+        {
+          "id": "e",
+          "text": "has ahorrado una pequeña parte hace años"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Por poco que' + subjuntivo → öneri."
+    },
+    {
+      "position": 36,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "A fin de evitar malentendidos, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "es preferible cambiar de opinión cada día"
+        },
+        {
+          "id": "b",
+          "text": "es recomendable olvidar lo que se prometió"
+        },
+        {
+          "id": "c",
+          "text": "es mejor poner por escrito todos los acuerdos"
+        },
+        {
+          "id": "d",
+          "text": "es normal que todos se enfaden en la reunión"
+        },
+        {
+          "id": "e",
+          "text": "es mejor no hablar con nadie sobre el asunto"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'A fin de evitar' = önlemek amacıyla."
+    },
+    {
+      "position": 37,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "Aunque la propuesta fue bien recibida, aún queda por resolver la cuestión de la financiación.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Öneri reddedilmesine rağmen finansman sorunu devam ediyor."
+        },
+        {
+          "id": "b",
+          "text": "Öneri iyi karşılandığı için finansman meselesi tamamen çözüldü."
+        },
+        {
+          "id": "c",
+          "text": "İyi karşılanan öneri, finansman olmadan hayata geçirildi."
+        },
+        {
+          "id": "d",
+          "text": "Öneri iyi karşılanmış olsa da finansman meselesinin çözülmesi gerekiyor."
+        },
+        {
+          "id": "e",
+          "text": "Finansman meselesi çözüldüğü için öneri iyi karşılanmadı."
+        }
+      ],
+      "correct": "d",
+      "explanation": "'aún queda por resolver' = hâlâ çözülmeli."
+    },
+    {
+      "position": 38,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "Cuanto más tiempo pasaba en el extranjero, más echaba de menos a su familia.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ailesiyle ne kadar çok zaman geçirirse yurt dışını o kadar özlüyordu."
+        },
+        {
+          "id": "b",
+          "text": "Yurt dışında ne kadar çok zaman geçirirse ailesini o kadar çok özlüyordu."
+        },
+        {
+          "id": "c",
+          "text": "Yurt dışında hiç zaman geçirmediği için ailesini özlemedi."
+        },
+        {
+          "id": "d",
+          "text": "Ailesini özlemediği için yurt dışında daha çok kaldı."
+        },
+        {
+          "id": "e",
+          "text": "Ailesini ziyaret ettikçe yurt dışına daha çok gitmek istiyordu."
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Cuanto más... más...' paralel yapı; 'echar de menos' = özlemek."
+    },
+    {
+      "position": 39,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "Los expertos aseguran que, de no tomar medidas urgentes, la situación podría empeorar en pocos años.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Acil önlemler almak, birkaç yıl içinde durumu kötüleştirmiştir."
+        },
+        {
+          "id": "b",
+          "text": "Uzmanlar, acil önlemler alındığı için durumun birkaç yılda düzeleceğini söylüyor."
+        },
+        {
+          "id": "c",
+          "text": "Uzmanlar durumun kötüleşmesi için acil önlemlerin şart olduğunu savunuyor."
+        },
+        {
+          "id": "d",
+          "text": "Uzmanlara göre durum, önlemler alınmasa da birkaç yılda düzelecektir."
+        },
+        {
+          "id": "e",
+          "text": "Uzmanlar, acil önlemler alınmazsa durumun birkaç yıl içinde kötüleşebileceğini söylüyor."
+        }
+      ],
+      "correct": "e",
+      "explanation": "'de no tomar' = alınmazsa."
+    },
+    {
+      "position": 40,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Şirket yönetimi, çalışanların önerilerini dikkate almaya söz verdi.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Las sugerencias de la empresa fueron tenidas en cuenta por la dirección."
+        },
+        {
+          "id": "b",
+          "text": "La dirección de la empresa se comprometió a tener en cuenta las sugerencias de los empleados."
+        },
+        {
+          "id": "c",
+          "text": "La dirección prometió a los empleados que despediría a quienes dieran sugerencias."
+        },
+        {
+          "id": "d",
+          "text": "Los empleados se comprometieron a tener en cuenta a la dirección de la empresa."
+        },
+        {
+          "id": "e",
+          "text": "La dirección de la empresa se negó a escuchar las sugerencias de los empleados."
+        }
+      ],
+      "correct": "b",
+      "explanation": "'comprometerse a' = söz vermek."
+    },
+    {
+      "position": 41,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Daha dikkatli olsaydın, bu hatayı yapmazdın.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Si hubieras tenido más cuidado, no habrías cometido este error."
+        },
+        {
+          "id": "b",
+          "text": "Si habías tenido cuidado, no cometerías este error."
+        },
+        {
+          "id": "c",
+          "text": "Como tuviste cuidado, no habrías cometido este error."
+        },
+        {
+          "id": "d",
+          "text": "Si tuvieras más cuidado ayer, no cometías este error."
+        },
+        {
+          "id": "e",
+          "text": "Si tienes más cuidado, no cometerás este error."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Üçüncü tip koşul."
+    },
+    {
+      "position": 42,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Kuraklık nedeniyle birçok çiftçi bu yıl ürünlerinin büyük bölümünü kaybetti.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Gracias a la sequía, muchos agricultores ganaron gran parte de sus cosechas."
+        },
+        {
+          "id": "b",
+          "text": "La sequía perdió muchos agricultores a causa de sus cosechas este año."
+        },
+        {
+          "id": "c",
+          "text": "Aunque hubo sequía, los agricultores no perdieron ninguna cosecha."
+        },
+        {
+          "id": "d",
+          "text": "Muchos agricultores provocaron la sequía al perder sus cosechas."
+        },
+        {
+          "id": "e",
+          "text": "Debido a la sequía, muchos agricultores perdieron este año gran parte de sus cosechas."
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Debido a' = nedeniyle."
+    },
+    {
+      "position": 43,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Las abejas son responsables de la polinización de una gran parte de los cultivos que consumimos, como las manzanas, las almendras o las calabazas. Sin embargo, en las últimas décadas se ha detectado un descenso preocupante de sus poblaciones. Los científicos señalan varias causas: el uso de pesticidas, la pérdida de hábitats naturales, las enfermedades y el cambio climático. Algunos países han prohibido ciertos insecticidas especialmente dañinos, y varias ciudades han creado corredores de flores para que las abejas puedan alimentarse. A título individual, cualquier persona puede ayudar plantando flores en su balcón o evitando los productos químicos en el jardín. Los expertos recuerdan que proteger a las abejas no es solo un gesto ecológico, sino una cuestión de seguridad alimentaria.",
+      "question_text": "¿De qué son responsables las abejas, según el texto?",
+      "options": [
+        {
+          "id": "a",
+          "text": "De la polinización de gran parte de los cultivos"
+        },
+        {
+          "id": "b",
+          "text": "De la producción de todos los pesticidas"
+        },
+        {
+          "id": "c",
+          "text": "De la creación de nuevos hábitats"
+        },
+        {
+          "id": "d",
+          "text": "De la limpieza de los ríos y los campos"
+        },
+        {
+          "id": "e",
+          "text": "De la venta de almendras en los mercados"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Metin ilk cümle."
+    },
+    {
+      "position": 44,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Las abejas son responsables de la polinización de una gran parte de los cultivos que consumimos, como las manzanas, las almendras o las calabazas. Sin embargo, en las últimas décadas se ha detectado un descenso preocupante de sus poblaciones. Los científicos señalan varias causas: el uso de pesticidas, la pérdida de hábitats naturales, las enfermedades y el cambio climático. Algunos países han prohibido ciertos insecticidas especialmente dañinos, y varias ciudades han creado corredores de flores para que las abejas puedan alimentarse. A título individual, cualquier persona puede ayudar plantando flores en su balcón o evitando los productos químicos en el jardín. Los expertos recuerdan que proteger a las abejas no es solo un gesto ecológico, sino una cuestión de seguridad alimentaria.",
+      "question_text": "¿Qué se ha detectado en las últimas décadas?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Un crecimiento de los cultivos de manzana"
+        },
+        {
+          "id": "b",
+          "text": "Un descenso preocupante de las poblaciones de abejas"
+        },
+        {
+          "id": "c",
+          "text": "Un aumento rápido del número de colmenas"
+        },
+        {
+          "id": "d",
+          "text": "Una mejora de la salud de los insectos"
+        },
+        {
+          "id": "e",
+          "text": "Una reducción del uso de insecticidas"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Metin ikinci cümle."
+    },
+    {
+      "position": 45,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Las abejas son responsables de la polinización de una gran parte de los cultivos que consumimos, como las manzanas, las almendras o las calabazas. Sin embargo, en las últimas décadas se ha detectado un descenso preocupante de sus poblaciones. Los científicos señalan varias causas: el uso de pesticidas, la pérdida de hábitats naturales, las enfermedades y el cambio climático. Algunos países han prohibido ciertos insecticidas especialmente dañinos, y varias ciudades han creado corredores de flores para que las abejas puedan alimentarse. A título individual, cualquier persona puede ayudar plantando flores en su balcón o evitando los productos químicos en el jardín. Los expertos recuerdan que proteger a las abejas no es solo un gesto ecológico, sino una cuestión de seguridad alimentaria.",
+      "question_text": "¿Cuál NO se menciona como causa del descenso?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La pérdida de hábitats naturales"
+        },
+        {
+          "id": "b",
+          "text": "El cambio climático"
+        },
+        {
+          "id": "c",
+          "text": "El uso de pesticidas"
+        },
+        {
+          "id": "d",
+          "text": "La falta de agua en los océanos"
+        },
+        {
+          "id": "e",
+          "text": "Las enfermedades de las abejas"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Okyanus suyu eksikliği metinde geçmez."
+    },
+    {
+      "position": 46,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Las abejas son responsables de la polinización de una gran parte de los cultivos que consumimos, como las manzanas, las almendras o las calabazas. Sin embargo, en las últimas décadas se ha detectado un descenso preocupante de sus poblaciones. Los científicos señalan varias causas: el uso de pesticidas, la pérdida de hábitats naturales, las enfermedades y el cambio climático. Algunos países han prohibido ciertos insecticidas especialmente dañinos, y varias ciudades han creado corredores de flores para que las abejas puedan alimentarse. A título individual, cualquier persona puede ayudar plantando flores en su balcón o evitando los productos químicos en el jardín. Los expertos recuerdan que proteger a las abejas no es solo un gesto ecológico, sino una cuestión de seguridad alimentaria.",
+      "question_text": "¿Qué han hecho algunas ciudades?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Crear corredores de flores para alimentar a las abejas"
+        },
+        {
+          "id": "b",
+          "text": "Eliminar los jardines de los parques"
+        },
+        {
+          "id": "c",
+          "text": "Construir nuevas fábricas de insecticidas"
+        },
+        {
+          "id": "d",
+          "text": "Vender miel a precios más bajos"
+        },
+        {
+          "id": "e",
+          "text": "Prohibir las flores en los balcones"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Metin dördüncü cümle."
+    },
+    {
+      "position": 47,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Las abejas son responsables de la polinización de una gran parte de los cultivos que consumimos, como las manzanas, las almendras o las calabazas. Sin embargo, en las últimas décadas se ha detectado un descenso preocupante de sus poblaciones. Los científicos señalan varias causas: el uso de pesticidas, la pérdida de hábitats naturales, las enfermedades y el cambio climático. Algunos países han prohibido ciertos insecticidas especialmente dañinos, y varias ciudades han creado corredores de flores para que las abejas puedan alimentarse. A título individual, cualquier persona puede ayudar plantando flores en su balcón o evitando los productos químicos en el jardín. Los expertos recuerdan que proteger a las abejas no es solo un gesto ecológico, sino una cuestión de seguridad alimentaria.",
+      "question_text": "¿Por qué es importante proteger a las abejas, según los expertos?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Porque limpian el aire de las capitales"
+        },
+        {
+          "id": "b",
+          "text": "Porque es también una cuestión de seguridad alimentaria"
+        },
+        {
+          "id": "c",
+          "text": "Porque son símbolos de varias ciudades"
+        },
+        {
+          "id": "d",
+          "text": "Porque sustituyen a los agricultores"
+        },
+        {
+          "id": "e",
+          "text": "Porque producen más miel que antes"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Metin son cümlesi."
+    },
+    {
+      "position": 48,
+      "category": "reading",
+      "group": "r2",
+      "passage": "En 1969, la misión Apolo 11 llevó por primera vez a seres humanos a la superficie de la Luna. Neil Armstrong y Buzz Aldrin descendieron en el módulo lunar mientras Michael Collins permanecía en órbita. Se calcula que unos seiscientos millones de personas siguieron el acontecimiento por televisión. Los astronautas recogieron muestras de roca y suelo, que permitieron a los científicos estudiar el origen del satélite. Sin embargo, el viaje no estuvo exento de riesgos: el ordenador de a bordo sufrió varios fallos y el combustible casi se agotó durante el descenso. A pesar de ello, la misión concluyó con éxito y los tres astronautas regresaron sanos y salvos a la Tierra. Hasta hoy, solo doce personas han caminado sobre la Luna.",
+      "question_text": "¿Qué logró la misión Apolo 11?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Envió a una mujer al espacio por primera vez"
+        },
+        {
+          "id": "b",
+          "text": "Construyó la primera base permanente en la Luna"
+        },
+        {
+          "id": "c",
+          "text": "Probó un cohete sin tripulación"
+        },
+        {
+          "id": "d",
+          "text": "Llevó por primera vez a seres humanos a la superficie lunar"
+        },
+        {
+          "id": "e",
+          "text": "Descubrió vida en el satélite natural"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Metin ilk cümle."
+    },
+    {
+      "position": 49,
+      "category": "reading",
+      "group": "r2",
+      "passage": "En 1969, la misión Apolo 11 llevó por primera vez a seres humanos a la superficie de la Luna. Neil Armstrong y Buzz Aldrin descendieron en el módulo lunar mientras Michael Collins permanecía en órbita. Se calcula que unos seiscientos millones de personas siguieron el acontecimiento por televisión. Los astronautas recogieron muestras de roca y suelo, que permitieron a los científicos estudiar el origen del satélite. Sin embargo, el viaje no estuvo exento de riesgos: el ordenador de a bordo sufrió varios fallos y el combustible casi se agotó durante el descenso. A pesar de ello, la misión concluyó con éxito y los tres astronautas regresaron sanos y salvos a la Tierra. Hasta hoy, solo doce personas han caminado sobre la Luna.",
+      "question_text": "¿Quién permaneció en órbita?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Neil Armstrong"
+        },
+        {
+          "id": "b",
+          "text": "Ninguno de ellos"
+        },
+        {
+          "id": "c",
+          "text": "Buzz Aldrin"
+        },
+        {
+          "id": "d",
+          "text": "Los tres astronautas juntos"
+        },
+        {
+          "id": "e",
+          "text": "Michael Collins"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Metin ikinci cümle."
+    },
+    {
+      "position": 50,
+      "category": "reading",
+      "group": "r2",
+      "passage": "En 1969, la misión Apolo 11 llevó por primera vez a seres humanos a la superficie de la Luna. Neil Armstrong y Buzz Aldrin descendieron en el módulo lunar mientras Michael Collins permanecía en órbita. Se calcula que unos seiscientos millones de personas siguieron el acontecimiento por televisión. Los astronautas recogieron muestras de roca y suelo, que permitieron a los científicos estudiar el origen del satélite. Sin embargo, el viaje no estuvo exento de riesgos: el ordenador de a bordo sufrió varios fallos y el combustible casi se agotó durante el descenso. A pesar de ello, la misión concluyó con éxito y los tres astronautas regresaron sanos y salvos a la Tierra. Hasta hoy, solo doce personas han caminado sobre la Luna.",
+      "question_text": "¿Para qué sirvieron las muestras recogidas?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Para fabricar nuevos instrumentos de navegación"
+        },
+        {
+          "id": "b",
+          "text": "Para construir una nave más ligera"
+        },
+        {
+          "id": "c",
+          "text": "Para que los científicos estudiaran el origen de la Luna"
+        },
+        {
+          "id": "d",
+          "text": "Para venderlas a coleccionistas privados"
+        },
+        {
+          "id": "e",
+          "text": "Para probar el combustible del cohete"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Metin dördüncü cümle."
+    },
+    {
+      "position": 51,
+      "category": "reading",
+      "group": "r2",
+      "passage": "En 1969, la misión Apolo 11 llevó por primera vez a seres humanos a la superficie de la Luna. Neil Armstrong y Buzz Aldrin descendieron en el módulo lunar mientras Michael Collins permanecía en órbita. Se calcula que unos seiscientos millones de personas siguieron el acontecimiento por televisión. Los astronautas recogieron muestras de roca y suelo, que permitieron a los científicos estudiar el origen del satélite. Sin embargo, el viaje no estuvo exento de riesgos: el ordenador de a bordo sufrió varios fallos y el combustible casi se agotó durante el descenso. A pesar de ello, la misión concluyó con éxito y los tres astronautas regresaron sanos y salvos a la Tierra. Hasta hoy, solo doce personas han caminado sobre la Luna.",
+      "question_text": "¿Qué problemas hubo durante el viaje?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La televisión dejó de transmitir imágenes"
+        },
+        {
+          "id": "b",
+          "text": "Fallos del ordenador y casi se agotó el combustible"
+        },
+        {
+          "id": "c",
+          "text": "El módulo lunar explotó al aterrizar"
+        },
+        {
+          "id": "d",
+          "text": "Los astronautas se perdieron en la superficie"
+        },
+        {
+          "id": "e",
+          "text": "Una tormenta solar destruyó la nave"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Metin beşinci cümle."
+    },
+    {
+      "position": 52,
+      "category": "reading",
+      "group": "r2",
+      "passage": "En 1969, la misión Apolo 11 llevó por primera vez a seres humanos a la superficie de la Luna. Neil Armstrong y Buzz Aldrin descendieron en el módulo lunar mientras Michael Collins permanecía en órbita. Se calcula que unos seiscientos millones de personas siguieron el acontecimiento por televisión. Los astronautas recogieron muestras de roca y suelo, que permitieron a los científicos estudiar el origen del satélite. Sin embargo, el viaje no estuvo exento de riesgos: el ordenador de a bordo sufrió varios fallos y el combustible casi se agotó durante el descenso. A pesar de ello, la misión concluyó con éxito y los tres astronautas regresaron sanos y salvos a la Tierra. Hasta hoy, solo doce personas han caminado sobre la Luna.",
+      "question_text": "¿Qué se afirma al final del texto?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Los tres astronautas no regresaron a la Tierra"
+        },
+        {
+          "id": "b",
+          "text": "Los viajes a la Luna se hacen cada año"
+        },
+        {
+          "id": "c",
+          "text": "Solo doce personas han caminado sobre la Luna hasta hoy"
+        },
+        {
+          "id": "d",
+          "text": "Cualquier persona puede viajar hoy a la Luna"
+        },
+        {
+          "id": "e",
+          "text": "Seiscientos millones de personas han pisado la Luna"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Metin son cümlesi."
+    },
+    {
+      "position": 53,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Los mercados de abastos tradicionales viven un renacimiento en muchas ciudades españolas. Durante años, parecía que los supermercados los desplazarían definitivamente, pero ocurrió lo contrario: muchos mercados se han renovado y ahora combinan puestos clásicos con bares y restaurantes. Los clientes valoran la frescura de los productos y el trato personal con los vendedores. Además, comprar en el mercado ayuda a mantener vivo el comercio local. No obstante, estos espacios enfrentan retos: los alquileres suben y los comerciantes de más edad no siempre encuentran relevo generacional. Algunas administraciones han respondido con ayudas para jóvenes emprendedores que quieran abrir un puesto. Los expertos creen que el equilibrio entre tradición y modernidad será la clave de su supervivencia.",
+      "question_text": "¿Qué ocurre con los mercados de abastos en España?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Han desaparecido casi por completo"
+        },
+        {
+          "id": "b",
+          "text": "Venden únicamente productos congelados"
+        },
+        {
+          "id": "c",
+          "text": "Viven un renacimiento en muchas ciudades"
+        },
+        {
+          "id": "d",
+          "text": "Han sido sustituidos por supermercados"
+        },
+        {
+          "id": "e",
+          "text": "Solo existen en pueblos muy pequeños"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Metin ilk cümle."
+    },
+    {
+      "position": 54,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Los mercados de abastos tradicionales viven un renacimiento en muchas ciudades españolas. Durante años, parecía que los supermercados los desplazarían definitivamente, pero ocurrió lo contrario: muchos mercados se han renovado y ahora combinan puestos clásicos con bares y restaurantes. Los clientes valoran la frescura de los productos y el trato personal con los vendedores. Además, comprar en el mercado ayuda a mantener vivo el comercio local. No obstante, estos espacios enfrentan retos: los alquileres suben y los comerciantes de más edad no siempre encuentran relevo generacional. Algunas administraciones han respondido con ayudas para jóvenes emprendedores que quieran abrir un puesto. Los expertos creen que el equilibrio entre tradición y modernidad será la clave de su supervivencia.",
+      "question_text": "¿Cómo se han renovado muchos mercados?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Han cerrado los puestos tradicionales"
+        },
+        {
+          "id": "b",
+          "text": "Solo admiten clientes extranjeros"
+        },
+        {
+          "id": "c",
+          "text": "Combinan puestos clásicos con bares y restaurantes"
+        },
+        {
+          "id": "d",
+          "text": "Venden exclusivamente productos importados"
+        },
+        {
+          "id": "e",
+          "text": "Han reducido sus horarios a un solo día"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Metin üçüncü cümle."
+    },
+    {
+      "position": 55,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Los mercados de abastos tradicionales viven un renacimiento en muchas ciudades españolas. Durante años, parecía que los supermercados los desplazarían definitivamente, pero ocurrió lo contrario: muchos mercados se han renovado y ahora combinan puestos clásicos con bares y restaurantes. Los clientes valoran la frescura de los productos y el trato personal con los vendedores. Además, comprar en el mercado ayuda a mantener vivo el comercio local. No obstante, estos espacios enfrentan retos: los alquileres suben y los comerciantes de más edad no siempre encuentran relevo generacional. Algunas administraciones han respondido con ayudas para jóvenes emprendedores que quieran abrir un puesto. Los expertos creen que el equilibrio entre tradición y modernidad será la clave de su supervivencia.",
+      "question_text": "¿Qué valoran los clientes?",
+      "options": [
+        {
+          "id": "a",
+          "text": "El diseño moderno de los edificios"
+        },
+        {
+          "id": "b",
+          "text": "La posibilidad de pagar con tarjeta"
+        },
+        {
+          "id": "c",
+          "text": "La publicidad en las redes sociales"
+        },
+        {
+          "id": "d",
+          "text": "La frescura de los productos y el trato personal"
+        },
+        {
+          "id": "e",
+          "text": "Los precios más bajos que los de los supermercados"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Metin dördüncü cümle."
+    },
+    {
+      "position": 56,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Los mercados de abastos tradicionales viven un renacimiento en muchas ciudades españolas. Durante años, parecía que los supermercados los desplazarían definitivamente, pero ocurrió lo contrario: muchos mercados se han renovado y ahora combinan puestos clásicos con bares y restaurantes. Los clientes valoran la frescura de los productos y el trato personal con los vendedores. Además, comprar en el mercado ayuda a mantener vivo el comercio local. No obstante, estos espacios enfrentan retos: los alquileres suben y los comerciantes de más edad no siempre encuentran relevo generacional. Algunas administraciones han respondido con ayudas para jóvenes emprendedores que quieran abrir un puesto. Los expertos creen que el equilibrio entre tradición y modernidad será la clave de su supervivencia.",
+      "question_text": "¿Qué reto menciona el texto?",
+      "options": [
+        {
+          "id": "a",
+          "text": "El cierre de las fábricas de alimentos"
+        },
+        {
+          "id": "b",
+          "text": "La prohibición de vender frutas y verduras"
+        },
+        {
+          "id": "c",
+          "text": "La subida de alquileres y la falta de relevo generacional"
+        },
+        {
+          "id": "d",
+          "text": "La falta de clientes en las grandes ciudades"
+        },
+        {
+          "id": "e",
+          "text": "La competencia de las tiendas de ropa"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Metin altıncı cümle."
+    },
+    {
+      "position": 57,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Los mercados de abastos tradicionales viven un renacimiento en muchas ciudades españolas. Durante años, parecía que los supermercados los desplazarían definitivamente, pero ocurrió lo contrario: muchos mercados se han renovado y ahora combinan puestos clásicos con bares y restaurantes. Los clientes valoran la frescura de los productos y el trato personal con los vendedores. Además, comprar en el mercado ayuda a mantener vivo el comercio local. No obstante, estos espacios enfrentan retos: los alquileres suben y los comerciantes de más edad no siempre encuentran relevo generacional. Algunas administraciones han respondido con ayudas para jóvenes emprendedores que quieran abrir un puesto. Los expertos creen que el equilibrio entre tradición y modernidad será la clave de su supervivencia.",
+      "question_text": "¿Qué consideran clave los expertos?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La desaparición de los comerciantes de más edad"
+        },
+        {
+          "id": "b",
+          "text": "El equilibrio entre tradición y modernidad"
+        },
+        {
+          "id": "c",
+          "text": "La construcción de más supermercados"
+        },
+        {
+          "id": "d",
+          "text": "La subida de precios en los productos frescos"
+        },
+        {
+          "id": "e",
+          "text": "La sustitución de los mercados por restaurantes"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Metin son cümlesi."
+    },
+    {
+      "position": 58,
+      "category": "reading",
+      "group": "r4",
+      "passage": "El trabajo voluntario es una actividad que cada vez más personas incorporan a su vida. Quienes lo practican dedican parte de su tiempo libre a ayudar a otros sin recibir un salario, ya sea en comedores sociales, en residencias de ancianos o en proyectos medioambientales. Los estudios indican que los voluntarios suelen sentirse más satisfechos con su vida y reducen su sensación de soledad. Además, la experiencia les permite adquirir habilidades que pueden resultar útiles en el ámbito profesional, como la comunicación o el trabajo en equipo. Sin embargo, las organizaciones advierten de que el voluntariado no debe sustituir a los empleos remunerados. Por eso, piden que las administraciones sigan financiando los servicios sociales básicos, mientras que los voluntarios actúan como un complemento valioso.",
+      "question_text": "¿Qué es el trabajo voluntario, según el texto?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ayudar a otros en el tiempo libre sin recibir un salario"
+        },
+        {
+          "id": "b",
+          "text": "Una obligación para los ciudadanos jóvenes"
+        },
+        {
+          "id": "c",
+          "text": "Un trabajo remunerado en empresas públicas"
+        },
+        {
+          "id": "d",
+          "text": "Una actividad que solo se realiza en el extranjero"
+        },
+        {
+          "id": "e",
+          "text": "Un tipo de práctica universitaria"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Metin ikinci cümle."
+    },
+    {
+      "position": 59,
+      "category": "reading",
+      "group": "r4",
+      "passage": "El trabajo voluntario es una actividad que cada vez más personas incorporan a su vida. Quienes lo practican dedican parte de su tiempo libre a ayudar a otros sin recibir un salario, ya sea en comedores sociales, en residencias de ancianos o en proyectos medioambientales. Los estudios indican que los voluntarios suelen sentirse más satisfechos con su vida y reducen su sensación de soledad. Además, la experiencia les permite adquirir habilidades que pueden resultar útiles en el ámbito profesional, como la comunicación o el trabajo en equipo. Sin embargo, las organizaciones advierten de que el voluntariado no debe sustituir a los empleos remunerados. Por eso, piden que las administraciones sigan financiando los servicios sociales básicos, mientras que los voluntarios actúan como un complemento valioso.",
+      "question_text": "¿Qué indican los estudios sobre los voluntarios?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ganan más dinero que otros trabajadores"
+        },
+        {
+          "id": "b",
+          "text": "Suelen sentirse más satisfechos y menos solos"
+        },
+        {
+          "id": "c",
+          "text": "Pierden interés por su vida profesional"
+        },
+        {
+          "id": "d",
+          "text": "Se sienten más cansados que el resto"
+        },
+        {
+          "id": "e",
+          "text": "Tienen menos amigos que antes"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Metin üçüncü cümle."
+    },
+    {
+      "position": 60,
+      "category": "reading",
+      "group": "r4",
+      "passage": "El trabajo voluntario es una actividad que cada vez más personas incorporan a su vida. Quienes lo practican dedican parte de su tiempo libre a ayudar a otros sin recibir un salario, ya sea en comedores sociales, en residencias de ancianos o en proyectos medioambientales. Los estudios indican que los voluntarios suelen sentirse más satisfechos con su vida y reducen su sensación de soledad. Además, la experiencia les permite adquirir habilidades que pueden resultar útiles en el ámbito profesional, como la comunicación o el trabajo en equipo. Sin embargo, las organizaciones advierten de que el voluntariado no debe sustituir a los empleos remunerados. Por eso, piden que las administraciones sigan financiando los servicios sociales básicos, mientras que los voluntarios actúan como un complemento valioso.",
+      "question_text": "¿Qué habilidades pueden adquirir?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Capacidad de gestionar grandes empresas"
+        },
+        {
+          "id": "b",
+          "text": "Técnicas de cocina profesional"
+        },
+        {
+          "id": "c",
+          "text": "Dominio de varios idiomas extranjeros"
+        },
+        {
+          "id": "d",
+          "text": "Conocimientos avanzados de medicina"
+        },
+        {
+          "id": "e",
+          "text": "Comunicación y trabajo en equipo"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Metin dördüncü cümle."
+    },
+    {
+      "position": 61,
+      "category": "reading",
+      "group": "r4",
+      "passage": "El trabajo voluntario es una actividad que cada vez más personas incorporan a su vida. Quienes lo practican dedican parte de su tiempo libre a ayudar a otros sin recibir un salario, ya sea en comedores sociales, en residencias de ancianos o en proyectos medioambientales. Los estudios indican que los voluntarios suelen sentirse más satisfechos con su vida y reducen su sensación de soledad. Además, la experiencia les permite adquirir habilidades que pueden resultar útiles en el ámbito profesional, como la comunicación o el trabajo en equipo. Sin embargo, las organizaciones advierten de que el voluntariado no debe sustituir a los empleos remunerados. Por eso, piden que las administraciones sigan financiando los servicios sociales básicos, mientras que los voluntarios actúan como un complemento valioso.",
+      "question_text": "¿De qué advierten las organizaciones?",
+      "options": [
+        {
+          "id": "a",
+          "text": "De que los servicios sociales son innecesarios"
+        },
+        {
+          "id": "b",
+          "text": "De que el voluntariado no debe sustituir a los empleos remunerados"
+        },
+        {
+          "id": "c",
+          "text": "De que los voluntarios tienen demasiado poder"
+        },
+        {
+          "id": "d",
+          "text": "De que pocas personas quieren ayudar"
+        },
+        {
+          "id": "e",
+          "text": "De que los voluntarios cobran demasiado"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Metin beşinci cümle."
+    },
+    {
+      "position": 62,
+      "category": "reading",
+      "group": "r4",
+      "passage": "El trabajo voluntario es una actividad que cada vez más personas incorporan a su vida. Quienes lo practican dedican parte de su tiempo libre a ayudar a otros sin recibir un salario, ya sea en comedores sociales, en residencias de ancianos o en proyectos medioambientales. Los estudios indican que los voluntarios suelen sentirse más satisfechos con su vida y reducen su sensación de soledad. Además, la experiencia les permite adquirir habilidades que pueden resultar útiles en el ámbito profesional, como la comunicación o el trabajo en equipo. Sin embargo, las organizaciones advierten de que el voluntariado no debe sustituir a los empleos remunerados. Por eso, piden que las administraciones sigan financiando los servicios sociales básicos, mientras que los voluntarios actúan como un complemento valioso.",
+      "question_text": "¿Qué piden las organizaciones a las administraciones?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Que sigan financiando los servicios sociales básicos"
+        },
+        {
+          "id": "b",
+          "text": "Que cierren los comedores sociales"
+        },
+        {
+          "id": "c",
+          "text": "Que reduzcan el tiempo libre de los ciudadanos"
+        },
+        {
+          "id": "d",
+          "text": "Que prohíban el trabajo voluntario"
+        },
+        {
+          "id": "e",
+          "text": "Que paguen un salario a todos los voluntarios"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Metin son cümlesi."
+    },
+    {
+      "position": 63,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "— ¿Podrías prestarme tu cargador? Mi móvil se ha quedado sin batería.\n— ------\n— Eres un salvavidas, gracias.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ayer compré un móvil nuevo en una tienda del centro."
+        },
+        {
+          "id": "b",
+          "text": "No, mi móvil es de color rojo y bastante grande."
+        },
+        {
+          "id": "c",
+          "text": "Prefiero llamar por teléfono que escribir mensajes."
+        },
+        {
+          "id": "d",
+          "text": "Por supuesto, está enchufado junto a la mesa; úsalo cuando quieras."
+        },
+        {
+          "id": "e",
+          "text": "La batería dura más cuando se apaga el sonido."
+        }
+      ],
+      "correct": "d",
+      "explanation": "Ödünç isteğine olumlu yanıt."
+    },
+    {
+      "position": 64,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "— ¿Qué tal si hacemos una excursión a la sierra este fin de semana?\n— ------\n— Genial, entonces reservo una casa rural.",
+      "options": [
+        {
+          "id": "a",
+          "text": "El fin de semana pasado llovió muchísimo en la ciudad."
+        },
+        {
+          "id": "b",
+          "text": "Las excursiones escolares son muy baratas en España."
+        },
+        {
+          "id": "c",
+          "text": "Me parece estupendo, el pronóstico dice que hará buen tiempo."
+        },
+        {
+          "id": "d",
+          "text": "No, la sierra es una herramienta para cortar madera."
+        },
+        {
+          "id": "e",
+          "text": "Mi hermano trabaja en una oficina del centro."
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Genial, entonces reservo' → kabul."
+    },
+    {
+      "position": 65,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "— Buenos días, quería cambiar esta camisa porque me queda grande.\n— ------\n— Perfecto, voy a buscarla enseguida.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Las camisas blancas están de moda esta temporada."
+        },
+        {
+          "id": "b",
+          "text": "La camisa de seda es más cara que la de algodón."
+        },
+        {
+          "id": "c",
+          "text": "No, hoy no abrimos por la tarde en esta tienda."
+        },
+        {
+          "id": "d",
+          "text": "Claro, ¿prefiere la misma en una talla más pequeña?"
+        },
+        {
+          "id": "e",
+          "text": "Aquí solo vendemos zapatos y complementos de piel."
+        }
+      ],
+      "correct": "d",
+      "explanation": "Beden değiştirme talebi → küçük beden önerilir."
+    },
+    {
+      "position": 66,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "— Siento llegar tarde, había un atasco enorme en la autopista.\n— ------\n— Gracias por entenderlo; no volverá a pasar.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Mañana habrá atasco otra vez porque hay obras."
+        },
+        {
+          "id": "b",
+          "text": "Ya te dije que no tomaras la autopista ayer."
+        },
+        {
+          "id": "c",
+          "text": "Es la tercera vez que llegas tarde esta semana, ¿verdad?"
+        },
+        {
+          "id": "d",
+          "text": "No pasa nada, acabamos de empezar y no te has perdido nada importante."
+        },
+        {
+          "id": "e",
+          "text": "La reunión empezó hace dos horas y ya terminó."
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Gracias por entenderlo' → anlayışlı cevap."
+    },
+    {
+      "position": 67,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "— ¿Sabes si hay alguna película interesante en el cine este fin de semana?\n— ------\n— Entonces miremos los horarios y compramos las entradas.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Las palomitas son demasiado caras en este cine."
+        },
+        {
+          "id": "b",
+          "text": "El cine ha cerrado definitivamente hace unos años."
+        },
+        {
+          "id": "c",
+          "text": "La sala número tres tiene los asientos más cómodos."
+        },
+        {
+          "id": "d",
+          "text": "Mi abuelo siempre prefería ver películas en blanco y negro."
+        },
+        {
+          "id": "e",
+          "text": "He oído que estrenan una comedia española que tiene muy buenas críticas."
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Entonces miremos los horarios' → film önerisi bekler."
+    },
+    {
+      "position": 68,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Dada la situación, lo más sensato es esperar a que se calmen los ánimos antes de decidir.",
+      "options": [
+        {
+          "id": "a",
+          "text": "La situación es tan sensata que no hace falta decidir."
+        },
+        {
+          "id": "b",
+          "text": "Todos deben animarse a decidir cuanto antes."
+        },
+        {
+          "id": "c",
+          "text": "Es preferible no esperar para tomar la decisión final."
+        },
+        {
+          "id": "d",
+          "text": "Hay que decidir rápidamente para evitar que todos se calmen."
+        },
+        {
+          "id": "e",
+          "text": "Conviene aguardar a que se tranquilicen los ánimos antes de tomar una decisión."
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Lo más sensato es esperar' = beklemek mantıklıdır."
+    },
+    {
+      "position": 69,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Con tal de que me avises con tiempo, no habrá ningún problema para cambiar la cita.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Siempre que me informes con antelación, podremos cambiar la cita sin dificultad."
+        },
+        {
+          "id": "b",
+          "text": "No podremos cambiar la cita aunque me avises con tiempo."
+        },
+        {
+          "id": "c",
+          "text": "Cambiaré la cita sin avisarte cuando tenga tiempo."
+        },
+        {
+          "id": "d",
+          "text": "Me avisarás cuando hayas cambiado la cita por tu cuenta."
+        },
+        {
+          "id": "e",
+          "text": "Es imposible avisarme con tiempo para cambiar la cita."
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Con tal de que' = şartıyla."
+    },
+    {
+      "position": 70,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "El cantante no solo compuso las canciones, sino que además las interpretó él mismo.",
+      "options": [
+        {
+          "id": "a",
+          "text": "El cantante dejó de cantar para componer música."
+        },
+        {
+          "id": "b",
+          "text": "El cantante compuso las canciones pero no quiso cantarlas."
+        },
+        {
+          "id": "c",
+          "text": "El cantante solo interpretó canciones compuestas por otros."
+        },
+        {
+          "id": "d",
+          "text": "El cantante escribió las canciones y también las cantó personalmente."
+        },
+        {
+          "id": "e",
+          "text": "Otras personas compusieron e interpretaron las canciones."
+        }
+      ],
+      "correct": "d",
+      "explanation": "'No solo..., sino que además...' = hem ... hem de ..."
+    },
+    {
+      "position": 71,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Por más vueltas que le daba al asunto, no conseguía encontrar una solución razonable.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Aunque pensaba mucho en el problema, no lograba hallar una buena solución."
+        },
+        {
+          "id": "b",
+          "text": "Encontró rápidamente una solución razonable al problema."
+        },
+        {
+          "id": "c",
+          "text": "No quiso pensar en el asunto hasta encontrar la solución."
+        },
+        {
+          "id": "d",
+          "text": "Dio muchas vueltas a la ciudad para encontrar una solución."
+        },
+        {
+          "id": "e",
+          "text": "Otras personas encontraron la solución sin pensar en el asunto."
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Por más vueltas que le daba' = ne kadar düşünse de."
+    },
+    {
+      "position": 72,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "El uso de bicicletas compartidas ha crecido en las grandes ciudades. ------. Además, esta forma de transporte contribuye a reducir las emisiones contaminantes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Solo se pueden usar bicicletas durante los fines de semana"
+        },
+        {
+          "id": "b",
+          "text": "Los usuarios deben comprar una bicicleta nueva para cada trayecto"
+        },
+        {
+          "id": "c",
+          "text": "Los usuarios pueden alquilar una bici durante unos minutos y dejarla en cualquier estación"
+        },
+        {
+          "id": "d",
+          "text": "Las ciudades han prohibido el uso de bicicletas en las calles"
+        },
+        {
+          "id": "e",
+          "text": "Las bicicletas compartidas son más contaminantes que los coches"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Además' ile eklenen çevresel yarar; önce kullanım kolaylığı."
+    },
+    {
+      "position": 73,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Dormir bien es fundamental para el rendimiento de los estudiantes. ------. Por eso, los expertos aconsejan acostarse a una hora regular y evitar las pantallas antes de dormir.",
+      "options": [
+        {
+          "id": "a",
+          "text": "El cerebro permanece completamente inactivo mientras dormimos"
+        },
+        {
+          "id": "b",
+          "text": "Dormir demasiado impide recordar lo que se estudió"
+        },
+        {
+          "id": "c",
+          "text": "Durante el sueño, el cerebro consolida la información aprendida durante el día"
+        },
+        {
+          "id": "d",
+          "text": "Los estudiantes que duermen poco suelen sacar mejores notas"
+        },
+        {
+          "id": "e",
+          "text": "Las pantallas son el mejor remedio para conciliar el sueño"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Por eso' önerisi uykunun öğrenmedeki rolünü temel alır."
+    },
+    {
+      "position": 74,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "En los últimos años, ha aumentado el interés por la cocina vegetariana. ------. Sin embargo, algunos nutricionistas recomiendan planificar bien la dieta para no sufrir carencias.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Los nutricionistas prohíben comer frutas y hortalizas"
+        },
+        {
+          "id": "b",
+          "text": "Los vegetarianos han dejado de consumir cereales y legumbres"
+        },
+        {
+          "id": "c",
+          "text": "Casi nadie en España ha probado alguna vez un plato sin carne"
+        },
+        {
+          "id": "d",
+          "text": "Cada vez más restaurantes incluyen en sus menús platos sin carne ni pescado"
+        },
+        {
+          "id": "e",
+          "text": "Los restaurantes han eliminado las verduras de sus cartas"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Sin embargo' karşıtlığı: ilgi artışı → menüler."
+    },
+    {
+      "position": 75,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Los idiomas evolucionan constantemente. ------. Por ejemplo, el español actual incorpora numerosos términos procedentes del inglés relacionados con la tecnología.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Las lenguas permanecen exactamente iguales durante siglos"
+        },
+        {
+          "id": "b",
+          "text": "Los diccionarios se publican sin incluir palabras nuevas"
+        },
+        {
+          "id": "c",
+          "text": "Los hablantes han dejado de usar todos los términos antiguos"
+        },
+        {
+          "id": "d",
+          "text": "Las palabras nuevas aparecen para nombrar realidades que antes no existían"
+        },
+        {
+          "id": "e",
+          "text": "La tecnología ha hecho que los idiomas dejen de cambiar"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Por ejemplo' → yeni kelimeler teknolojiyi anlatır."
+    },
+    {
+      "position": 76,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Los pingüinos son aves que han perdido la capacidad de volar.\n(II) Sin embargo, son excelentes nadadores gracias a sus aletas.\n(III) Muchos de ellos viven en las costas frías del hemisferio sur.\n(IV) El petróleo es un recurso fundamental para la industria química.\n(V) Se alimentan principalmente de peces y pequeños crustáceos.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "d",
+      "explanation": "(IV) petrolle ilgilidir; paragraf penguenler hakkındadır."
+    },
+    {
+      "position": 77,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) La paella es uno de los platos más representativos de la cocina española.\n(II) Nació en la región de Valencia, donde se preparaba en los campos.\n(III) Las pirámides de Egipto fueron construidas como tumbas de los faraones.\n(IV) Los ingredientes principales son el arroz, el azafrán y diversas verduras.\n(V) Hoy se sirve en restaurantes de todo el mundo.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "c",
+      "explanation": "(III) piramitlerle ilgilidir; paragraf paella hakkındadır."
+    },
+    {
+      "position": 78,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Aprender a nadar es una habilidad esencial desde la infancia.\n(II) Además de ser un deporte completo, puede salvar vidas.\n(III) El violín se toca apoyándolo sobre el hombro izquierdo.\n(IV) Muchos colegios incluyen clases de natación en su programa.\n(V) Los expertos recomiendan empezar a practicarla antes de los seis años.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "c",
+      "explanation": "(III) kemanla ilgilidir; paragraf yüzme hakkındadır."
+    },
+    {
+      "position": 79,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Los volcanes submarinos pueden crear islas nuevas con el paso del tiempo.\n(II) Cuando la lava se enfría, se forma roca sólida que emerge del mar.\n(III) El Parlamento europeo se reúne en Estrasburgo y en Bruselas.\n(IV) Así nacieron algunas islas del archipiélago de Hawái.\n(V) Con los siglos, estas islas se llenan de vegetación y de vida.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "c",
+      "explanation": "(III) Avrupa Parlamentosu ile ilgilidir; paragraf deniz altı volkanları hakkındadır."
+    },
+    {
+      "position": 80,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) La fotosíntesis es el proceso mediante el cual las plantas producen su alimento.\n(II) Utilizan la luz del sol, el agua y el dióxido de carbono.\n(III) Como resultado, liberan oxígeno a la atmósfera.\n(IV) Los helados de chocolate son muy populares durante el verano.\n(V) Sin este proceso, la vida en la Tierra no sería posible.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "d",
+      "explanation": "(IV) dondurmayla ilgilidir; paragraf fotosentez hakkındadır."
+    }
+  ]
+}

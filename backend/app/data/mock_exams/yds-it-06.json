@@ -1,0 +1,2489 @@
+{
+  "exam_type": "yds",
+  "lang": "it",
+  "field": null,
+  "mock_no": 6,
+  "source": "gemini-user",
+  "questions": [
+    {
+      "position": 1,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Il governo ha promesso di ------ le energie rinnovabili per ridurre l'inquinamento.",
+      "options": [
+        {
+          "id": "a",
+          "text": "vendemmiare"
+        },
+        {
+          "id": "b",
+          "text": "bruciare"
+        },
+        {
+          "id": "c",
+          "text": "incentivare"
+        },
+        {
+          "id": "d",
+          "text": "nascondere"
+        },
+        {
+          "id": "e",
+          "text": "dimenticare"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Yenilenebilir enerjiyi teşvik etmek."
+    },
+    {
+      "position": 2,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Gli studenti hanno ------ una petizione per chiedere più spazi di studio in biblioteca.",
+      "options": [
+        {
+          "id": "a",
+          "text": "lavato"
+        },
+        {
+          "id": "b",
+          "text": "presentato"
+        },
+        {
+          "id": "c",
+          "text": "dipinto"
+        },
+        {
+          "id": "d",
+          "text": "mangiato"
+        },
+        {
+          "id": "e",
+          "text": "ereditato"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Dilekçe sunmak."
+    },
+    {
+      "position": 3,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Il medico ha ------ al paziente di riposare per almeno una settimana.",
+      "options": [
+        {
+          "id": "a",
+          "text": "assaggiato"
+        },
+        {
+          "id": "b",
+          "text": "consigliato"
+        },
+        {
+          "id": "c",
+          "text": "proibito di vivere"
+        },
+        {
+          "id": "d",
+          "text": "dimenticato"
+        },
+        {
+          "id": "e",
+          "text": "regalato"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Doktor tavsiye etti."
+    },
+    {
+      "position": 4,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "La mostra ------ opere di artisti provenienti da tutto il mondo.",
+      "options": [
+        {
+          "id": "a",
+          "text": "cancella"
+        },
+        {
+          "id": "b",
+          "text": "spegne"
+        },
+        {
+          "id": "c",
+          "text": "morde"
+        },
+        {
+          "id": "d",
+          "text": "ospita"
+        },
+        {
+          "id": "e",
+          "text": "perde"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Sergi eserleri 'ospitare' eder."
+    },
+    {
+      "position": 5,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Dopo mesi di trattative, le due società hanno finalmente ------ un accordo.",
+      "options": [
+        {
+          "id": "a",
+          "text": "temuto"
+        },
+        {
+          "id": "b",
+          "text": "scordato"
+        },
+        {
+          "id": "c",
+          "text": "cucinato"
+        },
+        {
+          "id": "d",
+          "text": "raggiunto"
+        },
+        {
+          "id": "e",
+          "text": "rotto"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Anlaşmaya varmak: raggiungere."
+    },
+    {
+      "position": 6,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "È una persona molto ------: mantiene sempre le promesse che fa.",
+      "options": [
+        {
+          "id": "a",
+          "text": "affidabile"
+        },
+        {
+          "id": "b",
+          "text": "pigra"
+        },
+        {
+          "id": "c",
+          "text": "timida"
+        },
+        {
+          "id": "d",
+          "text": "rumorosa"
+        },
+        {
+          "id": "e",
+          "text": "distratta"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Güvenilir kişi."
+    },
+    {
+      "position": 7,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Mentre ------ la cena, è suonato il telefono.",
+      "options": [
+        {
+          "id": "a",
+          "text": "ho preparato"
+        },
+        {
+          "id": "b",
+          "text": "preparerò"
+        },
+        {
+          "id": "c",
+          "text": "preparai"
+        },
+        {
+          "id": "d",
+          "text": "preparassi"
+        },
+        {
+          "id": "e",
+          "text": "preparavo"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Süregelen eylem: imperfetto."
+    },
+    {
+      "position": 8,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Penso che domani ------ più freddo di oggi.",
+      "options": [
+        {
+          "id": "a",
+          "text": "faccia"
+        },
+        {
+          "id": "b",
+          "text": "fa"
+        },
+        {
+          "id": "c",
+          "text": "ha fatto"
+        },
+        {
+          "id": "d",
+          "text": "farà"
+        },
+        {
+          "id": "e",
+          "text": "faceva"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Penso che' + congiuntivo."
+    },
+    {
+      "position": 9,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Se ------ più tempo, verrei volentieri con voi al concerto.",
+      "options": [
+        {
+          "id": "a",
+          "text": "ebbi"
+        },
+        {
+          "id": "b",
+          "text": "avevo"
+        },
+        {
+          "id": "c",
+          "text": "ho"
+        },
+        {
+          "id": "d",
+          "text": "avrò"
+        },
+        {
+          "id": "e",
+          "text": "avessi"
+        }
+      ],
+      "correct": "e",
+      "explanation": "İkinci tip koşul."
+    },
+    {
+      "position": 10,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Il libro ------ mi hai prestato è davvero bellissimo.",
+      "options": [
+        {
+          "id": "a",
+          "text": "quale di"
+        },
+        {
+          "id": "b",
+          "text": "che"
+        },
+        {
+          "id": "c",
+          "text": "dove"
+        },
+        {
+          "id": "d",
+          "text": "cui"
+        },
+        {
+          "id": "e",
+          "text": "cosa"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Nesne konumunda 'che'."
+    },
+    {
+      "position": 11,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Appena ------ a casa, ti telefonerò per raccontarti tutto.",
+      "options": [
+        {
+          "id": "a",
+          "text": "arrivassi"
+        },
+        {
+          "id": "b",
+          "text": "arriverò"
+        },
+        {
+          "id": "c",
+          "text": "arrivo"
+        },
+        {
+          "id": "d",
+          "text": "sarei arrivato"
+        },
+        {
+          "id": "e",
+          "text": "arrivavo"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Gelecek: appena + futuro."
+    },
+    {
+      "position": 12,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Domani a quest'ora ------ già finito l'esame.",
+      "options": [
+        {
+          "id": "a",
+          "text": "avrei"
+        },
+        {
+          "id": "b",
+          "text": "avevo"
+        },
+        {
+          "id": "c",
+          "text": "avrò"
+        },
+        {
+          "id": "d",
+          "text": "ebbi"
+        },
+        {
+          "id": "e",
+          "text": "ho"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Futuro anteriore: avrò finito."
+    },
+    {
+      "position": 13,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Questo palazzo ------ progettato da un architetto molto famoso.",
+      "options": [
+        {
+          "id": "a",
+          "text": "sarebbe da"
+        },
+        {
+          "id": "b",
+          "text": "è stato"
+        },
+        {
+          "id": "c",
+          "text": "fosse da"
+        },
+        {
+          "id": "d",
+          "text": "stava"
+        },
+        {
+          "id": "e",
+          "text": "abbia"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Edilgen: è stato progettato."
+    },
+    {
+      "position": 14,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Speravo che lei ------ più gentile con i clienti.",
+      "options": [
+        {
+          "id": "a",
+          "text": "sarà"
+        },
+        {
+          "id": "b",
+          "text": "sia"
+        },
+        {
+          "id": "c",
+          "text": "fosse"
+        },
+        {
+          "id": "d",
+          "text": "era da"
+        },
+        {
+          "id": "e",
+          "text": "è"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Speravo che' + congiuntivo imperfetto."
+    },
+    {
+      "position": 15,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Sono molto interessato ------ questo corso di fotografia.",
+      "options": [
+        {
+          "id": "a",
+          "text": "con"
+        },
+        {
+          "id": "b",
+          "text": "a"
+        },
+        {
+          "id": "c",
+          "text": "su"
+        },
+        {
+          "id": "d",
+          "text": "in"
+        },
+        {
+          "id": "e",
+          "text": "di"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Interessato a'."
+    },
+    {
+      "position": 16,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Ha detto che ------ più tardi, perché adesso era occupato.",
+      "options": [
+        {
+          "id": "a",
+          "text": "avrebbe chiamato"
+        },
+        {
+          "id": "b",
+          "text": "chiamerà"
+        },
+        {
+          "id": "c",
+          "text": "chiama"
+        },
+        {
+          "id": "d",
+          "text": "chiamasse"
+        },
+        {
+          "id": "e",
+          "text": "ha chiamato"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Dolaylı anlatımda gelecek: condizionale passato."
+    },
+    {
+      "position": 17,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Il lavoro a distanza è diventato una realtà quotidiana per molte aziende. Chi lo pratica (1) ------ di risparmiare tempo negli spostamenti e di organizzare meglio la giornata. (2) ------, alcuni lamentano la difficoltà di separare la vita privata da quella professionale. Gli esperti (3) ------ di stabilire orari chiari e di creare uno spazio dedicato al lavoro. È probabile che in futuro (4) ------ modelli misti, con alcuni giorni in ufficio. (5) ------ i vantaggi, la comunicazione di squadra resta una sfida.",
+      "question_text": "Blank (1)",
+      "options": [
+        {
+          "id": "a",
+          "text": "affermi già"
+        },
+        {
+          "id": "b",
+          "text": "afferma"
+        },
+        {
+          "id": "c",
+          "text": "affermava ieri"
+        },
+        {
+          "id": "d",
+          "text": "affermando"
+        },
+        {
+          "id": "e",
+          "text": "affermerà da"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Genel durum: presente."
+    },
+    {
+      "position": 18,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Il lavoro a distanza è diventato una realtà quotidiana per molte aziende. Chi lo pratica (1) ------ di risparmiare tempo negli spostamenti e di organizzare meglio la giornata. (2) ------, alcuni lamentano la difficoltà di separare la vita privata da quella professionale. Gli esperti (3) ------ di stabilire orari chiari e di creare uno spazio dedicato al lavoro. È probabile che in futuro (4) ------ modelli misti, con alcuni giorni in ufficio. (5) ------ i vantaggi, la comunicazione di squadra resta una sfida.",
+      "question_text": "Blank (2)",
+      "options": [
+        {
+          "id": "a",
+          "text": "Perciò"
+        },
+        {
+          "id": "b",
+          "text": "Tuttavia"
+        },
+        {
+          "id": "c",
+          "text": "Inoltre di"
+        },
+        {
+          "id": "d",
+          "text": "Cioè"
+        },
+        {
+          "id": "e",
+          "text": "Quindi"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Karşıtlık."
+    },
+    {
+      "position": 19,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Il lavoro a distanza è diventato una realtà quotidiana per molte aziende. Chi lo pratica (1) ------ di risparmiare tempo negli spostamenti e di organizzare meglio la giornata. (2) ------, alcuni lamentano la difficoltà di separare la vita privata da quella professionale. Gli esperti (3) ------ di stabilire orari chiari e di creare uno spazio dedicato al lavoro. È probabile che in futuro (4) ------ modelli misti, con alcuni giorni in ufficio. (5) ------ i vantaggi, la comunicazione di squadra resta una sfida.",
+      "question_text": "Blank (3)",
+      "options": [
+        {
+          "id": "a",
+          "text": "consigliarono ieri"
+        },
+        {
+          "id": "b",
+          "text": "consiglierebbero da"
+        },
+        {
+          "id": "c",
+          "text": "consigliano"
+        },
+        {
+          "id": "d",
+          "text": "consiglino già"
+        },
+        {
+          "id": "e",
+          "text": "consigliando"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Uzmanlar tavsiye eder."
+    },
+    {
+      "position": 20,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Il lavoro a distanza è diventato una realtà quotidiana per molte aziende. Chi lo pratica (1) ------ di risparmiare tempo negli spostamenti e di organizzare meglio la giornata. (2) ------, alcuni lamentano la difficoltà di separare la vita privata da quella professionale. Gli esperti (3) ------ di stabilire orari chiari e di creare uno spazio dedicato al lavoro. È probabile che in futuro (4) ------ modelli misti, con alcuni giorni in ufficio. (5) ------ i vantaggi, la comunicazione di squadra resta una sfida.",
+      "question_text": "Blank (4)",
+      "options": [
+        {
+          "id": "a",
+          "text": "prevarranno"
+        },
+        {
+          "id": "b",
+          "text": "prevalgano"
+        },
+        {
+          "id": "c",
+          "text": "prevalgono"
+        },
+        {
+          "id": "d",
+          "text": "prevalevano"
+        },
+        {
+          "id": "e",
+          "text": "prevalsero"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'È probabile che' + congiuntivo."
+    },
+    {
+      "position": 21,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Il lavoro a distanza è diventato una realtà quotidiana per molte aziende. Chi lo pratica (1) ------ di risparmiare tempo negli spostamenti e di organizzare meglio la giornata. (2) ------, alcuni lamentano la difficoltà di separare la vita privata da quella professionale. Gli esperti (3) ------ di stabilire orari chiari e di creare uno spazio dedicato al lavoro. È probabile che in futuro (4) ------ modelli misti, con alcuni giorni in ufficio. (5) ------ i vantaggi, la comunicazione di squadra resta una sfida.",
+      "question_text": "Blank (5)",
+      "options": [
+        {
+          "id": "a",
+          "text": "Nonostante"
+        },
+        {
+          "id": "b",
+          "text": "Grazie a"
+        },
+        {
+          "id": "c",
+          "text": "Per mezzo di"
+        },
+        {
+          "id": "d",
+          "text": "A causa di"
+        },
+        {
+          "id": "e",
+          "text": "Invece di"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Karşıtlık."
+    },
+    {
+      "position": 22,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Il Colosseo, a Roma, è uno dei monumenti più famosi del mondo. Fu costruito nel primo secolo dopo Cristo e (1) ------ ospitare fino a cinquantamila spettatori. Qui si svolgevano combattimenti tra gladiatori e spettacoli con animali selvatici. Nel corso dei secoli, terremoti e saccheggi (2) ------ gravemente la struttura. Oggi milioni di turisti lo (3) ------ ogni anno, e questo ha spinto le autorità a (4) ------ nuovi restauri. (5) ------ sia stato danneggiato, l'anfiteatro resta un simbolo dell'ingegneria romana.",
+      "question_text": "Blank (1)",
+      "options": [
+        {
+          "id": "a",
+          "text": "potesse da"
+        },
+        {
+          "id": "b",
+          "text": "potrà"
+        },
+        {
+          "id": "c",
+          "text": "potuto"
+        },
+        {
+          "id": "d",
+          "text": "possa"
+        },
+        {
+          "id": "e",
+          "text": "poteva"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Geçmiş betimleme."
+    },
+    {
+      "position": 23,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Il Colosseo, a Roma, è uno dei monumenti più famosi del mondo. Fu costruito nel primo secolo dopo Cristo e (1) ------ ospitare fino a cinquantamila spettatori. Qui si svolgevano combattimenti tra gladiatori e spettacoli con animali selvatici. Nel corso dei secoli, terremoti e saccheggi (2) ------ gravemente la struttura. Oggi milioni di turisti lo (3) ------ ogni anno, e questo ha spinto le autorità a (4) ------ nuovi restauri. (5) ------ sia stato danneggiato, l'anfiteatro resta un simbolo dell'ingegneria romana.",
+      "question_text": "Blank (2)",
+      "options": [
+        {
+          "id": "a",
+          "text": "danneggino già"
+        },
+        {
+          "id": "b",
+          "text": "danneggeranno da"
+        },
+        {
+          "id": "c",
+          "text": "danneggiando"
+        },
+        {
+          "id": "d",
+          "text": "danneggiavano ieri"
+        },
+        {
+          "id": "e",
+          "text": "hanno danneggiato"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Sonuç: passato prossimo."
+    },
+    {
+      "position": 24,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Il Colosseo, a Roma, è uno dei monumenti più famosi del mondo. Fu costruito nel primo secolo dopo Cristo e (1) ------ ospitare fino a cinquantamila spettatori. Qui si svolgevano combattimenti tra gladiatori e spettacoli con animali selvatici. Nel corso dei secoli, terremoti e saccheggi (2) ------ gravemente la struttura. Oggi milioni di turisti lo (3) ------ ogni anno, e questo ha spinto le autorità a (4) ------ nuovi restauri. (5) ------ sia stato danneggiato, l'anfiteatro resta un simbolo dell'ingegneria romana.",
+      "question_text": "Blank (3)",
+      "options": [
+        {
+          "id": "a",
+          "text": "visitato"
+        },
+        {
+          "id": "b",
+          "text": "visiteranno da"
+        },
+        {
+          "id": "c",
+          "text": "visitano"
+        },
+        {
+          "id": "d",
+          "text": "visitino già"
+        },
+        {
+          "id": "e",
+          "text": "visitavano ieri"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Güncel: presente."
+    },
+    {
+      "position": 25,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Il Colosseo, a Roma, è uno dei monumenti più famosi del mondo. Fu costruito nel primo secolo dopo Cristo e (1) ------ ospitare fino a cinquantamila spettatori. Qui si svolgevano combattimenti tra gladiatori e spettacoli con animali selvatici. Nel corso dei secoli, terremoti e saccheggi (2) ------ gravemente la struttura. Oggi milioni di turisti lo (3) ------ ogni anno, e questo ha spinto le autorità a (4) ------ nuovi restauri. (5) ------ sia stato danneggiato, l'anfiteatro resta un simbolo dell'ingegneria romana.",
+      "question_text": "Blank (4)",
+      "options": [
+        {
+          "id": "a",
+          "text": "finanziato"
+        },
+        {
+          "id": "b",
+          "text": "finanziando già"
+        },
+        {
+          "id": "c",
+          "text": "finanzino"
+        },
+        {
+          "id": "d",
+          "text": "finanziare"
+        },
+        {
+          "id": "e",
+          "text": "finanzierebbero"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Spinto a + infinito'."
+    },
+    {
+      "position": 26,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Il Colosseo, a Roma, è uno dei monumenti più famosi del mondo. Fu costruito nel primo secolo dopo Cristo e (1) ------ ospitare fino a cinquantamila spettatori. Qui si svolgevano combattimenti tra gladiatori e spettacoli con animali selvatici. Nel corso dei secoli, terremoti e saccheggi (2) ------ gravemente la struttura. Oggi milioni di turisti lo (3) ------ ogni anno, e questo ha spinto le autorità a (4) ------ nuovi restauri. (5) ------ sia stato danneggiato, l'anfiteatro resta un simbolo dell'ingegneria romana.",
+      "question_text": "Blank (5)",
+      "options": [
+        {
+          "id": "a",
+          "text": "Perché"
+        },
+        {
+          "id": "b",
+          "text": "Siccome"
+        },
+        {
+          "id": "c",
+          "text": "Sebbene"
+        },
+        {
+          "id": "d",
+          "text": "Affinché"
+        },
+        {
+          "id": "e",
+          "text": "Dunque"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Karşıtlık."
+    },
+    {
+      "position": 27,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Poiché il treno era in ritardo di due ore, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "i passeggeri sono arrivati prima dell'orario previsto a destinazione"
+        },
+        {
+          "id": "b",
+          "text": "il treno ha percorso il tragitto in meno tempo del solito"
+        },
+        {
+          "id": "c",
+          "text": "i passeggeri hanno ricevuto un rimborso parziale del biglietto"
+        },
+        {
+          "id": "d",
+          "text": "nessuno si è accorto che la stazione era chiusa quella mattina"
+        },
+        {
+          "id": "e",
+          "text": "il rimborso è stato versato ancora prima di partire"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Gecikme → iade."
+    },
+    {
+      "position": 28,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Anche se la squadra aveva giocato molto bene, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "non è riuscita a segnare neanche un gol negli ultimi minuti"
+        },
+        {
+          "id": "b",
+          "text": "ha vinto con un punteggio altissimo fin dall'inizio"
+        },
+        {
+          "id": "c",
+          "text": "l'allenatore si è ritirato subito dopo aver vinto"
+        },
+        {
+          "id": "d",
+          "text": "l'arbitro ha sospeso la partita prima del fischio d'inizio"
+        },
+        {
+          "id": "e",
+          "text": "i tifosi hanno lasciato lo stadio prima dell'arrivo dei giocatori"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Karşıtlık."
+    },
+    {
+      "position": 29,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Se il governo avesse investito di più nell'istruzione, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "domani ci saranno meno scuole in tutta la regione"
+        },
+        {
+          "id": "b",
+          "text": "gli studenti hanno smesso di andare a lezione da soli"
+        },
+        {
+          "id": "c",
+          "text": "le scuole sono state chiuse senza alcun motivo ufficiale"
+        },
+        {
+          "id": "d",
+          "text": "oggi ci sarebbero meno abbandoni scolastici nel paese"
+        },
+        {
+          "id": "e",
+          "text": "oggi ci sono più abbandoni scolastici nel paese"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Karma koşul."
+    },
+    {
+      "position": 30,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Lo scienziato, ------, ha ricevuto il premio Nobel per la medicina.",
+      "options": [
+        {
+          "id": "a",
+          "text": "quando scoperte hanno salvato milioni di vite"
+        },
+        {
+          "id": "b",
+          "text": "dove scoperte hanno salvato milioni di vite"
+        },
+        {
+          "id": "c",
+          "text": "che scoperte hanno salvato milioni di vite"
+        },
+        {
+          "id": "d",
+          "text": "le cui scoperte hanno salvato milioni di vite"
+        },
+        {
+          "id": "e",
+          "text": "i cui scoperte hanno salvato milioni di vite"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'le cui scoperte' dişil çoğul."
+    },
+    {
+      "position": 31,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Ogni volta che pioveva forte in primavera, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "il fiume straripa e i campi resteranno asciutti per giorni"
+        },
+        {
+          "id": "b",
+          "text": "il fiume è straripato e i campi sono rimasti asciutti domani"
+        },
+        {
+          "id": "c",
+          "text": "il fiume straripò e i campi restarono sempre asciutti"
+        },
+        {
+          "id": "d",
+          "text": "il fiume straripasse e i campi restano allagati"
+        },
+        {
+          "id": "e",
+          "text": "il fiume straripava e i campi restavano allagati per giorni"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Geçmiş tekrar."
+    },
+    {
+      "position": 32,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Non appena ------ la riunione, ti racconterò cosa è stato deciso.",
+      "options": [
+        {
+          "id": "a",
+          "text": "è finita ieri"
+        },
+        {
+          "id": "b",
+          "text": "finiva da"
+        },
+        {
+          "id": "c",
+          "text": "finisse"
+        },
+        {
+          "id": "d",
+          "text": "sarà finita"
+        },
+        {
+          "id": "e",
+          "text": "sia finita"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Gelecek: non appena + futuro anteriore."
+    },
+    {
+      "position": 33,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Aveva appena ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "finito di parlare quando tutti hanno cominciato ad applaudire"
+        },
+        {
+          "id": "b",
+          "text": "finirà di parlare quando tutti cominciavano ad applaudire"
+        },
+        {
+          "id": "c",
+          "text": "finisse di parlare quando tutti applaudiranno"
+        },
+        {
+          "id": "d",
+          "text": "finisca di parlare quando tutti applaudissero"
+        },
+        {
+          "id": "e",
+          "text": "finiva di parlare quando tutti avrebbero applaudito"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Aveva appena ... quando'."
+    },
+    {
+      "position": 34,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Più la città cresceva, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "più aumentavano i problemi di traffico e di inquinamento"
+        },
+        {
+          "id": "b",
+          "text": "i cittadini abbandonavano l'area senza alcun motivo"
+        },
+        {
+          "id": "c",
+          "text": "più diminuivano i grattacieli del centro storico"
+        },
+        {
+          "id": "d",
+          "text": "meno automobili circolavano nelle strade principali"
+        },
+        {
+          "id": "e",
+          "text": "meno aumentavano i problemi di traffico e di inquinamento"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Più ... più ...'."
+    },
+    {
+      "position": 35,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Per quanto sia stanco, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "deve finire il lavoro entro domani mattina"
+        },
+        {
+          "id": "b",
+          "text": "non è necessario che riposi mai più nella vita"
+        },
+        {
+          "id": "c",
+          "text": "finì il lavoro entro ieri sera"
+        },
+        {
+          "id": "d",
+          "text": "il lavoro si finisce da solo senza nessuno"
+        },
+        {
+          "id": "e",
+          "text": "ha finito il lavoro da molti anni ormai"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Per quanto' + congiuntivo."
+    },
+    {
+      "position": 36,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Allo scopo di ridurre il consumo di plastica, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "la plastica è diventata il materiale più costoso del mondo"
+        },
+        {
+          "id": "b",
+          "text": "molti negozi hanno aumentato l'uso di sacchetti di plastica"
+        },
+        {
+          "id": "c",
+          "text": "la maggior parte dei clienti compra soltanto plastica"
+        },
+        {
+          "id": "d",
+          "text": "molti negozi hanno smesso di offrire sacchetti gratuiti"
+        },
+        {
+          "id": "e",
+          "text": "i supermercati hanno chiuso tutte le casse automatiche"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Amaç."
+    },
+    {
+      "position": 37,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "Nonostante le critiche ricevute, il direttore ha deciso di mantenere la sua controversa proposta.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Eleştiriler yüzünden müdür görevinden istifa etmeye karar verdi."
+        },
+        {
+          "id": "b",
+          "text": "Aldığı övgüler nedeniyle müdür önerisini geri çekmeye karar verdi."
+        },
+        {
+          "id": "c",
+          "text": "Aldığı eleştirilere rağmen müdür tartışmalı önerisini sürdürmeye karar verdi."
+        },
+        {
+          "id": "d",
+          "text": "Müdür, önerisini eleştirenleri cezalandırmaya karar verdi."
+        },
+        {
+          "id": "e",
+          "text": "Eleştiriler olmasaydı müdür öneriyi hiç sunmayacaktı."
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Nonostante' = -e rağmen."
+    },
+    {
+      "position": 38,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "Non solo ha migliorato le prestazioni, ma ha anche ridotto i costi di produzione.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Performansı düştüğü için maliyetler de azaldı."
+        },
+        {
+          "id": "b",
+          "text": "Yalnızca performansı artırmakla kalmadı, üretim maliyetlerini de düşürdü."
+        },
+        {
+          "id": "c",
+          "text": "Performansı iyileştirmek yerine yalnızca maliyetleri artırdı."
+        },
+        {
+          "id": "d",
+          "text": "Performansı artırmak için üretim maliyetlerini yükseltti."
+        },
+        {
+          "id": "e",
+          "text": "Maliyetleri düşürdü ama performans hiç değişmedi."
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Non solo ... ma anche'."
+    },
+    {
+      "position": 39,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "Se avessimo conosciuto la verità prima, avremmo preso una decisione molto diversa.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Gerçeği bildiğimiz halde farklı karar vermek istemedik."
+        },
+        {
+          "id": "b",
+          "text": "Gerçeği daha önce bilseydik çok farklı bir karar alırdık."
+        },
+        {
+          "id": "c",
+          "text": "Gerçeği öğrendiğimizde çok farklı bir karar vermiştik."
+        },
+        {
+          "id": "d",
+          "text": "Karar vermeden önce gerçeği öğrenmek için uzun süre bekledik."
+        },
+        {
+          "id": "e",
+          "text": "Gerçeği hiç bilmediğimiz için aynı kararı aldık."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Üçüncü tip koşul."
+    },
+    {
+      "position": 40,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Hükümet, yeni vergilerin gelecek yıldan itibaren uygulanacağını duyurdu.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le nuove tasse hanno annunciato il governo a partire dall'anno prossimo."
+        },
+        {
+          "id": "b",
+          "text": "Le tasse sono state annunciate per essere applicate l'anno scorso."
+        },
+        {
+          "id": "c",
+          "text": "Il governo ha negato che le nuove tasse verranno mai applicate."
+        },
+        {
+          "id": "d",
+          "text": "Il governo ha annunciato che le nuove tasse saranno applicate a partire dall'anno prossimo."
+        },
+        {
+          "id": "e",
+          "text": "Il governo ha annunciato che le tasse sono state applicate un anno fa."
+        }
+      ],
+      "correct": "d",
+      "explanation": "'a partire da'."
+    },
+    {
+      "position": 41,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Biraz daha sabırlı olsaydı o fırsatı kaçırmazdı.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Se è un po' più paziente, non perderà quell'occasione."
+        },
+        {
+          "id": "b",
+          "text": "Se fosse stato un po' più paziente, non avrebbe perso quell'occasione."
+        },
+        {
+          "id": "c",
+          "text": "Se fosse un po' più paziente ieri, non perdeva l'occasione."
+        },
+        {
+          "id": "d",
+          "text": "Se era stato paziente, non perderebbe l'occasione oggi."
+        },
+        {
+          "id": "e",
+          "text": "Poiché fu paziente, non avrebbe perso l'occasione."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Üçüncü tip."
+    },
+    {
+      "position": 42,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Sel nedeniyle birçok köyle bağlantı üç gün boyunca kesildi.",
+      "options": [
+        {
+          "id": "a",
+          "text": "A causa delle inondazioni, i collegamenti con molti villaggi sono rimasti interrotti per tre giorni."
+        },
+        {
+          "id": "b",
+          "text": "Nonostante le inondazioni, i villaggi non hanno mai perso i collegamenti."
+        },
+        {
+          "id": "c",
+          "text": "Molti villaggi hanno provocato le inondazioni interrompendo i collegamenti."
+        },
+        {
+          "id": "d",
+          "text": "Grazie alle inondazioni, molti villaggi hanno ripristinato i collegamenti in tre giorni."
+        },
+        {
+          "id": "e",
+          "text": "Le inondazioni hanno interrotto tre villaggi perché avevano molti collegamenti."
+        }
+      ],
+      "correct": "a",
+      "explanation": "'A causa di'."
+    },
+    {
+      "position": 43,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Il riciclaggio dei rifiuti è diventato una pratica comune nella maggior parte delle famiglie europee. Grazie ai contenitori colorati, i cittadini separano vetro, carta, plastica e rifiuti organici. Secondo gli esperti, riciclare una tonnellata di carta evita l'abbattimento di vari alberi e fa risparmiare grandi quantità di acqua ed energia. Tuttavia permangono alcune difficoltà: molti imballaggi sono fatti di materiali misti impossibili da separare. Inoltre, una parte dei rifiuti gettati nel contenitore sbagliato finisce in discarica. Per questo diverse città hanno lanciato campagne informative per insegnare a differenziare correttamente. Gli studiosi concordano sul fatto che ridurre i consumi sia ancora più efficace che riciclare.",
+      "question_text": "Che cosa fanno i cittadini grazie ai contenitori colorati?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Pagano meno tasse comunali"
+        },
+        {
+          "id": "b",
+          "text": "Trasportano i rifiuti in altri paesi"
+        },
+        {
+          "id": "c",
+          "text": "Separano diversi tipi di rifiuti"
+        },
+        {
+          "id": "d",
+          "text": "Comprano prodotti più economici nei negozi"
+        },
+        {
+          "id": "e",
+          "text": "Fabbricano nuovi imballaggi a casa"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Metin ikinci cümle."
+    },
+    {
+      "position": 44,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Il riciclaggio dei rifiuti è diventato una pratica comune nella maggior parte delle famiglie europee. Grazie ai contenitori colorati, i cittadini separano vetro, carta, plastica e rifiuti organici. Secondo gli esperti, riciclare una tonnellata di carta evita l'abbattimento di vari alberi e fa risparmiare grandi quantità di acqua ed energia. Tuttavia permangono alcune difficoltà: molti imballaggi sono fatti di materiali misti impossibili da separare. Inoltre, una parte dei rifiuti gettati nel contenitore sbagliato finisce in discarica. Per questo diverse città hanno lanciato campagne informative per insegnare a differenziare correttamente. Gli studiosi concordano sul fatto che ridurre i consumi sia ancora più efficace che riciclare.",
+      "question_text": "Che cosa si ottiene riciclando una tonnellata di carta?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Si evita l'abbattimento di alberi e si risparmiano acqua ed energia"
+        },
+        {
+          "id": "b",
+          "text": "Si obbligano le fabbriche a chiudere"
+        },
+        {
+          "id": "c",
+          "text": "Si eliminano tutte le discariche della città"
+        },
+        {
+          "id": "d",
+          "text": "Si produce più carta di quella consumata"
+        },
+        {
+          "id": "e",
+          "text": "Si riduce il prezzo del legno sul mercato"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Metin üçüncü cümle."
+    },
+    {
+      "position": 45,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Il riciclaggio dei rifiuti è diventato una pratica comune nella maggior parte delle famiglie europee. Grazie ai contenitori colorati, i cittadini separano vetro, carta, plastica e rifiuti organici. Secondo gli esperti, riciclare una tonnellata di carta evita l'abbattimento di vari alberi e fa risparmiare grandi quantità di acqua ed energia. Tuttavia permangono alcune difficoltà: molti imballaggi sono fatti di materiali misti impossibili da separare. Inoltre, una parte dei rifiuti gettati nel contenitore sbagliato finisce in discarica. Per questo diverse città hanno lanciato campagne informative per insegnare a differenziare correttamente. Gli studiosi concordano sul fatto che ridurre i consumi sia ancora più efficace che riciclare.",
+      "question_text": "Quale difficoltà viene citata?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I contenitori sono troppo piccoli"
+        },
+        {
+          "id": "b",
+          "text": "Il vetro non si può mai riciclare"
+        },
+        {
+          "id": "c",
+          "text": "Le fabbriche non vogliono comprare carta riciclata"
+        },
+        {
+          "id": "d",
+          "text": "I cittadini rifiutano di usare i contenitori"
+        },
+        {
+          "id": "e",
+          "text": "Molti imballaggi sono fatti di materiali misti impossibili da separare"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Metin dördüncü cümle."
+    },
+    {
+      "position": 46,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Il riciclaggio dei rifiuti è diventato una pratica comune nella maggior parte delle famiglie europee. Grazie ai contenitori colorati, i cittadini separano vetro, carta, plastica e rifiuti organici. Secondo gli esperti, riciclare una tonnellata di carta evita l'abbattimento di vari alberi e fa risparmiare grandi quantità di acqua ed energia. Tuttavia permangono alcune difficoltà: molti imballaggi sono fatti di materiali misti impossibili da separare. Inoltre, una parte dei rifiuti gettati nel contenitore sbagliato finisce in discarica. Per questo diverse città hanno lanciato campagne informative per insegnare a differenziare correttamente. Gli studiosi concordano sul fatto che ridurre i consumi sia ancora più efficace che riciclare.",
+      "question_text": "Che cosa hanno fatto diverse città?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Hanno chiuso tutte le discariche comunali"
+        },
+        {
+          "id": "b",
+          "text": "Hanno costruito solo contenitori sotterranei"
+        },
+        {
+          "id": "c",
+          "text": "Hanno fatto pagare multe a tutte le famiglie"
+        },
+        {
+          "id": "d",
+          "text": "Hanno lanciato campagne informative per differenziare meglio"
+        },
+        {
+          "id": "e",
+          "text": "Hanno vietato la vendita di imballaggi di plastica"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Metin altıncı cümle."
+    },
+    {
+      "position": 47,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Il riciclaggio dei rifiuti è diventato una pratica comune nella maggior parte delle famiglie europee. Grazie ai contenitori colorati, i cittadini separano vetro, carta, plastica e rifiuti organici. Secondo gli esperti, riciclare una tonnellata di carta evita l'abbattimento di vari alberi e fa risparmiare grandi quantità di acqua ed energia. Tuttavia permangono alcune difficoltà: molti imballaggi sono fatti di materiali misti impossibili da separare. Inoltre, una parte dei rifiuti gettati nel contenitore sbagliato finisce in discarica. Per questo diverse città hanno lanciato campagne informative per insegnare a differenziare correttamente. Gli studiosi concordano sul fatto che ridurre i consumi sia ancora più efficace che riciclare.",
+      "question_text": "Che cosa ritengono più efficace gli studiosi?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Esportare i rifiuti all'estero"
+        },
+        {
+          "id": "b",
+          "text": "Aumentare il numero dei contenitori"
+        },
+        {
+          "id": "c",
+          "text": "Riciclare più carta ogni anno"
+        },
+        {
+          "id": "d",
+          "text": "Bruciare i rifiuti di plastica"
+        },
+        {
+          "id": "e",
+          "text": "Ridurre i consumi"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Metin son cümlesi."
+    },
+    {
+      "position": 48,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Leonardo da Vinci nacque nel 1452 vicino a Firenze e viene considerato uno dei geni più completi della storia. Fu pittore, scultore, ingegnere, scienziato e inventore. Tra le sue opere più celebri ci sono la Gioconda e l'Ultima Cena, che si trova a Milano. I suoi quaderni contengono migliaia di disegni e appunti su temi come l'anatomia, il volo e l'idraulica. Alcune delle sue idee, come la macchina volante, anticipavano di secoli le invenzioni moderne, anche se all'epoca non poterono essere realizzate. Visse gli ultimi anni in Francia, alla corte del re Francesco primo, dove morì nel 1519. Oggi il suo lavoro continua a ispirare artisti e ricercatori di tutto il mondo.",
+      "question_text": "Dove nacque Leonardo?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A Milano"
+        },
+        {
+          "id": "b",
+          "text": "In Francia"
+        },
+        {
+          "id": "c",
+          "text": "A Roma"
+        },
+        {
+          "id": "d",
+          "text": "A Venezia"
+        },
+        {
+          "id": "e",
+          "text": "Vicino a Firenze"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Metin ilk cümle."
+    },
+    {
+      "position": 49,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Leonardo da Vinci nacque nel 1452 vicino a Firenze e viene considerato uno dei geni più completi della storia. Fu pittore, scultore, ingegnere, scienziato e inventore. Tra le sue opere più celebri ci sono la Gioconda e l'Ultima Cena, che si trova a Milano. I suoi quaderni contengono migliaia di disegni e appunti su temi come l'anatomia, il volo e l'idraulica. Alcune delle sue idee, come la macchina volante, anticipavano di secoli le invenzioni moderne, anche se all'epoca non poterono essere realizzate. Visse gli ultimi anni in Francia, alla corte del re Francesco primo, dove morì nel 1519. Oggi il suo lavoro continua a ispirare artisti e ricercatori di tutto il mondo.",
+      "question_text": "Quali attività svolgeva?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Esclusivamente architetto"
+        },
+        {
+          "id": "b",
+          "text": "Solo musicista"
+        },
+        {
+          "id": "c",
+          "text": "Soltanto poeta"
+        },
+        {
+          "id": "d",
+          "text": "Pittore, scultore, ingegnere, scienziato e inventore"
+        },
+        {
+          "id": "e",
+          "text": "Unicamente medico"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Metin ikinci cümle."
+    },
+    {
+      "position": 50,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Leonardo da Vinci nacque nel 1452 vicino a Firenze e viene considerato uno dei geni più completi della storia. Fu pittore, scultore, ingegnere, scienziato e inventore. Tra le sue opere più celebri ci sono la Gioconda e l'Ultima Cena, che si trova a Milano. I suoi quaderni contengono migliaia di disegni e appunti su temi come l'anatomia, il volo e l'idraulica. Alcune delle sue idee, come la macchina volante, anticipavano di secoli le invenzioni moderne, anche se all'epoca non poterono essere realizzate. Visse gli ultimi anni in Francia, alla corte del re Francesco primo, dove morì nel 1519. Oggi il suo lavoro continua a ispirare artisti e ricercatori di tutto il mondo.",
+      "question_text": "Dove si trova l'Ultima Cena?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A Parigi"
+        },
+        {
+          "id": "b",
+          "text": "In Spagna"
+        },
+        {
+          "id": "c",
+          "text": "A Napoli"
+        },
+        {
+          "id": "d",
+          "text": "A Firenze"
+        },
+        {
+          "id": "e",
+          "text": "A Milano"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Metin üçüncü cümle."
+    },
+    {
+      "position": 51,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Leonardo da Vinci nacque nel 1452 vicino a Firenze e viene considerato uno dei geni più completi della storia. Fu pittore, scultore, ingegnere, scienziato e inventore. Tra le sue opere più celebri ci sono la Gioconda e l'Ultima Cena, che si trova a Milano. I suoi quaderni contengono migliaia di disegni e appunti su temi come l'anatomia, il volo e l'idraulica. Alcune delle sue idee, come la macchina volante, anticipavano di secoli le invenzioni moderne, anche se all'epoca non poterono essere realizzate. Visse gli ultimi anni in Francia, alla corte del re Francesco primo, dove morì nel 1519. Oggi il suo lavoro continua a ispirare artisti e ricercatori di tutto il mondo.",
+      "question_text": "Che cosa contengono i suoi quaderni?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Resoconti di viaggio"
+        },
+        {
+          "id": "b",
+          "text": "Disegni e appunti su anatomia, volo e idraulica"
+        },
+        {
+          "id": "c",
+          "text": "Ricette di cucina"
+        },
+        {
+          "id": "d",
+          "text": "Soltanto poesie d'amore"
+        },
+        {
+          "id": "e",
+          "text": "Lettere al re di Francia"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Metin dördüncü cümle."
+    },
+    {
+      "position": 52,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Leonardo da Vinci nacque nel 1452 vicino a Firenze e viene considerato uno dei geni più completi della storia. Fu pittore, scultore, ingegnere, scienziato e inventore. Tra le sue opere più celebri ci sono la Gioconda e l'Ultima Cena, che si trova a Milano. I suoi quaderni contengono migliaia di disegni e appunti su temi come l'anatomia, il volo e l'idraulica. Alcune delle sue idee, come la macchina volante, anticipavano di secoli le invenzioni moderne, anche se all'epoca non poterono essere realizzate. Visse gli ultimi anni in Francia, alla corte del re Francesco primo, dove morì nel 1519. Oggi il suo lavoro continua a ispirare artisti e ricercatori di tutto il mondo.",
+      "question_text": "Dove trascorse gli ultimi anni?",
+      "options": [
+        {
+          "id": "a",
+          "text": "In Francia, alla corte del re Francesco primo"
+        },
+        {
+          "id": "b",
+          "text": "In Spagna, in una città costiera"
+        },
+        {
+          "id": "c",
+          "text": "A Milano, in un convento"
+        },
+        {
+          "id": "d",
+          "text": "A Roma, presso il papa"
+        },
+        {
+          "id": "e",
+          "text": "A Firenze, in una bottega"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Metin altıncı cümle."
+    },
+    {
+      "position": 53,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Il turismo rurale ha conosciuto una crescita notevole negli ultimi decenni. Sempre più viaggiatori preferiscono alloggiare in agriturismi o piccoli alberghi di paese anziché nei grandi complessi turistici delle coste. Cercano tranquillità, contatto con la natura e una gastronomia locale autentica. Per gli abitanti delle zone rurali, questa attività rappresenta una fonte di reddito aggiuntiva e un'occasione per contrastare lo spopolamento. Tuttavia gli esperti avvertono che una crescita disordinata potrebbe danneggiare l'ambiente che attira i visitatori. Per questo raccomandano di limitare il numero delle strutture e di promuovere pratiche sostenibili, come l'uso di energie rinnovabili e l'acquisto di prodotti a chilometro zero.",
+      "question_text": "Che cosa preferiscono sempre più viaggiatori?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Evitare ogni viaggio durante l'estate"
+        },
+        {
+          "id": "b",
+          "text": "Prenotare soltanto crociere nel Mediterraneo"
+        },
+        {
+          "id": "c",
+          "text": "Passare le vacanze nei complessi sulla costa"
+        },
+        {
+          "id": "d",
+          "text": "Viaggiare solo nelle grandi città turistiche"
+        },
+        {
+          "id": "e",
+          "text": "Alloggiare in agriturismi o piccoli alberghi di paese"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Metin ikinci cümle."
+    },
+    {
+      "position": 54,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Il turismo rurale ha conosciuto una crescita notevole negli ultimi decenni. Sempre più viaggiatori preferiscono alloggiare in agriturismi o piccoli alberghi di paese anziché nei grandi complessi turistici delle coste. Cercano tranquillità, contatto con la natura e una gastronomia locale autentica. Per gli abitanti delle zone rurali, questa attività rappresenta una fonte di reddito aggiuntiva e un'occasione per contrastare lo spopolamento. Tuttavia gli esperti avvertono che una crescita disordinata potrebbe danneggiare l'ambiente che attira i visitatori. Per questo raccomandano di limitare il numero delle strutture e di promuovere pratiche sostenibili, come l'uso di energie rinnovabili e l'acquisto di prodotti a chilometro zero.",
+      "question_text": "Che cosa cercano questi turisti?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sport estremi sulle piste da sci"
+        },
+        {
+          "id": "b",
+          "text": "Divertimento notturno e centri commerciali"
+        },
+        {
+          "id": "c",
+          "text": "Mezzi pubblici economici e veloci"
+        },
+        {
+          "id": "d",
+          "text": "Tranquillità, natura e gastronomia locale autentica"
+        },
+        {
+          "id": "e",
+          "text": "Alberghi di lusso con servizio in camera"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Metin üçüncü cümle."
+    },
+    {
+      "position": 55,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Il turismo rurale ha conosciuto una crescita notevole negli ultimi decenni. Sempre più viaggiatori preferiscono alloggiare in agriturismi o piccoli alberghi di paese anziché nei grandi complessi turistici delle coste. Cercano tranquillità, contatto con la natura e una gastronomia locale autentica. Per gli abitanti delle zone rurali, questa attività rappresenta una fonte di reddito aggiuntiva e un'occasione per contrastare lo spopolamento. Tuttavia gli esperti avvertono che una crescita disordinata potrebbe danneggiare l'ambiente che attira i visitatori. Per questo raccomandano di limitare il numero delle strutture e di promuovere pratiche sostenibili, come l'uso di energie rinnovabili e l'acquisto di prodotti a chilometro zero.",
+      "question_text": "Che cosa rappresenta questa attività per gli abitanti rurali?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Un motivo per lasciare il paese"
+        },
+        {
+          "id": "b",
+          "text": "Una ragione per aumentare le tasse locali"
+        },
+        {
+          "id": "c",
+          "text": "Un reddito aggiuntivo e un modo per contrastare lo spopolamento"
+        },
+        {
+          "id": "d",
+          "text": "L'obbligo di imparare molte lingue"
+        },
+        {
+          "id": "e",
+          "text": "Una minaccia per le tradizioni di famiglia"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Metin dördüncü cümle."
+    },
+    {
+      "position": 56,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Il turismo rurale ha conosciuto una crescita notevole negli ultimi decenni. Sempre più viaggiatori preferiscono alloggiare in agriturismi o piccoli alberghi di paese anziché nei grandi complessi turistici delle coste. Cercano tranquillità, contatto con la natura e una gastronomia locale autentica. Per gli abitanti delle zone rurali, questa attività rappresenta una fonte di reddito aggiuntiva e un'occasione per contrastare lo spopolamento. Tuttavia gli esperti avvertono che una crescita disordinata potrebbe danneggiare l'ambiente che attira i visitatori. Per questo raccomandano di limitare il numero delle strutture e di promuovere pratiche sostenibili, come l'uso di energie rinnovabili e l'acquisto di prodotti a chilometro zero.",
+      "question_text": "Di che cosa avvertono gli esperti?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Che i paesi perdono interesse per i visitatori"
+        },
+        {
+          "id": "b",
+          "text": "Che le strutture rurali sono senza riscaldamento"
+        },
+        {
+          "id": "c",
+          "text": "Che gli agriturismi sono troppo cari"
+        },
+        {
+          "id": "d",
+          "text": "Che i turisti non spendono nei paesi"
+        },
+        {
+          "id": "e",
+          "text": "Che una crescita disordinata potrebbe danneggiare l'ambiente"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Metin beşinci cümle."
+    },
+    {
+      "position": 57,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Il turismo rurale ha conosciuto una crescita notevole negli ultimi decenni. Sempre più viaggiatori preferiscono alloggiare in agriturismi o piccoli alberghi di paese anziché nei grandi complessi turistici delle coste. Cercano tranquillità, contatto con la natura e una gastronomia locale autentica. Per gli abitanti delle zone rurali, questa attività rappresenta una fonte di reddito aggiuntiva e un'occasione per contrastare lo spopolamento. Tuttavia gli esperti avvertono che una crescita disordinata potrebbe danneggiare l'ambiente che attira i visitatori. Per questo raccomandano di limitare il numero delle strutture e di promuovere pratiche sostenibili, come l'uso di energie rinnovabili e l'acquisto di prodotti a chilometro zero.",
+      "question_text": "Che cosa raccomandano?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Aumentare l'uso dei combustibili fossili"
+        },
+        {
+          "id": "b",
+          "text": "Vietare la vendita dei prodotti locali"
+        },
+        {
+          "id": "c",
+          "text": "Costruire più alberghi in ogni paese"
+        },
+        {
+          "id": "d",
+          "text": "Limitare le strutture e promuovere pratiche sostenibili"
+        },
+        {
+          "id": "e",
+          "text": "Chiudere i paesi ai visitatori stranieri"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Metin son cümlesi."
+    },
+    {
+      "position": 58,
+      "category": "reading",
+      "group": "r4",
+      "passage": "L'intelligenza artificiale sta trasformando numerosi settori, dalla medicina ai trasporti. Negli ospedali alcuni programmi riescono ad analizzare le immagini mediche con una precisione paragonabile a quella degli specialisti, e ciò permette di individuare le malattie nelle fasi iniziali. In ambito scolastico esistono applicazioni che adattano gli esercizi al livello di ciascuno studente. Tuttavia emergono anche interrogativi etici: chi è responsabile quando un sistema automatico sbaglia? Come si proteggono i dati personali degli utenti? Molti governi lavorano a norme che regolino queste tecnologie senza frenare l'innovazione. Gli esperti concordano sul fatto che la chiave stia nel lasciare sempre alle persone l'ultima parola nelle decisioni importanti.",
+      "question_text": "Che cosa riescono a fare alcuni programmi negli ospedali?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sostituire del tutto tutti i medici"
+        },
+        {
+          "id": "b",
+          "text": "Produrre farmaci in pochi minuti"
+        },
+        {
+          "id": "c",
+          "text": "Prevedere con certezza la durata della vita"
+        },
+        {
+          "id": "d",
+          "text": "Costruire nuovi edifici sanitari"
+        },
+        {
+          "id": "e",
+          "text": "Analizzare immagini mediche con precisione paragonabile a quella degli specialisti"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Metin ikinci cümle."
+    },
+    {
+      "position": 59,
+      "category": "reading",
+      "group": "r4",
+      "passage": "L'intelligenza artificiale sta trasformando numerosi settori, dalla medicina ai trasporti. Negli ospedali alcuni programmi riescono ad analizzare le immagini mediche con una precisione paragonabile a quella degli specialisti, e ciò permette di individuare le malattie nelle fasi iniziali. In ambito scolastico esistono applicazioni che adattano gli esercizi al livello di ciascuno studente. Tuttavia emergono anche interrogativi etici: chi è responsabile quando un sistema automatico sbaglia? Come si proteggono i dati personali degli utenti? Molti governi lavorano a norme che regolino queste tecnologie senza frenare l'innovazione. Gli esperti concordano sul fatto che la chiave stia nel lasciare sempre alle persone l'ultima parola nelle decisioni importanti.",
+      "question_text": "Che cosa consente questa capacità?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Individuare le malattie nelle fasi iniziali"
+        },
+        {
+          "id": "b",
+          "text": "Abbassare il prezzo dei farmaci"
+        },
+        {
+          "id": "c",
+          "text": "Evitare che i pazienti vedano un medico"
+        },
+        {
+          "id": "d",
+          "text": "Eliminare le malattie ereditarie"
+        },
+        {
+          "id": "e",
+          "text": "Ridurre il numero di ospedali"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Metin ikinci cümle."
+    },
+    {
+      "position": 60,
+      "category": "reading",
+      "group": "r4",
+      "passage": "L'intelligenza artificiale sta trasformando numerosi settori, dalla medicina ai trasporti. Negli ospedali alcuni programmi riescono ad analizzare le immagini mediche con una precisione paragonabile a quella degli specialisti, e ciò permette di individuare le malattie nelle fasi iniziali. In ambito scolastico esistono applicazioni che adattano gli esercizi al livello di ciascuno studente. Tuttavia emergono anche interrogativi etici: chi è responsabile quando un sistema automatico sbaglia? Come si proteggono i dati personali degli utenti? Molti governi lavorano a norme che regolino queste tecnologie senza frenare l'innovazione. Gli esperti concordano sul fatto che la chiave stia nel lasciare sempre alle persone l'ultima parola nelle decisioni importanti.",
+      "question_text": "Che cosa fanno alcune applicazioni scolastiche?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sostituiscono tutti i libri di testo"
+        },
+        {
+          "id": "b",
+          "text": "Impediscono agli alunni di fare domande"
+        },
+        {
+          "id": "c",
+          "text": "Adattano gli esercizi al livello di ogni studente"
+        },
+        {
+          "id": "d",
+          "text": "Fanno pagare di più se lo studente risponde bene"
+        },
+        {
+          "id": "e",
+          "text": "Correggono gli esami senza controllo"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Metin üçüncü cümle."
+    },
+    {
+      "position": 61,
+      "category": "reading",
+      "group": "r4",
+      "passage": "L'intelligenza artificiale sta trasformando numerosi settori, dalla medicina ai trasporti. Negli ospedali alcuni programmi riescono ad analizzare le immagini mediche con una precisione paragonabile a quella degli specialisti, e ciò permette di individuare le malattie nelle fasi iniziali. In ambito scolastico esistono applicazioni che adattano gli esercizi al livello di ciascuno studente. Tuttavia emergono anche interrogativi etici: chi è responsabile quando un sistema automatico sbaglia? Come si proteggono i dati personali degli utenti? Molti governi lavorano a norme che regolino queste tecnologie senza frenare l'innovazione. Gli esperti concordano sul fatto che la chiave stia nel lasciare sempre alle persone l'ultima parola nelle decisioni importanti.",
+      "question_text": "Quali interrogativi etici si pongono?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La durata delle batterie dei telefoni"
+        },
+        {
+          "id": "b",
+          "text": "Il colore degli schermi dei dispositivi"
+        },
+        {
+          "id": "c",
+          "text": "La velocità delle connessioni a internet"
+        },
+        {
+          "id": "d",
+          "text": "Il prezzo dei computer sul mercato"
+        },
+        {
+          "id": "e",
+          "text": "La responsabilità in caso di errore e la protezione dei dati personali"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Metin dördüncü cümle."
+    },
+    {
+      "position": 62,
+      "category": "reading",
+      "group": "r4",
+      "passage": "L'intelligenza artificiale sta trasformando numerosi settori, dalla medicina ai trasporti. Negli ospedali alcuni programmi riescono ad analizzare le immagini mediche con una precisione paragonabile a quella degli specialisti, e ciò permette di individuare le malattie nelle fasi iniziali. In ambito scolastico esistono applicazioni che adattano gli esercizi al livello di ciascuno studente. Tuttavia emergono anche interrogativi etici: chi è responsabile quando un sistema automatico sbaglia? Come si proteggono i dati personali degli utenti? Molti governi lavorano a norme che regolino queste tecnologie senza frenare l'innovazione. Gli esperti concordano sul fatto che la chiave stia nel lasciare sempre alle persone l'ultima parola nelle decisioni importanti.",
+      "question_text": "Che cosa propongono gli esperti?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Che le persone abbiano sempre l'ultima parola sulle decisioni importanti"
+        },
+        {
+          "id": "b",
+          "text": "Che l'intelligenza artificiale sia vietata"
+        },
+        {
+          "id": "c",
+          "text": "Che i governi smettano di creare norme"
+        },
+        {
+          "id": "d",
+          "text": "Che le macchine prendano tutte le decisioni"
+        },
+        {
+          "id": "e",
+          "text": "Che i dati personali siano pubblicati liberamente"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Metin son cümlesi."
+    },
+    {
+      "position": 63,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "— Scusi, a che ora parte il prossimo autobus per l'aeroporto?\n— ------\n— Perfetto, faccio in tempo a prendere un caffè.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Parte tra venti minuti, dalla fermata in fondo alla strada."
+        },
+        {
+          "id": "b",
+          "text": "L'aeroporto è chiuso per lavori da molti anni."
+        },
+        {
+          "id": "c",
+          "text": "Io viaggio sempre in aereo perché ho paura del treno."
+        },
+        {
+          "id": "d",
+          "text": "Non ho l'orario perché il mio orologio si è rotto."
+        },
+        {
+          "id": "e",
+          "text": "Gli autobus di questa città sono verdi e blu."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Otobüs saati."
+    },
+    {
+      "position": 64,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "— Ti va di cenare insieme venerdì sera?\n— ------\n— Bene, passo a prenderti alle otto.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il mio ristorante preferito chiude la domenica e il lunedì."
+        },
+        {
+          "id": "b",
+          "text": "Volentieri, è da tanto che non ci vediamo."
+        },
+        {
+          "id": "c",
+          "text": "Preferisco il pesce fritto a quello bollito."
+        },
+        {
+          "id": "d",
+          "text": "No, la cena di Natale è il ventiquattro dicembre."
+        },
+        {
+          "id": "e",
+          "text": "Il venerdì scorso era il compleanno del mio vicino."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Davet kabul."
+    },
+    {
+      "position": 65,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "— Buongiorno, vorrei prenotare una camera doppia per due notti.\n— ------\n— Con vista sul mare, se possibile.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il giardino dell'albergo è stato piantato quarant'anni fa."
+        },
+        {
+          "id": "b",
+          "text": "Mi dispiace, questo albergo è un edificio di uffici privati."
+        },
+        {
+          "id": "c",
+          "text": "Certamente, preferisce una camera con vista sul mare o sul giardino?"
+        },
+        {
+          "id": "d",
+          "text": "Le camere doppie si puliscono ogni tre settimane."
+        },
+        {
+          "id": "e",
+          "text": "Molti turisti preferiscono viaggiare in autunno."
+        }
+      ],
+      "correct": "c",
+      "explanation": "Seçenek sorusu."
+    },
+    {
+      "position": 66,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "— Non capisco questo esercizio di matematica. Mi puoi aiutare?\n— ------\n— Ora lo vedo molto più chiaro, grazie.",
+      "options": [
+        {
+          "id": "a",
+          "text": "No, la matematica si studia soltanto d'estate."
+        },
+        {
+          "id": "b",
+          "text": "Certo, lo risolviamo passo dopo passo così lo capisci bene."
+        },
+        {
+          "id": "c",
+          "text": "Il mio professore di storia abita in una città lontana."
+        },
+        {
+          "id": "d",
+          "text": "L'esercizio di ginnastica comincia alle dieci del mattino. in quel momento"
+        },
+        {
+          "id": "e",
+          "text": "Domani ho un appuntamento dal dentista nel pomeriggio."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Yardım kabul."
+    },
+    {
+      "position": 67,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "— Hai letto qualche romanzo interessante ultimamente?\n— ------\n— Allora me lo segno per le vacanze.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sì, ne ho finito uno giallo che non riuscivo a mollare fino alla fine."
+        },
+        {
+          "id": "b",
+          "text": "No, non ho mai sentito parlare delle biblioteche pubbliche."
+        },
+        {
+          "id": "c",
+          "text": "Mio fratello ha comprato un'auto nuova la settimana scorsa."
+        },
+        {
+          "id": "d",
+          "text": "I libri elettronici pesano meno di quelli di carta."
+        },
+        {
+          "id": "e",
+          "text": "L'inverno scorso ha nevicato molto al nord."
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Me lo segno'."
+    },
+    {
+      "position": 68,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "A meno che le condizioni del contratto non cambino, non potremo accettare l'offerta.",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'offerta è stata accettata quando le condizioni sono cambiate. di solito"
+        },
+        {
+          "id": "b",
+          "text": "Il contratto cambierà ogni volta che accetteremo l'offerta."
+        },
+        {
+          "id": "c",
+          "text": "Nessuno ha ancora rifiutato un'offerta del contratto."
+        },
+        {
+          "id": "d",
+          "text": "Accetteremo l'offerta anche se cambieranno le condizioni."
+        },
+        {
+          "id": "e",
+          "text": "Se le condizioni del contratto non verranno modificate, dovremo rifiutare l'offerta."
+        }
+      ],
+      "correct": "e",
+      "explanation": "'A meno che' = aksi halde."
+    },
+    {
+      "position": 69,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "In altre parole, il progetto non è realizzabile con il budget attuale.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Un altro progetto sarà più costoso del budget attuale."
+        },
+        {
+          "id": "b",
+          "text": "Il budget attuale è superiore a quello che serve al progetto."
+        },
+        {
+          "id": "c",
+          "text": "Il progetto è perfettamente fattibile con il budget attuale."
+        },
+        {
+          "id": "d",
+          "text": "Il budget è stato raddoppiato per realizzare il progetto."
+        },
+        {
+          "id": "e",
+          "text": "Detto altrimenti, con i soldi disponibili non si può portare a termine il progetto."
+        }
+      ],
+      "correct": "e",
+      "explanation": "'In altre parole'."
+    },
+    {
+      "position": 70,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Non appena seppe la notizia, corse in ospedale.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Aspettò alcuni giorni prima di andare all'ospedale."
+        },
+        {
+          "id": "b",
+          "text": "Appena venne a sapere la notizia, andò di fretta all'ospedale."
+        },
+        {
+          "id": "c",
+          "text": "La notizia corse via dall'ospedale in fretta."
+        },
+        {
+          "id": "d",
+          "text": "Venne a sapere la notizia dopo essere tornato dall'ospedale. da molto tempo"
+        },
+        {
+          "id": "e",
+          "text": "Non seppe mai la notizia sull'ospedale."
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Non appena'."
+    },
+    {
+      "position": 71,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Quello che mi dà più fastidio è che nessuno si sia preso la briga di avvisarci.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ci hanno avvisati perché nessuno voleva darci fastidio."
+        },
+        {
+          "id": "b",
+          "text": "Quello che mi preoccupa meno è che tutti ci abbiano avvisati."
+        },
+        {
+          "id": "c",
+          "text": "Mi fa piacere che tutti si siano presi la briga di avvisarci."
+        },
+        {
+          "id": "d",
+          "text": "Mi irrita soprattutto che nessuno si sia preoccupato di informarci."
+        },
+        {
+          "id": "e",
+          "text": "Nessuno mi dà fastidio quanto chi ci ha avvisati."
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Quello che mi dà più fastidio'."
+    },
+    {
+      "position": 72,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "La lettura ad alta voce con i bambini ha numerosi benefici. ------. Inoltre rafforza il legame affettivo tra genitori e figli.",
+      "options": [
+        {
+          "id": "a",
+          "text": "I bambini imparano a leggere senza alcun adulto vicino"
+        },
+        {
+          "id": "b",
+          "text": "I piccoli perdono interesse per tutti i libri della scuola"
+        },
+        {
+          "id": "c",
+          "text": "I piccoli ampliano il vocabolario e sviluppano l'immaginazione fin da subito"
+        },
+        {
+          "id": "d",
+          "text": "Le fiabe per l'infanzia sono scomparse dalle librerie"
+        },
+        {
+          "id": "e",
+          "text": "I genitori devono comprare libri molto costosi ogni settimana nella maggior parte dei casi"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Inoltre' ek yarar."
+    },
+    {
+      "position": 73,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Gli oceani assorbono gran parte dell'anidride carbonica che emettiamo. ------. Per questo gli scienziati avvertono che la vita marina è in pericolo.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Di conseguenza l'acqua diventa più acida e danneggia coralli e molluschi"
+        },
+        {
+          "id": "b",
+          "text": "Di conseguenza gli oceani smettono del tutto di produrre ossigeno"
+        },
+        {
+          "id": "c",
+          "text": "Di conseguenza l'acqua diventa più fredda e pura ogni anno"
+        },
+        {
+          "id": "d",
+          "text": "Di conseguenza i pesci imparano a vivere fuori dall'acqua"
+        },
+        {
+          "id": "e",
+          "text": "Di conseguenza le navi possono viaggiare a velocità maggiore"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Per questo' asitleşme."
+    },
+    {
+      "position": 74,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Molti giovani italiani scelgono di studiare all'estero durante l'università. ------. Tuttavia non tutti possono permetterselo a causa del costo del soggiorno.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Per colpa dei programmi di scambio perdono le amicizie"
+        },
+        {
+          "id": "b",
+          "text": "Poiché i programmi sono obbligatori, nessuno sceglie la destinazione in quel momento"
+        },
+        {
+          "id": "c",
+          "text": "Grazie ai programmi di scambio dimenticano la lingua madre"
+        },
+        {
+          "id": "d",
+          "text": "A causa dei programmi di scambio abbandonano gli studi"
+        },
+        {
+          "id": "e",
+          "text": "Grazie ai programmi di scambio migliorano le lingue e conoscono altre culture"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Tuttavia' maliyet; önce olumlu yan."
+    },
+    {
+      "position": 75,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Il cinema italiano ha ottenuto un riconoscimento internazionale nel corso dei decenni. ------. Per esempio, diversi film hanno vinto premi nei festival più importanti del mondo.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Gli attori italiani hanno smesso di partecipare ai film"
+        },
+        {
+          "id": "b",
+          "text": "Il pubblico italiano non va al cinema da secoli"
+        },
+        {
+          "id": "c",
+          "text": "I festival premiano soltanto film molto antichi"
+        },
+        {
+          "id": "d",
+          "text": "Registi e attori italiani hanno raggiunto un prestigio sempre maggiore all'estero"
+        },
+        {
+          "id": "e",
+          "text": "Le sale italiane hanno chiuso tutte le loro sedi all'estero"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Per esempio' ödüller."
+    },
+    {
+      "position": 76,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Il Cammino di Santiago è un percorso di pellegrinaggio nel nord della Spagna.\n(II) Ogni anno migliaia di persone lo percorrono a piedi o in bicicletta.\n(III) La capitale dell'Australia è Canberra e non Sydney.\n(IV) Molti pellegrini cercano un'esperienza spirituale o una sfida personale.\n(V) Il percorso termina presso la cattedrale di Santiago de Compostela.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "c",
+      "explanation": "(III) Avustralya başkentiyle ilgilidir."
+    },
+    {
+      "position": 77,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) I pipistrelli sono gli unici mammiferi in grado di volare.\n(II) Usano l'ecolocalizzazione per orientarsi nel buio.\n(III) Molte specie si nutrono di insetti e aiutano a controllare le infestazioni.\n(IV) La Rivoluzione industriale iniziò in Inghilterra nel Settecento.\n(V) Il loro numero però cala per la distruzione dei rifugi.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "d",
+      "explanation": "(IV) Sanayi Devrimi."
+    },
+    {
+      "position": 78,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Il flamenco è un'arte che unisce canto, ballo e chitarra.\n(II) Nacque in Andalusia e riflette la storia di diverse culture.\n(III) Il mercurio è l'unico metallo liquido a temperatura ambiente.\n(IV) Nel 2010 è stato dichiarato patrimonio immateriale dell'umanità.\n(V) Oggi si insegna in accademie di tutto il mondo.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "c",
+      "explanation": "(III) cıva."
+    },
+    {
+      "position": 79,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Un'alimentazione corretta è essenziale per mantenere la salute.\n(II) È utile includere frutta, verdura e legumi nei pasti quotidiani.\n(III) Il tennis si gioca con racchette su un campo rettangolare.\n(IV) È anche consigliabile bere acqua a sufficienza durante il giorno.\n(V) In questo modo si riduce il rischio di malattie croniche.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "c",
+      "explanation": "(III) tenis."
+    },
+    {
+      "position": 80,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Le cascate dell'Iguazú si trovano al confine tra Argentina e Brasile.\n(II) Sono formate da più di duecento salti d'acqua.\n(III) Ogni anno attirano migliaia di turisti da tutto il pianeta.\n(IV) Il jazz nacque all'inizio del Novecento a New Orleans.\n(V) Circondate dalla foresta, ospitano molte specie animali.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "d",
+      "explanation": "(IV) caz."
+    }
+  ]
+}

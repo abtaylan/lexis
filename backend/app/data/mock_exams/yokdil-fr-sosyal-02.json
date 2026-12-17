@@ -1,0 +1,2489 @@
+{
+  "exam_type": "yokdil",
+  "lang": "fr",
+  "field": "sosyal",
+  "mock_no": 2,
+  "source": "gemini-user",
+  "questions": [
+    {
+      "position": 1,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Les anthropologues étudient les ------ qui structurent la vie sociale d'un groupe.",
+      "options": [
+        {
+          "id": "a",
+          "text": "carrières"
+        },
+        {
+          "id": "b",
+          "text": "coutumes"
+        },
+        {
+          "id": "c",
+          "text": "monnaies"
+        },
+        {
+          "id": "d",
+          "text": "récoltes"
+        },
+        {
+          "id": "e",
+          "text": "tempêtes"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Toplumsal yaşamı biçimlendiren gelenekler: 'coutumes'."
+    },
+    {
+      "position": 2,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Le ministre a dû ------ ses fonctions après la publication du rapport.",
+      "options": [
+        {
+          "id": "a",
+          "text": "tisser"
+        },
+        {
+          "id": "b",
+          "text": "arroser"
+        },
+        {
+          "id": "c",
+          "text": "savourer"
+        },
+        {
+          "id": "d",
+          "text": "gravir"
+        },
+        {
+          "id": "e",
+          "text": "quitter"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Rapor sonrası görevden ayrılma: 'quitter ses fonctions'."
+    },
+    {
+      "position": 3,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Les syndicats ont ------ le projet de réforme des retraites lors d'une conférence de presse.",
+      "options": [
+        {
+          "id": "a",
+          "text": "planté"
+        },
+        {
+          "id": "b",
+          "text": "chanté"
+        },
+        {
+          "id": "c",
+          "text": "dénoncé"
+        },
+        {
+          "id": "d",
+          "text": "bercé"
+        },
+        {
+          "id": "e",
+          "text": "adouci"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Sendikaların basın toplantısında tepki göstermesi: 'dénoncer'."
+    },
+    {
+      "position": 4,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Cette région est ------ peuplée : on y compte moins de dix habitants au kilomètre carré.",
+      "options": [
+        {
+          "id": "a",
+          "text": "bruyamment"
+        },
+        {
+          "id": "b",
+          "text": "densément"
+        },
+        {
+          "id": "c",
+          "text": "richement"
+        },
+        {
+          "id": "d",
+          "text": "faiblement"
+        },
+        {
+          "id": "e",
+          "text": "joyeusement"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Km² başına on kişiden az: 'faiblement peuplée'."
+    },
+    {
+      "position": 5,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Le conflit s'est ------ en quelques semaines et a gagné les pays voisins.",
+      "options": [
+        {
+          "id": "a",
+          "text": "étendu"
+        },
+        {
+          "id": "b",
+          "text": "caché"
+        },
+        {
+          "id": "c",
+          "text": "résumé"
+        },
+        {
+          "id": "d",
+          "text": "figé"
+        },
+        {
+          "id": "e",
+          "text": "plié"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Komşu ülkelere sıçramak: 'étendre' (yayılmak)."
+    },
+    {
+      "position": 6,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Pour obtenir ce poste, il faut ------ d'un diplôme de master.",
+      "options": [
+        {
+          "id": "a",
+          "text": "douter"
+        },
+        {
+          "id": "b",
+          "text": "profiter"
+        },
+        {
+          "id": "c",
+          "text": "justifier"
+        },
+        {
+          "id": "d",
+          "text": "rêver"
+        },
+        {
+          "id": "e",
+          "text": "bénéficier"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Justifier d'un diplôme' = diplomayı belgelemek."
+    },
+    {
+      "position": 7,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Les experts ont ------ une baisse de la natalité d'ici dix ans.",
+      "options": [
+        {
+          "id": "a",
+          "text": "rasé"
+        },
+        {
+          "id": "b",
+          "text": "mangé"
+        },
+        {
+          "id": "c",
+          "text": "puni"
+        },
+        {
+          "id": "d",
+          "text": "prévu"
+        },
+        {
+          "id": "e",
+          "text": "perdu"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Prévoir une baisse' = düşüş öngörmek."
+    },
+    {
+      "position": 8,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Le candidat a promis de ------ la corruption s'il était élu.",
+      "options": [
+        {
+          "id": "a",
+          "text": "héberger"
+        },
+        {
+          "id": "b",
+          "text": "imiter"
+        },
+        {
+          "id": "c",
+          "text": "combattre"
+        },
+        {
+          "id": "d",
+          "text": "encourager"
+        },
+        {
+          "id": "e",
+          "text": "féliciter"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Yolsuzlukla 'combattre' (mücadele etmek) vaadi."
+    },
+    {
+      "position": 9,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Le maire a présenté un budget ------ : les dépenses ne dépasseront pas les recettes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "tordu"
+        },
+        {
+          "id": "b",
+          "text": "assoupi"
+        },
+        {
+          "id": "c",
+          "text": "affamé"
+        },
+        {
+          "id": "d",
+          "text": "épuisé"
+        },
+        {
+          "id": "e",
+          "text": "équilibré"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Gider gelirden fazla olmayacak → 'équilibré' (dengeli)."
+    },
+    {
+      "position": 10,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "L'artisanat local constitue une ------ importante de revenus pour les familles du village.",
+      "options": [
+        {
+          "id": "a",
+          "text": "menace"
+        },
+        {
+          "id": "b",
+          "text": "perte"
+        },
+        {
+          "id": "c",
+          "text": "source"
+        },
+        {
+          "id": "d",
+          "text": "dette"
+        },
+        {
+          "id": "e",
+          "text": "douleur"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Aileler için gelir kaynağı: 'source de revenus'."
+    },
+    {
+      "position": 11,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Les habitants ------ la nouvelle route a divisés votent demain.",
+      "options": [
+        {
+          "id": "a",
+          "text": "où"
+        },
+        {
+          "id": "b",
+          "text": "qui"
+        },
+        {
+          "id": "c",
+          "text": "dont"
+        },
+        {
+          "id": "d",
+          "text": "que"
+        },
+        {
+          "id": "e",
+          "text": "lesquels"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Nesne konumundaki ilgi zamiri: 'que'."
+    },
+    {
+      "position": 12,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Nous aurions signé l'accord si les conditions ------ plus claires.",
+      "options": [
+        {
+          "id": "a",
+          "text": "sont"
+        },
+        {
+          "id": "b",
+          "text": "seraient"
+        },
+        {
+          "id": "c",
+          "text": "étaient"
+        },
+        {
+          "id": "d",
+          "text": "avaient été"
+        },
+        {
+          "id": "e",
+          "text": "seront"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Üçüncü tip koşul: si + plus-que-parfait."
+    },
+    {
+      "position": 13,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Il a travaillé dur ------ réussir son concours.",
+      "options": [
+        {
+          "id": "a",
+          "text": "malgré"
+        },
+        {
+          "id": "b",
+          "text": "pour"
+        },
+        {
+          "id": "c",
+          "text": "avant"
+        },
+        {
+          "id": "d",
+          "text": "sans"
+        },
+        {
+          "id": "e",
+          "text": "depuis"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Amaç: 'pour' + mastar."
+    },
+    {
+      "position": 14,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Il est essentiel que le texte de loi ------ compréhensible par tous.",
+      "options": [
+        {
+          "id": "a",
+          "text": "sera"
+        },
+        {
+          "id": "b",
+          "text": "est"
+        },
+        {
+          "id": "c",
+          "text": "était"
+        },
+        {
+          "id": "d",
+          "text": "soit"
+        },
+        {
+          "id": "e",
+          "text": "serait"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Il est essentiel que' + subjonctif."
+    },
+    {
+      "position": 15,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "C'est la seule solution ------ nous disposions pour l'instant.",
+      "options": [
+        {
+          "id": "a",
+          "text": "où"
+        },
+        {
+          "id": "b",
+          "text": "que"
+        },
+        {
+          "id": "c",
+          "text": "laquelle"
+        },
+        {
+          "id": "d",
+          "text": "qui"
+        },
+        {
+          "id": "e",
+          "text": "dont"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Disposer de' → ilgi zamiri 'dont'."
+    },
+    {
+      "position": 16,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Les résultats ------ publiés la semaine dernière ont surpris les analystes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "publiés"
+        },
+        {
+          "id": "b",
+          "text": "publier"
+        },
+        {
+          "id": "c",
+          "text": "publie"
+        },
+        {
+          "id": "d",
+          "text": "publiant"
+        },
+        {
+          "id": "e",
+          "text": "publieront"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Kısaltılmış ilgi cümlesi: participe passé."
+    },
+    {
+      "position": 17,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "------ il pleut, la cérémonie aura lieu en plein air.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Parce qu'"
+        },
+        {
+          "id": "b",
+          "text": "Puisqu'"
+        },
+        {
+          "id": "c",
+          "text": "Dès qu'"
+        },
+        {
+          "id": "d",
+          "text": "Afin qu'"
+        },
+        {
+          "id": "e",
+          "text": "Même s'"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Même s'il pleut' = yağmur yağsa bile (indicatif)."
+    },
+    {
+      "position": 18,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Ce sont les ouvriers qui ------ obtenu cette augmentation.",
+      "options": [
+        {
+          "id": "a",
+          "text": "avait"
+        },
+        {
+          "id": "b",
+          "text": "avons"
+        },
+        {
+          "id": "c",
+          "text": "aura"
+        },
+        {
+          "id": "d",
+          "text": "a"
+        },
+        {
+          "id": "e",
+          "text": "ont"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Ce sont les ouvriers qui' → fiil çoğul öznesine uyar."
+    },
+    {
+      "position": 19,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Elle s'est excusée de ne pas ------ répondu plus tôt.",
+      "options": [
+        {
+          "id": "a",
+          "text": "ayant"
+        },
+        {
+          "id": "b",
+          "text": "eu"
+        },
+        {
+          "id": "c",
+          "text": "être"
+        },
+        {
+          "id": "d",
+          "text": "a"
+        },
+        {
+          "id": "e",
+          "text": "avoir"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'S'excuser de' + infinitif passé: avoir répondu."
+    },
+    {
+      "position": 20,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Je ne pense pas que cette mesure ------ efficace.",
+      "options": [
+        {
+          "id": "a",
+          "text": "soit"
+        },
+        {
+          "id": "b",
+          "text": "est"
+        },
+        {
+          "id": "c",
+          "text": "a été"
+        },
+        {
+          "id": "d",
+          "text": "serait"
+        },
+        {
+          "id": "e",
+          "text": "sera"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Olumsuz 'penser que' + subjonctif."
+    },
+    {
+      "position": 21,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "La mondialisation a (1) ------ les échanges commerciaux, mais elle a aussi creusé certaines inégalités. Les pays qui ont su (2) ------ leurs industries ont profité de ce mouvement, tandis que d'autres sont restés dépendants de quelques produits agricoles. Les économistes insistent (3) ------ la nécessité de former la main-d'œuvre, (4) ------ une économie moderne exige des compétences variées. Il est (5) ------ que chaque pays adapte son modèle à ses propres ressources.",
+      "question_text": "Blank (1)",
+      "options": [
+        {
+          "id": "a",
+          "text": "interdit"
+        },
+        {
+          "id": "b",
+          "text": "multiplié"
+        },
+        {
+          "id": "c",
+          "text": "retardé"
+        },
+        {
+          "id": "d",
+          "text": "supprimé"
+        },
+        {
+          "id": "e",
+          "text": "ignoré"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Küreselleşme ticareti artırdı: multiplier."
+    },
+    {
+      "position": 22,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "La mondialisation a (1) ------ les échanges commerciaux, mais elle a aussi creusé certaines inégalités. Les pays qui ont su (2) ------ leurs industries ont profité de ce mouvement, tandis que d'autres sont restés dépendants de quelques produits agricoles. Les économistes insistent (3) ------ la nécessité de former la main-d'œuvre, (4) ------ une économie moderne exige des compétences variées. Il est (5) ------ que chaque pays adapte son modèle à ses propres ressources.",
+      "question_text": "Blank (2)",
+      "options": [
+        {
+          "id": "a",
+          "text": "détruire"
+        },
+        {
+          "id": "b",
+          "text": "oublier"
+        },
+        {
+          "id": "c",
+          "text": "vendre"
+        },
+        {
+          "id": "d",
+          "text": "fermer"
+        },
+        {
+          "id": "e",
+          "text": "moderniser"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Sanayiyi modernize eden ülkeler yararlandı."
+    },
+    {
+      "position": 23,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "La mondialisation a (1) ------ les échanges commerciaux, mais elle a aussi creusé certaines inégalités. Les pays qui ont su (2) ------ leurs industries ont profité de ce mouvement, tandis que d'autres sont restés dépendants de quelques produits agricoles. Les économistes insistent (3) ------ la nécessité de former la main-d'œuvre, (4) ------ une économie moderne exige des compétences variées. Il est (5) ------ que chaque pays adapte son modèle à ses propres ressources.",
+      "question_text": "Blank (3)",
+      "options": [
+        {
+          "id": "a",
+          "text": "en"
+        },
+        {
+          "id": "b",
+          "text": "à"
+        },
+        {
+          "id": "c",
+          "text": "de"
+        },
+        {
+          "id": "d",
+          "text": "sur"
+        },
+        {
+          "id": "e",
+          "text": "par"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Insister sur' kalıbı."
+    },
+    {
+      "position": 24,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "La mondialisation a (1) ------ les échanges commerciaux, mais elle a aussi creusé certaines inégalités. Les pays qui ont su (2) ------ leurs industries ont profité de ce mouvement, tandis que d'autres sont restés dépendants de quelques produits agricoles. Les économistes insistent (3) ------ la nécessité de former la main-d'œuvre, (4) ------ une économie moderne exige des compétences variées. Il est (5) ------ que chaque pays adapte son modèle à ses propres ressources.",
+      "question_text": "Blank (4)",
+      "options": [
+        {
+          "id": "a",
+          "text": "bien que"
+        },
+        {
+          "id": "b",
+          "text": "sans que"
+        },
+        {
+          "id": "c",
+          "text": "avant que"
+        },
+        {
+          "id": "d",
+          "text": "afin que"
+        },
+        {
+          "id": "e",
+          "text": "car"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Gerekçe bildiren 'car'."
+    },
+    {
+      "position": 25,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "La mondialisation a (1) ------ les échanges commerciaux, mais elle a aussi creusé certaines inégalités. Les pays qui ont su (2) ------ leurs industries ont profité de ce mouvement, tandis que d'autres sont restés dépendants de quelques produits agricoles. Les économistes insistent (3) ------ la nécessité de former la main-d'œuvre, (4) ------ une économie moderne exige des compétences variées. Il est (5) ------ que chaque pays adapte son modèle à ses propres ressources.",
+      "question_text": "Blank (5)",
+      "options": [
+        {
+          "id": "a",
+          "text": "poli"
+        },
+        {
+          "id": "b",
+          "text": "douillet"
+        },
+        {
+          "id": "c",
+          "text": "souhaitable"
+        },
+        {
+          "id": "d",
+          "text": "gratuit"
+        },
+        {
+          "id": "e",
+          "text": "sonore"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Il est souhaitable que' + subjonctif."
+    },
+    {
+      "position": 26,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Les grandes explorations du XVe siècle ont (1) ------ la carte du monde. Les navigateurs, (2) ------ les souverains finançaient les expéditions, espéraient trouver de nouvelles routes commerciales. Ils ont (3) ------ des contacts avec des peuples dont ils ignoraient tout. Ces rencontres ont parfois été pacifiques, mais elles ont (4) ------ souvent conduit à la domination des populations locales. Aujourd'hui, les historiens (5) ------ cette période avec un regard plus critique.",
+      "question_text": "Blank (1)",
+      "options": [
+        {
+          "id": "a",
+          "text": "calmé"
+        },
+        {
+          "id": "b",
+          "text": "bouleversé"
+        },
+        {
+          "id": "c",
+          "text": "figé"
+        },
+        {
+          "id": "d",
+          "text": "protégé"
+        },
+        {
+          "id": "e",
+          "text": "conservé"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Haritayı 'bouleverser' (altüst etmek)."
+    },
+    {
+      "position": 27,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Les grandes explorations du XVe siècle ont (1) ------ la carte du monde. Les navigateurs, (2) ------ les souverains finançaient les expéditions, espéraient trouver de nouvelles routes commerciales. Ils ont (3) ------ des contacts avec des peuples dont ils ignoraient tout. Ces rencontres ont parfois été pacifiques, mais elles ont (4) ------ souvent conduit à la domination des populations locales. Aujourd'hui, les historiens (5) ------ cette période avec un regard plus critique.",
+      "question_text": "Blank (2)",
+      "options": [
+        {
+          "id": "a",
+          "text": "quoi"
+        },
+        {
+          "id": "b",
+          "text": "que"
+        },
+        {
+          "id": "c",
+          "text": "où"
+        },
+        {
+          "id": "d",
+          "text": "dont"
+        },
+        {
+          "id": "e",
+          "text": "qui"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Financer' geçişli fiil; nesne konumunda ilgi zamiri 'que' gerekir."
+    },
+    {
+      "position": 28,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Les grandes explorations du XVe siècle ont (1) ------ la carte du monde. Les navigateurs, (2) ------ les souverains finançaient les expéditions, espéraient trouver de nouvelles routes commerciales. Ils ont (3) ------ des contacts avec des peuples dont ils ignoraient tout. Ces rencontres ont parfois été pacifiques, mais elles ont (4) ------ souvent conduit à la domination des populations locales. Aujourd'hui, les historiens (5) ------ cette période avec un regard plus critique.",
+      "question_text": "Blank (3)",
+      "options": [
+        {
+          "id": "a",
+          "text": "rompu"
+        },
+        {
+          "id": "b",
+          "text": "perdu"
+        },
+        {
+          "id": "c",
+          "text": "vendu"
+        },
+        {
+          "id": "d",
+          "text": "refusé"
+        },
+        {
+          "id": "e",
+          "text": "noué"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Nouer des contacts' = temas kurmak."
+    },
+    {
+      "position": 29,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Les grandes explorations du XVe siècle ont (1) ------ la carte du monde. Les navigateurs, (2) ------ les souverains finançaient les expéditions, espéraient trouver de nouvelles routes commerciales. Ils ont (3) ------ des contacts avec des peuples dont ils ignoraient tout. Ces rencontres ont parfois été pacifiques, mais elles ont (4) ------ souvent conduit à la domination des populations locales. Aujourd'hui, les historiens (5) ------ cette période avec un regard plus critique.",
+      "question_text": "Blank (4)",
+      "options": [
+        {
+          "id": "a",
+          "text": "or"
+        },
+        {
+          "id": "b",
+          "text": "mais"
+        },
+        {
+          "id": "c",
+          "text": "donc"
+        },
+        {
+          "id": "d",
+          "text": "pourtant"
+        },
+        {
+          "id": "e",
+          "text": "aussi"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Artı bilgi: 'aussi souvent' = çoğu zaman da."
+    },
+    {
+      "position": 30,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Les grandes explorations du XVe siècle ont (1) ------ la carte du monde. Les navigateurs, (2) ------ les souverains finançaient les expéditions, espéraient trouver de nouvelles routes commerciales. Ils ont (3) ------ des contacts avec des peuples dont ils ignoraient tout. Ces rencontres ont parfois été pacifiques, mais elles ont (4) ------ souvent conduit à la domination des populations locales. Aujourd'hui, les historiens (5) ------ cette période avec un regard plus critique.",
+      "question_text": "Blank (5)",
+      "options": [
+        {
+          "id": "a",
+          "text": "abordent"
+        },
+        {
+          "id": "b",
+          "text": "aborder"
+        },
+        {
+          "id": "c",
+          "text": "abordé"
+        },
+        {
+          "id": "d",
+          "text": "abordaient"
+        },
+        {
+          "id": "e",
+          "text": "aborderaient"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Günümüz için présent."
+    },
+    {
+      "position": 31,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Si le taux de natalité continue de baisser, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "la population vieillit rapidement hier"
+        },
+        {
+          "id": "b",
+          "text": "la population a vieilli rapidement hier"
+        },
+        {
+          "id": "c",
+          "text": "la population vieillira rapidement"
+        },
+        {
+          "id": "d",
+          "text": "la population vieillissait rapidement avant"
+        },
+        {
+          "id": "e",
+          "text": "la population aurait vieilli rapidement"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Gerçekleşebilir koşul: si + présent, ana cümle futur."
+    },
+    {
+      "position": 32,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "------, les marchés financiers se sont repliés dès l'annonce du plan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Grâce à ses électeurs"
+        },
+        {
+          "id": "b",
+          "text": "Conformément au calendrier"
+        },
+        {
+          "id": "c",
+          "text": "Contre toute attente"
+        },
+        {
+          "id": "d",
+          "text": "En vue d'un accord"
+        },
+        {
+          "id": "e",
+          "text": "Au fur et à mesure du plan"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Beklenmedik tepkiyi bildiren 'contre toute attente'."
+    },
+    {
+      "position": 33,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Le gouvernement a lancé une campagne d'information ------ les jeunes votent davantage.",
+      "options": [
+        {
+          "id": "a",
+          "text": "parce que"
+        },
+        {
+          "id": "b",
+          "text": "pour que"
+        },
+        {
+          "id": "c",
+          "text": "bien que"
+        },
+        {
+          "id": "d",
+          "text": "alors que"
+        },
+        {
+          "id": "e",
+          "text": "puisque"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Amaç + subjonctif: 'pour que'."
+    },
+    {
+      "position": 34,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Les manifestants ont défilé dans le calme, ------ la police était présente en nombre.",
+      "options": [
+        {
+          "id": "a",
+          "text": "alors que"
+        },
+        {
+          "id": "b",
+          "text": "pourvu que"
+        },
+        {
+          "id": "c",
+          "text": "à moins que"
+        },
+        {
+          "id": "d",
+          "text": "de peur que"
+        },
+        {
+          "id": "e",
+          "text": "afin que"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Karşıtlık/eşzamanlılık: 'alors que'."
+    },
+    {
+      "position": 35,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "À mesure que les villes s'agrandissent, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "les terres agricoles avaient reculé"
+        },
+        {
+          "id": "b",
+          "text": "les terres agricoles reculeraient"
+        },
+        {
+          "id": "c",
+          "text": "les terres agricoles reculent hier"
+        },
+        {
+          "id": "d",
+          "text": "les terres agricoles reculent"
+        },
+        {
+          "id": "e",
+          "text": "les terres agricoles reculeront hier"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'À mesure que' + présent paralel anlatım."
+    },
+    {
+      "position": 36,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Les chercheurs ont renoncé à poursuivre l'étude, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "afin d'obtenir un financement"
+        },
+        {
+          "id": "b",
+          "text": "faute de financement suffisant"
+        },
+        {
+          "id": "c",
+          "text": "malgré un financement suffisant"
+        },
+        {
+          "id": "d",
+          "text": "bien que financée entièrement"
+        },
+        {
+          "id": "e",
+          "text": "grâce à un financement suffisant"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Faute de' = ... yüzünden/eksikliğinden."
+    },
+    {
+      "position": 37,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Le témoin a affirmé ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "n'avoir rien vu de suspect"
+        },
+        {
+          "id": "b",
+          "text": "rien avoir vu de suspects"
+        },
+        {
+          "id": "c",
+          "text": "n'a rien vu suspectes"
+        },
+        {
+          "id": "d",
+          "text": "n'avoir pas rien vu"
+        },
+        {
+          "id": "e",
+          "text": "avoir rien vu de suspect"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Olumsuz infinitif passé: n'avoir rien vu."
+    },
+    {
+      "position": 38,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Autant l'idée semblait séduisante, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "tant sa mise en œuvre fut séduisante"
+        },
+        {
+          "id": "b",
+          "text": "moins sa mise en œuvre était difficile"
+        },
+        {
+          "id": "c",
+          "text": "aussi sa mise en œuvre est difficile"
+        },
+        {
+          "id": "d",
+          "text": "autant sa mise en œuvre s'est révélée difficile"
+        },
+        {
+          "id": "e",
+          "text": "plus sa mise en œuvre semblait aisée"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Autant ... autant ...' kalıbı."
+    },
+    {
+      "position": 39,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Les sociologues observent que ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "les pratiques religieuses évoluent selon les générations"
+        },
+        {
+          "id": "b",
+          "text": "les pratique religieuses évoluent selon la générations"
+        },
+        {
+          "id": "c",
+          "text": "les religieuses pratiques évoluent selon les générations"
+        },
+        {
+          "id": "d",
+          "text": "les pratiques religieuse évolue selon les générations"
+        },
+        {
+          "id": "e",
+          "text": "les pratiques religieuses évoluer selon les générations"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Dilbilgisel ve anlamsal olarak tam cümle."
+    },
+    {
+      "position": 40,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Peu de gens savent ------ cette tradition remonte au Moyen Âge.",
+      "options": [
+        {
+          "id": "a",
+          "text": "où"
+        },
+        {
+          "id": "b",
+          "text": "quoi"
+        },
+        {
+          "id": "c",
+          "text": "dont"
+        },
+        {
+          "id": "d",
+          "text": "lequel"
+        },
+        {
+          "id": "e",
+          "text": "que"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Savoir que' + tam cümle."
+    },
+    {
+      "position": 41,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Les négociations n'ont pas abouti, ------ les deux parties campent sur leurs positions.",
+      "options": [
+        {
+          "id": "a",
+          "text": "bien que"
+        },
+        {
+          "id": "b",
+          "text": "avant que"
+        },
+        {
+          "id": "c",
+          "text": "car"
+        },
+        {
+          "id": "d",
+          "text": "sans que"
+        },
+        {
+          "id": "e",
+          "text": "pour que"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Gerekçe: 'car'."
+    },
+    {
+      "position": 42,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "Les inégalités d'accès à l'éducation expliquent en grande partie les écarts de revenus entre les régions.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Eğitime erişimdeki eşitsizlikler, bölgeler arasındaki gelir farklarını büyük ölçüde açıklar."
+        },
+        {
+          "id": "b",
+          "text": "Eğitime erişimdeki eşitsizlikler, gelir farklarını yalnızca küçük bir ölçüde etkiler."
+        },
+        {
+          "id": "c",
+          "text": "Bölgeler arasındaki gelir farkları, eğitime erişim eşitsizliklerini büyük ölçüde ortadan kaldırır."
+        },
+        {
+          "id": "d",
+          "text": "Gelir farkları arttıkça bölgelerde eğitime erişim kolaylaşır."
+        },
+        {
+          "id": "e",
+          "text": "Eğitime erişim eşitsizliği, gelir farkları yüzünden ortaya çıkan büyük bir sorundur."
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Expliquer en grande partie' = büyük ölçüde açıklamak."
+    },
+    {
+      "position": 43,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "Bien que la loi soit entrée en vigueur en janvier, son application reste inégale selon les départements.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Yasa yürürlüğe girmediği hâlde ocak ayında bazı illerde uygulanmıştır."
+        },
+        {
+          "id": "b",
+          "text": "Yasa ocak ayında yürürlüğe girdiği için uygulaması her ilde aynıdır."
+        },
+        {
+          "id": "c",
+          "text": "Yasa illere göre farklı uygulandığından ocak ayında yürürlüğe girmiştir."
+        },
+        {
+          "id": "d",
+          "text": "Yasa ocak ayında yürürlüğe girecek, ancak uygulaması eşit olacaktır."
+        },
+        {
+          "id": "e",
+          "text": "Yasa ocak ayında yürürlüğe girmesine rağmen uygulaması illere göre eşitsiz kalmaktadır."
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Bien que' = -e rağmen; 'entrée en vigueur' = yürürlüğe girmiş."
+    },
+    {
+      "position": 44,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "On estime que près d'un tiers des habitants ne se rendent plus aux urnes lors des élections locales.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Yerel seçimlerde sakinlerin yaklaşık üçte birinin artık sandığa gitmediği tahmin edilmektedir."
+        },
+        {
+          "id": "b",
+          "text": "Yerel seçimlere katılan sakinlerin sayısının üçte bir oranında arttığı sanılmaktadır."
+        },
+        {
+          "id": "c",
+          "text": "Sakinlerin yaklaşık üçte biri yerel seçimleri artık düzenlememektedir."
+        },
+        {
+          "id": "d",
+          "text": "Yerel seçimlerde sakinlerin yaklaşık üçte ikisinin sandığa gitmeye başladığı bilinmektedir."
+        },
+        {
+          "id": "e",
+          "text": "Sakinlerin üçte biri artık sandık kurmadığı için seçimler iptal edilmektedir."
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Ne ... plus' = artık ... değil; 'se rendre aux urnes' = sandığa gitmek."
+    },
+    {
+      "position": 45,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Bu araştırma, genç nüfusun siyasete olan ilgisinin azaldığını göstermektedir.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Cette enquête montrera que la politique intéresse moins la jeunesse hier."
+        },
+        {
+          "id": "b",
+          "text": "Cette enquête montre que la politique des jeunes pour l'intérêt diminue."
+        },
+        {
+          "id": "c",
+          "text": "Cette enquête cache que les jeunes s'intéressent beaucoup plus à la politique."
+        },
+        {
+          "id": "d",
+          "text": "Cette enquête montre que l'intérêt des jeunes pour la politique diminue."
+        },
+        {
+          "id": "e",
+          "text": "Cet intérêt montre que les enquêtes des jeunes pour la politique diminuent."
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Montrer que' + indicatif; 'diminuer' = azalmak."
+    },
+    {
+      "position": 46,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Eğer hükümet vergileri düşürseydi, tüketim artmış olurdu.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Si le gouvernement avait baissé les impôts, la consommation aurait augmenté."
+        },
+        {
+          "id": "b",
+          "text": "Si la consommation avait augmenté, le gouvernement baisserait les impôts."
+        },
+        {
+          "id": "c",
+          "text": "Si le gouvernement baissait les impôts, la consommation a augmenté."
+        },
+        {
+          "id": "d",
+          "text": "Si le gouvernement baisse les impôts, la consommation aurait augmenté."
+        },
+        {
+          "id": "e",
+          "text": "Si le gouvernement avait baissé les impôts, la consommation augmentera."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Üçüncü tip koşul: plus-que-parfait + conditionnel passé."
+    },
+    {
+      "position": 47,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Toplantıya katılanların çoğu, önerilen planı destekledi.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Les participants soutiennent le plan de la plupart des réunions proposées."
+        },
+        {
+          "id": "b",
+          "text": "La réunion proposée a soutenu la plupart du plan des participants."
+        },
+        {
+          "id": "c",
+          "text": "Le plan proposé a soutenu la plupart des participants à la réunion."
+        },
+        {
+          "id": "d",
+          "text": "La plupart des participants à la réunion ont soutenu le plan proposé."
+        },
+        {
+          "id": "e",
+          "text": "La plupart des participants à la réunion ont soutenu le plan propose hier."
+        }
+      ],
+      "correct": "d",
+      "explanation": "Özne-nesne ilişkisi: katılanlar planı destekledi."
+    },
+    {
+      "position": 48,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Le tourisme de masse transforme profondément les villes historiques. À Venise, par exemple, plus de vingt millions de visiteurs affluent chaque année, alors que la ville ne compte plus que cinquante mille habitants permanents. Les loyers ont augmenté, les commerces de proximité ont cédé la place aux boutiques de souvenirs, et beaucoup de résidents ont choisi de s'installer sur le continent. Pour réagir, la municipalité a mis en place une taxe d'entrée pour les visiteurs d'un jour. Ses partisans espèrent ainsi réguler les flux ; ses opposants craignent de transformer la ville en musée payant, accessible seulement à ceux qui en ont les moyens.",
+      "question_text": "Selon le texte, qu'est-ce qui a provoqué le départ de nombreux Vénitiens ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le prix trop bas des logements au centre"
+        },
+        {
+          "id": "b",
+          "text": "La hausse des loyers et la disparition des commerces de proximité"
+        },
+        {
+          "id": "c",
+          "text": "La fermeture des musées de la ville"
+        },
+        {
+          "id": "d",
+          "text": "L'interdiction du tourisme dans le centre historique"
+        },
+        {
+          "id": "e",
+          "text": "Le manque de visiteurs pendant l'hiver"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Kira artışı ve mahalle esnafının kaybolması sakinlerin ayrılmasına yol açtı."
+    },
+    {
+      "position": 49,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Le tourisme de masse transforme profondément les villes historiques. À Venise, par exemple, plus de vingt millions de visiteurs affluent chaque année, alors que la ville ne compte plus que cinquante mille habitants permanents. Les loyers ont augmenté, les commerces de proximité ont cédé la place aux boutiques de souvenirs, et beaucoup de résidents ont choisi de s'installer sur le continent. Pour réagir, la municipalité a mis en place une taxe d'entrée pour les visiteurs d'un jour. Ses partisans espèrent ainsi réguler les flux ; ses opposants craignent de transformer la ville en musée payant, accessible seulement à ceux qui en ont les moyens.",
+      "question_text": "La taxe d'entrée a pour objectif ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "de réguler le nombre de visiteurs d'un jour"
+        },
+        {
+          "id": "b",
+          "text": "d'inciter les habitants à rester sur le continent"
+        },
+        {
+          "id": "c",
+          "text": "d'encourager le tourisme de masse"
+        },
+        {
+          "id": "d",
+          "text": "de financer la construction de nouveaux hôtels"
+        },
+        {
+          "id": "e",
+          "text": "de supprimer toutes les boutiques de souvenirs"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Vergi, günübirlik ziyaretçi akışını düzenlemeyi hedefler."
+    },
+    {
+      "position": 50,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Le tourisme de masse transforme profondément les villes historiques. À Venise, par exemple, plus de vingt millions de visiteurs affluent chaque année, alors que la ville ne compte plus que cinquante mille habitants permanents. Les loyers ont augmenté, les commerces de proximité ont cédé la place aux boutiques de souvenirs, et beaucoup de résidents ont choisi de s'installer sur le continent. Pour réagir, la municipalité a mis en place une taxe d'entrée pour les visiteurs d'un jour. Ses partisans espèrent ainsi réguler les flux ; ses opposants craignent de transformer la ville en musée payant, accessible seulement à ceux qui en ont les moyens.",
+      "question_text": "Quelle crainte les opposants expriment-ils ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Que la ville devienne un musée accessible seulement aux plus aisés"
+        },
+        {
+          "id": "b",
+          "text": "Que le nombre d'habitants augmente trop vite"
+        },
+        {
+          "id": "c",
+          "text": "Que les loyers baissent trop"
+        },
+        {
+          "id": "d",
+          "text": "Que les touristes cessent de venir définitivement"
+        },
+        {
+          "id": "e",
+          "text": "Que le continent soit privé de commerces"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Muhalifler şehrin ücretli bir müzeye dönüşmesinden korkuyor."
+    },
+    {
+      "position": 51,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Le tourisme de masse transforme profondément les villes historiques. À Venise, par exemple, plus de vingt millions de visiteurs affluent chaque année, alors que la ville ne compte plus que cinquante mille habitants permanents. Les loyers ont augmenté, les commerces de proximité ont cédé la place aux boutiques de souvenirs, et beaucoup de résidents ont choisi de s'installer sur le continent. Pour réagir, la municipalité a mis en place une taxe d'entrée pour les visiteurs d'un jour. Ses partisans espèrent ainsi réguler les flux ; ses opposants craignent de transformer la ville en musée payant, accessible seulement à ceux qui en ont les moyens.",
+      "question_text": "Le texte présente la situation de Venise comme ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "une critique de la politique du continent"
+        },
+        {
+          "id": "b",
+          "text": "un exemple des effets du tourisme de masse"
+        },
+        {
+          "id": "c",
+          "text": "un problème résolu depuis longtemps"
+        },
+        {
+          "id": "d",
+          "text": "une réussite totale du tourisme durable"
+        },
+        {
+          "id": "e",
+          "text": "un cas isolé sans lien avec le tourisme"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Venedik, kitlesel turizmin etkilerine örnek olarak sunulur."
+    },
+    {
+      "position": 52,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Le concept d'intelligence émotionnelle a été popularisé dans les années 1990. Il désigne la capacité à reconnaître ses propres émotions et celles des autres, puis à les utiliser pour guider son comportement. Plusieurs études montrent que les personnes qui développent cette compétence gèrent mieux le stress et entretiennent des relations plus solides avec leurs collègues. Certains psychologues, cependant, jugent le concept trop vague. Selon eux, il recouvre des traits de personnalité déjà connus et n'est pas toujours mesuré de façon rigoureuse. Le débat reste donc ouvert, même si de nombreuses écoles et entreprises proposent déjà des formations dans ce domaine.",
+      "question_text": "D'après le texte, l'intelligence émotionnelle consiste à ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "éviter toute émotion dans le milieu professionnel"
+        },
+        {
+          "id": "b",
+          "text": "mesurer le stress avec des instruments médicaux"
+        },
+        {
+          "id": "c",
+          "text": "imiter le comportement de ses collègues"
+        },
+        {
+          "id": "d",
+          "text": "remplacer les traits de personnalité par des tests"
+        },
+        {
+          "id": "e",
+          "text": "reconnaître les émotions, les siennes comme celles d'autrui, et s'en servir pour agir"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Tanım: kendi ve başkalarının duygularını tanıyıp davranışı yönlendirmek."
+    },
+    {
+      "position": 53,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Le concept d'intelligence émotionnelle a été popularisé dans les années 1990. Il désigne la capacité à reconnaître ses propres émotions et celles des autres, puis à les utiliser pour guider son comportement. Plusieurs études montrent que les personnes qui développent cette compétence gèrent mieux le stress et entretiennent des relations plus solides avec leurs collègues. Certains psychologues, cependant, jugent le concept trop vague. Selon eux, il recouvre des traits de personnalité déjà connus et n'est pas toujours mesuré de façon rigoureuse. Le débat reste donc ouvert, même si de nombreuses écoles et entreprises proposent déjà des formations dans ce domaine.",
+      "question_text": "Que montrent plusieurs études citées ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Que le stress disparaît totalement avec une formation"
+        },
+        {
+          "id": "b",
+          "text": "Que les entreprises n'en voient aucun intérêt"
+        },
+        {
+          "id": "c",
+          "text": "Que le concept date des années 1960"
+        },
+        {
+          "id": "d",
+          "text": "Que cette compétence aide à mieux gérer le stress et les relations"
+        },
+        {
+          "id": "e",
+          "text": "Que les collègues refusent de collaborer"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Çalışmalar stres yönetimi ve ilişkilerde fayda gösterir."
+    },
+    {
+      "position": 54,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Le concept d'intelligence émotionnelle a été popularisé dans les années 1990. Il désigne la capacité à reconnaître ses propres émotions et celles des autres, puis à les utiliser pour guider son comportement. Plusieurs études montrent que les personnes qui développent cette compétence gèrent mieux le stress et entretiennent des relations plus solides avec leurs collègues. Certains psychologues, cependant, jugent le concept trop vague. Selon eux, il recouvre des traits de personnalité déjà connus et n'est pas toujours mesuré de façon rigoureuse. Le débat reste donc ouvert, même si de nombreuses écoles et entreprises proposent déjà des formations dans ce domaine.",
+      "question_text": "Quelle critique certains psychologues adressent-ils au concept ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il n'intéresse personne en entreprise"
+        },
+        {
+          "id": "b",
+          "text": "Il est trop vague et mal mesuré"
+        },
+        {
+          "id": "c",
+          "text": "Il est trop ancien pour être étudié"
+        },
+        {
+          "id": "d",
+          "text": "Il interdit toute formation"
+        },
+        {
+          "id": "e",
+          "text": "Il ne repose sur aucune émotion"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Eleştiri: kavram belirsiz ve titizlikle ölçülmüyor."
+    },
+    {
+      "position": 55,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Le concept d'intelligence émotionnelle a été popularisé dans les années 1990. Il désigne la capacité à reconnaître ses propres émotions et celles des autres, puis à les utiliser pour guider son comportement. Plusieurs études montrent que les personnes qui développent cette compétence gèrent mieux le stress et entretiennent des relations plus solides avec leurs collègues. Certains psychologues, cependant, jugent le concept trop vague. Selon eux, il recouvre des traits de personnalité déjà connus et n'est pas toujours mesuré de façon rigoureuse. Le débat reste donc ouvert, même si de nombreuses écoles et entreprises proposent déjà des formations dans ce domaine.",
+      "question_text": "La conclusion du texte est que ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "les psychologues sont tous d'accord"
+        },
+        {
+          "id": "b",
+          "text": "les entreprises l'ont abandonné"
+        },
+        {
+          "id": "c",
+          "text": "le débat sur ce concept n'est pas clos"
+        },
+        {
+          "id": "d",
+          "text": "toutes les écoles doivent l'enseigner"
+        },
+        {
+          "id": "e",
+          "text": "le concept est définitivement rejeté"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Metin 'tartışma sürüyor' diyerek biter."
+    },
+    {
+      "position": 56,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Le français est parlé sur tous les continents, mais son avenir se joue en grande partie en Afrique. D'après les projections démographiques, la majorité des francophones vivront sur ce continent d'ici quelques décennies. Cette évolution soulève plusieurs questions : quelle place pour les langues locales à l'école, quelle norme adopter, et comment les écrivains africains peuvent-ils enrichir la langue ? De nombreux linguistes soutiennent que le français sera de plus en plus pluriel, nourri par des expressions et des accents venus de multiples régions. Certains y voient un risque d'éclatement ; d'autres, au contraire, une preuve de vitalité.",
+      "question_text": "Selon le texte, où se jouera en grande partie l'avenir du français ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "En Océanie"
+        },
+        {
+          "id": "b",
+          "text": "En Afrique"
+        },
+        {
+          "id": "c",
+          "text": "En Asie du Sud"
+        },
+        {
+          "id": "d",
+          "text": "En Amérique du Nord"
+        },
+        {
+          "id": "e",
+          "text": "Dans les pays nordiques"
+        }
+      ],
+      "correct": "b",
+      "explanation": "İlk cümle: geleceği büyük ölçüde Afrika'da belirlenecek."
+    },
+    {
+      "position": 57,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Le français est parlé sur tous les continents, mais son avenir se joue en grande partie en Afrique. D'après les projections démographiques, la majorité des francophones vivront sur ce continent d'ici quelques décennies. Cette évolution soulève plusieurs questions : quelle place pour les langues locales à l'école, quelle norme adopter, et comment les écrivains africains peuvent-ils enrichir la langue ? De nombreux linguistes soutiennent que le français sera de plus en plus pluriel, nourri par des expressions et des accents venus de multiples régions. Certains y voient un risque d'éclatement ; d'autres, au contraire, une preuve de vitalité.",
+      "question_text": "Que prévoient les projections démographiques ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Que la France perdra sa langue"
+        },
+        {
+          "id": "b",
+          "text": "Que le nombre de francophones va fortement diminuer"
+        },
+        {
+          "id": "c",
+          "text": "Que la majorité des francophones vivront en Afrique"
+        },
+        {
+          "id": "d",
+          "text": "Que les langues locales disparaîtront"
+        },
+        {
+          "id": "e",
+          "text": "Que le français sera abandonné à l'école"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Frankofonların çoğunluğu Afrika'da yaşayacak."
+    },
+    {
+      "position": 58,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Le français est parlé sur tous les continents, mais son avenir se joue en grande partie en Afrique. D'après les projections démographiques, la majorité des francophones vivront sur ce continent d'ici quelques décennies. Cette évolution soulève plusieurs questions : quelle place pour les langues locales à l'école, quelle norme adopter, et comment les écrivains africains peuvent-ils enrichir la langue ? De nombreux linguistes soutiennent que le français sera de plus en plus pluriel, nourri par des expressions et des accents venus de multiples régions. Certains y voient un risque d'éclatement ; d'autres, au contraire, une preuve de vitalité.",
+      "question_text": "Quelle évolution les linguistes anticipent-ils ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Un français unique sans variation"
+        },
+        {
+          "id": "b",
+          "text": "Un retour à une norme ancienne"
+        },
+        {
+          "id": "c",
+          "text": "Un français plus pluriel, enrichi par des expressions de multiples régions"
+        },
+        {
+          "id": "d",
+          "text": "Un français réservé aux écrivains"
+        },
+        {
+          "id": "e",
+          "text": "Un français sans accents"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Dil daha çoğul olacak."
+    },
+    {
+      "position": 59,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Le français est parlé sur tous les continents, mais son avenir se joue en grande partie en Afrique. D'après les projections démographiques, la majorité des francophones vivront sur ce continent d'ici quelques décennies. Cette évolution soulève plusieurs questions : quelle place pour les langues locales à l'école, quelle norme adopter, et comment les écrivains africains peuvent-ils enrichir la langue ? De nombreux linguistes soutiennent que le français sera de plus en plus pluriel, nourri par des expressions et des accents venus de multiples régions. Certains y voient un risque d'éclatement ; d'autres, au contraire, une preuve de vitalité.",
+      "question_text": "Comment le texte présente-t-il les opinions sur cette évolution ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Personne ne s'y intéresse"
+        },
+        {
+          "id": "b",
+          "text": "Certains y voient un risque, d'autres une preuve de vitalité"
+        },
+        {
+          "id": "c",
+          "text": "Tous la jugent dangereuse"
+        },
+        {
+          "id": "d",
+          "text": "Les écrivains la rejettent unanimement"
+        },
+        {
+          "id": "e",
+          "text": "Les linguistes sont tous enthousiastes"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Metin iki karşıt görüşü aktarır."
+    },
+    {
+      "position": 60,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "— Vous avez trouvé un appartement ?\n— Pas encore, ------\n— Courage, ça finira par arriver.",
+      "options": [
+        {
+          "id": "a",
+          "text": "les loyers sont devenus vraiment trop élevés dans ce quartier."
+        },
+        {
+          "id": "b",
+          "text": "je déménage seulement dans un siècle."
+        },
+        {
+          "id": "c",
+          "text": "les propriétaires m'ont offert trois logements."
+        },
+        {
+          "id": "d",
+          "text": "j'ai acheté un château la semaine dernière."
+        },
+        {
+          "id": "e",
+          "text": "mon appartement est déjà vendu à tous."
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Pas encore' ve 'Courage' ifadeleri bir zorluğu gerektirir."
+    },
+    {
+      "position": 61,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "— Tu as voté dimanche dernier ?\n— ------\n— Dommage, chaque voix compte.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Oui, j'ai voté dans mon salon sans bulletin."
+        },
+        {
+          "id": "b",
+          "text": "Non, j'étais en voyage et je n'ai pas pu procéder par procuration."
+        },
+        {
+          "id": "c",
+          "text": "Non, car le bureau de vote était dans une autre planète."
+        },
+        {
+          "id": "d",
+          "text": "Oui, j'ai voté trois fois de suite."
+        },
+        {
+          "id": "e",
+          "text": "Non, car il n'y avait aucune élection en France."
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Dommage' cevabın olumsuz olduğunu gösterir."
+    },
+    {
+      "position": 62,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "— Pourquoi ce musée est-il fermé ?\n— ------\n— Ah, je reviendrai le mois prochain.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il est ouvert tous les jours depuis toujours."
+        },
+        {
+          "id": "b",
+          "text": "Il a été construit sur la lune."
+        },
+        {
+          "id": "c",
+          "text": "Il est en travaux de rénovation jusqu'à la fin du mois."
+        },
+        {
+          "id": "d",
+          "text": "Il n'a jamais accueilli aucun visiteur."
+        },
+        {
+          "id": "e",
+          "text": "Il n'existe plus depuis trois jours."
+        }
+      ],
+      "correct": "c",
+      "explanation": "Geri dönme kararı geçici bir kapanışla uyumlu."
+    },
+    {
+      "position": 63,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "— Qu'est-ce qui vous a surpris dans ces résultats ?\n— ------\n— Effectivement, personne ne s'y attendait.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le résultat a été publié en retard hier."
+        },
+        {
+          "id": "b",
+          "text": "Les électeurs ont voté sans le savoir."
+        },
+        {
+          "id": "c",
+          "text": "Le café était moins cher qu'avant."
+        },
+        {
+          "id": "d",
+          "text": "Les résultats sont arrivés par bateau."
+        },
+        {
+          "id": "e",
+          "text": "Le taux de participation était nettement plus élevé que prévu."
+        }
+      ],
+      "correct": "e",
+      "explanation": "Cevap beklenmedik bir sonuç bildirmeli."
+    },
+    {
+      "position": 64,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Il n'y a que les élèves inscrits qui peuvent passer l'examen.",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'examen est réservé aux élèves non inscrits."
+        },
+        {
+          "id": "b",
+          "text": "Tous les élèves peuvent passer l'examen, inscrits ou non."
+        },
+        {
+          "id": "c",
+          "text": "Aucun élève n'est autorisé à passer l'examen."
+        },
+        {
+          "id": "d",
+          "text": "Les élèves inscrits ne peuvent pas passer l'examen."
+        },
+        {
+          "id": "e",
+          "text": "Seuls les élèves inscrits sont autorisés à passer l'examen."
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Il n'y a que ... qui' = yalnızca ... olanlar."
+    },
+    {
+      "position": 65,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Le projet a été abandonné faute de moyens.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le projet a reçu plus de moyens que prévu."
+        },
+        {
+          "id": "b",
+          "text": "Le projet a été abandonné grâce à de nouveaux moyens."
+        },
+        {
+          "id": "c",
+          "text": "Le projet a été abandonné parce qu'il manquait de moyens."
+        },
+        {
+          "id": "d",
+          "text": "Les moyens ont été abandonnés à cause du projet."
+        },
+        {
+          "id": "e",
+          "text": "Le projet a continué malgré le manque de moyens."
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Faute de' = ... eksikliğinden dolayı."
+    },
+    {
+      "position": 66,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Il n'a pas tardé à réagir aux critiques.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il a réagi rapidement aux critiques."
+        },
+        {
+          "id": "b",
+          "text": "Il a attendu longtemps avant de réagir."
+        },
+        {
+          "id": "c",
+          "text": "Il a refusé de répondre aux critiques."
+        },
+        {
+          "id": "d",
+          "text": "Il a réagi très lentement aux critiques."
+        },
+        {
+          "id": "e",
+          "text": "Il n'a jamais réagi aux critiques."
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Ne pas tarder à' = gecikmeden, hemen."
+    },
+    {
+      "position": 67,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Quoi qu'il arrive, nous maintiendrons notre décision.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Nous avons abandonné notre décision."
+        },
+        {
+          "id": "b",
+          "text": "Nous ne changerons pas notre décision, même en cas d'imprévu."
+        },
+        {
+          "id": "c",
+          "text": "Nous attendons un imprévu pour décider."
+        },
+        {
+          "id": "d",
+          "text": "Notre décision dépend de ce qui arrivera."
+        },
+        {
+          "id": "e",
+          "text": "Nous changerons notre décision si quelque chose arrive."
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Quoi qu'il arrive' = ne olursa olsun."
+    },
+    {
+      "position": 68,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Le Moyen Âge est parfois présenté comme une période sombre. ------ Les universités, les cathédrales et de nombreuses innovations agricoles datent justement de cette époque.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ainsi, aucune cathédrale n'a été construite à cette époque."
+        },
+        {
+          "id": "b",
+          "text": "Cette période n'a produit aucune invention."
+        },
+        {
+          "id": "c",
+          "text": "Les historiens ont toujours partagé cette vision."
+        },
+        {
+          "id": "d",
+          "text": "Les universités n'existaient pas avant le XXe siècle."
+        },
+        {
+          "id": "e",
+          "text": "Cette image est pourtant largement contestée par les historiens."
+        }
+      ],
+      "correct": "e",
+      "explanation": "Sonraki cümle, Orta Çağ'ın 'karanlık' imajına karşı örnekler verir."
+    },
+    {
+      "position": 69,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Le dialogue social repose sur la confiance entre employeurs et salariés. ------ Lorsque les décisions sont prises sans concertation, les conflits se multiplient.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sans cette confiance, les négociations deviennent très difficiles."
+        },
+        {
+          "id": "b",
+          "text": "Grâce à ce manque, les négociations sont toujours simples."
+        },
+        {
+          "id": "c",
+          "text": "Les employeurs n'ont aucun rôle dans le dialogue."
+        },
+        {
+          "id": "d",
+          "text": "Les conflits n'existent jamais dans ce cadre."
+        },
+        {
+          "id": "e",
+          "text": "Les salariés préfèrent ne jamais négocier."
+        }
+      ],
+      "correct": "a",
+      "explanation": "İkinci cümle güven eksikliğinin sonuçlarını anlatır."
+    },
+    {
+      "position": 70,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Les villes intelligentes utilisent des capteurs pour mesurer la circulation et la pollution. ------ Cependant, certains habitants s'inquiètent de l'usage de ces données personnelles.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Les habitants ont inventé ces capteurs."
+        },
+        {
+          "id": "b",
+          "text": "La pollution a augmenté à cause des capteurs."
+        },
+        {
+          "id": "c",
+          "text": "Ces informations permettent d'adapter les services aux besoins réels des habitants."
+        },
+        {
+          "id": "d",
+          "text": "Ces capteurs ont été supprimés dans toutes les villes."
+        },
+        {
+          "id": "e",
+          "text": "Les données ne servent jamais à rien."
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Cependant' öncesi olumlu bir kullanım bekler."
+    },
+    {
+      "position": 71,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Le sport joue un rôle important dans l'intégration des jeunes. ------ Il leur apprend à respecter des règles communes et à travailler en équipe.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il est réservé aux adultes uniquement."
+        },
+        {
+          "id": "b",
+          "text": "Il favorise en effet les échanges entre jeunes d'origines très différentes."
+        },
+        {
+          "id": "c",
+          "text": "Il interdit aux jeunes de se rencontrer."
+        },
+        {
+          "id": "d",
+          "text": "Il remplace complètement l'école."
+        },
+        {
+          "id": "e",
+          "text": "Il n'a aucun effet sur la vie sociale."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Sonraki cümle spor sayesinde edinilen toplumsal becerileri sıralar."
+    },
+    {
+      "position": 72,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "L'invention de l'imprimerie a bouleversé la circulation des idées. ------ Les livres, auparavant copiés à la main, sont devenus accessibles à un public beaucoup plus large.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elle a permis de diffuser les connaissances à une échelle jusque-là inconnue."
+        },
+        {
+          "id": "b",
+          "text": "Elle n'a eu aucun effet sur la culture."
+        },
+        {
+          "id": "c",
+          "text": "Elle a été interdite dès son apparition."
+        },
+        {
+          "id": "d",
+          "text": "Elle a rendu les livres inaccessibles à tous."
+        },
+        {
+          "id": "e",
+          "text": "Elle a supprimé le besoin de lire."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Kitapların yaygınlaşması bilginin geniş ölçekte yayılmasını gösterir."
+    },
+    {
+      "position": 73,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "La pénurie d'eau menace plusieurs régions du monde. ------ Dans ces zones, l'agriculture irriguée consomme à elle seule la majeure partie des ressources disponibles.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Les spécialistes affirment que l'eau est inépuisable."
+        },
+        {
+          "id": "b",
+          "text": "Les spécialistes recommandent donc de repenser les méthodes d'irrigation."
+        },
+        {
+          "id": "c",
+          "text": "Les régions concernées ont trop de ressources."
+        },
+        {
+          "id": "d",
+          "text": "Aucun spécialiste ne s'intéresse à la question."
+        },
+        {
+          "id": "e",
+          "text": "L'agriculture n'a jamais besoin d'eau."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Sulama tüketimi vurgusu, yöntemlerin yeniden düşünülmesi önerisine götürür."
+    },
+    {
+      "position": 74,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Le journalisme d'investigation a pour mission de révéler des faits que certains voudraient cacher.\n(II) Ses enquêtes exigent souvent plusieurs mois de recherche et de vérification.\n(III) Le pain de campagne se prépare avec un levain naturel et de la farine complète.\n(IV) Elles ont parfois permis de mettre au jour des scandales politiques.\n(V) Cette pratique repose sur la protection des sources.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Ekmek yapımı cümlesi araştırmacı gazetecilik konusundan bağımsızdır."
+    },
+    {
+      "position": 75,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) L'urbanisme moderne cherche à concilier habitat, transports et espaces verts.\n(II) Les quartiers piétons réduisent la pollution sonore et améliorent la qualité de vie.\n(III) La Seine prend sa source en Bourgogne et se jette dans la Manche.\n(IV) Les logements sociaux permettent d'accueillir des familles aux revenus modestes.\n(V) Cet équilibre est difficile à atteindre dans les grandes métropoles.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Seine Nehri'nin kaynağı cümlesi şehir planlaması akışından kopuktur."
+    },
+    {
+      "position": 76,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Les langues régionales font partie du patrimoine culturel de la France.\n(II) Le breton, l'alsacien et le basque en sont quelques exemples.\n(III) Longtemps découragées à l'école, elles bénéficient aujourd'hui d'un regain d'intérêt.\n(IV) Le tennis de Roland-Garros se joue sur terre battue depuis 1928.\n(V) Des associations organisent des cours pour les transmettre aux plus jeunes.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Tenis cümlesi bölgesel diller konusuyla ilgisizdir."
+    },
+    {
+      "position": 77,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Le microcrédit permet à des personnes exclues du système bancaire de financer de petits projets.\n(II) Il s'adresse surtout aux femmes qui souhaitent créer une activité.\n(III) Les montants prêtés sont modestes, mais les taux de remboursement sont élevés.\n(IV) Les voyages en train à grande vitesse ont fortement augmenté depuis les années 1980.\n(V) Cette formule a contribué à réduire la pauvreté dans plusieurs pays.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Hızlı tren cümlesi mikro kredi konusundan sapar."
+    },
+    {
+      "position": 78,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Le droit d'asile protège les personnes persécutées dans leur pays d'origine.\n(II) Chaque demande est examinée par un organisme spécialisé.\n(III) Les délais d'examen varient considérablement d'un pays à l'autre.\n(IV) Le fromage de Comté est fabriqué dans le Jura selon un cahier des charges strict.\n(V) Pendant la procédure, les demandeurs peuvent bénéficier d'un hébergement.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Peynir cümlesi iltica hakkından bağımsızdır."
+    },
+    {
+      "position": 79,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) La mémoire humaine ne fonctionne pas comme un enregistrement fidèle.\n(II) Chaque souvenir est reconstruit à chaque fois qu'on y fait appel.\n(III) Les émotions peuvent déformer ou renforcer certains détails.\n(IV) Le célèbre pont du Gard a été construit par les Romains.\n(V) C'est pourquoi les témoignages doivent être recoupés avec d'autres preuves.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Pont du Gard cümlesi belleğin işleyişiyle ilgisizdir."
+    },
+    {
+      "position": 80,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Les océans absorbent une grande partie du dioxyde de carbone émis par les activités humaines.\n(II) Cette absorption entraîne une acidification progressive de l'eau.\n(III) Les coraux et les coquillages en sont particulièrement affectés.\n(IV) Le Mont-Blanc est le plus haut sommet des Alpes.\n(V) Les scientifiques appellent à réduire rapidement les émissions de gaz à effet de serre.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Mont Blanc cümlesi okyanus asitlenmesi konusundan kopuktur."
+    }
+  ]
+}
