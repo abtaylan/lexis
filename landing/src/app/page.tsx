@@ -3,9 +3,11 @@ import { Header } from '@/components/Header';
 import { Hero } from '@/components/Hero';
 import { Features } from '@/components/Features';
 import { Games } from '@/components/Games';
+import { WordLab } from '@/components/WordLab';
 import { LexoLexa } from '@/components/LexoLexa';
 import { ExamPrep } from '@/components/ExamPrep';
 import { MoreFeatures } from '@/components/MoreFeatures';
+import { MoreApp } from '@/components/MoreApp';
 import { Showcase } from '@/components/Showcase';
 import { HowItWorks } from '@/components/HowItWorks';
 import { AppDownload } from '@/components/AppDownload';
@@ -33,9 +35,11 @@ export default function HomePage() {
         <LangMarquee />
         <Features />
         <Games />
+        <WordLab />
         <LexoLexa />
         <ExamPrep />
         <MoreFeatures />
+        <MoreApp />
         <Showcase />
         <HowItWorks />
         <AppDownload />
