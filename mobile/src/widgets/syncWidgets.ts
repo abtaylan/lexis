@@ -1,8 +1,21 @@
 // src/widgets/syncWidgets.ts — uygulama açıkken widget'ları hemen yeniler
-// (günün kelimesi dashboard'a yüklenince, dil değişince). Sadece Android.
+// (günün kelimesi dashboard'a yüklenince, dil değişince).
+// Android: react-native-android-widget + Wear OS + Android Auto.
+// iOS: App Group özeti + WidgetKit yenileme (bkz. iosWidgetSync.ts).
 import { Platform } from 'react-native';
 
-export async function syncAndroidWidgets(): Promise<void> {
+export async function syncWidgets(): Promise<void> {
+  if (Platform.OS === 'ios') {
+    try {
+      const { getWidgetLocale, loadWidgetState } = require('./widgetData');
+      const { syncIosWidgets } = require('./iosWidgetSync');
+      const [state, locale] = await Promise.all([loadWidgetState(true), getWidgetLocale()]);
+      await syncIosWidgets(state, locale);
+    } catch {
+      // widget hedefi yok / modül hazır değilse sessizce geç
+    }
+    return;
+  }
   if (Platform.OS !== 'android') return;
   try {
     const { requestWidgetUpdate } = require('react-native-android-widget');
@@ -44,3 +57,6 @@ export async function syncAndroidWidgets(): Promise<void> {
     // widget yoksa / modül hazır değilse sessizce geç
   }
 }
+
+/** Eski ad (geriye dönük uyumluluk). */
+export const syncAndroidWidgets = syncWidgets;

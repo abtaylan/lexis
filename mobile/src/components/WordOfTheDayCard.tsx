@@ -16,7 +16,7 @@ import { wordsApi } from '@/api/words';
 import { useThemeColors } from '@/hooks/useThemeColors';
 import { useLocale } from '@/i18n';
 import { radius, spacing } from '@/constants/theme';
-import { syncAndroidWidgets } from '@/widgets/syncWidgets';
+import { syncWidgets } from '@/widgets/syncWidgets';
 
 const L: Record<'tr' | 'en' | 'nl' | 'ko' | 'zh', Record<string, string>> = {
   tr: {
@@ -59,7 +59,7 @@ export function WordOfTheDayCard() {
 
   // Android ana ekran widget'ını günün kelimesiyle eşitle (diğer platformlarda no-op).
   useEffect(() => {
-    if (data?.found) void syncAndroidWidgets();
+    if (data?.found) void syncWidgets();
   }, [data?.found, data?.word]);
 
   if (!data || !data.found) return null;
