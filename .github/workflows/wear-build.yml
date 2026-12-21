@@ -1,0 +1,40 @@
+name: Wear OS Build
+
+# Galaxy Watch (Wear OS) uygulamasını derler. EAS build kotası HARCAMAZ.
+# Çalıştırma: GitHub > Actions > "Wear OS Build" > Run workflow.
+# Çıktılar (Artifacts): debug APK (saate yan yükleme/test) ve release AAB (Play Console Wear OS kanalı).
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - "wear/**"
+      - ".github/workflows/wear-build.yml"
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: wear
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: "8.9"
+      - name: Build (debug APK + release AAB)
+        run: |
+          # Telefon uygulamasının (EAS) sürüm kodlarıyla çakışmasın diye 100000 + çalıştırma no
+          export WEAR_VERSION_CODE=$((100000 + GITHUB_RUN_NUMBER))
+          gradle --no-daemon :app:assembleDebug :app:bundleRelease
+      - uses: actions/upload-artifact@v4
+        with:
+          name: lexis-wear-debug-apk
+          path: wear/app/build/outputs/apk/debug/*.apk
+      - uses: actions/upload-artifact@v4
+        with:
+          name: lexis-wear-release-aab
+          path: wear/app/build/outputs/bundle/release/*.aab

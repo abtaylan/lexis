@@ -1,0 +1,20 @@
+plugins {
+  id 'com.android.library'
+  id 'expo-module-gradle-plugin'
+}
+
+group = 'expo.modules.lexiswear'
+version = '1.0.0'
+
+android {
+  namespace "expo.modules.lexiswear"
+  defaultConfig {
+    versionCode 1
+    versionName '1.0.0'
+  }
+}
+
+dependencies {
+  // Wearable Data Layer (telefon <-> Wear OS saat)
+  implementation "com.google.android.gms:play-services-wearable:18.2.0"
+}

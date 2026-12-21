@@ -1,0 +1,21 @@
+plugins {
+  id 'com.android.library'
+  id 'expo-module-gradle-plugin'
+}
+
+group = 'expo.modules.lexisauto'
+version = '1.0.0'
+
+android {
+  namespace "expo.modules.lexisauto"
+  defaultConfig {
+    versionCode 1
+    versionName '1.0.0'
+  }
+}
+
+dependencies {
+  // Android Auto / araç medya oturumu (MediaLibraryService) ve çalma
+  implementation "androidx.media3:media3-exoplayer:1.4.1"
+  implementation "androidx.media3:media3-session:1.4.1"
+}

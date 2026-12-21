@@ -4,6 +4,7 @@ import React from 'react';
 import type { WidgetTaskHandlerProps } from 'react-native-android-widget';
 import { MediumWordWidget, SmallWordWidget } from './WordWidgets';
 import { getWidgetLocale, loadWidgetState } from './widgetData';
+import { pushDigestToWatch } from './wearSync';
 
 export const WIDGET_NAMES = ['LexisWordSmall', 'LexisWordMedium'] as const;
 
@@ -19,6 +20,8 @@ export async function widgetTaskHandler(props: WidgetTaskHandlerProps) {
         loadWidgetState(widgetAction === 'WIDGET_ADDED'),
         getWidgetLocale(),
       ]);
+      // Saati de güncel tut (uygulama açılmasa bile ~30 dk'da bir). Hata olursa widget etkilenmesin.
+      pushDigestToWatch(state, locale).catch(() => {});
       renderWidget(
         widgetInfo.widgetName === 'LexisWordMedium' ? (
           <MediumWordWidget state={state} locale={locale} />

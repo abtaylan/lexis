@@ -10,6 +10,8 @@ import { bulkStorage, secureStorage } from '@/utils/storage';
 
 const CACHE_KEY = 'lexis_widget_cache_v1';
 const LOCALE_KEY = 'lexis_ui_locale'; // i18n/index.tsx ile aynı anahtar
+const HISTORY_KEY = 'lexis_widget_history_v1';
+const HISTORY_DAYS = 7;
 const MAX_AGE_MS = 3 * 60 * 60 * 1000; // 3 saat
 
 export interface WidgetWord {
@@ -18,6 +20,12 @@ export interface WidgetWord {
   example: string;
   level: string;
   streak: number;
+}
+
+export interface WidgetHistoryItem {
+  day: string;
+  word: string;
+  meaning: string;
 }
 
 export type WidgetState =
@@ -47,6 +55,23 @@ async function readCache(): Promise<CacheEntry | null> {
   }
 }
 
+/** Son 7 günün kelimeleri (yeniden eskiye). Saat mini quiz'i bunlardan üretir. */
+export async function getHistory(): Promise<WidgetHistoryItem[]> {
+  const raw = await bulkStorage.getItem(HISTORY_KEY);
+  if (!raw) return [];
+  try {
+    return JSON.parse(raw) as WidgetHistoryItem[];
+  } catch {
+    return [];
+  }
+}
+
+async function pushHistory(entry: CacheEntry): Promise<void> {
+  const list = (await getHistory()).filter((h) => h.day !== entry.day);
+  list.unshift({ day: entry.day, word: entry.word, meaning: entry.meaning });
+  await bulkStorage.setItem(HISTORY_KEY, JSON.stringify(list.slice(0, HISTORY_DAYS)));
+}
+
 export async function getWidgetLocale(): Promise<string> {
   return (await bulkStorage.getItem(LOCALE_KEY)) ?? 'tr';
 }
@@ -56,6 +81,7 @@ export async function loadWidgetState(force = false): Promise<WidgetState> {
   const token = await secureStorage.getItem(TOKEN_KEY);
   if (!token) {
     await bulkStorage.removeItem(CACHE_KEY);
+    await bulkStorage.removeItem(HISTORY_KEY);
     return { kind: 'open' };
   }
 
@@ -87,6 +113,7 @@ export async function loadWidgetState(force = false): Promise<WidgetState> {
       savedAt: Date.now(),
     };
     await bulkStorage.setItem(CACHE_KEY, JSON.stringify(entry));
+    await pushHistory(entry);
     return { kind: 'word', data: entry };
   } catch {
     if (cache) return { kind: 'word', data: cache };

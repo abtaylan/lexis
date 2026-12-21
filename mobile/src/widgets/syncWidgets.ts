@@ -9,6 +9,8 @@ export async function syncAndroidWidgets(): Promise<void> {
     const React = require('react');
     const { MediumWordWidget, SmallWordWidget } = require('./WordWidgets');
     const { getWidgetLocale, loadWidgetState } = require('./widgetData');
+    const { flushWatchQuizResults, pushDigestToWatch } = require('./wearSync');
+    const { syncAutoCatalog } = require('./autoSync');
 
     const [state, locale] = await Promise.all([loadWidgetState(true), getWidgetLocale()]);
 
@@ -20,6 +22,24 @@ export async function syncAndroidWidgets(): Promise<void> {
       widgetName: 'LexisWordMedium',
       renderWidget: () => React.createElement(MediumWordWidget, { state, locale }),
     });
+
+    // Galaxy Watch (Wear OS): kelime/seri/dil özetini gönder, saatteki quiz sonuçlarını al.
+    try {
+      await pushDigestToWatch(state, locale);
+      await flushWatchQuizResults();
+    } catch {
+      // saat/modül yoksa sessizce geç
+    }
+
+    // Android Auto: giriş yapılmışsa Müzikle Öğren şarkı kataloğunu araç servisine yaz.
+    // (Dil değiştiyse hemen, aksi halde en çok 6 saatte bir — bkz. autoSync.ts.)
+    if (state.kind !== 'open') {
+      try {
+        await syncAutoCatalog(locale);
+      } catch {
+        // şarkı listesi alınamazsa sessizce geç
+      }
+    }
   } catch {
     // widget yoksa / modül hazır değilse sessizce geç
   }
