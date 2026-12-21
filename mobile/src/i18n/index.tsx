@@ -6,6 +6,7 @@
 import React, { createContext, useContext, useEffect, useMemo, useState } from 'react';
 import { I18nManager } from 'react-native';
 import { bulkStorage } from '@/utils/storage';
+import { syncAndroidWidgets } from '@/widgets/syncWidgets';
 import { LOCALE_META, RTL_LOCALES, type Locale, type UiLocale } from './locales';
 import translationsJson from './translations.json';
 import { MOBILE_STRINGS, type MobileStrings } from './mobileStrings';
@@ -84,7 +85,7 @@ export function LocaleProvider({ children }: { children: React.ReactNode }) {
 
   const setLocale = (l: UiLocale) => {
     setLocaleState(l);
-    bulkStorage.setItem(STORAGE_KEY, l);
+    bulkStorage.setItem(STORAGE_KEY, l).then(() => syncAndroidWidgets());
     // NOT: I18nManager.forceRTL tam düzen (layout) çevirisi için uygulamanın
     // yeniden başlatılmasını gerektirir. Faz 1'de sadece metin hizalaması
     // isRTL bayrağıyla ekranlarda elle yönetiliyor; tam native RTL flip

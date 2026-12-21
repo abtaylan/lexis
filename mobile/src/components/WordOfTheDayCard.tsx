@@ -8,7 +8,7 @@
 // sorgusunu kendi yapar, veri yoksa (found=false) ya da hata durumunda
 // sessizce hiçbir şey göstermez. DailyWordCard ile KARIŞTIRILMASIN — o
 // ayrı bir özellik ("Günlük Kelime Avı" Wordle oyunu).
-import React from 'react';
+import React, { useEffect } from 'react';
 import { StyleSheet, Text, View } from 'react-native';
 import { useQuery } from '@tanstack/react-query';
 import { BookOpen } from 'lucide-react-native';
@@ -16,6 +16,7 @@ import { wordsApi } from '@/api/words';
 import { useThemeColors } from '@/hooks/useThemeColors';
 import { useLocale } from '@/i18n';
 import { radius, spacing } from '@/constants/theme';
+import { syncAndroidWidgets } from '@/widgets/syncWidgets';
 
 const L: Record<'tr' | 'en' | 'nl' | 'ko' | 'zh', Record<string, string>> = {
   tr: {
@@ -55,6 +56,11 @@ export function WordOfTheDayCard() {
     queryFn: wordsApi.wordOfTheDay,
     retry: false,
   });
+
+  // Android ana ekran widget'ını günün kelimesiyle eşitle (diğer platformlarda no-op).
+  useEffect(() => {
+    if (data?.found) void syncAndroidWidgets();
+  }, [data?.found, data?.word]);
 
   if (!data || !data.found) return null;
 

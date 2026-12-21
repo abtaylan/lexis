@@ -92,7 +92,36 @@
         }
       ],
       "./plugins/withStripAudioBackgroundMode.js",
-      "./plugins/withAndroidMinify.js"
+      "./plugins/withAndroidMinify.js",
+      [
+        "react-native-android-widget",
+        {
+          "widgets": [
+            {
+              "name": "LexisWordSmall",
+              "label": "Lexis · Word of the Day",
+              "description": "Word of the day and its meaning",
+              "minWidth": "110dp",
+              "minHeight": "110dp",
+              "targetCellWidth": 2,
+              "targetCellHeight": 2,
+              "resizeMode": "horizontal|vertical",
+              "updatePeriodMillis": 1800000
+            },
+            {
+              "name": "LexisWordMedium",
+              "label": "Lexis · Word of the Day + Streak",
+              "description": "Word, meaning, example, streak and quick quiz",
+              "minWidth": "250dp",
+              "minHeight": "110dp",
+              "targetCellWidth": 4,
+              "targetCellHeight": 2,
+              "resizeMode": "horizontal|vertical",
+              "updatePeriodMillis": 1800000
+            }
+          ]
+        }
+      ]
     ],
     "experiments": {
       "typedRoutes": true,
