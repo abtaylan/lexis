@@ -11,6 +11,14 @@ export async function syncWidgets(): Promise<void> {
       const { syncIosWidgets } = require('./iosWidgetSync');
       const [state, locale] = await Promise.all([loadWidgetState(true), getWidgetLocale()]);
       await syncIosWidgets(state, locale);
+      // Apple Watch: kelime/seri/dil özetini gönder, saatteki quiz sonuçlarını al.
+      try {
+        const { flushAppleWatchQuizResults, pushDigestToAppleWatch } = require('./watchSync');
+        await pushDigestToAppleWatch(state, locale);
+        await flushAppleWatchQuizResults();
+      } catch {
+        // saat/modül yoksa sessizce geç
+      }
     } catch {
       // widget hedefi yok / modül hazır değilse sessizce geç
     }
