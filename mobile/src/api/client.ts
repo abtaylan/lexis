@@ -16,6 +16,22 @@ import axios from 'axios';
 import Constants from 'expo-constants';
 import { DeviceEventEmitter, Platform } from 'react-native';
 import { secureStorage } from '@/utils/storage';
+import { isOnline, setOnline } from '@/lib/offline/network';
+import { cacheKey, cacheRead, cacheWrite } from '@/lib/offline/cache';
+import { enqueueWrite, isQueueable } from '@/lib/offline/queue';
+import { localWordsDue, localWordsList } from '@/lib/offline/localWords';
+
+// Çevrimdışı mod (23 Aralık 2026): GET yanıtları cihaza yazılır, ağ yokken oradan döner;
+// izinli yazma istekleri sıraya alınıp bağlantı gelince gönderilir (bkz. lib/offline/*).
+const NO_CACHE = /^\/(auth|duels?|focus|roleplay|ads?|subscriptions?|messages?|live|games\/sessions|harf\/sessions|mock\/sessions|exams\/sessions|image-scan|premium-program)(\/|$|\?)/;
+function shouldCacheGet(config: { method?: string; url?: string; responseType?: string; headers?: unknown }): boolean {
+  if ((config.method ?? 'get').toLowerCase() !== 'get') return false;
+  if (config.responseType && config.responseType !== 'json') return false;
+  return !!config.url && !NO_CACHE.test(config.url);
+}
+function isNetworkFailure(error: { response?: unknown; code?: string }): boolean {
+  return !error.response && error.code !== 'ERR_CANCELED';
+}
 
 // admin panelde "kayit platformu" + kullanici bazli giris istatistikleri
 // icin (bkz. backend/app/services/login_events_service.py, migration
@@ -51,6 +67,8 @@ api.interceptors.request.use(async (config) => {
     config.headers = config.headers ?? {};
     (config.headers as Record<string, string>).Authorization = `Bearer ${token}`;
   }
+  // Çevrimdışıyken uzun timeout'ta bekletme — önbelleğe hızlı düş.
+  if (!isOnline()) config.timeout = 4000;
   return config;
 });
 
@@ -130,8 +148,39 @@ async function tryRefreshToken(): Promise<string | null> {
 }
 
 api.interceptors.response.use(
-  (res) => res,
+  (res) => {
+    if (!isOnline()) setOnline(true);
+    const cfg = res.config;
+    if (shouldCacheGet(cfg) && res.status === 200) {
+      void cacheWrite(cacheKey(cfg.url ?? '', cfg.params as Record<string, unknown> | undefined), res.data);
+    }
+    return res;
+  },
   async (error) => {
+    // ---- Çevrimdışı katmanı: yanıt yok = ağ yok ----
+    if (error?.config && !error.response && isNetworkFailure(error)) {
+      const cfg = error.config as { method?: string; url?: string; params?: Record<string, unknown>; data?: unknown; responseType?: string; headers?: Record<string, string> };
+      const replay = cfg.headers?.['x-lexis-replay'];
+      if (!replay) {
+        if (shouldCacheGet(cfg)) {
+          const hit = await cacheRead(cacheKey(cfg.url ?? '', cfg.params));
+          let localData: unknown = hit ? hit.data : null;
+          if (!hit && cfg.url === '/words') localData = await localWordsList(cfg.params);
+          if (!hit && cfg.url === '/words/due/today') localData = await localWordsDue();
+          if (hit || localData) {
+            setOnline(false);
+            return { data: localData, status: 200, statusText: 'OK', headers: { 'x-lexis-offline': '1' }, config: error.config, request: {} };
+          }
+        } else if (isQueueable(cfg.method, cfg.url)) {
+          let body: unknown = cfg.data;
+          if (typeof body === 'string') { try { body = JSON.parse(body); } catch { /* ham bırak */ } }
+          await enqueueWrite({ method: (cfg.method ?? 'post').toLowerCase() as 'post' | 'put' | 'patch', url: cfg.url ?? '', data: body, params: cfg.params });
+          setOnline(false);
+          return { data: { queued: true, offline: true }, status: 202, statusText: 'Queued', headers: { 'x-lexis-offline': '1' }, config: error.config, request: {} };
+        }
+      }
+      setOnline(false);
+    }
     const originalRequest = error.config as (typeof error.config & { _retry?: boolean }) | undefined;
     // Web'deki mantıkla aynı: sadece daha önce bir token ile yapılmış istekte
     // 401 alınırsa "oturum süresi doldu" say. Login/Register'da 401 = yanlış

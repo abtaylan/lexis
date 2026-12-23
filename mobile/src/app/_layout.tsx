@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
+import { isOnline } from '@/lib/offline/network';
 import { Stack } from 'expo-router';
 import * as SplashScreen from 'expo-splash-screen';
 import { QueryClient } from '@tanstack/react-query';
@@ -37,14 +38,16 @@ SplashScreen.preventAutoHideAsync().catch(() => {});
 // gcTime, persister'in maxAge'inden KUCUK OLAMAZ -- kucuk olursa React
 // Query, persister diske yazmadan onbellegi cop toplayabilir.
 const ONE_DAY_MS = 1000 * 60 * 60 * 24;
+// Çevrimdışı mod (23 Aralık 2026): sorgu önbelleği 30 gün tutulur; ağ yokken ekranlar son veriyi gösterir.
+const OFFLINE_MAX_AGE_MS = ONE_DAY_MS * 30;
 
 const queryClient = new QueryClient({
-  defaultOptions: { queries: { retry: 1, staleTime: 30_000, gcTime: ONE_DAY_MS } },
+  defaultOptions: { queries: { retry: (n: number) => isOnline() && n < 1, staleTime: 30_000, gcTime: OFFLINE_MAX_AGE_MS } },
 });
 
 const asyncStoragePersister = createAsyncStoragePersister({
   storage: AsyncStorage,
-  key: 'lexis_query_cache_v1',
+  key: 'lexis_query_cache_v2',
 });
 
 // Özel açılış animasyonu (4 Ekim 2026): native expo-splash-screen statik
@@ -212,7 +215,7 @@ export default function RootLayout() {
       <GestureHandlerRootView style={{ flex: 1 }}>
         <PersistQueryClientProvider
           client={queryClient}
-          persistOptions={{ persister: asyncStoragePersister, maxAge: ONE_DAY_MS }}
+          persistOptions={{ persister: asyncStoragePersister, maxAge: OFFLINE_MAX_AGE_MS }}
         >
           <ThemeProvider>
             <LocaleProvider>

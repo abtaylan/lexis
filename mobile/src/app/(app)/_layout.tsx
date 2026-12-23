@@ -14,6 +14,7 @@ import { KidTabBar } from '@/components/kids/KidTabBar';
 import { KidPremiumModal } from '@/components/kids/KidPremiumModal';
 import { isKidAllowedScreen, useKidMode } from '@/store/kidMode';
 import { FocusSessionProvider } from '@/store/focusSession';
+import { OfflineManager } from '@/components/OfflineManager';
 
 // Alt sekme çubuğu — telefon ekranlarında 5 sekmenin metin etiketiyle sığmaması
 // (tablet için tasarlanmış "Dashboard" gibi uzun etiketler dar ekranlarda
@@ -132,6 +133,7 @@ function AppTabsLayoutInner() {
   return (
     <>
     {kidMode ? <KidPremiumModal /> : <PremiumLimitModal />}
+    <OfflineManager />
     <Tabs
       tabBar={kidMode ? () => <KidTabBar /> : undefined}
       screenOptions={{
@@ -176,6 +178,7 @@ function AppTabsLayoutInner() {
       <Tabs.Screen name="kids-wardrobe" options={{ href: null, headerShown: false }} />
       <Tabs.Screen name="kids-me" options={{ href: null, headerShown: false }} />
       <Tabs.Screen name="kids-board" options={{ href: null, headerShown: false }} />
+      <Tabs.Screen name="offline-content" options={{ href: null, headerShown: false }} />
       <Tabs.Screen name="notifications" options={{ href: null, headerShown: false }} />
       <Tabs.Screen name="quiz" options={{ href: null, headerShown: false }} />
       <Tabs.Screen name="flashcards" options={{ href: null, headerShown: false }} />

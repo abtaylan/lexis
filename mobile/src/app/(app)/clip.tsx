@@ -4,6 +4,7 @@
 // İki bağımsız eksen: ŞARKI SEVİYESİ (A1-C2) ve OYUN ZORLUĞU (basic..pro, çarpan X2..X10).
 // Canlar bitince: 1. devam ödüllü reklam, sonrakiler artan XP (25, 50, 75...); XP yetmezse şarkıdan çıkılır.
 // Geri butonu standardı: BackBar (altta, mavi, önceki ekrana). expo-audio STATİK import EDİLMEZ (lib/questSounds.ts notu).
+import { useOfflineAudioUri } from '@/lib/offline/media';
 import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { ActivityIndicator, Pressable, ScrollView, Text, TextInput, View } from 'react-native';
 import { useLocalSearchParams, useRouter } from 'expo-router';
@@ -53,7 +54,8 @@ interface AudioCtl {
   play: (from?: number) => void; seek: (t: number) => void; pause: () => void; time: () => number; ended: () => boolean;
   setRate: (r: number) => void; range: (start: number, end: number, rate: number) => void; stop: () => void;
 }
-function useAudio(url: string): AudioCtl {
+function useAudio(remoteUrl: string): AudioCtl {
+  const url = useOfflineAudioUri(remoteUrl); // indirilmişse cihazdaki kopya (çevrimdışı mod)
   const pl = useRef<AudioPlayerLike | null>(null);
   const timer = useRef<ReturnType<typeof setTimeout> | null>(null);
   useEffect(() => {

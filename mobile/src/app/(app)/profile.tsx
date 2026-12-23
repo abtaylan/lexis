@@ -6,8 +6,9 @@ import { bulkStorage } from '@/utils/storage';
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
 import { LinearGradient } from 'expo-linear-gradient';
 import { router } from 'expo-router';
-import { Gift, Mail, ShieldCheck, Info, Globe, Sun, Moon, Smartphone, LogOut, Trash2, RotateCcw, CircleHelp, Languages as LanguagesIcon, Crown, ChevronRight } from 'lucide-react-native';
+import { WifiOff, Gift, Mail, ShieldCheck, Info, Globe, Sun, Moon, Smartphone, LogOut, Trash2, RotateCcw, CircleHelp, Languages as LanguagesIcon, Crown, ChevronRight } from 'lucide-react-native';
 import { useLocale, LOCALE_META } from '@/i18n';
+import { offlineT } from '@/i18n/offlineStrings';
 import { authApi } from '@/api/auth';
 import { languagesApi, userLanguagesApi } from '@/api/languages';
 import { referralsApi } from '@/api/referrals';
@@ -186,6 +187,19 @@ export default function ProfileScreen() {
           yönlendiren bir CTA gösterir. Metinler merkezi i18n sözlüğünden
           (premiumGet/premiumActive/premiumPageSubtitle/premiumPeriodEndTpl) —
           bunlar zaten vardı, hiç kullanılmıyordu. */}
+      <Pressable onPress={() => router.push('/(app)/offline-content' as Parameters<typeof router.push>[0])}>
+        <Card style={{ marginBottom: spacing.md }}>
+          <View style={{ flexDirection: 'row', alignItems: 'center', gap: spacing.md }}>
+            <View style={[styles.premiumIconWrap, { backgroundColor: c.primarySoft }]}>
+              <WifiOff color={c.primary} size={20} />
+            </View>
+            <View style={{ flex: 1 }}>
+              <Text style={{ color: c.text, fontSize: 15, fontWeight: '700' }}>{offlineT(locale).title}</Text>
+              <Text style={{ color: c.textSecondary, fontSize: 12, marginTop: 2 }}>{offlineT(locale).sub}</Text>
+            </View>
+          </View>
+        </Card>
+      </Pressable>
       <Pressable onPress={() => router.push('/(app)/premium')}>
         <Card
           style={[

@@ -2,6 +2,8 @@
 // karşılığı. 401 durumunda api/client.ts'teki unauthorized event'i burada
 // dinlenir ve logout() tetiklenir (web'deki window.location.href yerine).
 import React, { createContext, useCallback, useContext, useEffect, useState } from 'react';
+import { cacheClearAll } from '@/lib/offline/cache';
+import { clearQueue } from '@/lib/offline/queue';
 import { secureStorage, bulkStorage } from '@/utils/storage';
 import { setUnauthorizedHandler, TOKEN_KEY, REFRESH_TOKEN_KEY } from '@/api/client';
 import type { User } from '@/api/types';
@@ -30,6 +32,8 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
     await secureStorage.removeItem(TOKEN_KEY);
     await secureStorage.removeItem(REFRESH_TOKEN_KEY);
     await bulkStorage.removeItem(USER_KEY);
+    void cacheClearAll();
+    void clearQueue();
   }, []);
 
   useEffect(() => {

@@ -56,6 +56,7 @@ const PARENT: Record<string, string> = {
   'lexo-treasure': 'lexo-games',
   // Hesap
   premium: 'profile',
+  'offline-content': 'profile',
   rewards: 'profile',
 };
 
@@ -104,5 +105,5 @@ export const AUTO_BACK_SCREENS = new Set<string>([
   'exam-suggest', 'exam-topic-practice', 'flashcards', 'friends', 'image-scan', 'league',
   'league-detail', 'messages', 'notifications', 'quests', 'quiz', 'report',
   'rewards', 'roadmap', 'stats', 'study-focus-topics', 'study-notes',
-  'study-notes-detail', 'user-profile', 'weak-difficulty',
+  'study-notes-detail', 'user-profile', 'weak-difficulty', 'offline-content',
 ]);
