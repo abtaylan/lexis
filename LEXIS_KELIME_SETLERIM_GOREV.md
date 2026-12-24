@@ -59,3 +59,9 @@ Talep: kullanıcı kelimeleri Quizlet'e yüklemiş, "ilk hafta / ikinci hafta" d
 - Seti böl → plan + N set; Geri bir üst sayfaya döner.
 - Ücretsiz limit aşılınca premium yönlendirmesi; çocuk modu ana hesabın paketini izler.
 - Çocuk modunda web mobille birebir; çevrimdışı çalışır.
+
+## 9. Uygulama durumu (24 Aralık 2026)
+- Faz 1–2 TAMAM (backend, mobil, web, çocuk modu, offline okuma, Seti böl, "Oyunlarda kullan" = Pekiştir/oyun beslemesi). Migration 162 canlıda uygulandı.
+- Faz 3: web'de CSV/TSV/TXT dosya yükleme; "Eksikleri otomatik doldur" (örnek cümle + kelime türü, kendi `general_word_pool` havuzumuzdan, ücretsiz). Mobilde dosya seçici YOK (native paket + yeni build gerekir); Excel'den kopyala-yapıştır (Tab) çalışıyor.
+- İPTAL: fotoğraftan kelime alma (yapılmayacak). Lexis Teach ödev atama: ayrı iş, bu görevden çıkarıldı. Paylaşım kodu (üret/katıl) hazır.
+- Kelime ekleme akışı: kullanıcı seti kendisi adlandırır; kelime türü (isim/fiil…) isteğe bağlı etiket; ekleme sırasında set seçilir.

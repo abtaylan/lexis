@@ -19,6 +19,7 @@ Tablolar: supabase/migrations/162_kelime_setlerim.sql (study_plans, word_sets, w
   PATCH/DELETE /items/{item_id}
   POST   /{id}/progress            çalışma sonucu {results:[{item_id,correct}]}
   POST   /{id}/split               seti N'er kartlık setlere böl + plan oluştur
+  POST   /{id}/autofill            boş örnek/tür alanlarını kendi havuzumuzdan doldur
   POST   /{id}/to-words            seti "kelimelerim"e kopyala (mevcut oyunlar/tekrar için)
   POST/DELETE /{id}/share          paylaşım kodu üret/kapat (en az bronz)
   GET    /shared/{code}            paylaşılan set önizleme
@@ -464,6 +465,41 @@ async def to_words(set_id: str, current_user=Depends(get_current_user)):
     for i in range(0, len(rows), 200):
         supabase_admin.table("words").insert(rows[i:i + 200]).execute()
     return {"added": len(rows), "skipped": len(items) - len(rows)}
+
+
+@router.post("/{set_id}/autofill")
+async def autofill(set_id: str, current_user=Depends(get_current_user)):
+    """Boş örnek cümle / kelime türünü kendi kelime havuzumuzdan (general_word_pool) doldurur. Üçüncü taraf servis yok."""
+    uid = current_user.id
+    s = _own_set(uid, set_id)
+    items = _all(lambda a, b: supabase_admin.table("word_set_items").select("id,term,example,word_type").eq("set_id", set_id).order("position").range(a, b))
+    todo = [it for it in items if not it["example"] or not it["word_type"]]
+    pos_map = {"noun": "noun", "verb": "verb", "adjective": "adjective", "adverb": "adverb"}
+    filled = 0
+    for it in todo:
+        term = it["term"].strip()
+        rows = (
+            supabase_admin.table("general_word_pool")
+            .select("example,part_of_speech,target_lang")
+            .eq("source_lang", s["source_lang"]).ilike("word", term.replace("%", "").replace("_", r"\_"))
+            .limit(10).execute().data or []
+        )
+        if not rows:
+            continue
+        rows.sort(key=lambda r: r["target_lang"] != s["target_lang"])
+        patch: dict = {}
+        if not it["example"]:
+            ex = next((r["example"] for r in rows if r.get("example")), None)
+            if ex:
+                patch["example"] = ex[:500]
+        if not it["word_type"]:
+            pos = next((r["part_of_speech"] for r in rows if r.get("part_of_speech")), None)
+            if pos:
+                patch["word_type"] = pos_map.get(pos, "other")
+        if patch:
+            supabase_admin.table("word_set_items").update(patch).eq("id", it["id"]).execute()
+            filled += 1
+    return {"filled": filled, "checked": len(todo)}
 
 
 # ---------- paylaşım ----------

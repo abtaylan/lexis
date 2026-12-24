@@ -68,3 +68,45 @@ export function WSProgress({ value, total }: { value: number; total: number }) {
 export function WSLangPicker({ value, onChange }: { value: string; onChange: (c: string) => void }) {
   return <div className="flex flex-wrap">{WS_LANGS.map((l) => <WSChip key={l.code} label={l.label} on={value === l.code} onClick={() => onChange(l.code)} />)}</div>;
 }
+
+// CSV/TSV/TXT dosyasını okuyup "terim<TAB>anlam<TAB>örnek" satırlarına çevirir (tırnaklı alanlar desteklenir).
+function csvToText(raw: string): string {
+  const text = raw.replace(/^\uFEFF/, '');
+  const first = text.split(/\r?\n/, 1)[0] ?? '';
+  const sep = first.includes('\t') ? '\t' : first.includes(';') && !first.includes(',') ? ';' : first.includes(',') ? ',' : null;
+  if (!sep) return text;
+  const rows: string[][] = [];
+  let row: string[] = [], cell = '', q = false;
+  for (let i = 0; i < text.length; i++) {
+    const c = text[i];
+    if (q) {
+      if (c === '"' && text[i + 1] === '"') { cell += '"'; i++; }
+      else if (c === '"') q = false;
+      else cell += c;
+    } else if (c === '"') q = true;
+    else if (c === sep) { row.push(cell); cell = ''; }
+    else if (c === '\n' || c === '\r') {
+      if (c === '\r' && text[i + 1] === '\n') i++;
+      row.push(cell); cell = '';
+      if (row.some((x) => x.trim())) rows.push(row);
+      row = [];
+    } else cell += c;
+  }
+  row.push(cell);
+  if (row.some((x) => x.trim())) rows.push(row);
+  return rows.map((r) => r.map((x) => x.trim()).join('\t')).join('\n');
+}
+
+export function WSFileLoad({ label, onText }: { label: string; onText: (t: string) => void }) {
+  return (
+    <label className={`${WS_BTN_GHOST} inline-block cursor-pointer`}>
+      {label}
+      <input type="file" accept=".csv,.tsv,.txt,text/csv,text/plain" className="hidden"
+        onChange={async (e) => {
+          const f = e.target.files?.[0];
+          e.target.value = '';
+          if (f) onText(csvToText(await f.text()));
+        }} />
+    </label>
+  );
+}

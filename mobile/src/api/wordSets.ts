@@ -20,6 +20,7 @@ export const wordSetsApi = {
   removeItem: async (itemId: string) => (await api.delete(`/word-sets/items/${itemId}`)).data,
   progress: async (id: string, results: { item_id: string; correct: boolean }[]) => (await api.post(`/word-sets/${id}/progress`, { results })).data,
   split: async (id: string, size: number) => (await api.post<{ plan: { id: string; name: string }; sets: { id: string; name: string; count: number }[] }>(`/word-sets/${id}/split`, { size })).data,
+  autofill: async (id: string) => (await api.post<{ filled: number; checked: number }>(`/word-sets/${id}/autofill`)).data,
   toWords: async (id: string) => (await api.post<{ added: number; skipped: number }>(`/word-sets/${id}/to-words`)).data,
   share: async (id: string) => (await api.post<{ share_code: string }>(`/word-sets/${id}/share`)).data,
   unshare: async (id: string) => (await api.delete(`/word-sets/${id}/share`)).data,

@@ -9,7 +9,7 @@ import { useAuth } from '@/store/auth';
 import { fmtWS, wordSetT } from '@/lib/wordSetStrings';
 import { wordSetsApi } from '@/lib/wordSetsApi';
 import { parseWordList } from '@/lib/wordSetParse';
-import { WSLabel, WSLangPicker, WSPage, WS_BTN, WS_INPUT } from '@/components/wordsets/WSUI';
+import { WSLabel, WSFileLoad, WSLangPicker, WSPage, WS_BTN, WS_INPUT } from '@/components/wordsets/WSUI';
 
 function NewSet() {
   const { locale } = useLocale();
@@ -38,6 +38,7 @@ function NewSet() {
       <WSLangPicker value={tgt} onChange={setTgt} />
       <WSLabel>{s.importTitle}</WSLabel>
       <p className="mb-1.5 text-xs text-gray-500 dark:text-slate-400">{s.importHint}</p>
+      <div className="mb-2"><WSFileLoad label={s.fileBtn} onText={(t) => setText(t)} /></div>
       <textarea className={`${WS_INPUT} min-h-[140px]`} value={text} onChange={(e) => setText(e.target.value)} placeholder={'apple - elma\nbook - kitap'} />
       {cards.length > 0 ? <p className="mt-1.5 text-sm font-bold text-emerald-600">{fmtWS(s.importFound, { n: cards.length })}</p> : null}
       <div className="mt-5">

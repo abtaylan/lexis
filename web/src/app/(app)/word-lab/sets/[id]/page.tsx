@@ -10,7 +10,7 @@ import { useKidMode } from '@/store/kidMode';
 import { fmtWS, wordSetT } from '@/lib/wordSetStrings';
 import { wordSetsApi } from '@/lib/wordSetsApi';
 import { parseWordList } from '@/lib/wordSetParse';
-import { WSChip, WSLabel, WSPage, WSProgress, WS_BTN, WS_BTN_DANGER, WS_BTN_GHOST, WS_CARD, WS_INPUT, langLabel } from '@/components/wordsets/WSUI';
+import { WSChip, WSFileLoad, WSLabel, WSPage, WSProgress, WS_BTN, WS_BTN_DANGER, WS_BTN_GHOST, WS_CARD, WS_INPUT, langLabel } from '@/components/wordsets/WSUI';
 
 const TYPES = ['noun', 'verb', 'adjective', 'adverb', 'other'] as const;
 
@@ -49,6 +49,7 @@ export default function WordSetDetail() {
     mutationFn: () => wordSetsApi.split(id, Math.max(3, Math.min(100, parseInt(size, 10) || 10))),
     onSuccess: (r) => { qc.invalidateQueries({ queryKey: ['ws-list'] }); router.replace(`/word-lab/plans/${r.plan.id}`); },
   });
+  const autofill = useMutation({ mutationFn: () => wordSetsApi.autofill(id), onSuccess: (r) => { setNote(fmtWS(s.autofillDone, { n: r.filled })); refresh(); } });
   const toWords = useMutation({ mutationFn: () => wordSetsApi.toWords(id), onSuccess: (r) => setNote(fmtWS(s.toWordsDone, { n: r.added })) });
   const share = useMutation({ mutationFn: () => wordSetsApi.share(id), onSuccess: refresh });
   const unshare = useMutation({ mutationFn: () => wordSetsApi.unshare(id), onSuccess: refresh });
@@ -90,6 +91,7 @@ export default function WordSetDetail() {
           {panel === 'paste' ? (
             <div className={`${WS_CARD} space-y-2 p-4`}>
               <p className="text-xs text-gray-500 dark:text-slate-400">{s.importHint}</p>
+              <WSFileLoad label={s.fileBtn} onText={(t) => setPaste(t)} />
               <textarea className={`${WS_INPUT} min-h-[140px]`} value={paste} onChange={(e) => setPaste(e.target.value)} placeholder={'apple - elma\nbook - kitap'} />
               {cards.length > 0 ? <p className="text-sm font-bold text-emerald-600">{fmtWS(s.importFound, { n: cards.length })}</p> : null}
               <button className={WS_BTN} disabled={cards.length === 0 || addMany.isPending} onClick={() => addMany.mutate()}>{s.importAdd}</button>
@@ -114,6 +116,7 @@ export default function WordSetDetail() {
 
           <WSLabel>{s.setName}</WSLabel>
           <div className="flex flex-wrap gap-2">
+            <button className={WS_BTN_GHOST} disabled={d.items.length === 0 || autofill.isPending} onClick={() => autofill.mutate()}>{s.autofill}</button>
             <button className={WS_BTN_GHOST} disabled={d.items.length === 0 || toWords.isPending} onClick={() => toWords.mutate()}>{s.toWords}</button>
             <button className={WS_BTN_GHOST} disabled={d.items.length < 4} onClick={() => toggle('split')}>{s.split}</button>
             <button className={WS_BTN_GHOST} onClick={() => toggle('plan')}>{s.moveToPlan}</button>

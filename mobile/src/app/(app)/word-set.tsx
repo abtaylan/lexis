@@ -52,6 +52,7 @@ export default function WordSetDetail() {
       router.replace({ pathname: '/(app)/word-set-plan', params: { id: r.plan.id } } as never);
     },
   });
+  const autofill = useMutation({ mutationFn: () => wordSetsApi.autofill(id), onSuccess: (r) => { Alert.alert(fmtWS(s.autofillDone, { n: r.filled })); refresh(); } });
   const toWords = useMutation({ mutationFn: () => wordSetsApi.toWords(id), onSuccess: (r) => Alert.alert(fmtWS(s.toWordsDone, { n: r.added })) });
   const share = useMutation({
     mutationFn: () => wordSetsApi.share(id),
@@ -126,6 +127,7 @@ export default function WordSetDetail() {
 
           <Label>{s.setName}</Label>
           <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: spacing.sm }}>
+            <Btn small ghost label={s.autofill} disabled={d.items.length === 0 || autofill.isPending} onPress={() => autofill.mutate()} />
             <Btn small ghost label={s.toWords} disabled={d.items.length === 0 || toWords.isPending} onPress={() => toWords.mutate()} />
             <Btn small ghost label={s.split} disabled={d.items.length < 4} onPress={() => toggle('split')} />
             <Btn small ghost label={s.moveToPlan} onPress={() => toggle('plan')} />
