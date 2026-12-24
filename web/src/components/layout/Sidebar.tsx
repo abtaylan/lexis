@@ -23,6 +23,7 @@ import { ThemeSwitch } from '@/components/ui';
 import { stickerT } from '@/lib/stickerPacks';
 import { socialT } from '@/lib/socialLinks';
 import { wordLabT } from '@/lib/wordLabStrings';
+import { wordSetT } from '@/lib/wordSetStrings';
 import { WLCardIcon, WLGhostIcon, WLGroupIcon, WLMapIcon, WLRadioIcon, WLTeachIcon } from '@/components/wordlab/WLIcons';
 
 // Merkezi i18n.tsx sözlüğüne dokunmadan yerel çeviri (forgot-password/reset-password/
@@ -386,6 +387,7 @@ export function useNavGroups() {
       label: wordLabT(locale).group,
       icon: WLGroupIcon,
       items: [
+        { href: '/word-lab/sets', label: wordSetT(locale).title, icon: BookMarked },
         { href: '/word-lab/teach', label: wordLabT(locale).teachTitle, icon: WLTeachIcon },
         { href: '/word-lab/map', label: wordLabT(locale).mapTitle, icon: WLMapIcon },
         { href: '/word-lab/ghost', label: wordLabT(locale).ghostTitle, icon: WLGhostIcon },

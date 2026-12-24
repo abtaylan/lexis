@@ -11,6 +11,7 @@ import { useLocale } from '@/lib/i18n';
 import { kidT } from '@/lib/kidStrings';
 import { GAMES, gamesT, lexoGamesApi } from '@/lib/lexoGames';
 import { wordLabT } from '@/lib/wordLabStrings';
+import { wordSetT } from '@/lib/wordSetStrings';
 import { parkT } from '@/lib/kidParkStrings';
 import { setKidTint } from '@/lib/kidTint';
 import { Mascot } from '@/components/Mascot';
@@ -39,11 +40,13 @@ export default function KidsReinforcePage() {
   const t = kidT(locale);
   const g = gamesT(locale);
   const wl = wordLabT(locale);
+  const ws = wordSetT(locale);
   const pk = parkT(locale);
   const status = useQuery({ queryKey: ['lexo-game-status'], queryFn: () => lexoGamesApi.status(), staleTime: 30_000 });
   const done = status.data?.daily_done ?? false;
 
   const review: Act[] = [
+    { href: '/word-lab/sets', emoji: '📦', from: '#E8731F', title: ws.kidTitle, sub: ws.sub },
     { href: '/flashcards', emoji: '🗂️', from: '#4C6FFF', title: t.actCards },
     { href: '/quiz', emoji: '📝', from: '#7B5CFA', title: t.actQuiz },
     { href: '/word-lab/teach', emoji: '🎓', from: '#2FB8A8', title: wl.teachTitle },

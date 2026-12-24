@@ -8,6 +8,7 @@ import { socialT } from '@/constants/socialLinks';
 import { DashboardMenu, type MenuGroup } from '@/components/DashboardMenu';
 import { clipT } from '@/i18n/clipStrings';
 import { wordLabT } from '@/i18n/wordLabStrings';
+import { wordSetT } from '@/i18n/wordSetStrings';
 import { WLCardIcon, WLGhostIcon, WLGroupIcon, WLMapIcon, WLRadioIcon, WLTeachIcon } from '@/components/wordlab/WLIcons';
 import { REWARDS_STRINGS } from '@/i18n/rewardsStrings';
 import { examSoon } from '@/i18n/examSoon';
@@ -419,6 +420,7 @@ export default function DashboardScreen() {
       mk('wordCards', Printer, L('Kelime Kartları', 'Word Cards'), '/(app)/word-cards', 'warningSoft', 'warning'),
     ] },
     { key: 'wordlab', title: wordLabT(locale).group, mascots: [], icon: WLGroupIcon, iconBg: c.primarySoft as string, iconFg: c.primary as string, items: [
+      mk('wordSets', BookMarked, wordSetT(locale).title, '/(app)/word-sets', 'warningSoft', 'warning'),
       mk('wlTeach', WLTeachIcon, wordLabT(locale).teachTitle, '/(app)/word-lab-teach', 'primarySoft', 'primary'),
       mk('wlMap', WLMapIcon, wordLabT(locale).mapTitle, '/(app)/word-lab-map', 'accentSoft', 'accent'),
       mk('wlGhost', WLGhostIcon, wordLabT(locale).ghostTitle, '/(app)/word-lab-ghost', 'warningSoft', 'warning'),

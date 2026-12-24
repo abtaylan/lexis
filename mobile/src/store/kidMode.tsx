@@ -23,7 +23,7 @@ const KID_ALLOWED = new Set(['kids', 'kids-reinforce', 'kids-cartoon', 'kids-son
 
 export function isKidAllowedScreen(name: string | undefined): boolean {
   if (!name) return false;
-  return KID_ALLOWED.has(name) || name.startsWith('lexo-') || name.startsWith('word-lab');
+  return KID_ALLOWED.has(name) || name.startsWith('lexo-') || name.startsWith('word-lab') || name.startsWith('word-set');
 }
 
 interface KidModeContextType {

@@ -4,14 +4,18 @@
 // Mobilde karşılığı: dashboard'daki "Kelime Atölyesi" yatay kayar menü grubu.
 import Link from 'next/link';
 import { useLocale } from '@/lib/i18n';
+import { BookMarked } from 'lucide-react';
 import { wordLabT } from '@/lib/wordLabStrings';
+import { wordSetT } from '@/lib/wordSetStrings';
 import { WL_CARD } from '@/components/wordlab/WLPage';
 import { WLCardIcon, WLGhostIcon, WLGroupIcon, WLMapIcon, WLRadioIcon, WLTeachIcon } from '@/components/wordlab/WLIcons';
 
 export default function WordLabHub() {
   const { locale } = useLocale();
   const s = wordLabT(locale);
+  const ws = wordSetT(locale);
   const items = [
+    { href: '/word-lab/sets', icon: BookMarked, title: ws.title, sub: ws.sub },
     { href: '/word-lab/teach', icon: WLTeachIcon, title: s.teachTitle, sub: s.teachSub },
     { href: '/word-lab/map', icon: WLMapIcon, title: s.mapTitle, sub: s.mapSub },
     { href: '/word-lab/ghost', icon: WLGhostIcon, title: s.ghostTitle, sub: s.ghostSub },

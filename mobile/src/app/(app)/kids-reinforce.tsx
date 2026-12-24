@@ -12,6 +12,7 @@ import { useLocale } from '@/i18n';
 import { kidT } from '@/lib/kidStrings';
 import { GAMES, gamesT, lexoGamesApi } from '@/api/lexoGames';
 import { wordLabT } from '@/i18n/wordLabStrings';
+import { wordSetT } from '@/i18n/wordSetStrings';
 import { LexoLexaMascot } from '@/components/LexoLexaMascot';
 import { parkT } from '@/lib/kidParkStrings';
 import { upper } from '@/lib/kidText';
@@ -43,11 +44,13 @@ export default function KidsReinforceScreen() {
   const t = kidT(locale);
   const g = gamesT(locale) as unknown as Record<string, string>;
   const wl = wordLabT(locale);
+  const ws = wordSetT(locale);
   const pk = parkT(locale);
   const status = useQuery({ queryKey: ['lexo-game-status'], queryFn: () => lexoGamesApi.status(), staleTime: 30_000 });
   const done = status.data?.daily_done ?? false;
 
   const review: Act[] = [
+    { route: '/(app)/word-sets', emoji: '📦', color: '#E8731F', title: ws.kidTitle, sub: ws.sub },
     { route: '/(app)/flashcards', emoji: '🗂️', color: '#4C6FFF', title: t.actCards },
     { route: '/(app)/quiz', emoji: '📝', color: '#7B5CFA', title: t.actQuiz },
     { route: '/(app)/word-lab-teach', emoji: '🎓', color: '#2FB8A8', title: wl.teachTitle },

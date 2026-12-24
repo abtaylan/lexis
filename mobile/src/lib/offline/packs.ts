@@ -65,6 +65,11 @@ async function buildWords(): Promise<Job[]> {
   jobs.push(() => get('/words/due/today'));
   for (const u of ['/study-program/current', '/study-program/weekly-quiz', '/study-program/weekly-bulk-practice', '/study-program/monthly-tactic-exam']) jobs.push(() => soft(get(u)));
   jobs.push(() => soft(get('/words/word-of-the-day')));
+  // Kelime Setlerim (24 Aralık 2026): set listesi + her setin kartları cihaza indirilir; çevrimdışıyken çalışılabilir.
+  jobs.push(async () => {
+    const l = (await soft(get('/word-sets'))) as { sets?: { id: string }[] } | undefined;
+    for (const st of l?.sets ?? []) await soft(get(`/word-sets/${st.id}`));
+  });
   return jobs;
 }
 

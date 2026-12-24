@@ -50,6 +50,7 @@ from app.api.routes import (
     subscription,
     user_languages,
     word_cards,
+    word_sets,
     word_lab,
     words,
 )
@@ -155,6 +156,8 @@ app.include_router(focus.router, prefix="/api/v1/focus", tags=["Focus Rooms"])
 app.include_router(harf.router, prefix="/api/v1/harf", tags=["Harf Cemberi"])
 app.include_router(character.router, prefix="/api/v1/character", tags=["Character"])
 app.include_router(word_cards.router, prefix="/api/v1/word-cards", tags=["Word Cards"])
+# "Kelime Setlerim" (24 Aralık 2026) — Pekiştir > Kelime Setlerim. Bkz. word_sets.py
+app.include_router(word_sets.router, prefix="/api/v1/word-sets", tags=["Word Sets"])
 # Vercel Cron / GitHub Actions'tan secret-korumalı tetikleme — bkz. app/api/routes/cron.py
 app.include_router(cron.router, prefix="/internal/cron", tags=["Internal Cron"])
 

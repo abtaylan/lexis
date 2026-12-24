@@ -27,6 +27,7 @@ const QUEUEABLE: RegExp[] = [
   /^\/me\/push-tokens$/,
   /^\/study-notes(\/.*)?$/,
   /^\/word-lab\/[^/]+\/(result|attempt|progress)$/,
+  /^\/word-sets\/[^/]+\/progress$/, // Kelime Setlerim çalışma sonucu (24 Aralık 2026): set ve kartlar GET önbelleğinden okunur, sonuç bağlantı gelince gider
 ];
 
 export function isQueueable(method: string | undefined, url: string | undefined): boolean {

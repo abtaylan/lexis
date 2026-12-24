@@ -32,6 +32,10 @@ const RULES: Rule[] = [
   [/^\/character\/?$/, '/focus'],
 
   // Kelime Atölyesi
+  // Pekiştir > Kelime Setlerim (24 Aralık 2026): çalış → set → Kelime Setlerim → Pekiştir (mobil: word-set-study → word-set → word-sets → dashboard)
+  [/^\/word-lab\/sets\/([^/]+)\/study\/[^/]+\/?$/, (m) => `/word-lab/sets/${m[1]}`],
+  [/^\/word-lab\/sets\/[^/]+\/?$/, '/word-lab/sets'],
+  [/^\/word-lab\/plans\/[^/]+\/?$/, '/word-lab/sets'],
   [/^\/word-lab\/[^/]+\/?$/, '/word-lab'], // Kelime Atölyesi giriş sayfası
 
   // Sınav Çalışmaları

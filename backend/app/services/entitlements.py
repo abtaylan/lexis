@@ -39,6 +39,17 @@ FEATURES: dict[str, dict] = {
 }
 ARTICLE_FREE_ARCHIVE_WEEKS = 4
 
+# Kelime Setlerim (24 Aralık 2026, Behçet: "premium paket sayılarını sen belirle").
+# (set sayısı, toplam kart, Çalışma Planı sayısı) — None = sınırsız. Rakamları değiştirmek için sadece burayı düzenle.
+# Paylaşım kodu ÜRETMEK en az bronz ister; bir koda KATILMAK ücretsizdir (yine de set/kart sınırları geçerli).
+SET_LIMITS: dict[str | None, dict[str, int | None]] = {
+    None:     {"sets": 3,    "cards": 100,  "plans": 1},
+    "bronze": {"sets": 10,   "cards": 500,  "plans": 5},
+    "silver": {"sets": 30,   "cards": 2000, "plans": 20},
+    "gold":   {"sets": None, "cards": None, "plans": None},
+}
+SET_SHARE_MIN_TIER = "bronze"
+
 
 def get_tier(user_id: str) -> str | None:
     r = (
@@ -156,3 +167,27 @@ def require_total(user_id: str, feature: str, current_count: int) -> None:
             status_code=403,
             detail={"code": "quota_exceeded", "feature": feature, "tier": tier, "limit": limit, "used": current_count, "period": "total"},
         )
+
+
+def set_limits(user_id: str) -> dict:
+    """Kelime Setlerim sınırları: {'tier','sets','cards','plans'} (None = sınırsız)."""
+    tier = get_tier(user_id)
+    return {"tier": tier, **SET_LIMITS[tier]}
+
+
+def require_set_room(user_id: str, kind: str, current: int, add: int = 1) -> None:
+    """kind: 'sets' | 'cards' | 'plans'. current+add sınırı aşarsa 403 quota_exceeded (istemcide premium penceresi açılır)."""
+    lim = set_limits(user_id)
+    cap = lim[kind]
+    if cap is not None and current + add > cap:
+        raise HTTPException(
+            status_code=403,
+            detail={"code": "quota_exceeded", "feature": f"word_{kind}", "tier": lim["tier"],
+                    "limit": cap, "used": current, "period": "total"},
+        )
+
+
+def require_set_share(user_id: str) -> None:
+    tier = get_tier(user_id)
+    if TIER_RANK[tier] < TIER_RANK[SET_SHARE_MIN_TIER]:
+        _deny("word_set_share", tier, min_tier=SET_SHARE_MIN_TIER)

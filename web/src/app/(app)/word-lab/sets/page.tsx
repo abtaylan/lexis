@@ -1,0 +1,98 @@
+'use client';
+
+// app/(app)/word-lab/sets/page.tsx — "Kelime Setlerim" ana sayfası (Pekiştir > Kelime Setlerim, 24 Aralık 2026). Mobil: mobile/src/app/(app)/word-sets.tsx
+import { useState } from 'react';
+import { useRouter } from 'next/navigation';
+import Link from 'next/link';
+import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
+import { useLocale } from '@/lib/i18n';
+import { useKidMode } from '@/store/kidMode';
+import { fmtWS, wordSetT } from '@/lib/wordSetStrings';
+import { wordSetsApi } from '@/lib/wordSetsApi';
+import { WSLabel, WSPage, WSProgress, WS_BTN, WS_BTN_GHOST, WS_CARD, WS_INPUT, langLabel } from '@/components/wordsets/WSUI';
+
+export default function WordSetsHome() {
+  const { locale } = useLocale();
+  const s = wordSetT(locale);
+  const { kidMode } = useKidMode();
+  const router = useRouter();
+  const qc = useQueryClient();
+  const q = useQuery({ queryKey: ['ws-list'], queryFn: wordSetsApi.list });
+  const [planName, setPlanName] = useState('');
+  const [showPlan, setShowPlan] = useState(false);
+  const [code, setCode] = useState('');
+  const [showJoin, setShowJoin] = useState(false);
+
+  const mkPlan = useMutation({
+    mutationFn: () => wordSetsApi.createPlan(planName.trim()),
+    onSuccess: () => { setPlanName(''); setShowPlan(false); qc.invalidateQueries({ queryKey: ['ws-list'] }); },
+  });
+  const join = useMutation({
+    mutationFn: () => wordSetsApi.join(code.trim()),
+    onSuccess: (r) => { setCode(''); setShowJoin(false); qc.invalidateQueries({ queryKey: ['ws-list'] }); router.push(`/word-lab/sets/${r.id}`); },
+  });
+
+  const d = q.data;
+  const loose = (d?.sets ?? []).filter((x) => !x.plan_id);
+
+  return (
+    <WSPage title={kidMode ? s.kidTitle : s.title} sub={s.sub} loading={q.isLoading} error={q.isError} onRetry={() => q.refetch()}>
+      {d ? (
+        <div className="space-y-3">
+          <p className="text-xs text-gray-500 dark:text-slate-400">{fmtWS(s.usage, { s: d.used.sets, c: d.used.cards })}</p>
+          <div className="flex flex-wrap gap-2">
+            <Link href="/word-lab/sets/new" className={WS_BTN}>+ {s.newSet}</Link>
+            <button className={WS_BTN_GHOST} onClick={() => setShowPlan((v) => !v)}>+ {s.newPlan}</button>
+            {!kidMode ? <button className={WS_BTN_GHOST} onClick={() => setShowJoin((v) => !v)}>{s.join}</button> : null}
+          </div>
+          {showPlan ? (
+            <div className={`${WS_CARD} space-y-2 p-4`}>
+              <input className={WS_INPUT} value={planName} onChange={(e) => setPlanName(e.target.value)} placeholder={s.planName} />
+              <button className={WS_BTN} disabled={!planName.trim() || mkPlan.isPending} onClick={() => mkPlan.mutate()}>{s.create}</button>
+            </div>
+          ) : null}
+          {showJoin && !kidMode ? (
+            <div className={`${WS_CARD} space-y-2 p-4`}>
+              <p className="text-sm text-gray-500 dark:text-slate-400">{s.joinHint}</p>
+              <input className={WS_INPUT} value={code} onChange={(e) => setCode(e.target.value.toUpperCase())} placeholder="ABCD2345" />
+              <button className={WS_BTN} disabled={code.trim().length < 6 || join.isPending} onClick={() => join.mutate()}>{s.join}</button>
+            </div>
+          ) : null}
+
+          {d.sets.length === 0 && d.plans.length === 0 ? (
+            <div className="py-10 text-center">
+              <p className="font-extrabold text-gray-900 dark:text-white">{s.noSets}</p>
+              <p className="text-sm text-gray-500 dark:text-slate-400">{s.noSetsHint}</p>
+            </div>
+          ) : null}
+
+          {d.plans.length > 0 ? (
+            <div className="space-y-2">
+              <WSLabel>{kidMode ? s.kidPlans : s.plans}</WSLabel>
+              {d.plans.map((p) => (
+                <Link key={p.id} href={`/word-lab/plans/${p.id}`} className={`${WS_CARD} block border-[#378ADD] p-4`}>
+                  <span className="block text-base font-extrabold text-gray-900 dark:text-white">{p.name}</span>
+                  <span className="block text-xs text-gray-500 dark:text-slate-400">{fmtWS(s.usage, { s: p.set_count, c: p.count })} · {fmtWS(s.known, { k: p.known, n: p.count })}</span>
+                  <WSProgress value={p.known} total={p.count} />
+                </Link>
+              ))}
+            </div>
+          ) : null}
+
+          {loose.length > 0 ? (
+            <div className="space-y-2">
+              <WSLabel>{s.sets}</WSLabel>
+              {loose.map((x) => (
+                <Link key={x.id} href={`/word-lab/sets/${x.id}`} className={`${WS_CARD} block p-4 hover:border-[#378ADD]`}>
+                  <span className="block text-base font-extrabold text-gray-900 dark:text-white">{x.name}</span>
+                  <span className="block text-xs text-gray-500 dark:text-slate-400">{langLabel(x.source_lang)} → {langLabel(x.target_lang)} · {fmtWS(s.cardsN, { n: x.count })} · {fmtWS(s.known, { k: x.known, n: x.count })}</span>
+                  <WSProgress value={x.known} total={x.count} />
+                </Link>
+              ))}
+            </div>
+          ) : null}
+        </div>
+      ) : null}
+    </WSPage>
+  );
+}

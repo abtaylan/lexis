@@ -278,6 +278,11 @@ function AppTabsLayoutInner() {
       <Tabs.Screen name="word-lab-ghost" options={{ href: null, headerShown: false }} />
       <Tabs.Screen name="word-lab-radio" options={{ href: null, headerShown: false }} />
       <Tabs.Screen name="word-lab-card" options={{ href: null, headerShown: false }} />
+      <Tabs.Screen name="word-sets" options={{ href: null, headerShown: false }} />
+      <Tabs.Screen name="word-set-new" options={{ href: null, headerShown: false }} />
+      <Tabs.Screen name="word-set" options={{ href: null, headerShown: false }} />
+      <Tabs.Screen name="word-set-plan" options={{ href: null, headerShown: false }} />
+      <Tabs.Screen name="word-set-study" options={{ href: null, headerShown: false }} />
       <Tabs.Screen name="crossword-puzzle" options={{ href: null, headerShown: false }} />
       {/* "Sınav Taktikleri" (2 Aralık 2026): exam-tactics.tsx listelenmediği için
           Expo Router alt çubuğa varsayılan (kırık ikonlu) 7. bir sekme ekliyordu.
