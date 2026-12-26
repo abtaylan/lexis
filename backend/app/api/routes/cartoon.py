@@ -30,6 +30,7 @@ from app.services import (
     loanwords,
     tabu,
     which_lang,
+    word_wheel,
 )
 from app.services.xp_service import award_xp
 
@@ -298,6 +299,39 @@ async def game_loan(ui: str = "en", current_user=Depends(get_current_user)):
     return {"lang": answer_lang, "rounds": rounds}
 
 
+@lru_cache(maxsize=8)
+def _wheel_vocab(lang: str, native: str) -> dict:
+    rows: list = []
+    while True:
+        page = (
+            supabase_admin.table("general_word_pool").select("word, meaning").eq("source_lang", lang)
+            .eq("target_lang", native).eq("is_active", True).order("word").order("meaning")
+            .range(len(rows), len(rows) + 999).execute()
+        ).data or []
+        rows += page
+        if len(page) < 1000:
+            return word_wheel.vocabulary(rows, lang)
+
+
+@router.get("/game/wheel")
+async def game_wheel(current_user=Depends(get_current_user)):
+    """D2 "Çark Bulmaca": öğrenilen dilde harf çarkı + çengel ızgara (anlamlar ana dilde)."""
+    prof = (
+        supabase_admin.table("profiles").select("learning_lang, native_lang").eq("id", current_user.id).limit(1).execute()
+    ).data or [{}]
+    lang = prof[0].get("learning_lang") or "en"
+    native = prof[0].get("native_lang") or "tr"
+    if native == lang:
+        native = "tr" if lang == "en" else "en"
+    puzzle = None
+    if lang in word_wheel.LANGS:
+        vocab = _wheel_vocab(lang, native)
+        if not vocab:
+            _wheel_vocab.cache_clear()
+        puzzle = word_wheel.build(vocab)
+    return {"lang": lang, "supported": lang in word_wheel.LANGS, "puzzle": puzzle}
+
+
 @router.get("/game/tabu")
 async def game_tabu(level: str = "beginner", count: int = 60, current_user=Depends(get_current_user)):
     """B5 "Anlat Bakalım" kartları: kelime (öğrenilen dil), anlamı (ana dil) ve yasak kelimeler."""
@@ -409,7 +443,7 @@ async def game_listen(count: int = 6, source: str = "system", current_user=Depen
 # ---------------------------------------------------------------------------
 # Oyun ödülleri + Günlük Macera (4 Aralık 2026)
 # ---------------------------------------------------------------------------
-GAME_IDS = {"treasure", "kitchen", "memory", "hat", "harf", "search", "spell", "balloon", "train", "rain", "meteor", "sort", "lang", "tabu", "groups", "loan", "cloze", "story", "listen"}
+GAME_IDS = {"treasure", "kitchen", "memory", "hat", "harf", "search", "spell", "balloon", "train", "rain", "meteor", "sort", "lang", "tabu", "groups", "loan", "wheel", "cloze", "story", "listen"}
 GAME_XP_PLAYS_PER_DAY = 5  # günde en fazla 5 oyun XP verir (istemci skoru güvenilmez → düşük tavan)
 DAILY_BADGE = "lexo_daily_7"
 SEASON_EPISODES = 10
@@ -514,7 +548,7 @@ async def _award_game_badges(user_id: str) -> list[str]:
         wanted.append("lexo_games_10")
     if plays >= 50:
         wanted.append("lexo_games_50")
-    if GAME_IDS - {"meteor", "sort", "lang", "tabu", "groups", "loan"} <= distinct:  # rozet koşulu sonradan eklenen oyunlarla zorlaşmasın
+    if GAME_IDS - {"meteor", "sort", "lang", "tabu", "groups", "loan", "wheel"} <= distinct:  # rozet koşulu sonradan eklenen oyunlarla zorlaşmasın
         wanted.append("lexo_all_games")
     new = []
     for code in wanted:

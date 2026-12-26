@@ -25,9 +25,12 @@ export interface GameStatus { daily_done: boolean; streak: number }
 
 export interface DailyGroups { date: string; lang: string; groups: { key: string; words: { text: string; meaning: string }[] }[] }
 export interface LoanRound { word: string; source: string; origin: string; origins: string[]; meaning: string; answer: string; options: string[] }
+export interface WheelWord { word: string; meaning: string; row: number; col: number; dir: 'h' | 'v' }
+export interface WheelPuzzle { letters: string[]; rows: number; cols: number; words: WheelWord[]; bonus: string[] }
 export interface TabuCard { word: string; meaning: string; forbidden: string[] }
 
 export const lexoGamesApi = {
+  wheel: async () => (await api.get<{ lang: string; supported: boolean; puzzle: WheelPuzzle | null }>('/cartoon/game/wheel')).data,
   loan: async (ui: string) => (await api.get<{ lang: string; rounds: LoanRound[] }>('/cartoon/game/loan', { params: { ui } })).data,
   groups: async (ui: string) => (await api.get<DailyGroups>('/cartoon/game/groups', { params: { ui } })).data,
   tabu: async (level: string) => (await api.get<{ cards: TabuCard[]; lang: string }>('/cartoon/game/tabu', { params: { level } })).data,
@@ -70,6 +73,7 @@ export const GAMES: GameMeta[] = [
   { id: 'lang', href: '/lexo-games/lang', emoji: '🌍', from: '#0D9488', to: '#115E59', section: 'story', who: 'lexo', pose: 'dusunuyor', name: 'langName', desc: 'langDesc' },
   { id: 'groups', href: '/lexo-games/groups', emoji: '🧩', from: '#8B5CF6', to: '#6D28D9', section: 'words', who: 'lexa', pose: 'dusunuyor', name: 'groupsName', desc: 'groupsDesc' },
   { id: 'loan', href: '/lexo-games/loan', emoji: '🕵️', from: '#CA8A04', to: '#854D0E', section: 'words', who: 'lexo', pose: 'dusunuyor', name: 'loanName', desc: 'loanDesc' },
+  { id: 'wheel', href: '/lexo-games/wheel', emoji: '🎡', from: '#14B8A6', to: '#0F766E', section: 'words', who: 'lexa', pose: 'mutlu', name: 'wheelName', desc: 'wheelDesc' },
   { id: 'tabu', href: '/lexo-games/tabu', emoji: '🤐', from: '#DB2777', to: '#9D174D', section: 'speed', who: 'lexo', pose: 'dusunuyor', name: 'tabuName', desc: 'tabuDesc' },
 ];
 
@@ -156,6 +160,7 @@ const TR: Str = {
   tabuName: 'Anlat Bakalım', tabuDesc: 'Yasak kelimeleri kullanmadan anlat; takımın bilsin.', tabuDone: 'Güzel anlattınız!',
   groupsName: 'Günlük Dört Grup', groupsDesc: '16 kelimeyi 4 gizli gruba ayır; her gün yeni bulmaca.', groupsDone: 'Bugünün bulmacası bitti!',
   loanName: 'Ödünç Kelime Dedektifi', loanDesc: 'Türkçedeki alıntı kelimenin kaynağını ve karşılığını bul.', loanDone: 'Dosya kapandı!',
+  wheelName: 'Çark Bulmaca', wheelDesc: 'Harfleri kaydır, kelimeleri bul, ızgarayı doldur.', wheelDone: 'Izgara tamam!',
   sortName: 'Sepet Atölyesi', sortDesc: 'Kelimeleri doğru sepete sürükle ya da seviyeye göre sırala.', sortDone: 'Sepetler doldu!', sortByType: 'Türe göre', sortByLevel: 'Seviyeye göre', sortOrder: 'Seviye sıralaması', sortTheme: 'Konuya göre', sortHint: 'Kartı sepete sürükle ya da sepete dokun.', orderHint: 'Kolaydan zora doğru sırayla dokun.', sortSystemOnly: 'Bu mod yalnız Sistem kelimeleriyle oynanır.', catNoun: 'İsim', catVerb: 'Fiil', catAdj: 'Sıfat', langName: 'Hangi Dil?', langDesc: 'Cümleyi dinle, 13 dilden hangisi olduğunu bul.', langDone: 'Kulağın dillere alıştı!', meteorName: 'Kelime Meteoru', meteorDesc: 'Meteor olup düşen anlamları kelimesini yazarak yok et.', meteorDone: 'Meteor yağmuru bitti!', rainName: 'Kelime Yağmuru', rainDesc: 'Düşen kelimeler arasından doğrusunu yakala.',
   clozeName: 'Cümleyi Tamamla', clozeDesc: 'Bölümden bir cümle: eksik kelimeyi bul.',
   storyName: 'Hikâye Sırası', storyDesc: 'Bölümdeki olayları doğru sıraya diz.',
@@ -199,6 +204,7 @@ const EN: Str = {
   tabuName: 'Describe It', tabuDesc: 'Explain the word without the forbidden ones; your team guesses.', tabuDone: 'Great describing!',
   groupsName: 'Daily Four Groups', groupsDesc: 'Sort 16 words into 4 hidden groups; a new puzzle every day.', groupsDone: 'Today’s puzzle is done!',
   loanName: 'Loanword Detective', loanDesc: 'Trace Turkish loanwords to their source and find their meaning.', loanDone: 'Case closed!',
+  wheelName: 'Word Wheel', wheelDesc: 'Swipe the letters, find words, fill the grid.', wheelDone: 'Grid complete!',
   sortName: 'Sorting Workshop', sortDesc: 'Drag words into the right basket or order them by level.', sortDone: 'Baskets are full!', sortByType: 'By word type', sortByLevel: 'By level', sortOrder: 'Level order', sortTheme: 'By theme', sortHint: 'Drag the card to a basket, or tap a basket.', orderHint: 'Tap the words from easiest to hardest.', sortSystemOnly: 'This mode works with System words only.', catNoun: 'Noun', catVerb: 'Verb', catAdj: 'Adjective', langName: 'Which Language?', langDesc: 'Listen to a sentence and guess which of 13 languages it is.', langDone: 'Your ear knows languages!', meteorName: 'Word Meteor', meteorDesc: 'Destroy the falling meanings by typing their words.', meteorDone: 'The meteor shower is over!', rainName: 'Word Rain', rainDesc: 'Catch the right word as it falls.',
   clozeName: 'Complete the Sentence', clozeDesc: 'A line from the episode: find the missing word.',
   storyName: 'Story Order', storyDesc: 'Put the events of the episode in order.',
