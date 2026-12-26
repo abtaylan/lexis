@@ -75,7 +75,7 @@ interface QuickAction {
 // V2 madde #6 (Faz 2) -- oyun tarafi zayif alan ozeti. Web'deki
 // WEAK_DIFFICULTY_STRINGS ile birebir ayni tr/en metinler (bkz.
 // web/src/app/(app)/dashboard/page.tsx).
-const WEAK_DIFFICULTY_STRINGS: Record<'tr' | 'en' | 'nl' | 'ko' | 'zh', { title: string; subtitle: string; cta: string; levelLabels: Record<string, string> }> = {
+const WEAK_DIFFICULTY_STRINGS: Partial<Record<Locale, { title: string; subtitle: string; cta: string; levelLabels: Record<string, string> }>> = {
   tr: {
     title: 'Zayıf Zorluk Seviyen',
     subtitle: 'Oyunlarda en çok yanlış yaptığın zorluk seviyeleri',
@@ -105,6 +105,54 @@ const WEAK_DIFFICULTY_STRINGS: Record<'tr' | 'en' | 'nl' | 'ko' | 'zh', { title:
     subtitle: '你在游戏中最常答错的难度等级',
     cta: '玩游戏',
     levelLabels: { beginner: '入门', intermediate: '中级', advanced: '高级' },
+  },
+  ar: {
+    title: 'مستوى الصعوبة الأضعف لديك',
+    subtitle: 'مستويات الصعوبة التي تخطئ فيها أكثر في الألعاب',
+    cta: 'العب لعبة',
+    levelLabels: { beginner: 'مبتدئ', intermediate: 'متوسط', advanced: 'متقدم' },
+  },
+  ru: {
+    title: 'Ваш слабый уровень сложности',
+    subtitle: 'Уровни сложности, на которых вы чаще всего ошибаетесь в играх',
+    cta: 'Играть',
+    levelLabels: { beginner: 'Начальный', intermediate: 'Средний', advanced: 'Продвинутый' },
+  },
+  de: {
+    title: 'Dein schwaches Schwierigkeitslevel',
+    subtitle: 'Schwierigkeitsstufen, bei denen du in Spielen am häufigsten danebenliegst',
+    cta: 'Spiel spielen',
+    levelLabels: { beginner: 'Anfänger', intermediate: 'Mittel', advanced: 'Fortgeschritten' },
+  },
+  fr: {
+    title: 'Votre niveau de difficulté faible',
+    subtitle: 'Les niveaux de difficulté que vous ratez le plus dans les jeux',
+    cta: 'Jouer',
+    levelLabels: { beginner: 'Débutant', intermediate: 'Intermédiaire', advanced: 'Avancé' },
+  },
+  es: {
+    title: 'Tu nivel de dificultad débil',
+    subtitle: 'Los niveles de dificultad que más fallas en los juegos',
+    cta: 'Jugar',
+    levelLabels: { beginner: 'Principiante', intermediate: 'Intermedio', advanced: 'Avanzado' },
+  },
+  it: {
+    title: 'Il tuo livello di difficoltà debole',
+    subtitle: 'I livelli di difficoltà che sbagli di più nei giochi',
+    cta: 'Gioca',
+    levelLabels: { beginner: 'Principiante', intermediate: 'Intermedio', advanced: 'Avanzato' },
+  },
+  ja: {
+    title: '苦手な難易度',
+    subtitle: 'ゲームで最も間違いが多い難易度',
+    cta: 'ゲームで遊ぶ',
+    levelLabels: { beginner: '初級', intermediate: '中級', advanced: '上級' },
+  },
+  pt: {
+    title: 'Seu nível de dificuldade fraco',
+    subtitle: 'Os níveis de dificuldade que você mais erra nos jogos',
+    cta: 'Jogar',
+    levelLabels: { beginner: 'Iniciante', intermediate: 'Intermediário', advanced: 'Avançado' },
   },
 };
 
@@ -142,6 +190,46 @@ const PLACEMENT_ALERT_STRINGS: Partial<Record<Locale, { title: string; message: 
     message: '为了向你展示适合你水平的单词，你需要先完成一次简短的分级考试。',
     cta: '开始考试',
   },
+  ar: {
+    title: 'اختبار تحديد المستوى',
+    message: 'لنعرض لك الكلمات المناسبة لمستواك، عليك أولاً إجراء اختبار قصير لتحديد المستوى.',
+    cta: 'ابدأ الاختبار',
+  },
+  ru: {
+    title: 'Тест на определение уровня',
+    message: 'Чтобы показывать слова вашего уровня, сначала нужно пройти короткий тест.',
+    cta: 'Начать тест',
+  },
+  de: {
+    title: 'Einstufungstest',
+    message: 'Damit wir dir passende Wörter für dein Niveau zeigen können, mach zuerst einen kurzen Einstufungstest.',
+    cta: 'Test starten',
+  },
+  fr: {
+    title: 'Test de niveau',
+    message: 'Pour vous proposer des mots adaptés à votre niveau, faites d’abord un court test de niveau.',
+    cta: 'Commencer le test',
+  },
+  es: {
+    title: 'Prueba de nivel',
+    message: 'Para mostrarte las palabras adecuadas a tu nivel, primero tienes que hacer una breve prueba de nivel.',
+    cta: 'Empezar la prueba',
+  },
+  it: {
+    title: 'Test di livello',
+    message: 'Per mostrarti le parole adatte al tuo livello, devi prima completare un breve test di livello.',
+    cta: 'Inizia il test',
+  },
+  ja: {
+    title: 'レベル判定テスト',
+    message: 'あなたのレベルに合った単語を表示するため、まず短いレベル判定テストを受けてください。',
+    cta: 'テストを始める',
+  },
+  pt: {
+    title: 'Teste de nivelamento',
+    message: 'Para mostrar as palavras certas para o seu nível, primeiro faça um breve teste de nivelamento.',
+    cta: 'Começar o teste',
+  },
 };
 
 // 3 Aralik 2026 -- seviye tespiti artik atlanabilir: 'Simdilik Atla (A1)'
@@ -171,6 +259,46 @@ const PLACEMENT_SKIP_STRINGS: Partial<Record<Locale, { chooseMessage: string; mu
     chooseMessage: '参加简短的分级考试，我们就能为你展示合适的单词。你也可以先跳过，从 A1 开始；3 天后考试会再次出现。',
     mustMessage: '3 天期限已到。为了向你展示适合你水平的单词，请完成简短的分级考试。',
     skip: '暂时跳过 (A1)',
+  },
+  ar: {
+    chooseMessage: 'يمكنك إجراء اختبار قصير لتحديد المستوى لنعرض لك الكلمات المناسبة. أو تخطَّه الآن وابدأ من A1، وسيظهر الاختبار مرة أخرى بعد 3 أيام.',
+    mustMessage: 'انتهت مهلة الأيام الثلاثة. لنعرض لك الكلمات المناسبة لمستواك، يرجى إكمال الاختبار القصير.',
+    skip: 'تخطَّ الآن (A1)',
+  },
+  ru: {
+    chooseMessage: 'Пройдите короткий тест, чтобы мы показывали подходящие слова. Или пропустите и начните с A1; тест появится снова через 3 дня.',
+    mustMessage: '3 дня истекли. Чтобы показывать слова вашего уровня, пожалуйста, пройдите короткий тест.',
+    skip: 'Пропустить (A1)',
+  },
+  de: {
+    chooseMessage: 'Mach einen kurzen Einstufungstest, damit wir dir die passenden Wörter zeigen. Oder überspringe ihn und starte bei A1; in 3 Tagen erscheint er wieder.',
+    mustMessage: 'Deine 3 Tage sind um. Bitte mach den kurzen Einstufungstest, damit wir dir Wörter auf deinem Niveau zeigen können.',
+    skip: 'Jetzt überspringen (A1)',
+  },
+  fr: {
+    chooseMessage: 'Faites un court test de niveau pour voir les bons mots. Ou passez pour l’instant et commencez en A1 ; le test reviendra dans 3 jours.',
+    mustMessage: 'Vos 3 jours sont écoulés. Pour voir des mots adaptés à votre niveau, veuillez faire le court test.',
+    skip: 'Passer pour l’instant (A1)',
+  },
+  es: {
+    chooseMessage: 'Haz una breve prueba de nivel para que te mostremos las palabras adecuadas. O sáltala por ahora y empieza en A1; volverá a aparecer en 3 días.',
+    mustMessage: 'Se han acabado tus 3 días. Para mostrarte palabras de tu nivel, completa la breve prueba de nivel.',
+    skip: 'Saltar por ahora (A1)',
+  },
+  it: {
+    chooseMessage: 'Fai un breve test di livello per vedere le parole giuste. Oppure saltalo per ora e inizia da A1; il test ricomparirà tra 3 giorni.',
+    mustMessage: 'I tuoi 3 giorni sono scaduti. Per mostrarti parole del tuo livello, completa il breve test.',
+    skip: 'Salta per ora (A1)',
+  },
+  ja: {
+    chooseMessage: '短いレベル判定テストを受けると、合った単語が表示されます。今はスキップしてA1から始めることもできます。3日後にテストがもう一度表示されます。',
+    mustMessage: '3日間が過ぎました。レベルに合った単語を表示するため、短いレベル判定テストを受けてください。',
+    skip: '今はスキップ (A1)',
+  },
+  pt: {
+    chooseMessage: 'Faça um breve teste de nivelamento para vermos as palavras certas. Ou pule por enquanto e comece no A1; o teste volta a aparecer em 3 dias.',
+    mustMessage: 'Os seus 3 dias acabaram. Para mostrar palavras do seu nível, faça o breve teste de nivelamento.',
+    skip: 'Pular por enquanto (A1)',
   },
 };
 
@@ -209,6 +337,54 @@ const RECHECK_BANNER_STRINGS: Partial<Record<Locale, { title: string; message: s
     message: '根据你最近的表现，你的水平可能已经变化。一次简短的考试可以更新它。',
     cta: '开始简短考试',
     dismiss: '以后再说',
+  },
+  ar: {
+    title: 'أعد التحقق من مستواك',
+    message: 'ربما تغيّر مستواك حسب أدائك الأخير. يمكنك تحديثه باختبار قصير.',
+    cta: 'ابدأ الاختبار القصير',
+    dismiss: 'لاحقاً',
+  },
+  ru: {
+    title: 'Проверьте уровень ещё раз',
+    message: 'Судя по последним результатам, ваш уровень мог измениться. Обновите его коротким тестом.',
+    cta: 'Начать короткий тест',
+    dismiss: 'Позже',
+  },
+  de: {
+    title: 'Prüfe dein Niveau erneut',
+    message: 'Dein Niveau hat sich vielleicht durch deine letzten Ergebnisse verändert. Ein kurzer Test aktualisiert es.',
+    cta: 'Kurzen Test starten',
+    dismiss: 'Später',
+  },
+  fr: {
+    title: 'Revérifiez votre niveau',
+    message: 'Votre niveau a peut-être changé d’après vos résultats récents. Un court test permet de le mettre à jour.',
+    cta: 'Commencer le test court',
+    dismiss: 'Plus tard',
+  },
+  es: {
+    title: 'Vuelve a comprobar tu nivel',
+    message: 'Tu nivel puede haber cambiado según tus últimos resultados. Una prueba corta lo actualiza.',
+    cta: 'Empezar prueba corta',
+    dismiss: 'Más tarde',
+  },
+  it: {
+    title: 'Ricontrolla il tuo livello',
+    message: 'Il tuo livello potrebbe essere cambiato in base ai risultati recenti. Un breve test lo aggiorna.',
+    cta: 'Inizia il test breve',
+    dismiss: 'Più tardi',
+  },
+  ja: {
+    title: 'レベルを再確認',
+    message: '最近の成績から、レベルが変わった可能性があります。短いテストで更新できます。',
+    cta: '短いテストを始める',
+    dismiss: 'あとで',
+  },
+  pt: {
+    title: 'Verifique o seu nível novamente',
+    message: 'O seu nível pode ter mudado com o seu desempenho recente. Um teste curto o atualiza.',
+    cta: 'Começar o teste curto',
+    dismiss: 'Mais tarde',
   },
 };
 
