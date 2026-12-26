@@ -327,7 +327,7 @@ const NAV_GROUP_HREFS: Record<string, string[]> = {
   wordlab: ['/word-lab', '/focus', '/character'],
   exam: ['/hub/exam', '/exam-prep', '/exam-grammar', '/exam-tactics', '/exam-suggest', '/roadmap', '/study-notes', '/schedule'],
   exams: ['/hub/exams', '/exams', '/mock', '/exam-results', '/live-exams'],
-  social: ['/hub/social', '/duels', '/bluff', '/arena', '/babel', '/league', '/quests', '/friends'],
+  social: ['/hub/social', '/duels', '/bluff', '/arena', '/babel', '/phone', '/league', '/quests', '/friends'],
   lexo: ['/hub/lexo', '/lexo-lexa', '/digital-book', '/lexo-games', '/stickers'],
   progress: ['/hub/progress', '/report', '/stats', '/rewards'],
   account: ['/hub/account', '/profile', '/social', '/organizations'],

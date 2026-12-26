@@ -34,6 +34,7 @@ import { matchT } from '@/i18n/matchStrings';
 import { useIsKidMode } from '@/store/kidMode';
 import { arenaT } from '@/i18n/arenaStrings';
 import { babelT } from '@/i18n/babelStrings';
+import { phoneT } from '@/i18n/phoneStrings';
 import { Languages, Swords } from 'lucide-react-native';
 
 type Stage = 'mode' | 'direction' | 'fillvariant' | 'setup' | 'loading' | 'playing' | 'error' | 'done';
@@ -1414,6 +1415,9 @@ export default function GameScreen() {
           ) : null}
           {!isKid ? (
             <ModeCard title={babelT(locale).title} icon={Languages} bg={c.primarySoft} fg={c.primary} onPress={() => router.push('/(app)/babel' as never)} />
+          ) : null}
+          {!isKid ? (
+            <ModeCard title={phoneT(locale).title} icon={Languages} bg={c.primarySoft} fg={c.primary} onPress={() => router.push('/(app)/phone' as never)} />
           ) : null}
           {/* "Kandır Beni" (B1) -- oyuncular serbest metin yazdığı için çocuk modunda gösterilmez. */}
           {!isKid ? (

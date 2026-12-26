@@ -58,6 +58,7 @@ import { useKidMode } from '@/store/kidMode';
 import { matchT } from '@/lib/matchStrings';
 import { arenaT } from '@/lib/arenaStrings';
 import { babelT } from '@/lib/babelStrings';
+import { phoneT } from '@/lib/phoneStrings';
 import { Languages, Swords } from 'lucide-react';
 
 type Strings = {
@@ -2975,6 +2976,7 @@ export default function GamePage() {
           { key: 'match', icon: Shuffle, tint: '#E4F5EA', fg: '#1D7A46', label: matchT(locale).title, desc: matchT(locale).subtitle, onClick: () => router.push('/match') },
           ...(isKid ? [] : [{ key: 'arena', icon: Swords, tint: '#FDECEC', fg: '#C0392B', label: arenaT(locale).title, desc: arenaT(locale).subtitle, onClick: () => router.push('/arena') }]),
           ...(isKid ? [] : [{ key: 'babel', icon: Languages, tint: '#E8F0FE', fg: '#1D4ED8', label: babelT(locale).title, desc: babelT(locale).subtitle, onClick: () => router.push('/babel') }]),
+          ...(isKid ? [] : [{ key: 'phone', icon: Languages, tint: '#FFF1E0', fg: '#B45309', label: phoneT(locale).title, desc: phoneT(locale).subtitle, onClick: () => router.push('/phone') }]),
           // Kandır Beni (B1): oyuncular serbest metin yazdığı için çocuk modunda gösterilmez.
           ...(isKid ? [] : [{ key: 'bluff', icon: VenetianMask, tint: '#EEEDFE', fg: '#534AB7', label: bluffT(locale).title, desc: bluffT(locale).subtitle, onClick: () => router.push('/bluff') }]),
         ],
@@ -3008,6 +3010,7 @@ export default function GamePage() {
       match: { emoji: '🧲', from: '#14B8A6', to: '#0F766E', who: 'lexa', pose: 'mutlu' },
       arena: { emoji: '⚔️', from: '#DC2626', to: '#7F1D1D', who: 'lexo', pose: 'bekliyor' },
       babel: { emoji: '🗼', from: '#2563EB', to: '#1E3A8A', who: 'lexa', pose: 'mutlu' },
+      phone: { emoji: '📞', from: '#F59E0B', to: '#92400E', who: 'lexo', pose: 'mutlu' },
       bluff: { emoji: '🎭', from: '#6366F1', to: '#7E22CE', who: 'lexo', pose: 'dusunuyor' },
       telaffuz: { emoji: '🎙️', from: '#64748B', to: '#334155', who: 'lexo', pose: 'bekliyor' },
       clip: { emoji: '🎵', from: '#A855F7', to: '#7E22CE', who: 'lexa', pose: 'merhaba' },

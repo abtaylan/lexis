@@ -41,6 +41,7 @@ from app.api.routes import (
     mock_exams,
     notifications,
     organizations,
+    phone,
     premium_program,
     push_tokens,
     quests,
@@ -161,6 +162,7 @@ app.include_router(harf.router, prefix="/api/v1/harf", tags=["Harf Cemberi"])
 app.include_router(bluff.router, prefix="/api/v1/bluff", tags=["Kandir Beni"])
 app.include_router(match.router, prefix="/api/v1/match", tags=["Eslestirme Cilginligi"])
 app.include_router(arena.router, prefix="/api/v1/arena", tags=["Kelime Arenasi"])
+app.include_router(phone.router, prefix="/api/v1/phone", tags=["Bozuk Telefon"])
 app.include_router(babel.router, prefix="/api/v1/babel", tags=["Babil Duellosu"])
 app.include_router(character.router, prefix="/api/v1/character", tags=["Character"])
 app.include_router(word_cards.router, prefix="/api/v1/word-cards", tags=["Word Cards"])

@@ -31,6 +31,7 @@ const PARENT: Record<string, string> = {
   bluff: 'duels',
   arena: 'duels',
   babel: 'duels',
+  phone: 'duels',
   match: 'game',
   'league-detail': 'league',
   'custom-leagues': 'league',
@@ -120,7 +121,7 @@ export function getParentRoute(pathname: string | null | undefined): string {
  */
 export const AUTO_BACK_SCREENS = new Set<string>([
   'crossword', 'crossword-puzzle', 'custom-leagues', 'custom-league-detail', 'daily-word',
-  'duel-room', 'duels', 'fishing', 'bluff', 'arena', 'babel', 'match', 'exam-grammar', 'exam-grammar-detail', 'exam-tactics', 'exam-prep', 'exams', 'mock', 'exam-results', 'error-workshop', 'live-exams',
+  'duel-room', 'duels', 'fishing', 'bluff', 'arena', 'babel', 'phone', 'match', 'exam-grammar', 'exam-grammar-detail', 'exam-tactics', 'exam-prep', 'exams', 'mock', 'exam-results', 'error-workshop', 'live-exams',
   'exam-suggest', 'exam-topic-practice', 'flashcards', 'friends', 'image-scan', 'league',
   'league-detail', 'messages', 'notifications', 'quests', 'quiz', 'report',
   'rewards', 'roadmap', 'stats', 'study-focus-topics', 'study-notes',

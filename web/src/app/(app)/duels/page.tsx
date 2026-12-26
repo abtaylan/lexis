@@ -25,6 +25,7 @@ import type { DuelResponse, DuelInviteItem, DuelMode, FriendshipItem } from '@/t
 import { bluffT } from '@/lib/bluffStrings';
 import { arenaT } from '@/lib/arenaStrings';
 import { babelT } from '@/lib/babelStrings';
+import { phoneT } from '@/lib/phoneStrings';
 
 function errorDetail(err: unknown): string | undefined {
   if (err instanceof AxiosError) {
@@ -438,6 +439,13 @@ export default function DuelsLobbyPage() {
         <div>
           <p className="text-sm font-bold text-gray-900 dark:text-slate-100">{babelT(locale).title}</p>
           <p className="text-xs text-gray-500 dark:text-slate-400">{babelT(locale).subtitle}</p>
+        </div>
+      </Link>
+      <Link href="/phone" className="flex items-center gap-3 rounded-xl border border-gray-200 dark:border-slate-700 bg-white dark:bg-slate-900 px-4 py-3 hover:bg-gray-50 dark:hover:bg-slate-800">
+        <span aria-hidden className="text-lg">📞</span>
+        <div>
+          <p className="text-sm font-bold text-gray-900 dark:text-slate-100">{phoneT(locale).title}</p>
+          <p className="text-xs text-gray-500 dark:text-slate-400">{phoneT(locale).subtitle}</p>
         </div>
       </Link>
 
