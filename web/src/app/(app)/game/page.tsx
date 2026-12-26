@@ -61,6 +61,7 @@ import { babelT } from '@/lib/babelStrings';
 import { phoneT } from '@/lib/phoneStrings';
 import { goldT } from '@/lib/goldStrings';
 import { teamliveT } from '@/lib/teamliveStrings';
+import { lavaT } from '@/lib/lavaStrings';
 import { Languages, Swords } from 'lucide-react';
 
 type Strings = {
@@ -2979,6 +2980,7 @@ export default function GamePage() {
           ...(isKid ? [] : [{ key: 'arena', icon: Swords, tint: '#FDECEC', fg: '#C0392B', label: arenaT(locale).title, desc: arenaT(locale).subtitle, onClick: () => router.push('/arena') }]),
           ...(isKid ? [] : [{ key: 'babel', icon: Languages, tint: '#E8F0FE', fg: '#1D4ED8', label: babelT(locale).title, desc: babelT(locale).subtitle, onClick: () => router.push('/babel') }]),
           ...(isKid ? [] : [{ key: 'teamlive', icon: Swords, tint: '#E6F7F2', fg: '#0F766E', label: teamliveT(locale).title, desc: teamliveT(locale).subtitle, onClick: () => router.push('/team-live') }]),
+          ...(isKid ? [] : [{ key: 'lava', icon: Swords, tint: '#FFEDD5', fg: '#C2410C', label: lavaT(locale).title, desc: lavaT(locale).subtitle, onClick: () => router.push('/lava') }]),
           ...(isKid ? [] : [{ key: 'gold', icon: Swords, tint: '#FEF7E0', fg: '#A16207', label: goldT(locale).title, desc: goldT(locale).subtitle, onClick: () => router.push('/gold') }]),
           ...(isKid ? [] : [{ key: 'phone', icon: Languages, tint: '#FFF1E0', fg: '#B45309', label: phoneT(locale).title, desc: phoneT(locale).subtitle, onClick: () => router.push('/phone') }]),
           // Kandır Beni (B1): oyuncular serbest metin yazdığı için çocuk modunda gösterilmez.
@@ -3015,6 +3017,7 @@ export default function GamePage() {
       arena: { emoji: '⚔️', from: '#DC2626', to: '#7F1D1D', who: 'lexo', pose: 'bekliyor' },
       babel: { emoji: '🗼', from: '#2563EB', to: '#1E3A8A', who: 'lexa', pose: 'mutlu' },
       teamlive: { emoji: '🤝', from: '#10B981', to: '#0F766E', who: 'lexa', pose: 'mutlu' },
+      lava: { emoji: '🌋', from: '#F97316', to: '#B91C1C', who: 'lexo', pose: 'mutlu' },
       gold: { emoji: '🪙', from: '#EAB308', to: '#A16207', who: 'lexa', pose: 'mutlu' },
       phone: { emoji: '📞', from: '#F59E0B', to: '#92400E', who: 'lexo', pose: 'mutlu' },
       bluff: { emoji: '🎭', from: '#6366F1', to: '#7E22CE', who: 'lexo', pose: 'dusunuyor' },

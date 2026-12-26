@@ -135,8 +135,8 @@ Yeni chatte her oyun için sırayla şu bölümler doldurulur:
 | D2 | Çark Bulmaca | 3 | Kod tamam, cihazda test bekliyor (en,tr,de,fr,es,it,pt,nl,ru,ar; ja/zh/ko "yakında"; migration yok) | 26 Aralık 2026 | fc4b698 |
 | C3 | Zirve Yarışı | 3 | Kod tamam, cihazda test bekliyor (13 dil; C2 zirvesi C1 kelimeleriyle ters yönde; ilerleme cihazda; migration yok) | 26 Aralık 2026 | 5284db7 |
 | C4 | Altın Avı | 3 | Kod tamam, cihazda test bekliyor (çok oyunculu + bot, 3 dk; migration 168; çocuk modunda gizli) | 26 Aralık 2026 | 3486008 |
-| B6 | Takım Canlı | 3 | Kod tamam, cihazda test bekliyor (2–4 takım, bot, öğretmen modu; migration 169; çocuk modunda gizli) | 26 Aralık 2026 | |
-| B8 | Lav Kaçışı | 3 | Bekliyor | | |
+| B6 | Takım Canlı | 3 | Kod tamam, cihazda test bekliyor (2–4 takım, bot, öğretmen modu; migration 169; çocuk modunda gizli) | 26 Aralık 2026 | ed34feb |
+| B8 | Lav Kaçışı | 3 | Kod tamam, cihazda test bekliyor (ortak oda + bot; migration 170; çocuk modunda gizli) | 26 Aralık 2026 | |
 | B7 | Ortak Kaçış Odası | 4 | Bekliyor | | |
 | E2 | Lexo'nun Dükkânı | 4 | Bekliyor | | |
 | E1 | Kelime Destesi Savaşı | 4 | Bekliyor | | |

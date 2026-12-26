@@ -114,6 +114,7 @@ XPSourceType = Literal[
     "game_phone",
     "game_gold",
     "game_teamlive",
+    "game_lava",
     # "Roleplay/diyalog botu" (24 Eylul 2026 ilk surum; 25 Kasim 2026'da
     # dallanan diyalog agacina gecis) -- roleplay_service.py'nin
     # choose_option()'inda, oturum senaryonun DOGAL SONUNA ulastiginda
@@ -163,6 +164,7 @@ XP_AMOUNTS: dict[str, int] = {
     "game_bluff": 10,
     "game_match": 10,  # Eşleştirme Çılgınlığı: gerçek miktar match.py'de hesaplanır
     "game_arena": 10,  # Kelime Arenası: gerçek miktar arena.py'de hesaplanır
+    "game_lava": 10,  # Lav Kaçışı: gerçek miktar lava.py'de hesaplanır
     "game_teamlive": 10,  # Takım Canlı: gerçek miktar teamlive.py'de hesaplanır
     "game_gold": 10,  # Altın Avı: gerçek miktar gold.py'de hesaplanır
     "game_phone": 10,  # Bozuk Telefon: gerçek miktar phone.py'de hesaplanır

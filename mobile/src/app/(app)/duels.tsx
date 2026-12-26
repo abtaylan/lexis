@@ -22,6 +22,7 @@ import { babelT } from '@/i18n/babelStrings';
 import { phoneT } from '@/i18n/phoneStrings';
 import { goldT } from '@/i18n/goldStrings';
 import { teamliveT } from '@/i18n/teamliveStrings';
+import { lavaT } from '@/i18n/lavaStrings';
 
 // ── Düello lobisi — web'deki app/(app)/duels/page.tsx'in mobil karşılığı.
 // Bekleyen ('waiting') odaların listesi + yeni oda açma/katılma. Oda içi
@@ -204,6 +205,17 @@ export default function DuelsLobbyScreen() {
         <View style={{ flex: 1 }}>
           <Text style={{ color: c.text, fontWeight: '700', fontSize: 13 }}>{teamliveT(locale).title}</Text>
           <Text style={{ color: c.textMuted, fontSize: 11 }}>{teamliveT(locale).subtitle}</Text>
+        </View>
+      </Pressable>
+
+      <Pressable
+        onPress={() => router.push('/(app)/lava' as never)}
+        style={[styles.fishLink, { backgroundColor: c.primarySoft, borderColor: c.border }]}
+      >
+        <Text style={{ fontSize: 16 }}>🌋</Text>
+        <View style={{ flex: 1 }}>
+          <Text style={{ color: c.text, fontWeight: '700', fontSize: 13 }}>{lavaT(locale).title}</Text>
+          <Text style={{ color: c.textMuted, fontSize: 11 }}>{lavaT(locale).subtitle}</Text>
         </View>
       </Pressable>
 
