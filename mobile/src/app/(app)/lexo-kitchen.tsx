@@ -15,19 +15,23 @@ import { RewardLine } from '@/components/lexo/GameFrame';
 import { AnimatedMascot } from '@/components/lexo/AnimatedMascot';
 import { LexoLexaMascot } from '@/components/LexoLexaMascot';
 import { gamesT, lexoGamesApi, scramble } from '@/api/lexoGames';
+import { gameSourceT } from '@/i18n/gameSourceStrings';
+import { withSource, SourceBadge } from '@/components/lexo/SourcePicker';
+import { gameSourceParam } from '@/store/gameSource';
+import { lowerL, upperL, playable } from '@/lib/gameText';
 
 const TOTAL = 6;
 const DISHES = ['🍲', '🍝', '🥘', '🍛', '🍜', '🥗'];
 type Status = 'idle' | 'bad' | 'ok' | 'skip';
 
-export default function LexaKitchenScreen() {
+function LexaKitchenScreen() {
   const router = useRouter();
   const { locale } = useLocale();
   const g = gamesT(locale);
   const c = useThemeColors();
   const [session, setSession] = useState(0);
-  const q = useQuery({ queryKey: ['lexo-game-rounds', 'kitchen', session], queryFn: () => lexoGamesApi.rounds(TOTAL), staleTime: Infinity, gcTime: 0 });
-  const rounds = q.data ?? [];
+  const q = useQuery({ queryKey: ['lexo-game-rounds', 'kitchen', session, gameSourceParam() ?? 'system'], queryFn: () => lexoGamesApi.rounds(TOTAL, true), staleTime: Infinity, gcTime: 0 });
+  const rounds = useMemo(() => (q.data ?? []).filter((r) => playable(r.word, 2, 14)), [q.data]);
   const [idx, setIdx] = useState(0);
   const [picked, setPicked] = useState<number[]>([]);
   const [status, setStatus] = useState<Status>('idle');
@@ -35,8 +39,8 @@ export default function LexaKitchenScreen() {
   const [tick, setTick] = useState(0);
   const round = rounds[idx];
   const done = rounds.length > 0 && idx >= rounds.length;
-  const tiles = useMemo(() => (round ? scramble(round.word) : []), [round]);
-  const word = round ? round.word.toLowerCase() : '';
+  const tiles = useMemo(() => (round ? scramble(lowerL(round.word, round.lang)) : []), [round]);
+  const word = round ? lowerL(round.word, round.lang) : '';
   const built = picked.map((i) => tiles[i]).join('');
 
   const tapTile = (i: number) => {
@@ -58,13 +62,14 @@ export default function LexaKitchenScreen() {
   return (
     <ScreenContainer>
       <Text style={{ color: c.text, fontSize: 20, fontWeight: '800', marginBottom: spacing.md }}>🍲 {g.kitchenName}</Text>
+      <SourceBadge />
 
       {q.isLoading ? <ActivityIndicator color={c.primary} style={{ marginTop: spacing.xxl }} /> : null}
       {q.isError ? <Text style={{ color: c.danger }}>{g.error}</Text> : null}
       {!q.isLoading && !q.isError && rounds.length === 0 ? (
         <View style={{ alignItems: 'center', marginTop: spacing.xl }}>
           <LexoLexaMascot who="lexa" pose="uykulu" size={110} />
-          <Text style={{ color: c.textMuted, textAlign: 'center', marginTop: spacing.md }}>{g.empty}</Text>
+          <Text style={{ color: c.textMuted, textAlign: 'center', marginTop: spacing.md }}>{gameSourceParam() ? gameSourceT(locale).notEnough : g.empty}</Text>
         </View>
       ) : null}
 
@@ -98,7 +103,7 @@ export default function LexaKitchenScreen() {
               <View style={{ flexDirection: 'row', flexWrap: 'wrap', justifyContent: 'center', gap: 6 }}>
                 {word.split('').map((_, i) => (
                   <View key={i} style={{ width: 34, height: 40, borderRadius: 8, alignItems: 'center', justifyContent: 'center', backgroundColor: built[i] ? '#FDE68A' : '#4B5563' }}>
-                    <Text style={{ fontSize: 18, fontWeight: '800', color: '#1F2937', textTransform: 'uppercase' }}>{built[i] ?? ''}</Text>
+                    <Text style={{ fontSize: 18, fontWeight: '800', color: '#1F2937', textTransform: 'uppercase' }}>{upperL(built[i] ?? '', round.lang)}</Text>
                   </View>
                 ))}
               </View>
@@ -113,7 +118,7 @@ export default function LexaKitchenScreen() {
               return (
                 <Pressable key={i} disabled={used || status === 'ok' || status === 'skip'} onPress={() => tapTile(i)}
                   style={{ width: 48, height: 48, borderRadius: 12, alignItems: 'center', justifyContent: 'center', backgroundColor: '#1F8C80', opacity: used ? 0.3 : 1 }}>
-                  <Text style={{ color: '#FFFFFF', fontSize: 20, fontWeight: '800', textTransform: 'uppercase' }}>{ch}</Text>
+                  <Text style={{ color: '#FFFFFF', fontSize: 20, fontWeight: '800', textTransform: 'uppercase' }}>{upperL(ch, round.lang)}</Text>
                 </Pressable>
               );
             })}
@@ -154,3 +159,5 @@ export default function LexaKitchenScreen() {
     </ScreenContainer>
   );
 }
+
+export default withSource(LexaKitchenScreen);

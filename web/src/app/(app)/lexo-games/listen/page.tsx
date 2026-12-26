@@ -8,14 +8,17 @@ import { useLocale } from '@/lib/i18n';
 import { gamesT, lexoGamesApi } from '@/lib/lexoGames';
 import { Mascot } from '@/components/Mascot';
 import { GameFrame, ResultCard } from '@/components/lexo/GameFrame';
+import { withSource } from '@/components/lexo/SourcePicker';
+import { gameSourceParam } from '@/store/gameSource';
+import { ttsLang } from '@/lib/gameText';
 
 const GRADIENT = 'linear-gradient(120deg,#64748B,#334155)';
 
-export default function ListenGame() {
+function ListenGame() {
   const { locale } = useLocale();
   const g = gamesT(locale);
   const [session, setSession] = useState(0);
-  const q = useQuery({ queryKey: ['lexo-game', 'listen', session], queryFn: () => lexoGamesApi.listen(6), staleTime: Infinity, gcTime: 0 });
+  const q = useQuery({ queryKey: ['lexo-game', 'listen', session, gameSourceParam() ?? 'system'], queryFn: () => lexoGamesApi.listen(6), staleTime: Infinity, gcTime: 0 });
   const rounds = q.data?.rounds ?? [];
   const [idx, setIdx] = useState(0);
   const [picked, setPicked] = useState<string | null>(null);
@@ -24,12 +27,12 @@ export default function ListenGame() {
   const cur = rounds[idx];
   const over = rounds.length > 0 && idx >= rounds.length;
 
-  const speak = useCallback((text: string) => {
+  const speak = useCallback((text: string, lang?: string) => {
     if (!text || typeof window === 'undefined' || !('speechSynthesis' in window)) return;
     try {
       window.speechSynthesis.cancel();
       const u = new SpeechSynthesisUtterance(text);
-      u.lang = 'en-US';
+      u.lang = ttsLang(lang);
       window.speechSynthesis.speak(u);
     } catch { /* sessiz */ }
   }, []);
@@ -54,7 +57,7 @@ export default function ListenGame() {
           <div className="rounded-3xl bg-white dark:bg-slate-900 border border-gray-100 dark:border-slate-800 shadow-sm p-5 text-center space-y-2">
             <p className="text-xs font-bold tracking-wider text-gray-400">{g.round.toUpperCase()} {idx + 1}/{rounds.length}</p>
             <Mascot who="lexa" pose={picked === null ? 'bekliyor' : ok ? 'mutlu' : 'saskin'} size={84} className={`mx-auto ${picked === null ? 'lx-float' : ok ? 'lx-bounce' : 'lx-shake'}`} />
-            <button onClick={() => speak(cur.tts_text)} aria-label={g.hearAgain}
+            <button onClick={() => speak(cur.tts_text, cur.lang)} aria-label={g.hearAgain}
               className="mx-auto flex h-[72px] w-[72px] items-center justify-center rounded-full text-3xl text-white" style={{ background: GRADIENT }}>🔊</button>
             <p className="text-sm text-gray-500 dark:text-slate-400">{g.listenPrompt}</p>
           </div>
@@ -86,3 +89,5 @@ export default function ListenGame() {
     </GameFrame>
   );
 }
+
+export default withSource(ListenGame);

@@ -7,20 +7,28 @@ import { Loader2 } from 'lucide-react';
 import { Mascot } from '@/components/Mascot';
 import { lexoGamesApi } from '@/lib/lexoGames';
 import { GameStyles } from '@/components/lexo/GameStyles';
+import { useLocale } from '@/lib/i18n';
+import { gameSourceT } from '@/lib/gameSourceStrings';
+import { SourceBadge } from '@/components/lexo/SourcePicker';
+import { useGameSource } from '@/store/gameSource';
 
 type G = Record<string, string>;
 
 export function GameFrame({ g, emoji, title, loading, error, empty, emptyText, children }: {
   g: G; emoji: string; title: string; loading?: boolean; error?: boolean; empty?: boolean; emptyText?: string; children?: ReactNode;
 }) {
+  const source = useGameSource();
+  const { locale } = useLocale();
+  const fallback = source.kind === 'system' ? g.empty : gameSourceT(locale).notEnough;
   return (
     <div className="max-w-xl mx-auto space-y-5 pb-10">
       <GameStyles />
       <h1 className="text-xl font-extrabold text-gray-900 dark:text-white">{emoji} {title}</h1>
+      <SourceBadge />
       {loading && <div className="flex items-center gap-2 text-sm text-gray-400"><Loader2 className="animate-spin" size={16} /> {g.loading}</div>}
       {error && <p className="text-sm text-red-500">{g.error}</p>}
       {!loading && !error && empty && (
-        <div className="text-center py-10"><Mascot who="lexo" pose="uykulu" size={120} className="mx-auto" /><p className="text-sm text-gray-500 mt-3">{emptyText ?? g.empty}</p></div>
+        <div className="text-center py-10"><Mascot who="lexo" pose="uykulu" size={120} className="mx-auto" /><p className="text-sm text-gray-500 mt-3">{emptyText ?? fallback}</p></div>
       )}
       {!loading && !error && !empty && children}
     </div>

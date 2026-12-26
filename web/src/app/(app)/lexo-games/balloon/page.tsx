@@ -7,15 +7,17 @@ import { useLocale } from '@/lib/i18n';
 import { gamesT, lexoGamesApi, shuffle } from '@/lib/lexoGames';
 import { Mascot } from '@/components/Mascot';
 import { GameFrame, ResultCard } from '@/components/lexo/GameFrame';
+import { withSource } from '@/components/lexo/SourcePicker';
+import { gameSourceParam } from '@/store/gameSource';
 
 const TOTAL = 8;
 const COLORS = ['#F43F5E', '#3B82F6', '#F59E0B', '#10B981'];
 
-export default function BalloonGame() {
+function BalloonGame() {
   const { locale } = useLocale();
   const g = gamesT(locale);
   const [session, setSession] = useState(0);
-  const q = useQuery({ queryKey: ['lexo-game', 'balloon', session], queryFn: () => lexoGamesApi.pool(TOTAL + 8), staleTime: Infinity, gcTime: 0 });
+  const q = useQuery({ queryKey: ['lexo-game', 'balloon', session, gameSourceParam() ?? 'system'], queryFn: () => lexoGamesApi.pool(TOTAL + 8), staleTime: Infinity, gcTime: 0 });
   const [idx, setIdx] = useState(0);
   const [burst, setBurst] = useState<string[]>([]);
   const [won, setWon] = useState(false);
@@ -23,7 +25,7 @@ export default function BalloonGame() {
 
   const rounds = useMemo(() => {
     const pool = q.data ?? [];
-    if (pool.length < 6) return [];
+    if (pool.length < 4) return [];
     return pool.slice(0, TOTAL).map((w) => {
       const others = shuffle(pool.filter((x) => x.id !== w.id)).slice(0, 3).map((x) => x.definition);
       return { id: w.id, word: w.word, definition: w.definition, options: shuffle([...others, w.definition]) };
@@ -78,3 +80,5 @@ export default function BalloonGame() {
     </GameFrame>
   );
 }
+
+export default withSource(BalloonGame);

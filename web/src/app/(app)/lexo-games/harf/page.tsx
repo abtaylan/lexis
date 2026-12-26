@@ -8,24 +8,27 @@ import { useLocale } from '@/lib/i18n';
 import { gamesT, lexoGamesApi, shuffle } from '@/lib/lexoGames';
 import { Mascot } from '@/components/Mascot';
 import { GameFrame, ResultCard } from '@/components/lexo/GameFrame';
+import { withSource } from '@/components/lexo/SourcePicker';
+import { gameSourceParam } from '@/store/gameSource';
+import { lowerL, upperL, playable } from '@/lib/gameText';
 
 const MAX_LETTERS = 8;
 type St = 'pending' | 'pass' | 'ok' | 'bad';
 const FILL: Record<St, string> = { pending: '#F5EBD2', pass: '#F97316', ok: '#22C55E', bad: '#EF4444' };
 
-export default function HarfKids() {
+function HarfKids() {
   const { locale } = useLocale();
   const g = gamesT(locale);
   const [session, setSession] = useState(0);
-  const q = useQuery({ queryKey: ['lexo-game', 'harf', session], queryFn: () => lexoGamesApi.pool(30), staleTime: Infinity, gcTime: 0 });
+  const q = useQuery({ queryKey: ['lexo-game', 'harf', session, gameSourceParam() ?? 'system'], queryFn: () => lexoGamesApi.pool(30), staleTime: Infinity, gcTime: 0 });
   const rounds = useMemo(() => {
-    const all = (q.data ?? []).filter((w) => /^[a-z]{3,12}$/i.test(w.word));
+    const all = (q.data ?? []).filter((w) => playable(w.word, 3, 12));
     const seen = new Set<string>();
-    const picked = all.filter((w) => { const l = w.word[0].toLowerCase(); if (seen.has(l)) return false; seen.add(l); return true; }).slice(0, MAX_LETTERS);
+    const picked = all.filter((w) => { const l = lowerL(w.word[0], w.lang); if (seen.has(l)) return false; seen.add(l); return true; }).slice(0, MAX_LETTERS);
     picked.sort((a, b) => a.word.localeCompare(b.word));
     return picked.map((w) => {
-      const others = all.filter((x) => x.word.toLowerCase() !== w.word.toLowerCase()).map((x) => x.word.toLowerCase());
-      return { ...w, word: w.word.toLowerCase(), options: shuffle([w.word.toLowerCase(), ...shuffle(others).slice(0, 3)]) };
+      const others = all.filter((x) => x.word !== w.word).map((x) => lowerL(x.word, x.lang));
+      return { ...w, word: lowerL(w.word, w.lang), options: shuffle([lowerL(w.word, w.lang), ...shuffle(others).slice(0, 3)]) };
     });
   }, [q.data]);
 
@@ -67,14 +70,14 @@ export default function HarfKids() {
                 return (
                   <g key={r.id}>
                     <circle cx={x} cy={y} r={i === cursor ? 20 : 17} fill={FILL[st[i]]} stroke={i === cursor ? '#4C6FFF' : 'none'} strokeWidth={3} />
-                    <text x={x} y={y + 6} textAnchor="middle" fontSize="17" fontWeight="800" fill={st[i] === 'pending' ? '#1F2937' : '#fff'}>{r.word[0].toUpperCase()}</text>
+                    <text x={x} y={y + 6} textAnchor="middle" fontSize="17" fontWeight="800" fill={st[i] === 'pending' ? '#1F2937' : '#fff'}>{upperL(r.word[0], r.lang)}</text>
                   </g>
                 );
               })}
             </svg>
             <Mascot who="lexo" pose={picked ? (picked === cur.word ? 'mutlu' : 'saskin') : 'dusunuyor'} size={64} className={`mx-auto -mt-2 ${picked ? (picked === cur.word ? 'lx-bounce' : 'lx-shake') : 'lx-float'}`} />
             <p className="text-sm text-gray-500 dark:text-slate-400">
-              <span className="inline-block w-7 h-7 rounded-full bg-indigo-500 text-white font-extrabold leading-7 mr-1.5">{cur.word[0].toUpperCase()}</span>
+              <span className="inline-block w-7 h-7 rounded-full bg-indigo-500 text-white font-extrabold leading-7 mr-1.5">{upperL(cur.word[0], cur.lang)}</span>
               <span className="font-semibold text-gray-800 dark:text-slate-100">{cur.definition}</span>
             </p>
           </div>
@@ -102,3 +105,5 @@ export default function HarfKids() {
     </GameFrame>
   );
 }
+
+export default withSource(HarfKids);

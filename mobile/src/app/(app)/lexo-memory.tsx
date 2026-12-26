@@ -7,16 +7,19 @@ import { useThemeColors } from '@/hooks/useThemeColors';
 import { radius, spacing } from '@/constants/theme';
 import { gamesT, lexoGamesApi, shuffle } from '@/api/lexoGames';
 import { GameFrame, ResultCard } from '@/components/lexo/GameFrame';
+import { withSource } from '@/components/lexo/SourcePicker';
+import { gameSourceParam } from '@/store/gameSource';
 
 interface CardT { key: string; pair: string; kind: 'w' | 'd'; text: string }
-const PAIRS = 6;
+const MAX_PAIRS = 6;
 
-export default function MemoryScreen() {
+function MemoryScreen() {
   const { locale } = useLocale();
   const g = gamesT(locale);
   const c = useThemeColors();
   const [session, setSession] = useState(0);
-  const q = useQuery({ queryKey: ['lexo-game', 'memory', session], queryFn: () => lexoGamesApi.pool(PAIRS), staleTime: Infinity, gcTime: 0 });
+  const q = useQuery({ queryKey: ['lexo-game', 'memory', session, gameSourceParam() ?? 'system'], queryFn: () => lexoGamesApi.pool(MAX_PAIRS), staleTime: Infinity, gcTime: 0 });
+  const PAIRS = Math.max(4, Math.min(MAX_PAIRS, q.data?.length ?? MAX_PAIRS)); // küçük setlerde daha az çift
   const [cards, setCards] = useState<CardT[]>([]);
   const [open, setOpen] = useState<string[]>([]);
   const [matched, setMatched] = useState<string[]>([]);
@@ -44,7 +47,7 @@ export default function MemoryScreen() {
     }
   };
   const done = cards.length > 0 && matched.length === PAIRS;
-  const stars = moves <= 8 ? 3 : moves <= 12 ? 2 : 1;
+  const stars = moves <= PAIRS + 2 ? 3 : moves <= PAIRS * 2 ? 2 : 1;
 
   return (
     <GameFrame g={g} emoji="🃏" title={g.memoryName} loading={q.isLoading} error={q.isError} empty={!q.isLoading && (q.data?.length ?? 0) < PAIRS}>
@@ -76,3 +79,5 @@ export default function MemoryScreen() {
     </GameFrame>
   );
 }
+
+export default withSource(MemoryScreen);

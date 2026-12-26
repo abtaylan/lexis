@@ -8,6 +8,8 @@ import { radius, spacing } from '@/constants/theme';
 import { gamesT, lexoGamesApi, type PoolWord } from '@/api/lexoGames';
 import { GameFrame, ResultCard, BigButton, PromptCard } from '@/components/lexo/GameFrame';
 import { AnimatedMascot } from '@/components/lexo/AnimatedMascot';
+import { withSource } from '@/components/lexo/SourcePicker';
+import { gameSourceParam } from '@/store/gameSource';
 
 const DURATION = 30;
 interface CardT { word: string; shown: string; truth: boolean }
@@ -19,12 +21,12 @@ function makeCard(pool: PoolWord[]): CardT {
   return { word: w.word, shown: others[Math.floor(Math.random() * others.length)].definition, truth: false };
 }
 
-export default function TrainScreen() {
+function TrainScreen() {
   const { locale } = useLocale();
   const g = gamesT(locale);
   const c = useThemeColors();
   const [session, setSession] = useState(0);
-  const q = useQuery({ queryKey: ['lexo-game', 'train', session], queryFn: () => lexoGamesApi.pool(30), staleTime: Infinity, gcTime: 0 });
+  const q = useQuery({ queryKey: ['lexo-game', 'train', session, gameSourceParam() ?? 'system'], queryFn: () => lexoGamesApi.pool(30), staleTime: Infinity, gcTime: 0 });
   const pool = q.data ?? [];
   const [phase, setPhase] = useState<'ready' | 'play' | 'over'>('ready');
   const [left, setLeft] = useState(DURATION);
@@ -54,7 +56,7 @@ export default function TrainScreen() {
   const pct = ((DURATION - left) / DURATION) * 100;
 
   return (
-    <GameFrame g={g} emoji="🚂" title={g.trainName} loading={q.isLoading} error={q.isError} empty={!q.isLoading && pool.length < 6}>
+    <GameFrame g={g} emoji="🚂" title={g.trainName} loading={q.isLoading} error={q.isError} empty={!q.isLoading && pool.length < 4}>
       {phase === 'ready' ? (
         <PromptCard>
           <AnimatedMascot who="lexo" pose="merhaba" size={100} anim="idle" />
@@ -96,3 +98,5 @@ export default function TrainScreen() {
     </GameFrame>
   );
 }
+
+export default withSource(TrainScreen);

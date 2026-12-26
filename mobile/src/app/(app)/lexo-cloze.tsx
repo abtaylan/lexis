@@ -8,13 +8,16 @@ import { radius, spacing } from '@/constants/theme';
 import { gamesT, lexoGamesApi } from '@/api/lexoGames';
 import { GameFrame, ResultCard, BigButton, PromptCard } from '@/components/lexo/GameFrame';
 import { AnimatedMascot } from '@/components/lexo/AnimatedMascot';
+import { gameSourceT } from '@/i18n/gameSourceStrings';
+import { withSource } from '@/components/lexo/SourcePicker';
+import { gameSourceParam } from '@/store/gameSource';
 
-export default function ClozeScreen() {
+function ClozeScreen() {
   const { locale } = useLocale();
   const g = gamesT(locale);
   const c = useThemeColors();
   const [session, setSession] = useState(0);
-  const q = useQuery({ queryKey: ['lexo-game', 'cloze', session], queryFn: () => lexoGamesApi.cloze(6), staleTime: Infinity, gcTime: 0 });
+  const q = useQuery({ queryKey: ['lexo-game', 'cloze', session, gameSourceParam() ?? 'system'], queryFn: () => lexoGamesApi.cloze(6), staleTime: Infinity, gcTime: 0 });
   const rounds = q.data ?? [];
   const [idx, setIdx] = useState(0);
   const [picked, setPicked] = useState<string | null>(null);
@@ -29,7 +32,7 @@ export default function ClozeScreen() {
   const again = () => { setIdx(0); setPicked(null); setScore(0); setSession((s) => s + 1); };
 
   return (
-    <GameFrame g={g} emoji="✏️" title={g.clozeName} loading={q.isLoading} error={q.isError} empty={!q.isLoading && rounds.length === 0}>
+    <GameFrame g={g} emoji="✏️" title={g.clozeName} loading={q.isLoading} error={q.isError} empty={!q.isLoading && rounds.length === 0} emptyText={gameSourceParam() ? gameSourceT(locale).needExample : undefined}>
       {!done && round ? (
         <View style={{ gap: spacing.md }}>
           <PromptCard>
@@ -65,3 +68,5 @@ export default function ClozeScreen() {
     </GameFrame>
   );
 }
+
+export default withSource(ClozeScreen);

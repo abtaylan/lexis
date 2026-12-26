@@ -1,16 +1,18 @@
 // lib/lexoGames.ts — Lexo & Lexa oyunları (Hazine Avı, Lexa'nın Mutfağı):
 // API istemcisi, yardımcılar ve ekran metinleri (3 Aralık 2026).
 import { api } from '@/lib/api';
+import { gameSourceParam } from '@/store/gameSource';
 import type { Locale } from '@/lib/i18n';
 import { GAMES_AR, GAMES_RU, GAMES_DE, GAMES_FR, GAMES_ES } from '@/lib/lexoGamesStringsA';
 import { GAMES_IT, GAMES_JA, GAMES_PT, GAMES_NL, GAMES_KO, GAMES_ZH } from '@/lib/lexoGamesStringsB';
+import { upperL } from '@/lib/gameText';
 
-export interface GameRound { word_id: string; word: string; definition: string; options: string[] }
+export interface GameRound { word_id: string; word: string; definition: string; options: string[]; lang?: string }
 
-export interface PoolWord { id: string; word: string; definition: string; type?: string | null }
-export interface ClozeRound { id: string; sentence: string; full: string; answer: string; definition: string; options: string[] }
+export interface PoolWord { id: string; word: string; definition: string; type?: string | null; lang?: string }
+export interface ClozeRound { id: string; sentence: string; full: string; answer: string; definition: string; options: string[]; lang?: string }
 export interface StoryGame { title: string; season: number; episode: number; items: { id: string; text: string }[]; answer: string[] }
-export interface ListenRound { id: string; answer: string; tts_text: string; audio_url: string | null; options: string[] }
+export interface ListenRound { id: string; answer: string; tts_text: string; audio_url: string | null; options: string[]; lang?: string }
 
 
 export interface DailyQuestion { id: string; kind: 'meaning' | 'cloze'; word?: string; sentence?: string; options: string[] }
@@ -23,12 +25,12 @@ export const lexoGamesApi = {
   daily: async () => (await api.get<DailyState>('/cartoon/game/daily')).data,
   submitDaily: async (answers: { id: string; answer: string }[]) => (await api.post<DailyResult>('/cartoon/game/daily', { answers })).data,
   complete: async (game: string, score: number, total: number) => (await api.post<{ xp_gained: number; capped: boolean; new_badges?: string[] }>('/cartoon/game/complete', { game, score, total })).data,
-  rounds: async (count = 6) => (await api.get<{ rounds: GameRound[] }>('/cartoon/game/rounds', { params: { count } })).data.rounds,
-  pool: async (count = 12) => (await api.get<{ words: PoolWord[] }>('/cartoon/game/pool', { params: { count } })).data.words,
-  cloze: async (count = 6) => (await api.get<{ rounds: ClozeRound[] }>('/cartoon/game/cloze', { params: { count } })).data.rounds,
+  rounds: async (count = 6, single = false) => (await api.get<{ rounds: GameRound[] }>('/cartoon/game/rounds', { params: { count, source: gameSourceParam(), single: single && gameSourceParam() ? true : undefined } })).data.rounds,
+  pool: async (count = 12) => (await api.get<{ words: PoolWord[] }>('/cartoon/game/pool', { params: { count, source: gameSourceParam() } })).data.words,
+  cloze: async (count = 6) => (await api.get<{ rounds: ClozeRound[] }>('/cartoon/game/cloze', { params: { count, source: gameSourceParam() } })).data.rounds,
   story: async () => (await api.get<{ story: StoryGame | null }>('/cartoon/game/story')).data.story,
   // Altyapı: Telaffuz/ses bölümü gelince "Dinle ve Bul" bunu kullanacak (audio_url şimdilik null).
-  listen: async (count = 6) => (await api.get<{ rounds: ListenRound[]; audio_ready: boolean }>('/cartoon/game/listen', { params: { count } })).data,
+  listen: async (count = 6) => (await api.get<{ rounds: ListenRound[]; audio_ready: boolean }>('/cartoon/game/listen', { params: { count, source: gameSourceParam() } })).data,
 };
 
 export type GameSection = 'words' | 'speed' | 'story';
@@ -75,12 +77,12 @@ export function scramble(word: string): string[] {
 
 export interface GridWord { word: string; cells: [number, number][] }
 /** Kelime Avı tablosu: kelimeleri →, ↓, ↘ yönlerinde yerleştirir, kalan hücreleri rastgele harfle doldurur. */
-export function buildGrid(words: string[], size = 9): { grid: string[][]; placed: GridWord[] } {
+export function buildGrid(words: string[], size = 9, lang?: string): { grid: string[][]; placed: GridWord[] } {
   const grid: (string | null)[][] = Array.from({ length: size }, () => Array(size).fill(null));
   const dirs: [number, number][] = [[0, 1], [1, 0], [1, 1]];
   const placed: GridWord[] = [];
   for (const raw of words) {
-    const w = raw.toUpperCase();
+    const w = upperL(raw, lang);
     if (w.length > size) continue;
     for (let t = 0; t < 120; t++) {
       const [dr, dc] = dirs[Math.floor(Math.random() * dirs.length)];
@@ -102,8 +104,10 @@ export function buildGrid(words: string[], size = 9): { grid: string[][]; placed
       break;
     }
   }
-  const abc = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ';
-  return { grid: grid.map((row) => row.map((ch) => ch ?? abc[Math.floor(Math.random() * 26)])), placed };
+  // Latin dışı / ek harfli setlerde dolgu harfleri kelimelerin kendi harflerinden gelir.
+  const own = placed.flatMap((p) => upperL(p.word, lang).split(''));
+  const abc = own.every((ch) => /[A-Z]/.test(ch)) ? 'ABCDEFGHIJKLMNOPQRSTUVWXYZ' : own.join('');
+  return { grid: grid.map((row) => row.map((ch) => ch ?? abc[Math.floor(Math.random() * abc.length)])), placed };
 }
 /** İki hücre arasındaki düz çizgi (yatay/dikey/çapraz); değilse null. */
 export function lineCells(a: [number, number], b: [number, number]): [number, number][] | null {

@@ -12,13 +12,16 @@ import { radius, spacing } from '@/constants/theme';
 import { gamesT, lexoGamesApi } from '@/api/lexoGames';
 import { GameFrame, ResultCard, BigButton, PromptCard } from '@/components/lexo/GameFrame';
 import { AnimatedMascot } from '@/components/lexo/AnimatedMascot';
+import { withSource } from '@/components/lexo/SourcePicker';
+import { gameSourceParam } from '@/store/gameSource';
+import { ttsLang } from '@/lib/gameText';
 
-export default function ListenScreen() {
+function ListenScreen() {
   const { locale } = useLocale();
   const g = gamesT(locale);
   const c = useThemeColors();
   const [session, setSession] = useState(0);
-  const q = useQuery({ queryKey: ['lexo-game', 'listen', session], queryFn: () => lexoGamesApi.listen(6), staleTime: Infinity, gcTime: 0 });
+  const q = useQuery({ queryKey: ['lexo-game', 'listen', session, gameSourceParam() ?? 'system'], queryFn: () => lexoGamesApi.listen(6), staleTime: Infinity, gcTime: 0 });
   const rounds = q.data?.rounds ?? [];
   const [idx, setIdx] = useState(0);
   const [picked, setPicked] = useState<string | null>(null);
@@ -27,7 +30,7 @@ export default function ListenScreen() {
   const cur = rounds[idx];
   const over = rounds.length > 0 && idx >= rounds.length;
 
-  const speak = useCallback((text: string) => { void speakWord(text, 'en-US'); }, []);
+  const speak = useCallback((text: string, lang?: string) => { void speakWord(text, ttsLang(lang)); }, []);
 
   // Ekran açıkken iOS ses oturumunu açık tut: ilk kelimenin başı kesilmesin (bkz. lib/tts.ts).
   useEffect(() => { void prepareTtsSession(); return () => releaseTtsSession(); }, []);
@@ -52,7 +55,7 @@ export default function ListenScreen() {
             <Text style={{ fontSize: 11, fontWeight: '700', color: c.textMuted, letterSpacing: 1 }}>{g.round} {idx + 1}/{rounds.length}</Text>
             <AnimatedMascot who="lexa" pose={picked === null ? 'bekliyor' : ok ? 'mutlu' : 'saskin'} size={80}
               anim={picked === null ? 'idle' : ok ? 'bounce' : 'shake'} trigger={`${idx}-${picked}`} />
-            <Pressable onPress={() => speak(cur.tts_text)} accessibilityRole="button" accessibilityLabel={g.hearAgain}
+            <Pressable onPress={() => speak(cur.tts_text, cur.lang)} accessibilityRole="button" accessibilityLabel={g.hearAgain}
               style={{ width: 72, height: 72, borderRadius: 36, backgroundColor: '#334155', alignItems: 'center', justifyContent: 'center', marginTop: spacing.sm }}>
               <Volume2 color="#FFFFFF" size={32} />
             </Pressable>
@@ -85,3 +88,5 @@ export default function ListenScreen() {
     </GameFrame>
   );
 }
+
+export default withSource(ListenScreen);

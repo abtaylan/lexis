@@ -8,6 +8,8 @@ import { radius, spacing } from '@/constants/theme';
 import { gamesT, lexoGamesApi, shuffle } from '@/api/lexoGames';
 import { GameFrame, ResultCard, BigButton, PromptCard } from '@/components/lexo/GameFrame';
 import { AnimatedMascot } from '@/components/lexo/AnimatedMascot';
+import { withSource } from '@/components/lexo/SourcePicker';
+import { gameSourceParam } from '@/store/gameSource';
 
 const LIVES = 3;
 const COLS = [2, 27, 52, 74];
@@ -30,12 +32,12 @@ function Faller({ word, left, dur, delay, onTap, onEnd }: { word: string; left: 
   );
 }
 
-export default function RainScreen() {
+function RainScreen() {
   const { locale } = useLocale();
   const g = gamesT(locale);
   const c = useThemeColors();
   const [session, setSession] = useState(0);
-  const q = useQuery({ queryKey: ['lexo-game', 'rain', session], queryFn: () => lexoGamesApi.pool(30), staleTime: Infinity, gcTime: 0 });
+  const q = useQuery({ queryKey: ['lexo-game', 'rain', session, gameSourceParam() ?? 'system'], queryFn: () => lexoGamesApi.pool(30), staleTime: Infinity, gcTime: 0 });
   const pool = useMemo(() => q.data ?? [], [q.data]);
   const [phase, setPhase] = useState<'ready' | 'play' | 'over'>('ready');
   const [round, setRound] = useState(0);
@@ -45,7 +47,7 @@ export default function RainScreen() {
   const handled = useRef(-1);
 
   const cur = useMemo(() => {
-    if (pool.length < 6) return null;
+    if (pool.length < 4) return null;
     const target = pool[round % pool.length];
     const others = shuffle(pool.filter((x) => x.id !== target.id)).slice(0, 3);
     const cols = shuffle(COLS);
@@ -71,7 +73,7 @@ export default function RainScreen() {
   const start = () => { setScore(0); setLives(LIVES); setRound(0); handled.current = -1; setPhase('play'); };
 
   return (
-    <GameFrame g={g} emoji="🌧️" title={g.rainName} loading={q.isLoading} error={q.isError} empty={!q.isLoading && pool.length < 6}>
+    <GameFrame g={g} emoji="🌧️" title={g.rainName} loading={q.isLoading} error={q.isError} empty={!q.isLoading && pool.length < 4}>
       {phase === 'ready' ? (
         <PromptCard>
           <AnimatedMascot who="lexo" pose="bekliyor" size={100} anim="idle" />
@@ -103,3 +105,5 @@ export default function RainScreen() {
     </GameFrame>
   );
 }
+
+export default withSource(RainScreen);

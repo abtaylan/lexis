@@ -8,21 +8,24 @@ import { useThemeColors } from '@/hooks/useThemeColors';
 import { radius, spacing } from '@/constants/theme';
 import { buildGrid, gamesT, lexoGamesApi, lineCells } from '@/api/lexoGames';
 import { GameFrame, ResultCard } from '@/components/lexo/GameFrame';
+import { withSource } from '@/components/lexo/SourcePicker';
+import { gameSourceParam } from '@/store/gameSource';
+import { upperL, playable } from '@/lib/gameText';
 
 const key = (r: number, c: number) => `${r}-${c}`;
 
-export default function SearchScreen() {
+function SearchScreen() {
   const { locale } = useLocale();
   const g = gamesT(locale);
   const c = useThemeColors();
   const [session, setSession] = useState(0);
-  const q = useQuery({ queryKey: ['lexo-game', 'search', session], queryFn: () => lexoGamesApi.pool(20), staleTime: Infinity, gcTime: 0 });
+  const q = useQuery({ queryKey: ['lexo-game', 'search', session, gameSourceParam() ?? 'system'], queryFn: () => lexoGamesApi.pool(20), staleTime: Infinity, gcTime: 0 });
   const data = useMemo(() => {
-    const picks = (q.data ?? []).filter((w) => /^[a-z]{3,8}$/i.test(w.word)).slice(0, 5);
+    const picks = (q.data ?? []).filter((w) => playable(w.word, 3, 8)).slice(0, 5);
     if (picks.length < 4) return null;
-    const { grid, placed } = buildGrid(picks.map((p) => p.word), 9);
+    const { grid, placed } = buildGrid(picks.map((p) => p.word), 9, picks[0].lang);
     const words = placed.map((pl) => ({ ...pl, definition: picks.find((p) => p.word === pl.word)?.definition ?? '' }));
-    return words.length >= 3 ? { grid, words } : null;
+    return words.length >= 3 ? { grid, words, lang: picks[0].lang } : null;
   }, [q.data]);
   const [first, setFirst] = useState<[number, number] | null>(null);
   const [found, setFound] = useState<string[]>([]);
@@ -39,7 +42,7 @@ export default function SearchScreen() {
     if (line) {
       const s = line.map(([a, b]) => data.grid[a][b]).join('');
       const rev = s.split('').reverse().join('');
-      const hit = data.words.find((w) => !found.includes(w.word) && (w.word.toUpperCase() === s || w.word.toUpperCase() === rev));
+      const hit = data.words.find((w) => !found.includes(w.word) && (upperL(w.word, data.lang) === s || upperL(w.word, data.lang) === rev));
       if (hit) { setFound((f) => [...f, hit.word]); return; }
     }
     setBad(true); setTimeout(() => setBad(false), 350);
@@ -70,7 +73,7 @@ export default function SearchScreen() {
               return (
                 <View key={w.word} style={{ borderWidth: 1, borderRadius: radius.md, paddingHorizontal: spacing.sm, paddingVertical: 8, backgroundColor: ok ? '#EAF3DE' : c.surface, borderColor: ok ? '#3B6D11' : c.border }}>
                   <Text style={{ color: ok ? '#166534' : c.text, fontSize: 13 }}>
-                    <Text style={{ fontWeight: '800', textTransform: 'uppercase' }}>{w.word}</Text>
+                    <Text style={{ fontWeight: '800', textTransform: 'uppercase' }}>{upperL(w.word, data.lang)}</Text>
                     {ok ? <Text style={{ color: '#4B5563' }}> — {w.definition}</Text> : null}
                   </Text>
                 </View>
@@ -83,3 +86,5 @@ export default function SearchScreen() {
     </GameFrame>
   );
 }
+
+export default withSource(SearchScreen);

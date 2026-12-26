@@ -11,14 +11,17 @@ import { gamesT, lexoGamesApi } from '@/lib/lexoGames';
 import { Mascot } from '@/components/Mascot';
 import { GameStyles } from '@/components/lexo/GameStyles';
 import { RewardLine } from '@/components/lexo/GameFrame';
+import { gameSourceT } from '@/lib/gameSourceStrings';
+import { withSource, SourceBadge } from '@/components/lexo/SourcePicker';
+import { gameSourceParam } from '@/store/gameSource';
 
 const TOTAL = 6;
 
-export default function TreasureHunt() {
+function TreasureHunt() {
   const { locale } = useLocale();
   const g = gamesT(locale);
   const [session, setSession] = useState(0);
-  const q = useQuery({ queryKey: ['lexo-game-rounds', 'treasure', session], queryFn: () => lexoGamesApi.rounds(TOTAL), staleTime: Infinity, gcTime: 0 });
+  const q = useQuery({ queryKey: ['lexo-game-rounds', 'treasure', session, gameSourceParam() ?? 'system'], queryFn: () => lexoGamesApi.rounds(TOTAL), staleTime: Infinity, gcTime: 0 });
   const [idx, setIdx] = useState(0);
   const [picked, setPicked] = useState<string | null>(null);
   const [results, setResults] = useState<boolean[]>([]);
@@ -43,11 +46,12 @@ export default function TreasureHunt() {
     <div className="max-w-xl mx-auto space-y-5 pb-10">
       <GameStyles />
       <h1 className="text-xl font-extrabold text-gray-900 dark:text-white">💎 {g.treasureName}</h1>
+      <SourceBadge />
 
       {q.isLoading && <div className="flex items-center gap-2 text-sm text-gray-400"><Loader2 className="animate-spin" size={16} /> {g.loading}</div>}
       {q.isError && <p className="text-sm text-red-500">{g.error}</p>}
       {!q.isLoading && !q.isError && rounds.length === 0 && (
-        <div className="text-center py-10"><Mascot who="lexo" pose="uykulu" size={120} className="mx-auto" /><p className="text-sm text-gray-500 mt-3">{g.empty}</p></div>
+        <div className="text-center py-10"><Mascot who="lexo" pose="uykulu" size={120} className="mx-auto" /><p className="text-sm text-gray-500 mt-3">{gameSourceParam() ? gameSourceT(locale).notEnough : g.empty}</p></div>
       )}
 
       {rounds.length > 0 && !done && round && (
@@ -118,3 +122,5 @@ export default function TreasureHunt() {
     </div>
   );
 }
+
+export default withSource(TreasureHunt);

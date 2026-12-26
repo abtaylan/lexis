@@ -10,6 +10,10 @@ import { Card } from '@/components/ui/Card';
 import { AnimatedMascot } from '@/components/lexo/AnimatedMascot';
 import { LexoLexaMascot } from '@/components/LexoLexaMascot';
 import { lexoGamesApi } from '@/api/lexoGames';
+import { useLocale } from '@/i18n';
+import { gameSourceT } from '@/i18n/gameSourceStrings';
+import { SourceBadge } from '@/components/lexo/SourcePicker';
+import { useGameSource } from '@/store/gameSource';
 
 type G = Record<string, string>;
 
@@ -17,15 +21,19 @@ export function GameFrame({ g, emoji, title, loading, error, empty, emptyText, c
   g: G; emoji: string; title: string; loading?: boolean; error?: boolean; empty?: boolean; emptyText?: string; children?: React.ReactNode;
 }) {
   const c = useThemeColors();
+  const source = useGameSource();
+  const { locale } = useLocale();
+  const fallback = source.kind === 'system' ? g.empty : gameSourceT(locale).notEnough;
   return (
     <ScreenContainer>
       <Text style={{ color: c.text, fontSize: 20, fontWeight: '800', marginBottom: spacing.md }}>{emoji} {title}</Text>
+      <SourceBadge />
       {loading ? <ActivityIndicator color={c.primary} style={{ marginTop: spacing.xxl }} /> : null}
       {error ? <Text style={{ color: c.danger }}>{g.error}</Text> : null}
       {!loading && !error && empty ? (
         <View style={{ alignItems: 'center', marginTop: spacing.xl }}>
           <LexoLexaMascot who="lexo" pose="uykulu" size={110} />
-          <Text style={{ color: c.textMuted, textAlign: 'center', marginTop: spacing.md }}>{emptyText ?? g.empty}</Text>
+          <Text style={{ color: c.textMuted, textAlign: 'center', marginTop: spacing.md }}>{emptyText ?? fallback}</Text>
         </View>
       ) : null}
       {!loading && !error && !empty ? children : null}

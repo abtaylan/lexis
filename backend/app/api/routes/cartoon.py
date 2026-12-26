@@ -23,7 +23,7 @@ from pydantic import BaseModel
 
 from app.core.auth import get_current_user
 from app.core.database import supabase_admin
-from app.services import badge_service
+from app.services import badge_service, game_sources
 from app.services.xp_service import award_xp
 
 router = APIRouter()
@@ -120,10 +120,12 @@ def _word_pool() -> list[dict]:
 
 
 @router.get("/game/rounds")
-async def game_rounds(count: int = 6, current_user=Depends(get_current_user)):
+async def game_rounds(count: int = 6, source: str = "system", single: bool = False, current_user=Depends(get_current_user)):
     """Hazine Avı / Lexa'nın Mutfağı: rastgele `count` kelime; her tur için doğru
     tanım + 2 yanıltıcı tanım (karışık). Havuz < 3 kelimeyse boş liste."""
     count = max(3, min(count, 10))
+    if game_sources.is_custom(source):
+        return {"rounds": game_sources.rounds(game_sources.load_words(current_user.id, source), count, single)}
     words = _word_pool()
     if len(words) < 3:
         return {"rounds": []}
@@ -137,10 +139,12 @@ async def game_rounds(count: int = 6, current_user=Depends(get_current_user)):
 
 
 @router.get("/game/pool")
-async def game_pool(count: int = 12, current_user=Depends(get_current_user)):
+async def game_pool(count: int = 12, source: str = "system", current_user=Depends(get_current_user)):
     """Hafıza, Balon, Hızlı Tren, Sihirli Şapka, Kelime Yağmuru için ham kelime
     havuzu (kelime + tanım). İstemci seçenekleri/çiftleri kendisi kurar."""
     count = max(6, min(count, 30))
+    if game_sources.is_custom(source):
+        return {"words": game_sources.pool(game_sources.load_words(current_user.id, source), count)}
     words = _word_pool()
     if len(words) < 6:
         return {"words": []}
@@ -149,9 +153,11 @@ async def game_pool(count: int = 12, current_user=Depends(get_current_user)):
 
 
 @router.get("/game/cloze")
-async def game_cloze(count: int = 6, current_user=Depends(get_current_user)):
+async def game_cloze(count: int = 6, source: str = "system", current_user=Depends(get_current_user)):
     """Cümleyi Tamamla: bölüm metninden cümle (boşluklu) + 4 kelime seçeneği."""
     count = max(3, min(count, 10))
+    if game_sources.is_custom(source):
+        return {"rounds": game_sources.cloze_rounds(game_sources.load_words(current_user.id, source), count)}
     words = _word_pool()
     cl = [w for w in words if w.get("cloze")]
     if len(cl) < 4:
@@ -198,10 +204,12 @@ async def game_story(current_user=Depends(get_current_user)):
 
 
 @router.get("/game/listen")
-async def game_listen(count: int = 6, current_user=Depends(get_current_user)):
+async def game_listen(count: int = 6, source: str = "system", current_user=Depends(get_current_user)):
     """Dinle ve Bul (7 Aralık 2026'da açıldı). `audio_url` şimdilik null; istemci
     `tts_text` ile cihaz TTS'i (İngilizce) kullanır, ses dosyaları eklenince `audio_url` dolar."""
     count = max(3, min(count, 10))
+    if game_sources.is_custom(source):
+        return {"rounds": game_sources.listen_rounds(game_sources.load_words(current_user.id, source), count), "audio_ready": False}
     words = _word_pool()
     if len(words) < 4:
         return {"rounds": [], "audio_ready": False}

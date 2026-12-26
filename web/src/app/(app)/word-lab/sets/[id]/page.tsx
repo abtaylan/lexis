@@ -11,6 +11,8 @@ import { fmtWS, wordSetT } from '@/lib/wordSetStrings';
 import { wordSetsApi } from '@/lib/wordSetsApi';
 import { parseWordList } from '@/lib/wordSetParse';
 import { WSChip, WSFileLoad, WSLabel, WSPage, WSProgress, WS_BTN, WS_BTN_DANGER, WS_BTN_GHOST, WS_CARD, WS_INPUT, langLabel } from '@/components/wordsets/WSUI';
+import { gameSourceT } from '@/lib/gameSourceStrings';
+import { setGameSource } from '@/store/gameSource';
 
 const TYPES = ['noun', 'verb', 'adjective', 'adverb', 'other'] as const;
 
@@ -72,6 +74,8 @@ export default function WordSetDetail() {
             {d.items.length >= 1 ? <Link href={`/word-lab/sets/${id}/study/type`} className={WS_BTN}>{s.modeType}</Link> : null}
           </div>
           {d.items.length > 0 && d.items.length < 4 ? <p className="text-xs text-gray-500 dark:text-slate-400">{s.testNeed}</p> : null}
+          <button type="button" className={WS_BTN} disabled={d.items.length < 4} onClick={() => { setGameSource({ kind: 'set', id: d.id, name: d.name }); router.push('/lexo-games'); }}>🎮 {gameSourceT(locale).playWith}</button>
+          {d.items.length < 4 ? <p className="text-xs text-gray-500 dark:text-slate-400">{gameSourceT(locale).needMore}</p> : null}
 
           <WSLabel>{s.addWord}</WSLabel>
           <div className="flex flex-wrap gap-2">

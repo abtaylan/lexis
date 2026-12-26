@@ -8,16 +8,19 @@ import { radius, spacing } from '@/constants/theme';
 import { gamesT, lexoGamesApi } from '@/api/lexoGames';
 import { GameFrame, ResultCard, BigButton, PromptCard } from '@/components/lexo/GameFrame';
 import { AnimatedMascot } from '@/components/lexo/AnimatedMascot';
+import { withSource } from '@/components/lexo/SourcePicker';
+import { gameSourceParam } from '@/store/gameSource';
+import { lowerL, upperL, playable } from '@/lib/gameText';
 
 const ROUNDS = 5;
 
-export default function SpellScreen() {
+function SpellScreen() {
   const { locale } = useLocale();
   const g = gamesT(locale);
   const c = useThemeColors();
   const [session, setSession] = useState(0);
-  const q = useQuery({ queryKey: ['lexo-game', 'spell', session], queryFn: () => lexoGamesApi.pool(14), staleTime: Infinity, gcTime: 0 });
-  const words = useMemo(() => (q.data ?? []).filter((w) => /^[a-z]{3,12}$/i.test(w.word)).slice(0, ROUNDS), [q.data]);
+  const q = useQuery({ queryKey: ['lexo-game', 'spell', session, gameSourceParam() ?? 'system'], queryFn: () => lexoGamesApi.pool(14), staleTime: Infinity, gcTime: 0 });
+  const words = useMemo(() => (q.data ?? []).filter((w) => playable(w.word, 2, gameSourceParam() ? 24 : 12, !!gameSourceParam())).slice(0, ROUNDS), [q.data]);
   const [idx, setIdx] = useState(0);
   const [text, setText] = useState('');
   const [hints, setHints] = useState(0);
@@ -28,13 +31,13 @@ export default function SpellScreen() {
   const [tick, setTick] = useState(0);
 
   const cur = words[idx];
-  const word = cur?.word.toLowerCase() ?? '';
+  const word = cur ? lowerL(cur.word, cur.lang) : '';
   const over = words.length > 0 && idx >= words.length;
-  const pattern = word.split('').map((ch, i) => (i < hints || state !== 'idle' ? ch : '_')).join(' ');
+  const pattern = word.split('').map((ch, i) => (ch === ' ' ? '·' : i < hints || state !== 'idle' ? upperL(ch, cur?.lang) : '_')).join(' ');
 
   const check = () => {
     if (!cur || state !== 'idle' || !text.trim()) return;
-    if (text.trim().toLowerCase() === word) { setState('ok'); setScore((s) => s + 1); return; }
+    if (lowerL(text.trim(), cur.lang) === word) { setState('ok'); setScore((s) => s + 1); return; }
     const w = wrong + 1; setWrong(w); setTick((t) => t + 1);
     if (w >= 3) setState('fail');
   };
@@ -80,3 +83,5 @@ export default function SpellScreen() {
     </GameFrame>
   );
 }
+
+export default withSource(SpellScreen);

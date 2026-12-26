@@ -9,6 +9,8 @@ import { wordSetsApi } from '@/api/wordSets';
 import { parseWordList } from '@/lib/wordSetParse';
 import { spacing } from '@/constants/theme';
 import { Btn, Card, Chip, Input, Label, ProgressBar, WSShell, langLabel, useWS } from '@/components/wordsets/ws';
+import { gameSourceT } from '@/i18n/gameSourceStrings';
+import { setGameSource } from '@/store/gameSource';
 
 const TYPES = ['noun', 'verb', 'adjective', 'adverb', 'other'] as const;
 
@@ -77,6 +79,8 @@ export default function WordSetDetail() {
             <Btn label={s.modeTest} disabled={d.items.length < 4} onPress={() => study('test')} />
             <Btn label={s.modeType} disabled={d.items.length < 1} onPress={() => study('type')} />
           </View>
+          <Btn label={`🎮 ${gameSourceT(locale).playWith}`} disabled={d.items.length < 4} onPress={() => { setGameSource({ kind: 'set', id: d.id, name: d.name }); router.push('/(app)/lexo-games' as never); }} />
+          {d.items.length < 4 ? <Text style={{ color: th.muted, fontSize: 12 }}>{gameSourceT(locale).needMore}</Text> : null}
           {d.items.length > 0 && d.items.length < 4 ? <Text style={{ color: th.muted, fontSize: 12 }}>{s.testNeed}</Text> : null}
 
           <Label>{s.addWord}</Label>

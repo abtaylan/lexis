@@ -7,12 +7,15 @@ import { useLocale } from '@/lib/i18n';
 import { gamesT, lexoGamesApi } from '@/lib/lexoGames';
 import { Mascot } from '@/components/Mascot';
 import { GameFrame, ResultCard } from '@/components/lexo/GameFrame';
+import { gameSourceT } from '@/lib/gameSourceStrings';
+import { withSource } from '@/components/lexo/SourcePicker';
+import { gameSourceParam } from '@/store/gameSource';
 
-export default function StoryGame() {
+function StoryGame() {
   const { locale } = useLocale();
   const g = gamesT(locale);
   const [session, setSession] = useState(0);
-  const q = useQuery({ queryKey: ['lexo-game', 'story', session], queryFn: () => lexoGamesApi.story(), staleTime: Infinity, gcTime: 0 });
+  const q = useQuery({ queryKey: ['lexo-game', 'story', session, gameSourceParam() ?? 'system'], queryFn: () => lexoGamesApi.story(), enabled: !gameSourceParam(), staleTime: Infinity, gcTime: 0 });
   const story = q.data ?? null;
   const [order, setOrder] = useState<string[]>([]);
   const [state, setState] = useState<'idle' | 'ok' | 'no' | 'shown'>('idle');
@@ -32,7 +35,7 @@ export default function StoryGame() {
   const finished = state === 'ok' || state === 'shown';
 
   return (
-    <GameFrame g={g} emoji="📖" title={g.storyName} loading={q.isLoading} error={q.isError} empty={!q.isLoading && !story} emptyText={g.noStory}>
+    <GameFrame g={g} emoji="📖" title={g.storyName} loading={q.isLoading} error={q.isError} empty={!q.isLoading && !story} emptyText={gameSourceParam() ? gameSourceT(locale).storyOnly : g.noStory}>
       {story && (
         <>
           <div className="rounded-3xl bg-white dark:bg-slate-900 border border-gray-100 dark:border-slate-800 shadow-sm p-4 text-center">
@@ -83,3 +86,5 @@ export default function StoryGame() {
     </GameFrame>
   );
 }
+
+export default withSource(StoryGame);

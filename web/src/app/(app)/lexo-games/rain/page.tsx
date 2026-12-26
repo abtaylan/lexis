@@ -7,15 +7,17 @@ import { useLocale } from '@/lib/i18n';
 import { gamesT, lexoGamesApi, shuffle } from '@/lib/lexoGames';
 import { Mascot } from '@/components/Mascot';
 import { GameFrame, ResultCard } from '@/components/lexo/GameFrame';
+import { withSource } from '@/components/lexo/SourcePicker';
+import { gameSourceParam } from '@/store/gameSource';
 
 const LIVES = 3;
 const COLS = [4, 28, 52, 76];
 
-export default function RainGame() {
+function RainGame() {
   const { locale } = useLocale();
   const g = gamesT(locale);
   const [session, setSession] = useState(0);
-  const q = useQuery({ queryKey: ['lexo-game', 'rain', session], queryFn: () => lexoGamesApi.pool(30), staleTime: Infinity, gcTime: 0 });
+  const q = useQuery({ queryKey: ['lexo-game', 'rain', session, gameSourceParam() ?? 'system'], queryFn: () => lexoGamesApi.pool(30), staleTime: Infinity, gcTime: 0 });
   const pool = useMemo(() => q.data ?? [], [q.data]);
   const [phase, setPhase] = useState<'ready' | 'play' | 'over'>('ready');
   const [round, setRound] = useState(0);
@@ -25,7 +27,7 @@ export default function RainGame() {
   const handled = useRef(-1);
 
   const cur = useMemo(() => {
-    if (pool.length < 6) return null;
+    if (pool.length < 4) return null;
     const target = pool[round % pool.length];
     const others = shuffle(pool.filter((x) => x.id !== target.id)).slice(0, 3);
     const cols = shuffle(COLS);
@@ -51,7 +53,7 @@ export default function RainGame() {
   const start = () => { setScore(0); setLives(LIVES); setRound(0); handled.current = -1; setPhase('play'); };
 
   return (
-    <GameFrame g={g} emoji="🌧️" title={g.rainName} loading={q.isLoading} error={q.isError} empty={!q.isLoading && pool.length < 6}>
+    <GameFrame g={g} emoji="🌧️" title={g.rainName} loading={q.isLoading} error={q.isError} empty={!q.isLoading && pool.length < 4}>
       {phase === 'ready' && (
         <div className="lx-pop rounded-3xl bg-white dark:bg-slate-900 border border-gray-100 dark:border-slate-800 shadow-sm p-6 text-center space-y-3">
           <Mascot who="lexo" pose="bekliyor" size={110} className="mx-auto lx-float" />
@@ -86,3 +88,5 @@ export default function RainGame() {
     </GameFrame>
   );
 }
+
+export default withSource(RainGame);

@@ -15,16 +15,19 @@ import { RewardLine } from '@/components/lexo/GameFrame';
 import { AnimatedMascot } from '@/components/lexo/AnimatedMascot';
 import { LexoLexaMascot } from '@/components/LexoLexaMascot';
 import { gamesT, lexoGamesApi } from '@/api/lexoGames';
+import { gameSourceT } from '@/i18n/gameSourceStrings';
+import { withSource, SourceBadge } from '@/components/lexo/SourcePicker';
+import { gameSourceParam } from '@/store/gameSource';
 
 const TOTAL = 6;
 
-export default function TreasureHuntScreen() {
+function TreasureHuntScreen() {
   const router = useRouter();
   const { locale } = useLocale();
   const g = gamesT(locale);
   const c = useThemeColors();
   const [session, setSession] = useState(0);
-  const q = useQuery({ queryKey: ['lexo-game-rounds', 'treasure', session], queryFn: () => lexoGamesApi.rounds(TOTAL), staleTime: Infinity, gcTime: 0 });
+  const q = useQuery({ queryKey: ['lexo-game-rounds', 'treasure', session, gameSourceParam() ?? 'system'], queryFn: () => lexoGamesApi.rounds(TOTAL), staleTime: Infinity, gcTime: 0 });
   const [idx, setIdx] = useState(0);
   const [picked, setPicked] = useState<string | null>(null);
   const [results, setResults] = useState<boolean[]>([]);
@@ -47,13 +50,14 @@ export default function TreasureHuntScreen() {
   return (
     <ScreenContainer>
       <Text style={{ color: c.text, fontSize: 20, fontWeight: '800', marginBottom: spacing.md }}>💎 {g.treasureName}</Text>
+      <SourceBadge />
 
       {q.isLoading ? <ActivityIndicator color={c.primary} style={{ marginTop: spacing.xxl }} /> : null}
       {q.isError ? <Text style={{ color: c.danger }}>{g.error}</Text> : null}
       {!q.isLoading && !q.isError && rounds.length === 0 ? (
         <View style={{ alignItems: 'center', marginTop: spacing.xl }}>
           <LexoLexaMascot who="lexo" pose="uykulu" size={110} />
-          <Text style={{ color: c.textMuted, textAlign: 'center', marginTop: spacing.md }}>{g.empty}</Text>
+          <Text style={{ color: c.textMuted, textAlign: 'center', marginTop: spacing.md }}>{gameSourceParam() ? gameSourceT(locale).notEnough : g.empty}</Text>
         </View>
       ) : null}
 
@@ -125,3 +129,5 @@ export default function TreasureHuntScreen() {
     </ScreenContainer>
   );
 }
+
+export default withSource(TreasureHuntScreen);

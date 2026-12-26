@@ -7,6 +7,8 @@ import { useLocale } from '@/lib/i18n';
 import { gamesT, lexoGamesApi, type PoolWord } from '@/lib/lexoGames';
 import { Mascot } from '@/components/Mascot';
 import { GameFrame, ResultCard } from '@/components/lexo/GameFrame';
+import { withSource } from '@/components/lexo/SourcePicker';
+import { gameSourceParam } from '@/store/gameSource';
 
 const DURATION = 30;
 interface Card { word: string; shown: string; truth: boolean }
@@ -18,11 +20,11 @@ function makeCard(pool: PoolWord[]): Card {
   return { word: w.word, shown: others[Math.floor(Math.random() * others.length)].definition, truth: false };
 }
 
-export default function TrainGame() {
+function TrainGame() {
   const { locale } = useLocale();
   const g = gamesT(locale);
   const [session, setSession] = useState(0);
-  const q = useQuery({ queryKey: ['lexo-game', 'train', session], queryFn: () => lexoGamesApi.pool(30), staleTime: Infinity, gcTime: 0 });
+  const q = useQuery({ queryKey: ['lexo-game', 'train', session, gameSourceParam() ?? 'system'], queryFn: () => lexoGamesApi.pool(30), staleTime: Infinity, gcTime: 0 });
   const pool = q.data ?? [];
   const [phase, setPhase] = useState<'ready' | 'play' | 'over'>('ready');
   const [left, setLeft] = useState(DURATION);
@@ -60,7 +62,7 @@ export default function TrainGame() {
 
   const pct = ((DURATION - left) / DURATION) * 100;
   return (
-    <GameFrame g={g} emoji="🚂" title={g.trainName} loading={q.isLoading} error={q.isError} empty={!q.isLoading && pool.length < 6}>
+    <GameFrame g={g} emoji="🚂" title={g.trainName} loading={q.isLoading} error={q.isError} empty={!q.isLoading && pool.length < 4}>
       {phase === 'ready' && (
         <div className="lx-pop rounded-3xl bg-white dark:bg-slate-900 border border-gray-100 dark:border-slate-800 shadow-sm p-6 text-center space-y-3">
           <Mascot who="lexo" pose="merhaba" size={110} className="mx-auto lx-float" />
@@ -95,3 +97,5 @@ export default function TrainGame() {
     </GameFrame>
   );
 }
+
+export default withSource(TrainGame);

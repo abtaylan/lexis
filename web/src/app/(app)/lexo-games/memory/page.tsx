@@ -6,15 +6,18 @@ import { useQuery } from '@tanstack/react-query';
 import { useLocale } from '@/lib/i18n';
 import { gamesT, lexoGamesApi, shuffle } from '@/lib/lexoGames';
 import { GameFrame, ResultCard } from '@/components/lexo/GameFrame';
+import { withSource } from '@/components/lexo/SourcePicker';
+import { gameSourceParam } from '@/store/gameSource';
 
 interface Card { key: string; pair: string; kind: 'w' | 'd'; text: string }
-const PAIRS = 6;
+const MAX_PAIRS = 6;
 
-export default function MemoryGame() {
+function MemoryGame() {
   const { locale } = useLocale();
   const g = gamesT(locale);
   const [session, setSession] = useState(0);
-  const q = useQuery({ queryKey: ['lexo-game', 'memory', session], queryFn: () => lexoGamesApi.pool(PAIRS), staleTime: Infinity, gcTime: 0 });
+  const q = useQuery({ queryKey: ['lexo-game', 'memory', session, gameSourceParam() ?? 'system'], queryFn: () => lexoGamesApi.pool(MAX_PAIRS), staleTime: Infinity, gcTime: 0 });
+  const PAIRS = Math.max(4, Math.min(MAX_PAIRS, q.data?.length ?? MAX_PAIRS)); // küçük setlerde daha az çift
   const [cards, setCards] = useState<Card[]>([]);
   const [open, setOpen] = useState<string[]>([]);
   const [matched, setMatched] = useState<string[]>([]);
@@ -43,7 +46,7 @@ export default function MemoryGame() {
     }
   };
   const done = cards.length > 0 && matched.length === PAIRS;
-  const stars = moves <= 8 ? 3 : moves <= 12 ? 2 : 1;
+  const stars = moves <= PAIRS + 2 ? 3 : moves <= PAIRS * 2 ? 2 : 1;
 
   return (
     <GameFrame g={g} emoji="🃏" title={g.memoryName} loading={q.isLoading} error={q.isError} empty={!q.isLoading && (q.data?.length ?? 0) < PAIRS}>
@@ -76,3 +79,5 @@ export default function MemoryGame() {
     </GameFrame>
   );
 }
+
+export default withSource(MemoryGame);

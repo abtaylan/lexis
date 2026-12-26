@@ -11,17 +11,21 @@ import { gamesT, lexoGamesApi, scramble } from '@/lib/lexoGames';
 import { Mascot } from '@/components/Mascot';
 import { GameStyles } from '@/components/lexo/GameStyles';
 import { RewardLine } from '@/components/lexo/GameFrame';
+import { gameSourceT } from '@/lib/gameSourceStrings';
+import { withSource, SourceBadge } from '@/components/lexo/SourcePicker';
+import { gameSourceParam } from '@/store/gameSource';
+import { lowerL, upperL, playable } from '@/lib/gameText';
 
 const TOTAL = 6;
 const DISHES = ['🍲', '🍝', '🥘', '🍛', '🍜', '🥗'];
 type Status = 'idle' | 'bad' | 'ok' | 'skip';
 
-export default function LexaKitchen() {
+function LexaKitchen() {
   const { locale } = useLocale();
   const g = gamesT(locale);
   const [session, setSession] = useState(0);
-  const q = useQuery({ queryKey: ['lexo-game-rounds', 'kitchen', session], queryFn: () => lexoGamesApi.rounds(TOTAL), staleTime: Infinity, gcTime: 0 });
-  const rounds = q.data ?? [];
+  const q = useQuery({ queryKey: ['lexo-game-rounds', 'kitchen', session, gameSourceParam() ?? 'system'], queryFn: () => lexoGamesApi.rounds(TOTAL, true), staleTime: Infinity, gcTime: 0 });
+  const rounds = useMemo(() => (q.data ?? []).filter((r) => playable(r.word, 2, 14)), [q.data]);
   const [idx, setIdx] = useState(0);
   const [picked, setPicked] = useState<number[]>([]);
   const [status, setStatus] = useState<Status>('idle');
@@ -29,8 +33,8 @@ export default function LexaKitchen() {
   const round = rounds[idx];
   const done = rounds.length > 0 && idx >= rounds.length;
 
-  const tiles = useMemo(() => (round ? scramble(round.word) : []), [round]);
-  const word = round ? round.word.toLowerCase() : '';
+  const tiles = useMemo(() => (round ? scramble(lowerL(round.word, round.lang)) : []), [round]);
+  const word = round ? lowerL(round.word, round.lang) : '';
   const built = picked.map((i) => tiles[i]).join('');
 
   const tapTile = (i: number) => {
@@ -53,11 +57,12 @@ export default function LexaKitchen() {
     <div className="max-w-xl mx-auto space-y-5 pb-10">
       <GameStyles />
       <h1 className="text-xl font-extrabold text-gray-900 dark:text-white">🍲 {g.kitchenName}</h1>
+      <SourceBadge />
 
       {q.isLoading && <div className="flex items-center gap-2 text-sm text-gray-400"><Loader2 className="animate-spin" size={16} /> {g.loading}</div>}
       {q.isError && <p className="text-sm text-red-500">{g.error}</p>}
       {!q.isLoading && !q.isError && rounds.length === 0 && (
-        <div className="text-center py-10"><Mascot who="lexa" pose="uykulu" size={120} className="mx-auto" /><p className="text-sm text-gray-500 mt-3">{g.empty}</p></div>
+        <div className="text-center py-10"><Mascot who="lexa" pose="uykulu" size={120} className="mx-auto" /><p className="text-sm text-gray-500 mt-3">{gameSourceParam() ? gameSourceT(locale).notEnough : g.empty}</p></div>
       )}
 
       {rounds.length > 0 && !done && round && (
@@ -95,7 +100,7 @@ export default function LexaKitchen() {
                 <p className="text-lg font-extrabold text-white">{g.answerWas}: {round.word}</p>
               ) : word.split('').map((_, i) => (
                 <span key={i} className="flex h-10 w-9 items-center justify-center rounded-lg text-lg font-extrabold uppercase"
-                  style={{ background: built[i] ? '#FDE68A' : '#4B5563', color: '#1F2937' }}>{built[i] ?? ''}</span>
+                  style={{ background: built[i] ? '#FDE68A' : '#4B5563', color: '#1F2937' }}>{upperL(built[i] ?? '', round.lang)}</span>
               ))}
             </div>
             {status === 'ok' && <p className="lx-pop mt-3 text-sm font-bold text-teal-300">{DISHES[idx % DISHES.length]} {g.cooked}</p>}
@@ -109,7 +114,7 @@ export default function LexaKitchen() {
               return (
                 <button key={i} onClick={() => tapTile(i)} disabled={used || status === 'ok' || status === 'skip'}
                   className="h-12 w-12 rounded-xl text-xl font-extrabold uppercase shadow transition active:scale-95 disabled:opacity-30"
-                  style={{ background: 'linear-gradient(135deg,#2FB8A8,#1F8C80)', color: '#fff' }}>{ch}</button>
+                  style={{ background: 'linear-gradient(135deg,#2FB8A8,#1F8C80)', color: '#fff' }}>{upperL(ch, round.lang)}</button>
               );
             })}
           </div>
@@ -146,3 +151,5 @@ export default function LexaKitchen() {
     </div>
   );
 }
+
+export default withSource(LexaKitchen);

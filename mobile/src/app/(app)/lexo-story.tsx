@@ -8,13 +8,16 @@ import { radius, spacing } from '@/constants/theme';
 import { gamesT, lexoGamesApi } from '@/api/lexoGames';
 import { GameFrame, ResultCard, BigButton, PromptCard } from '@/components/lexo/GameFrame';
 import { AnimatedMascot } from '@/components/lexo/AnimatedMascot';
+import { gameSourceT } from '@/i18n/gameSourceStrings';
+import { withSource } from '@/components/lexo/SourcePicker';
+import { gameSourceParam } from '@/store/gameSource';
 
-export default function StoryScreen() {
+function StoryScreen() {
   const { locale } = useLocale();
   const g = gamesT(locale);
   const c = useThemeColors();
   const [session, setSession] = useState(0);
-  const q = useQuery({ queryKey: ['lexo-game', 'story', session], queryFn: () => lexoGamesApi.story(), staleTime: Infinity, gcTime: 0 });
+  const q = useQuery({ queryKey: ['lexo-game', 'story', session, gameSourceParam() ?? 'system'], queryFn: () => lexoGamesApi.story(), enabled: !gameSourceParam(), staleTime: Infinity, gcTime: 0 });
   const story = q.data ?? null;
   const [order, setOrder] = useState<string[]>([]);
   const [state, setState] = useState<'idle' | 'ok' | 'no' | 'shown'>('idle');
@@ -34,7 +37,7 @@ export default function StoryScreen() {
   const finished = state === 'ok' || state === 'shown';
 
   return (
-    <GameFrame g={g} emoji="📖" title={g.storyName} loading={q.isLoading} error={q.isError} empty={!q.isLoading && !story} emptyText={g.noStory}>
+    <GameFrame g={g} emoji="📖" title={g.storyName} loading={q.isLoading} error={q.isError} empty={!q.isLoading && !story} emptyText={gameSourceParam() ? gameSourceT(locale).storyOnly : g.noStory}>
       {story ? (
         <View style={{ gap: spacing.md }}>
           <PromptCard>
@@ -85,3 +88,5 @@ export default function StoryScreen() {
     </GameFrame>
   );
 }
+
+export default withSource(StoryScreen);

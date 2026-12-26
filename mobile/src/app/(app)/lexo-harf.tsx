@@ -10,25 +10,28 @@ import { spacing } from '@/constants/theme';
 import { gamesT, lexoGamesApi, shuffle } from '@/api/lexoGames';
 import { GameFrame, ResultCard, BigButton, PromptCard } from '@/components/lexo/GameFrame';
 import { AnimatedMascot } from '@/components/lexo/AnimatedMascot';
+import { withSource } from '@/components/lexo/SourcePicker';
+import { gameSourceParam } from '@/store/gameSource';
+import { lowerL, upperL, playable } from '@/lib/gameText';
 
 const MAX_LETTERS = 8;
 type St = 'pending' | 'pass' | 'ok' | 'bad';
 const FILL: Record<St, string> = { pending: '#F5EBD2', pass: '#F97316', ok: '#22C55E', bad: '#EF4444' };
 
-export default function HarfKidsScreen() {
+function HarfKidsScreen() {
   const { locale } = useLocale();
   const g = gamesT(locale);
   const c = useThemeColors();
   const [session, setSession] = useState(0);
-  const q = useQuery({ queryKey: ['lexo-game', 'harf', session], queryFn: () => lexoGamesApi.pool(30), staleTime: Infinity, gcTime: 0 });
+  const q = useQuery({ queryKey: ['lexo-game', 'harf', session, gameSourceParam() ?? 'system'], queryFn: () => lexoGamesApi.pool(30), staleTime: Infinity, gcTime: 0 });
   const rounds = useMemo(() => {
-    const all = (q.data ?? []).filter((w) => /^[a-z]{3,12}$/i.test(w.word));
+    const all = (q.data ?? []).filter((w) => playable(w.word, 3, 12));
     const seen = new Set<string>();
-    const picked = all.filter((w) => { const l = w.word[0].toLowerCase(); if (seen.has(l)) return false; seen.add(l); return true; }).slice(0, MAX_LETTERS);
+    const picked = all.filter((w) => { const l = lowerL(w.word[0], w.lang); if (seen.has(l)) return false; seen.add(l); return true; }).slice(0, MAX_LETTERS);
     picked.sort((a, b) => a.word.localeCompare(b.word));
     return picked.map((w) => {
-      const others = all.filter((x) => x.word.toLowerCase() !== w.word.toLowerCase()).map((x) => x.word.toLowerCase());
-      return { ...w, word: w.word.toLowerCase(), options: shuffle([w.word.toLowerCase(), ...shuffle(others).slice(0, 3)]) };
+      const others = all.filter((x) => x.word !== w.word).map((x) => lowerL(x.word, x.lang));
+      return { ...w, word: lowerL(w.word, w.lang), options: shuffle([lowerL(w.word, w.lang), ...shuffle(others).slice(0, 3)]) };
     });
   }, [q.data]);
 
@@ -70,14 +73,14 @@ export default function HarfKidsScreen() {
                 return (
                   <G key={r.id}>
                     <Circle cx={x} cy={y} r={i === cursor ? 20 : 17} fill={FILL[st[i]]} stroke={i === cursor ? '#4C6FFF' : 'none'} strokeWidth={3} />
-                    <SvgText x={x} y={y + 6} textAnchor="middle" fontSize="17" fontWeight="800" fill={st[i] === 'pending' ? '#1F2937' : '#FFFFFF'}>{r.word[0].toUpperCase()}</SvgText>
+                    <SvgText x={x} y={y + 6} textAnchor="middle" fontSize="17" fontWeight="800" fill={st[i] === 'pending' ? '#1F2937' : '#FFFFFF'}>{upperL(r.word[0], r.lang)}</SvgText>
                   </G>
                 );
               })}
             </Svg>
             <AnimatedMascot who="lexo" pose={picked ? (picked === cur.word ? 'mutlu' : 'saskin') : 'dusunuyor'} size={64} anim={picked ? (picked === cur.word ? 'bounce' : 'shake') : 'idle'} trigger={`${cursor}-${picked ?? ''}`} />
             <Text style={{ color: c.textSecondary, fontSize: 13, textAlign: 'center', marginTop: 4 }}>
-              <Text style={{ fontWeight: '800', color: '#4C6FFF' }}>{cur.word[0].toUpperCase()}  </Text>
+              <Text style={{ fontWeight: '800', color: '#4C6FFF' }}>{upperL(cur.word[0], cur.lang)}  </Text>
               <Text style={{ fontWeight: '700', color: c.text }}>{cur.definition}</Text>
             </Text>
           </PromptCard>
@@ -103,3 +106,5 @@ export default function HarfKidsScreen() {
     </GameFrame>
   );
 }
+
+export default withSource(HarfKidsScreen);

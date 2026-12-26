@@ -8,6 +8,8 @@ import { spacing } from '@/constants/theme';
 import { gamesT, lexoGamesApi, shuffle } from '@/api/lexoGames';
 import { GameFrame, ResultCard, BigButton, PromptCard } from '@/components/lexo/GameFrame';
 import { AnimatedMascot } from '@/components/lexo/AnimatedMascot';
+import { withSource } from '@/components/lexo/SourcePicker';
+import { gameSourceParam } from '@/store/gameSource';
 
 const TOTAL = 8;
 const COLORS = ['#F43F5E', '#3B82F6', '#F59E0B', '#10B981'];
@@ -36,12 +38,12 @@ function Balloon({ text, color, burst, reveal, onPress }: { text: string; color:
   );
 }
 
-export default function BalloonScreen() {
+function BalloonScreen() {
   const { locale } = useLocale();
   const g = gamesT(locale);
   const c = useThemeColors();
   const [session, setSession] = useState(0);
-  const q = useQuery({ queryKey: ['lexo-game', 'balloon', session], queryFn: () => lexoGamesApi.pool(TOTAL + 8), staleTime: Infinity, gcTime: 0 });
+  const q = useQuery({ queryKey: ['lexo-game', 'balloon', session, gameSourceParam() ?? 'system'], queryFn: () => lexoGamesApi.pool(TOTAL + 8), staleTime: Infinity, gcTime: 0 });
   const [idx, setIdx] = useState(0);
   const [burst, setBurst] = useState<string[]>([]);
   const [won, setWon] = useState(false);
@@ -49,7 +51,7 @@ export default function BalloonScreen() {
 
   const rounds = useMemo(() => {
     const pool = q.data ?? [];
-    if (pool.length < 6) return [];
+    if (pool.length < 4) return [];
     return pool.slice(0, TOTAL).map((w) => {
       const others = shuffle(pool.filter((x) => x.id !== w.id)).slice(0, 3).map((x) => x.definition);
       return { id: w.id, word: w.word, definition: w.definition, options: shuffle([...others, w.definition]) };
@@ -95,3 +97,5 @@ export default function BalloonScreen() {
     </GameFrame>
   );
 }
+
+export default withSource(BalloonScreen);

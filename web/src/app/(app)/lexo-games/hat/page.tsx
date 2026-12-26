@@ -7,23 +7,26 @@ import { useLocale } from '@/lib/i18n';
 import { gamesT, lexoGamesApi } from '@/lib/lexoGames';
 import { Mascot } from '@/components/Mascot';
 import { GameFrame, ResultCard } from '@/components/lexo/GameFrame';
+import { withSource } from '@/components/lexo/SourcePicker';
+import { gameSourceParam } from '@/store/gameSource';
+import { lowerL, upperL, playable, keyboardFor } from '@/lib/gameText';
 
 const ROUNDS = 4;
 const LIVES = 6;
-const KEYS = 'abcdefghijklmnopqrstuvwxyz'.split('');
 
-export default function HatGame() {
+function HatGame() {
   const { locale } = useLocale();
   const g = gamesT(locale);
   const [session, setSession] = useState(0);
-  const q = useQuery({ queryKey: ['lexo-game', 'hat', session], queryFn: () => lexoGamesApi.pool(20), staleTime: Infinity, gcTime: 0 });
-  const words = useMemo(() => (q.data ?? []).filter((w) => /^[a-z]{3,10}$/i.test(w.word)).slice(0, ROUNDS), [q.data]);
+  const q = useQuery({ queryKey: ['lexo-game', 'hat', session, gameSourceParam() ?? 'system'], queryFn: () => lexoGamesApi.pool(20), staleTime: Infinity, gcTime: 0 });
+  const words = useMemo(() => (q.data ?? []).filter((w) => playable(w.word, 3, 10)).slice(0, ROUNDS), [q.data]);
+  const keys = useMemo(() => keyboardFor((q.data ?? []).filter((w) => playable(w.word, 3, 10)).map((w) => w.word), q.data?.[0]?.lang), [q.data]);
   const [idx, setIdx] = useState(0);
   const [guessed, setGuessed] = useState<string[]>([]);
   const [solved, setSolved] = useState(0);
 
   const cur = words[idx];
-  const word = cur ? cur.word.toLowerCase() : '';
+  const word = cur ? lowerL(cur.word, cur.lang) : '';
   const misses = guessed.filter((l) => !word.includes(l)).length;
   const complete = !!cur && word.split('').every((l) => guessed.includes(l));
   const dead = misses >= LIVES;
@@ -44,20 +47,20 @@ export default function HatGame() {
             <div className="flex flex-wrap justify-center gap-1.5">
               {word.split('').map((l, i) => (
                 <span key={i} className="w-9 h-11 rounded-lg flex items-center justify-center text-xl font-extrabold uppercase border-b-4 border-pink-400 bg-pink-50 dark:bg-pink-500/10 text-gray-900 dark:text-white">
-                  {guessed.includes(l) || dead ? l : ''}
+                  {guessed.includes(l) || dead ? upperL(l, cur.lang) : ''}
                 </span>
               ))}
             </div>
             <p className="text-lg tracking-widest">{'⭐'.repeat(LIVES - misses)}{'·'.repeat(misses)}</p>
           </div>
           <div className="flex flex-wrap justify-center gap-1.5">
-            {KEYS.map((l) => {
+            {keys.map((l) => {
               const used = guessed.includes(l);
               const hit = used && word.includes(l);
               return (
                 <button key={l} onClick={() => guess(l)} disabled={used || complete || dead}
                   className={`w-9 h-10 rounded-lg text-sm font-bold uppercase transition ${used ? (hit ? 'bg-green-500 text-white' : 'bg-gray-200 dark:bg-slate-700 text-gray-400') : 'bg-white dark:bg-slate-900 border border-gray-200 dark:border-slate-700 text-gray-800 dark:text-slate-100 hover:border-pink-400'}`}>
-                  {l}
+                  {upperL(l, cur.lang)}
                 </button>
               );
             })}
@@ -75,3 +78,5 @@ export default function HatGame() {
     </GameFrame>
   );
 }
+
+export default withSource(HatGame);

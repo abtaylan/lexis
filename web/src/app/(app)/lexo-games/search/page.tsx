@@ -7,20 +7,23 @@ import { useQuery } from '@tanstack/react-query';
 import { useLocale } from '@/lib/i18n';
 import { buildGrid, gamesT, lexoGamesApi, lineCells } from '@/lib/lexoGames';
 import { GameFrame, ResultCard } from '@/components/lexo/GameFrame';
+import { withSource } from '@/components/lexo/SourcePicker';
+import { gameSourceParam } from '@/store/gameSource';
+import { upperL, playable } from '@/lib/gameText';
 
 const key = (r: number, c: number) => `${r}-${c}`;
 
-export default function SearchGame() {
+function SearchGame() {
   const { locale } = useLocale();
   const g = gamesT(locale);
   const [session, setSession] = useState(0);
-  const q = useQuery({ queryKey: ['lexo-game', 'search', session], queryFn: () => lexoGamesApi.pool(20), staleTime: Infinity, gcTime: 0 });
+  const q = useQuery({ queryKey: ['lexo-game', 'search', session, gameSourceParam() ?? 'system'], queryFn: () => lexoGamesApi.pool(20), staleTime: Infinity, gcTime: 0 });
   const data = useMemo(() => {
-    const picks = (q.data ?? []).filter((w) => /^[a-z]{3,8}$/i.test(w.word)).slice(0, 5);
+    const picks = (q.data ?? []).filter((w) => playable(w.word, 3, 8)).slice(0, 5);
     if (picks.length < 4) return null;
-    const { grid, placed } = buildGrid(picks.map((p) => p.word), 9);
+    const { grid, placed } = buildGrid(picks.map((p) => p.word), 9, picks[0].lang);
     const words = placed.map((pl) => ({ ...pl, definition: picks.find((p) => p.word === pl.word)!.definition }));
-    return words.length >= 3 ? { grid, words } : null;
+    return words.length >= 3 ? { grid, words, lang: picks[0].lang } : null;
   }, [q.data]);
   const [first, setFirst] = useState<[number, number] | null>(null);
   const [found, setFound] = useState<string[]>([]);
@@ -36,7 +39,7 @@ export default function SearchGame() {
     setFirst(null);
     if (line) {
       const s = line.map(([a, b]) => data.grid[a][b]).join('');
-      const hit = data.words.find((w) => !found.includes(w.word) && (w.word.toUpperCase() === s || w.word.toUpperCase() === [...s].reverse().join('')));
+      const hit = data.words.find((w) => !found.includes(w.word) && (upperL(w.word, data.lang) === s || upperL(w.word, data.lang) === [...s].reverse().join('')));
       if (hit) { setFound((f) => [...f, hit.word]); return; }
     }
     setBad(true); setTimeout(() => setBad(false), 350);
@@ -63,7 +66,7 @@ export default function SearchGame() {
           <div className="space-y-1.5">
             {data.words.map((w) => (
               <div key={w.word} className={`rounded-xl border px-3 py-2 text-sm ${found.includes(w.word) ? 'bg-green-50 dark:bg-green-500/10 border-green-400 lx-pop' : 'bg-white dark:bg-slate-900 border-gray-200 dark:border-slate-700'}`}>
-                <span className={`font-extrabold uppercase tracking-wide ${found.includes(w.word) ? 'text-green-700 dark:text-green-400' : 'text-gray-900 dark:text-white'}`}>{w.word}</span>
+                <span className={`font-extrabold uppercase tracking-wide ${found.includes(w.word) ? 'text-green-700 dark:text-green-400' : 'text-gray-900 dark:text-white'}`}>{upperL(w.word, data.lang)}</span>
                 {found.includes(w.word) && <span className="text-gray-500 dark:text-slate-400"> — {w.definition}</span>}
               </div>
             ))}
@@ -74,3 +77,5 @@ export default function SearchGame() {
     </GameFrame>
   );
 }
+
+export default withSource(SearchGame);
