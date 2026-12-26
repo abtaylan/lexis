@@ -23,7 +23,7 @@ from pydantic import BaseModel
 
 from app.core.auth import get_current_user
 from app.core.database import supabase_admin
-from app.services import badge_service, game_sources, which_lang
+from app.services import badge_service, game_sources, tabu, which_lang
 from app.services.xp_service import award_xp
 
 router = APIRouter()
@@ -222,6 +222,59 @@ async def game_which_lang(mode: str = "normal", ui: str = "en", current_user=Dep
     return {"rounds": which_lang.build_rounds(picked, rows, mode == "hard", ui)}
 
 
+@lru_cache(maxsize=13)
+def _lang_vocab(lang: str) -> frozenset:
+    words: list[str] = []
+    other = "tr" if lang == "en" else "en"
+    while True:
+        rows = (
+            supabase_admin.table("general_word_pool").select("word").eq("source_lang", lang).eq("target_lang", other)
+            .eq("is_active", True).order("word").range(len(words), len(words) + 999).execute()
+        ).data or []
+        words.extend(r["word"] for r in rows)
+        if len(rows) < 1000:
+            return frozenset(words)
+
+
+@router.get("/game/tabu")
+async def game_tabu(level: str = "beginner", count: int = 60, current_user=Depends(get_current_user)):
+    """B5 "Anlat Bakalım" kartları: kelime (öğrenilen dil), anlamı (ana dil) ve yasak kelimeler."""
+    level = level if level in ("beginner", "intermediate", "advanced") else "beginner"
+    prof = (
+        supabase_admin.table("profiles").select("learning_lang, native_lang").eq("id", current_user.id).limit(1).execute()
+    ).data or [{}]
+    lang = prof[0].get("learning_lang") or "en"
+    native = prof[0].get("native_lang") or "tr"
+    if native == lang:
+        native = "tr" if lang == "en" else "en"
+
+    def query(total: str | None = None):
+        return (
+            supabase_admin.table("general_word_pool").select("word, meaning, definition, example", count=total)
+            .eq("source_lang", lang).eq("target_lang", native).eq("is_active", True)
+            .eq("difficulty_level", level).not_.is_("definition", "null")
+        )
+
+    size = query("exact").limit(1).execute().count or 0
+    offset = random.randint(0, max(0, size - 200))
+    rows = query().order("word").range(offset, offset + 199).execute().data or []
+    random.shuffle(rows)
+    vocab = _lang_vocab(lang)
+    if not vocab:
+        _lang_vocab.cache_clear()
+    cards, seen = [], set()
+    for r in rows:
+        if r["word"] in seen:
+            continue
+        banned = tabu.forbidden_words(r["word"], r.get("definition") or "", r.get("example") or "", vocab, lang)
+        if banned:
+            seen.add(r["word"])
+            cards.append({"word": r["word"], "meaning": r.get("meaning") or "", "forbidden": banned})
+        if len(cards) >= max(1, min(count, 80)):
+            break
+    return {"cards": cards, "lang": lang}
+
+
 @router.get("/game/cloze")
 async def game_cloze(count: int = 6, source: str = "system", current_user=Depends(get_current_user)):
     """Cümleyi Tamamla: bölüm metninden cümle (boşluklu) + 4 kelime seçeneği."""
@@ -294,7 +347,7 @@ async def game_listen(count: int = 6, source: str = "system", current_user=Depen
 # ---------------------------------------------------------------------------
 # Oyun ödülleri + Günlük Macera (4 Aralık 2026)
 # ---------------------------------------------------------------------------
-GAME_IDS = {"treasure", "kitchen", "memory", "hat", "harf", "search", "spell", "balloon", "train", "rain", "meteor", "sort", "lang", "cloze", "story", "listen"}
+GAME_IDS = {"treasure", "kitchen", "memory", "hat", "harf", "search", "spell", "balloon", "train", "rain", "meteor", "sort", "lang", "tabu", "cloze", "story", "listen"}
 GAME_XP_PLAYS_PER_DAY = 5  # günde en fazla 5 oyun XP verir (istemci skoru güvenilmez → düşük tavan)
 DAILY_BADGE = "lexo_daily_7"
 SEASON_EPISODES = 10
@@ -399,7 +452,7 @@ async def _award_game_badges(user_id: str) -> list[str]:
         wanted.append("lexo_games_10")
     if plays >= 50:
         wanted.append("lexo_games_50")
-    if GAME_IDS - {"meteor", "sort", "lang"} <= distinct:  # rozet koşulu sonradan eklenen oyunlarla zorlaşmasın
+    if GAME_IDS - {"meteor", "sort", "lang", "tabu"} <= distinct:  # rozet koşulu sonradan eklenen oyunlarla zorlaşmasın
         wanted.append("lexo_all_games")
     new = []
     for code in wanted:

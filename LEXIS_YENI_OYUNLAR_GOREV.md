@@ -127,8 +127,8 @@ Yeni chatte her oyun için sırayla şu bölümler doldurulur:
 | C5 | Sepet Atölyesi | 1 | Kod tamam, cihazda test bekliyor (tür/seviye sepetleri + seviye sıralaması; konu modu "yakında"; migration yok) | 26 Aralık 2026 | 201e8e2 |
 | D3 | Hangi Dil? | 1 | Kod tamam, cihazda test bekliyor (normal + zor; cihaz sesi yoksa cümle yazılı; migration yok) | 26 Aralık 2026 | 195615d |
 | B1 | Kandır Beni | 2 | Yayında (web + backend), cihazda test bekliyor | 26 Aralık 2026 | dba2806; 163 uygulandı; çocuk modunda kapalı |
-| B2 | Babil Düellosu | 2 | Kod tamam, cihazda test bekliyor (iki hesap ya da Lexo botu; haftalık dil ligi; çocuk modunda menüde yok; migration 166) | 26 Aralık 2026 | |
-| B5 | Anlat Bakalım | 2 | Bekliyor | | |
+| B2 | Babil Düellosu | 2 | Kod tamam, cihazda test bekliyor (iki hesap ya da Lexo botu; haftalık dil ligi; çocuk modunda menüde yok; migration 166) | 26 Aralık 2026 | 7420653 |
+| B5 | Anlat Bakalım | 2 | Kod tamam, cihazda test bekliyor (tek telefonda 2-4 takım; yasak kelimeler tanım+örnekten; migration yok) | 26 Aralık 2026 | |
 | B4 | Bozuk Telefon | 2 | Bekliyor | | |
 | D1 | Günlük Dört Grup | 2 | Bekliyor | | |
 | D4 | Ödünç Kelime Dedektifi | 3 | Bekliyor | | |
