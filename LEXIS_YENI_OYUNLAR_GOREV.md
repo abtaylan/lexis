@@ -132,9 +132,9 @@ Yeni chatte her oyun için sırayla şu bölümler doldurulur:
 | B4 | Bozuk Telefon | 2 | Kod tamam, cihazda test bekliyor (2-8 kişi oda, Lexo oyuncuları; cümle ana dil ↔ öğrenilen dil; migration 167 uygulandı) | 26 Aralık 2026 | `973f0de` |
 | D1 | Günlük Dört Grup | 2 | Kod tamam, cihazda test bekliyor (günün 16 kelimesi öğrenilen dilde, 4 hata hakkı; 23 kategori kodda; migration yok) | 26 Aralık 2026 | `61888dc` |
 | D4 | Ödünç Kelime Dedektifi | 3 | Kod tamam, cihazda test bekliyor (54 alıntı kelime kodda; kaynak dil + hedef dildeki karşılık; migration yok) | 26 Aralık 2026 | 7136243 |
-| D2 | Çark Bulmaca | 3 | Kod tamam, cihazda test bekliyor (en,tr,de,fr,es,it,pt,nl,ru,ar; ja/zh/ko "yakında"; migration yok) | 26 Aralık 2026 || fc4b698 |
-| C3 | Zirve Yarışı | 3 | Kod tamam, cihazda test bekliyor (13 dil; C2 zirvesi C1 kelimeleriyle ters yönde; ilerleme cihazda; migration yok) | 26 Aralık 2026 | |
-| C4 | Altın Avı | 3 | Bekliyor | | |
+| D2 | Çark Bulmaca | 3 | Kod tamam, cihazda test bekliyor (en,tr,de,fr,es,it,pt,nl,ru,ar; ja/zh/ko "yakında"; migration yok) | 26 Aralık 2026 | fc4b698 |
+| C3 | Zirve Yarışı | 3 | Kod tamam, cihazda test bekliyor (13 dil; C2 zirvesi C1 kelimeleriyle ters yönde; ilerleme cihazda; migration yok) | 26 Aralık 2026 | 5284db7 |
+| C4 | Altın Avı | 3 | Kod tamam, cihazda test bekliyor (çok oyunculu + bot, 3 dk; migration 168; çocuk modunda gizli) | 26 Aralık 2026 | |
 | B6 | Takım Canlı | 3 | Bekliyor | | |
 | B8 | Lav Kaçışı | 3 | Bekliyor | | |
 | B7 | Ortak Kaçış Odası | 4 | Bekliyor | | |

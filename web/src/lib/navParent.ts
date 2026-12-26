@@ -52,6 +52,7 @@ const RULES: Rule[] = [
   [/^\/bluff\/?$/, '/duels'], // Kandır Beni (26 Aralık 2026)
   [/^\/arena\/?$/, '/duels'], // Kelime Arenası (26 Aralık 2026)
   [/^\/babel\/?$/, '/duels'], // Babil Düellosu (26 Aralık 2026)
+  [/^\/gold\/?$/, '/duels'], // Altın Avı (26 Aralık 2026)
   [/^\/phone\/?$/, '/duels'], // Bozuk Telefon (26 Aralık 2026)
   [/^\/match\/?$/, '/game'], // Eşleştirme Çılgınlığı (26 Aralık 2026)
   [/^\/league\/custom\/[^/]+\/?$/, '/league/custom'],

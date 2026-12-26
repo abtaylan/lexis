@@ -20,6 +20,7 @@ import { bluffT } from '@/i18n/bluffStrings';
 import { arenaT } from '@/i18n/arenaStrings';
 import { babelT } from '@/i18n/babelStrings';
 import { phoneT } from '@/i18n/phoneStrings';
+import { goldT } from '@/i18n/goldStrings';
 
 // ── Düello lobisi — web'deki app/(app)/duels/page.tsx'in mobil karşılığı.
 // Bekleyen ('waiting') odaların listesi + yeni oda açma/katılma. Oda içi
@@ -180,6 +181,17 @@ export default function DuelsLobbyScreen() {
         <View style={{ flex: 1 }}>
           <Text style={{ color: c.text, fontWeight: '700', fontSize: 13 }}>{phoneT(locale).title}</Text>
           <Text style={{ color: c.textMuted, fontSize: 11 }}>{phoneT(locale).subtitle}</Text>
+        </View>
+      </Pressable>
+
+      <Pressable
+        onPress={() => router.push('/(app)/gold' as never)}
+        style={[styles.fishLink, { backgroundColor: c.primarySoft, borderColor: c.border }]}
+      >
+        <Text style={{ fontSize: 16 }}>🪙</Text>
+        <View style={{ flex: 1 }}>
+          <Text style={{ color: c.text, fontWeight: '700', fontSize: 13 }}>{goldT(locale).title}</Text>
+          <Text style={{ color: c.textMuted, fontSize: 11 }}>{goldT(locale).subtitle}</Text>
         </View>
       </Pressable>
 
