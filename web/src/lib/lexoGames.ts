@@ -78,6 +78,7 @@ export const GAMES: GameMeta[] = [
   { id: 'wheel', href: '/lexo-games/wheel', emoji: '🎡', from: '#14B8A6', to: '#0F766E', section: 'words', who: 'lexa', pose: 'mutlu', name: 'wheelName', desc: 'wheelDesc' },
   { id: 'summit', href: '/lexo-games/summit', emoji: '🏔️', from: '#6366F1', to: '#4338CA', section: 'words', who: 'lexo', pose: 'mutlu', name: 'summitName', desc: 'summitDesc' },
   { id: 'shop', href: '/lexo-games/shop', emoji: '🏪', from: '#F59E0B', to: '#B45309', section: 'words', who: 'lexo', pose: 'mutlu', name: 'shopName', desc: 'shopDesc' },
+  { id: 'cards', href: '/lexo-games/cards', emoji: '🃏', from: '#9F1239', to: '#6B21A8', section: 'words', who: 'lexo', pose: 'mutlu', name: 'cardsName', desc: 'cardsDesc' },
   { id: 'tabu', href: '/lexo-games/tabu', emoji: '🤐', from: '#DB2777', to: '#9D174D', section: 'speed', who: 'lexo', pose: 'dusunuyor', name: 'tabuName', desc: 'tabuDesc' },
 ];
 
@@ -167,6 +168,7 @@ const TR: Str = {
   wheelName: 'Çark Bulmaca', wheelDesc: 'Harfleri kaydır, kelimeleri bul, ızgarayı doldur.', wheelDone: 'Izgara tamam!',
   summitName: 'Zirve Yarışı', summitDesc: 'Doğru cevap tırmandırır, yanlış düşürür. 6 zirve: A1’den C2’ye.', summitDone: 'Tüm zirveler senin!',
   shopName: 'Lexo’nun Dükkânı', shopDesc: 'Bildiğin kelimeler raftaki ürün olur. Her gün 12 müşteri.', shopDone: 'Bugünlük satışlar tamam!',
+  cardsName: 'Kart Savaşı', cardsDesc: 'Desten kelimelerin. Bildiğin kart canavara vurur.', cardsDone: 'Zafer senin!',
   sortName: 'Sepet Atölyesi', sortDesc: 'Kelimeleri doğru sepete sürükle ya da seviyeye göre sırala.', sortDone: 'Sepetler doldu!', sortByType: 'Türe göre', sortByLevel: 'Seviyeye göre', sortOrder: 'Seviye sıralaması', sortTheme: 'Konuya göre', sortHint: 'Kartı sepete sürükle ya da sepete dokun.', orderHint: 'Kolaydan zora doğru sırayla dokun.', sortSystemOnly: 'Bu mod yalnız Sistem kelimeleriyle oynanır.', catNoun: 'İsim', catVerb: 'Fiil', catAdj: 'Sıfat', langName: 'Hangi Dil?', langDesc: 'Cümleyi dinle, 13 dilden hangisi olduğunu bul.', langDone: 'Kulağın dillere alıştı!', meteorName: 'Kelime Meteoru', meteorDesc: 'Meteor olup düşen anlamları kelimesini yazarak yok et.', meteorDone: 'Meteor yağmuru bitti!', rainName: 'Kelime Yağmuru', rainDesc: 'Düşen kelimeler arasından doğrusunu yakala.',
   clozeName: 'Cümleyi Tamamla', clozeDesc: 'Bölümden bir cümle: eksik kelimeyi bul.',
   storyName: 'Hikâye Sırası', storyDesc: 'Bölümdeki olayları doğru sıraya diz.',
@@ -213,6 +215,7 @@ const EN: Str = {
   wheelName: 'Word Wheel', wheelDesc: 'Swipe the letters, find words, fill the grid.', wheelDone: 'Grid complete!',
   summitName: 'Summit Climb', summitDesc: 'Right answers climb, wrong ones drop you. 6 summits: A1 to C2.', summitDone: 'Every summit is yours!',
   shopName: 'Lexo’s Shop', shopDesc: 'Words you know become goods on the shelf. 12 customers a day.', shopDone: 'That’s all for today!',
+  cardsName: 'Card Battle', cardsDesc: 'Your words are your deck. Know a card to strike.', cardsDone: 'Victory!',
   sortName: 'Sorting Workshop', sortDesc: 'Drag words into the right basket or order them by level.', sortDone: 'Baskets are full!', sortByType: 'By word type', sortByLevel: 'By level', sortOrder: 'Level order', sortTheme: 'By theme', sortHint: 'Drag the card to a basket, or tap a basket.', orderHint: 'Tap the words from easiest to hardest.', sortSystemOnly: 'This mode works with System words only.', catNoun: 'Noun', catVerb: 'Verb', catAdj: 'Adjective', langName: 'Which Language?', langDesc: 'Listen to a sentence and guess which of 13 languages it is.', langDone: 'Your ear knows languages!', meteorName: 'Word Meteor', meteorDesc: 'Destroy the falling meanings by typing their words.', meteorDone: 'The meteor shower is over!', rainName: 'Word Rain', rainDesc: 'Catch the right word as it falls.',
   clozeName: 'Complete the Sentence', clozeDesc: 'A line from the episode: find the missing word.',
   storyName: 'Story Order', storyDesc: 'Put the events of the episode in order.',
