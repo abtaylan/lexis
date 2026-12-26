@@ -122,8 +122,8 @@ Yeni chatte her oyun için sırayla şu bölümler doldurulur:
 |---|---|---|---|---|---|
 | A1 | Her Sete Her Oyun | 1 | Kod tamam, cihazda test bekliyor (Hikâye Sırası yalnız Sistem kaynağıyla; oyun sonuçları set ilerlemesine yazılmıyor) | 26 Aralık 2026 | 36796a6 |
 | C1 | Eşleştirme Çılgınlığı | 1 | Kod tamam, cihazda test bekliyor (migration 164 uygulandı; çevrimdışı yok) | 26 Aralık 2026 | b48d185 |
-| B3 | Düello Survival & Eleme | 1 | Kod tamam, cihazda test bekliyor ("Kelime Arenası"; migration 165; çocuk modunda kapalı) | 26 Aralık 2026 | |
-| C2 | Kelime Meteoru | 1 | Bekliyor | | |
+| B3 | Düello Survival & Eleme | 1 | Kod tamam, cihazda test bekliyor ("Kelime Arenası"; migration 165 uygulandı; çocuk modunda kapalı) | 26 Aralık 2026 | 0ae2a8c |
+| C2 | Kelime Meteoru | 1 | Kod tamam, cihazda test bekliyor (migration yok; çevrimdışı yok; çocuk modunda açık) | 26 Aralık 2026 | |
 | C5 | Sepet Atölyesi | 1 | Bekliyor | | |
 | D3 | Hangi Dil? | 1 | Bekliyor | | |
 | B1 | Kandır Beni | 2 | Yayında (web + backend), cihazda test bekliyor | 26 Aralık 2026 | dba2806; 163 uygulandı; çocuk modunda kapalı |

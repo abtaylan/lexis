@@ -52,6 +52,7 @@ const PARENT: Record<string, string> = {
   'lexo-listen': 'lexo-games',
   'lexo-memory': 'lexo-games',
   'lexo-rain': 'lexo-games',
+  'lexo-meteor': 'lexo-games',
   'lexo-search': 'lexo-games',
   'lexo-spell': 'lexo-games',
   'lexo-story': 'lexo-games',
