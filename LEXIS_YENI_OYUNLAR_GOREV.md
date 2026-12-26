@@ -129,8 +129,8 @@ Yeni chatte her oyun için sırayla şu bölümler doldurulur:
 | B1 | Kandır Beni | 2 | Yayında (web + backend), cihazda test bekliyor | 26 Aralık 2026 | dba2806; 163 uygulandı; çocuk modunda kapalı |
 | B2 | Babil Düellosu | 2 | Kod tamam, cihazda test bekliyor (iki hesap ya da Lexo botu; haftalık dil ligi; çocuk modunda menüde yok; migration 166) | 26 Aralık 2026 | 7420653 |
 | B5 | Anlat Bakalım | 2 | Kod tamam, cihazda test bekliyor (tek telefonda 2-4 takım; yasak kelimeler tanım+örnekten; migration yok) | 26 Aralık 2026 | `b2151a3` |
-| B4 | Bozuk Telefon | 2 | Kod tamam, cihazda test bekliyor (2-8 kişi oda, Lexo oyuncuları; cümle ana dil ↔ öğrenilen dil; migration 167) | 26 Aralık 2026 | |
-| D1 | Günlük Dört Grup | 2 | Bekliyor | | |
+| B4 | Bozuk Telefon | 2 | Kod tamam, cihazda test bekliyor (2-8 kişi oda, Lexo oyuncuları; cümle ana dil ↔ öğrenilen dil; migration 167 uygulandı) | 26 Aralık 2026 | `973f0de` |
+| D1 | Günlük Dört Grup | 2 | Kod tamam, cihazda test bekliyor (günün 16 kelimesi öğrenilen dilde, 4 hata hakkı; 23 kategori kodda; migration yok) | 26 Aralık 2026 | |
 | D4 | Ödünç Kelime Dedektifi | 3 | Bekliyor | | |
 | D2 | Çark Bulmaca | 3 | Bekliyor | | |
 | C3 | Zirve Yarışı | 3 | Bekliyor | | |
