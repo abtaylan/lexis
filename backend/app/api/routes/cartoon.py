@@ -152,6 +152,44 @@ async def game_pool(count: int = 12, source: str = "system", current_user=Depend
     return {"words": [{"id": _wid(w), "word": w["word"].strip(), "definition": w["definition"], "type": w.get("type")} for w in picked]}
 
 
+_SORT_TYPES = {"noun": "noun", "isim": "noun", "n": "noun", "verb": "verb", "fiil": "verb", "v": "verb",
+               "adjective": "adjective", "adj": "adjective", "sıfat": "adjective", "sifat": "adjective"}
+
+
+def _sort_category(word: dict, mode: str) -> str | None:
+    if mode == "type":
+        return _SORT_TYPES.get((word.get("type") or "").strip().lower().rstrip("."))
+    level = (word.get("level") or "").rstrip("+").upper()
+    if level not in {"A1", "A2", "B1", "B2", "C1", "C2"}:
+        return None
+    return level if mode == "order" else level[0]
+
+
+@router.get("/game/sort")
+async def game_sort(mode: str = "type", source: str = "system", current_user=Depends(get_current_user)):
+    """Sepet Atölyesi: kategorilere dengeli dağıtılmış kelimeler. mode: type | level | order.
+    Kendi setlerinde seviye bilgisi yoktur; orada yalnız "type" sonuç verir."""
+    if mode not in ("type", "level", "order"):
+        raise HTTPException(status_code=422, detail="Bilinmeyen mod.")
+    custom = game_sources.is_custom(source)
+    words = game_sources.load_words(current_user.id, source) if custom else _word_pool()
+    groups: dict[str, list[dict]] = {}
+    for w in words:
+        category = _sort_category(w, mode)
+        if category:
+            groups.setdefault(category, []).append(w)
+    if len(groups) < (5 if mode == "order" else 2):
+        return {"words": []}
+    per = 60 // len(groups)
+    out = [
+        {"id": w["id"] if custom else _wid(w), "word": w["word"].strip(), "category": cat,
+         "definition": w["definition"], "lang": w.get("lang", "en")}
+        for cat, items in groups.items() for w in random.sample(items, min(per, len(items)))
+    ]
+    random.shuffle(out)
+    return {"words": out if len(out) >= 6 else []}
+
+
 @router.get("/game/cloze")
 async def game_cloze(count: int = 6, source: str = "system", current_user=Depends(get_current_user)):
     """Cümleyi Tamamla: bölüm metninden cümle (boşluklu) + 4 kelime seçeneği."""
@@ -224,7 +262,7 @@ async def game_listen(count: int = 6, source: str = "system", current_user=Depen
 # ---------------------------------------------------------------------------
 # Oyun ödülleri + Günlük Macera (4 Aralık 2026)
 # ---------------------------------------------------------------------------
-GAME_IDS = {"treasure", "kitchen", "memory", "hat", "harf", "search", "spell", "balloon", "train", "rain", "meteor", "cloze", "story", "listen"}
+GAME_IDS = {"treasure", "kitchen", "memory", "hat", "harf", "search", "spell", "balloon", "train", "rain", "meteor", "sort", "cloze", "story", "listen"}
 GAME_XP_PLAYS_PER_DAY = 5  # günde en fazla 5 oyun XP verir (istemci skoru güvenilmez → düşük tavan)
 DAILY_BADGE = "lexo_daily_7"
 SEASON_EPISODES = 10
@@ -329,7 +367,7 @@ async def _award_game_badges(user_id: str) -> list[str]:
         wanted.append("lexo_games_10")
     if plays >= 50:
         wanted.append("lexo_games_50")
-    if GAME_IDS - {"meteor"} <= distinct:  # rozet koşulu sonradan eklenen oyunlarla zorlaşmasın
+    if GAME_IDS - {"meteor", "sort"} <= distinct:  # rozet koşulu sonradan eklenen oyunlarla zorlaşmasın
         wanted.append("lexo_all_games")
     new = []
     for code in wanted:
