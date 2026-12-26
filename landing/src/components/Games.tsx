@@ -1,14 +1,17 @@
 'use client';
 
-// Games.tsx — 16 oyun modu (16.: Olta Düellosu, 15 Aralık 2026) (13 Aralık 2026 yeniden tasarım): solda seçilebilir oyun düğmeleri, sağda seçili oyunun
+// Games.tsx — 37 oyun modu (son 21'i 26 Aralık 2026, metinleri lib/newGames.ts) (13 Aralık 2026 yeniden tasarım): solda seçilebilir oyun düğmeleri, sağda seçili oyunun
 // büyük paneli. Panel 3,5 sn'de bir kendiliğinden sıradaki oyuna geçer; fare üstündeyken ya da kullanıcı seçince durur.
 // prefers-reduced-motion'da otomatik geçiş yok. Metinler eski anahtarlardan (game1Name..game14Desc).
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import {
   ListChecks, Keyboard, Type, Ear, Zap, Shuffle, Rows3, PencilLine, Scale, Link2, Grid3x3, Puzzle, Mic, Music2, CircleDot, Fish,
+  Swords, VenetianMask, Languages, Phone, Users, Flame, KeyRound, Coins, Rocket, ShoppingBasket, Globe, VolumeX, LayoutGrid,
+  Search, RotateCw, Mountain, Store, Layers, PenTool, Castle,
   type LucideIcon,
 } from 'lucide-react';
 import { useLocale, type TranslationKey } from '@/lib/i18n';
+import { NEW_GAMES, type NewGameId } from '@/lib/newGames';
 import { Reveal } from './Reveal';
 
 const GAMES: { icon: LucideIcon; fg: string; nameKey: TranslationKey; descKey: TranslationKey }[] = [
@@ -30,18 +33,58 @@ const GAMES: { icon: LucideIcon; fg: string; nameKey: TranslationKey; descKey: T
   { icon: Fish, fg: '#22D3EE', nameKey: 'game16Name', descKey: 'game16Desc' },
 ];
 
+const NEW: Record<NewGameId, { icon: LucideIcon; fg: string }> = {
+  match: { icon: Shuffle, fg: '#5FD08B' },
+  arena: { icon: Swords, fg: '#F27B7B' },
+  bluff: { icon: VenetianMask, fg: '#9D8CFF' },
+  babel: { icon: Languages, fg: '#5BA4F0' },
+  phone: { icon: Phone, fg: '#F2B35C' },
+  teamlive: { icon: Users, fg: '#2DD4BF' },
+  lava: { icon: Flame, fg: '#F97316' },
+  escape: { icon: KeyRound, fg: '#9D8CFF' },
+  gold: { icon: Coins, fg: '#FFC83D' },
+  meteor: { icon: Rocket, fg: '#818CF8' },
+  sort: { icon: ShoppingBasket, fg: '#F2B35C' },
+  lang: { icon: Globe, fg: '#2DD4BF' },
+  tabu: { icon: VolumeX, fg: '#F27AA6' },
+  groups: { icon: LayoutGrid, fg: '#9D8CFF' },
+  loan: { icon: Search, fg: '#FFC83D' },
+  wheel: { icon: RotateCw, fg: '#2DD4BF' },
+  summit: { icon: Mountain, fg: '#818CF8' },
+  shop: { icon: Store, fg: '#F2B35C' },
+  cards: { icon: Layers, fg: '#F27AA6' },
+  script: { icon: PenTool, fg: '#5FD08B' },
+  defense: { icon: Castle, fg: '#5BA4F0' },
+};
+
 export function Games() {
-  const { t } = useLocale();
+  const { t, locale } = useLocale();
+  const listRef = useRef<HTMLUListElement>(null);
+  const games = [
+    ...GAMES.map((x) => ({ id: x.nameKey as string, icon: x.icon, fg: x.fg, name: t(x.nameKey), desc: t(x.descKey) })),
+    ...(Object.keys(NEW) as NewGameId[]).map((id) => ({ id: id as string, ...NEW[id], name: NEW_GAMES[locale][id][0], desc: NEW_GAMES[locale][id][1] })),
+  ];
+  const count = games.length;
   const [i, setI] = useState(0);
   const [paused, setPaused] = useState(false);
 
   useEffect(() => {
     if (paused || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-    const id = window.setInterval(() => setI((v) => (v + 1) % GAMES.length), 3500);
+    const id = window.setInterval(() => setI((v) => (v + 1) % count), 3500);
     return () => window.clearInterval(id);
-  }, [paused]);
+  }, [paused, count]);
 
-  const g = GAMES[i];
+  // Seçili oyun listede görünür kalsın; sayfayı değil yalnızca listeyi kaydırır.
+  useEffect(() => {
+    const list = listRef.current;
+    const item = list?.children[i] as HTMLElement | undefined;
+    if (!list || !item) return;
+    const top = item.offsetTop - list.offsetTop;
+    if (top < list.scrollTop) list.scrollTop = top;
+    else if (top + item.offsetHeight > list.scrollTop + list.clientHeight) list.scrollTop = top + item.offsetHeight - list.clientHeight;
+  }, [i]);
+
+  const g = games[i];
   const Icon = g.icon;
 
   return (
@@ -58,12 +101,12 @@ export function Games() {
         onFocus={() => setPaused(true)}
         onBlur={() => setPaused(false)}
       >
-        <ul className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:order-1" role="tablist" aria-label={t('gamesTitle')}>
-          {GAMES.map((x, k) => {
+        <ul ref={listRef} className="grid max-h-[30rem] grid-cols-2 content-start gap-3 overflow-y-auto pe-1 sm:grid-cols-3 lg:order-1" role="tablist" aria-label={t('gamesTitle')}>
+          {games.map((x, k) => {
             const XIcon = x.icon;
             const on = k === i;
             return (
-              <li key={x.nameKey}>
+              <li key={x.id}>
                 <button
                   type="button"
                   role="tab"
@@ -75,7 +118,7 @@ export function Games() {
                   <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl" style={{ background: `${x.fg}26`, color: x.fg }}>
                     <XIcon className="h-5 w-5" />
                   </span>
-                  <span className="text-sm font-semibold leading-tight text-gray-900">{t(x.nameKey)}</span>
+                  <span className="text-sm font-semibold leading-tight text-gray-900">{x.name}</span>
                 </button>
               </li>
             );
@@ -94,13 +137,11 @@ export function Games() {
             <Icon className="h-8 w-8" />
           </span>
           <div className="relative">
-            <h3 className="display text-2xl font-bold text-gray-900 sm:text-3xl">{t(g.nameKey)}</h3>
-            <p className="mt-3 max-w-md text-base leading-relaxed text-gray-500">{t(g.descKey)}</p>
+            <h3 className="display text-2xl font-bold text-gray-900 sm:text-3xl">{g.name}</h3>
+            <p className="mt-3 max-w-md text-base leading-relaxed text-gray-500">{g.desc}</p>
           </div>
-          <div aria-hidden className="relative mt-6 flex gap-1.5">
-            {GAMES.map((_, k) => (
-              <span key={k} className="h-1 flex-1 rounded-full" style={{ background: k === i ? g.fg : 'rgba(255,255,255,.12)' }} />
-            ))}
+          <div aria-hidden className="relative mt-6 h-1 overflow-hidden rounded-full bg-white/10">
+            <div className="h-full rounded-full" style={{ width: `${((i + 1) / count) * 100}%`, background: g.fg }} />
           </div>
         </div>
       </div>
