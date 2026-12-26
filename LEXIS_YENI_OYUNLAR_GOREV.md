@@ -140,8 +140,8 @@ Yeni chatte her oyun için sırayla şu bölümler doldurulur:
 | B7 | Ortak Kaçış Odası | 4 | Kod tamam, cihazda test bekliyor (1–4 kişi, 4 kilit; Odak Odası'ndan da girilir; migration 171; çocuk modunda gizli) | 26 Aralık 2026 | c30fe1b |
 | E2 | Lexo'nun Dükkânı | 4 | Kod tamam, cihazda test bekliyor (Lexo oyunlarında; günde 12 müşteri, süsleme; web/mobil ortak kayıt; migration 172) | 26 Aralık 2026 | 4ffab72 |
 | E1 | Kelime Destesi Savaşı | 4 | Kod tamam, cihazda test bekliyor (Lexo oyunlarında "Kart Savaşı"; Setlerim/zayıf/sistem destesi; migration yok) | 26 Aralık 2026 | 2b23ab2 |
-| E3 | Yazı Sistemi Atölyesi | 4 | Kod tamam, cihazda test bekliyor (Lexo oyunlarında "Yazı Atölyesi"; Arapça/Japonca/Korece/Çince; sabit içerik, migration yok) | 26 Aralık 2026 | |
-| E4 | Kule Savunma | 4 | Bekliyor | | |
+| E3 | Yazı Sistemi Atölyesi | 4 | Kod tamam, cihazda test bekliyor (Lexo oyunlarında "Yazı Atölyesi"; Arapça/Japonca/Korece/Çince; sabit içerik, migration yok) | 26 Aralık 2026 | 21abd82 |
+| E4 | Kule Savunma | 4 | Kod tamam, cihazda test bekliyor (Lexo oyunlarında; 5 dalga, okçu/buz kulesi; migration yok) | 26 Aralık 2026 | |
 | — | Landing + mağaza + sosyal güncelleme | Son | Tüm oyunlar bitince | | |
 
 ---
