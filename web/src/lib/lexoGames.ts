@@ -5,6 +5,7 @@ import { gameSourceParam } from '@/store/gameSource';
 import type { Locale } from '@/lib/i18n';
 import { GAMES_AR, GAMES_RU, GAMES_DE, GAMES_FR, GAMES_ES } from '@/lib/lexoGamesStringsA';
 import { GAMES_IT, GAMES_JA, GAMES_PT, GAMES_NL, GAMES_KO, GAMES_ZH } from '@/lib/lexoGamesStringsB';
+import type { WhichMode, WhichRound } from '@/lib/whichLang';
 import { upperL } from '@/lib/gameText';
 
 export interface GameRound { word_id: string; word: string; definition: string; options: string[]; lang?: string }
@@ -28,6 +29,7 @@ export const lexoGamesApi = {
   submitDaily: async (answers: { id: string; answer: string }[]) => (await api.post<DailyResult>('/cartoon/game/daily', { answers })).data,
   complete: async (game: string, score: number, total: number) => (await api.post<{ xp_gained: number; capped: boolean; new_badges?: string[] }>('/cartoon/game/complete', { game, score, total })).data,
   rounds: async (count = 6, single = false) => (await api.get<{ rounds: GameRound[] }>('/cartoon/game/rounds', { params: { count, source: gameSourceParam(), single: single && gameSourceParam() ? true : undefined } })).data.rounds,
+  whichLang: async (mode: WhichMode, ui: string) => (await api.get<{ rounds: WhichRound[] }>('/cartoon/game/which-lang', { params: { mode, ui } })).data.rounds,
   sort: async (mode: SortMode) => (await api.get<{ words: SortWord[] }>('/cartoon/game/sort', { params: { mode, source: gameSourceParam() } })).data.words,
   pool: async (count = 12) => (await api.get<{ words: PoolWord[] }>('/cartoon/game/pool', { params: { count, source: gameSourceParam() } })).data.words,
   cloze: async (count = 6) => (await api.get<{ rounds: ClozeRound[] }>('/cartoon/game/cloze', { params: { count, source: gameSourceParam() } })).data.rounds,
@@ -58,6 +60,7 @@ export const GAMES: GameMeta[] = [
   { id: 'cloze', href: '/lexo-games/cloze', emoji: '✏️', from: '#10B981', to: '#047857', section: 'story', who: 'lexa', pose: 'dusunuyor', name: 'clozeName', desc: 'clozeDesc' },
   { id: 'story', href: '/lexo-games/story', emoji: '📖', from: '#8B5CF6', to: '#6D28D9', section: 'story', who: 'lexo', pose: 'mutlu', name: 'storyName', desc: 'storyDesc' },
   { id: 'listen', href: '/lexo-games/listen', emoji: '🎧', from: '#64748B', to: '#334155', section: 'story', who: 'lexa', pose: 'bekliyor', name: 'listenName', desc: 'listenDesc' },
+  { id: 'lang', href: '/lexo-games/lang', emoji: '🌍', from: '#0D9488', to: '#115E59', section: 'story', who: 'lexo', pose: 'dusunuyor', name: 'langName', desc: 'langDesc' },
 ];
 
 export function shuffle<T>(arr: T[]): T[] {
@@ -140,7 +143,7 @@ const TR: Str = {
   harfName: 'Harf Çemberi', harfDesc: 'Çemberdeki harfle başlayan kelimeyi bul.', harfDone: 'Çember tamamlandı!',
   balloonName: 'Balon Patlat', balloonDesc: 'Doğru anlamı taşıyan balonu patlat.',
   trainName: 'Hızlı Tren', trainDesc: '30 saniyede doğru mu yanlış mı?',
-  sortName: 'Sepet Atölyesi', sortDesc: 'Kelimeleri doğru sepete sürükle ya da seviyeye göre sırala.', sortDone: 'Sepetler doldu!', sortByType: 'Türe göre', sortByLevel: 'Seviyeye göre', sortOrder: 'Seviye sıralaması', sortTheme: 'Konuya göre', sortHint: 'Kartı sepete sürükle ya da sepete dokun.', orderHint: 'Kolaydan zora doğru sırayla dokun.', sortSystemOnly: 'Bu mod yalnız Sistem kelimeleriyle oynanır.', catNoun: 'İsim', catVerb: 'Fiil', catAdj: 'Sıfat', meteorName: 'Kelime Meteoru', meteorDesc: 'Meteor olup düşen anlamları kelimesini yazarak yok et.', meteorDone: 'Meteor yağmuru bitti!', rainName: 'Kelime Yağmuru', rainDesc: 'Düşen kelimeler arasından doğrusunu yakala.',
+  sortName: 'Sepet Atölyesi', sortDesc: 'Kelimeleri doğru sepete sürükle ya da seviyeye göre sırala.', sortDone: 'Sepetler doldu!', sortByType: 'Türe göre', sortByLevel: 'Seviyeye göre', sortOrder: 'Seviye sıralaması', sortTheme: 'Konuya göre', sortHint: 'Kartı sepete sürükle ya da sepete dokun.', orderHint: 'Kolaydan zora doğru sırayla dokun.', sortSystemOnly: 'Bu mod yalnız Sistem kelimeleriyle oynanır.', catNoun: 'İsim', catVerb: 'Fiil', catAdj: 'Sıfat', langName: 'Hangi Dil?', langDesc: 'Cümleyi dinle, 13 dilden hangisi olduğunu bul.', langDone: 'Kulağın dillere alıştı!', meteorName: 'Kelime Meteoru', meteorDesc: 'Meteor olup düşen anlamları kelimesini yazarak yok et.', meteorDone: 'Meteor yağmuru bitti!', rainName: 'Kelime Yağmuru', rainDesc: 'Düşen kelimeler arasından doğrusunu yakala.',
   clozeName: 'Cümleyi Tamamla', clozeDesc: 'Bölümden bir cümle: eksik kelimeyi bul.',
   storyName: 'Hikâye Sırası', storyDesc: 'Bölümdeki olayları doğru sıraya diz.',
   listenName: 'Dinle ve Bul', listenDesc: 'Duyduğun kelimeyi bul.', soon: 'Yakında',
@@ -180,7 +183,7 @@ const EN: Str = {
   harfName: 'Letter Wheel', harfDesc: 'Find the word that starts with the letter on the wheel.', harfDone: 'Wheel complete!',
   balloonName: 'Balloon Pop', balloonDesc: 'Pop the balloon with the right meaning.',
   trainName: 'Speed Train', trainDesc: 'True or false in 30 seconds.',
-  sortName: 'Sorting Workshop', sortDesc: 'Drag words into the right basket or order them by level.', sortDone: 'Baskets are full!', sortByType: 'By word type', sortByLevel: 'By level', sortOrder: 'Level order', sortTheme: 'By theme', sortHint: 'Drag the card to a basket, or tap a basket.', orderHint: 'Tap the words from easiest to hardest.', sortSystemOnly: 'This mode works with System words only.', catNoun: 'Noun', catVerb: 'Verb', catAdj: 'Adjective', meteorName: 'Word Meteor', meteorDesc: 'Destroy the falling meanings by typing their words.', meteorDone: 'The meteor shower is over!', rainName: 'Word Rain', rainDesc: 'Catch the right word as it falls.',
+  sortName: 'Sorting Workshop', sortDesc: 'Drag words into the right basket or order them by level.', sortDone: 'Baskets are full!', sortByType: 'By word type', sortByLevel: 'By level', sortOrder: 'Level order', sortTheme: 'By theme', sortHint: 'Drag the card to a basket, or tap a basket.', orderHint: 'Tap the words from easiest to hardest.', sortSystemOnly: 'This mode works with System words only.', catNoun: 'Noun', catVerb: 'Verb', catAdj: 'Adjective', langName: 'Which Language?', langDesc: 'Listen to a sentence and guess which of 13 languages it is.', langDone: 'Your ear knows languages!', meteorName: 'Word Meteor', meteorDesc: 'Destroy the falling meanings by typing their words.', meteorDone: 'The meteor shower is over!', rainName: 'Word Rain', rainDesc: 'Catch the right word as it falls.',
   clozeName: 'Complete the Sentence', clozeDesc: 'A line from the episode: find the missing word.',
   storyName: 'Story Order', storyDesc: 'Put the events of the episode in order.',
   listenName: 'Listen & Find', listenDesc: 'Find the word you hear.', soon: 'Soon',

@@ -14,8 +14,8 @@ import { useGameSource } from '@/store/gameSource';
 
 type G = Record<string, string>;
 
-export function GameFrame({ g, emoji, title, loading, error, empty, emptyText, children }: {
-  g: G; emoji: string; title: string; loading?: boolean; error?: boolean; empty?: boolean; emptyText?: string; children?: ReactNode;
+export function GameFrame({ g, emoji, title, loading, error, empty, emptyText, noSource, children }: {
+  g: G; emoji: string; title: string; loading?: boolean; error?: boolean; empty?: boolean; emptyText?: string; noSource?: boolean; children?: ReactNode;
 }) {
   const source = useGameSource();
   const { locale } = useLocale();
@@ -24,7 +24,7 @@ export function GameFrame({ g, emoji, title, loading, error, empty, emptyText, c
     <div className="max-w-xl mx-auto space-y-5 pb-10">
       <GameStyles />
       <h1 className="text-xl font-extrabold text-gray-900 dark:text-white">{emoji} {title}</h1>
-      <SourceBadge />
+      {noSource ? null : <SourceBadge />}
       {loading && <div className="flex items-center gap-2 text-sm text-gray-400"><Loader2 className="animate-spin" size={16} /> {g.loading}</div>}
       {error && <p className="text-sm text-red-500">{g.error}</p>}
       {!loading && !error && empty && (

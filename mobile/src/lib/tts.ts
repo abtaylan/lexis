@@ -46,7 +46,7 @@ export function releaseTtsSession(): void {
 }
 
 /** Kelimeyi seslendir. Çalan bir konuşma varsa önce durdurur. */
-export async function speakWord(text: string, language?: string, onError?: () => void): Promise<void> {
+export async function speakWord(text: string, language?: string, onError?: () => void, rate?: number): Promise<void> {
   if (!text) return;
   try {
     if (Platform.OS === 'ios' && !sessionReady) await prepareTtsSession();
@@ -54,6 +54,6 @@ export async function speakWord(text: string, language?: string, onError?: () =>
       Speech.stop();
       await sleep(200);
     }
-    Speech.speak(text, { language, onError, useApplicationAudioSession: true });
+    Speech.speak(text, { language, onError, rate, useApplicationAudioSession: true });
   } catch { /* sessiz */ }
 }

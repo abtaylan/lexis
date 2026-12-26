@@ -23,7 +23,7 @@ from pydantic import BaseModel
 
 from app.core.auth import get_current_user
 from app.core.database import supabase_admin
-from app.services import badge_service, game_sources
+from app.services import badge_service, game_sources, which_lang
 from app.services.xp_service import award_xp
 
 router = APIRouter()
@@ -190,6 +190,38 @@ async def game_sort(mode: str = "type", source: str = "system", current_user=Dep
     return {"words": out if len(out) >= 6 else []}
 
 
+@lru_cache(maxsize=1)
+def _sentence_ids() -> tuple:
+    """Çevirili cümle kimlikleri (~1800); sayfa sayfa okunur, süreç boyunca saklanır."""
+    ids: list = []
+    while True:
+        page = (
+            supabase_admin.table("game_grammar_sentence_translations").select("sentence_id")
+            .eq("lang", "en").order("sentence_id").range(len(ids), len(ids) + 999).execute()
+        ).data or []
+        ids += [r["sentence_id"] for r in page]
+        if len(page) < 1000:
+            return tuple(ids)
+
+
+@router.get("/game/which-lang")
+async def game_which_lang(mode: str = "normal", ui: str = "en", current_user=Depends(get_current_user)):
+    """Hangi Dil? (D3): 10 tur; her turda bir cümle ve 4 dil seçeneği. mode: normal | hard."""
+    if mode not in ("normal", "hard"):
+        raise HTTPException(status_code=422, detail="Bilinmeyen mod.")
+    ids = _sentence_ids()
+    if len(ids) < which_lang.ROUNDS:
+        _sentence_ids.cache_clear()
+        return {"rounds": []}
+    picked = random.sample(ids, which_lang.ROUNDS)
+    rows = (
+        supabase_admin.table("game_grammar_sentence_translations").select("sentence_id, lang, sentence")
+        .in_("sentence_id", picked).execute()
+    ).data or []
+    ui = ui if ui in which_lang.LANGS else "en"
+    return {"rounds": which_lang.build_rounds(picked, rows, mode == "hard", ui)}
+
+
 @router.get("/game/cloze")
 async def game_cloze(count: int = 6, source: str = "system", current_user=Depends(get_current_user)):
     """Cümleyi Tamamla: bölüm metninden cümle (boşluklu) + 4 kelime seçeneği."""
@@ -262,7 +294,7 @@ async def game_listen(count: int = 6, source: str = "system", current_user=Depen
 # ---------------------------------------------------------------------------
 # Oyun ödülleri + Günlük Macera (4 Aralık 2026)
 # ---------------------------------------------------------------------------
-GAME_IDS = {"treasure", "kitchen", "memory", "hat", "harf", "search", "spell", "balloon", "train", "rain", "meteor", "sort", "cloze", "story", "listen"}
+GAME_IDS = {"treasure", "kitchen", "memory", "hat", "harf", "search", "spell", "balloon", "train", "rain", "meteor", "sort", "lang", "cloze", "story", "listen"}
 GAME_XP_PLAYS_PER_DAY = 5  # günde en fazla 5 oyun XP verir (istemci skoru güvenilmez → düşük tavan)
 DAILY_BADGE = "lexo_daily_7"
 SEASON_EPISODES = 10
@@ -367,7 +399,7 @@ async def _award_game_badges(user_id: str) -> list[str]:
         wanted.append("lexo_games_10")
     if plays >= 50:
         wanted.append("lexo_games_50")
-    if GAME_IDS - {"meteor", "sort"} <= distinct:  # rozet koşulu sonradan eklenen oyunlarla zorlaşmasın
+    if GAME_IDS - {"meteor", "sort", "lang"} <= distinct:  # rozet koşulu sonradan eklenen oyunlarla zorlaşmasın
         wanted.append("lexo_all_games")
     new = []
     for code in wanted:

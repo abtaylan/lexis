@@ -316,6 +316,7 @@ function AppTabsLayoutInner() {
       <Tabs.Screen name="lexo-rain" options={{ href: null, headerShown: false }} />
       <Tabs.Screen name="lexo-sort" options={{ href: null, headerShown: false }} />
       <Tabs.Screen name="lexo-meteor" options={{ href: null, headerShown: false }} />
+      <Tabs.Screen name="lexo-lang" options={{ href: null, headerShown: false }} />
       <Tabs.Screen name="lexo-cloze" options={{ href: null, headerShown: false }} />
       <Tabs.Screen name="lexo-story" options={{ href: null, headerShown: false }} />
       <Tabs.Screen name="lexo-listen" options={{ href: null, headerShown: false }} />

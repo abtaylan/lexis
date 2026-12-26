@@ -17,8 +17,8 @@ import { useGameSource } from '@/store/gameSource';
 
 type G = Record<string, string>;
 
-export function GameFrame({ g, emoji, title, loading, error, empty, emptyText, children }: {
-  g: G; emoji: string; title: string; loading?: boolean; error?: boolean; empty?: boolean; emptyText?: string; children?: React.ReactNode;
+export function GameFrame({ g, emoji, title, loading, error, empty, emptyText, noSource, children }: {
+  g: G; emoji: string; title: string; loading?: boolean; error?: boolean; empty?: boolean; emptyText?: string; noSource?: boolean; children?: React.ReactNode;
 }) {
   const c = useThemeColors();
   const source = useGameSource();
@@ -27,7 +27,7 @@ export function GameFrame({ g, emoji, title, loading, error, empty, emptyText, c
   return (
     <ScreenContainer>
       <Text style={{ color: c.text, fontSize: 20, fontWeight: '800', marginBottom: spacing.md }}>{emoji} {title}</Text>
-      <SourceBadge />
+      {noSource ? null : <SourceBadge />}
       {loading ? <ActivityIndicator color={c.primary} style={{ marginTop: spacing.xxl }} /> : null}
       {error ? <Text style={{ color: c.danger }}>{g.error}</Text> : null}
       {!loading && !error && empty ? (
