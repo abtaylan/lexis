@@ -33,7 +33,8 @@ import { VenetianMask } from 'lucide-react-native';
 import { matchT } from '@/i18n/matchStrings';
 import { useIsKidMode } from '@/store/kidMode';
 import { arenaT } from '@/i18n/arenaStrings';
-import { Swords } from 'lucide-react-native';
+import { babelT } from '@/i18n/babelStrings';
+import { Languages, Swords } from 'lucide-react-native';
 
 type Stage = 'mode' | 'direction' | 'fillvariant' | 'setup' | 'loading' | 'playing' | 'error' | 'done';
 
@@ -1410,6 +1411,9 @@ export default function GameScreen() {
           <ModeCard title={matchT(locale).title} icon={Shuffle} bg={c.successSoft ?? c.primarySoft} fg={c.primary} onPress={() => router.push('/(app)/match' as never)} />
           {!isKid ? (
             <ModeCard title={arenaT(locale).title} icon={Swords} bg={c.dangerSoft} fg={c.danger} onPress={() => router.push('/(app)/arena' as never)} />
+          ) : null}
+          {!isKid ? (
+            <ModeCard title={babelT(locale).title} icon={Languages} bg={c.primarySoft} fg={c.primary} onPress={() => router.push('/(app)/babel' as never)} />
           ) : null}
           {/* "Kandır Beni" (B1) -- oyuncular serbest metin yazdığı için çocuk modunda gösterilmez. */}
           {!isKid ? (

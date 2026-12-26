@@ -8,11 +8,11 @@ from app.api.routes import (
     admin,
     admin_platform,
     ads,
+    arena,
     articles,
     auth,
-    arena,
+    babel,
     bluff,
-    match,
     books,
     cartoon,
     character,
@@ -23,6 +23,7 @@ from app.api.routes import (
     daily_challenge,
     dictionary,
     duels,
+    error_workshop,
     exam_reminders,
     exams,
     fishing,
@@ -36,7 +37,7 @@ from app.api.routes import (
     leagues,
     level_goal,
     live_exams,
-    error_workshop,
+    match,
     mock_exams,
     notifications,
     organizations,
@@ -53,8 +54,8 @@ from app.api.routes import (
     subscription,
     user_languages,
     word_cards,
-    word_sets,
     word_lab,
+    word_sets,
     words,
 )
 from app.core.config import settings
@@ -160,6 +161,7 @@ app.include_router(harf.router, prefix="/api/v1/harf", tags=["Harf Cemberi"])
 app.include_router(bluff.router, prefix="/api/v1/bluff", tags=["Kandir Beni"])
 app.include_router(match.router, prefix="/api/v1/match", tags=["Eslestirme Cilginligi"])
 app.include_router(arena.router, prefix="/api/v1/arena", tags=["Kelime Arenasi"])
+app.include_router(babel.router, prefix="/api/v1/babel", tags=["Babil Duellosu"])
 app.include_router(character.router, prefix="/api/v1/character", tags=["Character"])
 app.include_router(word_cards.router, prefix="/api/v1/word-cards", tags=["Word Cards"])
 # "Kelime Setlerim" (24 Aralık 2026) — Pekiştir > Kelime Setlerim. Bkz. word_sets.py

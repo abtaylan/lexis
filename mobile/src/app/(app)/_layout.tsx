@@ -219,6 +219,7 @@ function AppTabsLayoutInner() {
       <Tabs.Screen name="fishing" options={{ href: null, headerShown: false }} />
       <Tabs.Screen name="bluff" options={{ href: null, headerShown: false }} />
       <Tabs.Screen name="arena" options={{ href: null, headerShown: false }} />
+      <Tabs.Screen name="babel" options={{ href: null, headerShown: false }} />
       <Tabs.Screen name="match" options={{ href: null, headerShown: false }} />
       <Tabs.Screen name="focus" options={{ href: null, headerShown: false }} />
       <Tabs.Screen name="character" options={{ href: null, headerShown: false }} />
