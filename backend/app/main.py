@@ -54,6 +54,7 @@ from app.api.routes import (
     study_notes,
     study_program,
     subscription,
+    teamlive,
     user_languages,
     word_cards,
     word_lab,
@@ -165,6 +166,7 @@ app.include_router(match.router, prefix="/api/v1/match", tags=["Eslestirme Cilgi
 app.include_router(arena.router, prefix="/api/v1/arena", tags=["Kelime Arenasi"])
 app.include_router(phone.router, prefix="/api/v1/phone", tags=["Bozuk Telefon"])
 app.include_router(gold.router, prefix="/api/v1/gold", tags=["Altin Avi"])
+app.include_router(teamlive.router, prefix="/api/v1/teamlive", tags=["Takim Canli"])
 app.include_router(babel.router, prefix="/api/v1/babel", tags=["Babil Duellosu"])
 app.include_router(character.router, prefix="/api/v1/character", tags=["Character"])
 app.include_router(word_cards.router, prefix="/api/v1/word-cards", tags=["Word Cards"])

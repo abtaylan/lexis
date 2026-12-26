@@ -27,6 +27,7 @@ import { arenaT } from '@/lib/arenaStrings';
 import { babelT } from '@/lib/babelStrings';
 import { phoneT } from '@/lib/phoneStrings';
 import { goldT } from '@/lib/goldStrings';
+import { teamliveT } from '@/lib/teamliveStrings';
 
 function errorDetail(err: unknown): string | undefined {
   if (err instanceof AxiosError) {
@@ -454,6 +455,13 @@ export default function DuelsLobbyPage() {
         <div>
           <p className="text-sm font-bold text-gray-900 dark:text-slate-100">{goldT(locale).title}</p>
           <p className="text-xs text-gray-500 dark:text-slate-400">{goldT(locale).subtitle}</p>
+        </div>
+      </Link>
+      <Link href="/team-live" className="flex items-center gap-3 rounded-xl border border-gray-200 dark:border-slate-700 bg-white dark:bg-slate-900 px-4 py-3 hover:bg-gray-50 dark:hover:bg-slate-800">
+        <span aria-hidden className="text-lg">🤝</span>
+        <div>
+          <p className="text-sm font-bold text-gray-900 dark:text-slate-100">{teamliveT(locale).title}</p>
+          <p className="text-xs text-gray-500 dark:text-slate-400">{teamliveT(locale).subtitle}</p>
         </div>
       </Link>
 
