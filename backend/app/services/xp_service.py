@@ -108,6 +108,7 @@ XPSourceType = Literal[
     "game_harf_cemberi",
     # Kandir Beni (26 Aralik 2026) -- api/routes/bluff.py; miktar sunucuda hesaplanir.
     "game_bluff",
+    "game_match",
     # "Roleplay/diyalog botu" (24 Eylul 2026 ilk surum; 25 Kasim 2026'da
     # dallanan diyalog agacina gecis) -- roleplay_service.py'nin
     # choose_option()'inda, oturum senaryonun DOGAL SONUNA ulastiginda
@@ -155,6 +156,7 @@ XPSourceType = Literal[
 # gunluk hedef bonusu) icin bilerek tutuluyor -- kaldirilmadi.
 XP_AMOUNTS: dict[str, int] = {
     "game_bluff": 10,
+    "game_match": 10,  # Eşleştirme Çılgınlığı: gerçek miktar match.py'de hesaplanır
     "flashcard_review": 3,
     "schedule_complete": 10,
     "daily_goal_bonus": 20,

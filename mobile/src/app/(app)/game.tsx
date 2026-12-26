@@ -30,6 +30,7 @@ import { onRoundCompleted } from '@/lib/adsManager';
 import { ARABIC_KEYBOARD_ROWS, getKeyboardRowsForLanguage, isLetterGuessSupported } from '@/constants/keyboards';
 import { bluffT } from '@/i18n/bluffStrings';
 import { VenetianMask } from 'lucide-react-native';
+import { matchT } from '@/i18n/matchStrings';
 
 type Stage = 'mode' | 'direction' | 'fillvariant' | 'setup' | 'loading' | 'playing' | 'error' | 'done';
 
@@ -1403,6 +1404,7 @@ export default function GameScreen() {
             fg="#0E7490"
             onPress={() => router.push('/(app)/fishing' as never)}
           />
+          <ModeCard title={matchT(locale).title} icon={Shuffle} bg={c.successSoft ?? c.primarySoft} fg={c.primary} onPress={() => router.push('/(app)/match' as never)} />
           {/* "Kandır Beni" (B1) -- oyuncular serbest metin yazdığı için çocuk modunda gösterilmez. */}
           {!isKid ? (
             <ModeCard
