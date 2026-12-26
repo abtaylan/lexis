@@ -14,6 +14,8 @@ import { useThemeColors } from '@/hooks/useThemeColors';
 import { radius, spacing } from '@/constants/theme';
 import { ScreenContainer } from '@/components/ui/ScreenContainer';
 import { BackBar } from '@/components/lexo/BackBar';
+import { escapeT } from '@/i18n/escapeStrings';
+import { useIsKidMode } from '@/store/kidMode';
 
 const MINUTES = [15, 25, 45, 60];
 
@@ -52,6 +54,7 @@ export default function FocusScreen() {
   const t = FOCUS_STRINGS[locale] ?? FOCUS_STRINGS.en;
   const f = useFocusSession();
   const { phase, room, remaining, myState, xp, busy, setWatching, refetch } = f;
+  const isKid = useIsKidMode();
   const [minutes, setMinutes] = useState(25);
   const [size, setSize] = useState<number>(8);
   const rs = ROOM_SIZE_STRINGS[locale] ?? ROOM_SIZE_STRINGS.en;
@@ -109,6 +112,11 @@ export default function FocusScreen() {
             <Pressable onPress={() => router.push('/(app)/character' as never)} style={{ ...btn(c.primarySoft as string) }}>
               <Text style={{ color: c.text, fontWeight: '800' }}>🧑‍🎨  {ct.nav}</Text>
             </Pressable>
+            {!isKid ? (
+              <Pressable onPress={() => router.push('/(app)/escape' as never)} style={{ ...btn(c.primarySoft as string) }}>
+                <Text style={{ color: c.text, fontWeight: '800' }}>🔐  {escapeT(locale).title}</Text>
+              </Pressable>
+            ) : null}
           </View>
         )}
 

@@ -10,6 +10,9 @@ import { Timer, Coffee, Play, LogOut, Flag, Ban, Users, Loader2 } from 'lucide-r
 import { useLocale } from '@/lib/i18n';
 import { focusApi, type FocusSeat } from '@/lib/api';
 import { useFocusSession } from '@/store/focusSession';
+import Link from 'next/link';
+import { escapeT } from '@/lib/escapeStrings';
+import { useKidMode } from '@/store/kidMode';
 import { FOCUS_STRINGS, ROOM_SIZES, ROOM_SIZE_STRINGS, fillN } from '@/lib/focusStrings';
 
 const FocusScene3D = dynamic(() => import('@/components/focus/FocusScene3D'), { ssr: false });
@@ -62,6 +65,7 @@ export default function FocusPage() {
   const t = FOCUS_STRINGS[locale] ?? FOCUS_STRINGS.en;
   const f = useFocusSession();
   const { phase, room, remaining, myState, xp, busy, setWatching, refetch } = f;
+  const { kidMode: isKid } = useKidMode();
   const [minutes, setMinutes] = useState<number>(25);
   const [size, setSize] = useState<number>(8);
   const rs = ROOM_SIZE_STRINGS[locale] ?? ROOM_SIZE_STRINGS.en;
@@ -125,6 +129,11 @@ export default function FocusPage() {
             className="flex w-full items-center justify-center gap-2 rounded-xl bg-indigo-600 px-4 py-3 font-semibold text-white hover:bg-indigo-700 disabled:opacity-60">
             {busy ? <><Loader2 className="h-4 w-4 animate-spin" />{t.joining}</> : <><Play className="h-4 w-4" />{t.join}</>}
           </button>
+          {!isKid && (
+            <Link href="/escape" className="mt-2 flex w-full items-center justify-center gap-2 rounded-xl border border-slate-200 px-4 py-3 font-semibold text-slate-700 hover:bg-slate-50 dark:border-slate-700 dark:text-slate-200 dark:hover:bg-slate-800">
+              🔐 {escapeT(locale).title}
+            </Link>
+          )}
         </section>
       )}
 

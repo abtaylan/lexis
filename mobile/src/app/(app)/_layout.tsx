@@ -224,6 +224,7 @@ function AppTabsLayoutInner() {
       <Tabs.Screen name="gold" options={{ href: null, headerShown: false }} />
       <Tabs.Screen name="team-live" options={{ href: null, headerShown: false }} />
       <Tabs.Screen name="lava" options={{ href: null, headerShown: false }} />
+      <Tabs.Screen name="escape" options={{ href: null, headerShown: false }} />
       <Tabs.Screen name="match" options={{ href: null, headerShown: false }} />
       <Tabs.Screen name="focus" options={{ href: null, headerShown: false }} />
       <Tabs.Screen name="character" options={{ href: null, headerShown: false }} />

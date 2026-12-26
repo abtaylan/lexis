@@ -24,6 +24,7 @@ from app.api.routes import (
     dictionary,
     duels,
     error_workshop,
+    escape,
     exam_reminders,
     exams,
     fishing,
@@ -169,6 +170,7 @@ app.include_router(phone.router, prefix="/api/v1/phone", tags=["Bozuk Telefon"])
 app.include_router(gold.router, prefix="/api/v1/gold", tags=["Altin Avi"])
 app.include_router(teamlive.router, prefix="/api/v1/teamlive", tags=["Takim Canli"])
 app.include_router(lava.router, prefix="/api/v1/lava", tags=["Lav Kacisi"])
+app.include_router(escape.router, prefix="/api/v1/escape", tags=["Kacis Odasi"])
 app.include_router(babel.router, prefix="/api/v1/babel", tags=["Babil Duellosu"])
 app.include_router(character.router, prefix="/api/v1/character", tags=["Character"])
 app.include_router(word_cards.router, prefix="/api/v1/word-cards", tags=["Word Cards"])

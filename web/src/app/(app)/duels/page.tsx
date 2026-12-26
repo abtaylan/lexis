@@ -29,6 +29,7 @@ import { phoneT } from '@/lib/phoneStrings';
 import { goldT } from '@/lib/goldStrings';
 import { teamliveT } from '@/lib/teamliveStrings';
 import { lavaT } from '@/lib/lavaStrings';
+import { escapeT } from '@/lib/escapeStrings';
 
 function errorDetail(err: unknown): string | undefined {
   if (err instanceof AxiosError) {
@@ -470,6 +471,13 @@ export default function DuelsLobbyPage() {
         <div>
           <p className="text-sm font-bold text-gray-900 dark:text-slate-100">{lavaT(locale).title}</p>
           <p className="text-xs text-gray-500 dark:text-slate-400">{lavaT(locale).subtitle}</p>
+        </div>
+      </Link>
+      <Link href="/escape" className="flex items-center gap-3 rounded-xl border border-gray-200 dark:border-slate-700 bg-white dark:bg-slate-900 px-4 py-3 hover:bg-gray-50 dark:hover:bg-slate-800">
+        <span aria-hidden className="text-lg">🔐</span>
+        <div>
+          <p className="text-sm font-bold text-gray-900 dark:text-slate-100">{escapeT(locale).title}</p>
+          <p className="text-xs text-gray-500 dark:text-slate-400">{escapeT(locale).subtitle}</p>
         </div>
       </Link>
 

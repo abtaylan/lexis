@@ -38,6 +38,7 @@ import { phoneT } from '@/i18n/phoneStrings';
 import { goldT } from '@/i18n/goldStrings';
 import { teamliveT } from '@/i18n/teamliveStrings';
 import { lavaT } from '@/i18n/lavaStrings';
+import { escapeT } from '@/i18n/escapeStrings';
 import { Languages, Swords } from 'lucide-react-native';
 
 type Stage = 'mode' | 'direction' | 'fillvariant' | 'setup' | 'loading' | 'playing' | 'error' | 'done';
@@ -1424,6 +1425,9 @@ export default function GameScreen() {
           ) : null}
           {!isKid ? (
             <ModeCard title={lavaT(locale).title} icon={Swords} bg={c.primarySoft} fg={c.primary} onPress={() => router.push('/(app)/lava' as never)} />
+          ) : null}
+          {!isKid ? (
+            <ModeCard title={escapeT(locale).title} icon={Swords} bg={c.primarySoft} fg={c.primary} onPress={() => router.push('/(app)/escape' as never)} />
           ) : null}
           {!isKid ? (
             <ModeCard title={goldT(locale).title} icon={Swords} bg={c.primarySoft} fg={c.primary} onPress={() => router.push('/(app)/gold' as never)} />
