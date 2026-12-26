@@ -10,6 +10,7 @@ from app.api.routes import (
     ads,
     articles,
     auth,
+    bluff,
     books,
     cartoon,
     character,
@@ -154,6 +155,7 @@ app.include_router(image_scan.router, prefix="/api/v1/image-scan", tags=["Image 
 # (sistem havuzu veya kullanıcının kendi listesi, 3 şablon). Bkz. word_cards.py
 app.include_router(focus.router, prefix="/api/v1/focus", tags=["Focus Rooms"])
 app.include_router(harf.router, prefix="/api/v1/harf", tags=["Harf Cemberi"])
+app.include_router(bluff.router, prefix="/api/v1/bluff", tags=["Kandir Beni"])
 app.include_router(character.router, prefix="/api/v1/character", tags=["Character"])
 app.include_router(word_cards.router, prefix="/api/v1/word-cards", tags=["Word Cards"])
 # "Kelime Setlerim" (24 Aralık 2026) — Pekiştir > Kelime Setlerim. Bkz. word_sets.py

@@ -28,6 +28,8 @@ import { RewardedAdButton } from '@/components/ads/RewardedAdButton';
 import { LexoLexaMascot } from '@/components/LexoLexaMascot';
 import { onRoundCompleted } from '@/lib/adsManager';
 import { ARABIC_KEYBOARD_ROWS, getKeyboardRowsForLanguage, isLetterGuessSupported } from '@/constants/keyboards';
+import { bluffT } from '@/i18n/bluffStrings';
+import { VenetianMask } from 'lucide-react-native';
 
 type Stage = 'mode' | 'direction' | 'fillvariant' | 'setup' | 'loading' | 'playing' | 'error' | 'done';
 
@@ -168,6 +170,7 @@ function shuffleArray<T>(arr: T[]): T[] {
 }
 
 export default function GameScreen() {
+  const isKid = useIsKidMode();
   const { gt, locale } = useLocale();
   const fb = getFillBlankStrings(locale);
   const c = useThemeColors();
@@ -1400,6 +1403,16 @@ export default function GameScreen() {
             fg="#0E7490"
             onPress={() => router.push('/(app)/fishing' as never)}
           />
+          {/* "Kandır Beni" (B1) -- oyuncular serbest metin yazdığı için çocuk modunda gösterilmez. */}
+          {!isKid ? (
+            <ModeCard
+              title={bluffT(locale).title}
+              icon={VenetianMask}
+              bg={c.primarySoft}
+              fg={c.primary}
+              onPress={() => router.push('/(app)/bluff' as never)}
+            />
+          ) : null}
           <Text style={[gmStyles.sectionLabel, { color: c.textMuted, width: '100%', marginTop: spacing.sm }]}>{MODE_SECTION_TITLE.audio[locale] ?? MODE_SECTION_TITLE.audio.en}</Text>
           <ModeCard
             title={TELAFFUZ_LABEL[locale] ?? TELAFFUZ_LABEL.en}

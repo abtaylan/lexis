@@ -217,6 +217,7 @@ function AppTabsLayoutInner() {
       <Tabs.Screen name="duels" options={{ href: null, headerShown: false }} />
       <Tabs.Screen name="duel-room" options={{ href: null, headerShown: false }} />
       <Tabs.Screen name="fishing" options={{ href: null, headerShown: false }} />
+      <Tabs.Screen name="bluff" options={{ href: null, headerShown: false }} />
       <Tabs.Screen name="focus" options={{ href: null, headerShown: false }} />
       <Tabs.Screen name="character" options={{ href: null, headerShown: false }} />
       <Tabs.Screen name="harf" options={{ href: null, headerShown: false }} />

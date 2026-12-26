@@ -120,13 +120,13 @@ Yeni chatte her oyun için sırayla şu bölümler doldurulur:
 
 | Kod | Oyun | Faz | Durum | Chat/tarih | Commit |
 |---|---|---|---|---|---|
-| A1 | Her Sete Her Oyun | 1 | Kod tamam, cihazda test bekliyor (Hikâye Sırası yalnız Sistem kaynağıyla; oyun sonuçları set ilerlemesine yazılmıyor) | 26 Aralık 2026 | "feat(oyunlar): A1 Her Sete Her Oyun" |
+| A1 | Her Sete Her Oyun | 1 | Kod tamam, cihazda test bekliyor (Hikâye Sırası yalnız Sistem kaynağıyla; oyun sonuçları set ilerlemesine yazılmıyor) | 26 Aralık 2026 | 36796a6 |
 | C1 | Eşleştirme Çılgınlığı | 1 | Bekliyor | | |
 | B3 | Düello Survival & Eleme | 1 | Bekliyor | | |
 | C2 | Kelime Meteoru | 1 | Bekliyor | | |
 | C5 | Sepet Atölyesi | 1 | Bekliyor | | |
 | D3 | Hangi Dil? | 1 | Bekliyor | | |
-| B1 | Kandır Beni | 2 | Bekliyor | | |
+| B1 | Kandır Beni | 2 | Tamamlandı (kod) | | Çocuk modunda kapalı; Supabase’de 163_kandir_beni.sql uygulanmalı |
 | B2 | Babil Düellosu | 2 | Bekliyor | | |
 | B5 | Anlat Bakalım | 2 | Bekliyor | | |
 | B4 | Bozuk Telefon | 2 | Bekliyor | | |

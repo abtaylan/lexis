@@ -39,7 +39,7 @@ export function SourceBadge() {
   );
 }
 
-export function SourcePicker() {
+export function SourcePicker({ systemHint }: { systemHint?: string } = {}) {
   const router = useRouter();
   const source = useGameSource();
   const { locale } = useLocale();
@@ -66,7 +66,7 @@ export function SourcePicker() {
       <Text style={{ color: on ? '#FFFFFF' : c.text, fontWeight: '700', fontSize: 13 }}>{label}</Text>
     </Pressable>
   );
-  const hint = source.kind === 'system' ? t.systemHint : source.kind === 'weak' ? t.weakHint : source.name;
+  const hint = source.kind === 'system' ? (systemHint ?? t.systemHint) : source.kind === 'weak' ? t.weakHint : source.name;
 
   return (
     <View style={{ marginBottom: spacing.md }}>

@@ -33,7 +33,7 @@ export function SourceBadge() {
   return <p className="!mt-1 text-xs font-bold text-gray-500 dark:text-slate-400">📚 {source.kind === 'set' ? source.name : t.weak}</p>;
 }
 
-export function SourcePicker() {
+export function SourcePicker({ systemHint }: { systemHint?: string } = {}) {
   const source = useGameSource();
   const { locale } = useLocale();
   const t = gameSourceT(locale);
@@ -58,7 +58,7 @@ export function SourcePicker() {
       {label}
     </button>
   );
-  const hint = source.kind === 'system' ? t.systemHint : source.kind === 'weak' ? t.weakHint : source.name;
+  const hint = source.kind === 'system' ? (systemHint ?? t.systemHint) : source.kind === 'weak' ? t.weakHint : source.name;
 
   return (
     <section className="space-y-2">

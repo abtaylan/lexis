@@ -49,6 +49,7 @@ const RULES: Rule[] = [
   // Sosyal & Yarışma
   [/^\/duels\/[^/]+\/?$/, '/duels'],
   [/^\/fishing\/?$/, '/duels'], // Olta Düellosu yol haritası (15 Aralık 2026)
+  [/^\/bluff\/?$/, '/duels'], // Kandır Beni (26 Aralık 2026)
   [/^\/league\/custom\/[^/]+\/?$/, '/league/custom'],
   [/^\/league\/custom\/?$/, '/league'],
   [/^\/league\/[^/]+\/?$/, '/league'],

@@ -22,6 +22,7 @@ import { useLocale, type Locale } from '@/lib/i18n';
 import { fishStrings } from '@/lib/fishingStrings';
 import { useAuth } from '@/store/auth';
 import type { DuelResponse, DuelInviteItem, DuelMode, FriendshipItem } from '@/types';
+import { bluffT } from '@/lib/bluffStrings';
 
 function errorDetail(err: unknown): string | undefined {
   if (err instanceof AxiosError) {
@@ -414,6 +415,13 @@ export default function DuelsLobbyPage() {
         <div className="min-w-0">
           <p className="text-sm font-bold text-gray-900 dark:text-slate-100">{fish.title}</p>
           <p className="text-xs text-gray-500 dark:text-slate-400">{fish.roadmapTitle}</p>
+        </div>
+      </Link>
+      <Link href="/bluff" className="flex items-center gap-3 rounded-xl border border-gray-200 dark:border-slate-700 bg-white dark:bg-slate-900 px-4 py-3 hover:bg-gray-50 dark:hover:bg-slate-800">
+        <span aria-hidden className="text-lg">🎭</span>
+        <div>
+          <p className="text-sm font-bold text-gray-900 dark:text-slate-100">{bluffT(locale).title}</p>
+          <p className="text-xs text-gray-500 dark:text-slate-400">{bluffT(locale).subtitle}</p>
         </div>
       </Link>
 

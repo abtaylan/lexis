@@ -106,6 +106,8 @@ XPSourceType = Literal[
     "focus_session",
     # Harf Cemberi (15 Aralik 2026) -- api/routes/harf.py; miktar sunucuda hesaplanir.
     "game_harf_cemberi",
+    # Kandir Beni (26 Aralik 2026) -- api/routes/bluff.py; miktar sunucuda hesaplanir.
+    "game_bluff",
     # "Roleplay/diyalog botu" (24 Eylul 2026 ilk surum; 25 Kasim 2026'da
     # dallanan diyalog agacina gecis) -- roleplay_service.py'nin
     # choose_option()'inda, oturum senaryonun DOGAL SONUNA ulastiginda
@@ -152,6 +154,7 @@ XPSourceType = Literal[
 # henuz route'lara baglanmamis ozellikler (kelime tekrari, program tamamlama,
 # gunluk hedef bonusu) icin bilerek tutuluyor -- kaldirilmadi.
 XP_AMOUNTS: dict[str, int] = {
+    "game_bluff": 10,
     "flashcard_review": 3,
     "schedule_complete": 10,
     "daily_goal_bonus": 20,
