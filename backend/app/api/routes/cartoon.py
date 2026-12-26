@@ -28,6 +28,7 @@ from app.services import (
     daily_groups,
     game_sources,
     loanwords,
+    summit_game,
     tabu,
     which_lang,
     word_wheel,
@@ -332,6 +333,32 @@ async def game_wheel(current_user=Depends(get_current_user)):
     return {"lang": lang, "supported": lang in word_wheel.LANGS, "puzzle": puzzle}
 
 
+@lru_cache(maxsize=48)
+def _summit_rows(lang: str, native: str, level: str) -> tuple:
+    rows = (
+        supabase_admin.table("general_word_pool").select("word, meaning").eq("source_lang", lang)
+        .eq("target_lang", native).eq("cefr_level", level).eq("is_active", True).order("word").limit(1000).execute()
+    ).data or []
+    return tuple(rows)
+
+
+@router.get("/game/summit")
+async def game_summit(peak: int = 0, current_user=Depends(get_current_user)):
+    """C3 "Zirve Yarışı": istenen zirvenin (0=A1 … 5=C2) soruları; anlamlar ana dilde."""
+    prof = (
+        supabase_admin.table("profiles").select("learning_lang, native_lang").eq("id", current_user.id).limit(1).execute()
+    ).data or [{}]
+    lang = prof[0].get("learning_lang") or "en"
+    native = prof[0].get("native_lang") or "tr"
+    if native == lang:
+        native = "tr" if lang == "en" else "en"
+    peak = max(0, min(peak, 5))
+    rows = _summit_rows(lang, native, summit_game.pool_level(peak))
+    if not rows:
+        _summit_rows.cache_clear()
+    return {"lang": lang, "peak": peak, "rounds": summit_game.questions(list(rows), peak)}
+
+
 @router.get("/game/tabu")
 async def game_tabu(level: str = "beginner", count: int = 60, current_user=Depends(get_current_user)):
     """B5 "Anlat Bakalım" kartları: kelime (öğrenilen dil), anlamı (ana dil) ve yasak kelimeler."""
@@ -443,7 +470,7 @@ async def game_listen(count: int = 6, source: str = "system", current_user=Depen
 # ---------------------------------------------------------------------------
 # Oyun ödülleri + Günlük Macera (4 Aralık 2026)
 # ---------------------------------------------------------------------------
-GAME_IDS = {"treasure", "kitchen", "memory", "hat", "harf", "search", "spell", "balloon", "train", "rain", "meteor", "sort", "lang", "tabu", "groups", "loan", "wheel", "cloze", "story", "listen"}
+GAME_IDS = {"treasure", "kitchen", "memory", "hat", "harf", "search", "spell", "balloon", "train", "rain", "meteor", "sort", "lang", "tabu", "groups", "loan", "wheel", "summit", "cloze", "story", "listen"}
 GAME_XP_PLAYS_PER_DAY = 5  # günde en fazla 5 oyun XP verir (istemci skoru güvenilmez → düşük tavan)
 DAILY_BADGE = "lexo_daily_7"
 SEASON_EPISODES = 10
@@ -548,7 +575,7 @@ async def _award_game_badges(user_id: str) -> list[str]:
         wanted.append("lexo_games_10")
     if plays >= 50:
         wanted.append("lexo_games_50")
-    if GAME_IDS - {"meteor", "sort", "lang", "tabu", "groups", "loan", "wheel"} <= distinct:  # rozet koşulu sonradan eklenen oyunlarla zorlaşmasın
+    if GAME_IDS - {"meteor", "sort", "lang", "tabu", "groups", "loan", "wheel", "summit"} <= distinct:  # rozet koşulu sonradan eklenen oyunlarla zorlaşmasın
         wanted.append("lexo_all_games")
     new = []
     for code in wanted:
