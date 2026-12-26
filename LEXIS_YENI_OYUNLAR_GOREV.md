@@ -121,8 +121,8 @@ Yeni chatte her oyun için sırayla şu bölümler doldurulur:
 | Kod | Oyun | Faz | Durum | Chat/tarih | Commit |
 |---|---|---|---|---|---|
 | A1 | Her Sete Her Oyun | 1 | Kod tamam, cihazda test bekliyor (Hikâye Sırası yalnız Sistem kaynağıyla; oyun sonuçları set ilerlemesine yazılmıyor) | 26 Aralık 2026 | 36796a6 |
-| C1 | Eşleştirme Çılgınlığı | 1 | Kod tamam, cihazda test bekliyor (migration 164; çevrimdışı yok) | 26 Aralık 2026 | |
-| B3 | Düello Survival & Eleme | 1 | Bekliyor | | |
+| C1 | Eşleştirme Çılgınlığı | 1 | Kod tamam, cihazda test bekliyor (migration 164 uygulandı; çevrimdışı yok) | 26 Aralık 2026 | b48d185 |
+| B3 | Düello Survival & Eleme | 1 | Kod tamam, cihazda test bekliyor ("Kelime Arenası"; migration 165; çocuk modunda kapalı) | 26 Aralık 2026 | |
 | C2 | Kelime Meteoru | 1 | Bekliyor | | |
 | C5 | Sepet Atölyesi | 1 | Bekliyor | | |
 | D3 | Hangi Dil? | 1 | Bekliyor | | |

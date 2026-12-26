@@ -17,6 +17,7 @@ import { ScreenNavBar } from '@/components/ui/ScreenNavBar';
 import { Card } from '@/components/ui/Card';
 import { EmptyState } from '@/components/ui/EmptyState';
 import { bluffT } from '@/i18n/bluffStrings';
+import { arenaT } from '@/i18n/arenaStrings';
 
 // ── Düello lobisi — web'deki app/(app)/duels/page.tsx'in mobil karşılığı.
 // Bekleyen ('waiting') odaların listesi + yeni oda açma/katılma. Oda içi
@@ -144,6 +145,17 @@ export default function DuelsLobbyScreen() {
         <View style={{ flex: 1 }}>
           <Text style={{ color: c.text, fontWeight: '700', fontSize: 13 }}>{bluffT(locale).title}</Text>
           <Text style={{ color: c.textMuted, fontSize: 11 }}>{bluffT(locale).subtitle}</Text>
+        </View>
+      </Pressable>
+
+      <Pressable
+        onPress={() => router.push('/(app)/arena' as never)}
+        style={[styles.fishLink, { backgroundColor: c.primarySoft, borderColor: c.border }]}
+      >
+        <Text style={{ fontSize: 16 }}>⚔️</Text>
+        <View style={{ flex: 1 }}>
+          <Text style={{ color: c.text, fontWeight: '700', fontSize: 13 }}>{arenaT(locale).title}</Text>
+          <Text style={{ color: c.textMuted, fontSize: 11 }}>{arenaT(locale).subtitle}</Text>
         </View>
       </Pressable>
 

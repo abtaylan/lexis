@@ -31,6 +31,9 @@ import { ARABIC_KEYBOARD_ROWS, getKeyboardRowsForLanguage, isLetterGuessSupporte
 import { bluffT } from '@/i18n/bluffStrings';
 import { VenetianMask } from 'lucide-react-native';
 import { matchT } from '@/i18n/matchStrings';
+import { useIsKidMode } from '@/store/kidMode';
+import { arenaT } from '@/i18n/arenaStrings';
+import { Swords } from 'lucide-react-native';
 
 type Stage = 'mode' | 'direction' | 'fillvariant' | 'setup' | 'loading' | 'playing' | 'error' | 'done';
 
@@ -1405,6 +1408,9 @@ export default function GameScreen() {
             onPress={() => router.push('/(app)/fishing' as never)}
           />
           <ModeCard title={matchT(locale).title} icon={Shuffle} bg={c.successSoft ?? c.primarySoft} fg={c.primary} onPress={() => router.push('/(app)/match' as never)} />
+          {!isKid ? (
+            <ModeCard title={arenaT(locale).title} icon={Swords} bg={c.dangerSoft} fg={c.danger} onPress={() => router.push('/(app)/arena' as never)} />
+          ) : null}
           {/* "Kandır Beni" (B1) -- oyuncular serbest metin yazdığı için çocuk modunda gösterilmez. */}
           {!isKid ? (
             <ModeCard
