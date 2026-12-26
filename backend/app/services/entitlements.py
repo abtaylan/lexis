@@ -65,7 +65,7 @@ def get_tier(user_id: str) -> str | None:
     until = d.get("premium_until")
     if until:
         try:
-            if datetime.fromisoformat(until.replace("Z", "+00:00")) < datetime.now(TR):
+            if datetime.fromisoformat(until) < datetime.now(TR):
                 return None
         except ValueError:
             pass

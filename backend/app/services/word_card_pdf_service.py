@@ -38,17 +38,17 @@ from pathlib import Path
 
 import arabic_reshaper
 from bidi.algorithm import get_display
+from PIL import Image
 from reportlab.graphics import renderPDF
 from reportlab.graphics.barcode.qr import QrCodeWidget
 from reportlab.graphics.shapes import Drawing
 from reportlab.lib.colors import Color, HexColor, white
 from reportlab.lib.pagesizes import A4
 from reportlab.lib.units import mm
+from reportlab.lib.utils import ImageReader
 from reportlab.pdfbase import pdfmetrics
 from reportlab.pdfbase.ttfonts import TTFont
-from reportlab.lib.utils import ImageReader
 from reportlab.pdfgen import canvas as rl_canvas
-from PIL import Image
 
 _FONTS_DIR = Path(__file__).resolve().parent.parent / "assets" / "fonts"
 

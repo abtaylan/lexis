@@ -31,7 +31,6 @@ from datetime import UTC, datetime, timedelta
 from fastapi import APIRouter, Depends, HTTPException, Query
 from pydantic import BaseModel
 
-from app.services import entitlements
 from app.core.auth import get_current_user
 from app.core.database import supabase_admin
 from app.schemas.duels import (
@@ -53,7 +52,7 @@ from app.schemas.duels import (
     DuelStatusResponse,
 )
 from app.schemas.social import UserCard
-from app.services import badge_service
+from app.services import badge_service, entitlements
 from app.services import fishing_config as fc
 from app.services.friends_service import friendship_status_map
 from app.services.notify import notify_user

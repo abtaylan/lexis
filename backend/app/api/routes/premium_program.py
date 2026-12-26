@@ -8,6 +8,7 @@ Akış (kurum kodu):
 Sosyal medya TEK BAŞINA premium vermez (kullanıcı kararı, 8 Aralık 2026).
 Tüm hediye seviyeleri yıllık (365 gün) verilir; daha yüksek seviye/uzun süre ASLA düşürülmez.
 """
+import logging
 import secrets
 from datetime import UTC, datetime, timedelta
 
@@ -16,8 +17,10 @@ from pydantic import BaseModel, Field
 
 from app.core.auth import get_current_admin, get_current_admin_full, get_current_user
 from app.core.database import supabase_admin
-from app.services.auth_users import list_all_auth_users
 from app.services import entitlements as ent
+from app.services.auth_users import list_all_auth_users
+
+logger = logging.getLogger(__name__)
 
 router = APIRouter()
 PLATFORMS = ("youtube", "instagram")
@@ -38,7 +41,7 @@ def grant_tier(user_id: str, tier: str, days: int, source: str) -> dict:
     cur_tier = ent.get_tier(user_id)
     cur_until = None
     if p.get("premium_until"):
-        cur_until = datetime.fromisoformat(p["premium_until"].replace("Z", "+00:00"))
+        cur_until = datetime.fromisoformat(p["premium_until"])
     base = cur_until if cur_until and cur_until > _now() and cur_tier else _now()
     new_until = base + timedelta(days=days)
     keep_tier = tier if ent.TIER_RANK[tier] >= ent.TIER_RANK[cur_tier] else cur_tier
@@ -101,7 +104,7 @@ async def redeem(body: RedeemBody, current_user=Depends(get_current_user)):
     if not row or not row[0]["active"]:
         raise HTTPException(404, "Kod geçersiz.")
     c = row[0]
-    if c["expires_at"] and datetime.fromisoformat(c["expires_at"].replace("Z", "+00:00")) < _now():
+    if c["expires_at"] and datetime.fromisoformat(c["expires_at"]) < _now():
         raise HTTPException(400, "Bu kodun süresi dolmuş.")
     if c["used_count"] >= c["max_uses"]:
         raise HTTPException(400, "Bu kodun kullanım hakkı dolmuş.")
@@ -277,7 +280,7 @@ async def admin_revoke_premium(user_id: str, body: RevokeBody, admin=Depends(get
                 try:
                     supabase_admin.storage.from_(BUCKET).remove([c["proof_path"]])
                 except Exception:
-                    pass
+                    logger.warning("kanit dosyasi silinemedi", exc_info=True)
             supabase_admin.table("social_claims").delete().eq("id", c["id"]).execute()
         reset["claims"] = len(claims)
     return {"ok": True, "store_active": store_active, "reset": reset}
@@ -351,14 +354,14 @@ async def admin_list_subscribers(
         for u in list_all_auth_users():
             email_map[u.id] = u.email or ""
     except Exception:
-        pass
+        logger.warning("auth kullanici listesi alinamadi", exc_info=True)
 
     items = []
     for p in prem:
         until = None
         if p.get("premium_until"):
             try:
-                until = datetime.fromisoformat(p["premium_until"].replace("Z", "+00:00"))
+                until = datetime.fromisoformat(p["premium_until"])
             except ValueError:
                 until = None
         active = bool(p.get("is_premium")) and (until is None or until > now)

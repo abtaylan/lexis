@@ -634,7 +634,7 @@ def _daily_questions(day) -> list[tuple[dict, str]]:
 @router.get("/game/daily")
 async def game_daily(current_user=Depends(get_current_user)):
     today = _today()
-    streak, done = _daily_streak(current_user.id, today)
+    streak, _done = _daily_streak(current_user.id, today)
     row = (
         supabase_admin.table("cartoon_game_daily")
         .select("score, total, xp, streak")

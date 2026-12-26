@@ -27,7 +27,6 @@ from datetime import UTC, datetime
 
 from fastapi import APIRouter, Depends, HTTPException
 
-from app.services import entitlements
 from app.core.auth import get_current_user
 from app.core.database import supabase_admin
 from app.schemas.custom_leagues import (
@@ -41,6 +40,7 @@ from app.schemas.custom_leagues import (
     CustomLeagueMemberItem,
     CustomLeagueTransferOwnership,
 )
+from app.services import entitlements
 from app.services.notify import notify_user
 
 router = APIRouter()

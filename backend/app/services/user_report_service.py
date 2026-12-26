@@ -42,10 +42,13 @@ anlaşılır.
 
 from __future__ import annotations
 
+import logging
 from datetime import UTC, datetime, timedelta
 from typing import Any, Literal
 
 from app.core.database import supabase_admin
+
+logger = logging.getLogger(__name__)
 
 Period = Literal["week", "month"]
 
@@ -168,8 +171,8 @@ def _iso_seconds(start: str | None, end: str | None, cap: int) -> int:
     if not start or not end:
         return 0
     try:
-        a = datetime.fromisoformat(start.replace("Z", "+00:00"))
-        b = datetime.fromisoformat(end.replace("Z", "+00:00"))
+        a = datetime.fromisoformat(start)
+        b = datetime.fromisoformat(end)
     except ValueError:
         return 0
     return max(0, min(int((b - a).total_seconds()), cap))
@@ -193,6 +196,7 @@ def _timed_sessions(
                 q = q.lt("started_at", end_iso)
             rows = q.limit(10000).execute().data or []
         except Exception:
+            logger.warning("oturum tablosu okunamadi", exc_info=True)
             continue
         for r in rows:
             secs = _iso_seconds(r.get("started_at"), r.get(end_col), cap)

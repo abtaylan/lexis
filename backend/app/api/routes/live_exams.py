@@ -17,7 +17,7 @@ from app.core.auth import get_current_admin_full, get_current_user
 from app.core.database import supabase_admin
 from app.services.entitlements import get_tier
 from app.services.live_state import _dt, join_window, refresh
-from app.services.mock_blueprints import DURATION_MIN, FIELDS, TOTAL, blueprint_for
+from app.services.mock_blueprints import DURATION_MIN, TOTAL, blueprint_for
 
 router = APIRouter()
 TR = ZoneInfo("Europe/Istanbul")

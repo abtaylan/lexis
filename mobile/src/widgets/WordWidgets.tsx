@@ -92,6 +92,90 @@ export function MediumWordWidget({ state, locale }: Props) {
   const rtl = isRtlLocale(locale);
   const align = rtl ? 'right' : 'left';
 
+  // FlexWidget yalniz row/column destekler: sagdan sola dillerde bloklarin sirasi cevrilir.
+  const main = (
+    <FlexWidget style={{ flex: 1, height: 'match_parent', flexDirection: 'column', justifyContent: 'center' }}>
+      <TextWidget
+        text={s.title}
+        maxLines={1}
+        truncate="END"
+        style={{ fontSize: 10, fontWeight: '700', color: MUTED, textAlign: align }}
+      />
+      {state.kind === 'word' ? (
+        <FlexWidget style={{ width: 'match_parent', flexDirection: 'column' }}>
+          <TextWidget
+            text={state.data.word}
+            maxLines={1}
+            truncate="END"
+            style={{ fontSize: 24, fontWeight: '800', color: WHITE, textAlign: align }}
+          />
+          {!!state.data.meaning && (
+            <TextWidget
+              text={state.data.meaning}
+              maxLines={2}
+              truncate="END"
+              style={{ fontSize: 13, color: SOFT, textAlign: align }}
+            />
+          )}
+          {!!state.data.example && (
+            <TextWidget
+              text={state.data.example}
+              maxLines={2}
+              truncate="END"
+              style={{ fontSize: 11, fontStyle: 'italic', color: MUTED, textAlign: align }}
+            />
+          )}
+        </FlexWidget>
+      ) : (
+        <Message text={state.kind === 'soon' ? s.soon : s.open} locale={locale} />
+      )}
+    </FlexWidget>
+  );
+  const side = state.kind === 'word' && (
+    <FlexWidget
+      style={{
+        width: 96,
+        height: 'match_parent',
+        flexDirection: 'column',
+        justifyContent: 'center',
+        alignItems: 'center',
+        marginLeft: rtl ? 0 : 10,
+        marginRight: rtl ? 10 : 0,
+      }}
+    >
+      <TextWidget
+        text={`🔥 ${state.data.streak}`}
+        style={{ fontSize: 20, fontWeight: '800', color: WHITE, textAlign: 'center' }}
+      />
+      <TextWidget
+        text={s.streak(state.data.streak)}
+        maxLines={2}
+        truncate="END"
+        style={{ fontSize: 10, color: MUTED, textAlign: 'center' }}
+      />
+      <FlexWidget
+        clickAction="OPEN_URI"
+        clickActionData={{ uri: URI_QUIZ }}
+        style={{
+          marginTop: 8,
+          backgroundColor: BLUE,
+          borderRadius: 14,
+          paddingVertical: 6,
+          paddingHorizontal: 8,
+          width: 'match_parent',
+          alignItems: 'center',
+        }}
+      >
+        <TextWidget
+          text={s.quiz}
+          maxLines={1}
+          truncate="END"
+          style={{ fontSize: 11, fontWeight: '700', color: WHITE, textAlign: 'center' }}
+        />
+      </FlexWidget>
+    </FlexWidget>
+  );
+
   return (
     <FlexWidget
       clickAction="OPEN_URI"
@@ -102,91 +186,12 @@ export function MediumWordWidget({ state, locale }: Props) {
         backgroundColor: NAVY,
         borderRadius: 20,
         padding: 14,
-        flexDirection: rtl ? 'row-reverse' : 'row',
+        flexDirection: 'row',
         alignItems: 'center',
       }}
     >
-      <FlexWidget style={{ flex: 1, height: 'match_parent', flexDirection: 'column', justifyContent: 'center' }}>
-        <TextWidget
-          text={s.title}
-          maxLines={1}
-          truncate="END"
-          style={{ fontSize: 10, fontWeight: '700', color: MUTED, textAlign: align }}
-        />
-        {state.kind === 'word' ? (
-          <FlexWidget style={{ width: 'match_parent', flexDirection: 'column' }}>
-            <TextWidget
-              text={state.data.word}
-              maxLines={1}
-              truncate="END"
-              style={{ fontSize: 24, fontWeight: '800', color: WHITE, textAlign: align }}
-            />
-            {!!state.data.meaning && (
-              <TextWidget
-                text={state.data.meaning}
-                maxLines={2}
-                truncate="END"
-                style={{ fontSize: 13, color: SOFT, textAlign: align }}
-              />
-            )}
-            {!!state.data.example && (
-              <TextWidget
-                text={state.data.example}
-                maxLines={2}
-                truncate="END"
-                style={{ fontSize: 11, fontStyle: 'italic', color: MUTED, textAlign: align }}
-              />
-            )}
-          </FlexWidget>
-        ) : (
-          <Message text={state.kind === 'soon' ? s.soon : s.open} locale={locale} />
-        )}
-      </FlexWidget>
-
-      {state.kind === 'word' && (
-        <FlexWidget
-          style={{
-            width: 96,
-            height: 'match_parent',
-            flexDirection: 'column',
-            justifyContent: 'center',
-            alignItems: 'center',
-            marginLeft: rtl ? 0 : 10,
-            marginRight: rtl ? 10 : 0,
-          }}
-        >
-          <TextWidget
-            text={`🔥 ${state.data.streak}`}
-            style={{ fontSize: 20, fontWeight: '800', color: WHITE, textAlign: 'center' }}
-          />
-          <TextWidget
-            text={s.streak(state.data.streak)}
-            maxLines={2}
-            truncate="END"
-            style={{ fontSize: 10, color: MUTED, textAlign: 'center' }}
-          />
-          <FlexWidget
-            clickAction="OPEN_URI"
-            clickActionData={{ uri: URI_QUIZ }}
-            style={{
-              marginTop: 8,
-              backgroundColor: BLUE,
-              borderRadius: 14,
-              paddingVertical: 6,
-              paddingHorizontal: 8,
-              width: 'match_parent',
-              alignItems: 'center',
-            }}
-          >
-            <TextWidget
-              text={s.quiz}
-              maxLines={1}
-              truncate="END"
-              style={{ fontSize: 11, fontWeight: '700', color: WHITE, textAlign: 'center' }}
-            />
-          </FlexWidget>
-        </FlexWidget>
-      )}
+      {rtl ? side : main}
+      {rtl ? main : side}
     </FlexWidget>
   );
 }

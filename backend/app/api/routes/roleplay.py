@@ -9,7 +9,6 @@ disinda bekleme yok; choose_option/finish_session sadece award_xp icin
 async).
 """
 
-from app.services import entitlements
 from fastapi import APIRouter, Depends, HTTPException
 
 from app.core.auth import get_current_user
@@ -22,7 +21,7 @@ from app.schemas.roleplay import (
     RoleplaySessionResponse,
     RoleplaySessionStart,
 )
-from app.services import roleplay_service
+from app.services import entitlements, roleplay_service
 
 router = APIRouter()
 

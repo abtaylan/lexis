@@ -50,7 +50,7 @@ export function BadgeShowcase() {
                 key={`${b.badge_code}-${b.period_key ?? 'once'}-${i}`}
                 style={[styles.badge, { backgroundColor: c.warningSoft, borderColor: c.border }]}
               >
-                <Text style={styles.emoji}>{badge?.icon_emoji ?? '🏅'}</Text>
+                <Text style={styles.emoji}>{(badge?.icon_emoji as string | undefined) ?? '🏅'}</Text>
                 <Text numberOfLines={2} style={[styles.badgeName, { color: c.text }]}>
                   {name}
                 </Text>

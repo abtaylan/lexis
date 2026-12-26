@@ -7,7 +7,7 @@ Mobil: src/lib/kidTourProgress.ts, src/api/kidTour.ts. Migration: supabase/migra
 """
 from __future__ import annotations
 
-from datetime import datetime, timezone
+from datetime import UTC, datetime
 
 from fastapi import APIRouter, Depends
 from pydantic import BaseModel, Field
@@ -67,7 +67,7 @@ async def put_kid_tour(data: KidTourState, current_user=Depends(get_current_user
         "cefr_level": data.cefr_level or old.get("cefr_level"),
         "meb_level": data.meb_level or old.get("meb_level"),
         "outfit": data.outfit if data.outfit is not None else (old.get("outfit") or {}),
-        "updated_at": datetime.now(timezone.utc).isoformat(),
+        "updated_at": datetime.now(UTC).isoformat(),
     }
     supabase_admin.table(T).upsert(row, on_conflict="user_id").execute()
     return _out(row)

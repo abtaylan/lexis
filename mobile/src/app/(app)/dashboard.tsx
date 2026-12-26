@@ -116,7 +116,7 @@ const WEAK_DIFFICULTY_STRINGS: Record<'tr' | 'en' | 'nl' | 'ko' | 'zh', { title:
 // zorunlu akışın bir parçası olmaya devam ediyor, sadece artık kullanıcıya
 // önce haber veriliyor. WEAK_DIFFICULTY_STRINGS ile aynı desen: tr/en dolu,
 // diğer diller tr'ye düşer.
-const PLACEMENT_ALERT_STRINGS: Record<'tr' | 'en' | 'nl' | 'ko' | 'zh', { title: string; message: string; cta: string }> = {
+const PLACEMENT_ALERT_STRINGS: Partial<Record<Locale, { title: string; message: string; cta: string }>> = {
   tr: {
     title: 'Seviye Tespit Sınavı',
     message: 'Sana en uygun kelimeleri gösterebilmemiz için önce kısa bir seviye tespit sınavı çözmen gerekiyor.',
@@ -146,7 +146,7 @@ const PLACEMENT_ALERT_STRINGS: Record<'tr' | 'en' | 'nl' | 'ko' | 'zh', { title:
 
 // 3 Aralik 2026 -- seviye tespiti artik atlanabilir: 'Simdilik Atla (A1)'
 // secenegi + 3 gun sure; sure dolunca can_skip=false ve sinav zorunlu.
-const PLACEMENT_SKIP_STRINGS: Record<'tr' | 'en' | 'nl' | 'ko' | 'zh', { chooseMessage: string; mustMessage: string; skip: string }> = {
+const PLACEMENT_SKIP_STRINGS: Partial<Record<Locale, { chooseMessage: string; mustMessage: string; skip: string }>> = {
   tr: {
     chooseMessage: 'Sana en uygun kelimeleri gösterebilmemiz için kısa bir seviye tespit sınavı çözebilirsin. İstersen şimdilik atlayıp A1 seviyesinden başlayabilirsin; 3 gün sonra sınav karşına çıkacak.',
     mustMessage: 'Seviye tespit sınavını atlama süren doldu. Sana en uygun kelimeleri gösterebilmemiz için kısa sınavı çözmen gerekiyor.',
@@ -228,10 +228,8 @@ export default function DashboardScreen() {
   const ds = DUELS_STRINGS[locale] ?? DUELS_STRINGS.tr;
   const lgs = LEAGUE_STRINGS[locale] ?? LEAGUE_STRINGS.tr;
   const qs = QUESTS_STRINGS[locale] ?? QUESTS_STRINGS.tr;
-  const pas = PLACEMENT_ALERT_STRINGS[locale] ?? PLACEMENT_ALERT_STRINGS.tr;
-  const pss =
-    (PLACEMENT_SKIP_STRINGS as Record<string, (typeof PLACEMENT_SKIP_STRINGS)['tr']>)[locale] ??
-    PLACEMENT_SKIP_STRINGS.tr;
+  const pas = (PLACEMENT_ALERT_STRINGS[locale] ?? PLACEMENT_ALERT_STRINGS.tr)!;
+  const pss = (PLACEMENT_SKIP_STRINGS[locale] ?? PLACEMENT_SKIP_STRINGS.tr)!;
   const rs = REPORT_STRINGS[locale] ?? REPORT_STRINGS.tr;
   const rbs = (RECHECK_BANNER_STRINGS[locale] ?? RECHECK_BANNER_STRINGS.tr)!;
   // Madde 3: dismissible recheck onerisi -- zorunlu placement Alert'inin

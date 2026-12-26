@@ -113,7 +113,7 @@ def _grant_store_premium(user_id: str, period_end, tier: str = "gold") -> None:
     old = cur.get("premium_until")
     if old:
         try:
-            old_dt = datetime.fromisoformat(str(old).replace("Z", "+00:00"))
+            old_dt = datetime.fromisoformat(str(old))
             if period_end is None or old_dt > period_end:
                 new_until = old_dt
                 keep_source = cur.get("premium_source")
