@@ -23,7 +23,14 @@ from pydantic import BaseModel
 
 from app.core.auth import get_current_user
 from app.core.database import supabase_admin
-from app.services import badge_service, daily_groups, game_sources, tabu, which_lang
+from app.services import (
+    badge_service,
+    daily_groups,
+    game_sources,
+    loanwords,
+    tabu,
+    which_lang,
+)
 from app.services.xp_service import award_xp
 
 router = APIRouter()
@@ -266,6 +273,31 @@ async def game_groups(ui: str = "en", current_user=Depends(get_current_user)):
     return {"date": day, "lang": lang, "groups": []}
 
 
+@router.get("/game/loan")
+async def game_loan(ui: str = "en", current_user=Depends(get_current_user)):
+    """D4 "Ödünç Kelime Dedektifi": 10 Türkçe alıntı kelime; kaynak dil + hedef dildeki karşılık."""
+    prof = (
+        supabase_admin.table("profiles").select("learning_lang").eq("id", current_user.id).limit(1).execute()
+    ).data or [{}]
+    lang = prof[0].get("learning_lang") or "en"
+    # Türkçe öğrenen için soru zaten Türkçe; karşılık arayüz dilinde sorulur.
+    answer_lang = lang if lang != "tr" else (ui if ui != "tr" else "en")
+    picked = loanwords.pick()
+    words = [x["en"] for x in picked]
+    by_lang: dict = {"en": {w: w for w in words}}
+    targets = [x for x in {answer_lang, ui} if x not in ("en", "tr")]
+    if targets:
+        rows = (
+            supabase_admin.table("general_word_pool").select("word, meaning, target_lang")
+            .eq("source_lang", "en").in_("target_lang", targets).in_("word", words).eq("is_active", True)
+            .order("word").order("meaning").limit(1000).execute()
+        ).data or []
+        for r in rows:
+            by_lang.setdefault(r["target_lang"], {}).setdefault(r["word"], r["meaning"])
+    rounds = loanwords.build(picked, by_lang.get(answer_lang, {}), by_lang.get(ui, {}))
+    return {"lang": answer_lang, "rounds": rounds}
+
+
 @router.get("/game/tabu")
 async def game_tabu(level: str = "beginner", count: int = 60, current_user=Depends(get_current_user)):
     """B5 "Anlat Bakalım" kartları: kelime (öğrenilen dil), anlamı (ana dil) ve yasak kelimeler."""
@@ -377,7 +409,7 @@ async def game_listen(count: int = 6, source: str = "system", current_user=Depen
 # ---------------------------------------------------------------------------
 # Oyun ödülleri + Günlük Macera (4 Aralık 2026)
 # ---------------------------------------------------------------------------
-GAME_IDS = {"treasure", "kitchen", "memory", "hat", "harf", "search", "spell", "balloon", "train", "rain", "meteor", "sort", "lang", "tabu", "groups", "cloze", "story", "listen"}
+GAME_IDS = {"treasure", "kitchen", "memory", "hat", "harf", "search", "spell", "balloon", "train", "rain", "meteor", "sort", "lang", "tabu", "groups", "loan", "cloze", "story", "listen"}
 GAME_XP_PLAYS_PER_DAY = 5  # günde en fazla 5 oyun XP verir (istemci skoru güvenilmez → düşük tavan)
 DAILY_BADGE = "lexo_daily_7"
 SEASON_EPISODES = 10
@@ -482,7 +514,7 @@ async def _award_game_badges(user_id: str) -> list[str]:
         wanted.append("lexo_games_10")
     if plays >= 50:
         wanted.append("lexo_games_50")
-    if GAME_IDS - {"meteor", "sort", "lang", "tabu", "groups"} <= distinct:  # rozet koşulu sonradan eklenen oyunlarla zorlaşmasın
+    if GAME_IDS - {"meteor", "sort", "lang", "tabu", "groups", "loan"} <= distinct:  # rozet koşulu sonradan eklenen oyunlarla zorlaşmasın
         wanted.append("lexo_all_games")
     new = []
     for code in wanted:
