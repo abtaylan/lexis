@@ -27,7 +27,14 @@ export interface TeachReport { class_name: string; students: { user_id: string; 
 
 export interface TeachAnnouncement { id: string; class_id: string; class_name?: string; title: string; body: string; created_at: string }
 
+export interface TeachReportCard {
+  class_id: string; class_name: string; username: string | null; assigned: number; completed: number; late: number; avg_score: number | null; note: string;
+  attendance: Record<'present' | 'absent' | 'late' | 'excused', number>;
+  items: { id: string; title: string; due_at: string | null; done: boolean; late: boolean; score: number | null }[];
+}
+
 export const teachApi = {
+  myReportCards: async () => (await api.get<{ items: TeachReportCard[] }>('/teach/my/report-cards')).data.items,
   myAnnouncements: async () => (await api.get<{ items: TeachAnnouncement[] }>('/teach/my/announcements')).data.items,
   classReport: async (classId: string, days: number) => (await api.get<TeachReport>(`/teach/reports/class/${classId}`, { params: { days } })).data,
   timetable: async (classId: string) => (await api.get<{ items: TeachLesson[] }>('/teach/timetable', { params: { class_id: classId } })).data.items,

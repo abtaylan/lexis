@@ -108,3 +108,17 @@ class AnnouncementCreate(BaseModel):
     class_id: UUID
     title: str = Field(min_length=2, max_length=120)
     body: str = Field(min_length=1, max_length=2000)
+
+
+class GroupCreate(BaseModel):
+    class_id: UUID
+    name: str = Field(min_length=1, max_length=60)
+
+
+class GroupMember(BaseModel):
+    user_id: UUID
+    group_id: UUID | None = None
+
+
+class ReportNote(BaseModel):
+    note: str = Field(max_length=1000)

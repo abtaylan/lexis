@@ -4,7 +4,7 @@
 import { useCallback, useEffect, useState } from 'react';
 import Link from 'next/link';
 import { useRouter } from 'next/navigation';
-import { teachApi, type TeachStudent, type TeachType } from '@/lib/teachApi';
+import { teachApi, type TeachGroups, type TeachStudent, type TeachType } from '@/lib/teachApi';
 import { wordSetsApi } from '@/lib/wordSetsApi';
 import { TARGETS, TYPE_KEY } from '@/lib/teachTypes';
 import { TEACH_SOFT } from '@/lib/teachMenu';
@@ -30,6 +30,7 @@ export default function TeachNewAssignmentPage() {
   const [everyone, setEveryone] = useState(true);
   const [picked, setPicked] = useState<string[]>([]);
   const [students, setStudents] = useState<TeachStudent[]>([]);
+  const [groups, setGroups] = useState<TeachGroups | null>(null);
   const [title, setTitle] = useState('');
   const [instructions, setInstructions] = useState('');
   const [due, setDue] = useState('');
@@ -40,6 +41,7 @@ export default function TeachNewAssignmentPage() {
   useEffect(() => {
     if (!chosenClass) return;
     teachApi.getClass(chosenClass).then((c) => { setStudents(c.students); setPicked([]); }).catch(() => setStudents([]));
+    teachApi.groups(chosenClass).then(setGroups).catch(() => setGroups(null));
   }, [chosenClass]);
 
   if (error) return <ErrorNote>{error}</ErrorNote>;
@@ -129,6 +131,14 @@ export default function TeachNewAssignmentPage() {
               <button type="button" className={everyone ? primaryBtn : ghostBtn} onClick={() => setEveryone(true)}>{t.allClass}</button>
               <button type="button" className={!everyone ? primaryBtn : ghostBtn} onClick={() => setEveryone(false)}>{t.selected}</button>
             </div>
+            {!everyone && !!groups?.groups.length && (
+              <div className="flex flex-wrap gap-2">
+                {groups.groups.map((g) => (
+                  <button key={g.id} type="button" className={ghostBtn}
+                    onClick={() => setPicked(groups.students.filter((s) => s.group_id === g.id).map((s) => s.user_id))}>{g.name}</button>
+                ))}
+              </div>
+            )}
             {!everyone && (students.length === 0 ? <Note>{t.noStudents}</Note> : (
               <div className="grid gap-1 sm:grid-cols-2">
                 {students.map((s) => (

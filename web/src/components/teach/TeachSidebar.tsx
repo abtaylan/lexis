@@ -49,7 +49,7 @@ export function TeachSidebar({ manager, orgNames, onLogout }: { manager: boolean
 
   return (
     <>
-      <div className="fixed inset-x-0 top-0 z-40 flex h-14 items-center gap-3 border-b border-gray-100 bg-white px-4 md:hidden dark:border-slate-800 dark:bg-slate-900">
+      <div className="fixed inset-x-0 top-0 z-40 flex h-14 items-center gap-3 border-b border-gray-100 bg-white px-4 md:hidden print:hidden dark:border-slate-800 dark:bg-slate-900">
         <button type="button" onClick={() => setDrawer(true)} aria-label="Menu" className="-ml-2 rounded-lg p-2 text-gray-600 dark:text-slate-300"><Menu className="h-5 w-5" /></button>
         {logo}
       </div>

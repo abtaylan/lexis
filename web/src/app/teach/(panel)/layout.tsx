@@ -60,7 +60,7 @@ export default function TeachPanelLayout({ children }: { children: React.ReactNo
           )}
           {children}
         </div>
-        {!home && <BackHomeBar />}
+        {!home && <div className="print:hidden"><BackHomeBar /></div>}
       </main>
     </div>
   );

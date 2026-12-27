@@ -9,6 +9,7 @@ import { spacing } from '@/constants/theme';
 import { Btn, Card, Input, Label, useWS } from '@/components/wordsets/ws';
 import { ClassProgram } from '@/components/teach/ClassProgram';
 import { Announcements } from '@/components/teach/Announcements';
+import { MyReportCards } from '@/components/teach/MyReportCards';
 import { TEACH_TYPE_KEY, TeachShell, teachDate, useTeachT } from '@/components/teach/shell';
 
 export default function Homework() {
@@ -63,6 +64,7 @@ export default function Homework() {
 
           <Announcements />
           <ClassProgram />
+          <MyReportCards />
           {d.classes.length > 0 ? <Label>{t.myClasses}</Label> : null}
           {d.classes.map((c) => (
             <Card key={c.id}>

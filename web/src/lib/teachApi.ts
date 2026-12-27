@@ -29,7 +29,21 @@ export type AttendanceStatus = 'present' | 'absent' | 'late' | 'excused';
 export interface TeachAttendanceRow { user_id: string; username: string | null; status: AttendanceStatus | null; absent_total: number; late_total: number }
 export interface TeachAnnouncement { id: string; class_id: string; class_name?: string; title: string; body: string; created_at: string }
 
+export interface TeachReportCard {
+  class_id: string; class_name: string; username: string | null; assigned: number; completed: number; late: number; avg_score: number | null; note: string;
+  attendance: Record<'present' | 'absent' | 'late' | 'excused', number>;
+  items: { id: string; title: string; due_at: string | null; done: boolean; late: boolean; score: number | null }[];
+}
+export interface TeachGroups { groups: { id: string; name: string }[]; students: { user_id: string; username: string | null; group_id: string | null }[] }
+
 export const teachApi = {
+  groups: async (classId: string) => (await api.get<TeachGroups>('/teach/groups', { params: { class_id: classId } })).data,
+  createGroup: async (classId: string, name: string) => { await api.post('/teach/groups', { class_id: classId, name }); },
+  removeGroup: async (id: string) => { await api.delete(`/teach/groups/${id}`); },
+  setStudentGroup: async (classId: string, userId: string, groupId: string | null) => { await api.put(`/teach/groups/${classId}/members`, { user_id: userId, group_id: groupId }); },
+  reportCard: async (classId: string, userId: string) => (await api.get<TeachReportCard>(`/teach/reports/card/${classId}/${userId}`)).data,
+  saveReportNote: async (classId: string, userId: string, note: string) => { await api.put(`/teach/reports/card/${classId}/${userId}/note`, { note }); },
+  myReportCards: async () => (await api.get<{ items: TeachReportCard[] }>('/teach/my/report-cards')).data.items,
   attendance: async (classId: string, day: string) => (await api.get<{ items: TeachAttendanceRow[] }>(`/teach/attendance/${classId}`, { params: { day } })).data.items,
   saveAttendance: async (classId: string, day: string, items: { user_id: string; status: AttendanceStatus }[]) => { await api.put(`/teach/attendance/${classId}`, { day, items }); },
   announcements: async (classId: string) => (await api.get<{ items: TeachAnnouncement[] }>('/teach/announcements', { params: { class_id: classId } })).data.items,

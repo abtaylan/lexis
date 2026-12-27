@@ -41,8 +41,11 @@ from app.schemas.teach import (
     AttendanceSave,
     ClassCreate,
     ClassUpdate,
+    GroupCreate,
+    GroupMember,
     InviteCreate,
     JoinRequest,
+    ReportNote,
     StudyPlanSave,
     SubmissionCreate,
     TimetableSave,
@@ -888,3 +891,140 @@ async def my_announcements(current_user=Depends(get_current_user)):
         .data
     ) or []
     return {"items": [{**r, "class_name": classes[r["class_id"]]} for r in rows]}
+
+
+# ---------- gruplar ----------
+@router.get("/groups")
+async def list_groups(class_id: UUID, current_user=Depends(get_current_user)):
+    cls = _managed_class(str(class_id), current_user.id)
+    groups = _all(
+        lambda: supabase_admin.table("teach_groups").select("id,name").eq("class_id", cls["id"]).order("created_at")
+    )
+    members = _all(
+        lambda: supabase_admin.table("teach_class_members").select("user_id,group_id").eq("class_id", cls["id"])
+    )
+    names = _usernames([m["user_id"] for m in members])
+    students = [{**m, "username": names.get(m["user_id"])} for m in members]
+    students.sort(key=lambda s: (s["username"] or "").lower())
+    return {"groups": groups, "students": students}
+
+
+@router.post("/groups", status_code=201)
+async def create_group(body: GroupCreate, current_user=Depends(get_current_user)):
+    cls = _writable_class(str(body.class_id), current_user.id)
+    name = body.name.strip()
+    if not name:
+        raise HTTPException(status_code=400, detail="Grup adı boş olamaz.")
+    exists = (
+        supabase_admin.table("teach_groups").select("id").eq("class_id", cls["id"]).eq("name", name).execute().data
+    )
+    if exists:
+        raise HTTPException(status_code=409, detail="Bu adda bir grup zaten var.")
+    return supabase_admin.table("teach_groups").insert({"class_id": cls["id"], "name": name}).execute().data[0]
+
+
+@router.delete("/groups/{group_id}", status_code=204)
+async def delete_group(group_id: UUID, current_user=Depends(get_current_user)):
+    group = _one("teach_groups", "id", str(group_id))
+    if not group:
+        raise HTTPException(status_code=404, detail="Grup bulunamadı.")
+    _writable_class(group["class_id"], current_user.id)
+    supabase_admin.table("teach_groups").delete().eq("id", group["id"]).execute()
+
+
+@router.put("/groups/{class_id}/members", status_code=204)
+async def set_group_member(class_id: UUID, body: GroupMember, current_user=Depends(get_current_user)):
+    cls = _writable_class(str(class_id), current_user.id)
+    group_id = str(body.group_id) if body.group_id else None
+    if group_id:
+        group = _one("teach_groups", "id", group_id)
+        if not group or group["class_id"] != cls["id"]:
+            raise HTTPException(status_code=404, detail="Grup bulunamadı.")
+    supabase_admin.table("teach_class_members").update({"group_id": group_id}).eq("class_id", cls["id"]).eq(
+        "user_id", str(body.user_id)
+    ).execute()
+
+
+# ---------- karne ----------
+def _report_card(cls: dict, user_id: str) -> dict:
+    student_ids = _student_ids(cls["id"])
+    rows = [a for a in _in("teach_assignments", "*", "class_id", [cls["id"]]) if user_id in _target_ids(a, student_ids)]
+    rows.sort(key=lambda a: a["created_at"], reverse=True)
+    subs = {
+        s["assignment_id"]: s
+        for s in _all(
+            lambda: supabase_admin.table("teach_submissions")
+            .select("assignment_id,status,score,finished_at")
+            .eq("user_id", user_id)
+        )
+    }
+    items = []
+    for a in rows:
+        sub = subs.get(a["id"]) or {}
+        done = sub.get("status") == "completed"
+        items.append(
+            {
+                "id": a["id"],
+                "title": a["title"],
+                "due_at": a.get("due_at"),
+                "done": done,
+                "late": _is_late(a.get("due_at"), sub.get("finished_at") if done else None),
+                "score": sub.get("score") if done else None,
+            }
+        )
+    scores = [i["score"] for i in items if i["score"] is not None]
+    marks = _all(
+        lambda: supabase_admin.table("teach_attendance").select("status").eq("class_id", cls["id"]).eq("user_id", user_id)
+    )
+    note = (
+        supabase_admin.table("teach_report_notes")
+        .select("note")
+        .eq("class_id", cls["id"])
+        .eq("user_id", user_id)
+        .execute()
+        .data
+    )
+    return {
+        "class_id": cls["id"],
+        "class_name": cls["name"],
+        "username": _usernames([user_id]).get(user_id),
+        "assigned": len(items),
+        "completed": sum(1 for i in items if i["done"]),
+        "late": sum(1 for i in items if i["late"]),
+        "avg_score": round(sum(scores) / len(scores)) if scores else None,
+        "attendance": {k: sum(1 for m in marks if m["status"] == k) for k in ("present", "absent", "late", "excused")},
+        "note": note[0]["note"] if note else "",
+        "items": items,
+    }
+
+
+def _require_student(class_id: str, user_id: str) -> None:
+    if user_id not in _student_ids(class_id):
+        raise HTTPException(status_code=404, detail="Öğrenci bu sınıfta değil.")
+
+
+@router.get("/reports/card/{class_id}/{user_id}")
+async def report_card(class_id: UUID, user_id: UUID, current_user=Depends(get_current_user)):
+    cls = _managed_class(str(class_id), current_user.id)
+    _require_student(cls["id"], str(user_id))
+    return _report_card(cls, str(user_id))
+
+
+@router.put("/reports/card/{class_id}/{user_id}/note", status_code=204)
+async def save_report_note(class_id: UUID, user_id: UUID, body: ReportNote, current_user=Depends(get_current_user)):
+    cls = _writable_class(str(class_id), current_user.id)
+    _require_student(cls["id"], str(user_id))
+    note = body.note.strip()
+    if not note:
+        supabase_admin.table("teach_report_notes").delete().eq("class_id", cls["id"]).eq("user_id", str(user_id)).execute()
+        return
+    supabase_admin.table("teach_report_notes").upsert(
+        {"class_id": cls["id"], "user_id": str(user_id), "note": note, "updated_at": datetime.now(UTC).isoformat()},
+        on_conflict="class_id,user_id",
+    ).execute()
+
+
+@router.get("/my/report-cards")
+async def my_report_cards(current_user=Depends(get_current_user)):
+    classes = _my_active_classes(current_user.id)
+    return {"items": [_report_card({"id": cid, "name": name}, current_user.id) for cid, name in classes.items()]}
