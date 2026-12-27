@@ -178,3 +178,30 @@ Not: Mobil değişiklik JS ise OTA yeterli; native modül gerekirse build gereki
 ```
 Lexis Teach (kurum/öğretmen platformu) görevine başlıyoruz. Repo kökündeki LEXIS_TEACH_KURUM_PLATFORMU_GOREV.md dosyasının tamamını oku. Faz 0'dan başla (organizations route ve web sayfası, route kayıt prefix'i, migration numarası doğrulaması), bölüm 9'daki açık soruları tek mesajda sor, cevaptan sonra Faz 1-2'yi (şema + backend) onay beklemeden yap. Faz 3'te renkli tasarım seçenekleri hazırla, ben seçeyim. Adım adım, her faz sonunda durum tablosunu güncelle. Mobil ve web birlikte, Geri standardı ve 13 dil kuralına dikkat. Commit/push toplu, ben "push" diyene kadar push yok.
 ```
+
+
+## 11. Menü yapısı ve ek modüller (27 Aralık 2026, onay bekliyor)
+
+Kullanıcı: renkten çok iç tasarım, ana/alt menüler, renkli panolar, analiz ve güzel ödev atama önemli; eksik bölümleri Claude bulup eklesin.
+Prototip (tıklanabilir): https://claude.ai/artifact/8zxZWkXgvo9EtXiGRFAJa7
+
+| Ana menü | Alt menüler | Durum (backend) |
+|---|---|---|
+| Bugün | Özet, Bugünkü program | mevcut uçlar + timetable |
+| Sınıflarım | Sınıflar, Öğrenciler, Gruplar, Yoklama, Davet ve katılım | Gruplar ve Yoklama yeni tablo |
+| Ödevler | Ödev ver, Tüm ödevler, Değerlendirme, Şablonlar, Rubrikler | Değerlendirme/Şablon/Rubrik yeni |
+| Kütüphane | Kelime setleri, Soru bankası, Dosyalar, Ders planları | Soru bankası, Dosyalar (VPS), Ders planı yeni |
+| Canlı Ders | Canlı yarışma, Çıkış bileti, Akıllı tahta | yeni |
+| Takvim | Ders programı, Sınav tarihleri, Çalışma programı | 174 + timetable |
+| Analiz | Sınıf analizi, Isı haritası, Zor kelimeler, Öğrenci karnesi, Raporlar | yeni uçlar |
+| İletişim | Duyurular, Soru kutusu, Veli bilgilendirme | yeni; serbest öğretmen-öğrenci DM yok |
+| Motivasyon | Sınıf ligi, Rozet ve sertifika, Sınıf hedefi | yeni |
+| Kurum | Öğretmenler, Kurum analizi, Anlaşma (yalnız owner/admin) | kısmen mevcut |
+| Ayarlar | Profil, Bildirimler | mevcut |
+
+Öğrenci tarafı: Ödevlerim, Takvim, Duyurular, Karnem, Sınıfım (çocuk hesabına öğretmen ekranı gösterilmez; yeni mobil alt menü bölümü yok).
+Canlı AI token harcayan özellik yok.
+
+### Ana sayfa girişi
+landing başlığında "Öğretmen Girişi" (13 dil) → https://app.lexiswords.com/login (kod yazıldı, push bekliyor).
+Faz 4'te: öğretmen rolü olan kullanıcı girişten sonra /teach'e yönlendirilecek.

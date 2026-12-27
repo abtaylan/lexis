@@ -5,7 +5,8 @@ import Image from 'next/image';
 import { usePathname } from 'next/navigation';
 import { Menu, X } from 'lucide-react';
 import { useLocale } from '@/lib/i18n';
-import { LOGIN_URL, REGISTER_URL } from '@/lib/config';
+import { LOGIN_URL, REGISTER_URL, TEACHER_LOGIN_URL } from '@/lib/config';
+import { TEACHER_ENTRY_LABEL } from '@/lib/teacherEntry';
 import { LanguageSwitcher } from './LanguageSwitcher';
 import { KIDS_ENTRY_LABEL } from '@/lib/kidsLandingStrings';
 
@@ -61,7 +62,7 @@ export function Header({ alwaysDark = false }: { alwaysDark?: boolean }) {
           <span className={`display text-lg font-bold ${dark ? 'text-white' : 'text-gray-900'}`}>Lexis</span>
         </a>
 
-        <nav aria-label="Ana menü" className="hidden md:flex items-center gap-7">
+        <nav aria-label="Ana menü" className="hidden xl:flex items-center gap-5 whitespace-nowrap">
           {navItems.map((item) => (
             <a
               key={item.href}
@@ -75,7 +76,7 @@ export function Header({ alwaysDark = false }: { alwaysDark?: boolean }) {
           ))}
         </nav>
 
-        <div className="hidden md:flex items-center gap-3">
+        <div className="hidden xl:flex items-center gap-2 whitespace-nowrap">
           <a
             href="/cocuk"
             className="rounded-full bg-[#FFC83D] px-3.5 py-2 text-sm font-bold text-[#14286E] shadow-sm transition-transform hover:-translate-y-0.5"
@@ -83,6 +84,14 @@ export function Header({ alwaysDark = false }: { alwaysDark?: boolean }) {
             {KIDS_ENTRY_LABEL[locale]}
           </a>
           <LanguageSwitcher />
+          <a
+            href={TEACHER_LOGIN_URL}
+            className={`rounded-full border px-3.5 py-2 text-sm font-semibold transition-colors ${
+              dark ? 'border-white/40 text-white hover:bg-white/10' : 'border-[var(--brand-500)] text-[var(--brand-600)] hover:bg-gray-50'
+            }`}
+          >
+            {TEACHER_ENTRY_LABEL[locale]}
+          </a>
           <a
             href={LOGIN_URL}
             className={`text-sm font-medium px-3 py-2 transition-colors ${
@@ -104,7 +113,7 @@ export function Header({ alwaysDark = false }: { alwaysDark?: boolean }) {
         <button
           type="button"
           onClick={() => setOpen((v) => !v)}
-          className={`md:hidden flex items-center justify-center w-9 h-9 rounded-lg ${
+          className={`xl:hidden flex items-center justify-center w-9 h-9 rounded-lg ${
             dark ? 'text-white hover:bg-white/10' : 'text-gray-600 hover:bg-gray-100'
           }`}
           aria-label={open ? 'Menüyü kapat' : 'Menüyü aç'}
@@ -115,7 +124,7 @@ export function Header({ alwaysDark = false }: { alwaysDark?: boolean }) {
       </div>
 
       {open && (
-        <div className="md:hidden border-t border-[#F3F4F6] bg-white px-5 py-4 space-y-3">
+        <div className="xl:hidden border-t border-[#F3F4F6] bg-white px-5 py-4 space-y-3">
           {navItems.map((item) => (
             <a
               key={item.href}
@@ -127,6 +136,7 @@ export function Header({ alwaysDark = false }: { alwaysDark?: boolean }) {
             </a>
           ))}
           <a href="/cocuk" className="inline-block rounded-full bg-[#FFC83D] px-4 py-2 text-sm font-bold text-[#14286E]">{KIDS_ENTRY_LABEL[locale]}</a>
+          <a href={TEACHER_LOGIN_URL} className="ml-2 inline-block rounded-full border border-[var(--brand-500)] px-4 py-2 text-sm font-semibold text-[var(--brand-600)]">{TEACHER_ENTRY_LABEL[locale]}</a>
           <div className="flex items-center justify-between pt-2 border-t border-[#F3F4F6]">
             <LanguageSwitcher />
             <div className="flex items-center gap-2">
