@@ -76,7 +76,7 @@ def parse_w(path):
 
 def main(exam, no):
     d = ROOT / f"{exam}-{no}"
-    for sec in ("reading", "listening"):
+    for sec in ("reading", "listening", "structure"):
         if (d / f"{sec}.txt").exists():
             (d / f"{sec}.json").write_text(json.dumps(parse_rl(d / f"{sec}.txt"), ensure_ascii=False, indent=1), encoding="utf-8")
     if (d / "writing.txt").exists():

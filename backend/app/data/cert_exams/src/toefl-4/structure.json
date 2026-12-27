@@ -1,0 +1,71 @@
+{
+ "groups": [
+  {
+   "key": "s1",
+   "title": "Build a Sentence",
+   "passage": "Choose the sentence in which the words are in the correct order.",
+   "qs": [
+    {
+     "q": "Words: she / me / asked / where / the nearest bank / was",
+     "o": [
+      "She asked me where the nearest bank was.",
+      "She asked me where was the nearest bank.",
+      "She asked where me the nearest bank was.",
+      "She me asked where the nearest bank was."
+     ],
+     "c": "a",
+     "e": "In an indirect question, the subject comes before the verb: \"where the nearest bank was\".",
+     "t": "build_sentence"
+    },
+    {
+     "q": "Words: neither / of / the answers / correct / was",
+     "o": [
+      "Neither of the answers was correct.",
+      "Neither of the answers correct was.",
+      "Neither the answers of was correct.",
+      "Was neither of the answers correct."
+     ],
+     "c": "a",
+     "e": "The subject \"Neither of the answers\" is followed by the verb \"was\" and then the adjective.",
+     "t": "build_sentence"
+    },
+    {
+     "q": "Words: we / by / the time / arrived / had / the film / already / started",
+     "o": [
+      "By the time we arrived, the film had already started.",
+      "By the time we had arrived, the film already started.",
+      "We arrived by the time the film already had started.",
+      "By the time the film arrived, we had already started."
+     ],
+     "c": "a",
+     "e": "The past perfect \"had already started\" shows an action completed before the later past action \"arrived\".",
+     "t": "build_sentence"
+    },
+    {
+     "q": "Words: the more / you / practise / the better / you / become",
+     "o": [
+      "The more you practise, the better you become.",
+      "The more you practise, you become the better.",
+      "You practise the more, the better become you.",
+      "The more practise you, the better you become."
+     ],
+     "c": "a",
+     "e": "The comparative structure \"the more..., the better...\" joins two clauses with subject and verb order.",
+     "t": "build_sentence"
+    },
+    {
+     "q": "Words: he / suggested / that / we / should / leave / earlier",
+     "o": [
+      "He suggested that we should leave earlier.",
+      "He suggested that should we leave earlier.",
+      "He that suggested we should leave earlier.",
+      "Suggested he that we should leave earlier."
+     ],
+     "c": "a",
+     "e": "After \"suggested that\" the clause keeps normal order with the subject before the modal.",
+     "t": "build_sentence"
+    }
+   ]
+  }
+ ]
+}

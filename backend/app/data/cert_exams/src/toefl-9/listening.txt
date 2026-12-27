@@ -1,0 +1,85 @@
+=== l1 | Listen and Choose a Response 1
+Woman: Excuse me, is this seat taken?
+---
+Q|listen_response|a|What is the best response to the speaker?|No, please go ahead.|Yes, it is made of wood.|I have taken the bus.|The seat is very old.|The speaker asks whether the seat is free, so permitting her to sit is the natural reply.
+=== l2 | Listen and Choose a Response 2
+Man: How long have you been working at this company?
+---
+Q|listen_response|a|What is the best response to the speaker?|About five years now.|It's a large company.|I work in the afternoon.|I live downtown.|The question asks about duration, so a period of time is the correct answer.
+=== l3 | Listen and Choose a Response 3
+Woman: Would you like to try a sample of our new cheese?
+---
+Q|listen_response|a|What is the best response to the speaker?|Sure, it looks delicious.|I bought a sandwich.|The store is closing.|Cheese is made from milk.|The speaker offers a sample, so accepting politely is appropriate.
+=== l4 | Listen and Choose a Response 4
+Man: I'm sorry I'm late. The traffic was terrible.
+---
+Q|listen_response|a|What is the best response to the speaker?|That's all right, we've just started.|I drive a small car.|The road is very long.|I am never late.|The speaker apologises, so accepting the apology and reassuring him is the best response.
+=== l5 | Listen and Choose a Response 5
+Woman: Which of these two laptops do you recommend?
+---
+Q|listen_response|a|What is the best response to the speaker?|The lighter one is better for travelling.|I use my laptop every day.|The store is on Main Street.|Both were made in Asia.|The speaker asks for a recommendation, so choosing one with a reason answers her.
+=== l6 | Listen and Choose a Response 6
+Man: Do you mind if I open the window?
+---
+Q|listen_response|a|What is the best response to the speaker?|Not at all, it's a bit warm in here.|Yes, I opened it last year.|The window is very large.|I like the garden.|"Do you mind" asks for permission, and "not at all" means that the listener agrees.
+=== l7 | Listen and Choose a Response 7
+Woman: When is the final report due?
+---
+Q|listen_response|a|What is the best response to the speaker?|By the end of next week.|It is thirty pages long.|I wrote it last night.|The report is in blue.|The question asks for a deadline, so a time reference is the correct response.
+=== l8 | Listen and Choose a Response 8
+Man: I heard you got a promotion. Congratulations!
+---
+Q|listen_response|a|What is the best response to the speaker?|Thanks, I'm really excited about it.|It takes ten minutes.|I don't know any promotions.|I will go home soon.|The speaker offers congratulations, so thanking him is the natural reply.
+=== l9 | Conversation: Gym membership
+Woman: Hi, I'd like to find out about your membership options.
+Staff: Of course. We have two plans. The basic plan is thirty dollars a month and includes access to the gym and the swimming pool. The premium plan is fifty dollars and also includes group classes like yoga and spinning.
+Woman: I'm mostly interested in swimming, but I might try a yoga class occasionally.
+Staff: In that case, you could take the basic plan and pay ten dollars for each class you attend. That would be cheaper unless you go to more than two classes a month.
+Woman: That makes sense. Is there a contract?
+Staff: No, you can cancel at any time, but we ask for thirty days' notice. And if you sign up today, we waive the registration fee, which is normally twenty-five dollars.
+Woman: Great, then I'll go with the basic plan.
+---
+Q|conversation|a|What is the woman mainly doing?|Asking about gym membership|Cancelling a contract|Complaining about a class|Applying for a job|She asks about the membership options and eventually chooses a plan.
+Q|detail|a|What does the premium plan include that the basic plan does not?|Group classes|The swimming pool|Access to the gym|Free towels|The premium plan adds group classes such as yoga and spinning.
+Q|detail|a|Why does the staff member suggest the basic plan?|It is cheaper unless she attends many classes|It includes a free trainer|It has no registration fee|It offers longer hours|He explains paying per class is cheaper unless she goes to more than two a month.
+Q|detail|a|What benefit is offered if she signs up today?|The registration fee is waived|One month is free|A free swimsuit|A discount on classes|The speaker says they waive the usual twenty-five dollar registration fee.
+=== l10 | Conversation: Changing a major
+Student: Professor Hall, I wanted to talk to you about changing my major from biology to environmental science.
+Professor: I see. What's behind the decision?
+Student: I enjoyed the biology courses, but I found myself more interested in the sustainability class I took last semester. I like that it connects science with policy.
+Professor: That's a good reason. Have you checked how many of your credits would transfer?
+Student: I looked online. It seems that most of my science courses count, but I'd need to take an extra statistics course.
+Professor: That's common. You might need an extra semester, so think about whether that fits your plans.
+Student: I'd be willing to do that if it means studying something I care about.
+Professor: Then I'd suggest meeting with the department adviser to complete the paperwork. The deadline for changing majors is the end of this month.
+---
+Q|conversation|a|Why does the student want to change his major?|He is more interested in sustainability|He failed a biology course|He wants a shorter degree|A friend recommended it|He says he found the sustainability class more interesting because it connects science with policy.
+Q|detail|a|What additional course would he need?|Statistics|Chemistry|Economics|Geography|He says that he would need to take an extra statistics course.
+Q|detail|a|What does the professor warn the student about?|It might take an additional semester|The major is very competitive|His grades are too low|He will lose his scholarship|The professor says he might need an extra semester.
+Q|detail|a|What should the student do next?|Meet with the department adviser|Submit an essay|Talk to his parents|Apply to another university|The professor suggests meeting the adviser to complete the paperwork.
+=== l11 | Announcement: Train delay
+Attention, passengers. This is an announcement for those travelling on the 4:15 express train to Edinburgh. Due to a signal failure near Newcastle, the train is delayed by approximately forty minutes. The new departure time is 4:55 p.m. from platform six. We apologise for the inconvenience. Passengers who wish to change their tickets may do so at the information desk without a fee, and those who decide not to travel can request a full refund within thirty days. Free tea and coffee are available in the waiting room on platform six while you wait. Please keep your belongings with you at all times, and listen for further announcements. Thank you for your patience.
+---
+Q|announcement|a|What is the announcement mainly about?|A delayed train|A cancelled train|A change of platform for all trains|A new ticket price|The speaker says the 4:15 express train to Edinburgh is delayed.
+Q|detail|a|What caused the delay?|A signal failure|Bad weather|A staff shortage|A mechanical fault in the engine|The delay is due to a signal failure near Newcastle.
+Q|detail|a|What can passengers receive while they wait?|Free tea and coffee|Meal vouchers|A free taxi|A hotel room|Free tea and coffee are available in the waiting room.
+=== l12 | Announcement: Orientation tour
+Welcome, new students, to the campus orientation tour. My name is Priya, and I will be your guide for the next hour. We will begin here at the main gate, then walk to the library, the student centre and the sports complex, before finishing at the cafeteria, where lunch will be provided free of charge. Please stay with the group, as the paths are crowded at this time of day. If you need to leave early, let me know so that I do not wait for you. Along the way, I will point out some useful places, such as the health centre, the print shop and the best study spots. Please feel free to ask questions at any time. Also, remember to collect your student ID card from the administration office after the tour; you will need it to enter the library.
+---
+Q|announcement|a|What is the speaker doing?|Introducing a campus tour|Giving a lecture on history|Explaining exam rules|Announcing a lunch menu|Priya welcomes students and explains the plan for the orientation tour.
+Q|detail|a|Where will the tour end?|At the cafeteria|At the library|At the main gate|At the sports complex|The speaker says the tour will finish at the cafeteria where lunch is provided.
+Q|detail|a|Why should students collect an ID card?|To enter the library|To get free lunch|To use the print shop only|To join the tour|The speaker says the card is needed to enter the library.
+=== l13 | Talk: Urban farming
+Professor: Today I want to talk about a trend that is changing how cities think about food: urban farming. As the world's population grows, more people live in cities, and the distance between where food is grown and where it is eaten has increased. Urban farming tries to reduce that distance by growing vegetables, fruit and even fish inside the city, on rooftops, in empty lots or in indoor facilities known as vertical farms. A vertical farm stacks layers of plants in a building and uses LED lights instead of sunlight. This allows production all year round, and because water is recycled, it uses up to ninety percent less than traditional farming. There are also social benefits: community gardens give residents fresh produce and a chance to connect. However, urban farming has challenges. Vertical farms use a lot of electricity, which can make the produce expensive, and not every crop is suitable; staple foods such as wheat and rice need large areas and are rarely grown this way.
+---
+Q|academic_talk|a|What is the main topic of the lecture?|Growing food within cities|The history of farming|Food prices in rural areas|The use of LED lighting|The professor describes urban farming, its methods, benefits and limits.
+Q|detail|a|According to the professor, what is an advantage of vertical farms?|They use much less water|They need no electricity|They grow wheat cheaply|They are cheaper than traditional farms|The professor says that water is recycled, so up to ninety percent less is used.
+Q|detail|a|Why is produce from vertical farms sometimes expensive?|The farms use a lot of electricity|The seeds are rare|Workers are paid more|Land is free in cities|The professor says that vertical farms use a lot of electricity, which raises the price.
+Q|inference|a|Why are crops like wheat and rice rarely grown in urban farms?|They require large areas|They need cold weather|They cannot grow indoors in any form|They are harmful to the environment|The professor says staple crops need large areas, which cities lack.
+=== l14 | Talk: Sleep and memory
+Lecturer: Most of us know that sleep is important, but let's consider how it influences memory. Researchers have found that when we sleep, the brain does not simply rest. During deep sleep, the brain replays the events of the day and moves information from short-term storage in the hippocampus to long-term storage in the cortex. This process is known as consolidation. In one famous experiment, two groups of students learned a list of words. One group slept for eight hours afterwards, and the other stayed awake. When tested, the group that slept remembered about twenty percent more words. Interestingly, sleep also helps with problem-solving: people who sleep after learning a puzzle are more likely to find a hidden shortcut. This suggests that the brain reorganises information during sleep, finding new connections. Therefore, for a student, an all-night study session before an exam may be less effective than a shorter session followed by a full night's sleep.
+---
+Q|academic_talk|a|What is the main idea of the lecture?|Sleep helps the brain store and organise memories|Memory improves when people stay awake|Dreams predict the future|The hippocampus is the largest part of the brain|The lecturer explains how sleep supports memory consolidation and problem-solving.
+Q|detail|a|What is "consolidation"?|Moving information into long-term storage|Forgetting unimportant details|Reading a list of words|Sleeping for eight hours|The lecturer defines consolidation as moving information from short-term to long-term storage.
+Q|detail|a|What happened in the experiment with students?|Those who slept remembered more words|Those who stayed awake remembered more|Both groups remembered equally|Neither group remembered anything|The group that slept remembered about twenty percent more words.
+Q|inference|a|What would the lecturer probably advise students before an exam?|Study for a shorter time and then sleep well|Study all night|Avoid studying|Sleep only four hours|The lecturer concludes that a shorter session followed by full sleep may be more effective.

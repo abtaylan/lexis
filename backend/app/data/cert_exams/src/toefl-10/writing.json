@@ -1,0 +1,32 @@
+{
+ "tasks": [
+  {
+   "prompt": "Write an email. You ordered a book from an online store, but it arrived late and the cover was damaged. Write an email to the store. In your email, do the following: describe both problems, explain how they affected you, and say what you would like the store to do. Write at least 80 words.",
+   "data": null,
+   "min_words": 80,
+   "minutes": 8,
+   "rubric": [
+    "The email has a subject line, greeting and polite closing",
+    "It describes both the late delivery and the damaged cover",
+    "It explains how the problems affected the writer",
+    "It states a clear request such as a replacement or refund",
+    "The tone is polite and the grammar is accurate"
+   ],
+   "model": "Subject: Late delivery and damaged book, order 55218\n\nDear Customer Service,\n\nI ordered a copy of \"A Short History of Money\" from your store on 3 March, and it was supposed to arrive within five days. Unfortunately, it arrived only on 15 March, and the cover is torn along the edge.\n\nI bought the book as a birthday gift for my brother, so the delay meant that I missed his birthday, and I can no longer give the book to him as a present in its current condition.\n\nI would like you to send a replacement copy in good condition as soon as possible. If it is not available, please refund my payment. I can return the damaged copy if necessary.\n\nThank you for your help.\n\nYours sincerely,\nPaul Reyes"
+  },
+  {
+   "prompt": "An online discussion board for a university course. Professor Adams: This week we are discussing education. Should university students be required to take courses outside their main field of study? Student Nora: Yes. Studying different subjects broadens the mind and builds useful skills. Student Dev: No. Students should focus on their field so they are well prepared for their careers. Write a post that contributes to the discussion. Say whether you agree with Nora or Dev, or give your own view, and support it with reasons or examples. Write at least 100 words.",
+   "data": null,
+   "min_words": 100,
+   "minutes": 10,
+   "rubric": [
+    "The post states a clear position in the first sentences",
+    "It responds directly to at least one of the ideas of Nora or Dev",
+    "It gives at least two reasons or examples to support the position",
+    "The ideas are organised logically with linking words",
+    "The vocabulary is varied and the grammar is accurate"
+   ],
+   "model": "I agree with Nora, although Dev's concern about career preparation is understandable. In my experience, courses outside my field have been among the most valuable. For example, as a computer science student, I took a writing course, and it improved my ability to explain technical ideas, which employers value highly.\n\nMoreover, many modern problems, such as climate change or artificial intelligence, need knowledge from several disciplines. A student who understands only one field may struggle to work in diverse teams. Of course, the number of required outside courses should be limited so that students still have enough time to master their major. A balance of two or three courses would let students explore new areas without sacrificing depth in their own field."
+  }
+ ]
+}

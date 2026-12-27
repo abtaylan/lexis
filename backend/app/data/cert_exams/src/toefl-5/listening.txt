@@ -1,0 +1,86 @@
+=== l1 | Listen and Choose a Response 1
+Woman: Would you like to join us for lunch?
+---
+Q|listen_response|a|What is the best response to the speaker?|I'd love to, just give me five minutes.|Lunch is at noon every day.|I forgot my keys at home.|The restaurant is on the corner.|The speaker invites the listener, so accepting the invitation is the natural reply.
+=== l2 | Listen and Choose a Response 2
+Man: Did you manage to finish the assignment last night?
+---
+Q|listen_response|a|What is the best response to the speaker?|Almost, I only have the conclusion left.|The professor is very kind.|I've been to that library before.|It is due in the afternoon.|The speaker asks about progress, so describing how much is finished answers the question.
+=== l3 | Listen and Choose a Response 3
+Woman: I've been trying to call you all morning!
+---
+Q|listen_response|a|What is the best response to the speaker?|Sorry, my phone was on silent.|I called you yesterday evening.|My phone is a newer model.|Mornings are my favourite time.|The speaker is complaining, so an apology with an explanation is appropriate.
+=== l4 | Listen and Choose a Response 4
+Man: How much does it cost to send this package to Spain?
+---
+Q|listen_response|a|What is the best response to the speaker?|It depends on the weight, so let me weigh it.|Spain is warm in the summer.|It will be delivered by a postman.|The post office opens at nine.|The question asks about cost, so mentioning that it depends on weight begins to answer it.
+=== l5 | Listen and Choose a Response 5
+Woman: I'm having trouble understanding this chapter. Any tips?
+---
+Q|listen_response|a|What is the best response to the speaker?|Try making a summary after each section.|The chapter has twelve pages.|The author wrote five books.|I'll buy a new textbook tomorrow.|The speaker asks for study advice, so a practical suggestion is the best answer.
+=== l6 | Listen and Choose a Response 6
+Man: Is it all right if I leave my bag here while I get a drink?
+---
+Q|listen_response|a|What is the best response to the speaker?|Sure, I'll keep an eye on it.|Drinks are in the refrigerator.|I bought that bag last year.|The bag is black and heavy.|The speaker asks for a small favour, and agreeing to watch the bag is the best reply.
+=== l7 | Listen and Choose a Response 7
+Woman: The meeting has been moved to three o'clock.
+---
+Q|listen_response|a|What is the best response to the speaker?|Thanks for letting me know.|I will meet you at the station.|It was a long meeting yesterday.|Three is my lucky number.|The speaker gives information about a change, so acknowledging it is the natural response.
+=== l8 | Listen and Choose a Response 8
+Man: I think I've lost my wallet. Have you seen it?
+---
+Q|listen_response|a|What is the best response to the speaker?|No, but let's retrace your steps.|Wallets are made of leather.|I bought mine online.|You were wearing a blue coat.|The speaker asks if the listener has seen something lost, and offering help is the best answer.
+=== l9 | Conversation: Study abroad office
+Student: Hello, I'd like some information about studying abroad next year.
+Advisor: Of course. Do you have a country in mind?
+Student: I'm interested in Germany, because I'm studying engineering, and I've heard that the universities there are strong in that field.
+Advisor: They are. We have exchange agreements with three German universities. The programme lasts one semester, and you would take courses in English, although you'll also need to take a beginner German class.
+Student: How much would it cost?
+Advisor: You'd pay the same tuition as here, but you would need to cover your own travel and living costs. There are scholarships for which you could apply; the deadline is the fifteenth of November.
+Student: That's only two weeks away. What documents do I need?
+Advisor: A transcript, a short essay about why you want to go, and a recommendation letter from a professor. I'll give you a checklist.
+---
+Q|conversation|a|What does the student want to do?|Study in Germany for a semester|Work as an engineer in Germany|Change his major to German|Teach English abroad|The student asks about studying abroad in Germany next year.
+Q|detail|a|What language will most of the courses be taught in?|English|German|French|Both English and German equally|The advisor says that he would take courses in English, plus a beginner German class.
+Q|detail|a|What does the student have to pay for himself?|Travel and living costs|Tuition fees|Application fees|Books only|The advisor says he pays the usual tuition but must cover travel and living expenses himself.
+Q|detail|a|What documents are mentioned for the scholarship application?|A transcript, an essay and a recommendation letter|A passport and a medical report|A bank statement and a CV|A language test and a photo|The advisor lists a transcript, a short essay and a recommendation letter.
+=== l10 | Conversation: Landlord and tenant
+Tenant: Hello, Mr. Brown. I'm calling about the heating in my apartment. It's been very weak since last week.
+Landlord: I'm sorry to hear that. Have you checked that the radiators are turned on?
+Tenant: Yes, and I also tried bleeding them, but only two of the five radiators get warm.
+Landlord: In that case, it could be a problem with the boiler. I'll call a technician. Would you be home tomorrow morning?
+Tenant: I work until two, but my neighbour has a spare key. She could let him in.
+Landlord: That would be fine, as long as you tell her in advance. I'll text you when I confirm the time.
+Tenant: Thanks. By the way, will I need to pay for the repair?
+Landlord: No, since it is part of the building system, I will cover the cost.
+---
+Q|conversation|a|Why is the tenant calling?|His heating is not working well|He wants to move out|He cannot pay the rent|He wants a new key|The tenant says the heating has been weak since last week.
+Q|detail|a|What does the tenant say about his radiators?|Only two of the five get warm|None of them work|All are broken|They are too hot|He says that only two out of five radiators become warm.
+Q|detail|a|How will the technician get into the apartment?|The neighbour will use a spare key|The tenant will take a day off|The landlord will wait outside|The door will be left open|The tenant explains that the neighbour has a spare key and can let the technician in.
+Q|detail|a|Who will pay for the repair?|The landlord|The tenant|The neighbour|The technician|The landlord says the repair is part of the building system and he will pay for it.
+=== l11 | Announcement: Snow closure
+Good evening. The university has announced that, because of the heavy snowstorm expected overnight, all classes on Wednesday will be cancelled. Offices will open two hours late, at ten in the morning, and only essential staff are asked to come in. The library will be closed all day, but online resources remain available. Students living in the dormitories should expect the dining hall to serve meals as usual, since staff have already arranged to stay on campus. Any exams scheduled for Wednesday will be rescheduled for next Monday, and affected students will receive an email with the new times. Please check the university website tomorrow morning for further updates, and stay safe if you must travel.
+---
+Q|announcement|a|What is the main topic of the announcement?|Cancelled classes because of a snowstorm|A new schedule for the dining hall|Details of exam results|Changes to dormitory rules|The speaker announces that classes will be cancelled because of the storm.
+Q|detail|a|What will happen to exams scheduled for Wednesday?|They will be held next Monday|They will take place online|They are cancelled permanently|They will be moved to Thursday|The speaker says they will be rescheduled for next Monday.
+Q|detail|a|What is said about the dining hall?|It will serve meals as usual|It will be closed all day|It will open only for lunch|It will serve only snacks|The speaker says dormitory students should expect meals as usual.
+=== l12 | Announcement: Parking lot closure
+Attention, all faculty and students. Lot B, the large parking lot near the library, will be closed this weekend for repainting. The closure begins Friday at six in the evening and will end on Monday at six in the morning. Vehicles left in the lot after Friday at six will be towed at the owner's expense. During this period, you may use Lot F, on the far side of the stadium, where parking will be free of charge, or you may take the shuttle from the train station. If you have a disability permit, special spaces will be reserved in front of the library. We apologise for the inconvenience and thank you for your cooperation.
+---
+Q|announcement|a|Why will Lot B be closed?|It is being repainted|It is being used for an event|It is being turned into a garden|It is too crowded|The speaker says Lot B is closing for repainting.
+Q|detail|a|What will happen to cars left in the lot?|They will be towed at the owner's cost|They will be moved to Lot F free|They will receive a warning|They will be locked in place|Cars in the lot after Friday at six will be towed at the owner's expense.
+Q|detail|a|What is available to people with disability permits?|Reserved spaces in front of the library|Free parking in Lot F only|A shuttle to Lot B|A discount on parking|The speaker says special spaces will be reserved in front of the library.
+=== l13 | Talk: Bioluminescence
+Professor: Today I want to introduce a fascinating phenomenon: bioluminescence, the ability of living things to produce their own light. It occurs through a chemical reaction in which a molecule called luciferin combines with oxygen, often helped by an enzyme. You may know fireflies, but most bioluminescent animals live in the ocean, especially in the deep sea, where sunlight never reaches. Why do they glow? Different species have different reasons. Some, like the anglerfish, use a glowing lure to attract prey. Others use light for defence: certain squid release a cloud of glowing fluid that confuses predators, much as other squid release ink. Still other animals use light for camouflage. A technique called counter-illumination allows some fish to produce light on their undersides, so that they match the faint sunlight from above and become hard to see from below. Finally, many species use flashes of light to communicate, for example to find mates. Because the light is produced with very little heat, bioluminescence is sometimes called cold light, and scientists are studying it for use in medical imaging.
+---
+Q|academic_talk|a|What is the main topic of the lecture?|How and why living things produce light|The life of fireflies in forests|The chemistry of ocean water|How deep-sea animals find food|The professor explains the chemical process of bioluminescence and several uses of the light.
+Q|detail|a|What does the anglerfish use light for?|To attract prey|To hide from predators|To find a mate|To warm its body|The professor says the anglerfish uses a glowing lure to attract prey.
+Q|detail|a|What is counter-illumination?|Producing light on the underside to match sunlight from above|Releasing a glowing cloud to confuse predators|Flashing light to find mates|Hiding in the dark on the sea floor|The technique lets fish match faint sunlight from above, so predators below have trouble seeing them.
+Q|rhetorical_purpose|a|Why does the professor mention that squid release ink?|To compare it with the glowing fluid some squid release|To explain how squid reproduce|To show that squid are not bioluminescent|To describe a new medical technique|The professor compares glowing fluid to ink as a way of confusing predators.
+=== l14 | Talk: Opportunity cost
+Lecturer: Let's talk about a key concept in economics called opportunity cost. The idea is that every choice involves giving up something else. The opportunity cost of a decision is the value of the next best alternative you did not choose. Suppose you have a free Saturday afternoon. You could work for three hours and earn forty-five dollars, or you could go to a concert that costs twenty dollars. Most people think the concert costs twenty dollars, but economists would say it costs sixty-five: the ticket price plus the forty-five dollars you gave up by not working. This way of thinking applies to governments, too. If a city decides to build a new stadium on a piece of land, the opportunity cost is not just the money for construction, but also the other uses for that land, such as a school or a park. Considering opportunity cost helps people see the true price of their choices, including costs that do not appear on any receipt.
+---
+Q|academic_talk|a|What is the lecture mainly about?|The idea that every choice has a cost in lost alternatives|How to earn money on weekends|The costs of building a stadium|How to budget for entertainment|The lecturer defines opportunity cost and applies it to personal and public decisions.
+Q|numbers_dates|a|According to the lecturer's example, what is the opportunity cost of going to the concert, in economists' terms?|Sixty-five dollars|Twenty dollars|Forty-five dollars|Twenty-five dollars|The ticket costs twenty dollars and the lost wages are forty-five dollars, together sixty-five.
+Q|detail|a|What does the lecturer say about the stadium example?|The land could have been used for a school or a park|The stadium would have no cost|Stadiums are always profitable|Cities should never build stadiums|The lecturer says the cost includes other possible uses of the land, such as a school or park.
+Q|inference|a|What can be inferred about costs "that do not appear on any receipt"?|They are real costs even if no money is paid|They can be ignored by economists|They are always very small|They are illegal|Opportunity cost includes lost alternatives that people do not pay for directly but still give up.

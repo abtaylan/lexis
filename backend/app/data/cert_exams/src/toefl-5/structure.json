@@ -1,0 +1,71 @@
+{
+ "groups": [
+  {
+   "key": "s1",
+   "title": "Build a Sentence",
+   "passage": "Choose the sentence in which the words are in the correct order.",
+   "qs": [
+    {
+     "q": "Words: could / you / me / tell / where / the station / is",
+     "o": [
+      "Could you tell me where the station is?",
+      "Could you tell me where is the station?",
+      "Could you me tell where the station is?",
+      "You could tell me where is the station?"
+     ],
+     "c": "a",
+     "e": "In an embedded question the word order is normal (subject then verb): \"where the station is\".",
+     "t": "build_sentence"
+    },
+    {
+     "q": "Words: the professor / whose / lecture / I / attended / is / famous",
+     "o": [
+      "The professor whose lecture I attended is famous.",
+      "The professor whose I attended lecture is famous.",
+      "The professor I attended whose lecture is famous.",
+      "Whose lecture the professor I attended is famous."
+     ],
+     "c": "a",
+     "e": "The relative clause \"whose lecture I attended\" directly follows the noun it describes.",
+     "t": "build_sentence"
+    },
+    {
+     "q": "Words: not / until / she / did / the results / see / she / realised / her mistake",
+     "o": [
+      "Not until she saw the results did she realise her mistake.",
+      "Not until she saw the results she realised her mistake did.",
+      "Not until did she saw the results she realised her mistake.",
+      "Until not she saw the results did she realise her mistake."
+     ],
+     "c": "a",
+     "e": "After a negative time expression at the start, the main clause uses inversion: \"did she realise\".",
+     "t": "build_sentence"
+    },
+    {
+     "q": "Words: he / has / been / working / here / since / 2019",
+     "o": [
+      "He has been working here since 2019.",
+      "He has working been here since 2019.",
+      "He been has working here since 2019.",
+      "He has been here working since 2019 since."
+     ],
+     "c": "a",
+     "e": "The present perfect continuous is formed as \"has been working\", followed by place and time.",
+     "t": "build_sentence"
+    },
+    {
+     "q": "Words: too / tired / was / she / to / finish / the book",
+     "o": [
+      "She was too tired to finish the book.",
+      "She was tired too to finish the book.",
+      "She too was tired to the book finish.",
+      "Too she was tired to finish the book."
+     ],
+     "c": "a",
+     "e": "The structure \"too + adjective + to + verb\" expresses that something prevents the action.",
+     "t": "build_sentence"
+    }
+   ]
+  }
+ ]
+}

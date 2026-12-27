@@ -1,0 +1,71 @@
+{
+ "groups": [
+  {
+   "key": "s1",
+   "title": "Build a Sentence",
+   "passage": "Choose the sentence in which the words are in the correct order.",
+   "qs": [
+    {
+     "q": "Words: has / the train / already / left / station / the / from",
+     "o": [
+      "The train has already left from the station.",
+      "The train already has left from the station.",
+      "Has the train already left the from station.",
+      "The train left already has from the station."
+     ],
+     "c": "a",
+     "e": "The adverb \"already\" is placed between the auxiliary \"has\" and the participle \"left\".",
+     "t": "build_sentence"
+    },
+    {
+     "q": "Words: I / wonder / will / whether / she / come / to the party",
+     "o": [
+      "I wonder whether she will come to the party.",
+      "I wonder whether will she come to the party.",
+      "I wonder will she whether come to the party.",
+      "Whether I wonder she will come to the party."
+     ],
+     "c": "a",
+     "e": "After \"I wonder whether\" the clause uses normal order, subject first and then the verb.",
+     "t": "build_sentence"
+    },
+    {
+     "q": "Words: so / the exam / was / difficult / that / failed / many students",
+     "o": [
+      "The exam was so difficult that many students failed.",
+      "The exam was difficult so that many students failed.",
+      "So the exam difficult was that many students failed.",
+      "The exam so was difficult that failed many students."
+     ],
+     "c": "a",
+     "e": "The structure \"so + adjective + that\" expresses result, and \"so\" comes right after \"was\".",
+     "t": "build_sentence"
+    },
+    {
+     "q": "Words: rarely / do / eat / out / we",
+     "o": [
+      "We rarely eat out.",
+      "We do rarely eat out.",
+      "Rarely we eat out.",
+      "We eat rarely out."
+     ],
+     "c": "a",
+     "e": "The adverb of frequency \"rarely\" is placed before the main verb in a simple statement.",
+     "t": "build_sentence"
+    },
+    {
+     "q": "Words: the report / by / completed / was / Friday / the team / and / sent",
+     "o": [
+      "The report was completed by the team and sent on Friday.",
+      "The report completed was by the team and sent on Friday.",
+      "By the team was the report completed and Friday on sent.",
+      "The team was completed by the report and sent on Friday."
+     ],
+     "c": "a",
+     "e": "A passive sentence is built with the subject, \"was\" and the past participle, followed by the agent with \"by\".",
+     "t": "build_sentence"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "groups": [
+  {
+   "key": "s1",
+   "title": "Build a Sentence",
+   "passage": "Choose the sentence in which the words are in the correct order.",
+   "qs": [
+    {
+     "q": "Words: have / you / how long / lived / here",
+     "o": [
+      "How long have you lived here?",
+      "How long you have lived here?",
+      "How have you long lived here?",
+      "Have you how long lived here?"
+     ],
+     "c": "a",
+     "e": "In a question with \"how long\" the auxiliary \"have\" comes before the subject \"you\".",
+     "t": "build_sentence"
+    },
+    {
+     "q": "Words: the manager / told / us / to arrive / early / tomorrow",
+     "o": [
+      "The manager told us to arrive early tomorrow.",
+      "The manager told to arrive us early tomorrow.",
+      "The manager us told to arrive early tomorrow.",
+      "Told the manager us to arrive early tomorrow."
+     ],
+     "c": "a",
+     "e": "The pattern is verb + object + infinitive: \"told us to arrive\".",
+     "t": "build_sentence"
+    },
+    {
+     "q": "Words: she / is / the student / whose / won / project / the prize",
+     "o": [
+      "She is the student whose project won the prize.",
+      "She is the student whose won project the prize.",
+      "She is the student whose project the prize won.",
+      "The student she is whose project won the prize."
+     ],
+     "c": "a",
+     "e": "The relative clause \"whose project won the prize\" has a subject (project), a verb (won) and an object (the prize).",
+     "t": "build_sentence"
+    },
+    {
+     "q": "Words: hardly / had / I / arrived / when / the meeting / began",
+     "o": [
+      "Hardly had I arrived when the meeting began.",
+      "Hardly I had arrived when the meeting began.",
+      "Hardly had arrived I when the meeting began.",
+      "I hardly had arrived when began the meeting."
+     ],
+     "c": "a",
+     "e": "After \"Hardly\" at the start, inversion is used: the auxiliary \"had\" comes before the subject \"I\".",
+     "t": "build_sentence"
+    },
+    {
+     "q": "Words: it / was / such / a / good / film / that / we / watched / it / twice",
+     "o": [
+      "It was such a good film that we watched it twice.",
+      "It was a such good film that we watched it twice.",
+      "It was such good a film that we watched it twice.",
+      "Such it was a good film that we watched it twice."
+     ],
+     "c": "a",
+     "e": "The correct order with a singular noun is \"such + a + adjective + noun\".",
+     "t": "build_sentence"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,462 @@
+{
+ "groups": [
+  {
+   "key": "l1",
+   "title": "Listen and Choose a Response 1",
+   "passage": "Woman: Do you know if the cafeteria is still open?",
+   "qs": [
+    {
+     "q": "What is the best response to the speaker?",
+     "o": [
+      "Yes, it stays open until eight tonight.",
+      "No, I don't like the food there.",
+      "It was built about ten years ago.",
+      "I usually bring a sandwich from home."
+     ],
+     "c": "a",
+     "e": "The question asks about opening status, so the answer must give that information.",
+     "t": "listen_response"
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "Listen and Choose a Response 2",
+   "passage": "Man: I'm sorry I'm late. The traffic was terrible.",
+   "qs": [
+    {
+     "q": "What is the best response to the speaker?",
+     "o": [
+      "That's okay, we've only just started.",
+      "I'll drive to the airport tomorrow.",
+      "The traffic lights are new here.",
+      "You should have bought a car."
+     ],
+     "c": "a",
+     "e": "The speaker apologises, so the polite reply accepts the apology and reassures him.",
+     "t": "listen_response"
+    }
+   ]
+  },
+  {
+   "key": "l3",
+   "title": "Listen and Choose a Response 3",
+   "passage": "Woman: Could you recommend a good place to buy used textbooks?",
+   "qs": [
+    {
+     "q": "What is the best response to the speaker?",
+     "o": [
+      "Try the student bookstore on Pine Street.",
+      "I read this book last year.",
+      "The textbooks are too heavy to carry.",
+      "Sometimes I study at the library."
+     ],
+     "c": "a",
+     "e": "The speaker asks for a recommendation, so naming a place to buy books answers her question.",
+     "t": "listen_response"
+    }
+   ]
+  },
+  {
+   "key": "l4",
+   "title": "Listen and Choose a Response 4",
+   "passage": "Man: Have you decided what to study next semester?",
+   "qs": [
+    {
+     "q": "What is the best response to the speaker?",
+     "o": [
+      "Not yet, but I'm leaning towards economics.",
+      "I studied until midnight yesterday.",
+      "The semester starts on a Monday.",
+      "My classes are on the third floor."
+     ],
+     "c": "a",
+     "e": "The question is about a decision, so a reply that explains the current state of thinking is natural.",
+     "t": "listen_response"
+    }
+   ]
+  },
+  {
+   "key": "l5",
+   "title": "Listen and Choose a Response 5",
+   "passage": "Woman: I can't find my student card anywhere.",
+   "qs": [
+    {
+     "q": "What is the best response to the speaker?",
+     "o": [
+      "Have you checked at the security office?",
+      "I hope you enjoy the card game.",
+      "It costs about five dollars.",
+      "My card is blue and white."
+     ],
+     "c": "a",
+     "e": "The speaker reports a lost item, and suggesting where to look is the most helpful response.",
+     "t": "listen_response"
+    }
+   ]
+  },
+  {
+   "key": "l6",
+   "title": "Listen and Choose a Response 6",
+   "passage": "Man: Is it okay if I sit here, or is someone using this seat?",
+   "qs": [
+    {
+     "q": "What is the best response to the speaker?",
+     "o": [
+      "Go ahead, it's free.",
+      "I bought it last week.",
+      "It's a very comfortable chair.",
+      "The seats are made of leather."
+     ],
+     "c": "a",
+     "e": "The speaker asks for permission, and \"go ahead\" gives it.",
+     "t": "listen_response"
+    }
+   ]
+  },
+  {
+   "key": "l7",
+   "title": "Listen and Choose a Response 7",
+   "passage": "Woman: What time does the movie start tonight?",
+   "qs": [
+    {
+     "q": "What is the best response to the speaker?",
+     "o": [
+      "At seven thirty, I think.",
+      "It was directed by a famous woman.",
+      "About two hours long.",
+      "I saw it with my sister."
+     ],
+     "c": "a",
+     "e": "The question asks about time, so a reply with a clock time answers it.",
+     "t": "listen_response"
+    }
+   ]
+  },
+  {
+   "key": "l8",
+   "title": "Listen and Choose a Response 8",
+   "passage": "Man: I really enjoyed the concert last night, didn't you?",
+   "qs": [
+    {
+     "q": "What is the best response to the speaker?",
+     "o": [
+      "Yes, the band was fantastic.",
+      "No, the tickets are on the table.",
+      "It starts at the concert hall.",
+      "I will buy a ticket tomorrow."
+     ],
+     "c": "a",
+     "e": "The speaker asks for an opinion about a past event, and agreeing with praise answers it.",
+     "t": "listen_response"
+    }
+   ]
+  },
+  {
+   "key": "l9",
+   "title": "Conversation: Dormitory key problem",
+   "passage": "Student: Hi, I locked myself out of my room, and my roommate is away until tomorrow.\nStaff: That happens a lot. Can I see your student ID, please?\nStudent: Here you are. I live in Hartley Hall, room 212.\nStaff: Okay. I can lend you a temporary key, but you have to return it before five o'clock tomorrow. If you don't, you'll be charged a replacement fee of forty dollars, which is the cost of changing the lock.\nStudent: Forty dollars? That's a lot. I'll make sure I bring it back in the morning.\nStaff: Also, you can ask the resident advisor on your floor for help in the evenings. He has a spare set. It might save you a trip next time.\nStudent: That's good to know. I didn't realise there was a spare set on the floor.",
+   "qs": [
+    {
+     "q": "What problem does the student have?",
+     "o": [
+      "He cannot enter his room",
+      "He lost his student card",
+      "He has no roommate",
+      "He wants to change rooms"
+     ],
+     "c": "a",
+     "e": "The student says he locked himself out of his room.",
+     "t": "conversation"
+    },
+    {
+     "q": "What must the student do to avoid a fee?",
+     "o": [
+      "Return the temporary key before five o'clock tomorrow",
+      "Give the staff member his ID permanently",
+      "Ask his roommate to pay for it",
+      "Change the lock himself"
+     ],
+     "c": "a",
+     "e": "The staff member says the key has to be returned before five the next day or a replacement fee will be charged.",
+     "t": "detail"
+    },
+    {
+     "q": "How much is the replacement fee?",
+     "o": [
+      "Forty dollars",
+      "Fourteen dollars",
+      "Four dollars",
+      "Four hundred dollars"
+     ],
+     "c": "a",
+     "e": "The staff member mentions a fee of forty dollars, the cost of changing the lock.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "What does the staff member say about the resident advisor?",
+     "o": [
+      "He keeps a spare set of keys on the floor",
+      "He works only in the mornings",
+      "He charges a small fee for help",
+      "He lives in room 212"
+     ],
+     "c": "a",
+     "e": "The staff member says the advisor has a spare set and can help in the evenings.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l10",
+   "title": "Conversation: Course selection",
+   "passage": "Student: Hello, Dr. Patel. I need help choosing my courses for next semester. I'm interested in both statistics and psychology.\nAdvisor: Well, many students combine them. Have you taken the introductory course in psychology?\nStudent: Yes, last year, and I got an A. I'd like to take Research Methods now, but it overlaps with the Advanced Statistics class on Tuesdays.\nAdvisor: I see. Research Methods is also offered on Thursday evenings, though only to students who have completed the statistics requirement.\nStudent: I'd finish it this semester, so I'd have it before the course starts, right?\nAdvisor: Technically, yes, but I'd have to contact the professor to get permission. Let me do that today, and I will email you tomorrow.\nStudent: Thank you. If it doesn't work out, I'll just take Cognitive Psychology instead.",
+   "qs": [
+    {
+     "q": "What does the student want to do?",
+     "o": [
+      "Take two courses that are scheduled at the same time",
+      "Drop a statistics course",
+      "Change his major to physics",
+      "Speak with a professor about grades"
+     ],
+     "c": "a",
+     "e": "The student wants Research Methods, which overlaps with Advanced Statistics on Tuesdays.",
+     "t": "conversation"
+    },
+    {
+     "q": "What alternative time is mentioned for Research Methods?",
+     "o": [
+      "Thursday evenings",
+      "Tuesday evenings",
+      "Friday mornings",
+      "Monday afternoons"
+     ],
+     "c": "a",
+     "e": "The advisor says the course is also offered on Thursday evenings.",
+     "t": "detail"
+    },
+    {
+     "q": "What does the advisor promise to do?",
+     "o": [
+      "Contact the professor about permission",
+      "Cancel the Tuesday statistics class",
+      "Register the student automatically",
+      "Change the course schedule"
+     ],
+     "c": "a",
+     "e": "The advisor will contact the professor today and then email the student the next day.",
+     "t": "detail"
+    },
+    {
+     "q": "What will the student probably do if he cannot get permission?",
+     "o": [
+      "Take Cognitive Psychology",
+      "Leave the university",
+      "Repeat the introductory course",
+      "Take two statistics courses"
+     ],
+     "c": "a",
+     "e": "He says that if it does not work out he will take Cognitive Psychology instead.",
+     "t": "inference"
+    }
+   ]
+  },
+  {
+   "key": "l11",
+   "title": "Announcement: Library holiday hours",
+   "passage": "Attention, library users. During the winter holiday, the main library will operate on a reduced schedule. From December twentieth to January first, the building will be open from nine in the morning until five in the afternoon, and it will be completely closed on December twenty-fifth and January first. The twenty-four-hour study area on the ground floor will remain open to students with a valid ID, but the café will be closed for the entire period. Books that are due during the holidays will be automatically renewed until January tenth, so you do not need to visit the desk. Regular hours resume on January second.",
+   "qs": [
+    {
+     "q": "What is the announcement about?",
+     "o": [
+      "The library's schedule during the winter holiday",
+      "A new collection of books",
+      "The opening of a café",
+      "A change in borrowing fees"
+     ],
+     "c": "a",
+     "e": "The speaker describes reduced opening hours and other arrangements during the holidays.",
+     "t": "announcement"
+    },
+    {
+     "q": "What will happen to books due during the holidays?",
+     "o": [
+      "They will be renewed automatically",
+      "They must be returned by December 20",
+      "They can be returned to the café",
+      "They will incur a late fee"
+     ],
+     "c": "a",
+     "e": "The speaker says books due in the holiday period will be renewed automatically until January tenth.",
+     "t": "detail"
+    },
+    {
+     "q": "Which area will stay open all day and night?",
+     "o": [
+      "The ground-floor study area",
+      "The café",
+      "The reference desk",
+      "The computer lab"
+     ],
+     "c": "a",
+     "e": "The ground-floor study area remains open for students with a valid ID.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l12",
+   "title": "Announcement: New student orientation",
+   "passage": "Welcome, new students, to orientation week. Today's schedule begins with a campus tour at ten o'clock, leaving from the front steps of the administration building. At noon, free lunch will be served in the student centre, where you can meet representatives from over fifty clubs. In the afternoon, there will be two workshops: one on managing your time, and another on using the online learning system. Please note that the workshop on the online system has been moved to Room 305, since the original room is being repaired. Tomorrow, the bank on campus will open special accounts for students, and you should bring your passport or national ID. Finally, don't forget to collect your welcome packet at the registration table before you leave today.",
+   "qs": [
+    {
+     "q": "Who is the speaker mainly addressing?",
+     "o": [
+      "Students who have just arrived at the university",
+      "Professors preparing their classes",
+      "Parents of graduating students",
+      "Employees of the campus bank"
+     ],
+     "c": "a",
+     "e": "The speaker welcomes new students and describes the orientation schedule.",
+     "t": "announcement"
+    },
+    {
+     "q": "Why has the workshop on the online system been moved?",
+     "o": [
+      "The original room is being repaired",
+      "Too many students signed up",
+      "The professor is not available",
+      "The system is not working today"
+     ],
+     "c": "a",
+     "e": "The speaker says the original room is being repaired, so the workshop is in Room 305.",
+     "t": "detail"
+    },
+    {
+     "q": "What should students bring to the bank tomorrow?",
+     "o": [
+      "A passport or national ID",
+      "A letter from the university",
+      "Money for a deposit",
+      "A photo of their family"
+     ],
+     "c": "a",
+     "e": "The speaker says students need to bring a passport or national ID to open an account.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l13",
+   "title": "Talk: How the Moon formed",
+   "passage": "Professor: Let's turn to a question that puzzled scientists for centuries: how did the Moon form? Early theories suggested that the Moon was a separate object captured by Earth's gravity, but this idea had a problem. Captured objects usually keep very different compositions, and moon rocks brought back by the Apollo missions turned out to be remarkably similar to Earth's outer layers. Today, most scientists support the giant-impact hypothesis. According to this theory, about four and a half billion years ago, a planet-sized body, which scientists call Theia, collided with the young Earth. The collision threw enormous amounts of hot debris into orbit, and over time this debris gathered together to form the Moon. This explains the similarity in composition, and it also explains why the Moon has a much smaller iron core than Earth, since most of the heavy iron from both bodies stayed with the Earth. Of course, the theory is not perfect. Some computer simulations suggest the Moon should contain more material from Theia than the samples show, and researchers are still working on the puzzle.",
+   "qs": [
+    {
+     "q": "What is the main topic of the talk?",
+     "o": [
+      "The leading explanation of how the Moon formed",
+      "The history of the Apollo missions",
+      "How planets are captured by gravity",
+      "The structure of Earth's iron core"
+     ],
+     "c": "a",
+     "e": "The professor discusses theories of lunar origin and focuses on the giant-impact hypothesis.",
+     "t": "academic_talk"
+    },
+    {
+     "q": "Why was the capture theory considered problematic?",
+     "o": [
+      "Moon rocks are similar to Earth's outer layers",
+      "The Moon is too heavy to be captured",
+      "Earth has no gravity in its outer layers",
+      "The Apollo missions found no rocks"
+     ],
+     "c": "a",
+     "e": "Captured objects usually differ in composition, but moon rocks closely resemble Earth's outer layers.",
+     "t": "detail"
+    },
+    {
+     "q": "What does the giant-impact hypothesis say?",
+     "o": [
+      "A planet-sized body hit Earth and created debris that formed the Moon",
+      "The Moon split off from the Sun",
+      "Earth captured a comet that became the Moon",
+      "Earth and the Moon formed at the same time from clouds"
+     ],
+     "c": "a",
+     "e": "The professor describes a collision with Theia that threw debris into orbit, which later formed the Moon.",
+     "t": "detail"
+    },
+    {
+     "q": "Why does the professor mention computer simulations at the end?",
+     "o": [
+      "To show that the theory still has unsolved problems",
+      "To prove that the theory is correct",
+      "To explain how to build a model of the Moon",
+      "To criticise the Apollo missions"
+     ],
+     "c": "a",
+     "e": "She notes that simulations suggest more material from Theia than found, so the puzzle is not completely solved.",
+     "t": "rhetorical_purpose"
+    }
+   ]
+  },
+  {
+   "key": "l14",
+   "title": "Talk: Social proof in marketing",
+   "passage": "Lecturer: In marketing, there is a concept known as social proof. It means that people look at what others are doing to decide how to behave, especially when they are uncertain. A classic example is a restaurant with a long line outside. Passers-by assume the food must be good and are more likely to join the line. Companies use this idea all the time. Online stores show customer reviews, and some websites display messages such as, \"Five hundred people bought this product today.\" One hotel conducted an experiment: in half of its rooms, cards encouraged guests to reuse their towels to protect the environment, and in the other half, the cards said that most guests reused their towels. The second group reused towels significantly more often. Importantly, social proof works best when people can identify with the others. A message about \"guests in this very room\" was even more effective than a message about guests in general.",
+   "qs": [
+    {
+     "q": "What is the lecture mainly about?",
+     "o": [
+      "How people copy the behaviour of others when making decisions",
+      "Why restaurants need long lines",
+      "How hotels can reduce their costs",
+      "How to write effective customer reviews"
+     ],
+     "c": "a",
+     "e": "The lecturer defines social proof and gives examples of how it influences behaviour.",
+     "t": "academic_talk"
+    },
+    {
+     "q": "Why do passers-by join the line outside a restaurant?",
+     "o": [
+      "They assume that the food must be good",
+      "They are given a discount",
+      "They are hungry and in a hurry",
+      "They know the restaurant owner"
+     ],
+     "c": "a",
+     "e": "The lecturer says passers-by assume a restaurant with a long line must serve good food.",
+     "t": "detail"
+    },
+    {
+     "q": "What did the hotel experiment show?",
+     "o": [
+      "Guests reused towels more when told that most guests did",
+      "Guests ignored all messages on cards",
+      "Environmental messages worked best",
+      "Guests preferred to use new towels every day"
+     ],
+     "c": "a",
+     "e": "The second group, which read that most guests reused towels, did so significantly more often.",
+     "t": "detail"
+    },
+    {
+     "q": "What can be inferred about the message \"guests in this very room\"?",
+     "o": [
+      "People respond more strongly to similar others",
+      "People distrust messages on cards",
+      "Hotels should remove their cards",
+      "Rooms with more guests are cleaner"
+     ],
+     "c": "a",
+     "e": "The lecturer says the message about guests in the same room was more effective because people identify with them.",
+     "t": "inference"
+    }
+   ]
+  }
+ ]
+}

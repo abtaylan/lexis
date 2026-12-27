@@ -1,0 +1,462 @@
+{
+ "groups": [
+  {
+   "key": "l1",
+   "title": "Listen and Choose a Response 1",
+   "passage": "Man: Would you mind closing the window? It's getting cold in here.",
+   "qs": [
+    {
+     "q": "What is the best response to the speaker?",
+     "o": [
+      "Sure, I'll close it right now.",
+      "Yes, it was open yesterday, too.",
+      "I don't have any windows at home.",
+      "The weather report was wrong again."
+     ],
+     "c": "a",
+     "e": "The speaker politely asks for a favour, so agreeing to do it is the natural reply.",
+     "t": "listen_response"
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "Listen and Choose a Response 2",
+   "passage": "Woman: How long have you been working at the bookstore?",
+   "qs": [
+    {
+     "q": "What is the best response to the speaker?",
+     "o": [
+      "Almost three years now.",
+      "About two kilometres from here.",
+      "Only on the second floor.",
+      "It opens at nine every morning."
+     ],
+     "c": "a",
+     "e": "The question asks about duration of employment, so a length of time answers it.",
+     "t": "listen_response"
+    }
+   ]
+  },
+  {
+   "key": "l3",
+   "title": "Listen and Choose a Response 3",
+   "passage": "Man: I missed the first part of the lecture. Do you have notes I could borrow?",
+   "qs": [
+    {
+     "q": "What is the best response to the speaker?",
+     "o": [
+      "Of course, I'll send you a copy tonight.",
+      "The lecture was about marine biology.",
+      "I usually sit in the back row.",
+      "You should have arrived much earlier."
+     ],
+     "c": "a",
+     "e": "The speaker asks to borrow notes, and offering a copy directly answers that request.",
+     "t": "listen_response"
+    }
+   ]
+  },
+  {
+   "key": "l4",
+   "title": "Listen and Choose a Response 4",
+   "passage": "Woman: Excuse me, does this bus go to the university?",
+   "qs": [
+    {
+     "q": "What is the best response to the speaker?",
+     "o": [
+      "Yes, it stops right in front of the main gate.",
+      "No, I study at a different school.",
+      "The bus was very crowded this morning.",
+      "It costs two dollars for a ticket."
+     ],
+     "c": "a",
+     "e": "The question asks about the bus route, so confirming the destination is the correct answer.",
+     "t": "listen_response"
+    }
+   ]
+  },
+  {
+   "key": "l5",
+   "title": "Listen and Choose a Response 5",
+   "passage": "Man: I'm thinking of joining the hiking club. Have you ever gone with them?",
+   "qs": [
+    {
+     "q": "What is the best response to the speaker?",
+     "o": [
+      "Twice, and both trips were really well organized.",
+      "I prefer to take the train to work.",
+      "The club meets in the science building.",
+      "My boots are too small for me now."
+     ],
+     "c": "a",
+     "e": "The question asks about past experience with the club, so telling how many times and how it went fits.",
+     "t": "listen_response"
+    }
+   ]
+  },
+  {
+   "key": "l6",
+   "title": "Listen and Choose a Response 6",
+   "passage": "Woman: The printer on the second floor isn't working again.",
+   "qs": [
+    {
+     "q": "What is the best response to the speaker?",
+     "o": [
+      "I'll let the technician know this afternoon.",
+      "It prints about twenty pages a minute.",
+      "I bought a new one for my apartment.",
+      "The second floor is the quietest one."
+     ],
+     "c": "a",
+     "e": "The speaker reports a problem, and promising to inform the technician is a helpful reply.",
+     "t": "listen_response"
+    }
+   ]
+  },
+  {
+   "key": "l7",
+   "title": "Listen and Choose a Response 7",
+   "passage": "Man: Would you like to split a pizza for dinner?",
+   "qs": [
+    {
+     "q": "What is the best response to the speaker?",
+     "o": [
+      "Sounds good, as long as there are no mushrooms.",
+      "I ate dinner at the library yesterday.",
+      "The pizza shop is on Fifth Street.",
+      "It takes about thirty minutes by car."
+     ],
+     "c": "a",
+     "e": "The speaker makes an invitation, and accepting with a small condition is the natural answer.",
+     "t": "listen_response"
+    }
+   ]
+  },
+  {
+   "key": "l8",
+   "title": "Listen and Choose a Response 8",
+   "passage": "Woman: Your presentation was great, but it ran a little long.",
+   "qs": [
+    {
+     "q": "What is the best response to the speaker?",
+     "o": [
+      "Thanks, I'll try to shorten it next time.",
+      "I didn't see any slides during it.",
+      "It was held in the main auditorium.",
+      "You presented on a different day."
+     ],
+     "c": "a",
+     "e": "The speaker gives praise and mild criticism, so thanking her and promising to improve is a suitable reply.",
+     "t": "listen_response"
+    }
+   ]
+  },
+  {
+   "key": "l9",
+   "title": "Conversation: Booking a study room",
+   "passage": "Student: Hi, I'd like to reserve a group study room for Friday afternoon, if possible.\nLibrarian: Let me check. We have Room B free from two until four, but Room A is already taken the whole afternoon.\nStudent: Room B would be fine. There will be five of us, though. Does it fit that many?\nLibrarian: It seats six, so you're fine. Do you need the projector? It costs nothing, but you have to sign for it at this desk.\nStudent: Yes, please. We're practising a presentation for a class.\nLibrarian: Okay. Please note that the room must be cleaned up and the whiteboard erased by four, because another group has it right after you. Also, if no one arrives within fifteen minutes of your start time, the booking is cancelled automatically.\nStudent: Understood. One of us will be there at two o'clock sharp.",
+   "qs": [
+    {
+     "q": "Why does the student go to the library desk?",
+     "o": [
+      "To reserve a room for a group activity",
+      "To return a book that is overdue",
+      "To ask about printing services",
+      "To find a quiet place to read alone"
+     ],
+     "c": "a",
+     "e": "The student asks to reserve a group study room for Friday afternoon to practise a presentation.",
+     "t": "conversation"
+    },
+    {
+     "q": "Why can the student not use Room A?",
+     "o": [
+      "It is already booked all afternoon",
+      "It is too small for five people",
+      "It does not have a projector",
+      "It is closed for cleaning"
+     ],
+     "c": "a",
+     "e": "The librarian says Room A is taken the whole afternoon, so Room B is offered.",
+     "t": "detail"
+    },
+    {
+     "q": "What must the students do before four o'clock?",
+     "o": [
+      "Clean the room and erase the whiteboard",
+      "Return the projector to another building",
+      "Pay a fee at the front desk",
+      "Register the names of all group members"
+     ],
+     "c": "a",
+     "e": "The librarian says the room must be cleaned up and the whiteboard erased by four because another group follows.",
+     "t": "detail"
+    },
+    {
+     "q": "What happens if nobody arrives within fifteen minutes?",
+     "o": [
+      "The reservation is cancelled automatically",
+      "The group has to pay a late fee",
+      "The librarian calls the student by phone",
+      "The room is given to the next group on the list"
+     ],
+     "c": "a",
+     "e": "The librarian states that the booking is cancelled automatically after fifteen minutes without arrival.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l10",
+   "title": "Conversation: Extending a deadline",
+   "passage": "Student: Professor Reyes, do you have a minute? I wanted to ask about the research paper due on Monday.\nProfessor: Of course. Is something wrong?\nStudent: Well, I interviewed three people for my survey, but one of them cancelled yesterday. I'd like to replace that interview, and I probably need until Thursday to do it properly.\nProfessor: I understand, but I've already set the deadline for everyone, and I can't make an exception just because of a cancelled appointment. What I can do is allow you to hand in the main draft on Monday and add the missing interview as an appendix by Thursday.\nStudent: That sounds like a good compromise. Will the appendix count towards my grade?\nProfessor: Yes, but only a small part. The main argument and the analysis make up most of the grade, so make sure those are finished by Monday.\nStudent: Okay, thank you. I'll start writing the analysis this weekend.",
+   "qs": [
+    {
+     "q": "Why does the student visit the professor?",
+     "o": [
+      "To ask for more time to complete a paper",
+      "To complain about a grade he received",
+      "To ask for advice on choosing a major",
+      "To cancel an interview with the professor"
+     ],
+     "c": "a",
+     "e": "The student explains that an interview cancelled and he wants until Thursday to replace it.",
+     "t": "conversation"
+    },
+    {
+     "q": "Why can the professor not simply move the deadline for the student?",
+     "o": [
+      "The deadline applies to all students equally",
+      "The paper has already been graded",
+      "The university does not allow extensions",
+      "The professor is travelling next week"
+     ],
+     "c": "a",
+     "e": "The professor says the deadline is already set for everyone and he cannot make an exception for a cancellation.",
+     "t": "detail"
+    },
+    {
+     "q": "What compromise does the professor suggest?",
+     "o": [
+      "Hand in the main draft Monday and add the interview later",
+      "Submit a shorter paper on Monday only",
+      "Skip the interview and write about something else",
+      "Present the results in class instead of writing"
+     ],
+     "c": "a",
+     "e": "The professor offers Monday for the main draft and Thursday for the appendix with the missing interview.",
+     "t": "detail"
+    },
+    {
+     "q": "What can be inferred about the grade of the paper?",
+     "o": [
+      "The analysis is more important than the appendix",
+      "The appendix is the most valuable part",
+      "The interviews carry no weight at all",
+      "The introduction decides the whole grade"
+     ],
+     "c": "a",
+     "e": "The professor says the appendix counts only a little while the main argument and analysis make up most of the grade.",
+     "t": "inference"
+    }
+   ]
+  },
+  {
+   "key": "l11",
+   "title": "Announcement: Campus shuttle changes",
+   "passage": "Attention, students and staff. Beginning next Monday, the campus shuttle will follow a new route. The shuttle will no longer stop at the North Parking Lot, because construction of the new science building has closed the road. Instead, it will stop at the East Gate, a three-minute walk from the parking lot. The first shuttle of the day will leave the train station at six forty-five, fifteen minutes earlier than before, to help students with early classes. During exam week, shuttles will run every ten minutes rather than every twenty. The updated timetable will be posted on the transportation website this Friday, and paper copies will be available at the information desk.",
+   "qs": [
+    {
+     "q": "What is the main purpose of the announcement?",
+     "o": [
+      "To inform people about changes to the shuttle service",
+      "To announce the opening of a new science building",
+      "To ask students to park in the North Lot",
+      "To advertise a new train line"
+     ],
+     "c": "a",
+     "e": "The speaker explains the new route, earlier start and exam-week frequency of the campus shuttle.",
+     "t": "announcement"
+    },
+    {
+     "q": "Why will the shuttle stop using the North Parking Lot?",
+     "o": [
+      "Building work has closed the road",
+      "The lot has been permanently sold",
+      "There are too few passengers there",
+      "The lot is being repaired for the winter"
+     ],
+     "c": "a",
+     "e": "The announcement says construction of the science building has closed the road.",
+     "t": "detail"
+    },
+    {
+     "q": "How often will shuttles run during exam week?",
+     "o": [
+      "Every ten minutes",
+      "Every twenty minutes",
+      "Every thirty minutes",
+      "Every fifteen minutes"
+     ],
+     "c": "a",
+     "e": "The speaker says that during exam week shuttles run every ten minutes rather than every twenty.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l12",
+   "title": "Announcement: Museum tour",
+   "passage": "Good afternoon, visitors. The Maritime Museum will close at four o'clock today instead of six, because of a private event in the main hall. Visitors who bought tickets online can use them again tomorrow or any other day this month. A guided tour of the ship models gallery will begin in ten minutes at the information desk. The tour lasts forty-five minutes and is free with admission, but it is limited to twenty people, so please arrive early. Please remember that photography is allowed in all galleries, but flash photography is not permitted near the historic maps. Thank you for visiting.",
+   "qs": [
+    {
+     "q": "What is announced about today's opening hours?",
+     "o": [
+      "The museum will close earlier than usual",
+      "The museum will open later than usual",
+      "The museum will stay open until midnight",
+      "The museum is closed all day"
+     ],
+     "c": "a",
+     "e": "The speaker says the museum will close at four o'clock instead of six.",
+     "t": "announcement"
+    },
+    {
+     "q": "What can visitors with online tickets do?",
+     "o": [
+      "Use them on another day this month",
+      "Exchange them for a free guidebook",
+      "Get a refund at the information desk",
+      "Visit the special event in the main hall"
+     ],
+     "c": "a",
+     "e": "The announcement says online tickets can be used again tomorrow or any other day this month.",
+     "t": "detail"
+    },
+    {
+     "q": "What is NOT allowed near the historic maps?",
+     "o": [
+      "Flash photography",
+      "Any kind of photography",
+      "Eating and drinking",
+      "Talking in groups"
+     ],
+     "c": "a",
+     "e": "Photography is allowed everywhere, but flash photography is not permitted near the historic maps.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l13",
+   "title": "Talk: Why leaves change colour",
+   "passage": "Professor: Today I'd like to talk about why leaves change colour in autumn. During spring and summer, leaves are green because they contain large amounts of chlorophyll, the pigment that absorbs sunlight for photosynthesis. Chlorophyll is so abundant that it hides other pigments in the leaf, such as carotenoids, which are yellow and orange. As the days get shorter and temperatures fall, the tree stops producing chlorophyll, and the existing chlorophyll breaks down. That is when the yellow and orange pigments become visible. The red and purple colours are different. They come from anthocyanins, pigments that the tree actually produces in the autumn. Scientists believe they may act like sunscreen, protecting the leaf while the tree pulls valuable nutrients back into its branches before the leaf falls. Interestingly, the brightness of the colours depends on the weather. Sunny days followed by cool nights usually produce the most brilliant reds, while a cloudy, rainy autumn tends to give duller colours.",
+   "qs": [
+    {
+     "q": "What is the main topic of the talk?",
+     "o": [
+      "The reasons for colour changes in autumn leaves",
+      "How trees produce food in the winter",
+      "The best places to see autumn forests",
+      "The effects of pollution on leaves"
+     ],
+     "c": "a",
+     "e": "The professor explains which pigments cause the yellow, orange and red colours of autumn leaves.",
+     "t": "academic_talk"
+    },
+    {
+     "q": "Why do leaves look green in summer?",
+     "o": [
+      "Large amounts of chlorophyll hide other pigments",
+      "Trees produce anthocyanins all year long",
+      "Carotenoids are destroyed by heat",
+      "Leaves absorb green light for energy"
+     ],
+     "c": "a",
+     "e": "The professor says chlorophyll is so abundant that it hides the yellow and orange pigments.",
+     "t": "detail"
+    },
+    {
+     "q": "What do scientists think about anthocyanins?",
+     "o": [
+      "They may protect leaves while nutrients are withdrawn",
+      "They cause leaves to fall earlier",
+      "They make leaves thicker for winter",
+      "They are present in all leaves in summer"
+     ],
+     "c": "a",
+     "e": "The professor says anthocyanins may act like sunscreen while the tree recovers nutrients from the leaf.",
+     "t": "detail"
+    },
+    {
+     "q": "What can be inferred about a cool autumn with sunny days?",
+     "o": [
+      "It will probably produce brighter red leaves",
+      "It will cause leaves to remain green longer",
+      "It will prevent anthocyanins from forming",
+      "It will make yellow colours disappear"
+     ],
+     "c": "a",
+     "e": "The professor says sunny days followed by cool nights usually give the most brilliant reds.",
+     "t": "inference"
+    }
+   ]
+  },
+  {
+   "key": "l14",
+   "title": "Talk: Urban heat islands",
+   "passage": "Lecturer: Cities are often several degrees warmer than the countryside around them, a phenomenon called the urban heat island effect. There are three main causes. First, dark surfaces such as asphalt roads and roofs absorb more sunlight than grass or soil, and they release that heat slowly after sunset. Second, cities have fewer plants, and plants cool the air by releasing water vapour through their leaves. Third, tall buildings block the wind and trap heat between them, and air conditioners, cars and factories add even more heat. The effect is not only uncomfortable; during heat waves it can raise electricity demand and endanger elderly residents. Some cities respond by painting roofs white, which reflects sunlight, or by planting trees along streets. Researchers in one city found that a programme of green roofs reduced the temperature of nearby streets by about one degree, which may seem small but saved a significant amount of energy for cooling.",
+   "qs": [
+    {
+     "q": "What is the lecture mainly about?",
+     "o": [
+      "Why cities become warmer than surrounding areas",
+      "How to design buildings without air conditioning",
+      "The history of city planning",
+      "The effects of wind on forests"
+     ],
+     "c": "a",
+     "e": "The lecturer defines the urban heat island effect and explains its causes and possible solutions.",
+     "t": "academic_talk"
+    },
+    {
+     "q": "Why do plants help cool the air?",
+     "o": [
+      "They release water vapour through their leaves",
+      "They block the wind between buildings",
+      "They absorb heat from asphalt directly",
+      "They reflect sunlight with their roots"
+     ],
+     "c": "a",
+     "e": "The lecturer says plants cool the air by releasing water vapour through their leaves.",
+     "t": "detail"
+    },
+    {
+     "q": "What is one way that cities reduce heat?",
+     "o": [
+      "Painting roofs white",
+      "Building taller buildings",
+      "Using more asphalt on roads",
+      "Closing factories on weekends"
+     ],
+     "c": "a",
+     "e": "White roofs reflect sunlight, which is one response the lecturer describes.",
+     "t": "detail"
+    },
+    {
+     "q": "Why does the lecturer mention the green roof programme?",
+     "o": [
+      "To show that a small temperature change can save energy",
+      "To prove that green roofs are too expensive",
+      "To explain why cities have fewer plants",
+      "To compare two different cities"
+     ],
+     "c": "a",
+     "e": "The lecturer notes that a one-degree reduction seems small but saved a significant amount of cooling energy.",
+     "t": "rhetorical_purpose"
+    }
+   ]
+  }
+ ]
+}

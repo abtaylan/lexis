@@ -1,0 +1,462 @@
+{
+ "groups": [
+  {
+   "key": "l1",
+   "title": "Listen and Choose a Response 1",
+   "passage": "Woman: Would you like to join us for lunch?",
+   "qs": [
+    {
+     "q": "What is the best response to the speaker?",
+     "o": [
+      "I'd love to, just give me five minutes.",
+      "Lunch is at noon every day.",
+      "I forgot my keys at home.",
+      "The restaurant is on the corner."
+     ],
+     "c": "a",
+     "e": "The speaker invites the listener, so accepting the invitation is the natural reply.",
+     "t": "listen_response"
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "Listen and Choose a Response 2",
+   "passage": "Man: Did you manage to finish the assignment last night?",
+   "qs": [
+    {
+     "q": "What is the best response to the speaker?",
+     "o": [
+      "Almost, I only have the conclusion left.",
+      "The professor is very kind.",
+      "I've been to that library before.",
+      "It is due in the afternoon."
+     ],
+     "c": "a",
+     "e": "The speaker asks about progress, so describing how much is finished answers the question.",
+     "t": "listen_response"
+    }
+   ]
+  },
+  {
+   "key": "l3",
+   "title": "Listen and Choose a Response 3",
+   "passage": "Woman: I've been trying to call you all morning!",
+   "qs": [
+    {
+     "q": "What is the best response to the speaker?",
+     "o": [
+      "Sorry, my phone was on silent.",
+      "I called you yesterday evening.",
+      "My phone is a newer model.",
+      "Mornings are my favourite time."
+     ],
+     "c": "a",
+     "e": "The speaker is complaining, so an apology with an explanation is appropriate.",
+     "t": "listen_response"
+    }
+   ]
+  },
+  {
+   "key": "l4",
+   "title": "Listen and Choose a Response 4",
+   "passage": "Man: How much does it cost to send this package to Spain?",
+   "qs": [
+    {
+     "q": "What is the best response to the speaker?",
+     "o": [
+      "It depends on the weight, so let me weigh it.",
+      "Spain is warm in the summer.",
+      "It will be delivered by a postman.",
+      "The post office opens at nine."
+     ],
+     "c": "a",
+     "e": "The question asks about cost, so mentioning that it depends on weight begins to answer it.",
+     "t": "listen_response"
+    }
+   ]
+  },
+  {
+   "key": "l5",
+   "title": "Listen and Choose a Response 5",
+   "passage": "Woman: I'm having trouble understanding this chapter. Any tips?",
+   "qs": [
+    {
+     "q": "What is the best response to the speaker?",
+     "o": [
+      "Try making a summary after each section.",
+      "The chapter has twelve pages.",
+      "The author wrote five books.",
+      "I'll buy a new textbook tomorrow."
+     ],
+     "c": "a",
+     "e": "The speaker asks for study advice, so a practical suggestion is the best answer.",
+     "t": "listen_response"
+    }
+   ]
+  },
+  {
+   "key": "l6",
+   "title": "Listen and Choose a Response 6",
+   "passage": "Man: Is it all right if I leave my bag here while I get a drink?",
+   "qs": [
+    {
+     "q": "What is the best response to the speaker?",
+     "o": [
+      "Sure, I'll keep an eye on it.",
+      "Drinks are in the refrigerator.",
+      "I bought that bag last year.",
+      "The bag is black and heavy."
+     ],
+     "c": "a",
+     "e": "The speaker asks for a small favour, and agreeing to watch the bag is the best reply.",
+     "t": "listen_response"
+    }
+   ]
+  },
+  {
+   "key": "l7",
+   "title": "Listen and Choose a Response 7",
+   "passage": "Woman: The meeting has been moved to three o'clock.",
+   "qs": [
+    {
+     "q": "What is the best response to the speaker?",
+     "o": [
+      "Thanks for letting me know.",
+      "I will meet you at the station.",
+      "It was a long meeting yesterday.",
+      "Three is my lucky number."
+     ],
+     "c": "a",
+     "e": "The speaker gives information about a change, so acknowledging it is the natural response.",
+     "t": "listen_response"
+    }
+   ]
+  },
+  {
+   "key": "l8",
+   "title": "Listen and Choose a Response 8",
+   "passage": "Man: I think I've lost my wallet. Have you seen it?",
+   "qs": [
+    {
+     "q": "What is the best response to the speaker?",
+     "o": [
+      "No, but let's retrace your steps.",
+      "Wallets are made of leather.",
+      "I bought mine online.",
+      "You were wearing a blue coat."
+     ],
+     "c": "a",
+     "e": "The speaker asks if the listener has seen something lost, and offering help is the best answer.",
+     "t": "listen_response"
+    }
+   ]
+  },
+  {
+   "key": "l9",
+   "title": "Conversation: Study abroad office",
+   "passage": "Student: Hello, I'd like some information about studying abroad next year.\nAdvisor: Of course. Do you have a country in mind?\nStudent: I'm interested in Germany, because I'm studying engineering, and I've heard that the universities there are strong in that field.\nAdvisor: They are. We have exchange agreements with three German universities. The programme lasts one semester, and you would take courses in English, although you'll also need to take a beginner German class.\nStudent: How much would it cost?\nAdvisor: You'd pay the same tuition as here, but you would need to cover your own travel and living costs. There are scholarships for which you could apply; the deadline is the fifteenth of November.\nStudent: That's only two weeks away. What documents do I need?\nAdvisor: A transcript, a short essay about why you want to go, and a recommendation letter from a professor. I'll give you a checklist.",
+   "qs": [
+    {
+     "q": "What does the student want to do?",
+     "o": [
+      "Study in Germany for a semester",
+      "Work as an engineer in Germany",
+      "Change his major to German",
+      "Teach English abroad"
+     ],
+     "c": "a",
+     "e": "The student asks about studying abroad in Germany next year.",
+     "t": "conversation"
+    },
+    {
+     "q": "What language will most of the courses be taught in?",
+     "o": [
+      "English",
+      "German",
+      "French",
+      "Both English and German equally"
+     ],
+     "c": "a",
+     "e": "The advisor says that he would take courses in English, plus a beginner German class.",
+     "t": "detail"
+    },
+    {
+     "q": "What does the student have to pay for himself?",
+     "o": [
+      "Travel and living costs",
+      "Tuition fees",
+      "Application fees",
+      "Books only"
+     ],
+     "c": "a",
+     "e": "The advisor says he pays the usual tuition but must cover travel and living expenses himself.",
+     "t": "detail"
+    },
+    {
+     "q": "What documents are mentioned for the scholarship application?",
+     "o": [
+      "A transcript, an essay and a recommendation letter",
+      "A passport and a medical report",
+      "A bank statement and a CV",
+      "A language test and a photo"
+     ],
+     "c": "a",
+     "e": "The advisor lists a transcript, a short essay and a recommendation letter.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l10",
+   "title": "Conversation: Landlord and tenant",
+   "passage": "Tenant: Hello, Mr. Brown. I'm calling about the heating in my apartment. It's been very weak since last week.\nLandlord: I'm sorry to hear that. Have you checked that the radiators are turned on?\nTenant: Yes, and I also tried bleeding them, but only two of the five radiators get warm.\nLandlord: In that case, it could be a problem with the boiler. I'll call a technician. Would you be home tomorrow morning?\nTenant: I work until two, but my neighbour has a spare key. She could let him in.\nLandlord: That would be fine, as long as you tell her in advance. I'll text you when I confirm the time.\nTenant: Thanks. By the way, will I need to pay for the repair?\nLandlord: No, since it is part of the building system, I will cover the cost.",
+   "qs": [
+    {
+     "q": "Why is the tenant calling?",
+     "o": [
+      "His heating is not working well",
+      "He wants to move out",
+      "He cannot pay the rent",
+      "He wants a new key"
+     ],
+     "c": "a",
+     "e": "The tenant says the heating has been weak since last week.",
+     "t": "conversation"
+    },
+    {
+     "q": "What does the tenant say about his radiators?",
+     "o": [
+      "Only two of the five get warm",
+      "None of them work",
+      "All are broken",
+      "They are too hot"
+     ],
+     "c": "a",
+     "e": "He says that only two out of five radiators become warm.",
+     "t": "detail"
+    },
+    {
+     "q": "How will the technician get into the apartment?",
+     "o": [
+      "The neighbour will use a spare key",
+      "The tenant will take a day off",
+      "The landlord will wait outside",
+      "The door will be left open"
+     ],
+     "c": "a",
+     "e": "The tenant explains that the neighbour has a spare key and can let the technician in.",
+     "t": "detail"
+    },
+    {
+     "q": "Who will pay for the repair?",
+     "o": [
+      "The landlord",
+      "The tenant",
+      "The neighbour",
+      "The technician"
+     ],
+     "c": "a",
+     "e": "The landlord says the repair is part of the building system and he will pay for it.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l11",
+   "title": "Announcement: Snow closure",
+   "passage": "Good evening. The university has announced that, because of the heavy snowstorm expected overnight, all classes on Wednesday will be cancelled. Offices will open two hours late, at ten in the morning, and only essential staff are asked to come in. The library will be closed all day, but online resources remain available. Students living in the dormitories should expect the dining hall to serve meals as usual, since staff have already arranged to stay on campus. Any exams scheduled for Wednesday will be rescheduled for next Monday, and affected students will receive an email with the new times. Please check the university website tomorrow morning for further updates, and stay safe if you must travel.",
+   "qs": [
+    {
+     "q": "What is the main topic of the announcement?",
+     "o": [
+      "Cancelled classes because of a snowstorm",
+      "A new schedule for the dining hall",
+      "Details of exam results",
+      "Changes to dormitory rules"
+     ],
+     "c": "a",
+     "e": "The speaker announces that classes will be cancelled because of the storm.",
+     "t": "announcement"
+    },
+    {
+     "q": "What will happen to exams scheduled for Wednesday?",
+     "o": [
+      "They will be held next Monday",
+      "They will take place online",
+      "They are cancelled permanently",
+      "They will be moved to Thursday"
+     ],
+     "c": "a",
+     "e": "The speaker says they will be rescheduled for next Monday.",
+     "t": "detail"
+    },
+    {
+     "q": "What is said about the dining hall?",
+     "o": [
+      "It will serve meals as usual",
+      "It will be closed all day",
+      "It will open only for lunch",
+      "It will serve only snacks"
+     ],
+     "c": "a",
+     "e": "The speaker says dormitory students should expect meals as usual.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l12",
+   "title": "Announcement: Parking lot closure",
+   "passage": "Attention, all faculty and students. Lot B, the large parking lot near the library, will be closed this weekend for repainting. The closure begins Friday at six in the evening and will end on Monday at six in the morning. Vehicles left in the lot after Friday at six will be towed at the owner's expense. During this period, you may use Lot F, on the far side of the stadium, where parking will be free of charge, or you may take the shuttle from the train station. If you have a disability permit, special spaces will be reserved in front of the library. We apologise for the inconvenience and thank you for your cooperation.",
+   "qs": [
+    {
+     "q": "Why will Lot B be closed?",
+     "o": [
+      "It is being repainted",
+      "It is being used for an event",
+      "It is being turned into a garden",
+      "It is too crowded"
+     ],
+     "c": "a",
+     "e": "The speaker says Lot B is closing for repainting.",
+     "t": "announcement"
+    },
+    {
+     "q": "What will happen to cars left in the lot?",
+     "o": [
+      "They will be towed at the owner's cost",
+      "They will be moved to Lot F free",
+      "They will receive a warning",
+      "They will be locked in place"
+     ],
+     "c": "a",
+     "e": "Cars in the lot after Friday at six will be towed at the owner's expense.",
+     "t": "detail"
+    },
+    {
+     "q": "What is available to people with disability permits?",
+     "o": [
+      "Reserved spaces in front of the library",
+      "Free parking in Lot F only",
+      "A shuttle to Lot B",
+      "A discount on parking"
+     ],
+     "c": "a",
+     "e": "The speaker says special spaces will be reserved in front of the library.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l13",
+   "title": "Talk: Bioluminescence",
+   "passage": "Professor: Today I want to introduce a fascinating phenomenon: bioluminescence, the ability of living things to produce their own light. It occurs through a chemical reaction in which a molecule called luciferin combines with oxygen, often helped by an enzyme. You may know fireflies, but most bioluminescent animals live in the ocean, especially in the deep sea, where sunlight never reaches. Why do they glow? Different species have different reasons. Some, like the anglerfish, use a glowing lure to attract prey. Others use light for defence: certain squid release a cloud of glowing fluid that confuses predators, much as other squid release ink. Still other animals use light for camouflage. A technique called counter-illumination allows some fish to produce light on their undersides, so that they match the faint sunlight from above and become hard to see from below. Finally, many species use flashes of light to communicate, for example to find mates. Because the light is produced with very little heat, bioluminescence is sometimes called cold light, and scientists are studying it for use in medical imaging.",
+   "qs": [
+    {
+     "q": "What is the main topic of the lecture?",
+     "o": [
+      "How and why living things produce light",
+      "The life of fireflies in forests",
+      "The chemistry of ocean water",
+      "How deep-sea animals find food"
+     ],
+     "c": "a",
+     "e": "The professor explains the chemical process of bioluminescence and several uses of the light.",
+     "t": "academic_talk"
+    },
+    {
+     "q": "What does the anglerfish use light for?",
+     "o": [
+      "To attract prey",
+      "To hide from predators",
+      "To find a mate",
+      "To warm its body"
+     ],
+     "c": "a",
+     "e": "The professor says the anglerfish uses a glowing lure to attract prey.",
+     "t": "detail"
+    },
+    {
+     "q": "What is counter-illumination?",
+     "o": [
+      "Producing light on the underside to match sunlight from above",
+      "Releasing a glowing cloud to confuse predators",
+      "Flashing light to find mates",
+      "Hiding in the dark on the sea floor"
+     ],
+     "c": "a",
+     "e": "The technique lets fish match faint sunlight from above, so predators below have trouble seeing them.",
+     "t": "detail"
+    },
+    {
+     "q": "Why does the professor mention that squid release ink?",
+     "o": [
+      "To compare it with the glowing fluid some squid release",
+      "To explain how squid reproduce",
+      "To show that squid are not bioluminescent",
+      "To describe a new medical technique"
+     ],
+     "c": "a",
+     "e": "The professor compares glowing fluid to ink as a way of confusing predators.",
+     "t": "rhetorical_purpose"
+    }
+   ]
+  },
+  {
+   "key": "l14",
+   "title": "Talk: Opportunity cost",
+   "passage": "Lecturer: Let's talk about a key concept in economics called opportunity cost. The idea is that every choice involves giving up something else. The opportunity cost of a decision is the value of the next best alternative you did not choose. Suppose you have a free Saturday afternoon. You could work for three hours and earn forty-five dollars, or you could go to a concert that costs twenty dollars. Most people think the concert costs twenty dollars, but economists would say it costs sixty-five: the ticket price plus the forty-five dollars you gave up by not working. This way of thinking applies to governments, too. If a city decides to build a new stadium on a piece of land, the opportunity cost is not just the money for construction, but also the other uses for that land, such as a school or a park. Considering opportunity cost helps people see the true price of their choices, including costs that do not appear on any receipt.",
+   "qs": [
+    {
+     "q": "What is the lecture mainly about?",
+     "o": [
+      "The idea that every choice has a cost in lost alternatives",
+      "How to earn money on weekends",
+      "The costs of building a stadium",
+      "How to budget for entertainment"
+     ],
+     "c": "a",
+     "e": "The lecturer defines opportunity cost and applies it to personal and public decisions.",
+     "t": "academic_talk"
+    },
+    {
+     "q": "According to the lecturer's example, what is the opportunity cost of going to the concert, in economists' terms?",
+     "o": [
+      "Sixty-five dollars",
+      "Twenty dollars",
+      "Forty-five dollars",
+      "Twenty-five dollars"
+     ],
+     "c": "a",
+     "e": "The ticket costs twenty dollars and the lost wages are forty-five dollars, together sixty-five.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "What does the lecturer say about the stadium example?",
+     "o": [
+      "The land could have been used for a school or a park",
+      "The stadium would have no cost",
+      "Stadiums are always profitable",
+      "Cities should never build stadiums"
+     ],
+     "c": "a",
+     "e": "The lecturer says the cost includes other possible uses of the land, such as a school or park.",
+     "t": "detail"
+    },
+    {
+     "q": "What can be inferred about costs \"that do not appear on any receipt\"?",
+     "o": [
+      "They are real costs even if no money is paid",
+      "They can be ignored by economists",
+      "They are always very small",
+      "They are illegal"
+     ],
+     "c": "a",
+     "e": "Opportunity cost includes lost alternatives that people do not pay for directly but still give up.",
+     "t": "inference"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,84 @@
+=== l1 | Listen and Choose a Response 1
+Woman: Do you know if the cafeteria is still open?
+---
+Q|listen_response|a|What is the best response to the speaker?|Yes, it stays open until eight tonight.|No, I don't like the food there.|It was built about ten years ago.|I usually bring a sandwich from home.|The question asks about opening status, so the answer must give that information.
+=== l2 | Listen and Choose a Response 2
+Man: I'm sorry I'm late. The traffic was terrible.
+---
+Q|listen_response|a|What is the best response to the speaker?|That's okay, we've only just started.|I'll drive to the airport tomorrow.|The traffic lights are new here.|You should have bought a car.|The speaker apologises, so the polite reply accepts the apology and reassures him.
+=== l3 | Listen and Choose a Response 3
+Woman: Could you recommend a good place to buy used textbooks?
+---
+Q|listen_response|a|What is the best response to the speaker?|Try the student bookstore on Pine Street.|I read this book last year.|The textbooks are too heavy to carry.|Sometimes I study at the library.|The speaker asks for a recommendation, so naming a place to buy books answers her question.
+=== l4 | Listen and Choose a Response 4
+Man: Have you decided what to study next semester?
+---
+Q|listen_response|a|What is the best response to the speaker?|Not yet, but I'm leaning towards economics.|I studied until midnight yesterday.|The semester starts on a Monday.|My classes are on the third floor.|The question is about a decision, so a reply that explains the current state of thinking is natural.
+=== l5 | Listen and Choose a Response 5
+Woman: I can't find my student card anywhere.
+---
+Q|listen_response|a|What is the best response to the speaker?|Have you checked at the security office?|I hope you enjoy the card game.|It costs about five dollars.|My card is blue and white.|The speaker reports a lost item, and suggesting where to look is the most helpful response.
+=== l6 | Listen and Choose a Response 6
+Man: Is it okay if I sit here, or is someone using this seat?
+---
+Q|listen_response|a|What is the best response to the speaker?|Go ahead, it's free.|I bought it last week.|It's a very comfortable chair.|The seats are made of leather.|The speaker asks for permission, and "go ahead" gives it.
+=== l7 | Listen and Choose a Response 7
+Woman: What time does the movie start tonight?
+---
+Q|listen_response|a|What is the best response to the speaker?|At seven thirty, I think.|It was directed by a famous woman.|About two hours long.|I saw it with my sister.|The question asks about time, so a reply with a clock time answers it.
+=== l8 | Listen and Choose a Response 8
+Man: I really enjoyed the concert last night, didn't you?
+---
+Q|listen_response|a|What is the best response to the speaker?|Yes, the band was fantastic.|No, the tickets are on the table.|It starts at the concert hall.|I will buy a ticket tomorrow.|The speaker asks for an opinion about a past event, and agreeing with praise answers it.
+=== l9 | Conversation: Dormitory key problem
+Student: Hi, I locked myself out of my room, and my roommate is away until tomorrow.
+Staff: That happens a lot. Can I see your student ID, please?
+Student: Here you are. I live in Hartley Hall, room 212.
+Staff: Okay. I can lend you a temporary key, but you have to return it before five o'clock tomorrow. If you don't, you'll be charged a replacement fee of forty dollars, which is the cost of changing the lock.
+Student: Forty dollars? That's a lot. I'll make sure I bring it back in the morning.
+Staff: Also, you can ask the resident advisor on your floor for help in the evenings. He has a spare set. It might save you a trip next time.
+Student: That's good to know. I didn't realise there was a spare set on the floor.
+---
+Q|conversation|a|What problem does the student have?|He cannot enter his room|He lost his student card|He has no roommate|He wants to change rooms|The student says he locked himself out of his room.
+Q|detail|a|What must the student do to avoid a fee?|Return the temporary key before five o'clock tomorrow|Give the staff member his ID permanently|Ask his roommate to pay for it|Change the lock himself|The staff member says the key has to be returned before five the next day or a replacement fee will be charged.
+Q|numbers_dates|a|How much is the replacement fee?|Forty dollars|Fourteen dollars|Four dollars|Four hundred dollars|The staff member mentions a fee of forty dollars, the cost of changing the lock.
+Q|detail|a|What does the staff member say about the resident advisor?|He keeps a spare set of keys on the floor|He works only in the mornings|He charges a small fee for help|He lives in room 212|The staff member says the advisor has a spare set and can help in the evenings.
+=== l10 | Conversation: Course selection
+Student: Hello, Dr. Patel. I need help choosing my courses for next semester. I'm interested in both statistics and psychology.
+Advisor: Well, many students combine them. Have you taken the introductory course in psychology?
+Student: Yes, last year, and I got an A. I'd like to take Research Methods now, but it overlaps with the Advanced Statistics class on Tuesdays.
+Advisor: I see. Research Methods is also offered on Thursday evenings, though only to students who have completed the statistics requirement.
+Student: I'd finish it this semester, so I'd have it before the course starts, right?
+Advisor: Technically, yes, but I'd have to contact the professor to get permission. Let me do that today, and I will email you tomorrow.
+Student: Thank you. If it doesn't work out, I'll just take Cognitive Psychology instead.
+---
+Q|conversation|a|What does the student want to do?|Take two courses that are scheduled at the same time|Drop a statistics course|Change his major to physics|Speak with a professor about grades|The student wants Research Methods, which overlaps with Advanced Statistics on Tuesdays.
+Q|detail|a|What alternative time is mentioned for Research Methods?|Thursday evenings|Tuesday evenings|Friday mornings|Monday afternoons|The advisor says the course is also offered on Thursday evenings.
+Q|detail|a|What does the advisor promise to do?|Contact the professor about permission|Cancel the Tuesday statistics class|Register the student automatically|Change the course schedule|The advisor will contact the professor today and then email the student the next day.
+Q|inference|a|What will the student probably do if he cannot get permission?|Take Cognitive Psychology|Leave the university|Repeat the introductory course|Take two statistics courses|He says that if it does not work out he will take Cognitive Psychology instead.
+=== l11 | Announcement: Library holiday hours
+Attention, library users. During the winter holiday, the main library will operate on a reduced schedule. From December twentieth to January first, the building will be open from nine in the morning until five in the afternoon, and it will be completely closed on December twenty-fifth and January first. The twenty-four-hour study area on the ground floor will remain open to students with a valid ID, but the café will be closed for the entire period. Books that are due during the holidays will be automatically renewed until January tenth, so you do not need to visit the desk. Regular hours resume on January second.
+---
+Q|announcement|a|What is the announcement about?|The library's schedule during the winter holiday|A new collection of books|The opening of a café|A change in borrowing fees|The speaker describes reduced opening hours and other arrangements during the holidays.
+Q|detail|a|What will happen to books due during the holidays?|They will be renewed automatically|They must be returned by December 20|They can be returned to the café|They will incur a late fee|The speaker says books due in the holiday period will be renewed automatically until January tenth.
+Q|detail|a|Which area will stay open all day and night?|The ground-floor study area|The café|The reference desk|The computer lab|The ground-floor study area remains open for students with a valid ID.
+=== l12 | Announcement: New student orientation
+Welcome, new students, to orientation week. Today's schedule begins with a campus tour at ten o'clock, leaving from the front steps of the administration building. At noon, free lunch will be served in the student centre, where you can meet representatives from over fifty clubs. In the afternoon, there will be two workshops: one on managing your time, and another on using the online learning system. Please note that the workshop on the online system has been moved to Room 305, since the original room is being repaired. Tomorrow, the bank on campus will open special accounts for students, and you should bring your passport or national ID. Finally, don't forget to collect your welcome packet at the registration table before you leave today.
+---
+Q|announcement|a|Who is the speaker mainly addressing?|Students who have just arrived at the university|Professors preparing their classes|Parents of graduating students|Employees of the campus bank|The speaker welcomes new students and describes the orientation schedule.
+Q|detail|a|Why has the workshop on the online system been moved?|The original room is being repaired|Too many students signed up|The professor is not available|The system is not working today|The speaker says the original room is being repaired, so the workshop is in Room 305.
+Q|detail|a|What should students bring to the bank tomorrow?|A passport or national ID|A letter from the university|Money for a deposit|A photo of their family|The speaker says students need to bring a passport or national ID to open an account.
+=== l13 | Talk: How the Moon formed
+Professor: Let's turn to a question that puzzled scientists for centuries: how did the Moon form? Early theories suggested that the Moon was a separate object captured by Earth's gravity, but this idea had a problem. Captured objects usually keep very different compositions, and moon rocks brought back by the Apollo missions turned out to be remarkably similar to Earth's outer layers. Today, most scientists support the giant-impact hypothesis. According to this theory, about four and a half billion years ago, a planet-sized body, which scientists call Theia, collided with the young Earth. The collision threw enormous amounts of hot debris into orbit, and over time this debris gathered together to form the Moon. This explains the similarity in composition, and it also explains why the Moon has a much smaller iron core than Earth, since most of the heavy iron from both bodies stayed with the Earth. Of course, the theory is not perfect. Some computer simulations suggest the Moon should contain more material from Theia than the samples show, and researchers are still working on the puzzle.
+---
+Q|academic_talk|a|What is the main topic of the talk?|The leading explanation of how the Moon formed|The history of the Apollo missions|How planets are captured by gravity|The structure of Earth's iron core|The professor discusses theories of lunar origin and focuses on the giant-impact hypothesis.
+Q|detail|a|Why was the capture theory considered problematic?|Moon rocks are similar to Earth's outer layers|The Moon is too heavy to be captured|Earth has no gravity in its outer layers|The Apollo missions found no rocks|Captured objects usually differ in composition, but moon rocks closely resemble Earth's outer layers.
+Q|detail|a|What does the giant-impact hypothesis say?|A planet-sized body hit Earth and created debris that formed the Moon|The Moon split off from the Sun|Earth captured a comet that became the Moon|Earth and the Moon formed at the same time from clouds|The professor describes a collision with Theia that threw debris into orbit, which later formed the Moon.
+Q|rhetorical_purpose|a|Why does the professor mention computer simulations at the end?|To show that the theory still has unsolved problems|To prove that the theory is correct|To explain how to build a model of the Moon|To criticise the Apollo missions|She notes that simulations suggest more material from Theia than found, so the puzzle is not completely solved.
+=== l14 | Talk: Social proof in marketing
+Lecturer: In marketing, there is a concept known as social proof. It means that people look at what others are doing to decide how to behave, especially when they are uncertain. A classic example is a restaurant with a long line outside. Passers-by assume the food must be good and are more likely to join the line. Companies use this idea all the time. Online stores show customer reviews, and some websites display messages such as, "Five hundred people bought this product today." One hotel conducted an experiment: in half of its rooms, cards encouraged guests to reuse their towels to protect the environment, and in the other half, the cards said that most guests reused their towels. The second group reused towels significantly more often. Importantly, social proof works best when people can identify with the others. A message about "guests in this very room" was even more effective than a message about guests in general.
+---
+Q|academic_talk|a|What is the lecture mainly about?|How people copy the behaviour of others when making decisions|Why restaurants need long lines|How hotels can reduce their costs|How to write effective customer reviews|The lecturer defines social proof and gives examples of how it influences behaviour.
+Q|detail|a|Why do passers-by join the line outside a restaurant?|They assume that the food must be good|They are given a discount|They are hungry and in a hurry|They know the restaurant owner|The lecturer says passers-by assume a restaurant with a long line must serve good food.
+Q|detail|a|What did the hotel experiment show?|Guests reused towels more when told that most guests did|Guests ignored all messages on cards|Environmental messages worked best|Guests preferred to use new towels every day|The second group, which read that most guests reused towels, did so significantly more often.
+Q|inference|a|What can be inferred about the message "guests in this very room"?|People respond more strongly to similar others|People distrust messages on cards|Hotels should remove their cards|Rooms with more guests are cleaner|The lecturer says the message about guests in the same room was more effective because people identify with them.

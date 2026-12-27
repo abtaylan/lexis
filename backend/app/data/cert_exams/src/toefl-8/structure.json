@@ -1,0 +1,71 @@
+{
+ "groups": [
+  {
+   "key": "s1",
+   "title": "Build a Sentence",
+   "passage": "Choose the sentence in which the words are in the correct order.",
+   "qs": [
+    {
+     "q": "Words: how / many / times / have / you / visited / this museum",
+     "o": [
+      "How many times have you visited this museum?",
+      "How many times you have visited this museum?",
+      "How many have you times visited this museum?",
+      "Have you how many times visited this museum?"
+     ],
+     "c": "a",
+     "e": "In a question the auxiliary \"have\" comes before the subject \"you\", after the question phrase.",
+     "t": "build_sentence"
+    },
+    {
+     "q": "Words: the proposal / was / rejected / by / the committee / last week",
+     "o": [
+      "The proposal was rejected by the committee last week.",
+      "The proposal rejected was by the committee last week.",
+      "By the committee the proposal was last week rejected.",
+      "The proposal was by rejected the committee last week."
+     ],
+     "c": "a",
+     "e": "A passive sentence uses subject + was + past participle, followed by \"by\" and the agent.",
+     "t": "build_sentence"
+    },
+    {
+     "q": "Words: no sooner / had / we / left / than / it / started / to rain",
+     "o": [
+      "No sooner had we left than it started to rain.",
+      "No sooner we had left than it started to rain.",
+      "No sooner had left we than it started to rain.",
+      "No sooner it had started to rain than we left."
+     ],
+     "c": "a",
+     "e": "After \"No sooner\" at the start of a sentence the auxiliary \"had\" comes before the subject, followed by \"than\".",
+     "t": "build_sentence"
+    },
+    {
+     "q": "Words: she / is / said / to / be / one of / the best / players",
+     "o": [
+      "She is said to be one of the best players.",
+      "She is to said be one of the best players.",
+      "Said is she to be one of the best players.",
+      "She said is to be one of the best players."
+     ],
+     "c": "a",
+     "e": "The structure \"is said to be\" is a passive reporting verb followed by an infinitive.",
+     "t": "build_sentence"
+    },
+    {
+     "q": "Words: although / it / was / raining / they / continued / the game",
+     "o": [
+      "Although it was raining, they continued the game.",
+      "Although was it raining, they continued the game.",
+      "It was raining although, they continued the game.",
+      "They although it was raining continued the game."
+     ],
+     "c": "a",
+     "e": "After \"although\" the clause has normal order: subject, then verb.",
+     "t": "build_sentence"
+    }
+   ]
+  }
+ ]
+}

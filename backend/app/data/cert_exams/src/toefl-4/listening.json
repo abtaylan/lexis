@@ -1,0 +1,462 @@
+{
+ "groups": [
+  {
+   "key": "l1",
+   "title": "Listen and Choose a Response 1",
+   "passage": "Man: Do you know where I can get a cup of coffee around here?",
+   "qs": [
+    {
+     "q": "What is the best response to the speaker?",
+     "o": [
+      "There's a café just around the corner.",
+      "I prefer tea in the afternoon.",
+      "The coffee beans come from Brazil.",
+      "I slept very badly last night."
+     ],
+     "c": "a",
+     "e": "The speaker wants to know where to find coffee, so giving a location answers the question.",
+     "t": "listen_response"
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "Listen and Choose a Response 2",
+   "passage": "Woman: I'm afraid the bookstore is out of the novel you ordered.",
+   "qs": [
+    {
+     "q": "What is the best response to the speaker?",
+     "o": [
+      "Do you know when it will be back in stock?",
+      "I don't read books on weekends.",
+      "The bookstore is on the left.",
+      "I wrote this novel myself."
+     ],
+     "c": "a",
+     "e": "The speaker reports a problem, and asking when the book will be available is a logical follow-up.",
+     "t": "listen_response"
+    }
+   ]
+  },
+  {
+   "key": "l3",
+   "title": "Listen and Choose a Response 3",
+   "passage": "Man: What did you think of the lecture on climate policy?",
+   "qs": [
+    {
+     "q": "What is the best response to the speaker?",
+     "o": [
+      "It was interesting, but a little too long.",
+      "I'm taking a policy course next year.",
+      "The lecture hall was on the first floor.",
+      "Climate is warmer in the south."
+     ],
+     "c": "a",
+     "e": "The question asks for an opinion about the lecture, so giving an evaluation is natural.",
+     "t": "listen_response"
+    }
+   ]
+  },
+  {
+   "key": "l4",
+   "title": "Listen and Choose a Response 4",
+   "passage": "Woman: Would you like me to carry some of those boxes for you?",
+   "qs": [
+    {
+     "q": "What is the best response to the speaker?",
+     "o": [
+      "Thanks, that would be a big help.",
+      "The boxes are made of cardboard.",
+      "I carried them yesterday.",
+      "They are full of old magazines."
+     ],
+     "c": "a",
+     "e": "The speaker offers help, so accepting politely is the appropriate reply.",
+     "t": "listen_response"
+    }
+   ]
+  },
+  {
+   "key": "l5",
+   "title": "Listen and Choose a Response 5",
+   "passage": "Man: I can't believe we have another quiz tomorrow.",
+   "qs": [
+    {
+     "q": "What is the best response to the speaker?",
+     "o": [
+      "I know, I'm going to study tonight.",
+      "It was in the newspaper this morning.",
+      "We took the quiz in March.",
+      "Quizzes are about fifteen dollars."
+     ],
+     "c": "a",
+     "e": "The speaker expresses frustration about a quiz, and agreeing and mentioning study plans is a natural reply.",
+     "t": "listen_response"
+    }
+   ]
+  },
+  {
+   "key": "l6",
+   "title": "Listen and Choose a Response 6",
+   "passage": "Woman: Is there a pharmacy near the train station?",
+   "qs": [
+    {
+     "q": "What is the best response to the speaker?",
+     "o": [
+      "Yes, there is one across the street from the main exit.",
+      "I always take the train to work.",
+      "The station was built in 1920.",
+      "Medicine can be expensive."
+     ],
+     "c": "a",
+     "e": "The question asks about the location of a pharmacy, so stating where it is answers it.",
+     "t": "listen_response"
+    }
+   ]
+  },
+  {
+   "key": "l7",
+   "title": "Listen and Choose a Response 7",
+   "passage": "Man: Sorry to bother you, but are you using this outlet?",
+   "qs": [
+    {
+     "q": "What is the best response to the speaker?",
+     "o": [
+      "No, go ahead and plug in your laptop.",
+      "Yes, the electricity is expensive.",
+      "I bought it at an electronics store.",
+      "It is made of white plastic."
+     ],
+     "c": "a",
+     "e": "The speaker asks if an outlet is in use, so the answer should give permission.",
+     "t": "listen_response"
+    }
+   ]
+  },
+  {
+   "key": "l8",
+   "title": "Listen and Choose a Response 8",
+   "passage": "Woman: I'm planning a surprise party for Jack. Can you keep a secret?",
+   "qs": [
+    {
+     "q": "What is the best response to the speaker?",
+     "o": [
+      "Of course, my lips are sealed.",
+      "He was born in February.",
+      "The party starts at noon.",
+      "I like chocolate cake very much."
+     ],
+     "c": "a",
+     "e": "The speaker asks a direct yes-or-no question about secrecy, and reassuring her is the appropriate reply.",
+     "t": "listen_response"
+    }
+   ]
+  },
+  {
+   "key": "l9",
+   "title": "Conversation: Financial aid office",
+   "passage": "Student: Good morning. I received an email saying that my scholarship payment is delayed. Could you tell me what the problem is?\nOfficer: Let me look at your file. Ah, I see. The system says we are still missing your signed enrolment form.\nStudent: But I submitted it online two weeks ago.\nOfficer: It may have been uploaded without a signature on the last page. That's a common mistake. If you sign it again now and give it to me, I can process it today.\nStudent: Oh, no. I didn't see that page. Can I sign it here?\nOfficer: Yes, please. Once it is processed, the scholarship money will be transferred to your account within three working days. Be aware that if you need money before then, you can request a small emergency loan from the office on the second floor.\nStudent: That's good to know. I'll wait and see.",
+   "qs": [
+    {
+     "q": "Why has the student come to the office?",
+     "o": [
+      "His scholarship payment has been delayed",
+      "He wants to apply for a new scholarship",
+      "He needs to change his course",
+      "He lost his student card"
+     ],
+     "c": "a",
+     "e": "The student says he received an email about a delayed scholarship payment.",
+     "t": "conversation"
+    },
+    {
+     "q": "What was wrong with the student's form?",
+     "o": [
+      "The last page was not signed",
+      "It was sent to the wrong office",
+      "It was written in pencil",
+      "It had incorrect personal details"
+     ],
+     "c": "a",
+     "e": "The officer explains the form may have been uploaded without a signature on its last page.",
+     "t": "detail"
+    },
+    {
+     "q": "How long will the transfer take after processing?",
+     "o": [
+      "Three working days",
+      "One month",
+      "Two weeks",
+      "The same afternoon"
+     ],
+     "c": "a",
+     "e": "The officer says the money will arrive within three working days.",
+     "t": "detail"
+    },
+    {
+     "q": "What does the officer say about the second-floor office?",
+     "o": [
+      "It offers small emergency loans",
+      "It prints enrolment forms",
+      "It deals with scholarship interviews",
+      "It is closed this week"
+     ],
+     "c": "a",
+     "e": "The officer says students can request a small emergency loan from the second-floor office.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l10",
+   "title": "Conversation: Lab report feedback",
+   "passage": "Student: Hi, Dr. Chen. I got my lab report back, and I'm confused about the comments on my methods section.\nTeaching assistant: Let me see it. Ah, you wrote that you \"heated the mixture for a while.\" In a scientific report, you need to be more precise. Say how long and at what temperature.\nStudent: I see. I wrote it from memory because I forgot my notebook that day.\nTeaching assistant: That's a good lesson for the future. Always record data during the experiment. For now, you can revise the report and hand it in again on Friday. I'll regrade it, but the highest grade you can get is a B plus.\nStudent: That's fair. I'll check the lab computer, because I think we saved the temperature there.\nTeaching assistant: Good idea. If the data is there, make sure you include it in a table.",
+   "qs": [
+    {
+     "q": "What does the student want to discuss?",
+     "o": [
+      "Feedback on a lab report",
+      "A question on a quiz",
+      "A problem with his lab partner",
+      "An absence from class"
+     ],
+     "c": "a",
+     "e": "The student is confused about comments on the methods section of his lab report.",
+     "t": "conversation"
+    },
+    {
+     "q": "What was wrong with the student's description of the method?",
+     "o": [
+      "It was not precise enough",
+      "It was too long",
+      "It had spelling mistakes",
+      "It did not mention the experiment"
+     ],
+     "c": "a",
+     "e": "The assistant says that \"for a while\" is vague and the report needs the exact time and temperature.",
+     "t": "detail"
+    },
+    {
+     "q": "Why did the student write the report from memory?",
+     "o": [
+      "He had forgotten his notebook",
+      "He lost the equipment",
+      "The experiment was cancelled",
+      "His partner did the experiment"
+     ],
+     "c": "a",
+     "e": "The student says he forgot his notebook that day.",
+     "t": "detail"
+    },
+    {
+     "q": "What is the highest grade possible for the revised report?",
+     "o": [
+      "B plus",
+      "A",
+      "A minus",
+      "C"
+     ],
+     "c": "a",
+     "e": "The assistant says the highest grade after revision is B plus.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l11",
+   "title": "Announcement: Fire drill",
+   "passage": "Attention, everyone in the Humanities Building. This is a reminder that a fire drill will take place tomorrow at ten fifteen in the morning. When you hear the alarm, please stop what you are doing, leave your belongings and walk calmly to the nearest exit. Do not use the elevators. Instructors will lead students to the assembly point in the courtyard behind the building, where attendance will be taken. Please remain there until a security officer announces that it is safe to return, which should take about twenty minutes. Classes will resume as usual after the drill. Students who need assistance in leaving the building, for example because of a mobility problem, should inform the front office today so that arrangements can be made.",
+   "qs": [
+    {
+     "q": "What is the announcement mainly about?",
+     "o": [
+      "A fire drill planned for tomorrow",
+      "A real fire in the building",
+      "Changes to the class schedule",
+      "A new security system"
+     ],
+     "c": "a",
+     "e": "The speaker reminds listeners that a fire drill will take place tomorrow.",
+     "t": "announcement"
+    },
+    {
+     "q": "Where should people go during the drill?",
+     "o": [
+      "To the courtyard behind the building",
+      "To the parking lot in front",
+      "To the nearest classroom",
+      "To the front office"
+     ],
+     "c": "a",
+     "e": "The speaker says instructors will lead students to the assembly point in the courtyard.",
+     "t": "detail"
+    },
+    {
+     "q": "What should students needing assistance do?",
+     "o": [
+      "Inform the front office today",
+      "Stay home tomorrow",
+      "Use the elevators",
+      "Contact a security officer on the day"
+     ],
+     "c": "a",
+     "e": "The speaker asks them to tell the front office today so that arrangements can be made.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l12",
+   "title": "Announcement: Bookstore sale",
+   "passage": "Hello, shoppers. The University Bookstore is holding its annual end-of-semester sale starting tomorrow and continuing through Sunday. All clothing with the university logo will be thirty percent off, and used textbooks will be half price. Students who show a valid ID will receive an extra ten percent discount on anything, but the offer does not apply to computers or electronics. Throughout the weekend, the store will stay open until nine at night. In addition, the first fifty customers each day will receive a free reusable bag. Finally, we remind everyone that textbooks purchased this semester can be returned only until Friday with a receipt. We look forward to seeing you.",
+   "qs": [
+    {
+     "q": "What is the main purpose of the announcement?",
+     "o": [
+      "To tell customers about a sale",
+      "To announce the closing of the bookstore",
+      "To explain return rules only",
+      "To introduce new employees"
+     ],
+     "c": "a",
+     "e": "The speaker announces an end-of-semester sale with discounts and extended hours.",
+     "t": "announcement"
+    },
+    {
+     "q": "What is the extra discount for students?",
+     "o": [
+      "Ten percent on most items",
+      "Thirty percent on clothing only",
+      "Half price on all textbooks",
+      "Free delivery of purchases"
+     ],
+     "c": "a",
+     "e": "Students with ID get an extra ten percent off anything except computers and electronics.",
+     "t": "detail"
+    },
+    {
+     "q": "Who will receive a free reusable bag?",
+     "o": [
+      "The first fifty customers each day",
+      "Every student on Sunday",
+      "Anyone buying a computer",
+      "Customers who return a textbook"
+     ],
+     "c": "a",
+     "e": "The speaker says the first fifty customers each day will get a free bag.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l13",
+   "title": "Talk: Monarch butterfly migration",
+   "passage": "Professor: Today we'll look at one of the most remarkable journeys in the animal kingdom: the migration of the monarch butterfly. Every autumn, millions of monarchs in eastern North America fly up to four thousand kilometres to spend the winter in a small mountain region of central Mexico. What is amazing is that no single butterfly makes the whole round trip. The generation that flies south is born in late summer and lives for about eight months, much longer than a normal monarch, which lives only a few weeks. In spring, these butterflies fly north and lay eggs, and over the next several generations, their descendants gradually spread across the continent. Then, in autumn, a new long-lived generation makes the journey south again, to a place that none of them has ever seen. Scientists believe the butterflies navigate using the position of the sun and an internal magnetic compass, but exactly how they find the same forests every year remains a mystery.",
+   "qs": [
+    {
+     "q": "What is the main topic of the talk?",
+     "o": [
+      "The long-distance migration of monarch butterflies",
+      "The life cycle of Mexican forests",
+      "How butterflies find flowers",
+      "Why butterflies are colourful"
+     ],
+     "c": "a",
+     "e": "The professor explains the yearly journey of monarchs between North America and Mexico.",
+     "t": "academic_talk"
+    },
+    {
+     "q": "How is the generation that flies south different from others?",
+     "o": [
+      "It lives much longer",
+      "It is much larger",
+      "It lays more eggs",
+      "It travels in smaller groups"
+     ],
+     "c": "a",
+     "e": "The southbound generation lives about eight months, whereas other monarchs live only weeks.",
+     "t": "detail"
+    },
+    {
+     "q": "What do scientists think helps butterflies navigate?",
+     "o": [
+      "The sun and an internal magnetic compass",
+      "Rivers and mountains",
+      "Smell and sound",
+      "Other bird species"
+     ],
+     "c": "a",
+     "e": "The professor says they probably navigate using the sun's position and a magnetic compass.",
+     "t": "detail"
+    },
+    {
+     "q": "What can be inferred about the butterflies that arrive in Mexico?",
+     "o": [
+      "They have never been there before",
+      "They have made the trip every year",
+      "They were born in Mexico",
+      "They travel with their parents"
+     ],
+     "c": "a",
+     "e": "The professor says that the new generation travels to a place none of them has ever seen.",
+     "t": "inference"
+    }
+   ]
+  },
+  {
+   "key": "l14",
+   "title": "Talk: Supply and demand",
+   "passage": "Lecturer: One of the most basic ideas in economics is the relationship between supply and demand. Demand refers to how much of a product people want to buy at a given price, and supply refers to how much producers are willing to sell. Typically, when the price of a product rises, consumers buy less of it, so demand falls, while producers want to make more, so supply rises. The price at which both are equal is called the equilibrium price. Consider the example of ice cream. In summer, more people want it, so demand rises, and if supply stays the same, the price goes up. Producers, noticing higher prices, make more ice cream, and eventually the price settles again. Now imagine a bad harvest of vanilla. The supply of an ingredient falls, costs rise, and the ice cream maker may have to charge more. This simple model does not explain everything, but it helps us understand why prices change.",
+   "qs": [
+    {
+     "q": "What is the lecture mainly about?",
+     "o": [
+      "How supply and demand influence prices",
+      "The history of the ice cream industry",
+      "How to run a successful business",
+      "Why vanilla is expensive"
+     ],
+     "c": "a",
+     "e": "The lecturer explains supply, demand and equilibrium price, using ice cream as an example.",
+     "t": "academic_talk"
+    },
+    {
+     "q": "What happens to demand when the price of a product rises?",
+     "o": [
+      "It typically falls",
+      "It stays the same",
+      "It doubles",
+      "It becomes equal to supply"
+     ],
+     "c": "a",
+     "e": "The lecturer says that when price rises, consumers typically buy less, so demand falls.",
+     "t": "detail"
+    },
+    {
+     "q": "What is the \"equilibrium price\"?",
+     "o": [
+      "The price at which supply equals demand",
+      "The lowest price a producer accepts",
+      "The price in summer only",
+      "The average price for all products"
+     ],
+     "c": "a",
+     "e": "The lecturer defines it as the price at which both supply and demand are equal.",
+     "t": "detail"
+    },
+    {
+     "q": "What does the lecturer suggest would happen after a vanilla shortage?",
+     "o": [
+      "Ice cream prices might rise",
+      "Ice cream demand would double",
+      "Producers would stop selling",
+      "Consumers would buy more ice cream"
+     ],
+     "c": "a",
+     "e": "A bad harvest raises costs, so the maker may charge more for ice cream.",
+     "t": "inference"
+    }
+   ]
+  }
+ ]
+}

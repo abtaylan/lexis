@@ -1,0 +1,32 @@
+{
+ "tasks": [
+  {
+   "prompt": "Write an email. You are the leader of a student club. You have to cancel the club's weekly meeting because the room is not available. Write an email to the club members. In your email, do the following: explain why the meeting is cancelled, suggest a new time or an alternative, and ask members to do something before the next meeting. Write at least 80 words.",
+   "data": null,
+   "min_words": 80,
+   "minutes": 8,
+   "rubric": [
+    "The email has a subject line, greeting and polite closing",
+    "It explains the reason for the cancellation clearly",
+    "It proposes a specific new time or alternative",
+    "It asks members to prepare something before the next meeting",
+    "The tone is friendly and the grammar is accurate"
+   ],
+   "model": "Subject: Cancellation of this Thursday's meeting\n\nDear club members,\n\nI am sorry to tell you that our meeting this Thursday has to be cancelled. The university is repairing the heating system in Room 210, and the building manager told me this morning that nobody can use the room until next week.\n\nInstead, I suggest that we meet on Saturday at 11 a.m. in the student cafeteria. If that time is not convenient, please reply by Wednesday evening, and I will look for another option.\n\nBefore the next meeting, please read the short article about local wildlife that I shared in our group chat, and think of one idea for our spring project. Thank you for your understanding.\n\nBest wishes,\nMaya"
+  },
+  {
+   "prompt": "An online discussion board for a university course. Professor Nguyen: This week we are discussing public transport. Should cities make buses and trains free for everyone? Student Rosa: Free public transport would reduce traffic and pollution, and it would help people with low incomes. Student Tim: I think it's unfair to make taxpayers pay for it. People who use it should pay, and the money is needed to maintain the system. Write a post that contributes to the discussion. Say whether you agree with Rosa or Tim, or give your own view, and support it with reasons or examples. Write at least 100 words.",
+   "data": null,
+   "min_words": 100,
+   "minutes": 10,
+   "rubric": [
+    "The post states a clear position in the first sentences",
+    "It responds directly to at least one of the ideas of Rosa or Tim",
+    "It gives at least two reasons or examples to support the position",
+    "The ideas are organised logically with linking words",
+    "The vocabulary is varied and the grammar is accurate"
+   ],
+   "model": "I agree with Tim to some extent, but I think a middle path would be better than either extreme. Rosa is right that cheaper transport would reduce traffic, yet completely free service could leave a city without the funds it needs for maintenance and new routes. For example, when a small town in my country made buses free, the vehicles became overcrowded and repairs were delayed because of a lack of money.\n\nA fairer solution would be to lower prices significantly and offer free travel to groups who need it most, such as students, elderly people and low-income residents. In this way, the city would still earn revenue while encouraging more people to leave their cars at home. This approach balances environmental goals with financial responsibility."
+  }
+ ]
+}

@@ -1,0 +1,462 @@
+{
+ "groups": [
+  {
+   "key": "l1",
+   "title": "Listen and Choose a Response 1",
+   "passage": "Man: Do you think I should take the morning or the afternoon section of the class?",
+   "qs": [
+    {
+     "q": "What is the best response to the speaker?",
+     "o": [
+      "I'd take the morning one, because it's less crowded.",
+      "The class is about environmental law.",
+      "My schedule starts in September.",
+      "The professor lives in Boston."
+     ],
+     "c": "a",
+     "e": "The speaker asks for a recommendation, so giving a choice with a reason answers best.",
+     "t": "listen_response"
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "Listen and Choose a Response 2",
+   "passage": "Woman: I heard you got the internship. Congratulations!",
+   "qs": [
+    {
+     "q": "What is the best response to the speaker?",
+     "o": [
+      "Thanks, I'm really excited to start.",
+      "I'll read the news tomorrow.",
+      "The company is in another city.",
+      "It lasts about two hours."
+     ],
+     "c": "a",
+     "e": "The speaker offers congratulations, so thanking her is the natural reply.",
+     "t": "listen_response"
+    }
+   ]
+  },
+  {
+   "key": "l3",
+   "title": "Listen and Choose a Response 3",
+   "passage": "Man: Why don't we go for a walk after dinner?",
+   "qs": [
+    {
+     "q": "What is the best response to the speaker?",
+     "o": [
+      "That's a good idea, the weather is lovely.",
+      "We had pasta for dinner.",
+      "Walking shoes are on sale.",
+      "The park is closed on Tuesdays."
+     ],
+     "c": "a",
+     "e": "The speaker makes a suggestion, so agreeing with a reason is the appropriate response.",
+     "t": "listen_response"
+    }
+   ]
+  },
+  {
+   "key": "l4",
+   "title": "Listen and Choose a Response 4",
+   "passage": "Woman: I'm sorry, but this seat is reserved.",
+   "qs": [
+    {
+     "q": "What is the best response to the speaker?",
+     "o": [
+      "Oh, I didn't realise. I'll find another one.",
+      "It's a wooden seat.",
+      "I reserved a table last night.",
+      "There are fifty seats in the room."
+     ],
+     "c": "a",
+     "e": "The speaker points out a mistake, so apologising and moving is the polite reaction.",
+     "t": "listen_response"
+    }
+   ]
+  },
+  {
+   "key": "l5",
+   "title": "Listen and Choose a Response 5",
+   "passage": "Man: Can you give me a ride to the station tomorrow morning?",
+   "qs": [
+    {
+     "q": "What is the best response to the speaker?",
+     "o": [
+      "Sure, what time do you need to be there?",
+      "The train was late yesterday.",
+      "I rode a bicycle to school.",
+      "The station has a new roof."
+     ],
+     "c": "a",
+     "e": "The speaker asks for a favour, so agreeing and asking for details is the natural response.",
+     "t": "listen_response"
+    }
+   ]
+  },
+  {
+   "key": "l6",
+   "title": "Listen and Choose a Response 6",
+   "passage": "Woman: How was your trip to Italy?",
+   "qs": [
+    {
+     "q": "What is the best response to the speaker?",
+     "o": [
+      "It was wonderful, the food was incredible.",
+      "I'm planning to visit next year.",
+      "Italy is a country in Europe.",
+      "My passport expires in March."
+     ],
+     "c": "a",
+     "e": "The question asks for a description of a past trip, so an evaluation of it fits.",
+     "t": "listen_response"
+    }
+   ]
+  },
+  {
+   "key": "l7",
+   "title": "Listen and Choose a Response 7",
+   "passage": "Man: Would it be possible to extend the deadline until Monday?",
+   "qs": [
+    {
+     "q": "What is the best response to the speaker?",
+     "o": [
+      "Let me check with the others, and I'll let you know.",
+      "The deadline was last year.",
+      "Mondays are always busy.",
+      "I don't have a calendar."
+     ],
+     "c": "a",
+     "e": "The speaker makes a request, and checking before answering is a polite response.",
+     "t": "listen_response"
+    }
+   ]
+  },
+  {
+   "key": "l8",
+   "title": "Listen and Choose a Response 8",
+   "passage": "Woman: I'm trying to decide between these two laptops. Which would you pick?",
+   "qs": [
+    {
+     "q": "What is the best response to the speaker?",
+     "o": [
+      "I'd go with the lighter one, since you travel a lot.",
+      "They are both on the shelf.",
+      "Laptops were invented in the 1980s.",
+      "I paid in cash."
+     ],
+     "c": "a",
+     "e": "The speaker asks for a choice, so giving a choice with a reason is the best answer.",
+     "t": "listen_response"
+    }
+   ]
+  },
+  {
+   "key": "l9",
+   "title": "Conversation: IT help desk",
+   "passage": "Student: Hi, I can't log in to the university's online learning system. It keeps telling me that my password is incorrect.\nTechnician: Did you recently change your password?\nStudent: Yes, a couple of days ago, because the system asked me to.\nTechnician: In that case, you might be using the old one on your phone, which would lock the account after too many failed attempts. Could I see your student ID?\nStudent: Here it is.\nTechnician: Thank you. Your account was indeed locked. I can unlock it now, but I'd advise you to update the password on all your devices. Also, I recommend you turn on two-step verification. It sends a code to your phone every time you sign in, which protects the account.\nStudent: Does it take long to set up?\nTechnician: About five minutes. I'll show you how, if you like.",
+   "qs": [
+    {
+     "q": "What is the student's problem?",
+     "o": [
+      "He cannot log in to the learning system",
+      "He lost his student ID",
+      "His phone has stopped working",
+      "He cannot find his class"
+     ],
+     "c": "a",
+     "e": "The student says the system keeps telling him that his password is incorrect.",
+     "t": "conversation"
+    },
+    {
+     "q": "Why was the account locked?",
+     "o": [
+      "Too many failed login attempts",
+      "The student shared the password",
+      "The account was not paid for",
+      "The student graduated"
+     ],
+     "c": "a",
+     "e": "The technician explains that the old password on the phone caused repeated failed attempts.",
+     "t": "detail"
+    },
+    {
+     "q": "What does the technician advise the student to do?",
+     "o": [
+      "Update the password on all devices",
+      "Buy a new phone",
+      "Close the account",
+      "Use only one computer"
+     ],
+     "c": "a",
+     "e": "He advises updating the new password everywhere and enabling two-step verification.",
+     "t": "detail"
+    },
+    {
+     "q": "What does two-step verification do?",
+     "o": [
+      "Sends a code to the phone at each sign-in",
+      "Changes the password every week",
+      "Blocks the account on phones",
+      "Deletes old messages"
+     ],
+     "c": "a",
+     "e": "The technician says it sends a code to the phone every time the student signs in.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l10",
+   "title": "Conversation: Presentation feedback",
+   "passage": "Student: Professor Hall, thank you for meeting me. I wanted to ask about my presentation grade.\nProfessor: Of course. You received a B. Your content was strong, but there were some issues with delivery.\nStudent: Can you explain what you mean?\nProfessor: You spent a lot of time reading directly from your slides, and you didn't look at the audience much. Also, you ran two minutes over the limit, so you had to rush through the conclusion.\nStudent: I was nervous, so I wrote everything on the slides.\nProfessor: That's understandable. A good technique is to put only key words on the slides and practise the rest. Try rehearsing aloud at least three times with a timer.\nStudent: I will. There's another presentation at the end of the term. Is it worth trying to improve?\nProfessor: Definitely. It's worth thirty percent of the grade, so there's plenty of room to improve.",
+   "qs": [
+    {
+     "q": "What does the student want to discuss?",
+     "o": [
+      "The grade for a presentation",
+      "A schedule change",
+      "A research project",
+      "A classmate's behaviour"
+     ],
+     "c": "a",
+     "e": "The student wants to ask about his presentation grade.",
+     "t": "conversation"
+    },
+    {
+     "q": "What was one weakness mentioned by the professor?",
+     "o": [
+      "He read directly from the slides",
+      "His slides were not colourful",
+      "He arrived late to the room",
+      "He forgot his notes at home"
+     ],
+     "c": "a",
+     "e": "The professor says he spent a lot of time reading from the slides.",
+     "t": "detail"
+    },
+    {
+     "q": "What does the professor recommend?",
+     "o": [
+      "Putting only key words on slides and rehearsing with a timer",
+      "Writing a longer script",
+      "Presenting without any slides",
+      "Working with a partner"
+     ],
+     "c": "a",
+     "e": "The professor suggests short key words on slides and rehearsing aloud three times with a timer.",
+     "t": "detail"
+    },
+    {
+     "q": "Why does the professor encourage the student to try again?",
+     "o": [
+      "The final presentation counts for a large part of the grade",
+      "The student has failed the course",
+      "The professor will change the grade",
+      "The class is easy"
+     ],
+     "c": "a",
+     "e": "The professor says the next presentation is worth thirty percent of the grade.",
+     "t": "inference"
+    }
+   ]
+  },
+  {
+   "key": "l11",
+   "title": "Announcement: Guest speaker",
+   "passage": "Good morning, everyone. This is an announcement about the guest lecture series. Next Tuesday at four in the afternoon, Dr. Amara Singh, a marine biologist from the National Oceanographic Institute, will give a talk entitled \"The Hidden Life of Coral Reefs\". Dr. Singh has spent fifteen years studying reefs in the Pacific, and she will show photographs and video taken during her expeditions. The lecture will be held in the large auditorium in the science building rather than the usual lecture hall, because we expect many attendees. Admission is free, but seats must be reserved online through the department website. Students attending the lecture will receive extra credit in biology courses, provided that they submit a one-page summary by Friday.",
+   "qs": [
+    {
+     "q": "What is the announcement about?",
+     "o": [
+      "A guest lecture on coral reefs",
+      "A new biology course",
+      "A scientific expedition",
+      "A film festival"
+     ],
+     "c": "a",
+     "e": "The speaker announces a talk by a marine biologist on coral reefs.",
+     "t": "announcement"
+    },
+    {
+     "q": "Why is the lecture in the auditorium?",
+     "o": [
+      "Many people are expected to attend",
+      "The usual hall is being repaired",
+      "It requires special equipment",
+      "The speaker prefers it"
+     ],
+     "c": "a",
+     "e": "The speaker says a large audience is expected, so the larger auditorium is used.",
+     "t": "detail"
+    },
+    {
+     "q": "How can students receive extra credit?",
+     "o": [
+      "By submitting a one-page summary by Friday",
+      "By asking a question during the talk",
+      "By volunteering at the reception",
+      "By bringing a friend"
+     ],
+     "c": "a",
+     "e": "Students must submit a one-page summary by Friday, according to the speaker.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l12",
+   "title": "Announcement: Library renovation",
+   "passage": "Attention, library patrons. Starting next Monday, the second floor of the main library will be closed for renovation until the end of the semester. During construction, the books in the second-floor collection will be moved temporarily to the lower level, and the quiet study carrels will be relocated to the reading room next to the café. The renovation will create a new area with group study rooms and a technology lab, where students will be able to use three-dimensional printers. The noise from construction will be heaviest between nine and noon, so we recommend that students who need silence study in the afternoon or use the reading room. We appreciate your patience, and we hope you will enjoy the improved facilities next semester.",
+   "qs": [
+    {
+     "q": "What is the announcement mainly about?",
+     "o": [
+      "The renovation of part of the library",
+      "The opening of a new café",
+      "A change in borrowing rules",
+      "A book sale"
+     ],
+     "c": "a",
+     "e": "The speaker explains the closure of the second floor for renovation.",
+     "t": "announcement"
+    },
+    {
+     "q": "What will the new area include?",
+     "o": [
+      "Group study rooms and a technology lab",
+      "A swimming pool",
+      "A new café",
+      "A computer repair shop"
+     ],
+     "c": "a",
+     "e": "The renovated area will have group study rooms and a lab with three-dimensional printers.",
+     "t": "detail"
+    },
+    {
+     "q": "When is the construction noise expected to be loudest?",
+     "o": [
+      "Between nine and noon",
+      "After five in the evening",
+      "On weekends",
+      "At night"
+     ],
+     "c": "a",
+     "e": "The speaker says the noise is heaviest between nine and noon.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l13",
+   "title": "Talk: Evidence for plate tectonics",
+   "passage": "Professor: In the early twentieth century, Alfred Wegener proposed that the continents were once joined in a single landmass and had slowly drifted apart. Most scientists rejected the idea at first, because Wegener could not explain what force moved the continents. Over time, however, evidence accumulated. First, the coastlines of South America and Africa fit together like puzzle pieces. Second, fossils of the same species, such as a small reptile called Mesosaurus, have been found on both sides of the Atlantic, which is difficult to explain if the oceans had always separated them. Third, scientists found matching rock formations and mountain ranges on different continents. The final proof came in the 1960s, when studies of the ocean floor showed that new crust forms at mid-ocean ridges and spreads outward, carrying the continents with it. This discovery led to the modern theory of plate tectonics, in which the Earth's surface is divided into moving plates.",
+   "qs": [
+    {
+     "q": "What is the main topic of the lecture?",
+     "o": [
+      "The evidence that led to the theory of plate tectonics",
+      "The life of Alfred Wegener",
+      "The formation of mountain ranges only",
+      "The study of fossils in deserts"
+     ],
+     "c": "a",
+     "e": "The professor outlines Wegener's idea and the evidence that eventually supported it.",
+     "t": "academic_talk"
+    },
+    {
+     "q": "Why did many scientists reject Wegener's idea at first?",
+     "o": [
+      "He could not explain what moved the continents",
+      "He had no academic position",
+      "His maps contained errors",
+      "The idea was too old"
+     ],
+     "c": "a",
+     "e": "The professor says Wegener could not explain what force moved the continents.",
+     "t": "detail"
+    },
+    {
+     "q": "What does the Mesosaurus fossil show?",
+     "o": [
+      "The same species lived on both sides of the Atlantic",
+      "Dinosaurs lived underwater",
+      "The ocean is very old",
+      "Reptiles could cross oceans"
+     ],
+     "c": "a",
+     "e": "Fossils of the same reptile were found on both sides of the ocean, suggesting that the continents were once joined.",
+     "t": "detail"
+    },
+    {
+     "q": "What was the final proof for continental drift?",
+     "o": [
+      "Evidence that new crust forms at mid-ocean ridges",
+      "The shape of the coastlines",
+      "A map made by Wegener",
+      "Fossils found in Antarctica"
+     ],
+     "c": "a",
+     "e": "Ocean-floor studies in the 1960s showed new crust forming and spreading.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l14",
+   "title": "Talk: Colour and mood",
+   "passage": "Lecturer: Let's look at how colour can influence the way we feel and behave. In psychology, researchers have examined this question for decades, although the results are often more complicated than popular opinion suggests. For example, many people believe that blue is calming and red is exciting. There is some evidence for this. In one study, participants who performed tasks in a room with blue walls reported feeling more relaxed, while red surroundings increased alertness and heart rate for a short time. Marketing departments pay close attention to these effects: fast-food restaurants often use red and yellow to encourage quick eating, while banks tend to use blue to suggest trust. However, we should be careful. Many of the effects depend on culture and personal experience. In some countries, white is the colour of weddings; in others, it is associated with mourning. So colour alone does not determine mood, but it can influence it in combination with context.",
+   "qs": [
+    {
+     "q": "What is the lecture mainly about?",
+     "o": [
+      "How colours can influence feelings and behaviour",
+      "The history of colour in art",
+      "How to paint a room",
+      "Why fast food is unhealthy"
+     ],
+     "c": "a",
+     "e": "The lecturer discusses research on colour, mood and marketing, and its limits.",
+     "t": "academic_talk"
+    },
+    {
+     "q": "What happened to people in the room with red surroundings?",
+     "o": [
+      "Their alertness and heart rate rose for a short time",
+      "They became sleepy",
+      "They worked more slowly",
+      "They felt calm"
+     ],
+     "c": "a",
+     "e": "The lecturer says red surroundings briefly increased alertness and heart rate.",
+     "t": "detail"
+    },
+    {
+     "q": "Why do banks tend to use blue?",
+     "o": [
+      "To suggest trust",
+      "To make customers hungry",
+      "To encourage quick decisions",
+      "To save money"
+     ],
+     "c": "a",
+     "e": "The lecturer says banks use blue to suggest trust.",
+     "t": "detail"
+    },
+    {
+     "q": "Why does the lecturer mention weddings and mourning?",
+     "o": [
+      "To show that colour meanings depend on culture",
+      "To explain a marketing mistake",
+      "To describe a study in psychology",
+      "To criticise a tradition"
+     ],
+     "c": "a",
+     "e": "The example shows that white has different meanings in different countries, so effects depend on culture.",
+     "t": "rhetorical_purpose"
+    }
+   ]
+  }
+ ]
+}

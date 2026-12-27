@@ -1,0 +1,32 @@
+{
+ "tasks": [
+  {
+   "prompt": "Write an email. You are a student who took a course last semester and now need a recommendation letter for a scholarship application. Write an email to your former professor. In your email, do the following: remind the professor who you are, explain what you need and why, and offer to provide additional information. Write at least 80 words.",
+   "data": null,
+   "min_words": 80,
+   "minutes": 8,
+   "rubric": [
+    "The email has a subject line, greeting and polite closing",
+    "It reminds the professor who the writer is (course, semester)",
+    "It states clearly what is needed (a recommendation letter) and the deadline",
+    "It explains why the writer is applying for the scholarship",
+    "It offers additional materials, and the tone is respectful with accurate grammar"
+   ],
+   "model": "Subject: Request for a recommendation letter\n\nDear Professor Morgan,\n\nI hope you are well. I was a student in your Introduction to Environmental Science course last spring, and I really enjoyed your classes on renewable energy. I am now applying for the Global Green Scholarship, which supports students who want to study sustainability abroad.\n\nWould you be willing to write a recommendation letter for me? The application deadline is 20 November, and the letter can be submitted online through a link that I will send you. I believe my project on solar panels for schools shows my interest in this field.\n\nI would be happy to send you my resume, my project report or any other information that might help. Thank you very much for considering my request.\n\nSincerely,\nElena Garcia"
+  },
+  {
+   "prompt": "An online discussion board for a university course. Professor Adams: This week we are discussing remote learning. Some people believe that universities should offer most classes online, while others think in-person classes are better. What is your view? Student Carla: Online classes are more flexible, and they save time and money on commuting. Student Ben: I think face-to-face classes help students stay motivated and build friendships. Write a post that contributes to the discussion. Say whether you agree with Carla or Ben, or give your own view, and support it with reasons or examples. Write at least 100 words.",
+   "data": null,
+   "min_words": 100,
+   "minutes": 10,
+   "rubric": [
+    "The post states a clear position in the first sentences",
+    "It responds directly to at least one of the ideas of Carla or Ben",
+    "It gives at least two reasons or examples to support the position",
+    "The ideas are organised logically with linking words",
+    "The vocabulary is varied and the grammar is accurate"
+   ],
+   "model": "I partly agree with Ben, because I think in-person classes are better for most subjects, but I also see Carla's point about flexibility. In my experience, it is much easier to concentrate when I am sitting in a classroom with others. When a class is online, I am often distracted by my phone or by noise at home. Moreover, discussions are livelier face to face, since students can react quickly to each other's ideas.\n\nHowever, I believe a mixed approach would work best. Lectures that simply present information could be recorded and watched online, which would save commuting time, as Carla says. Class time could then be used for discussion and group projects. This combination keeps the flexibility of online learning while preserving the social benefits of being on campus."
+  }
+ ]
+}

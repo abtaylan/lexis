@@ -24,3 +24,8 @@ mock_questions.exam_type kisiti yalnizca yds/yokdil kabul ediyordu. IELTS/TOEFL/
 Supabase SQL Editor'de `backend/scripts/cert/migration_mock_exam_types.sql` bir kez calistirilmali.
 Sonra: `python scripts/cert/upload_cert_mock.py app/data/cert_exams/ielts-N.json --yaz` (N=1..10).
 IELTS 1-10 TAMAM (ielts-1..10.json). Siradaki: TOEFL 1.
+
+## TOEFL (27 Aralık 2026)
+- TOEFL Mock 1–10 yazıldı ve doğrulandı (her biri 67 madde): backend/app/data/cert_exams/toefl-1..10.json
+- Yükleme (kullanıcı çalıştırır, backend/ içinden): `foreach ($i in 1..10) { python scripts/cert/upload_cert_mock.py app/data/cert_exams/toefl-$i.json --yaz }`
+- Sıradaki: diğer 14 sınav (Goethe, TestDaF, DELE, SIELE, DELF, TCF, CELI, CILS, JLPT, HSK, TOPIK, NT2, CAPLE, CELPE-Bras, TORFL, Arapça) için profil + 1–3 mock.

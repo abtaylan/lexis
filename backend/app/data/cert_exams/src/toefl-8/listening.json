@@ -1,0 +1,462 @@
+{
+ "groups": [
+  {
+   "key": "l1",
+   "title": "Listen and Choose a Response 1",
+   "passage": "Woman: Would you mind turning down the music a little?",
+   "qs": [
+    {
+     "q": "What is the best response to the speaker?",
+     "o": [
+      "Sorry, I didn't realise it was so loud.",
+      "I love listening to jazz.",
+      "The radio was a gift.",
+      "Music class is on Tuesday."
+     ],
+     "c": "a",
+     "e": "The speaker politely asks for something, so apologising and agreeing is the best reply.",
+     "t": "listen_response"
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "Listen and Choose a Response 2",
+   "passage": "Man: How did your exam go this morning?",
+   "qs": [
+    {
+     "q": "What is the best response to the speaker?",
+     "o": [
+      "Pretty well, though the last question was tricky.",
+      "It's in the science building.",
+      "I take the bus every morning.",
+      "The exam is next month."
+     ],
+     "c": "a",
+     "e": "The speaker asks about the result of an exam, so a short evaluation answers him.",
+     "t": "listen_response"
+    }
+   ]
+  },
+  {
+   "key": "l3",
+   "title": "Listen and Choose a Response 3",
+   "passage": "Woman: I can't decide what to wear to the party.",
+   "qs": [
+    {
+     "q": "What is the best response to the speaker?",
+     "o": [
+      "Why not wear the blue dress you wore last time?",
+      "The party starts at eight.",
+      "I bought it at the market.",
+      "It's about ten miles from here."
+     ],
+     "c": "a",
+     "e": "The speaker wants help deciding, so giving a suggestion is the best response.",
+     "t": "listen_response"
+    }
+   ]
+  },
+  {
+   "key": "l4",
+   "title": "Listen and Choose a Response 4",
+   "passage": "Man: This soup is delicious. What's in it?",
+   "qs": [
+    {
+     "q": "What is the best response to the speaker?",
+     "o": [
+      "Mostly carrots, lentils and a bit of ginger.",
+      "The restaurant is across the street.",
+      "I'll bring the bill in a moment.",
+      "Soup is served in a bowl."
+     ],
+     "c": "a",
+     "e": "The speaker asks about ingredients, so listing them is the answer.",
+     "t": "listen_response"
+    }
+   ]
+  },
+  {
+   "key": "l5",
+   "title": "Listen and Choose a Response 5",
+   "passage": "Woman: Do you want to work on the lab report together?",
+   "qs": [
+    {
+     "q": "What is the best response to the speaker?",
+     "o": [
+      "Sure, how about the library at four?",
+      "I already took the lab course.",
+      "The lab is closed on Sundays.",
+      "Reports are due on Friday."
+     ],
+     "c": "a",
+     "e": "The speaker invites collaboration, so agreeing and suggesting a meeting place is appropriate.",
+     "t": "listen_response"
+    }
+   ]
+  },
+  {
+   "key": "l6",
+   "title": "Listen and Choose a Response 6",
+   "passage": "Man: I'm going to the store. Do you need anything?",
+   "qs": [
+    {
+     "q": "What is the best response to the speaker?",
+     "o": [
+      "Yes, could you pick up some milk?",
+      "I go there every Saturday.",
+      "The store opens at nine.",
+      "No, I don't like shopping."
+     ],
+     "c": "a",
+     "e": "The speaker offers to buy things, so asking for something is a natural response.",
+     "t": "listen_response"
+    }
+   ]
+  },
+  {
+   "key": "l7",
+   "title": "Listen and Choose a Response 7",
+   "passage": "Woman: Did you hear that the café on campus is closing?",
+   "qs": [
+    {
+     "q": "What is the best response to the speaker?",
+     "o": [
+      "No, that's a shame. Do you know why?",
+      "Yes, I enjoy their coffee in the evening.",
+      "It has a very friendly staff.",
+      "They are open from eight to six."
+     ],
+     "c": "a",
+     "e": "The speaker shares news, so expressing surprise and asking a follow-up question is natural.",
+     "t": "listen_response"
+    }
+   ]
+  },
+  {
+   "key": "l8",
+   "title": "Listen and Choose a Response 8",
+   "passage": "Man: Could you remind me to call the dentist tomorrow?",
+   "qs": [
+    {
+     "q": "What is the best response to the speaker?",
+     "o": [
+      "Sure, I'll text you in the morning.",
+      "The dentist is very good.",
+      "I hate going there.",
+      "I've never forgotten anything."
+     ],
+     "c": "a",
+     "e": "The speaker asks for a favour, so agreeing and saying how the reminder will happen is appropriate.",
+     "t": "listen_response"
+    }
+   ]
+  },
+  {
+   "key": "l9",
+   "title": "Conversation: Resume help",
+   "passage": "Student: Hi, I have an interview next week for a summer job, and I wanted help with my resume.\nAdvisor: Let me take a look. You've listed all of your experience, which is good, but it's three pages long. For a student, one page is enough.\nStudent: I wasn't sure what to leave out.\nAdvisor: Focus on the jobs and activities that are relevant to the position. You're applying to a marketing company, so your work on the student magazine is more important than your job at the supermarket.\nStudent: Should I keep my high-school achievements?\nAdvisor: Only the most impressive ones. And I'd suggest adding a short summary at the top that describes your main skills. Finally, always proofread; I noticed two spelling mistakes.\nStudent: Thanks. Can I come back for another review before I send it?\nAdvisor: Certainly. Our office is open until five tomorrow, so bring it by in the afternoon.",
+   "qs": [
+    {
+     "q": "Why does the student visit the advisor?",
+     "o": [
+      "To get help improving his resume",
+      "To ask about a class schedule",
+      "To report a problem in his job",
+      "To apply for a scholarship"
+     ],
+     "c": "a",
+     "e": "The student has an interview and wants help with his resume.",
+     "t": "conversation"
+    },
+    {
+     "q": "What is the problem with the resume's length?",
+     "o": [
+      "It is three pages long",
+      "It is too short",
+      "It has no summary",
+      "It has no contact information"
+     ],
+     "c": "a",
+     "e": "The advisor says that for a student one page is enough, but his resume is three pages.",
+     "t": "detail"
+    },
+    {
+     "q": "Which experience does the advisor think is more important?",
+     "o": [
+      "Work on the student magazine",
+      "The supermarket job",
+      "High-school sports",
+      "A volunteer trip"
+     ],
+     "c": "a",
+     "e": "The advisor says the student magazine is more relevant for a marketing company.",
+     "t": "detail"
+    },
+    {
+     "q": "What does the advisor suggest adding?",
+     "o": [
+      "A short summary of main skills",
+      "A photograph",
+      "A list of hobbies",
+      "Letters from friends"
+     ],
+     "c": "a",
+     "e": "The advisor recommends a short summary at the top describing the student's main skills.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l10",
+   "title": "Conversation: Study group",
+   "passage": "Student A: Hey, are you in Professor Lang's economics class? I saw you at the lecture.\nStudent B: Yes! I'm a bit lost with the chapter on inflation. Are you?\nStudent A: A little. I was thinking of forming a study group before the midterm. Would you like to join?\nStudent B: Definitely. How many people do you have?\nStudent A: Just three so far. I'd like to have five or six, but not more, because large groups usually waste time.\nStudent B: I know someone in the class, Dana, who is very good with graphs. I can ask her.\nStudent A: That would be great. We could meet on Tuesdays and Thursdays in the evening in the library. They have rooms with whiteboards.\nStudent B: Tuesdays are fine, but I have a part-time job on Thursdays. Could we do Wednesdays instead?\nStudent A: Let me check with the others and I'll message you.",
+   "qs": [
+    {
+     "q": "What are the students planning?",
+     "o": [
+      "A study group for an economics exam",
+      "A trip to the library",
+      "A party after the midterm",
+      "A presentation for a lecture"
+     ],
+     "c": "a",
+     "e": "They discuss forming a study group before the midterm in economics.",
+     "t": "conversation"
+    },
+    {
+     "q": "Why does Student A want to limit the group size?",
+     "o": [
+      "Large groups often waste time",
+      "Rooms are too small",
+      "The professor requires it",
+      "The library forbids larger groups"
+     ],
+     "c": "a",
+     "e": "Student A says large groups usually waste time.",
+     "t": "detail"
+    },
+    {
+     "q": "Why does Dana's name come up?",
+     "o": [
+      "She is good with graphs",
+      "She is the professor's assistant",
+      "She owns a room in the library",
+      "She missed the class"
+     ],
+     "c": "a",
+     "e": "Student B says Dana is very good with graphs and could join.",
+     "t": "detail"
+    },
+    {
+     "q": "Why can Student B not meet on Thursdays?",
+     "o": [
+      "He has a part-time job",
+      "He has another class",
+      "He studies alone",
+      "He travels home"
+     ],
+     "c": "a",
+     "e": "Student B says he works on Thursdays and suggests Wednesdays.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l11",
+   "title": "Announcement: Lost and found",
+   "passage": "Attention, students and staff. The Student Union lost and found office has collected a large number of items over the past semester, and we are holding a special pick-up day this Friday from noon to six. Items include umbrellas, water bottles, jackets, calculators, keys and a number of electronic devices such as phones and tablets. Anyone who believes they have lost an item may come and describe it to the staff; valuable items like phones require proof of ownership. After Friday, all unclaimed items will be donated to local charities, except for electronics, which will be recycled. If you cannot visit in person, you can email a description of your lost item to the Student Union, and we will check for you. Please note that we do not keep items for more than ninety days.",
+   "qs": [
+    {
+     "q": "What is the main purpose of the announcement?",
+     "o": [
+      "To let people reclaim lost items",
+      "To announce new items for sale",
+      "To describe a new student club",
+      "To warn about thefts"
+     ],
+     "c": "a",
+     "e": "The speaker announces a special pick-up day for lost items.",
+     "t": "announcement"
+    },
+    {
+     "q": "What is required to claim a phone?",
+     "o": [
+      "Proof of ownership",
+      "A student ID only",
+      "A written apology",
+      "Payment of a small fee"
+     ],
+     "c": "a",
+     "e": "The speaker says valuable items such as phones need proof of ownership.",
+     "t": "detail"
+    },
+    {
+     "q": "What will happen to unclaimed electronics after Friday?",
+     "o": [
+      "They will be recycled",
+      "They will be sold",
+      "They will be donated",
+      "They will be kept for ninety days"
+     ],
+     "c": "a",
+     "e": "Unclaimed items are donated, except electronics, which are recycled.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l12",
+   "title": "Announcement: Lab safety",
+   "passage": "Welcome to the chemistry laboratory. Before we begin the first experiment, I need to go over some important safety rules. First, you must wear safety goggles and a lab coat at all times, and long hair must be tied back. Second, closed shoes are required; sandals are not allowed. Third, never eat or drink in the laboratory, and do not taste any chemicals. If you spill a chemical, notify your instructor immediately instead of trying to clean it yourself. The emergency shower and the eyewash station are located near the door, and the fire extinguisher is by the window. Finally, you will find the safety data sheets in the blue folder on my desk; before using any new substance, read its sheet. Any student who violates these rules may be asked to leave the lab and miss the day's grade.",
+   "qs": [
+    {
+     "q": "What is the speaker mainly doing?",
+     "o": [
+      "Explaining safety rules for the lab",
+      "Introducing a new experiment",
+      "Giving an exam",
+      "Describing lab equipment prices"
+     ],
+     "c": "a",
+     "e": "The speaker goes over the rules to follow in the chemistry laboratory.",
+     "t": "announcement"
+    },
+    {
+     "q": "What should students do if they spill a chemical?",
+     "o": [
+      "Notify the instructor immediately",
+      "Clean it up quickly",
+      "Leave the room",
+      "Cover it with paper"
+     ],
+     "c": "a",
+     "e": "The speaker says to notify the instructor immediately rather than cleaning it themselves.",
+     "t": "detail"
+    },
+    {
+     "q": "Where can students find information about substances?",
+     "o": [
+      "In the blue folder on the instructor's desk",
+      "On a poster by the door",
+      "On the internet",
+      "In their textbooks"
+     ],
+     "c": "a",
+     "e": "Safety data sheets are kept in the blue folder on the instructor's desk.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l13",
+   "title": "Talk: Phytoplankton",
+   "passage": "Professor: Today, I'd like to talk about some of the smallest organisms in the ocean, which have an enormous impact on our planet: phytoplankton. These are microscopic, plant-like organisms that drift near the surface and, like land plants, use sunlight to produce energy through photosynthesis. Scientists estimate that phytoplankton produce about half of the oxygen in the atmosphere. They also form the base of the marine food web: tiny animals called zooplankton feed on them, and in turn become food for fish, which feed larger animals, including whales. Phytoplankton also absorb large amounts of carbon dioxide, and when they die, some of this carbon sinks to the deep ocean, where it can remain for centuries. Their numbers, however, depend on nutrients such as iron and nitrogen. In areas where the nutrients are abundant, phytoplankton can multiply so rapidly that they form blooms, which are large enough to be seen from space. Some blooms are harmful, because certain species produce toxins that can poison fish and shellfish.",
+   "qs": [
+    {
+     "q": "What is the main topic of the lecture?",
+     "o": [
+      "The role of microscopic organisms in the ocean and atmosphere",
+      "The diet of whales",
+      "How land plants produce oxygen",
+      "The causes of ocean pollution"
+     ],
+     "c": "a",
+     "e": "The professor explains what phytoplankton are and why they are important.",
+     "t": "academic_talk"
+    },
+    {
+     "q": "What do phytoplankton contribute to the atmosphere?",
+     "o": [
+      "About half of its oxygen",
+      "Most of its nitrogen",
+      "Large amounts of methane",
+      "Water vapour"
+     ],
+     "c": "a",
+     "e": "The professor says they produce about half of the oxygen in the atmosphere.",
+     "t": "detail"
+    },
+    {
+     "q": "What does the professor say can limit their growth?",
+     "o": [
+      "Lack of nutrients such as iron and nitrogen",
+      "Too much sunlight",
+      "Cold temperatures only",
+      "The presence of whales"
+     ],
+     "c": "a",
+     "e": "The professor states that their numbers depend on nutrients like iron and nitrogen.",
+     "t": "detail"
+    },
+    {
+     "q": "Why can some blooms be harmful?",
+     "o": [
+      "Some species produce toxins",
+      "They use all the oxygen in the sea",
+      "They block ships",
+      "They attract sharks"
+     ],
+     "c": "a",
+     "e": "The professor says that certain species produce toxins that can poison fish and shellfish.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l14",
+   "title": "Talk: Groupthink",
+   "passage": "Lecturer: Have you ever been in a meeting where everyone agreed quickly, and later realised that the decision was a mistake? That may be an example of groupthink, a term introduced by the psychologist Irving Janis. Groupthink occurs when a group values harmony and agreement so much that it fails to consider alternative ideas. Janis studied several historical decisions, including the Bay of Pigs invasion in 1961, and found that advisers who had doubts did not speak up because they did not want to disturb the consensus. Groupthink is more likely when the group is isolated from outside opinions, when the leader strongly promotes one option, and when members are under great pressure. To prevent it, Janis recommended that leaders encourage criticism, invite outside experts, and sometimes assign someone the role of the devil's advocate, a person who deliberately argues against the majority view. In this way, the group is forced to examine weaknesses in its plan before taking action.",
+   "qs": [
+    {
+     "q": "What is the lecture mainly about?",
+     "o": [
+      "A situation in which groups make poor decisions to maintain agreement",
+      "How to run effective meetings",
+      "The history of the Bay of Pigs",
+      "Why leaders should avoid advice"
+     ],
+     "c": "a",
+     "e": "The lecturer defines groupthink, gives an example and suggests ways to avoid it.",
+     "t": "academic_talk"
+    },
+    {
+     "q": "Why did the advisers at the Bay of Pigs not express their doubts?",
+     "o": [
+      "They did not want to disturb the consensus",
+      "They were not allowed to talk",
+      "They had no information",
+      "They were afraid of the enemy"
+     ],
+     "c": "a",
+     "e": "Janis found that advisers kept quiet to avoid disturbing the group's agreement.",
+     "t": "detail"
+    },
+    {
+     "q": "Which condition makes groupthink more likely?",
+     "o": [
+      "The group is isolated from outside opinions",
+      "The group has many members",
+      "The members disagree openly",
+      "The meeting is short"
+     ],
+     "c": "a",
+     "e": "The lecturer lists isolation, a strong leader and pressure as factors.",
+     "t": "detail"
+    },
+    {
+     "q": "Why does the lecturer describe the role of devil's advocate?",
+     "o": [
+      "To give an example of a way to prevent groupthink",
+      "To explain why debates are boring",
+      "To criticise some leaders",
+      "To introduce a new psychological term"
+     ],
+     "c": "a",
+     "e": "The devil's advocate is presented as a method that forces the group to examine weaknesses.",
+     "t": "rhetorical_purpose"
+    }
+   ]
+  }
+ ]
+}

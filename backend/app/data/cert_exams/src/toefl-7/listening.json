@@ -1,0 +1,462 @@
+{
+ "groups": [
+  {
+   "key": "l1",
+   "title": "Listen and Choose a Response 1",
+   "passage": "Man: Sorry, I think you're sitting in my seat.",
+   "qs": [
+    {
+     "q": "What is the best response to the speaker?",
+     "o": [
+      "Oh, excuse me, let me check my ticket.",
+      "I sat there yesterday, too.",
+      "This chair is very comfortable.",
+      "My seat is made of plastic."
+     ],
+     "c": "a",
+     "e": "The speaker points out a possible mistake, so checking the ticket and apologising is a polite response.",
+     "t": "listen_response"
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "Listen and Choose a Response 2",
+   "passage": "Woman: Do you know how to use the new scanner in the office?",
+   "qs": [
+    {
+     "q": "What is the best response to the speaker?",
+     "o": [
+      "I do, I can show you if you like.",
+      "It was delivered last week.",
+      "Scanners are very expensive.",
+      "The office closes at five."
+     ],
+     "c": "a",
+     "e": "The speaker asks about knowledge, so offering to show how to use the scanner is helpful.",
+     "t": "listen_response"
+    }
+   ]
+  },
+  {
+   "key": "l3",
+   "title": "Listen and Choose a Response 3",
+   "passage": "Man: What time are we supposed to meet tomorrow?",
+   "qs": [
+    {
+     "q": "What is the best response to the speaker?",
+     "o": [
+      "Let's say nine, in front of the library.",
+      "We met last week at the cafeteria.",
+      "I'm supposed to be at home.",
+      "Tomorrow is Thursday."
+     ],
+     "c": "a",
+     "e": "The question asks for a time, so suggesting a time and a place answers it.",
+     "t": "listen_response"
+    }
+   ]
+  },
+  {
+   "key": "l4",
+   "title": "Listen and Choose a Response 4",
+   "passage": "Woman: I'm really nervous about the interview tomorrow.",
+   "qs": [
+    {
+     "q": "What is the best response to the speaker?",
+     "o": [
+      "Don't worry, you've prepared well.",
+      "The interview was yesterday.",
+      "I work at a bank.",
+      "It lasts about two years."
+     ],
+     "c": "a",
+     "e": "The speaker expresses worry, so a reassuring reply is appropriate.",
+     "t": "listen_response"
+    }
+   ]
+  },
+  {
+   "key": "l5",
+   "title": "Listen and Choose a Response 5",
+   "passage": "Man: Excuse me, how often does the shuttle run on weekends?",
+   "qs": [
+    {
+     "q": "What is the best response to the speaker?",
+     "o": [
+      "Every half hour until about eight.",
+      "It is a large white bus.",
+      "The driver is very friendly.",
+      "I take it every Monday."
+     ],
+     "c": "a",
+     "e": "The question asks about frequency, so the answer should describe how often it runs.",
+     "t": "listen_response"
+    }
+   ]
+  },
+  {
+   "key": "l6",
+   "title": "Listen and Choose a Response 6",
+   "passage": "Woman: I think we should start working on the project this week.",
+   "qs": [
+    {
+     "q": "What is the best response to the speaker?",
+     "o": [
+      "I agree, let's divide the tasks today.",
+      "The project was a big success.",
+      "I live near the project office.",
+      "Weeks have seven days."
+     ],
+     "c": "a",
+     "e": "The speaker makes a suggestion, so agreeing and proposing a next step is natural.",
+     "t": "listen_response"
+    }
+   ]
+  },
+  {
+   "key": "l7",
+   "title": "Listen and Choose a Response 7",
+   "passage": "Man: Would you like some more tea?",
+   "qs": [
+    {
+     "q": "What is the best response to the speaker?",
+     "o": [
+      "Yes, please, just a little.",
+      "I bought it at the market.",
+      "Tea is grown in India.",
+      "I will visit tomorrow."
+     ],
+     "c": "a",
+     "e": "The speaker makes an offer, so accepting politely is the best answer.",
+     "t": "listen_response"
+    }
+   ]
+  },
+  {
+   "key": "l8",
+   "title": "Listen and Choose a Response 8",
+   "passage": "Woman: Haven't you finished the report yet?",
+   "qs": [
+    {
+     "q": "What is the best response to the speaker?",
+     "o": [
+      "Nearly, I just need to add the charts.",
+      "The report was published yesterday.",
+      "I never read newspapers.",
+      "The printer is near the door."
+     ],
+     "c": "a",
+     "e": "The speaker asks about progress, so describing the remaining work answers the question.",
+     "t": "listen_response"
+    }
+   ]
+  },
+  {
+   "key": "l9",
+   "title": "Conversation: Textbook refund",
+   "passage": "Student: Hi, I bought this chemistry textbook last week, but I just found out that my professor is using a different edition. Can I return it?\nClerk: Let me see. Do you have the receipt?\nStudent: Yes, here it is.\nClerk: Our policy allows returns within fourteen days, as long as the book is not marked or damaged. It looks like new, so that's fine. Would you like the money back or store credit?\nStudent: Actually, I need to buy the other edition, so store credit would be fine.\nClerk: Okay. By the way, the newer edition is also available as an e-book at a lower price, if you're interested.\nStudent: Hmm, that's tempting, but I prefer paper books because I like to highlight the text.\nClerk: Understandable. I'll process the credit now, and you can find the correct edition on the third aisle.",
+   "qs": [
+    {
+     "q": "Why does the student come to the bookstore?",
+     "o": [
+      "To return a textbook",
+      "To sell an old textbook",
+      "To buy a notebook",
+      "To ask about job openings"
+     ],
+     "c": "a",
+     "e": "He bought the wrong edition and wants to return it.",
+     "t": "conversation"
+    },
+    {
+     "q": "What condition must a returned book meet?",
+     "o": [
+      "It must not be marked or damaged",
+      "It must be returned within a day",
+      "It must come with a teacher's letter",
+      "It must be a new edition"
+     ],
+     "c": "a",
+     "e": "The clerk says books can be returned within fourteen days if they are not marked or damaged.",
+     "t": "detail"
+    },
+    {
+     "q": "What does the student choose?",
+     "o": [
+      "Store credit",
+      "A full cash refund",
+      "A free e-book",
+      "A different class"
+     ],
+     "c": "a",
+     "e": "He says store credit is fine because he needs to buy the other edition.",
+     "t": "detail"
+    },
+    {
+     "q": "Why does the student not want the e-book?",
+     "o": [
+      "He likes to highlight in paper books",
+      "It costs more",
+      "It is not available",
+      "He has no computer"
+     ],
+     "c": "a",
+     "e": "The student says that he prefers paper because he likes to highlight the text.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l10",
+   "title": "Conversation: Research project",
+   "passage": "Student: Dr. Morales, I'm working on my research project about urban birds, and I'm having trouble collecting enough data.\nProfessor: What method are you using?\nStudent: I go to the central park every morning and count the species I see for an hour. But after two weeks, I only have about ten observations.\nProfessor: Ten isn't enough to draw conclusions. Have you thought about using a camera trap or asking volunteers to help?\nStudent: I hadn't considered cameras. Does the department have any?\nProfessor: Yes, you can borrow two from the lab. You must sign for them and return them in a month. You could also use a smartphone app where citizens upload bird photos. That would give you many more data points.\nStudent: That's a great idea. Would I need permission to use their data?\nProfessor: Good question. Most of these apps are open to researchers, but you should read the terms of use and cite them in your paper.",
+   "qs": [
+    {
+     "q": "What is the student's problem?",
+     "o": [
+      "He does not have enough data",
+      "He cannot find a research topic",
+      "He has lost his equipment",
+      "He is behind on his paper"
+     ],
+     "c": "a",
+     "e": "The student says he has only about ten observations after two weeks.",
+     "t": "conversation"
+    },
+    {
+     "q": "What does the professor suggest first?",
+     "o": [
+      "Using camera traps or volunteers",
+      "Changing the research topic",
+      "Counting birds at night",
+      "Studying fewer species"
+     ],
+     "c": "a",
+     "e": "The professor asks if he has considered camera traps or volunteers.",
+     "t": "detail"
+    },
+    {
+     "q": "What condition applies to borrowing cameras?",
+     "o": [
+      "They must be returned within a month",
+      "They can be used only at night",
+      "They are free but must be paid for if broken",
+      "They are available only to graduate students"
+     ],
+     "c": "a",
+     "e": "The professor says he must sign for them and return them in a month.",
+     "t": "detail"
+    },
+    {
+     "q": "What should the student do before using app data?",
+     "o": [
+      "Read the terms of use and cite the source",
+      "Ask the birds' owners",
+      "Pay a fee",
+      "Delete the photos afterwards"
+     ],
+     "c": "a",
+     "e": "The professor says he should read the terms of use and cite them in his paper.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l11",
+   "title": "Announcement: Registration deadline",
+   "passage": "Good afternoon. This is a reminder to all students that the deadline to register for spring semester classes is this Friday at five o'clock. Students who register after the deadline will be charged a late fee of fifty dollars. To register, log in to the student portal and select your courses. If you are unsure which courses to choose, advisors will be available in the Student Services building on Wednesday and Thursday from ten to four. Please note that students with unpaid balances from last semester will not be able to register until their accounts are cleared. First-year students should also remember to complete the online health form, which is required before classes begin. If you have any difficulties with the portal, please contact the help desk.",
+   "qs": [
+    {
+     "q": "What is the announcement mainly about?",
+     "o": [
+      "The deadline for class registration",
+      "A change in tuition fees",
+      "The start of the semester",
+      "A new student portal"
+     ],
+     "c": "a",
+     "e": "The speaker reminds students that they must register by Friday at five.",
+     "t": "announcement"
+    },
+    {
+     "q": "What is the penalty for registering late?",
+     "o": [
+      "A fifty-dollar fee",
+      "A lower priority for classes",
+      "Loss of scholarship",
+      "A warning letter"
+     ],
+     "c": "a",
+     "e": "Late registrations will be charged a fee of fifty dollars.",
+     "t": "detail"
+    },
+    {
+     "q": "What will happen to students who owe money from last semester?",
+     "o": [
+      "They cannot register until they pay",
+      "They can register but not attend classes",
+      "They will receive a discount",
+      "They must visit an advisor"
+     ],
+     "c": "a",
+     "e": "The speaker says unpaid balances block registration until cleared.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l12",
+   "title": "Announcement: Concert shuttle",
+   "passage": "Attention, music lovers. The university is pleased to announce a special shuttle service for the open-air concert this Saturday at the riverside park. The shuttle will run from the main campus gate every fifteen minutes between five and nine in the evening, and it will return after the concert, starting at eleven. The ride is free for students and costs two dollars for others. Because parking near the park is extremely limited, we strongly recommend that you use the shuttle. Remember that glass bottles and large umbrellas are not allowed in the park. Food will be available from several trucks, and the first two hundred people to arrive will receive a free programme. In case of heavy rain, the concert will be moved to the Memorial Hall, and the shuttle will run to that building instead.",
+   "qs": [
+    {
+     "q": "What is the announcement mainly about?",
+     "o": [
+      "Transportation to a concert",
+      "A change in a concert programme",
+      "The sale of tickets",
+      "Parking rules on campus"
+     ],
+     "c": "a",
+     "e": "The speaker describes a special shuttle service for the open-air concert.",
+     "t": "announcement"
+    },
+    {
+     "q": "Why does the speaker recommend using the shuttle?",
+     "o": [
+      "Parking near the park is very limited",
+      "The shuttle is faster than a taxi",
+      "The concert starts early",
+      "Roads will be closed"
+     ],
+     "c": "a",
+     "e": "The speaker says parking near the park is extremely limited.",
+     "t": "detail"
+    },
+    {
+     "q": "What will happen if it rains heavily?",
+     "o": [
+      "The concert will be held in Memorial Hall",
+      "The concert will be cancelled",
+      "The shuttle will stop running",
+      "Tickets will be refunded"
+     ],
+     "c": "a",
+     "e": "The concert will be moved to the Memorial Hall and the shuttle will go there.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l13",
+   "title": "Talk: The Silk Road",
+   "passage": "Professor: When we think of the Silk Road, we often imagine a single road connecting China and Europe. In reality, it was a network of trade routes that stretched across Asia for thousands of miles, linking China with India, Persia, the Middle East and the Mediterranean. Few merchants travelled the entire length; instead, goods were passed from trader to trader, with prices rising at each stop. Silk was the most famous product, but caravans also carried spices, precious stones, glass, paper and horses. The Silk Road was not only about goods, however. Ideas, religions and technologies moved along it, too. Buddhism spread from India to China, and the knowledge of papermaking travelled west. Unfortunately, diseases also moved along the routes, and historians believe the plague that devastated Europe in the fourteenth century may have spread through trade networks. The routes declined when sea travel became cheaper and safer, but their cultural legacy remains.",
+   "qs": [
+    {
+     "q": "What is the main topic of the lecture?",
+     "o": [
+      "The nature and effects of the Silk Road trade network",
+      "The history of silk production",
+      "The life of Marco Polo",
+      "Modern trade between China and Europe"
+     ],
+     "c": "a",
+     "e": "The professor describes the Silk Road as a network that carried goods, ideas and diseases.",
+     "t": "academic_talk"
+    },
+    {
+     "q": "According to the professor, how did goods typically move along the Silk Road?",
+     "o": [
+      "They were passed from trader to trader",
+      "One merchant carried them all the way",
+      "They were sent by sea",
+      "They were delivered by governments"
+     ],
+     "c": "a",
+     "e": "Few merchants travelled the entire route; goods passed from trader to trader.",
+     "t": "detail"
+    },
+    {
+     "q": "What spread from India to China along the routes?",
+     "o": [
+      "Buddhism",
+      "Papermaking",
+      "Silk",
+      "Horses"
+     ],
+     "c": "a",
+     "e": "The professor says that Buddhism spread from India to China.",
+     "t": "detail"
+    },
+    {
+     "q": "Why did the Silk Road decline?",
+     "o": [
+      "Sea travel became cheaper and safer",
+      "Silk was no longer fashionable",
+      "Plague stopped all trade",
+      "China closed its borders"
+     ],
+     "c": "a",
+     "e": "The professor says the routes declined when sea transport became cheaper and safer.",
+     "t": "inference"
+    }
+   ]
+  },
+  {
+   "key": "l14",
+   "title": "Talk: How vaccines work",
+   "passage": "Lecturer: Let's look at how vaccines train the immune system. Normally, when a harmful virus enters the body, the immune system needs several days to recognise it and produce antibodies, proteins that attack the invader. In that time, the person may become seriously ill. A vaccine gives the immune system a safe preview of the virus. It may contain a weakened or inactive form of the virus, or just a small piece of it, such as a protein from its surface. Because these cannot cause the disease, the body can react without danger. It produces antibodies and also creates memory cells, which remember the virus for years. If the person is later exposed to the real virus, these memory cells trigger a fast, strong response. Another benefit is herd immunity: when a large part of a population is vaccinated, the virus spreads less easily, which protects even people who cannot be vaccinated, such as newborn babies.",
+   "qs": [
+    {
+     "q": "What is the lecture mainly about?",
+     "o": [
+      "How vaccines prepare the immune system",
+      "The history of viruses",
+      "Why people get sick in winter",
+      "The chemistry of antibodies"
+     ],
+     "c": "a",
+     "e": "The lecturer explains how vaccines create antibodies and memory cells before real infection.",
+     "t": "academic_talk"
+    },
+    {
+     "q": "What does a vaccine usually contain?",
+     "o": [
+      "A weakened or inactive virus, or a piece of it",
+      "A strong dose of the live virus",
+      "Only antibodies from other people",
+      "Vitamins to strengthen the body"
+     ],
+     "c": "a",
+     "e": "The lecturer says a vaccine may contain a weakened or inactive virus or a small part such as a surface protein.",
+     "t": "detail"
+    },
+    {
+     "q": "What is the role of memory cells?",
+     "o": [
+      "They remember the virus and trigger a fast response",
+      "They destroy vaccines",
+      "They produce the virus",
+      "They carry oxygen"
+     ],
+     "c": "a",
+     "e": "The lecturer explains that memory cells remember the virus for years and trigger a strong response.",
+     "t": "detail"
+    },
+    {
+     "q": "What is herd immunity?",
+     "o": [
+      "Protection of unvaccinated people when many are vaccinated",
+      "Immunity of animals only",
+      "A drug for newborn babies",
+      "Protection that lasts a lifetime"
+     ],
+     "c": "a",
+     "e": "When many people are vaccinated, the virus spreads less, protecting those who cannot be vaccinated.",
+     "t": "detail"
+    }
+   ]
+  }
+ ]
+}

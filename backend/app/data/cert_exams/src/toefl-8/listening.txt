@@ -1,0 +1,87 @@
+=== l1 | Listen and Choose a Response 1
+Woman: Would you mind turning down the music a little?
+---
+Q|listen_response|a|What is the best response to the speaker?|Sorry, I didn't realise it was so loud.|I love listening to jazz.|The radio was a gift.|Music class is on Tuesday.|The speaker politely asks for something, so apologising and agreeing is the best reply.
+=== l2 | Listen and Choose a Response 2
+Man: How did your exam go this morning?
+---
+Q|listen_response|a|What is the best response to the speaker?|Pretty well, though the last question was tricky.|It's in the science building.|I take the bus every morning.|The exam is next month.|The speaker asks about the result of an exam, so a short evaluation answers him.
+=== l3 | Listen and Choose a Response 3
+Woman: I can't decide what to wear to the party.
+---
+Q|listen_response|a|What is the best response to the speaker?|Why not wear the blue dress you wore last time?|The party starts at eight.|I bought it at the market.|It's about ten miles from here.|The speaker wants help deciding, so giving a suggestion is the best response.
+=== l4 | Listen and Choose a Response 4
+Man: This soup is delicious. What's in it?
+---
+Q|listen_response|a|What is the best response to the speaker?|Mostly carrots, lentils and a bit of ginger.|The restaurant is across the street.|I'll bring the bill in a moment.|Soup is served in a bowl.|The speaker asks about ingredients, so listing them is the answer.
+=== l5 | Listen and Choose a Response 5
+Woman: Do you want to work on the lab report together?
+---
+Q|listen_response|a|What is the best response to the speaker?|Sure, how about the library at four?|I already took the lab course.|The lab is closed on Sundays.|Reports are due on Friday.|The speaker invites collaboration, so agreeing and suggesting a meeting place is appropriate.
+=== l6 | Listen and Choose a Response 6
+Man: I'm going to the store. Do you need anything?
+---
+Q|listen_response|a|What is the best response to the speaker?|Yes, could you pick up some milk?|I go there every Saturday.|The store opens at nine.|No, I don't like shopping.|The speaker offers to buy things, so asking for something is a natural response.
+=== l7 | Listen and Choose a Response 7
+Woman: Did you hear that the café on campus is closing?
+---
+Q|listen_response|a|What is the best response to the speaker?|No, that's a shame. Do you know why?|Yes, I enjoy their coffee in the evening.|It has a very friendly staff.|They are open from eight to six.|The speaker shares news, so expressing surprise and asking a follow-up question is natural.
+=== l8 | Listen and Choose a Response 8
+Man: Could you remind me to call the dentist tomorrow?
+---
+Q|listen_response|a|What is the best response to the speaker?|Sure, I'll text you in the morning.|The dentist is very good.|I hate going there.|I've never forgotten anything.|The speaker asks for a favour, so agreeing and saying how the reminder will happen is appropriate.
+=== l9 | Conversation: Resume help
+Student: Hi, I have an interview next week for a summer job, and I wanted help with my resume.
+Advisor: Let me take a look. You've listed all of your experience, which is good, but it's three pages long. For a student, one page is enough.
+Student: I wasn't sure what to leave out.
+Advisor: Focus on the jobs and activities that are relevant to the position. You're applying to a marketing company, so your work on the student magazine is more important than your job at the supermarket.
+Student: Should I keep my high-school achievements?
+Advisor: Only the most impressive ones. And I'd suggest adding a short summary at the top that describes your main skills. Finally, always proofread; I noticed two spelling mistakes.
+Student: Thanks. Can I come back for another review before I send it?
+Advisor: Certainly. Our office is open until five tomorrow, so bring it by in the afternoon.
+---
+Q|conversation|a|Why does the student visit the advisor?|To get help improving his resume|To ask about a class schedule|To report a problem in his job|To apply for a scholarship|The student has an interview and wants help with his resume.
+Q|detail|a|What is the problem with the resume's length?|It is three pages long|It is too short|It has no summary|It has no contact information|The advisor says that for a student one page is enough, but his resume is three pages.
+Q|detail|a|Which experience does the advisor think is more important?|Work on the student magazine|The supermarket job|High-school sports|A volunteer trip|The advisor says the student magazine is more relevant for a marketing company.
+Q|detail|a|What does the advisor suggest adding?|A short summary of main skills|A photograph|A list of hobbies|Letters from friends|The advisor recommends a short summary at the top describing the student's main skills.
+=== l10 | Conversation: Study group
+Student A: Hey, are you in Professor Lang's economics class? I saw you at the lecture.
+Student B: Yes! I'm a bit lost with the chapter on inflation. Are you?
+Student A: A little. I was thinking of forming a study group before the midterm. Would you like to join?
+Student B: Definitely. How many people do you have?
+Student A: Just three so far. I'd like to have five or six, but not more, because large groups usually waste time.
+Student B: I know someone in the class, Dana, who is very good with graphs. I can ask her.
+Student A: That would be great. We could meet on Tuesdays and Thursdays in the evening in the library. They have rooms with whiteboards.
+Student B: Tuesdays are fine, but I have a part-time job on Thursdays. Could we do Wednesdays instead?
+Student A: Let me check with the others and I'll message you.
+---
+Q|conversation|a|What are the students planning?|A study group for an economics exam|A trip to the library|A party after the midterm|A presentation for a lecture|They discuss forming a study group before the midterm in economics.
+Q|detail|a|Why does Student A want to limit the group size?|Large groups often waste time|Rooms are too small|The professor requires it|The library forbids larger groups|Student A says large groups usually waste time.
+Q|detail|a|Why does Dana's name come up?|She is good with graphs|She is the professor's assistant|She owns a room in the library|She missed the class|Student B says Dana is very good with graphs and could join.
+Q|detail|a|Why can Student B not meet on Thursdays?|He has a part-time job|He has another class|He studies alone|He travels home|Student B says he works on Thursdays and suggests Wednesdays.
+=== l11 | Announcement: Lost and found
+Attention, students and staff. The Student Union lost and found office has collected a large number of items over the past semester, and we are holding a special pick-up day this Friday from noon to six. Items include umbrellas, water bottles, jackets, calculators, keys and a number of electronic devices such as phones and tablets. Anyone who believes they have lost an item may come and describe it to the staff; valuable items like phones require proof of ownership. After Friday, all unclaimed items will be donated to local charities, except for electronics, which will be recycled. If you cannot visit in person, you can email a description of your lost item to the Student Union, and we will check for you. Please note that we do not keep items for more than ninety days.
+---
+Q|announcement|a|What is the main purpose of the announcement?|To let people reclaim lost items|To announce new items for sale|To describe a new student club|To warn about thefts|The speaker announces a special pick-up day for lost items.
+Q|detail|a|What is required to claim a phone?|Proof of ownership|A student ID only|A written apology|Payment of a small fee|The speaker says valuable items such as phones need proof of ownership.
+Q|detail|a|What will happen to unclaimed electronics after Friday?|They will be recycled|They will be sold|They will be donated|They will be kept for ninety days|Unclaimed items are donated, except electronics, which are recycled.
+=== l12 | Announcement: Lab safety
+Welcome to the chemistry laboratory. Before we begin the first experiment, I need to go over some important safety rules. First, you must wear safety goggles and a lab coat at all times, and long hair must be tied back. Second, closed shoes are required; sandals are not allowed. Third, never eat or drink in the laboratory, and do not taste any chemicals. If you spill a chemical, notify your instructor immediately instead of trying to clean it yourself. The emergency shower and the eyewash station are located near the door, and the fire extinguisher is by the window. Finally, you will find the safety data sheets in the blue folder on my desk; before using any new substance, read its sheet. Any student who violates these rules may be asked to leave the lab and miss the day's grade.
+---
+Q|announcement|a|What is the speaker mainly doing?|Explaining safety rules for the lab|Introducing a new experiment|Giving an exam|Describing lab equipment prices|The speaker goes over the rules to follow in the chemistry laboratory.
+Q|detail|a|What should students do if they spill a chemical?|Notify the instructor immediately|Clean it up quickly|Leave the room|Cover it with paper|The speaker says to notify the instructor immediately rather than cleaning it themselves.
+Q|detail|a|Where can students find information about substances?|In the blue folder on the instructor's desk|On a poster by the door|On the internet|In their textbooks|Safety data sheets are kept in the blue folder on the instructor's desk.
+=== l13 | Talk: Phytoplankton
+Professor: Today, I'd like to talk about some of the smallest organisms in the ocean, which have an enormous impact on our planet: phytoplankton. These are microscopic, plant-like organisms that drift near the surface and, like land plants, use sunlight to produce energy through photosynthesis. Scientists estimate that phytoplankton produce about half of the oxygen in the atmosphere. They also form the base of the marine food web: tiny animals called zooplankton feed on them, and in turn become food for fish, which feed larger animals, including whales. Phytoplankton also absorb large amounts of carbon dioxide, and when they die, some of this carbon sinks to the deep ocean, where it can remain for centuries. Their numbers, however, depend on nutrients such as iron and nitrogen. In areas where the nutrients are abundant, phytoplankton can multiply so rapidly that they form blooms, which are large enough to be seen from space. Some blooms are harmful, because certain species produce toxins that can poison fish and shellfish.
+---
+Q|academic_talk|a|What is the main topic of the lecture?|The role of microscopic organisms in the ocean and atmosphere|The diet of whales|How land plants produce oxygen|The causes of ocean pollution|The professor explains what phytoplankton are and why they are important.
+Q|detail|a|What do phytoplankton contribute to the atmosphere?|About half of its oxygen|Most of its nitrogen|Large amounts of methane|Water vapour|The professor says they produce about half of the oxygen in the atmosphere.
+Q|detail|a|What does the professor say can limit their growth?|Lack of nutrients such as iron and nitrogen|Too much sunlight|Cold temperatures only|The presence of whales|The professor states that their numbers depend on nutrients like iron and nitrogen.
+Q|detail|a|Why can some blooms be harmful?|Some species produce toxins|They use all the oxygen in the sea|They block ships|They attract sharks|The professor says that certain species produce toxins that can poison fish and shellfish.
+=== l14 | Talk: Groupthink
+Lecturer: Have you ever been in a meeting where everyone agreed quickly, and later realised that the decision was a mistake? That may be an example of groupthink, a term introduced by the psychologist Irving Janis. Groupthink occurs when a group values harmony and agreement so much that it fails to consider alternative ideas. Janis studied several historical decisions, including the Bay of Pigs invasion in 1961, and found that advisers who had doubts did not speak up because they did not want to disturb the consensus. Groupthink is more likely when the group is isolated from outside opinions, when the leader strongly promotes one option, and when members are under great pressure. To prevent it, Janis recommended that leaders encourage criticism, invite outside experts, and sometimes assign someone the role of the devil's advocate, a person who deliberately argues against the majority view. In this way, the group is forced to examine weaknesses in its plan before taking action.
+---
+Q|academic_talk|a|What is the lecture mainly about?|A situation in which groups make poor decisions to maintain agreement|How to run effective meetings|The history of the Bay of Pigs|Why leaders should avoid advice|The lecturer defines groupthink, gives an example and suggests ways to avoid it.
+Q|detail|a|Why did the advisers at the Bay of Pigs not express their doubts?|They did not want to disturb the consensus|They were not allowed to talk|They had no information|They were afraid of the enemy|Janis found that advisers kept quiet to avoid disturbing the group's agreement.
+Q|detail|a|Which condition makes groupthink more likely?|The group is isolated from outside opinions|The group has many members|The members disagree openly|The meeting is short|The lecturer lists isolation, a strong leader and pressure as factors.
+Q|rhetorical_purpose|a|Why does the lecturer describe the role of devil's advocate?|To give an example of a way to prevent groupthink|To explain why debates are boring|To criticise some leaders|To introduce a new psychological term|The devil's advocate is presented as a method that forces the group to examine weaknesses.

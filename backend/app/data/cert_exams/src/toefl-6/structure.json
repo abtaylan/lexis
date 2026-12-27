@@ -1,0 +1,71 @@
+{
+ "groups": [
+  {
+   "key": "s1",
+   "title": "Build a Sentence",
+   "passage": "Choose the sentence in which the words are in the correct order.",
+   "qs": [
+    {
+     "q": "Words: I / have / never / seen / such / a beautiful / sunset",
+     "o": [
+      "I have never seen such a beautiful sunset.",
+      "I never have seen such a beautiful sunset.",
+      "I have seen never such a beautiful sunset.",
+      "Never I have seen such a beautiful sunset."
+     ],
+     "c": "a",
+     "e": "The adverb \"never\" is placed between \"have\" and the participle \"seen\".",
+     "t": "build_sentence"
+    },
+    {
+     "q": "Words: what / she / said / surprised / everyone",
+     "o": [
+      "What she said surprised everyone.",
+      "What said she surprised everyone.",
+      "She what said surprised everyone.",
+      "What she surprised everyone said."
+     ],
+     "c": "a",
+     "e": "The noun clause \"What she said\" is the subject of the verb \"surprised\".",
+     "t": "build_sentence"
+    },
+    {
+     "q": "Words: the book / which / I / borrowed / was / overdue / yesterday",
+     "o": [
+      "The book which I borrowed was overdue yesterday.",
+      "The book which borrowed I was overdue yesterday.",
+      "The book I which borrowed was overdue yesterday.",
+      "Which the book I borrowed was overdue yesterday."
+     ],
+     "c": "a",
+     "e": "In a relative clause with an object relative pronoun the order is \"which + subject + verb\".",
+     "t": "build_sentence"
+    },
+    {
+     "q": "Words: were / it / not / for / your help / I / would / have / failed",
+     "o": [
+      "Were it not for your help, I would have failed.",
+      "Were not it for your help, I would have failed.",
+      "It were not for your help, I would have failed.",
+      "Were it for not your help, I would have failed."
+     ],
+     "c": "a",
+     "e": "\"Were it not for\" is a fixed inverted conditional structure meaning \"if it had not been for\".",
+     "t": "build_sentence"
+    },
+    {
+     "q": "Words: he / apologised / for / being / late / to the meeting",
+     "o": [
+      "He apologised for being late to the meeting.",
+      "He apologised for late being to the meeting.",
+      "He apologised being late for to the meeting.",
+      "He for apologised being late to the meeting."
+     ],
+     "c": "a",
+     "e": "After the preposition \"for\" the -ing form \"being\" is used, followed by the adjective.",
+     "t": "build_sentence"
+    }
+   ]
+  }
+ ]
+}

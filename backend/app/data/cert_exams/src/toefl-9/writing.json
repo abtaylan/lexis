@@ -1,0 +1,32 @@
+{
+ "tasks": [
+  {
+   "prompt": "Write an email. You recently attended an event at a community centre and had a very good experience. Write an email to the manager of the community centre. In your email, do the following: describe what you attended and what you liked, thank someone who helped you, and suggest another activity the centre could offer. Write at least 80 words.",
+   "data": null,
+   "min_words": 80,
+   "minutes": 8,
+   "rubric": [
+    "The email has a subject line, greeting and polite closing",
+    "It describes the event and what the writer liked",
+    "It thanks a specific person or group",
+    "It suggests one new activity with a reason",
+    "The tone is warm and polite and the grammar is accurate"
+   ],
+   "model": "Subject: Thank you for the pottery workshop\n\nDear Ms. Alvarez,\n\nI attended the beginner pottery workshop at your centre last Saturday, and I wanted to tell you how much I enjoyed it. The instructor explained each step clearly, and by the end of the afternoon I had made a small bowl that I am proud of.\n\nI would especially like to thank Daniel, the assistant, who patiently helped me when my first attempt collapsed. His encouragement made the class far more enjoyable.\n\nI would also like to suggest an evening class in painting for adults who work during the day. I think many people in the neighbourhood would be interested, and it would give them a relaxing way to meet others.\n\nThank you again for organising such a wonderful event.\n\nKind regards,\nHelen Park"
+  },
+  {
+   "prompt": "An online discussion board for a university course. Professor Turner: This week we are discussing technology and society. Do you think that people should be allowed to use smartphones during meals with family or friends? Student Alicia: Yes. Phones are an essential part of daily life, and people may need to be reachable. Student Ben: No. Meals should be a time for conversation, and phones distract people from each other. Write a post that contributes to the discussion. Say whether you agree with Alicia or Ben, or give your own view, and support it with reasons or examples. Write at least 100 words.",
+   "data": null,
+   "min_words": 100,
+   "minutes": 10,
+   "rubric": [
+    "The post states a clear position in the first sentences",
+    "It responds directly to at least one of the ideas of Alicia or Ben",
+    "It gives at least two reasons or examples to support the position",
+    "The ideas are organised logically with linking words",
+    "The vocabulary is varied and the grammar is accurate"
+   ],
+   "model": "I mostly agree with Ben, although I think Alicia raises a fair point. Meals are one of the few moments in the day when family and friends can talk without interruption, and a phone on the table often pulls attention away. In my own family, we noticed that conversations became shorter and less interesting once everyone started checking messages between bites.\n\nHowever, I understand that some people, such as parents waiting for a call from a babysitter, may need to stay reachable. A sensible compromise would be to keep phones on silent and out of sight, and to answer only urgent calls. This way, people can respond to real emergencies while still giving full attention to the people they are eating with."
+  }
+ ]
+}

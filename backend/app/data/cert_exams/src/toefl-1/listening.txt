@@ -1,0 +1,84 @@
+=== l1 | Listen and Choose a Response 1
+Man: Would you mind closing the window? It's getting cold in here.
+---
+Q|listen_response|a|What is the best response to the speaker?|Sure, I'll close it right now.|Yes, it was open yesterday, too.|I don't have any windows at home.|The weather report was wrong again.|The speaker politely asks for a favour, so agreeing to do it is the natural reply.
+=== l2 | Listen and Choose a Response 2
+Woman: How long have you been working at the bookstore?
+---
+Q|listen_response|a|What is the best response to the speaker?|Almost three years now.|About two kilometres from here.|Only on the second floor.|It opens at nine every morning.|The question asks about duration of employment, so a length of time answers it.
+=== l3 | Listen and Choose a Response 3
+Man: I missed the first part of the lecture. Do you have notes I could borrow?
+---
+Q|listen_response|a|What is the best response to the speaker?|Of course, I'll send you a copy tonight.|The lecture was about marine biology.|I usually sit in the back row.|You should have arrived much earlier.|The speaker asks to borrow notes, and offering a copy directly answers that request.
+=== l4 | Listen and Choose a Response 4
+Woman: Excuse me, does this bus go to the university?
+---
+Q|listen_response|a|What is the best response to the speaker?|Yes, it stops right in front of the main gate.|No, I study at a different school.|The bus was very crowded this morning.|It costs two dollars for a ticket.|The question asks about the bus route, so confirming the destination is the correct answer.
+=== l5 | Listen and Choose a Response 5
+Man: I'm thinking of joining the hiking club. Have you ever gone with them?
+---
+Q|listen_response|a|What is the best response to the speaker?|Twice, and both trips were really well organized.|I prefer to take the train to work.|The club meets in the science building.|My boots are too small for me now.|The question asks about past experience with the club, so telling how many times and how it went fits.
+=== l6 | Listen and Choose a Response 6
+Woman: The printer on the second floor isn't working again.
+---
+Q|listen_response|a|What is the best response to the speaker?|I'll let the technician know this afternoon.|It prints about twenty pages a minute.|I bought a new one for my apartment.|The second floor is the quietest one.|The speaker reports a problem, and promising to inform the technician is a helpful reply.
+=== l7 | Listen and Choose a Response 7
+Man: Would you like to split a pizza for dinner?
+---
+Q|listen_response|a|What is the best response to the speaker?|Sounds good, as long as there are no mushrooms.|I ate dinner at the library yesterday.|The pizza shop is on Fifth Street.|It takes about thirty minutes by car.|The speaker makes an invitation, and accepting with a small condition is the natural answer.
+=== l8 | Listen and Choose a Response 8
+Woman: Your presentation was great, but it ran a little long.
+---
+Q|listen_response|a|What is the best response to the speaker?|Thanks, I'll try to shorten it next time.|I didn't see any slides during it.|It was held in the main auditorium.|You presented on a different day.|The speaker gives praise and mild criticism, so thanking her and promising to improve is a suitable reply.
+=== l9 | Conversation: Booking a study room
+Student: Hi, I'd like to reserve a group study room for Friday afternoon, if possible.
+Librarian: Let me check. We have Room B free from two until four, but Room A is already taken the whole afternoon.
+Student: Room B would be fine. There will be five of us, though. Does it fit that many?
+Librarian: It seats six, so you're fine. Do you need the projector? It costs nothing, but you have to sign for it at this desk.
+Student: Yes, please. We're practising a presentation for a class.
+Librarian: Okay. Please note that the room must be cleaned up and the whiteboard erased by four, because another group has it right after you. Also, if no one arrives within fifteen minutes of your start time, the booking is cancelled automatically.
+Student: Understood. One of us will be there at two o'clock sharp.
+---
+Q|conversation|a|Why does the student go to the library desk?|To reserve a room for a group activity|To return a book that is overdue|To ask about printing services|To find a quiet place to read alone|The student asks to reserve a group study room for Friday afternoon to practise a presentation.
+Q|detail|a|Why can the student not use Room A?|It is already booked all afternoon|It is too small for five people|It does not have a projector|It is closed for cleaning|The librarian says Room A is taken the whole afternoon, so Room B is offered.
+Q|detail|a|What must the students do before four o'clock?|Clean the room and erase the whiteboard|Return the projector to another building|Pay a fee at the front desk|Register the names of all group members|The librarian says the room must be cleaned up and the whiteboard erased by four because another group follows.
+Q|detail|a|What happens if nobody arrives within fifteen minutes?|The reservation is cancelled automatically|The group has to pay a late fee|The librarian calls the student by phone|The room is given to the next group on the list|The librarian states that the booking is cancelled automatically after fifteen minutes without arrival.
+=== l10 | Conversation: Extending a deadline
+Student: Professor Reyes, do you have a minute? I wanted to ask about the research paper due on Monday.
+Professor: Of course. Is something wrong?
+Student: Well, I interviewed three people for my survey, but one of them cancelled yesterday. I'd like to replace that interview, and I probably need until Thursday to do it properly.
+Professor: I understand, but I've already set the deadline for everyone, and I can't make an exception just because of a cancelled appointment. What I can do is allow you to hand in the main draft on Monday and add the missing interview as an appendix by Thursday.
+Student: That sounds like a good compromise. Will the appendix count towards my grade?
+Professor: Yes, but only a small part. The main argument and the analysis make up most of the grade, so make sure those are finished by Monday.
+Student: Okay, thank you. I'll start writing the analysis this weekend.
+---
+Q|conversation|a|Why does the student visit the professor?|To ask for more time to complete a paper|To complain about a grade he received|To ask for advice on choosing a major|To cancel an interview with the professor|The student explains that an interview cancelled and he wants until Thursday to replace it.
+Q|detail|a|Why can the professor not simply move the deadline for the student?|The deadline applies to all students equally|The paper has already been graded|The university does not allow extensions|The professor is travelling next week|The professor says the deadline is already set for everyone and he cannot make an exception for a cancellation.
+Q|detail|a|What compromise does the professor suggest?|Hand in the main draft Monday and add the interview later|Submit a shorter paper on Monday only|Skip the interview and write about something else|Present the results in class instead of writing|The professor offers Monday for the main draft and Thursday for the appendix with the missing interview.
+Q|inference|a|What can be inferred about the grade of the paper?|The analysis is more important than the appendix|The appendix is the most valuable part|The interviews carry no weight at all|The introduction decides the whole grade|The professor says the appendix counts only a little while the main argument and analysis make up most of the grade.
+=== l11 | Announcement: Campus shuttle changes
+Attention, students and staff. Beginning next Monday, the campus shuttle will follow a new route. The shuttle will no longer stop at the North Parking Lot, because construction of the new science building has closed the road. Instead, it will stop at the East Gate, a three-minute walk from the parking lot. The first shuttle of the day will leave the train station at six forty-five, fifteen minutes earlier than before, to help students with early classes. During exam week, shuttles will run every ten minutes rather than every twenty. The updated timetable will be posted on the transportation website this Friday, and paper copies will be available at the information desk.
+---
+Q|announcement|a|What is the main purpose of the announcement?|To inform people about changes to the shuttle service|To announce the opening of a new science building|To ask students to park in the North Lot|To advertise a new train line|The speaker explains the new route, earlier start and exam-week frequency of the campus shuttle.
+Q|detail|a|Why will the shuttle stop using the North Parking Lot?|Building work has closed the road|The lot has been permanently sold|There are too few passengers there|The lot is being repaired for the winter|The announcement says construction of the science building has closed the road.
+Q|detail|a|How often will shuttles run during exam week?|Every ten minutes|Every twenty minutes|Every thirty minutes|Every fifteen minutes|The speaker says that during exam week shuttles run every ten minutes rather than every twenty.
+=== l12 | Announcement: Museum tour
+Good afternoon, visitors. The Maritime Museum will close at four o'clock today instead of six, because of a private event in the main hall. Visitors who bought tickets online can use them again tomorrow or any other day this month. A guided tour of the ship models gallery will begin in ten minutes at the information desk. The tour lasts forty-five minutes and is free with admission, but it is limited to twenty people, so please arrive early. Please remember that photography is allowed in all galleries, but flash photography is not permitted near the historic maps. Thank you for visiting.
+---
+Q|announcement|a|What is announced about today's opening hours?|The museum will close earlier than usual|The museum will open later than usual|The museum will stay open until midnight|The museum is closed all day|The speaker says the museum will close at four o'clock instead of six.
+Q|detail|a|What can visitors with online tickets do?|Use them on another day this month|Exchange them for a free guidebook|Get a refund at the information desk|Visit the special event in the main hall|The announcement says online tickets can be used again tomorrow or any other day this month.
+Q|detail|a|What is NOT allowed near the historic maps?|Flash photography|Any kind of photography|Eating and drinking|Talking in groups|Photography is allowed everywhere, but flash photography is not permitted near the historic maps.
+=== l13 | Talk: Why leaves change colour
+Professor: Today I'd like to talk about why leaves change colour in autumn. During spring and summer, leaves are green because they contain large amounts of chlorophyll, the pigment that absorbs sunlight for photosynthesis. Chlorophyll is so abundant that it hides other pigments in the leaf, such as carotenoids, which are yellow and orange. As the days get shorter and temperatures fall, the tree stops producing chlorophyll, and the existing chlorophyll breaks down. That is when the yellow and orange pigments become visible. The red and purple colours are different. They come from anthocyanins, pigments that the tree actually produces in the autumn. Scientists believe they may act like sunscreen, protecting the leaf while the tree pulls valuable nutrients back into its branches before the leaf falls. Interestingly, the brightness of the colours depends on the weather. Sunny days followed by cool nights usually produce the most brilliant reds, while a cloudy, rainy autumn tends to give duller colours.
+---
+Q|academic_talk|a|What is the main topic of the talk?|The reasons for colour changes in autumn leaves|How trees produce food in the winter|The best places to see autumn forests|The effects of pollution on leaves|The professor explains which pigments cause the yellow, orange and red colours of autumn leaves.
+Q|detail|a|Why do leaves look green in summer?|Large amounts of chlorophyll hide other pigments|Trees produce anthocyanins all year long|Carotenoids are destroyed by heat|Leaves absorb green light for energy|The professor says chlorophyll is so abundant that it hides the yellow and orange pigments.
+Q|detail|a|What do scientists think about anthocyanins?|They may protect leaves while nutrients are withdrawn|They cause leaves to fall earlier|They make leaves thicker for winter|They are present in all leaves in summer|The professor says anthocyanins may act like sunscreen while the tree recovers nutrients from the leaf.
+Q|inference|a|What can be inferred about a cool autumn with sunny days?|It will probably produce brighter red leaves|It will cause leaves to remain green longer|It will prevent anthocyanins from forming|It will make yellow colours disappear|The professor says sunny days followed by cool nights usually give the most brilliant reds.
+=== l14 | Talk: Urban heat islands
+Lecturer: Cities are often several degrees warmer than the countryside around them, a phenomenon called the urban heat island effect. There are three main causes. First, dark surfaces such as asphalt roads and roofs absorb more sunlight than grass or soil, and they release that heat slowly after sunset. Second, cities have fewer plants, and plants cool the air by releasing water vapour through their leaves. Third, tall buildings block the wind and trap heat between them, and air conditioners, cars and factories add even more heat. The effect is not only uncomfortable; during heat waves it can raise electricity demand and endanger elderly residents. Some cities respond by painting roofs white, which reflects sunlight, or by planting trees along streets. Researchers in one city found that a programme of green roofs reduced the temperature of nearby streets by about one degree, which may seem small but saved a significant amount of energy for cooling.
+---
+Q|academic_talk|a|What is the lecture mainly about?|Why cities become warmer than surrounding areas|How to design buildings without air conditioning|The history of city planning|The effects of wind on forests|The lecturer defines the urban heat island effect and explains its causes and possible solutions.
+Q|detail|a|Why do plants help cool the air?|They release water vapour through their leaves|They block the wind between buildings|They absorb heat from asphalt directly|They reflect sunlight with their roots|The lecturer says plants cool the air by releasing water vapour through their leaves.
+Q|detail|a|What is one way that cities reduce heat?|Painting roofs white|Building taller buildings|Using more asphalt on roads|Closing factories on weekends|White roofs reflect sunlight, which is one response the lecturer describes.
+Q|rhetorical_purpose|a|Why does the lecturer mention the green roof programme?|To show that a small temperature change can save energy|To prove that green roofs are too expensive|To explain why cities have fewer plants|To compare two different cities|The lecturer notes that a one-degree reduction seems small but saved a significant amount of cooling energy.

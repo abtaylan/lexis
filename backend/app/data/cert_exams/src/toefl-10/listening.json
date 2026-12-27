@@ -1,0 +1,462 @@
+{
+ "groups": [
+  {
+   "key": "l1",
+   "title": "Listen and Choose a Response 1",
+   "passage": "Man: Do you know where the post office is?",
+   "qs": [
+    {
+     "q": "What is the best response to the speaker?",
+     "o": [
+      "Yes, it's just around the corner.",
+      "I sent a letter yesterday.",
+      "It opens at nine.",
+      "I like stamps."
+     ],
+     "c": "a",
+     "e": "The speaker asks for a location, so giving directions is the best reply.",
+     "t": "listen_response"
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "Listen and Choose a Response 2",
+   "passage": "Woman: I'm thinking of taking a cooking class. Any suggestions?",
+   "qs": [
+    {
+     "q": "What is the best response to the speaker?",
+     "o": [
+      "You should try the one downtown, it's great.",
+      "I cooked pasta yesterday.",
+      "Classes start at ten.",
+      "The kitchen is very clean."
+     ],
+     "c": "a",
+     "e": "The speaker asks for a suggestion, so recommending a class is helpful.",
+     "t": "listen_response"
+    }
+   ]
+  },
+  {
+   "key": "l3",
+   "title": "Listen and Choose a Response 3",
+   "passage": "Man: Would you be able to cover my shift on Friday?",
+   "qs": [
+    {
+     "q": "What is the best response to the speaker?",
+     "o": [
+      "Let me check my schedule and let you know.",
+      "I have worked here for years.",
+      "Friday is my favourite day.",
+      "The shift is eight hours."
+     ],
+     "c": "a",
+     "e": "The speaker asks for a favour, so offering to check availability is a suitable reply.",
+     "t": "listen_response"
+    }
+   ]
+  },
+  {
+   "key": "l4",
+   "title": "Listen and Choose a Response 4",
+   "passage": "Woman: This coffee is cold. Can I get another one?",
+   "qs": [
+    {
+     "q": "What is the best response to the speaker?",
+     "o": [
+      "I'm sorry about that, I'll bring a fresh one right away.",
+      "Coffee is grown in Brazil.",
+      "We close at nine.",
+      "I drink tea."
+     ],
+     "c": "a",
+     "e": "The customer complains, so apologising and offering a replacement is appropriate.",
+     "t": "listen_response"
+    }
+   ]
+  },
+  {
+   "key": "l5",
+   "title": "Listen and Choose a Response 5",
+   "passage": "Man: What did you think of the movie?",
+   "qs": [
+    {
+     "q": "What is the best response to the speaker?",
+     "o": [
+      "It was good, but the ending was a bit slow.",
+      "I bought tickets online.",
+      "We sat in the back.",
+      "The movie starts at eight."
+     ],
+     "c": "a",
+     "e": "The question asks for an opinion, so evaluating the film answers it.",
+     "t": "listen_response"
+    }
+   ]
+  },
+  {
+   "key": "l6",
+   "title": "Listen and Choose a Response 6",
+   "passage": "Woman: I've been trying to reach you all morning.",
+   "qs": [
+    {
+     "q": "What is the best response to the speaker?",
+     "o": [
+      "Sorry, my phone was off during a meeting.",
+      "I'll call you next year.",
+      "The morning is very bright.",
+      "I reached the top."
+     ],
+     "c": "a",
+     "e": "The speaker complains politely, so an apology with an explanation is the best answer.",
+     "t": "listen_response"
+    }
+   ]
+  },
+  {
+   "key": "l7",
+   "title": "Listen and Choose a Response 7",
+   "passage": "Man: Would you prefer the window seat or the aisle?",
+   "qs": [
+    {
+     "q": "What is the best response to the speaker?",
+     "o": [
+      "The aisle, please. I like to stretch my legs.",
+      "I never fly.",
+      "The plane leaves at noon.",
+      "Windows are made of glass."
+     ],
+     "c": "a",
+     "e": "The speaker asks for a preference between two options, so choosing one is correct.",
+     "t": "listen_response"
+    }
+   ]
+  },
+  {
+   "key": "l8",
+   "title": "Listen and Choose a Response 8",
+   "passage": "Woman: Do you think we'll finish the project on time?",
+   "qs": [
+    {
+     "q": "What is the best response to the speaker?",
+     "o": [
+      "If everyone does their part, we should.",
+      "The project is on the table.",
+      "I finished my dinner.",
+      "It was a long time ago."
+     ],
+     "c": "a",
+     "e": "The speaker asks for an opinion about the future, so a conditional prediction answers it.",
+     "t": "listen_response"
+    }
+   ]
+  },
+  {
+   "key": "l9",
+   "title": "Conversation: Dormitory complaint",
+   "passage": "Student: Hi, I'd like to report a problem in my room. The heating hasn't been working for three days.\nStaff: I'm sorry to hear that. Have you filled in a maintenance request online?\nStudent: I did on Monday, but nobody has come.\nStaff: Let me check. Hmm, it seems the request was assigned to a technician who is on leave this week. I'll reassign it today.\nStudent: Thank you. Is there anything I can do in the meantime? It's freezing at night.\nStaff: I can lend you a small electric heater, but you'll need to sign a form saying you'll use it only while you're in the room. We can't allow it to be left on overnight because of the fire risk.\nStudent: That's fine. I'll take one.\nStaff: Also, if the problem isn't fixed by tomorrow evening, come back, and we'll move you to another room.",
+   "qs": [
+    {
+     "q": "What problem does the student report?",
+     "o": [
+      "The heating does not work",
+      "The room is too noisy",
+      "The window is broken",
+      "The internet is slow"
+     ],
+     "c": "a",
+     "e": "The student says the heating has not worked for three days.",
+     "t": "conversation"
+    },
+    {
+     "q": "Why was the request not handled?",
+     "o": [
+      "The technician is on leave",
+      "The form was incomplete",
+      "The student used the wrong website",
+      "The office was closed"
+     ],
+     "c": "a",
+     "e": "The staff member says the technician assigned is on leave.",
+     "t": "detail"
+    },
+    {
+     "q": "What condition applies to the electric heater?",
+     "o": [
+      "It must not be left on overnight",
+      "It must be returned within an hour",
+      "It can be used only in the kitchen",
+      "It costs ten dollars"
+     ],
+     "c": "a",
+     "e": "Because of the fire risk, it can't be left on overnight.",
+     "t": "detail"
+    },
+    {
+     "q": "What will happen if the heating is not fixed by tomorrow evening?",
+     "o": [
+      "The student can move to another room",
+      "The student must pay a fee",
+      "The dormitory will close",
+      "The student gets a refund"
+     ],
+     "c": "a",
+     "e": "The staff member says they will move him to another room.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l10",
+   "title": "Conversation: Choosing a thesis topic",
+   "passage": "Student: Professor Wells, I'm struggling to choose a topic for my thesis. I'm interested in both renewable energy and economics.\nProfessor: That's a good combination. Have you thought about studying the cost of solar power in developing countries?\nStudent: That sounds interesting, but I'm worried that I won't find enough data.\nProfessor: There are several international databases, and some are free. You could also contact organisations working in this field.\nStudent: What if I want to do some fieldwork?\nProfessor: That would make your thesis stronger, but it requires a travel budget. The department can fund up to five hundred dollars if you apply before the end of the semester.\nStudent: I'll look into that. How narrow should my topic be?\nProfessor: A common mistake is choosing something too broad. Focus on one country or region, and a clear research question.",
+   "qs": [
+    {
+     "q": "What does the student need help with?",
+     "o": [
+      "Choosing a thesis topic",
+      "Finding a job",
+      "Applying for a visa",
+      "Writing a résumé"
+     ],
+     "c": "a",
+     "e": "The student is struggling to choose a topic for his thesis.",
+     "t": "conversation"
+    },
+    {
+     "q": "What topic does the professor suggest?",
+     "o": [
+      "The cost of solar power in developing countries",
+      "The history of electricity",
+      "The price of oil",
+      "Wind power in Europe"
+     ],
+     "c": "a",
+     "e": "The professor suggests studying the cost of solar power in developing countries.",
+     "t": "detail"
+    },
+    {
+     "q": "What funding can the department provide for fieldwork?",
+     "o": [
+      "Up to five hundred dollars",
+      "A full scholarship",
+      "A free flight",
+      "Nothing"
+     ],
+     "c": "a",
+     "e": "The professor says the department can fund up to five hundred dollars for fieldwork.",
+     "t": "detail"
+    },
+    {
+     "q": "What mistake does the professor warn about?",
+     "o": [
+      "Choosing a topic that is too broad",
+      "Choosing too small a sample",
+      "Starting too early",
+      "Using free data"
+     ],
+     "c": "a",
+     "e": "The professor says that a common mistake is choosing something too broad.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l11",
+   "title": "Announcement: Blood drive",
+   "passage": "Good morning, everyone. The Student Health Association is organising a blood drive on Tuesday and Wednesday of next week in the main hall of the student centre, from nine in the morning to four in the afternoon. Each donation takes about thirty minutes, and one donation can help save up to three lives. To be eligible, you must be at least seventeen years old, weigh over fifty kilograms and be in good health. Please eat a healthy meal and drink plenty of water beforehand. Donors will receive a free snack and a certificate, and the first fifty donors each day will receive a free t-shirt. Appointments can be booked online, but walk-ins are welcome if time is available. Bring a photo ID. We need your support, as the local hospital's supplies are currently low.",
+   "qs": [
+    {
+     "q": "What is the announcement mainly about?",
+     "o": [
+      "A blood donation event",
+      "A health lecture",
+      "A new hospital",
+      "A fundraising run"
+     ],
+     "c": "a",
+     "e": "The speaker announces a blood drive organised by the Student Health Association.",
+     "t": "announcement"
+    },
+    {
+     "q": "What is one requirement to donate?",
+     "o": [
+      "Being at least seventeen years old",
+      "Being a student of medicine",
+      "Having donated before",
+      "Weighing under fifty kilograms"
+     ],
+     "c": "a",
+     "e": "Donors must be at least seventeen, weigh over fifty kilograms and be healthy.",
+     "t": "detail"
+    },
+    {
+     "q": "What will the first fifty donors each day get?",
+     "o": [
+      "A free t-shirt",
+      "A cash payment",
+      "A free meal",
+      "A day off class"
+     ],
+     "c": "a",
+     "e": "The first fifty donors each day receive a free t-shirt.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l12",
+   "title": "Announcement: Museum closing",
+   "passage": "Attention, visitors. The museum will close in fifteen minutes. Please make your way to the main exit through the gift shop. If you have left any belongings in the coat check, please collect them now. The coat check will close five minutes before the museum closes. Visitors who bought tickets online should note that the special exhibition, Ancient Egypt, will be extended for two more weeks, until the thirtieth of June, due to popular demand. Tickets for the extended period are now available at the front desk and on our website. The museum will be open again tomorrow from ten a.m. Thank you for visiting, and we hope to see you again soon. Please also remember that we offer discounts for members, and membership can be purchased at the information desk on your way out.",
+   "qs": [
+    {
+     "q": "What is the main purpose of the announcement?",
+     "o": [
+      "To tell visitors that the museum is closing soon",
+      "To announce a new exhibition",
+      "To describe museum rules",
+      "To advertise a restaurant"
+     ],
+     "c": "a",
+     "e": "The speaker says the museum will close in fifteen minutes and gives instructions for leaving.",
+     "t": "announcement"
+    },
+    {
+     "q": "What should visitors do about belongings in the coat check?",
+     "o": [
+      "Collect them now",
+      "Leave them until tomorrow",
+      "Ask the guard to mail them",
+      "Pay a fee"
+     ],
+     "c": "a",
+     "e": "The coat check closes before the museum, so visitors are asked to collect their belongings now.",
+     "t": "detail"
+    },
+    {
+     "q": "What has happened to the Ancient Egypt exhibition?",
+     "o": [
+      "It has been extended",
+      "It has been cancelled",
+      "It has been moved",
+      "It has been shortened"
+     ],
+     "c": "a",
+     "e": "The special exhibition has been extended for two more weeks due to popular demand.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l13",
+   "title": "Talk: The Gold Rush",
+   "passage": "Professor: Let's turn our attention to the California Gold Rush. In January 1848, a carpenter named James Marshall found gold in a river near Sutter's Mill, and within a year news had spread around the world. Around three hundred thousand people, known as forty-niners, travelled to California, many by sea around South America and others across the continent by wagon. The population of San Francisco grew from about a thousand to twenty-five thousand in two years. Surprisingly, few miners became rich. The cost of food, tools and housing was extremely high, and the people who profited most were often merchants. Levi Strauss, for example, sold durable work trousers and built a famous clothing company. The Gold Rush also had serious consequences: Native American communities lost land and lives, and mining caused environmental damage by polluting rivers. Yet it also contributed to California becoming a state in 1850, earlier than would otherwise have been expected.",
+   "qs": [
+    {
+     "q": "What is the main topic of the lecture?",
+     "o": [
+      "The causes and effects of the California Gold Rush",
+      "The history of jeans",
+      "The geography of California",
+      "The life of James Marshall"
+     ],
+     "c": "a",
+     "e": "The professor discusses how the Gold Rush started, who benefited and what its consequences were.",
+     "t": "academic_talk"
+    },
+    {
+     "q": "Who profited most from the Gold Rush, according to the professor?",
+     "o": [
+      "Merchants",
+      "Miners",
+      "Farmers",
+      "Sailors"
+     ],
+     "c": "a",
+     "e": "The professor says few miners became rich while merchants often profited most.",
+     "t": "detail"
+    },
+    {
+     "q": "Why does the professor mention Levi Strauss?",
+     "o": [
+      "To give an example of a merchant who profited",
+      "To describe a famous miner",
+      "To explain how gold was found",
+      "To show why prices were low"
+     ],
+     "c": "a",
+     "e": "Levi Strauss is an example of someone who made money by selling goods to miners.",
+     "t": "rhetorical_purpose"
+    },
+    {
+     "q": "What was one negative consequence of the Gold Rush?",
+     "o": [
+      "Pollution of rivers",
+      "A decline in population",
+      "A fall in prices",
+      "Loss of trade"
+     ],
+     "c": "a",
+     "e": "The professor mentions environmental damage from polluted rivers.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l14",
+   "title": "Talk: Color perception",
+   "passage": "Lecturer: Have you ever wondered why a banana looks yellow? Colour is not a property that objects have; it is a result of how light interacts with an object and how our brain interprets it. White light contains all colours of the spectrum. When it hits a banana, the surface absorbs most wavelengths but reflects yellow light, which enters our eyes. The retina contains two types of light-sensitive cells: rods, which work in dim light but cannot detect colour, and cones, which detect colour in brighter light. Most humans have three types of cones, sensitive to red, green and blue. The brain compares the signals from each type to create the sensation of thousands of colours. Some people have fewer types of cones, a condition commonly called colour blindness, which makes it difficult to distinguish certain colours, such as red and green. Interestingly, some animals, like mantis shrimp, may have as many as sixteen types of photoreceptors, though that doesn't necessarily mean that they see more colours than we do.",
+   "qs": [
+    {
+     "q": "What is the lecture mainly about?",
+     "o": [
+      "How people see colour",
+      "The history of painting",
+      "How cameras work",
+      "Why bananas are grown"
+     ],
+     "c": "a",
+     "e": "The lecturer explains how light, the eye and the brain together produce colour perception.",
+     "t": "academic_talk"
+    },
+    {
+     "q": "Why does a banana look yellow?",
+     "o": [
+      "It reflects yellow light",
+      "It absorbs yellow light",
+      "It produces yellow light",
+      "It contains yellow cones"
+     ],
+     "c": "a",
+     "e": "The surface absorbs most wavelengths but reflects yellow light.",
+     "t": "detail"
+    },
+    {
+     "q": "What is the function of cones?",
+     "o": [
+      "They detect colour in brighter light",
+      "They work only in the dark",
+      "They protect the retina",
+      "They control the pupil"
+     ],
+     "c": "a",
+     "e": "Cones detect colour in brighter light, unlike rods, which work in dim light.",
+     "t": "detail"
+    },
+    {
+     "q": "Why does the lecturer mention mantis shrimp?",
+     "o": [
+      "To show that having more photoreceptors may not mean better colour vision",
+      "To explain why humans lack cones",
+      "To describe animals that live in the dark",
+      "To prove that animals see only in black and white"
+     ],
+     "c": "a",
+     "e": "The lecturer says more photoreceptor types do not necessarily mean seeing more colours.",
+     "t": "rhetorical_purpose"
+    }
+   ]
+  }
+ ]
+}

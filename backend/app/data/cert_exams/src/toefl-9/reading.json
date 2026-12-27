@@ -1,0 +1,399 @@
+{
+ "groups": [
+  {
+   "key": "r1",
+   "title": "Complete the Words: A neighbourhood bakery",
+   "passage": "Every morning, long before the sun rises, the lights in Rosa's bakery are already (1) on___ . The owner, Rosa, learned to bake from her grandmother and still (2) us___ the same family recipes. Her bread is famous in the (3) neighbour___ because it is made without any artificial ingredients. Customers often (4) li___ up outside the door before it opens at seven. During the week, she also (5) del___ fresh loaves to nearby cafés and restaurants. Last year, a food magazine wrote an article about her shop, which brought many new (6) cust___ from other parts of the city. Rosa says she is grateful but does not want to (7) expa___ too quickly. She would rather keep the shop small so that she can (8) mainta___ the quality of every (9) pro___ . Next month, she will start a baking class for (10) begin___ on Saturday afternoons.",
+   "qs": [
+    {
+     "q": "Blank 1: on___",
+     "o": [
+      "on",
+      "one",
+      "only",
+      "once"
+     ],
+     "c": "a",
+     "e": "The lights are already on means they are switched on; the blank is completed as \"on\".",
+     "t": "complete_words"
+    },
+    {
+     "q": "Blank 2: us___",
+     "o": [
+      "uses",
+      "usual",
+      "useful",
+      "user"
+     ],
+     "c": "a",
+     "e": "The subject \"she\" needs the third-person verb \"uses\" with the same recipes.",
+     "t": "complete_words"
+    },
+    {
+     "q": "Blank 3: neighbour___",
+     "o": [
+      "neighbourhood",
+      "neighbouring",
+      "neighbourly",
+      "neighbours"
+     ],
+     "c": "a",
+     "e": "\"Famous in the neighbourhood\" is the standard noun phrase for a local area.",
+     "t": "complete_words"
+    },
+    {
+     "q": "Blank 4: li___",
+     "o": [
+      "line",
+      "lime",
+      "lion",
+      "link"
+     ],
+     "c": "a",
+     "e": "Customers line up, meaning they form a queue, outside the door.",
+     "t": "complete_words"
+    },
+    {
+     "q": "Blank 5: del___",
+     "o": [
+      "delivers",
+      "delays",
+      "deletes",
+      "delights"
+     ],
+     "c": "a",
+     "e": "She delivers fresh loaves to nearby cafés, so the verb \"delivers\" fits.",
+     "t": "complete_words"
+    },
+    {
+     "q": "Blank 6: cust___",
+     "o": [
+      "customers",
+      "custom",
+      "customary",
+      "customise"
+     ],
+     "c": "a",
+     "e": "The article brought many new customers, which is a plural noun after \"new\".",
+     "t": "complete_words"
+    },
+    {
+     "q": "Blank 7: expa___",
+     "o": [
+      "expand",
+      "expect",
+      "expert",
+      "expose"
+     ],
+     "c": "a",
+     "e": "She does not want to expand the shop too quickly, so the verb \"expand\" is correct.",
+     "t": "complete_words"
+    },
+    {
+     "q": "Blank 8: mainta___",
+     "o": [
+      "maintain",
+      "maintenance",
+      "maintained",
+      "maintaining"
+     ],
+     "c": "a",
+     "e": "After \"so that she can\" the base-form verb \"maintain\" is needed.",
+     "t": "complete_words"
+    },
+    {
+     "q": "Blank 9: pro___",
+     "o": [
+      "product",
+      "produce",
+      "profit",
+      "project"
+     ],
+     "c": "a",
+     "e": "\"Every product\" refers to each item she sells, so the noun \"product\" fits.",
+     "t": "complete_words"
+    },
+    {
+     "q": "Blank 10: begin___",
+     "o": [
+      "beginners",
+      "beginning",
+      "begins",
+      "beginner"
+     ],
+     "c": "a",
+     "e": "\"A baking class for beginners\" uses the plural noun for people who are new to something.",
+     "t": "complete_words"
+    }
+   ]
+  },
+  {
+   "key": "r2",
+   "title": "Notice: Library renovation",
+   "passage": "NOTICE TO ALL LIBRARY USERS\n\nThe Central Library will undergo renovation from 3 February to 28 March. During this period, the main reading room and the second-floor study area will be closed. The ground floor will remain open from 10 a.m. to 6 p.m., Monday to Saturday, and will offer a limited collection of popular books, magazines and computers. All other books have been moved to the Eastside Branch, located two kilometres away, and can be requested through the library website. Requested items will be delivered to the Central Library within two business days. Due dates for books borrowed before the closure have been extended to 15 April, and no late fees will be charged during the renovation. Free shuttle buses will run between the two libraries every hour. We apologise for the inconvenience and look forward to welcoming you to a brighter, more modern library in spring.",
+   "qs": [
+    {
+     "q": "What is the main purpose of the notice?",
+     "o": [
+      "To inform users about a temporary closure and alternatives",
+      "To announce a new library director",
+      "To advertise a book sale",
+      "To describe the history of the library"
+     ],
+     "c": "a",
+     "e": "The notice explains the renovation, which areas are closed and how to access books meanwhile.",
+     "t": "daily_life"
+    },
+    {
+     "q": "Which part of the library will stay open?",
+     "o": [
+      "The ground floor",
+      "The main reading room",
+      "The second-floor study area",
+      "The entire building"
+     ],
+     "c": "a",
+     "e": "The notice states that the ground floor will remain open during the renovation.",
+     "t": "detail"
+    },
+    {
+     "q": "How can users get books that were moved to the Eastside Branch?",
+     "o": [
+      "By requesting them on the website",
+      "By travelling there by train",
+      "By paying a delivery fee",
+      "By waiting until the spring"
+     ],
+     "c": "a",
+     "e": "Items can be requested through the library website and delivered within two business days.",
+     "t": "detail"
+    },
+    {
+     "q": "By when have the due dates been extended?",
+     "o": [
+      "15 April",
+      "3 February",
+      "28 March",
+      "The end of spring"
+     ],
+     "c": "a",
+     "e": "The notice says that due dates are extended to 15 April.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "What does the library say about late fees?",
+     "o": [
+      "None will be charged during the renovation",
+      "They will be doubled",
+      "They will be reduced by half",
+      "They will be charged after 28 March"
+     ],
+     "c": "a",
+     "e": "The text says that no late fees will be charged during the renovation.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "r3",
+   "title": "Email: Change of seminar room",
+   "passage": "Subject: Room change for Friday's seminar\n\nDear seminar participants,\n\nPlease note that Friday's seminar, \"Ethics in Artificial Intelligence\", has been moved from Room 112 to the Lecture Hall B in the Science Building because of the higher than expected number of registrations. The start time remains 3:00 p.m. The speaker, Dr. Imani Okafor, will present for about forty minutes, followed by a twenty-minute discussion. Those who registered for the online option will receive a link tomorrow morning; please test it in advance, as last time several people had trouble connecting. Refreshments will be served at 2:30 p.m. in the lobby, and vegetarian options will be available. If you can no longer attend, please let us know by Thursday noon so that we can offer your place to the waiting list.\n\nBest regards,\nTomas Berg\nDepartment Coordinator",
+   "qs": [
+    {
+     "q": "Why has the room been changed?",
+     "o": [
+      "More people registered than expected",
+      "The old room is being repaired",
+      "The speaker requested it",
+      "The seminar is now online only"
+     ],
+     "c": "a",
+     "e": "The email says the move is due to a higher than expected number of registrations.",
+     "t": "daily_life"
+    },
+    {
+     "q": "What will online participants receive tomorrow morning?",
+     "o": [
+      "A link to join",
+      "A recording of the talk",
+      "A parking pass",
+      "A printed handout"
+     ],
+     "c": "a",
+     "e": "People who registered online will receive a link the next morning.",
+     "t": "detail"
+    },
+    {
+     "q": "How long will the discussion after the talk last?",
+     "o": [
+      "Twenty minutes",
+      "Forty minutes",
+      "Sixty minutes",
+      "Ten minutes"
+     ],
+     "c": "a",
+     "e": "The talk is about forty minutes, followed by a twenty-minute discussion.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "What does the coordinator ask participants who cannot attend?",
+     "o": [
+      "To notify him by Thursday noon",
+      "To send a replacement",
+      "To pay a fee",
+      "To attend online"
+     ],
+     "c": "a",
+     "e": "He asks people to let him know by Thursday noon so that their places can be offered to others.",
+     "t": "detail"
+    },
+    {
+     "q": "Why does the coordinator mention that people should test the link?",
+     "o": [
+      "There were connection problems before",
+      "The link expires quickly",
+      "The seminar is very long",
+      "The software is new"
+     ],
+     "c": "a",
+     "e": "The email says several people had trouble connecting last time.",
+     "t": "inference"
+    }
+   ]
+  },
+  {
+   "key": "r4",
+   "title": "The Sahara Desert",
+   "passage": "The Sahara is the largest hot desert in the world, covering about nine million square kilometres of North Africa, an area almost as large as the United States. Contrary to popular belief, it is not just a sea of sand. Sand dunes cover only about one-fifth of its surface; most of the Sahara consists of rocky plateaus, gravel plains and dry valleys. Daytime temperatures can exceed forty-five degrees Celsius, but at night they may fall close to freezing because the dry air cannot hold heat. Rainfall is extremely rare, and some areas receive almost none for years. Nevertheless, life exists: oases, where underground water reaches the surface, support date palms and small farming communities, and animals such as the fennec fox have adapted by being active at night and by having large ears that release heat. Evidence from rock paintings and fossils suggests that the Sahara was once green, with lakes and grassland, about six thousand years ago. Scientists believe that small changes in Earth's orbit caused the climate to shift and the region to become dry.",
+   "qs": [
+    {
+     "q": "What is the passage mainly about?",
+     "o": [
+      "The features and history of the Sahara",
+      "The animals of Africa",
+      "The history of North African cities",
+      "How oases are built"
+     ],
+     "c": "a",
+     "e": "The passage describes the geography, climate, life and past of the Sahara.",
+     "t": "main_idea"
+    },
+    {
+     "q": "According to the passage, what part of the Sahara is covered by sand dunes?",
+     "o": [
+      "About one-fifth",
+      "About half",
+      "Nearly all",
+      "About one-tenth"
+     ],
+     "c": "a",
+     "e": "The text says sand dunes cover only about one-fifth of the surface.",
+     "t": "detail"
+    },
+    {
+     "q": "The word \"adapted\" in the passage is closest in meaning to",
+     "o": [
+      "adjusted to the environment",
+      "moved away",
+      "become extinct",
+      "been protected"
+     ],
+     "c": "a",
+     "e": "The animals changed their habits and bodies to suit the desert, which means they adjusted.",
+     "t": "vocab_in_context"
+    },
+    {
+     "q": "Why can night temperatures fall close to freezing?",
+     "o": [
+      "The dry air cannot hold heat",
+      "There is no sunlight",
+      "Cold winds blow from the sea",
+      "Sand freezes quickly"
+     ],
+     "c": "a",
+     "e": "The passage says the dry air cannot hold heat, so nights are cold.",
+     "t": "detail"
+    },
+    {
+     "q": "What can be inferred from the rock paintings and fossils?",
+     "o": [
+      "The Sahara used to have a wetter climate",
+      "The Sahara has always been dry",
+      "The Sahara was covered by ice",
+      "People never lived there"
+     ],
+     "c": "a",
+     "e": "They are evidence that lakes and grassland existed about six thousand years ago.",
+     "t": "inference"
+    }
+   ]
+  },
+  {
+   "key": "r5",
+   "title": "The invention of the printing press",
+   "passage": "Before the fifteenth century, books in Europe were copied by hand, usually by monks, and a single volume could take months to complete. As a result, books were rare and expensive, and only the wealthy and the clergy could afford them. Around 1450, a German goldsmith named Johannes Gutenberg developed a printing press with movable metal type. Although movable type had been used in China and Korea earlier, Gutenberg's system was well suited to alphabetic languages, which require relatively few characters. His press, adapted from the screw presses used for making wine, could print hundreds of pages in a day. Within fifty years, millions of books had been printed in Europe. The consequences were profound. Literacy rose, new ideas spread quickly across borders, and scientists could share their discoveries more reliably. The press also helped to spread the Protestant Reformation, as reformers printed pamphlets and Bibles in local languages. Many historians consider the invention one of the most influential in history.",
+   "qs": [
+    {
+     "q": "How were books produced in Europe before the printing press?",
+     "o": [
+      "They were copied by hand",
+      "They were printed by machines",
+      "They were imported from Asia",
+      "They were carved in stone"
+     ],
+     "c": "a",
+     "e": "The passage says books were copied by hand, usually by monks.",
+     "t": "detail"
+    },
+    {
+     "q": "Why does the author mention China and Korea?",
+     "o": [
+      "To note that movable type had been used there earlier",
+      "To argue that Gutenberg stole the idea",
+      "To explain why alphabets are short",
+      "To compare the cost of books"
+     ],
+     "c": "a",
+     "e": "The author acknowledges that movable type existed earlier in China and Korea before explaining Gutenberg's contribution.",
+     "t": "rhetorical_purpose"
+    },
+    {
+     "q": "The word \"profound\" in the passage is closest in meaning to",
+     "o": [
+      "very deep and important",
+      "slightly noticeable",
+      "short-lived",
+      "financial"
+     ],
+     "c": "a",
+     "e": "The consequences were far-reaching, so \"profound\" means very significant.",
+     "t": "vocab_in_context"
+    },
+    {
+     "q": "What was the printing press adapted from?",
+     "o": [
+      "Wine screw presses",
+      "Weaving looms",
+      "Stone mills",
+      "Clock mechanisms"
+     ],
+     "c": "a",
+     "e": "The text states that his press was adapted from the screw presses used for making wine.",
+     "t": "detail"
+    },
+    {
+     "q": "Which of the following is NOT mentioned as a result of the printing press?",
+     "o": [
+      "A drop in the cost of paper",
+      "A rise in literacy",
+      "Faster spread of ideas",
+      "Help for the Protestant Reformation"
+     ],
+     "c": "a",
+     "e": "The passage mentions literacy, ideas, reliable science sharing and the Reformation, but not the cost of paper.",
+     "t": "negative_fact"
+    }
+   ]
+  }
+ ]
+}

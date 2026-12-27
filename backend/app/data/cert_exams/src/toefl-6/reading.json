@@ -1,0 +1,399 @@
+{
+ "groups": [
+  {
+   "key": "r1",
+   "title": "Complete the Words: A new campus café",
+   "passage": "A new café opened on campus last month, and it has quickly become (1) pop___ with students. Unlike other places on campus, it is (2) run___ by students from the hospitality programme, who gain practical (3) exper___ while they study. The menu is small but changes (4) wee___ according to the seasonal ingredients available from nearby farms. Prices are (5) reas___ , and a cup of coffee costs less than two dollars. The café also has comfortable chairs and free internet, so many students (6) us___ it as a place to study. The manager says that the (7) busi___ time is between ten and twelve in the morning. To avoid long (8) que___ , the café is introducing an app that lets customers order in advance. Since it opened, the café has (9) rece___ several positive reviews, and the university is thinking about (10) open___ a second location.",
+   "qs": [
+    {
+     "q": "Blank 1: pop___",
+     "o": [
+      "popular",
+      "popcorn",
+      "poplar",
+      "population"
+     ],
+     "c": "a",
+     "e": "The café has quickly become popular, meaning liked by many students.",
+     "t": "complete_words"
+    },
+    {
+     "q": "Blank 2: run___",
+     "o": [
+      "run",
+      "runway",
+      "runner",
+      "running"
+     ],
+     "c": "a",
+     "e": "The passive \"is run by students\" needs the past participle \"run\".",
+     "t": "complete_words"
+    },
+    {
+     "q": "Blank 3: exper___",
+     "o": [
+      "experience",
+      "experiment",
+      "expert",
+      "expertise"
+     ],
+     "c": "a",
+     "e": "Students gain practical experience while they study; \"experience\" fits the phrase.",
+     "t": "complete_words"
+    },
+    {
+     "q": "Blank 4: wee___",
+     "o": [
+      "weekly",
+      "weeks",
+      "weekend",
+      "weekday"
+     ],
+     "c": "a",
+     "e": "The menu changes weekly according to the seasonal ingredients; the adverb \"weekly\" fits.",
+     "t": "complete_words"
+    },
+    {
+     "q": "Blank 5: reas___",
+     "o": [
+      "reasonable",
+      "reasoning",
+      "reasons",
+      "reassure"
+     ],
+     "c": "a",
+     "e": "Prices are reasonable, meaning not too expensive, which matches the example of cheap coffee.",
+     "t": "complete_words"
+    },
+    {
+     "q": "Blank 6: us___",
+     "o": [
+      "use",
+      "usual",
+      "usher",
+      "usage"
+     ],
+     "c": "a",
+     "e": "The plural subject \"many students\" needs the present-tense verb \"use\".",
+     "t": "complete_words"
+    },
+    {
+     "q": "Blank 7: busi___",
+     "o": [
+      "busiest",
+      "business",
+      "busily",
+      "bustle"
+     ],
+     "c": "a",
+     "e": "The sentence needs a superlative adjective, \"busiest\", before \"time\".",
+     "t": "complete_words"
+    },
+    {
+     "q": "Blank 8: que___",
+     "o": [
+      "queues",
+      "queens",
+      "quests",
+      "queries"
+     ],
+     "c": "a",
+     "e": "To avoid long queues means to avoid long lines of waiting customers.",
+     "t": "complete_words"
+    },
+    {
+     "q": "Blank 9: rece___",
+     "o": [
+      "received",
+      "receipt",
+      "recent",
+      "receive"
+     ],
+     "c": "a",
+     "e": "After \"has\" the past participle \"received\" forms the present perfect.",
+     "t": "complete_words"
+    },
+    {
+     "q": "Blank 10: open___",
+     "o": [
+      "opening",
+      "opened",
+      "opens",
+      "open"
+     ],
+     "c": "a",
+     "e": "After the preposition \"about\" the -ing form \"opening\" is used.",
+     "t": "complete_words"
+    }
+   ]
+  },
+  {
+   "key": "r2",
+   "title": "Email from the library",
+   "passage": "Subject: Overdue item and account notice\n\nDear Mr. Thompson,\n\nOur records show that the book \"Principles of Microeconomics\" (due 10 October) has not yet been returned. Under our policy, the late fee is 25 cents per day, up to a maximum of $10. As of today, you owe $3.50. Please return the book to any campus library branch, or renew it online if no other patron has requested it. If the book is lost, you will be charged the replacement cost of $85 plus a $10 processing fee. Please note that students with unpaid fees of more than $5 cannot borrow additional books, and those with fees above $20 may have their registration blocked until the account is settled. If you believe this notice is a mistake, please reply to this email or visit the circulation desk.\n\nSincerely,\nCirculation Department",
+   "qs": [
+    {
+     "q": "Why was the email sent?",
+     "o": [
+      "A borrowed book has not been returned on time",
+      "The library is closing early",
+      "Mr. Thompson requested a new book",
+      "The library is changing its fees"
+     ],
+     "c": "a",
+     "e": "The library tells Mr. Thompson that his book is overdue and a fee is accumulating.",
+     "t": "daily_life"
+    },
+    {
+     "q": "What is the maximum late fee that can be charged for one book?",
+     "o": [
+      "$10",
+      "$3.50",
+      "$85",
+      "$20"
+     ],
+     "c": "a",
+     "e": "The email says the late fee is limited to a maximum of $10.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Under what condition can the book be renewed online?",
+     "o": [
+      "If no one else has requested it",
+      "If the fee has been paid",
+      "If it is returned within a day",
+      "If it is not a textbook"
+     ],
+     "c": "a",
+     "e": "The email says that renewal is possible if no other patron has requested the book.",
+     "t": "detail"
+    },
+    {
+     "q": "What will happen if the book is lost?",
+     "o": [
+      "He must pay $85 plus a processing fee",
+      "The fee will be waived",
+      "He will be banned for a year",
+      "He will be given a new copy"
+     ],
+     "c": "a",
+     "e": "The replacement cost of $85 and a $10 processing fee would be charged.",
+     "t": "detail"
+    },
+    {
+     "q": "What can be inferred about students who owe more than $5?",
+     "o": [
+      "They cannot borrow more books",
+      "They lose access to the library",
+      "They must pay immediately in cash",
+      "They are suspended from classes"
+     ],
+     "c": "a",
+     "e": "The email says that students with unpaid fees above $5 cannot borrow additional books.",
+     "t": "inference"
+    }
+   ]
+  },
+  {
+   "key": "r3",
+   "title": "Housing rules notice",
+   "passage": "RIVERVIEW RESIDENCE HALL — Quiet hours and guest policy\n\nQuiet hours are from 10:00 p.m. to 8:00 a.m. on weeknights (Sunday to Thursday) and from midnight to 10:00 a.m. on weekends. During final exam weeks, 24-hour quiet hours apply on all floors except the ground-floor lounge. Residents may have guests in their rooms from 9:00 a.m. to midnight; overnight guests are allowed up to three nights a month and must be registered at the front desk in advance. The resident is responsible for the behaviour of their guests. Cooking is allowed only in the shared kitchens; hot plates, toasters and similar devices are not permitted in bedrooms because of the fire risk. Bicycles must be stored in the basement rack, not in hallways. Violations may result in a written warning, and repeated violations may lead to a meeting with the housing director.",
+   "qs": [
+    {
+     "q": "What is the purpose of the notice?",
+     "o": [
+      "To explain rules for residents of a dormitory",
+      "To advertise rooms in the hall",
+      "To announce exam schedules",
+      "To describe a cooking course"
+     ],
+     "c": "a",
+     "e": "The notice outlines quiet hours, guest, cooking and bicycle rules.",
+     "t": "daily_life"
+    },
+    {
+     "q": "When do quiet hours begin on a Friday night?",
+     "o": [
+      "At midnight",
+      "At 10:00 p.m.",
+      "At 8:00 a.m.",
+      "At 9:00 a.m."
+     ],
+     "c": "a",
+     "e": "Weekend quiet hours run from midnight to 10:00 a.m., so Friday night begins at midnight.",
+     "t": "detail"
+    },
+    {
+     "q": "What must a resident do to have an overnight guest?",
+     "o": [
+      "Register the guest at the front desk in advance",
+      "Get written permission from neighbours",
+      "Pay a small fee",
+      "Invite the guest after midnight"
+     ],
+     "c": "a",
+     "e": "The notice says overnight guests must be registered in advance at the front desk.",
+     "t": "detail"
+    },
+    {
+     "q": "Why are toasters not permitted in bedrooms?",
+     "o": [
+      "They are a fire risk",
+      "They are too noisy",
+      "They use too much water",
+      "They are too expensive"
+     ],
+     "c": "a",
+     "e": "The notice says hot plates and similar devices are prohibited because of the fire risk.",
+     "t": "detail"
+    },
+    {
+     "q": "Which of the following is NOT mentioned in the notice?",
+     "o": [
+      "A fine of fifty dollars for noise",
+      "Storage of bicycles in the basement",
+      "A written warning for violations",
+      "Guests staying overnight"
+     ],
+     "c": "a",
+     "e": "Warnings are mentioned, but no specific fine of fifty dollars is stated.",
+     "t": "negative_fact"
+    }
+   ]
+  },
+  {
+   "key": "r4",
+   "title": "How the Hawaiian Islands formed",
+   "passage": "The Hawaiian Islands are a chain of volcanic islands in the middle of the Pacific Ocean, far from the edges of any tectonic plate, where most volcanoes form. Geologists explain their origin with the \"hotspot\" theory. According to this idea, a stationary plume of very hot rock rises from deep inside the Earth and melts a part of the crust above it. The molten rock breaks through the ocean floor, building a volcano. However, the Pacific plate is slowly moving northwest, at about the speed at which fingernails grow, and as it carries each volcano away from the hotspot, the volcano becomes extinct. A new volcano then starts to form over the hotspot. This process, repeated over millions of years, has created a long line of islands that gets older toward the northwest. The Big Island of Hawaii, the youngest, is still volcanically active, and a new underwater volcano, Lōʻihi, is already growing to the southeast, which will eventually become the next island.",
+   "qs": [
+    {
+     "q": "What is the passage mainly about?",
+     "o": [
+      "How the hotspot theory explains the Hawaiian Islands",
+      "Why volcanoes occur only at plate edges",
+      "How fingernails grow",
+      "The tourist attractions of Hawaii"
+     ],
+     "c": "a",
+     "e": "The passage explains the formation of the island chain by the hotspot and plate movement.",
+     "t": "main_idea"
+    },
+    {
+     "q": "What is the hotspot according to the passage?",
+     "o": [
+      "A stationary plume of hot rock beneath the crust",
+      "A crack in the ocean floor",
+      "A moving volcano",
+      "A region of cold water"
+     ],
+     "c": "a",
+     "e": "The text says it is a stationary plume of hot rock that melts the crust above.",
+     "t": "detail"
+    },
+    {
+     "q": "The word \"extinct\" in the passage is closest in meaning to",
+     "o": [
+      "no longer active",
+      "extremely large",
+      "very noisy",
+      "recently formed"
+     ],
+     "c": "a",
+     "e": "A volcano carried away from the hotspot stops erupting, i.e. it becomes inactive.",
+     "t": "vocab_in_context"
+    },
+    {
+     "q": "Which island is probably the oldest in the Hawaiian chain?",
+     "o": [
+      "One at the northwest end",
+      "The Big Island",
+      "Lōʻihi",
+      "One close to the hotspot"
+     ],
+     "c": "a",
+     "e": "The chain gets older toward the northwest, so the oldest islands lie at that end.",
+     "t": "inference"
+    },
+    {
+     "q": "Why does the author mention fingernails?",
+     "o": [
+      "To illustrate how slowly the plate moves",
+      "To explain how volcanoes erupt",
+      "To compare human growth with islands",
+      "To describe the colour of lava"
+     ],
+     "c": "a",
+     "e": "The comparison gives an image of the very slow speed of the Pacific plate.",
+     "t": "rhetorical_purpose"
+    }
+   ]
+  },
+  {
+   "key": "r5",
+   "title": "The first telescopes",
+   "passage": "The telescope was invented in the Netherlands in 1608, when the spectacle maker Hans Lippershey applied for a patent on a device that made distant objects appear closer. News of the invention spread quickly across Europe. In 1609, the Italian scientist Galileo Galilei heard about it, built a version of his own and improved its magnification to about twenty times. Pointing it at the sky, he made discoveries that challenged accepted ideas: mountains on the Moon, four moons orbiting Jupiter, and phases of Venus. These observations supported the idea that Earth was not the centre of the universe. Early telescopes used lenses, but they produced images with coloured edges. In 1668, Isaac Newton built the first practical reflecting telescope, which used a curved mirror instead of a main lens and avoided this problem. Modern research telescopes still rely on mirrors, and the largest ones combine many segments to form a single huge mirror.",
+   "qs": [
+    {
+     "q": "Who is credited with applying for the first telescope patent?",
+     "o": [
+      "Hans Lippershey",
+      "Galileo Galilei",
+      "Isaac Newton",
+      "Karl Brandt"
+     ],
+     "c": "a",
+     "e": "The passage says Hans Lippershey applied for a patent in 1608.",
+     "t": "detail"
+    },
+    {
+     "q": "What did Galileo observe with his telescope?",
+     "o": [
+      "Moons orbiting Jupiter",
+      "Planets outside our solar system",
+      "Stars of different colours",
+      "A comet crossing the Moon"
+     ],
+     "c": "a",
+     "e": "The passage lists mountains on the Moon, four moons around Jupiter and phases of Venus.",
+     "t": "detail"
+    },
+    {
+     "q": "The word \"magnification\" in the passage is closest in meaning to",
+     "o": [
+      "enlargement",
+      "distance",
+      "brightness",
+      "cost"
+     ],
+     "c": "a",
+     "e": "Magnification refers to how much larger an object appears through the instrument.",
+     "t": "vocab_in_context"
+    },
+    {
+     "q": "Why did Newton use a mirror in his telescope?",
+     "o": [
+      "To avoid coloured edges in images",
+      "To make it cheaper to produce",
+      "To reduce its size to a pocket",
+      "To collect sunlight for heating"
+     ],
+     "c": "a",
+     "e": "The text says the mirror avoided the problem of coloured edges produced by lenses.",
+     "t": "inference"
+    },
+    {
+     "q": "Why does the author mention that large modern telescopes combine segments?",
+     "o": [
+      "To show that mirror technology is still used and developed",
+      "To explain that lenses are better",
+      "To suggest that telescopes are not expensive",
+      "To argue that Galileo was wrong"
+     ],
+     "c": "a",
+     "e": "The author points out that modern telescopes still rely on mirrors, extending Newton's idea.",
+     "t": "rhetorical_purpose"
+    }
+   ]
+  }
+ ]
+}

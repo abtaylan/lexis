@@ -1,0 +1,82 @@
+=== l1 | Listen and Choose a Response 1
+Woman: Which bus should I take to get to the airport?
+---
+Q|listen_response|a|What is the best response to the speaker?|The number twelve goes straight there.|I have never been on an airplane.|The airport is very large.|My flight leaves tomorrow.|The speaker asks which bus to take, so naming a bus number answers directly.
+=== l2 | Listen and Choose a Response 2
+Man: I just finished my last exam of the semester!
+---
+Q|listen_response|a|What is the best response to the speaker?|Congratulations, you must be relieved.|It was held on the third floor.|I'll see you in the exam tomorrow.|You should study more next time.|The speaker shares good news, and congratulating him is the natural response.
+=== l3 | Listen and Choose a Response 3
+Woman: Could you tell me how to get to the gym from here?
+---
+Q|listen_response|a|What is the best response to the speaker?|Go straight and turn left at the cafeteria.|The gym closes at ten at night.|I lift weights three times a week.|Membership costs thirty dollars.|The speaker asks for directions, so giving directions is the correct reply.
+=== l4 | Listen and Choose a Response 4
+Man: I think I left my umbrella in your car.
+---
+Q|listen_response|a|What is the best response to the speaker?|I'll bring it to class tomorrow.|It was raining all day yesterday.|My car is parked outside.|Umbrellas are quite cheap here.|The speaker mentions a lost umbrella, and offering to return it is the helpful answer.
+=== l5 | Listen and Choose a Response 5
+Woman: Are you going to the career fair next week?
+---
+Q|listen_response|a|What is the best response to the speaker?|Yes, I want to talk to a few engineering companies.|The fair was founded in 1990.|My career is in the city centre.|Next week has seven days.|The speaker asks about plans, and the reply states a plan and a reason.
+=== l6 | Listen and Choose a Response 6
+Man: Excuse me, is this the line for the registration office?
+---
+Q|listen_response|a|What is the best response to the speaker?|Yes, it moves quite quickly.|No, I registered last year.|The office is closed for repairs.|It is the third door on the right.|The speaker asks for confirmation of a line, so a yes with extra information is the best answer.
+=== l7 | Listen and Choose a Response 7
+Woman: This soup is too salty. Should I add some water?
+---
+Q|listen_response|a|What is the best response to the speaker?|That might help, or you could add a potato.|Soup is my favourite meal.|I buy salt at the supermarket.|The restaurant is open until nine.|The speaker asks for advice about cooking, so a helpful suggestion answers her.
+=== l8 | Listen and Choose a Response 8
+Man: Do you mind if I open the door? It's a bit stuffy in here.
+---
+Q|listen_response|a|What is the best response to the speaker?|Not at all, go ahead.|Yes, it was a stuffed animal.|The door is made of oak.|I closed it yesterday morning.|The speaker asks permission with "Do you mind", and "Not at all" correctly means that it is acceptable.
+=== l9 | Conversation: Part-time job on campus
+Student: Hi, I saw a notice about a part-time job at the campus bookstore. Is it still available?
+Manager: Yes, we're looking for someone to work about fifteen hours per week, mostly in the afternoons and on Saturdays. Have you worked in retail before?
+Student: Not exactly, but I volunteered at a school library for two years, and I'm comfortable with computers.
+Manager: That's helpful. The job involves helping customers, arranging shelves and sometimes operating the cash register. The pay is twelve dollars an hour, and you also get a discount of twenty percent on all items.
+Student: That sounds great. My classes end at one on most days, so afternoons work well. Do I need to apply online?
+Manager: Please fill in the form on our website and bring a reference letter. We'll interview candidates next Wednesday.
+---
+Q|conversation|a|Why does the student talk to the manager?|To ask about a job opening|To buy textbooks at a discount|To return a book|To arrange a volunteer project|The student asks if the part-time job at the bookstore is still available.
+Q|detail|a|What does the manager say about the working hours?|About fifteen hours a week, mostly afternoons and Saturdays|Forty hours a week at night|Only on Sundays|Mornings from Monday to Friday|The manager states that the job is about fifteen hours per week, mostly afternoons and Saturdays.
+Q|detail|a|What benefit does the manager mention?|A twenty percent discount on items|Free textbooks every semester|A paid holiday each month|A free meal at the cafeteria|The manager says employees get a twenty percent discount on all items.
+Q|detail|a|What must the student do to apply?|Fill in an online form and bring a reference letter|Take a written test at the store|Pay an application fee|Call the manager every day|The manager asks him to fill in the form on the website and bring a reference letter.
+=== l10 | Conversation: Lab equipment problem
+Student: Dr. Kim, the microscope in lab three isn't working properly. The image keeps going out of focus.
+Instructor: Thanks for telling me. Did you try cleaning the lens with the special cloth?
+Student: I did, and I also changed the slide, but it didn't help. The focus knob seems loose.
+Instructor: Then it might need to be repaired. For now, please use the microscopes in lab five. I'll ask the technician to look at it, but he won't be here until Monday.
+Student: But we have a quiz on Friday that includes identifying cells under the microscope. I need to practise before then.
+Instructor: Lab five is open until nine in the evening, so you can practise there. I'll send an email to the class so that everyone knows.
+---
+Q|conversation|a|What is the student's problem?|A microscope will not stay in focus|He cannot find his slides|He is late for the quiz|A lab is closed for the semester|The student says the image keeps going out of focus.
+Q|detail|a|What has the student already tried?|Cleaning the lens and changing the slide|Replacing the focus knob|Calling the technician|Using the microscope in lab five|He says he cleaned the lens and changed the slide, but it did not help.
+Q|detail|a|Why does the student want to practise before Friday?|There is a quiz on identifying cells|He must submit a report|He is starting a new project|The professor will grade his skills|The student explains that a quiz on Friday includes identifying cells under the microscope.
+Q|detail|a|What will the instructor do?|Email the class about using lab five|Repair the microscope herself|Cancel Friday's quiz|Buy a new microscope|She promises to send an email to the class so that everyone knows about lab five.
+=== l11 | Announcement: Fitness centre renovation
+Attention, members of the university fitness centre. Beginning on Monday, the centre will close for renovation of the swimming pool, which will take approximately six weeks. During this time, the weight room, the running track and all group classes, including yoga and spinning, will remain open at their usual hours. Members who normally swim will be allowed to use the city pool on Elm Street for free by showing their student ID at the entrance. A shuttle will leave from the fitness centre every thirty minutes. Also, because of the construction, the locker rooms on the first floor will be closed, and lockers on the second floor can be used instead. We apologise for the inconvenience.
+---
+Q|announcement|a|What is the announcement about?|The closure of the swimming pool for repairs|The opening of a new weight room|A new schedule of yoga classes|A membership price increase|The speaker announces that the pool will close for six weeks of renovation.
+Q|detail|a|What can swimmers do during the renovation?|Use a city pool for free with their ID|Swim at the fitness centre at night|Receive a refund for the month|Attend extra yoga classes|The speaker says members may use the city pool on Elm Street for free by showing a student ID.
+Q|negative_fact|a|Which of the following will be closed?|The first-floor locker rooms|The weight room|The running track|The yoga classes|The speaker says the weight room, track and group classes remain open, but the first-floor locker rooms will be closed.
+=== l12 | Announcement: Airport gate change
+May I have your attention, please. Passengers on Flight 482 to Toronto, scheduled to depart at four fifteen, please note that the departure gate has changed from Gate 12 to Gate 27. Because of heavy fog this morning, the flight will leave about forty minutes later than planned, with a new departure time of four fifty-five. Boarding will begin thirty minutes before departure. Passengers who need extra time to board, such as families with small children, may begin boarding at the gate earlier. Meal vouchers worth fifteen dollars are available at the information desk for all passengers on this flight. Please keep your boarding pass with you at all times. Thank you for your patience.
+---
+Q|announcement|a|What is the main purpose of the announcement?|To inform passengers of a gate and time change|To advertise airport restaurants|To explain security rules|To announce a cancelled flight|The speaker explains that the gate has changed and that the flight will leave later because of fog.
+Q|numbers_dates|a|What is the new departure time?|4:55|4:15|4:40|5:30|The flight was scheduled for 4:15 and will be about forty minutes late, which makes 4:55.
+Q|detail|a|How can passengers get a meal voucher?|At the information desk|From the flight attendants|By showing their boarding pass at Gate 12|By calling the airline|The speaker says vouchers are available at the information desk for all passengers.
+=== l13 | Talk: The Industrial Revolution in Britain
+Professor: Let's discuss how the Industrial Revolution changed everyday life in Britain. Before the late eighteenth century, most goods were made by hand in small workshops or at home. The invention of machines driven by steam power moved production into large factories, especially in textiles. Because a single machine could do the work of many people, cloth became cheaper and more widely available. However, this change had a heavy human cost. Factory workers, including children, often worked twelve to sixteen hours a day in dangerous conditions for low pay. At the same time, cities grew rapidly as people left the countryside to find jobs, and many of these cities lacked clean water and housing, so diseases spread quickly. Over time, reformers pressed the government to pass laws limiting working hours and banning child labour in factories. These reforms did not happen overnight, but they laid the basis for modern labour protections.
+---
+Q|academic_talk|a|What is the main topic of the talk?|How industrialisation changed work and life in Britain|The invention of the steam engine|The history of the textile trade|Why people moved to the countryside|The professor describes the shift to factories and its social consequences.
+Q|detail|a|Why did cloth become cheaper?|Machines could do the work of many people|Workers were paid more|Raw materials became free|Factories moved to the countryside|The professor says a single machine could do the work of many people, lowering cloth prices.
+Q|detail|a|What problem did growing cities face?|Lack of clean water and housing|Too many farms|Too few factories|A shortage of steam engines|The professor says many cities lacked clean water and housing, so diseases spread.
+Q|inference|a|What does the professor imply about the labour reforms?|They happened gradually|They were introduced in a single year|They made factories close|They ended all child employment immediately|She says the reforms did not happen overnight, but laid the basis for later protections.
+=== l14 | Talk: Why we dream
+Lecturer: Scientists still debate why we dream, but several theories exist. One theory suggests that dreaming helps the brain process emotions. During REM sleep, the stage in which most vivid dreams occur, the brain areas that handle emotion are very active, while the areas responsible for logical thinking are less so. This might explain why dreams often feel strange yet emotionally intense. A second theory proposes that dreams help consolidate memory. In one study, students who learned a maze and then took a nap including REM sleep performed better afterwards than students who stayed awake, especially if they reported dreaming about the maze. A third idea is that dreams are simply the brain's way of making sense of random activity during sleep. While none of these theories has been proven, they all suggest that sleep is far from a passive state.
+---
+Q|academic_talk|a|What is the lecture mainly about?|Different theories about the purpose of dreaming|The stages of the sleep cycle|How to remember dreams|Why some people cannot sleep|The lecturer presents several theories for why people dream.
+Q|detail|a|What happens in the brain during REM sleep according to the lecture?|Emotion areas are very active|Logical thinking areas are most active|The brain stops working entirely|Memory is erased|The lecturer says emotion-related areas are highly active, while logical-thinking areas are less so.
+Q|detail|a|What did the maze study find?|Students who napped and dreamed performed better|Students who stayed awake performed better|Naps had no effect on performance|Students forgot the maze after sleeping|Students who napped with REM sleep did better, especially those who dreamed about the maze.
+Q|rhetorical_purpose|a|Why does the lecturer say that sleep is "far from a passive state"?|To summarise what all the theories suggest|To argue that dreams are not important|To criticise the maze study|To introduce a new theory|The lecturer concludes that, despite differences, all the theories show the brain is active in sleep.

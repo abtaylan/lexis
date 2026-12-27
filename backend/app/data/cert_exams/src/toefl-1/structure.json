@@ -1,0 +1,71 @@
+{
+ "groups": [
+  {
+   "key": "s1",
+   "title": "Build a Sentence",
+   "passage": "Choose the sentence in which the words are in the correct order.",
+   "qs": [
+    {
+     "q": "Words: the / library / closes / on / at / six / Fridays",
+     "o": [
+      "The library closes at six on Fridays.",
+      "The library at six closes on Fridays.",
+      "Closes the library on Fridays at six.",
+      "The library closes on six at Fridays."
+     ],
+     "c": "a",
+     "e": "In English the subject comes first, then the verb, then the time expressions: \"at six\" before \"on Fridays\".",
+     "t": "build_sentence"
+    },
+    {
+     "q": "Words: never / she / has / to / been / Japan",
+     "o": [
+      "She has never been to Japan.",
+      "She never has been to Japan.",
+      "She has been never to Japan.",
+      "Never she has been to Japan."
+     ],
+     "c": "a",
+     "e": "The adverb \"never\" goes between the auxiliary \"has\" and the main verb \"been\" in the present perfect.",
+     "t": "build_sentence"
+    },
+    {
+     "q": "Words: asked / me / the teacher / where / I / had / left / my notes",
+     "o": [
+      "The teacher asked me where I had left my notes.",
+      "The teacher asked me where had I left my notes.",
+      "The teacher asked where I had left me my notes.",
+      "Where I had left my notes the teacher asked me."
+     ],
+     "c": "a",
+     "e": "In an indirect question the normal word order (subject then verb) is used, without inversion.",
+     "t": "build_sentence"
+    },
+    {
+     "q": "Words: not / only / was / the film / long / but also / boring",
+     "o": [
+      "Not only was the film long, but it was also boring.",
+      "Not only the film was long, but it was also boring.",
+      "The film not only was long but also boring was.",
+      "Not only long was the film but it also boring."
+     ],
+     "c": "a",
+     "e": "After \"Not only\" at the start of a sentence, the auxiliary comes before the subject: \"was the film\".",
+     "t": "build_sentence"
+    },
+    {
+     "q": "Words: if / I / had / more / time / would / I / travel / more",
+     "o": [
+      "If I had more time, I would travel more.",
+      "If I would have more time, I travel more.",
+      "If had I more time, I would travel more.",
+      "I had more time if I would travel more."
+     ],
+     "c": "a",
+     "e": "The second conditional uses a past simple verb in the \"if\" clause and \"would\" plus a base verb in the main clause.",
+     "t": "build_sentence"
+    }
+   ]
+  }
+ ]
+}

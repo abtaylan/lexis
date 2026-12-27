@@ -1,0 +1,462 @@
+{
+ "groups": [
+  {
+   "key": "l1",
+   "title": "Listen and Choose a Response 1",
+   "passage": "Woman: Excuse me, is this seat taken?",
+   "qs": [
+    {
+     "q": "What is the best response to the speaker?",
+     "o": [
+      "No, please go ahead.",
+      "Yes, it is made of wood.",
+      "I have taken the bus.",
+      "The seat is very old."
+     ],
+     "c": "a",
+     "e": "The speaker asks whether the seat is free, so permitting her to sit is the natural reply.",
+     "t": "listen_response"
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "Listen and Choose a Response 2",
+   "passage": "Man: How long have you been working at this company?",
+   "qs": [
+    {
+     "q": "What is the best response to the speaker?",
+     "o": [
+      "About five years now.",
+      "It's a large company.",
+      "I work in the afternoon.",
+      "I live downtown."
+     ],
+     "c": "a",
+     "e": "The question asks about duration, so a period of time is the correct answer.",
+     "t": "listen_response"
+    }
+   ]
+  },
+  {
+   "key": "l3",
+   "title": "Listen and Choose a Response 3",
+   "passage": "Woman: Would you like to try a sample of our new cheese?",
+   "qs": [
+    {
+     "q": "What is the best response to the speaker?",
+     "o": [
+      "Sure, it looks delicious.",
+      "I bought a sandwich.",
+      "The store is closing.",
+      "Cheese is made from milk."
+     ],
+     "c": "a",
+     "e": "The speaker offers a sample, so accepting politely is appropriate.",
+     "t": "listen_response"
+    }
+   ]
+  },
+  {
+   "key": "l4",
+   "title": "Listen and Choose a Response 4",
+   "passage": "Man: I'm sorry I'm late. The traffic was terrible.",
+   "qs": [
+    {
+     "q": "What is the best response to the speaker?",
+     "o": [
+      "That's all right, we've just started.",
+      "I drive a small car.",
+      "The road is very long.",
+      "I am never late."
+     ],
+     "c": "a",
+     "e": "The speaker apologises, so accepting the apology and reassuring him is the best response.",
+     "t": "listen_response"
+    }
+   ]
+  },
+  {
+   "key": "l5",
+   "title": "Listen and Choose a Response 5",
+   "passage": "Woman: Which of these two laptops do you recommend?",
+   "qs": [
+    {
+     "q": "What is the best response to the speaker?",
+     "o": [
+      "The lighter one is better for travelling.",
+      "I use my laptop every day.",
+      "The store is on Main Street.",
+      "Both were made in Asia."
+     ],
+     "c": "a",
+     "e": "The speaker asks for a recommendation, so choosing one with a reason answers her.",
+     "t": "listen_response"
+    }
+   ]
+  },
+  {
+   "key": "l6",
+   "title": "Listen and Choose a Response 6",
+   "passage": "Man: Do you mind if I open the window?",
+   "qs": [
+    {
+     "q": "What is the best response to the speaker?",
+     "o": [
+      "Not at all, it's a bit warm in here.",
+      "Yes, I opened it last year.",
+      "The window is very large.",
+      "I like the garden."
+     ],
+     "c": "a",
+     "e": "\"Do you mind\" asks for permission, and \"not at all\" means that the listener agrees.",
+     "t": "listen_response"
+    }
+   ]
+  },
+  {
+   "key": "l7",
+   "title": "Listen and Choose a Response 7",
+   "passage": "Woman: When is the final report due?",
+   "qs": [
+    {
+     "q": "What is the best response to the speaker?",
+     "o": [
+      "By the end of next week.",
+      "It is thirty pages long.",
+      "I wrote it last night.",
+      "The report is in blue."
+     ],
+     "c": "a",
+     "e": "The question asks for a deadline, so a time reference is the correct response.",
+     "t": "listen_response"
+    }
+   ]
+  },
+  {
+   "key": "l8",
+   "title": "Listen and Choose a Response 8",
+   "passage": "Man: I heard you got a promotion. Congratulations!",
+   "qs": [
+    {
+     "q": "What is the best response to the speaker?",
+     "o": [
+      "Thanks, I'm really excited about it.",
+      "It takes ten minutes.",
+      "I don't know any promotions.",
+      "I will go home soon."
+     ],
+     "c": "a",
+     "e": "The speaker offers congratulations, so thanking him is the natural reply.",
+     "t": "listen_response"
+    }
+   ]
+  },
+  {
+   "key": "l9",
+   "title": "Conversation: Gym membership",
+   "passage": "Woman: Hi, I'd like to find out about your membership options.\nStaff: Of course. We have two plans. The basic plan is thirty dollars a month and includes access to the gym and the swimming pool. The premium plan is fifty dollars and also includes group classes like yoga and spinning.\nWoman: I'm mostly interested in swimming, but I might try a yoga class occasionally.\nStaff: In that case, you could take the basic plan and pay ten dollars for each class you attend. That would be cheaper unless you go to more than two classes a month.\nWoman: That makes sense. Is there a contract?\nStaff: No, you can cancel at any time, but we ask for thirty days' notice. And if you sign up today, we waive the registration fee, which is normally twenty-five dollars.\nWoman: Great, then I'll go with the basic plan.",
+   "qs": [
+    {
+     "q": "What is the woman mainly doing?",
+     "o": [
+      "Asking about gym membership",
+      "Cancelling a contract",
+      "Complaining about a class",
+      "Applying for a job"
+     ],
+     "c": "a",
+     "e": "She asks about the membership options and eventually chooses a plan.",
+     "t": "conversation"
+    },
+    {
+     "q": "What does the premium plan include that the basic plan does not?",
+     "o": [
+      "Group classes",
+      "The swimming pool",
+      "Access to the gym",
+      "Free towels"
+     ],
+     "c": "a",
+     "e": "The premium plan adds group classes such as yoga and spinning.",
+     "t": "detail"
+    },
+    {
+     "q": "Why does the staff member suggest the basic plan?",
+     "o": [
+      "It is cheaper unless she attends many classes",
+      "It includes a free trainer",
+      "It has no registration fee",
+      "It offers longer hours"
+     ],
+     "c": "a",
+     "e": "He explains paying per class is cheaper unless she goes to more than two a month.",
+     "t": "detail"
+    },
+    {
+     "q": "What benefit is offered if she signs up today?",
+     "o": [
+      "The registration fee is waived",
+      "One month is free",
+      "A free swimsuit",
+      "A discount on classes"
+     ],
+     "c": "a",
+     "e": "The speaker says they waive the usual twenty-five dollar registration fee.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l10",
+   "title": "Conversation: Changing a major",
+   "passage": "Student: Professor Hall, I wanted to talk to you about changing my major from biology to environmental science.\nProfessor: I see. What's behind the decision?\nStudent: I enjoyed the biology courses, but I found myself more interested in the sustainability class I took last semester. I like that it connects science with policy.\nProfessor: That's a good reason. Have you checked how many of your credits would transfer?\nStudent: I looked online. It seems that most of my science courses count, but I'd need to take an extra statistics course.\nProfessor: That's common. You might need an extra semester, so think about whether that fits your plans.\nStudent: I'd be willing to do that if it means studying something I care about.\nProfessor: Then I'd suggest meeting with the department adviser to complete the paperwork. The deadline for changing majors is the end of this month.",
+   "qs": [
+    {
+     "q": "Why does the student want to change his major?",
+     "o": [
+      "He is more interested in sustainability",
+      "He failed a biology course",
+      "He wants a shorter degree",
+      "A friend recommended it"
+     ],
+     "c": "a",
+     "e": "He says he found the sustainability class more interesting because it connects science with policy.",
+     "t": "conversation"
+    },
+    {
+     "q": "What additional course would he need?",
+     "o": [
+      "Statistics",
+      "Chemistry",
+      "Economics",
+      "Geography"
+     ],
+     "c": "a",
+     "e": "He says that he would need to take an extra statistics course.",
+     "t": "detail"
+    },
+    {
+     "q": "What does the professor warn the student about?",
+     "o": [
+      "It might take an additional semester",
+      "The major is very competitive",
+      "His grades are too low",
+      "He will lose his scholarship"
+     ],
+     "c": "a",
+     "e": "The professor says he might need an extra semester.",
+     "t": "detail"
+    },
+    {
+     "q": "What should the student do next?",
+     "o": [
+      "Meet with the department adviser",
+      "Submit an essay",
+      "Talk to his parents",
+      "Apply to another university"
+     ],
+     "c": "a",
+     "e": "The professor suggests meeting the adviser to complete the paperwork.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l11",
+   "title": "Announcement: Train delay",
+   "passage": "Attention, passengers. This is an announcement for those travelling on the 4:15 express train to Edinburgh. Due to a signal failure near Newcastle, the train is delayed by approximately forty minutes. The new departure time is 4:55 p.m. from platform six. We apologise for the inconvenience. Passengers who wish to change their tickets may do so at the information desk without a fee, and those who decide not to travel can request a full refund within thirty days. Free tea and coffee are available in the waiting room on platform six while you wait. Please keep your belongings with you at all times, and listen for further announcements. Thank you for your patience.",
+   "qs": [
+    {
+     "q": "What is the announcement mainly about?",
+     "o": [
+      "A delayed train",
+      "A cancelled train",
+      "A change of platform for all trains",
+      "A new ticket price"
+     ],
+     "c": "a",
+     "e": "The speaker says the 4:15 express train to Edinburgh is delayed.",
+     "t": "announcement"
+    },
+    {
+     "q": "What caused the delay?",
+     "o": [
+      "A signal failure",
+      "Bad weather",
+      "A staff shortage",
+      "A mechanical fault in the engine"
+     ],
+     "c": "a",
+     "e": "The delay is due to a signal failure near Newcastle.",
+     "t": "detail"
+    },
+    {
+     "q": "What can passengers receive while they wait?",
+     "o": [
+      "Free tea and coffee",
+      "Meal vouchers",
+      "A free taxi",
+      "A hotel room"
+     ],
+     "c": "a",
+     "e": "Free tea and coffee are available in the waiting room.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l12",
+   "title": "Announcement: Orientation tour",
+   "passage": "Welcome, new students, to the campus orientation tour. My name is Priya, and I will be your guide for the next hour. We will begin here at the main gate, then walk to the library, the student centre and the sports complex, before finishing at the cafeteria, where lunch will be provided free of charge. Please stay with the group, as the paths are crowded at this time of day. If you need to leave early, let me know so that I do not wait for you. Along the way, I will point out some useful places, such as the health centre, the print shop and the best study spots. Please feel free to ask questions at any time. Also, remember to collect your student ID card from the administration office after the tour; you will need it to enter the library.",
+   "qs": [
+    {
+     "q": "What is the speaker doing?",
+     "o": [
+      "Introducing a campus tour",
+      "Giving a lecture on history",
+      "Explaining exam rules",
+      "Announcing a lunch menu"
+     ],
+     "c": "a",
+     "e": "Priya welcomes students and explains the plan for the orientation tour.",
+     "t": "announcement"
+    },
+    {
+     "q": "Where will the tour end?",
+     "o": [
+      "At the cafeteria",
+      "At the library",
+      "At the main gate",
+      "At the sports complex"
+     ],
+     "c": "a",
+     "e": "The speaker says the tour will finish at the cafeteria where lunch is provided.",
+     "t": "detail"
+    },
+    {
+     "q": "Why should students collect an ID card?",
+     "o": [
+      "To enter the library",
+      "To get free lunch",
+      "To use the print shop only",
+      "To join the tour"
+     ],
+     "c": "a",
+     "e": "The speaker says the card is needed to enter the library.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l13",
+   "title": "Talk: Urban farming",
+   "passage": "Professor: Today I want to talk about a trend that is changing how cities think about food: urban farming. As the world's population grows, more people live in cities, and the distance between where food is grown and where it is eaten has increased. Urban farming tries to reduce that distance by growing vegetables, fruit and even fish inside the city, on rooftops, in empty lots or in indoor facilities known as vertical farms. A vertical farm stacks layers of plants in a building and uses LED lights instead of sunlight. This allows production all year round, and because water is recycled, it uses up to ninety percent less than traditional farming. There are also social benefits: community gardens give residents fresh produce and a chance to connect. However, urban farming has challenges. Vertical farms use a lot of electricity, which can make the produce expensive, and not every crop is suitable; staple foods such as wheat and rice need large areas and are rarely grown this way.",
+   "qs": [
+    {
+     "q": "What is the main topic of the lecture?",
+     "o": [
+      "Growing food within cities",
+      "The history of farming",
+      "Food prices in rural areas",
+      "The use of LED lighting"
+     ],
+     "c": "a",
+     "e": "The professor describes urban farming, its methods, benefits and limits.",
+     "t": "academic_talk"
+    },
+    {
+     "q": "According to the professor, what is an advantage of vertical farms?",
+     "o": [
+      "They use much less water",
+      "They need no electricity",
+      "They grow wheat cheaply",
+      "They are cheaper than traditional farms"
+     ],
+     "c": "a",
+     "e": "The professor says that water is recycled, so up to ninety percent less is used.",
+     "t": "detail"
+    },
+    {
+     "q": "Why is produce from vertical farms sometimes expensive?",
+     "o": [
+      "The farms use a lot of electricity",
+      "The seeds are rare",
+      "Workers are paid more",
+      "Land is free in cities"
+     ],
+     "c": "a",
+     "e": "The professor says that vertical farms use a lot of electricity, which raises the price.",
+     "t": "detail"
+    },
+    {
+     "q": "Why are crops like wheat and rice rarely grown in urban farms?",
+     "o": [
+      "They require large areas",
+      "They need cold weather",
+      "They cannot grow indoors in any form",
+      "They are harmful to the environment"
+     ],
+     "c": "a",
+     "e": "The professor says staple crops need large areas, which cities lack.",
+     "t": "inference"
+    }
+   ]
+  },
+  {
+   "key": "l14",
+   "title": "Talk: Sleep and memory",
+   "passage": "Lecturer: Most of us know that sleep is important, but let's consider how it influences memory. Researchers have found that when we sleep, the brain does not simply rest. During deep sleep, the brain replays the events of the day and moves information from short-term storage in the hippocampus to long-term storage in the cortex. This process is known as consolidation. In one famous experiment, two groups of students learned a list of words. One group slept for eight hours afterwards, and the other stayed awake. When tested, the group that slept remembered about twenty percent more words. Interestingly, sleep also helps with problem-solving: people who sleep after learning a puzzle are more likely to find a hidden shortcut. This suggests that the brain reorganises information during sleep, finding new connections. Therefore, for a student, an all-night study session before an exam may be less effective than a shorter session followed by a full night's sleep.",
+   "qs": [
+    {
+     "q": "What is the main idea of the lecture?",
+     "o": [
+      "Sleep helps the brain store and organise memories",
+      "Memory improves when people stay awake",
+      "Dreams predict the future",
+      "The hippocampus is the largest part of the brain"
+     ],
+     "c": "a",
+     "e": "The lecturer explains how sleep supports memory consolidation and problem-solving.",
+     "t": "academic_talk"
+    },
+    {
+     "q": "What is \"consolidation\"?",
+     "o": [
+      "Moving information into long-term storage",
+      "Forgetting unimportant details",
+      "Reading a list of words",
+      "Sleeping for eight hours"
+     ],
+     "c": "a",
+     "e": "The lecturer defines consolidation as moving information from short-term to long-term storage.",
+     "t": "detail"
+    },
+    {
+     "q": "What happened in the experiment with students?",
+     "o": [
+      "Those who slept remembered more words",
+      "Those who stayed awake remembered more",
+      "Both groups remembered equally",
+      "Neither group remembered anything"
+     ],
+     "c": "a",
+     "e": "The group that slept remembered about twenty percent more words.",
+     "t": "detail"
+    },
+    {
+     "q": "What would the lecturer probably advise students before an exam?",
+     "o": [
+      "Study for a shorter time and then sleep well",
+      "Study all night",
+      "Avoid studying",
+      "Sleep only four hours"
+     ],
+     "c": "a",
+     "e": "The lecturer concludes that a shorter session followed by full sleep may be more effective.",
+     "t": "inference"
+    }
+   ]
+  }
+ ]
+}

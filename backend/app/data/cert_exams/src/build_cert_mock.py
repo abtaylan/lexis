@@ -15,8 +15,14 @@ ALLOWED_TAGS = {
     "tfng", "ynng", "matching_headings", "matching_info", "summary_completion", "sentence_completion", "mcq_detail",
     "inference", "vocab_in_context", "main_idea", "author_purpose", "map_labeling", "form_completion", "note_completion",
     "opinion", "numbers_dates",
+    # TOEFL (2026 formati)
+    "complete_words", "daily_life", "build_sentence", "listen_response", "conversation", "announcement", "academic_talk",
+    "rhetorical_purpose", "detail", "negative_fact", "attitude",
 }
-NEED = {"ielts": {"reading": 40, "listening": 40, "writing": 2}}
+NEED = {
+    "ielts": {"reading": 40, "listening": 40, "writing": 2},
+    "toefl": {"reading": 30, "listening": 30, "structure": 5, "writing": 2},
+}
 
 
 SKIP_SHUFFLE = {"tfng", "ynng", "matching_info", "numbers_dates"}
@@ -39,7 +45,7 @@ def rebalance(groups):
 def build(exam: str, no: int) -> Path:
     d = ROOT / f"{exam}-{no}"
     rows, errs, pos = [], [], 0
-    for sec in ("reading", "listening"):
+    for sec in [x for x in ("reading", "listening", "structure") if x in NEED[exam]]:
         data = json.loads((d / f"{sec}.json").read_text(encoding="utf-8"))
         rebalance(data["groups"])
         n_sec = 0

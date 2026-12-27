@@ -1,0 +1,71 @@
+{
+ "groups": [
+  {
+   "key": "s1",
+   "title": "Build a Sentence",
+   "passage": "Choose the sentence in which the words are in the correct order.",
+   "qs": [
+    {
+     "q": "Words: she / has / been / studying / since / morning / the",
+     "o": [
+      "She has been studying since the morning.",
+      "She has studying been since the morning.",
+      "She been has studying since the morning.",
+      "Since she has been the morning studying."
+     ],
+     "c": "a",
+     "e": "The present perfect continuous is \"has been studying\", and the time phrase follows it.",
+     "t": "build_sentence"
+    },
+    {
+     "q": "Words: I / would / rather / stay / at home / than / go out",
+     "o": [
+      "I would rather stay at home than go out.",
+      "I would rather to stay at home than go out.",
+      "I rather would stay at home than go out.",
+      "I would stay rather at home than go out."
+     ],
+     "c": "a",
+     "e": "After \"would rather\" the base form of the verb is used without \"to\", and \"than\" introduces the alternative.",
+     "t": "build_sentence"
+    },
+    {
+     "q": "Words: the students / were / told / to submit / their essays / by Monday",
+     "o": [
+      "The students were told to submit their essays by Monday.",
+      "The students told were to submit their essays by Monday.",
+      "The students were to told submit their essays by Monday.",
+      "Told were the students to submit their essays by Monday."
+     ],
+     "c": "a",
+     "e": "The passive \"were told\" is followed by an infinitive phrase and a time expression.",
+     "t": "build_sentence"
+    },
+    {
+     "q": "Words: had / I / known / the truth / I / would / have / acted / differently",
+     "o": [
+      "Had I known the truth, I would have acted differently.",
+      "Had known I the truth, I would have acted differently.",
+      "I had known the truth, would I have acted differently.",
+      "If had I known the truth, I would have acted differently."
+     ],
+     "c": "a",
+     "e": "The third conditional can be inverted: \"Had I known\" replaces \"If I had known\".",
+     "t": "build_sentence"
+    },
+    {
+     "q": "Words: it / is / important / that / everyone / arrives / on time",
+     "o": [
+      "It is important that everyone arrives on time.",
+      "It is important everyone that arrives on time.",
+      "Important is it that everyone arrives on time.",
+      "It important is that everyone arrives on time."
+     ],
+     "c": "a",
+     "e": "The structure \"It is + adjective + that + clause\" uses a subject and verb after \"that\".",
+     "t": "build_sentence"
+    }
+   ]
+  }
+ ]
+}

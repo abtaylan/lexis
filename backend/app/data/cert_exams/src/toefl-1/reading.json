@@ -1,0 +1,399 @@
+{
+ "groups": [
+  {
+   "key": "r1",
+   "title": "Complete the Words: The town library",
+   "passage": "The town library has changed a great deal in the last ten years. It used to be a quiet place where people only borrowed books. Today it also offers (1) cla___ in coding, a space where students can (2) st___ together, and a small café. Many residents (3) sa___ that the library has become the centre of the neighbourhood. Last year, the staff (4) intr___ a programme that lets visitors borrow tools, such as ladders and drills, (5) in___ of buying them. The idea was suggested by a retired carpenter, (6) wh___ often visits on weekends. Although some people worried that the building would become too (7) no___, the librarians created quiet rooms for readers. Visitor numbers have (8) incr___ by almost forty percent. The council now plans to (9) ex___ the opening hours so that workers can visit in the (10) eve___.",
+   "qs": [
+    {
+     "q": "Blank 1: cla___",
+     "o": [
+      "classes",
+      "clashes",
+      "clasps",
+      "clamps"
+     ],
+     "c": "a",
+     "e": "\"Classes in coding\" fits the list of services the library now offers; the other words do not make sense there.",
+     "t": "complete_words"
+    },
+    {
+     "q": "Blank 2: st___",
+     "o": [
+      "study",
+      "stand",
+      "stare",
+      "stove"
+     ],
+     "c": "a",
+     "e": "Students use a space to study together; \"stand\", \"stare\" and \"stove\" do not fit the meaning.",
+     "t": "complete_words"
+    },
+    {
+     "q": "Blank 3: sa___",
+     "o": [
+      "say",
+      "save",
+      "sail",
+      "sand"
+     ],
+     "c": "a",
+     "e": "The plural subject \"Many residents\" needs the verb \"say\" to report an opinion.",
+     "t": "complete_words"
+    },
+    {
+     "q": "Blank 4: intr___",
+     "o": [
+      "introduced",
+      "intruded",
+      "introverted",
+      "intrigued"
+     ],
+     "c": "a",
+     "e": "The staff introduced a programme, meaning they started it; the other words do not take \"a programme\" as an object logically.",
+     "t": "complete_words"
+    },
+    {
+     "q": "Blank 5: in___",
+     "o": [
+      "instead",
+      "install",
+      "insight",
+      "inside"
+     ],
+     "c": "a",
+     "e": "\"Instead of buying them\" is the fixed phrase that expresses borrowing in place of buying.",
+     "t": "complete_words"
+    },
+    {
+     "q": "Blank 6: wh___",
+     "o": [
+      "who",
+      "whom",
+      "whose",
+      "whole"
+     ],
+     "c": "a",
+     "e": "A relative pronoun for a person that is the subject of \"often visits\" must be \"who\".",
+     "t": "complete_words"
+    },
+    {
+     "q": "Blank 7: no___",
+     "o": [
+      "noisy",
+      "noble",
+      "notice",
+      "nothing"
+     ],
+     "c": "a",
+     "e": "A library worried about readers would fear becoming too noisy, which is why quiet rooms were created.",
+     "t": "complete_words"
+    },
+    {
+     "q": "Blank 8: incr___",
+     "o": [
+      "increased",
+      "incredible",
+      "increasingly",
+      "increment"
+     ],
+     "c": "a",
+     "e": "After \"have\" the past participle \"increased\" is needed to form the present perfect tense.",
+     "t": "complete_words"
+    },
+    {
+     "q": "Blank 9: ex___",
+     "o": [
+      "extend",
+      "expect",
+      "exist",
+      "expel"
+     ],
+     "c": "a",
+     "e": "To let workers visit later, the council would extend the opening hours.",
+     "t": "complete_words"
+    },
+    {
+     "q": "Blank 10: eve___",
+     "o": [
+      "evening",
+      "evenly",
+      "event",
+      "ever"
+     ],
+     "c": "a",
+     "e": "Workers can visit after work, which is in the evening; \"the\" before the blank requires a noun.",
+     "t": "complete_words"
+    }
+   ]
+  },
+  {
+   "key": "r2",
+   "title": "Email from the building manager",
+   "passage": "Subject: Water shutdown on Thursday\n\nDear residents of Maple Court,\n\nNext Thursday, 14 March, the city will repair a main pipe on Cedar Street. As a result, water in all apartments will be turned off from 9:00 a.m. until about 2:00 p.m. If the repair takes longer than expected, I will send a text message by noon. Please fill a few containers the evening before, and avoid running the washing machines that morning, since air in the pipes can damage them. Residents who work from home may use the community room, which has two bathrooms with a separate water supply. Please do not park in the red zone on Cedar Street, because the repair crew will need space for its trucks. Thank you for your patience.\n\nHannah Ortiz, Building Manager",
+   "qs": [
+    {
+     "q": "Why did the building manager write the email?",
+     "o": [
+      "To announce a planned interruption of the water supply",
+      "To ask residents to pay for a pipe repair",
+      "To explain how to use the community room",
+      "To report that a repair has been finished"
+     ],
+     "c": "a",
+     "e": "The first sentences announce that water will be turned off for a city repair, which is the purpose of the whole message.",
+     "t": "daily_life"
+    },
+    {
+     "q": "When will residents learn that the repair is taking longer than planned?",
+     "o": [
+      "By a text message sent around noon",
+      "By a notice on the front door at 9:00 a.m.",
+      "By a phone call after 2:00 p.m.",
+      "By an email sent the evening before"
+     ],
+     "c": "a",
+     "e": "The manager says she will send a text message by noon if the repair takes longer than expected.",
+     "t": "detail"
+    },
+    {
+     "q": "Why are residents asked to avoid using washing machines that morning?",
+     "o": [
+      "Air in the pipes could damage them",
+      "The machines use too much electricity",
+      "The water will be dirty after the repair",
+      "The repair crew needs the laundry room"
+     ],
+     "c": "a",
+     "e": "The email states that air in the pipes can damage the washing machines.",
+     "t": "detail"
+    },
+    {
+     "q": "What is mentioned about the community room?",
+     "o": [
+      "Its bathrooms have their own water supply",
+      "It will be closed during the repair",
+      "It has a kitchen for cooking meals",
+      "It can be reserved for a fee"
+     ],
+     "c": "a",
+     "e": "The room has two bathrooms with a separate water supply, so it can be used during the shutdown.",
+     "t": "detail"
+    },
+    {
+     "q": "What are residents asked NOT to do?",
+     "o": [
+      "Park in the red zone on Cedar Street",
+      "Fill containers with water in advance",
+      "Work from home on Thursday",
+      "Send messages to the building manager"
+     ],
+     "c": "a",
+     "e": "The manager asks residents not to park in the red zone because the crew needs space for its trucks.",
+     "t": "negative_fact"
+    }
+   ]
+  },
+  {
+   "key": "r3",
+   "title": "Notice: Riverside Community Pool",
+   "passage": "RIVERSIDE COMMUNITY POOL — Winter Schedule (January to March)\n\nLap swimming: Monday to Friday, 6:00–8:00 a.m. and 12:00–1:30 p.m.\nFamily swim: Saturday, 10:00 a.m.–1:00 p.m. Children under 8 must be accompanied by an adult in the water.\nSwimming lessons: Tuesday and Thursday, 4:30–5:30 p.m. (ages 5 to 12). Registration opens on 2 January at the front desk; classes are limited to eight children and fill quickly.\n\nThe pool is closed on Sundays and on public holidays. Showers must be used before entering the pool. Members receive a 20% discount on lesson fees; guests pay the full price of $60 per month. Lockers require a coin deposit, which is returned when the locker is emptied.",
+   "qs": [
+    {
+     "q": "When can an adult swim laps during the middle of the day?",
+     "o": [
+      "Monday to Friday from 12:00 to 1:30 p.m.",
+      "Saturday from 10:00 a.m. to 1:00 p.m.",
+      "Tuesday and Thursday from 4:30 to 5:30 p.m.",
+      "Every day except Sunday from 6:00 to 8:00 a.m."
+     ],
+     "c": "a",
+     "e": "Lap swimming at midday is listed for Monday to Friday between 12:00 and 1:30 p.m.",
+     "t": "daily_life"
+    },
+    {
+     "q": "What is required of children under 8 during the family swim?",
+     "o": [
+      "They must be with an adult in the water",
+      "They must hold a swimming certificate",
+      "They must wear a bright swimming cap",
+      "They must register at the front desk"
+     ],
+     "c": "a",
+     "e": "The notice says children under 8 must be accompanied by an adult in the water.",
+     "t": "detail"
+    },
+    {
+     "q": "What is stated about the swimming lessons?",
+     "o": [
+      "Each class has a maximum of eight children",
+      "Lessons are offered every day of the week",
+      "Only members can sign up for them",
+      "They are designed for adults and teenagers"
+     ],
+     "c": "a",
+     "e": "Classes are limited to eight children and fill quickly, according to the notice.",
+     "t": "detail"
+    },
+    {
+     "q": "How much would a member pay for one month of lessons?",
+     "o": [
+      "$48",
+      "$12",
+      "$60",
+      "$40"
+     ],
+     "c": "a",
+     "e": "Members get 20% off the $60 monthly price, which means a discount of $12 and a payment of $48.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Which of the following is NOT mentioned in the notice?",
+     "o": [
+      "A course for training lifeguards",
+      "The need to shower before swimming",
+      "A coin deposit for lockers",
+      "The pool being closed on holidays"
+     ],
+     "c": "a",
+     "e": "Showers, locker deposits and holiday closure are all stated; lifeguard training is never mentioned.",
+     "t": "negative_fact"
+    }
+   ]
+  },
+  {
+   "key": "r4",
+   "title": "The waggle dance of honeybees",
+   "passage": "When a honeybee finds a rich source of nectar, it returns to the hive and performs a figure-eight movement known as the waggle dance. Karl von Frisch, an Austrian scientist, decoded this behaviour in the 1940s and later shared a Nobel Prize for the discovery. The angle of the central, straight run of the dance relative to vertical shows the direction of the food in relation to the sun: a run pointing straight up means the bees should fly toward the sun. The length of the waggle phase indicates distance; the longer the bee waggles, the farther away the flowers are. Other bees follow the dancer in the dark hive, touching her with their antennae to receive the information. Researchers once doubted that bees could really use such a symbolic system, suspecting that scent on the dancer was the real guide. Experiments in which scientists built a robotic bee that reproduced the dance without any scent showed, however, that recruits flew to the indicated spot. Today, the waggle dance is regarded as one of the few known examples of symbolic communication in invertebrates.",
+   "qs": [
+    {
+     "q": "What is the passage mainly about?",
+     "o": [
+      "How honeybees tell each other where food is found",
+      "Why honeybees prefer certain kinds of flowers",
+      "How scientists protect honeybee hives",
+      "Why honeybees build hives in the dark"
+     ],
+     "c": "a",
+     "e": "The passage explains the waggle dance, its code for direction and distance, and the evidence that it works.",
+     "t": "main_idea"
+    },
+    {
+     "q": "According to the passage, what does the length of the waggle phase show?",
+     "o": [
+      "How far away the flowers are",
+      "In which direction the food lies",
+      "How much nectar is available",
+      "How many bees should follow"
+     ],
+     "c": "a",
+     "e": "The passage says that a longer waggle phase means that the flowers are farther away.",
+     "t": "detail"
+    },
+    {
+     "q": "The word \"decoded\" in the passage is closest in meaning to",
+     "o": [
+      "worked out the meaning of",
+      "hid the purpose of",
+      "copied the movements of",
+      "changed the design of"
+     ],
+     "c": "a",
+     "e": "Von Frisch understood what the dance meant, so \"decoded\" means he worked out its meaning.",
+     "t": "vocab_in_context"
+    },
+    {
+     "q": "Why does the author mention the robotic bee?",
+     "o": [
+      "To show that scent was not the only possible guide for the recruits",
+      "To explain how scientists trained real bees to dance",
+      "To prove that robots can replace honeybees in the hive",
+      "To describe a new way to collect nectar from flowers"
+     ],
+     "c": "a",
+     "e": "The robot reproduced the dance without scent and recruits still found the spot, which answered the doubts about scent.",
+     "t": "rhetorical_purpose"
+    },
+    {
+     "q": "Which of the following is NOT stated in the passage?",
+     "o": [
+      "The dance is performed outside the hive in bright sunlight",
+      "Other bees touch the dancer with their antennae",
+      "The dance is shaped like a figure eight",
+      "Von Frisch received a Nobel Prize"
+     ],
+     "c": "a",
+     "e": "The passage says that bees follow the dancer in the dark hive, not outside in sunlight.",
+     "t": "negative_fact"
+    }
+   ]
+  },
+  {
+   "key": "r5",
+   "title": "The early history of paper money",
+   "passage": "Paper money first appeared in China during the Tang dynasty, but it began as a convenience for merchants rather than as official currency. Heavy strings of copper coins were difficult to carry over long distances, so traders left their coins with trusted deposit shops and received paper certificates that could be exchanged elsewhere. By the eleventh century, during the Song dynasty, the government recognized how useful the system was. It took control of certificate production and issued the first state-backed banknotes, which were printed using carved wooden blocks and several colours of ink to make forgery harder. At first the notes were valid only for a few years and only in certain regions. Over time, however, officials began to print more notes than they could back with metal reserves, and prices rose sharply. Later dynasties repeated the mistake, and the loss of public trust ended several paper-money experiments. Europeans learned about the idea from travellers such as Marco Polo, but they did not adopt government-issued paper notes widely until centuries later.",
+   "qs": [
+    {
+     "q": "Why did merchants first use paper certificates?",
+     "o": [
+      "Carrying large amounts of copper coins was difficult",
+      "The government ordered them to stop using metal",
+      "Paper was cheaper to produce than copper",
+      "Foreign traders refused to accept coins"
+     ],
+     "c": "a",
+     "e": "The passage says heavy strings of coins were hard to carry over long distances, so certificates were created.",
+     "t": "detail"
+    },
+    {
+     "q": "How did the Song government try to make forgery harder?",
+     "o": [
+      "By using carved blocks and several colours of ink",
+      "By limiting the notes to a single region",
+      "By storing the notes in deposit shops",
+      "By printing notes on thicker paper only"
+     ],
+     "c": "a",
+     "e": "The passage states that the notes were printed with carved wooden blocks and several colours of ink.",
+     "t": "detail"
+    },
+    {
+     "q": "The word \"back\" in the passage is closest in meaning to",
+     "o": [
+      "support",
+      "return",
+      "follow",
+      "delay"
+     ],
+     "c": "a",
+     "e": "To \"back\" notes with metal reserves means to support their value with real metal.",
+     "t": "vocab_in_context"
+    },
+    {
+     "q": "Why did prices rise sharply in China according to the passage?",
+     "o": [
+      "Officials issued more notes than they could support",
+      "Merchants stopped using certificates",
+      "Copper became extremely rare",
+      "Foreign trade ended completely"
+     ],
+     "c": "a",
+     "e": "The text says officials printed more notes than they could back with reserves, after which prices rose.",
+     "t": "inference"
+    },
+    {
+     "q": "What does the passage say about Europe?",
+     "o": [
+      "Government paper notes were not widely used there until much later",
+      "Europeans introduced paper money before the Song dynasty",
+      "Marco Polo started the first European bank",
+      "Europe printed notes with wooden blocks first"
+     ],
+     "c": "a",
+     "e": "Europeans heard of the idea but only adopted state paper notes widely centuries later.",
+     "t": "detail"
+    }
+   ]
+  }
+ ]
+}

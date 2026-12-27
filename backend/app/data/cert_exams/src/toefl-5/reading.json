@@ -1,0 +1,399 @@
+{
+ "groups": [
+  {
+   "key": "r1",
+   "title": "Complete the Words: A recycling programme",
+   "passage": "Our university has started a new recycling (1) prog___ to reduce the amount of waste it produces. Every building now has colourful bins for paper, plastic, glass and (2) fo___ scraps. At first, many students were (3) conf___ about which bin to use, so volunteers created posters with clear (4) pict___ of each item. Within three months, the amount of recycled material had (5) dou___. The programme also (6) incl___ a repair café, where students can bring broken laptops or bicycles and learn how to fix them (7) instead of throwing them away. The director says the next goal is to (8) elim___ single-use plastic from the cafeteria completely. Some students have (9) sugg___ that the university should also charge a small fee for disposable cups. The idea is still being (10) discu___ by the student council.",
+   "qs": [
+    {
+     "q": "Blank 1: prog___",
+     "o": [
+      "programme",
+      "progress",
+      "problem",
+      "profile"
+     ],
+     "c": "a",
+     "e": "A recycling programme is a planned set of activities, which fits \"a new recycling programme\".",
+     "t": "complete_words"
+    },
+    {
+     "q": "Blank 2: fo___",
+     "o": [
+      "food",
+      "four",
+      "fork",
+      "foot"
+     ],
+     "c": "a",
+     "e": "Bins for paper, plastic, glass and food scraps make a logical list of waste categories.",
+     "t": "complete_words"
+    },
+    {
+     "q": "Blank 3: conf___",
+     "o": [
+      "confused",
+      "confident",
+      "conflict",
+      "confirmed"
+     ],
+     "c": "a",
+     "e": "Students did not know which bin to use, so they were confused.",
+     "t": "complete_words"
+    },
+    {
+     "q": "Blank 4: pict___",
+     "o": [
+      "pictures",
+      "pictured",
+      "picture",
+      "pickled"
+     ],
+     "c": "a",
+     "e": "The posters showed clear pictures of each item; the plural noun fits after \"clear\".",
+     "t": "complete_words"
+    },
+    {
+     "q": "Blank 5: dou___",
+     "o": [
+      "doubled",
+      "doubt",
+      "double",
+      "doubly"
+     ],
+     "c": "a",
+     "e": "After \"had\" the past participle \"doubled\" forms the past perfect.",
+     "t": "complete_words"
+    },
+    {
+     "q": "Blank 6: incl___",
+     "o": [
+      "included",
+      "include",
+      "inclusive",
+      "including"
+     ],
+     "c": "a",
+     "e": "The sentence is in the past tense, so \"included\" is correct.",
+     "t": "complete_words"
+    },
+    {
+     "q": "Blank 7: in___",
+     "o": [
+      "instead",
+      "install",
+      "inside",
+      "insist"
+     ],
+     "c": "a",
+     "e": "\"Instead of throwing them away\" gives the alternative to repairing items.",
+     "t": "complete_words"
+    },
+    {
+     "q": "Blank 8: elim___",
+     "o": [
+      "eliminate",
+      "eliminated",
+      "elimination",
+      "eliminating"
+     ],
+     "c": "a",
+     "e": "After \"to\" the base form \"eliminate\" is required.",
+     "t": "complete_words"
+    },
+    {
+     "q": "Blank 9: sugg___",
+     "o": [
+      "suggested",
+      "suggestion",
+      "suggests",
+      "suggesting"
+     ],
+     "c": "a",
+     "e": "After \"have\" the past participle \"suggested\" forms the present perfect.",
+     "t": "complete_words"
+    },
+    {
+     "q": "Blank 10: discu___",
+     "o": [
+      "discussed",
+      "discuss",
+      "discusses",
+      "discussing"
+     ],
+     "c": "a",
+     "e": "After \"being\" the past participle \"discussed\" forms the passive progressive.",
+     "t": "complete_words"
+    }
+   ]
+  },
+  {
+   "key": "r2",
+   "title": "Course syllabus excerpt",
+   "passage": "HISTORY 220: MODERN EUROPE — Course policies\n\nAttendance: Students may miss up to three classes without penalty. After that, each absence lowers the final grade by two percentage points. Assignments: Two short papers (each 1,500 words) are due in weeks 5 and 10. Papers submitted late lose five percent per day, up to a maximum of four days; after that, they will not be accepted unless the student has a documented emergency. Exams: There is a midterm exam in week 8 and a final exam in week 15. Both are closed-book. Participation: Ten percent of the grade is based on contributions to the weekly discussion, which takes place in the last twenty minutes of each Thursday class. Grading: papers 40%, midterm 20%, final 30%, participation 10%. Office hours are by appointment; email the instructor at least a day in advance.",
+   "qs": [
+    {
+     "q": "What happens if a student misses a fourth class?",
+     "o": [
+      "The final grade is lowered by two percentage points",
+      "The student must repeat the course",
+      "The student must write an extra paper",
+      "Nothing happens until the sixth absence"
+     ],
+     "c": "a",
+     "e": "After three free absences, each further absence lowers the final grade by two percentage points.",
+     "t": "daily_life"
+    },
+    {
+     "q": "How are late papers handled?",
+     "o": [
+      "They lose five percent per day, for up to four days",
+      "They are never accepted",
+      "They receive a failing grade automatically",
+      "They lose ten percent in total"
+     ],
+     "c": "a",
+     "e": "The syllabus says five percent is deducted per day, up to four days.",
+     "t": "detail"
+    },
+    {
+     "q": "What percentage of the final grade comes from the two papers combined?",
+     "o": [
+      "40%",
+      "20%",
+      "30%",
+      "10%"
+     ],
+     "c": "a",
+     "e": "The grading list says papers account for 40 percent of the grade.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "When does the weekly discussion take place?",
+     "o": [
+      "During the last twenty minutes of Thursday classes",
+      "On Friday afternoons",
+      "At the start of each Monday class",
+      "Online every weekend"
+     ],
+     "c": "a",
+     "e": "The syllabus says discussion takes place in the last twenty minutes of each Thursday class.",
+     "t": "detail"
+    },
+    {
+     "q": "What should students do to meet the instructor?",
+     "o": [
+      "Email at least a day in advance",
+      "Visit during any lecture break",
+      "Call the department office",
+      "Sign up on the classroom door"
+     ],
+     "c": "a",
+     "e": "Office hours are by appointment, and students should email at least one day before.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "r3",
+   "title": "Flyer: Science Museum summer camp",
+   "passage": "SCIENCE MUSEUM SUMMER CAMP — Ages 8 to 12\n\nWeek-long sessions run from 10 June to 16 August, Monday to Friday, 9:00 a.m. to 3:00 p.m. Each week has a different theme, such as robotics, space exploration, ocean life or chemistry. Children take part in experiments, build their own projects and visit exhibits with museum scientists. Maximum 20 children per session to ensure personal attention. Cost: $275 per week; museum members receive a 15% discount. Siblings who enrol together receive an additional $20 off each. Lunch is not provided, but children may bring their own or buy meals in the museum café. Extended care from 8:00 to 9:00 a.m. and 3:00 to 5:00 p.m. is available for $10 per day. Registration closes two weeks before each session. Refunds are available until fourteen days before the start date.",
+   "qs": [
+    {
+     "q": "What is the main purpose of the flyer?",
+     "o": [
+      "To advertise a children's science programme",
+      "To announce a new museum exhibit",
+      "To recruit museum volunteers",
+      "To list museum opening hours"
+     ],
+     "c": "a",
+     "e": "The flyer presents summer sessions for children aged 8 to 12 with experiments and projects.",
+     "t": "daily_life"
+    },
+    {
+     "q": "What is said about the size of each session?",
+     "o": [
+      "No more than twenty children attend",
+      "Sessions have at least thirty children",
+      "Sizes depend on the theme",
+      "There are no limits"
+     ],
+     "c": "a",
+     "e": "The flyer states a maximum of 20 children per session to ensure personal attention.",
+     "t": "detail"
+    },
+    {
+     "q": "How much would a museum member pay for one week, before sibling discounts?",
+     "o": [
+      "About $234",
+      "$275",
+      "$260",
+      "$215"
+     ],
+     "c": "a",
+     "e": "A 15% discount on $275 is about $41, so a member pays roughly $234.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "What is said about lunch?",
+     "o": [
+      "Children bring their own or buy it in the café",
+      "The camp provides a free lunch",
+      "Lunch is served in the classroom",
+      "Children are not allowed to eat at the museum"
+     ],
+     "c": "a",
+     "e": "The flyer says lunch is not provided but children may bring their own or buy meals at the café.",
+     "t": "detail"
+    },
+    {
+     "q": "What is NOT mentioned in the flyer?",
+     "o": [
+      "A discount for early registration",
+      "Extended care before and after camp",
+      "A refund policy",
+      "Different weekly themes"
+     ],
+     "c": "a",
+     "e": "Extended care, refunds and themes are described; no early-registration discount is mentioned.",
+     "t": "negative_fact"
+    }
+   ]
+  },
+  {
+   "key": "r4",
+   "title": "Mangrove forests",
+   "passage": "Mangroves are trees and shrubs that grow along tropical coastlines, in places where salt water floods the land twice a day. To survive in such conditions, they have developed special features. Their tangled roots rise above the mud, which allows the plants to absorb oxygen that the waterlogged soil cannot provide. Some species also filter out salt through their roots, and others push excess salt out through their leaves. These forests provide many benefits. The dense roots slow down waves and storms, protecting villages from erosion and flooding. Underwater, the roots form a shelter in which young fish and shrimp can grow safely, so mangroves are important nurseries for fisheries. Mangroves also store large amounts of carbon, in some cases several times more per hectare than inland forests. Despite this, they have been cleared on a large scale for shrimp farms and coastal development; about a third of the world's mangroves have disappeared since 1980, and conservation groups are now working to replant them.",
+   "qs": [
+    {
+     "q": "What is the passage mainly about?",
+     "o": [
+      "The adaptations and importance of mangrove forests",
+      "Why tropical coasts have storms",
+      "How shrimp farms operate",
+      "Methods of filtering salt water"
+     ],
+     "c": "a",
+     "e": "The passage explains how mangroves survive in salty conditions and why they are valuable.",
+     "t": "main_idea"
+    },
+    {
+     "q": "How do mangrove roots help the plants breathe?",
+     "o": [
+      "They rise above the mud to absorb oxygen",
+      "They grow downward to reach fresh water",
+      "They release oxygen into the soil",
+      "They store air in the trunk"
+     ],
+     "c": "a",
+     "e": "The text says the roots rise above the mud, allowing plants to absorb oxygen.",
+     "t": "detail"
+    },
+    {
+     "q": "The word \"excess\" in the passage is closest in meaning to",
+     "o": [
+      "extra",
+      "rare",
+      "useful",
+      "fresh"
+     ],
+     "c": "a",
+     "e": "Excess salt is the extra salt the plant cannot use and therefore pushes out through its leaves.",
+     "t": "vocab_in_context"
+    },
+    {
+     "q": "Why are mangroves described as \"nurseries\" for fisheries?",
+     "o": [
+      "Young fish and shrimp grow safely among the roots",
+      "Mangroves produce fish eggs",
+      "Fishermen plant trees in the water",
+      "They provide food for adult sharks"
+     ],
+     "c": "a",
+     "e": "The roots form a shelter where young fish and shrimp can develop, which supports fisheries.",
+     "t": "inference"
+    },
+    {
+     "q": "What has caused the loss of mangroves?",
+     "o": [
+      "Clearing for shrimp farms and coastal development",
+      "Rising salt in the soil",
+      "Attacks by insects",
+      "Strong waves"
+     ],
+     "c": "a",
+     "e": "The passage says they have been cleared for shrimp farms and coastal development.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "r5",
+   "title": "The oldest cave paintings",
+   "passage": "Some of the world's oldest known artworks are found deep inside caves in Europe, Asia and Indonesia. For many years, scientists believed that the earliest paintings came from Europe, such as those at Lascaux in France, which are about seventeen thousand years old. However, discoveries on the Indonesian island of Sulawesi changed this view. A painting of a wild pig there has been dated to more than forty-five thousand years ago using a technique that measures the age of mineral crusts that formed on top of the paint. Because the crust must be younger than the painting beneath, the paint must be at least as old as the crust. The finding suggests that artistic traditions developed in several parts of the world rather than spreading from a single centre. Experts believe the images served different purposes, possibly telling stories, marking territory or supporting spiritual ceremonies, but because no written records exist from that time, their exact meaning remains uncertain.",
+   "qs": [
+    {
+     "q": "How old are the paintings at Lascaux?",
+     "o": [
+      "About seventeen thousand years",
+      "Over forty-five thousand years",
+      "About five thousand years",
+      "Roughly one thousand years"
+     ],
+     "c": "a",
+     "e": "The passage says the Lascaux paintings are about seventeen thousand years old.",
+     "t": "detail"
+    },
+    {
+     "q": "How did scientists date the pig painting?",
+     "o": [
+      "By measuring the age of mineral crusts on top of the paint",
+      "By reading ancient writing nearby",
+      "By comparing the colours with Lascaux",
+      "By dating the cave floor"
+     ],
+     "c": "a",
+     "e": "The age was found from mineral crusts that formed over the paint.",
+     "t": "detail"
+    },
+    {
+     "q": "What does the discovery in Sulawesi suggest?",
+     "o": [
+      "Art developed in several regions independently",
+      "Art spread only from Europe",
+      "Cave art is less old than believed",
+      "Indonesian paintings were copied from France"
+     ],
+     "c": "a",
+     "e": "The text says traditions developed in several parts of the world rather than from a single centre.",
+     "t": "inference"
+    },
+    {
+     "q": "The word \"uncertain\" in the passage is closest in meaning to",
+     "o": [
+      "not known for sure",
+      "completely false",
+      "very obvious",
+      "recently found"
+     ],
+     "c": "a",
+     "e": "If the exact meaning remains uncertain, it is not known for sure.",
+     "t": "vocab_in_context"
+    },
+    {
+     "q": "Which of the following is NOT given as a possible purpose of the paintings?",
+     "o": [
+      "Teaching children to hunt animals",
+      "Telling stories",
+      "Marking territory",
+      "Spiritual ceremonies"
+     ],
+     "c": "a",
+     "e": "The passage lists stories, territory and ceremonies; teaching children to hunt is not mentioned.",
+     "t": "negative_fact"
+    }
+   ]
+  }
+ ]
+}

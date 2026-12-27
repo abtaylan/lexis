@@ -1,0 +1,399 @@
+{
+ "groups": [
+  {
+   "key": "r1",
+   "title": "Complete the Words: A city marathon",
+   "passage": "Every October, thousands of runners take part in the city marathon, one of the most popular (1) ev___ in the region. The route begins near the river and (2) pas___ through the old town before ending in the central park. Months before the race, many participants start (3) train___ with local running clubs. Experienced runners often give (4) ad___ to beginners about pacing and nutrition. On the day of the race, volunteers hand out water and (5) en___ the runners with signs and music. Spectators line the streets, and some even (6) off___ oranges and snacks. The money raised through entry fees is donated to a children's (7) hosp___ . Last year, the organisers introduced an app that lets friends (8) tr___ a runner's position live. Because of its success, the event may add a shorter (9) dist___ next year so that families can (10) partic___ together.",
+   "qs": [
+    {
+     "q": "Blank 1: ev___",
+     "o": [
+      "events",
+      "every",
+      "evenings",
+      "evidence"
+     ],
+     "c": "a",
+     "e": "\"One of the most popular events\" is the plural noun that fits a race.",
+     "t": "complete_words"
+    },
+    {
+     "q": "Blank 2: pas___",
+     "o": [
+      "passes",
+      "pastes",
+      "pasts",
+      "passion"
+     ],
+     "c": "a",
+     "e": "The route is the subject, so the third-person verb \"passes\" is needed.",
+     "t": "complete_words"
+    },
+    {
+     "q": "Blank 3: train___",
+     "o": [
+      "training",
+      "trainer",
+      "trains",
+      "trained"
+     ],
+     "c": "a",
+     "e": "After \"start\" the -ing form \"training\" is used to describe the activity.",
+     "t": "complete_words"
+    },
+    {
+     "q": "Blank 4: ad___",
+     "o": [
+      "advice",
+      "advert",
+      "advance",
+      "address"
+     ],
+     "c": "a",
+     "e": "\"Give advice to beginners\" is the standard collocation; advice is uncountable.",
+     "t": "complete_words"
+    },
+    {
+     "q": "Blank 5: en___",
+     "o": [
+      "encourage",
+      "endure",
+      "engage",
+      "enjoy"
+     ],
+     "c": "a",
+     "e": "Volunteers encourage the runners with signs and music, so the verb \"encourage\" fits.",
+     "t": "complete_words"
+    },
+    {
+     "q": "Blank 6: off___",
+     "o": [
+      "offer",
+      "office",
+      "offend",
+      "often"
+     ],
+     "c": "a",
+     "e": "Spectators offer oranges and snacks, so the base-form verb is needed after \"some even\".",
+     "t": "complete_words"
+    },
+    {
+     "q": "Blank 7: hosp___",
+     "o": [
+      "hospital",
+      "hospitality",
+      "hostile",
+      "hospice"
+     ],
+     "c": "a",
+     "e": "The money is donated to a children's hospital, a common recipient of charity funds.",
+     "t": "complete_words"
+    },
+    {
+     "q": "Blank 8: tr___",
+     "o": [
+      "track",
+      "trade",
+      "train",
+      "tray"
+     ],
+     "c": "a",
+     "e": "The app lets friends track a runner's position live, meaning follow it.",
+     "t": "complete_words"
+    },
+    {
+     "q": "Blank 9: dist___",
+     "o": [
+      "distance",
+      "distant",
+      "district",
+      "distinct"
+     ],
+     "c": "a",
+     "e": "A shorter distance refers to a shorter race length.",
+     "t": "complete_words"
+    },
+    {
+     "q": "Blank 10: partic___",
+     "o": [
+      "participate",
+      "particular",
+      "participant",
+      "particle"
+     ],
+     "c": "a",
+     "e": "After \"can\" the base verb \"participate\" is required, meaning take part.",
+     "t": "complete_words"
+    }
+   ]
+  },
+  {
+   "key": "r2",
+   "title": "Email: Class cancellation",
+   "passage": "Subject: Cancellation of Thursday's chemistry class\n\nDear students,\n\nI am writing to let you know that Thursday's chemistry lecture will be cancelled because I must attend a conference out of town. To make up for the missed class, I have recorded a short video lecture covering the topic of chemical equilibrium, which will be posted on the course website by Wednesday evening. Please watch it before our next meeting on Tuesday, as there will be a short quiz at the beginning of that class. The quiz will count for five percent of your final grade. If you have any questions about the video, you can post them in the online forum, and I will answer them on Monday. The laboratory session on Friday will take place as scheduled with Ms. Ito, my teaching assistant.\n\nThank you for your understanding.\n\nProfessor Dunn",
+   "qs": [
+    {
+     "q": "Why is the Thursday class cancelled?",
+     "o": [
+      "The professor will attend a conference",
+      "The room is under repair",
+      "The professor is sick",
+      "It is a public holiday"
+     ],
+     "c": "a",
+     "e": "The professor says he must attend a conference out of town.",
+     "t": "daily_life"
+    },
+    {
+     "q": "What will replace the class?",
+     "o": [
+      "A recorded video lecture",
+      "A written exam",
+      "A guest lecture",
+      "An extra lab session"
+     ],
+     "c": "a",
+     "e": "He recorded a short video lecture on chemical equilibrium.",
+     "t": "detail"
+    },
+    {
+     "q": "What will happen at the beginning of the next meeting?",
+     "o": [
+      "A short quiz",
+      "A lab session",
+      "A field trip",
+      "A group presentation"
+     ],
+     "c": "a",
+     "e": "A short quiz will take place at the start of the Tuesday class.",
+     "t": "detail"
+    },
+    {
+     "q": "How much will the quiz count toward the final grade?",
+     "o": [
+      "Five percent",
+      "Ten percent",
+      "Fifteen percent",
+      "Twenty percent"
+     ],
+     "c": "a",
+     "e": "The email says the quiz counts for five percent of the final grade.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "What can be inferred about Friday's laboratory session?",
+     "o": [
+      "It will not be affected by the cancellation",
+      "It will be cancelled",
+      "It will be led by the professor",
+      "It will be moved to Monday"
+     ],
+     "c": "a",
+     "e": "The email says it will take place as scheduled with the teaching assistant.",
+     "t": "inference"
+    }
+   ]
+  },
+  {
+   "key": "r3",
+   "title": "Advertisement: Language exchange",
+   "passage": "LANGUAGE EXCHANGE CAFÉ — Practise a language, make new friends!\n\nJoin us every Wednesday evening from 6:30 to 8:30 at the Riverside Café. Tables are arranged by language: English, Spanish, French, German, Japanese and Mandarin. Simply choose a table where you would like to practise, and speak with native speakers who are learning your language, too. Beginners are welcome; each table has a volunteer host who helps keep the conversation going. Entry is free, but you must buy at least one drink. The first session of each month includes a free game night with quizzes and small prizes. Pre-registration is not required, but groups of more than five people should contact the organiser, Camille, at least two days ahead so that enough seating is reserved. Bring a notebook and a friendly attitude!",
+   "qs": [
+    {
+     "q": "What is the purpose of the advertisement?",
+     "o": [
+      "To invite people to practise languages",
+      "To sell language courses",
+      "To announce a new café",
+      "To recruit teachers"
+     ],
+     "c": "a",
+     "e": "The text invites people to a weekly event to practise languages and make friends.",
+     "t": "daily_life"
+    },
+    {
+     "q": "How are the tables organised?",
+     "o": [
+      "By language",
+      "By age",
+      "By skill level only",
+      "By profession"
+     ],
+     "c": "a",
+     "e": "The text says tables are arranged by language.",
+     "t": "detail"
+    },
+    {
+     "q": "What must visitors do to attend?",
+     "o": [
+      "Buy at least one drink",
+      "Pay an entry fee",
+      "Register in advance",
+      "Bring a native speaker"
+     ],
+     "c": "a",
+     "e": "Entry is free, but each person must buy at least one drink.",
+     "t": "detail"
+    },
+    {
+     "q": "What should groups of more than five people do?",
+     "o": [
+      "Contact the organiser two days ahead",
+      "Arrive early",
+      "Split into smaller groups",
+      "Pay a group fee"
+     ],
+     "c": "a",
+     "e": "Groups larger than five should contact Camille at least two days in advance.",
+     "t": "detail"
+    },
+    {
+     "q": "Which of the following is NOT mentioned in the advertisement?",
+     "o": [
+      "A certificate for regular attendees",
+      "A game night",
+      "Volunteer hosts",
+      "Native speakers"
+     ],
+     "c": "a",
+     "e": "The advertisement mentions game nights, hosts and native speakers, but no certificate.",
+     "t": "negative_fact"
+    }
+   ]
+  },
+  {
+   "key": "r4",
+   "title": "The Great Barrier Reef",
+   "passage": "The Great Barrier Reef, off the north-eastern coast of Australia, is the largest coral reef system in the world, stretching more than two thousand kilometres. It is made up of almost three thousand individual reefs and hundreds of islands, and it is so large that it can be seen from space. The reef is built by tiny animals called coral polyps, which secrete a hard skeleton of calcium carbonate. Over thousands of years, these skeletons accumulate to form the reef's structure. Coral polyps live in partnership with algae that provide them with food through photosynthesis and give corals their bright colours. The reef supports an astonishing variety of life, including more than fifteen hundred species of fish, six species of sea turtle and many sharks and rays. It also protects the coastline from storm waves and supports tourism and fishing industries. However, the reef is threatened by rising ocean temperatures, which cause bleaching, and by poor water quality and starfish outbreaks. Conservation efforts include reducing farm pollution and restoring damaged areas.",
+   "qs": [
+    {
+     "q": "What is the passage mainly about?",
+     "o": [
+      "The structure, life and threats of the Great Barrier Reef",
+      "The tourism industry in Australia",
+      "The life cycle of sea turtles",
+      "The geology of Australia's coast"
+     ],
+     "c": "a",
+     "e": "The passage describes how the reef is formed, what lives there and what endangers it.",
+     "t": "main_idea"
+    },
+    {
+     "q": "What builds the reef?",
+     "o": [
+      "Coral polyps",
+      "Algae",
+      "Sea turtles",
+      "Sharks"
+     ],
+     "c": "a",
+     "e": "The text says the reef is built by tiny animals called coral polyps.",
+     "t": "detail"
+    },
+    {
+     "q": "The word \"secrete\" in the passage is closest in meaning to",
+     "o": [
+      "produce and release",
+      "destroy",
+      "hide",
+      "consume"
+     ],
+     "c": "a",
+     "e": "Polyps produce a hard skeleton, so \"secrete\" means to produce and release a substance.",
+     "t": "vocab_in_context"
+    },
+    {
+     "q": "What do algae give to corals?",
+     "o": [
+      "Food and bright colours",
+      "Hard skeletons",
+      "Protection from sharks",
+      "Warm water"
+     ],
+     "c": "a",
+     "e": "The algae supply food through photosynthesis and give corals their colours.",
+     "t": "detail"
+    },
+    {
+     "q": "Which of the following is NOT mentioned as a threat to the reef?",
+     "o": [
+      "Overfishing by large ships",
+      "Rising ocean temperatures",
+      "Poor water quality",
+      "Starfish outbreaks"
+     ],
+     "c": "a",
+     "e": "The passage names temperature, water quality and starfish, but not overfishing.",
+     "t": "negative_fact"
+    }
+   ]
+  },
+  {
+   "key": "r5",
+   "title": "The origin of the zero",
+   "passage": "Today, we take the number zero for granted, yet for much of human history, people had no symbol or concept for \"nothing\" as a number. Ancient Babylonians used a placeholder, two small wedges, to show an empty position in a number, but it was not treated as a number in its own right. The Maya of Central America also used a symbol for zero in their calendars. The crucial step came in India, where mathematicians by the seventh century treated zero as a number with its own rules. The mathematician Brahmagupta explained how to add and subtract with zero, though he struggled with division. Through Arab scholars such as al-Khwarizmi, the Indian numerals, including the zero, spread to the Islamic world and later to Europe, where they replaced the cumbersome Roman numerals. Some Europeans resisted the new system, fearing that it was easier to forge numbers. Yet the zero proved so useful for calculation and positional notation that it became the basis of modern mathematics and computing.",
+   "qs": [
+    {
+     "q": "How did the Babylonians use their symbol?",
+     "o": [
+      "As a placeholder for an empty position",
+      "As a number with its own rules",
+      "As a symbol for infinity",
+      "As a unit of time"
+     ],
+     "c": "a",
+     "e": "The passage says they used a placeholder but did not treat it as a number.",
+     "t": "detail"
+    },
+    {
+     "q": "Where was zero first treated as a number with its own rules?",
+     "o": [
+      "India",
+      "Babylon",
+      "Central America",
+      "Greece"
+     ],
+     "c": "a",
+     "e": "The passage says mathematicians in India treated zero as a number by the seventh century.",
+     "t": "detail"
+    },
+    {
+     "q": "The word \"cumbersome\" in the passage is closest in meaning to",
+     "o": [
+      "awkward to use",
+      "beautiful",
+      "ancient",
+      "secret"
+     ],
+     "c": "a",
+     "e": "Roman numerals were hard to use for calculation, so \"cumbersome\" means awkward.",
+     "t": "vocab_in_context"
+    },
+    {
+     "q": "Why does the author mention that some Europeans resisted the new system?",
+     "o": [
+      "To show that the new numbers were not accepted immediately",
+      "To argue that Roman numerals were better",
+      "To explain how numbers were forged",
+      "To criticise Arab scholars"
+     ],
+     "c": "a",
+     "e": "The detail shows that there was initial opposition before acceptance.",
+     "t": "rhetorical_purpose"
+    },
+    {
+     "q": "What can be inferred about the importance of zero?",
+     "o": [
+      "It was essential to modern mathematics",
+      "It had little effect on science",
+      "It was easily accepted everywhere",
+      "It was invented in Europe"
+     ],
+     "c": "a",
+     "e": "The passage concludes that zero became the basis of modern mathematics and computing.",
+     "t": "inference"
+    }
+   ]
+  }
+ ]
+}

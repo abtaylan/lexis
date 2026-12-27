@@ -1,0 +1,399 @@
+{
+ "groups": [
+  {
+   "key": "r1",
+   "title": "Complete the Words: A bike-sharing scheme",
+   "passage": "Our city launched a bike-sharing scheme last spring, and it has been a surprising success. Visitors can (1) re___ a bicycle at any of eighty stations using a phone application. The first thirty minutes of each trip are (2) fr___, and after that the price is only one dollar per hour. City officials (3) hop___ that the scheme would reduce traffic in the centre. (4) Alth___ the number of cars has not fallen dramatically, many commuters now use bikes for the last part of their (5) jour___ from the train station. Some residents have (6) complai___ that stations are often empty in the morning. To solve this problem, the company now sends vans to (7) mo___ bicycles from crowded areas to quiet ones. The project is also good for health, since people who (8) cy___ regularly have a lower risk of heart disease. Next year, the council wants to (9) ad___ forty more stations, especially near the university, where students have asked for a cheaper (10) alter___ to buses.",
+   "qs": [
+    {
+     "q": "Blank 1: re___",
+     "o": [
+      "rent",
+      "reach",
+      "rest",
+      "rub"
+     ],
+     "c": "a",
+     "e": "Visitors rent a bicycle at a station using an app; \"rent\" is the word that matches a sharing scheme.",
+     "t": "complete_words"
+    },
+    {
+     "q": "Blank 2: fr___",
+     "o": [
+      "free",
+      "fresh",
+      "frame",
+      "front"
+     ],
+     "c": "a",
+     "e": "The first thirty minutes cost nothing, and the sentence then says that after that a price applies.",
+     "t": "complete_words"
+    },
+    {
+     "q": "Blank 3: hop___",
+     "o": [
+      "hoped",
+      "hopped",
+      "hopeless",
+      "hops"
+     ],
+     "c": "a",
+     "e": "\"Officials hoped that\" is the past tense with a that-clause expressing a wish for the future.",
+     "t": "complete_words"
+    },
+    {
+     "q": "Blank 4: Alth___",
+     "o": [
+      "Although",
+      "Altitude",
+      "Alter",
+      "Alternate"
+     ],
+     "c": "a",
+     "e": "\"Although\" introduces the contrast between the number of cars not falling and commuters using bikes.",
+     "t": "complete_words"
+    },
+    {
+     "q": "Blank 5: jour___",
+     "o": [
+      "journey",
+      "journal",
+      "journalist",
+      "journalism"
+     ],
+     "c": "a",
+     "e": "\"Their journey from the train station\" is a trip, which is the meaning that fits the sentence.",
+     "t": "complete_words"
+    },
+    {
+     "q": "Blank 6: complai___",
+     "o": [
+      "complained",
+      "complaints",
+      "complaining",
+      "complainer"
+     ],
+     "c": "a",
+     "e": "After \"have\" the past participle \"complained\" is required to form the present perfect.",
+     "t": "complete_words"
+    },
+    {
+     "q": "Blank 7: mo___",
+     "o": [
+      "move",
+      "mow",
+      "mock",
+      "mold"
+     ],
+     "c": "a",
+     "e": "Vans carry bicycles from crowded stations to quiet ones, so the verb \"move\" fits.",
+     "t": "complete_words"
+    },
+    {
+     "q": "Blank 8: cy___",
+     "o": [
+      "cycle",
+      "cycling",
+      "cyclist",
+      "cylinder"
+     ],
+     "c": "a",
+     "e": "After the subject \"people who\" the present-tense verb \"cycle\" is needed.",
+     "t": "complete_words"
+    },
+    {
+     "q": "Blank 9: ad___",
+     "o": [
+      "add",
+      "adopt",
+      "admit",
+      "adore"
+     ],
+     "c": "a",
+     "e": "The council wants to add forty more stations; \"add\" fits the idea of increasing the number.",
+     "t": "complete_words"
+    },
+    {
+     "q": "Blank 10: alter___",
+     "o": [
+      "alternative",
+      "alternate",
+      "alteration",
+      "alternatively"
+     ],
+     "c": "a",
+     "e": "After \"a cheaper\" a noun is needed, and \"alternative\" means another option to buses.",
+     "t": "complete_words"
+    }
+   ]
+  },
+  {
+   "key": "r2",
+   "title": "Email from a professor",
+   "passage": "Subject: Office hours and the midterm review\n\nDear students in Biology 201,\n\nI am writing to explain a change to my schedule. Because I will be attending a conference next week, my usual Wednesday office hours are cancelled. Instead, I will hold a longer review session on Tuesday, from 3:00 to 5:00 p.m., in Room 114 of the Science Building. This session will cover the topics most likely to appear on the midterm, namely cell division and genetics. If you cannot attend, a recording will be posted on the course website by Wednesday evening. Please send any questions you have in advance, using the discussion forum rather than private email, so that everyone can read the answers. I will not be able to reply to emails during the conference. Remember that the midterm will take place on the following Monday and that calculators are not allowed.\n\nBest regards,\nProfessor Laura Chen",
+   "qs": [
+    {
+     "q": "What is the main purpose of the email?",
+     "o": [
+      "To announce a change in the schedule before the midterm",
+      "To give the answers to the midterm questions",
+      "To cancel the midterm examination",
+      "To invite students to a conference"
+     ],
+     "c": "a",
+     "e": "The professor explains that office hours are cancelled and a longer review session replaces them.",
+     "t": "daily_life"
+    },
+    {
+     "q": "When will the professor hold the review session?",
+     "o": [
+      "Tuesday afternoon",
+      "Wednesday evening",
+      "Monday morning",
+      "Tuesday morning"
+     ],
+     "c": "a",
+     "e": "The session is on Tuesday from 3:00 to 5:00 p.m.",
+     "t": "detail"
+    },
+    {
+     "q": "What will students who miss the session be able to do?",
+     "o": [
+      "Watch a recording on the course website",
+      "Meet the professor on Wednesday",
+      "Take the midterm on a different day",
+      "Borrow the notes from the professor"
+     ],
+     "c": "a",
+     "e": "The professor says that a recording will be posted on the website by Wednesday evening.",
+     "t": "detail"
+    },
+    {
+     "q": "Why are students asked to use the discussion forum?",
+     "o": [
+      "So that everyone can see the answers",
+      "Because the professor dislikes email",
+      "Because the forum is checked more often",
+      "So that questions remain anonymous"
+     ],
+     "c": "a",
+     "e": "The professor wants all students to read the answers, and she cannot reply to email during the conference.",
+     "t": "detail"
+    },
+    {
+     "q": "Which of the following is NOT stated in the email?",
+     "o": [
+      "The midterm will be held in Room 114",
+      "Calculators are not permitted in the exam",
+      "The midterm is on the following Monday",
+      "The review covers cell division and genetics"
+     ],
+     "c": "a",
+     "e": "Room 114 is the place for the review session, not for the midterm; the other details are in the email.",
+     "t": "negative_fact"
+    }
+   ]
+  },
+  {
+   "key": "r3",
+   "title": "Flyer: Greenfield Farmers' Market",
+   "passage": "GREENFIELD FARMERS' MARKET — Open every Saturday, 8:00 a.m. to 1:00 p.m., May through October\n\nFresh vegetables, fruit, eggs, honey, bread and flowers from farms within 50 miles of the city. All products must be grown or made by the seller; resale of items bought from wholesalers is not allowed.\nLive music starts at 10:00 a.m. near the fountain.\nParking: The lot behind the town hall is free for the first two hours. Please bring your own bags, as the market no longer provides plastic ones.\nWant to sell your products? Applications for stalls are accepted until 15 April. A stall costs $25 per Saturday, or $150 for the full season if paid in advance. New sellers must pass a short inspection of their kitchen or farm.\nQuestions? Visit our website or call 555-0187.",
+   "qs": [
+    {
+     "q": "What is the main condition for sellers at the market?",
+     "o": [
+      "They must produce what they sell",
+      "They must live in the city",
+      "They must sell only vegetables",
+      "They must accept credit cards"
+     ],
+     "c": "a",
+     "e": "The flyer says products must be grown or made by the seller and resale from wholesalers is not allowed.",
+     "t": "daily_life"
+    },
+    {
+     "q": "What do shoppers need to bring?",
+     "o": [
+      "Their own bags",
+      "Cash only",
+      "A parking ticket",
+      "Their own baskets for eggs"
+     ],
+     "c": "a",
+     "e": "The market no longer provides plastic bags, so visitors should bring their own.",
+     "t": "detail"
+    },
+    {
+     "q": "How much does a stall cost for the full season if paid in advance?",
+     "o": [
+      "$150",
+      "$25",
+      "$175",
+      "$100"
+     ],
+     "c": "a",
+     "e": "The flyer says a stall costs $150 for the whole season when paid in advance.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "What must new sellers do?",
+     "o": [
+      "Pass a short inspection",
+      "Attend a training course",
+      "Play live music at the market",
+      "Pay a deposit for the fountain"
+     ],
+     "c": "a",
+     "e": "New sellers must pass a short inspection of their kitchen or farm, according to the flyer.",
+     "t": "detail"
+    },
+    {
+     "q": "Which is NOT mentioned in the flyer?",
+     "o": [
+      "Cooking demonstrations by chefs",
+      "Free parking for two hours",
+      "Live music at ten o'clock",
+      "The deadline for stall applications"
+     ],
+     "c": "a",
+     "e": "Parking, music and the application deadline are listed, but cooking demonstrations are not mentioned.",
+     "t": "negative_fact"
+    }
+   ]
+  },
+  {
+   "key": "r4",
+   "title": "Glaciers and the shaping of valleys",
+   "passage": "Glaciers are slow-moving rivers of ice, and over thousands of years they reshape the land beneath them more powerfully than almost any other natural force. As a glacier moves downhill, it picks up rocks and gravel that freeze into its base. These fragments act like sandpaper, scraping and polishing the bedrock below, and leaving long scratches known as striations. Valleys that were once carved by rivers have a V-shape, but glaciers widen and deepen them into a U-shape, with steep sides and a flat floor. When the ice melts, small tributary valleys are often left hanging high above the main valley, and water drops from them as waterfalls. Glaciers also carry enormous amounts of material, which they finally deposit as ridges called moraines at the edge of the ice. Scientists studying these features can reconstruct where glaciers once existed, even in regions that are completely ice-free today, and so learn about past climates.",
+   "qs": [
+    {
+     "q": "What is the passage mainly about?",
+     "o": [
+      "How glaciers change the shape of the land",
+      "Why glaciers are melting faster today",
+      "How rivers form deep valleys",
+      "Where glaciers are found in the world"
+     ],
+     "c": "a",
+     "e": "The passage describes the ways glaciers scrape, widen and deposit material, and the landforms that result.",
+     "t": "main_idea"
+    },
+    {
+     "q": "According to the passage, how do the rocks frozen into a glacier act?",
+     "o": [
+      "Like sandpaper on the bedrock",
+      "Like walls that slow the ice",
+      "Like seeds that spread life",
+      "Like tools that cut channels for rivers"
+     ],
+     "c": "a",
+     "e": "The passage compares the embedded fragments to sandpaper scraping and polishing the bedrock.",
+     "t": "detail"
+    },
+    {
+     "q": "What shape do glaciers give to river valleys?",
+     "o": [
+      "A U-shape",
+      "A V-shape",
+      "A circular shape",
+      "A narrow slit"
+     ],
+     "c": "a",
+     "e": "Glaciers widen and deepen valleys into a U-shape with a flat floor, in contrast to the V-shape made by rivers.",
+     "t": "detail"
+    },
+    {
+     "q": "The word \"deposit\" in the passage is closest in meaning to",
+     "o": [
+      "leave behind",
+      "take away",
+      "melt completely",
+      "measure carefully"
+     ],
+     "c": "a",
+     "e": "Glaciers carry material and finally leave it as ridges at the edge, so \"deposit\" means to leave behind.",
+     "t": "vocab_in_context"
+    },
+    {
+     "q": "Why are moraines and striations valuable to scientists?",
+     "o": [
+      "They show where glaciers existed in the past",
+      "They prove that valleys were made by rivers",
+      "They reveal how fast ice melts today",
+      "They indicate where waterfalls will form"
+     ],
+     "c": "a",
+     "e": "The final sentence says scientists use these features to reconstruct past glaciers and climates.",
+     "t": "inference"
+    }
+   ]
+  },
+  {
+   "key": "r5",
+   "title": "Lichens: partners in survival",
+   "passage": "Lichens look like a single organism, but each one is actually a partnership between a fungus and an alga, or sometimes a type of bacteria. The fungus provides structure and protection, holding water and shielding its partner from strong sunlight. In return, the alga carries out photosynthesis and shares the sugars it produces. This arrangement, called symbiosis, allows lichens to live in places where neither partner could survive alone, from bare rocks in the Arctic to desert surfaces. Because lichens take most of their water and nutrients directly from the air, they are very sensitive to pollution, especially sulphur dioxide. For this reason, scientists use them as natural indicators of air quality: if lichens disappear from a city's trees, the air there is probably badly polluted. Lichens also grow extremely slowly, sometimes less than a millimetre per year, so a large patch may be several hundred years old.",
+   "qs": [
+    {
+     "q": "What does the alga contribute to the partnership?",
+     "o": [
+      "Sugars produced by photosynthesis",
+      "Protection from strong sunlight",
+      "The ability to hold water",
+      "A solid structure for growth"
+     ],
+     "c": "a",
+     "e": "The passage says the alga carries out photosynthesis and shares the sugars; the fungus provides structure and protection.",
+     "t": "detail"
+    },
+    {
+     "q": "The word \"indicators\" in the passage is closest in meaning to",
+     "o": [
+      "signs",
+      "producers",
+      "threats",
+      "competitors"
+     ],
+     "c": "a",
+     "e": "Lichens are used as signs that reveal how clean or polluted the air is.",
+     "t": "vocab_in_context"
+    },
+    {
+     "q": "What can be inferred if lichens disappear from trees in a city?",
+     "o": [
+      "The air may be heavily polluted",
+      "The trees are about to die",
+      "The weather has become much colder",
+      "The city has too many insects"
+     ],
+     "c": "a",
+     "e": "The passage says that disappearance of lichens probably means that the air is badly polluted.",
+     "t": "inference"
+    },
+    {
+     "q": "Why are lichens very sensitive to pollution?",
+     "o": [
+      "They absorb water and nutrients from the air",
+      "They have no protection from sunlight",
+      "They grow too quickly to adapt",
+      "They depend on soil for minerals"
+     ],
+     "c": "a",
+     "e": "Lichens take most of their water and nutrients directly from the air, so pollutants affect them strongly.",
+     "t": "detail"
+    },
+    {
+     "q": "What does the passage suggest about large patches of lichen?",
+     "o": [
+      "They may be several hundred years old",
+      "They grow a metre every year",
+      "They appear within a few weeks",
+      "They live only on desert surfaces"
+     ],
+     "c": "a",
+     "e": "Because lichens grow less than a millimetre a year, large patches can be hundreds of years old.",
+     "t": "numbers_dates"
+    }
+   ]
+  }
+ ]
+}
