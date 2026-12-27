@@ -4,6 +4,7 @@
 
 import type { EssayBlockContent, EssayDraft, EssayLessonDetail, EssayLessonSummary, EssayPhrase, EssayTemplate, EssayTracksResponse } from './essayTypes';
 import axios from 'axios';
+import type { ExamCalendarItem, ExamPlan, ExamPlanCreate } from '@/types';
 import type {
   AuthResponse,
   OtpPendingResponse,
@@ -2636,4 +2637,24 @@ export const certMockApi = {
   finish: async (sessionId: string, answers: Record<string, string | null>): Promise<CertResult> =>
     (await api.post<CertResult>(`/cert-mock/sessions/${sessionId}/finish`, { answers })).data,
   result: async (sessionId: string): Promise<CertResult> => (await api.get<CertResult>(`/cert-mock/sessions/${sessionId}/result`)).data,
+};
+
+
+// ── ÖSYM sınav takvimi + sınav planları (27 Aralık 2026) ──────────
+export const examCalendarApi = {
+  list: async (): Promise<ExamCalendarItem[]> => {
+    const res = await api.get('/exam-calendar');
+    return res.data.exams;
+  },
+  plans: async (): Promise<ExamPlan[]> => {
+    const res = await api.get('/exam-calendar/plans');
+    return res.data.plans;
+  },
+  createPlan: async (data: ExamPlanCreate): Promise<ExamPlan> => {
+    const res = await api.post<ExamPlan>('/exam-calendar/plans', data);
+    return res.data;
+  },
+  deletePlan: async (id: string): Promise<void> => {
+    await api.delete(`/exam-calendar/plans/${id}`);
+  },
 };

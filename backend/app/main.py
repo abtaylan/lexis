@@ -26,6 +26,7 @@ from app.api.routes import (
     error_workshop,
     escape,
     essay,
+    exam_calendar,
     exam_reminders,
     exams,
     fishing,
@@ -131,6 +132,7 @@ app.include_router(social.router, prefix="/api/v1/social", tags=["Social"])
 app.include_router(push_tokens.router, prefix="/api/v1/me", tags=["Push Tokens"])
 # Kullanıcı isteği (8 Eylül 2026) — tüm yabancı dil sınavları için sınav hatırlatıcısı
 app.include_router(exam_reminders.router, prefix="/api/v1/exam-reminders", tags=["Exam Reminders"])
+app.include_router(exam_calendar.router, prefix="/api/v1/exam-calendar", tags=["Exam Calendar"])
 app.include_router(exams.router, prefix="/api/v1/exams", tags=["Exams"])
 app.include_router(mock_exams.router, prefix="/api/v1/mock", tags=["MockExams"])
 app.include_router(cert_mocks.router, prefix="/api/v1/cert-mock", tags=["CertMocks"])

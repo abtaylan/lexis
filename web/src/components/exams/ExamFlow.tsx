@@ -9,6 +9,7 @@
 // bu yüzden EXAM_STRINGS de mobildeki examStrings.ts gibi sadece tr/en dolu —
 // merkezi lib/i18n.tsx sözlüğüne dokunmadan yerel çeviri (Sidebar.tsx'teki
 // GAME_LABEL / dashboard'daki MSG_LABELS ile aynı yaklaşım).
+import { NextExamStrip } from '@/components/schedule/NextExamStrip';
 import { useEffect, useState } from 'react';
 import { useBackHandler } from '@/lib/navBack';
 import { useRouter, useSearchParams } from 'next/navigation';
@@ -650,10 +651,12 @@ export default function ExamFlow({ variant }: { variant: 'resources' | 'exams' }
           );
         })()}
         {variant === 'resources' && (
-        <div className="mt-6 grid grid-cols-2 gap-3">
+        <div className="mt-6 space-y-4">
+        <NextExamStrip />
+        <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
           <button
             onClick={() => router.push('/essay')}
-            className="col-span-2 flex items-center gap-3 bg-white dark:bg-slate-900 rounded-2xl border border-gray-100 dark:border-slate-800 shadow-sm p-4 text-left transition-all hover:shadow-md hover:border-[#4C6FFF]/50"
+            className="flex flex-col items-start gap-3 bg-white dark:bg-slate-900 rounded-2xl border border-gray-100 dark:border-slate-800 shadow-sm p-4 text-left transition-all hover:shadow-md hover:border-[#4C6FFF]/50"
           >
             <div className="w-10 h-10 rounded-xl flex items-center justify-center bg-[#E4E9FF]">
               <PenLine className="w-5 h-5" style={{ color: '#3B5BDB' }} />
@@ -711,6 +714,7 @@ export default function ExamFlow({ variant }: { variant: 'resources' | 'exams' }
               <p className="text-xs text-gray-400 dark:text-slate-500 mt-0.5 leading-snug">{et.suggestEntryDesc}</p>
             </div>
           </button>
+        </div>
         </div>
         )}
       </div>

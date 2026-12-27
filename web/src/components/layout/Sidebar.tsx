@@ -420,11 +420,13 @@ export function useNavGroups() {
       label: EXAM_GROUP_LABEL[locale],
       icon: GraduationCap,
       items: [
+        // Mantıksal sıra (27 Aralık 2026): giriş -> program (sınav tarihi + plan) -> yol haritası ->
+        // notlar -> yazma pratiği.
         { href: '/exam-prep', label: EXAM_PREP_LABEL[locale], icon: GraduationCap },
-        { href: '/essay', label: essayT(uiLocale).title, icon: PenLine },
+        { href: '/schedule', label: t('schedule'), icon: CalendarDays },
         { href: '/roadmap', label: ROADMAP_LABEL[locale], icon: Route },
         { href: '/study-notes', label: STUDY_NOTES_LABEL[locale], icon: NotebookPen },
-        { href: '/schedule', label: t('schedule'), icon: CalendarDays },
+        { href: '/essay', label: essayT(uiLocale).title, icon: PenLine },
       ],
     },
     {

@@ -4,16 +4,17 @@ import { useEffect, useState } from 'react';
 import {
   Plus, Trash2, X, Clock, CalendarDays, ExternalLink, Loader2,
   Sparkles, Flame, Zap, Coffee, Check, Headphones, BookOpen,
-  GraduationCap, Save, Star, User as UserIcon, Bell, CalendarClock, FileText, CalendarPlus,
+  GraduationCap, Save, Star, User as UserIcon, Bell, FileText, CalendarPlus,
   AlertTriangle, CheckCircle2,
 } from 'lucide-react';
-import { scheduleApi, examReminderApi } from '@/lib/api';
+import { scheduleApi } from '@/lib/api';
+import { ExamPlanner } from '@/components/schedule/ExamPlanner';
 import { useLocale } from '@/lib/i18n';
 import { useAuth } from '@/store/auth';
 import { getErrorMessage } from '@/lib/errors';
 import { ScheduleExportModal } from '@/components/schedule/ScheduleExportModal';
 import { CalendarView } from '@/components/schedule/CalendarView';
-import type { ScheduleItem, ScheduleCreate, ScheduleTemplate, ScheduleTemplateItem, ExamReminder, ScheduleMiss, ScheduleProgress } from '@/types';
+import type { ScheduleItem, ScheduleCreate, ScheduleTemplate, ScheduleTemplateItem, ScheduleMiss, ScheduleProgress } from '@/types';
 
 // Haftanın günlerini index'lemek için (0=Pazar…6=Cumartesi) — weekdays[i]
 // çevirisiyle birlikte kullanılıyor, bkz. `grouped` aşağıda.
@@ -231,6 +232,7 @@ function TemplateModal({ templates, hasExisting, onApply, onClose }: {
   const { t } = useLocale();
   const [applying, setApplying] = useState<string | null>(null);
   const [replace, setReplace] = useState(true);
+  const [tab, setTab] = useState<'ready' | 'mine'>('ready');
   const [customTemplates, setCustomTemplates] = useState<ScheduleTemplate[]>([]);
   const [loadingCustom, setLoadingCustom] = useState(true);
   const [deletingId, setDeletingId] = useState<string | null>(null);
@@ -280,7 +282,15 @@ function TemplateModal({ templates, hasExisting, onApply, onClose }: {
             </label>
           )}
 
-          {templates.map((tpl) => (
+          <div className="flex gap-1 bg-gray-100 dark:bg-slate-800 rounded-full p-1 w-fit">
+            {(['ready', 'mine'] as const).map((k) => (
+              <button key={k} onClick={() => setTab(k)} className={`px-4 py-1.5 rounded-full text-xs font-medium transition-colors ${tab === k ? 'bg-white dark:bg-slate-700 text-gray-900 dark:text-slate-100 shadow-sm' : 'text-gray-500 dark:text-slate-400'}`}>
+                {k === 'ready' ? `Hazır (${templates.length})` : `Benim (${customTemplates.length})`}
+              </button>
+            ))}
+          </div>
+
+          {tab === 'ready' && templates.map((tpl) => (
             <div key={tpl.id} className="border border-gray-100 dark:border-slate-800 rounded-2xl p-4 hover:border-gray-200 hover:dark:border-slate-700 transition-colors">
               <div className="flex items-start justify-between gap-3">
                 <div className="flex items-start gap-3">
@@ -305,6 +315,7 @@ function TemplateModal({ templates, hasExisting, onApply, onClose }: {
           ))}
 
           {/* ── Kişiye özel şablonlar ── */}
+          {tab === 'mine' && (
           <div className="pt-2">
             <div className="flex items-center gap-2 mb-2">
               <UserIcon className="w-4 h-4 text-gray-400 dark:text-slate-500" />
@@ -355,6 +366,7 @@ function TemplateModal({ templates, hasExisting, onApply, onClose }: {
               </div>
             )}
           </div>
+          )}
         </div>
       </div>
     </div>
@@ -515,105 +527,6 @@ function SaveTemplateModal({ items, onSaved, onClose }: {
 // olmalı)". ÖSYM sınav takvimi zamanla değişebildiği için tarihleri burada
 // SABİT KOD OLARAK TUTMUYORUZ — kullanıcı kendi başvurduğu sınavın tarihini
 // giriyor, biz sadece ÖSYM'nin resmi takvim sayfasına bağlantı veriyoruz.
-function daysUntilExam(dateStr: string): number {
-  const today = new Date();
-  today.setHours(0, 0, 0, 0);
-  const target = new Date(`${dateStr}T00:00:00`);
-  return Math.round((target.getTime() - today.getTime()) / 86400000);
-}
-
-function ExamRemindersCard() {
-  const [exams, setExams] = useState<ExamReminder[]>([]);
-  const [loading, setLoading] = useState(true);
-  const [showAdd, setShowAdd] = useState(false);
-  const [name, setName] = useState('');
-  const [dateVal, setDateVal] = useState('');
-  const [saving, setSaving] = useState(false);
-  const [error, setError] = useState('');
-
-  const load = async () => {
-    setLoading(true);
-    try { setExams(await examReminderApi.getAll()); }
-    finally { setLoading(false); }
-  };
-  // eslint-disable-next-line react-hooks/set-state-in-effect -- mount'ta veri çekme (fetch-on-effect) deseni; sayfadaki diğer bileşenlerle aynı desen
-  useEffect(() => { load(); }, []);
-
-  const handleAdd = async () => {
-    if (!name.trim() || !dateVal) { setError('Sınav adı ve tarihi gerekli.'); return; }
-    setSaving(true); setError('');
-    try {
-      await examReminderApi.create({ exam_name: name.trim(), exam_date: dateVal });
-      setName(''); setDateVal(''); setShowAdd(false);
-      await load();
-    } catch (err) {
-      setError(getErrorMessage(err, 'Sınav hatırlatıcısı eklenemedi.'));
-    } finally { setSaving(false); }
-  };
-
-  const handleDelete = async (id: string) => {
-    await examReminderApi.delete(id).catch(() => {});
-    load();
-  };
-
-  return (
-    <div className="bg-white dark:bg-slate-900 rounded-2xl border border-gray-100 dark:border-slate-800 shadow-sm p-5">
-      <div className="flex items-center justify-between flex-wrap gap-3 mb-3">
-        <div className="flex items-center gap-2">
-          <div className="w-9 h-9 rounded-xl bg-[#FDEEEA] flex items-center justify-center"><CalendarClock className="w-5 h-5 text-[#9A3412]" /></div>
-          <div>
-            <h2 className="text-sm font-semibold text-gray-900 dark:text-slate-100">Sınav Hatırlatıcıları</h2>
-            <p className="text-xs text-gray-400 dark:text-slate-500">YDS, YÖKDİL, TOEFL, IELTS — herhangi bir yabancı dil sınavı</p>
-          </div>
-        </div>
-        <div className="flex items-center gap-2">
-          <a href="https://www.osym.gov.tr" target="_blank" rel="noopener noreferrer" className="text-xs text-gray-400 dark:text-slate-500 hover:text-[#185FA5] transition-colors underline decoration-dotted">ÖSYM sınav takvimi ↗</a>
-          <button onClick={() => setShowAdd((s) => !s)} className="flex items-center gap-1.5 bg-[#FDEEEA] hover:bg-[#fbe0d6] text-[#9A3412] rounded-lg px-3 py-1.5 text-xs font-medium transition-colors">
-            <Plus className="w-3.5 h-3.5" />Sınav Ekle
-          </button>
-        </div>
-      </div>
-
-      {showAdd && (
-        <div className="mb-3 p-3 rounded-xl bg-slate-50 dark:bg-slate-800 flex flex-wrap items-end gap-2">
-          <div className="flex-1 min-w-[140px]">
-            <label className="block text-[11px] text-gray-500 dark:text-slate-400 mb-1">Sınav adı</label>
-            <input value={name} onChange={(e) => setName(e.target.value)} placeholder="Örn. YDS, YÖKDİL, TOEFL" className="w-full text-sm rounded-lg border border-gray-200 dark:border-slate-700 bg-white dark:bg-slate-900 px-2.5 py-1.5 focus:outline-none focus:ring-1 focus:ring-[#378ADD]" />
-          </div>
-          <div>
-            <label className="block text-[11px] text-gray-500 dark:text-slate-400 mb-1">Sınav tarihi</label>
-            <input type="date" value={dateVal} onChange={(e) => setDateVal(e.target.value)} className="text-sm rounded-lg border border-gray-200 dark:border-slate-700 bg-white dark:bg-slate-900 px-2.5 py-1.5 focus:outline-none focus:ring-1 focus:ring-[#378ADD]" />
-          </div>
-          <button onClick={handleAdd} disabled={saving} className="bg-[#378ADD] hover:bg-[#2d73c4] disabled:opacity-50 text-white rounded-lg px-3 py-1.5 text-sm font-medium transition-colors">{saving ? '...' : 'Ekle'}</button>
-          <button onClick={() => { setShowAdd(false); setError(''); }} className="text-xs text-gray-400 dark:text-slate-500 px-2 py-1.5">Vazgeç</button>
-          {error && <p className="text-xs text-red-500 w-full">{error}</p>}
-        </div>
-      )}
-
-      {loading ? (
-        <p className="text-xs text-gray-400 dark:text-slate-500">Yükleniyor…</p>
-      ) : exams.length === 0 ? (
-        <p className="text-xs text-gray-400 dark:text-slate-500">Henüz eklenmiş bir sınav yok. Sınav tarihini eklersen 30/14/7/3/1 gün kala ve sınav günü hatırlatma alırsın.</p>
-      ) : (
-        <div className="flex flex-wrap gap-2">
-          {exams.map((exam) => {
-            const days = daysUntilExam(exam.exam_date);
-            const urgent = days <= 7;
-            return (
-              <div key={exam.id} className={`flex items-center gap-2 rounded-xl px-3 py-2 text-xs ${urgent ? 'bg-[#FDEEEA] text-[#9A3412]' : 'bg-slate-50 dark:bg-slate-800 text-gray-600 dark:text-slate-300'}`}>
-                <span className="font-semibold">{exam.exam_name}</span>
-                <span className="opacity-70">{new Date(`${exam.exam_date}T00:00:00`).toLocaleDateString('tr-TR')}</span>
-                <span className="font-medium">{days > 0 ? `${days} gün kaldı` : days === 0 ? 'Bugün!' : 'Geçti'}</span>
-                <button onClick={() => handleDelete(exam.id)} className="text-gray-300 dark:text-slate-600 hover:text-red-500 transition-colors"><X className="w-3.5 h-3.5" /></button>
-              </div>
-            );
-          })}
-        </div>
-      )}
-    </div>
-  );
-}
-
 // ── "Bu Hafta Kaçırdıkların" — 15 Ekim 2026 kullanıcı isteği: "kaçırdığım
 // gün ve program olursa, onu da işaretleyim". Her programdan geçen hafta/bu
 // haftaki çözülmemiş "kaçırıldı" kayıtlarını listeler; "Tamamladım" ile
@@ -876,7 +789,7 @@ export default function SchedulePage() {
         </div>
       )}
 
-      <ExamRemindersCard />
+      <ExamPlanner templates={templates.map((tpl) => ({ id: tpl.id, name: tpl.name, desc: tpl.desc, accent: tpl.accent, items: tpl.items.map((i) => ({ day_of_week: i.day_of_week, time_slot: i.time_slot, activity: i.activity, duration_min: i.duration_min, link_url: i.link_url || undefined })) }))} />
       <MissedThisWeekCard refreshToken={missedRefresh} />
 
       {loading ? (
