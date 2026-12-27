@@ -14,9 +14,11 @@ import { useBackHandler } from '@/lib/navBack';
 import { useRouter, useSearchParams } from 'next/navigation';
 import { useQuery } from '@tanstack/react-query';
 import {
+  PenLine,
   BookOpen, CheckCircle2, XCircle, Clock, Plus, Loader2, GraduationCap, Map, Lightbulb, ChevronRight, Sparkles,
 } from 'lucide-react';
 import { examsApi } from '@/lib/api';
+import { essayT } from '@/lib/essayStrings';
 import { useLocale, type Locale } from '@/lib/i18n';
 import type {
   ExamAttemptResult,
@@ -342,7 +344,7 @@ function formatTime(totalSeconds: number): string {
 export default function ExamFlow({ variant }: { variant: 'resources' | 'exams' }) {
   const router = useRouter();
   const searchParams = useSearchParams();
-  const { locale } = useLocale();
+  const { locale, uiLocale } = useLocale();
   const et = EXAM_STRINGS[locale] ?? EXAM_STRINGS.tr!;
 
   const [stage, setStage] = useState<Stage>('loading');
@@ -647,6 +649,21 @@ export default function ExamFlow({ variant }: { variant: 'resources' | 'exams' }
         })()}
         {variant === 'resources' && (
         <div className="mt-6 grid grid-cols-2 gap-3">
+          <button
+            onClick={() => router.push('/essay')}
+            className="col-span-2 flex items-center gap-3 bg-white dark:bg-slate-900 rounded-2xl border border-gray-100 dark:border-slate-800 shadow-sm p-4 text-left transition-all hover:shadow-md hover:border-[#4C6FFF]/50"
+          >
+            <div className="w-10 h-10 rounded-xl flex items-center justify-center bg-[#E4E9FF]">
+              <PenLine className="w-5 h-5" style={{ color: '#3B5BDB' }} />
+            </div>
+            <div className="min-w-0">
+              <p className="text-sm font-bold text-gray-900 dark:text-slate-100 flex items-center gap-1">
+                {essayT(uiLocale).title}
+                <ChevronRight className="w-3.5 h-3.5 text-gray-300 dark:text-slate-600" />
+              </p>
+              <p className="text-xs text-gray-400 dark:text-slate-500 mt-0.5 leading-snug">{essayT(uiLocale).subtitle}</p>
+            </div>
+          </button>
           <button
             onClick={() => router.push('/exam-grammar')}
             className="flex flex-col items-start gap-3 bg-white dark:bg-slate-900 rounded-2xl border border-gray-100 dark:border-slate-800 shadow-sm p-4 text-left transition-all hover:shadow-md hover:border-[#378ADD]/50"

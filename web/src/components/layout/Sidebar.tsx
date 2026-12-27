@@ -9,7 +9,7 @@ import {
   CalendarDays, ShieldCheck, LogOut, User, BarChart3, Crown,
   Menu, X, Users, GraduationCap, ClipboardCheck, ClipboardList,
   Radio, FileText, Swords, Trophy, Map, Award, FileBarChart2,
-  Building2, MessagesSquare, Route, NotebookPen, ScanText, ChevronDown, Printer, Clapperboard, BookMarked, Sparkles, Newspaper, Share2, Timer, UserRound, Wrench,
+  Building2, MessagesSquare, Route, NotebookPen, ScanText, ChevronDown, Printer, Clapperboard, BookMarked, Sparkles, Newspaper, Share2, Timer, UserRound, Wrench, PenLine,
 } from 'lucide-react';
 import { FOCUS_STRINGS } from '@/lib/focusStrings';
 import { CHARACTER_STRINGS } from '@/lib/characterStrings';
@@ -21,6 +21,7 @@ import { WORD_CARDS_NAV_LABEL } from '@/lib/wordCardsLocale';
 import { XPBar } from '@/components/layout/XPBar';
 import { ThemeSwitch } from '@/components/ui';
 import { stickerT } from '@/lib/stickerPacks';
+import { essayT } from '@/lib/essayStrings';
 import { socialT } from '@/lib/socialLinks';
 import { wordLabT } from '@/lib/wordLabStrings';
 import { wordSetT } from '@/lib/wordSetStrings';
@@ -325,7 +326,7 @@ const ACCOUNT_GROUP_LABEL: Record<Locale, string> = {
 const NAV_GROUP_HREFS: Record<string, string[]> = {
   learn: ['/hub/learn', '/words', '/word-cards', '/flashcards', '/quiz', '/game', '/harf', '/image-scan', '/roleplay', '/articles'],
   wordlab: ['/word-lab', '/focus', '/character'],
-  exam: ['/hub/exam', '/exam-prep', '/exam-grammar', '/exam-tactics', '/exam-suggest', '/roadmap', '/study-notes', '/schedule'],
+  exam: ['/hub/exam', '/exam-prep', '/exam-grammar', '/exam-tactics', '/exam-suggest', '/essay', '/roadmap', '/study-notes', '/schedule'],
   exams: ['/hub/exams', '/exams', '/mock', '/exam-results', '/live-exams'],
   social: ['/hub/social', '/duels', '/bluff', '/arena', '/babel', '/phone', '/gold', '/team-live', '/lava', '/escape', '/league', '/quests', '/friends'],
   lexo: ['/hub/lexo', '/lexo-lexa', '/digital-book', '/lexo-games', '/stickers'],
@@ -347,7 +348,7 @@ function findGroupForPath(path: string): string | null {
 // açılır; alt sayfadan Geri'ye basınca bu giriş sayfası gelir
 // (bkz. lib/navParent.ts).
 export function useNavGroups() {
-  const { t, locale } = useLocale();
+  const { t, locale, uiLocale } = useLocale();
   const soonTag = locale === 'tr' || locale === 'en' ? '' : ` · ${examSoon(locale).soon}`;
   // "Kurumlarım" artık self-serve değil (13 Eylül 2026, B2B satış
   // paketi kapsamı netleşirken kapatıldı) — kurum oluşturma admin-only'e
@@ -420,6 +421,7 @@ export function useNavGroups() {
       icon: GraduationCap,
       items: [
         { href: '/exam-prep', label: EXAM_PREP_LABEL[locale], icon: GraduationCap },
+        { href: '/essay', label: essayT(uiLocale).title, icon: PenLine },
         { href: '/roadmap', label: ROADMAP_LABEL[locale], icon: Route },
         { href: '/study-notes', label: STUDY_NOTES_LABEL[locale], icon: NotebookPen },
         { href: '/schedule', label: t('schedule'), icon: CalendarDays },

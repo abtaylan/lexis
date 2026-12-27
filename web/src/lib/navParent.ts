@@ -44,6 +44,10 @@ const RULES: Rule[] = [
   [/^\/exam-tactics\/?$/, '/exam-prep'],
   [/^\/exam-suggest\/?$/, '/exam-prep'],
   [/^\/exam-topic-practice\/?$/, '/exam-prep'],
+  // Yazma Atölyesi (mobil: essay-write → essay-templates → essay-home → exam-prep)
+  [/^\/essay\/yaz\/?$/, '/essay/sablonlar'],
+  [/^\/essay\/[^/]+\/?$/, '/essay'],
+  [/^\/essay\/?$/, '/exam-prep'],
   [/^\/study-notes\/[^/]+\/?$/, '/study-notes'],
 
   // Sosyal & Yarışma
