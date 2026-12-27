@@ -95,6 +95,13 @@ CATEGORY_TIPS: dict[str, list[str]] = {
 
 # Soruya özel alt beceri (topic_tag) önerileri; yeni sınavlarda her soru etiketlenir.
 TAG_TIPS: dict[str, str] = {
+    "ynng": "Yes/No/Not Given: yazarın GÖRÜŞÜNÜ sorar, olguyu değil. Yazar açıkça söylemiyorsa 'Not Given'; zıt söylüyorsa 'No'. 'always', 'all' gibi aşırı kelimelere dikkat et.",
+    "sentence_completion": "Cümle tamamlama: boşluğun dilbilgisel türünü (isim, fiil, sıfat) belirle; cevap metindeki ifadeyle birebir eşleşir, parafrazı soru kökünde ara.",
+    "summary_completion": "Özet tamamlama: özetin önce ana fikrini kavra, sonra ilgili paragrafı bul; seçenekler arasında anlamı değil metindeki bilgiyi eşleştir.",
+    "numbers_dates": "Sayı ve tarih: rakamları dikkatle dinle; 13/30, 15/50 gibi benzer sesleri ayırt etmeyi çalış. Düzeltmeler ('no, wait...') genellikle doğru cevabı verir.",
+    "form_completion": "Form doldurma: soruları önceden oku, hangi bilgi türünün (isim, sayı, tarih) geleceğini tahmin et; yazım ve sayıları not ederken kontrol et.",
+    "note_completion": "Not tamamlama: harf harf söylenen isimleri doğru yaz; dinlerken kelimeyi değil bilginin türünü yakala.",
+    "opinion": "Görüş soruları: konuşmacının kendi görüşünü belirten ifadeleri yakala ('in my view', 'I believe'); sadece aktardığı fikirlerle karıştırma.",
     "tfng": "True/False/Not Given: 'Not Given' için metinde konunun hiç geçmediğini doğrula; 'False' metinle çelişir. İkisini karıştırıyorsan bu ayrımı çalış.",
     "matching_headings": "Başlık eşleştirme: paragrafın ana fikrini bul, ayrıntıya takılma; başlıktaki genel fikri paragrafın ilk ve son cümlesinde ara.",
     "matching_info": "Bilgi eşleştirme: soruyu parafraz ile ara; aynı kelimeyi değil aynı anlamı ara.",

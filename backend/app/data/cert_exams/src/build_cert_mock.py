@@ -1,0 +1,99 @@
+"""Yazim formatindan (kisa) mock JSON'u uretir ve denetler.
+Kullanim: python build_cert_mock.py ielts 1  (content/exams/ielts-1/{reading,listening,writing}.json -> content/exams/ielts-1.json)
+Yazim formati:
+  reading/listening: {"groups":[{"key","title","passage","qs":[{"q","o":[...],"c":"a","e","t"}]}]}
+  writing: {"tasks":[{"prompt","data","min_words","minutes","rubric":[...],"model"}]}
+"""
+import json
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent
+TFNG = ["True", "False", "Not Given"]
+YNNG = ["Yes", "No", "Not Given"]
+ALLOWED_TAGS = {
+    "tfng", "ynng", "matching_headings", "matching_info", "summary_completion", "sentence_completion", "mcq_detail",
+    "inference", "vocab_in_context", "main_idea", "author_purpose", "map_labeling", "form_completion", "note_completion",
+    "opinion", "numbers_dates",
+}
+NEED = {"ielts": {"reading": 40, "listening": 40, "writing": 2}}
+
+
+SKIP_SHUFFLE = {"tfng", "ynng", "matching_info", "numbers_dates"}
+
+
+def rebalance(groups):
+    """Dogru cevap harflerini dengeler (a,b,c,d dongusu); secenek metinleri bagimsiz oldugu icin guvenli."""
+    k = 0
+    for g in groups:
+        for q in g["qs"]:
+            if q["t"] in SKIP_SHUFFLE or len(q["o"]) != 4:
+                continue
+            tgt = k % 4
+            k += 1
+            cur = "abcd".index(q["c"])
+            q["o"][cur], q["o"][tgt] = q["o"][tgt], q["o"][cur]
+            q["c"] = "abcd"[tgt]
+
+
+def build(exam: str, no: int) -> Path:
+    d = ROOT / f"{exam}-{no}"
+    rows, errs, pos = [], [], 0
+    for sec in ("reading", "listening"):
+        data = json.loads((d / f"{sec}.json").read_text(encoding="utf-8"))
+        rebalance(data["groups"])
+        n_sec = 0
+        for g in data["groups"]:
+            for q in g["qs"]:
+                pos += 1
+                n_sec += 1
+                o = q["o"]
+                if q["t"] not in ALLOWED_TAGS:
+                    errs.append(f"{sec} #{pos}: bilinmeyen etiket {q['t']}")
+                if q["t"] == "tfng" and o != TFNG:
+                    errs.append(f"{sec} #{pos}: tfng secenekleri hatali")
+                if q["t"] == "ynng" and o != YNNG:
+                    errs.append(f"{sec} #{pos}: ynng secenekleri hatali")
+                if not 3 <= len(o) <= 4:
+                    errs.append(f"{sec} #{pos}: secenek sayisi {len(o)}")
+                if q["c"] not in "abcd"[: len(o)]:
+                    errs.append(f"{sec} #{pos}: dogru cevap gecersiz")
+                if len(set(o)) != len(o):
+                    errs.append(f"{sec} #{pos}: tekrar eden secenek")
+                if not q.get("e") or len(q["e"]) < 25:
+                    errs.append(f"{sec} #{pos}: aciklama eksik")
+                rows.append({
+                    "position": pos, "category": sec, "group": g["key"], "group_title": g.get("title"), "passage": g["passage"],
+                    "question_text": q["q"], "options": [{"id": "abcd"[i], "text": t} for i, t in enumerate(o)],
+                    "correct": q["c"], "explanation": q["e"], "topic_tag": q["t"],
+                })
+        if n_sec != NEED[exam][sec]:
+            errs.append(f"{sec}: {n_sec} soru var, {NEED[exam][sec]} olmali")
+    w = json.loads((d / "writing.json").read_text(encoding="utf-8"))
+    if len(w["tasks"]) != NEED[exam]["writing"]:
+        errs.append("writing gorev sayisi hatali")
+    for t in w["tasks"]:
+        pos += 1
+        if len(t["rubric"]) < 4 or len(t["model"].split()) < t["min_words"]:
+            errs.append(f"writing #{pos}: kriter ya da model cevap yetersiz")
+        rows.append({
+            "position": pos, "category": "writing", "group": f"w{pos}", "group_title": None, "passage": t.get("data"),
+            "question_text": t["prompt"], "options": {"min_words": t["min_words"], "minutes": t["minutes"], "rubric": t["rubric"]},
+            "correct": "w", "explanation": t["model"], "topic_tag": "writing_task",
+        })
+    if errs:
+        print("HATA:\n - " + "\n - ".join(errs))
+        sys.exit(1)
+    out = ROOT / f"{exam}-{no}.json"
+    out.write_text(json.dumps({"exam_type": exam, "lang": "en", "field": None, "mock_no": no, "source": "Lexis ozgun icerik",
+                               "questions": rows}, ensure_ascii=False, indent=1), encoding="utf-8")
+    dist = {}
+    for r in rows:
+        if r["category"] != "writing":
+            dist[r["correct"]] = dist.get(r["correct"], 0) + 1
+    print("OK", len(rows), "madde; dogru cevap dagilimi:", dict(sorted(dist.items())))
+    return out
+
+
+if __name__ == "__main__":
+    build(sys.argv[1], int(sys.argv[2]))
