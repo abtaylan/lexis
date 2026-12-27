@@ -16,6 +16,7 @@ from pydantic import BaseModel
 
 from app.core.auth import _is_premium, get_current_admin_full, get_current_user
 from app.core.database import supabase_admin
+from app.services.exam_analysis import analyze
 from app.services.mock_blueprints import (
     CATEGORY_HELP,
     DURATION_MIN,
@@ -258,6 +259,13 @@ def finish(session_id: str, body: FinishBody, current_user=Depends(get_current_u
     return result(session_id, current_user)
 
 
+def _limit_sec(sess: dict) -> int:
+    try:
+        return int((datetime.fromisoformat(sess["ends_at"]) - datetime.fromisoformat(sess["started_at"])).total_seconds())
+    except Exception:
+        return 0
+
+
 @router.get("/sessions/{session_id}/result")
 def result(session_id: str, current_user=Depends(get_current_user)):
     s = supabase_admin.table("mock_sessions").select("*").eq("id", session_id).eq("user_id", current_user.id).execute().data
@@ -290,6 +298,7 @@ def result(session_id: str, current_user=Depends(get_current_user)):
         "session_id": session_id, "exam_type": sess["exam_type"], "field": sess["field"], "kind": sess["kind"],
         "mock_no": sess["mock_no"], "score": sess["score"], "correct": sess["correct"], "total": sess["total"],
         "elapsed_sec": sess["elapsed_sec"], "by_category": sess["by_category"], "review": review,
+        "analysis": analyze(sess["exam_type"], review, sess["elapsed_sec"] or 0, _limit_sec(sess)),
         **(rank_of(sess) if sess["mock_no"] not in (0, -1) else {}),
     }
 

@@ -2487,12 +2487,24 @@ export interface MockCatalog {
   groups: { exam_type: 'yds' | 'yokdil'; field: string | null; ready_count: number;
     mocks: { mock_no: number; ready: boolean; best_short: number | null; best_full: number | null }[] }[];
 }
+export interface ExamResultAnalysis {
+  headline: string;
+  level: { scale: string; label: string; score: number; detail: string };
+  overall: { correct: number; total: number; unanswered: number; pct: number };
+  sections: { category: string; label: string; correct: number; total: number; unanswered: number; pct: number; status: 'strong' | 'ok' | 'weak'; lost: number; potential_gain_pts: number }[];
+  skills: { tag: string; correct: number; total: number; pct: number; tip: string | null }[];
+  strengths: string[]; weaknesses: string[];
+  priorities: { category: string; label: string; pct: number; lost: number; potential_gain_pts: number; why: string; tips: string[] }[];
+  time: { elapsed_sec: number; limit_sec: number; pace_sec: number; notes: string[] };
+  behavior: string[]; plan: string[];
+}
 export interface MockResult {
   session_id: string; exam_type?: string; field?: string | null; kind: string; mock_no?: number | null;
   score: number; correct: number; total: number; elapsed_sec?: number; review_locked?: boolean;
   by_category?: Record<string, { correct: number; total: number }>;
   review?: (MockQuestion & { correct_option: string; selected: string | null; is_correct: boolean; explanation: string | null; topic_tag: string | null })[];
   rank?: number; participants?: number; percentile?: number;
+  analysis?: ExamResultAnalysis;
 }
 export interface MockAnalysis {
   mock_count: number; avg_full_score: number | null; estimated_score: number | null; estimated_level: string | null; best_score: number | null;

@@ -2,6 +2,7 @@
 
 // YDS / YÖKDİL deneme sınavı (15 Aralık 2026). Kısa test (20 soru) ücretsiz, tam deneme (80 soru) premium.
 // Resmî ÖSYM yapısı: 5 şık, yanlış doğruyu götürmez, 100 üzerinden puan. Süre sunucuda tutulur.
+import ExamAnalysisPanel from '@/components/exams/ExamAnalysisPanel';
 import { Suspense, useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { notFound, useParams, useRouter, useSearchParams } from 'next/navigation';
 import { useQuery } from '@tanstack/react-query';
@@ -291,6 +292,7 @@ function MockInner() {
             <p className="mt-3 text-sm text-emerald-700 dark:text-emerald-400">{t.percentile.replace('{p}', String(Math.round(result.percentile)))}</p>
           )}
         </div>
+        {result.analysis && <ExamAnalysisPanel a={result.analysis} />}
         {result.by_category && (
           <div className="mt-4 rounded-2xl border border-gray-100 bg-white p-5 shadow-sm dark:border-slate-800 dark:bg-slate-900">
             <h2 className="mb-3 text-sm font-bold">{t.byCat}</h2>
