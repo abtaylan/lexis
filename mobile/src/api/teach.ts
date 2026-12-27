@@ -18,7 +18,19 @@ export interface TeachPayload { items?: TeachWordItem[]; name?: string; path?: s
 export interface TeachJoinPreview { class_name: string; org_name: string | null; teacher_username: string | null; target_language: string; already_joined: boolean }
 export interface TeachMyClass { id: string; name: string; org_name: string | null; teacher_username: string | null; target_language: string; level: string | null; exam_type: string | null }
 
+export interface TeachLesson { id?: string; class_id?: string; class_name?: string; weekday: number; start_time: string; end_time: string; title: string; room?: string | null; note?: string | null }
+export interface TeachStudyItem { day_of_week: number; time_slot: string; activity: string; duration_min: number }
+export interface TeachStudyPlan { class_id: string; class_name?: string; exam_calendar_id: string | null; exam_name: string; exam_at: string; start_date: string; items: TeachStudyItem[] }
+export interface TeachStudyPlanIn { exam_calendar_id: string | null; exam_name: string | null; exam_date: string | null; start_date: string; items: TeachStudyItem[] }
+
 export const teachApi = {
+  timetable: async (classId: string) => (await api.get<{ items: TeachLesson[] }>('/teach/timetable', { params: { class_id: classId } })).data.items,
+  saveTimetable: async (classId: string, entries: TeachLesson[]) => (await api.put<{ items: TeachLesson[] }>(`/teach/timetable/${classId}`, { entries })).data.items,
+  myTimetable: async () => (await api.get<{ items: TeachLesson[] }>('/teach/my/timetable')).data.items,
+  studyPlan: async (classId: string) => (await api.get<{ plan: TeachStudyPlan | null }>(`/teach/study-plans/${classId}`)).data.plan,
+  saveStudyPlan: async (classId: string, b: TeachStudyPlanIn) => (await api.put<{ plan: TeachStudyPlan }>(`/teach/study-plans/${classId}`, b)).data.plan,
+  deleteStudyPlan: async (classId: string) => { await api.delete(`/teach/study-plans/${classId}`); },
+  myStudyPlans: async () => (await api.get<{ items: TeachStudyPlan[] }>('/teach/my/study-plans')).data.items,
   me: async () => (await api.get<TeachMe>('/teach/me')).data,
   classes: async () => (await api.get<{ items: TeachClass[] }>('/teach/classes')).data.items,
   getClass: async (id: string) => (await api.get<TeachClassDetail>(`/teach/classes/${id}`)).data,

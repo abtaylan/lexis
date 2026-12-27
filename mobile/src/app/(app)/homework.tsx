@@ -6,6 +6,7 @@ import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
 import { teachApi, type TeachJoinPreview } from '@/api/teach';
 import { spacing } from '@/constants/theme';
 import { Btn, Card, Input, Label, useWS } from '@/components/wordsets/ws';
+import { ClassProgram } from '@/components/teach/ClassProgram';
 import { TEACH_TYPE_KEY, TeachShell, teachDate, useTeachT } from '@/components/teach/shell';
 
 export default function Homework() {
@@ -50,6 +51,7 @@ export default function Homework() {
             </Card>
           ))}
 
+          <ClassProgram />
           {d.classes.length > 0 ? <Label>{t.myClasses}</Label> : null}
           {d.classes.map((c) => (
             <Card key={c.id}>

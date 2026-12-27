@@ -4,11 +4,11 @@ backend/app/schemas/teach.py
 Lexis Teach istek şemaları (bkz. routes/teach.py, migration 175_teach.sql).
 """
 
-from datetime import datetime
+from datetime import date, datetime
 from typing import Any, Literal
 from uuid import UUID
 
-from pydantic import BaseModel, Field
+from pydantic import BaseModel, Field, model_validator
 
 Level = Literal["A1", "A2", "B1", "B2", "C1", "C2"]
 AssignmentType = Literal["word_set", "exam_set", "game", "lesson", "essay", "book"]
@@ -56,3 +56,37 @@ class SubmissionCreate(BaseModel):
     total: int = Field(default=0, ge=0, le=10000)
     duration_sec: int = Field(default=0, ge=0, le=86400)
     detail: dict[str, Any] = Field(default_factory=dict)
+
+
+class TimetableEntry(BaseModel):
+    weekday: int = Field(ge=1, le=7)  # 1 = Pazartesi
+    start_time: str = Field(pattern=r"^([01]\d|2[0-3]):[0-5]\d$")
+    end_time: str = Field(pattern=r"^([01]\d|2[0-3]):[0-5]\d$")
+    title: str = Field(min_length=1, max_length=80)
+    room: str | None = Field(default=None, max_length=40)
+    note: str | None = Field(default=None, max_length=200)
+
+    @model_validator(mode="after")
+    def _order(self):
+        if self.end_time <= self.start_time:
+            raise ValueError("Bitiş saati başlangıçtan sonra olmalı.")
+        return self
+
+
+class TimetableSave(BaseModel):
+    entries: list[TimetableEntry] = Field(max_length=100)
+
+
+class StudyPlanItem(BaseModel):
+    day_of_week: int = Field(ge=0, le=6)  # 0 = Pazar (exam_calendar planlarıyla aynı)
+    time_slot: str = Field(pattern=r"^([01]\d|2[0-3]):[0-5]\d$")
+    activity: str = Field(min_length=1, max_length=120)
+    duration_min: int = Field(default=30, ge=5, le=600)
+
+
+class StudyPlanSave(BaseModel):
+    exam_calendar_id: UUID | None = None
+    exam_name: str | None = Field(default=None, max_length=100)
+    exam_date: date | None = None
+    start_date: date
+    items: list[StudyPlanItem] = Field(min_length=1, max_length=80)

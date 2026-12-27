@@ -9,6 +9,7 @@ import {
 } from 'lucide-react';
 import { scheduleApi } from '@/lib/api';
 import { ExamPlanner } from '@/components/schedule/ExamPlanner';
+import { ClassProgram } from '@/components/teach/ClassProgram';
 import { useLocale } from '@/lib/i18n';
 import { useAuth } from '@/store/auth';
 import { getErrorMessage } from '@/lib/errors';
@@ -789,6 +790,7 @@ export default function SchedulePage() {
         </div>
       )}
 
+      <ClassProgram onAdded={() => window.location.reload()} />
       <ExamPlanner templates={templates.map((tpl) => ({ id: tpl.id, name: tpl.name, desc: tpl.desc, accent: tpl.accent, items: tpl.items.map((i) => ({ day_of_week: i.day_of_week, time_slot: i.time_slot, activity: i.activity, duration_min: i.duration_min, link_url: i.link_url || undefined })) }))} />
       <MissedThisWeekCard refreshToken={missedRefresh} />
 

@@ -21,11 +21,13 @@ döndürmez.
   GET    /my/classes, DELETE /my/classes/{id}
   GET    /my/assignments, GET /my/assignments/{id}
   POST   /my/assignments/{id}/submit
+  GET    /timetable?class_id=, PUT /timetable/{class_id}, GET /my/timetable
+  GET/PUT/DELETE /study-plans/{class_id}, GET /my/study-plans
 """
 
 import json
 import secrets
-from datetime import UTC, datetime, timedelta
+from datetime import UTC, datetime, timedelta, timezone
 from uuid import UUID
 
 from fastapi import APIRouter, Depends, HTTPException
@@ -38,7 +40,9 @@ from app.schemas.teach import (
     ClassUpdate,
     InviteCreate,
     JoinRequest,
+    StudyPlanSave,
     SubmissionCreate,
+    TimetableSave,
 )
 
 router = APIRouter()
@@ -621,3 +625,105 @@ async def submit_assignment(assignment_id: UUID, body: SubmissionCreate, current
         }
     supabase_admin.table("teach_submissions").upsert(row, on_conflict="assignment_id,user_id").execute()
     return _my_view(assignment, row)
+
+
+# ---------- ders programı ----------
+def _hhmm(value: str) -> str:
+    return str(value)[:5]
+
+
+def _timetable(class_ids: list[str]) -> list[dict]:
+    rows = _in("teach_timetable_entries", "*", "class_id", class_ids)
+    for r in rows:
+        r["start_time"], r["end_time"] = _hhmm(r["start_time"]), _hhmm(r["end_time"])
+    return sorted(rows, key=lambda r: (r["weekday"], r["start_time"]))
+
+
+def _my_active_classes(user_id: str) -> dict[str, str]:
+    return {
+        c["id"]: c["name"]
+        for c in _in("teach_classes", "id,name,archived", "id", _my_class_ids(user_id))
+        if not c["archived"]
+    }
+
+
+def _writable_class(class_id: str, user_id: str) -> dict:
+    cls = _managed_class(class_id, user_id)
+    _require_active(cls["org_id"])
+    if cls["archived"]:
+        raise HTTPException(status_code=400, detail="Arşivlenmiş sınıf değiştirilemez.")
+    return cls
+
+
+@router.get("/timetable")
+async def get_timetable(class_id: UUID, current_user=Depends(get_current_user)):
+    cls = _managed_class(str(class_id), current_user.id)
+    return {"items": _timetable([cls["id"]])}
+
+
+@router.put("/timetable/{class_id}")
+async def save_timetable(class_id: UUID, body: TimetableSave, current_user=Depends(get_current_user)):
+    cls = _writable_class(str(class_id), current_user.id)
+    old = [r["id"] for r in _in("teach_timetable_entries", "id", "class_id", [cls["id"]])]
+    # Önce yenisi yazılır, sonra eskisi silinir: ekleme hata verirse program kaybolmaz.
+    if body.entries:
+        supabase_admin.table("teach_timetable_entries").insert(
+            [{**e.model_dump(), "class_id": cls["id"]} for e in body.entries]
+        ).execute()
+    for i in range(0, len(old), 100):
+        supabase_admin.table("teach_timetable_entries").delete().in_("id", old[i:i + 100]).execute()
+    return {"items": _timetable([cls["id"]])}
+
+
+@router.get("/my/timetable")
+async def my_timetable(current_user=Depends(get_current_user)):
+    classes = _my_active_classes(current_user.id)
+    return {"items": [{**r, "class_name": classes[r["class_id"]]} for r in _timetable(list(classes))]}
+
+
+# ---------- sınıf çalışma programı ----------
+@router.get("/study-plans/{class_id}")
+async def get_study_plan(class_id: UUID, current_user=Depends(get_current_user)):
+    cls = _managed_class(str(class_id), current_user.id)
+    return {"plan": _one("teach_study_plans", "class_id", cls["id"])}
+
+
+@router.put("/study-plans/{class_id}")
+async def save_study_plan(class_id: UUID, body: StudyPlanSave, current_user=Depends(get_current_user)):
+    cls = _writable_class(str(class_id), current_user.id)
+    if body.exam_calendar_id:
+        exam = _one("exam_calendar", "id", str(body.exam_calendar_id))
+        if not exam:
+            raise HTTPException(status_code=404, detail="Sınav bulunamadı.")
+        name, exam_at = exam["name"], exam["exam_at"]
+    else:
+        name = (body.exam_name or "").strip()
+        if not name or not body.exam_date:
+            raise HTTPException(status_code=400, detail="Sınav adı ve tarihi gerekli.")
+        exam_at = f"{body.exam_date.isoformat()}T09:00:00+03:00"
+    exam_day = datetime.fromisoformat(exam_at.replace("Z", "+00:00")).astimezone(timezone(timedelta(hours=3))).date()
+    if body.start_date > exam_day:
+        raise HTTPException(status_code=400, detail="Başlangıç tarihi sınav gününden sonra olamaz.")
+    row = supabase_admin.table("teach_study_plans").upsert({
+        "class_id": cls["id"],
+        "exam_calendar_id": str(body.exam_calendar_id) if body.exam_calendar_id else None,
+        "exam_name": name,
+        "exam_at": exam_at,
+        "start_date": body.start_date.isoformat(),
+        "items": [i.model_dump() for i in body.items],
+        "updated_at": datetime.now(UTC).isoformat(),
+    }, on_conflict="class_id").execute().data[0]
+    return {"plan": row}
+
+
+@router.delete("/study-plans/{class_id}", status_code=204)
+async def delete_study_plan(class_id: UUID, current_user=Depends(get_current_user)):
+    cls = _managed_class(str(class_id), current_user.id)
+    supabase_admin.table("teach_study_plans").delete().eq("class_id", cls["id"]).execute()
+
+
+@router.get("/my/study-plans")
+async def my_study_plans(current_user=Depends(get_current_user)):
+    classes = _my_active_classes(current_user.id)
+    rows = _in("teach_study_plans", "*", "class_id", list(classes))
+    return {"items": [{**r, "class_name": classes[r["class_id"]]} for r in sorted(rows, key=lambda r: r["exam_at"])]}

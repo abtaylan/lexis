@@ -6,6 +6,7 @@ import Link from 'next/link';
 import { useRouter } from 'next/navigation';
 import { teachApi } from '@/lib/teachApi';
 import { TYPE_KEY } from '@/lib/teachTypes';
+import { ClassProgram } from '@/components/teach/ClassProgram';
 import { ErrorNote, Note, Panel, fieldClass, fmtDate, primaryBtn, useLoad, useTeachT } from '@/components/teach/ui';
 
 const load = async () => {
@@ -48,6 +49,7 @@ export default function HomeworkPage() {
           )}
         </Panel>
       )}
+      <ClassProgram />
       {data && data.classes.length > 0 && (
         <Panel title={t.myClasses}>
           <ul className="space-y-2">

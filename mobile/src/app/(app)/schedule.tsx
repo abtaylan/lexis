@@ -12,6 +12,7 @@ import { router } from 'expo-router';
 import { useLocale, upperT } from '@/i18n';
 import { scheduleApi } from '@/api/schedule';
 import { ExamPlanner } from '@/components/schedule/ExamPlanner';
+import { ClassProgram } from '@/components/teach/ClassProgram';
 import type { ScheduleCreate, ScheduleItem, ScheduleTemplate, ScheduleMiss } from '@/api/types';
 import { useThemeColors } from '@/hooks/useThemeColors';
 import { useThemeMode } from '@/store/theme';
@@ -518,6 +519,7 @@ export default function ScheduleScreen() {
           </Card>
         )}
 
+        <ClassProgram />
         <ExamPlanner templates={TEMPLATES.map((tp) => ({ id: tp.id, name: tp.name, desc: tp.desc, accent: tp.accent, items: tp.items }))} />
         <MissedThisWeekCard />
 

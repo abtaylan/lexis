@@ -11,7 +11,7 @@ export const TEACH_MENU: TeachSection[] = [
   { key: 'assignments', color: '#B45309', subs: [{ key: 'newAssignment', href: '/teach/assignments/new' }, { key: 'allAssignments', href: '/teach/assignments' }, { key: 'grading' }, { key: 'templates' }, { key: 'rubrics' }] },
   { key: 'library', color: '#7C3AED', subs: [{ key: 'wordSets', href: '/word-lab/sets' }, { key: 'questionBank' }, { key: 'files' }, { key: 'lessonPlans' }] },
   { key: 'live', color: '#BE185D', subs: [{ key: 'liveQuiz' }, { key: 'exitTicket' }, { key: 'board' }] },
-  { key: 'calendar', color: '#0369A1', subs: [{ key: 'timetable' }, { key: 'examDates' }, { key: 'studyPlan' }] },
+  { key: 'calendar', color: '#0369A1', subs: [{ key: 'timetable', href: '/teach/timetable' }, { key: 'examDates', href: '/teach/exams' }, { key: 'studyPlan', href: '/teach/study-plans' }] },
   { key: 'analytics', color: '#4D7C0F', subs: [{ key: 'classStats' }, { key: 'heatmap' }, { key: 'hardWords' }, { key: 'reportCard' }, { key: 'reports' }] },
   { key: 'messages', color: '#C2410C', subs: [{ key: 'announcements' }, { key: 'questions' }, { key: 'parents' }] },
   { key: 'motivation', color: '#A21CAF', subs: [{ key: 'classLeague' }, { key: 'badges' }, { key: 'classGoal' }] },
