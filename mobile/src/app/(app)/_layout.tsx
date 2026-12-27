@@ -192,12 +192,19 @@ function AppTabsLayoutInner() {
       <Tabs.Screen name="exam-prep" options={{ href: null, headerShown: false }} />
       <Tabs.Screen name="exams" options={{ href: null, headerShown: false }} />
       <Tabs.Screen name="mock" options={{ href: null, headerShown: false }} />
+      <Tabs.Screen name="cert-mock" options={{ href: null, headerShown: false }} />
       <Tabs.Screen name="live-exams" options={{ href: null, headerShown: false }} />
       <Tabs.Screen name="exam-results" options={{ href: null, headerShown: false }} />
       <Tabs.Screen name="error-workshop" options={{ href: null, headerShown: false }} />
       <Tabs.Screen name="exam-suggest" options={{ href: null, headerShown: false }} />
       <Tabs.Screen name="exam-grammar" options={{ href: null, headerShown: false }} />
       <Tabs.Screen name="exam-grammar-detail" options={{ href: null, headerShown: false }} />
+      <Tabs.Screen name="essay-home" options={{ href: null, headerShown: false }} />
+      <Tabs.Screen name="essay-lesson" options={{ href: null, headerShown: false }} />
+      <Tabs.Screen name="essay-templates" options={{ href: null, headerShown: false }} />
+      <Tabs.Screen name="essay-write" options={{ href: null, headerShown: false }} />
+      <Tabs.Screen name="essay-phrases" options={{ href: null, headerShown: false }} />
+      <Tabs.Screen name="essay-drafts" options={{ href: null, headerShown: false }} />
       {/* 11 Eylül 2026 düzeltmesi: exam-topic-practice.tsx eklendiğinde bu
           listeye href:null olarak eklenmeyi unutmuştuk — Expo Router,
           (app) grubundaki listelenmeyen her ekran dosyası için otomatik

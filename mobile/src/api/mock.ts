@@ -15,7 +15,20 @@ export interface MockCatalog {
   groups: { exam_type: 'yds' | 'yokdil'; field: string | null; ready_count: number;
     mocks: { mock_no: number; ready: boolean; best_short: number | null; best_full: number | null }[] }[];
 }
+/* Analiz tipi web ile aynı */
+export interface ExamResultAnalysis {
+  headline: string;
+  level: { scale: string; label: string; score: number; detail: string };
+  overall: { correct: number; total: number; unanswered: number; pct: number };
+  sections: { category: string; label: string; correct: number; total: number; unanswered: number; pct: number; status: 'strong' | 'ok' | 'weak'; lost: number; potential_gain_pts: number }[];
+  skills: { tag: string; correct: number; total: number; pct: number; tip: string | null }[];
+  strengths: string[]; weaknesses: string[];
+  priorities: { category: string; label: string; pct: number; lost: number; potential_gain_pts: number; why: string; tips: string[] }[];
+  time: { elapsed_sec: number; limit_sec: number; pace_sec: number; notes: string[] };
+  behavior: string[]; plan: string[];
+}
 export interface MockResult {
+  analysis?: ExamResultAnalysis;
   session_id: string; score: number; correct: number; total: number; elapsed_sec?: number; review_locked?: boolean;
   by_category?: Record<string, { correct: number; total: number }>;
   review?: (MockQuestion & { correct_option: string; selected: string | null; is_correct: boolean; explanation: string | null })[];
@@ -94,4 +107,34 @@ export const workshopApi = {
   detail: async (id: string): Promise<WorkshopDetail> => (await api.get(`/mock/workshop/question/${id}`)).data,
   start: async (body: { lang?: string; status?: string; category?: string | null; exam_type?: string | null; question_ids?: string[]; similar_to?: string; count?: number }): Promise<MockSessionPayload> =>
     (await api.post<MockSessionPayload>('/mock/workshop/start', body)).data,
+};
+
+export interface CertSection { key: 'reading' | 'listening' | 'writing'; label: string; minutes: number; count: number; tts?: boolean; writing_tasks?: number }
+export interface CertQuestion {
+  id: string; position: number; category: string; passage: string | null; group_key: string | null; question_text: string;
+  options: { id: string; text: string }[] | { min_words?: number; minutes?: number };
+}
+export interface CertSessionPayload {
+  session_id: string; exam: string; mock_no: number; started_at: string; ends_at: string; server_now: string;
+  sections: CertSection[]; tts_lang: string; questions: CertQuestion[];
+}
+export interface CertCatalog {
+  is_premium: boolean;
+  exams: { exam: string; name: string; lang: string; sections: CertSection[]; total_items: number; scored_items: number; total_minutes: number; ready_count: number;
+    mocks: { mock_no: number; ready: boolean; best: number | null; locked: boolean }[] }[];
+}
+export interface CertResult {
+  session_id: string; exam: string; mock_no: number; score: number; correct: number; total: number; elapsed_sec: number;
+  by_category: Record<string, { correct: number; total: number }>;
+  review: { id: string; position: number; category: string; passage: string | null; question_text: string; options: { id: string; text: string }[];
+    correct_option: string; selected: string | null; is_correct: boolean; explanation: string | null; topic_tag: string | null }[];
+  writing: { id: string; position: number; prompt: string; data: string | null; text: string; word_count: number; min_words: number | null; minutes: number | null; rubric: string[]; model_answer: string | null }[];
+  analysis?: ExamResultAnalysis;
+}
+export const certMockApi = {
+  catalog: async (): Promise<CertCatalog> => (await api.get<CertCatalog>('/cert-mock/catalog')).data,
+  start: async (body: { exam: string; mock_no: number }): Promise<CertSessionPayload> => (await api.post<CertSessionPayload>('/cert-mock/start', body)).data,
+  finish: async (sessionId: string, answers: Record<string, string | null>): Promise<CertResult> =>
+    (await api.post<CertResult>(`/cert-mock/sessions/${sessionId}/finish`, { answers })).data,
+  result: async (sessionId: string): Promise<CertResult> => (await api.get<CertResult>(`/cert-mock/sessions/${sessionId}/result`)).data,
 };

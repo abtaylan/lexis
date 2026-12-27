@@ -23,6 +23,12 @@ const PARENT: Record<string, string> = {
   'exam-tactics': 'exam-prep',
   'exam-suggest': 'exam-prep',
   'exam-topic-practice': 'exam-prep',
+  'essay-home': 'exam-prep',
+  'essay-lesson': 'essay-home',
+  'essay-templates': 'essay-home',
+  'essay-phrases': 'essay-home',
+  'essay-drafts': 'essay-home',
+  'essay-write': 'essay-templates',
   roadmap: 'schedule',
   'study-notes-detail': 'study-notes',
   // Sosyal & Yarışma
@@ -134,6 +140,7 @@ export function getParentRoute(pathname: string | null | undefined): string {
 export const AUTO_BACK_SCREENS = new Set<string>([
   'crossword', 'crossword-puzzle', 'custom-leagues', 'custom-league-detail', 'daily-word',
   'duel-room', 'duels', 'fishing', 'bluff', 'arena', 'babel', 'phone', 'gold', 'team-live', 'lava', 'escape', 'match', 'exam-grammar', 'exam-grammar-detail', 'exam-tactics', 'exam-prep', 'exams', 'mock', 'exam-results', 'error-workshop', 'live-exams',
+  'essay-home', 'essay-lesson', 'essay-templates', 'essay-write', 'essay-phrases', 'essay-drafts',
   'exam-suggest', 'exam-topic-practice', 'flashcards', 'friends', 'image-scan', 'league',
   'league-detail', 'messages', 'notifications', 'quests', 'quiz', 'report',
   'rewards', 'roadmap', 'stats', 'study-focus-topics', 'study-notes',

@@ -15,6 +15,7 @@ import { ScreenContainer } from '@/components/ui/ScreenContainer';
 import { ScreenNavBar } from '@/components/ui/ScreenNavBar';
 import { Card } from '@/components/ui/Card';
 import { Button } from '@/components/ui/Button';
+import ExamAnalysisPanel from '@/components/exams/ExamAnalysisPanel';
 
 type Stage = 'list' | 'playing' | 'result';
 // Sınav dilleri (16 Aralık 2026): YDS beş dilde, YÖKDİL İngilizce/Almanca/Arapça (web ile aynı). Hazır deneme olmayan alan sekmeleri gizlenir.
@@ -235,6 +236,7 @@ function MockScreenInner() {
             })}
           </Card>
         ) : null}
+        {result.analysis ? <ExamAnalysisPanel a={result.analysis} /> : null}
         <View style={{ marginTop: spacing.md }}><Button title={t.analysis} onPress={() => router.push('/(app)/exam-results')} /></View>
         <Text style={{ color: c.text, fontWeight: '800', marginTop: spacing.lg, marginBottom: 8 }}>{t.review} ({wrong.length})</Text>
         {wrong.map((r) => (

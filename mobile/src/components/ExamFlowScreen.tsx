@@ -10,6 +10,7 @@ import { useScreenBack } from '@/lib/navBack';
 import { useQuery, useQueryClient } from '@tanstack/react-query';
 import { BookOpen, CheckCircle2, Clock, Flag, Plus, XCircle } from 'lucide-react-native';
 import { useLocale } from '@/i18n';
+import { essayT } from '@/i18n/essayStrings';
 import { examsApi } from '@/api/exams';
 import type {
   ExamAttemptResult,
@@ -45,7 +46,7 @@ const OTHER_EXAMS: Record<string, string> = {
 
 // variant='resources': Sınav Hazırlık (3 alt başlık); variant='exams': Diğer Sınavlar (tür seçimi + pratik/deneme).
 export default function ExamFlowScreen({ variant }: { variant: 'resources' | 'exams' }) {
-  const { et, locale } = useLocale();
+  const { et, locale, uiLocale } = useLocale();
   const qc = useQueryClient();
   const c = useThemeColors();
   // Görev Haritası v2 (10 Eylül 2026) — quests.tsx'ten
@@ -298,7 +299,8 @@ export default function ExamFlowScreen({ variant }: { variant: 'resources' | 'ex
                         ? et.questionCountTpl.replace('{count}', String(info.question_count))
                         : info.your_language ? et.comingSoonLabel : (locale === 'tr' ? `${L(lang)} öğrenirken açılır` : `Opens when you learn ${L(lang)}`);
                       return (
-                        <Pressable key={type} disabled={!info.playable} onPress={() => { setExamType(type); setStage('select-mode'); }}>
+                        <View key={type} style={{ gap: 6 }}>
+                        <Pressable disabled={!info.playable} onPress={() => { setExamType(type); setStage('select-mode'); }}>
                           <Card style={[styles.typeCard, { opacity: info.playable ? 1 : 0.6, flexDirection: 'row', alignItems: 'center', gap: 12, borderTopWidth: 4, borderTopColor: info.playable ? hue : '#D1D5DB' }]}>
                             <View style={{ width: 48, height: 48, borderRadius: 14, alignItems: 'center', justifyContent: 'center', backgroundColor: info.playable ? hue : '#9CA3AF' }}>
                               <Text style={{ color: '#fff', fontWeight: '800', fontSize: 12 }}>{label.replace(/[^A-Za-z0-9ÇĞİÖŞÜçğıöşü]/g, '').slice(0, 3).toUpperCase()}</Text>
@@ -310,6 +312,13 @@ export default function ExamFlowScreen({ variant }: { variant: 'resources' | 'ex
                             </View>
                           </Card>
                         </Pressable>
+                        {(type === 'ielts' || type === 'toefl') && (
+                          <Pressable onPress={() => router.push({ pathname: '/(app)/cert-mock', params: { exam: type } } as never)}
+                            style={{ paddingVertical: 10, borderRadius: 12, alignItems: 'center', backgroundColor: c.primary }}>
+                            <Text style={{ color: '#fff', fontWeight: '800', fontSize: 13 }}>{locale === 'tr' ? 'Tam deneme sınavı (Okuma · Dinleme · Yazma)' : 'Full mock exam (Reading · Listening · Writing)'}</Text>
+                          </Pressable>
+                        )}
+                        </View>
                       );
                     })}
                   </View>
@@ -328,6 +337,11 @@ export default function ExamFlowScreen({ variant }: { variant: 'resources' | 'ex
         <Link href="/exam-tactics" asChild>
           <Pressable style={{ marginTop: spacing.md, alignSelf: 'center' }}>
             <Text style={{ color: c.primary, fontWeight: '600', fontSize: 14 }}>{et.examTacticsEntryLabel}</Text>
+          </Pressable>
+        </Link>
+        <Link href="/essay-home" asChild>
+          <Pressable style={{ marginTop: spacing.md, alignSelf: 'center' }}>
+            <Text style={{ color: c.primary, fontWeight: '600', fontSize: 14 }}>{essayT(uiLocale).title}</Text>
           </Pressable>
         </Link>
         <Link href="/exam-suggest" asChild>
