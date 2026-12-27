@@ -3,7 +3,7 @@
 import { useEffect, useState } from 'react';
 import Image from 'next/image';
 import { usePathname } from 'next/navigation';
-import { Menu, X } from 'lucide-react';
+import { GraduationCap, Menu, X } from 'lucide-react';
 import { useLocale } from '@/lib/i18n';
 import { LOGIN_URL, REGISTER_URL, TEACHER_LOGIN_URL } from '@/lib/config';
 import { TEACHER_ENTRY_LABEL } from '@/lib/teacherEntry';
@@ -47,6 +47,9 @@ export function Header({ alwaysDark = false }: { alwaysDark?: boolean }) {
   ];
 
   const dark = alwaysDark || overHero;
+  const textLink = `rounded-full px-3 py-2 text-sm font-medium transition-colors ${
+    dark ? 'text-white/80 hover:bg-white/10 hover:text-white' : 'text-gray-600 hover:bg-gray-100 hover:text-gray-900'
+  }`;
 
   return (
     <header
@@ -76,33 +79,26 @@ export function Header({ alwaysDark = false }: { alwaysDark?: boolean }) {
           ))}
         </nav>
 
-        <div className="hidden xl:flex items-center gap-2 whitespace-nowrap">
+        {/* Sıra: dil → hedef kitle girişleri (çocuk, öğretmen) | hesap (giriş, kayıt) */}
+        <div className="hidden xl:flex items-center gap-1 whitespace-nowrap">
+          <LanguageSwitcher ghost dark={dark} />
           <a
             href="/cocuk"
-            className="rounded-full bg-[#FFC83D] px-3.5 py-2 text-sm font-bold text-[#14286E] shadow-sm transition-transform hover:-translate-y-0.5"
+            className="ml-1 rounded-full bg-[#FFC83D] px-3.5 py-2 text-sm font-bold text-[#14286E] shadow-sm transition-transform hover:-translate-y-0.5"
           >
             {KIDS_ENTRY_LABEL[locale]}
           </a>
-          <LanguageSwitcher />
-          <a
-            href={TEACHER_LOGIN_URL}
-            className={`rounded-full border px-3.5 py-2 text-sm font-semibold transition-colors ${
-              dark ? 'border-white/40 text-white hover:bg-white/10' : 'border-[var(--brand-500)] text-[var(--brand-600)] hover:bg-gray-50'
-            }`}
-          >
+          <a href={TEACHER_LOGIN_URL} className={`flex items-center gap-1.5 ${textLink}`}>
+            <GraduationCap className="w-4 h-4" />
             {TEACHER_ENTRY_LABEL[locale]}
           </a>
-          <a
-            href={LOGIN_URL}
-            className={`text-sm font-medium px-3 py-2 transition-colors ${
-              dark ? 'text-white/80 hover:text-white' : 'text-gray-600 hover:text-gray-900'
-            }`}
-          >
+          <span aria-hidden="true" className={`mx-1.5 h-5 w-px ${dark ? 'bg-white/20' : 'bg-gray-200'}`} />
+          <a href={LOGIN_URL} className={textLink}>
             {t('navLogin')}
           </a>
           <a
             href={REGISTER_URL}
-            className={`text-sm font-semibold rounded-full px-4 py-2 shadow-sm transition-colors ${
+            className={`ml-1 text-sm font-semibold rounded-full px-4 py-2 shadow-sm transition-colors ${
               dark ? 'bg-white text-[var(--navy-900)] hover:bg-white/90' : 'text-white bg-[var(--brand-500)] hover:bg-[var(--brand-600)]'
             }`}
           >
