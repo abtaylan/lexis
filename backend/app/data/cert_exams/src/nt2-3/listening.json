@@ -1,0 +1,406 @@
+{
+ "groups": [
+  {
+   "key": "l1",
+   "title": "Fragment 1: In de bibliotheek",
+   "passage": "Medewerker: Goedemorgen, kan ik u helpen?\nBezoeker: Ja, ik wil graag lid worden van de bibliotheek. Wat zijn de voorwaarden?\nMedewerker: Voor volwassenen kost een abonnement zevenendertig euro per jaar. Kinderen tot achttien jaar zijn gratis lid.\nBezoeker: Ik ben student. Is daar korting voor?\nMedewerker: Jazeker, studenten betalen de helft als ze hun collegekaart laten zien. U mag per keer maximaal tien boeken lenen, en u hebt ze drie weken.\nBezoeker: En als ik iets te laat terugbreng?\nMedewerker: Dan betaalt u vijf cent per dag per boek. U kunt de leentermijn ook online verlengen, mits niemand anders het boek heeft gereserveerd.",
+   "qs": [
+    {
+     "q": "Waarom spreekt de bezoeker met de medewerker?",
+     "o": [
+      "Hij wil lid worden van de bibliotheek",
+      "Hij wil een boek terugbrengen",
+      "Hij zoekt een studieplek",
+      "Hij wil een boete betalen"
+     ],
+     "c": "a",
+     "e": "De bezoeker vraagt naar het lidmaatschap.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Wat kost een abonnement voor een volwassene?",
+     "o": [
+      "Zevenendertig euro per jaar",
+      "Zeventien euro per jaar",
+      "Achttien euro per jaar",
+      "Gratis"
+     ],
+     "c": "a",
+     "e": "Een volwassen abonnement kost 37 euro per jaar.",
+     "t": "detail"
+    },
+    {
+     "q": "Wat betaalt een student?",
+     "o": [
+      "De helft, met een collegekaart",
+      "Het volle bedrag",
+      "Niets",
+      "Een vast bedrag van tien euro"
+     ],
+     "c": "a",
+     "e": "Studenten betalen de helft met hun collegekaart.",
+     "t": "detail"
+    },
+    {
+     "q": "Hoeveel boeken mag de bezoeker per keer lenen?",
+     "o": [
+      "Maximaal tien",
+      "Maximaal vijf",
+      "Maximaal twintig",
+      "Maximaal drie"
+     ],
+     "c": "a",
+     "e": "Per keer mogen maximaal tien boeken worden geleend.",
+     "t": "detail"
+    },
+    {
+     "q": "Wanneer kan de leentermijn online worden verlengd?",
+     "o": [
+      "Als niemand anders het boek heeft gereserveerd",
+      "Alleen op vrijdag",
+      "Als de boete is betaald",
+      "Nooit"
+     ],
+     "c": "a",
+     "e": "Verlengen kan zolang er geen reservering is.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "Fragment 2: Bij de sportschool",
+   "passage": "Medewerker: Welkom bij FitPlus. Wilt u een proefles?\nKlant: Eigenlijk wil ik direct een abonnement afsluiten. Maar ik wil eerst weten of ik het kan opzeggen als ik verhuis.\nMedewerker: Bij ons kunt u maandelijks opzeggen, met een opzegtermijn van één maand. Alleen bij een jaarcontract geldt een minimale looptijd van twaalf maanden.\nKlant: En wat kost het maandabonnement?\nMedewerker: Negenentwintig euro per maand. Daarvoor mag u alle groepslessen volgen en gebruikmaken van de sauna.\nKlant: Is personal training inbegrepen?\nMedewerker: Nee, dat kost vijftig euro per sessie. Maar u krijgt wel een gratis intakegesprek van een half uur, waarin we een trainingsschema voor u opstellen.\nKlant: Dan kies ik het maandabonnement. Wanneer kan ik beginnen?\nMedewerker: Vanaf vandaag. Ik pak even het formulier.",
+   "qs": [
+    {
+     "q": "Wat wil de klant?",
+     "o": [
+      "Een abonnement afsluiten bij de sportschool",
+      "Personal training volgen",
+      "Een proefles boeken",
+      "Zijn abonnement opzeggen"
+     ],
+     "c": "a",
+     "e": "Hij wil direct een abonnement afsluiten.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Waarom vraagt de klant naar opzeggen?",
+     "o": [
+      "Hij kan binnenkort verhuizen",
+      "Hij is ontevreden",
+      "Hij wil een jaarcontract",
+      "Hij wil korting"
+     ],
+     "c": "a",
+     "e": "Hij wil weten of hij kan opzeggen als hij verhuist.",
+     "t": "detail"
+    },
+    {
+     "q": "Wat is de opzegtermijn bij een maandabonnement?",
+     "o": [
+      "Eén maand",
+      "Een week",
+      "Drie maanden",
+      "Twaalf maanden"
+     ],
+     "c": "a",
+     "e": "De opzegtermijn is één maand.",
+     "t": "detail"
+    },
+    {
+     "q": "Wat is inbegrepen in het abonnement?",
+     "o": [
+      "Groepslessen en sauna",
+      "Personal training en sauna",
+      "Alleen apparaten",
+      "Zwemmen en yoga"
+     ],
+     "c": "a",
+     "e": "Groepslessen en sauna zijn inbegrepen.",
+     "t": "detail"
+    },
+    {
+     "q": "Wat is gratis?",
+     "o": [
+      "Een intakegesprek van een half uur",
+      "Een personal training",
+      "Een proefles",
+      "Een sporttas"
+     ],
+     "c": "a",
+     "e": "Het intakegesprek is gratis.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l3",
+   "title": "Fragment 3: Nieuwsbericht",
+   "passage": "Presentator: In de provincie Groningen is gisteravond een groot gebied getroffen door een stroomstoring. Zo'n achttienduizend huishoudens zaten urenlang zonder elektriciteit. Volgens netbeheerder Enexis werd de storing veroorzaakt door een graafmachine die bij werkzaamheden een kabel beschadigde. Rond middernacht was de stroom grotendeels hersteld, al kampen enkele straten nog met problemen. Verschillende supermarkten moesten hun koelproducten weggooien. De gemeente heeft een noodloket geopend voor bewoners die hulp nodig hebben, bijvoorbeeld mensen die afhankelijk zijn van medische apparatuur. De netbeheerder onderzoekt hoe een dergelijke storing in de toekomst kan worden voorkomen en belooft de gedupeerden een vergoeding.",
+   "qs": [
+    {
+     "q": "Waar gaat het nieuwsbericht over?",
+     "o": [
+      "Een grote stroomstoring in Groningen",
+      "Een brand in een supermarkt",
+      "Een tekort aan elektriciteit in heel Nederland",
+      "Een nieuwe energierekening"
+     ],
+     "c": "a",
+     "e": "Het gaat om een stroomstoring door een beschadigde kabel.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Hoeveel huishoudens waren zonder stroom?",
+     "o": [
+      "Ongeveer achttienduizend",
+      "Ongeveer tweeduizend",
+      "Ongeveer tachtigduizend",
+      "Ongeveer duizend"
+     ],
+     "c": "a",
+     "e": "Zo'n achttienduizend huishoudens.",
+     "t": "detail"
+    },
+    {
+     "q": "Wat veroorzaakte de storing?",
+     "o": [
+      "Een graafmachine beschadigde een kabel",
+      "Een storm",
+      "Een brand",
+      "Een computerfout"
+     ],
+     "c": "a",
+     "e": "De storing kwam door een beschadigde kabel.",
+     "t": "detail"
+    },
+    {
+     "q": "Wat gebeurde er bij supermarkten?",
+     "o": [
+      "Zij moesten koelproducten weggooien",
+      "Zij sloten voor een week",
+      "Zij gaven eten weg",
+      "Zij gingen uit voorzorg dicht"
+     ],
+     "c": "a",
+     "e": "Koelproducten moesten worden weggegooid.",
+     "t": "detail"
+    },
+    {
+     "q": "Wat belooft de netbeheerder?",
+     "o": [
+      "Een vergoeding voor gedupeerden",
+      "Gratis stroom voor een maand",
+      "Een nieuwe kabel in elke straat",
+      "Een onderzoek door de politie"
+     ],
+     "c": "a",
+     "e": "Gedupeerden krijgen een vergoeding.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l4",
+   "title": "Fragment 4: Telefonische sollicitatie",
+   "passage": "Sollicitant: Goedemiddag, mijn naam is Karim Aydin. Ik bel naar aanleiding van uw vacature voor een administratief medewerker.\nMedewerker: Goedemiddag meneer Aydin. Fijn dat u belt. Bent u al eerder werkzaam geweest in een administratieve functie?\nSollicitant: Ja, drie jaar bij een transportbedrijf. Daar deed ik de facturering en de planning.\nMedewerker: Mooi. Het gaat om een baan van 32 uur per week. Is dat voor u haalbaar?\nSollicitant: Absoluut, dat komt me juist goed uit, want ik volg daarnaast een opleiding.\nMedewerker: Dan nodig ik u graag uit voor een gesprek. Past het donderdag om tien uur?\nSollicitant: Dat past. Moet ik iets meenemen?\nMedewerker: Uw cv en kopieën van uw diploma's. Het gesprek duurt ongeveer drie kwartier.",
+   "qs": [
+    {
+     "q": "Waarom belt Karim?",
+     "o": [
+      "Hij solliciteert op een vacature",
+      "Hij wil een afspraak verzetten",
+      "Hij wil een klacht indienen",
+      "Hij belt voor informatie over een cursus"
+     ],
+     "c": "a",
+     "e": "Hij belt naar aanleiding van een vacature.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Wat is zijn werkervaring?",
+     "o": [
+      "Drie jaar administratief werk bij een transportbedrijf",
+      "Een jaar in de zorg",
+      "Twee jaar als chauffeur",
+      "Geen ervaring"
+     ],
+     "c": "a",
+     "e": "Hij werkte drie jaar bij een transportbedrijf.",
+     "t": "detail"
+    },
+    {
+     "q": "Hoeveel uur per week is de baan?",
+     "o": [
+      "32 uur",
+      "40 uur",
+      "16 uur",
+      "24 uur"
+     ],
+     "c": "a",
+     "e": "De baan is 32 uur per week.",
+     "t": "detail"
+    },
+    {
+     "q": "Waarom komt de baan hem goed uit?",
+     "o": [
+      "Hij volgt ook een opleiding",
+      "Hij wil meer verdienen",
+      "Hij heeft kleine kinderen",
+      "Hij woont dichtbij"
+     ],
+     "c": "a",
+     "e": "Hij volgt daarnaast een opleiding.",
+     "t": "detail"
+    },
+    {
+     "q": "Wat moet hij meenemen naar het gesprek?",
+     "o": [
+      "Zijn cv en kopieën van zijn diploma's",
+      "Zijn paspoort en een foto",
+      "Een referentiebrief",
+      "Zijn arbeidscontract"
+     ],
+     "c": "a",
+     "e": "Het cv en kopieën van diploma's.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l5",
+   "title": "Fragment 5: Lezing over duurzame mode",
+   "passage": "Goedemiddag. Kleding is een van de meest vervuilende producten ter wereld. Voor één katoenen T-shirt is ongeveer tweeduizend liter water nodig. Bovendien worden kleren steeds korter gedragen: wat vroeger een jaar meeging, wordt nu soms maar enkele keren gedragen. Snelle mode, of 'fast fashion', is hier de belangrijkste oorzaak van. Wat kunnen we doen? Ten eerste: minder kopen. Ten tweede: kiezen voor kwaliteit, zodat kleding langer meegaat. En ten derde: tweedehands kopen of kleding ruilen. Steeds meer winkels nemen oude kleding terug om er nieuwe stoffen van te maken. Dat klinkt mooi, maar het is nog lang niet genoeg. De meeste kleding wordt nog steeds verbrand of gestort. Echte verandering vraagt dus ook om strengere regels voor producenten.",
+   "qs": [
+    {
+     "q": "Waar gaat de lezing over?",
+     "o": [
+      "De milieugevolgen van kleding en wat we eraan kunnen doen",
+      "De geschiedenis van mode",
+      "De nieuwste modetrends",
+      "Het ontwerpen van kleding"
+     ],
+     "c": "a",
+     "e": "De lezing gaat over duurzame mode.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Hoeveel water is nodig voor één katoenen T-shirt?",
+     "o": [
+      "Ongeveer tweeduizend liter",
+      "Ongeveer twintig liter",
+      "Ongeveer tweehonderd liter",
+      "Ongeveer tweeduizend vierkante meter"
+     ],
+     "c": "a",
+     "e": "Er is ongeveer 2000 liter water nodig.",
+     "t": "detail"
+    },
+    {
+     "q": "Wat is volgens de spreker de belangrijkste oorzaak van het probleem?",
+     "o": [
+      "Fast fashion",
+      "Katoenteelt",
+      "Slechte wasmachines",
+      "Hoge prijzen"
+     ],
+     "c": "a",
+     "e": "Snelle mode wordt genoemd als belangrijkste oorzaak.",
+     "t": "detail"
+    },
+    {
+     "q": "Welk advies geeft de spreker niet?",
+     "o": [
+      "Alleen nog nieuwe kleding van biologisch katoen kopen",
+      "Minder kopen",
+      "Kiezen voor kwaliteit",
+      "Tweedehands kopen"
+     ],
+     "c": "a",
+     "e": "Het advies om alleen biologisch katoen te kopen wordt niet gegeven.",
+     "t": "detail"
+    },
+    {
+     "q": "Wat vindt de spreker van het terugnemen van oude kleding door winkels?",
+     "o": [
+      "Het is positief, maar nog lang niet genoeg",
+      "Het is een perfecte oplossing",
+      "Het is een slecht idee",
+      "Het is niet realistisch"
+     ],
+     "c": "a",
+     "e": "Hij zegt dat het mooi klinkt maar niet genoeg is.",
+     "t": "attitude"
+    }
+   ]
+  },
+  {
+   "key": "l6",
+   "title": "Fragment 6: Gesprek met de mentor",
+   "passage": "Mentor: Dag Lisa, fijn dat je er bent. We gaan het over je schoolresultaten hebben.\nMoeder: Ik maak me zorgen over haar cijfers voor wiskunde. Die gaan al weken omlaag.\nLisa: Ik snap de uitleg niet meer sinds we met algebra zijn begonnen.\nMentor: Dat komt vaker voor. Ik stel voor dat Lisa drie weken lang gebruikmaakt van de huiswerkbegeleiding op dinsdag en donderdag. Ik heb ook gehoord dat ze veel afwezig is geweest.\nLisa: Ik ben een paar keer ziek geweest. Maar daardoor heb ik ook lessen gemist.\nMentor: Dan zorg ik dat je een overzicht krijgt van wat je hebt gemist. En over drie weken kijken we samen of het beter gaat.\nMoeder: Dat klinkt goed. Dank u wel.",
+   "qs": [
+    {
+     "q": "Waar gaat het gesprek over?",
+     "o": [
+      "De dalende wiskundecijfers van Lisa",
+      "Een verhuizing van Lisa",
+      "Een conflict met een klasgenoot",
+      "De keuze van een vervolgopleiding"
+     ],
+     "c": "a",
+     "e": "Het gesprek gaat over Lisa's wiskunderesultaten.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Waarom heeft Lisa moeite met wiskunde?",
+     "o": [
+      "Ze begrijpt de uitleg van algebra niet meer",
+      "Ze heeft geen tijd",
+      "Ze heeft geen boeken",
+      "De leraar is vaak weg"
+     ],
+     "c": "a",
+     "e": "Sinds de algebra snapt zij de uitleg niet.",
+     "t": "detail"
+    },
+    {
+     "q": "Welke oplossing stelt de mentor voor?",
+     "o": [
+      "Huiswerkbegeleiding op dinsdag en donderdag",
+      "Een andere klas",
+      "Meer huiswerk",
+      "Een bijles buiten school"
+     ],
+     "c": "a",
+     "e": "Huiswerkbegeleiding twee keer per week.",
+     "t": "detail"
+    },
+    {
+     "q": "Waarom heeft Lisa lessen gemist?",
+     "o": [
+      "Ze is ziek geweest",
+      "Ze was op vakantie",
+      "Ze had een conflict",
+      "Ze moest werken"
+     ],
+     "c": "a",
+     "e": "Ze was een paar keer ziek.",
+     "t": "inference"
+    },
+    {
+     "q": "Wat gebeurt er over drie weken?",
+     "o": [
+      "Ze kijken samen of het beter gaat",
+      "Lisa krijgt een toets",
+      "De moeder komt terug",
+      "Lisa wisselt van klas"
+     ],
+     "c": "a",
+     "e": "Dan evalueren ze de vooruitgang.",
+     "t": "detail"
+    }
+   ]
+  }
+ ]
+}

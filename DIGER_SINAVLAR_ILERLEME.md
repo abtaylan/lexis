@@ -104,3 +104,9 @@ IELTS 1-10 TAMAM (ielts-1..10.json). Siradaki: TOEFL 1.
 - Ön yüz: web + mobil CERT_LANG `topik: 'ko'`, ExamFlow hasMock listesine eklendi.
 - Yükleme (backend klasöründen): `foreach ($i in 1..10) { python scripts/cert/upload_cert_mock.py app/data/cert_exams/topik-$i.json --yaz }`
 - Not: Korece içerik yerli uzman incelemesinden geçmedi; yazma Q51/52 modelleri kısa.
+
+## NT2 (Staatsexamen NT2 Programma II, B2) — 10 mock (28 Aralık 2026)
+- Format: Lezen 30 (6 metin x 5 soru, 75 dk) + Luisteren 30 (6 parça x 5 soru, 60 dk, TTS) + Schrijven 4 görev (100 dk) = 64 madde. Spreken kapsam dışı.
+- Dosyalar: backend/app/data/cert_exams/nt2-1..10.json (kaynak: src/nt2-N/). Mock 1 ücretsiz, 2-10 premium.
+- Yükleme (backend klasöründen): foreach ($i in 1..10) { python scripts/cert/upload_cert_mock.py app/data/cert_exams/nt2-$i.json --yaz }
+- Not: İçerik Claude tarafından yazıldı; anadil Hollandaca uzman gözden geçirmesi önerilir.

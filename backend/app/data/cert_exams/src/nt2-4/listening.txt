@@ -1,0 +1,81 @@
+=== l1 | Fragment 1: In de apotheek
+Apotheker: Goedemiddag, kan ik u helpen?
+Klant: Ja, ik heb een recept van de huisarts voor antibiotica. Hoe moet ik deze innemen?
+Apotheker: Drie keer per dag één tablet, bij de maaltijd. Het is belangrijk dat u de hele kuur afmaakt, ook als u zich eerder beter voelt.
+Klant: Mag ik daarbij alcohol drinken?
+Apotheker: Dat raad ik af. Alcohol kan de werking verminderen en maakt bijwerkingen als duizeligheid erger. Heeft u allergieën?
+Klant: Ja, voor penicilline.
+Apotheker: Dat is belangrijk. Dan moet ik even contact opnemen met uw huisarts, want deze antibiotica is daar een variant van. Gaat u even zitten, het duurt maar een paar minuten.
+---
+Q|main_idea|a|Waarom komt de klant naar de apotheek?|Om medicijnen op recept op te halen|Om een recept aan te vragen|Om een allergietest te doen|Om medicijnen terug te brengen|De klant heeft een recept voor antibiotica.
+Q|detail|a|Hoe vaak moet de klant de tablet nemen?|Drie keer per dag|Eén keer per dag|Twee keer per week|Vier keer per dag|Drie keer per dag, bij de maaltijd.
+Q|detail|a|Wat adviseert de apotheker over alcohol?|Het is af te raden|Het mag met mate|Het mag niet bij de maaltijd|Het is aan te raden|Alcohol wordt afgeraden. Dit blijkt uit de tekst.
+Q|detail|a|Waarvoor is de klant allergisch?|Penicilline|Antibiotica in het algemeen|Alcohol|Pijnstillers|De klant is allergisch voor penicilline.
+Q|inference|a|Waarom neemt de apotheker contact op met de huisarts?|De antibiotica is een variant van penicilline|De dosis is te hoog|Het recept is verlopen|Hij begrijpt het recept niet|Vanwege de allergie voor penicilline.
+=== l2 | Fragment 2: Gesprek met een verhuisbedrijf
+Klant: Goedemorgen, ik wil graag een offerte voor een verhuizing van Haarlem naar Arnhem.
+Medewerker: Hoeveel kamers heeft uw huidige woning?
+Klant: Drie kamers, op de tweede verdieping zonder lift.
+Medewerker: Dan moeten we rekening houden met extra tijd voor het dragen. Heeft u zware meubels, zoals een piano?
+Klant: Nee, wel een grote boekenkast en twee bedden.
+Medewerker: Hoe laat wilt u beginnen?
+Klant: Het liefst om acht uur 's ochtends, op zaterdag 15 juni.
+Medewerker: Dat kan. Wij werken met een team van drie man en één verhuiswagen. De kosten schat ik op ongeveer zeshonderdvijftig euro. Verpakkingsmateriaal is niet inbegrepen, maar u kunt dozen voor twee euro per stuk bij ons kopen.
+Klant: Prima. Kunt u de offerte mailen?
+---
+Q|main_idea|a|Wat wil de klant?|Een offerte voor een verhuizing|Een verhuiswagen huren|Dozen kopen|Een datum verzetten|De klant vraagt een offerte aan.
+Q|detail|a|Van welke naar welke stad verhuist de klant?|Van Haarlem naar Arnhem|Van Arnhem naar Haarlem|Van Utrecht naar Haarlem|Van Haarlem naar Utrecht|Het gaat om Haarlem naar Arnhem.
+Q|detail|a|Waarom is er extra tijd nodig?|De woning ligt op de tweede verdieping zonder lift|De woning is erg groot|Er zijn veel zware meubels|De afstand is groot|Er is geen lift. Dit blijkt uit de tekst.
+Q|detail|a|Hoeveel kosten ongeveer?|Zeshonderdvijftig euro|Zeshonderd euro|Zevenhonderd euro|Vijfhonderd euro|De kosten worden geschat op zeshonderdvijftig euro.
+Q|detail|a|Wat is niet inbegrepen?|Verpakkingsmateriaal|De verhuiswagen|Het personeel|Het dragen van meubels|Dozen worden apart verkocht.
+=== l3 | Fragment 3: Podcast over geld
+Presentator: Welkom bij deze aflevering over sparen. Mijn gast is financieel adviseur Rosa de Wit. Rosa, hoeveel moet je sparen?
+Rosa: Een vuistregel is om minimaal tien procent van je inkomen opzij te zetten. Daarnaast is het verstandig om een buffer op te bouwen van drie tot zes maanden vaste lasten, voor onverwachte uitgaven zoals een kapotte auto.
+Presentator: Veel jongeren zeggen dat ze niets over houden.
+Rosa: Dat hoor ik vaak. Mijn tip is om je spaargeld automatisch over te laten maken op de dag dat je salaris binnenkomt. Dan zie je het niet meer als uitgavenruimte. Begin desnoods met vijfentwintig euro per maand.
+Presentator: En beleggen?
+Rosa: Pas beleggen als je een buffer hebt, en alleen met geld dat je lange tijd kunt missen. Beleggen brengt altijd risico's met zich mee.
+---
+Q|main_idea|a|Waarover gaat de podcast?|Tips over sparen en beleggen|De rente op hypotheken|Het kopen van een huis|Het betalen van belasting|Het gaat om sparen en beleggen.
+Q|detail|a|Hoeveel van je inkomen moet je volgens Rosa minimaal sparen?|Tien procent|Twintig procent|Vijf procent|Vijftig procent|Zij noemt minimaal tien procent.
+Q|detail|a|Hoe groot moet de buffer zijn?|Drie tot zes maanden vaste lasten|Een jaarsalaris|Een maand vaste lasten|Tweeduizend euro|Een buffer van drie tot zes maanden aan vaste lasten.
+Q|detail|a|Wat is haar tip voor mensen die niets overhouden?|Het spaargeld automatisch laten overmaken op de dag van salaris|Minder uitgaan|Een extra baan zoeken|Nooit meer pinnen|Automatisch overmaken wanneer het salaris binnenkomt.
+Q|attitude|a|Wat vindt Rosa van beleggen?|Pas doen als je een buffer hebt en alleen met geld dat je kunt missen|Altijd een goed idee|Alleen voor ouderen|Een veilige manier van sparen|Zij waarschuwt voor de risico's.
+=== l4 | Fragment 4: Sollicitatiegesprek
+Interviewer: Fijn dat u er bent, mevrouw Öztürk. Kunt u kort iets over uzelf vertellen?
+Kandidaat: Zeker. Ik ben opgeleid als verpleegkundige en werk al zes jaar in een ziekenhuis. De laatste twee jaar leid ik een klein team.
+Interviewer: Waarom wilt u van baan veranderen?
+Kandidaat: Ik zoek meer persoonlijke zorg. In het ziekenhuis zijn de patiënten steeds korter in de afdeling, terwijl ik graag langer met mensen werk. Een thuiszorgorganisatie past daarom beter bij mij.
+Interviewer: Wat vindt u uw sterkste punt?
+Kandidaat: Ik kan goed luisteren en blijf rustig in stressvolle situaties. Mijn zwakke punt is dat ik soms te veel werk op me neem.
+Interviewer: Hoe gaat u daarmee om?
+Kandidaat: Ik probeer taken beter te verdelen en leer om vaker nee te zeggen.
+---
+Q|main_idea|a|Wat is de situatie?|Een sollicitatiegesprek voor een baan in de thuiszorg|Een functioneringsgesprek in een ziekenhuis|Een gesprek met een collega|Een stagegesprek|Het is een sollicitatiegesprek.
+Q|detail|a|Hoe lang werkt de kandidaat al als verpleegkundige?|Zes jaar|Twee jaar|Tien jaar|Een jaar|Zij werkt al zes jaar. Dit blijkt uit de tekst.
+Q|detail|a|Waarom wil de kandidaat van baan veranderen?|Ze wil meer persoonlijke zorg en langer met mensen werken|Ze wil meer geld verdienen|Ze heeft een conflict|Ze wil minder uren werken|Zij zoekt meer persoonlijke zorg.
+Q|detail|a|Wat noemt ze als sterk punt?|Goed kunnen luisteren en rustig blijven|Snel werken|Veel talen spreken|Leidinggeven|Zij noemt luisteren en rust.
+Q|detail|a|Wat is haar zwakke punt?|Ze neemt soms te veel werk op zich|Ze komt te laat|Ze is te streng|Ze werkt te langzaam|Zij neemt soms te veel werk op zich.
+=== l5 | Fragment 5: Lezing over robots
+Goedemiddag. Robots worden steeds vaker gebruikt, niet alleen in fabrieken, maar ook in de zorg en in huis. In sommige ziekenhuizen helpen robots bij operaties, waardoor chirurgen preciezer kunnen werken. In verpleeghuizen worden kleine robots gebruikt om met bewoners te praten of om hen eraan te herinneren hun medicijnen te nemen. Veel mensen vrezen dat robots hun baan zullen overnemen. Onderzoek laat zien dat dat deels waar is: eenvoudige, repetitieve taken verdwijnen. Maar er ontstaan ook nieuwe banen, bijvoorbeeld voor mensen die robots programmeren en onderhouden. Het belangrijkste is dat werknemers de kans krijgen om bij te leren. Dat vraagt om investeringen van zowel werkgevers als de overheid.
+---
+Q|main_idea|a|Waar gaat de lezing over?|De toenemende rol van robots in het werk en de zorg|De geschiedenis van de industrie|Het ontwerp van robots|De kosten van operaties|De spreker bespreekt het gebruik van robots.
+Q|detail|a|Hoe helpen robots bij operaties?|Chirurgen kunnen preciezer werken|Ze nemen de operatie volledig over|Ze maken de operatie goedkoper|Ze zorgen voor de nazorg|Robots zorgen voor meer precisie.
+Q|detail|a|Waarvoor worden kleine robots in verpleeghuizen gebruikt?|Praten met bewoners en herinneren aan medicijnen|Schoonmaken en koken|Bewoners wassen|Bezoekers ontvangen|Ze praten met bewoners en herinneren hen aan medicijnen.
+Q|inference|a|Wat zegt het onderzoek over banen?|Eenvoudige taken verdwijnen, maar er komen ook nieuwe banen|Alle banen verdwijnen|Er verandert niets|Alleen hoge banen verdwijnen|Dat is de conclusie van het onderzoek.
+Q|detail|a|Wat is volgens de spreker het belangrijkste?|Dat werknemers kunnen bijleren|Dat robots goedkoper worden|Dat robots minder worden gebruikt|Dat er meer robots komen|Werknemers moeten de kans krijgen om bij te leren.
+=== l6 | Fragment 6: Buurtvergadering
+Voorzitter: Welkom, iedereen. Vanavond bespreken we het plan om de Parkstraat autovrij te maken.
+Bewoner 1: Ik ben daar tegen. Ik ben slecht ter been en moet dicht bij de deur kunnen parkeren.
+Voorzitter: Dat begrijp ik. In het plan is een uitzondering gemaakt voor mensen met een gehandicaptenkaart.
+Bewoner 2: En wat gebeurt er met de bezorgers? Winkels hebben die nodig.
+Voorzitter: Bezorgers mogen tussen zeven en tien uur 's ochtends de straat in.
+Bewoner 2: Dan ben ik voor, want ik denk dat de straat veiliger wordt voor de kinderen.
+Voorzitter: Ik stel voor dat we in december een proef doen van twee maanden. Daarna evalueren we met een enquête onder alle bewoners.
+Bewoner 1: Als er een uitzondering is voor mij, kan ik daarmee leven.
+---
+Q|main_idea|a|Waar gaat de vergadering over?|Het autovrij maken van de Parkstraat|De bouw van een speeltuin|Een nieuwe parkeergarage|Een buurtfeest|Het gaat om een autovrije Parkstraat.
+Q|detail|a|Waarom is Bewoner 1 tegen?|Hij is slecht ter been en moet dicht bij de deur parkeren|Hij vindt het te duur|Hij heeft geen auto|Hij woont in een andere straat|Hij heeft moeite met lopen.
+Q|detail|a|Wanneer mogen bezorgers de straat in?|Tussen zeven en tien uur 's ochtends|De hele dag|Alleen 's avonds|Niet|Bezorgers mogen 's ochtends tussen zeven en tien.
+Q|detail|a|Waarom is Bewoner 2 voor?|De straat wordt veiliger voor kinderen|Er komt meer parkeerruimte|Het is goedkoper|Er komt meer groen|Hij verwacht een veiliger straat voor kinderen.
+Q|detail|a|Wat stelt de voorzitter voor?|Een proef van twee maanden en daarna een enquête|Direct een besluit nemen|Een stemming volgende week|Het plan intrekken|Eerst een proef en daarna een evaluatie.

@@ -1,0 +1,82 @@
+=== l1 | Fragment 1: Bij de kapper
+Kapper: Goedemiddag, wat kan ik voor u doen?
+Klant: Ik wil mijn haar laten knippen, maar ik ben er niet zeker van hoe. Het is nu te lang en het zit steeds in de weg.
+Kapper: Wilt u het ongeveer tien centimeter korter?
+Klant: Ja, maar niet te kort. Misschien tot net op de schouders.
+Kapper: Dan stel ik voor dat we er ook wat laagjes in knippen, zodat het wat meer volume krijgt. Wilt u het ook laten wassen?
+Klant: Graag. Hoe lang duurt het?
+Kapper: Ongeveer drie kwartier. Een knipbeurt kost vierenveertig euro, inclusief wassen en föhnen.
+Klant: Goed. En kan ik eventueel een afspraak maken voor volgende maand?
+Kapper: Natuurlijk, ik kijk even in de agenda.
+---
+Q|main_idea|a|Wat wil de klant?|Zijn haar laten knippen|Zijn haar laten verven|Een product kopen|Een afspraak annuleren|De klant wil een knipbeurt.
+Q|detail|a|Waarom wil de klant zijn haar knippen?|Het is te lang en zit in de weg|Hij heeft een feest|Hij heeft een sollicitatie|Hij wil een nieuwe look|Het haar zit steeds in de weg.
+Q|detail|a|Hoeveel korter wil de klant het haar?|Ongeveer tien centimeter|Een paar centimeter|Twintig centimeter|Helemaal kort|Ongeveer tien centimeter.
+Q|detail|a|Wat kost een knipbeurt?|Vierenveertig euro|Veertien euro|Vierentwintig euro|Vierenzestig euro|Het kost 44 euro inclusief wassen en föhnen.
+Q|detail|a|Wat vraagt de klant aan het eind?|Een afspraak voor volgende maand|Een korting|Een product|Een ander tijdstip|Hij wil een afspraak voor volgende maand.
+=== l2 | Fragment 2: Bij de garage
+Monteur: Goedemorgen, wat is er met uw auto?
+Klant: Hij maakt een raar geluid als ik rem, en het remlicht op het dashboard brandt sinds gisteren.
+Monteur: Dat klinkt als versleten remblokken. Daar moet ik direct naar kijken, want rijden met versleten remmen is gevaarlijk.
+Klant: Hoeveel kost dat ongeveer?
+Monteur: Als het alleen om de remblokken gaat, ongeveer honderdvijftig euro. Maar als de remschijven ook versleten zijn, komt er een paar honderd euro bij.
+Klant: Mag ik de auto vandaag nog terug?
+Monteur: Als ik de onderdelen op voorraad heb, kan het vanmiddag klaar zijn. Anders moet ik ze bestellen en duurt het twee dagen.
+Klant: Dan laat ik hem hier. Kan ik in de tussentijd een leenauto krijgen?
+Monteur: Dat kost dertig euro per dag.
+---
+Q|main_idea|a|Wat is er aan de hand?|Er is een probleem met de remmen van de auto|De auto start niet|De banden zijn lek|De motor is oververhit|Er is een geluid bij het remmen.
+Q|detail|a|Wat vermoedt de monteur?|De remblokken zijn versleten|De accu is leeg|De remvloeistof is op|De motor is kapot|Hij denkt aan versleten remblokken.
+Q|detail|a|Hoeveel kosten alleen de remblokken ongeveer?|Honderdvijftig euro|Vijftig euro|Driehonderd euro|Tweehonderd euro|Dat kost ongeveer 150 euro.
+Q|detail|a|Wanneer kan de auto klaar zijn?|Vanmiddag, of over twee dagen als onderdelen besteld moeten worden|Morgen|Volgende week|Binnen een uur|Het hangt af van de voorraad.
+Q|detail|a|Wat kost een leenauto?|Dertig euro per dag|Vijftien euro per dag|Het is gratis|Honderd euro per week|Een leenauto kost dertig euro per dag.
+=== l3 | Fragment 3: Radio over vakantiedrukte
+Presentator: Het begint weer: de zomervakantie. Verkeersdeskundige Sandra Meijer, wanneer verwacht u de meeste files?
+Sandra: Op zaterdag, vooral in de ochtend. Dan vertrekken veel mensen vanuit de drie noordelijke regio's, waar de vakanties dit jaar tegelijk beginnen. We verwachten files tot wel honderdvijftig kilometer.
+Presentator: Wat adviseert u reizigers?
+Sandra: Probeer buiten de spits te rijden. Vertrek 's nachts of op een doordeweekse dag. Controleer ook vooraf uw auto en neem voldoende water mee, want bij warm weer kan stilstaan in de file gevaarlijk zijn.
+Presentator: En voor wie met de trein gaat?
+Sandra: Ook de treinen zullen drukker zijn dan normaal. Reserveer zoveel mogelijk een zitplaats en kijk voor vertrek op de reisplanner of er werkzaamheden zijn.
+---
+Q|main_idea|a|Waar gaat het item over?|Verkeersdrukte aan het begin van de zomervakantie|Het weer in de zomer|Nieuwe wegen|De prijs van brandstof|Het gaat om files in de zomervakantie.
+Q|detail|a|Wanneer verwacht Sandra de meeste files?|Op zaterdagochtend|Op vrijdagavond|Op maandagmiddag|Op zondagavond|Zij verwacht vooral zaterdagochtend.
+Q|detail|a|Hoe lang kunnen de files worden?|Tot wel honderdvijftig kilometer|Tot vijftig kilometer|Tot vijfhonderd kilometer|Tot tien kilometer|Er zijn files tot 150 kilometer.
+Q|detail|a|Wat adviseert Sandra automobilisten?|Buiten de spits rijden en water meenemen|Zoveel mogelijk rijden overdag|Een nieuwe route kiezen|Thuis blijven|Zij raadt aan buiten de spits te rijden.
+Q|detail|a|Wat adviseert Sandra treinreizigers?|Een zitplaats reserveren en de reisplanner raadplegen|Een dag later reizen|Een andere vervoerder kiezen|Een fiets meenemen|Zij adviseert reserveren en de reisplanner controleren.
+=== l4 | Fragment 4: Gesprek over werkdruk
+Leidinggevende: Dag Samira, fijn dat je even tijd hebt. Ik merk dat je de laatste tijd veel overuren maakt.
+Samira: Ja, dat klopt. Sinds het team kleiner is geworden, heb ik veel extra taken erbij.
+Leidinggevende: Dat wil ik niet. Welke taken kunnen we volgens jou beter verdelen?
+Samira: De administratie en de offertes. Dat kost me samen zo'n tien uur per week.
+Leidinggevende: Ik kan de administratie laten doen door een tijdelijke kracht. De offertes moeten bij jou blijven, want jij kent de klanten het best.
+Samira: Dat is al een flinke verlichting. Ik zou ook graag mijn overuren opnemen als vrije dagen.
+Leidinggevende: Dat is geen probleem. Dan plannen we volgende week een middag in waarin jij vrij bent. En over een maand praten we opnieuw hoe het gaat.
+---
+Q|main_idea|a|Waarover praten Samira en haar leidinggevende?|De werkdruk van Samira|Een promotie|Een nieuw project|Een klacht van een klant|Het gaat om de werkdruk. Dit blijkt uit de tekst.
+Q|detail|a|Waarom heeft Samira extra taken?|Het team is kleiner geworden|Ze heeft een nieuwe functie|Ze werkt langer bij het bedrijf|Ze wil meer verdienen|Het team is verkleind. Dit blijkt uit de tekst.
+Q|detail|a|Welke taken kosten haar het meest tijd?|De administratie en de offertes|De klantcontacten|De vergaderingen|De rapporten|Samen ongeveer tien uur per week.
+Q|detail|a|Wat gebeurt er met de administratie?|Een tijdelijke kracht gaat het doen|Samira blijft het doen|Een collega neemt het over|Het wordt geschrapt|De leidinggevende regelt een tijdelijke kracht.
+Q|detail|a|Wat gebeurt er met de overuren van Samira?|Ze kan ze opnemen als vrije dagen|Ze worden uitbetaald|Ze vervallen|Ze worden bijgeschreven|Ze mag ze opnemen. Dit blijkt uit de tekst.
+=== l5 | Fragment 5: Lezing over bijen
+Goedemiddag. Bijen zijn van groot belang voor onze voedselvoorziening, want ongeveer een derde van wat we eten is afhankelijk van bestuiving door insecten. Toch gaat het slecht met de bijen. In Nederland is de helft van de wilde bijensoorten bedreigd. De belangrijkste oorzaken zijn het verdwijnen van bloemrijke gebieden en het gebruik van bestrijdingsmiddelen in de landbouw. Ook de klimaatverandering speelt een rol, omdat bloemen soms eerder of later bloeien dan de bijen actief zijn. Wat kunnen we doen? Zaai bloemen in uw tuin en op uw balkon, laat een stukje gras onbemaaid en gebruik geen gif. Ook gemeenten kunnen helpen door bermen bloemrijk te maken. Zo kunnen we voorkomen dat bijen verdwijnen.
+---
+Q|main_idea|a|Waar gaat de lezing over?|Het belang en de bedreiging van bijen|De honingproductie|Het houden van bijen|De geschiedenis van de landbouw|Het gaat om de achteruitgang van bijen.
+Q|detail|a|Hoeveel van ons voedsel is afhankelijk van bestuiving?|Ongeveer een derde|Ongeveer de helft|Ongeveer een tiende|Bijna alles|Een derde van ons voedsel.
+Q|detail|a|Hoeveel van de wilde bijensoorten is bedreigd?|De helft|Een kwart|Bijna alle|Een tiende|De helft is bedreigd. Dit blijkt uit de tekst.
+Q|detail|a|Wat is een oorzaak van de achteruitgang?|Het verdwijnen van bloemrijke gebieden|De stijgende prijs van honing|Te veel imkers|Te veel regen|Bloemrijke gebieden verdwijnen.
+Q|detail|a|Wat kan iemand met een tuin doen?|Bloemen zaaien en geen gif gebruiken|Meer gras maaien|Bijenkasten kopen|Bomen kappen|Hij kan bloemen zaaien en geen gif gebruiken.
+=== l6 | Fragment 6: Inschrijving op een school
+Medewerker: Goedemorgen, welkom op onze middelbare school. U wilt uw dochter inschrijven?
+Ouder: Ja, zij zit nu in groep acht en wil naar havo/vwo. Wat moet ik doen?
+Medewerker: U heeft het schooladvies van de basisschool nodig. Dat komt in februari. Daarna kunt u haar tussen 1 en 15 maart aanmelden via ons formulier.
+Ouder: Is er een toelatingstest?
+Medewerker: Nee, wij kijken naar het advies en het gesprek met de ouders. Er is wel een kennismakingsdag in januari, waar u alles kunt zien.
+Ouder: En de kosten?
+Medewerker: Het onderwijs is gratis, maar we vragen een vrijwillige ouderbijdrage van honderdtwintig euro per jaar voor excursies. Voor gezinnen met een laag inkomen is er een regeling.
+Ouder: Prima. Kan ik nu al een afspraak maken voor januari?
+---
+Q|main_idea|a|Waarom komt de ouder naar de school?|Om haar dochter in te schrijven|Om te klagen over een leraar|Om een baan te zoeken|Om het schoolgeld te betalen|Zij wil haar dochter inschrijven.
+Q|detail|a|Wanneer komt het schooladvies?|In februari|In januari|In maart|In juni|Het advies komt in februari.
+Q|detail|a|Wanneer kan de dochter worden aangemeld?|Tussen 1 en 15 maart|In januari|In april|Het hele jaar|Aanmelden kan tussen 1 en 15 maart.
+Q|detail|a|Is er een toelatingstest?|Nee, de school kijkt naar het advies en het gesprek|Ja, in februari|Ja, in maart|Ja, op de kennismakingsdag|Er is geen test. Dit blijkt uit de tekst.
+Q|detail|a|Wat kost de ouderbijdrage?|Honderdtwintig euro per jaar, vrijwillig|Honderdtwintig euro per maand|Niets|Driehonderd euro per jaar, verplicht|De bijdrage is vrijwillig, 120 euro per jaar.

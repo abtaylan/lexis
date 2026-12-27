@@ -1,0 +1,406 @@
+{
+ "groups": [
+  {
+   "key": "l1",
+   "title": "Fragment 1: Bij de bank",
+   "passage": "Medewerker: Goedemiddag, wat kan ik voor u doen?\nKlant: Goedemiddag. Ik wil graag een spaarrekening openen voor mijn dochter. Ze wordt volgende maand tien.\nMedewerker: Dat kan. Voor een kinderspaarrekening heb ik uw identiteitsbewijs en het burgerservicenummer van uw dochter nodig.\nKlant: Dat heb ik bij me. Wat is de rente?\nMedewerker: Die is op dit moment 1,5 procent. Het geld blijft van uw dochter, maar u kunt als ouder beslissen over opnames tot haar achttiende.\nKlant: En zijn er kosten?\nMedewerker: Nee, de rekening is gratis. Ze krijgt wel een eigen pasje, zodat ze kan leren omgaan met geld.",
+   "qs": [
+    {
+     "q": "Waarvoor komt de klant naar de bank?",
+     "o": [
+      "Om een spaarrekening voor zijn dochter te openen",
+      "Om een lening aan te vragen",
+      "Om een pinpas te blokkeren",
+      "Om geld te storten"
+     ],
+     "c": "a",
+     "e": "Hij wil een spaarrekening openen.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Hoe oud wordt de dochter volgende maand?",
+     "o": [
+      "Tien",
+      "Acht",
+      "Twaalf",
+      "Achttien"
+     ],
+     "c": "a",
+     "e": "De dochter wordt volgende maand tien.",
+     "t": "detail"
+    },
+    {
+     "q": "Wat heeft de medewerker nodig voor de rekening?",
+     "o": [
+      "Een identiteitsbewijs en het burgerservicenummer van het kind",
+      "Een loonstrook",
+      "Een bankafschrift",
+      "Een geboorteakte"
+     ],
+     "c": "a",
+     "e": "Het identiteitsbewijs en BSN zijn vereist.",
+     "t": "detail"
+    },
+    {
+     "q": "Wie beslist tot haar achttiende over opnames?",
+     "o": [
+      "De ouder",
+      "De bank",
+      "De dochter zelf",
+      "De gemeente"
+     ],
+     "c": "a",
+     "e": "De ouder beslist over opnames tot haar achttiende.",
+     "t": "detail"
+    },
+    {
+     "q": "Wat zegt de medewerker over de kosten?",
+     "o": [
+      "De rekening is gratis",
+      "Er is een jaarlijkse bijdrage",
+      "Er zijn kosten voor het pasje",
+      "Er zijn alleen kosten voor opnames"
+     ],
+     "c": "a",
+     "e": "De medewerker zegt dat de rekening gratis is, zonder kosten.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "Fragment 2: Bij het reisbureau",
+   "passage": "Klant: Wij zoeken een vakantie voor de zomer, voor twee volwassenen en twee kinderen van zes en negen.\nMedewerker: Wat voor soort vakantie heeft u in gedachten? Strand, stad of natuur?\nKlant: Liefst strand, maar niet te druk. En een kinderclub zou fijn zijn, want mijn man en ik willen ook zelf even rusten.\nMedewerker: Dan kan ik Kreta aanbevelen. Er zijn mooie baaien en de hotels hebben vaak een kinderclub. Een vlucht duurt ongeveer drie uur en twintig minuten.\nKlant: En wat kost dat ongeveer?\nMedewerker: Voor een week in juli zit u rond de tweeduizend euro per gezin. In september is het ongeveer vijfhonderd euro goedkoper.\nKlant: Dat is een stuk gunstiger. Maar de kinderen hebben dan school.\nMedewerker: Dan is de schoolvakantie de enige optie. Zal ik uw gegevens noteren, zodat ik een offerte kan sturen?",
+   "qs": [
+    {
+     "q": "Wat zoekt de klant?",
+     "o": [
+      "Een strandvakantie voor het gezin",
+      "Een stedentrip",
+      "Een rondreis",
+      "Een wintersport"
+     ],
+     "c": "a",
+     "e": "Zij zoeken een rustige strandvakantie.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Wat vindt de klant belangrijk?",
+     "o": [
+      "Een rustig strand en een kinderclub",
+      "Een duur hotel",
+      "Een lange vlucht",
+      "Een stedentrip"
+     ],
+     "c": "a",
+     "e": "De klant noemt een niet te druk strand en een kinderclub.",
+     "t": "detail"
+    },
+    {
+     "q": "Hoe lang duurt de vlucht naar Kreta?",
+     "o": [
+      "Ongeveer drie uur en twintig minuten",
+      "Ongeveer twee uur",
+      "Ongeveer vijf uur",
+      "Ongeveer één uur"
+     ],
+     "c": "a",
+     "e": "De vlucht duurt drie uur en twintig minuten.",
+     "t": "detail"
+    },
+    {
+     "q": "Hoeveel goedkoper is een reis in september?",
+     "o": [
+      "Ongeveer vijfhonderd euro",
+      "Ongeveer tweehonderd euro",
+      "Ongeveer duizend euro",
+      "Het is hetzelfde"
+     ],
+     "c": "a",
+     "e": "September is circa vijfhonderd euro goedkoper.",
+     "t": "detail"
+    },
+    {
+     "q": "Waarom kiest de klant waarschijnlijk toch voor juli?",
+     "o": [
+      "De kinderen hebben school in september",
+      "Het is in juli rustiger",
+      "Het weer is in juli beter",
+      "Het hotel is in juli goedkoper"
+     ],
+     "c": "a",
+     "e": "Door de schoolvakantie is juli de enige optie.",
+     "t": "inference"
+    }
+   ]
+  },
+  {
+   "key": "l3",
+   "title": "Fragment 3: Radio-item over ouder worden",
+   "passage": "Presentator: Mensen worden steeds ouder. Hoogleraar Hans Brouwer, wat betekent dat voor onze samenleving?\nBrouwer: Dat heeft grote gevolgen. In 2040 is een kwart van de Nederlanders ouder dan vijfenzestig. Dat betekent dat er meer zorg nodig is, terwijl er relatief minder mensen zijn die werken en belasting betalen.\nPresentator: Is dat reden tot zorgen?\nBrouwer: Ik zou het geen ramp noemen, maar we moeten er wel op tijd op inspelen. Ouderen blijven tegenwoordig langer gezond en actief. Veel van hen willen graag vrijwilligerswerk doen of in deeltijd blijven werken. Als we die mogelijkheden beter benutten, kan de druk op de zorg omlaag.\nPresentator: En de overheid?\nBrouwer: Die moet bijvoorbeeld zorgen voor meer geschikte woningen voor ouderen, zodat ze zo lang mogelijk zelfstandig kunnen blijven wonen.",
+   "qs": [
+    {
+     "q": "Waarover gaat het gesprek?",
+     "o": [
+      "De gevolgen van de vergrijzing",
+      "De stijgende prijzen van woningen",
+      "De pensioenleeftijd",
+      "De gezondheid van jongeren"
+     ],
+     "c": "a",
+     "e": "Het gaat over de vergrijzing en de gevolgen daarvan.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Hoeveel Nederlanders zijn in 2040 ouder dan vijfenzestig?",
+     "o": [
+      "Een kwart",
+      "De helft",
+      "Een tiende",
+      "Een derde"
+     ],
+     "c": "a",
+     "e": "In 2040 is een kwart ouder dan 65.",
+     "t": "detail"
+    },
+    {
+     "q": "Hoe kijkt Brouwer naar de ontwikkeling?",
+     "o": [
+      "Het is geen ramp, maar er is wel actie nodig",
+      "Het is een ramp",
+      "Er is niets aan de hand",
+      "Het is vooral goed nieuws"
+     ],
+     "c": "a",
+     "e": "Hij zegt dat het geen ramp is, maar dat we moeten inspelen.",
+     "t": "attitude"
+    },
+    {
+     "q": "Wat kunnen veel ouderen en willen ze graag?",
+     "o": [
+      "Vrijwilligerswerk doen of in deeltijd werken",
+      "Meer reizen",
+      "Naar een verpleeghuis",
+      "Eerder stoppen met werken"
+     ],
+     "c": "a",
+     "e": "Veel ouderen willen vrijwilligerswerk of deeltijdwerk.",
+     "t": "detail"
+    },
+    {
+     "q": "Wat moet de overheid volgens Brouwer doen?",
+     "o": [
+      "Meer geschikte woningen voor ouderen realiseren",
+      "Het pensioen verhogen",
+      "Meer verpleeghuizen openen",
+      "Belastingen verlagen"
+     ],
+     "c": "a",
+     "e": "Hij vraagt om meer geschikte woningen.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l4",
+   "title": "Fragment 4: Teamvergadering",
+   "passage": "Voorzitter: Goedemorgen allemaal. Het eerste punt is de nieuwe werkwijze voor klachten. Tot nu toe kreeg elke klant een persoonlijk telefoontje, maar dat kost te veel tijd.\nAnouk: Maar als wij alleen nog mailen, voelen klanten zich minder gehoord.\nVoorzitter: Daar heb je een punt. Wat denk je van een tussenvorm? Eerst een mail met een bevestiging en binnen twee dagen een telefoontje bij ernstige klachten?\nAnouk: Dat lijkt me werkbaar, zolang we duidelijke criteria hebben voor 'ernstig'.\nVoorzitter: Daar kom ik op terug in de volgende vergadering. Stefan, kun jij tot dan een voorstel uitwerken?\nStefan: Prima, ik stuur het voor vrijdag rond.\nVoorzitter: Dan gaan we naar punt twee: de planning voor de zomervakanties.",
+   "qs": [
+    {
+     "q": "Wat bespreekt het team?",
+     "o": [
+      "Een nieuwe werkwijze voor het afhandelen van klachten",
+      "Een nieuw product",
+      "De verdeling van kantoren",
+      "Het jaarverslag"
+     ],
+     "c": "a",
+     "e": "Het gaat om de werkwijze voor klachten.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Wat is het probleem met de huidige werkwijze?",
+     "o": [
+      "Persoonlijke telefoontjes kosten te veel tijd",
+      "Klanten bellen te weinig",
+      "Er komen te weinig klachten",
+      "Mail is verboden"
+     ],
+     "c": "a",
+     "e": "Telefoontjes kosten te veel tijd.",
+     "t": "detail"
+    },
+    {
+     "q": "Wat is het bezwaar van Anouk?",
+     "o": [
+      "Klanten voelen zich minder gehoord als er alleen gemaild wordt",
+      "Mailen is te duur",
+      "Het kost te veel tijd",
+      "Er zijn te weinig medewerkers"
+     ],
+     "c": "a",
+     "e": "Ze vreest dat klanten zich dan minder gehoord voelen.",
+     "t": "detail"
+    },
+    {
+     "q": "Wat is het voorstel van de voorzitter?",
+     "o": [
+      "Eerst mailen en bij ernstige klachten binnen twee dagen bellen",
+      "Alleen nog mailen",
+      "Altijd direct bellen",
+      "Klachten doorsturen"
+     ],
+     "c": "a",
+     "e": "Een mail met bevestiging en een telefoontje bij ernstige klachten.",
+     "t": "detail"
+    },
+    {
+     "q": "Wat gaat Stefan doen?",
+     "o": [
+      "Een voorstel uitwerken en voor vrijdag rondsturen",
+      "De volgende vergadering voorzitten",
+      "Klanten bellen",
+      "De zomerplanning maken"
+     ],
+     "c": "a",
+     "e": "Hij stuurt het voorstel voor vrijdag rond.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l5",
+   "title": "Fragment 5: Lezing over het geheugen",
+   "passage": "Goedemiddag allemaal. Vandaag praten we over het geheugen. Veel mensen denken dat het geheugen werkt als een camera, die alles precies opneemt. Dat is een misverstand. Elke keer dat we ons iets herinneren, bouwen we het opnieuw op, en daarbij kunnen details veranderen. Dat verklaart waarom twee mensen dezelfde gebeurtenis heel anders kunnen onthouden. Wat helpt om iets beter te onthouden? Herhalen over meerdere dagen werkt beter dan alles in één avond stampen. Ook slaap is belangrijk, want tijdens de slaap worden herinneringen vastgelegd. Tot slot helpt het om nieuwe informatie te koppelen aan iets wat je al weet. Zo kun je een nieuw woord onthouden door er een beeld bij te verzinnen.",
+   "qs": [
+    {
+     "q": "Waar gaat de lezing over?",
+     "o": [
+      "Hoe het geheugen werkt en hoe je beter kunt onthouden",
+      "De geschiedenis van de psychologie",
+      "Het gebruik van camera's",
+      "De behandeling van geheugenverlies"
+     ],
+     "c": "a",
+     "e": "De spreker legt uit hoe het geheugen werkt.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Wat is volgens de spreker een misverstand?",
+     "o": [
+      "Dat het geheugen als een camera alles precies opneemt",
+      "Dat het geheugen met leeftijd verbetert",
+      "Dat slaap onbelangrijk is",
+      "Dat herhalen niets helpt"
+     ],
+     "c": "a",
+     "e": "Het geheugen is geen camera.",
+     "t": "detail"
+    },
+    {
+     "q": "Waarom onthouden twee mensen dezelfde gebeurtenis anders?",
+     "o": [
+      "Herinneringen worden telkens opnieuw opgebouwd",
+      "Een van hen heeft een slecht geheugen",
+      "Zij waren er niet allebei bij",
+      "Zij praten er niet over"
+     ],
+     "c": "a",
+     "e": "Bij elke herinnering kunnen details veranderen.",
+     "t": "inference"
+    },
+    {
+     "q": "Wat werkt beter dan in één avond stampen?",
+     "o": [
+      "Herhalen over meerdere dagen",
+      "Meer koffie drinken",
+      "Hardop lezen",
+      "Overdag slapen"
+     ],
+     "c": "a",
+     "e": "Herhalen verspreid over dagen werkt beter.",
+     "t": "detail"
+    },
+    {
+     "q": "Hoe kun je een nieuw woord goed onthouden?",
+     "o": [
+      "Door er een beeld bij te verzinnen",
+      "Door het te vertalen",
+      "Door het vaak te schrijven",
+      "Door het te zingen"
+     ],
+     "c": "a",
+     "e": "Je koppelt het aan een beeld of bestaande kennis.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l6",
+   "title": "Fragment 6: Buurthuis",
+   "passage": "Beheerder: Welkom in buurthuis De Kei. Fijn dat u zich wilt aanmelden voor onze taalles.\nCursist: Dank u. Hoe vaak zijn de lessen?\nBeheerder: Twee keer per week, op dinsdag en donderdag, van half tien tot half twaalf. De groep is klein: maximaal tien personen.\nCursist: Wat kost het?\nBeheerder: De cursus is gratis, maar we vragen een borg van vijfentwintig euro voor het lesmateriaal. Dat krijgt u terug aan het einde van de cursus.\nCursist: Kan ik mijn zoontje van drie meenemen?\nBeheerder: Nee, helaas niet in de les zelf, maar er is gratis kinderopvang in de ruimte hiernaast. Alleen moet u dat vooraf aanmelden.\nCursist: Dat is heel fijn. Wanneer begint de eerste les?\nBeheerder: Volgende week dinsdag. Neemt u een pen en uw identiteitsbewijs mee.",
+   "qs": [
+    {
+     "q": "Waarvoor komt de cursist naar het buurthuis?",
+     "o": [
+      "Om zich aan te melden voor een taalcursus",
+      "Om kinderopvang te regelen",
+      "Om een zaal te huren",
+      "Om vrijwilligerswerk te doen"
+     ],
+     "c": "a",
+     "e": "Zij wil zich aanmelden voor de taalles.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Op welke dagen zijn de lessen?",
+     "o": [
+      "Dinsdag en donderdag",
+      "Maandag en woensdag",
+      "Elke dag",
+      "Alleen in het weekend"
+     ],
+     "c": "a",
+     "e": "De lessen zijn op dinsdag en donderdag.",
+     "t": "detail"
+    },
+    {
+     "q": "Wat kost de cursus?",
+     "o": [
+      "De cursus is gratis, maar er is een borg",
+      "Vijfentwintig euro per les",
+      "Tien euro per maand",
+      "Honderd euro in totaal"
+     ],
+     "c": "a",
+     "e": "De cursus is gratis, met een borg van vijfentwintig euro.",
+     "t": "detail"
+    },
+    {
+     "q": "Wat moet de cursist doen voor de kinderopvang?",
+     "o": [
+      "Het vooraf aanmelden",
+      "Een extra bedrag betalen",
+      "Het kind in de les meenemen",
+      "Niets"
+     ],
+     "c": "a",
+     "e": "Kinderopvang moet vooraf worden aangemeld.",
+     "t": "detail"
+    },
+    {
+     "q": "Wat moet de cursist de eerste dag meenemen?",
+     "o": [
+      "Een pen en een identiteitsbewijs",
+      "Een laptop",
+      "Het lesmateriaal",
+      "Een kopie van het contract"
+     ],
+     "c": "a",
+     "e": "Zij moet een pen en identiteitsbewijs meenemen.",
+     "t": "detail"
+    }
+   ]
+  }
+ ]
+}

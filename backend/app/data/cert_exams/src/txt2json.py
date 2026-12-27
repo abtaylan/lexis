@@ -13,7 +13,8 @@ writing.txt:
   RUBRIC: (her satir '- ' ile)
   MODEL:  (kalan satirlar)
 """
-import json, sys
+import json
+import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent

@@ -1,0 +1,56 @@
+{
+ "tasks": [
+  {
+   "prompt": "Opdracht 1. U heeft vorige week een nieuwe wasmachine gekocht, maar deze werkt niet goed. Schrijf een e-mail aan de klantenservice van de winkel. Beschrijf het probleem en vraag om een oplossing. Schrijf minimaal 50 woorden.",
+   "data": null,
+   "min_words": 50,
+   "minutes": 15,
+   "rubric": [
+    "Gebruikt een passende aanhef en afsluiting voor een formele e-mail",
+    "Beschrijft het probleem duidelijk",
+    "Vraagt om een concrete oplossing",
+    "Gebruikt correcte zinnen en een formeel register"
+   ],
+   "model": "Geachte heer, mevrouw,\n\nVorige week heb ik bij u een nieuwe wasmachine gekocht, merk Bosko, met ordernummer 48213. Helaas werkt het apparaat niet goed. Tijdens het centrifugeren maakt de machine een hard geluid en na elke wasbeurt blijft er water in de trommel staan. Ik heb de handleiding gecontroleerd, maar het probleem blijft bestaan. Ik verzoek u daarom om de wasmachine zo snel mogelijk te laten repareren of om te ruilen voor een nieuw exemplaar. Kunt u mij laten weten wanneer een monteur langs kan komen? Mijn telefoonnummer is 06-12345678.\n\nMet vriendelijke groet,\nYusuf Demir"
+  },
+  {
+   "prompt": "Opdracht 2. Uw buurman geeft regelmatig feestjes tot laat in de nacht en u kunt niet slapen. Schrijf een brief aan de buurman. Leg uit wat het probleem is, hoe u zich voelt en wat u voorstelt. Gebruik een beleefde toon. Schrijf minimaal 80 woorden.",
+   "data": null,
+   "min_words": 80,
+   "minutes": 20,
+   "rubric": [
+    "Gebruikt een beleefde en duidelijke toon",
+    "Beschrijft het probleem en de gevolgen",
+    "Doet een redelijk voorstel",
+    "Structureert de brief met aanhef, kern en afsluiting"
+   ],
+   "model": "Beste meneer Jansen,\n\nIk woon sinds twee jaar naast u en tot nu toe hebben we altijd een goede verstandhouding gehad. Daarom schrijf ik u deze brief. De afgelopen weken heeft u drie keer een feest gegeven dat tot drie uur 's nachts duurde. De muziek was zo luid dat ik niet kon slapen, terwijl ik de volgende ochtend vroeg moet werken. Ik begrijp dat u graag gasten ontvangt, maar het geluid is voor mij een groot probleem geworden. Zou u de muziek na elf uur zachter willen zetten? Als u een groot feest plant, hoor ik dat graag van tevoren, dan kan ik daar rekening mee houden.\n\nAlvast bedankt voor uw begrip.\n\nMet vriendelijke groet,\nFatima Kaya"
+  },
+  {
+   "prompt": "Opdracht 3. Een tijdschrift vraagt lezers om hun mening: 'Moeten bedrijven medewerkers toestaan om vier dagen per week te werken met behoud van salaris?' Schrijf een reactie waarin u uw mening geeft en met minimaal twee argumenten onderbouwt. Schrijf minimaal 120 woorden.",
+   "data": null,
+   "min_words": 120,
+   "minutes": 25,
+   "rubric": [
+    "Geeft een duidelijke mening",
+    "Onderbouwt de mening met minimaal twee argumenten en voorbeelden",
+    "Gebruikt verbindingswoorden en een heldere opbouw",
+    "Gebruikt gevarieerde woordenschat en correcte zinnen"
+   ],
+   "model": "Een werkweek van vier dagen met behoud van salaris klinkt als een droom voor veel werknemers, en naar mijn mening is het een verstandig idee, op voorwaarde dat het goed wordt ingevoerd.\n\nTen eerste blijkt uit proeven in onder meer Groot-Brittannië dat medewerkers met een kortere werkweek productiever zijn. Zij zijn minder moe, zijn minder vaak ziek en concentreren zich beter. Het bedrijf verliest dus niet per se werk, maar wint juist tevreden en gemotiveerde mensen. Ten tweede heeft een extra vrije dag een positief effect op het gezinsleven. Ouders kunnen meer tijd met hun kinderen doorbrengen en hebben minder stress, wat ook goed is voor de maatschappij.\n\nDaar staat tegenover dat niet elke branche zich hiervoor leent. In de zorg of het onderwijs is het lastig om één dag minder te werken zonder extra personeel. Toch denk ik dat bedrijven die het kunnen, deze stap moeten zetten, omdat het uiteindelijk voor iedereen voordelen oplevert."
+  },
+  {
+   "prompt": "Opdracht 4. U heeft het volgende bericht gelezen: 'Gemeenten willen het aantal auto's in de binnenstad verminderen en bieden gratis openbaar vervoer aan.' Schrijf een betoog (minimaal 160 woorden) waarin u uw standpunt geeft over deze maatregel. Noem voor- en nadelen en sluit af met een conclusie.",
+   "data": null,
+   "min_words": 160,
+   "minutes": 30,
+   "rubric": [
+    "Formuleert een duidelijk standpunt in de inleiding",
+    "Noemt zowel voor- als nadelen",
+    "Gebruikt een logische opbouw met inleiding, kern en slot",
+    "Gebruikt formele taal en gevarieerde zinsstructuren"
+   ],
+   "model": "Steeds meer gemeenten willen het aantal auto's in het centrum terugdringen en bieden daarom gratis openbaar vervoer aan. Mijn standpunt is dat dit een goede maatregel is, mits de gemeente ook zorgt voor een betrouwbaar en breed netwerk.\n\nHet belangrijkste voordeel is de verbetering van de luchtkwaliteit. Minder auto's betekent minder uitlaatgassen en minder lawaai, waardoor de binnenstad prettiger wordt voor bewoners en bezoekers. Daarnaast wordt de binnenstad veiliger voor fietsers en voetgangers. Een tweede voordeel is dat gratis vervoer ook voor mensen met een kleiner inkomen toegankelijk is. Zo kunnen zij gemakkelijker bij werk, onderwijs en zorg komen.\n\nEr zijn echter ook nadelen. Gratis vervoer kost de gemeente veel geld, dat ergens anders vandaan moet komen, bijvoorbeeld uit hogere belastingen. Bovendien kan het gebeuren dat mensen die normaal gaan fietsen of lopen, nu de bus nemen, waardoor de bussen te vol raken. Ook ondernemers in de binnenstad vrezen dat klanten wegblijven als ze er niet meer met de auto kunnen komen.\n\nAl met al zijn de voordelen mijns inziens groter dan de nadelen. Als de gemeente de dienstregeling verbetert en ondernemers helpt met bijvoorbeeld bezorgdiensten, kan de maatregel een succes worden."
+  }
+ ]
+}

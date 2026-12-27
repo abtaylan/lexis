@@ -1,0 +1,406 @@
+{
+ "groups": [
+  {
+   "key": "l1",
+   "title": "Fragment 1: Bij de huisarts",
+   "passage": "Assistente: Huisartsenpraktijk Westerpark, goedemorgen.\nPatiënt: Goedemorgen, met Yusuf Demir. Ik heb sinds drie dagen last van hoofdpijn en ik zou graag een afspraak willen maken.\nAssistente: Kunt u vanmiddag om half drie komen?\nPatiënt: Dat is helaas lastig, want dan moet ik werken. Heeft u ook iets later op de dag?\nAssistente: Ik heb nog een plekje om kwart over vier bij dokter Smit.\nPatiënt: Dat is prima. Moet ik iets meenemen?\nAssistente: Neemt u uw zorgpas en een lijstje met de medicijnen die u gebruikt mee, alstublieft.\nPatiënt: Dat doe ik. Dank u wel.",
+   "qs": [
+    {
+     "q": "Waarom belt de patiënt?",
+     "o": [
+      "Hij heeft al drie dagen hoofdpijn",
+      "Hij wil een recept verlengen",
+      "Hij wil een uitslag opvragen",
+      "Hij moet een afspraak verzetten"
+     ],
+     "c": "a",
+     "e": "Hij heeft sinds drie dagen hoofdpijn.",
+     "t": "detail"
+    },
+    {
+     "q": "Waarom kan de patiënt niet om half drie komen?",
+     "o": [
+      "Hij moet dan werken",
+      "Hij heeft een andere afspraak",
+      "Hij is dan nog onderweg",
+      "Hij is dan bij de apotheek"
+     ],
+     "c": "a",
+     "e": "De patiënt zegt dat hij dan moet werken.",
+     "t": "detail"
+    },
+    {
+     "q": "Hoe laat wordt de afspraak?",
+     "o": [
+      "Kwart over vier",
+      "Half drie",
+      "Vier uur",
+      "Half vijf"
+     ],
+     "c": "a",
+     "e": "De afspraak is om kwart over vier.",
+     "t": "detail"
+    },
+    {
+     "q": "Bij wie is de afspraak?",
+     "o": [
+      "Dokter Smit",
+      "Yusuf Demir",
+      "De assistente",
+      "Dokter Visser"
+     ],
+     "c": "a",
+     "e": "Het plekje is bij dokter Smit.",
+     "t": "detail"
+    },
+    {
+     "q": "Wat moet de patiënt meenemen?",
+     "o": [
+      "Zijn zorgpas en een lijst met medicijnen",
+      "Zijn paspoort en een recept",
+      "Zijn werkgeversverklaring",
+      "Zijn zorgverzekeringspolis en een foto"
+     ],
+     "c": "a",
+     "e": "De assistente vraagt om zorgpas en medicijnlijst.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "Fragment 2: Radio-interview over eten",
+   "passage": "Presentator: Vandaag te gast is voedingsdeskundige Lotte Bakker. Lotte, veel mensen willen gezonder eten. Waar beginnen ze het best?\nLotte: Bij de boodschappen. Wie thuis geen snoep en chips heeft liggen, eet er minder van. Ik raad aan om vooraf een boodschappenlijst te maken en niet met honger naar de supermarkt te gaan.\nPresentator: En hoe zit het met ontbijten? Dat wordt vaak overgeslagen.\nLotte: Ontbijten is niet voor iedereen noodzakelijk, maar wie het wel overslaat, moet oppassen dat hij later op de dag niet te veel gaat snacken. Een boterham met kaas en wat fruit is voor de meesten een prima begin.\nPresentator: Zijn er voedingsmiddelen die u afraadt?\nLotte: Ik ben geen voorstander van verboden. Het gaat om de hoeveelheid. Een stuk taart op een verjaardag is geen probleem. Een taartje elke dag wel.",
+   "qs": [
+    {
+     "q": "Waarover gaat het interview?",
+     "o": [
+      "Praktische tips om gezonder te eten",
+      "De geschiedenis van de voeding",
+      "Het openen van een restaurant",
+      "Een nieuw dieet voor sporters"
+     ],
+     "c": "a",
+     "e": "Het gaat om tips voor gezonder eten.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Waar begint gezond eten volgens Lotte?",
+     "o": [
+      "Bij de boodschappen",
+      "Bij het koken",
+      "Bij het sporten",
+      "Bij het ontbijt"
+     ],
+     "c": "a",
+     "e": "Ze zegt dat je bij de boodschappen begint.",
+     "t": "detail"
+    },
+    {
+     "q": "Wat raadt Lotte aan voor het winkelen?",
+     "o": [
+      "Een lijstje maken en niet met honger gaan",
+      "Alleen online bestellen",
+      "Alleen biologische producten kopen",
+      "Elke dag kleine boodschappen doen"
+     ],
+     "c": "a",
+     "e": "Een lijstje maken en niet met honger naar de winkel gaan.",
+     "t": "detail"
+    },
+    {
+     "q": "Wat vindt Lotte van het overslaan van het ontbijt?",
+     "o": [
+      "Het hoeft niet erg te zijn, maar pas op voor snacken later",
+      "Het is altijd schadelijk",
+      "Het is noodzakelijk voor iedereen",
+      "Het helpt om af te vallen"
+     ],
+     "c": "a",
+     "e": "Ze waarschuwt voor snacken later op de dag.",
+     "t": "inference"
+    },
+    {
+     "q": "Wat is haar mening over bepaalde voedingsmiddelen?",
+     "o": [
+      "Ze verbiedt niets, maar let op de hoeveelheid",
+      "Ze raadt alle zoetigheid af",
+      "Ze vindt taart gevaarlijk",
+      "Ze eet zelf geen fruit"
+     ],
+     "c": "a",
+     "e": "Ze is geen voorstander van verboden.",
+     "t": "attitude"
+    }
+   ]
+  },
+  {
+   "key": "l3",
+   "title": "Fragment 3: Voicemail van de school",
+   "passage": "Goedemiddag, u spreekt met Ilse Jansen van basisschool De Regenboog. Ik bel u over de ouderavond van volgende week donderdag. Door een lekkage in de aula kan de avond helaas niet in de school plaatsvinden. We hebben een nieuwe locatie gevonden: het wijkcentrum aan de Lindelaan. De aanvangstijd blijft acht uur, maar de zaal is al vanaf half acht open voor koffie en thee. Op de avond bespreken de leerkrachten de plannen voor het nieuwe schooljaar. Ouders die niet kunnen komen, kunnen de presentatie na afloop op onze website bekijken. U hoeft niets terug te bellen, tenzij u nog vragen heeft. Tot donderdag!",
+   "qs": [
+    {
+     "q": "Waarom belt Ilse Jansen?",
+     "o": [
+      "Om een wijziging in de ouderavond door te geven",
+      "Om een nieuwe leerkracht voor te stellen",
+      "Om huiswerk door te geven",
+      "Om een schoolreisje aan te kondigen"
+     ],
+     "c": "a",
+     "e": "Ze meldt dat de ouderavond op een andere plek is.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Waarom kan de ouderavond niet in de school zijn?",
+     "o": [
+      "Er is een lekkage in de aula",
+      "De school is gesloten",
+      "Er is een verbouwing",
+      "De aula is te klein"
+     ],
+     "c": "a",
+     "e": "Door een lekkage in de aula.",
+     "t": "detail"
+    },
+    {
+     "q": "Waar wordt de ouderavond gehouden?",
+     "o": [
+      "In het wijkcentrum aan de Lindelaan",
+      "In de gymzaal",
+      "In de bibliotheek",
+      "In een andere school"
+     ],
+     "c": "a",
+     "e": "Het wijkcentrum aan de Lindelaan.",
+     "t": "detail"
+    },
+    {
+     "q": "Hoe laat begint de avond?",
+     "o": [
+      "Om acht uur",
+      "Om half acht",
+      "Om zeven uur",
+      "Om half negen"
+     ],
+     "c": "a",
+     "e": "De aanvangstijd blijft acht uur.",
+     "t": "detail"
+    },
+    {
+     "q": "Wat kunnen ouders doen die niet kunnen komen?",
+     "o": [
+      "De presentatie op de website bekijken",
+      "Een kopie ophalen op school",
+      "Een afspraak maken met de leerkracht",
+      "Een brief schrijven"
+     ],
+     "c": "a",
+     "e": "Na afloop staat de presentatie online.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l4",
+   "title": "Fragment 4: Gesprek tussen collega's",
+   "passage": "Mark: Heb je even, Fatima? Ik wil het hebben over de planning van het project.\nFatima: Ja hoor. Is er iets mis?\nMark: Nou, we lopen een week achter. De leverancier heeft de onderdelen pas voor de twintigste beloofd, terwijl we ze voor de dertiende nodig hadden.\nFatima: Dat is vervelend. Kunnen we een andere leverancier vragen?\nMark: Dat heb ik geprobeerd, maar die is veel duurder, en we hebben geen extra budget.\nFatima: Dan moeten we de klant misschien informeren. Ik zou liever eerlijk zijn dan een week te laat opleveren zonder uitleg.\nMark: Ja, dat denk ik ook. Ik stel een mail op, en jij kijkt of we intussen met het testen kunnen beginnen?\nFatima: Goed plan. Ik begin morgenochtend.",
+   "qs": [
+    {
+     "q": "Wat is het probleem?",
+     "o": [
+      "Het project loopt vertraging op door een late levering",
+      "Het project is te duur",
+      "De klant wil iets anders",
+      "Er zijn te weinig medewerkers"
+     ],
+     "c": "a",
+     "e": "De leverancier levert pas op de twintigste.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Wanneer waren de onderdelen nodig?",
+     "o": [
+      "Op de dertiende",
+      "Op de twintigste",
+      "Op de zevende",
+      "Op de eerste"
+     ],
+     "c": "a",
+     "e": "Ze hadden ze voor de dertiende nodig.",
+     "t": "detail"
+    },
+    {
+     "q": "Waarom kiezen ze geen andere leverancier?",
+     "o": [
+      "Die is veel duurder en er is geen budget",
+      "Die levert niet op tijd",
+      "Die is niet betrouwbaar",
+      "Die zit te ver weg"
+     ],
+     "c": "a",
+     "e": "De andere leverancier is duurder.",
+     "t": "detail"
+    },
+    {
+     "q": "Wat besluiten ze met betrekking tot de klant?",
+     "o": [
+      "De klant eerlijk te informeren",
+      "De opleveringsdatum geheim te houden",
+      "Het project stop te zetten",
+      "De klant korting te geven"
+     ],
+     "c": "a",
+     "e": "Fatima wil liever eerlijk zijn.",
+     "t": "inference"
+    },
+    {
+     "q": "Wat gaat Fatima doen?",
+     "o": [
+      "Beginnen met testen",
+      "Een mail schrijven",
+      "De leverancier bellen",
+      "De klant bezoeken"
+     ],
+     "c": "a",
+     "e": "Zij kijkt of ze met testen kan beginnen.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l5",
+   "title": "Fragment 5: Lezing over slaap",
+   "passage": "Goedenavond, dames en heren. Vanavond wil ik het met u hebben over het belang van slaap. Een volwassene heeft gemiddeld zeven tot negen uur slaap per nacht nodig. Toch slaapt bijna een derde van de Nederlanders minder. Dat heeft gevolgen: wie te weinig slaapt, kan zich slechter concentreren, maakt meer fouten en heeft een grotere kans op overgewicht. Veel mensen denken dat ze een slaaptekort in het weekend kunnen inhalen, maar onderzoek laat zien dat dat maar gedeeltelijk lukt. Wat helpt wel? Regelmaat. Probeer elke dag rond dezelfde tijd naar bed te gaan en op te staan. Vermijd bovendien schermen in het uur voor het slapengaan, omdat het blauwe licht de aanmaak van het slaaphormoon remt.",
+   "qs": [
+    {
+     "q": "Waar gaat de lezing over?",
+     "o": [
+      "Het belang van voldoende en regelmatige slaap",
+      "De werking van slaappillen",
+      "Het ontstaan van overgewicht",
+      "De invloed van het weer op slaap"
+     ],
+     "c": "a",
+     "e": "De spreker bespreekt het belang van slaap.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Hoeveel slaap heeft een volwassene gemiddeld nodig?",
+     "o": [
+      "Zeven tot negen uur",
+      "Vijf tot zes uur",
+      "Zes tot zeven uur",
+      "Negen tot elf uur"
+     ],
+     "c": "a",
+     "e": "Zeven tot negen uur per nacht.",
+     "t": "detail"
+    },
+    {
+     "q": "Welk gevolg van slaaptekort wordt genoemd?",
+     "o": [
+      "Een grotere kans op overgewicht",
+      "Betere concentratie",
+      "Meer energie in de ochtend",
+      "Een lagere bloeddruk"
+     ],
+     "c": "a",
+     "e": "Het wordt genoemd dat de kans op overgewicht groter is.",
+     "t": "detail"
+    },
+    {
+     "q": "Wat zegt de spreker over het inhalen van slaap in het weekend?",
+     "o": [
+      "Dat lukt maar gedeeltelijk",
+      "Dat is de beste oplossing",
+      "Dat is schadelijk",
+      "Dat werkt alleen bij jongeren"
+     ],
+     "c": "a",
+     "e": "Onderzoek laat zien dat het maar gedeeltelijk lukt.",
+     "t": "inference"
+    },
+    {
+     "q": "Waarom moet je schermen vermijden voor het slapengaan?",
+     "o": [
+      "Het blauwe licht remt de aanmaak van het slaaphormoon",
+      "Het scherm maakt geluid",
+      "Schermen zijn slecht voor de ogen",
+      "Je gaat er te laat van naar bed"
+     ],
+     "c": "a",
+     "e": "Het blauwe licht remt het slaaphormoon.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l6",
+   "title": "Fragment 6: Gesprek op het gemeentehuis",
+   "passage": "Ambtenaar: Goedemorgen, waarmee kan ik u helpen?\nBurger: Goedemorgen. Ik ben vorige maand verhuisd van Breda naar Zwolle en ik wil mij graag laten inschrijven.\nAmbtenaar: Dan heeft u een verhuisbericht nodig. Hebt u uw huurcontract bij u?\nBurger: Ja, hier. En mijn paspoort natuurlijk.\nAmbtenaar: Dank u. Wacht, er klopt iets niet. U bent al meer dan vijf dagen na de verhuizing, en dat had u binnen vijf dagen moeten doen. Maar het is geen groot probleem, er volgt geen boete als u dit nu regelt.\nBurger: Gelukkig! En hoe lang duurt het voor ik bevestiging krijg?\nAmbtenaar: Binnen twee weken ontvangt u een brief op uw nieuwe adres. Daarna kunt u ook uw nieuwe rijbewijs aanvragen, als u dat wilt.",
+   "qs": [
+    {
+     "q": "Waarvoor komt de man naar het gemeentehuis?",
+     "o": [
+      "Om zich in te schrijven na een verhuizing",
+      "Om een rijbewijs aan te vragen",
+      "Om een huurcontract te laten controleren",
+      "Om een boete te betalen"
+     ],
+     "c": "a",
+     "e": "Hij wil zich laten inschrijven op zijn nieuwe adres.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Waar woonde de man eerder?",
+     "o": [
+      "In Breda",
+      "In Zwolle",
+      "In Utrecht",
+      "In Rotterdam"
+     ],
+     "c": "a",
+     "e": "Hij is verhuisd van Breda naar Zwolle.",
+     "t": "detail"
+    },
+    {
+     "q": "Welke documenten heeft hij bij zich?",
+     "o": [
+      "Zijn huurcontract en zijn paspoort",
+      "Zijn rijbewijs en zijn paspoort",
+      "Zijn zorgpas en zijn huurcontract",
+      "Zijn verhuisbericht en zijn rijbewijs"
+     ],
+     "c": "a",
+     "e": "Hij heeft zijn huurcontract en paspoort.",
+     "t": "detail"
+    },
+    {
+     "q": "Wat is het probleem?",
+     "o": [
+      "Hij heeft zich te laat gemeld",
+      "Hij heeft zijn paspoort niet bij zich",
+      "Zijn huurcontract is verlopen",
+      "Hij woont niet in Zwolle"
+     ],
+     "c": "a",
+     "e": "De ambtenaar zegt dat hij zich binnen vijf dagen had moeten melden.",
+     "t": "inference"
+    },
+    {
+     "q": "Wat gebeurt er binnen twee weken?",
+     "o": [
+      "Hij ontvangt een brief op zijn nieuwe adres",
+      "Hij krijgt een boete",
+      "Hij krijgt zijn nieuwe rijbewijs",
+      "Hij moet terugkomen"
+     ],
+     "c": "a",
+     "e": "Binnen twee weken komt een brief.",
+     "t": "detail"
+    }
+   ]
+  }
+ ]
+}

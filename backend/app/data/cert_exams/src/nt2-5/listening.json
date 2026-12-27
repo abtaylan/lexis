@@ -1,0 +1,406 @@
+{
+ "groups": [
+  {
+   "key": "l1",
+   "title": "Fragment 1: Bij de tandarts",
+   "passage": "Assistente: Tandartspraktijk Smile, goedemorgen.\nPatiënt: Goedemorgen, ik heb sinds gisteren erge kiespijn en wil graag zo snel mogelijk langskomen.\nAssistente: Heeft u last van een gezwollen wang of koorts?\nPatiënt: Een beetje gezwollen, maar geen koorts.\nAssistente: Dan kunt u vanmiddag om drie uur terecht bij tandarts Brouwer. Het is een spoedafspraak, dus er is weinig tijd voor een volledige controle.\nPatiënt: Dat is prima. Wat kost zo'n afspraak?\nAssistente: Dat hangt af van de behandeling. Als u aanvullend verzekerd bent, wordt een deel vergoed. Neemt u uw verzekeringspas mee?\nPatiënt: Ja, die heb ik. Dank u wel.",
+   "qs": [
+    {
+     "q": "Waarom belt de patiënt?",
+     "o": [
+      "Hij wil een spoedafspraak vanwege kiespijn",
+      "Hij wil een controle voor zijn kind",
+      "Hij wil een afspraak annuleren",
+      "Hij wil zijn rekening betalen"
+     ],
+     "c": "a",
+     "e": "De patiënt heeft erge kiespijn.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Sinds wanneer heeft hij pijn?",
+     "o": [
+      "Sinds gisteren",
+      "Sinds een week",
+      "Sinds vanochtend",
+      "Sinds twee maanden"
+     ],
+     "c": "a",
+     "e": "Hij heeft sinds gisteren last.",
+     "t": "detail"
+    },
+    {
+     "q": "Wanneer is de afspraak?",
+     "o": [
+      "Vanmiddag om drie uur",
+      "Morgen om negen uur",
+      "Vanavond om zeven uur",
+      "Volgende week"
+     ],
+     "c": "a",
+     "e": "De spoedafspraak is vanmiddag om drie uur.",
+     "t": "detail"
+    },
+    {
+     "q": "Bij wie is de afspraak?",
+     "o": [
+      "Tandarts Brouwer",
+      "Tandarts Smile",
+      "De assistente",
+      "Tandarts Jansen"
+     ],
+     "c": "a",
+     "e": "Het is een afspraak bij tandarts Brouwer.",
+     "t": "detail"
+    },
+    {
+     "q": "Wat moet de patiënt meenemen?",
+     "o": [
+      "Zijn verzekeringspas",
+      "Een verwijsbrief",
+      "Zijn paspoort",
+      "Röntgenfoto's"
+     ],
+     "c": "a",
+     "e": "Hij moet zijn verzekeringspas meenemen.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "Fragment 2: Kinderopvang",
+   "passage": "Medewerker: Welkom bij kinderdagverblijf De Zonnebloem. U wilt uw zoon inschrijven?\nOuder: Ja, hij is acht maanden en ik begin over twee maanden weer met werken. Hoeveel dagen per week hebben jullie plaats?\nMedewerker: Wij bieden opvang van maandag tot en met vrijdag, van half acht tot half zes. Voor drie dagen per week hebben we op dit moment een plek vanaf november.\nOuder: Dat is net te laat. Is er een wachtlijst?\nMedewerker: Ja, u kunt zich nu inschrijven en dan houden wij u op de hoogte. Er zijn geen kosten voor de inschrijving.\nOuder: Wat kost de opvang per uur?\nMedewerker: Negen euro vijftig. Mogelijk komt u in aanmerking voor kinderopvangtoeslag van de Belastingdienst. Dat kunt u zelf aanvragen.",
+   "qs": [
+    {
+     "q": "Waarom komt de ouder bij het kinderdagverblijf?",
+     "o": [
+      "Om haar zoon in te schrijven",
+      "Om een klacht in te dienen",
+      "Om een baan te zoeken",
+      "Om informatie over school te vragen"
+     ],
+     "c": "a",
+     "e": "Zij wil haar zoon inschrijven.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Hoe oud is de zoon?",
+     "o": [
+      "Acht maanden",
+      "Twee jaar",
+      "Drie maanden",
+      "Een jaar"
+     ],
+     "c": "a",
+     "e": "Hij is acht maanden. Dit blijkt uit de tekst.",
+     "t": "detail"
+    },
+    {
+     "q": "Waarom is er een probleem met de plek?",
+     "o": [
+      "Er is pas vanaf november plek, terwijl zij eerder begint",
+      "Er is geen plek",
+      "De opvang is te duur",
+      "De opvang is alleen in het weekend"
+     ],
+     "c": "a",
+     "e": "De plek is net te laat voor haar werk.",
+     "t": "detail"
+    },
+    {
+     "q": "Wat kost de opvang per uur?",
+     "o": [
+      "Negen euro vijftig",
+      "Zeven euro",
+      "Twaalf euro",
+      "Vijf euro"
+     ],
+     "c": "a",
+     "e": "Het uurtarief is 9,50. Dit blijkt uit de tekst.",
+     "t": "detail"
+    },
+    {
+     "q": "Wat kan de ouder zelf aanvragen?",
+     "o": [
+      "Kinderopvangtoeslag",
+      "Een korting op het uurtarief",
+      "Een extra dag opvang",
+      "Een rondleiding"
+     ],
+     "c": "a",
+     "e": "Kinderopvangtoeslag moet zij zelf aanvragen.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l3",
+   "title": "Fragment 3: Radio over een nieuwe wet",
+   "passage": "Presentator: Vanaf 1 januari geldt er een nieuwe wet voor fietsers. Wetgeving-expert Paul Kok legt uit wat er verandert. Paul?\nPaul: Het belangrijkste is dat fietsen met een lamp die niet werkt, direct een boete van vijfenzestig euro kunnen opleveren, terwijl agenten vroeger vaak alleen waarschuwden. Ook bellen op de fiets wordt strenger aangepakt: de boete stijgt van honderd naar tweehonderd euro.\nPresentator: Waarom die verscherping?\nPaul: Het aantal ongelukken met fietsers is de afgelopen jaren gestegen, vooral doordat mensen afgeleid zijn door hun telefoon. Daarnaast willen gemeenten zorgen voor veiliger fietspaden in de donkere maanden.\nPresentator: Zijn er uitzonderingen?\nPaul: Voor kinderen onder de twaalf geldt de boete niet, maar hun ouders worden wel aangesproken. De politie wil vooral voorlichting geven.",
+   "qs": [
+    {
+     "q": "Waar gaat het item over?",
+     "o": [
+      "Een nieuwe wet met strengere regels voor fietsers",
+      "Een nieuwe fietsenstalling",
+      "De verkoop van fietsen",
+      "De aanleg van fietspaden"
+     ],
+     "c": "a",
+     "e": "Het gaat om strengere fietsregels.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Wat is de boete voor een kapotte lamp?",
+     "o": [
+      "Vijfenzestig euro",
+      "Tweehonderd euro",
+      "Honderd euro",
+      "Vijftig euro"
+     ],
+     "c": "a",
+     "e": "De boete is 65 euro. Dit blijkt uit de tekst.",
+     "t": "detail"
+    },
+    {
+     "q": "Hoeveel bedraagt de boete voor bellen op de fiets voortaan?",
+     "o": [
+      "Tweehonderd euro",
+      "Honderd euro",
+      "Vijfenzestig euro",
+      "Driehonderd euro"
+     ],
+     "c": "a",
+     "e": "De boete stijgt naar tweehonderd euro.",
+     "t": "detail"
+    },
+    {
+     "q": "Waarom wordt de wet aangescherpt?",
+     "o": [
+      "Het aantal fietsongelukken is gestegen door afleiding",
+      "Er zijn te weinig agenten",
+      "De fietspaden zijn te smal",
+      "Er zijn te veel fietsen"
+     ],
+     "c": "a",
+     "e": "De ongelukken nemen toe door telefoons.",
+     "t": "inference"
+    },
+    {
+     "q": "Wat geldt voor kinderen onder de twaalf?",
+     "o": [
+      "De boete geldt niet, maar hun ouders worden aangesproken",
+      "Ze krijgen een lagere boete",
+      "Ze mogen niet fietsen",
+      "Ze krijgen een waarschuwing"
+     ],
+     "c": "a",
+     "e": "Voor hen geldt de boete niet.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l4",
+   "title": "Fragment 4: Collega's over de lunchpauze",
+   "passage": "Jeroen: Heb jij ook het gevoel dat we de laatste tijd nauwelijks nog pauze nemen?\nMina: Ja, ik eet mijn brood meestal achter mijn bureau. Er is simpelweg te veel werk, sinds Lotte weg is.\nJeroen: Ik las dat mensen die echt pauze nemen, juist productiever zijn. Zullen we afspreken dat we elke dag samen buiten lunchen?\nMina: Goed idee, maar dan moet de teamleider akkoord gaan, want de klantenservice moet bereikbaar zijn.\nJeroen: Dan wisselen we af. De ene week jij en ik, de andere week de rest van het team.\nMina: Dat klinkt eerlijk. Ik vraag het zo aan Karin. Misschien kan ze ook iemand van de afdeling Planning inschakelen om ons te helpen met de drukte.",
+   "qs": [
+    {
+     "q": "Waarover praten Jeroen en Mina?",
+     "o": [
+      "Het nemen van een goede lunchpauze",
+      "Een nieuw bedrijfsrestaurant",
+      "Een vakantieplanning",
+      "Een klacht over een klant"
+     ],
+     "c": "a",
+     "e": "Zij willen vaker echt pauze nemen.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Waarom nemen ze weinig pauze?",
+     "o": [
+      "Er is te veel werk sinds Lotte weg is",
+      "Er is geen kantine",
+      "Hun baas verbiedt het",
+      "Ze willen eerder naar huis"
+     ],
+     "c": "a",
+     "e": "Er is te veel werk door het vertrek van Lotte.",
+     "t": "detail"
+    },
+    {
+     "q": "Waarom moet de teamleider akkoord gaan?",
+     "o": [
+      "De klantenservice moet bereikbaar blijven",
+      "Het kost geld",
+      "Het is tegen de regels",
+      "Er is geen plek"
+     ],
+     "c": "a",
+     "e": "De klantenservice moet bereikbaar zijn.",
+     "t": "detail"
+    },
+    {
+     "q": "Wat stelt Jeroen voor?",
+     "o": [
+      "Om de beurt buiten lunchen met het team",
+      "Elke dag later beginnen",
+      "Een extra pauze inplannen",
+      "Een nieuwe collega zoeken"
+     ],
+     "c": "a",
+     "e": "Zij wisselen af met de rest van het team.",
+     "t": "detail"
+    },
+    {
+     "q": "Wat gaat Mina doen?",
+     "o": [
+      "Het aan Karin vragen",
+      "Een mail schrijven aan de directie",
+      "Lotte bellen",
+      "Een afspraak maken met Planning"
+     ],
+     "c": "a",
+     "e": "Zij vraagt het aan Karin.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l5",
+   "title": "Fragment 5: Lezing over stadsnatuur",
+   "passage": "Goedemiddag allemaal. Wie denkt aan natuur, denkt vaak aan bossen en duinen, maar ook in de stad is er meer natuur dan we denken. Parken, tuinen en zelfs bermen zijn leefgebied voor vogels, egels en insecten. Het aantal soorten in de stad kan zelfs groter zijn dan op het platteland, omdat het daar vaak monotoon is door intensieve landbouw. Toch staat de stadsnatuur onder druk door verharding en het verdwijnen van groen. Wat kunnen bewoners doen? Een tuin met inheemse planten aanleggen, minder maaien en geen bestrijdingsmiddelen gebruiken. Ook een kleine vijver of een insectenhotel helpt. Gemeenten kunnen bijdragen door bermen later te maaien en bomen te planten. Samen kunnen we de stad groener en gezonder maken.",
+   "qs": [
+    {
+     "q": "Waar gaat de lezing over?",
+     "o": [
+      "Het belang en de bescherming van natuur in de stad",
+      "De landbouw in Nederland",
+      "Het ontwerp van parken",
+      "De geschiedenis van bossen"
+     ],
+     "c": "a",
+     "e": "De spreker praat over stadsnatuur.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Waarom kan het aantal soorten in de stad groter zijn dan op het platteland?",
+     "o": [
+      "Het platteland is vaak monotoon door intensieve landbouw",
+      "In de stad is meer water",
+      "Er zijn meer bossen",
+      "De stad is warmer"
+     ],
+     "c": "a",
+     "e": "Intensieve landbouw maakt het platteland monotoon.",
+     "t": "detail"
+    },
+    {
+     "q": "Wat bedreigt de stadsnatuur?",
+     "o": [
+      "Verharding en het verdwijnen van groen",
+      "Te veel vogels",
+      "Te veel regen",
+      "Het gebruik van fietsen"
+     ],
+     "c": "a",
+     "e": "De natuur staat onder druk door verharding en minder groen.",
+     "t": "detail"
+    },
+    {
+     "q": "Welk advies geeft de spreker aan bewoners niet?",
+     "o": [
+      "Meer water geven aan de tuin",
+      "Inheemse planten aanleggen",
+      "Minder maaien",
+      "Geen bestrijdingsmiddelen gebruiken"
+     ],
+     "c": "a",
+     "e": "Het advies om meer water te geven wordt niet genoemd.",
+     "t": "detail"
+    },
+    {
+     "q": "Wat kunnen gemeenten doen?",
+     "o": [
+      "Bermen later maaien en bomen planten",
+      "Parken sluiten",
+      "Meer straten aanleggen",
+      "Bewoners verbieden te tuinieren"
+     ],
+     "c": "a",
+     "e": "Zij kunnen later maaien en bomen planten.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l6",
+   "title": "Fragment 6: Aangifte bij de politie",
+   "passage": "Agent: Goedemiddag, wat kan ik voor u doen?\nBurger: Mijn fiets is gisteravond gestolen. Ik had hem aan een lantaarnpaal vastgemaakt bij het station.\nAgent: Wat voor fiets was het?\nBurger: Een zwarte damesfiets van het merk Gazelle, met een rode fietstas. Ik heb het frame- en sleutelnummer bij me.\nAgent: Dat is handig. Weet u hoe laat u hem hebt neergezet?\nBurger: Rond half zes, en ik kwam om half twaalf terug. Toen was hij weg, alleen het slot lag er nog.\nAgent: U kunt direct aangifte doen. Ik adviseer u ook om het slot te bewaren als bewijs. Met een aangiftenummer kunt u een vergoeding aanvragen bij uw verzekering.\nBurger: Dank u. Is er kans dat hij terugkomt?\nAgent: Helaas is die kans klein, maar we houden de gestolen fietsen in de gaten.",
+   "qs": [
+    {
+     "q": "Waarom is de burger bij de politie?",
+     "o": [
+      "Om aangifte te doen van een gestolen fiets",
+      "Om een verloren portemonnee te melden",
+      "Om een boete te betalen",
+      "Om een vergunning aan te vragen"
+     ],
+     "c": "a",
+     "e": "Zijn fiets is gestolen. Dit blijkt uit de tekst.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Waar stond de fiets?",
+     "o": [
+      "Vastgemaakt aan een lantaarnpaal bij het station",
+      "In een stalling",
+      "Voor zijn huis",
+      "Bij zijn werk"
+     ],
+     "c": "a",
+     "e": "De fiets stond bij het station.",
+     "t": "detail"
+    },
+    {
+     "q": "Wat voor fiets was het?",
+     "o": [
+      "Een zwarte damesfiets van Gazelle met een rode tas",
+      "Een rode herenfiets",
+      "Een blauwe racefiets",
+      "Een witte bakfiets"
+     ],
+     "c": "a",
+     "e": "Het ging om een zwarte damesfiets.",
+     "t": "detail"
+    },
+    {
+     "q": "Wat adviseert de agent met het slot te doen?",
+     "o": [
+      "Het bewaren als bewijs",
+      "Het weggooien",
+      "Het verkopen",
+      "Het naar het station brengen"
+     ],
+     "c": "a",
+     "e": "Het slot is bewijs. Dit blijkt uit de tekst.",
+     "t": "detail"
+    },
+    {
+     "q": "Waarvoor heeft de burger het aangiftenummer nodig?",
+     "o": [
+      "Voor een vergoeding bij zijn verzekering",
+      "Voor een nieuw slot",
+      "Voor een nieuwe fiets bij de politie",
+      "Voor een boete"
+     ],
+     "c": "a",
+     "e": "Met een aangiftenummer kan hij een vergoeding aanvragen.",
+     "t": "inference"
+    }
+   ]
+  }
+ ]
+}

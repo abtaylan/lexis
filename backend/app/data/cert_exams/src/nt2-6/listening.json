@@ -1,0 +1,406 @@
+{
+ "groups": [
+  {
+   "key": "l1",
+   "title": "Fragment 1: Bij de kapper",
+   "passage": "Kapper: Goedemiddag, wat kan ik voor u doen?\nKlant: Ik wil mijn haar laten knippen, maar ik ben er niet zeker van hoe. Het is nu te lang en het zit steeds in de weg.\nKapper: Wilt u het ongeveer tien centimeter korter?\nKlant: Ja, maar niet te kort. Misschien tot net op de schouders.\nKapper: Dan stel ik voor dat we er ook wat laagjes in knippen, zodat het wat meer volume krijgt. Wilt u het ook laten wassen?\nKlant: Graag. Hoe lang duurt het?\nKapper: Ongeveer drie kwartier. Een knipbeurt kost vierenveertig euro, inclusief wassen en föhnen.\nKlant: Goed. En kan ik eventueel een afspraak maken voor volgende maand?\nKapper: Natuurlijk, ik kijk even in de agenda.",
+   "qs": [
+    {
+     "q": "Wat wil de klant?",
+     "o": [
+      "Zijn haar laten knippen",
+      "Zijn haar laten verven",
+      "Een product kopen",
+      "Een afspraak annuleren"
+     ],
+     "c": "a",
+     "e": "De klant wil een knipbeurt.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Waarom wil de klant zijn haar knippen?",
+     "o": [
+      "Het is te lang en zit in de weg",
+      "Hij heeft een feest",
+      "Hij heeft een sollicitatie",
+      "Hij wil een nieuwe look"
+     ],
+     "c": "a",
+     "e": "Het haar zit steeds in de weg.",
+     "t": "detail"
+    },
+    {
+     "q": "Hoeveel korter wil de klant het haar?",
+     "o": [
+      "Ongeveer tien centimeter",
+      "Een paar centimeter",
+      "Twintig centimeter",
+      "Helemaal kort"
+     ],
+     "c": "a",
+     "e": "Ongeveer tien centimeter.",
+     "t": "detail"
+    },
+    {
+     "q": "Wat kost een knipbeurt?",
+     "o": [
+      "Vierenveertig euro",
+      "Veertien euro",
+      "Vierentwintig euro",
+      "Vierenzestig euro"
+     ],
+     "c": "a",
+     "e": "Het kost 44 euro inclusief wassen en föhnen.",
+     "t": "detail"
+    },
+    {
+     "q": "Wat vraagt de klant aan het eind?",
+     "o": [
+      "Een afspraak voor volgende maand",
+      "Een korting",
+      "Een product",
+      "Een ander tijdstip"
+     ],
+     "c": "a",
+     "e": "Hij wil een afspraak voor volgende maand.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "Fragment 2: Bij de garage",
+   "passage": "Monteur: Goedemorgen, wat is er met uw auto?\nKlant: Hij maakt een raar geluid als ik rem, en het remlicht op het dashboard brandt sinds gisteren.\nMonteur: Dat klinkt als versleten remblokken. Daar moet ik direct naar kijken, want rijden met versleten remmen is gevaarlijk.\nKlant: Hoeveel kost dat ongeveer?\nMonteur: Als het alleen om de remblokken gaat, ongeveer honderdvijftig euro. Maar als de remschijven ook versleten zijn, komt er een paar honderd euro bij.\nKlant: Mag ik de auto vandaag nog terug?\nMonteur: Als ik de onderdelen op voorraad heb, kan het vanmiddag klaar zijn. Anders moet ik ze bestellen en duurt het twee dagen.\nKlant: Dan laat ik hem hier. Kan ik in de tussentijd een leenauto krijgen?\nMonteur: Dat kost dertig euro per dag.",
+   "qs": [
+    {
+     "q": "Wat is er aan de hand?",
+     "o": [
+      "Er is een probleem met de remmen van de auto",
+      "De auto start niet",
+      "De banden zijn lek",
+      "De motor is oververhit"
+     ],
+     "c": "a",
+     "e": "Er is een geluid bij het remmen.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Wat vermoedt de monteur?",
+     "o": [
+      "De remblokken zijn versleten",
+      "De accu is leeg",
+      "De remvloeistof is op",
+      "De motor is kapot"
+     ],
+     "c": "a",
+     "e": "Hij denkt aan versleten remblokken.",
+     "t": "detail"
+    },
+    {
+     "q": "Hoeveel kosten alleen de remblokken ongeveer?",
+     "o": [
+      "Honderdvijftig euro",
+      "Vijftig euro",
+      "Driehonderd euro",
+      "Tweehonderd euro"
+     ],
+     "c": "a",
+     "e": "Dat kost ongeveer 150 euro.",
+     "t": "detail"
+    },
+    {
+     "q": "Wanneer kan de auto klaar zijn?",
+     "o": [
+      "Vanmiddag, of over twee dagen als onderdelen besteld moeten worden",
+      "Morgen",
+      "Volgende week",
+      "Binnen een uur"
+     ],
+     "c": "a",
+     "e": "Het hangt af van de voorraad.",
+     "t": "detail"
+    },
+    {
+     "q": "Wat kost een leenauto?",
+     "o": [
+      "Dertig euro per dag",
+      "Vijftien euro per dag",
+      "Het is gratis",
+      "Honderd euro per week"
+     ],
+     "c": "a",
+     "e": "Een leenauto kost dertig euro per dag.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l3",
+   "title": "Fragment 3: Radio over vakantiedrukte",
+   "passage": "Presentator: Het begint weer: de zomervakantie. Verkeersdeskundige Sandra Meijer, wanneer verwacht u de meeste files?\nSandra: Op zaterdag, vooral in de ochtend. Dan vertrekken veel mensen vanuit de drie noordelijke regio's, waar de vakanties dit jaar tegelijk beginnen. We verwachten files tot wel honderdvijftig kilometer.\nPresentator: Wat adviseert u reizigers?\nSandra: Probeer buiten de spits te rijden. Vertrek 's nachts of op een doordeweekse dag. Controleer ook vooraf uw auto en neem voldoende water mee, want bij warm weer kan stilstaan in de file gevaarlijk zijn.\nPresentator: En voor wie met de trein gaat?\nSandra: Ook de treinen zullen drukker zijn dan normaal. Reserveer zoveel mogelijk een zitplaats en kijk voor vertrek op de reisplanner of er werkzaamheden zijn.",
+   "qs": [
+    {
+     "q": "Waar gaat het item over?",
+     "o": [
+      "Verkeersdrukte aan het begin van de zomervakantie",
+      "Het weer in de zomer",
+      "Nieuwe wegen",
+      "De prijs van brandstof"
+     ],
+     "c": "a",
+     "e": "Het gaat om files in de zomervakantie.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Wanneer verwacht Sandra de meeste files?",
+     "o": [
+      "Op zaterdagochtend",
+      "Op vrijdagavond",
+      "Op maandagmiddag",
+      "Op zondagavond"
+     ],
+     "c": "a",
+     "e": "Zij verwacht vooral zaterdagochtend.",
+     "t": "detail"
+    },
+    {
+     "q": "Hoe lang kunnen de files worden?",
+     "o": [
+      "Tot wel honderdvijftig kilometer",
+      "Tot vijftig kilometer",
+      "Tot vijfhonderd kilometer",
+      "Tot tien kilometer"
+     ],
+     "c": "a",
+     "e": "Er zijn files tot 150 kilometer.",
+     "t": "detail"
+    },
+    {
+     "q": "Wat adviseert Sandra automobilisten?",
+     "o": [
+      "Buiten de spits rijden en water meenemen",
+      "Zoveel mogelijk rijden overdag",
+      "Een nieuwe route kiezen",
+      "Thuis blijven"
+     ],
+     "c": "a",
+     "e": "Zij raadt aan buiten de spits te rijden.",
+     "t": "detail"
+    },
+    {
+     "q": "Wat adviseert Sandra treinreizigers?",
+     "o": [
+      "Een zitplaats reserveren en de reisplanner raadplegen",
+      "Een dag later reizen",
+      "Een andere vervoerder kiezen",
+      "Een fiets meenemen"
+     ],
+     "c": "a",
+     "e": "Zij adviseert reserveren en de reisplanner controleren.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l4",
+   "title": "Fragment 4: Gesprek over werkdruk",
+   "passage": "Leidinggevende: Dag Samira, fijn dat je even tijd hebt. Ik merk dat je de laatste tijd veel overuren maakt.\nSamira: Ja, dat klopt. Sinds het team kleiner is geworden, heb ik veel extra taken erbij.\nLeidinggevende: Dat wil ik niet. Welke taken kunnen we volgens jou beter verdelen?\nSamira: De administratie en de offertes. Dat kost me samen zo'n tien uur per week.\nLeidinggevende: Ik kan de administratie laten doen door een tijdelijke kracht. De offertes moeten bij jou blijven, want jij kent de klanten het best.\nSamira: Dat is al een flinke verlichting. Ik zou ook graag mijn overuren opnemen als vrije dagen.\nLeidinggevende: Dat is geen probleem. Dan plannen we volgende week een middag in waarin jij vrij bent. En over een maand praten we opnieuw hoe het gaat.",
+   "qs": [
+    {
+     "q": "Waarover praten Samira en haar leidinggevende?",
+     "o": [
+      "De werkdruk van Samira",
+      "Een promotie",
+      "Een nieuw project",
+      "Een klacht van een klant"
+     ],
+     "c": "a",
+     "e": "Het gaat om de werkdruk. Dit blijkt uit de tekst.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Waarom heeft Samira extra taken?",
+     "o": [
+      "Het team is kleiner geworden",
+      "Ze heeft een nieuwe functie",
+      "Ze werkt langer bij het bedrijf",
+      "Ze wil meer verdienen"
+     ],
+     "c": "a",
+     "e": "Het team is verkleind. Dit blijkt uit de tekst.",
+     "t": "detail"
+    },
+    {
+     "q": "Welke taken kosten haar het meest tijd?",
+     "o": [
+      "De administratie en de offertes",
+      "De klantcontacten",
+      "De vergaderingen",
+      "De rapporten"
+     ],
+     "c": "a",
+     "e": "Samen ongeveer tien uur per week.",
+     "t": "detail"
+    },
+    {
+     "q": "Wat gebeurt er met de administratie?",
+     "o": [
+      "Een tijdelijke kracht gaat het doen",
+      "Samira blijft het doen",
+      "Een collega neemt het over",
+      "Het wordt geschrapt"
+     ],
+     "c": "a",
+     "e": "De leidinggevende regelt een tijdelijke kracht.",
+     "t": "detail"
+    },
+    {
+     "q": "Wat gebeurt er met de overuren van Samira?",
+     "o": [
+      "Ze kan ze opnemen als vrije dagen",
+      "Ze worden uitbetaald",
+      "Ze vervallen",
+      "Ze worden bijgeschreven"
+     ],
+     "c": "a",
+     "e": "Ze mag ze opnemen. Dit blijkt uit de tekst.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l5",
+   "title": "Fragment 5: Lezing over bijen",
+   "passage": "Goedemiddag. Bijen zijn van groot belang voor onze voedselvoorziening, want ongeveer een derde van wat we eten is afhankelijk van bestuiving door insecten. Toch gaat het slecht met de bijen. In Nederland is de helft van de wilde bijensoorten bedreigd. De belangrijkste oorzaken zijn het verdwijnen van bloemrijke gebieden en het gebruik van bestrijdingsmiddelen in de landbouw. Ook de klimaatverandering speelt een rol, omdat bloemen soms eerder of later bloeien dan de bijen actief zijn. Wat kunnen we doen? Zaai bloemen in uw tuin en op uw balkon, laat een stukje gras onbemaaid en gebruik geen gif. Ook gemeenten kunnen helpen door bermen bloemrijk te maken. Zo kunnen we voorkomen dat bijen verdwijnen.",
+   "qs": [
+    {
+     "q": "Waar gaat de lezing over?",
+     "o": [
+      "Het belang en de bedreiging van bijen",
+      "De honingproductie",
+      "Het houden van bijen",
+      "De geschiedenis van de landbouw"
+     ],
+     "c": "a",
+     "e": "Het gaat om de achteruitgang van bijen.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Hoeveel van ons voedsel is afhankelijk van bestuiving?",
+     "o": [
+      "Ongeveer een derde",
+      "Ongeveer de helft",
+      "Ongeveer een tiende",
+      "Bijna alles"
+     ],
+     "c": "a",
+     "e": "Een derde van ons voedsel.",
+     "t": "detail"
+    },
+    {
+     "q": "Hoeveel van de wilde bijensoorten is bedreigd?",
+     "o": [
+      "De helft",
+      "Een kwart",
+      "Bijna alle",
+      "Een tiende"
+     ],
+     "c": "a",
+     "e": "De helft is bedreigd. Dit blijkt uit de tekst.",
+     "t": "detail"
+    },
+    {
+     "q": "Wat is een oorzaak van de achteruitgang?",
+     "o": [
+      "Het verdwijnen van bloemrijke gebieden",
+      "De stijgende prijs van honing",
+      "Te veel imkers",
+      "Te veel regen"
+     ],
+     "c": "a",
+     "e": "Bloemrijke gebieden verdwijnen.",
+     "t": "detail"
+    },
+    {
+     "q": "Wat kan iemand met een tuin doen?",
+     "o": [
+      "Bloemen zaaien en geen gif gebruiken",
+      "Meer gras maaien",
+      "Bijenkasten kopen",
+      "Bomen kappen"
+     ],
+     "c": "a",
+     "e": "Hij kan bloemen zaaien en geen gif gebruiken.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l6",
+   "title": "Fragment 6: Inschrijving op een school",
+   "passage": "Medewerker: Goedemorgen, welkom op onze middelbare school. U wilt uw dochter inschrijven?\nOuder: Ja, zij zit nu in groep acht en wil naar havo/vwo. Wat moet ik doen?\nMedewerker: U heeft het schooladvies van de basisschool nodig. Dat komt in februari. Daarna kunt u haar tussen 1 en 15 maart aanmelden via ons formulier.\nOuder: Is er een toelatingstest?\nMedewerker: Nee, wij kijken naar het advies en het gesprek met de ouders. Er is wel een kennismakingsdag in januari, waar u alles kunt zien.\nOuder: En de kosten?\nMedewerker: Het onderwijs is gratis, maar we vragen een vrijwillige ouderbijdrage van honderdtwintig euro per jaar voor excursies. Voor gezinnen met een laag inkomen is er een regeling.\nOuder: Prima. Kan ik nu al een afspraak maken voor januari?",
+   "qs": [
+    {
+     "q": "Waarom komt de ouder naar de school?",
+     "o": [
+      "Om haar dochter in te schrijven",
+      "Om te klagen over een leraar",
+      "Om een baan te zoeken",
+      "Om het schoolgeld te betalen"
+     ],
+     "c": "a",
+     "e": "Zij wil haar dochter inschrijven.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Wanneer komt het schooladvies?",
+     "o": [
+      "In februari",
+      "In januari",
+      "In maart",
+      "In juni"
+     ],
+     "c": "a",
+     "e": "Het advies komt in februari.",
+     "t": "detail"
+    },
+    {
+     "q": "Wanneer kan de dochter worden aangemeld?",
+     "o": [
+      "Tussen 1 en 15 maart",
+      "In januari",
+      "In april",
+      "Het hele jaar"
+     ],
+     "c": "a",
+     "e": "Aanmelden kan tussen 1 en 15 maart.",
+     "t": "detail"
+    },
+    {
+     "q": "Is er een toelatingstest?",
+     "o": [
+      "Nee, de school kijkt naar het advies en het gesprek",
+      "Ja, in februari",
+      "Ja, in maart",
+      "Ja, op de kennismakingsdag"
+     ],
+     "c": "a",
+     "e": "Er is geen test. Dit blijkt uit de tekst.",
+     "t": "detail"
+    },
+    {
+     "q": "Wat kost de ouderbijdrage?",
+     "o": [
+      "Honderdtwintig euro per jaar, vrijwillig",
+      "Honderdtwintig euro per maand",
+      "Niets",
+      "Driehonderd euro per jaar, verplicht"
+     ],
+     "c": "a",
+     "e": "De bijdrage is vrijwillig, 120 euro per jaar.",
+     "t": "detail"
+    }
+   ]
+  }
+ ]
+}

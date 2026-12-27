@@ -1,0 +1,80 @@
+=== l1 | Fragment 1: Bij de bank
+Medewerker: Goedemiddag, wat kan ik voor u doen?
+Klant: Goedemiddag. Ik wil graag een spaarrekening openen voor mijn dochter. Ze wordt volgende maand tien.
+Medewerker: Dat kan. Voor een kinderspaarrekening heb ik uw identiteitsbewijs en het burgerservicenummer van uw dochter nodig.
+Klant: Dat heb ik bij me. Wat is de rente?
+Medewerker: Die is op dit moment 1,5 procent. Het geld blijft van uw dochter, maar u kunt als ouder beslissen over opnames tot haar achttiende.
+Klant: En zijn er kosten?
+Medewerker: Nee, de rekening is gratis. Ze krijgt wel een eigen pasje, zodat ze kan leren omgaan met geld.
+---
+Q|main_idea|a|Waarvoor komt de klant naar de bank?|Om een spaarrekening voor zijn dochter te openen|Om een lening aan te vragen|Om een pinpas te blokkeren|Om geld te storten|Hij wil een spaarrekening openen.
+Q|detail|a|Hoe oud wordt de dochter volgende maand?|Tien|Acht|Twaalf|Achttien|De dochter wordt volgende maand tien.
+Q|detail|a|Wat heeft de medewerker nodig voor de rekening?|Een identiteitsbewijs en het burgerservicenummer van het kind|Een loonstrook|Een bankafschrift|Een geboorteakte|Het identiteitsbewijs en BSN zijn vereist.
+Q|detail|a|Wie beslist tot haar achttiende over opnames?|De ouder|De bank|De dochter zelf|De gemeente|De ouder beslist over opnames tot haar achttiende.
+Q|detail|a|Wat zegt de medewerker over de kosten?|De rekening is gratis|Er is een jaarlijkse bijdrage|Er zijn kosten voor het pasje|Er zijn alleen kosten voor opnames|De medewerker zegt dat de rekening gratis is, zonder kosten.
+=== l2 | Fragment 2: Bij het reisbureau
+Klant: Wij zoeken een vakantie voor de zomer, voor twee volwassenen en twee kinderen van zes en negen.
+Medewerker: Wat voor soort vakantie heeft u in gedachten? Strand, stad of natuur?
+Klant: Liefst strand, maar niet te druk. En een kinderclub zou fijn zijn, want mijn man en ik willen ook zelf even rusten.
+Medewerker: Dan kan ik Kreta aanbevelen. Er zijn mooie baaien en de hotels hebben vaak een kinderclub. Een vlucht duurt ongeveer drie uur en twintig minuten.
+Klant: En wat kost dat ongeveer?
+Medewerker: Voor een week in juli zit u rond de tweeduizend euro per gezin. In september is het ongeveer vijfhonderd euro goedkoper.
+Klant: Dat is een stuk gunstiger. Maar de kinderen hebben dan school.
+Medewerker: Dan is de schoolvakantie de enige optie. Zal ik uw gegevens noteren, zodat ik een offerte kan sturen?
+---
+Q|main_idea|a|Wat zoekt de klant?|Een strandvakantie voor het gezin|Een stedentrip|Een rondreis|Een wintersport|Zij zoeken een rustige strandvakantie.
+Q|detail|a|Wat vindt de klant belangrijk?|Een rustig strand en een kinderclub|Een duur hotel|Een lange vlucht|Een stedentrip|De klant noemt een niet te druk strand en een kinderclub.
+Q|detail|a|Hoe lang duurt de vlucht naar Kreta?|Ongeveer drie uur en twintig minuten|Ongeveer twee uur|Ongeveer vijf uur|Ongeveer één uur|De vlucht duurt drie uur en twintig minuten.
+Q|detail|a|Hoeveel goedkoper is een reis in september?|Ongeveer vijfhonderd euro|Ongeveer tweehonderd euro|Ongeveer duizend euro|Het is hetzelfde|September is circa vijfhonderd euro goedkoper.
+Q|inference|a|Waarom kiest de klant waarschijnlijk toch voor juli?|De kinderen hebben school in september|Het is in juli rustiger|Het weer is in juli beter|Het hotel is in juli goedkoper|Door de schoolvakantie is juli de enige optie.
+=== l3 | Fragment 3: Radio-item over ouder worden
+Presentator: Mensen worden steeds ouder. Hoogleraar Hans Brouwer, wat betekent dat voor onze samenleving?
+Brouwer: Dat heeft grote gevolgen. In 2040 is een kwart van de Nederlanders ouder dan vijfenzestig. Dat betekent dat er meer zorg nodig is, terwijl er relatief minder mensen zijn die werken en belasting betalen.
+Presentator: Is dat reden tot zorgen?
+Brouwer: Ik zou het geen ramp noemen, maar we moeten er wel op tijd op inspelen. Ouderen blijven tegenwoordig langer gezond en actief. Veel van hen willen graag vrijwilligerswerk doen of in deeltijd blijven werken. Als we die mogelijkheden beter benutten, kan de druk op de zorg omlaag.
+Presentator: En de overheid?
+Brouwer: Die moet bijvoorbeeld zorgen voor meer geschikte woningen voor ouderen, zodat ze zo lang mogelijk zelfstandig kunnen blijven wonen.
+---
+Q|main_idea|a|Waarover gaat het gesprek?|De gevolgen van de vergrijzing|De stijgende prijzen van woningen|De pensioenleeftijd|De gezondheid van jongeren|Het gaat over de vergrijzing en de gevolgen daarvan.
+Q|detail|a|Hoeveel Nederlanders zijn in 2040 ouder dan vijfenzestig?|Een kwart|De helft|Een tiende|Een derde|In 2040 is een kwart ouder dan 65.
+Q|attitude|a|Hoe kijkt Brouwer naar de ontwikkeling?|Het is geen ramp, maar er is wel actie nodig|Het is een ramp|Er is niets aan de hand|Het is vooral goed nieuws|Hij zegt dat het geen ramp is, maar dat we moeten inspelen.
+Q|detail|a|Wat kunnen veel ouderen en willen ze graag?|Vrijwilligerswerk doen of in deeltijd werken|Meer reizen|Naar een verpleeghuis|Eerder stoppen met werken|Veel ouderen willen vrijwilligerswerk of deeltijdwerk.
+Q|detail|a|Wat moet de overheid volgens Brouwer doen?|Meer geschikte woningen voor ouderen realiseren|Het pensioen verhogen|Meer verpleeghuizen openen|Belastingen verlagen|Hij vraagt om meer geschikte woningen.
+=== l4 | Fragment 4: Teamvergadering
+Voorzitter: Goedemorgen allemaal. Het eerste punt is de nieuwe werkwijze voor klachten. Tot nu toe kreeg elke klant een persoonlijk telefoontje, maar dat kost te veel tijd.
+Anouk: Maar als wij alleen nog mailen, voelen klanten zich minder gehoord.
+Voorzitter: Daar heb je een punt. Wat denk je van een tussenvorm? Eerst een mail met een bevestiging en binnen twee dagen een telefoontje bij ernstige klachten?
+Anouk: Dat lijkt me werkbaar, zolang we duidelijke criteria hebben voor 'ernstig'.
+Voorzitter: Daar kom ik op terug in de volgende vergadering. Stefan, kun jij tot dan een voorstel uitwerken?
+Stefan: Prima, ik stuur het voor vrijdag rond.
+Voorzitter: Dan gaan we naar punt twee: de planning voor de zomervakanties.
+---
+Q|main_idea|a|Wat bespreekt het team?|Een nieuwe werkwijze voor het afhandelen van klachten|Een nieuw product|De verdeling van kantoren|Het jaarverslag|Het gaat om de werkwijze voor klachten.
+Q|detail|a|Wat is het probleem met de huidige werkwijze?|Persoonlijke telefoontjes kosten te veel tijd|Klanten bellen te weinig|Er komen te weinig klachten|Mail is verboden|Telefoontjes kosten te veel tijd.
+Q|detail|a|Wat is het bezwaar van Anouk?|Klanten voelen zich minder gehoord als er alleen gemaild wordt|Mailen is te duur|Het kost te veel tijd|Er zijn te weinig medewerkers|Ze vreest dat klanten zich dan minder gehoord voelen.
+Q|detail|a|Wat is het voorstel van de voorzitter?|Eerst mailen en bij ernstige klachten binnen twee dagen bellen|Alleen nog mailen|Altijd direct bellen|Klachten doorsturen|Een mail met bevestiging en een telefoontje bij ernstige klachten.
+Q|detail|a|Wat gaat Stefan doen?|Een voorstel uitwerken en voor vrijdag rondsturen|De volgende vergadering voorzitten|Klanten bellen|De zomerplanning maken|Hij stuurt het voorstel voor vrijdag rond.
+=== l5 | Fragment 5: Lezing over het geheugen
+Goedemiddag allemaal. Vandaag praten we over het geheugen. Veel mensen denken dat het geheugen werkt als een camera, die alles precies opneemt. Dat is een misverstand. Elke keer dat we ons iets herinneren, bouwen we het opnieuw op, en daarbij kunnen details veranderen. Dat verklaart waarom twee mensen dezelfde gebeurtenis heel anders kunnen onthouden. Wat helpt om iets beter te onthouden? Herhalen over meerdere dagen werkt beter dan alles in één avond stampen. Ook slaap is belangrijk, want tijdens de slaap worden herinneringen vastgelegd. Tot slot helpt het om nieuwe informatie te koppelen aan iets wat je al weet. Zo kun je een nieuw woord onthouden door er een beeld bij te verzinnen.
+---
+Q|main_idea|a|Waar gaat de lezing over?|Hoe het geheugen werkt en hoe je beter kunt onthouden|De geschiedenis van de psychologie|Het gebruik van camera's|De behandeling van geheugenverlies|De spreker legt uit hoe het geheugen werkt.
+Q|detail|a|Wat is volgens de spreker een misverstand?|Dat het geheugen als een camera alles precies opneemt|Dat het geheugen met leeftijd verbetert|Dat slaap onbelangrijk is|Dat herhalen niets helpt|Het geheugen is geen camera.
+Q|inference|a|Waarom onthouden twee mensen dezelfde gebeurtenis anders?|Herinneringen worden telkens opnieuw opgebouwd|Een van hen heeft een slecht geheugen|Zij waren er niet allebei bij|Zij praten er niet over|Bij elke herinnering kunnen details veranderen.
+Q|detail|a|Wat werkt beter dan in één avond stampen?|Herhalen over meerdere dagen|Meer koffie drinken|Hardop lezen|Overdag slapen|Herhalen verspreid over dagen werkt beter.
+Q|detail|a|Hoe kun je een nieuw woord goed onthouden?|Door er een beeld bij te verzinnen|Door het te vertalen|Door het vaak te schrijven|Door het te zingen|Je koppelt het aan een beeld of bestaande kennis.
+=== l6 | Fragment 6: Buurthuis
+Beheerder: Welkom in buurthuis De Kei. Fijn dat u zich wilt aanmelden voor onze taalles.
+Cursist: Dank u. Hoe vaak zijn de lessen?
+Beheerder: Twee keer per week, op dinsdag en donderdag, van half tien tot half twaalf. De groep is klein: maximaal tien personen.
+Cursist: Wat kost het?
+Beheerder: De cursus is gratis, maar we vragen een borg van vijfentwintig euro voor het lesmateriaal. Dat krijgt u terug aan het einde van de cursus.
+Cursist: Kan ik mijn zoontje van drie meenemen?
+Beheerder: Nee, helaas niet in de les zelf, maar er is gratis kinderopvang in de ruimte hiernaast. Alleen moet u dat vooraf aanmelden.
+Cursist: Dat is heel fijn. Wanneer begint de eerste les?
+Beheerder: Volgende week dinsdag. Neemt u een pen en uw identiteitsbewijs mee.
+---
+Q|main_idea|a|Waarvoor komt de cursist naar het buurthuis?|Om zich aan te melden voor een taalcursus|Om kinderopvang te regelen|Om een zaal te huren|Om vrijwilligerswerk te doen|Zij wil zich aanmelden voor de taalles.
+Q|detail|a|Op welke dagen zijn de lessen?|Dinsdag en donderdag|Maandag en woensdag|Elke dag|Alleen in het weekend|De lessen zijn op dinsdag en donderdag.
+Q|detail|a|Wat kost de cursus?|De cursus is gratis, maar er is een borg|Vijfentwintig euro per les|Tien euro per maand|Honderd euro in totaal|De cursus is gratis, met een borg van vijfentwintig euro.
+Q|detail|a|Wat moet de cursist doen voor de kinderopvang?|Het vooraf aanmelden|Een extra bedrag betalen|Het kind in de les meenemen|Niets|Kinderopvang moet vooraf worden aangemeld.
+Q|detail|a|Wat moet de cursist de eerste dag meenemen?|Een pen en een identiteitsbewijs|Een laptop|Het lesmateriaal|Een kopie van het contract|Zij moet een pen en identiteitsbewijs meenemen.

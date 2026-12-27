@@ -1,0 +1,406 @@
+{
+ "groups": [
+  {
+   "key": "l1",
+   "title": "Fragment 1: Bij de dierenarts",
+   "passage": "Dierenarts: Goedemiddag, wat is er aan de hand met uw hond?\nKlant: Hij eet sinds twee dagen niet meer en hij is erg moe. Gisteren heeft hij ook overgegeven.\nDierenarts: Heeft hij misschien iets gegeten wat hij niet mocht?\nKlant: Dat weet ik niet. We zijn zondag in het bos geweest.\nDierenarts: Ik ga hem even onderzoeken. Zijn temperatuur is licht verhoogd. Ik denk aan een maag-darminfectie. Ik geef hem een injectie en medicijnen mee.\nKlant: Moet hij op dieet?\nDierenarts: Ja, de komende twee dagen alleen gekookte rijst met kip, in kleine porties. En laat hem veel drinken. Als het niet beter is over drie dagen, komt u terug.\nKlant: Wat kost het?\nDierenarts: Het consult en de medicijnen zijn samen vijfenzeventig euro.",
+   "qs": [
+    {
+     "q": "Waarom is de klant bij de dierenarts?",
+     "o": [
+      "Zijn hond is ziek",
+      "Zijn kat moet worden gevaccineerd",
+      "Hij wil een nieuw huisdier",
+      "Zijn hond is gewond"
+     ],
+     "c": "a",
+     "e": "De hond eet niet en is moe.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Sinds wanneer eet de hond niet meer?",
+     "o": [
+      "Sinds twee dagen",
+      "Sinds een week",
+      "Sinds gisteren",
+      "Sinds vanochtend"
+     ],
+     "c": "a",
+     "e": "Twee dagen geleden. Dit blijkt uit de tekst.",
+     "t": "detail"
+    },
+    {
+     "q": "Wat denkt de dierenarts dat er aan de hand is?",
+     "o": [
+      "Een maag-darminfectie",
+      "Een gebroken poot",
+      "Een vergiftiging",
+      "Een allergie"
+     ],
+     "c": "a",
+     "e": "Hij denkt aan een infectie.",
+     "t": "detail"
+    },
+    {
+     "q": "Welk eten krijgt de hond de komende dagen?",
+     "o": [
+      "Gekookte rijst met kip",
+      "Gewone brokken",
+      "Rauw vlees",
+      "Alleen water"
+     ],
+     "c": "a",
+     "e": "Rijst met kip in kleine porties.",
+     "t": "detail"
+    },
+    {
+     "q": "Hoeveel kost het consult met medicijnen?",
+     "o": [
+      "Vijfenzeventig euro",
+      "Vijftig euro",
+      "Honderd euro",
+      "Vijfentwintig euro"
+     ],
+     "c": "a",
+     "e": "Het kost 75 euro. Dit blijkt uit de tekst.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "Fragment 2: Paspoort aanvragen",
+   "passage": "Medewerker: Goedemorgen, wat kan ik voor u doen?\nKlant: Ik wil een nieuw paspoort aanvragen. Mijn oude paspoort verloopt over twee maanden.\nMedewerker: Heeft u een recente pasfoto bij u?\nKlant: Nee, die heb ik niet. Kan ik die hier laten maken?\nMedewerker: Dat kan bij de fotograaf hiernaast. De foto mag niet ouder zijn dan zes maanden. Neemt u ook uw oude paspoort mee?\nKlant: Ja, die heb ik bij me. Hoe lang duurt het voordat ik het nieuwe paspoort heb?\nMedewerker: Ongeveer vijf werkdagen. U kunt het afhalen of laten bezorgen. De kosten zijn zeventig euro.\nKlant: Dan haal ik het zelf af. Kan ik een afspraak maken voor volgende week?\nMedewerker: Ja hoor, donderdag om tien uur heb ik nog plaats.",
+   "qs": [
+    {
+     "q": "Wat wil de klant?",
+     "o": [
+      "Een nieuw paspoort aanvragen",
+      "Een rijbewijs verlengen",
+      "Zijn adres wijzigen",
+      "Een pasfoto kopen"
+     ],
+     "c": "a",
+     "e": "Hij wil een paspoort aanvragen.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Waarom wil de klant een nieuw paspoort?",
+     "o": [
+      "Zijn oude verloopt over twee maanden",
+      "Hij heeft het verloren",
+      "Het is gestolen",
+      "Het is kapot"
+     ],
+     "c": "a",
+     "e": "Het oude paspoort verloopt binnenkort.",
+     "t": "detail"
+    },
+    {
+     "q": "Wat moet de klant nog regelen?",
+     "o": [
+      "Een recente pasfoto laten maken",
+      "Een formulier invullen",
+      "Een brief schrijven",
+      "Een bewijs van betaling halen"
+     ],
+     "c": "a",
+     "e": "Hij heeft geen pasfoto. Dit blijkt uit de tekst.",
+     "t": "detail"
+    },
+    {
+     "q": "Hoe lang duurt het voor het paspoort klaar is?",
+     "o": [
+      "Ongeveer vijf werkdagen",
+      "Ongeveer een maand",
+      "Ongeveer een dag",
+      "Ongeveer twee weken"
+     ],
+     "c": "a",
+     "e": "Het duurt ongeveer vijf werkdagen.",
+     "t": "detail"
+    },
+    {
+     "q": "Wat spreken zij af?",
+     "o": [
+      "Een afspraak op donderdag om tien uur",
+      "Een afspraak op maandag",
+      "Een bezorging aan huis",
+      "Een telefoontje"
+     ],
+     "c": "a",
+     "e": "De afspraak is donderdag om tien uur.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l3",
+   "title": "Fragment 3: Weerbericht op de radio",
+   "passage": "Presentator: Het weer voor de komende dagen. Meteoroloog Karin, hoe ziet het eruit?\nKarin: Vandaag begint het met veel bewolking en in het westen kan het regenen. In de loop van de middag klaart het op en wordt het zonnig, met een temperatuur van zestien graden. Vanavond komt er een koufront uit het noorden en neemt de wind toe.\nPresentator: En morgen?\nKarin: Morgen wordt het kouder, ongeveer tien graden, met regen- en hagelbuien. Op sommige plaatsen kan het zelfs onweren. Het weekend wordt beter: zaterdag blijft het droog en op zondag schijnt de zon, met temperaturen rond de achttien graden.\nPresentator: Dus een goed weekend voor een wandeling?\nKarin: Zeker. Wel is het 's ochtends nog fris, dus kleed u warm aan.",
+   "qs": [
+    {
+     "q": "Waar gaat het item over?",
+     "o": [
+      "De weersverwachting voor de komende dagen",
+      "Het klimaat in Nederland",
+      "De gevolgen van onweer",
+      "Het weer in het buitenland"
+     ],
+     "c": "a",
+     "e": "Het gaat om het weerbericht.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Hoe wordt het vandaag in de middag?",
+     "o": [
+      "Zonnig en zestien graden",
+      "Regenachtig",
+      "Koud met hagel",
+      "Bewolkt en tien graden"
+     ],
+     "c": "a",
+     "e": "Het klaart op en wordt zonnig.",
+     "t": "detail"
+    },
+    {
+     "q": "Wat gebeurt er morgen?",
+     "o": [
+      "Het wordt kouder met regen- en hagelbuien",
+      "Het wordt warm",
+      "Het wordt zonnig",
+      "Het sneeuwt"
+     ],
+     "c": "a",
+     "e": "Er komen buien en het is tien graden.",
+     "t": "detail"
+    },
+    {
+     "q": "Hoe wordt het op zondag?",
+     "o": [
+      "Zonnig met ongeveer achttien graden",
+      "Regenachtig",
+      "Koud en winderig",
+      "Mistig"
+     ],
+     "c": "a",
+     "e": "Zondag schijnt de zon. Dit blijkt uit de tekst.",
+     "t": "detail"
+    },
+    {
+     "q": "Wat adviseert Karin voor het weekend?",
+     "o": [
+      "Warm aankleden in de ochtend",
+      "Binnen blijven",
+      "Een paraplu meenemen",
+      "Niet wandelen"
+     ],
+     "c": "a",
+     "e": "De ochtend is nog fris. Dit blijkt uit de tekst.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l4",
+   "title": "Fragment 4: Telefonische sollicitatie",
+   "passage": "Medewerker: Goedemiddag, met Bakkerij Smit, Eva Smit.\nKandidaat: Goedemiddag, ik bel naar aanleiding van uw advertentie voor een medewerker verkoop. Is die vacature nog open?\nMedewerker: Ja, die is nog open. Heeft u ervaring in de verkoop?\nKandidaat: Ik heb twee jaar in een supermarkt gewerkt, en ik ben vlot met klanten.\nMedewerker: Dat klinkt goed. Het gaat om twaalf uur per week, op zaterdag en zondag. Kunt u in het weekend werken?\nKandidaat: Ja, dat past mij prima, want ik studeer doordeweeks.\nMedewerker: We beginnen om half zeven. Is dat een probleem?\nKandidaat: Nee, ik sta graag vroeg op. Mag ik langskomen voor een gesprek?\nMedewerker: Kom maar dinsdag om vier uur, en neem uw cv mee.",
+   "qs": [
+    {
+     "q": "Waarom belt de kandidaat?",
+     "o": [
+      "Hij reageert op een vacature",
+      "Hij wil brood bestellen",
+      "Hij heeft een klacht",
+      "Hij wil zijn baan opzeggen"
+     ],
+     "c": "a",
+     "e": "Hij solliciteert naar aanleiding van een advertentie.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Welke ervaring heeft de kandidaat?",
+     "o": [
+      "Twee jaar in een supermarkt",
+      "Een jaar in een bakkerij",
+      "Vijf jaar in een restaurant",
+      "Geen enkele"
+     ],
+     "c": "a",
+     "e": "Hij werkte twee jaar in een supermarkt.",
+     "t": "detail"
+    },
+    {
+     "q": "Wanneer moet hij werken?",
+     "o": [
+      "Op zaterdag en zondag",
+      "Op werkdagen",
+      "Alleen 's avonds",
+      "Elke dag"
+     ],
+     "c": "a",
+     "e": "Het gaat om weekenden. Dit blijkt uit de tekst.",
+     "t": "detail"
+    },
+    {
+     "q": "Waarom past het weekend hem goed?",
+     "o": [
+      "Hij studeert doordeweeks",
+      "Hij heeft een andere baan",
+      "Hij heeft kinderen",
+      "Hij reist veel"
+     ],
+     "c": "a",
+     "e": "Doordeweeks studeert hij.",
+     "t": "detail"
+    },
+    {
+     "q": "Wat moet hij dinsdag meenemen?",
+     "o": [
+      "Zijn cv",
+      "Zijn diploma",
+      "Zijn paspoort",
+      "Zijn brood"
+     ],
+     "c": "a",
+     "e": "Hij moet zijn cv meenemen.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l5",
+   "title": "Fragment 5: Lezing over meertaligheid",
+   "passage": "Goedemiddag. Meer dan de helft van de wereldbevolking groeit op met twee of meer talen. Toch bestaat er nog steeds het idee dat tweetalige kinderen een achterstand oplopen. Onderzoek laat het tegendeel zien: tweetalige kinderen zijn vaak beter in het wisselen tussen taken en in het negeren van afleiding. Ze beginnen weliswaar soms later met praten, maar dat haalt een kind meestal snel in. Wat is belangrijk? Dat ouders hun eigen taal blijven gebruiken, ook als de omgeving een andere taal spreekt. Een sterke moedertaal helpt kinderen om later ook het Nederlands beter te leren. Scholen kunnen daarbij helpen door de talen van leerlingen te waarderen in plaats van te negeren.",
+   "qs": [
+    {
+     "q": "Waar gaat de lezing over?",
+     "o": [
+      "De voordelen van meertaligheid bij kinderen",
+      "De geschiedenis van talen",
+      "Het leren van Nederlands op school",
+      "De taalachterstand van kinderen"
+     ],
+     "c": "a",
+     "e": "Het gaat om tweetaligheid en kinderen.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Hoeveel mensen groeien op met meerdere talen?",
+     "o": [
+      "Meer dan de helft van de wereldbevolking",
+      "Een kwart",
+      "Bijna niemand",
+      "Een derde"
+     ],
+     "c": "a",
+     "e": "Meer dan de helft. Dit blijkt uit de tekst.",
+     "t": "detail"
+    },
+    {
+     "q": "Welk voordeel hebben tweetalige kinderen?",
+     "o": [
+      "Ze wisselen beter tussen taken en negeren afleiding",
+      "Ze praten eerder",
+      "Ze lezen sneller",
+      "Ze zijn slimmer"
+     ],
+     "c": "a",
+     "e": "Dat blijkt uit onderzoek.",
+     "t": "detail"
+    },
+    {
+     "q": "Wat adviseert de spreker aan ouders?",
+     "o": [
+      "Hun eigen taal blijven gebruiken",
+      "Alleen Nederlands praten",
+      "Een taalcursus volgen",
+      "De taal van school te mijden"
+     ],
+     "c": "a",
+     "e": "Een sterke moedertaal helpt.",
+     "t": "detail"
+    },
+    {
+     "q": "Wat kunnen scholen doen?",
+     "o": [
+      "De talen van leerlingen waarderen",
+      "Meer huiswerk geven",
+      "Alleen Nederlands toestaan",
+      "Extra tolken inzetten"
+     ],
+     "c": "a",
+     "e": "Zij moeten de talen waarderen.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l6",
+   "title": "Fragment 6: Ouderavond",
+   "passage": "Leraar: Goedenavond allemaal, fijn dat jullie er zijn. Ik wil jullie vertellen over de reis van groep acht naar het Waddeneiland.\nOuder: Wanneer gaan ze en hoe lang?\nLeraar: Van maandag 10 juni tot en met woensdag 12 juni. We gaan met de trein en de boot. De kinderen slapen in een groepsaccommodatie.\nOuder: Wat zijn de kosten?\nLeraar: Honderdvijftig euro per kind. Voor kinderen van wie de ouders het niet kunnen betalen, is er een fonds. Praat daarover gerust met mij.\nOuder: Wat moeten de kinderen meenemen?\nLeraar: Warme kleding, regenjas, goede schoenen en een zaklamp. Er is geen mobiele telefoon toegestaan, want we willen dat de kinderen echt met elkaar optrekken.\nOuder: Mag ik als begeleider mee?\nLeraar: We hebben nog twee plekken. Meld u uiterlijk vrijdag aan.",
+   "qs": [
+    {
+     "q": "Waarover praat de leraar?",
+     "o": [
+      "Een schoolreis van groep acht",
+      "Het rapport van de kinderen",
+      "Het huiswerk",
+      "Een sportdag"
+     ],
+     "c": "a",
+     "e": "Het gaat om een schoolreis naar een Waddeneiland.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Hoe lang duurt de reis?",
+     "o": [
+      "Drie dagen",
+      "Een dag",
+      "Een week",
+      "Twee weken"
+     ],
+     "c": "a",
+     "e": "Van maandag tot en met woensdag.",
+     "t": "detail"
+    },
+    {
+     "q": "Wat kost de reis?",
+     "o": [
+      "Honderdvijftig euro per kind",
+      "Vijftig euro",
+      "Vijfhonderd euro",
+      "Niets"
+     ],
+     "c": "a",
+     "e": "Het kost 150 euro per kind.",
+     "t": "detail"
+    },
+    {
+     "q": "Wat is er voor ouders die de reis niet kunnen betalen?",
+     "o": [
+      "Een fonds",
+      "Een korting van de school",
+      "Een lening",
+      "Niets"
+     ],
+     "c": "a",
+     "e": "Er is een fonds. Dit blijkt uit de tekst.",
+     "t": "detail"
+    },
+    {
+     "q": "Wat is er niet toegestaan?",
+     "o": [
+      "Een mobiele telefoon",
+      "Een zaklamp",
+      "Een regenjas",
+      "Warme kleding"
+     ],
+     "c": "a",
+     "e": "Telefoons mogen niet mee.",
+     "t": "detail"
+    }
+   ]
+  }
+ ]
+}

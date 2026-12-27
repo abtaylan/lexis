@@ -1,0 +1,56 @@
+{
+ "tasks": [
+  {
+   "prompt": "Opdracht 1. U bent ziek en kunt morgen niet naar uw werk komen. Schrijf een e-mail aan uw leidinggevende. Vertel wat er aan de hand is, wanneer u verwacht terug te zijn en wat er met uw werk moet gebeuren. Schrijf minimaal 50 woorden.",
+   "data": null,
+   "min_words": 50,
+   "minutes": 15,
+   "rubric": [
+    "Gebruikt een passende aanhef en afsluiting",
+    "Meldt de ziekte en verwachte terugkeer duidelijk",
+    "Regelt de overdracht van het werk",
+    "Gebruikt een formeel register en correcte zinnen"
+   ],
+   "model": "Beste mevrouw Bakker,\n\nHelaas ben ik sinds gisteravond ziek. Ik heb koorts en keelpijn, dus ik kan morgen niet naar mijn werk komen. Ik verwacht dat ik donderdag weer terug ben. De afspraak met de klant van morgenmiddag heb ik doorgegeven aan mijn collega Jan, die het gesprek van mij overneemt. Mijn lopende rapport staat in de gedeelde map. Bij dringende vragen ben ik via de mail bereikbaar.\n\nMet vriendelijke groet,\nAli Demir"
+  },
+  {
+   "prompt": "Opdracht 2. Uw zus gaat trouwen. Schrijf een brief of kaart waarin u haar feliciteert, vertelt wat u voor haar wilt doen op de bruiloft en een persoonlijke herinnering deelt. Schrijf minimaal 80 woorden.",
+   "data": null,
+   "min_words": 80,
+   "minutes": 20,
+   "rubric": [
+    "Feliciteert op een persoonlijke manier",
+    "Vertelt wat u wilt doen tijdens de bruiloft",
+    "Deelt een persoonlijke herinnering",
+    "Gebruikt een passende, warme toon"
+   ],
+   "model": "Lieve Esra,\n\nVan harte gefeliciteerd met je aanstaande huwelijk! Ik ben zo blij voor jou en Murat. Op jullie grote dag wil ik graag helpen. Ik heb bedacht dat ik de bloemen en de tafeldecoratie ga verzorgen, want jij weet hoe graag ik dat doe. Ik moet denken aan toen we kinderen waren en we in de tuin van oma altijd bruiloftje speelden met bloemen uit haar borders. Jij was altijd de bruid en ik de bruidsmeisje. Nu wordt het echt! Laat me weten welke kleuren je wilt, dan zorg ik dat het perfect wordt.\n\nHeel veel liefs,\nZeynep"
+  },
+  {
+   "prompt": "Opdracht 3. Een tijdschrift vraagt lezers: 'Is het verstandig om al op jonge leeftijd een eigen telefoon te geven aan kinderen?' Schrijf een reactie waarin u uw mening geeft en met minimaal twee argumenten onderbouwt. Schrijf minimaal 120 woorden.",
+   "data": null,
+   "min_words": 120,
+   "minutes": 25,
+   "rubric": [
+    "Geeft een duidelijke mening",
+    "Onderbouwt de mening met minimaal twee argumenten",
+    "Gebruikt verbindingswoorden en een heldere opbouw",
+    "Gebruikt gevarieerde woordenschat en correcte zinnen"
+   ],
+   "model": "Naar mijn mening is het niet verstandig om kinderen al op de basisschool een eigen smartphone te geven, tenzij er duidelijke afspraken zijn.\n\nEen eerste argument is dat jonge kinderen nog niet kunnen beoordelen wat veilig is op internet. Ze kunnen in aanraking komen met ongepaste beelden of met vreemden die contact zoeken. Een tweede argument is dat een telefoon veel afleiding geeft. Kinderen die uren op hun scherm kijken, slapen minder goed en doen minder aan buitenspelen, wat slecht is voor hun ontwikkeling.\n\nIk begrijp dat ouders een telefoon willen geven omdat ze hun kind bereikbaar willen houden, bijvoorbeeld als het alleen naar school fietst. Daarvoor is echter een simpele telefoon zonder internet meer dan voldoende. Pas rond het begin van de middelbare school, wanneer kinderen meer zelfstandig zijn, lijkt een smartphone mij verantwoord, mits ouders afspraken maken over gebruik en tijdslimieten."
+  },
+  {
+   "prompt": "Opdracht 4. U heeft gelezen: 'Steeds meer mensen kiezen voor een vegetarisch of veganistisch dieet.' Schrijf een betoog (minimaal 160 woorden) waarin u uw standpunt geeft over deze ontwikkeling. Noem voor- en nadelen en sluit af met een conclusie.",
+   "data": null,
+   "min_words": 160,
+   "minutes": 30,
+   "rubric": [
+    "Formuleert een duidelijk standpunt in de inleiding",
+    "Noemt zowel voor- als nadelen",
+    "Gebruikt een logische opbouw met inleiding, kern en slot",
+    "Gebruikt formele taal en gevarieerde zinsstructuren"
+   ],
+   "model": "Steeds meer Nederlanders eten minder of geen vlees. Mijn standpunt is dat dit een positieve ontwikkeling is, maar dat ieder daar zijn eigen keuze in moet kunnen maken.\n\nHet grootste voordeel is dat het beter is voor het milieu. De productie van vlees veroorzaakt veel uitstoot van broeikasgassen en kost veel water en land. Wie minder vlees eet, verkleint dus zijn ecologische voetafdruk. Daarnaast kan een evenwichtig plantaardig dieet gezond zijn en het risico op bepaalde ziekten verkleinen. Ook speelt het dierenwelzijn een rol: veel mensen willen niet bijdragen aan de intensieve veehouderij.\n\nEr zijn echter ook nadelen. Wie zonder kennis een veganistisch dieet volgt, kan tekorten krijgen aan bijvoorbeeld vitamine B12 en ijzer. Bovendien vrezen boeren dat hun inkomen daalt als de vraag naar vlees terugloopt, wat voor hen een grote financiële zorg is.\n\nAl met al denk ik dat de voordelen groter zijn dan de nadelen. De overheid kan helpen door voorlichting te geven over gezond plantaardig eten en door boeren te ondersteunen bij de overstap naar andere producten. Zo kan iedereen een bewuste keuze maken zonder dat het ten koste gaat van de gezondheid of van het inkomen van boeren."
+  }
+ ]
+}

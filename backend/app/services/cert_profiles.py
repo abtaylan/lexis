@@ -119,4 +119,12 @@ PROFILES: dict[str, dict] = {
             {"key": "writing", "label": "Yazma (쓰기)", "minutes": 50, "count": 4, "writing_tasks": 4},
         ],
     },
+    "nt2": {
+        "name": "Staatsexamen NT2 II", "lang": "nl",
+        "sections": [
+            {"key": "reading", "label": "Okuma (Lezen)", "minutes": 75, "count": 30, "group_sizes": [5] * 6},
+            {"key": "listening", "label": "Dinleme (Luisteren)", "minutes": 60, "count": 30, "group_sizes": [5] * 6, "tts": True},
+            {"key": "writing", "label": "Yazma (Schrijven)", "minutes": 100, "count": 4, "writing_tasks": 4},
+        ],
+    },
 }

@@ -1,0 +1,406 @@
+{
+ "groups": [
+  {
+   "key": "r1",
+   "title": "Tekst 1: Fietsen naar het werk",
+   "passage": "Steeds meer Nederlanders pakken de fiets voor de reis naar hun werk. Volgens een recent onderzoek van de gemeente Utrecht legt bijna de helft van de werknemers de dagelijkse afstand van en naar kantoor op de fiets af. Dat is niet alleen goed voor het milieu, maar ook voor de gezondheid. Werkgevers merken dat fietsers minder vaak ziek zijn en zich beter kunnen concentreren. Daarom bieden veel bedrijven een fietsplan aan, waarbij de werknemer een fiets kan kopen met belastingvoordeel. Toch zijn er ook knelpunten. In de binnenstad is het door het grote aantal fietsen vaak lastig om een vrij plekje in de stalling te vinden. De gemeente wil daarom meer ondergrondse stallingen aanleggen.",
+   "qs": [
+    {
+     "q": "Waar gaat de tekst vooral over?",
+     "o": [
+      "De toenemende populariteit van de fiets als vervoermiddel naar het werk",
+      "De problemen van het openbaar vervoer in Utrecht",
+      "De prijzen van nieuwe fietsen",
+      "De plannen van werkgevers voor nieuwe kantoren"
+     ],
+     "c": "a",
+     "e": "De tekst beschrijft dat steeds meer mensen met de fiets naar het werk gaan.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Wat is volgens de tekst een voordeel voor werkgevers?",
+     "o": [
+      "Fietsende werknemers zijn minder vaak ziek",
+      "Fietsende werknemers werken meer uren",
+      "Fietsende werknemers hebben lagere salarissen",
+      "Fietsende werknemers komen vroeger op kantoor"
+     ],
+     "c": "a",
+     "e": "Er staat dat fietsers minder vaak ziek zijn.",
+     "t": "detail"
+    },
+    {
+     "q": "Wat is een fietsplan?",
+     "o": [
+      "Een regeling waarmee werknemers met belastingvoordeel een fiets kunnen kopen",
+      "Een route die de gemeente heeft uitgezet",
+      "Een abonnement voor een deelfiets",
+      "Een cursus veilig fietsen"
+     ],
+     "c": "a",
+     "e": "Het fietsplan wordt in de tekst uitgelegd als een koopregeling met belastingvoordeel.",
+     "t": "detail"
+    },
+    {
+     "q": "Welk probleem noemt de tekst in de binnenstad?",
+     "o": [
+      "Er is te weinig ruimte om fietsen te stallen",
+      "Er zijn te veel auto's",
+      "De fietspaden zijn te smal",
+      "Fietsen worden vaak gestolen"
+     ],
+     "c": "a",
+     "e": "Het is lastig om een vrij plekje in de stalling te vinden.",
+     "t": "detail"
+    },
+    {
+     "q": "Wat wil de gemeente doen?",
+     "o": [
+      "Meer ondergrondse fietsenstallingen bouwen",
+      "Fietsen in de binnenstad verbieden",
+      "Het fietsplan afschaffen",
+      "Meer parkeergarages voor auto's aanleggen"
+     ],
+     "c": "a",
+     "e": "De gemeente wil meer ondergrondse stallingen aanleggen.",
+     "t": "inference"
+    }
+   ]
+  },
+  {
+   "key": "r2",
+   "title": "Tekst 2: Brief van de huisbaas",
+   "passage": "Geachte bewoners,\n\nOp maandag 12 maart beginnen wij met het vervangen van de ramen aan de zuidzijde van het gebouw. De werkzaamheden duren naar verwachting drie weken. Gedurende die periode kan er tussen 8.00 en 17.00 uur geluidsoverlast zijn. Wij vragen u vriendelijk om uw balkon vóór de start vrij te maken van planten en meubels, zodat de monteurs er veilig kunnen werken. Wie overdag niet thuis is, kan een sleutel afgeven bij de beheerder, mevrouw De Boer, op de begane grond. Als u bezwaar heeft tegen het tijdstip van de werkzaamheden, kunt u dat uiterlijk 1 maart schriftelijk aan ons melden. Na afloop van de werkzaamheden ontvangt u een korting op de huur van deze maand.\n\nMet vriendelijke groet,\nWoningstichting Thuis",
+   "qs": [
+    {
+     "q": "Wat is het doel van deze brief?",
+     "o": [
+      "De bewoners informeren over werkzaamheden aan het gebouw",
+      "De huur verhogen",
+      "Bewoners uitnodigen voor een vergadering",
+      "Klachten over geluidsoverlast beantwoorden"
+     ],
+     "c": "a",
+     "e": "De brief kondigt het vervangen van ramen aan.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Hoe lang duren de werkzaamheden ongeveer?",
+     "o": [
+      "Drie weken",
+      "Drie dagen",
+      "Drie maanden",
+      "Een week"
+     ],
+     "c": "a",
+     "e": "Er staat dat de werkzaamheden naar verwachting drie weken duren.",
+     "t": "detail"
+    },
+    {
+     "q": "Wat moeten bewoners met een balkon aan de zuidzijde doen?",
+     "o": [
+      "Hun balkon leegmaken",
+      "Hun ramen schoonmaken",
+      "Hun balkon afsluiten",
+      "Hun meubels verzekeren"
+     ],
+     "c": "a",
+     "e": "Het balkon moet vrij zijn van planten en meubels.",
+     "t": "detail"
+    },
+    {
+     "q": "Wat kan iemand doen die overdag niet thuis is?",
+     "o": [
+      "Een sleutel afgeven bij de beheerder",
+      "Een afspraak maken met de monteur",
+      "De werkzaamheden uitstellen",
+      "Bellen met de woningstichting"
+     ],
+     "c": "a",
+     "e": "De sleutel kan bij mevrouw De Boer worden afgegeven.",
+     "t": "detail"
+    },
+    {
+     "q": "Wanneer kunnen bewoners bezwaar maken tegen het tijdstip?",
+     "o": [
+      "Uiterlijk 1 maart",
+      "Op 12 maart",
+      "Na afloop van de werkzaamheden",
+      "Op elk moment"
+     ],
+     "c": "a",
+     "e": "Bezwaar moet uiterlijk 1 maart schriftelijk worden gemeld.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "r3",
+   "title": "Tekst 3: Leren van fouten",
+   "passage": "In veel bedrijven is een fout maken iets om je voor te schamen. Toch laat onderzoek zien dat teams die open over hun fouten praten beter presteren dan teams waar fouten worden verzwegen. Organisatiepsycholoog Anke Visser noemt dat een 'veilig leerklimaat'. Medewerkers durven dan vragen te stellen en problemen vroeg te melden, waardoor ernstige fouten worden voorkomen. 'Je kunt een fout het beste zien als gratis informatie,' zegt Visser. Een managers speelt hierin een sleutelrol: wie zelf zijn fouten toegeeft, geeft het goede voorbeeld. Er is wel een kanttekening. Het gaat om fouten die voortkomen uit het uitproberen van nieuwe dingen. Slordigheid of onzorgvuldigheid mag volgens Visser niet worden goedgepraat.",
+   "qs": [
+    {
+     "q": "Wat is de hoofdgedachte van de tekst?",
+     "o": [
+      "Open omgaan met fouten helpt teams om beter te presteren",
+      "Managers moeten hun medewerkers strenger controleren",
+      "Fouten komen vooral voor in grote bedrijven",
+      "Medewerkers moeten minder vragen stellen"
+     ],
+     "c": "a",
+     "e": "De tekst stelt dat openheid over fouten tot betere prestaties leidt.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Wat bedoelt Visser met een 'veilig leerklimaat'?",
+     "o": [
+      "Medewerkers durven fouten en vragen te bespreken",
+      "Medewerkers krijgen een veilige werkplek",
+      "Medewerkers volgen veel cursussen",
+      "Medewerkers werken in kleine teams"
+     ],
+     "c": "a",
+     "e": "Een veilig leerklimaat betekent dat mensen vragen durven te stellen en problemen melden.",
+     "t": "detail"
+    },
+    {
+     "q": "Wat bedoelt Visser met 'gratis informatie'?",
+     "o": [
+      "Een fout levert kennis op waar je van kunt leren",
+      "Een fout kost geen geld",
+      "Een fout hoeft niet te worden gemeld",
+      "Een fout is de schuld van de manager"
+     ],
+     "c": "a",
+     "e": "Het gaat erom dat je van fouten leert.",
+     "t": "vocab_in_context"
+    },
+    {
+     "q": "Wat kan een manager volgens de tekst doen?",
+     "o": [
+      "Zelf zijn fouten toegeven",
+      "Alle fouten verbieden",
+      "Medewerkers straffen voor fouten",
+      "Fouten geheimhouden"
+     ],
+     "c": "a",
+     "e": "Een manager geeft het goede voorbeeld door fouten toe te geven.",
+     "t": "inference"
+    },
+    {
+     "q": "Welke fouten mogen volgens Visser niet worden goedgepraat?",
+     "o": [
+      "Fouten door slordigheid",
+      "Fouten door het uitproberen van iets nieuws",
+      "Fouten van nieuwe medewerkers",
+      "Fouten die al zijn opgelost"
+     ],
+     "c": "a",
+     "e": "Slordigheid of onzorgvuldigheid wordt niet goedgepraat.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "r4",
+   "title": "Tekst 4: Opinie: Kinderen en schermen",
+   "passage": "Moeten we de schermtijd van kinderen beperken? Veel ouders vinden van wel. Zij zien dat hun kinderen urenlang naar een telefoon of tablet staren en maken zich zorgen over slaap en concentratie. Toch is het te simpel om schermen alleen als een probleem te zien. Kinderen leren er ook veel van: ze maken filmpjes, programmeren spelletjes en houden contact met vrienden. Bovendien werkt een streng verbod vaak averechts, omdat het scherm dan juist extra aantrekkelijk wordt. Beter is het om samen duidelijke afspraken te maken, bijvoorbeeld dat er tijdens het eten en voor het slapengaan geen telefoons worden gebruikt. Ouders moeten daarbij zelf het goede voorbeeld geven. Wie zelf de hele avond op de bank door sociale media scrolt, kan van zijn kind moeilijk iets anders verwachten.",
+   "qs": [
+    {
+     "q": "Wat is het standpunt van de schrijver?",
+     "o": [
+      "Afspraken maken is beter dan schermen verbieden",
+      "Schermen moeten helemaal worden verboden",
+      "Schermen zijn niet schadelijk voor kinderen",
+      "Alleen scholen moeten regels opstellen"
+     ],
+     "c": "a",
+     "e": "De schrijver pleit voor duidelijke afspraken.",
+     "t": "author_purpose"
+    },
+    {
+     "q": "Waarover maken ouders zich volgens de tekst zorgen?",
+     "o": [
+      "Over slaap en concentratie",
+      "Over de kosten van tablets",
+      "Over de veiligheid van apps",
+      "Over schoolprestaties in het buitenland"
+     ],
+     "c": "a",
+     "e": "Ouders zorgen zich om slaap en concentratie.",
+     "t": "detail"
+    },
+    {
+     "q": "Waarom werkt een streng verbod vaak averechts?",
+     "o": [
+      "Het scherm wordt er aantrekkelijker door",
+      "Kinderen vergeten de regels snel",
+      "Ouders houden het niet vol",
+      "Kinderen krijgen meer huiswerk"
+     ],
+     "c": "a",
+     "e": "Door een verbod wordt het scherm juist extra aantrekkelijk.",
+     "t": "inference"
+    },
+    {
+     "q": "Welke afspraak wordt als voorbeeld genoemd?",
+     "o": [
+      "Geen telefoons tijdens het eten",
+      "Maximaal een uur per dag",
+      "Alleen tablets in het weekend",
+      "Geen schermen op school"
+     ],
+     "c": "a",
+     "e": "Tijdens het eten en voor het slapengaan geen telefoons.",
+     "t": "detail"
+    },
+    {
+     "q": "Wat vindt de schrijver van het gedrag van ouders?",
+     "o": [
+      "Ouders moeten zelf het goede voorbeeld geven",
+      "Ouders letten te weinig op hun kinderen",
+      "Ouders gebruiken te veel sociale media",
+      "Ouders moeten strenger worden"
+     ],
+     "c": "a",
+     "e": "De schrijver zegt dat ouders zelf een voorbeeld moeten zijn.",
+     "t": "attitude"
+    }
+   ]
+  },
+  {
+   "key": "r5",
+   "title": "Tekst 5: Een nieuwe collega",
+   "passage": "Sinds drie maanden werk ik bij een bedrijf in Rotterdam dat websites maakt. Het was in het begin even wennen. Op mijn vorige werk in Istanbul was de sfeer formeler en sprak ik mijn directeur altijd aan met 'meneer'. Hier noemt iedereen elkaar bij de voornaam, ook de directeur. In het begin vond ik dat vreemd, maar nu vind ik het prettig, omdat je gemakkelijker met elkaar praat. Wat me ook opviel, is dat vergaderingen hier kort zijn en dat iedereen zijn mening mag geven. Soms is dat lastig, want ik ben gewend om eerst te luisteren. Mijn collega Sanne zei dat ik gerust vaker mijn zegje mag doen. Ik oefen daar nu elke week mee.",
+   "qs": [
+    {
+     "q": "Waar gaat de tekst over?",
+     "o": [
+      "De ervaringen van de schrijver met de werkcultuur in een nieuw land",
+      "De opleiding van de schrijver",
+      "De salarissen in Rotterdam",
+      "De manier waarop websites worden gemaakt"
+     ],
+     "c": "a",
+     "e": "De schrijver beschrijft hoe hij moest wennen aan de Nederlandse werkcultuur.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Wat was anders op het werk in Istanbul?",
+     "o": [
+      "De sfeer was formeler",
+      "De vergaderingen waren korter",
+      "Iedereen noemde elkaar bij de voornaam",
+      "Er werd meer gelachen"
+     ],
+     "c": "a",
+     "e": "In Istanbul was de sfeer formeler.",
+     "t": "detail"
+    },
+    {
+     "q": "Hoe denkt de schrijver nu over het gebruik van voornamen?",
+     "o": [
+      "Hij vindt het prettig",
+      "Hij vindt het nog steeds vreemd",
+      "Hij vindt het oneerbiedig",
+      "Hij vindt het onnodig"
+     ],
+     "c": "a",
+     "e": "Hij zegt dat hij het nu prettig vindt.",
+     "t": "inference"
+    },
+    {
+     "q": "Wat vindt de schrijver lastig aan vergaderingen?",
+     "o": [
+      "Dat iedereen zijn mening geeft en hij eerst wil luisteren",
+      "Dat ze te lang duren",
+      "Dat hij ze moet voorzitten",
+      "Dat ze in het Engels zijn"
+     ],
+     "c": "a",
+     "e": "Hij is gewend om eerst te luisteren.",
+     "t": "detail"
+    },
+    {
+     "q": "Wat adviseert Sanne de schrijver?",
+     "o": [
+      "Vaker zijn mening te geven",
+      "Minder te praten in vergaderingen",
+      "Een cursus te volgen",
+      "Meer collega's uit te nodigen"
+     ],
+     "c": "a",
+     "e": "Ze zei dat hij gerust vaker zijn zegje mag doen.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "r6",
+   "title": "Tekst 6: Nieuw beleid voor zwerfafval",
+   "passage": "Per 1 januari gelden in onze gemeente strengere regels voor zwerfafval. Wie betrapt wordt op het weggooien van afval op straat, krijgt een boete van 150 euro. Ook het laten rondslingeren van sigarettenpeuken valt hieronder. Met dit beleid wil de gemeente de leefbaarheid in de wijken verbeteren. Tegelijkertijd worden er honderd nieuwe prullenbakken geplaatst, vooral bij haltes en in winkelstraten. Buurtbewoners die de straat willen schoonmaken, kunnen gratis grijpers en vuilniszakken lenen bij het wijkcentrum. Critici vrezen dat de boetes vooral jongeren treffen en pleiten voor meer voorlichting op scholen. De wethouder zegt dat voorlichting en handhaving hand in hand moeten gaan.",
+   "qs": [
+    {
+     "q": "Wat is het onderwerp van de tekst?",
+     "o": [
+      "Nieuwe regels en maatregelen tegen zwerfafval",
+      "De kosten van afvalverwerking",
+      "Een schoonmaakactie op scholen",
+      "Het gedrag van jongeren"
+     ],
+     "c": "a",
+     "e": "De tekst gaat over strengere regels en maatregelen tegen zwerfafval.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Wat gebeurt er met mensen die afval op straat gooien?",
+     "o": [
+      "Ze krijgen een boete van 150 euro",
+      "Ze moeten de straat schoonmaken",
+      "Ze krijgen een waarschuwing",
+      "Ze moeten naar het wijkcentrum"
+     ],
+     "c": "a",
+     "e": "Volgens de tekst bedraagt de boete 150 euro.",
+     "t": "detail"
+    },
+    {
+     "q": "Waar komen de nieuwe prullenbakken vooral?",
+     "o": [
+      "Bij haltes en in winkelstraten",
+      "In parken",
+      "Bij scholen",
+      "Voor huizen in woonwijken"
+     ],
+     "c": "a",
+     "e": "Vooral bij haltes en in winkelstraten.",
+     "t": "detail"
+    },
+    {
+     "q": "Wat kunnen buurtbewoners gratis lenen?",
+     "o": [
+      "Grijpers en vuilniszakken",
+      "Prullenbakken",
+      "Handschoenen en laarzen",
+      "Een afvalwagen"
+     ],
+     "c": "a",
+     "e": "Bij het wijkcentrum kunnen grijpers en zakken worden geleend.",
+     "t": "detail"
+    },
+    {
+     "q": "Wat vinden de critici?",
+     "o": [
+      "Er moet ook meer voorlichting op scholen komen",
+      "De boetes zijn te laag",
+      "De prullenbakken zijn overbodig",
+      "De regels moeten strenger"
+     ],
+     "c": "a",
+     "e": "Zij pleiten voor meer voorlichting op scholen.",
+     "t": "inference"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "tasks": [
+  {
+   "prompt": "Opdracht 1. U wilt dat uw kind een dag vrij krijgt van school voor een familiefeest. Schrijf een e-mail aan de leraar. Leg uit waarom u verlof vraagt en voor welke dag. Schrijf minimaal 50 woorden.",
+   "data": null,
+   "min_words": 50,
+   "minutes": 15,
+   "rubric": [
+    "Gebruikt een passende aanhef en afsluiting",
+    "Legt duidelijk uit waarom verlof nodig is",
+    "Noemt de dag en de reden concreet",
+    "Gebruikt een formeel register en correcte zinnen"
+   ],
+   "model": "Geachte meneer De Boer,\n\nMijn dochter Yara zit in uw klas. Op vrijdag 14 juni trouwt mijn zus in Antwerpen, en wij willen Yara daar graag bij hebben. Daarom vraag ik u of zij die dag vrij mag krijgen van school. Ze zal het gemiste werk natuurlijk inhalen. Alvast hartelijk dank voor uw medewerking.\n\nMet vriendelijke groet,\nSelma Kaya"
+  },
+  {
+   "prompt": "Opdracht 2. U heeft een nieuwe collega die zich nog niet thuis voelt op het werk. Schrijf een e-mail waarin u uw collega uitnodigt voor de lunch, kort iets vertelt over het team en aanbiedt om te helpen. Schrijf minimaal 80 woorden.",
+   "data": null,
+   "min_words": 80,
+   "minutes": 20,
+   "rubric": [
+    "Nodigt de collega uit voor de lunch",
+    "Vertelt iets over het team",
+    "Biedt hulp aan",
+    "Gebruikt een vriendelijke, collegiale toon"
+   ],
+   "model": "Hoi Mehmet,\n\nIk zag dat je het de eerste weken nog druk hebt, en ik hoop dat je je een beetje thuis begint te voelen. Zullen we morgen samen lunchen? Er is een gezellig restaurantje om de hoek waar het team vaak naartoe gaat. Ons team is erg gemoedelijk: we helpen elkaar en we drinken elke vrijdagmiddag samen een kop koffie. Als je vragen hebt over de systemen of de werkwijze, hoor ik het graag, want ik help je met plezier. Laat maar weten of morgen schikt!\n\nGroet,\nFleur"
+  },
+  {
+   "prompt": "Opdracht 3. Een website vraagt gebruikers: 'Moeten mensen verplicht een vaccinatiebewijs kunnen tonen om naar grote evenementen te gaan?' Geef uw mening en onderbouw die met minimaal twee argumenten. Schrijf minimaal 120 woorden.",
+   "data": null,
+   "min_words": 120,
+   "minutes": 25,
+   "rubric": [
+    "Geeft een duidelijke mening",
+    "Onderbouwt de mening met minimaal twee argumenten",
+    "Gebruikt verbindingswoorden en een heldere opbouw",
+    "Gebruikt gevarieerde woordenschat en correcte zinnen"
+   ],
+   "model": "Naar mijn mening is het niet nodig om voor alle grote evenementen een verplicht bewijs te vragen.\n\nEen eerste reden is dat zo'n verplichting de vrijheid van mensen beperkt. Wie ervoor kiest zich niet te laten vaccineren, wordt dan buitengesloten, terwijl het risico voor anderen vaak beperkt is. Een tweede argument is dat controle veel tijd kost. Bij grote evenementen ontstaan lange rijen en dat levert zelf risico's en irritatie op.\n\nAan de andere kant begrijp ik dat een bewijs de veiligheid kan verhogen, zeker wanneer er veel kwetsbare mensen aanwezig zijn. Toch denk ik dat andere maatregelen, zoals ventilatie en extra ruimte tussen bezoekers, effectiever zijn en minder ingrijpend. Daarom vind ik dat de overheid een verplichting alleen in uitzonderlijke situaties moet invoeren, en dan tijdelijk."
+  },
+  {
+   "prompt": "Opdracht 4. U heeft gelezen: 'Steeds meer jongeren kiezen na de middelbare school voor een tussenjaar.' Schrijf een betoog (minimaal 160 woorden) waarin u uw standpunt geeft over het nemen van een tussenjaar. Noem voor- en nadelen en sluit af met een conclusie.",
+   "data": null,
+   "min_words": 160,
+   "minutes": 30,
+   "rubric": [
+    "Formuleert een duidelijk standpunt in de inleiding",
+    "Noemt zowel voor- als nadelen",
+    "Gebruikt een logische opbouw met inleiding, kern en slot",
+    "Gebruikt formele taal en gevarieerde zinsstructuren"
+   ],
+   "model": "Steeds meer jongeren nemen na hun diploma een jaar vrij voordat zij gaan studeren. Mijn standpunt is dat een tussenjaar een goede keuze kan zijn, mits jongeren het jaar nuttig besteden.\n\nEen belangrijk voordeel is dat jongeren tijd krijgen om na te denken over wat zij willen. Veel studenten kiezen een studie die achteraf niet bij hen past en haken af. Wie eerst werkt of reist, ontdekt vaak beter wat hij zoekt. Daarnaast leren jongeren zelfstandig te zijn, nieuwe talen te spreken en verantwoordelijkheid te nemen, wat later ook op de arbeidsmarkt van pas komt.\n\nEr zijn echter ook nadelen. Sommige jongeren raken uit het studieritme en vinden het moeilijk om weer te beginnen. Bovendien kost een tussenjaar geld, zeker als men naar het buitenland gaat, en niet iedere familie kan dat betalen. Ook loopt men een jaar inkomsten uit werk mis.\n\nAl met al denk ik dat een tussenjaar vooral waardevol is voor jongeren die twijfelen over hun keuze. Het is wel belangrijk dat zij een plan hebben, bijvoorbeeld werken, vrijwilligerswerk doen of een cursus volgen. Een jaar zonder doel levert weinig op, maar een goed besteed jaar kan juist veel opleveren."
+  }
+ ]
+}

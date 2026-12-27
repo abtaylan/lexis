@@ -1,0 +1,79 @@
+=== l1 | Fragment 1: Bij de tandarts
+Assistente: Tandartspraktijk Smile, goedemorgen.
+Patiënt: Goedemorgen, ik heb sinds gisteren erge kiespijn en wil graag zo snel mogelijk langskomen.
+Assistente: Heeft u last van een gezwollen wang of koorts?
+Patiënt: Een beetje gezwollen, maar geen koorts.
+Assistente: Dan kunt u vanmiddag om drie uur terecht bij tandarts Brouwer. Het is een spoedafspraak, dus er is weinig tijd voor een volledige controle.
+Patiënt: Dat is prima. Wat kost zo'n afspraak?
+Assistente: Dat hangt af van de behandeling. Als u aanvullend verzekerd bent, wordt een deel vergoed. Neemt u uw verzekeringspas mee?
+Patiënt: Ja, die heb ik. Dank u wel.
+---
+Q|main_idea|a|Waarom belt de patiënt?|Hij wil een spoedafspraak vanwege kiespijn|Hij wil een controle voor zijn kind|Hij wil een afspraak annuleren|Hij wil zijn rekening betalen|De patiënt heeft erge kiespijn.
+Q|detail|a|Sinds wanneer heeft hij pijn?|Sinds gisteren|Sinds een week|Sinds vanochtend|Sinds twee maanden|Hij heeft sinds gisteren last.
+Q|detail|a|Wanneer is de afspraak?|Vanmiddag om drie uur|Morgen om negen uur|Vanavond om zeven uur|Volgende week|De spoedafspraak is vanmiddag om drie uur.
+Q|detail|a|Bij wie is de afspraak?|Tandarts Brouwer|Tandarts Smile|De assistente|Tandarts Jansen|Het is een afspraak bij tandarts Brouwer.
+Q|detail|a|Wat moet de patiënt meenemen?|Zijn verzekeringspas|Een verwijsbrief|Zijn paspoort|Röntgenfoto's|Hij moet zijn verzekeringspas meenemen.
+=== l2 | Fragment 2: Kinderopvang
+Medewerker: Welkom bij kinderdagverblijf De Zonnebloem. U wilt uw zoon inschrijven?
+Ouder: Ja, hij is acht maanden en ik begin over twee maanden weer met werken. Hoeveel dagen per week hebben jullie plaats?
+Medewerker: Wij bieden opvang van maandag tot en met vrijdag, van half acht tot half zes. Voor drie dagen per week hebben we op dit moment een plek vanaf november.
+Ouder: Dat is net te laat. Is er een wachtlijst?
+Medewerker: Ja, u kunt zich nu inschrijven en dan houden wij u op de hoogte. Er zijn geen kosten voor de inschrijving.
+Ouder: Wat kost de opvang per uur?
+Medewerker: Negen euro vijftig. Mogelijk komt u in aanmerking voor kinderopvangtoeslag van de Belastingdienst. Dat kunt u zelf aanvragen.
+---
+Q|main_idea|a|Waarom komt de ouder bij het kinderdagverblijf?|Om haar zoon in te schrijven|Om een klacht in te dienen|Om een baan te zoeken|Om informatie over school te vragen|Zij wil haar zoon inschrijven.
+Q|detail|a|Hoe oud is de zoon?|Acht maanden|Twee jaar|Drie maanden|Een jaar|Hij is acht maanden. Dit blijkt uit de tekst.
+Q|detail|a|Waarom is er een probleem met de plek?|Er is pas vanaf november plek, terwijl zij eerder begint|Er is geen plek|De opvang is te duur|De opvang is alleen in het weekend|De plek is net te laat voor haar werk.
+Q|detail|a|Wat kost de opvang per uur?|Negen euro vijftig|Zeven euro|Twaalf euro|Vijf euro|Het uurtarief is 9,50. Dit blijkt uit de tekst.
+Q|detail|a|Wat kan de ouder zelf aanvragen?|Kinderopvangtoeslag|Een korting op het uurtarief|Een extra dag opvang|Een rondleiding|Kinderopvangtoeslag moet zij zelf aanvragen.
+=== l3 | Fragment 3: Radio over een nieuwe wet
+Presentator: Vanaf 1 januari geldt er een nieuwe wet voor fietsers. Wetgeving-expert Paul Kok legt uit wat er verandert. Paul?
+Paul: Het belangrijkste is dat fietsen met een lamp die niet werkt, direct een boete van vijfenzestig euro kunnen opleveren, terwijl agenten vroeger vaak alleen waarschuwden. Ook bellen op de fiets wordt strenger aangepakt: de boete stijgt van honderd naar tweehonderd euro.
+Presentator: Waarom die verscherping?
+Paul: Het aantal ongelukken met fietsers is de afgelopen jaren gestegen, vooral doordat mensen afgeleid zijn door hun telefoon. Daarnaast willen gemeenten zorgen voor veiliger fietspaden in de donkere maanden.
+Presentator: Zijn er uitzonderingen?
+Paul: Voor kinderen onder de twaalf geldt de boete niet, maar hun ouders worden wel aangesproken. De politie wil vooral voorlichting geven.
+---
+Q|main_idea|a|Waar gaat het item over?|Een nieuwe wet met strengere regels voor fietsers|Een nieuwe fietsenstalling|De verkoop van fietsen|De aanleg van fietspaden|Het gaat om strengere fietsregels.
+Q|detail|a|Wat is de boete voor een kapotte lamp?|Vijfenzestig euro|Tweehonderd euro|Honderd euro|Vijftig euro|De boete is 65 euro. Dit blijkt uit de tekst.
+Q|detail|a|Hoeveel bedraagt de boete voor bellen op de fiets voortaan?|Tweehonderd euro|Honderd euro|Vijfenzestig euro|Driehonderd euro|De boete stijgt naar tweehonderd euro.
+Q|inference|a|Waarom wordt de wet aangescherpt?|Het aantal fietsongelukken is gestegen door afleiding|Er zijn te weinig agenten|De fietspaden zijn te smal|Er zijn te veel fietsen|De ongelukken nemen toe door telefoons.
+Q|detail|a|Wat geldt voor kinderen onder de twaalf?|De boete geldt niet, maar hun ouders worden aangesproken|Ze krijgen een lagere boete|Ze mogen niet fietsen|Ze krijgen een waarschuwing|Voor hen geldt de boete niet.
+=== l4 | Fragment 4: Collega's over de lunchpauze
+Jeroen: Heb jij ook het gevoel dat we de laatste tijd nauwelijks nog pauze nemen?
+Mina: Ja, ik eet mijn brood meestal achter mijn bureau. Er is simpelweg te veel werk, sinds Lotte weg is.
+Jeroen: Ik las dat mensen die echt pauze nemen, juist productiever zijn. Zullen we afspreken dat we elke dag samen buiten lunchen?
+Mina: Goed idee, maar dan moet de teamleider akkoord gaan, want de klantenservice moet bereikbaar zijn.
+Jeroen: Dan wisselen we af. De ene week jij en ik, de andere week de rest van het team.
+Mina: Dat klinkt eerlijk. Ik vraag het zo aan Karin. Misschien kan ze ook iemand van de afdeling Planning inschakelen om ons te helpen met de drukte.
+---
+Q|main_idea|a|Waarover praten Jeroen en Mina?|Het nemen van een goede lunchpauze|Een nieuw bedrijfsrestaurant|Een vakantieplanning|Een klacht over een klant|Zij willen vaker echt pauze nemen.
+Q|detail|a|Waarom nemen ze weinig pauze?|Er is te veel werk sinds Lotte weg is|Er is geen kantine|Hun baas verbiedt het|Ze willen eerder naar huis|Er is te veel werk door het vertrek van Lotte.
+Q|detail|a|Waarom moet de teamleider akkoord gaan?|De klantenservice moet bereikbaar blijven|Het kost geld|Het is tegen de regels|Er is geen plek|De klantenservice moet bereikbaar zijn.
+Q|detail|a|Wat stelt Jeroen voor?|Om de beurt buiten lunchen met het team|Elke dag later beginnen|Een extra pauze inplannen|Een nieuwe collega zoeken|Zij wisselen af met de rest van het team.
+Q|detail|a|Wat gaat Mina doen?|Het aan Karin vragen|Een mail schrijven aan de directie|Lotte bellen|Een afspraak maken met Planning|Zij vraagt het aan Karin.
+=== l5 | Fragment 5: Lezing over stadsnatuur
+Goedemiddag allemaal. Wie denkt aan natuur, denkt vaak aan bossen en duinen, maar ook in de stad is er meer natuur dan we denken. Parken, tuinen en zelfs bermen zijn leefgebied voor vogels, egels en insecten. Het aantal soorten in de stad kan zelfs groter zijn dan op het platteland, omdat het daar vaak monotoon is door intensieve landbouw. Toch staat de stadsnatuur onder druk door verharding en het verdwijnen van groen. Wat kunnen bewoners doen? Een tuin met inheemse planten aanleggen, minder maaien en geen bestrijdingsmiddelen gebruiken. Ook een kleine vijver of een insectenhotel helpt. Gemeenten kunnen bijdragen door bermen later te maaien en bomen te planten. Samen kunnen we de stad groener en gezonder maken.
+---
+Q|main_idea|a|Waar gaat de lezing over?|Het belang en de bescherming van natuur in de stad|De landbouw in Nederland|Het ontwerp van parken|De geschiedenis van bossen|De spreker praat over stadsnatuur.
+Q|detail|a|Waarom kan het aantal soorten in de stad groter zijn dan op het platteland?|Het platteland is vaak monotoon door intensieve landbouw|In de stad is meer water|Er zijn meer bossen|De stad is warmer|Intensieve landbouw maakt het platteland monotoon.
+Q|detail|a|Wat bedreigt de stadsnatuur?|Verharding en het verdwijnen van groen|Te veel vogels|Te veel regen|Het gebruik van fietsen|De natuur staat onder druk door verharding en minder groen.
+Q|detail|a|Welk advies geeft de spreker aan bewoners niet?|Meer water geven aan de tuin|Inheemse planten aanleggen|Minder maaien|Geen bestrijdingsmiddelen gebruiken|Het advies om meer water te geven wordt niet genoemd.
+Q|detail|a|Wat kunnen gemeenten doen?|Bermen later maaien en bomen planten|Parken sluiten|Meer straten aanleggen|Bewoners verbieden te tuinieren|Zij kunnen later maaien en bomen planten.
+=== l6 | Fragment 6: Aangifte bij de politie
+Agent: Goedemiddag, wat kan ik voor u doen?
+Burger: Mijn fiets is gisteravond gestolen. Ik had hem aan een lantaarnpaal vastgemaakt bij het station.
+Agent: Wat voor fiets was het?
+Burger: Een zwarte damesfiets van het merk Gazelle, met een rode fietstas. Ik heb het frame- en sleutelnummer bij me.
+Agent: Dat is handig. Weet u hoe laat u hem hebt neergezet?
+Burger: Rond half zes, en ik kwam om half twaalf terug. Toen was hij weg, alleen het slot lag er nog.
+Agent: U kunt direct aangifte doen. Ik adviseer u ook om het slot te bewaren als bewijs. Met een aangiftenummer kunt u een vergoeding aanvragen bij uw verzekering.
+Burger: Dank u. Is er kans dat hij terugkomt?
+Agent: Helaas is die kans klein, maar we houden de gestolen fietsen in de gaten.
+---
+Q|main_idea|a|Waarom is de burger bij de politie?|Om aangifte te doen van een gestolen fiets|Om een verloren portemonnee te melden|Om een boete te betalen|Om een vergunning aan te vragen|Zijn fiets is gestolen. Dit blijkt uit de tekst.
+Q|detail|a|Waar stond de fiets?|Vastgemaakt aan een lantaarnpaal bij het station|In een stalling|Voor zijn huis|Bij zijn werk|De fiets stond bij het station.
+Q|detail|a|Wat voor fiets was het?|Een zwarte damesfiets van Gazelle met een rode tas|Een rode herenfiets|Een blauwe racefiets|Een witte bakfiets|Het ging om een zwarte damesfiets.
+Q|detail|a|Wat adviseert de agent met het slot te doen?|Het bewaren als bewijs|Het weggooien|Het verkopen|Het naar het station brengen|Het slot is bewijs. Dit blijkt uit de tekst.
+Q|inference|a|Waarvoor heeft de burger het aangiftenummer nodig?|Voor een vergoeding bij zijn verzekering|Voor een nieuw slot|Voor een nieuwe fiets bij de politie|Voor een boete|Met een aangiftenummer kan hij een vergoeding aanvragen.

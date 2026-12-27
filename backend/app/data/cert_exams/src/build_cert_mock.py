@@ -33,8 +33,9 @@ NEED = {
     "jlpt": {"reading": 50, "listening": 24, "writing": 0},
     "hsk": {"reading": 45, "listening": 45, "structure": 8, "writing": 2},
     "topik": {"reading": 50, "listening": 50, "writing": 4},
+    "nt2": {"reading": 30, "listening": 30, "writing": 4},
 }
-LANG = {"ielts": "en", "toefl": "en", "goethe": "de", "testdaf": "de", "dele": "es", "siele": "es", "delf": "fr", "tcf": "fr", "celi": "it", "cils": "it", "jlpt": "ja", "hsk": "zh", "topik": "ko"}
+LANG = {"ielts": "en", "toefl": "en", "goethe": "de", "testdaf": "de", "dele": "es", "siele": "es", "delf": "fr", "tcf": "fr", "celi": "it", "cils": "it", "jlpt": "ja", "hsk": "zh", "topik": "ko", "nt2": "nl"}
 
 
 import re

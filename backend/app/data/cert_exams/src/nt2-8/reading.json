@@ -1,0 +1,406 @@
+{
+ "groups": [
+  {
+   "key": "r1",
+   "title": "Tekst 1: Vrijwilligers bij de sportclub",
+   "passage": "Veel sportclubs in Nederland draaien op vrijwilligers: trainers, bestuursleden, scheidsrechters en mensen achter de bar. Toch wordt het steeds moeilijker om genoeg mensen te vinden. Leden hebben het druk met werk en gezin en zien vrijwilligerswerk vaak als een extra verplichting. Sommige clubs proberen het daarom anders aan te pakken. Ze verdelen taken in kleine klussen die weinig tijd kosten, zodat iemand bijvoorbeeld maar één keer per seizoen hoeft te helpen. Andere clubs vragen ouders om een bijdrage in geld als zij geen tijd hebben. Volgens deskundigen werkt het vooral goed als vrijwilligers zich gewaardeerd voelen, bijvoorbeeld door een bedankje aan het eind van het seizoen.",
+   "qs": [
+    {
+     "q": "Waar gaat de tekst over?",
+     "o": [
+      "Het tekort aan vrijwilligers bij sportclubs en mogelijke oplossingen",
+      "De geschiedenis van sportclubs",
+      "De kosten van lidmaatschap",
+      "De beste sporten voor kinderen"
+     ],
+     "c": "a",
+     "e": "Het gaat om vrijwilligers bij sportclubs.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Waarom is het moeilijk om vrijwilligers te vinden?",
+     "o": [
+      "Leden hebben het druk met werk en gezin",
+      "Er zijn te weinig leden",
+      "De clubs betalen niets",
+      "De taken zijn te moeilijk"
+     ],
+     "c": "a",
+     "e": "Leden hebben weinig tijd.",
+     "t": "detail"
+    },
+    {
+     "q": "Wat doen sommige clubs om dit op te lossen?",
+     "o": [
+      "Taken verdelen in kleine klussen",
+      "Het lidmaatschap verhogen",
+      "Minder wedstrijden organiseren",
+      "Alleen leden van buiten zoeken"
+     ],
+     "c": "a",
+     "e": "Zij maken kleine klussen die weinig tijd kosten.",
+     "t": "detail"
+    },
+    {
+     "q": "Wat vragen sommige clubs aan ouders zonder tijd?",
+     "o": [
+      "Een bijdrage in geld",
+      "Een cadeau",
+      "Een extra training",
+      "Een lid te werven"
+     ],
+     "c": "a",
+     "e": "Zij vragen om een financiële bijdrage.",
+     "t": "detail"
+    },
+    {
+     "q": "Wat vinden deskundigen belangrijk?",
+     "o": [
+      "Dat vrijwilligers zich gewaardeerd voelen",
+      "Dat vrijwilligers betaald worden",
+      "Dat clubs groter worden",
+      "Dat er minder taken zijn"
+     ],
+     "c": "a",
+     "e": "Waardering werkt volgens hen goed.",
+     "t": "inference"
+    }
+   ]
+  },
+  {
+   "key": "r2",
+   "title": "Tekst 2: Klacht over een restaurant",
+   "passage": "Geachte heer, mevrouw,\n\nAfgelopen zaterdag heb ik met mijn gezin gegeten in uw restaurant. Wij hadden vooraf een tafel gereserveerd voor zes personen om 18.30 uur, maar wij moesten bijna drie kwartier wachten voordat wij konden plaatsnemen. Niemand heeft zich daarvoor verontschuldigd. Daarna duurde het ruim een uur voordat het hoofdgerecht werd geserveerd, en een van de gerechten was koud. De bediening reageerde onvriendelijk toen wij hierover klaagden. Ik vind dat dit niet past bij het niveau dat u op uw website belooft. Ik verzoek u daarom om een deel van het bedrag, € 40, terug te betalen. Ik hoop dat u hierop binnen twee weken reageert.\n\nHoogachtend,\nM. Vermeulen",
+   "qs": [
+    {
+     "q": "Wat is het doel van de brief?",
+     "o": [
+      "Een klacht indienen en om terugbetaling vragen",
+      "Een tafel reserveren",
+      "De kok bedanken",
+      "Het restaurant aanbevelen"
+     ],
+     "c": "a",
+     "e": "De schrijver klaagt en vraagt geld terug.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Hoe lang moesten zij wachten voor zij konden gaan zitten?",
+     "o": [
+      "Bijna drie kwartier",
+      "Vijf minuten",
+      "Een half uur",
+      "Twee uur"
+     ],
+     "c": "a",
+     "e": "Zij wachtten bijna drie kwartier.",
+     "t": "detail"
+    },
+    {
+     "q": "Wat was er mis met het eten?",
+     "o": [
+      "Het duurde lang en één gerecht was koud",
+      "Het was te duur",
+      "Het was te pittig",
+      "Er was te weinig"
+     ],
+     "c": "a",
+     "e": "Het hoofdgerecht kwam laat en was koud.",
+     "t": "detail"
+    },
+    {
+     "q": "Hoe reageerde de bediening op de klacht?",
+     "o": [
+      "Onvriendelijk",
+      "Vriendelijk",
+      "Met een gratis toetje",
+      "Met een korting"
+     ],
+     "c": "a",
+     "e": "De reactie was onvriendelijk.",
+     "t": "detail"
+    },
+    {
+     "q": "Wat verwacht de schrijver van het restaurant?",
+     "o": [
+      "Een reactie binnen twee weken en € 40 terug",
+      "Een nieuwe reservering",
+      "Een excuusbrief aan de krant",
+      "Een gratis maaltijd"
+     ],
+     "c": "a",
+     "e": "Hij wil binnen twee weken antwoord en geld terug.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "r3",
+   "title": "Tekst 3: Opinie: Reclame voor kinderen",
+   "passage": "Kinderen zien dagelijks honderden reclames, op televisie, op sociale media en in games. Veel van die reclames gaan over snoep, frisdrank en fastfood. Volgens mij is dat een probleem, omdat kinderen nog niet kunnen begrijpen dat reclame bedoeld is om hen iets te laten kopen. Onderzoek laat zien dat kinderen die veel reclame zien, vaker ongezond eten vragen aan hun ouders. Natuurlijk hebben ouders een verantwoordelijkheid, maar het is vrijwel onmogelijk om kinderen volledig af te schermen. Daarom vind ik dat de overheid reclame voor ongezond voedsel gericht op kinderen moet verbieden. Bedrijven zullen daar misschien tegen zijn omdat ze omzet verliezen, maar de gezondheid van kinderen is belangrijker dan hun winst.",
+   "qs": [
+    {
+     "q": "Wat is het standpunt van de schrijver?",
+     "o": [
+      "Reclame voor ongezond voedsel gericht op kinderen moet verboden worden",
+      "Alle reclame moet verdwijnen",
+      "Ouders moeten meer reclame zien",
+      "Bedrijven mogen vrij adverteren"
+     ],
+     "c": "a",
+     "e": "De schrijver wil een verbod.",
+     "t": "author_purpose"
+    },
+    {
+     "q": "Waarom is reclame voor kinderen volgens de schrijver een probleem?",
+     "o": [
+      "Kinderen begrijpen niet dat reclame hen iets wil laten kopen",
+      "Kinderen vinden reclame saai",
+      "Reclame is te duur",
+      "Reclame is te lang"
+     ],
+     "c": "a",
+     "e": "Ze begrijpen het doel van reclame niet.",
+     "t": "detail"
+    },
+    {
+     "q": "Wat blijkt uit onderzoek?",
+     "o": [
+      "Kinderen die veel reclame zien, vragen vaker om ongezond eten",
+      "Kinderen eten gezonder door reclame",
+      "Reclame heeft geen effect",
+      "Kinderen kijken minder tv"
+     ],
+     "c": "a",
+     "e": "Meer reclame betekent meer vragen om ongezond eten.",
+     "t": "detail"
+    },
+    {
+     "q": "Wat zegt de schrijver over de rol van ouders?",
+     "o": [
+      "Ouders hebben verantwoordelijkheid, maar kunnen kinderen niet volledig afschermen",
+      "Ouders hebben geen verantwoordelijkheid",
+      "Ouders moeten de tv weggooien",
+      "Ouders kunnen alles voorkomen"
+     ],
+     "c": "a",
+     "e": "Het is vrijwel onmogelijk om kinderen af te schermen.",
+     "t": "detail"
+    },
+    {
+     "q": "Wat vindt de schrijver van de bezwaren van bedrijven?",
+     "o": [
+      "Gezondheid van kinderen is belangrijker dan hun winst",
+      "Hun bezwaren zijn terecht",
+      "Zij moeten gecompenseerd worden",
+      "Hun omzet is het belangrijkst"
+     ],
+     "c": "a",
+     "e": "Hij vindt gezondheid belangrijker.",
+     "t": "inference"
+    }
+   ]
+  },
+  {
+   "key": "r4",
+   "title": "Tekst 4: Woningtekort",
+   "passage": "Nederland kampt met een groot woningtekort. Naar schatting zijn er enkele honderdduizenden woningen te weinig, en de prijzen blijven stijgen. Vooral starters en jonge gezinnen hebben het moeilijk om een betaalbare woning te vinden. De overheid wil daarom jaarlijks tienduizenden nieuwe woningen laten bouwen. Dat gaat echter langzaam, onder andere door strenge milieuregels, een gebrek aan bouwvakkers en lange vergunningsprocedures. Gemeenten onderzoeken daarom nieuwe oplossingen, zoals het ombouwen van lege kantoren tot woningen en het bouwen van kleinere appartementen. Critici wijzen er echter op dat ook dit niet genoeg zal zijn zolang het tempo van het bouwen niet omhoog gaat. Zij pleiten voor het versnellen van procedures.",
+   "qs": [
+    {
+     "q": "Waar gaat de tekst over?",
+     "o": [
+      "Het woningtekort en de pogingen om het op te lossen",
+      "De stijgende hypotheekrente",
+      "De bouw van kantoren",
+      "De economie van Nederland"
+     ],
+     "c": "a",
+     "e": "Het gaat om het woningtekort.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Wie hebben het volgens de tekst vooral moeilijk?",
+     "o": [
+      "Starters en jonge gezinnen",
+      "Ouderen",
+      "Studenten in het buitenland",
+      "Rijke gezinnen"
+     ],
+     "c": "a",
+     "e": "Starters en jonge gezinnen vinden moeilijk een woning.",
+     "t": "detail"
+    },
+    {
+     "q": "Waarom gaat het bouwen langzaam?",
+     "o": [
+      "Door strenge regels, gebrek aan bouwvakkers en lange procedures",
+      "Door te weinig geld",
+      "Door slecht weer",
+      "Door te veel kantoren"
+     ],
+     "c": "a",
+     "e": "Er worden drie oorzaken genoemd.",
+     "t": "detail"
+    },
+    {
+     "q": "Welke oplossing onderzoeken gemeenten?",
+     "o": [
+      "Lege kantoren ombouwen tot woningen",
+      "Woningen sloppen",
+      "Huren verhogen",
+      "Minder mensen toelaten"
+     ],
+     "c": "a",
+     "e": "Zij bouwen kantoren om. Dit blijkt uit de tekst.",
+     "t": "detail"
+    },
+    {
+     "q": "Wat vinden critici?",
+     "o": [
+      "Het tempo van het bouwen moet omhoog door snellere procedures",
+      "De regels moeten strenger",
+      "Er moeten minder woningen komen",
+      "De prijzen moeten stijgen"
+     ],
+     "c": "a",
+     "e": "Zij pleiten voor snellere procedures.",
+     "t": "inference"
+    }
+   ]
+  },
+  {
+   "key": "r5",
+   "title": "Tekst 5: Interview met een boer",
+   "passage": "Boer Gerrit Vos (52) heeft een melkveebedrijf in Friesland. Zijn vader en grootvader deden hetzelfde werk. 'Mijn werk is mijn leven,' zegt hij. 'Je staat om vijf uur op en je werkt tot het donker is.' De laatste jaren is het zwaar. De strengere regels over stikstof dwingen hem om zijn aantal koeien te verminderen, en de prijzen voor zijn melk zijn laag. Toch wil hij niet stoppen. 'Ik ben trots op wat we maken.' Hij probeert zijn bedrijf duurzamer te maken met zonnepanelen en minder kunstmest. Zijn dochter studeert landbouwkunde en wil het bedrijf later overnemen. 'Ik hoop dat de politiek ons genoeg ruimte geeft, zodat ze dat ook kan.'",
+   "qs": [
+    {
+     "q": "Waarover gaat het interview?",
+     "o": [
+      "Het leven en de zorgen van een melkveehouder",
+      "De geschiedenis van de landbouw",
+      "De prijs van zuivel",
+      "De studie landbouwkunde"
+     ],
+     "c": "a",
+     "e": "Gerrit vertelt over zijn bedrijf.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Hoe laat staat Gerrit op?",
+     "o": [
+      "Om vijf uur",
+      "Om zeven uur",
+      "Om negen uur",
+      "Om middernacht"
+     ],
+     "c": "a",
+     "e": "Hij staat om vijf uur op.",
+     "t": "detail"
+    },
+    {
+     "q": "Wat maakt zijn werk de laatste jaren zwaar?",
+     "o": [
+      "Strengere stikstofregels en lage melkprijzen",
+      "Een gebrek aan koeien",
+      "Slecht weer",
+      "Een ziekte"
+     ],
+     "c": "a",
+     "e": "Hij noemt regels en lage prijzen.",
+     "t": "detail"
+    },
+    {
+     "q": "Wat doet hij om duurzamer te worden?",
+     "o": [
+      "Zonnepanelen plaatsen en minder kunstmest gebruiken",
+      "Meer koeien kopen",
+      "Zijn land verkopen",
+      "Een nieuwe stal bouwen"
+     ],
+     "c": "a",
+     "e": "Hij gebruikt zonnepanelen en minder kunstmest.",
+     "t": "detail"
+    },
+    {
+     "q": "Wat hoopt Gerrit voor zijn dochter?",
+     "o": [
+      "Dat zij het bedrijf kan overnemen",
+      "Dat zij een andere baan kiest",
+      "Dat zij naar het buitenland gaat",
+      "Dat zij het bedrijf verkoopt"
+     ],
+     "c": "a",
+     "e": "Hij hoopt dat ze het bedrijf later kan overnemen.",
+     "t": "inference"
+    }
+   ]
+  },
+  {
+   "key": "r6",
+   "title": "Tekst 6: De OV-chipkaart",
+   "passage": "Sinds 2014 reizen we in Nederland met de OV-chipkaart. Met deze kaart betalen reizigers voor bus, tram, metro en trein door in- en uit te checken. Het systeem was bedoeld om fraude tegen te gaan en reizen eenvoudiger te maken. In de praktijk zijn er ook klachten: reizigers vergeten uit te checken en verliezen daardoor geld, en het opladen van de kaart is voor sommigen ingewikkeld. Daarom wordt er geëxperimenteerd met betalen via bankpas of telefoon. In steden als Rotterdam kunnen reizigers al zonder kaart reizen. Voorstanders zeggen dat dit sneller en eenvoudiger is. Tegenstanders vrezen dat mensen zonder bankrekening of smartphone dan buiten de boot vallen.",
+   "qs": [
+    {
+     "q": "Waar gaat de tekst over?",
+     "o": [
+      "Het betalen in het openbaar vervoer en de nieuwe ontwikkelingen",
+      "De geschiedenis van de trein",
+      "De prijzen van tickets",
+      "De drukte in steden"
+     ],
+     "c": "a",
+     "e": "De tekst gaat over de OV-chipkaart en alternatieven.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Waarvoor was de OV-chipkaart bedoeld?",
+     "o": [
+      "Fraude tegengaan en reizen eenvoudiger maken",
+      "Reizen duurder maken",
+      "De treinen sneller maken",
+      "Reizigers tellen"
+     ],
+     "c": "a",
+     "e": "Het systeem moest fraude tegengaan.",
+     "t": "detail"
+    },
+    {
+     "q": "Welke klacht noemt de tekst?",
+     "o": [
+      "Reizigers vergeten uit te checken en verliezen geld",
+      "De kaart is te duur",
+      "De kaart werkt niet in bussen",
+      "De kaart is niet te vervangen"
+     ],
+     "c": "a",
+     "e": "Uitchecken vergeten kost geld.",
+     "t": "detail"
+    },
+    {
+     "q": "Waarmee wordt geëxperimenteerd?",
+     "o": [
+      "Betalen met bankpas of telefoon",
+      "Gratis reizen",
+      "Reizen met een abonnement",
+      "Reizen zonder kaartje"
+     ],
+     "c": "a",
+     "e": "Er is een experiment met bankpas en telefoon.",
+     "t": "detail"
+    },
+    {
+     "q": "Waarom zijn tegenstanders bezorgd?",
+     "o": [
+      "Mensen zonder bankrekening of smartphone vallen buiten de boot",
+      "De kosten stijgen",
+      "De treinen worden drukker",
+      "Het systeem is te langzaam"
+     ],
+     "c": "a",
+     "e": "Zij vrezen dat sommige mensen niet meer kunnen reizen.",
+     "t": "inference"
+    }
+   ]
+  }
+ ]
+}

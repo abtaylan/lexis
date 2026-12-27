@@ -1,0 +1,73 @@
+=== l1 | Fragment 1: Bij de huisarts
+Assistente: Huisartsenpraktijk Westerpark, goedemorgen.
+Patiënt: Goedemorgen, met Yusuf Demir. Ik heb sinds drie dagen last van hoofdpijn en ik zou graag een afspraak willen maken.
+Assistente: Kunt u vanmiddag om half drie komen?
+Patiënt: Dat is helaas lastig, want dan moet ik werken. Heeft u ook iets later op de dag?
+Assistente: Ik heb nog een plekje om kwart over vier bij dokter Smit.
+Patiënt: Dat is prima. Moet ik iets meenemen?
+Assistente: Neemt u uw zorgpas en een lijstje met de medicijnen die u gebruikt mee, alstublieft.
+Patiënt: Dat doe ik. Dank u wel.
+---
+Q|detail|a|Waarom belt de patiënt?|Hij heeft al drie dagen hoofdpijn|Hij wil een recept verlengen|Hij wil een uitslag opvragen|Hij moet een afspraak verzetten|Hij heeft sinds drie dagen hoofdpijn.
+Q|detail|a|Waarom kan de patiënt niet om half drie komen?|Hij moet dan werken|Hij heeft een andere afspraak|Hij is dan nog onderweg|Hij is dan bij de apotheek|De patiënt zegt dat hij dan moet werken.
+Q|detail|a|Hoe laat wordt de afspraak?|Kwart over vier|Half drie|Vier uur|Half vijf|De afspraak is om kwart over vier.
+Q|detail|a|Bij wie is de afspraak?|Dokter Smit|Yusuf Demir|De assistente|Dokter Visser|Het plekje is bij dokter Smit.
+Q|detail|a|Wat moet de patiënt meenemen?|Zijn zorgpas en een lijst met medicijnen|Zijn paspoort en een recept|Zijn werkgeversverklaring|Zijn zorgverzekeringspolis en een foto|De assistente vraagt om zorgpas en medicijnlijst.
+=== l2 | Fragment 2: Radio-interview over eten
+Presentator: Vandaag te gast is voedingsdeskundige Lotte Bakker. Lotte, veel mensen willen gezonder eten. Waar beginnen ze het best?
+Lotte: Bij de boodschappen. Wie thuis geen snoep en chips heeft liggen, eet er minder van. Ik raad aan om vooraf een boodschappenlijst te maken en niet met honger naar de supermarkt te gaan.
+Presentator: En hoe zit het met ontbijten? Dat wordt vaak overgeslagen.
+Lotte: Ontbijten is niet voor iedereen noodzakelijk, maar wie het wel overslaat, moet oppassen dat hij later op de dag niet te veel gaat snacken. Een boterham met kaas en wat fruit is voor de meesten een prima begin.
+Presentator: Zijn er voedingsmiddelen die u afraadt?
+Lotte: Ik ben geen voorstander van verboden. Het gaat om de hoeveelheid. Een stuk taart op een verjaardag is geen probleem. Een taartje elke dag wel.
+---
+Q|main_idea|a|Waarover gaat het interview?|Praktische tips om gezonder te eten|De geschiedenis van de voeding|Het openen van een restaurant|Een nieuw dieet voor sporters|Het gaat om tips voor gezonder eten.
+Q|detail|a|Waar begint gezond eten volgens Lotte?|Bij de boodschappen|Bij het koken|Bij het sporten|Bij het ontbijt|Ze zegt dat je bij de boodschappen begint.
+Q|detail|a|Wat raadt Lotte aan voor het winkelen?|Een lijstje maken en niet met honger gaan|Alleen online bestellen|Alleen biologische producten kopen|Elke dag kleine boodschappen doen|Een lijstje maken en niet met honger naar de winkel gaan.
+Q|inference|a|Wat vindt Lotte van het overslaan van het ontbijt?|Het hoeft niet erg te zijn, maar pas op voor snacken later|Het is altijd schadelijk|Het is noodzakelijk voor iedereen|Het helpt om af te vallen|Ze waarschuwt voor snacken later op de dag.
+Q|attitude|a|Wat is haar mening over bepaalde voedingsmiddelen?|Ze verbiedt niets, maar let op de hoeveelheid|Ze raadt alle zoetigheid af|Ze vindt taart gevaarlijk|Ze eet zelf geen fruit|Ze is geen voorstander van verboden.
+=== l3 | Fragment 3: Voicemail van de school
+Goedemiddag, u spreekt met Ilse Jansen van basisschool De Regenboog. Ik bel u over de ouderavond van volgende week donderdag. Door een lekkage in de aula kan de avond helaas niet in de school plaatsvinden. We hebben een nieuwe locatie gevonden: het wijkcentrum aan de Lindelaan. De aanvangstijd blijft acht uur, maar de zaal is al vanaf half acht open voor koffie en thee. Op de avond bespreken de leerkrachten de plannen voor het nieuwe schooljaar. Ouders die niet kunnen komen, kunnen de presentatie na afloop op onze website bekijken. U hoeft niets terug te bellen, tenzij u nog vragen heeft. Tot donderdag!
+---
+Q|main_idea|a|Waarom belt Ilse Jansen?|Om een wijziging in de ouderavond door te geven|Om een nieuwe leerkracht voor te stellen|Om huiswerk door te geven|Om een schoolreisje aan te kondigen|Ze meldt dat de ouderavond op een andere plek is.
+Q|detail|a|Waarom kan de ouderavond niet in de school zijn?|Er is een lekkage in de aula|De school is gesloten|Er is een verbouwing|De aula is te klein|Door een lekkage in de aula.
+Q|detail|a|Waar wordt de ouderavond gehouden?|In het wijkcentrum aan de Lindelaan|In de gymzaal|In de bibliotheek|In een andere school|Het wijkcentrum aan de Lindelaan.
+Q|detail|a|Hoe laat begint de avond?|Om acht uur|Om half acht|Om zeven uur|Om half negen|De aanvangstijd blijft acht uur.
+Q|detail|a|Wat kunnen ouders doen die niet kunnen komen?|De presentatie op de website bekijken|Een kopie ophalen op school|Een afspraak maken met de leerkracht|Een brief schrijven|Na afloop staat de presentatie online.
+=== l4 | Fragment 4: Gesprek tussen collega's
+Mark: Heb je even, Fatima? Ik wil het hebben over de planning van het project.
+Fatima: Ja hoor. Is er iets mis?
+Mark: Nou, we lopen een week achter. De leverancier heeft de onderdelen pas voor de twintigste beloofd, terwijl we ze voor de dertiende nodig hadden.
+Fatima: Dat is vervelend. Kunnen we een andere leverancier vragen?
+Mark: Dat heb ik geprobeerd, maar die is veel duurder, en we hebben geen extra budget.
+Fatima: Dan moeten we de klant misschien informeren. Ik zou liever eerlijk zijn dan een week te laat opleveren zonder uitleg.
+Mark: Ja, dat denk ik ook. Ik stel een mail op, en jij kijkt of we intussen met het testen kunnen beginnen?
+Fatima: Goed plan. Ik begin morgenochtend.
+---
+Q|main_idea|a|Wat is het probleem?|Het project loopt vertraging op door een late levering|Het project is te duur|De klant wil iets anders|Er zijn te weinig medewerkers|De leverancier levert pas op de twintigste.
+Q|detail|a|Wanneer waren de onderdelen nodig?|Op de dertiende|Op de twintigste|Op de zevende|Op de eerste|Ze hadden ze voor de dertiende nodig.
+Q|detail|a|Waarom kiezen ze geen andere leverancier?|Die is veel duurder en er is geen budget|Die levert niet op tijd|Die is niet betrouwbaar|Die zit te ver weg|De andere leverancier is duurder.
+Q|inference|a|Wat besluiten ze met betrekking tot de klant?|De klant eerlijk te informeren|De opleveringsdatum geheim te houden|Het project stop te zetten|De klant korting te geven|Fatima wil liever eerlijk zijn.
+Q|detail|a|Wat gaat Fatima doen?|Beginnen met testen|Een mail schrijven|De leverancier bellen|De klant bezoeken|Zij kijkt of ze met testen kan beginnen.
+=== l5 | Fragment 5: Lezing over slaap
+Goedenavond, dames en heren. Vanavond wil ik het met u hebben over het belang van slaap. Een volwassene heeft gemiddeld zeven tot negen uur slaap per nacht nodig. Toch slaapt bijna een derde van de Nederlanders minder. Dat heeft gevolgen: wie te weinig slaapt, kan zich slechter concentreren, maakt meer fouten en heeft een grotere kans op overgewicht. Veel mensen denken dat ze een slaaptekort in het weekend kunnen inhalen, maar onderzoek laat zien dat dat maar gedeeltelijk lukt. Wat helpt wel? Regelmaat. Probeer elke dag rond dezelfde tijd naar bed te gaan en op te staan. Vermijd bovendien schermen in het uur voor het slapengaan, omdat het blauwe licht de aanmaak van het slaaphormoon remt.
+---
+Q|main_idea|a|Waar gaat de lezing over?|Het belang van voldoende en regelmatige slaap|De werking van slaappillen|Het ontstaan van overgewicht|De invloed van het weer op slaap|De spreker bespreekt het belang van slaap.
+Q|detail|a|Hoeveel slaap heeft een volwassene gemiddeld nodig?|Zeven tot negen uur|Vijf tot zes uur|Zes tot zeven uur|Negen tot elf uur|Zeven tot negen uur per nacht.
+Q|detail|a|Welk gevolg van slaaptekort wordt genoemd?|Een grotere kans op overgewicht|Betere concentratie|Meer energie in de ochtend|Een lagere bloeddruk|Het wordt genoemd dat de kans op overgewicht groter is.
+Q|inference|a|Wat zegt de spreker over het inhalen van slaap in het weekend?|Dat lukt maar gedeeltelijk|Dat is de beste oplossing|Dat is schadelijk|Dat werkt alleen bij jongeren|Onderzoek laat zien dat het maar gedeeltelijk lukt.
+Q|detail|a|Waarom moet je schermen vermijden voor het slapengaan?|Het blauwe licht remt de aanmaak van het slaaphormoon|Het scherm maakt geluid|Schermen zijn slecht voor de ogen|Je gaat er te laat van naar bed|Het blauwe licht remt het slaaphormoon.
+=== l6 | Fragment 6: Gesprek op het gemeentehuis
+Ambtenaar: Goedemorgen, waarmee kan ik u helpen?
+Burger: Goedemorgen. Ik ben vorige maand verhuisd van Breda naar Zwolle en ik wil mij graag laten inschrijven.
+Ambtenaar: Dan heeft u een verhuisbericht nodig. Hebt u uw huurcontract bij u?
+Burger: Ja, hier. En mijn paspoort natuurlijk.
+Ambtenaar: Dank u. Wacht, er klopt iets niet. U bent al meer dan vijf dagen na de verhuizing, en dat had u binnen vijf dagen moeten doen. Maar het is geen groot probleem, er volgt geen boete als u dit nu regelt.
+Burger: Gelukkig! En hoe lang duurt het voor ik bevestiging krijg?
+Ambtenaar: Binnen twee weken ontvangt u een brief op uw nieuwe adres. Daarna kunt u ook uw nieuwe rijbewijs aanvragen, als u dat wilt.
+---
+Q|main_idea|a|Waarvoor komt de man naar het gemeentehuis?|Om zich in te schrijven na een verhuizing|Om een rijbewijs aan te vragen|Om een huurcontract te laten controleren|Om een boete te betalen|Hij wil zich laten inschrijven op zijn nieuwe adres.
+Q|detail|a|Waar woonde de man eerder?|In Breda|In Zwolle|In Utrecht|In Rotterdam|Hij is verhuisd van Breda naar Zwolle.
+Q|detail|a|Welke documenten heeft hij bij zich?|Zijn huurcontract en zijn paspoort|Zijn rijbewijs en zijn paspoort|Zijn zorgpas en zijn huurcontract|Zijn verhuisbericht en zijn rijbewijs|Hij heeft zijn huurcontract en paspoort.
+Q|inference|a|Wat is het probleem?|Hij heeft zich te laat gemeld|Hij heeft zijn paspoort niet bij zich|Zijn huurcontract is verlopen|Hij woont niet in Zwolle|De ambtenaar zegt dat hij zich binnen vijf dagen had moeten melden.
+Q|detail|a|Wat gebeurt er binnen twee weken?|Hij ontvangt een brief op zijn nieuwe adres|Hij krijgt een boete|Hij krijgt zijn nieuwe rijbewijs|Hij moet terugkomen|Binnen twee weken komt een brief.

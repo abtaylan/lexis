@@ -1,0 +1,406 @@
+{
+ "groups": [
+  {
+   "key": "r1",
+   "title": "Tekst 1: Ouderen en digitale vaardigheden",
+   "passage": "Steeds meer zaken regelen we online: de bank, de belastingdienst, de huisarts. Voor veel ouderen is dat lastig. Uit onderzoek blijkt dat ongeveer een op de vijf mensen boven de vijfenzeventig nauwelijks met een computer of smartphone overweg kan. Zij zijn daardoor afhankelijk van kinderen of buren, en dat voelt voor veel ouderen als een gebrek aan zelfstandigheid. Bibliotheken bieden daarom gratis cursussen aan, waarin ouderen leren omgaan met e-mail en online bankieren. Belangrijk is dat de cursussen rustig en in kleine groepen worden gegeven. Organisaties vinden bovendien dat overheden en bedrijven altijd een alternatief moeten blijven bieden, zoals een telefoonnummer of een loket, voor wie niet digitaal kan werken.",
+   "qs": [
+    {
+     "q": "Waar gaat de tekst over?",
+     "o": [
+      "De moeite die veel ouderen hebben met digitale diensten en de hulp daarbij",
+      "De voordelen van online bankieren",
+      "De opkomst van smartphones",
+      "De sluiting van loketten"
+     ],
+     "c": "a",
+     "e": "De tekst gaat over digitale vaardigheden van ouderen.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Hoeveel ouderen boven de vijfenzeventig kunnen nauwelijks met een computer overweg?",
+     "o": [
+      "Ongeveer een op de vijf",
+      "Ongeveer de helft",
+      "Ongeveer een op de tien",
+      "Bijna niemand"
+     ],
+     "c": "a",
+     "e": "Ongeveer een op de vijf. Dit blijkt uit de tekst.",
+     "t": "detail"
+    },
+    {
+     "q": "Waarom vinden veel ouderen de afhankelijkheid vervelend?",
+     "o": [
+      "Het voelt als een gebrek aan zelfstandigheid",
+      "Het kost geld",
+      "Het kost veel tijd",
+      "Het is ingewikkeld"
+     ],
+     "c": "a",
+     "e": "Zij voelen zich minder zelfstandig.",
+     "t": "detail"
+    },
+    {
+     "q": "Wat bieden bibliotheken aan?",
+     "o": [
+      "Gratis cursussen in kleine groepen",
+      "Gratis computers",
+      "Betaalde lessen",
+      "Online hulp via de telefoon"
+     ],
+     "c": "a",
+     "e": "Er zijn gratis cursussen in kleine groepen.",
+     "t": "detail"
+    },
+    {
+     "q": "Wat vinden organisaties dat overheden en bedrijven moeten doen?",
+     "o": [
+      "Altijd een niet-digitaal alternatief blijven bieden",
+      "Alle diensten digitaal maken",
+      "Ouderen verplichten een cursus te volgen",
+      "Geen loketten meer openen"
+     ],
+     "c": "a",
+     "e": "Ze willen een alternatief zoals een telefoonnummer of loket.",
+     "t": "inference"
+    }
+   ]
+  },
+  {
+   "key": "r2",
+   "title": "Tekst 2: Uitnodiging buurtbarbecue",
+   "passage": "Beste buren,\n\nOp zaterdag 22 juni houden wij een buurtbarbecue op het grasveld aan het einde van de Ligusterlaan. Iedereen is van harte welkom, jong en oud. We beginnen om 16.00 uur. De barbecues en het drinken worden door de buurtcommissie geregeld, maar we vragen u zelf iets te eten mee te nemen om te delen, bijvoorbeeld een salade of een toetje. Wilt u hulp bij het opbouwen? Kom dan om 14.00 uur. Bij slecht weer verhuizen we het feest naar het buurthuis. Om te weten hoeveel mensen komen, vragen we u zich uiterlijk 15 juni aan te melden via de mail of door een briefje in de bus van nummer 12 te doen. Hopelijk tot dan!\n\nDe buurtcommissie",
+   "qs": [
+    {
+     "q": "Wat is het doel van de uitnodiging?",
+     "o": [
+      "Buren uitnodigen voor een barbecue",
+      "Klachten melden over overlast",
+      "Een vergadering aankondigen",
+      "Geld inzamelen"
+     ],
+     "c": "a",
+     "e": "Het gaat om een buurtbarbecue.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Hoe laat begint de barbecue?",
+     "o": [
+      "Om 16.00 uur",
+      "Om 14.00 uur",
+      "Om 18.00 uur",
+      "Om 12.00 uur"
+     ],
+     "c": "a",
+     "e": "De barbecue begint om vier uur.",
+     "t": "detail"
+    },
+    {
+     "q": "Wat regelt de buurtcommissie?",
+     "o": [
+      "De barbecues en het drinken",
+      "Alle eten",
+      "De muziek",
+      "Het toetje"
+     ],
+     "c": "a",
+     "e": "De commissie regelt barbecues en drinken.",
+     "t": "detail"
+    },
+    {
+     "q": "Wat gebeurt er bij slecht weer?",
+     "o": [
+      "Het feest wordt in het buurthuis gehouden",
+      "Het feest wordt uitgesteld",
+      "Het feest vervalt",
+      "Het feest wordt bij nummer 12 gehouden"
+     ],
+     "c": "a",
+     "e": "Dan verhuist het feest naar het buurthuis.",
+     "t": "detail"
+    },
+    {
+     "q": "Wanneer moeten buren zich uiterlijk aanmelden?",
+     "o": [
+      "Op 15 juni",
+      "Op 22 juni",
+      "Op 1 juni",
+      "Op de dag zelf"
+     ],
+     "c": "a",
+     "e": "Uiterlijk 15 juni. Dit blijkt uit de tekst.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "r3",
+   "title": "Tekst 3: Opinie: Huisdieren",
+   "passage": "Meer dan de helft van de Nederlandse huishoudens heeft een huisdier. Dat is niet verwonderlijk, want dieren geven gezelschap en brengen structuur in het leven. Vooral voor alleenstaanden en ouderen kan een hond of kat een belangrijke steun zijn. Toch heb ik mijn bedenkingen bij de ontwikkeling dat er steeds meer exotische dieren als huisdier worden gehouden. Slangen, papegaaien en schildpadden hebben specifieke verzorging nodig, die veel eigenaren niet kunnen bieden. Hierdoor worden dieren vaak verwaarloosd of belanden ze in het asiel. Ik vind dat de overheid de regels moet aanscherpen: wie een exotisch dier wil kopen, moet eerst aantonen dat hij daar de kennis en de ruimte voor heeft. Dat is niet bedoeld om mensen het leven moeilijk te maken, maar om dieren te beschermen.",
+   "qs": [
+    {
+     "q": "Wat is het standpunt van de schrijver?",
+     "o": [
+      "Voor exotische dieren moeten strengere regels komen",
+      "Huisdieren moeten verboden worden",
+      "Alle huisdieren zijn goed voor mensen",
+      "Alleen honden en katten zijn toegestaan"
+     ],
+     "c": "a",
+     "e": "De schrijver wil strengere regels voor exotische dieren.",
+     "t": "author_purpose"
+    },
+    {
+     "q": "Hoeveel Nederlandse huishoudens hebben een huisdier?",
+     "o": [
+      "Meer dan de helft",
+      "Een kwart",
+      "Bijna niemand",
+      "Een tiende"
+     ],
+     "c": "a",
+     "e": "Meer dan de helft. Dit blijkt uit de tekst.",
+     "t": "detail"
+    },
+    {
+     "q": "Waarom zijn huisdieren vooral voor alleenstaanden en ouderen belangrijk?",
+     "o": [
+      "Ze geven gezelschap en steun",
+      "Ze zijn goedkoop",
+      "Ze houden het huis schoon",
+      "Ze zorgen voor beweging"
+     ],
+     "c": "a",
+     "e": "Gezelschap is belangrijk voor hen.",
+     "t": "detail"
+    },
+    {
+     "q": "Wat is een probleem met exotische dieren?",
+     "o": [
+      "Eigenaren kunnen de specifieke verzorging niet bieden",
+      "Ze zijn te duur",
+      "Ze zijn gevaarlijk voor kinderen",
+      "Ze zijn verboden"
+     ],
+     "c": "a",
+     "e": "De verzorging is vaak te moeilijk.",
+     "t": "detail"
+    },
+    {
+     "q": "Wat moet iemand volgens de schrijver aantonen voor hij een exotisch dier koopt?",
+     "o": [
+      "Dat hij de kennis en ruimte ervoor heeft",
+      "Dat hij genoeg geld heeft",
+      "Dat hij een tuin heeft",
+      "Dat hij kinderen heeft"
+     ],
+     "c": "a",
+     "e": "Hij moet kennis en ruimte aantonen.",
+     "t": "inference"
+    }
+   ]
+  },
+  {
+   "key": "r4",
+   "title": "Tekst 4: Energie besparen thuis",
+   "passage": "Hoge energieprijzen zorgen ervoor dat veel huishoudens op zoek zijn naar manieren om te besparen. Het goede nieuws is dat dit vaak met kleine aanpassingen kan. Zo bespaart het één graad lager zetten van de thermostaat al zo'n zes procent op de stookkosten. Ook het dichtmaken van kieren rond ramen en deuren helpt tegen warmteverlies. Wie wat meer wil investeren, kan kiezen voor isolatie van het dak of de vloer, of voor dubbel glas. Deze maatregelen zijn duurder, maar verdienen zich vaak binnen een aantal jaren terug. De overheid helpt met subsidies en leningen met een lage rente. Experts waarschuwen wel dat het verstandig is om offertes te vergelijken, omdat de prijzen van isolatiebedrijven sterk uiteenlopen.",
+   "qs": [
+    {
+     "q": "Waar gaat de tekst over?",
+     "o": [
+      "Manieren om thuis energie te besparen",
+      "Het verhogen van de energieprijzen",
+      "Het bouwen van nieuwe huizen",
+      "Het gebruik van zonnepanelen"
+     ],
+     "c": "a",
+     "e": "De tekst geeft tips om energie te besparen.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Wat bespaart een graad lager op de thermostaat?",
+     "o": [
+      "Ongeveer zes procent op de stookkosten",
+      "Ongeveer vijftig procent",
+      "Ongeveer één euro",
+      "Niets"
+     ],
+     "c": "a",
+     "e": "Het scheelt zo'n zes procent.",
+     "t": "detail"
+    },
+    {
+     "q": "Wat helpt tegen warmteverlies volgens de tekst?",
+     "o": [
+      "Kieren rond ramen en deuren dichtmaken",
+      "Meer kleding aantrekken",
+      "De verwarming uitzetten",
+      "De ramen openzetten"
+     ],
+     "c": "a",
+     "e": "Het dichtmaken van kieren helpt.",
+     "t": "detail"
+    },
+    {
+     "q": "Hoe helpt de overheid?",
+     "o": [
+      "Met subsidies en leningen met lage rente",
+      "Met gratis isolatie",
+      "Met lagere belastingen",
+      "Met gratis stroom"
+     ],
+     "c": "a",
+     "e": "De overheid biedt subsidies en leningen.",
+     "t": "detail"
+    },
+    {
+     "q": "Waarom adviseren experts offertes te vergelijken?",
+     "o": [
+      "De prijzen van isolatiebedrijven lopen sterk uiteen",
+      "De bedrijven zijn onbetrouwbaar",
+      "De isolatie is niet effectief",
+      "De subsidie is beperkt"
+     ],
+     "c": "a",
+     "e": "De prijzen verschillen sterk.",
+     "t": "inference"
+    }
+   ]
+  },
+  {
+   "key": "r5",
+   "title": "Tekst 5: Interview met een verpleegkundige",
+   "passage": "Verpleegkundige Hanneke de Groot (38) werkt op de spoedeisende hulp in Amsterdam. 'Geen dag is hetzelfde,' zegt ze. 'Het ene moment ben je bezig met een gebroken arm, het volgende moment komt er een ambulance met een ernstig gewonde.' Wat vindt ze het mooiste aan haar werk? 'Dat je mensen op hun slechtste moment kunt helpen. Een rustig woord of een hand op de schouder maakt vaak veel uit.' Het werk is ook zwaar. Ze draait nachtdiensten en de drukte neemt toe. Veel collega's stappen over naar een andere baan. 'Ik blijf, omdat ik het teamgevoel zo waardeer. Maar de overheid moet wel meer investeren in goede arbeidsvoorwaarden, anders houden we straks te weinig mensen over.'",
+   "qs": [
+    {
+     "q": "Waarover gaat het interview?",
+     "o": [
+      "Het werk en de ervaringen van een verpleegkundige",
+      "De opleiding voor verpleegkundigen",
+      "De werking van ambulances",
+      "De kosten van de zorg"
+     ],
+     "c": "a",
+     "e": "Hanneke vertelt over haar werk op de spoedeisende hulp.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Wat vindt Hanneke het mooiste aan haar werk?",
+     "o": [
+      "Mensen helpen op hun slechtste moment",
+      "Het hoge salaris",
+      "De nachtdiensten",
+      "Het werken met nieuwe machines"
+     ],
+     "c": "a",
+     "e": "Zij noemt het helpen van mensen.",
+     "t": "detail"
+    },
+    {
+     "q": "Wat maakt het werk zwaar?",
+     "o": [
+      "Nachtdiensten en toenemende drukte",
+      "De lange reistijd",
+      "Het lage salaris",
+      "De slechte sfeer"
+     ],
+     "c": "a",
+     "e": "Zij noemt nachtdiensten en drukte.",
+     "t": "detail"
+    },
+    {
+     "q": "Waarom blijft Hanneke in haar baan?",
+     "o": [
+      "Ze waardeert het teamgevoel",
+      "Ze verdient veel",
+      "Ze heeft geen andere keuze",
+      "Ze wil promotie"
+     ],
+     "c": "a",
+     "e": "Het teamgevoel is voor haar belangrijk.",
+     "t": "detail"
+    },
+    {
+     "q": "Wat vraagt Hanneke van de overheid?",
+     "o": [
+      "Meer investeren in goede arbeidsvoorwaarden",
+      "Meer ziekenhuizen bouwen",
+      "Meer ambulances kopen",
+      "Minder patiënten toelaten"
+     ],
+     "c": "a",
+     "e": "Zij wil betere arbeidsvoorwaarden om personeel te behouden.",
+     "t": "inference"
+    }
+   ]
+  },
+  {
+   "key": "r6",
+   "title": "Tekst 6: Het Nederlandse waterbeheer",
+   "passage": "Een groot deel van Nederland ligt onder de zeespiegel en is alleen bewoonbaar dankzij dijken, gemalen en andere waterwerken. Het waterbeheer wordt uitgevoerd door waterschappen, de oudste democratische bestuursvorm van het land. Zij controleren de dijken, zorgen voor schoon water en regelen de waterstand in sloten en kanalen. Door klimaatverandering stijgt de zeespiegel en neemt het risico op overstromingen toe. Daarom werken de waterschappen met een nieuwe aanpak, waarbij ze niet alleen dijken verhogen, maar ook meer ruimte voor rivieren creëren. Zo wordt een deel van het land bij hoog water bewust onder water gezet. Dat vraagt wel veel van bewoners en boeren in de betrokken gebieden, die soms moeten verhuizen of hun land moeten delen.",
+   "qs": [
+    {
+     "q": "Waar gaat de tekst over?",
+     "o": [
+      "Hoe Nederland zich beschermt tegen water",
+      "De geschiedenis van de dijken",
+      "De landbouw in Nederland",
+      "De gevolgen van droogte"
+     ],
+     "c": "a",
+     "e": "De tekst gaat over waterbeheer.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Wat doen de waterschappen?",
+     "o": [
+      "Dijken controleren, water schoonhouden en de waterstand regelen",
+      "Dijken bouwen voor de regering",
+      "Schepen controleren",
+      "Regenwater verkopen"
+     ],
+     "c": "a",
+     "e": "Ze zorgen voor dijken, schoon water en waterstanden.",
+     "t": "detail"
+    },
+    {
+     "q": "Waarom neemt het overstromingsrisico toe?",
+     "o": [
+      "De zeespiegel stijgt door klimaatverandering",
+      "De dijken zijn verdwenen",
+      "Er zijn meer mensen",
+      "Het regent minder"
+     ],
+     "c": "a",
+     "e": "De zeespiegel stijgt. Dit blijkt uit de tekst.",
+     "t": "detail"
+    },
+    {
+     "q": "Wat is de nieuwe aanpak?",
+     "o": [
+      "Ruimte voor rivieren creëren naast het verhogen van dijken",
+      "Alleen dijken verhogen",
+      "Alle polders opgeven",
+      "Dijken afbreken"
+     ],
+     "c": "a",
+     "e": "De aanpak is ook meer ruimte voor rivieren.",
+     "t": "detail"
+    },
+    {
+     "q": "Wat is een gevolg voor bewoners en boeren?",
+     "o": [
+      "Zij moeten soms verhuizen of land delen",
+      "Zij krijgen gratis land",
+      "Zij betalen minder belasting",
+      "Zij hoeven niets te doen"
+     ],
+     "c": "a",
+     "e": "Soms moeten zij verhuizen of hun land delen.",
+     "t": "inference"
+    }
+   ]
+  }
+ ]
+}

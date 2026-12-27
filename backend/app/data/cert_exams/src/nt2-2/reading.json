@@ -1,0 +1,406 @@
+{
+ "groups": [
+  {
+   "key": "r1",
+   "title": "Tekst 1: Zonnepanelen op het dak",
+   "passage": "Steeds meer huiseigenaren laten zonnepanelen op hun dak leggen. Sinds 2020 is het aantal installaties in Nederland bijna verdubbeld. De belangrijkste reden is het geld: de panelen verdienen zich gemiddeld in zeven tot negen jaar terug, daarna is de stroom vrijwel gratis. Daarnaast speelt het milieu een rol, want zonne-energie veroorzaakt geen uitstoot van broeikasgassen. Er zijn ook nadelen. Op bewolkte dagen en in de winter leveren de panelen veel minder op, en wie veel stroom opwekt, kan dat niet altijd kwijt aan het net. Netbeheerders waarschuwen dat het stroomnet op sommige plekken overbelast raakt. Daarom wordt er nu volop geëxperimenteerd met thuisbatterijen, waarin je overtollige stroom kunt opslaan.",
+   "qs": [
+    {
+     "q": "Waar gaat de tekst over?",
+     "o": [
+      "De voor- en nadelen van zonnepanelen op huizen",
+      "Het ontwerp van nieuwe daken",
+      "De prijzen van stroom in Europa",
+      "Het werk van netbeheerders"
+     ],
+     "c": "a",
+     "e": "De tekst bespreekt waarom mensen zonnepanelen nemen en welke problemen er zijn.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Wat is de belangrijkste reden om zonnepanelen te nemen?",
+     "o": [
+      "Het geld dat men ermee bespaart",
+      "De vorm van de panelen",
+      "Een verplichting van de overheid",
+      "De steun van de buren"
+     ],
+     "c": "a",
+     "e": "De tekst noemt het geld als belangrijkste reden.",
+     "t": "detail"
+    },
+    {
+     "q": "Binnen welke periode verdienen de panelen zich terug?",
+     "o": [
+      "Binnen zeven tot negen jaar",
+      "Binnen een jaar",
+      "Binnen twintig jaar",
+      "Direct na de installatie"
+     ],
+     "c": "a",
+     "e": "Gemiddeld verdienen ze zich in zeven tot negen jaar terug.",
+     "t": "detail"
+    },
+    {
+     "q": "Welk probleem ontstaat bij veel zonnepanelen?",
+     "o": [
+      "Het stroomnet raakt op sommige plekken overbelast",
+      "De panelen gaan snel kapot",
+      "De stroom wordt te duur",
+      "Er zijn te weinig installateurs"
+     ],
+     "c": "a",
+     "e": "Netbeheerders waarschuwen voor overbelasting van het net.",
+     "t": "inference"
+    },
+    {
+     "q": "Waarmee wordt geëxperimenteerd?",
+     "o": [
+      "Thuisbatterijen om stroom op te slaan",
+      "Panelen op het water",
+      "Windmolens op daken",
+      "Gratis stroom voor buren"
+     ],
+     "c": "a",
+     "e": "Er wordt geëxperimenteerd met thuisbatterijen.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "r2",
+   "title": "Tekst 2: Advertentie vrijwilligers",
+   "passage": "Het Repair Café zoekt vrijwilligers!\n\nElke eerste zaterdag van de maand repareren we samen kapotte spullen, van fietsen en koffiezetapparaten tot kleding. Wij zoeken mensen die handig zijn met gereedschap, een naaimachine of een computer. Ervaring is niet nodig, want er is altijd een ervaren reparateur in de buurt. Wel vragen wij dat u minimaal één zaterdag per maand beschikbaar bent van 10.00 tot 15.00 uur. U krijgt een kleine vergoeding voor reiskosten en natuurlijk gratis koffie en lunch. Het Repair Café vindt plaats in buurthuis De Kei, Marktstraat 12. Wilt u meer weten? Kom gerust langs op een zaterdag, of mail naar info@repaircafedekei.nl.",
+   "qs": [
+    {
+     "q": "Wat wil het Repair Café bereiken met deze advertentie?",
+     "o": [
+      "Nieuwe vrijwilligers vinden",
+      "Kapotte spullen verkopen",
+      "Een cursus aanbieden",
+      "Reparateurs inhuren"
+     ],
+     "c": "a",
+     "e": "De organisatie zoekt vrijwilligers.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Hoe vaak vindt het Repair Café plaats?",
+     "o": [
+      "Elke eerste zaterdag van de maand",
+      "Elke zaterdag",
+      "Elke week op woensdag",
+      "Eén keer per jaar"
+     ],
+     "c": "a",
+     "e": "Het Repair Café is elke eerste zaterdag van de maand.",
+     "t": "detail"
+    },
+    {
+     "q": "Wat is nodig om vrijwilliger te worden?",
+     "o": [
+      "Handigheid, maar geen ervaring",
+      "Een diploma als reparateur",
+      "Een eigen auto",
+      "Eigen gereedschap"
+     ],
+     "c": "a",
+     "e": "Ervaring is niet nodig, handigheid wel.",
+     "t": "detail"
+    },
+    {
+     "q": "Wat krijgen vrijwilligers?",
+     "o": [
+      "Een vergoeding voor reiskosten, koffie en lunch",
+      "Een salaris",
+      "Een gratis reparatie",
+      "Een diploma"
+     ],
+     "c": "a",
+     "e": "Ze krijgen een kleine vergoeding en gratis eten.",
+     "t": "detail"
+    },
+    {
+     "q": "Wat kan iemand doen die meer wil weten?",
+     "o": [
+      "Op een zaterdag langskomen of mailen",
+      "Bellen met de gemeente",
+      "Een brief schrijven",
+      "Zich inschrijven op de website"
+     ],
+     "c": "a",
+     "e": "Ze kunnen langskomen of mailen.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "r3",
+   "title": "Tekst 3: Taal leren met apps",
+   "passage": "Taal-apps als Duolingo worden door miljoenen mensen gebruikt, maar helpen ze ook echt om een taal te leren? Onderzoekers van de Universiteit van Amsterdam concluderen van wel, al met een belangrijke kanttekening. Wie dagelijks tien minuten oefent, breidt zijn woordenschat aanzienlijk uit. Voor het verbeteren van de uitspraak en het voeren van gesprekken zijn apps echter minder geschikt. Hiervoor is contact met moedertaalsprekers nodig. Taalkundige Mirjam de Vries adviseert daarom een combinatie: 'Gebruik de app om basiskennis op te bouwen, maar zoek ook echte gesprekspartners, bijvoorbeeld in een taalcafé.' Ze waarschuwt bovendien dat de motivatie vaak na enkele weken afneemt, en dat je dan een vaste routine nodig hebt.",
+   "qs": [
+    {
+     "q": "Wat is de conclusie van de tekst?",
+     "o": [
+      "Apps zijn nuttig, maar contact met moedertaalsprekers blijft nodig",
+      "Apps zijn nutteloos om een taal te leren",
+      "Taalcafés zijn beter dan boeken",
+      "Een app is voldoende om vloeiend te worden"
+     ],
+     "c": "a",
+     "e": "Apps helpen bij de woordenschat, maar gesprekken vragen echte gesprekspartners.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Waarvoor zijn apps volgens de tekst het meest geschikt?",
+     "o": [
+      "Het uitbreiden van de woordenschat",
+      "Het verbeteren van de uitspraak",
+      "Het voeren van gesprekken",
+      "Het schrijven van lange teksten"
+     ],
+     "c": "a",
+     "e": "Dagelijks oefenen vergroot de woordenschat.",
+     "t": "detail"
+    },
+    {
+     "q": "Wat adviseert Mirjam de Vries?",
+     "o": [
+      "Apps combineren met gesprekken met echte mensen",
+      "Alleen apps gebruiken",
+      "Apps vermijden",
+      "Alleen een taalcursus volgen"
+     ],
+     "c": "a",
+     "e": "Ze adviseert een combinatie van app en gesprekspartners.",
+     "t": "detail"
+    },
+    {
+     "q": "Wat betekent 'een kanttekening' in de eerste alinea?",
+     "o": [
+      "Een beperking of opmerking bij de conclusie",
+      "Een mooie tekening",
+      "Een samenvatting",
+      "Een belangrijke ontdekking"
+     ],
+     "c": "a",
+     "e": "Een kanttekening is een voorbehoud bij een conclusie.",
+     "t": "vocab_in_context"
+    },
+    {
+     "q": "Waarom is een vaste routine volgens De Vries nodig?",
+     "o": [
+      "De motivatie neemt na een paar weken af",
+      "Apps werken alleen 's ochtends",
+      "De apps hebben dan nieuwe functies",
+      "Je moet dan ook vaker betalen"
+     ],
+     "c": "a",
+     "e": "De motivatie neemt na enkele weken af.",
+     "t": "inference"
+    }
+   ]
+  },
+  {
+   "key": "r4",
+   "title": "Tekst 4: Groene daken",
+   "passage": "Groene daken, daken die bedekt zijn met planten, worden steeds populairder in Nederlandse steden. Ze hebben meerdere voordelen. In de zomer houden ze gebouwen koeler, omdat de planten de zonnewarmte opnemen. Bij hevige regen werken ze als een spons: het water stroomt langzamer weg, waardoor de riolering minder snel overbelast raakt. Bovendien bieden ze een plek voor insecten zoals bijen en vlinders. De aanleg is wel duurder dan van een gewoon dak, en niet elk dak is sterk genoeg om het gewicht te dragen. Veel gemeenten geven daarom subsidie aan inwoners die een groen dak laten aanleggen. In Rotterdam ligt inmiddels meer dan een miljoen vierkante meter aan groene daken.",
+   "qs": [
+    {
+     "q": "Waar gaat de tekst over?",
+     "o": [
+      "De voordelen en kosten van groene daken",
+      "De geschiedenis van de Nederlandse steden",
+      "Het onderhoud van riolering",
+      "Het planten van bomen in parken"
+     ],
+     "c": "a",
+     "e": "De tekst bespreekt wat groene daken opleveren en wat ze kosten.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Wat gebeurt er met regenwater bij een groen dak?",
+     "o": [
+      "Het stroomt langzamer weg",
+      "Het wordt opgeslagen in een tank",
+      "Het verdampt direct",
+      "Het wordt gezuiverd"
+     ],
+     "c": "a",
+     "e": "Het dak werkt als een spons.",
+     "t": "detail"
+    },
+    {
+     "q": "Waarom houden groene daken gebouwen koeler?",
+     "o": [
+      "De planten nemen de zonnewarmte op",
+      "De planten geven schaduw in huis",
+      "Het dak is wit gekleurd",
+      "Het dak heeft extra isolatie"
+     ],
+     "c": "a",
+     "e": "De planten nemen warmte op.",
+     "t": "detail"
+    },
+    {
+     "q": "Wat is een nadeel van een groen dak?",
+     "o": [
+      "Het is duurder en niet elk dak is sterk genoeg",
+      "Het trekt ongedierte aan",
+      "Het lekt snel",
+      "Het mag niet in steden"
+     ],
+     "c": "a",
+     "e": "Aanleg is duurder en het gewicht kan een probleem zijn.",
+     "t": "detail"
+    },
+    {
+     "q": "Waarom geven veel gemeenten subsidie?",
+     "o": [
+      "Om de aanleg van groene daken te stimuleren",
+      "Om bouwkosten te verlagen",
+      "Omdat daken verplicht groen moeten zijn",
+      "Omdat Rotterdam dit vraagt"
+     ],
+     "c": "a",
+     "e": "De subsidie moet bewoners aanmoedigen.",
+     "t": "inference"
+    }
+   ]
+  },
+  {
+   "key": "r5",
+   "title": "Tekst 5: Brief van de werkgever",
+   "passage": "Beste collega's,\n\nNa een proef van zes maanden hebben wij besloten om het thuiswerken structureel in te voeren. Vanaf 1 september mag iedereen maximaal twee dagen per week thuiswerken, in overleg met de leidinggevende. De overige dagen werkt u op kantoor, zodat er voldoende ruimte blijft voor overleg en samenwerking. Wij bieden u een vergoeding van twintig euro per maand voor extra kosten, zoals internet en elektriciteit. Daarnaast kunt u een bureaustoel of een extra beeldscherm bestellen via de afdeling Facilitair. Voor de teams van Klantenservice en Receptie geldt een aparte regeling, omdat zij gedurende openingstijden aanwezig moeten zijn. Heeft u vragen? Dan kunt u terecht bij uw leidinggevende of bij de afdeling Personeelszaken.\n\nMet vriendelijke groet,\nDe directie",
+   "qs": [
+    {
+     "q": "Wat is het hoofddoel van de brief?",
+     "o": [
+      "Het invoeren van een regeling voor thuiswerken aankondigen",
+      "Een proefperiode starten",
+      "Kantoren sluiten",
+      "Personeel ontslaan"
+     ],
+     "c": "a",
+     "e": "De brief kondigt structureel thuiswerken aan.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Hoeveel dagen mag een medewerker thuiswerken?",
+     "o": [
+      "Maximaal twee dagen per week",
+      "Elke dag",
+      "Eén dag per maand",
+      "Alleen op vrijdag"
+     ],
+     "c": "a",
+     "e": "Er staat maximaal twee dagen per week.",
+     "t": "detail"
+    },
+    {
+     "q": "Wat krijgen medewerkers voor extra kosten?",
+     "o": [
+      "Twintig euro per maand",
+      "Een nieuwe laptop",
+      "Een thuiswerkdag extra",
+      "Niets"
+     ],
+     "c": "a",
+     "e": "De vergoeding is twintig euro per maand.",
+     "t": "detail"
+    },
+    {
+     "q": "Voor wie geldt een aparte regeling?",
+     "o": [
+      "Voor Klantenservice en Receptie",
+      "Voor alle nieuwe medewerkers",
+      "Voor leidinggevenden",
+      "Voor Personeelszaken"
+     ],
+     "c": "a",
+     "e": "Zij moeten tijdens openingstijden aanwezig zijn.",
+     "t": "detail"
+    },
+    {
+     "q": "Waar kunnen medewerkers terecht met vragen?",
+     "o": [
+      "Bij hun leidinggevende of bij Personeelszaken",
+      "Bij de directie",
+      "Bij Facilitair",
+      "Bij de buren"
+     ],
+     "c": "a",
+     "e": "Vragen kunnen aan leidinggevende of Personeelszaken worden gesteld.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "r6",
+   "title": "Tekst 6: Mantelzorg",
+   "passage": "In Nederland zorgen ruim vier miljoen mensen voor een naaste die ziek of hulpbehoevend is. Dat noemen we mantelzorg. Mantelzorgers doen boodschappen, helpen bij het wassen of gaan mee naar de dokter. Het werk is waardevol, maar ook zwaar: één op de drie mantelzorgers voelt zich overbelast. Dat geldt vooral voor mensen die naast hun zorgtaak ook een baan en kinderen hebben. Gemeenten bieden daarom ondersteuning, zoals respijtzorg, waarbij een vrijwilliger tijdelijk de zorg overneemt zodat de mantelzorger even kan ontspannen. Toch weten veel mantelzorgers niet dat deze hulp bestaat, of ze schamen zich om erom te vragen. Organisaties proberen dit te veranderen met campagnes en een telefonische hulplijn.",
+   "qs": [
+    {
+     "q": "Waar gaat de tekst over?",
+     "o": [
+      "De belasting van mantelzorgers en de ondersteuning die bestaat",
+      "De kosten van ziekenhuizen",
+      "De opleiding van verzorgenden",
+      "Het werk van vrijwilligers in het buitenland"
+     ],
+     "c": "a",
+     "e": "De tekst beschrijft mantelzorg en hulp daarbij.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Wat doen mantelzorgers?",
+     "o": [
+      "Zij zorgen voor een zieke of hulpbehoevende naaste",
+      "Zij werken in ziekenhuizen",
+      "Zij geven les",
+      "Zij beheren zorggeld"
+     ],
+     "c": "a",
+     "e": "Mantelzorgers zorgen voor naasten.",
+     "t": "detail"
+    },
+    {
+     "q": "Welk deel van de mantelzorgers voelt zich overbelast?",
+     "o": [
+      "Eén op de drie",
+      "Eén op de tien",
+      "Eén op de twee",
+      "Eén op de vijf"
+     ],
+     "c": "a",
+     "e": "Een op de drie voelt zich overbelast.",
+     "t": "detail"
+    },
+    {
+     "q": "Wat is respijtzorg?",
+     "o": [
+      "Een vrijwilliger neemt tijdelijk de zorg over",
+      "Een zorgverzekering",
+      "Een bezoek van de huisarts",
+      "Een vorm van geldelijke steun"
+     ],
+     "c": "a",
+     "e": "Respijtzorg geeft de mantelzorger even rust.",
+     "t": "vocab_in_context"
+    },
+    {
+     "q": "Waarom gebruiken veel mantelzorgers de hulp niet?",
+     "o": [
+      "Ze kennen de hulp niet of schamen zich",
+      "De hulp is te duur",
+      "De hulp is niet beschikbaar",
+      "Zij hebben de hulp niet nodig"
+     ],
+     "c": "a",
+     "e": "Veel mensen weten het niet of schamen zich.",
+     "t": "inference"
+    }
+   ]
+  }
+ ]
+}

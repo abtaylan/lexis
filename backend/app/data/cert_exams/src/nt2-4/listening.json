@@ -1,0 +1,406 @@
+{
+ "groups": [
+  {
+   "key": "l1",
+   "title": "Fragment 1: In de apotheek",
+   "passage": "Apotheker: Goedemiddag, kan ik u helpen?\nKlant: Ja, ik heb een recept van de huisarts voor antibiotica. Hoe moet ik deze innemen?\nApotheker: Drie keer per dag één tablet, bij de maaltijd. Het is belangrijk dat u de hele kuur afmaakt, ook als u zich eerder beter voelt.\nKlant: Mag ik daarbij alcohol drinken?\nApotheker: Dat raad ik af. Alcohol kan de werking verminderen en maakt bijwerkingen als duizeligheid erger. Heeft u allergieën?\nKlant: Ja, voor penicilline.\nApotheker: Dat is belangrijk. Dan moet ik even contact opnemen met uw huisarts, want deze antibiotica is daar een variant van. Gaat u even zitten, het duurt maar een paar minuten.",
+   "qs": [
+    {
+     "q": "Waarom komt de klant naar de apotheek?",
+     "o": [
+      "Om medicijnen op recept op te halen",
+      "Om een recept aan te vragen",
+      "Om een allergietest te doen",
+      "Om medicijnen terug te brengen"
+     ],
+     "c": "a",
+     "e": "De klant heeft een recept voor antibiotica.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Hoe vaak moet de klant de tablet nemen?",
+     "o": [
+      "Drie keer per dag",
+      "Eén keer per dag",
+      "Twee keer per week",
+      "Vier keer per dag"
+     ],
+     "c": "a",
+     "e": "Drie keer per dag, bij de maaltijd.",
+     "t": "detail"
+    },
+    {
+     "q": "Wat adviseert de apotheker over alcohol?",
+     "o": [
+      "Het is af te raden",
+      "Het mag met mate",
+      "Het mag niet bij de maaltijd",
+      "Het is aan te raden"
+     ],
+     "c": "a",
+     "e": "Alcohol wordt afgeraden. Dit blijkt uit de tekst.",
+     "t": "detail"
+    },
+    {
+     "q": "Waarvoor is de klant allergisch?",
+     "o": [
+      "Penicilline",
+      "Antibiotica in het algemeen",
+      "Alcohol",
+      "Pijnstillers"
+     ],
+     "c": "a",
+     "e": "De klant is allergisch voor penicilline.",
+     "t": "detail"
+    },
+    {
+     "q": "Waarom neemt de apotheker contact op met de huisarts?",
+     "o": [
+      "De antibiotica is een variant van penicilline",
+      "De dosis is te hoog",
+      "Het recept is verlopen",
+      "Hij begrijpt het recept niet"
+     ],
+     "c": "a",
+     "e": "Vanwege de allergie voor penicilline.",
+     "t": "inference"
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "Fragment 2: Gesprek met een verhuisbedrijf",
+   "passage": "Klant: Goedemorgen, ik wil graag een offerte voor een verhuizing van Haarlem naar Arnhem.\nMedewerker: Hoeveel kamers heeft uw huidige woning?\nKlant: Drie kamers, op de tweede verdieping zonder lift.\nMedewerker: Dan moeten we rekening houden met extra tijd voor het dragen. Heeft u zware meubels, zoals een piano?\nKlant: Nee, wel een grote boekenkast en twee bedden.\nMedewerker: Hoe laat wilt u beginnen?\nKlant: Het liefst om acht uur 's ochtends, op zaterdag 15 juni.\nMedewerker: Dat kan. Wij werken met een team van drie man en één verhuiswagen. De kosten schat ik op ongeveer zeshonderdvijftig euro. Verpakkingsmateriaal is niet inbegrepen, maar u kunt dozen voor twee euro per stuk bij ons kopen.\nKlant: Prima. Kunt u de offerte mailen?",
+   "qs": [
+    {
+     "q": "Wat wil de klant?",
+     "o": [
+      "Een offerte voor een verhuizing",
+      "Een verhuiswagen huren",
+      "Dozen kopen",
+      "Een datum verzetten"
+     ],
+     "c": "a",
+     "e": "De klant vraagt een offerte aan.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Van welke naar welke stad verhuist de klant?",
+     "o": [
+      "Van Haarlem naar Arnhem",
+      "Van Arnhem naar Haarlem",
+      "Van Utrecht naar Haarlem",
+      "Van Haarlem naar Utrecht"
+     ],
+     "c": "a",
+     "e": "Het gaat om Haarlem naar Arnhem.",
+     "t": "detail"
+    },
+    {
+     "q": "Waarom is er extra tijd nodig?",
+     "o": [
+      "De woning ligt op de tweede verdieping zonder lift",
+      "De woning is erg groot",
+      "Er zijn veel zware meubels",
+      "De afstand is groot"
+     ],
+     "c": "a",
+     "e": "Er is geen lift. Dit blijkt uit de tekst.",
+     "t": "detail"
+    },
+    {
+     "q": "Hoeveel kosten ongeveer?",
+     "o": [
+      "Zeshonderdvijftig euro",
+      "Zeshonderd euro",
+      "Zevenhonderd euro",
+      "Vijfhonderd euro"
+     ],
+     "c": "a",
+     "e": "De kosten worden geschat op zeshonderdvijftig euro.",
+     "t": "detail"
+    },
+    {
+     "q": "Wat is niet inbegrepen?",
+     "o": [
+      "Verpakkingsmateriaal",
+      "De verhuiswagen",
+      "Het personeel",
+      "Het dragen van meubels"
+     ],
+     "c": "a",
+     "e": "Dozen worden apart verkocht.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l3",
+   "title": "Fragment 3: Podcast over geld",
+   "passage": "Presentator: Welkom bij deze aflevering over sparen. Mijn gast is financieel adviseur Rosa de Wit. Rosa, hoeveel moet je sparen?\nRosa: Een vuistregel is om minimaal tien procent van je inkomen opzij te zetten. Daarnaast is het verstandig om een buffer op te bouwen van drie tot zes maanden vaste lasten, voor onverwachte uitgaven zoals een kapotte auto.\nPresentator: Veel jongeren zeggen dat ze niets over houden.\nRosa: Dat hoor ik vaak. Mijn tip is om je spaargeld automatisch over te laten maken op de dag dat je salaris binnenkomt. Dan zie je het niet meer als uitgavenruimte. Begin desnoods met vijfentwintig euro per maand.\nPresentator: En beleggen?\nRosa: Pas beleggen als je een buffer hebt, en alleen met geld dat je lange tijd kunt missen. Beleggen brengt altijd risico's met zich mee.",
+   "qs": [
+    {
+     "q": "Waarover gaat de podcast?",
+     "o": [
+      "Tips over sparen en beleggen",
+      "De rente op hypotheken",
+      "Het kopen van een huis",
+      "Het betalen van belasting"
+     ],
+     "c": "a",
+     "e": "Het gaat om sparen en beleggen.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Hoeveel van je inkomen moet je volgens Rosa minimaal sparen?",
+     "o": [
+      "Tien procent",
+      "Twintig procent",
+      "Vijf procent",
+      "Vijftig procent"
+     ],
+     "c": "a",
+     "e": "Zij noemt minimaal tien procent.",
+     "t": "detail"
+    },
+    {
+     "q": "Hoe groot moet de buffer zijn?",
+     "o": [
+      "Drie tot zes maanden vaste lasten",
+      "Een jaarsalaris",
+      "Een maand vaste lasten",
+      "Tweeduizend euro"
+     ],
+     "c": "a",
+     "e": "Een buffer van drie tot zes maanden aan vaste lasten.",
+     "t": "detail"
+    },
+    {
+     "q": "Wat is haar tip voor mensen die niets overhouden?",
+     "o": [
+      "Het spaargeld automatisch laten overmaken op de dag van salaris",
+      "Minder uitgaan",
+      "Een extra baan zoeken",
+      "Nooit meer pinnen"
+     ],
+     "c": "a",
+     "e": "Automatisch overmaken wanneer het salaris binnenkomt.",
+     "t": "detail"
+    },
+    {
+     "q": "Wat vindt Rosa van beleggen?",
+     "o": [
+      "Pas doen als je een buffer hebt en alleen met geld dat je kunt missen",
+      "Altijd een goed idee",
+      "Alleen voor ouderen",
+      "Een veilige manier van sparen"
+     ],
+     "c": "a",
+     "e": "Zij waarschuwt voor de risico's.",
+     "t": "attitude"
+    }
+   ]
+  },
+  {
+   "key": "l4",
+   "title": "Fragment 4: Sollicitatiegesprek",
+   "passage": "Interviewer: Fijn dat u er bent, mevrouw Öztürk. Kunt u kort iets over uzelf vertellen?\nKandidaat: Zeker. Ik ben opgeleid als verpleegkundige en werk al zes jaar in een ziekenhuis. De laatste twee jaar leid ik een klein team.\nInterviewer: Waarom wilt u van baan veranderen?\nKandidaat: Ik zoek meer persoonlijke zorg. In het ziekenhuis zijn de patiënten steeds korter in de afdeling, terwijl ik graag langer met mensen werk. Een thuiszorgorganisatie past daarom beter bij mij.\nInterviewer: Wat vindt u uw sterkste punt?\nKandidaat: Ik kan goed luisteren en blijf rustig in stressvolle situaties. Mijn zwakke punt is dat ik soms te veel werk op me neem.\nInterviewer: Hoe gaat u daarmee om?\nKandidaat: Ik probeer taken beter te verdelen en leer om vaker nee te zeggen.",
+   "qs": [
+    {
+     "q": "Wat is de situatie?",
+     "o": [
+      "Een sollicitatiegesprek voor een baan in de thuiszorg",
+      "Een functioneringsgesprek in een ziekenhuis",
+      "Een gesprek met een collega",
+      "Een stagegesprek"
+     ],
+     "c": "a",
+     "e": "Het is een sollicitatiegesprek.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Hoe lang werkt de kandidaat al als verpleegkundige?",
+     "o": [
+      "Zes jaar",
+      "Twee jaar",
+      "Tien jaar",
+      "Een jaar"
+     ],
+     "c": "a",
+     "e": "Zij werkt al zes jaar. Dit blijkt uit de tekst.",
+     "t": "detail"
+    },
+    {
+     "q": "Waarom wil de kandidaat van baan veranderen?",
+     "o": [
+      "Ze wil meer persoonlijke zorg en langer met mensen werken",
+      "Ze wil meer geld verdienen",
+      "Ze heeft een conflict",
+      "Ze wil minder uren werken"
+     ],
+     "c": "a",
+     "e": "Zij zoekt meer persoonlijke zorg.",
+     "t": "detail"
+    },
+    {
+     "q": "Wat noemt ze als sterk punt?",
+     "o": [
+      "Goed kunnen luisteren en rustig blijven",
+      "Snel werken",
+      "Veel talen spreken",
+      "Leidinggeven"
+     ],
+     "c": "a",
+     "e": "Zij noemt luisteren en rust.",
+     "t": "detail"
+    },
+    {
+     "q": "Wat is haar zwakke punt?",
+     "o": [
+      "Ze neemt soms te veel werk op zich",
+      "Ze komt te laat",
+      "Ze is te streng",
+      "Ze werkt te langzaam"
+     ],
+     "c": "a",
+     "e": "Zij neemt soms te veel werk op zich.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l5",
+   "title": "Fragment 5: Lezing over robots",
+   "passage": "Goedemiddag. Robots worden steeds vaker gebruikt, niet alleen in fabrieken, maar ook in de zorg en in huis. In sommige ziekenhuizen helpen robots bij operaties, waardoor chirurgen preciezer kunnen werken. In verpleeghuizen worden kleine robots gebruikt om met bewoners te praten of om hen eraan te herinneren hun medicijnen te nemen. Veel mensen vrezen dat robots hun baan zullen overnemen. Onderzoek laat zien dat dat deels waar is: eenvoudige, repetitieve taken verdwijnen. Maar er ontstaan ook nieuwe banen, bijvoorbeeld voor mensen die robots programmeren en onderhouden. Het belangrijkste is dat werknemers de kans krijgen om bij te leren. Dat vraagt om investeringen van zowel werkgevers als de overheid.",
+   "qs": [
+    {
+     "q": "Waar gaat de lezing over?",
+     "o": [
+      "De toenemende rol van robots in het werk en de zorg",
+      "De geschiedenis van de industrie",
+      "Het ontwerp van robots",
+      "De kosten van operaties"
+     ],
+     "c": "a",
+     "e": "De spreker bespreekt het gebruik van robots.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Hoe helpen robots bij operaties?",
+     "o": [
+      "Chirurgen kunnen preciezer werken",
+      "Ze nemen de operatie volledig over",
+      "Ze maken de operatie goedkoper",
+      "Ze zorgen voor de nazorg"
+     ],
+     "c": "a",
+     "e": "Robots zorgen voor meer precisie.",
+     "t": "detail"
+    },
+    {
+     "q": "Waarvoor worden kleine robots in verpleeghuizen gebruikt?",
+     "o": [
+      "Praten met bewoners en herinneren aan medicijnen",
+      "Schoonmaken en koken",
+      "Bewoners wassen",
+      "Bezoekers ontvangen"
+     ],
+     "c": "a",
+     "e": "Ze praten met bewoners en herinneren hen aan medicijnen.",
+     "t": "detail"
+    },
+    {
+     "q": "Wat zegt het onderzoek over banen?",
+     "o": [
+      "Eenvoudige taken verdwijnen, maar er komen ook nieuwe banen",
+      "Alle banen verdwijnen",
+      "Er verandert niets",
+      "Alleen hoge banen verdwijnen"
+     ],
+     "c": "a",
+     "e": "Dat is de conclusie van het onderzoek.",
+     "t": "inference"
+    },
+    {
+     "q": "Wat is volgens de spreker het belangrijkste?",
+     "o": [
+      "Dat werknemers kunnen bijleren",
+      "Dat robots goedkoper worden",
+      "Dat robots minder worden gebruikt",
+      "Dat er meer robots komen"
+     ],
+     "c": "a",
+     "e": "Werknemers moeten de kans krijgen om bij te leren.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l6",
+   "title": "Fragment 6: Buurtvergadering",
+   "passage": "Voorzitter: Welkom, iedereen. Vanavond bespreken we het plan om de Parkstraat autovrij te maken.\nBewoner 1: Ik ben daar tegen. Ik ben slecht ter been en moet dicht bij de deur kunnen parkeren.\nVoorzitter: Dat begrijp ik. In het plan is een uitzondering gemaakt voor mensen met een gehandicaptenkaart.\nBewoner 2: En wat gebeurt er met de bezorgers? Winkels hebben die nodig.\nVoorzitter: Bezorgers mogen tussen zeven en tien uur 's ochtends de straat in.\nBewoner 2: Dan ben ik voor, want ik denk dat de straat veiliger wordt voor de kinderen.\nVoorzitter: Ik stel voor dat we in december een proef doen van twee maanden. Daarna evalueren we met een enquête onder alle bewoners.\nBewoner 1: Als er een uitzondering is voor mij, kan ik daarmee leven.",
+   "qs": [
+    {
+     "q": "Waar gaat de vergadering over?",
+     "o": [
+      "Het autovrij maken van de Parkstraat",
+      "De bouw van een speeltuin",
+      "Een nieuwe parkeergarage",
+      "Een buurtfeest"
+     ],
+     "c": "a",
+     "e": "Het gaat om een autovrije Parkstraat.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Waarom is Bewoner 1 tegen?",
+     "o": [
+      "Hij is slecht ter been en moet dicht bij de deur parkeren",
+      "Hij vindt het te duur",
+      "Hij heeft geen auto",
+      "Hij woont in een andere straat"
+     ],
+     "c": "a",
+     "e": "Hij heeft moeite met lopen.",
+     "t": "detail"
+    },
+    {
+     "q": "Wanneer mogen bezorgers de straat in?",
+     "o": [
+      "Tussen zeven en tien uur 's ochtends",
+      "De hele dag",
+      "Alleen 's avonds",
+      "Niet"
+     ],
+     "c": "a",
+     "e": "Bezorgers mogen 's ochtends tussen zeven en tien.",
+     "t": "detail"
+    },
+    {
+     "q": "Waarom is Bewoner 2 voor?",
+     "o": [
+      "De straat wordt veiliger voor kinderen",
+      "Er komt meer parkeerruimte",
+      "Het is goedkoper",
+      "Er komt meer groen"
+     ],
+     "c": "a",
+     "e": "Hij verwacht een veiliger straat voor kinderen.",
+     "t": "detail"
+    },
+    {
+     "q": "Wat stelt de voorzitter voor?",
+     "o": [
+      "Een proef van twee maanden en daarna een enquête",
+      "Direct een besluit nemen",
+      "Een stemming volgende week",
+      "Het plan intrekken"
+     ],
+     "c": "a",
+     "e": "Eerst een proef en daarna een evaluatie.",
+     "t": "detail"
+    }
+   ]
+  }
+ ]
+}
