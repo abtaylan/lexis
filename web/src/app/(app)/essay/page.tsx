@@ -8,15 +8,17 @@ import { useQuery } from '@tanstack/react-query';
 import { essayApi } from '@/lib/api';
 import { fill } from '@/lib/essayStrings';
 import { CATEGORY_COLORS, TRACK_CATEGORY, type EssayLessonSummary } from '@/lib/essayTypes';
-import { STAGES, pathPosition, pathResume, pathT } from '@/lib/essayPath';
+import { STAGES, extraT, pathPosition, pathResume, pathT } from '@/lib/essayPath';
 import { useLocale } from '@/lib/i18n';
-import { CARD, Heading, Loading, LoadError, Note, useEssayT } from '@/components/essay/common';
+import { CARD, Loading, LoadError, Note, useEssayT } from '@/components/essay/common';
 
 export default function EssayHomePage() {
   const t = useEssayT();
   const { uiLocale } = useLocale();
   const p = pathT(uiLocale);
-  const [open, setOpen] = useState<string | null>(null);
+  const x = extraT(uiLocale);
+  const [trackSel, setTrack] = useState('exam');
+  const [stageSel, setStage] = useState<string | null>(null);
   const tracks = useQuery({ queryKey: ['essay-tracks'], queryFn: essayApi.tracks, refetchOnMount: 'always' });
   const available = !!tracks.data?.available;
   const lessons = useQuery({ queryKey: ['essay-lessons'], queryFn: () => essayApi.lessons(), enabled: available, refetchOnMount: 'always' });
@@ -24,98 +26,100 @@ export default function EssayHomePage() {
   const bySlug = new Map(all.map((l) => [l.slug, l]));
   const next = pathResume(all);
   const pos = next ? pathPosition(next.slug) : null;
-  const openKey = open ?? (pos ? STAGES[pos.s - 1].key : STAGES[0].key);
-  const others = (tracks.data?.tracks ?? []).filter((x) => x.slug !== 'exam');
+  const stageKey = stageSel ?? (pos ? STAGES[pos.s - 1].key : STAGES[0].key);
+  const stageIndex = Math.max(0, STAGES.findIndex((s) => s.key === stageKey));
+  const stage = STAGES[stageIndex];
+  const trackList = tracks.data?.tracks ?? [];
+  const isPath = trackSel === 'exam';
+  const color = isPath ? stage.color : CATEGORY_COLORS[TRACK_CATEGORY[trackSel] ?? 'transition'].line;
+  const items = isPath
+    ? stage.slugs.map((s) => bySlug.get(s)).filter((l): l is EssayLessonSummary => !!l)
+    : all.filter((l) => l.track_slug === trackSel).sort((a, b) => a.sort_order - b.sort_order);
+  const done = items.filter((l) => l.completed).length;
+  const doing = items.filter((l) => !l.completed && l.step > 1).length;
+  const pathItems = STAGES.flatMap((s) => s.slugs).map((s) => bySlug.get(s)).filter((l): l is EssayLessonSummary => !!l);
+  const pill = (on: boolean) => `rounded-full px-4 py-2 text-sm font-bold transition-all ${on ? 'bg-[#378ADD] text-white shadow-sm' : 'bg-gray-100 text-gray-600 dark:bg-slate-800 dark:text-slate-300'}`;
 
-  const row = (l: EssayLessonSummary, label: string, color: string) => (
-    <Link key={l.id} href={`/essay/${l.slug}`} className="flex min-h-11 items-start gap-3 rounded-xl px-2 py-2 hover:bg-gray-50 dark:hover:bg-slate-800">
-      <span
-        className="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full border-2 text-xs font-extrabold"
-        style={l.completed ? { backgroundColor: color, borderColor: color, color: '#FFFFFF' } : { borderColor: color, color }}
-      >
-        {l.completed ? '✓' : label}
-      </span>
-      <span className="flex-1">
-        <span className="block text-sm font-bold text-gray-900 dark:text-white">{l.title_tr}</span>
-        <span className="block text-[13px] text-gray-500 dark:text-slate-400">{l.summary_tr}</span>
-      </span>
-    </Link>
-  );
+  if (tracks.isLoading || (available && lessons.isLoading)) return <div className="mx-auto max-w-4xl p-4 sm:p-6"><Loading /></div>;
+  if (tracks.isError || lessons.isError) return <div className="mx-auto max-w-4xl p-4 sm:p-6"><LoadError onRetry={() => { tracks.refetch(); lessons.refetch(); }} /></div>;
+  if (!available) return <div className="mx-auto max-w-4xl p-4 sm:p-6"><Note text={t.soon} /></div>;
 
   return (
-    <div className="mx-auto max-w-2xl p-4 sm:p-6">
-      <Heading title={t.title} subtitle={p.how} />
-      {tracks.isLoading || (available && lessons.isLoading) ? (
-        <Loading />
-      ) : tracks.isError || lessons.isError ? (
-        <LoadError onRetry={() => { tracks.refetch(); lessons.refetch(); }} />
-      ) : !available ? (
-        <Note text={t.soon} />
-      ) : (
-        <div className="flex flex-col gap-3">
-          {next && pos && (
-            <Link href={`/essay/${next.slug}`} className="block rounded-2xl bg-[#3B5BDB] p-5 text-white">
-              <span className="block text-xs font-extrabold opacity-80">{p.next} · {fill(p.at, pos)}</span>
-              <span className="mt-1 block text-xl font-extrabold">{next.title_tr}</span>
-              <span className="mt-1 block text-[13px] opacity-90">{next.summary_tr}</span>
-              <span className="mt-4 inline-block rounded-xl bg-white px-4 py-2.5 text-sm font-extrabold text-[#1E2F8A]">{next.step > 1 ? p.cont : p.start} →</span>
-            </Link>
-          )}
+    <div className="mx-auto max-w-4xl p-4 sm:p-6">
+      <div className="rounded-3xl bg-gradient-to-br from-[#0B1330] via-[#16214d] to-[#2a2370] p-6 text-white shadow-lg">
+        <p className="text-xs font-semibold uppercase tracking-widest text-white/50">{p.path}</p>
+        <h1 className="mt-1 text-2xl font-extrabold sm:text-3xl">{t.title}</h1>
+        <p className="mt-2 max-w-2xl text-sm text-white/70">{p.how}</p>
+        <div className="mt-5 grid grid-cols-2 gap-2 sm:grid-cols-4">
+          {[[`${pathItems.length}`, x.lessons], [`${STAGES.length}`, x.stages], [`${pathItems.filter((l) => l.completed).length}`, x.done], ['B1–C1', x.level]].map(([v, l]) => (
+            <div key={l} className="rounded-xl bg-white/10 px-3 py-2.5 text-center"><p className="text-xl font-extrabold">{v}</p><p className="text-[10px] uppercase tracking-wide text-white/60">{l}</p></div>
+          ))}
+        </div>
+        {next && pos && (
+          <Link href={`/essay/${next.slug}`} className="mt-3 flex items-center justify-between gap-3 rounded-xl bg-white px-4 py-3 text-[#1E2F8A]">
+            <span>
+              <span className="block text-[11px] font-extrabold uppercase opacity-70">{p.next} · {fill(p.at, pos)}</span>
+              <span className="block text-base font-extrabold">{next.title_tr}</span>
+            </span>
+            <span className="shrink-0 rounded-xl bg-gradient-to-r from-[#4C6FFF] to-[#7B5CFA] px-4 py-2 text-xs font-bold text-white">{next.step > 1 ? p.cont : p.start} →</span>
+          </Link>
+        )}
+      </div>
 
-          <h2 className="mt-3 text-sm font-extrabold text-gray-900 dark:text-white">{p.path}</h2>
-          <ol className="flex flex-col gap-2">
-            {STAGES.map((stage, i) => {
-              const items = stage.slugs.map((s) => bySlug.get(s)).filter((l): l is EssayLessonSummary => !!l);
-              const done = items.filter((l) => l.completed).length;
-              const isOpen = openKey === stage.key;
-              return (
-                <li key={stage.key} className={CARD}>
-                  <button type="button" aria-expanded={isOpen} onClick={() => setOpen(isOpen ? '' : stage.key)} className="flex w-full items-center gap-3 text-left">
-                    <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full text-base font-extrabold text-white" style={{ backgroundColor: stage.color }}>{i + 1}</span>
-                    <span className="flex-1">
-                      <span className="block font-extrabold text-gray-900 dark:text-white">{p[stage.title]}</span>
-                      <span className="block text-[13px] text-gray-500 dark:text-slate-400">{p[stage.desc]}</span>
-                      <span className="mt-1.5 block h-1.5 rounded-full bg-gray-100 dark:bg-slate-800">
-                        <span className="block h-1.5 rounded-full" style={{ width: `${items.length ? (done / items.length) * 100 : 0}%`, backgroundColor: stage.color }} />
-                      </span>
-                    </span>
-                    <span className="text-xs font-bold text-gray-400">{done}/{items.length}</span>
-                  </button>
-                  {isOpen && <div className="mt-3 flex flex-col border-t border-gray-100 pt-2 dark:border-slate-800">{items.map((l, n) => row(l, String(n + 1), stage.color))}</div>}
-                </li>
-              );
-            })}
-          </ol>
+      <div className="mt-4 flex flex-wrap gap-2">
+        {trackList.map((tr) => (
+          <button key={tr.id} type="button" aria-pressed={trackSel === tr.slug} onClick={() => setTrack(tr.slug)} className={pill(trackSel === tr.slug)}>
+            {tr.slug === 'exam' ? p.path : tr.name_tr}
+          </button>
+        ))}
+      </div>
 
-          <h2 className="mt-3 text-sm font-extrabold text-gray-900 dark:text-white">{p.tools}</h2>
-          <div className="grid grid-cols-3 gap-2">
-            {([
-              [t.templates, '/essay/sablonlar'],
-              [t.phraseLib, '/essay/kaliplar'],
-              [t.myDrafts, '/essay/taslaklar'],
-            ] as const).map(([label, href]) => (
-              <Link key={href} href={href} className={`${CARD} flex items-center justify-center text-center text-[13px] font-bold text-gray-900 dark:text-white`}>{label}</Link>
-            ))}
-          </div>
-
-          <h2 className="mt-3 text-sm font-extrabold text-gray-900 dark:text-white">{p.others}</h2>
-          {others.map((track) => {
-            const k = CATEGORY_COLORS[TRACK_CATEGORY[track.slug] ?? 'transition'];
-            const isOpen = openKey === track.slug;
-            const items = all.filter((l) => l.track_slug === track.slug).sort((a, b) => a.sort_order - b.sort_order);
-            return (
-              <div key={track.id} className={CARD}>
-                <button type="button" aria-expanded={isOpen} onClick={() => setOpen(isOpen ? '' : track.slug)} className="flex min-h-8 w-full items-center gap-3 text-left">
-                  <span className="h-3 w-3 shrink-0 rounded-full" style={{ backgroundColor: k.line }} />
-                  <span className="flex-1 font-bold text-gray-900 dark:text-white">{track.name_tr}</span>
-                  <span className="text-xs font-bold text-gray-400">{track.completed_count}/{track.lesson_count}</span>
-                </button>
-                {isOpen && <div className="mt-2 flex flex-col">{items.map((l, n) => row(l, String(n + 1), k.line))}</div>}
-              </div>
-            );
-          })}
+      {isPath && (
+        <div className="mt-4 grid grid-cols-5 gap-1.5 rounded-2xl bg-gray-100 p-1.5 dark:bg-slate-800">
+          {STAGES.map((s, i) => (
+            <button key={s.key} type="button" aria-pressed={s.key === stage.key} onClick={() => setStage(s.key)}
+              className={`flex flex-col items-center gap-1 rounded-xl px-1 py-2 text-xs font-bold transition-all ${s.key === stage.key ? 'bg-white text-[#378ADD] shadow-sm dark:bg-slate-900' : 'text-gray-500'}`}>
+              <span className="flex h-6 w-6 items-center justify-center rounded-full text-[11px] text-white" style={{ background: s.color }}>{i + 1}</span>
+              <span className="text-center leading-tight">{p[s.title]}</span>
+            </button>
+          ))}
         </div>
       )}
+      {isPath && <p className="mt-2 text-center text-[13px] text-gray-500 dark:text-slate-400">{p[stage.desc]}</p>}
+
+      <div className="mt-4 grid grid-cols-3 gap-3">
+        {([[<>{items.length}</>, x.lessons, ''], [<>{doing}</>, x.doing, ''], [<>{done}<span className="text-sm font-semibold text-gray-400">/{items.length}</span></>, x.done, 'text-emerald-600']] as const).map(([v, l, c]) => (
+          <div key={l} className="rounded-2xl border border-gray-100 bg-white p-3 text-center shadow-sm dark:border-slate-800 dark:bg-slate-900"><p className={`text-xl font-extrabold ${c}`}>{v}</p><p className="text-[11px] text-gray-400">{l}</p></div>
+        ))}
+      </div>
+
+      <div className="mt-5 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+        {items.map((l, n) => {
+          const hues = ['#378ADD', '#7B5CFA', '#10B981', '#F59E0B', '#EF4444', '#06B6D4', '#EC4899', '#84CC16', '#0EA5E9'];
+          const badge = l.completed ? 'bg-emerald-50 text-emerald-700 dark:bg-emerald-500/10 dark:text-emerald-300' : 'bg-blue-50 text-[#378ADD] dark:bg-blue-500/10';
+          return (
+            <div key={l.id} className="flex flex-col rounded-2xl border border-gray-100 bg-white p-4 shadow-sm transition-all hover:-translate-y-0.5 hover:shadow-md dark:border-slate-800 dark:bg-slate-900">
+              <div className="flex items-start justify-between">
+                <span className="flex h-12 w-12 items-center justify-center rounded-2xl text-xl font-extrabold text-white" style={{ background: l.completed ? color : hues[n % hues.length] }}>{l.completed ? '✓' : n + 1}</span>
+                <span className={`rounded-full px-2 py-0.5 text-[10px] font-bold ${badge}`}>{l.completed ? x.done : l.step > 1 ? x.doing : x.fresh}</span>
+              </div>
+              <p className="mt-3 font-bold text-gray-900 dark:text-white">{l.title_tr}</p>
+              <p className="flex-1 text-xs text-gray-400">{l.summary_tr} · {l.level.toUpperCase()}</p>
+              <div className="mt-3 flex gap-2">
+                <Link href={`/essay/${l.slug}?step=4`} className="flex-1 rounded-xl bg-blue-50 py-2.5 text-center text-xs font-bold text-[#378ADD] hover:bg-blue-100 dark:bg-blue-500/10">{x.practice}</Link>
+                <Link href={`/essay/${l.slug}`} className="flex-1 rounded-xl bg-gradient-to-r from-[#4C6FFF] to-[#7B5CFA] py-2.5 text-center text-xs font-bold text-white">{x.open}</Link>
+              </div>
+            </div>
+          );
+        })}
+      </div>
+
+      <h2 className="mt-8 text-sm font-extrabold text-gray-900 dark:text-white">{p.tools}</h2>
+      <div className="mt-2 grid grid-cols-3 gap-3">
+        {([[t.templates, '/essay/sablonlar'], [t.phraseLib, '/essay/kaliplar'], [t.myDrafts, '/essay/taslaklar']] as const).map(([label, href]) => (
+          <Link key={href} href={href} className={`${CARD} flex items-center justify-center text-center text-[13px] font-bold text-gray-900 dark:text-white`}>{label}</Link>
+        ))}
+      </div>
     </div>
   );
 }

@@ -1,15 +1,15 @@
 {
   "track": "exam",
   "slug": "prep-advantages",
-  "title_tr": "Avantaj ve dezavantaj",
-  "summary_tr": "İki tarafı dengeli ver.",
+  "title_tr": "Avantaj ve dezavantaj essay'i",
+  "summary_tr": "Soru tipleri, plan, paragraf yapısı, kalıplar, iki model essay ve 16 alıştırma.",
   "level": "b1",
   "exam_relevance": [],
   "sort_order": 26,
   "steps": {
     "rule": {
-      "title_tr": "Dengeli yapı",
-      "body_md": "- **Giriş:** konu + her iki yönün ele alınacağı.\n- **Gelişme 1:** avantajlar.\n- **Gelişme 2:** dezavantajlar.\n- **Sonuç:** hangisi ağır basıyor (soru istiyorsa).\n\nKalıplar: *One major benefit is…, A serious drawback is…, On the other hand…*\n\n*Do the advantages outweigh the disadvantages?* sorusunda mutlaka karar ver."
+      "title_tr": "Bu essay ne ister?",
+      "body_md": "Avantaj–dezavantaj essay'i bir konunun **iyi ve kötü sonuçlarını** açıklar. Amaç kavga etmek değil, **tartmak**tır: her tarafı gerekçe ve örnekle geliştirirsin.\n\nBu derste şunları öğreneceksin:\n1. Soru tipini doğru okumak\n2. Fikir üretmek ve elemek\n3. Dört ya da beş paragraflık plan kurmak\n4. Giriş, gelişme ve sonuç yazmak\n5. Kalıpları ve bağlaçları yerinde kullanmak\n6. Kendi yazını kontrol etmek\n\nÖnerilen süre: konu anlatımı 45 dk, model inceleme 20 dk, alıştırma 30 dk, yazı 45 dk. Bir oturumda bitirmek zorunda değilsin."
     },
     "example": {
       "intro_tr": "İki yön:",
@@ -32,50 +32,422 @@
       ]
     },
     "mistake": {
-      "wrong": "Sadece avantajları yazıp bitirmek.",
-      "correct": "İki tarafı da geliştirip sonra karar vermek.",
-      "note_tr": "Soru iki yönü istiyor."
+      "wrong": "In this essay I will write advantages and disadvantages of online education.",
+      "correct": "While online education offers real flexibility, it can also leave students feeling isolated.",
+      "note_tr": "Boş duyuru yerine iki tarafı içeren bilgili bir thesis yaz."
     },
     "exercises": [
       {
         "type": "choice",
-        "prompt_tr": "Dezavantaj açan ifade?",
+        "prompt_tr": "Hangi soru senden karar istiyor?",
         "sentence": null,
         "options": [
-          "One benefit is",
-          "A drawback is",
-          "Furthermore"
+          "What are the pros and cons of city life?",
+          "Do the benefits of city life outweigh the drawbacks?",
+          "Describe the advantages of city life."
         ],
         "answer": 1,
-        "explain_tr": "drawback = sakınca."
+        "explain_tr": "outweigh = hangisi ağır basıyor."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "\"Is this a positive or negative development?\" sorusunda ne yaparsın?",
+        "sentence": null,
+        "options": [
+          "İki tarafı sayıp bırakırım",
+          "Bir karar verip savunurum",
+          "Yalnız örnek veririm"
+        ],
+        "answer": 1,
+        "explain_tr": "Bu da karar sorusudur."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Sınırı doğru okuyan fikir hangisi? Soru: gap year'ın ÖĞRENCİLER için avantajı.",
+        "sentence": null,
+        "options": [
+          "Turizm şirketleri daha çok kazanır.",
+          "Öğrenci bölüm seçimini netleştirir.",
+          "Üniversitelerde sıra boşalır."
+        ],
+        "answer": 1,
+        "explain_tr": "Fikir öğrenciyle ilgili olmalı."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "En iyi thesis (Tip C) hangisi?",
+        "sentence": null,
+        "options": [
+          "This essay is about gap years.",
+          "Gap years have advantages and disadvantages.",
+          "Although a gap year delays graduation, its benefits are greater."
+        ],
+        "answer": 2,
+        "explain_tr": "İki taraf ve karar tek cümlede."
+      },
+      {
+        "type": "order",
+        "prompt_tr": "Giriş cümlelerini sırala.",
+        "items": [
+          "Although this causes some problems, I think the change is positive.",
+          "Working from home has become normal in many professions.",
+          "For office employees in particular, it has changed daily life."
+        ],
+        "answer": [
+          1,
+          2,
+          0
+        ],
+        "explain_tr": "Arka plan, daraltma, thesis."
+      },
+      {
+        "type": "order",
+        "prompt_tr": "PEEL sırasına koy.",
+        "items": [
+          "As a result, they feel less tired during the week.",
+          "The main benefit is saved time.",
+          "For instance, a worker may gain two hours a day.",
+          "People who work at home do not need to travel."
+        ],
+        "answer": [
+          1,
+          3,
+          2,
+          0
+        ],
+        "explain_tr": "Point, Explain, Example, Link."
       },
       {
         "type": "fill",
         "prompt_tr": "Boşluğu doldur.",
-        "sentence": "On the other ___, it is expensive.",
+        "sentence": "The benefits ___ the drawbacks.",
         "answers": [
-          "hand"
+          "outweigh"
         ],
-        "explain_tr": "On the other hand."
+        "explain_tr": "outweigh = ağır basmak."
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "___ the cost, many families choose private courses.",
+        "answers": [
+          "despite",
+          "in spite of"
+        ],
+        "explain_tr": "İsimden önce despite / in spite of."
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "It is a useful method, provided ___ students practise regularly.",
+        "answers": [
+          "that"
+        ],
+        "explain_tr": "provided that = şartıyla."
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "___, the first weeks can be stressful. Nevertheless, students soon adapt.",
+        "answers": [
+          "admittedly"
+        ],
+        "explain_tr": "Admittedly ile karşı tarafı kabul edersin."
       },
       {
         "type": "choice",
-        "prompt_tr": "*outweigh* ne demek?",
+        "prompt_tr": "Noktalaması doğru olan hangisi?",
         "sentence": null,
         "options": [
-          "ağır basmak",
-          "ölçmek",
-          "beklemek"
+          "It is fast, however it is costly.",
+          "It is fast; however, it is costly.",
+          "It is fast however, it is costly."
         ],
-        "answer": 0,
-        "explain_tr": "Avantajlar ağır basıyor mu?"
+        "answer": 1,
+        "explain_tr": "; however,"
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Temkinli (akademik) cümle hangisi?",
+        "sentence": null,
+        "options": [
+          "Social media destroys friendships.",
+          "Social media can weaken some friendships.",
+          "Social media always kills friendships."
+        ],
+        "answer": 1,
+        "explain_tr": "can + some."
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Soruyu kopyalamadan yeniden ifade et.",
+        "sentence": "More and more people are choosing to live alone.",
+        "sample_answer": "An increasing number of individuals now prefer to have a home of their own.",
+        "explain_tr": "Eş anlamlı ve yapı değişikliği."
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Listeyi gelişmiş iki cümleye çevir.",
+        "sentence": "Public transport: cheap.",
+        "sample_answer": "One advantage of public transport is its low cost. A student who travels by bus every day can spend far less than a classmate who drives.",
+        "explain_tr": "Açıklama ve örnek ekle."
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Temkinli ve resmi hale getir.",
+        "sentence": "Kids who play video games don't study.",
+        "sample_answer": "Children who spend long hours playing video games may have less time to study.",
+        "explain_tr": "kids, don't ve kesin hüküm düzeltildi."
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Kabul et ve sınırla.",
+        "sentence": "Online shopping has a problem: you cannot try clothes on.",
+        "sample_answer": "Admittedly, online customers cannot try clothes on before buying them. Nevertheless, free returns make this a minor inconvenience for many people.",
+        "explain_tr": "Admittedly … Nevertheless …"
+      }
+    ],
+    "sections": [
+      {
+        "title_tr": "Üç soru tipi: önce bunu ayır",
+        "body_md": "Aynı konu üç farklı şekilde sorulabilir. Yanlış tipi yazarsan dil ne kadar iyi olursa olsun görevi yapmamış sayılırsın.\n\n**Tip A: Tartış.** *What are the advantages and disadvantages of online education?*\nİki tarafı da anlat. Karar istemiyor; sonuçta özet yeter.\n\n**Tip B: Tartış ve görüş ver.** *Discuss the advantages and disadvantages and give your own opinion.*\nİki tarafı anlat, görüşünü girişte sezdir, sonuçta açıkça söyle.\n\n**Tip C: Ağır basıyor mu?** *Do the advantages outweigh the disadvantages?*\nBir **karar** vermek zorundasın. Kararın thesis'te görünmeli ve yazı boyunca değişmemeli. Güçlü bulduğun tarafa daha çok yer ayır.\n\nİşaret sözcükleri: *outweigh* (ağır basmak), *benefits* (yararlar), *drawbacks* (sakıncalar), *positive or negative development* (olumlu mu olumsuz mu: bu da karar ister)."
+      },
+      {
+        "title_tr": "Konuyu çözümle: konu, sınır, görev",
+        "body_md": "Soruyu okurken üç şeyin altını çiz:\n- **Konu:** ne hakkında? *(working from home)*\n- **Sınır:** kim, nerede, hangi koşulda? *(for young employees)*\n- **Görev:** ne yapmanı istiyor? *(outweigh?)*\n\nÖrnek: *Many students now take a gap year before university. Do the advantages outweigh the disadvantages for these students?*\n- Konu: gap year\n- Sınır: üniversiteden önce, **öğrenciler için** (ailelerin ya da ülke ekonomisinin kazancını anlatma)\n- Görev: karar ver\n\nSınırı kaçırmak hazırlık sınavlarında en sık puan kaybettiren hatadır."
+      },
+      {
+        "title_tr": "Fikir üretme: beş pencere",
+        "body_md": "Aklına fikir gelmiyorsa konuya sırayla beş pencereden bak:\n- **Zaman:** kazandırıyor mu, kaybettiriyor mu?\n- **Para:** kime ne kadar mal oluyor?\n- **Öğrenme ve gelişim:** hangi beceriyi artırıyor ya da azaltıyor?\n- **Sağlık ve ruh hali:** stres, hareket, yalnızlık\n- **Toplum:** ilişkiler, eşitlik, çevre\n\n*Gap year* için örnek:\n- Artı: iş deneyimi (öğrenme), para biriktirme (para), dinlenme (sağlık), bölüm seçimini netleştirme (gelişim)\n- Eksi: ders alışkanlığını kaybetme (öğrenme), geç mezuniyet (zaman), plansız geçerse masraf (para)\n\n**Eleme kuralı:** her tarafta en fazla iki fikir tut. Seçtiğin fikir şu soruyu geçmeli: *Buna hemen somut bir örnek verebiliyor muyum?* Veremiyorsan at."
+      },
+      {
+        "title_tr": "Plan: 4 mü, 5 mi paragraf?",
+        "body_md": "**4 paragraf (önerilen, 250–300 kelime)**\n1. Giriş: 40–55 kelime\n2. Avantajlar: 80–100 kelime, iki fikir\n3. Dezavantajlar: 80–100 kelime, iki fikir\n4. Sonuç: 35–50 kelime\n\n**5 paragraf (350 kelime ve üzeri ya da hazırlık bitirme sınavı)**\n1. Giriş\n2. Birinci avantaj, derinlemesine\n3. İkinci avantaj, derinlemesine\n4. Dezavantaj(lar) ve neden daha zayıf kaldıkları\n5. Sonuç\n\n**Sıralama taktiği:** savunduğun tarafı **ikinci** yaz. Okuyucu en son okuduğunu hatırlar ve karşı taraftan kendi tarafına geçiş doğal olur.\n\n**Plan notu 5 dakikada, Türkçe bile olabilir:**\n*thesis: artı > eksi | P2: ders alışkanlığı, geç mezuniyet | P3: deneyim, bölüm kararı | sonuç: planlıysa yararlı*"
+      },
+      {
+        "title_tr": "Giriş paragrafı: üç cümle",
+        "body_md": "**1. Arka plan:** konuyu kendi sözlerinle tanıt. Soruyu kopyalama.\n**2. Daraltma:** tartışmanın neresine bakacağını söyle.\n**3. Thesis:** iki tarafı ve (istenmişse) kararını göster.\n\nKopya: *Many students now take a gap year before university.*\nYeniden ifade: *It is increasingly common for school leavers to spend a year working or travelling before they begin their degrees.*\n\nYeniden ifade yöntemleri:\n- eş anlamlı: *students → school leavers*\n- yapı değiştirme: *Many students take → It is common for students to take*\n- sözcük türü: *decide → decision*\n\n**Tip A thesis:** *This essay examines both the benefits and the drawbacks of this choice.*\n**Tip C thesis:** *Although a gap year can delay graduation, I believe that its benefits are considerably greater.*\n\n*In this essay I will write about…* gibi boş cümleleri kullanma; thesis bilgi vermeli."
+      },
+      {
+        "title_tr": "Gelişme paragrafı: PEEL ile derinleştir",
+        "body_md": "Her fikir dört adımda gelişir:\n- **Point:** fikir. *The main advantage is practical experience.*\n- **Explain:** neden, nasıl? *A year in a workplace teaches young people to manage time and deal with adults.*\n- **Example:** somut durum. *Someone who works in a pharmacy, for instance, may discover whether health sciences really suit them.*\n- **Link:** soruya bağla. *As a result, they are less likely to change departments later.*\n\n**Zayıf paragraf** fikir sayar: *It is good for experience. Also money. Also travel.*\n**Güçlü paragraf** az fikri **sonuna kadar** götürür.\n\n\"So what?\" testi: her cümleden sonra *peki bunun sonucu ne?* diye sor. Cevap yazıda yoksa ekle."
+      },
+      {
+        "title_tr": "Dezavantajı ve karşı tarafı yönetmek",
+        "body_md": "Tip C sorusunda zayıf bulduğun tarafı yok sayma; **kabul et, sonra sınırla**.\n\nÜç yöntem:\n- **Geçicidir:** *This difficulty usually disappears within a few weeks of term.*\n- **Önlenebilir:** *The risk is real, but a simple study plan can reduce it.*\n- **Daha küçüktür:** *Graduating a year later matters little compared with choosing the right field.*\n\nKalıp: *Admittedly, … . Nevertheless, … .*\n*Admittedly, some students forget how to study. Nevertheless, this can be prevented by taking a short course during the year.*\n\nDikkat: çürütme cümlesi yeni bir konu açmamalı, **aynı** soruna cevap vermeli."
+      },
+      {
+        "title_tr": "Sonuç paragrafı",
+        "body_md": "Sonuç üç iş yapar:\n1. İki tarafı **yeni sözcüklerle** tek cümlede toplar.\n2. Kararını açıkça söyler (Tip B ve C).\n3. İstersen bir koşul ya da kısa öneri ekler.\n\n*To sum up, taking a year off may slow students down and weaken their study habits. However, I believe it is worthwhile, provided that the year is planned around a clear goal.*\n\nYapma:\n- Yeni argüman ya da yeni örnek ekleme\n- Girişi kelimesi kelimesine tekrarlama\n- *I don't know, it depends on the person* diye bitirme"
+      },
+      {
+        "title_tr": "Bağlaçlar ve noktalama",
+        "body_md": "**Ekleme:** *In addition, Moreover, Furthermore* + virgül\n**Karşıtlık:** *However, On the other hand, Nevertheless* + virgül\n**Sebep:** *because, since, as* (cümle içinde)\n**Sonuç:** *As a result, Consequently, Therefore* + virgül\n**Ödün:** *Although / Even though* + özne + fiil; *Despite / In spite of* + isim ya da V-ing\n\nDoğru: *Although it is expensive, it is useful.*\nYanlış: *Although it is expensive, but it is useful.*\n\nDoğru: *It is expensive; however, it is useful.*\nYanlış: *It is expensive, however it is useful.*\n\nHer cümleye bağlaç koyma. Paragraf başına iki üç tane yeter."
+      },
+      {
+        "title_tr": "Akademik üslup: temkinli dil",
+        "body_md": "Avantaj ve dezavantaj çoğu zaman herkes için aynı değildir. Kesin hüküm yerine temkinli dil kullan:\n- *can, may, might*\n- *tend to, is likely to*\n- *in many cases, for some students*\n\nKesin: *Online education makes students lonely.*\nTemkinli: *Online education can leave some students feeling isolated.*\n\nAyrıca:\n- Kısaltma kullanma: *don't → do not*\n- *a lot of → a great deal of, many*\n- *things → factors, aspects*\n- *kids → children*\n- *good / bad → beneficial / harmful*"
+      }
+    ],
+    "vocab": [
+      {
+        "term": "a major benefit",
+        "meaning_tr": "büyük bir yarar",
+        "example": "A major benefit of cycling is lower cost."
+      },
+      {
+        "term": "a key strength",
+        "meaning_tr": "temel güçlü yan",
+        "example": "Flexibility is a key strength of evening classes."
+      },
+      {
+        "term": "a serious drawback",
+        "meaning_tr": "ciddi bir sakınca",
+        "example": "The high fee is a serious drawback."
+      },
+      {
+        "term": "a potential risk",
+        "meaning_tr": "olası bir risk",
+        "example": "Isolation is a potential risk for remote workers."
+      },
+      {
+        "term": "to outweigh",
+        "meaning_tr": "ağır basmak",
+        "example": "The gains outweigh the costs."
+      },
+      {
+        "term": "to enable someone to",
+        "meaning_tr": "bir şeyi yapmasını sağlamak",
+        "example": "The internet enables people to study anywhere."
+      },
+      {
+        "term": "to deprive someone of",
+        "meaning_tr": "bir şeyden yoksun bırakmak",
+        "example": "Night shifts can deprive workers of sleep."
+      },
+      {
+        "term": "to gain experience",
+        "meaning_tr": "deneyim kazanmak",
+        "example": "Interns gain experience before they graduate."
+      },
+      {
+        "term": "to fall behind",
+        "meaning_tr": "geri kalmak",
+        "example": "Students who miss lessons may fall behind."
+      },
+      {
+        "term": "to broaden one's horizons",
+        "meaning_tr": "ufkunu genişletmek",
+        "example": "Living abroad broadens students' horizons."
+      },
+      {
+        "term": "cost-effective",
+        "meaning_tr": "maliyetine değen",
+        "example": "Sharing a flat is cost-effective."
+      },
+      {
+        "term": "time-consuming",
+        "meaning_tr": "çok zaman alan",
+        "example": "Commuting is time-consuming."
+      },
+      {
+        "term": "in the long run",
+        "meaning_tr": "uzun vadede",
+        "example": "In the long run, the effort pays off."
+      },
+      {
+        "term": "on balance",
+        "meaning_tr": "her şey tartıldığında",
+        "example": "On balance, the change is positive."
+      },
+      {
+        "term": "provided that",
+        "meaning_tr": "şartıyla",
+        "example": "It works well, provided that students plan ahead."
+      },
+      {
+        "term": "admittedly",
+        "meaning_tr": "kabul etmek gerekir ki",
+        "example": "Admittedly, the first month is difficult."
+      }
+    ],
+    "models": [
+      {
+        "title_tr": "Model 1: gap year (Tip C, karar istiyor)",
+        "prompt_en": "Many students take a year off before university. Do the advantages outweigh the disadvantages?",
+        "segments": [
+          {
+            "category": "opening",
+            "label_tr": "Giriş",
+            "text": "It is increasingly common for school leavers to spend a year working or travelling before they begin their degrees. While this break can bring certain problems, I believe that its benefits are considerably greater, especially when the year has a clear purpose.",
+            "note_tr": "Arka plan + thesis. Karar ve koşul daha girişte görünüyor."
+          },
+          {
+            "category": "counter",
+            "label_tr": "Gelişme 1: dezavantajlar",
+            "text": "Admittedly, a year away from the classroom has its costs. The most obvious one is that students may lose the habit of regular study. Someone who has not written an essay or solved a problem for twelve months can find the first term unusually demanding. In addition, they will graduate a year later than their friends, which may delay their entry into a career. A year without a fixed timetable can also be wasted if a young person has no plan, spending money rather than saving it. These difficulties are real, but they tend to be temporary.",
+            "note_tr": "Savunmadığı taraf önce. Son cümle bu tarafı sınırlıyor."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Gelişme 2: avantajlar",
+            "text": "The advantages, however, can last much longer. A year of work gives young people a chance to test their plans before spending money and time on a degree. A student who works as an assistant in a clinic, for example, may discover that nursing suits her far better than she expected, or that it does not suit her at all. Either result is useful. Furthermore, earning a salary teaches budgeting and responsibility, and these skills help students to manage university life more calmly. Students who have already spent a year in a workplace often know why they are studying, so they are likely to attend classes with more interest.",
+            "note_tr": "Her fikir: nokta, açıklama, örnek, bağlantı. 'Either result is useful' örneği soruya bağlıyor."
+          },
+          {
+            "category": "conclusion",
+            "label_tr": "Sonuç",
+            "text": "In conclusion, taking a year off may interrupt study routines and postpone graduation. Nevertheless, the experience, maturity and clearer goals that it can provide make it worthwhile for students who plan it carefully.",
+            "note_tr": "Yeni fikir yok; karar yeni sözcüklerle yinelendi."
+          }
+        ],
+        "comment_tr": "Neden güçlü: soru tek cümleyle cevaplanmış, avantaj paragrafı daha uzun (savunulan taraf), dil temkinli (may, can, tend to)."
+      },
+      {
+        "title_tr": "Model 2: akıllı telefonlar (Tip A, görüş istemiyor)",
+        "prompt_en": "What are the advantages and disadvantages of using smartphones for studying?",
+        "segments": [
+          {
+            "category": "opening",
+            "label_tr": "Giriş",
+            "text": "For many university students, the telephone in their pocket has become a study tool as well as a means of communication. Using it in this way offers clear benefits, but it also creates problems that learners need to recognise.",
+            "note_tr": "Kişisel görüş yok, çünkü soru istemiyor."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Gelişme 1: avantajlar",
+            "text": "One major benefit is easy access to information. A student waiting for a bus can check the meaning of a word, listen to a short lecture or review vocabulary cards. These small periods of time would otherwise be wasted, and over a semester they may add up to many hours of extra practice. Smartphones also make cooperation simpler, since classmates can share notes and ask one another questions without arranging a meeting."
+          },
+          {
+            "category": "counter",
+            "label_tr": "Gelişme 2: dezavantajlar",
+            "text": "On the other hand, the same device can easily damage concentration. A message or a video notification takes only a second to open, yet returning to a difficult text may take several minutes. Another drawback is that information found quickly is not always reliable. Learners who copy the first answer they see may repeat mistakes and never develop the habit of comparing sources."
+          },
+          {
+            "category": "conclusion",
+            "label_tr": "Sonuç",
+            "text": "To sum up, smartphones allow students to learn and collaborate almost anywhere, although they can also distract them and encourage careless research. How useful they are depends largely on the habits of the person holding them."
+          }
+        ]
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "There are many advantages. First, time. Second, money. Third, fun. Fourth, friends.",
+        "correct": "One clear advantage is that students save time. Because they do not travel to campus, they can use those hours to review lessons or rest.",
+        "note_tr": "Liste değil, gelişmiş fikir."
+      },
+      {
+        "wrong": "Although it is cheap, but it is not safe.",
+        "correct": "Although it is cheap, it is not safe.",
+        "note_tr": "although ile but birlikte kullanılmaz."
+      },
+      {
+        "wrong": "It has many benefits, however it is expensive.",
+        "correct": "It has many benefits; however, it is expensive.",
+        "note_tr": "however iki cümleyi virgülle bağlayamaz."
+      },
+      {
+        "wrong": "Despite it is difficult, students enjoy it.",
+        "correct": "Despite the difficulty, students enjoy it.",
+        "note_tr": "despite + isim / V-ing."
+      },
+      {
+        "wrong": "Online classes are bad for everyone.",
+        "correct": "Online classes may be less suitable for students who need regular support.",
+        "note_tr": "Aşırı genelleme yapma."
+      },
+      {
+        "wrong": "The advantages are more than disadvantages.",
+        "correct": "The advantages outweigh the disadvantages.",
+        "note_tr": "outweigh kalıbını kullan."
+      },
+      {
+        "wrong": "In conclusion, another advantage is that it is healthy.",
+        "correct": "In conclusion, the gains in time and flexibility outweigh the risk of isolation.",
+        "note_tr": "Sonuçta yeni fikir açma."
       }
     ]
   },
   "writing_task": {
-    "prompt_en": "What are the advantages and disadvantages of studying abroad?",
-    "instructions_tr": "İki avantaj, iki dezavantaj, kısa karar.",
+    "prompt_en": "Some students choose to live in university dormitories during their preparatory year. Do the advantages of this choice outweigh the disadvantages?",
+    "instructions_tr": "Önce 5 dakika plan yap (her taraf için iki fikir ve birer örnek). 250–300 kelime, 4 paragraf, 40 dakika.",
     "min_words": 250,
-    "template_slug": "ielts-advantages"
+    "template_slug": "ielts-advantages",
+    "checklist_tr": [
+      "Soru tipini doğru belirledim (A, B ya da C).",
+      "Thesis iki tarafı ve istenmişse kararımı gösteriyor.",
+      "Her gelişme paragrafında açıklama ve somut örnek var.",
+      "Savunduğum tarafa daha çok yer verdim.",
+      "although + but ve virgülle however hatası yok.",
+      "Sonuçta yeni fikir eklemedim.",
+      "Kısaltma ve konuşma dili kullanmadım."
+    ],
+    "extra_prompts_en": [
+      "What are the advantages and disadvantages of studying abroad?",
+      "Many universities now record their lectures. Do the benefits outweigh the drawbacks?",
+      "Some people work part-time while studying. Discuss both sides and give your opinion.",
+      "Cities are banning cars from their centres. Is this a positive or negative development?"
+    ]
   }
 }

@@ -35,14 +35,20 @@ export interface EssayExercise {
   explain_tr?: string;
 }
 
+export interface EssayModel { title_tr: string; prompt_en: string; comment_tr?: string; segments: { category: string; label_tr?: string; text: string; note_tr?: string }[]; }
+
 export interface EssayLessonDetail extends EssayLessonSummary {
   steps: {
     rule?: { title_tr: string; body_md: string };
+    sections?: { title_tr: string; body_md: string }[];
+    vocab?: { term: string; meaning_tr: string; example: string }[];
+    models?: EssayModel[];
+    mistakes?: { wrong: string; correct: string; note_tr?: string }[];
     example?: { intro_tr?: string; segments: { category: string; label_tr?: string; text: string }[] };
     mistake?: { wrong: string; correct: string; note_tr?: string };
     exercises?: EssayExercise[];
   };
-  writing_task: { prompt_en?: string; instructions_tr?: string; min_words?: number; template_slug?: string | null } | null;
+  writing_task: { prompt_en?: string; instructions_tr?: string; min_words?: number; template_slug?: string | null; checklist_tr?: string[]; extra_prompts_en?: string[] } | null;
   next_slug: string | null;
 }
 

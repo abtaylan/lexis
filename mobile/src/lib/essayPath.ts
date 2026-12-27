@@ -50,3 +50,22 @@ export function pathResume<T extends { slug: string; step: number; completed: bo
   const ordered = STAGES.flatMap((x) => x.slugs.map((s) => by.get(s))).filter((l): l is T => !!l);
   return ordered.find((l) => !l.completed && l.step > 1) ?? ordered.find((l) => !l.completed);
 }
+
+// Yeni tema ve ayrıntılı ders etiketleri (13 dil).
+export type ExtraStrings = Record<'lesson' | 'lessons' | 'stages' | 'done' | 'doing' | 'fresh' | 'open' | 'practice' | 'level' | 'vocab' | 'checklist' | 'moreTasks' | 'model', string>;
+const EXTRA: Record<string, ExtraStrings> = {
+  tr: { lesson: 'Ders', lessons: 'Ders', stages: 'Aşama', done: 'Tamamlanan', doing: 'Devam eden', fresh: 'Yeni', open: 'Dersi aç', practice: 'Alıştırma', level: 'Seviye', vocab: 'Kelime ve kalıplar', checklist: 'Teslimden önce kontrol et', moreTasks: 'Ek yazma konuları', model: 'Model essay' },
+  en: { lesson: 'Lesson', lessons: 'Lessons', stages: 'Stages', done: 'Completed', doing: 'In progress', fresh: 'New', open: 'Open lesson', practice: 'Practice', level: 'Level', vocab: 'Words and phrases', checklist: 'Check before you submit', moreTasks: 'More writing topics', model: 'Model essay' },
+  ar: { lesson: 'درس', lessons: 'الدروس', stages: 'المراحل', done: 'مكتملة', doing: 'قيد التقدم', fresh: 'جديد', open: 'افتح الدرس', practice: 'تمارين', level: 'المستوى', vocab: 'كلمات وعبارات', checklist: 'تحقق قبل التسليم', moreTasks: 'مواضيع كتابة إضافية', model: 'مقال نموذجي' },
+  ru: { lesson: 'Урок', lessons: 'Уроки', stages: 'Этапы', done: 'Пройдено', doing: 'В процессе', fresh: 'Новый', open: 'Открыть урок', practice: 'Практика', level: 'Уровень', vocab: 'Слова и выражения', checklist: 'Проверьте перед сдачей', moreTasks: 'Ещё темы для письма', model: 'Образец эссе' },
+  de: { lesson: 'Lektion', lessons: 'Lektionen', stages: 'Stufen', done: 'Abgeschlossen', doing: 'In Arbeit', fresh: 'Neu', open: 'Lektion öffnen', practice: 'Übungen', level: 'Niveau', vocab: 'Wörter und Wendungen', checklist: 'Vor der Abgabe prüfen', moreTasks: 'Weitere Schreibthemen', model: 'Musteraufsatz' },
+  fr: { lesson: 'Leçon', lessons: 'Leçons', stages: 'Étapes', done: 'Terminées', doing: 'En cours', fresh: 'Nouveau', open: 'Ouvrir la leçon', practice: 'Exercices', level: 'Niveau', vocab: 'Mots et expressions', checklist: 'À vérifier avant de rendre', moreTasks: 'Autres sujets d’écriture', model: 'Rédaction modèle' },
+  es: { lesson: 'Lección', lessons: 'Lecciones', stages: 'Etapas', done: 'Completadas', doing: 'En curso', fresh: 'Nuevo', open: 'Abrir lección', practice: 'Ejercicios', level: 'Nivel', vocab: 'Palabras y expresiones', checklist: 'Revisa antes de entregar', moreTasks: 'Más temas de redacción', model: 'Ensayo modelo' },
+  it: { lesson: 'Lezione', lessons: 'Lezioni', stages: 'Tappe', done: 'Completate', doing: 'In corso', fresh: 'Nuovo', open: 'Apri la lezione', practice: 'Esercizi', level: 'Livello', vocab: 'Parole ed espressioni', checklist: 'Controlla prima di consegnare', moreTasks: 'Altri temi di scrittura', model: 'Saggio modello' },
+  ja: { lesson: 'レッスン', lessons: 'レッスン', stages: 'ステージ', done: '完了', doing: '学習中', fresh: '新規', open: 'レッスンを開く', practice: '練習', level: 'レベル', vocab: '語彙と表現', checklist: '提出前の確認', moreTasks: '追加の作文テーマ', model: '模範エッセイ' },
+  pt: { lesson: 'Lição', lessons: 'Lições', stages: 'Etapas', done: 'Concluídas', doing: 'Em andamento', fresh: 'Novo', open: 'Abrir lição', practice: 'Exercícios', level: 'Nível', vocab: 'Palavras e expressões', checklist: 'Verifique antes de entregar', moreTasks: 'Mais temas de redação', model: 'Redação modelo' },
+  nl: { lesson: 'Les', lessons: 'Lessen', stages: 'Fases', done: 'Voltooid', doing: 'Bezig', fresh: 'Nieuw', open: 'Les openen', practice: 'Oefenen', level: 'Niveau', vocab: 'Woorden en uitdrukkingen', checklist: 'Controleer voor het inleveren', moreTasks: 'Meer schrijfonderwerpen', model: 'Voorbeeldessay' },
+  ko: { lesson: '수업', lessons: '수업', stages: '단계', done: '완료', doing: '진행 중', fresh: '새 항목', open: '수업 열기', practice: '연습', level: '수준', vocab: '단어와 표현', checklist: '제출 전 확인', moreTasks: '추가 글쓰기 주제', model: '모범 에세이' },
+  zh: { lesson: '课程', lessons: '课程', stages: '阶段', done: '已完成', doing: '进行中', fresh: '新', open: '打开课程', practice: '练习', level: '级别', vocab: '词汇与表达', checklist: '提交前检查', moreTasks: '更多写作题目', model: '范文' },
+};
+export const extraT = (locale: string): ExtraStrings => EXTRA[locale] ?? EXTRA.en;

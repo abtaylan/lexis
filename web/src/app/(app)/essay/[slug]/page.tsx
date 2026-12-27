@@ -7,7 +7,7 @@ import Link from 'next/link';
 import { useParams } from 'next/navigation';
 import { useQuery, useQueryClient } from '@tanstack/react-query';
 import { essayApi } from '@/lib/api';
-import { pathNext, pathPosition, pathT } from '@/lib/essayPath';
+import { STAGES, extraT, pathNext, pathPosition, pathT } from '@/lib/essayPath';
 import { useLocale } from '@/lib/i18n';
 import { fill } from '@/lib/essayStrings';
 import { CATEGORIES, categoryColor, type EssayCategory, type EssayExercise, type EssayLessonDetail } from '@/lib/essayTypes';
@@ -99,7 +99,11 @@ function Exercise({ ex }: { ex: EssayExercise }) {
 function Lesson({ lesson }: { lesson: EssayLessonDetail }) {
   const t = useEssayT();
   const qc = useQueryClient();
-  const [step, setStep] = useState(lesson.completed ? 1 : Math.min(4, Math.max(1, lesson.step || 1)));
+  const [step, setStep] = useState(() => {
+    const asked = typeof window === 'undefined' ? 0 : Number(new URLSearchParams(window.location.search).get('step'));
+    if (asked >= 1 && asked <= 4) return asked;
+    return lesson.completed ? 1 : Math.min(4, Math.max(1, lesson.step || 1));
+  });
   const [finished, setFinished] = useState(false);
   const s = lesson.steps;
   const { uiLocale } = useLocale();
@@ -107,6 +111,10 @@ function Lesson({ lesson }: { lesson: EssayLessonDetail }) {
   const nextSlug = pos ? pathNext(lesson.slug) : lesson.next_slug;
   const titles = [t.sRule, t.sExample, t.sMistake, t.sPractice];
   const task = lesson.writing_task;
+  const x = extraT(uiLocale);
+  const color = pos ? STAGES[pos.s - 1].color : '#378ADD';
+  const models = s.models?.length ? s.models : [];
+  const mistakes = [...(s.mistake ? [s.mistake] : []), ...(s.mistakes ?? [])];
 
   const report = (n: number, completed: boolean) => {
     essayApi
@@ -117,8 +125,16 @@ function Lesson({ lesson }: { lesson: EssayLessonDetail }) {
 
   return (
     <>
-      {pos && <p className="mb-1 text-xs font-extrabold text-[#4C6FFF]">{fill(pathT(uiLocale).at, pos)}</p>}
-      <Heading title={lesson.title_tr} subtitle={lesson.summary_tr} />
+      <div className="mb-4 rounded-3xl bg-gradient-to-br from-[#0B1330] via-[#16214d] to-[#2a2370] p-6 text-white shadow-lg">
+        {pos && <p className="text-xs font-semibold uppercase tracking-widest text-white/50">{fill(pathT(uiLocale).at, pos)}</p>}
+        <h1 className="mt-1 text-2xl font-extrabold">{lesson.title_tr}</h1>
+        <p className="mt-2 text-sm text-white/70">{lesson.summary_tr}</p>
+        <div className="mt-4 grid grid-cols-3 gap-2">
+          {[[lesson.level.toUpperCase(), x.level], [String(s.vocab?.length ?? (s.example?.segments.length ?? 0)), x.vocab], [String((s.exercises ?? []).length), x.practice]].map(([v, l]) => (
+            <div key={l} className="rounded-xl bg-white/10 px-3 py-2.5 text-center"><p className="text-xl font-extrabold">{v}</p><p className="text-[10px] uppercase tracking-wide text-white/60">{l}</p></div>
+          ))}
+        </div>
+      </div>
       <div className="flex gap-1.5">
         {titles.map((title, i) => (
           <button key={title} type="button" aria-label={title} onClick={() => setStep(i + 1)} className="h-11 flex-1">
@@ -129,31 +145,72 @@ function Lesson({ lesson }: { lesson: EssayLessonDetail }) {
       <p className="mb-2 text-xs font-extrabold text-gray-400">{fill(t.stepN, { n: step })} · {titles[step - 1]}</p>
 
       {step === 1 && s.rule && (
-        <div className={`${CARD} flex flex-col gap-2`}>
-          <h2 className="text-lg font-extrabold text-gray-900 dark:text-white">{s.rule.title_tr}</h2>
-          <MiniMarkdown source={s.rule.body_md} />
-        </div>
-      )}
-      {step === 2 && s.example && (
-        <div className="flex flex-col gap-2">
-          {s.example.intro_tr && <p className="text-sm text-gray-500 dark:text-slate-400">{s.example.intro_tr}</p>}
-          {s.example.segments.map((seg, i) => {
-            const k = categoryColor(seg.category);
-            return (
-              <div key={i} className="rounded-xl p-3" style={{ backgroundColor: k.bg, color: k.ink }}>
-                {seg.label_tr && <p className="mb-1 text-xs font-extrabold">{seg.label_tr}</p>}
-                <p className="text-[15px] leading-relaxed">{seg.text}</p>
+        <div className="flex flex-col gap-3">
+          {[s.rule, ...(s.sections ?? [])].map((sec, i) => (
+            <div key={i} className={`${CARD} flex flex-col gap-3`}>
+              <div className="flex items-center gap-3">
+                <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl text-sm font-extrabold text-white" style={{ background: color }}>{i + 1}</span>
+                <h2 className="text-lg font-extrabold text-gray-900 dark:text-white">{sec.title_tr}</h2>
               </div>
-            );
-          })}
+              <MiniMarkdown source={sec.body_md} />
+            </div>
+          ))}
+          {!!s.vocab?.length && (
+            <div className={CARD}>
+              <h2 className="mb-2 text-lg font-extrabold text-gray-900 dark:text-white">{x.vocab}</h2>
+              <div className="grid gap-2 sm:grid-cols-2">
+                {s.vocab.map((v) => (
+                  <div key={v.term} className="rounded-xl bg-gray-50 p-3 dark:bg-slate-800">
+                    <p className="text-sm font-extrabold text-gray-900 dark:text-white">{v.term}</p>
+                    <p className="text-[13px] text-gray-500 dark:text-slate-400">{v.meaning_tr}</p>
+                    <p className="mt-1 text-[13px] italic text-gray-700 dark:text-slate-300">{v.example}</p>
+                  </div>
+                ))}
+              </div>
+            </div>
+          )}
         </div>
       )}
-      {step === 3 && s.mistake && (
-        <div className="flex flex-col gap-2 rounded-2xl bg-[#FFE3C2] p-4 text-[#5C2E00]">
-          <p className="text-sm font-extrabold">{t.sMistake}</p>
-          <p className="text-[#8A1C1C]">✗ {s.mistake.wrong}</p>
-          <p className="font-bold text-[#0F4A2A]">✓ {s.mistake.correct}</p>
-          {s.mistake.note_tr && <p className="text-[13px]">{s.mistake.note_tr}</p>}
+      {step === 2 && (
+        <div className="flex flex-col gap-2">
+          {s.example?.intro_tr && <p className="text-sm text-gray-500 dark:text-slate-400">{s.example.intro_tr}</p>}
+          {[
+            ...(s.example ? [{ title_tr: '', prompt_en: '', comment_tr: '', segments: s.example.segments.map((g) => ({ ...g, note_tr: '' })) }] : []),
+            ...models,
+          ].map((m, j) => (
+            <div key={j} className="flex flex-col gap-2">
+              {m.title_tr && (
+                <div className={`${CARD} mt-3`}>
+                  <p className="text-xs font-extrabold uppercase tracking-wide text-gray-400">{x.model}</p>
+                  <h2 className="text-lg font-extrabold text-gray-900 dark:text-white">{m.title_tr}</h2>
+                  <p className="mt-1 text-sm italic text-gray-600 dark:text-slate-300">{m.prompt_en}</p>
+                </div>
+              )}
+              {m.segments.map((seg, i) => {
+                const k = categoryColor(seg.category);
+                return (
+                  <div key={i} className="rounded-xl p-3" style={{ backgroundColor: k.bg, color: k.ink }}>
+                    {seg.label_tr && <p className="mb-1 text-xs font-extrabold">{seg.label_tr}</p>}
+                    <p className="text-[15px] leading-relaxed">{seg.text}</p>
+                    {seg.note_tr && <p className="mt-2 border-t border-black/10 pt-2 text-[13px]">{seg.note_tr}</p>}
+                  </div>
+                );
+              })}
+              {m.comment_tr && <p className={`${CARD} text-sm text-gray-600 dark:text-slate-300`}>{m.comment_tr}</p>}
+            </div>
+          ))}
+        </div>
+      )}
+      {step === 3 && (
+        <div className="flex flex-col gap-2">
+          {mistakes.map((m, i) => (
+            <div key={i} className="flex flex-col gap-2 rounded-2xl bg-[#FFE3C2] p-4 text-[#5C2E00]">
+              <p className="text-sm font-extrabold">{t.sMistake} {mistakes.length > 1 ? i + 1 : ''}</p>
+              <p className="text-[#8A1C1C]">✗ {m.wrong}</p>
+              <p className="font-bold text-[#0F4A2A]">✓ {m.correct}</p>
+              {m.note_tr && <p className="text-[13px]">{m.note_tr}</p>}
+            </div>
+          ))}
         </div>
       )}
       {step === 4 && (
@@ -166,6 +223,18 @@ function Lesson({ lesson }: { lesson: EssayLessonDetail }) {
               <p className="font-extrabold text-gray-900 dark:text-white">{t.writingTask}</p>
               {task.instructions_tr && <p className="text-sm text-gray-500 dark:text-slate-400">{task.instructions_tr}</p>}
               {task.prompt_en && <p className="text-gray-800 dark:text-slate-200">{task.prompt_en}</p>}
+              {!!task.checklist_tr?.length && (
+                <div className="rounded-xl bg-gray-50 p-3 dark:bg-slate-800">
+                  <p className="text-sm font-extrabold text-gray-900 dark:text-white">{x.checklist}</p>
+                  {task.checklist_tr.map((c) => <p key={c} className="text-[13px] text-gray-600 dark:text-slate-300">☐ {c}</p>)}
+                </div>
+              )}
+              {!!task.extra_prompts_en?.length && (
+                <div>
+                  <p className="text-sm font-extrabold text-gray-900 dark:text-white">{x.moreTasks}</p>
+                  {task.extra_prompts_en.map((c) => <p key={c} className="text-[13px] text-gray-600 dark:text-slate-300">• {c}</p>)}
+                </div>
+              )}
               {task.template_slug && (
                 <Link href={`/essay/yaz?template=${task.template_slug}`} className={`${BTN_SOFT} text-center`}>{t.startWriting}</Link>
               )}

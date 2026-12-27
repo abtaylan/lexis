@@ -145,3 +145,9 @@ Landing: landing/src/lib/i18n.tsx (12 dil, aynı anahtar seti), web-craft kurall
 ## Hazırlık Yazma Yolu (27 Aralık 2026)
 
 Ana sayfa 5 aşamalı numaralı yola çevrildi (web + mobil): Paragraf (6) → Essay iskeleti (6) → Essay türleri (7) → Argüman (9) → Sınav (6). Sıra ve 13 dil metinleri: web ve mobil `src/lib/essayPath.ts`. +15 ders (toplam 61), +5 şablon (toplam 26). Kitaplardan metin kopyalanmaz; içerik özgün yazılır. Canlı ve telefon kontrolü bekliyor.
+
+## Yeni tema ve ayrıntılı ders formatı (27 Aralık 2026, akşam)
+- Ana sayfa web+mobil YDS deneme sayfası diline çevrildi (koyu başlık, rakam kutuları, sekmeler, kart ızgarası).
+- Ders formatı genişledi: steps.sections, vocab, models, mistakes; writing_task.checklist_tr, extra_prompts_en.
+- Derinlik ölçüsü: exam/prep-advantages (9 bölüm, 16 kalıp, 2 model essay, 8 hata, 16 alıştırma). Kullanıcı onayından sonra diğer yol dersleri aynı derinliğe taşınacak.
+- Açık lisanslı kitaplardan (OpenStax, LibreTexts ESL) metin alınmadı: görülen lisanslar ticari kullanıma kapalı. İçerik özgün.
