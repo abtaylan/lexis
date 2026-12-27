@@ -8,12 +8,15 @@
 import 'expo-router/entry';
 import { Platform } from 'react-native';
 
-if (Platform.OS === 'android') {
+// Eski derlemede native parça yoksa kütüphane hiç yüklenmez (bkz. nativeSupport.ts).
+const { hasAndroidWidget, hasBackgroundTask } = require('./src/widgets/nativeSupport');
+
+if (hasAndroidWidget()) {
   const { registerWidgetTaskHandler } = require('react-native-android-widget');
   const { widgetTaskHandler } = require('./src/widgets/widget-task-handler');
   registerWidgetTaskHandler(widgetTaskHandler);
 }
 
-if (Platform.OS === 'ios') {
+if (Platform.OS === 'ios' && hasBackgroundTask()) {
   require('./src/widgets/iosBackgroundTask');
 }

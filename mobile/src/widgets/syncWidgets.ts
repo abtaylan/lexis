@@ -25,6 +25,8 @@ export async function syncWidgets(): Promise<void> {
     return;
   }
   if (Platform.OS !== 'android') return;
+  const { hasAndroidWidget } = require('./nativeSupport');
+  if (!hasAndroidWidget()) return;
   try {
     const { requestWidgetUpdate } = require('react-native-android-widget');
     const React = require('react');

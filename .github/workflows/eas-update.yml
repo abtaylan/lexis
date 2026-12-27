@@ -97,3 +97,17 @@ jobs:
         run: |
           FIRST_LINE=$(printf '%s' "$COMMIT_MSG" | head -n1)
           eas update --branch staging --platform android --message "CI: $FIRST_LINE" --non-interactive
+
+      # GECICI (27 Aralik 2026): TestFlight ve Play dahili testteki son staging
+      # derlemeleri hala 1.1.2 (iOS build 50, Android 35). 1.1.3 test derlemesi
+      # alininca bu adimi SIL. Yeni bir native modul eklenirse, kurulu olup
+      # olmadigi kontrol edilmeden yuklenmemeli (mobile/src/widgets/nativeSupport.ts),
+      # yoksa bu eski uygulamalar acilista coker.
+      - name: Publish EAS update (eski test derlemeleri, runtime 1.1.2)
+        env:
+          COMMIT_MSG: ${{ github.event.head_commit.message }}
+        run: |
+          node -e "const f='app.json',j=require('./'+f);j.expo.version='1.1.2';require('fs').writeFileSync(f,JSON.stringify(j,null,2))"
+          FIRST_LINE=$(printf '%s' "$COMMIT_MSG" | head -n1)
+          eas update --branch staging --platform ios --message "CI 1.1.2: $FIRST_LINE" --non-interactive
+          eas update --branch staging --platform android --message "CI 1.1.2: $FIRST_LINE" --non-interactive
