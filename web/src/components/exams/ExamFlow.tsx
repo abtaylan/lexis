@@ -611,8 +611,8 @@ export default function ExamFlow({ variant }: { variant: 'resources' | 'exams' }
                           ? et.comingSoonLabel
                           : (tr ? `${L(lang)} öğrenirken açılır` : `Opens when you learn ${L(lang)}`);
                       return (
+                        <div key={type} className="flex flex-col gap-2">
                         <button
-                          key={type}
                           disabled={!info.playable}
                           onClick={() => { setExamType(type); setStage('select-mode'); }}
                           className={`group relative overflow-hidden rounded-2xl border border-gray-100 bg-white p-4 text-left shadow-sm transition-all dark:border-slate-800 dark:bg-slate-900 ${info.playable ? 'cursor-pointer hover:-translate-y-0.5 hover:shadow-md' : 'cursor-not-allowed opacity-60'}`}
@@ -631,6 +631,12 @@ export default function ExamFlow({ variant }: { variant: 'resources' | 'exams' }
                             <span className="text-[11px] text-gray-400">{note}</span>
                           </span>
                         </button>
+                        {(type === 'ielts' || type === 'toefl') && (
+                          <button onClick={() => router.push(`/cert-mock/${type}`)} className="rounded-xl bg-gradient-to-r from-[#4C6FFF] to-[#7B5CFA] py-2.5 text-xs font-bold text-white">
+                            {tr ? 'Tam deneme sınavı (Okuma · Dinleme · Yazma)' : 'Full mock exam (Reading · Listening · Writing)'}
+                          </button>
+                        )}
+                        </div>
                       );
                     })}
                   </div>

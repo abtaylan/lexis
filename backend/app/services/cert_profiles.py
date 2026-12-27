@@ -16,7 +16,17 @@ PROFILES: dict[str, dict] = {
         "sections": [
             {"key": "reading", "label": "Okuma (Reading)", "minutes": 60, "count": 40, "group_sizes": [13, 13, 14]},
             {"key": "listening", "label": "Dinleme (Listening)", "minutes": 30, "count": 40, "group_sizes": [10, 10, 10, 10], "tts": True},
-            {"key": "writing", "label": "Yazma (Writing)", "minutes": 60, "count": 2, "writing": True},
+            {"key": "writing", "label": "Yazma (Writing)", "minutes": 60, "count": 2, "writing_tasks": 2},
+        ],
+    },
+    # 2026 formati (ETS): Okuma 30 dk, Dinleme 29 dk, Yazma 23 dk. Uyarlama: uyarlanabilir (adaptive) degil, sabit deneme;
+    # "Complete the Words" ve "Build a Sentence" cevaplari secmeli sorulara cevrildi. Konusma bolumu yok.
+    "toefl": {
+        "name": "TOEFL iBT (2026 formatı)", "lang": "en",
+        "sections": [
+            {"key": "reading", "label": "Okuma (Reading)", "minutes": 30, "count": 30, "group_sizes": [10, 5, 5, 5, 5]},
+            {"key": "listening", "label": "Dinleme (Listening)", "minutes": 29, "count": 30, "group_sizes": [8, 4, 4, 3, 3, 4, 4], "tts": True},
+            {"key": "writing", "label": "Yazma (Writing)", "minutes": 23, "count": 7, "writing_tasks": 2},
         ],
     },
 }
@@ -31,7 +41,7 @@ def total_items(exam: str) -> int:
 
 
 def scored_items(exam: str) -> int:
-    return sum(s["count"] for s in PROFILES[exam]["sections"] if not s.get("writing"))
+    return sum(s["count"] - s.get("writing_tasks", 0) for s in PROFILES[exam]["sections"])
 
 
 def total_minutes(exam: str) -> int:
