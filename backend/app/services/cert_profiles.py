@@ -64,3 +64,19 @@ PROFILES: dict[str, dict] = {
         ],
     },
 }
+
+
+def profile(exam: str) -> dict:
+    return PROFILES[exam]
+
+
+def total_items(exam: str) -> int:
+    return sum(s["count"] for s in PROFILES[exam]["sections"])
+
+
+def scored_items(exam: str) -> int:
+    return sum(s["count"] - s.get("writing_tasks", 0) for s in PROFILES[exam]["sections"])
+
+
+def total_minutes(exam: str) -> int:
+    return sum(s["minutes"] for s in PROFILES[exam]["sections"])
