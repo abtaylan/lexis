@@ -1,0 +1,399 @@
+{
+ "groups": [
+  {
+   "key": "l1",
+   "title": "Tarea 1: Conversaciones breves",
+   "passage": "Conversación 1. Mujer: ¿Has probado ya el nuevo gimnasio del barrio? Hombre: Sí, fui la semana pasada. Tiene piscina, pero la cuota es de cincuenta euros. Mujer: Es cara. Hombre: Sí, pero ofrecen una semana gratis para probar.\nConversación 2. Hombre: Disculpe, ¿este tren va a Zaragoza? Empleada: No, este va a Barcelona. El de Zaragoza sale desde la vía cuatro dentro de diez minutos. Hombre: Gracias, voy corriendo.\nConversación 3. Mujer: Estoy agotada. Esta semana he trabajado todos los días hasta las nueve. Hombre: Deberías hablar con tu jefe. Mujer: Ya lo hice, pero dice que hasta fin de mes habrá mucho trabajo. Hombre: Pues descansa el fin de semana.\nConversación 4. Hombre: ¿Qué vas a regalar a tu madre por su cumpleaños? Mujer: Un pañuelo de seda. Hombre: Es buena idea. ¿Cuánto cuesta? Mujer: Treinta euros, pero tiene un diseño precioso.\nConversación 5. Mujer: ¿Has terminado el informe? Hombre: Casi. Me falta añadir las gráficas. Mujer: El jefe lo quiere antes de las doce. Hombre: Tranquila, lo tendré listo a las once y media.\nConversación 6. Hombre: He decidido empezar a aprender chino. Mujer: ¿En serio? Es muy difícil. Hombre: Lo sé, pero mi empresa tiene una oficina en Shanghái y quizá me trasladen allí.",
+   "qs": [
+    {
+     "q": "Conversación 1: ¿Cuánto cuesta la cuota del gimnasio?",
+     "o": [
+      "Cincuenta euros",
+      "Diez euros",
+      "Veinte euros",
+      "Cien euros"
+     ],
+     "c": "a",
+     "e": "La cuota mensual es de cincuenta euros.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Conversación 2: ¿De qué vía sale el tren a Zaragoza?",
+     "o": [
+      "De la vía dos",
+      "De la vía cuatro",
+      "De la vía diez",
+      "De la vía uno"
+     ],
+     "c": "b",
+     "e": "La empleada indica la vía cuatro.",
+     "t": "detail"
+    },
+    {
+     "q": "Conversación 3: ¿Por qué trabaja tanto la mujer?",
+     "o": [
+      "Por un castigo",
+      "Por una apuesta",
+      "Porque hay mucho trabajo hasta fin de mes",
+      "Porque le gusta"
+     ],
+     "c": "c",
+     "e": "Su jefe dice que habrá mucha carga hasta fin de mes.",
+     "t": "detail"
+    },
+    {
+     "q": "Conversación 4: ¿Qué regalará la mujer a su madre?",
+     "o": [
+      "Un pañuelo de seda",
+      "Un libro",
+      "Un perfume",
+      "Unas flores"
+     ],
+     "c": "a",
+     "e": "Elige un pañuelo de seda de treinta euros.",
+     "t": "detail"
+    },
+    {
+     "q": "Conversación 5: ¿Qué le falta al hombre en el informe?",
+     "o": [
+      "La portada",
+      "Añadir las gráficas",
+      "La introducción",
+      "La firma"
+     ],
+     "c": "b",
+     "e": "Dice que le falta añadir las gráficas.",
+     "t": "detail"
+    },
+    {
+     "q": "Conversación 6: ¿Por qué quiere aprender chino el hombre?",
+     "o": [
+      "Por turismo",
+      "Por afición",
+      "Porque podrían trasladarlo a la oficina de Shanghái",
+      "Por sus amigos"
+     ],
+     "c": "c",
+     "e": "Su empresa tiene oficina allí y quizá lo trasladen.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "Tarea 2: Entrevista – Una guía de montaña",
+   "passage": "Periodista: Hoy hablamos con Nuria Campos, guía de montaña en los Pirineos. Nuria, ¿por qué eligió esta profesión?\nNuria: Crecí en un pueblo pirenaico y desde niña salía al monte con mi padre. Para mí, la montaña es el lugar donde mejor me siento.\nPeriodista: ¿Cuál es el mayor riesgo en la montaña?\nNuria: El cambio repentino del tiempo. Un día soleado puede convertirse en una tormenta en una hora. Por eso insisto en revisar siempre la previsión y llevar ropa de abrigo, incluso en verano.\nPeriodista: ¿Qué errores cometen los excursionistas novatos?\nNuria: Subestimar la dificultad de la ruta, no llevar agua suficiente y calzar zapatillas inadecuadas. También salen demasiado tarde y les anochece en el camino.\nPeriodista: ¿Cómo ha cambiado la montaña en los últimos años?\nNuria: Los glaciares retroceden y hay menos nieve. Es triste, pero también nos sirve para concienciar a los visitantes.\nPeriodista: ¿Qué consejo básico daría?\nNuria: Respeto: a la naturaleza, a los demás y a los propios límites. La cima es opcional; volver a casa, obligatorio.",
+   "qs": [
+    {
+     "q": "¿Por qué eligió Nuria esta profesión?",
+     "o": [
+      "Porque creció en un pueblo pirenaico y salía al monte con su padre",
+      "Por dinero",
+      "Por casualidad",
+      "Por una beca"
+     ],
+     "c": "a",
+     "e": "Desde niña salía a la montaña con su padre.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Cuál es el mayor riesgo en la montaña?",
+     "o": [
+      "El calor",
+      "El cambio repentino del tiempo",
+      "Los animales",
+      "La altitud"
+     ],
+     "c": "b",
+     "e": "Un día soleado puede terminar en tormenta.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Qué error cometen los novatos?",
+     "o": [
+      "Llevar mucho equipo",
+      "Salir demasiado temprano",
+      "Subestimar la dificultad, llevar poca agua y calzado inadecuado",
+      "Ir en grupo"
+     ],
+     "c": "c",
+     "e": "Menciona varios errores frecuentes.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Qué ha cambiado en la montaña?",
+     "o": [
+      "Los glaciares retroceden y hay menos nieve",
+      "Hay más nieve",
+      "Hay más animales",
+      "Hay más árboles"
+     ],
+     "c": "a",
+     "e": "Nuria habla del retroceso de los glaciares.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Para qué sirve ese cambio, según Nuria?",
+     "o": [
+      "Para hacer deporte",
+      "Para concienciar a los visitantes",
+      "Para cobrar más",
+      "Para cerrar rutas"
+     ],
+     "c": "b",
+     "e": "Lo usa para sensibilizar a los visitantes.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Qué consejo básico da?",
+     "o": [
+      "Subir rápido",
+      "Ir sin guía",
+      "Respeto a la naturaleza, a los demás y a los propios límites",
+      "Llegar siempre a la cima"
+     ],
+     "c": "c",
+     "e": "La cima es opcional y volver a casa obligatorio.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l3",
+   "title": "Tarea 3: Conversación – Alquilar un apartamento de vacaciones",
+   "passage": "Marta: Hola, Jorge. He encontrado un apartamento para las vacaciones en la costa.\nJorge: ¿Cómo es?\nMarta: Tiene dos dormitorios, una terraza y está a cinco minutos andando de la playa. Cuesta setecientos euros la semana.\nJorge: No está mal. ¿Incluye aire acondicionado?\nMarta: Sí, y también una piscina comunitaria. Pero hay que dejar una fianza de doscientos euros.\nJorge: ¿La devuelven al final?\nMarta: Sí, si no hay desperfectos. Además, el propietario dice que se pueden llevar mascotas, así que podemos traer a Luna.\nJorge: ¡Estupendo! ¿Y para cuántas fechas está disponible?\nMarta: Del uno al quince de agosto. Si queremos, podemos reservar una semana o las dos.\nJorge: Reservemos las dos. Llama hoy y confirma.",
+   "qs": [
+    {
+     "q": "¿Cuántos dormitorios tiene el apartamento?",
+     "o": [
+      "Uno",
+      "Dos",
+      "Tres",
+      "Cuatro"
+     ],
+     "c": "b",
+     "e": "El apartamento tiene dos dormitorios.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "¿Cuánto cuesta la semana?",
+     "o": [
+      "Quinientos euros",
+      "Mil euros",
+      "Setecientos euros",
+      "Doscientos euros"
+     ],
+     "c": "c",
+     "e": "La semana cuesta setecientos euros.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "¿Qué incluye además del aire acondicionado?",
+     "o": [
+      "Una piscina comunitaria",
+      "Un coche",
+      "Una cocina de lujo",
+      "Desayuno"
+     ],
+     "c": "a",
+     "e": "Tiene piscina compartida por los vecinos.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Cuánto es la fianza?",
+     "o": [
+      "Cien euros",
+      "Doscientos euros",
+      "Mil euros",
+      "No hay fianza"
+     ],
+     "c": "b",
+     "e": "La fianza es de doscientos euros.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "¿Qué se permite llevar?",
+     "o": [
+      "Una moto",
+      "Un barco",
+      "Mascotas",
+      "Nada"
+     ],
+     "c": "c",
+     "e": "El propietario permite mascotas, como Luna.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Qué deciden hacer?",
+     "o": [
+      "Reservar las dos semanas",
+      "Reservar una semana",
+      "No reservar",
+      "Buscar otro sitio"
+     ],
+     "c": "a",
+     "e": "Jorge propone reservar ambas semanas.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l4",
+   "title": "Tarea 4: Noticia – Subida del precio de la luz",
+   "passage": "Locutor: El precio medio de la electricidad ha aumentado este mes un doce por ciento respecto al anterior, según datos del operador del mercado. La subida se debe, en parte, a la ola de calor, que ha incrementado el uso del aire acondicionado, y a la menor producción de energía hidroeléctrica por la falta de lluvias.\nLas asociaciones de consumidores recomiendan a los hogares desplazar el consumo a las horas más baratas, que son las de la madrugada y el mediodía de los fines de semana. También aconsejan comparar tarifas y revisar la potencia contratada, que muchas veces es superior a la necesaria. El Gobierno ha anunciado que estudiará ampliar el bono social, que ofrece descuentos del veinticinco al cuarenta por ciento a familias con bajos ingresos. Mientras tanto, las empresas energéticas aseguran que el suministro está garantizado, aunque piden moderación en el consumo durante las horas de mayor demanda, entre las seis y las ocho de la tarde.",
+   "qs": [
+    {
+     "q": "¿Cuánto ha aumentado el precio de la electricidad?",
+     "o": [
+      "Un doce por ciento",
+      "Un cinco por ciento",
+      "Un cien por cien",
+      "Un veinte por ciento"
+     ],
+     "c": "a",
+     "e": "El precio medio subió un doce por ciento.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "¿Qué ha causado la subida en parte?",
+     "o": [
+      "La guerra",
+      "La ola de calor y la falta de lluvias",
+      "El invierno",
+      "Los impuestos"
+     ],
+     "c": "b",
+     "e": "Se citan el calor y la menor energía hidroeléctrica.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Cuándo es más barata la electricidad?",
+     "o": [
+      "A las siete de la tarde",
+      "Los lunes",
+      "De madrugada y al mediodía de los fines de semana",
+      "Nunca"
+     ],
+     "c": "c",
+     "e": "Esas son las horas con menores precios.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Qué se aconseja sobre la potencia contratada?",
+     "o": [
+      "Revisarla porque suele ser superior a la necesaria",
+      "Subirla",
+      "Eliminarla",
+      "Ignorarla"
+     ],
+     "c": "a",
+     "e": "Muchas veces es mayor de lo necesario.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Qué descuentos ofrece el bono social?",
+     "o": [
+      "Del uno al cinco por ciento",
+      "Del veinticinco al cuarenta por ciento",
+      "Del noventa por ciento",
+      "Ninguno"
+     ],
+     "c": "b",
+     "e": "El bono ofrece entre un 25 y un 40 por ciento.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "¿Cuáles son las horas de mayor demanda?",
+     "o": [
+      "De madrugada",
+      "Al mediodía",
+      "Entre las seis y las ocho de la tarde",
+      "De noche"
+     ],
+     "c": "c",
+     "e": "Las empresas piden moderación entre las seis y las ocho.",
+     "t": "numbers_dates"
+    }
+   ]
+  },
+  {
+   "key": "l5",
+   "title": "Tarea 5: Monólogo – Cómo gestionar el estrés",
+   "passage": "Buenos días a todos. Quiero compartir con ustedes algunas estrategias para gestionar el estrés, un problema que afecta, según una encuesta, a siete de cada diez trabajadores españoles. El estrés no es siempre negativo: en pequeñas dosis nos ayuda a rendir. El problema aparece cuando se prolonga en el tiempo y nos impide descansar.\nLa primera estrategia es la respiración. Dedicar cinco minutos a respirar lenta y profundamente reduce la frecuencia cardíaca y calma la mente. La segunda es el ejercicio físico: bastan treinta minutos de caminata diaria para liberar endorfinas y mejorar el estado de ánimo.\nTercero, organícense. Hacer una lista de tareas por prioridad ayuda a evitar la sensación de agobio. Y no olviden decir «no» cuando no puedan asumir más compromisos. Cuarto, cuiden el sueño y la alimentación; el exceso de café y de azúcar empeora la ansiedad.\nPor último, hablen de lo que les preocupa con amigos, familiares o con un profesional. Compartir las preocupaciones alivia el peso emocional. Si el estrés persiste durante semanas y afecta a su vida cotidiana, no duden en consultar a un especialista. Gracias por su atención.",
+   "qs": [
+    {
+     "q": "¿Qué proporción de trabajadores españoles sufre estrés?",
+     "o": [
+      "Uno de cada diez",
+      "Siete de cada diez",
+      "Todos",
+      "Ninguno"
+     ],
+     "c": "b",
+     "e": "La encuesta habla de siete de cada diez trabajadores.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "¿Cuándo es un problema el estrés?",
+     "o": [
+      "Cuando se prolonga y no deja descansar",
+      "Siempre",
+      "Nunca",
+      "Cuando es breve"
+     ],
+     "c": "a",
+     "e": "En pequeñas dosis puede ayudar a rendir.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Cuántos minutos de respiración recomienda?",
+     "o": [
+      "Uno",
+      "Treinta",
+      "Cinco",
+      "Sesenta"
+     ],
+     "c": "c",
+     "e": "Recomienda dedicar cinco minutos.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "¿Cuánto ejercicio diario basta para liberar endorfinas?",
+     "o": [
+      "Treinta minutos de caminata",
+      "Dos horas",
+      "Diez segundos",
+      "Cinco horas"
+     ],
+     "c": "a",
+     "e": "Bastan treinta minutos de caminata.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "¿Qué ayuda a evitar la sensación de agobio?",
+     "o": [
+      "Dormir menos",
+      "Hacer una lista de tareas por prioridad",
+      "Trabajar más",
+      "Beber más café"
+     ],
+     "c": "b",
+     "e": "Organizarse con prioridades alivia el agobio.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Cuándo debe consultarse a un especialista?",
+     "o": [
+      "Nunca",
+      "Al primer día",
+      "Si el estrés persiste semanas y afecta a la vida cotidiana",
+      "Solo en vacaciones"
+     ],
+     "c": "c",
+     "e": "El hablante lo recomienda en casos persistentes.",
+     "t": "detail"
+    }
+   ]
+  }
+ ]
+}

@@ -25,8 +25,9 @@ NEED = {
     "goethe": {"reading": 30, "listening": 30, "writing": 2},
     "testdaf": {"reading": 30, "listening": 30, "writing": 1},
     "dele": {"reading": 36, "listening": 30, "writing": 2},
+    "siele": {"reading": 38, "listening": 38, "writing": 2},
 }
-LANG = {"ielts": "en", "toefl": "en", "goethe": "de", "testdaf": "de", "dele": "es"}
+LANG = {"ielts": "en", "toefl": "en", "goethe": "de", "testdaf": "de", "dele": "es", "siele": "es"}
 
 
 SKIP_SHUFFLE = {"tfng", "ynng", "matching_info", "numbers_dates"}

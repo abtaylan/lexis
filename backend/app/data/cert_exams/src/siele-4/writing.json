@@ -1,0 +1,32 @@
+{
+ "tasks": [
+  {
+   "prompt": "Tarea 1. Usted ha comprado unos zapatos por internet, pero le han llegado de otro color. Escriba un correo electrónico a la tienda. En el correo: explique qué compró y qué ha pasado; diga qué quiere que hagan; indique cómo puede contactar con usted. Número de palabras: entre 100 y 120.",
+   "data": null,
+   "min_words": 100,
+   "minutes": 25,
+   "rubric": [
+    "Utiliza saludo y despedida adecuados",
+    "Responde a los tres puntos de la tarea",
+    "Escribe frases claras y bien conectadas",
+    "Usa vocabulario adecuado al tema",
+    "Respeta la extensión pedida"
+   ],
+   "model": "Asunto: Pedido con color equivocado\n\nBuenos días:\n\nEl pasado día 5 compré unos zapatos deportivos de color negro en su tienda en línea, con el número de pedido 7841. Sin embargo, hoy he recibido unos zapatos de color azul, que no corresponden con lo que pedí.\n\nLes pido que me envíen cuanto antes el par correcto o, si no es posible, que me devuelvan el dinero. Estoy dispuesta a devolver los zapatos que he recibido si me indican cómo hacerlo.\n\nPueden contactar conmigo por correo electrónico o llamarme al teléfono 612 345 678 por las tardes, a partir de las cuatro.\n\nGracias por su atención. Espero su respuesta.\n\nAtentamente,\nNora Haddad"
+  },
+  {
+   "prompt": "Tarea 2. Escriba un comentario para un foro sobre si es mejor estudiar solo o en grupo. Explique ventajas de las dos opciones y diga cuál prefiere y por qué. Número de palabras: entre 120 y 150.",
+   "data": null,
+   "min_words": 120,
+   "minutes": 25,
+   "rubric": [
+    "Presenta ventajas de las dos opciones",
+    "Expresa y justifica su preferencia",
+    "Organiza el texto en párrafos con conectores",
+    "Usa vocabulario variado",
+    "Respeta la extensión pedida"
+   ],
+   "model": "¿Estudiar solo o en grupo?\n\nCada forma de estudiar tiene sus ventajas. Estudiar solo permite concentrarse mejor y avanzar a tu ritmo, sin distracciones ni conversaciones que no tienen que ver con el tema. Además, no hay que coordinar horarios con nadie, lo que da mucha libertad.\n\nPor otro lado, estudiar en grupo es muy útil para resolver dudas y escuchar explicaciones de otros compañeros. Explicar un tema a alguien es una de las mejores maneras de comprobar si realmente lo has entendido. También ayuda a mantener la motivación, sobre todo en épocas de exámenes.\n\nPersonalmente, prefiero combinar las dos. Primero estudio solo para aprender el contenido y después me reúno con mis compañeros para repasar y practicar con preguntas. Así aprovecho lo mejor de cada método y evito perder tiempo. Mi consejo es probar ambas opciones y ver cuál te funciona mejor."
+  }
+ ]
+}

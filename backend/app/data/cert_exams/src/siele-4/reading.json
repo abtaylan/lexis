@@ -1,0 +1,487 @@
+{
+ "groups": [
+  {
+   "key": "r1",
+   "title": "Tarea 1: Textos breves (A1)",
+   "passage": "Texto 1 (cartel en un cine): Hoy película en español con subtítulos. Sesión a las 20:30. Entrada: 7 euros.\nTexto 2 (mensaje): Pedro, no puedo ir al fútbol hoy. Tengo que estudiar. Mañana sí. Un abrazo, Raúl.\nTexto 3 (nota en la oficina): La reunión es el miércoles a las 10:00 en la sala 2. Traer el informe.\nTexto 4 (anuncio): Se busca camarero para fines de semana. Llamar de lunes a viernes por la tarde.\nTexto 5 (cartel en una piscina): Es obligatorio ducharse antes de entrar en el agua.",
+   "qs": [
+    {
+     "q": "Texto 1: ¿Cuánto cuesta la entrada del cine?",
+     "o": [
+      "Siete euros",
+      "Veinte euros",
+      "Treinta euros",
+      "Dos euros"
+     ],
+     "c": "a",
+     "e": "El cartel indica que la entrada cuesta siete euros.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Texto 2: ¿Por qué no puede ir Raúl al fútbol?",
+     "o": [
+      "Está enfermo",
+      "Tiene que estudiar",
+      "Está de viaje",
+      "No le gusta"
+     ],
+     "c": "b",
+     "e": "Raúl explica que tiene que estudiar hoy.",
+     "t": "detail"
+    },
+    {
+     "q": "Texto 3: ¿Qué hay que llevar a la reunión?",
+     "o": [
+      "El móvil",
+      "Un regalo",
+      "El informe",
+      "La comida"
+     ],
+     "c": "c",
+     "e": "La nota dice «Traer el informe».",
+     "t": "detail"
+    },
+    {
+     "q": "Texto 4: ¿Cuándo hay que trabajar?",
+     "o": [
+      "Los fines de semana",
+      "Entre semana",
+      "Solo por la mañana",
+      "Todo el mes"
+     ],
+     "c": "a",
+     "e": "Se busca camarero para sábados y domingos.",
+     "t": "detail"
+    },
+    {
+     "q": "Texto 5: ¿Qué es obligatorio?",
+     "o": [
+      "Llevar gorro",
+      "Ducharse antes de entrar al agua",
+      "Pagar antes",
+      "Comer fuera"
+     ],
+     "c": "b",
+     "e": "El cartel de la piscina lo exige.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "r2",
+   "title": "Tarea 2: Un blog sobre una excursión (A2)",
+   "passage": "El domingo pasado hicimos una excursión a la sierra de Guadarrama con un grupo de amigos. Quedamos a las siete de la mañana en la estación y fuimos en tren hasta Cercedilla. Desde allí, empezamos a caminar por un sendero que sube entre pinos. El camino era largo, de unos doce kilómetros, y yo me cansé bastante, pero las vistas merecieron la pena.\nA mediodía paramos a comer junto a un arroyo. Cada uno llevó algo: bocadillos, fruta, queso. Mi amiga Lucía llevó una tarta de manzana que estaba deliciosa. Después de comer, descansamos una hora y seguimos hasta un mirador desde donde se veía todo el valle.\nVolvimos a casa en tren a las ocho de la tarde. Llegué muy cansada, pero feliz. Para la próxima vez, quiero llevar unas botas mejores, porque con mis zapatillas me hicieron daño los pies. Si alguien quiere unirse a la próxima excursión, escríbame un comentario.",
+   "qs": [
+    {
+     "q": "¿Cómo llegaron a Cercedilla?",
+     "o": [
+      "En coche",
+      "En tren",
+      "En autobús",
+      "Andando"
+     ],
+     "c": "b",
+     "e": "Quedaron en la estación y viajaron en tren.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Cuántos kilómetros tenía el camino?",
+     "o": [
+      "Dos",
+      "Cinco",
+      "Unos doce",
+      "Cincuenta"
+     ],
+     "c": "c",
+     "e": "El camino era largo, de unos doce kilómetros.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "¿Dónde comieron?",
+     "o": [
+      "Junto a un arroyo",
+      "En un restaurante",
+      "En el tren",
+      "En casa"
+     ],
+     "c": "a",
+     "e": "Pararon a comer junto a un arroyo.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Qué llevó Lucía?",
+     "o": [
+      "Un bocadillo",
+      "Una tarta de manzana",
+      "Queso",
+      "Fruta"
+     ],
+     "c": "b",
+     "e": "Lucía llevó una tarta deliciosa.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Qué quiere cambiar la autora para la próxima vez?",
+     "o": [
+      "La hora",
+      "El lugar",
+      "Su calzado",
+      "Sus amigos"
+     ],
+     "c": "c",
+     "e": "Sus zapatillas le hicieron daño en los pies.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "r3",
+   "title": "Tarea 3: Tres textos sobre mudarse al extranjero (B1)",
+   "passage": "TEXTO A: Me mudé a Alemania hace tres años por trabajo. Al principio fue duro porque no hablaba el idioma, pero ahora estoy encantado. Lo que más valoro es la puntualidad y la organización. Eso sí, echo de menos la comida de mi país y las reuniones largas con amigos.\nTEXTO B: Yo me fui a Irlanda para estudiar inglés y decidí quedarme. Trabajo en un hotel y comparto piso con otros tres jóvenes. Es una experiencia muy enriquecedora, pero el clima me deprime a veces y el alquiler es carísimo.\nTEXTO C: Llevo diez años en Canadá. Vine con mi familia buscando una vida más tranquila y mejores oportunidades para mis hijos. La educación es excelente y la gente es muy amable. Lo más difícil son los inviernos, que son larguísimos y muy fríos.",
+   "qs": [
+    {
+     "q": "¿Quién valora la puntualidad?",
+     "o": [
+      "Texto A",
+      "Texto B",
+      "Texto C"
+     ],
+     "c": "a",
+     "e": "El texto A menciona la puntualidad y la organización.",
+     "t": "matching_info"
+    },
+    {
+     "q": "¿Quién se queja del precio del alquiler?",
+     "o": [
+      "Texto A",
+      "Texto B",
+      "Texto C"
+     ],
+     "c": "b",
+     "e": "El texto B dice que el alquiler es carísimo.",
+     "t": "matching_info"
+    },
+    {
+     "q": "¿Quién emigró con su familia?",
+     "o": [
+      "Texto A",
+      "Texto B",
+      "Texto C"
+     ],
+     "c": "c",
+     "e": "El texto C vino con su familia.",
+     "t": "matching_info"
+    },
+    {
+     "q": "¿Quién echa de menos la comida de su país?",
+     "o": [
+      "Texto A",
+      "Texto B",
+      "Texto C"
+     ],
+     "c": "a",
+     "e": "El texto A extraña la comida de su tierra.",
+     "t": "matching_info"
+    },
+    {
+     "q": "¿Quién fue a otro país para estudiar un idioma?",
+     "o": [
+      "Texto A",
+      "Texto B",
+      "Texto C"
+     ],
+     "c": "b",
+     "e": "El texto B se fue a estudiar inglés.",
+     "t": "matching_info"
+    },
+    {
+     "q": "¿Quién habla de inviernos muy fríos?",
+     "o": [
+      "Texto A",
+      "Texto B",
+      "Texto C"
+     ],
+     "c": "c",
+     "e": "El texto C se queja de los inviernos largos.",
+     "t": "matching_info"
+    },
+    {
+     "q": "¿Quién comparte piso con otros jóvenes?",
+     "o": [
+      "Texto A",
+      "Texto B",
+      "Texto C"
+     ],
+     "c": "b",
+     "e": "El texto B vive con tres personas más.",
+     "t": "matching_info"
+    },
+    {
+     "q": "¿Quién se mudó por razones laborales?",
+     "o": [
+      "Texto A",
+      "Texto B",
+      "Texto C"
+     ],
+     "c": "a",
+     "e": "El texto A se mudó por trabajo.",
+     "t": "matching_info"
+    }
+   ]
+  },
+  {
+   "key": "r4",
+   "title": "Tarea 4: Un artículo sobre la lectura en pantalla (B2)",
+   "passage": "Cada vez leemos más en pantallas: móviles, tabletas y ordenadores han sustituido en buena medida al papel. Sin embargo, la investigación sobre cómo afecta esto a la comprensión lectora arroja resultados matizados. Algunos estudios sugieren que, ante textos largos y complejos, la comprensión en papel es ligeramente superior, quizá porque la lectura en pantalla tiende a ser más superficial y rápida.\nLos expertos señalan varias razones. Por un lado, los dispositivos nos distraen con notificaciones y enlaces. Por otro, es más difícil formarse un mapa mental del texto, ya que en el papel percibimos físicamente en qué parte del libro estamos. Por último, solemos asociar la pantalla con el ocio y la lectura rápida, mientras que el papel invita a una atención más pausada.\nEso no significa que haya que rechazar lo digital. La lectura en pantalla permite aumentar el tamaño de la letra, buscar palabras y llevar cientos de libros en un solo dispositivo. Los especialistas recomiendan elegir el soporte según el tipo de texto: pantalla para consultas breves, papel para estudiar o leer con profundidad. Lo importante es ser consciente de cómo leemos.",
+   "qs": [
+    {
+     "q": "¿Qué sugieren algunos estudios sobre la comprensión de textos largos?",
+     "o": [
+      "Que es ligeramente superior en papel",
+      "Que es mejor en pantalla",
+      "Que es igual",
+      "Que no se puede medir"
+     ],
+     "c": "a",
+     "e": "Los estudios mencionan una ventaja pequeña del papel.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Cómo tiende a ser la lectura en pantalla?",
+     "o": [
+      "Más profunda",
+      "Más superficial y rápida",
+      "Más lenta",
+      "Más cara"
+     ],
+     "c": "b",
+     "e": "El texto atribuye esto a la costumbre y el medio.",
+     "t": "inference"
+    },
+    {
+     "q": "¿Qué distrae en los dispositivos?",
+     "o": [
+      "El silencio",
+      "La luz",
+      "Las notificaciones y los enlaces",
+      "Los libros"
+     ],
+     "c": "c",
+     "e": "Se mencionan notificaciones y enlaces.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué ventaja tiene el papel para formarse un mapa mental?",
+     "o": [
+      "Se percibe físicamente en qué parte del libro estamos",
+      "Pesa más",
+      "Es más barato",
+      "Es más bonito"
+     ],
+     "c": "a",
+     "e": "Es una razón señalada por los expertos.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué ventajas tiene la pantalla?",
+     "o": [
+      "Más olor",
+      "Aumentar la letra, buscar palabras y llevar muchos libros",
+      "Menos luz",
+      "Menos peso solamente"
+     ],
+     "c": "b",
+     "e": "Se enumeran tres ventajas.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué recomiendan los especialistas?",
+     "o": [
+      "Dejar el papel",
+      "Dejar la pantalla",
+      "Elegir el soporte según el tipo de texto",
+      "Leer menos"
+     ],
+     "c": "c",
+     "e": "Pantalla para consultas, papel para profundizar.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué significa «matizados»?",
+     "o": [
+      "Con distintos aspectos, no tajantes",
+      "Muy claros",
+      "Muy negativos",
+      "Muy positivos"
+     ],
+     "c": "a",
+     "e": "Matizado es lo que no es absoluto.",
+     "t": "vocab_in_context"
+    },
+    {
+     "q": "¿Cuál es la idea principal del texto?",
+     "o": [
+      "El papel es mejor siempre",
+      "El soporte influye en cómo leemos y conviene elegirlo con criterio",
+      "La pantalla es mejor siempre",
+      "Nadie lee"
+     ],
+     "c": "b",
+     "e": "El texto aporta una visión equilibrada.",
+     "t": "main_idea"
+    }
+   ]
+  },
+  {
+   "key": "r5",
+   "title": "Tarea 5: Un ensayo sobre la ciudad y el tiempo (C1)",
+   "passage": "Una de las paradojas de la vida contemporánea es que, cuanto más tiempo ahorramos gracias a la tecnología, más escaso nos parece. Los electrodomésticos, el correo electrónico y los medios de transporte han reducido de forma extraordinaria el tiempo que dedicamos a tareas que antes ocupaban jornadas enteras. Sin embargo, la sensación generalizada es de prisa permanente. Los sociólogos han denominado a este fenómeno «aceleración social».\nSe han propuesto varias explicaciones. La primera es que las expectativas crecen más rápido que los recursos: si podemos hacer más cosas en menos tiempo, tendemos a querer hacer aún más. La segunda apunta a la lógica competitiva de la economía actual, que premia la rapidez y penaliza la pausa. Y la tercera sugiere que la fragmentación de la atención, provocada por la multiplicación de estímulos, nos hace percibir cada minuto como un recurso escaso, aunque objetivamente dispongamos de tiempo libre.\nFrente a esta dinámica, han surgido movimientos que reivindican la lentitud, desde la cocina tranquila hasta las ciudades que promueven el ritmo pausado. No se trata de renunciar al progreso, sino de recuperar el control sobre el propio tiempo. Algunos urbanistas, por ejemplo, defienden las ciudades de proximidad, donde los desplazamientos son cortos y la vida cotidiana se desarrolla a escala humana.\nEl reto no es solo individual. Mientras las estructuras laborales y económicas sigan exigiendo disponibilidad constante, los esfuerzos personales por desacelerar tendrán un alcance limitado. Quizá la verdadera cuestión sea qué sociedad queremos construir con el tiempo que la tecnología nos ha dado.",
+   "qs": [
+    {
+     "q": "¿Cuál es la paradoja que describe el texto?",
+     "o": [
+      "Que tenemos menos tecnología",
+      "Que ahorramos tiempo pero nos parece más escaso",
+      "Que trabajamos menos",
+      "Que no hay prisa"
+     ],
+     "c": "b",
+     "e": "El texto habla de una prisa permanente pese al ahorro de tiempo.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué denominan los sociólogos «aceleración social»?",
+     "o": [
+      "La sensación generalizada de prisa permanente",
+      "Un deporte",
+      "Una enfermedad",
+      "Un tipo de transporte"
+     ],
+     "c": "a",
+     "e": "Es el nombre del fenómeno descrito.",
+     "t": "vocab_in_context"
+    },
+    {
+     "q": "¿Cuál es la primera explicación del fenómeno?",
+     "o": [
+      "La economía",
+      "La atención",
+      "Las expectativas crecen más rápido que los recursos",
+      "Los horarios"
+     ],
+     "c": "c",
+     "e": "Lo explica con un ejemplo de querer hacer más.",
+     "t": "inference"
+    },
+    {
+     "q": "¿Qué premia la lógica competitiva de la economía actual?",
+     "o": [
+      "La pausa",
+      "La rapidez",
+      "La calma",
+      "El descanso"
+     ],
+     "c": "b",
+     "e": "Se premia la rapidez y se penaliza la pausa.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué efecto tiene la fragmentación de la atención?",
+     "o": [
+      "Percibimos cada minuto como un recurso escaso",
+      "Tenemos más tiempo",
+      "Dormimos mejor",
+      "Trabajamos menos"
+     ],
+     "c": "a",
+     "e": "Es la tercera explicación del texto.",
+     "t": "inference"
+    },
+    {
+     "q": "¿Qué reivindican algunos movimientos?",
+     "o": [
+      "La velocidad",
+      "El trabajo",
+      "La lentitud",
+      "El consumo"
+     ],
+     "c": "c",
+     "e": "Reclaman un ritmo más pausado.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué defienden algunos urbanistas?",
+     "o": [
+      "Ciudades más grandes",
+      "Ciudades de proximidad con desplazamientos cortos",
+      "Más autopistas",
+      "Menos vivienda"
+     ],
+     "c": "b",
+     "e": "Es una propuesta para vivir a escala humana.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué sugiere el autor sobre el esfuerzo individual?",
+     "o": [
+      "Que tendrá alcance limitado mientras las estructuras exijan disponibilidad constante",
+      "Que basta",
+      "Que es inútil",
+      "Que no importa"
+     ],
+     "c": "a",
+     "e": "Lo afirma en el último párrafo.",
+     "t": "attitude"
+    },
+    {
+     "q": "¿Con qué pregunta cierra el autor?",
+     "o": [
+      "¿Cuánto cuesta el tiempo?",
+      "¿Quién tiene más tiempo?",
+      "¿Qué sociedad queremos construir con el tiempo que la tecnología nos ha dado?",
+      "¿Qué hora es?"
+     ],
+     "c": "c",
+     "e": "La conclusión es una reflexión abierta.",
+     "t": "author_purpose"
+    },
+    {
+     "q": "En el texto, «reivindican» significa...",
+     "o": [
+      "Rechazan",
+      "Reclaman como un derecho o valor",
+      "Olvidan",
+      "Compran"
+     ],
+     "c": "b",
+     "e": "Reivindicar es defender o reclamar algo.",
+     "t": "vocab_in_context"
+    },
+    {
+     "q": "¿Qué no propone el movimiento por la lentitud?",
+     "o": [
+      "Renunciar al progreso",
+      "Recuperar el control del tiempo",
+      "Ciudades pausadas",
+      "Cocinar con calma"
+     ],
+     "c": "a",
+     "e": "El texto aclara que no se trata de renunciar al progreso.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Cuál es la idea principal?",
+     "o": [
+      "La tecnología no sirve",
+      "La sensación de prisa tiene causas sociales y exige cambios colectivos además de individuales",
+      "Hay que trabajar más",
+      "El tiempo no existe"
+     ],
+     "c": "b",
+     "e": "El texto vincula la prisa con estructuras sociales.",
+     "t": "main_idea"
+    }
+   ]
+  }
+ ]
+}

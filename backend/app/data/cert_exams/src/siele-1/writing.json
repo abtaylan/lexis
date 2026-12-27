@@ -1,0 +1,32 @@
+{
+ "tasks": [
+  {
+   "prompt": "Tarea 1. Usted quiere apuntarse a un curso de cocina en una escuela de su ciudad. Escriba un correo electrónico a la escuela. En el correo: salude y diga quién es; pregunte por el horario y el precio; diga cuándo puede empezar. Número de palabras: entre 100 y 120.",
+   "data": null,
+   "min_words": 100,
+   "minutes": 25,
+   "rubric": [
+    "Utiliza saludo y despedida adecuados",
+    "Responde a los tres puntos de la tarea",
+    "Escribe frases claras y bien conectadas",
+    "Usa vocabulario adecuado al tema",
+    "Respeta la extensión pedida"
+   ],
+   "model": "Asunto: Información sobre el curso de cocina\n\nBuenos días:\n\nMe llamo Daniel Aksoy y vivo en el centro de la ciudad. Les escribo porque me gustaría apuntarme al curso de cocina mediterránea que aparece en su página web.\n\n¿Podrían decirme cuál es el horario de las clases y cuánto cuesta el curso completo? Trabajo por las mañanas, por lo que preferiría un grupo de tarde. También quisiera saber si el precio incluye los ingredientes y el material.\n\nRespecto a la fecha, puedo empezar a partir del próximo lunes, porque estaré libre desde esa semana. Si todavía quedan plazas disponibles, me gustaría reservar una cuanto antes.\n\nMuchas gracias por su atención. Quedo a la espera de su respuesta.\n\nUn saludo cordial,\nDaniel Aksoy"
+  },
+  {
+   "prompt": "Tarea 2. Escriba un texto para el blog de su colegio o universidad sobre un lugar de su ciudad que le gusta mucho. Explique cómo es, por qué le gusta y qué se puede hacer allí. Dé también una razón por la que debería visitarlo un turista. Número de palabras: entre 120 y 150.",
+   "data": null,
+   "min_words": 120,
+   "minutes": 25,
+   "rubric": [
+    "Describe el lugar con claridad",
+    "Explica por qué le gusta y qué se puede hacer",
+    "Incluye una razón para visitarlo",
+    "Organiza el texto en párrafos con conectores",
+    "Usa vocabulario variado y respeta la extensión"
+   ],
+   "model": "Mi lugar favorito: el parque junto al río\n\nEn mi ciudad hay un lugar que me encanta: el parque que está al lado del río. Es un espacio amplio, con muchos árboles, caminos para pasear y varios bancos donde se puede descansar a la sombra.\n\nMe gusta porque allí me siento tranquilo. Después de las clases, suelo ir a caminar o a leer un libro mientras escucho el sonido del agua. Además, los fines de semana hay mercadillos y conciertos al aire libre, y a veces se organizan actividades para niños. También se puede alquilar una bicicleta y recorrer toda la orilla en una hora.\n\nCreo que un turista debería visitarlo porque es una buena manera de conocer cómo vive la gente de aquí. Se pueden ver familias, estudiantes y deportistas, y la vista de la ciudad desde el puente es preciosa, sobre todo al atardecer. Sin duda, es un rincón que no hay que perderse."
+  }
+ ]
+}

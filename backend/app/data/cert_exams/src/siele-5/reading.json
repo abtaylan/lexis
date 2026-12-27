@@ -1,0 +1,487 @@
+{
+ "groups": [
+  {
+   "key": "r1",
+   "title": "Tarea 1: Textos breves (A1)",
+   "passage": "Texto 1 (cartel en una tienda): Rebajas del 30 % en toda la ropa de invierno. Hasta el 31 de enero.\nTexto 2 (mensaje): Ana, ¿quedamos mañana en la cafetería a las cuatro? Besos, Laura.\nTexto 3 (nota en la nevera): No bebas la leche. Está caducada. Compra otra, por favor.\nTexto 4 (anuncio): Se alquila habitación en piso compartido. 300 euros al mes. Cerca del metro.\nTexto 5 (cartel en el parque): Prohibido pisar el césped. Perros siempre con correa.",
+   "qs": [
+    {
+     "q": "Texto 1: ¿Cuánto descuento hay en la ropa de invierno?",
+     "o": [
+      "Un treinta por ciento",
+      "Un cincuenta por ciento",
+      "Un diez por ciento",
+      "Un veinte por ciento"
+     ],
+     "c": "a",
+     "e": "El cartel anuncia rebajas del treinta por ciento.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Texto 2: ¿Dónde quiere quedar Laura con Ana?",
+     "o": [
+      "En el cine",
+      "En la cafetería",
+      "En el parque",
+      "En casa"
+     ],
+     "c": "b",
+     "e": "Laura propone quedar en la cafetería a las cuatro.",
+     "t": "detail"
+    },
+    {
+     "q": "Texto 3: ¿Qué hay que hacer con la leche?",
+     "o": [
+      "Beberla",
+      "Congelarla",
+      "No beberla porque está caducada",
+      "Calentarla"
+     ],
+     "c": "c",
+     "e": "La nota dice que la leche está caducada.",
+     "t": "detail"
+    },
+    {
+     "q": "Texto 4: ¿Cuánto cuesta la habitación al mes?",
+     "o": [
+      "Trescientos euros",
+      "Treinta euros",
+      "Tres mil euros",
+      "Cien euros"
+     ],
+     "c": "a",
+     "e": "El anuncio indica trescientos euros al mes.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Texto 5: ¿Qué deben llevar los perros?",
+     "o": [
+      "Bozal",
+      "Correa",
+      "Abrigo",
+      "Nada"
+     ],
+     "c": "b",
+     "e": "El cartel exige correa siempre.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "r2",
+   "title": "Tarea 2: Un correo de una amiga (A2)",
+   "passage": "Hola, Clara:\n¿Cómo estás? Yo estoy muy bien. Te cuento que la semana pasada me mudé a un piso nuevo. Está en un barrio tranquilo, a diez minutos del centro en autobús. Tiene tres habitaciones, una cocina grande y un balcón con muchas plantas. Comparto el piso con dos compañeras: Marta, que es enfermera, y Julia, que estudia Arquitectura.\nLo mejor es que hay un mercado muy cerca, donde compro fruta y verdura fresca. Lo peor es que el piso está en un cuarto sin ascensor y tengo que subir muchas escaleras con la compra.\nEste sábado vamos a hacer una pequeña fiesta para celebrar la mudanza. Empezará a las ocho de la tarde y cenaremos pizza. ¿Puedes venir? Si quieres, puedes quedarte a dormir en mi casa.\nDime algo pronto.\nUn beso, Elena",
+   "qs": [
+    {
+     "q": "¿Cómo es el barrio de Elena?",
+     "o": [
+      "Ruidoso",
+      "Tranquilo",
+      "Muy grande",
+      "Lejano"
+     ],
+     "c": "b",
+     "e": "Elena dice que el barrio es tranquilo.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Cuántas compañeras tiene?",
+     "o": [
+      "Dos",
+      "Una",
+      "Tres",
+      "Ninguna"
+     ],
+     "c": "a",
+     "e": "Comparte el piso con Marta y Julia.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Qué estudia Julia?",
+     "o": [
+      "Medicina",
+      "Derecho",
+      "Arquitectura",
+      "Música"
+     ],
+     "c": "c",
+     "e": "Julia estudia Arquitectura según el correo.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Qué es lo peor del piso?",
+     "o": [
+      "El ruido",
+      "No hay ascensor",
+      "El precio",
+      "El tamaño"
+     ],
+     "c": "b",
+     "e": "Está en un cuarto piso sin ascensor.",
+     "t": "detail"
+    },
+    {
+     "q": "¿A qué hora empieza la fiesta?",
+     "o": [
+      "A las ocho de la tarde",
+      "A las seis",
+      "A las diez",
+      "A las doce"
+     ],
+     "c": "a",
+     "e": "La fiesta empieza a las ocho.",
+     "t": "numbers_dates"
+    }
+   ]
+  },
+  {
+   "key": "r3",
+   "title": "Tarea 3: Tres textos sobre mascotas (B1)",
+   "passage": "TEXTO A: Tengo un perro desde hace cinco años y me ha cambiado la vida. Me obliga a salir a pasear todos los días, así que hago más ejercicio y conozco a gente nueva en el parque. Lo único malo es que no puedo viajar fácilmente, porque no sé con quién dejarlo.\nTEXTO B: Yo prefiero los gatos porque son muy independientes. Puedo pasar el fin de semana fuera sin preocuparme demasiado, siempre que tengan comida y agua. Eso sí, mi sofá está lleno de arañazos y a veces me despierta a las seis de la mañana para pedir comida.\nTEXTO C: En mi casa tenemos una pecera con peces tropicales. Es un pasatiempo muy relajante y apenas ocupa espacio. Sin embargo, hay que limpiarla con frecuencia y controlar la temperatura del agua, y mis hijos se aburren pronto porque no pueden jugar con los peces.",
+   "qs": [
+    {
+     "q": "¿Quién dice que hace más ejercicio gracias a su mascota?",
+     "o": [
+      "Texto A",
+      "Texto B",
+      "Texto C"
+     ],
+     "c": "a",
+     "e": "El texto A pasea todos los días con su perro.",
+     "t": "matching_info"
+    },
+    {
+     "q": "¿Quién destaca la independencia de su mascota?",
+     "o": [
+      "Texto A",
+      "Texto B",
+      "Texto C"
+     ],
+     "c": "b",
+     "e": "El texto B habla de gatos independientes.",
+     "t": "matching_info"
+    },
+    {
+     "q": "¿Quién menciona un pasatiempo relajante?",
+     "o": [
+      "Texto A",
+      "Texto B",
+      "Texto C"
+     ],
+     "c": "c",
+     "e": "El texto C describe la pecera como relajante.",
+     "t": "matching_info"
+    },
+    {
+     "q": "¿Quién se queja de arañazos en el sofá?",
+     "o": [
+      "Texto A",
+      "Texto B",
+      "Texto C"
+     ],
+     "c": "b",
+     "e": "El texto B menciona arañazos en el sofá.",
+     "t": "matching_info"
+    },
+    {
+     "q": "¿Quién tiene problemas para viajar?",
+     "o": [
+      "Texto A",
+      "Texto B",
+      "Texto C"
+     ],
+     "c": "a",
+     "e": "El texto A no sabe con quién dejar al perro.",
+     "t": "matching_info"
+    },
+    {
+     "q": "¿Quién dice que sus hijos se aburren?",
+     "o": [
+      "Texto A",
+      "Texto B",
+      "Texto C"
+     ],
+     "c": "c",
+     "e": "El texto C cuenta que los niños no pueden jugar con los peces.",
+     "t": "matching_info"
+    },
+    {
+     "q": "¿Quién conoce gente nueva gracias a su mascota?",
+     "o": [
+      "Texto A",
+      "Texto B",
+      "Texto C"
+     ],
+     "c": "a",
+     "e": "En el texto A hay gente nueva en el parque.",
+     "t": "matching_info"
+    },
+    {
+     "q": "¿Quién debe controlar la temperatura del agua?",
+     "o": [
+      "Texto A",
+      "Texto B",
+      "Texto C"
+     ],
+     "c": "c",
+     "e": "El texto C debe vigilar la temperatura del agua.",
+     "t": "matching_info"
+    }
+   ]
+  },
+  {
+   "key": "r4",
+   "title": "Tarea 4: Un artículo sobre el turismo sostenible (B2)",
+   "passage": "El turismo es una de las principales fuentes de ingresos de España, pero su crecimiento descontrolado plantea problemas cada vez más visibles. En algunas ciudades, la llegada masiva de visitantes ha encarecido la vivienda, ha saturado los transportes y ha alterado la vida de los residentes. En respuesta, surge el concepto de turismo sostenible, que busca minimizar el impacto negativo y maximizar los beneficios para las comunidades locales.\nEntre las medidas más habituales figuran limitar el número de visitantes en lugares frágiles, fomentar el alojamiento en pequeños negocios locales y promover los viajes fuera de temporada. Algunos destinos han introducido tasas turísticas, cuyos ingresos se destinan a conservar el patrimonio y mejorar los servicios.\nLos críticos advierten, sin embargo, que estas medidas pueden encarecer los viajes y excluir a los visitantes con menos recursos. Los defensores replican que la alternativa, el deterioro de los destinos, es peor. Además, los propios viajeros pueden contribuir: elegir transportes menos contaminantes, respetar las costumbres locales y consumir productos de la zona.\nLos expertos coinciden en que la clave es el equilibrio: un turismo que respete el entorno y la población, y que siga siendo una fuente de prosperidad.",
+   "qs": [
+    {
+     "q": "¿Qué problema ha causado la llegada masiva de visitantes en algunas ciudades?",
+     "o": [
+      "Menos empleo",
+      "Encarecimiento de la vivienda y saturación del transporte",
+      "Menos tiendas",
+      "Más parques"
+     ],
+     "c": "b",
+     "e": "El texto menciona vivienda cara y transportes saturados.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué busca el turismo sostenible?",
+     "o": [
+      "Minimizar el impacto negativo y maximizar beneficios locales",
+      "Aumentar los precios",
+      "Eliminar el turismo",
+      "Construir hoteles"
+     ],
+     "c": "a",
+     "e": "Es la definición que da el texto.",
+     "t": "vocab_in_context"
+    },
+    {
+     "q": "¿Qué medida consiste en promover los viajes fuera de temporada?",
+     "o": [
+      "Cerrar hoteles",
+      "Subir precios",
+      "Evitar la saturación en los meses de mayor afluencia",
+      "Eliminar vuelos"
+     ],
+     "c": "c",
+     "e": "Es una de las medidas habituales.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Para qué se destinan los ingresos de las tasas turísticas?",
+     "o": [
+      "Para conservar el patrimonio y mejorar los servicios",
+      "Para pagar viajes",
+      "Para construir hoteles",
+      "Para publicidad"
+     ],
+     "c": "a",
+     "e": "El texto lo señala claramente.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué advierten los críticos?",
+     "o": [
+      "Que no sirven de nada",
+      "Que las medidas pueden encarecer los viajes y excluir a visitantes con menos recursos",
+      "Que hay pocos turistas",
+      "Que los residentes protestan"
+     ],
+     "c": "b",
+     "e": "Es la objeción principal.",
+     "t": "inference"
+    },
+    {
+     "q": "¿Qué responden los defensores?",
+     "o": [
+      "Que el turismo es malo",
+      "Que no hay alternativa",
+      "Que el deterioro de los destinos es peor",
+      "Que los precios bajarán"
+     ],
+     "c": "c",
+     "e": "Replican que la alternativa es peor.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Cómo pueden contribuir los viajeros?",
+     "o": [
+      "Gastando más",
+      "Eligiendo transportes menos contaminantes y respetando costumbres",
+      "Evitando viajar",
+      "Comprando recuerdos"
+     ],
+     "c": "b",
+     "e": "El texto da tres ejemplos.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Cuál es la idea principal del texto?",
+     "o": [
+      "El turismo debe equilibrar el beneficio económico con el respeto al entorno",
+      "El turismo debe prohibirse",
+      "El turismo no tiene problemas",
+      "Los turistas no deben viajar"
+     ],
+     "c": "a",
+     "e": "La idea principal resume el planteamiento global del artículo.",
+     "t": "main_idea"
+    }
+   ]
+  },
+  {
+   "key": "r5",
+   "title": "Tarea 5: Un ensayo sobre la memoria y el olvido (C1)",
+   "passage": "Solemos pensar en la memoria como un archivo donde se almacenan fielmente los recuerdos, que luego recuperamos intactos. La investigación psicológica, sin embargo, ha desmentido esta imagen. Recordar no es reproducir, sino reconstruir: cada vez que evocamos un episodio, lo recomponemos a partir de fragmentos, y en ese proceso se infiltran inferencias, expectativas e incluso información posterior al propio suceso.\nEsta naturaleza reconstructiva explica por qué los testimonios, aun los más sinceros, pueden ser inexactos. Experimentos clásicos han mostrado que la formulación de una pregunta puede alterar lo que se recuerda: preguntar a un testigo a qué velocidad «chocaron» dos coches produce estimaciones más altas que si se emplea el verbo «tocaron». De ahí que los sistemas judiciales empiecen a tratar con cautela las declaraciones basadas únicamente en el recuerdo.\nSi recordar es construir, el olvido no es simplemente un fallo. Muchos investigadores sostienen que olvidar cumple una función adaptativa: nos libera de detalles irrelevantes y permite generalizar. Una mente que lo retuviera todo, como la del célebre personaje de un cuento de Borges, tendría graves dificultades para pensar, pues pensar exige abstraer y, por tanto, descartar.\nTodo ello no autoriza a desconfiar de la memoria en bloque. Para la mayoría de las funciones cotidianas, resulta suficientemente fiable. Se trata, más bien, de ser conscientes de sus límites, de contrastar nuestros recuerdos con otras fuentes cuando las decisiones son importantes y de asumir con humildad que la certeza subjetiva no garantiza la exactitud.",
+   "qs": [
+    {
+     "q": "¿Qué imagen de la memoria ha desmentido la investigación?",
+     "o": [
+      "La de un proceso reconstructivo",
+      "La de un archivo que guarda recuerdos intactos",
+      "La de un órgano",
+      "La de un sentido"
+     ],
+     "c": "b",
+     "e": "El texto critica la idea del archivo fiel.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "En el texto, «se infiltran» significa que...",
+     "o": [
+      "Entran poco a poco y se mezclan",
+      "Salen",
+      "Se borran",
+      "Se multiplican"
+     ],
+     "c": "a",
+     "e": "Infiltrarse es introducirse sin ser notado.",
+     "t": "vocab_in_context"
+    },
+    {
+     "q": "¿Qué ilustra el experimento de los coches?",
+     "o": [
+      "Que los coches son rápidos",
+      "Que la memoria es perfecta",
+      "Que la formulación de una pregunta puede alterar lo que se recuerda",
+      "Que hay que conducir despacio"
+     ],
+     "c": "c",
+     "e": "Cambiar el verbo modifica la estimación de velocidad.",
+     "t": "inference"
+    },
+    {
+     "q": "¿Cómo tratan los sistemas judiciales los testimonios, según el texto?",
+     "o": [
+      "Los prefieren",
+      "Con cautela cada vez mayor",
+      "Los prohíben",
+      "Los ignoran"
+     ],
+     "c": "b",
+     "e": "El texto habla de un tratamiento cauteloso.",
+     "t": "inference"
+    },
+    {
+     "q": "¿Qué función tendría el olvido según muchos investigadores?",
+     "o": [
+      "Adaptativa: libera de detalles irrelevantes y permite generalizar",
+      "Una enfermedad",
+      "Un castigo",
+      "Un error siempre"
+     ],
+     "c": "a",
+     "e": "Se presenta como algo útil.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Para qué sirve la referencia a Borges?",
+     "o": [
+      "Para elogiar su estilo",
+      "Para criticar la literatura",
+      "Para ilustrar que retenerlo todo dificultaría pensar",
+      "Para hablar de cuentos"
+     ],
+     "c": "c",
+     "e": "Una mente sin olvido no podría abstraer.",
+     "t": "inference"
+    },
+    {
+     "q": "¿Qué actitud recomienda el autor ante la memoria?",
+     "o": [
+      "Desconfiar totalmente",
+      "Ser consciente de sus límites sin rechazarla en bloque",
+      "Confiar ciegamente",
+      "Evitarla"
+     ],
+     "c": "b",
+     "e": "El último párrafo lo matiza.",
+     "t": "attitude"
+    },
+    {
+     "q": "¿Qué se aconseja hacer cuando las decisiones son importantes?",
+     "o": [
+      "Contrastar los recuerdos con otras fuentes",
+      "Confiar en la intuición",
+      "Esperar",
+      "Olvidar"
+     ],
+     "c": "a",
+     "e": "El texto da este consejo de forma explícita en el último párrafo.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué significa «humildad» en el último párrafo?",
+     "o": [
+      "Orgullo",
+      "Rapidez",
+      "Actitud de reconocer los propios límites",
+      "Riqueza"
+     ],
+     "c": "c",
+     "e": "La humildad es reconocer lo que no se sabe.",
+     "t": "vocab_in_context"
+    },
+    {
+     "q": "¿Cuál es el propósito del autor?",
+     "o": [
+      "Vender un libro",
+      "Explicar con matices cómo funciona la memoria y sus consecuencias",
+      "Entretener",
+      "Criticar a los jueces"
+     ],
+     "c": "b",
+     "e": "El ensayo es expositivo y reflexivo.",
+     "t": "author_purpose"
+    },
+    {
+     "q": "¿Qué no garantiza la certeza subjetiva?",
+     "o": [
+      "La exactitud del recuerdo",
+      "La felicidad",
+      "La salud",
+      "La inteligencia"
+     ],
+     "c": "a",
+     "e": "El autor lo dice en la conclusión.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Cuál es la idea principal?",
+     "o": [
+      "La memoria no sirve",
+      "La memoria es infalible",
+      "La memoria es reconstructiva, con límites, pero útil",
+      "El olvido es siempre malo"
+     ],
+     "c": "c",
+     "e": "La respuesta correcta resume el argumento central del ensayo.",
+     "t": "main_idea"
+    }
+   ]
+  }
+ ]
+}

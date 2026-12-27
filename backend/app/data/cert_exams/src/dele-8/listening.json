@@ -1,0 +1,399 @@
+{
+ "groups": [
+  {
+   "key": "l1",
+   "title": "Tarea 1: Conversaciones breves",
+   "passage": "Conversación 1. Mujer: ¿Has pensado qué vas a estudiar el año que viene? Hombre: Estoy entre Medicina y Biología. Me gustan las dos, pero Medicina son seis años. Mujer: Pues piénsalo bien. Hombre: Lo hablaré con mis padres este fin de semana.\nConversación 2. Hombre: Camarero, la cuenta, por favor. Camarero: Enseguida. ¿Va a pagar con tarjeta? Hombre: Sí. Camarero: Lo siento, hoy el datáfono no funciona. Solo aceptamos efectivo. Hombre: Pues tendré que ir al cajero.\nConversación 3. Mujer: Mañana hay huelga de autobuses. Hombre: ¿Y cómo vas al trabajo? Mujer: Iré andando con una compañera que vive cerca. Son cuarenta minutos, pero hará buen tiempo.\nConversación 4. Hombre: Estoy pensando en adoptar un perro. Mujer: ¿Tienes tiempo para cuidarlo? Hombre: Trabajo desde casa, así que sí. Mujer: Entonces, adelante. Pero mejor adopta uno adulto, que ya está educado.\nConversación 5. Mujer: ¿Qué te pareció la conferencia de ayer? Hombre: Interesante, aunque el ponente habló demasiado rápido. Mujer: Yo tomé muchas notas. Si quieres, te las paso. Hombre: Te lo agradecería muchísimo.\nConversación 6. Hombre: ¿Qué tal tu nuevo piso? Mujer: Es pequeño, pero luminoso, y está cerca del metro. Lo único malo es que no tiene ascensor y vivo en un cuarto. Hombre: Al menos harás ejercicio.",
+   "qs": [
+    {
+     "q": "Conversación 1: ¿Por qué duda el chico entre las dos carreras?",
+     "o": [
+      "Por el precio",
+      "Le gustan las dos, pero Medicina dura seis años",
+      "No le gusta ninguna",
+      "Por la distancia"
+     ],
+     "c": "b",
+     "e": "Explica que Medicina son seis años.",
+     "t": "detail"
+    },
+    {
+     "q": "Conversación 2: ¿Qué problema hay con el pago?",
+     "o": [
+      "No hay dinero",
+      "La cuenta es incorrecta",
+      "El datáfono no funciona y solo aceptan efectivo",
+      "El camarero se ha ido"
+     ],
+     "c": "c",
+     "e": "Hoy solo se acepta efectivo en el local.",
+     "t": "detail"
+    },
+    {
+     "q": "Conversación 3: ¿Cómo irá la mujer al trabajo?",
+     "o": [
+      "Andando con una compañera",
+      "En taxi",
+      "En coche",
+      "En bicicleta"
+     ],
+     "c": "a",
+     "e": "Irá andando con una compañera que vive cerca.",
+     "t": "detail"
+    },
+    {
+     "q": "Conversación 4: ¿Qué consejo le da la mujer sobre el perro?",
+     "o": [
+      "Comprar un cachorro",
+      "Adoptar uno adulto, que ya está educado",
+      "No tener perro",
+      "Buscar una raza pequeña"
+     ],
+     "c": "b",
+     "e": "Le recomienda un perro adulto.",
+     "t": "detail"
+    },
+    {
+     "q": "Conversación 5: ¿Qué le ofrece la mujer al hombre?",
+     "o": [
+      "Una entrada",
+      "Un libro",
+      "Sus notas de la conferencia",
+      "Un resumen"
+     ],
+     "c": "c",
+     "e": "Ella le pasará sus notas de la conferencia.",
+     "t": "detail"
+    },
+    {
+     "q": "Conversación 6: ¿Qué desventaja tiene el piso?",
+     "o": [
+      "No tiene ascensor y está en un cuarto",
+      "Es muy caro",
+      "Está lejos",
+      "Es oscuro"
+     ],
+     "c": "a",
+     "e": "La mujer dice que vive en un cuarto sin ascensor.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "Tarea 2: Entrevista – Un empresario joven",
+   "passage": "Periodista: Hoy nos acompaña Daniel Prieto, fundador de una empresa de aplicaciones móviles. Daniel, ¿cómo empezó todo?\nDaniel: Con veintidós años, en el salón de casa de mis padres. Mi compañero de universidad y yo teníamos una idea para organizar viajes en grupo.\nPeriodista: ¿Cuál fue el mayor obstáculo?\nDaniel: Conseguir financiación. Nos rechazaron en doce bancos y solo conseguimos fondos gracias a un pequeño inversor privado.\nPeriodista: ¿Han tenido fracasos?\nDaniel: Muchos. Nuestra primera aplicación no funcionó y perdimos casi todo el dinero. Pero aprendimos que equivocarse forma parte del proceso.\nPeriodista: ¿Cuántos empleados tienen ahora?\nDaniel: Unos cuarenta, de siete nacionalidades. Cuidamos mucho el ambiente de trabajo y ofrecemos horario flexible.\nPeriodista: ¿Qué consejo da a quienes quieren emprender?\nDaniel: Que empiecen pequeño, que escuchen a los clientes y que sean pacientes. El éxito rara vez llega de la noche a la mañana.",
+   "qs": [
+    {
+     "q": "¿Qué edad tenía Daniel cuando empezó?",
+     "o": [
+      "Veintidós años",
+      "Quince",
+      "Cuarenta",
+      "Treinta"
+     ],
+     "c": "a",
+     "e": "Empezó con veintidós años.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "¿Cuál era la idea inicial de la empresa?",
+     "o": [
+      "Vender ropa",
+      "Organizar viajes en grupo",
+      "Cocinar",
+      "Enseñar idiomas"
+     ],
+     "c": "b",
+     "e": "Querían organizar viajes en grupo.",
+     "t": "detail"
+    },
+    {
+     "q": "¿En cuántos bancos los rechazaron?",
+     "o": [
+      "En dos",
+      "En cinco",
+      "En doce",
+      "En ninguno"
+     ],
+     "c": "c",
+     "e": "Los rechazaron en doce bancos.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "¿Qué aprendieron del primer fracaso?",
+     "o": [
+      "Que equivocarse forma parte del proceso",
+      "Que no hay que emprender",
+      "Que hay que pedir más dinero",
+      "Que hay que cambiar de socio"
+     ],
+     "c": "a",
+     "e": "Aprendieron que el error es parte del camino.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Cuántos empleados tienen ahora?",
+     "o": [
+      "Diez",
+      "Unos cuarenta",
+      "Cien",
+      "Mil"
+     ],
+     "c": "b",
+     "e": "Tienen unos cuarenta empleados.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "¿Qué consejo da?",
+     "o": [
+      "Empezar a lo grande",
+      "Ignorar a los clientes",
+      "Empezar pequeño, escuchar a los clientes y ser paciente",
+      "Buscar el éxito rápido"
+     ],
+     "c": "c",
+     "e": "El éxito rara vez llega de la noche a la mañana.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l3",
+   "title": "Tarea 3: Conversación – Planear una excursión",
+   "passage": "Lola: Oye, Pablo, ¿qué te parece si el domingo hacemos una excursión a la sierra?\nPablo: Me parece genial. Pero ¿cuántos vamos a ir?\nLola: Somos ocho. Podemos ir en dos coches. Yo llevo el mío y tú el tuyo.\nPablo: Vale. ¿A qué hora salimos?\nLola: A las ocho de la mañana. La ruta dura unas cuatro horas y quiero evitar el calor de mediodía.\nPablo: Buena idea. ¿Y la comida?\nLola: Cada uno lleva su bocadillo y fruta. Yo me encargo del agua para todos.\nPablo: Entonces yo compro un botiquín por si acaso.\nLola: Perfecto. Miré el tiempo y dice que habrá sol, pero por la tarde pueden aparecer nubes. Llevad una chaqueta ligera.\nPablo: De acuerdo. Mañana aviso al resto del grupo.",
+   "qs": [
+    {
+     "q": "¿Qué actividad van a hacer?",
+     "o": [
+      "Una excursión a la sierra",
+      "Un viaje a la playa",
+      "Una cena",
+      "Una visita a un museo"
+     ],
+     "c": "a",
+     "e": "Planean una excursión a la sierra el domingo.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Cuántas personas van?",
+     "o": [
+      "Cuatro",
+      "Ocho",
+      "Doce",
+      "Veinte"
+     ],
+     "c": "b",
+     "e": "Lola dice que son ocho personas.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "¿A qué hora salen?",
+     "o": [
+      "A las seis",
+      "A las diez",
+      "A las ocho de la mañana",
+      "A mediodía"
+     ],
+     "c": "c",
+     "e": "Quedan en salir a las ocho para evitar el calor.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "¿Cuánto dura la ruta?",
+     "o": [
+      "Unas cuatro horas",
+      "Dos horas",
+      "Un día",
+      "Diez minutos"
+     ],
+     "c": "a",
+     "e": "La ruta dura unas cuatro horas.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "¿Qué llevará Pablo?",
+     "o": [
+      "El agua",
+      "Un botiquín",
+      "La comida",
+      "Los coches"
+     ],
+     "c": "b",
+     "e": "Pablo se compromete a comprar un botiquín.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Qué recomienda llevar Lola?",
+     "o": [
+      "Una tienda de campaña",
+      "Un paraguas",
+      "Una chaqueta ligera",
+      "Un abrigo grueso"
+     ],
+     "c": "c",
+     "e": "Por la tarde pueden aparecer nubes.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l4",
+   "title": "Tarea 4: Noticia – Un descubrimiento arqueológico",
+   "passage": "Locutora: Un equipo de arqueólogos ha descubierto en el sur de España los restos de una villa romana de más de dos mil años de antigüedad. El hallazgo se produjo durante unas obras de construcción de una carretera, que han quedado paralizadas hasta que se complete el estudio del yacimiento.\nEntre los restos destacan unos mosaicos muy bien conservados que representan escenas de caza y de la vida cotidiana, así como varias monedas y piezas de cerámica. Los expertos calculan que la villa pertenecía a una familia adinerada y que ocupaba una extensión de casi dos hectáreas. El Ministerio de Cultura ha anunciado que destinará quinientos mil euros a la excavación y que, una vez completada, el yacimiento se abrirá al público como museo al aire libre. Los vecinos de la zona han recibido la noticia con entusiasmo, ya que esperan que el turismo cultural revitalice el pueblo.",
+   "qs": [
+    {
+     "q": "¿Qué se ha descubierto?",
+     "o": [
+      "Una villa romana",
+      "Un castillo",
+      "Un barco",
+      "Un templo griego"
+     ],
+     "c": "a",
+     "e": "Los arqueólogos hallaron una villa romana.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Cómo se produjo el hallazgo?",
+     "o": [
+      "En una excavación planeada",
+      "Durante unas obras de una carretera",
+      "En una cueva",
+      "En el mar"
+     ],
+     "c": "b",
+     "e": "Fue durante unas obras de construcción.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Qué destaca entre los restos?",
+     "o": [
+      "Armas",
+      "Libros",
+      "Mosaicos muy bien conservados",
+      "Estatuas"
+     ],
+     "c": "c",
+     "e": "Destacan mosaicos con escenas de caza y de vida cotidiana.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Cuánta extensión ocupaba la villa?",
+     "o": [
+      "Casi dos hectáreas",
+      "Diez metros",
+      "Cien hectáreas",
+      "Una hectárea exacta"
+     ],
+     "c": "a",
+     "e": "Los expertos calculan casi dos hectáreas.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "¿Cuánto destinará el Ministerio a la excavación?",
+     "o": [
+      "Cinco mil euros",
+      "Quinientos mil euros",
+      "Un millón de euros",
+      "Diez euros"
+     ],
+     "c": "b",
+     "e": "El ministerio aportará quinientos mil euros.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "¿Qué ocurrirá con el yacimiento al terminar la excavación?",
+     "o": [
+      "Se cubrirá",
+      "Se venderá",
+      "Se abrirá al público como museo al aire libre",
+      "Se destruirá"
+     ],
+     "c": "c",
+     "e": "El yacimiento será un museo al aire libre.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l5",
+   "title": "Tarea 5: Monólogo – Consejos para estudiar mejor",
+   "passage": "Buenas tardes. Hoy voy a darles algunos consejos para estudiar de forma más eficaz. Primero, es importante saber que concentrarse más de cuarenta y cinco minutos seguidos resulta difícil. Por eso, conviene estudiar en bloques de esa duración y descansar diez minutos entre ellos.\nSegundo, el entorno importa. Elijan un lugar tranquilo, con buena luz y sin distracciones. El móvil debe estar fuera de la vista, preferiblemente en otra habitación. Un estudio reciente demostró que la mera presencia del teléfono sobre la mesa reduce la capacidad de concentración, aunque esté apagado.\nTercero, no se limiten a releer. Los psicólogos recomiendan técnicas activas: hacer esquemas, explicar la lección en voz alta o resolver ejercicios. Y repasen varias veces en lugar de estudiar todo la víspera del examen. Distribuir el estudio en varios días mejora la memoria a largo plazo.\nPor último, no descuiden el descanso. Dormir entre siete y ocho horas consolida lo aprendido. Estudiar toda la noche es una mala estrategia. Mucha suerte a todos con sus exámenes.",
+   "qs": [
+    {
+     "q": "¿Cuánto tiempo conviene estudiar sin parar como máximo?",
+     "o": [
+      "Veinte minutos",
+      "Unos cuarenta y cinco minutos",
+      "Tres horas",
+      "Diez horas"
+     ],
+     "c": "b",
+     "e": "Concentrarse más de cuarenta y cinco minutos es difícil.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "¿Cuánto debe durar el descanso entre bloques?",
+     "o": [
+      "Diez minutos",
+      "Una hora",
+      "Cinco horas",
+      "Un minuto"
+     ],
+     "c": "a",
+     "e": "Se recomienda descansar diez minutos entre bloques.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "¿Dónde debe estar el móvil mientras se estudia?",
+     "o": [
+      "Sobre la mesa",
+      "En el bolsillo",
+      "Fuera de la vista, en otra habitación",
+      "En la mano"
+     ],
+     "c": "c",
+     "e": "Aconseja alejarlo porque su presencia distrae.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Qué técnicas recomiendan los psicólogos?",
+     "o": [
+      "Técnicas activas como esquemas o explicar en voz alta",
+      "Solo releer",
+      "Memorizar sin entender",
+      "Estudiar de noche"
+     ],
+     "c": "a",
+     "e": "Recomiendan estrategias activas y no solo releer.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Qué mejora distribuir el estudio en varios días?",
+     "o": [
+      "La velocidad",
+      "La memoria a largo plazo",
+      "La suerte",
+      "La letra"
+     ],
+     "c": "b",
+     "e": "Distribuir el estudio mejora la memoria duradera.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Cuántas horas se recomienda dormir?",
+     "o": [
+      "Cuatro",
+      "Diez",
+      "Entre siete y ocho",
+      "Doce"
+     ],
+     "c": "c",
+     "e": "Se aconseja dormir entre siete y ocho horas.",
+     "t": "numbers_dates"
+    }
+   ]
+  }
+ ]
+}

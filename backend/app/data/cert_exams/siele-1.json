@@ -1,0 +1,2225 @@
+{
+ "exam_type": "siele",
+ "lang": "es",
+ "field": null,
+ "mock_no": 1,
+ "source": "Lexis ozgun icerik",
+ "questions": [
+  {
+   "position": 1,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "Tarea 1: Textos breves (A1)",
+   "passage": "Texto 1 (cartel en una puerta): CERRADO POR VACACIONES. Volvemos el 3 de septiembre.\nTexto 2 (mensaje de móvil): Hola, Ana. Llego a las 6 a la estación. ¿Me esperas? Besos, Pablo.\nTexto 3 (nota en la nevera): Hay pizza para la cena. Yo vuelvo tarde. Mamá.\nTexto 4 (cartel en un parque): Prohibido pisar el césped. Gracias por su colaboración.\nTexto 5 (anuncio): Se alquila habitación para estudiante. 250 euros al mes. Llamar al 600 123 456.",
+   "question_text": "Texto 1: ¿Cuándo vuelve a abrir el local?",
+   "options": [
+    {
+     "id": "a",
+     "text": "El 3 de septiembre"
+    },
+    {
+     "id": "b",
+     "text": "El 1 de agosto"
+    },
+    {
+     "id": "c",
+     "text": "Hoy"
+    },
+    {
+     "id": "d",
+     "text": "El lunes"
+    }
+   ],
+   "correct": "a",
+   "explanation": "El cartel dice que vuelven el 3 de septiembre.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 2,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "Tarea 1: Textos breves (A1)",
+   "passage": "Texto 1 (cartel en una puerta): CERRADO POR VACACIONES. Volvemos el 3 de septiembre.\nTexto 2 (mensaje de móvil): Hola, Ana. Llego a las 6 a la estación. ¿Me esperas? Besos, Pablo.\nTexto 3 (nota en la nevera): Hay pizza para la cena. Yo vuelvo tarde. Mamá.\nTexto 4 (cartel en un parque): Prohibido pisar el césped. Gracias por su colaboración.\nTexto 5 (anuncio): Se alquila habitación para estudiante. 250 euros al mes. Llamar al 600 123 456.",
+   "question_text": "Texto 2: ¿Qué quiere Pablo?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Que Ana llegue a las 6"
+    },
+    {
+     "id": "b",
+     "text": "Que Ana lo espere en la estación"
+    },
+    {
+     "id": "c",
+     "text": "Que Ana llame"
+    },
+    {
+     "id": "d",
+     "text": "Que Ana compre un billete"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Pablo pregunta si Ana lo espera a las 6 en la estación.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 3,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "Tarea 1: Textos breves (A1)",
+   "passage": "Texto 1 (cartel en una puerta): CERRADO POR VACACIONES. Volvemos el 3 de septiembre.\nTexto 2 (mensaje de móvil): Hola, Ana. Llego a las 6 a la estación. ¿Me esperas? Besos, Pablo.\nTexto 3 (nota en la nevera): Hay pizza para la cena. Yo vuelvo tarde. Mamá.\nTexto 4 (cartel en un parque): Prohibido pisar el césped. Gracias por su colaboración.\nTexto 5 (anuncio): Se alquila habitación para estudiante. 250 euros al mes. Llamar al 600 123 456.",
+   "question_text": "Texto 3: ¿Qué hay para cenar?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Sopa"
+    },
+    {
+     "id": "b",
+     "text": "Ensalada"
+    },
+    {
+     "id": "c",
+     "text": "Pizza"
+    },
+    {
+     "id": "d",
+     "text": "Pescado"
+    }
+   ],
+   "correct": "c",
+   "explanation": "La nota dice que hay pizza para la cena.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 4,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "Tarea 1: Textos breves (A1)",
+   "passage": "Texto 1 (cartel en una puerta): CERRADO POR VACACIONES. Volvemos el 3 de septiembre.\nTexto 2 (mensaje de móvil): Hola, Ana. Llego a las 6 a la estación. ¿Me esperas? Besos, Pablo.\nTexto 3 (nota en la nevera): Hay pizza para la cena. Yo vuelvo tarde. Mamá.\nTexto 4 (cartel en un parque): Prohibido pisar el césped. Gracias por su colaboración.\nTexto 5 (anuncio): Se alquila habitación para estudiante. 250 euros al mes. Llamar al 600 123 456.",
+   "question_text": "Texto 4: ¿Qué está prohibido?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Entrar al parque"
+    },
+    {
+     "id": "b",
+     "text": "Jugar"
+    },
+    {
+     "id": "c",
+     "text": "Comer en el parque"
+    },
+    {
+     "id": "d",
+     "text": "Pisar el césped"
+    }
+   ],
+   "correct": "d",
+   "explanation": "El cartel prohíbe pisar el césped.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 5,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "Tarea 1: Textos breves (A1)",
+   "passage": "Texto 1 (cartel en una puerta): CERRADO POR VACACIONES. Volvemos el 3 de septiembre.\nTexto 2 (mensaje de móvil): Hola, Ana. Llego a las 6 a la estación. ¿Me esperas? Besos, Pablo.\nTexto 3 (nota en la nevera): Hay pizza para la cena. Yo vuelvo tarde. Mamá.\nTexto 4 (cartel en un parque): Prohibido pisar el césped. Gracias por su colaboración.\nTexto 5 (anuncio): Se alquila habitación para estudiante. 250 euros al mes. Llamar al 600 123 456.",
+   "question_text": "Texto 5: ¿Cuánto cuesta la habitación?",
+   "options": [
+    {
+     "id": "a",
+     "text": "250 euros al mes"
+    },
+    {
+     "id": "b",
+     "text": "600 euros"
+    },
+    {
+     "id": "c",
+     "text": "123 euros"
+    },
+    {
+     "id": "d",
+     "text": "Es gratis"
+    }
+   ],
+   "correct": "a",
+   "explanation": "El anuncio indica 250 euros al mes.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 6,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "Tarea 2: Un correo de una amiga (A2)",
+   "passage": "Querida Laura:\n¿Cómo estás? Yo estoy muy bien en Valencia. Llevo ya dos meses aquí y me encanta la ciudad. Vivo en un piso pequeño cerca de la playa con dos compañeras de trabajo. Cada mañana voy en bicicleta a la oficina, que está a quince minutos de casa. Mi trabajo es interesante, aunque a veces termino muy tarde.\nLos fines de semana salgo con mis compañeras. El sábado pasado fuimos a un mercado donde compré fruta y unas flores para el salón. El domingo nos quedamos en casa y preparamos una paella. Me salió bastante bien, aunque un poco salada.\nEl mes que viene tengo una semana de vacaciones. ¿Quieres venir a verme? Podemos visitar la ciudad y hacer una excursión en barco. Dime algo pronto.\nUn abrazo,\nMarta",
+   "question_text": "¿Cuánto tiempo lleva Marta en Valencia?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Un mes"
+    },
+    {
+     "id": "b",
+     "text": "Dos meses"
+    },
+    {
+     "id": "c",
+     "text": "Un año"
+    },
+    {
+     "id": "d",
+     "text": "Una semana"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Marta dice que lleva ya dos meses en la ciudad.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 7,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "Tarea 2: Un correo de una amiga (A2)",
+   "passage": "Querida Laura:\n¿Cómo estás? Yo estoy muy bien en Valencia. Llevo ya dos meses aquí y me encanta la ciudad. Vivo en un piso pequeño cerca de la playa con dos compañeras de trabajo. Cada mañana voy en bicicleta a la oficina, que está a quince minutos de casa. Mi trabajo es interesante, aunque a veces termino muy tarde.\nLos fines de semana salgo con mis compañeras. El sábado pasado fuimos a un mercado donde compré fruta y unas flores para el salón. El domingo nos quedamos en casa y preparamos una paella. Me salió bastante bien, aunque un poco salada.\nEl mes que viene tengo una semana de vacaciones. ¿Quieres venir a verme? Podemos visitar la ciudad y hacer una excursión en barco. Dime algo pronto.\nUn abrazo,\nMarta",
+   "question_text": "¿Cómo va Marta a la oficina?",
+   "options": [
+    {
+     "id": "a",
+     "text": "En autobús"
+    },
+    {
+     "id": "b",
+     "text": "Andando"
+    },
+    {
+     "id": "c",
+     "text": "En bicicleta"
+    },
+    {
+     "id": "d",
+     "text": "En metro"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Cada mañana va en bicicleta a la oficina.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 8,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "Tarea 2: Un correo de una amiga (A2)",
+   "passage": "Querida Laura:\n¿Cómo estás? Yo estoy muy bien en Valencia. Llevo ya dos meses aquí y me encanta la ciudad. Vivo en un piso pequeño cerca de la playa con dos compañeras de trabajo. Cada mañana voy en bicicleta a la oficina, que está a quince minutos de casa. Mi trabajo es interesante, aunque a veces termino muy tarde.\nLos fines de semana salgo con mis compañeras. El sábado pasado fuimos a un mercado donde compré fruta y unas flores para el salón. El domingo nos quedamos en casa y preparamos una paella. Me salió bastante bien, aunque un poco salada.\nEl mes que viene tengo una semana de vacaciones. ¿Quieres venir a verme? Podemos visitar la ciudad y hacer una excursión en barco. Dime algo pronto.\nUn abrazo,\nMarta",
+   "question_text": "¿Qué compró Marta en el mercado?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Libros"
+    },
+    {
+     "id": "b",
+     "text": "Pescado"
+    },
+    {
+     "id": "c",
+     "text": "Ropa"
+    },
+    {
+     "id": "d",
+     "text": "Fruta y flores"
+    }
+   ],
+   "correct": "d",
+   "explanation": "En el mercado compró fruta y unas flores.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 9,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "Tarea 2: Un correo de una amiga (A2)",
+   "passage": "Querida Laura:\n¿Cómo estás? Yo estoy muy bien en Valencia. Llevo ya dos meses aquí y me encanta la ciudad. Vivo en un piso pequeño cerca de la playa con dos compañeras de trabajo. Cada mañana voy en bicicleta a la oficina, que está a quince minutos de casa. Mi trabajo es interesante, aunque a veces termino muy tarde.\nLos fines de semana salgo con mis compañeras. El sábado pasado fuimos a un mercado donde compré fruta y unas flores para el salón. El domingo nos quedamos en casa y preparamos una paella. Me salió bastante bien, aunque un poco salada.\nEl mes que viene tengo una semana de vacaciones. ¿Quieres venir a verme? Podemos visitar la ciudad y hacer una excursión en barco. Dime algo pronto.\nUn abrazo,\nMarta",
+   "question_text": "¿Cómo le salió la paella?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Bastante bien, aunque un poco salada"
+    },
+    {
+     "id": "b",
+     "text": "Muy mal"
+    },
+    {
+     "id": "c",
+     "text": "Perfecta"
+    },
+    {
+     "id": "d",
+     "text": "Quemada"
+    }
+   ],
+   "correct": "a",
+   "explanation": "La paella le salió bien, pero algo salada.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 10,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "Tarea 2: Un correo de una amiga (A2)",
+   "passage": "Querida Laura:\n¿Cómo estás? Yo estoy muy bien en Valencia. Llevo ya dos meses aquí y me encanta la ciudad. Vivo en un piso pequeño cerca de la playa con dos compañeras de trabajo. Cada mañana voy en bicicleta a la oficina, que está a quince minutos de casa. Mi trabajo es interesante, aunque a veces termino muy tarde.\nLos fines de semana salgo con mis compañeras. El sábado pasado fuimos a un mercado donde compré fruta y unas flores para el salón. El domingo nos quedamos en casa y preparamos una paella. Me salió bastante bien, aunque un poco salada.\nEl mes que viene tengo una semana de vacaciones. ¿Quieres venir a verme? Podemos visitar la ciudad y hacer una excursión en barco. Dime algo pronto.\nUn abrazo,\nMarta",
+   "question_text": "¿Qué propone Marta a Laura?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Escribirle una carta"
+    },
+    {
+     "id": "b",
+     "text": "Visitarla y hacer una excursión en barco"
+    },
+    {
+     "id": "c",
+     "text": "Mudarse a Valencia"
+    },
+    {
+     "id": "d",
+     "text": "Ir a la playa de noche"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Le propone visitar la ciudad y hacer una excursión.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 11,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "Tarea 3: Tres opiniones sobre las vacaciones (B1)",
+   "passage": "TEXTO A: Para mí las mejores vacaciones son las que paso en la montaña. Me gusta caminar, respirar aire puro y desconectar del móvil. Cada verano alquilo una cabaña con mi familia y pasamos una semana sin internet. Es el único momento del año en que realmente descanso.\nTEXTO B: Yo prefiero las ciudades. Visito museos, pruebo comida local y paseo sin rumbo. Reservo con meses de antelación para encontrar billetes baratos y suelo alojarme en hostales céntricos. Lo que menos me gusta es la playa: me aburre estar tumbada sin hacer nada.\nTEXTO C: No puedo vivir sin el mar. Todos los años voy a la misma playa del sur, donde tengo amigos que vuelven cada verano. Me levanto temprano para correr por la orilla y después me baño. Por las tardes leo y por las noches cenamos juntos en un chiringuito.",
+   "question_text": "¿Quién se desconecta de internet durante las vacaciones?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Texto A"
+    },
+    {
+     "id": "b",
+     "text": "Texto B"
+    },
+    {
+     "id": "c",
+     "text": "Texto C"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Texto A habla de pasar una semana sin internet.",
+   "topic_tag": "matching_info"
+  },
+  {
+   "position": 12,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "Tarea 3: Tres opiniones sobre las vacaciones (B1)",
+   "passage": "TEXTO A: Para mí las mejores vacaciones son las que paso en la montaña. Me gusta caminar, respirar aire puro y desconectar del móvil. Cada verano alquilo una cabaña con mi familia y pasamos una semana sin internet. Es el único momento del año en que realmente descanso.\nTEXTO B: Yo prefiero las ciudades. Visito museos, pruebo comida local y paseo sin rumbo. Reservo con meses de antelación para encontrar billetes baratos y suelo alojarme en hostales céntricos. Lo que menos me gusta es la playa: me aburre estar tumbada sin hacer nada.\nTEXTO C: No puedo vivir sin el mar. Todos los años voy a la misma playa del sur, donde tengo amigos que vuelven cada verano. Me levanto temprano para correr por la orilla y después me baño. Por las tardes leo y por las noches cenamos juntos en un chiringuito.",
+   "question_text": "¿Quién reserva con mucha antelación?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Texto A"
+    },
+    {
+     "id": "b",
+     "text": "Texto B"
+    },
+    {
+     "id": "c",
+     "text": "Texto C"
+    }
+   ],
+   "correct": "b",
+   "explanation": "El texto B reserva con meses de antelación.",
+   "topic_tag": "matching_info"
+  },
+  {
+   "position": 13,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "Tarea 3: Tres opiniones sobre las vacaciones (B1)",
+   "passage": "TEXTO A: Para mí las mejores vacaciones son las que paso en la montaña. Me gusta caminar, respirar aire puro y desconectar del móvil. Cada verano alquilo una cabaña con mi familia y pasamos una semana sin internet. Es el único momento del año en que realmente descanso.\nTEXTO B: Yo prefiero las ciudades. Visito museos, pruebo comida local y paseo sin rumbo. Reservo con meses de antelación para encontrar billetes baratos y suelo alojarme en hostales céntricos. Lo que menos me gusta es la playa: me aburre estar tumbada sin hacer nada.\nTEXTO C: No puedo vivir sin el mar. Todos los años voy a la misma playa del sur, donde tengo amigos que vuelven cada verano. Me levanto temprano para correr por la orilla y después me baño. Por las tardes leo y por las noches cenamos juntos en un chiringuito.",
+   "question_text": "¿Quién vuelve cada año al mismo lugar?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Texto A"
+    },
+    {
+     "id": "b",
+     "text": "Texto B"
+    },
+    {
+     "id": "c",
+     "text": "Texto C"
+    }
+   ],
+   "correct": "c",
+   "explanation": "El texto C va siempre a la misma playa.",
+   "topic_tag": "matching_info"
+  },
+  {
+   "position": 14,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "Tarea 3: Tres opiniones sobre las vacaciones (B1)",
+   "passage": "TEXTO A: Para mí las mejores vacaciones son las que paso en la montaña. Me gusta caminar, respirar aire puro y desconectar del móvil. Cada verano alquilo una cabaña con mi familia y pasamos una semana sin internet. Es el único momento del año en que realmente descanso.\nTEXTO B: Yo prefiero las ciudades. Visito museos, pruebo comida local y paseo sin rumbo. Reservo con meses de antelación para encontrar billetes baratos y suelo alojarme en hostales céntricos. Lo que menos me gusta es la playa: me aburre estar tumbada sin hacer nada.\nTEXTO C: No puedo vivir sin el mar. Todos los años voy a la misma playa del sur, donde tengo amigos que vuelven cada verano. Me levanto temprano para correr por la orilla y después me baño. Por las tardes leo y por las noches cenamos juntos en un chiringuito.",
+   "question_text": "¿A quién le aburre la playa?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Texto A"
+    },
+    {
+     "id": "b",
+     "text": "Texto B"
+    },
+    {
+     "id": "c",
+     "text": "Texto C"
+    }
+   ],
+   "correct": "b",
+   "explanation": "El texto B dice que estar tumbada le aburre.",
+   "topic_tag": "matching_info"
+  },
+  {
+   "position": 15,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "Tarea 3: Tres opiniones sobre las vacaciones (B1)",
+   "passage": "TEXTO A: Para mí las mejores vacaciones son las que paso en la montaña. Me gusta caminar, respirar aire puro y desconectar del móvil. Cada verano alquilo una cabaña con mi familia y pasamos una semana sin internet. Es el único momento del año en que realmente descanso.\nTEXTO B: Yo prefiero las ciudades. Visito museos, pruebo comida local y paseo sin rumbo. Reservo con meses de antelación para encontrar billetes baratos y suelo alojarme en hostales céntricos. Lo que menos me gusta es la playa: me aburre estar tumbada sin hacer nada.\nTEXTO C: No puedo vivir sin el mar. Todos los años voy a la misma playa del sur, donde tengo amigos que vuelven cada verano. Me levanto temprano para correr por la orilla y después me baño. Por las tardes leo y por las noches cenamos juntos en un chiringuito.",
+   "question_text": "¿Quién viaja con su familia?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Texto A"
+    },
+    {
+     "id": "b",
+     "text": "Texto B"
+    },
+    {
+     "id": "c",
+     "text": "Texto C"
+    }
+   ],
+   "correct": "a",
+   "explanation": "El texto A alquila una cabaña con su familia.",
+   "topic_tag": "matching_info"
+  },
+  {
+   "position": 16,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "Tarea 3: Tres opiniones sobre las vacaciones (B1)",
+   "passage": "TEXTO A: Para mí las mejores vacaciones son las que paso en la montaña. Me gusta caminar, respirar aire puro y desconectar del móvil. Cada verano alquilo una cabaña con mi familia y pasamos una semana sin internet. Es el único momento del año en que realmente descanso.\nTEXTO B: Yo prefiero las ciudades. Visito museos, pruebo comida local y paseo sin rumbo. Reservo con meses de antelación para encontrar billetes baratos y suelo alojarme en hostales céntricos. Lo que menos me gusta es la playa: me aburre estar tumbada sin hacer nada.\nTEXTO C: No puedo vivir sin el mar. Todos los años voy a la misma playa del sur, donde tengo amigos que vuelven cada verano. Me levanto temprano para correr por la orilla y después me baño. Por las tardes leo y por las noches cenamos juntos en un chiringuito.",
+   "question_text": "¿Quién hace deporte por las mañanas?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Texto A"
+    },
+    {
+     "id": "b",
+     "text": "Texto B"
+    },
+    {
+     "id": "c",
+     "text": "Texto C"
+    }
+   ],
+   "correct": "c",
+   "explanation": "El texto C corre por la orilla al levantarse.",
+   "topic_tag": "matching_info"
+  },
+  {
+   "position": 17,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "Tarea 3: Tres opiniones sobre las vacaciones (B1)",
+   "passage": "TEXTO A: Para mí las mejores vacaciones son las que paso en la montaña. Me gusta caminar, respirar aire puro y desconectar del móvil. Cada verano alquilo una cabaña con mi familia y pasamos una semana sin internet. Es el único momento del año en que realmente descanso.\nTEXTO B: Yo prefiero las ciudades. Visito museos, pruebo comida local y paseo sin rumbo. Reservo con meses de antelación para encontrar billetes baratos y suelo alojarme en hostales céntricos. Lo que menos me gusta es la playa: me aburre estar tumbada sin hacer nada.\nTEXTO C: No puedo vivir sin el mar. Todos los años voy a la misma playa del sur, donde tengo amigos que vuelven cada verano. Me levanto temprano para correr por la orilla y después me baño. Por las tardes leo y por las noches cenamos juntos en un chiringuito.",
+   "question_text": "¿Quién visita museos?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Texto A"
+    },
+    {
+     "id": "b",
+     "text": "Texto B"
+    },
+    {
+     "id": "c",
+     "text": "Texto C"
+    }
+   ],
+   "correct": "b",
+   "explanation": "El texto B visita museos y prueba comida local.",
+   "topic_tag": "matching_info"
+  },
+  {
+   "position": 18,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "Tarea 3: Tres opiniones sobre las vacaciones (B1)",
+   "passage": "TEXTO A: Para mí las mejores vacaciones son las que paso en la montaña. Me gusta caminar, respirar aire puro y desconectar del móvil. Cada verano alquilo una cabaña con mi familia y pasamos una semana sin internet. Es el único momento del año en que realmente descanso.\nTEXTO B: Yo prefiero las ciudades. Visito museos, pruebo comida local y paseo sin rumbo. Reservo con meses de antelación para encontrar billetes baratos y suelo alojarme en hostales céntricos. Lo que menos me gusta es la playa: me aburre estar tumbada sin hacer nada.\nTEXTO C: No puedo vivir sin el mar. Todos los años voy a la misma playa del sur, donde tengo amigos que vuelven cada verano. Me levanto temprano para correr por la orilla y después me baño. Por las tardes leo y por las noches cenamos juntos en un chiringuito.",
+   "question_text": "¿Quién tiene amigos que coinciden allí cada verano?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Texto A"
+    },
+    {
+     "id": "b",
+     "text": "Texto B"
+    },
+    {
+     "id": "c",
+     "text": "Texto C"
+    }
+   ],
+   "correct": "c",
+   "explanation": "El texto C tiene amigos que vuelven cada verano.",
+   "topic_tag": "matching_info"
+  },
+  {
+   "position": 19,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "Tarea 4: Un artículo sobre el sueño (B2)",
+   "passage": "Dormir bien es una de las claves de la salud, pero muchas personas no lo logran. Según los especialistas, un adulto necesita entre siete y nueve horas de sueño para funcionar correctamente, aunque en la práctica la mayoría duerme menos. Las consecuencias no son solo el cansancio: la falta de sueño debilita las defensas, afecta a la memoria y aumenta el riesgo de enfermedades cardiovasculares.\nEntre las causas más frecuentes de los problemas de sueño se encuentran el estrés, los horarios irregulares y el uso de pantallas por la noche. La luz azul de los dispositivos engaña al cerebro y retrasa la producción de melatonina, la hormona que nos indica que es hora de dormir.\nPara mejorar el descanso, los expertos recomiendan acostarse y levantarse a la misma hora, evitar la cafeína por la tarde y mantener el dormitorio oscuro y fresco. También conviene dejar el móvil fuera de la habitación. Si el insomnio se prolonga más de un mes, es aconsejable consultar a un médico, ya que puede ser síntoma de otros trastornos.",
+   "question_text": "¿Cuántas horas de sueño necesita un adulto?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Entre cinco y seis"
+    },
+    {
+     "id": "b",
+     "text": "Entre diez y doce"
+    },
+    {
+     "id": "c",
+     "text": "Entre siete y nueve"
+    },
+    {
+     "id": "d",
+     "text": "Cuatro"
+    }
+   ],
+   "correct": "c",
+   "explanation": "El texto indica entre siete y nueve horas.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 20,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "Tarea 4: Un artículo sobre el sueño (B2)",
+   "passage": "Dormir bien es una de las claves de la salud, pero muchas personas no lo logran. Según los especialistas, un adulto necesita entre siete y nueve horas de sueño para funcionar correctamente, aunque en la práctica la mayoría duerme menos. Las consecuencias no son solo el cansancio: la falta de sueño debilita las defensas, afecta a la memoria y aumenta el riesgo de enfermedades cardiovasculares.\nEntre las causas más frecuentes de los problemas de sueño se encuentran el estrés, los horarios irregulares y el uso de pantallas por la noche. La luz azul de los dispositivos engaña al cerebro y retrasa la producción de melatonina, la hormona que nos indica que es hora de dormir.\nPara mejorar el descanso, los expertos recomiendan acostarse y levantarse a la misma hora, evitar la cafeína por la tarde y mantener el dormitorio oscuro y fresco. También conviene dejar el móvil fuera de la habitación. Si el insomnio se prolonga más de un mes, es aconsejable consultar a un médico, ya que puede ser síntoma de otros trastornos.",
+   "question_text": "¿Qué consecuencia tiene la falta de sueño además del cansancio?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Reduce el apetito"
+    },
+    {
+     "id": "b",
+     "text": "Mejora la concentración"
+    },
+    {
+     "id": "c",
+     "text": "Aumenta la fuerza"
+    },
+    {
+     "id": "d",
+     "text": "Debilita las defensas y afecta a la memoria"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Menciona defensas, memoria y riesgo cardiovascular.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 21,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "Tarea 4: Un artículo sobre el sueño (B2)",
+   "passage": "Dormir bien es una de las claves de la salud, pero muchas personas no lo logran. Según los especialistas, un adulto necesita entre siete y nueve horas de sueño para funcionar correctamente, aunque en la práctica la mayoría duerme menos. Las consecuencias no son solo el cansancio: la falta de sueño debilita las defensas, afecta a la memoria y aumenta el riesgo de enfermedades cardiovasculares.\nEntre las causas más frecuentes de los problemas de sueño se encuentran el estrés, los horarios irregulares y el uso de pantallas por la noche. La luz azul de los dispositivos engaña al cerebro y retrasa la producción de melatonina, la hormona que nos indica que es hora de dormir.\nPara mejorar el descanso, los expertos recomiendan acostarse y levantarse a la misma hora, evitar la cafeína por la tarde y mantener el dormitorio oscuro y fresco. También conviene dejar el móvil fuera de la habitación. Si el insomnio se prolonga más de un mes, es aconsejable consultar a un médico, ya que puede ser síntoma de otros trastornos.",
+   "question_text": "¿Qué efecto tiene la luz azul de los dispositivos?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Retrasa la producción de melatonina"
+    },
+    {
+     "id": "b",
+     "text": "Mejora la vista"
+    },
+    {
+     "id": "c",
+     "text": "Calienta el cerebro"
+    },
+    {
+     "id": "d",
+     "text": "Aumenta el sueño"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Engaña al cerebro y retrasa la melatonina.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 22,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "Tarea 4: Un artículo sobre el sueño (B2)",
+   "passage": "Dormir bien es una de las claves de la salud, pero muchas personas no lo logran. Según los especialistas, un adulto necesita entre siete y nueve horas de sueño para funcionar correctamente, aunque en la práctica la mayoría duerme menos. Las consecuencias no son solo el cansancio: la falta de sueño debilita las defensas, afecta a la memoria y aumenta el riesgo de enfermedades cardiovasculares.\nEntre las causas más frecuentes de los problemas de sueño se encuentran el estrés, los horarios irregulares y el uso de pantallas por la noche. La luz azul de los dispositivos engaña al cerebro y retrasa la producción de melatonina, la hormona que nos indica que es hora de dormir.\nPara mejorar el descanso, los expertos recomiendan acostarse y levantarse a la misma hora, evitar la cafeína por la tarde y mantener el dormitorio oscuro y fresco. También conviene dejar el móvil fuera de la habitación. Si el insomnio se prolonga más de un mes, es aconsejable consultar a un médico, ya que puede ser síntoma de otros trastornos.",
+   "question_text": "¿Qué es la melatonina?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Un medicamento"
+    },
+    {
+     "id": "b",
+     "text": "Una hormona que indica que es hora de dormir"
+    },
+    {
+     "id": "c",
+     "text": "Una vitamina"
+    },
+    {
+     "id": "d",
+     "text": "Una comida"
+    }
+   ],
+   "correct": "b",
+   "explanation": "El texto la define como esa hormona.",
+   "topic_tag": "vocab_in_context"
+  },
+  {
+   "position": 23,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "Tarea 4: Un artículo sobre el sueño (B2)",
+   "passage": "Dormir bien es una de las claves de la salud, pero muchas personas no lo logran. Según los especialistas, un adulto necesita entre siete y nueve horas de sueño para funcionar correctamente, aunque en la práctica la mayoría duerme menos. Las consecuencias no son solo el cansancio: la falta de sueño debilita las defensas, afecta a la memoria y aumenta el riesgo de enfermedades cardiovasculares.\nEntre las causas más frecuentes de los problemas de sueño se encuentran el estrés, los horarios irregulares y el uso de pantallas por la noche. La luz azul de los dispositivos engaña al cerebro y retrasa la producción de melatonina, la hormona que nos indica que es hora de dormir.\nPara mejorar el descanso, los expertos recomiendan acostarse y levantarse a la misma hora, evitar la cafeína por la tarde y mantener el dormitorio oscuro y fresco. También conviene dejar el móvil fuera de la habitación. Si el insomnio se prolonga más de un mes, es aconsejable consultar a un médico, ya que puede ser síntoma de otros trastornos.",
+   "question_text": "¿Qué recomiendan los expertos?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Tomar café por la tarde"
+    },
+    {
+     "id": "b",
+     "text": "Dormir de día"
+    },
+    {
+     "id": "c",
+     "text": "Acostarse y levantarse siempre a la misma hora"
+    },
+    {
+     "id": "d",
+     "text": "Usar el móvil en la cama"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Es la primera recomendación del texto.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 24,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "Tarea 4: Un artículo sobre el sueño (B2)",
+   "passage": "Dormir bien es una de las claves de la salud, pero muchas personas no lo logran. Según los especialistas, un adulto necesita entre siete y nueve horas de sueño para funcionar correctamente, aunque en la práctica la mayoría duerme menos. Las consecuencias no son solo el cansancio: la falta de sueño debilita las defensas, afecta a la memoria y aumenta el riesgo de enfermedades cardiovasculares.\nEntre las causas más frecuentes de los problemas de sueño se encuentran el estrés, los horarios irregulares y el uso de pantallas por la noche. La luz azul de los dispositivos engaña al cerebro y retrasa la producción de melatonina, la hormona que nos indica que es hora de dormir.\nPara mejorar el descanso, los expertos recomiendan acostarse y levantarse a la misma hora, evitar la cafeína por la tarde y mantener el dormitorio oscuro y fresco. También conviene dejar el móvil fuera de la habitación. Si el insomnio se prolonga más de un mes, es aconsejable consultar a un médico, ya que puede ser síntoma de otros trastornos.",
+   "question_text": "¿Cómo debe ser el dormitorio?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Luminoso y cálido"
+    },
+    {
+     "id": "b",
+     "text": "Ruidoso"
+    },
+    {
+     "id": "c",
+     "text": "Con televisión"
+    },
+    {
+     "id": "d",
+     "text": "Oscuro y fresco"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Se aconseja un dormitorio oscuro y fresco.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 25,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "Tarea 4: Un artículo sobre el sueño (B2)",
+   "passage": "Dormir bien es una de las claves de la salud, pero muchas personas no lo logran. Según los especialistas, un adulto necesita entre siete y nueve horas de sueño para funcionar correctamente, aunque en la práctica la mayoría duerme menos. Las consecuencias no son solo el cansancio: la falta de sueño debilita las defensas, afecta a la memoria y aumenta el riesgo de enfermedades cardiovasculares.\nEntre las causas más frecuentes de los problemas de sueño se encuentran el estrés, los horarios irregulares y el uso de pantallas por la noche. La luz azul de los dispositivos engaña al cerebro y retrasa la producción de melatonina, la hormona que nos indica que es hora de dormir.\nPara mejorar el descanso, los expertos recomiendan acostarse y levantarse a la misma hora, evitar la cafeína por la tarde y mantener el dormitorio oscuro y fresco. También conviene dejar el móvil fuera de la habitación. Si el insomnio se prolonga más de un mes, es aconsejable consultar a un médico, ya que puede ser síntoma de otros trastornos.",
+   "question_text": "¿Cuándo conviene consultar a un médico?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Al primer día"
+    },
+    {
+     "id": "b",
+     "text": "Si el insomnio dura más de un mes"
+    },
+    {
+     "id": "c",
+     "text": "Nunca"
+    },
+    {
+     "id": "d",
+     "text": "Si se duerme ocho horas"
+    }
+   ],
+   "correct": "a",
+   "explanation": "El insomnio prolongado puede ser síntoma de otros trastornos.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 26,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "Tarea 4: Un artículo sobre el sueño (B2)",
+   "passage": "Dormir bien es una de las claves de la salud, pero muchas personas no lo logran. Según los especialistas, un adulto necesita entre siete y nueve horas de sueño para funcionar correctamente, aunque en la práctica la mayoría duerme menos. Las consecuencias no son solo el cansancio: la falta de sueño debilita las defensas, afecta a la memoria y aumenta el riesgo de enfermedades cardiovasculares.\nEntre las causas más frecuentes de los problemas de sueño se encuentran el estrés, los horarios irregulares y el uso de pantallas por la noche. La luz azul de los dispositivos engaña al cerebro y retrasa la producción de melatonina, la hormona que nos indica que es hora de dormir.\nPara mejorar el descanso, los expertos recomiendan acostarse y levantarse a la misma hora, evitar la cafeína por la tarde y mantener el dormitorio oscuro y fresco. También conviene dejar el móvil fuera de la habitación. Si el insomnio se prolonga más de un mes, es aconsejable consultar a un médico, ya que puede ser síntoma de otros trastornos.",
+   "question_text": "¿Cuál es la idea principal del texto?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Dormir poco es normal"
+    },
+    {
+     "id": "b",
+     "text": "Dormir bien es esencial y se puede mejorar con hábitos saludables"
+    },
+    {
+     "id": "c",
+     "text": "Las pantallas ayudan a dormir"
+    },
+    {
+     "id": "d",
+     "text": "Nadie tiene insomnio"
+    }
+   ],
+   "correct": "b",
+   "explanation": "El texto trata causas, consecuencias y consejos.",
+   "topic_tag": "main_idea"
+  },
+  {
+   "position": 27,
+   "category": "reading",
+   "group": "r5",
+   "group_title": "Tarea 5: Un ensayo sobre el patrimonio lingüístico (C1)",
+   "passage": "Resulta paradójico que, en una época de comunicación global sin precedentes, la diversidad lingüística del planeta se esté reduciendo a un ritmo alarmante. Los lingüistas estiman que, de las aproximadamente siete mil lenguas existentes, casi la mitad podría desaparecer antes de que acabe el siglo. Detrás de cada cifra hay comunidades enteras cuya memoria colectiva, sus saberes sobre el entorno y su forma de interpretar la realidad dependen del idioma que las articula.\nSuele atribuirse esta pérdida a la presión de las lenguas mayoritarias, pero el fenómeno es más complejo. Con frecuencia, son los propios hablantes quienes, por razones económicas o por el estigma asociado a su lengua, deciden no transmitirla a sus hijos, convencidos de que así les abrirán mejores oportunidades. Esa elección, comprensible a título individual, tiene efectos devastadores en el plano colectivo.\nAlgunos defienden que las lenguas, como las especies, nacen y mueren de forma natural y que intentar frenar el proceso es tan inútil como costoso. Sin embargo, esta analogía resulta engañosa: a diferencia de los procesos biológicos, la extinción lingüística responde a decisiones políticas y sociales susceptibles de revertirse. El éxito de experiencias como la del galés o el hebreo moderno demuestra que la revitalización es posible cuando existe voluntad institucional y, sobre todo, un sentimiento de orgullo entre los propios hablantes.\nCabe, por último, preguntarse si la tecnología constituye una amenaza o una oportunidad. Si bien los gigantes digitales priorizan un puñado de idiomas, las herramientas de grabación y documentación abaratan el registro de lenguas que antes dependían de unos pocos ancianos. La clave estará en que estas herramientas se pongan al servicio de las comunidades y no de intereses ajenos a ellas.",
+   "question_text": "¿Qué considera paradójico el autor?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Que haya pocas lenguas"
+    },
+    {
+     "id": "b",
+     "text": "Que se hablen siete mil lenguas"
+    },
+    {
+     "id": "c",
+     "text": "Que la diversidad lingüística disminuya en una época de comunicación global"
+    },
+    {
+     "id": "d",
+     "text": "Que la tecnología sea cara"
+    }
+   ],
+   "correct": "c",
+   "explanation": "La paradoja es perder lenguas con más comunicación.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 28,
+   "category": "reading",
+   "group": "r5",
+   "group_title": "Tarea 5: Un ensayo sobre el patrimonio lingüístico (C1)",
+   "passage": "Resulta paradójico que, en una época de comunicación global sin precedentes, la diversidad lingüística del planeta se esté reduciendo a un ritmo alarmante. Los lingüistas estiman que, de las aproximadamente siete mil lenguas existentes, casi la mitad podría desaparecer antes de que acabe el siglo. Detrás de cada cifra hay comunidades enteras cuya memoria colectiva, sus saberes sobre el entorno y su forma de interpretar la realidad dependen del idioma que las articula.\nSuele atribuirse esta pérdida a la presión de las lenguas mayoritarias, pero el fenómeno es más complejo. Con frecuencia, son los propios hablantes quienes, por razones económicas o por el estigma asociado a su lengua, deciden no transmitirla a sus hijos, convencidos de que así les abrirán mejores oportunidades. Esa elección, comprensible a título individual, tiene efectos devastadores en el plano colectivo.\nAlgunos defienden que las lenguas, como las especies, nacen y mueren de forma natural y que intentar frenar el proceso es tan inútil como costoso. Sin embargo, esta analogía resulta engañosa: a diferencia de los procesos biológicos, la extinción lingüística responde a decisiones políticas y sociales susceptibles de revertirse. El éxito de experiencias como la del galés o el hebreo moderno demuestra que la revitalización es posible cuando existe voluntad institucional y, sobre todo, un sentimiento de orgullo entre los propios hablantes.\nCabe, por último, preguntarse si la tecnología constituye una amenaza o una oportunidad. Si bien los gigantes digitales priorizan un puñado de idiomas, las herramientas de grabación y documentación abaratan el registro de lenguas que antes dependían de unos pocos ancianos. La clave estará en que estas herramientas se pongan al servicio de las comunidades y no de intereses ajenos a ellas.",
+   "question_text": "¿Qué proporción de lenguas podría desaparecer antes de que acabe el siglo?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Casi la mitad"
+    },
+    {
+     "id": "b",
+     "text": "Una décima parte"
+    },
+    {
+     "id": "c",
+     "text": "Todas"
+    },
+    {
+     "id": "d",
+     "text": "Ninguna"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Los lingüistas estiman que casi la mitad desaparecería.",
+   "topic_tag": "numbers_dates"
+  },
+  {
+   "position": 29,
+   "category": "reading",
+   "group": "r5",
+   "group_title": "Tarea 5: Un ensayo sobre el patrimonio lingüístico (C1)",
+   "passage": "Resulta paradójico que, en una época de comunicación global sin precedentes, la diversidad lingüística del planeta se esté reduciendo a un ritmo alarmante. Los lingüistas estiman que, de las aproximadamente siete mil lenguas existentes, casi la mitad podría desaparecer antes de que acabe el siglo. Detrás de cada cifra hay comunidades enteras cuya memoria colectiva, sus saberes sobre el entorno y su forma de interpretar la realidad dependen del idioma que las articula.\nSuele atribuirse esta pérdida a la presión de las lenguas mayoritarias, pero el fenómeno es más complejo. Con frecuencia, son los propios hablantes quienes, por razones económicas o por el estigma asociado a su lengua, deciden no transmitirla a sus hijos, convencidos de que así les abrirán mejores oportunidades. Esa elección, comprensible a título individual, tiene efectos devastadores en el plano colectivo.\nAlgunos defienden que las lenguas, como las especies, nacen y mueren de forma natural y que intentar frenar el proceso es tan inútil como costoso. Sin embargo, esta analogía resulta engañosa: a diferencia de los procesos biológicos, la extinción lingüística responde a decisiones políticas y sociales susceptibles de revertirse. El éxito de experiencias como la del galés o el hebreo moderno demuestra que la revitalización es posible cuando existe voluntad institucional y, sobre todo, un sentimiento de orgullo entre los propios hablantes.\nCabe, por último, preguntarse si la tecnología constituye una amenaza o una oportunidad. Si bien los gigantes digitales priorizan un puñado de idiomas, las herramientas de grabación y documentación abaratan el registro de lenguas que antes dependían de unos pocos ancianos. La clave estará en que estas herramientas se pongan al servicio de las comunidades y no de intereses ajenos a ellas.",
+   "question_text": "¿Qué se pierde con cada lengua, según el texto?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Solo el vocabulario"
+    },
+    {
+     "id": "b",
+     "text": "Solo la gramática"
+    },
+    {
+     "id": "c",
+     "text": "Los libros"
+    },
+    {
+     "id": "d",
+     "text": "La memoria colectiva y la forma de interpretar la realidad"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Detrás de cada lengua hay saberes y visión del mundo.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 30,
+   "category": "reading",
+   "group": "r5",
+   "group_title": "Tarea 5: Un ensayo sobre el patrimonio lingüístico (C1)",
+   "passage": "Resulta paradójico que, en una época de comunicación global sin precedentes, la diversidad lingüística del planeta se esté reduciendo a un ritmo alarmante. Los lingüistas estiman que, de las aproximadamente siete mil lenguas existentes, casi la mitad podría desaparecer antes de que acabe el siglo. Detrás de cada cifra hay comunidades enteras cuya memoria colectiva, sus saberes sobre el entorno y su forma de interpretar la realidad dependen del idioma que las articula.\nSuele atribuirse esta pérdida a la presión de las lenguas mayoritarias, pero el fenómeno es más complejo. Con frecuencia, son los propios hablantes quienes, por razones económicas o por el estigma asociado a su lengua, deciden no transmitirla a sus hijos, convencidos de que así les abrirán mejores oportunidades. Esa elección, comprensible a título individual, tiene efectos devastadores en el plano colectivo.\nAlgunos defienden que las lenguas, como las especies, nacen y mueren de forma natural y que intentar frenar el proceso es tan inútil como costoso. Sin embargo, esta analogía resulta engañosa: a diferencia de los procesos biológicos, la extinción lingüística responde a decisiones políticas y sociales susceptibles de revertirse. El éxito de experiencias como la del galés o el hebreo moderno demuestra que la revitalización es posible cuando existe voluntad institucional y, sobre todo, un sentimiento de orgullo entre los propios hablantes.\nCabe, por último, preguntarse si la tecnología constituye una amenaza o una oportunidad. Si bien los gigantes digitales priorizan un puñado de idiomas, las herramientas de grabación y documentación abaratan el registro de lenguas que antes dependían de unos pocos ancianos. La clave estará en que estas herramientas se pongan al servicio de las comunidades y no de intereses ajenos a ellas.",
+   "question_text": "¿Qué matiza el autor sobre la causa de la pérdida?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Que muchas veces los propios hablantes deciden no transmitir su lengua"
+    },
+    {
+     "id": "b",
+     "text": "Que se debe a la tecnología"
+    },
+    {
+     "id": "c",
+     "text": "Que se debe a las guerras"
+    },
+    {
+     "id": "d",
+     "text": "Que es inevitable"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Explica que hay razones económicas y de estigma.",
+   "topic_tag": "inference"
+  },
+  {
+   "position": 31,
+   "category": "reading",
+   "group": "r5",
+   "group_title": "Tarea 5: Un ensayo sobre el patrimonio lingüístico (C1)",
+   "passage": "Resulta paradójico que, en una época de comunicación global sin precedentes, la diversidad lingüística del planeta se esté reduciendo a un ritmo alarmante. Los lingüistas estiman que, de las aproximadamente siete mil lenguas existentes, casi la mitad podría desaparecer antes de que acabe el siglo. Detrás de cada cifra hay comunidades enteras cuya memoria colectiva, sus saberes sobre el entorno y su forma de interpretar la realidad dependen del idioma que las articula.\nSuele atribuirse esta pérdida a la presión de las lenguas mayoritarias, pero el fenómeno es más complejo. Con frecuencia, son los propios hablantes quienes, por razones económicas o por el estigma asociado a su lengua, deciden no transmitirla a sus hijos, convencidos de que así les abrirán mejores oportunidades. Esa elección, comprensible a título individual, tiene efectos devastadores en el plano colectivo.\nAlgunos defienden que las lenguas, como las especies, nacen y mueren de forma natural y que intentar frenar el proceso es tan inútil como costoso. Sin embargo, esta analogía resulta engañosa: a diferencia de los procesos biológicos, la extinción lingüística responde a decisiones políticas y sociales susceptibles de revertirse. El éxito de experiencias como la del galés o el hebreo moderno demuestra que la revitalización es posible cuando existe voluntad institucional y, sobre todo, un sentimiento de orgullo entre los propios hablantes.\nCabe, por último, preguntarse si la tecnología constituye una amenaza o una oportunidad. Si bien los gigantes digitales priorizan un puñado de idiomas, las herramientas de grabación y documentación abaratan el registro de lenguas que antes dependían de unos pocos ancianos. La clave estará en que estas herramientas se pongan al servicio de las comunidades y no de intereses ajenos a ellas.",
+   "question_text": "¿Qué efecto tiene esa decisión individual?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Mejora la lengua"
+    },
+    {
+     "id": "b",
+     "text": "Efectos devastadores en el plano colectivo"
+    },
+    {
+     "id": "c",
+     "text": "Ninguno"
+    },
+    {
+     "id": "d",
+     "text": "Beneficios para todos"
+    }
+   ],
+   "correct": "b",
+   "explanation": "El autor la califica de comprensible pero perjudicial.",
+   "topic_tag": "inference"
+  },
+  {
+   "position": 32,
+   "category": "reading",
+   "group": "r5",
+   "group_title": "Tarea 5: Un ensayo sobre el patrimonio lingüístico (C1)",
+   "passage": "Resulta paradójico que, en una época de comunicación global sin precedentes, la diversidad lingüística del planeta se esté reduciendo a un ritmo alarmante. Los lingüistas estiman que, de las aproximadamente siete mil lenguas existentes, casi la mitad podría desaparecer antes de que acabe el siglo. Detrás de cada cifra hay comunidades enteras cuya memoria colectiva, sus saberes sobre el entorno y su forma de interpretar la realidad dependen del idioma que las articula.\nSuele atribuirse esta pérdida a la presión de las lenguas mayoritarias, pero el fenómeno es más complejo. Con frecuencia, son los propios hablantes quienes, por razones económicas o por el estigma asociado a su lengua, deciden no transmitirla a sus hijos, convencidos de que así les abrirán mejores oportunidades. Esa elección, comprensible a título individual, tiene efectos devastadores en el plano colectivo.\nAlgunos defienden que las lenguas, como las especies, nacen y mueren de forma natural y que intentar frenar el proceso es tan inútil como costoso. Sin embargo, esta analogía resulta engañosa: a diferencia de los procesos biológicos, la extinción lingüística responde a decisiones políticas y sociales susceptibles de revertirse. El éxito de experiencias como la del galés o el hebreo moderno demuestra que la revitalización es posible cuando existe voluntad institucional y, sobre todo, un sentimiento de orgullo entre los propios hablantes.\nCabe, por último, preguntarse si la tecnología constituye una amenaza o una oportunidad. Si bien los gigantes digitales priorizan un puñado de idiomas, las herramientas de grabación y documentación abaratan el registro de lenguas que antes dependían de unos pocos ancianos. La clave estará en que estas herramientas se pongan al servicio de las comunidades y no de intereses ajenos a ellas.",
+   "question_text": "¿Qué defienden algunos sobre la extinción de lenguas?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Que debe acelerarse"
+    },
+    {
+     "id": "b",
+     "text": "Que es culpa de los gobiernos"
+    },
+    {
+     "id": "c",
+     "text": "Que es natural y que frenarla es inútil y costoso"
+    },
+    {
+     "id": "d",
+     "text": "Que es imposible"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Comparan las lenguas con las especies.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 33,
+   "category": "reading",
+   "group": "r5",
+   "group_title": "Tarea 5: Un ensayo sobre el patrimonio lingüístico (C1)",
+   "passage": "Resulta paradójico que, en una época de comunicación global sin precedentes, la diversidad lingüística del planeta se esté reduciendo a un ritmo alarmante. Los lingüistas estiman que, de las aproximadamente siete mil lenguas existentes, casi la mitad podría desaparecer antes de que acabe el siglo. Detrás de cada cifra hay comunidades enteras cuya memoria colectiva, sus saberes sobre el entorno y su forma de interpretar la realidad dependen del idioma que las articula.\nSuele atribuirse esta pérdida a la presión de las lenguas mayoritarias, pero el fenómeno es más complejo. Con frecuencia, son los propios hablantes quienes, por razones económicas o por el estigma asociado a su lengua, deciden no transmitirla a sus hijos, convencidos de que así les abrirán mejores oportunidades. Esa elección, comprensible a título individual, tiene efectos devastadores en el plano colectivo.\nAlgunos defienden que las lenguas, como las especies, nacen y mueren de forma natural y que intentar frenar el proceso es tan inútil como costoso. Sin embargo, esta analogía resulta engañosa: a diferencia de los procesos biológicos, la extinción lingüística responde a decisiones políticas y sociales susceptibles de revertirse. El éxito de experiencias como la del galés o el hebreo moderno demuestra que la revitalización es posible cuando existe voluntad institucional y, sobre todo, un sentimiento de orgullo entre los propios hablantes.\nCabe, por último, preguntarse si la tecnología constituye una amenaza o una oportunidad. Si bien los gigantes digitales priorizan un puñado de idiomas, las herramientas de grabación y documentación abaratan el registro de lenguas que antes dependían de unos pocos ancianos. La clave estará en que estas herramientas se pongan al servicio de las comunidades y no de intereses ajenos a ellas.",
+   "question_text": "¿Por qué considera engañosa esa analogía?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Porque es muy antigua"
+    },
+    {
+     "id": "b",
+     "text": "Porque las especies no mueren"
+    },
+    {
+     "id": "c",
+     "text": "Porque las lenguas no cambian"
+    },
+    {
+     "id": "d",
+     "text": "Porque la extinción lingüística responde a decisiones políticas y sociales que pueden revertirse"
+    }
+   ],
+   "correct": "d",
+   "explanation": "El autor sostiene que no es un proceso puramente natural.",
+   "topic_tag": "author_purpose"
+  },
+  {
+   "position": 34,
+   "category": "reading",
+   "group": "r5",
+   "group_title": "Tarea 5: Un ensayo sobre el patrimonio lingüístico (C1)",
+   "passage": "Resulta paradójico que, en una época de comunicación global sin precedentes, la diversidad lingüística del planeta se esté reduciendo a un ritmo alarmante. Los lingüistas estiman que, de las aproximadamente siete mil lenguas existentes, casi la mitad podría desaparecer antes de que acabe el siglo. Detrás de cada cifra hay comunidades enteras cuya memoria colectiva, sus saberes sobre el entorno y su forma de interpretar la realidad dependen del idioma que las articula.\nSuele atribuirse esta pérdida a la presión de las lenguas mayoritarias, pero el fenómeno es más complejo. Con frecuencia, son los propios hablantes quienes, por razones económicas o por el estigma asociado a su lengua, deciden no transmitirla a sus hijos, convencidos de que así les abrirán mejores oportunidades. Esa elección, comprensible a título individual, tiene efectos devastadores en el plano colectivo.\nAlgunos defienden que las lenguas, como las especies, nacen y mueren de forma natural y que intentar frenar el proceso es tan inútil como costoso. Sin embargo, esta analogía resulta engañosa: a diferencia de los procesos biológicos, la extinción lingüística responde a decisiones políticas y sociales susceptibles de revertirse. El éxito de experiencias como la del galés o el hebreo moderno demuestra que la revitalización es posible cuando existe voluntad institucional y, sobre todo, un sentimiento de orgullo entre los propios hablantes.\nCabe, por último, preguntarse si la tecnología constituye una amenaza o una oportunidad. Si bien los gigantes digitales priorizan un puñado de idiomas, las herramientas de grabación y documentación abaratan el registro de lenguas que antes dependían de unos pocos ancianos. La clave estará en que estas herramientas se pongan al servicio de las comunidades y no de intereses ajenos a ellas.",
+   "question_text": "¿Qué demuestran los casos del galés y el hebreo moderno?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Que la revitalización es posible con voluntad institucional y orgullo"
+    },
+    {
+     "id": "b",
+     "text": "Que es imposible revitalizar"
+    },
+    {
+     "id": "c",
+     "text": "Que hay que usar inglés"
+    },
+    {
+     "id": "d",
+     "text": "Que son lenguas fáciles"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Son ejemplos de éxito de revitalización.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 35,
+   "category": "reading",
+   "group": "r5",
+   "group_title": "Tarea 5: Un ensayo sobre el patrimonio lingüístico (C1)",
+   "passage": "Resulta paradójico que, en una época de comunicación global sin precedentes, la diversidad lingüística del planeta se esté reduciendo a un ritmo alarmante. Los lingüistas estiman que, de las aproximadamente siete mil lenguas existentes, casi la mitad podría desaparecer antes de que acabe el siglo. Detrás de cada cifra hay comunidades enteras cuya memoria colectiva, sus saberes sobre el entorno y su forma de interpretar la realidad dependen del idioma que las articula.\nSuele atribuirse esta pérdida a la presión de las lenguas mayoritarias, pero el fenómeno es más complejo. Con frecuencia, son los propios hablantes quienes, por razones económicas o por el estigma asociado a su lengua, deciden no transmitirla a sus hijos, convencidos de que así les abrirán mejores oportunidades. Esa elección, comprensible a título individual, tiene efectos devastadores en el plano colectivo.\nAlgunos defienden que las lenguas, como las especies, nacen y mueren de forma natural y que intentar frenar el proceso es tan inútil como costoso. Sin embargo, esta analogía resulta engañosa: a diferencia de los procesos biológicos, la extinción lingüística responde a decisiones políticas y sociales susceptibles de revertirse. El éxito de experiencias como la del galés o el hebreo moderno demuestra que la revitalización es posible cuando existe voluntad institucional y, sobre todo, un sentimiento de orgullo entre los propios hablantes.\nCabe, por último, preguntarse si la tecnología constituye una amenaza o una oportunidad. Si bien los gigantes digitales priorizan un puñado de idiomas, las herramientas de grabación y documentación abaratan el registro de lenguas que antes dependían de unos pocos ancianos. La clave estará en que estas herramientas se pongan al servicio de las comunidades y no de intereses ajenos a ellas.",
+   "question_text": "¿Qué condición considera decisiva para la revitalización?",
+   "options": [
+    {
+     "id": "a",
+     "text": "El dinero"
+    },
+    {
+     "id": "b",
+     "text": "El sentimiento de orgullo de los hablantes"
+    },
+    {
+     "id": "c",
+     "text": "La tecnología"
+    },
+    {
+     "id": "d",
+     "text": "Las leyes"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Lo dice con la expresión «sobre todo».",
+   "topic_tag": "inference"
+  },
+  {
+   "position": 36,
+   "category": "reading",
+   "group": "r5",
+   "group_title": "Tarea 5: Un ensayo sobre el patrimonio lingüístico (C1)",
+   "passage": "Resulta paradójico que, en una época de comunicación global sin precedentes, la diversidad lingüística del planeta se esté reduciendo a un ritmo alarmante. Los lingüistas estiman que, de las aproximadamente siete mil lenguas existentes, casi la mitad podría desaparecer antes de que acabe el siglo. Detrás de cada cifra hay comunidades enteras cuya memoria colectiva, sus saberes sobre el entorno y su forma de interpretar la realidad dependen del idioma que las articula.\nSuele atribuirse esta pérdida a la presión de las lenguas mayoritarias, pero el fenómeno es más complejo. Con frecuencia, son los propios hablantes quienes, por razones económicas o por el estigma asociado a su lengua, deciden no transmitirla a sus hijos, convencidos de que así les abrirán mejores oportunidades. Esa elección, comprensible a título individual, tiene efectos devastadores en el plano colectivo.\nAlgunos defienden que las lenguas, como las especies, nacen y mueren de forma natural y que intentar frenar el proceso es tan inútil como costoso. Sin embargo, esta analogía resulta engañosa: a diferencia de los procesos biológicos, la extinción lingüística responde a decisiones políticas y sociales susceptibles de revertirse. El éxito de experiencias como la del galés o el hebreo moderno demuestra que la revitalización es posible cuando existe voluntad institucional y, sobre todo, un sentimiento de orgullo entre los propios hablantes.\nCabe, por último, preguntarse si la tecnología constituye una amenaza o una oportunidad. Si bien los gigantes digitales priorizan un puñado de idiomas, las herramientas de grabación y documentación abaratan el registro de lenguas que antes dependían de unos pocos ancianos. La clave estará en que estas herramientas se pongan al servicio de las comunidades y no de intereses ajenos a ellas.",
+   "question_text": "¿Qué ventaja ofrecen las nuevas herramientas tecnológicas?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Sustituyen a los hablantes"
+    },
+    {
+     "id": "b",
+     "text": "Eliminan idiomas"
+    },
+    {
+     "id": "c",
+     "text": "Abaratan el registro de lenguas que dependen de pocos ancianos"
+    },
+    {
+     "id": "d",
+     "text": "Aumentan el estigma"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Hacen más barato documentar lenguas.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 37,
+   "category": "reading",
+   "group": "r5",
+   "group_title": "Tarea 5: Un ensayo sobre el patrimonio lingüístico (C1)",
+   "passage": "Resulta paradójico que, en una época de comunicación global sin precedentes, la diversidad lingüística del planeta se esté reduciendo a un ritmo alarmante. Los lingüistas estiman que, de las aproximadamente siete mil lenguas existentes, casi la mitad podría desaparecer antes de que acabe el siglo. Detrás de cada cifra hay comunidades enteras cuya memoria colectiva, sus saberes sobre el entorno y su forma de interpretar la realidad dependen del idioma que las articula.\nSuele atribuirse esta pérdida a la presión de las lenguas mayoritarias, pero el fenómeno es más complejo. Con frecuencia, son los propios hablantes quienes, por razones económicas o por el estigma asociado a su lengua, deciden no transmitirla a sus hijos, convencidos de que así les abrirán mejores oportunidades. Esa elección, comprensible a título individual, tiene efectos devastadores en el plano colectivo.\nAlgunos defienden que las lenguas, como las especies, nacen y mueren de forma natural y que intentar frenar el proceso es tan inútil como costoso. Sin embargo, esta analogía resulta engañosa: a diferencia de los procesos biológicos, la extinción lingüística responde a decisiones políticas y sociales susceptibles de revertirse. El éxito de experiencias como la del galés o el hebreo moderno demuestra que la revitalización es posible cuando existe voluntad institucional y, sobre todo, un sentimiento de orgullo entre los propios hablantes.\nCabe, por último, preguntarse si la tecnología constituye una amenaza o una oportunidad. Si bien los gigantes digitales priorizan un puñado de idiomas, las herramientas de grabación y documentación abaratan el registro de lenguas que antes dependían de unos pocos ancianos. La clave estará en que estas herramientas se pongan al servicio de las comunidades y no de intereses ajenos a ellas.",
+   "question_text": "¿Cuál es la actitud del autor hacia la tecnología?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Totalmente negativa"
+    },
+    {
+     "id": "b",
+     "text": "Indiferente"
+    },
+    {
+     "id": "c",
+     "text": "Totalmente positiva"
+    },
+    {
+     "id": "d",
+     "text": "Matizada: puede ser amenaza u oportunidad según su uso"
+    }
+   ],
+   "correct": "d",
+   "explanation": "El autor condiciona su utilidad a que sirva a las comunidades.",
+   "topic_tag": "attitude"
+  },
+  {
+   "position": 38,
+   "category": "reading",
+   "group": "r5",
+   "group_title": "Tarea 5: Un ensayo sobre el patrimonio lingüístico (C1)",
+   "passage": "Resulta paradójico que, en una época de comunicación global sin precedentes, la diversidad lingüística del planeta se esté reduciendo a un ritmo alarmante. Los lingüistas estiman que, de las aproximadamente siete mil lenguas existentes, casi la mitad podría desaparecer antes de que acabe el siglo. Detrás de cada cifra hay comunidades enteras cuya memoria colectiva, sus saberes sobre el entorno y su forma de interpretar la realidad dependen del idioma que las articula.\nSuele atribuirse esta pérdida a la presión de las lenguas mayoritarias, pero el fenómeno es más complejo. Con frecuencia, son los propios hablantes quienes, por razones económicas o por el estigma asociado a su lengua, deciden no transmitirla a sus hijos, convencidos de que así les abrirán mejores oportunidades. Esa elección, comprensible a título individual, tiene efectos devastadores en el plano colectivo.\nAlgunos defienden que las lenguas, como las especies, nacen y mueren de forma natural y que intentar frenar el proceso es tan inútil como costoso. Sin embargo, esta analogía resulta engañosa: a diferencia de los procesos biológicos, la extinción lingüística responde a decisiones políticas y sociales susceptibles de revertirse. El éxito de experiencias como la del galés o el hebreo moderno demuestra que la revitalización es posible cuando existe voluntad institucional y, sobre todo, un sentimiento de orgullo entre los propios hablantes.\nCabe, por último, preguntarse si la tecnología constituye una amenaza o una oportunidad. Si bien los gigantes digitales priorizan un puñado de idiomas, las herramientas de grabación y documentación abaratan el registro de lenguas que antes dependían de unos pocos ancianos. La clave estará en que estas herramientas se pongan al servicio de las comunidades y no de intereses ajenos a ellas.",
+   "question_text": "¿Cuál es la idea principal del texto?",
+   "options": [
+    {
+     "id": "a",
+     "text": "La pérdida de lenguas es reversible y depende de decisiones sociales y del orgullo de las comunidades."
+    },
+    {
+     "id": "b",
+     "text": "La tecnología destruye idiomas."
+    },
+    {
+     "id": "c",
+     "text": "Las lenguas mayoritarias son mejores."
+    },
+    {
+     "id": "d",
+     "text": "Hay demasiadas lenguas."
+    }
+   ],
+   "correct": "a",
+   "explanation": "Resume causas, analogía errónea y soluciones.",
+   "topic_tag": "main_idea"
+  },
+  {
+   "position": 39,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "Tarea 1: Diálogos breves (A1)",
+   "passage": "Diálogo 1. Hombre: ¿Cómo te llamas? Mujer: Me llamo Carmen. Hombre: ¿De dónde eres? Mujer: Soy de Sevilla.\nDiálogo 2. Mujer: ¿Qué hora es? Hombre: Son las cinco y media. Mujer: Gracias. Tengo clase a las seis.\nDiálogo 3. Hombre: Quiero un café y un bocadillo de jamón. Camarera: Son cuatro euros con cincuenta.\nDiálogo 4. Mujer: ¿Dónde está la farmacia? Hombre: Está al lado del supermercado, a la derecha.\nDiálogo 5. Hombre: ¿Qué haces el sábado? Mujer: Voy al cine con mi hermano. Hombre: ¿A qué hora? Mujer: A las ocho.",
+   "question_text": "Diálogo 1: ¿De dónde es Carmen?",
+   "options": [
+    {
+     "id": "a",
+     "text": "De Sevilla"
+    },
+    {
+     "id": "b",
+     "text": "De Madrid"
+    },
+    {
+     "id": "c",
+     "text": "De Valencia"
+    },
+    {
+     "id": "d",
+     "text": "De Bilbao"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Carmen dice que es de Sevilla.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 40,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "Tarea 1: Diálogos breves (A1)",
+   "passage": "Diálogo 1. Hombre: ¿Cómo te llamas? Mujer: Me llamo Carmen. Hombre: ¿De dónde eres? Mujer: Soy de Sevilla.\nDiálogo 2. Mujer: ¿Qué hora es? Hombre: Son las cinco y media. Mujer: Gracias. Tengo clase a las seis.\nDiálogo 3. Hombre: Quiero un café y un bocadillo de jamón. Camarera: Son cuatro euros con cincuenta.\nDiálogo 4. Mujer: ¿Dónde está la farmacia? Hombre: Está al lado del supermercado, a la derecha.\nDiálogo 5. Hombre: ¿Qué haces el sábado? Mujer: Voy al cine con mi hermano. Hombre: ¿A qué hora? Mujer: A las ocho.",
+   "question_text": "Diálogo 2: ¿A qué hora tiene clase la mujer?",
+   "options": [
+    {
+     "id": "a",
+     "text": "A las cinco"
+    },
+    {
+     "id": "b",
+     "text": "A las seis"
+    },
+    {
+     "id": "c",
+     "text": "A las cinco y media"
+    },
+    {
+     "id": "d",
+     "text": "A las siete"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Ella tiene clase a las seis.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 41,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "Tarea 1: Diálogos breves (A1)",
+   "passage": "Diálogo 1. Hombre: ¿Cómo te llamas? Mujer: Me llamo Carmen. Hombre: ¿De dónde eres? Mujer: Soy de Sevilla.\nDiálogo 2. Mujer: ¿Qué hora es? Hombre: Son las cinco y media. Mujer: Gracias. Tengo clase a las seis.\nDiálogo 3. Hombre: Quiero un café y un bocadillo de jamón. Camarera: Son cuatro euros con cincuenta.\nDiálogo 4. Mujer: ¿Dónde está la farmacia? Hombre: Está al lado del supermercado, a la derecha.\nDiálogo 5. Hombre: ¿Qué haces el sábado? Mujer: Voy al cine con mi hermano. Hombre: ¿A qué hora? Mujer: A las ocho.",
+   "question_text": "Diálogo 3: ¿Cuánto cuesta el pedido?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Tres euros"
+    },
+    {
+     "id": "b",
+     "text": "Cuatro euros con cincuenta"
+    },
+    {
+     "id": "c",
+     "text": "Cinco euros"
+    },
+    {
+     "id": "d",
+     "text": "Diez euros"
+    }
+   ],
+   "correct": "b",
+   "explanation": "La camarera indica cuatro euros con cincuenta.",
+   "topic_tag": "numbers_dates"
+  },
+  {
+   "position": 42,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "Tarea 1: Diálogos breves (A1)",
+   "passage": "Diálogo 1. Hombre: ¿Cómo te llamas? Mujer: Me llamo Carmen. Hombre: ¿De dónde eres? Mujer: Soy de Sevilla.\nDiálogo 2. Mujer: ¿Qué hora es? Hombre: Son las cinco y media. Mujer: Gracias. Tengo clase a las seis.\nDiálogo 3. Hombre: Quiero un café y un bocadillo de jamón. Camarera: Son cuatro euros con cincuenta.\nDiálogo 4. Mujer: ¿Dónde está la farmacia? Hombre: Está al lado del supermercado, a la derecha.\nDiálogo 5. Hombre: ¿Qué haces el sábado? Mujer: Voy al cine con mi hermano. Hombre: ¿A qué hora? Mujer: A las ocho.",
+   "question_text": "Diálogo 4: ¿Dónde está la farmacia?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Frente al parque"
+    },
+    {
+     "id": "b",
+     "text": "Detrás del banco"
+    },
+    {
+     "id": "c",
+     "text": "Al lado del supermercado"
+    },
+    {
+     "id": "d",
+     "text": "En la esquina"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Está al lado del supermercado, a la derecha.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 43,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "Tarea 1: Diálogos breves (A1)",
+   "passage": "Diálogo 1. Hombre: ¿Cómo te llamas? Mujer: Me llamo Carmen. Hombre: ¿De dónde eres? Mujer: Soy de Sevilla.\nDiálogo 2. Mujer: ¿Qué hora es? Hombre: Son las cinco y media. Mujer: Gracias. Tengo clase a las seis.\nDiálogo 3. Hombre: Quiero un café y un bocadillo de jamón. Camarera: Son cuatro euros con cincuenta.\nDiálogo 4. Mujer: ¿Dónde está la farmacia? Hombre: Está al lado del supermercado, a la derecha.\nDiálogo 5. Hombre: ¿Qué haces el sábado? Mujer: Voy al cine con mi hermano. Hombre: ¿A qué hora? Mujer: A las ocho.",
+   "question_text": "Diálogo 5: ¿Con quién va la mujer al cine?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Con un amigo"
+    },
+    {
+     "id": "b",
+     "text": "Con su madre"
+    },
+    {
+     "id": "c",
+     "text": "Sola"
+    },
+    {
+     "id": "d",
+     "text": "Con su hermano"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Va al cine con su hermano a las ocho.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 44,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "Tarea 2: Conversación sobre una cena (A2)",
+   "passage": "Sofía: Hola, Miguel. ¿Qué tal si cenamos juntos el viernes?\nMiguel: Me encantaría, pero el viernes tengo que trabajar hasta las nueve. ¿Podemos cenar el sábado?\nSofía: El sábado voy a visitar a mis abuelos. Vuelvo por la noche, sobre las diez.\nMiguel: Entonces, ¿qué te parece el domingo? Podemos ir al restaurante italiano que abrieron cerca de mi casa.\nSofía: ¡Qué buena idea! Dicen que la pasta es riquísima. ¿Reservo yo?\nMiguel: No te preocupes, reservo yo. ¿A las ocho?\nSofía: Perfecto. Nos vemos allí.",
+   "question_text": "¿Por qué Miguel no puede cenar el viernes?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Tiene que trabajar hasta las nueve"
+    },
+    {
+     "id": "b",
+     "text": "Está enfermo"
+    },
+    {
+     "id": "c",
+     "text": "Viaja"
+    },
+    {
+     "id": "d",
+     "text": "Tiene examen"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Miguel dice que trabaja hasta las nueve.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 45,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "Tarea 2: Conversación sobre una cena (A2)",
+   "passage": "Sofía: Hola, Miguel. ¿Qué tal si cenamos juntos el viernes?\nMiguel: Me encantaría, pero el viernes tengo que trabajar hasta las nueve. ¿Podemos cenar el sábado?\nSofía: El sábado voy a visitar a mis abuelos. Vuelvo por la noche, sobre las diez.\nMiguel: Entonces, ¿qué te parece el domingo? Podemos ir al restaurante italiano que abrieron cerca de mi casa.\nSofía: ¡Qué buena idea! Dicen que la pasta es riquísima. ¿Reservo yo?\nMiguel: No te preocupes, reservo yo. ¿A las ocho?\nSofía: Perfecto. Nos vemos allí.",
+   "question_text": "¿Qué hace Sofía el sábado?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Va al cine"
+    },
+    {
+     "id": "b",
+     "text": "Visita a sus abuelos"
+    },
+    {
+     "id": "c",
+     "text": "Trabaja"
+    },
+    {
+     "id": "d",
+     "text": "Estudia"
+    }
+   ],
+   "correct": "b",
+   "explanation": "El sábado va a ver a sus abuelos.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 46,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "Tarea 2: Conversación sobre una cena (A2)",
+   "passage": "Sofía: Hola, Miguel. ¿Qué tal si cenamos juntos el viernes?\nMiguel: Me encantaría, pero el viernes tengo que trabajar hasta las nueve. ¿Podemos cenar el sábado?\nSofía: El sábado voy a visitar a mis abuelos. Vuelvo por la noche, sobre las diez.\nMiguel: Entonces, ¿qué te parece el domingo? Podemos ir al restaurante italiano que abrieron cerca de mi casa.\nSofía: ¡Qué buena idea! Dicen que la pasta es riquísima. ¿Reservo yo?\nMiguel: No te preocupes, reservo yo. ¿A las ocho?\nSofía: Perfecto. Nos vemos allí.",
+   "question_text": "¿Qué día cenan finalmente?",
+   "options": [
+    {
+     "id": "a",
+     "text": "El viernes"
+    },
+    {
+     "id": "b",
+     "text": "El sábado"
+    },
+    {
+     "id": "c",
+     "text": "El domingo"
+    },
+    {
+     "id": "d",
+     "text": "El lunes"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Acuerdan cenar el domingo.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 47,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "Tarea 2: Conversación sobre una cena (A2)",
+   "passage": "Sofía: Hola, Miguel. ¿Qué tal si cenamos juntos el viernes?\nMiguel: Me encantaría, pero el viernes tengo que trabajar hasta las nueve. ¿Podemos cenar el sábado?\nSofía: El sábado voy a visitar a mis abuelos. Vuelvo por la noche, sobre las diez.\nMiguel: Entonces, ¿qué te parece el domingo? Podemos ir al restaurante italiano que abrieron cerca de mi casa.\nSofía: ¡Qué buena idea! Dicen que la pasta es riquísima. ¿Reservo yo?\nMiguel: No te preocupes, reservo yo. ¿A las ocho?\nSofía: Perfecto. Nos vemos allí.",
+   "question_text": "¿Qué tipo de restaurante eligen?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Chino"
+    },
+    {
+     "id": "b",
+     "text": "Mexicano"
+    },
+    {
+     "id": "c",
+     "text": "Español"
+    },
+    {
+     "id": "d",
+     "text": "Italiano"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Eligen un restaurante italiano.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 48,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "Tarea 2: Conversación sobre una cena (A2)",
+   "passage": "Sofía: Hola, Miguel. ¿Qué tal si cenamos juntos el viernes?\nMiguel: Me encantaría, pero el viernes tengo que trabajar hasta las nueve. ¿Podemos cenar el sábado?\nSofía: El sábado voy a visitar a mis abuelos. Vuelvo por la noche, sobre las diez.\nMiguel: Entonces, ¿qué te parece el domingo? Podemos ir al restaurante italiano que abrieron cerca de mi casa.\nSofía: ¡Qué buena idea! Dicen que la pasta es riquísima. ¿Reservo yo?\nMiguel: No te preocupes, reservo yo. ¿A las ocho?\nSofía: Perfecto. Nos vemos allí.",
+   "question_text": "¿Quién reserva la mesa?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Miguel"
+    },
+    {
+     "id": "b",
+     "text": "Sofía"
+    },
+    {
+     "id": "c",
+     "text": "Los abuelos"
+    },
+    {
+     "id": "d",
+     "text": "Nadie"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Miguel dice que reserva él.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 49,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "Tarea 3: Entrevista a una deportista (B1)",
+   "passage": "Periodista: Hoy está con nosotros Laura Ibáñez, campeona de natación. Laura, ¿cuándo empezaste a nadar?\nLaura: A los seis años. Mi madre me apuntó a clases porque yo tenía miedo al agua. Con el tiempo, me encantó.\nPeriodista: ¿Cuántas horas entrenas al día?\nLaura: Unas cinco, divididas en dos sesiones: una por la mañana, antes de ir a la universidad, y otra por la tarde.\nPeriodista: ¿Es difícil compaginar deporte y estudios?\nLaura: Mucho. Tengo que organizarme muy bien y a veces renuncio a salir con mis amigos. Pero me compensa.\nPeriodista: ¿Qué es lo más duro de las competiciones?\nLaura: La presión. Los nervios antes de una final son enormes, aunque he aprendido a controlarlos con ejercicios de respiración.\nPeriodista: ¿Qué planes tienes para el futuro?\nLaura: Quiero participar en los próximos Juegos Olímpicos y, cuando acabe mi carrera deportiva, ser entrenadora de niños.",
+   "question_text": "¿A qué edad empezó a nadar Laura?",
+   "options": [
+    {
+     "id": "a",
+     "text": "A los tres años"
+    },
+    {
+     "id": "b",
+     "text": "A los seis años"
+    },
+    {
+     "id": "c",
+     "text": "A los diez años"
+    },
+    {
+     "id": "d",
+     "text": "A los quince años"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Empezó con seis años por consejo de su madre.",
+   "topic_tag": "numbers_dates"
+  },
+  {
+   "position": 50,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "Tarea 3: Entrevista a una deportista (B1)",
+   "passage": "Periodista: Hoy está con nosotros Laura Ibáñez, campeona de natación. Laura, ¿cuándo empezaste a nadar?\nLaura: A los seis años. Mi madre me apuntó a clases porque yo tenía miedo al agua. Con el tiempo, me encantó.\nPeriodista: ¿Cuántas horas entrenas al día?\nLaura: Unas cinco, divididas en dos sesiones: una por la mañana, antes de ir a la universidad, y otra por la tarde.\nPeriodista: ¿Es difícil compaginar deporte y estudios?\nLaura: Mucho. Tengo que organizarme muy bien y a veces renuncio a salir con mis amigos. Pero me compensa.\nPeriodista: ¿Qué es lo más duro de las competiciones?\nLaura: La presión. Los nervios antes de una final son enormes, aunque he aprendido a controlarlos con ejercicios de respiración.\nPeriodista: ¿Qué planes tienes para el futuro?\nLaura: Quiero participar en los próximos Juegos Olímpicos y, cuando acabe mi carrera deportiva, ser entrenadora de niños.",
+   "question_text": "¿Por qué la apuntó su madre a clases?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Porque era campeona"
+    },
+    {
+     "id": "b",
+     "text": "Porque tenía miedo al agua"
+    },
+    {
+     "id": "c",
+     "text": "Porque le gustaba"
+    },
+    {
+     "id": "d",
+     "text": "Por dinero"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Laura tenía miedo al agua de pequeña.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 51,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "Tarea 3: Entrevista a una deportista (B1)",
+   "passage": "Periodista: Hoy está con nosotros Laura Ibáñez, campeona de natación. Laura, ¿cuándo empezaste a nadar?\nLaura: A los seis años. Mi madre me apuntó a clases porque yo tenía miedo al agua. Con el tiempo, me encantó.\nPeriodista: ¿Cuántas horas entrenas al día?\nLaura: Unas cinco, divididas en dos sesiones: una por la mañana, antes de ir a la universidad, y otra por la tarde.\nPeriodista: ¿Es difícil compaginar deporte y estudios?\nLaura: Mucho. Tengo que organizarme muy bien y a veces renuncio a salir con mis amigos. Pero me compensa.\nPeriodista: ¿Qué es lo más duro de las competiciones?\nLaura: La presión. Los nervios antes de una final son enormes, aunque he aprendido a controlarlos con ejercicios de respiración.\nPeriodista: ¿Qué planes tienes para el futuro?\nLaura: Quiero participar en los próximos Juegos Olímpicos y, cuando acabe mi carrera deportiva, ser entrenadora de niños.",
+   "question_text": "¿Cuántas horas entrena al día?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Dos"
+    },
+    {
+     "id": "b",
+     "text": "Tres"
+    },
+    {
+     "id": "c",
+     "text": "Unas cinco"
+    },
+    {
+     "id": "d",
+     "text": "Diez"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Entrena unas cinco horas al día.",
+   "topic_tag": "numbers_dates"
+  },
+  {
+   "position": 52,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "Tarea 3: Entrevista a una deportista (B1)",
+   "passage": "Periodista: Hoy está con nosotros Laura Ibáñez, campeona de natación. Laura, ¿cuándo empezaste a nadar?\nLaura: A los seis años. Mi madre me apuntó a clases porque yo tenía miedo al agua. Con el tiempo, me encantó.\nPeriodista: ¿Cuántas horas entrenas al día?\nLaura: Unas cinco, divididas en dos sesiones: una por la mañana, antes de ir a la universidad, y otra por la tarde.\nPeriodista: ¿Es difícil compaginar deporte y estudios?\nLaura: Mucho. Tengo que organizarme muy bien y a veces renuncio a salir con mis amigos. Pero me compensa.\nPeriodista: ¿Qué es lo más duro de las competiciones?\nLaura: La presión. Los nervios antes de una final son enormes, aunque he aprendido a controlarlos con ejercicios de respiración.\nPeriodista: ¿Qué planes tienes para el futuro?\nLaura: Quiero participar en los próximos Juegos Olímpicos y, cuando acabe mi carrera deportiva, ser entrenadora de niños.",
+   "question_text": "¿A qué renuncia a veces?",
+   "options": [
+    {
+     "id": "a",
+     "text": "A estudiar"
+    },
+    {
+     "id": "b",
+     "text": "A dormir"
+    },
+    {
+     "id": "c",
+     "text": "A salir con sus amigos"
+    },
+    {
+     "id": "d",
+     "text": "A entrenar"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Para organizarse a veces no sale con amigos.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 53,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "Tarea 3: Entrevista a una deportista (B1)",
+   "passage": "Periodista: Hoy está con nosotros Laura Ibáñez, campeona de natación. Laura, ¿cuándo empezaste a nadar?\nLaura: A los seis años. Mi madre me apuntó a clases porque yo tenía miedo al agua. Con el tiempo, me encantó.\nPeriodista: ¿Cuántas horas entrenas al día?\nLaura: Unas cinco, divididas en dos sesiones: una por la mañana, antes de ir a la universidad, y otra por la tarde.\nPeriodista: ¿Es difícil compaginar deporte y estudios?\nLaura: Mucho. Tengo que organizarme muy bien y a veces renuncio a salir con mis amigos. Pero me compensa.\nPeriodista: ¿Qué es lo más duro de las competiciones?\nLaura: La presión. Los nervios antes de una final son enormes, aunque he aprendido a controlarlos con ejercicios de respiración.\nPeriodista: ¿Qué planes tienes para el futuro?\nLaura: Quiero participar en los próximos Juegos Olímpicos y, cuando acabe mi carrera deportiva, ser entrenadora de niños.",
+   "question_text": "¿Cómo controla los nervios?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Con música"
+    },
+    {
+     "id": "b",
+     "text": "Con medicamentos"
+    },
+    {
+     "id": "c",
+     "text": "Con deporte extra"
+    },
+    {
+     "id": "d",
+     "text": "Con ejercicios de respiración"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Lo ha aprendido con ejercicios de respiración.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 54,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "Tarea 3: Entrevista a una deportista (B1)",
+   "passage": "Periodista: Hoy está con nosotros Laura Ibáñez, campeona de natación. Laura, ¿cuándo empezaste a nadar?\nLaura: A los seis años. Mi madre me apuntó a clases porque yo tenía miedo al agua. Con el tiempo, me encantó.\nPeriodista: ¿Cuántas horas entrenas al día?\nLaura: Unas cinco, divididas en dos sesiones: una por la mañana, antes de ir a la universidad, y otra por la tarde.\nPeriodista: ¿Es difícil compaginar deporte y estudios?\nLaura: Mucho. Tengo que organizarme muy bien y a veces renuncio a salir con mis amigos. Pero me compensa.\nPeriodista: ¿Qué es lo más duro de las competiciones?\nLaura: La presión. Los nervios antes de una final son enormes, aunque he aprendido a controlarlos con ejercicios de respiración.\nPeriodista: ¿Qué planes tienes para el futuro?\nLaura: Quiero participar en los próximos Juegos Olímpicos y, cuando acabe mi carrera deportiva, ser entrenadora de niños.",
+   "question_text": "¿Qué quiere hacer en el futuro?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Participar en los Juegos Olímpicos y ser entrenadora de niños"
+    },
+    {
+     "id": "b",
+     "text": "Dejar la natación"
+    },
+    {
+     "id": "c",
+     "text": "Viajar"
+    },
+    {
+     "id": "d",
+     "text": "Abrir un negocio"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Menciona ambos objetivos.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 55,
+   "category": "listening",
+   "group": "l4",
+   "group_title": "Tarea 4: Programa de radio sobre hábitos digitales (B2)",
+   "passage": "Locutora: Buenas tardes. Hoy hablamos sobre el uso del teléfono móvil. Según un estudio reciente, los españoles revisamos el móvil una media de cincuenta y ocho veces al día, y más de un tercio lo hace nada más despertarse. Los psicólogos advierten de que esta costumbre puede aumentar la ansiedad y dificultar la concentración.\nInvitado: Es cierto. El problema no es el móvil en sí, sino la forma en que lo usamos. Muchas aplicaciones están diseñadas para captar nuestra atención con notificaciones constantes, lo que nos genera una sensación de urgencia.\nLocutora: ¿Qué podemos hacer?\nInvitado: Primero, desactivar las notificaciones que no son esenciales. Segundo, establecer momentos sin pantalla, por ejemplo, durante las comidas. Y tercero, no llevar el móvil al dormitorio. Quienes lo hacen reportan que duermen mejor en pocas semanas.\nLocutora: ¿Y los niños?\nInvitado: Es fundamental dar ejemplo. Si ven a los padres pendientes del teléfono, difícilmente aceptarán límites. Lo ideal es acordar juntos normas claras y razonables.",
+   "question_text": "¿Cuántas veces al día revisan el móvil los españoles?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Cincuenta y ocho de media"
+    },
+    {
+     "id": "b",
+     "text": "Diez"
+    },
+    {
+     "id": "c",
+     "text": "Cien"
+    },
+    {
+     "id": "d",
+     "text": "Cinco"
+    }
+   ],
+   "correct": "a",
+   "explanation": "El estudio da esa cifra media.",
+   "topic_tag": "numbers_dates"
+  },
+  {
+   "position": 56,
+   "category": "listening",
+   "group": "l4",
+   "group_title": "Tarea 4: Programa de radio sobre hábitos digitales (B2)",
+   "passage": "Locutora: Buenas tardes. Hoy hablamos sobre el uso del teléfono móvil. Según un estudio reciente, los españoles revisamos el móvil una media de cincuenta y ocho veces al día, y más de un tercio lo hace nada más despertarse. Los psicólogos advierten de que esta costumbre puede aumentar la ansiedad y dificultar la concentración.\nInvitado: Es cierto. El problema no es el móvil en sí, sino la forma en que lo usamos. Muchas aplicaciones están diseñadas para captar nuestra atención con notificaciones constantes, lo que nos genera una sensación de urgencia.\nLocutora: ¿Qué podemos hacer?\nInvitado: Primero, desactivar las notificaciones que no son esenciales. Segundo, establecer momentos sin pantalla, por ejemplo, durante las comidas. Y tercero, no llevar el móvil al dormitorio. Quienes lo hacen reportan que duermen mejor en pocas semanas.\nLocutora: ¿Y los niños?\nInvitado: Es fundamental dar ejemplo. Si ven a los padres pendientes del teléfono, difícilmente aceptarán límites. Lo ideal es acordar juntos normas claras y razonables.",
+   "question_text": "¿Qué proporción lo revisa al despertarse?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Casi nadie"
+    },
+    {
+     "id": "b",
+     "text": "Más de un tercio"
+    },
+    {
+     "id": "c",
+     "text": "La mitad"
+    },
+    {
+     "id": "d",
+     "text": "Un diez por ciento"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Más de un tercio mira el móvil al despertar.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 57,
+   "category": "listening",
+   "group": "l4",
+   "group_title": "Tarea 4: Programa de radio sobre hábitos digitales (B2)",
+   "passage": "Locutora: Buenas tardes. Hoy hablamos sobre el uso del teléfono móvil. Según un estudio reciente, los españoles revisamos el móvil una media de cincuenta y ocho veces al día, y más de un tercio lo hace nada más despertarse. Los psicólogos advierten de que esta costumbre puede aumentar la ansiedad y dificultar la concentración.\nInvitado: Es cierto. El problema no es el móvil en sí, sino la forma en que lo usamos. Muchas aplicaciones están diseñadas para captar nuestra atención con notificaciones constantes, lo que nos genera una sensación de urgencia.\nLocutora: ¿Qué podemos hacer?\nInvitado: Primero, desactivar las notificaciones que no son esenciales. Segundo, establecer momentos sin pantalla, por ejemplo, durante las comidas. Y tercero, no llevar el móvil al dormitorio. Quienes lo hacen reportan que duermen mejor en pocas semanas.\nLocutora: ¿Y los niños?\nInvitado: Es fundamental dar ejemplo. Si ven a los padres pendientes del teléfono, difícilmente aceptarán límites. Lo ideal es acordar juntos normas claras y razonables.",
+   "question_text": "¿Qué advierten los psicólogos?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Que mejora la memoria"
+    },
+    {
+     "id": "b",
+     "text": "Que no tiene efectos"
+    },
+    {
+     "id": "c",
+     "text": "Que puede aumentar la ansiedad y dificultar la concentración"
+    },
+    {
+     "id": "d",
+     "text": "Que da energía"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Advierten de efectos negativos.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 58,
+   "category": "listening",
+   "group": "l4",
+   "group_title": "Tarea 4: Programa de radio sobre hábitos digitales (B2)",
+   "passage": "Locutora: Buenas tardes. Hoy hablamos sobre el uso del teléfono móvil. Según un estudio reciente, los españoles revisamos el móvil una media de cincuenta y ocho veces al día, y más de un tercio lo hace nada más despertarse. Los psicólogos advierten de que esta costumbre puede aumentar la ansiedad y dificultar la concentración.\nInvitado: Es cierto. El problema no es el móvil en sí, sino la forma en que lo usamos. Muchas aplicaciones están diseñadas para captar nuestra atención con notificaciones constantes, lo que nos genera una sensación de urgencia.\nLocutora: ¿Qué podemos hacer?\nInvitado: Primero, desactivar las notificaciones que no son esenciales. Segundo, establecer momentos sin pantalla, por ejemplo, durante las comidas. Y tercero, no llevar el móvil al dormitorio. Quienes lo hacen reportan que duermen mejor en pocas semanas.\nLocutora: ¿Y los niños?\nInvitado: Es fundamental dar ejemplo. Si ven a los padres pendientes del teléfono, difícilmente aceptarán límites. Lo ideal es acordar juntos normas claras y razonables.",
+   "question_text": "¿Qué diseño tienen muchas aplicaciones?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Son gratuitas"
+    },
+    {
+     "id": "b",
+     "text": "Son aburridas"
+    },
+    {
+     "id": "c",
+     "text": "Son lentas"
+    },
+    {
+     "id": "d",
+     "text": "Captan la atención con notificaciones constantes"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Generan una sensación de urgencia.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 59,
+   "category": "listening",
+   "group": "l4",
+   "group_title": "Tarea 4: Programa de radio sobre hábitos digitales (B2)",
+   "passage": "Locutora: Buenas tardes. Hoy hablamos sobre el uso del teléfono móvil. Según un estudio reciente, los españoles revisamos el móvil una media de cincuenta y ocho veces al día, y más de un tercio lo hace nada más despertarse. Los psicólogos advierten de que esta costumbre puede aumentar la ansiedad y dificultar la concentración.\nInvitado: Es cierto. El problema no es el móvil en sí, sino la forma en que lo usamos. Muchas aplicaciones están diseñadas para captar nuestra atención con notificaciones constantes, lo que nos genera una sensación de urgencia.\nLocutora: ¿Qué podemos hacer?\nInvitado: Primero, desactivar las notificaciones que no son esenciales. Segundo, establecer momentos sin pantalla, por ejemplo, durante las comidas. Y tercero, no llevar el móvil al dormitorio. Quienes lo hacen reportan que duermen mejor en pocas semanas.\nLocutora: ¿Y los niños?\nInvitado: Es fundamental dar ejemplo. Si ven a los padres pendientes del teléfono, difícilmente aceptarán límites. Lo ideal es acordar juntos normas claras y razonables.",
+   "question_text": "¿Qué recomienda el invitado respecto al dormitorio?",
+   "options": [
+    {
+     "id": "a",
+     "text": "No llevar el móvil"
+    },
+    {
+     "id": "b",
+     "text": "Llevar dos móviles"
+    },
+    {
+     "id": "c",
+     "text": "Usar el móvil de noche"
+    },
+    {
+     "id": "d",
+     "text": "Cargarlo bajo la almohada"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Quienes lo dejan fuera duermen mejor.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 60,
+   "category": "listening",
+   "group": "l4",
+   "group_title": "Tarea 4: Programa de radio sobre hábitos digitales (B2)",
+   "passage": "Locutora: Buenas tardes. Hoy hablamos sobre el uso del teléfono móvil. Según un estudio reciente, los españoles revisamos el móvil una media de cincuenta y ocho veces al día, y más de un tercio lo hace nada más despertarse. Los psicólogos advierten de que esta costumbre puede aumentar la ansiedad y dificultar la concentración.\nInvitado: Es cierto. El problema no es el móvil en sí, sino la forma en que lo usamos. Muchas aplicaciones están diseñadas para captar nuestra atención con notificaciones constantes, lo que nos genera una sensación de urgencia.\nLocutora: ¿Qué podemos hacer?\nInvitado: Primero, desactivar las notificaciones que no son esenciales. Segundo, establecer momentos sin pantalla, por ejemplo, durante las comidas. Y tercero, no llevar el móvil al dormitorio. Quienes lo hacen reportan que duermen mejor en pocas semanas.\nLocutora: ¿Y los niños?\nInvitado: Es fundamental dar ejemplo. Si ven a los padres pendientes del teléfono, difícilmente aceptarán límites. Lo ideal es acordar juntos normas claras y razonables.",
+   "question_text": "¿Qué es fundamental con los niños?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Prohibir el móvil"
+    },
+    {
+     "id": "b",
+     "text": "Dar ejemplo y acordar normas claras"
+    },
+    {
+     "id": "c",
+     "text": "Darles uno"
+    },
+    {
+     "id": "d",
+     "text": "Ignorar el tema"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Si ven a los padres pendientes, no aceptan límites.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 61,
+   "category": "listening",
+   "group": "l5",
+   "group_title": "Tarea 5: Presentación sobre el reciclaje (B2)",
+   "passage": "Buenos días a todos. Mi charla de hoy trata sobre el reciclaje de plásticos. Cada español genera al año unos treinta y cuatro kilos de residuos plásticos de envases, y menos de la mitad se recicla de forma efectiva. Muchas personas creen que, con tirar el envase al contenedor amarillo, el problema está resuelto, pero no siempre es así.\nEl primer obstáculo es la contaminación de los envases: si un yogur todavía tiene restos, puede estropear toda una partida. Por eso conviene enjuagar los envases antes de depositarlos. El segundo es la variedad de materiales: existen decenas de tipos de plástico, y algunos no son reciclables con las tecnologías actuales.\n¿Qué podemos hacer? La mejor opción es reducir. Comprar a granel, usar bolsas reutilizables y evitar productos con envases innecesarios. En segundo lugar, reutilizar: un frasco de cristal puede servir para guardar alimentos durante años. Y solo después, reciclar.\nPara terminar, quiero destacar el papel de las empresas. Algunas ya están diseñando envases con un único material, más fáciles de reciclar. Sin embargo, el cambio será lento si los consumidores no lo exigen. Gracias por su atención.",
+   "question_text": "¿Cuántos kilos de envases plásticos genera cada español al año?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Unos treinta y cuatro"
+    },
+    {
+     "id": "b",
+     "text": "Unos tres"
+    },
+    {
+     "id": "c",
+     "text": "Unos cien"
+    },
+    {
+     "id": "d",
+     "text": "Unos mil"
+    }
+   ],
+   "correct": "a",
+   "explanation": "La cifra mencionada es de treinta y cuatro kilos.",
+   "topic_tag": "numbers_dates"
+  },
+  {
+   "position": 62,
+   "category": "listening",
+   "group": "l5",
+   "group_title": "Tarea 5: Presentación sobre el reciclaje (B2)",
+   "passage": "Buenos días a todos. Mi charla de hoy trata sobre el reciclaje de plásticos. Cada español genera al año unos treinta y cuatro kilos de residuos plásticos de envases, y menos de la mitad se recicla de forma efectiva. Muchas personas creen que, con tirar el envase al contenedor amarillo, el problema está resuelto, pero no siempre es así.\nEl primer obstáculo es la contaminación de los envases: si un yogur todavía tiene restos, puede estropear toda una partida. Por eso conviene enjuagar los envases antes de depositarlos. El segundo es la variedad de materiales: existen decenas de tipos de plástico, y algunos no son reciclables con las tecnologías actuales.\n¿Qué podemos hacer? La mejor opción es reducir. Comprar a granel, usar bolsas reutilizables y evitar productos con envases innecesarios. En segundo lugar, reutilizar: un frasco de cristal puede servir para guardar alimentos durante años. Y solo después, reciclar.\nPara terminar, quiero destacar el papel de las empresas. Algunas ya están diseñando envases con un único material, más fáciles de reciclar. Sin embargo, el cambio será lento si los consumidores no lo exigen. Gracias por su atención.",
+   "question_text": "¿Qué proporción se recicla efectivamente?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Casi todo"
+    },
+    {
+     "id": "b",
+     "text": "Todo"
+    },
+    {
+     "id": "c",
+     "text": "Menos de la mitad"
+    },
+    {
+     "id": "d",
+     "text": "Un noventa por ciento"
+    }
+   ],
+   "correct": "c",
+   "explanation": "El hablante dice que menos de la mitad.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 63,
+   "category": "listening",
+   "group": "l5",
+   "group_title": "Tarea 5: Presentación sobre el reciclaje (B2)",
+   "passage": "Buenos días a todos. Mi charla de hoy trata sobre el reciclaje de plásticos. Cada español genera al año unos treinta y cuatro kilos de residuos plásticos de envases, y menos de la mitad se recicla de forma efectiva. Muchas personas creen que, con tirar el envase al contenedor amarillo, el problema está resuelto, pero no siempre es así.\nEl primer obstáculo es la contaminación de los envases: si un yogur todavía tiene restos, puede estropear toda una partida. Por eso conviene enjuagar los envases antes de depositarlos. El segundo es la variedad de materiales: existen decenas de tipos de plástico, y algunos no son reciclables con las tecnologías actuales.\n¿Qué podemos hacer? La mejor opción es reducir. Comprar a granel, usar bolsas reutilizables y evitar productos con envases innecesarios. En segundo lugar, reutilizar: un frasco de cristal puede servir para guardar alimentos durante años. Y solo después, reciclar.\nPara terminar, quiero destacar el papel de las empresas. Algunas ya están diseñando envases con un único material, más fáciles de reciclar. Sin embargo, el cambio será lento si los consumidores no lo exigen. Gracias por su atención.",
+   "question_text": "¿Qué puede ocurrir con un yogur con restos?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Se recicla mejor"
+    },
+    {
+     "id": "b",
+     "text": "No pasa nada"
+    },
+    {
+     "id": "c",
+     "text": "Se compra más"
+    },
+    {
+     "id": "d",
+     "text": "Puede estropear toda una partida"
+    }
+   ],
+   "correct": "d",
+   "explanation": "La contaminación afecta al lote entero.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 64,
+   "category": "listening",
+   "group": "l5",
+   "group_title": "Tarea 5: Presentación sobre el reciclaje (B2)",
+   "passage": "Buenos días a todos. Mi charla de hoy trata sobre el reciclaje de plásticos. Cada español genera al año unos treinta y cuatro kilos de residuos plásticos de envases, y menos de la mitad se recicla de forma efectiva. Muchas personas creen que, con tirar el envase al contenedor amarillo, el problema está resuelto, pero no siempre es así.\nEl primer obstáculo es la contaminación de los envases: si un yogur todavía tiene restos, puede estropear toda una partida. Por eso conviene enjuagar los envases antes de depositarlos. El segundo es la variedad de materiales: existen decenas de tipos de plástico, y algunos no son reciclables con las tecnologías actuales.\n¿Qué podemos hacer? La mejor opción es reducir. Comprar a granel, usar bolsas reutilizables y evitar productos con envases innecesarios. En segundo lugar, reutilizar: un frasco de cristal puede servir para guardar alimentos durante años. Y solo después, reciclar.\nPara terminar, quiero destacar el papel de las empresas. Algunas ya están diseñando envases con un único material, más fáciles de reciclar. Sin embargo, el cambio será lento si los consumidores no lo exigen. Gracias por su atención.",
+   "question_text": "¿Cuál es la mejor opción según el hablante?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Reducir el consumo de plástico"
+    },
+    {
+     "id": "b",
+     "text": "Reciclar todo"
+    },
+    {
+     "id": "c",
+     "text": "Quemar los envases"
+    },
+    {
+     "id": "d",
+     "text": "Tirarlos"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Dice que la mejor opción es reducir.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 65,
+   "category": "listening",
+   "group": "l5",
+   "group_title": "Tarea 5: Presentación sobre el reciclaje (B2)",
+   "passage": "Buenos días a todos. Mi charla de hoy trata sobre el reciclaje de plásticos. Cada español genera al año unos treinta y cuatro kilos de residuos plásticos de envases, y menos de la mitad se recicla de forma efectiva. Muchas personas creen que, con tirar el envase al contenedor amarillo, el problema está resuelto, pero no siempre es así.\nEl primer obstáculo es la contaminación de los envases: si un yogur todavía tiene restos, puede estropear toda una partida. Por eso conviene enjuagar los envases antes de depositarlos. El segundo es la variedad de materiales: existen decenas de tipos de plástico, y algunos no son reciclables con las tecnologías actuales.\n¿Qué podemos hacer? La mejor opción es reducir. Comprar a granel, usar bolsas reutilizables y evitar productos con envases innecesarios. En segundo lugar, reutilizar: un frasco de cristal puede servir para guardar alimentos durante años. Y solo después, reciclar.\nPara terminar, quiero destacar el papel de las empresas. Algunas ya están diseñando envases con un único material, más fáciles de reciclar. Sin embargo, el cambio será lento si los consumidores no lo exigen. Gracias por su atención.",
+   "question_text": "¿Para qué puede servir un frasco de cristal?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Para venderlo"
+    },
+    {
+     "id": "b",
+     "text": "Para guardar alimentos durante años"
+    },
+    {
+     "id": "c",
+     "text": "Para jugar"
+    },
+    {
+     "id": "d",
+     "text": "Para tirarlo"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Reutilizar es la segunda opción.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 66,
+   "category": "listening",
+   "group": "l5",
+   "group_title": "Tarea 5: Presentación sobre el reciclaje (B2)",
+   "passage": "Buenos días a todos. Mi charla de hoy trata sobre el reciclaje de plásticos. Cada español genera al año unos treinta y cuatro kilos de residuos plásticos de envases, y menos de la mitad se recicla de forma efectiva. Muchas personas creen que, con tirar el envase al contenedor amarillo, el problema está resuelto, pero no siempre es así.\nEl primer obstáculo es la contaminación de los envases: si un yogur todavía tiene restos, puede estropear toda una partida. Por eso conviene enjuagar los envases antes de depositarlos. El segundo es la variedad de materiales: existen decenas de tipos de plástico, y algunos no son reciclables con las tecnologías actuales.\n¿Qué podemos hacer? La mejor opción es reducir. Comprar a granel, usar bolsas reutilizables y evitar productos con envases innecesarios. En segundo lugar, reutilizar: un frasco de cristal puede servir para guardar alimentos durante años. Y solo después, reciclar.\nPara terminar, quiero destacar el papel de las empresas. Algunas ya están diseñando envases con un único material, más fáciles de reciclar. Sin embargo, el cambio será lento si los consumidores no lo exigen. Gracias por su atención.",
+   "question_text": "¿Qué están haciendo algunas empresas?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Subir precios"
+    },
+    {
+     "id": "b",
+     "text": "Cerrar fábricas"
+    },
+    {
+     "id": "c",
+     "text": "Diseñar envases con un único material"
+    },
+    {
+     "id": "d",
+     "text": "Eliminar productos"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Así será más fácil reciclarlos.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 67,
+   "category": "listening",
+   "group": "l5",
+   "group_title": "Tarea 5: Presentación sobre el reciclaje (B2)",
+   "passage": "Buenos días a todos. Mi charla de hoy trata sobre el reciclaje de plásticos. Cada español genera al año unos treinta y cuatro kilos de residuos plásticos de envases, y menos de la mitad se recicla de forma efectiva. Muchas personas creen que, con tirar el envase al contenedor amarillo, el problema está resuelto, pero no siempre es así.\nEl primer obstáculo es la contaminación de los envases: si un yogur todavía tiene restos, puede estropear toda una partida. Por eso conviene enjuagar los envases antes de depositarlos. El segundo es la variedad de materiales: existen decenas de tipos de plástico, y algunos no son reciclables con las tecnologías actuales.\n¿Qué podemos hacer? La mejor opción es reducir. Comprar a granel, usar bolsas reutilizables y evitar productos con envases innecesarios. En segundo lugar, reutilizar: un frasco de cristal puede servir para guardar alimentos durante años. Y solo después, reciclar.\nPara terminar, quiero destacar el papel de las empresas. Algunas ya están diseñando envases con un único material, más fáciles de reciclar. Sin embargo, el cambio será lento si los consumidores no lo exigen. Gracias por su atención.",
+   "question_text": "¿Cuándo será lento el cambio?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Si hay menos plástico"
+    },
+    {
+     "id": "b",
+     "text": "Si hay más contenedores"
+    },
+    {
+     "id": "c",
+     "text": "Si baja el precio"
+    },
+    {
+     "id": "d",
+     "text": "Si los consumidores no lo exigen"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Lo dice en su conclusión.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 68,
+   "category": "listening",
+   "group": "l5",
+   "group_title": "Tarea 5: Presentación sobre el reciclaje (B2)",
+   "passage": "Buenos días a todos. Mi charla de hoy trata sobre el reciclaje de plásticos. Cada español genera al año unos treinta y cuatro kilos de residuos plásticos de envases, y menos de la mitad se recicla de forma efectiva. Muchas personas creen que, con tirar el envase al contenedor amarillo, el problema está resuelto, pero no siempre es así.\nEl primer obstáculo es la contaminación de los envases: si un yogur todavía tiene restos, puede estropear toda una partida. Por eso conviene enjuagar los envases antes de depositarlos. El segundo es la variedad de materiales: existen decenas de tipos de plástico, y algunos no son reciclables con las tecnologías actuales.\n¿Qué podemos hacer? La mejor opción es reducir. Comprar a granel, usar bolsas reutilizables y evitar productos con envases innecesarios. En segundo lugar, reutilizar: un frasco de cristal puede servir para guardar alimentos durante años. Y solo después, reciclar.\nPara terminar, quiero destacar el papel de las empresas. Algunas ya están diseñando envases con un único material, más fáciles de reciclar. Sin embargo, el cambio será lento si los consumidores no lo exigen. Gracias por su atención.",
+   "question_text": "¿Cuál es la idea principal de la presentación?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Conviene reducir y reutilizar antes de reciclar"
+    },
+    {
+     "id": "b",
+     "text": "Reciclar es suficiente"
+    },
+    {
+     "id": "c",
+     "text": "El plástico no contamina"
+    },
+    {
+     "id": "d",
+     "text": "Los contenedores son inútiles"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Presenta reducir, reutilizar y reciclar en orden.",
+   "topic_tag": "main_idea"
+  },
+  {
+   "position": 69,
+   "category": "listening",
+   "group": "l6",
+   "group_title": "Tarea 6: Conferencia sobre la ciudad y la naturaleza (C1)",
+   "passage": "Buenas tardes. Voy a plantear una pregunta que ha ocupado a urbanistas durante décadas: ¿pueden las ciudades ser verdaderamente sostenibles? Durante el siglo veinte, el crecimiento urbano se concibió como una expansión continua, con barrios cada vez más dispersos y dependientes del automóvil. Hoy sabemos que ese modelo es insostenible tanto en términos ambientales como sociales.\nFrente a él, ha surgido el concepto de ciudad compacta, en la que los servicios básicos se encuentran a una distancia razonable a pie. Los defensores de este modelo señalan que reduce las emisiones, fomenta la vida comunitaria y permite aprovechar mejor las infraestructuras. Sin embargo, tiene detractores, que advierten de que la densidad excesiva puede encarecer la vivienda y deteriorar la calidad de vida si no se acompaña de espacios verdes suficientes.\nEs aquí donde interviene la llamada infraestructura verde: parques, tejados vegetales y corredores ecológicos que no solo embellecen, sino que regulan la temperatura, absorben agua de lluvia y favorecen la biodiversidad. Los estudios demuestran que los barrios con más arbolado tienen temperaturas hasta cinco grados inferiores en verano.\nAhora bien, los beneficios no se reparten de manera uniforme. A menudo, las zonas verdes se concentran en barrios acomodados, lo que genera una forma de desigualdad ambiental. Por ello, cualquier estrategia seria debe garantizar un acceso equitativo. En definitiva, la sostenibilidad urbana no es una cuestión meramente técnica, sino también política y social.",
+   "question_text": "¿Cómo se concibió el crecimiento urbano durante el siglo veinte?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Como una concentración"
+    },
+    {
+     "id": "b",
+     "text": "Como una expansión continua dependiente del automóvil"
+    },
+    {
+     "id": "c",
+     "text": "Como un retorno al campo"
+    },
+    {
+     "id": "d",
+     "text": "Como un modelo comunitario"
+    }
+   ],
+   "correct": "b",
+   "explanation": "El orador describe barrios dispersos y dependientes del coche.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 70,
+   "category": "listening",
+   "group": "l6",
+   "group_title": "Tarea 6: Conferencia sobre la ciudad y la naturaleza (C1)",
+   "passage": "Buenas tardes. Voy a plantear una pregunta que ha ocupado a urbanistas durante décadas: ¿pueden las ciudades ser verdaderamente sostenibles? Durante el siglo veinte, el crecimiento urbano se concibió como una expansión continua, con barrios cada vez más dispersos y dependientes del automóvil. Hoy sabemos que ese modelo es insostenible tanto en términos ambientales como sociales.\nFrente a él, ha surgido el concepto de ciudad compacta, en la que los servicios básicos se encuentran a una distancia razonable a pie. Los defensores de este modelo señalan que reduce las emisiones, fomenta la vida comunitaria y permite aprovechar mejor las infraestructuras. Sin embargo, tiene detractores, que advierten de que la densidad excesiva puede encarecer la vivienda y deteriorar la calidad de vida si no se acompaña de espacios verdes suficientes.\nEs aquí donde interviene la llamada infraestructura verde: parques, tejados vegetales y corredores ecológicos que no solo embellecen, sino que regulan la temperatura, absorben agua de lluvia y favorecen la biodiversidad. Los estudios demuestran que los barrios con más arbolado tienen temperaturas hasta cinco grados inferiores en verano.\nAhora bien, los beneficios no se reparten de manera uniforme. A menudo, las zonas verdes se concentran en barrios acomodados, lo que genera una forma de desigualdad ambiental. Por ello, cualquier estrategia seria debe garantizar un acceso equitativo. En definitiva, la sostenibilidad urbana no es una cuestión meramente técnica, sino también política y social.",
+   "question_text": "¿Qué caracteriza a la ciudad compacta?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Hay pocos edificios"
+    },
+    {
+     "id": "b",
+     "text": "Hay más autopistas"
+    },
+    {
+     "id": "c",
+     "text": "Los servicios básicos están a una distancia razonable a pie"
+    },
+    {
+     "id": "d",
+     "text": "No hay parques"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Es el modelo de servicios cercanos.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 71,
+   "category": "listening",
+   "group": "l6",
+   "group_title": "Tarea 6: Conferencia sobre la ciudad y la naturaleza (C1)",
+   "passage": "Buenas tardes. Voy a plantear una pregunta que ha ocupado a urbanistas durante décadas: ¿pueden las ciudades ser verdaderamente sostenibles? Durante el siglo veinte, el crecimiento urbano se concibió como una expansión continua, con barrios cada vez más dispersos y dependientes del automóvil. Hoy sabemos que ese modelo es insostenible tanto en términos ambientales como sociales.\nFrente a él, ha surgido el concepto de ciudad compacta, en la que los servicios básicos se encuentran a una distancia razonable a pie. Los defensores de este modelo señalan que reduce las emisiones, fomenta la vida comunitaria y permite aprovechar mejor las infraestructuras. Sin embargo, tiene detractores, que advierten de que la densidad excesiva puede encarecer la vivienda y deteriorar la calidad de vida si no se acompaña de espacios verdes suficientes.\nEs aquí donde interviene la llamada infraestructura verde: parques, tejados vegetales y corredores ecológicos que no solo embellecen, sino que regulan la temperatura, absorben agua de lluvia y favorecen la biodiversidad. Los estudios demuestran que los barrios con más arbolado tienen temperaturas hasta cinco grados inferiores en verano.\nAhora bien, los beneficios no se reparten de manera uniforme. A menudo, las zonas verdes se concentran en barrios acomodados, lo que genera una forma de desigualdad ambiental. Por ello, cualquier estrategia seria debe garantizar un acceso equitativo. En definitiva, la sostenibilidad urbana no es una cuestión meramente técnica, sino también política y social.",
+   "question_text": "¿Qué ventajas señalan sus defensores?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Más tráfico"
+    },
+    {
+     "id": "b",
+     "text": "Más ruido"
+    },
+    {
+     "id": "c",
+     "text": "Menos servicios"
+    },
+    {
+     "id": "d",
+     "text": "Menos emisiones, vida comunitaria y mejor aprovechamiento de infraestructuras"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Enumera tres beneficios principales.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 72,
+   "category": "listening",
+   "group": "l6",
+   "group_title": "Tarea 6: Conferencia sobre la ciudad y la naturaleza (C1)",
+   "passage": "Buenas tardes. Voy a plantear una pregunta que ha ocupado a urbanistas durante décadas: ¿pueden las ciudades ser verdaderamente sostenibles? Durante el siglo veinte, el crecimiento urbano se concibió como una expansión continua, con barrios cada vez más dispersos y dependientes del automóvil. Hoy sabemos que ese modelo es insostenible tanto en términos ambientales como sociales.\nFrente a él, ha surgido el concepto de ciudad compacta, en la que los servicios básicos se encuentran a una distancia razonable a pie. Los defensores de este modelo señalan que reduce las emisiones, fomenta la vida comunitaria y permite aprovechar mejor las infraestructuras. Sin embargo, tiene detractores, que advierten de que la densidad excesiva puede encarecer la vivienda y deteriorar la calidad de vida si no se acompaña de espacios verdes suficientes.\nEs aquí donde interviene la llamada infraestructura verde: parques, tejados vegetales y corredores ecológicos que no solo embellecen, sino que regulan la temperatura, absorben agua de lluvia y favorecen la biodiversidad. Los estudios demuestran que los barrios con más arbolado tienen temperaturas hasta cinco grados inferiores en verano.\nAhora bien, los beneficios no se reparten de manera uniforme. A menudo, las zonas verdes se concentran en barrios acomodados, lo que genera una forma de desigualdad ambiental. Por ello, cualquier estrategia seria debe garantizar un acceso equitativo. En definitiva, la sostenibilidad urbana no es una cuestión meramente técnica, sino también política y social.",
+   "question_text": "¿Qué advierten sus detractores?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Que la densidad excesiva puede encarecer la vivienda y deteriorar la calidad de vida"
+    },
+    {
+     "id": "b",
+     "text": "Que hay poca gente"
+    },
+    {
+     "id": "c",
+     "text": "Que es barato"
+    },
+    {
+     "id": "d",
+     "text": "Que es poco denso"
+    }
+   ],
+   "correct": "a",
+   "explanation": "La crítica se centra en el exceso de densidad.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 73,
+   "category": "listening",
+   "group": "l6",
+   "group_title": "Tarea 6: Conferencia sobre la ciudad y la naturaleza (C1)",
+   "passage": "Buenas tardes. Voy a plantear una pregunta que ha ocupado a urbanistas durante décadas: ¿pueden las ciudades ser verdaderamente sostenibles? Durante el siglo veinte, el crecimiento urbano se concibió como una expansión continua, con barrios cada vez más dispersos y dependientes del automóvil. Hoy sabemos que ese modelo es insostenible tanto en términos ambientales como sociales.\nFrente a él, ha surgido el concepto de ciudad compacta, en la que los servicios básicos se encuentran a una distancia razonable a pie. Los defensores de este modelo señalan que reduce las emisiones, fomenta la vida comunitaria y permite aprovechar mejor las infraestructuras. Sin embargo, tiene detractores, que advierten de que la densidad excesiva puede encarecer la vivienda y deteriorar la calidad de vida si no se acompaña de espacios verdes suficientes.\nEs aquí donde interviene la llamada infraestructura verde: parques, tejados vegetales y corredores ecológicos que no solo embellecen, sino que regulan la temperatura, absorben agua de lluvia y favorecen la biodiversidad. Los estudios demuestran que los barrios con más arbolado tienen temperaturas hasta cinco grados inferiores en verano.\nAhora bien, los beneficios no se reparten de manera uniforme. A menudo, las zonas verdes se concentran en barrios acomodados, lo que genera una forma de desigualdad ambiental. Por ello, cualquier estrategia seria debe garantizar un acceso equitativo. En definitiva, la sostenibilidad urbana no es una cuestión meramente técnica, sino también política y social.",
+   "question_text": "¿Qué es la infraestructura verde?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Edificios altos"
+    },
+    {
+     "id": "b",
+     "text": "Parques, tejados vegetales y corredores ecológicos"
+    },
+    {
+     "id": "c",
+     "text": "Carreteras"
+    },
+    {
+     "id": "d",
+     "text": "Fábricas"
+    }
+   ],
+   "correct": "b",
+   "explanation": "El orador la define con esos ejemplos.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 74,
+   "category": "listening",
+   "group": "l6",
+   "group_title": "Tarea 6: Conferencia sobre la ciudad y la naturaleza (C1)",
+   "passage": "Buenas tardes. Voy a plantear una pregunta que ha ocupado a urbanistas durante décadas: ¿pueden las ciudades ser verdaderamente sostenibles? Durante el siglo veinte, el crecimiento urbano se concibió como una expansión continua, con barrios cada vez más dispersos y dependientes del automóvil. Hoy sabemos que ese modelo es insostenible tanto en términos ambientales como sociales.\nFrente a él, ha surgido el concepto de ciudad compacta, en la que los servicios básicos se encuentran a una distancia razonable a pie. Los defensores de este modelo señalan que reduce las emisiones, fomenta la vida comunitaria y permite aprovechar mejor las infraestructuras. Sin embargo, tiene detractores, que advierten de que la densidad excesiva puede encarecer la vivienda y deteriorar la calidad de vida si no se acompaña de espacios verdes suficientes.\nEs aquí donde interviene la llamada infraestructura verde: parques, tejados vegetales y corredores ecológicos que no solo embellecen, sino que regulan la temperatura, absorben agua de lluvia y favorecen la biodiversidad. Los estudios demuestran que los barrios con más arbolado tienen temperaturas hasta cinco grados inferiores en verano.\nAhora bien, los beneficios no se reparten de manera uniforme. A menudo, las zonas verdes se concentran en barrios acomodados, lo que genera una forma de desigualdad ambiental. Por ello, cualquier estrategia seria debe garantizar un acceso equitativo. En definitiva, la sostenibilidad urbana no es una cuestión meramente técnica, sino también política y social.",
+   "question_text": "¿Cuánto más frescos pueden estar los barrios con más arbolado?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Un grado"
+    },
+    {
+     "id": "b",
+     "text": "Hasta diez grados"
+    },
+    {
+     "id": "c",
+     "text": "Hasta cinco grados"
+    },
+    {
+     "id": "d",
+     "text": "No hay diferencia"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Los estudios hablan de cinco grados menos.",
+   "topic_tag": "numbers_dates"
+  },
+  {
+   "position": 75,
+   "category": "listening",
+   "group": "l6",
+   "group_title": "Tarea 6: Conferencia sobre la ciudad y la naturaleza (C1)",
+   "passage": "Buenas tardes. Voy a plantear una pregunta que ha ocupado a urbanistas durante décadas: ¿pueden las ciudades ser verdaderamente sostenibles? Durante el siglo veinte, el crecimiento urbano se concibió como una expansión continua, con barrios cada vez más dispersos y dependientes del automóvil. Hoy sabemos que ese modelo es insostenible tanto en términos ambientales como sociales.\nFrente a él, ha surgido el concepto de ciudad compacta, en la que los servicios básicos se encuentran a una distancia razonable a pie. Los defensores de este modelo señalan que reduce las emisiones, fomenta la vida comunitaria y permite aprovechar mejor las infraestructuras. Sin embargo, tiene detractores, que advierten de que la densidad excesiva puede encarecer la vivienda y deteriorar la calidad de vida si no se acompaña de espacios verdes suficientes.\nEs aquí donde interviene la llamada infraestructura verde: parques, tejados vegetales y corredores ecológicos que no solo embellecen, sino que regulan la temperatura, absorben agua de lluvia y favorecen la biodiversidad. Los estudios demuestran que los barrios con más arbolado tienen temperaturas hasta cinco grados inferiores en verano.\nAhora bien, los beneficios no se reparten de manera uniforme. A menudo, las zonas verdes se concentran en barrios acomodados, lo que genera una forma de desigualdad ambiental. Por ello, cualquier estrategia seria debe garantizar un acceso equitativo. En definitiva, la sostenibilidad urbana no es una cuestión meramente técnica, sino también política y social.",
+   "question_text": "¿Qué problema plantea la distribución de las zonas verdes?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Que son demasiado grandes"
+    },
+    {
+     "id": "b",
+     "text": "Que son escasas en todos los barrios"
+    },
+    {
+     "id": "c",
+     "text": "Que se concentran en barrios acomodados, generando desigualdad ambiental"
+    },
+    {
+     "id": "d",
+     "text": "Que cuestan poco"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Se habla de desigualdad ambiental.",
+   "topic_tag": "inference"
+  },
+  {
+   "position": 76,
+   "category": "listening",
+   "group": "l6",
+   "group_title": "Tarea 6: Conferencia sobre la ciudad y la naturaleza (C1)",
+   "passage": "Buenas tardes. Voy a plantear una pregunta que ha ocupado a urbanistas durante décadas: ¿pueden las ciudades ser verdaderamente sostenibles? Durante el siglo veinte, el crecimiento urbano se concibió como una expansión continua, con barrios cada vez más dispersos y dependientes del automóvil. Hoy sabemos que ese modelo es insostenible tanto en términos ambientales como sociales.\nFrente a él, ha surgido el concepto de ciudad compacta, en la que los servicios básicos se encuentran a una distancia razonable a pie. Los defensores de este modelo señalan que reduce las emisiones, fomenta la vida comunitaria y permite aprovechar mejor las infraestructuras. Sin embargo, tiene detractores, que advierten de que la densidad excesiva puede encarecer la vivienda y deteriorar la calidad de vida si no se acompaña de espacios verdes suficientes.\nEs aquí donde interviene la llamada infraestructura verde: parques, tejados vegetales y corredores ecológicos que no solo embellecen, sino que regulan la temperatura, absorben agua de lluvia y favorecen la biodiversidad. Los estudios demuestran que los barrios con más arbolado tienen temperaturas hasta cinco grados inferiores en verano.\nAhora bien, los beneficios no se reparten de manera uniforme. A menudo, las zonas verdes se concentran en barrios acomodados, lo que genera una forma de desigualdad ambiental. Por ello, cualquier estrategia seria debe garantizar un acceso equitativo. En definitiva, la sostenibilidad urbana no es una cuestión meramente técnica, sino también política y social.",
+   "question_text": "¿Cuál es la conclusión del orador?",
+   "options": [
+    {
+     "id": "a",
+     "text": "La sostenibilidad es solo técnica"
+    },
+    {
+     "id": "b",
+     "text": "Las ciudades compactas son malas"
+    },
+    {
+     "id": "c",
+     "text": "Las ciudades son insostenibles siempre"
+    },
+    {
+     "id": "d",
+     "text": "La sostenibilidad urbana es también una cuestión política y social"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Lo afirma en la frase final.",
+   "topic_tag": "main_idea"
+  },
+  {
+   "position": 77,
+   "category": "writing",
+   "group": "w77",
+   "group_title": null,
+   "passage": null,
+   "question_text": "Tarea 1. Usted quiere apuntarse a un curso de cocina en una escuela de su ciudad. Escriba un correo electrónico a la escuela. En el correo: salude y diga quién es; pregunte por el horario y el precio; diga cuándo puede empezar. Número de palabras: entre 100 y 120.",
+   "options": {
+    "min_words": 100,
+    "minutes": 25,
+    "rubric": [
+     "Utiliza saludo y despedida adecuados",
+     "Responde a los tres puntos de la tarea",
+     "Escribe frases claras y bien conectadas",
+     "Usa vocabulario adecuado al tema",
+     "Respeta la extensión pedida"
+    ]
+   },
+   "correct": "w",
+   "explanation": "Asunto: Información sobre el curso de cocina\n\nBuenos días:\n\nMe llamo Daniel Aksoy y vivo en el centro de la ciudad. Les escribo porque me gustaría apuntarme al curso de cocina mediterránea que aparece en su página web.\n\n¿Podrían decirme cuál es el horario de las clases y cuánto cuesta el curso completo? Trabajo por las mañanas, por lo que preferiría un grupo de tarde. También quisiera saber si el precio incluye los ingredientes y el material.\n\nRespecto a la fecha, puedo empezar a partir del próximo lunes, porque estaré libre desde esa semana. Si todavía quedan plazas disponibles, me gustaría reservar una cuanto antes.\n\nMuchas gracias por su atención. Quedo a la espera de su respuesta.\n\nUn saludo cordial,\nDaniel Aksoy",
+   "topic_tag": "writing_task"
+  },
+  {
+   "position": 78,
+   "category": "writing",
+   "group": "w78",
+   "group_title": null,
+   "passage": null,
+   "question_text": "Tarea 2. Escriba un texto para el blog de su colegio o universidad sobre un lugar de su ciudad que le gusta mucho. Explique cómo es, por qué le gusta y qué se puede hacer allí. Dé también una razón por la que debería visitarlo un turista. Número de palabras: entre 120 y 150.",
+   "options": {
+    "min_words": 120,
+    "minutes": 25,
+    "rubric": [
+     "Describe el lugar con claridad",
+     "Explica por qué le gusta y qué se puede hacer",
+     "Incluye una razón para visitarlo",
+     "Organiza el texto en párrafos con conectores",
+     "Usa vocabulario variado y respeta la extensión"
+    ]
+   },
+   "correct": "w",
+   "explanation": "Mi lugar favorito: el parque junto al río\n\nEn mi ciudad hay un lugar que me encanta: el parque que está al lado del río. Es un espacio amplio, con muchos árboles, caminos para pasear y varios bancos donde se puede descansar a la sombra.\n\nMe gusta porque allí me siento tranquilo. Después de las clases, suelo ir a caminar o a leer un libro mientras escucho el sonido del agua. Además, los fines de semana hay mercadillos y conciertos al aire libre, y a veces se organizan actividades para niños. También se puede alquilar una bicicleta y recorrer toda la orilla en una hora.\n\nCreo que un turista debería visitarlo porque es una buena manera de conocer cómo vive la gente de aquí. Se pueden ver familias, estudiantes y deportistas, y la vista de la ciudad desde el puente es preciosa, sobre todo al atardecer. Sin duda, es un rincón que no hay que perderse.",
+   "topic_tag": "writing_task"
+  }
+ ]
+}

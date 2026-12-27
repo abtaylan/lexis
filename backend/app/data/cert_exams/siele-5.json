@@ -1,0 +1,2225 @@
+{
+ "exam_type": "siele",
+ "lang": "es",
+ "field": null,
+ "mock_no": 5,
+ "source": "Lexis ozgun icerik",
+ "questions": [
+  {
+   "position": 1,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "Tarea 1: Textos breves (A1)",
+   "passage": "Texto 1 (cartel en una tienda): Rebajas del 30 % en toda la ropa de invierno. Hasta el 31 de enero.\nTexto 2 (mensaje): Ana, ¿quedamos mañana en la cafetería a las cuatro? Besos, Laura.\nTexto 3 (nota en la nevera): No bebas la leche. Está caducada. Compra otra, por favor.\nTexto 4 (anuncio): Se alquila habitación en piso compartido. 300 euros al mes. Cerca del metro.\nTexto 5 (cartel en el parque): Prohibido pisar el césped. Perros siempre con correa.",
+   "question_text": "Texto 1: ¿Cuánto descuento hay en la ropa de invierno?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Un treinta por ciento"
+    },
+    {
+     "id": "b",
+     "text": "Un cincuenta por ciento"
+    },
+    {
+     "id": "c",
+     "text": "Un diez por ciento"
+    },
+    {
+     "id": "d",
+     "text": "Un veinte por ciento"
+    }
+   ],
+   "correct": "a",
+   "explanation": "El cartel anuncia rebajas del treinta por ciento.",
+   "topic_tag": "numbers_dates"
+  },
+  {
+   "position": 2,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "Tarea 1: Textos breves (A1)",
+   "passage": "Texto 1 (cartel en una tienda): Rebajas del 30 % en toda la ropa de invierno. Hasta el 31 de enero.\nTexto 2 (mensaje): Ana, ¿quedamos mañana en la cafetería a las cuatro? Besos, Laura.\nTexto 3 (nota en la nevera): No bebas la leche. Está caducada. Compra otra, por favor.\nTexto 4 (anuncio): Se alquila habitación en piso compartido. 300 euros al mes. Cerca del metro.\nTexto 5 (cartel en el parque): Prohibido pisar el césped. Perros siempre con correa.",
+   "question_text": "Texto 2: ¿Dónde quiere quedar Laura con Ana?",
+   "options": [
+    {
+     "id": "a",
+     "text": "En la cafetería"
+    },
+    {
+     "id": "b",
+     "text": "En el cine"
+    },
+    {
+     "id": "c",
+     "text": "En el parque"
+    },
+    {
+     "id": "d",
+     "text": "En casa"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Laura propone quedar en la cafetería a las cuatro.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 3,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "Tarea 1: Textos breves (A1)",
+   "passage": "Texto 1 (cartel en una tienda): Rebajas del 30 % en toda la ropa de invierno. Hasta el 31 de enero.\nTexto 2 (mensaje): Ana, ¿quedamos mañana en la cafetería a las cuatro? Besos, Laura.\nTexto 3 (nota en la nevera): No bebas la leche. Está caducada. Compra otra, por favor.\nTexto 4 (anuncio): Se alquila habitación en piso compartido. 300 euros al mes. Cerca del metro.\nTexto 5 (cartel en el parque): Prohibido pisar el césped. Perros siempre con correa.",
+   "question_text": "Texto 3: ¿Qué hay que hacer con la leche?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Beberla"
+    },
+    {
+     "id": "b",
+     "text": "No beberla porque está caducada"
+    },
+    {
+     "id": "c",
+     "text": "Congelarla"
+    },
+    {
+     "id": "d",
+     "text": "Calentarla"
+    }
+   ],
+   "correct": "b",
+   "explanation": "La nota dice que la leche está caducada.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 4,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "Tarea 1: Textos breves (A1)",
+   "passage": "Texto 1 (cartel en una tienda): Rebajas del 30 % en toda la ropa de invierno. Hasta el 31 de enero.\nTexto 2 (mensaje): Ana, ¿quedamos mañana en la cafetería a las cuatro? Besos, Laura.\nTexto 3 (nota en la nevera): No bebas la leche. Está caducada. Compra otra, por favor.\nTexto 4 (anuncio): Se alquila habitación en piso compartido. 300 euros al mes. Cerca del metro.\nTexto 5 (cartel en el parque): Prohibido pisar el césped. Perros siempre con correa.",
+   "question_text": "Texto 4: ¿Cuánto cuesta la habitación al mes?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Trescientos euros"
+    },
+    {
+     "id": "b",
+     "text": "Treinta euros"
+    },
+    {
+     "id": "c",
+     "text": "Tres mil euros"
+    },
+    {
+     "id": "d",
+     "text": "Cien euros"
+    }
+   ],
+   "correct": "a",
+   "explanation": "El anuncio indica trescientos euros al mes.",
+   "topic_tag": "numbers_dates"
+  },
+  {
+   "position": 5,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "Tarea 1: Textos breves (A1)",
+   "passage": "Texto 1 (cartel en una tienda): Rebajas del 30 % en toda la ropa de invierno. Hasta el 31 de enero.\nTexto 2 (mensaje): Ana, ¿quedamos mañana en la cafetería a las cuatro? Besos, Laura.\nTexto 3 (nota en la nevera): No bebas la leche. Está caducada. Compra otra, por favor.\nTexto 4 (anuncio): Se alquila habitación en piso compartido. 300 euros al mes. Cerca del metro.\nTexto 5 (cartel en el parque): Prohibido pisar el césped. Perros siempre con correa.",
+   "question_text": "Texto 5: ¿Qué deben llevar los perros?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Bozal"
+    },
+    {
+     "id": "b",
+     "text": "Abrigo"
+    },
+    {
+     "id": "c",
+     "text": "Correa"
+    },
+    {
+     "id": "d",
+     "text": "Nada"
+    }
+   ],
+   "correct": "c",
+   "explanation": "El cartel exige correa siempre.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 6,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "Tarea 2: Un correo de una amiga (A2)",
+   "passage": "Hola, Clara:\n¿Cómo estás? Yo estoy muy bien. Te cuento que la semana pasada me mudé a un piso nuevo. Está en un barrio tranquilo, a diez minutos del centro en autobús. Tiene tres habitaciones, una cocina grande y un balcón con muchas plantas. Comparto el piso con dos compañeras: Marta, que es enfermera, y Julia, que estudia Arquitectura.\nLo mejor es que hay un mercado muy cerca, donde compro fruta y verdura fresca. Lo peor es que el piso está en un cuarto sin ascensor y tengo que subir muchas escaleras con la compra.\nEste sábado vamos a hacer una pequeña fiesta para celebrar la mudanza. Empezará a las ocho de la tarde y cenaremos pizza. ¿Puedes venir? Si quieres, puedes quedarte a dormir en mi casa.\nDime algo pronto.\nUn beso, Elena",
+   "question_text": "¿Cómo es el barrio de Elena?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Ruidoso"
+    },
+    {
+     "id": "b",
+     "text": "Lejano"
+    },
+    {
+     "id": "c",
+     "text": "Muy grande"
+    },
+    {
+     "id": "d",
+     "text": "Tranquilo"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Elena dice que el barrio es tranquilo.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 7,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "Tarea 2: Un correo de una amiga (A2)",
+   "passage": "Hola, Clara:\n¿Cómo estás? Yo estoy muy bien. Te cuento que la semana pasada me mudé a un piso nuevo. Está en un barrio tranquilo, a diez minutos del centro en autobús. Tiene tres habitaciones, una cocina grande y un balcón con muchas plantas. Comparto el piso con dos compañeras: Marta, que es enfermera, y Julia, que estudia Arquitectura.\nLo mejor es que hay un mercado muy cerca, donde compro fruta y verdura fresca. Lo peor es que el piso está en un cuarto sin ascensor y tengo que subir muchas escaleras con la compra.\nEste sábado vamos a hacer una pequeña fiesta para celebrar la mudanza. Empezará a las ocho de la tarde y cenaremos pizza. ¿Puedes venir? Si quieres, puedes quedarte a dormir en mi casa.\nDime algo pronto.\nUn beso, Elena",
+   "question_text": "¿Cuántas compañeras tiene?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Dos"
+    },
+    {
+     "id": "b",
+     "text": "Una"
+    },
+    {
+     "id": "c",
+     "text": "Tres"
+    },
+    {
+     "id": "d",
+     "text": "Ninguna"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Comparte el piso con Marta y Julia.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 8,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "Tarea 2: Un correo de una amiga (A2)",
+   "passage": "Hola, Clara:\n¿Cómo estás? Yo estoy muy bien. Te cuento que la semana pasada me mudé a un piso nuevo. Está en un barrio tranquilo, a diez minutos del centro en autobús. Tiene tres habitaciones, una cocina grande y un balcón con muchas plantas. Comparto el piso con dos compañeras: Marta, que es enfermera, y Julia, que estudia Arquitectura.\nLo mejor es que hay un mercado muy cerca, donde compro fruta y verdura fresca. Lo peor es que el piso está en un cuarto sin ascensor y tengo que subir muchas escaleras con la compra.\nEste sábado vamos a hacer una pequeña fiesta para celebrar la mudanza. Empezará a las ocho de la tarde y cenaremos pizza. ¿Puedes venir? Si quieres, puedes quedarte a dormir en mi casa.\nDime algo pronto.\nUn beso, Elena",
+   "question_text": "¿Qué estudia Julia?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Medicina"
+    },
+    {
+     "id": "b",
+     "text": "Arquitectura"
+    },
+    {
+     "id": "c",
+     "text": "Derecho"
+    },
+    {
+     "id": "d",
+     "text": "Música"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Julia estudia Arquitectura según el correo.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 9,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "Tarea 2: Un correo de una amiga (A2)",
+   "passage": "Hola, Clara:\n¿Cómo estás? Yo estoy muy bien. Te cuento que la semana pasada me mudé a un piso nuevo. Está en un barrio tranquilo, a diez minutos del centro en autobús. Tiene tres habitaciones, una cocina grande y un balcón con muchas plantas. Comparto el piso con dos compañeras: Marta, que es enfermera, y Julia, que estudia Arquitectura.\nLo mejor es que hay un mercado muy cerca, donde compro fruta y verdura fresca. Lo peor es que el piso está en un cuarto sin ascensor y tengo que subir muchas escaleras con la compra.\nEste sábado vamos a hacer una pequeña fiesta para celebrar la mudanza. Empezará a las ocho de la tarde y cenaremos pizza. ¿Puedes venir? Si quieres, puedes quedarte a dormir en mi casa.\nDime algo pronto.\nUn beso, Elena",
+   "question_text": "¿Qué es lo peor del piso?",
+   "options": [
+    {
+     "id": "a",
+     "text": "El ruido"
+    },
+    {
+     "id": "b",
+     "text": "El precio"
+    },
+    {
+     "id": "c",
+     "text": "No hay ascensor"
+    },
+    {
+     "id": "d",
+     "text": "El tamaño"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Está en un cuarto piso sin ascensor.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 10,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "Tarea 2: Un correo de una amiga (A2)",
+   "passage": "Hola, Clara:\n¿Cómo estás? Yo estoy muy bien. Te cuento que la semana pasada me mudé a un piso nuevo. Está en un barrio tranquilo, a diez minutos del centro en autobús. Tiene tres habitaciones, una cocina grande y un balcón con muchas plantas. Comparto el piso con dos compañeras: Marta, que es enfermera, y Julia, que estudia Arquitectura.\nLo mejor es que hay un mercado muy cerca, donde compro fruta y verdura fresca. Lo peor es que el piso está en un cuarto sin ascensor y tengo que subir muchas escaleras con la compra.\nEste sábado vamos a hacer una pequeña fiesta para celebrar la mudanza. Empezará a las ocho de la tarde y cenaremos pizza. ¿Puedes venir? Si quieres, puedes quedarte a dormir en mi casa.\nDime algo pronto.\nUn beso, Elena",
+   "question_text": "¿A qué hora empieza la fiesta?",
+   "options": [
+    {
+     "id": "a",
+     "text": "A las ocho de la tarde"
+    },
+    {
+     "id": "b",
+     "text": "A las seis"
+    },
+    {
+     "id": "c",
+     "text": "A las diez"
+    },
+    {
+     "id": "d",
+     "text": "A las doce"
+    }
+   ],
+   "correct": "a",
+   "explanation": "La fiesta empieza a las ocho.",
+   "topic_tag": "numbers_dates"
+  },
+  {
+   "position": 11,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "Tarea 3: Tres textos sobre mascotas (B1)",
+   "passage": "TEXTO A: Tengo un perro desde hace cinco años y me ha cambiado la vida. Me obliga a salir a pasear todos los días, así que hago más ejercicio y conozco a gente nueva en el parque. Lo único malo es que no puedo viajar fácilmente, porque no sé con quién dejarlo.\nTEXTO B: Yo prefiero los gatos porque son muy independientes. Puedo pasar el fin de semana fuera sin preocuparme demasiado, siempre que tengan comida y agua. Eso sí, mi sofá está lleno de arañazos y a veces me despierta a las seis de la mañana para pedir comida.\nTEXTO C: En mi casa tenemos una pecera con peces tropicales. Es un pasatiempo muy relajante y apenas ocupa espacio. Sin embargo, hay que limpiarla con frecuencia y controlar la temperatura del agua, y mis hijos se aburren pronto porque no pueden jugar con los peces.",
+   "question_text": "¿Quién dice que hace más ejercicio gracias a su mascota?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Texto A"
+    },
+    {
+     "id": "b",
+     "text": "Texto B"
+    },
+    {
+     "id": "c",
+     "text": "Texto C"
+    }
+   ],
+   "correct": "a",
+   "explanation": "El texto A pasea todos los días con su perro.",
+   "topic_tag": "matching_info"
+  },
+  {
+   "position": 12,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "Tarea 3: Tres textos sobre mascotas (B1)",
+   "passage": "TEXTO A: Tengo un perro desde hace cinco años y me ha cambiado la vida. Me obliga a salir a pasear todos los días, así que hago más ejercicio y conozco a gente nueva en el parque. Lo único malo es que no puedo viajar fácilmente, porque no sé con quién dejarlo.\nTEXTO B: Yo prefiero los gatos porque son muy independientes. Puedo pasar el fin de semana fuera sin preocuparme demasiado, siempre que tengan comida y agua. Eso sí, mi sofá está lleno de arañazos y a veces me despierta a las seis de la mañana para pedir comida.\nTEXTO C: En mi casa tenemos una pecera con peces tropicales. Es un pasatiempo muy relajante y apenas ocupa espacio. Sin embargo, hay que limpiarla con frecuencia y controlar la temperatura del agua, y mis hijos se aburren pronto porque no pueden jugar con los peces.",
+   "question_text": "¿Quién destaca la independencia de su mascota?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Texto A"
+    },
+    {
+     "id": "b",
+     "text": "Texto B"
+    },
+    {
+     "id": "c",
+     "text": "Texto C"
+    }
+   ],
+   "correct": "b",
+   "explanation": "El texto B habla de gatos independientes.",
+   "topic_tag": "matching_info"
+  },
+  {
+   "position": 13,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "Tarea 3: Tres textos sobre mascotas (B1)",
+   "passage": "TEXTO A: Tengo un perro desde hace cinco años y me ha cambiado la vida. Me obliga a salir a pasear todos los días, así que hago más ejercicio y conozco a gente nueva en el parque. Lo único malo es que no puedo viajar fácilmente, porque no sé con quién dejarlo.\nTEXTO B: Yo prefiero los gatos porque son muy independientes. Puedo pasar el fin de semana fuera sin preocuparme demasiado, siempre que tengan comida y agua. Eso sí, mi sofá está lleno de arañazos y a veces me despierta a las seis de la mañana para pedir comida.\nTEXTO C: En mi casa tenemos una pecera con peces tropicales. Es un pasatiempo muy relajante y apenas ocupa espacio. Sin embargo, hay que limpiarla con frecuencia y controlar la temperatura del agua, y mis hijos se aburren pronto porque no pueden jugar con los peces.",
+   "question_text": "¿Quién menciona un pasatiempo relajante?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Texto A"
+    },
+    {
+     "id": "b",
+     "text": "Texto B"
+    },
+    {
+     "id": "c",
+     "text": "Texto C"
+    }
+   ],
+   "correct": "c",
+   "explanation": "El texto C describe la pecera como relajante.",
+   "topic_tag": "matching_info"
+  },
+  {
+   "position": 14,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "Tarea 3: Tres textos sobre mascotas (B1)",
+   "passage": "TEXTO A: Tengo un perro desde hace cinco años y me ha cambiado la vida. Me obliga a salir a pasear todos los días, así que hago más ejercicio y conozco a gente nueva en el parque. Lo único malo es que no puedo viajar fácilmente, porque no sé con quién dejarlo.\nTEXTO B: Yo prefiero los gatos porque son muy independientes. Puedo pasar el fin de semana fuera sin preocuparme demasiado, siempre que tengan comida y agua. Eso sí, mi sofá está lleno de arañazos y a veces me despierta a las seis de la mañana para pedir comida.\nTEXTO C: En mi casa tenemos una pecera con peces tropicales. Es un pasatiempo muy relajante y apenas ocupa espacio. Sin embargo, hay que limpiarla con frecuencia y controlar la temperatura del agua, y mis hijos se aburren pronto porque no pueden jugar con los peces.",
+   "question_text": "¿Quién se queja de arañazos en el sofá?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Texto A"
+    },
+    {
+     "id": "b",
+     "text": "Texto B"
+    },
+    {
+     "id": "c",
+     "text": "Texto C"
+    }
+   ],
+   "correct": "b",
+   "explanation": "El texto B menciona arañazos en el sofá.",
+   "topic_tag": "matching_info"
+  },
+  {
+   "position": 15,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "Tarea 3: Tres textos sobre mascotas (B1)",
+   "passage": "TEXTO A: Tengo un perro desde hace cinco años y me ha cambiado la vida. Me obliga a salir a pasear todos los días, así que hago más ejercicio y conozco a gente nueva en el parque. Lo único malo es que no puedo viajar fácilmente, porque no sé con quién dejarlo.\nTEXTO B: Yo prefiero los gatos porque son muy independientes. Puedo pasar el fin de semana fuera sin preocuparme demasiado, siempre que tengan comida y agua. Eso sí, mi sofá está lleno de arañazos y a veces me despierta a las seis de la mañana para pedir comida.\nTEXTO C: En mi casa tenemos una pecera con peces tropicales. Es un pasatiempo muy relajante y apenas ocupa espacio. Sin embargo, hay que limpiarla con frecuencia y controlar la temperatura del agua, y mis hijos se aburren pronto porque no pueden jugar con los peces.",
+   "question_text": "¿Quién tiene problemas para viajar?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Texto A"
+    },
+    {
+     "id": "b",
+     "text": "Texto B"
+    },
+    {
+     "id": "c",
+     "text": "Texto C"
+    }
+   ],
+   "correct": "a",
+   "explanation": "El texto A no sabe con quién dejar al perro.",
+   "topic_tag": "matching_info"
+  },
+  {
+   "position": 16,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "Tarea 3: Tres textos sobre mascotas (B1)",
+   "passage": "TEXTO A: Tengo un perro desde hace cinco años y me ha cambiado la vida. Me obliga a salir a pasear todos los días, así que hago más ejercicio y conozco a gente nueva en el parque. Lo único malo es que no puedo viajar fácilmente, porque no sé con quién dejarlo.\nTEXTO B: Yo prefiero los gatos porque son muy independientes. Puedo pasar el fin de semana fuera sin preocuparme demasiado, siempre que tengan comida y agua. Eso sí, mi sofá está lleno de arañazos y a veces me despierta a las seis de la mañana para pedir comida.\nTEXTO C: En mi casa tenemos una pecera con peces tropicales. Es un pasatiempo muy relajante y apenas ocupa espacio. Sin embargo, hay que limpiarla con frecuencia y controlar la temperatura del agua, y mis hijos se aburren pronto porque no pueden jugar con los peces.",
+   "question_text": "¿Quién dice que sus hijos se aburren?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Texto A"
+    },
+    {
+     "id": "b",
+     "text": "Texto B"
+    },
+    {
+     "id": "c",
+     "text": "Texto C"
+    }
+   ],
+   "correct": "c",
+   "explanation": "El texto C cuenta que los niños no pueden jugar con los peces.",
+   "topic_tag": "matching_info"
+  },
+  {
+   "position": 17,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "Tarea 3: Tres textos sobre mascotas (B1)",
+   "passage": "TEXTO A: Tengo un perro desde hace cinco años y me ha cambiado la vida. Me obliga a salir a pasear todos los días, así que hago más ejercicio y conozco a gente nueva en el parque. Lo único malo es que no puedo viajar fácilmente, porque no sé con quién dejarlo.\nTEXTO B: Yo prefiero los gatos porque son muy independientes. Puedo pasar el fin de semana fuera sin preocuparme demasiado, siempre que tengan comida y agua. Eso sí, mi sofá está lleno de arañazos y a veces me despierta a las seis de la mañana para pedir comida.\nTEXTO C: En mi casa tenemos una pecera con peces tropicales. Es un pasatiempo muy relajante y apenas ocupa espacio. Sin embargo, hay que limpiarla con frecuencia y controlar la temperatura del agua, y mis hijos se aburren pronto porque no pueden jugar con los peces.",
+   "question_text": "¿Quién conoce gente nueva gracias a su mascota?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Texto A"
+    },
+    {
+     "id": "b",
+     "text": "Texto B"
+    },
+    {
+     "id": "c",
+     "text": "Texto C"
+    }
+   ],
+   "correct": "a",
+   "explanation": "En el texto A hay gente nueva en el parque.",
+   "topic_tag": "matching_info"
+  },
+  {
+   "position": 18,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "Tarea 3: Tres textos sobre mascotas (B1)",
+   "passage": "TEXTO A: Tengo un perro desde hace cinco años y me ha cambiado la vida. Me obliga a salir a pasear todos los días, así que hago más ejercicio y conozco a gente nueva en el parque. Lo único malo es que no puedo viajar fácilmente, porque no sé con quién dejarlo.\nTEXTO B: Yo prefiero los gatos porque son muy independientes. Puedo pasar el fin de semana fuera sin preocuparme demasiado, siempre que tengan comida y agua. Eso sí, mi sofá está lleno de arañazos y a veces me despierta a las seis de la mañana para pedir comida.\nTEXTO C: En mi casa tenemos una pecera con peces tropicales. Es un pasatiempo muy relajante y apenas ocupa espacio. Sin embargo, hay que limpiarla con frecuencia y controlar la temperatura del agua, y mis hijos se aburren pronto porque no pueden jugar con los peces.",
+   "question_text": "¿Quién debe controlar la temperatura del agua?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Texto A"
+    },
+    {
+     "id": "b",
+     "text": "Texto B"
+    },
+    {
+     "id": "c",
+     "text": "Texto C"
+    }
+   ],
+   "correct": "c",
+   "explanation": "El texto C debe vigilar la temperatura del agua.",
+   "topic_tag": "matching_info"
+  },
+  {
+   "position": 19,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "Tarea 4: Un artículo sobre el turismo sostenible (B2)",
+   "passage": "El turismo es una de las principales fuentes de ingresos de España, pero su crecimiento descontrolado plantea problemas cada vez más visibles. En algunas ciudades, la llegada masiva de visitantes ha encarecido la vivienda, ha saturado los transportes y ha alterado la vida de los residentes. En respuesta, surge el concepto de turismo sostenible, que busca minimizar el impacto negativo y maximizar los beneficios para las comunidades locales.\nEntre las medidas más habituales figuran limitar el número de visitantes en lugares frágiles, fomentar el alojamiento en pequeños negocios locales y promover los viajes fuera de temporada. Algunos destinos han introducido tasas turísticas, cuyos ingresos se destinan a conservar el patrimonio y mejorar los servicios.\nLos críticos advierten, sin embargo, que estas medidas pueden encarecer los viajes y excluir a los visitantes con menos recursos. Los defensores replican que la alternativa, el deterioro de los destinos, es peor. Además, los propios viajeros pueden contribuir: elegir transportes menos contaminantes, respetar las costumbres locales y consumir productos de la zona.\nLos expertos coinciden en que la clave es el equilibrio: un turismo que respete el entorno y la población, y que siga siendo una fuente de prosperidad.",
+   "question_text": "¿Qué problema ha causado la llegada masiva de visitantes en algunas ciudades?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Menos empleo"
+    },
+    {
+     "id": "b",
+     "text": "Más parques"
+    },
+    {
+     "id": "c",
+     "text": "Menos tiendas"
+    },
+    {
+     "id": "d",
+     "text": "Encarecimiento de la vivienda y saturación del transporte"
+    }
+   ],
+   "correct": "d",
+   "explanation": "El texto menciona vivienda cara y transportes saturados.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 20,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "Tarea 4: Un artículo sobre el turismo sostenible (B2)",
+   "passage": "El turismo es una de las principales fuentes de ingresos de España, pero su crecimiento descontrolado plantea problemas cada vez más visibles. En algunas ciudades, la llegada masiva de visitantes ha encarecido la vivienda, ha saturado los transportes y ha alterado la vida de los residentes. En respuesta, surge el concepto de turismo sostenible, que busca minimizar el impacto negativo y maximizar los beneficios para las comunidades locales.\nEntre las medidas más habituales figuran limitar el número de visitantes en lugares frágiles, fomentar el alojamiento en pequeños negocios locales y promover los viajes fuera de temporada. Algunos destinos han introducido tasas turísticas, cuyos ingresos se destinan a conservar el patrimonio y mejorar los servicios.\nLos críticos advierten, sin embargo, que estas medidas pueden encarecer los viajes y excluir a los visitantes con menos recursos. Los defensores replican que la alternativa, el deterioro de los destinos, es peor. Además, los propios viajeros pueden contribuir: elegir transportes menos contaminantes, respetar las costumbres locales y consumir productos de la zona.\nLos expertos coinciden en que la clave es el equilibrio: un turismo que respete el entorno y la población, y que siga siendo una fuente de prosperidad.",
+   "question_text": "¿Qué busca el turismo sostenible?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Minimizar el impacto negativo y maximizar beneficios locales"
+    },
+    {
+     "id": "b",
+     "text": "Aumentar los precios"
+    },
+    {
+     "id": "c",
+     "text": "Eliminar el turismo"
+    },
+    {
+     "id": "d",
+     "text": "Construir hoteles"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Es la definición que da el texto.",
+   "topic_tag": "vocab_in_context"
+  },
+  {
+   "position": 21,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "Tarea 4: Un artículo sobre el turismo sostenible (B2)",
+   "passage": "El turismo es una de las principales fuentes de ingresos de España, pero su crecimiento descontrolado plantea problemas cada vez más visibles. En algunas ciudades, la llegada masiva de visitantes ha encarecido la vivienda, ha saturado los transportes y ha alterado la vida de los residentes. En respuesta, surge el concepto de turismo sostenible, que busca minimizar el impacto negativo y maximizar los beneficios para las comunidades locales.\nEntre las medidas más habituales figuran limitar el número de visitantes en lugares frágiles, fomentar el alojamiento en pequeños negocios locales y promover los viajes fuera de temporada. Algunos destinos han introducido tasas turísticas, cuyos ingresos se destinan a conservar el patrimonio y mejorar los servicios.\nLos críticos advierten, sin embargo, que estas medidas pueden encarecer los viajes y excluir a los visitantes con menos recursos. Los defensores replican que la alternativa, el deterioro de los destinos, es peor. Además, los propios viajeros pueden contribuir: elegir transportes menos contaminantes, respetar las costumbres locales y consumir productos de la zona.\nLos expertos coinciden en que la clave es el equilibrio: un turismo que respete el entorno y la población, y que siga siendo una fuente de prosperidad.",
+   "question_text": "¿Qué medida consiste en promover los viajes fuera de temporada?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Cerrar hoteles"
+    },
+    {
+     "id": "b",
+     "text": "Evitar la saturación en los meses de mayor afluencia"
+    },
+    {
+     "id": "c",
+     "text": "Subir precios"
+    },
+    {
+     "id": "d",
+     "text": "Eliminar vuelos"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Es una de las medidas habituales.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 22,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "Tarea 4: Un artículo sobre el turismo sostenible (B2)",
+   "passage": "El turismo es una de las principales fuentes de ingresos de España, pero su crecimiento descontrolado plantea problemas cada vez más visibles. En algunas ciudades, la llegada masiva de visitantes ha encarecido la vivienda, ha saturado los transportes y ha alterado la vida de los residentes. En respuesta, surge el concepto de turismo sostenible, que busca minimizar el impacto negativo y maximizar los beneficios para las comunidades locales.\nEntre las medidas más habituales figuran limitar el número de visitantes en lugares frágiles, fomentar el alojamiento en pequeños negocios locales y promover los viajes fuera de temporada. Algunos destinos han introducido tasas turísticas, cuyos ingresos se destinan a conservar el patrimonio y mejorar los servicios.\nLos críticos advierten, sin embargo, que estas medidas pueden encarecer los viajes y excluir a los visitantes con menos recursos. Los defensores replican que la alternativa, el deterioro de los destinos, es peor. Además, los propios viajeros pueden contribuir: elegir transportes menos contaminantes, respetar las costumbres locales y consumir productos de la zona.\nLos expertos coinciden en que la clave es el equilibrio: un turismo que respete el entorno y la población, y que siga siendo una fuente de prosperidad.",
+   "question_text": "¿Para qué se destinan los ingresos de las tasas turísticas?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Para construir hoteles"
+    },
+    {
+     "id": "b",
+     "text": "Para pagar viajes"
+    },
+    {
+     "id": "c",
+     "text": "Para conservar el patrimonio y mejorar los servicios"
+    },
+    {
+     "id": "d",
+     "text": "Para publicidad"
+    }
+   ],
+   "correct": "c",
+   "explanation": "El texto lo señala claramente.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 23,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "Tarea 4: Un artículo sobre el turismo sostenible (B2)",
+   "passage": "El turismo es una de las principales fuentes de ingresos de España, pero su crecimiento descontrolado plantea problemas cada vez más visibles. En algunas ciudades, la llegada masiva de visitantes ha encarecido la vivienda, ha saturado los transportes y ha alterado la vida de los residentes. En respuesta, surge el concepto de turismo sostenible, que busca minimizar el impacto negativo y maximizar los beneficios para las comunidades locales.\nEntre las medidas más habituales figuran limitar el número de visitantes en lugares frágiles, fomentar el alojamiento en pequeños negocios locales y promover los viajes fuera de temporada. Algunos destinos han introducido tasas turísticas, cuyos ingresos se destinan a conservar el patrimonio y mejorar los servicios.\nLos críticos advierten, sin embargo, que estas medidas pueden encarecer los viajes y excluir a los visitantes con menos recursos. Los defensores replican que la alternativa, el deterioro de los destinos, es peor. Además, los propios viajeros pueden contribuir: elegir transportes menos contaminantes, respetar las costumbres locales y consumir productos de la zona.\nLos expertos coinciden en que la clave es el equilibrio: un turismo que respete el entorno y la población, y que siga siendo una fuente de prosperidad.",
+   "question_text": "¿Qué advierten los críticos?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Que no sirven de nada"
+    },
+    {
+     "id": "b",
+     "text": "Que los residentes protestan"
+    },
+    {
+     "id": "c",
+     "text": "Que hay pocos turistas"
+    },
+    {
+     "id": "d",
+     "text": "Que las medidas pueden encarecer los viajes y excluir a visitantes con menos recursos"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Es la objeción principal.",
+   "topic_tag": "inference"
+  },
+  {
+   "position": 24,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "Tarea 4: Un artículo sobre el turismo sostenible (B2)",
+   "passage": "El turismo es una de las principales fuentes de ingresos de España, pero su crecimiento descontrolado plantea problemas cada vez más visibles. En algunas ciudades, la llegada masiva de visitantes ha encarecido la vivienda, ha saturado los transportes y ha alterado la vida de los residentes. En respuesta, surge el concepto de turismo sostenible, que busca minimizar el impacto negativo y maximizar los beneficios para las comunidades locales.\nEntre las medidas más habituales figuran limitar el número de visitantes en lugares frágiles, fomentar el alojamiento en pequeños negocios locales y promover los viajes fuera de temporada. Algunos destinos han introducido tasas turísticas, cuyos ingresos se destinan a conservar el patrimonio y mejorar los servicios.\nLos críticos advierten, sin embargo, que estas medidas pueden encarecer los viajes y excluir a los visitantes con menos recursos. Los defensores replican que la alternativa, el deterioro de los destinos, es peor. Además, los propios viajeros pueden contribuir: elegir transportes menos contaminantes, respetar las costumbres locales y consumir productos de la zona.\nLos expertos coinciden en que la clave es el equilibrio: un turismo que respete el entorno y la población, y que siga siendo una fuente de prosperidad.",
+   "question_text": "¿Qué responden los defensores?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Que el deterioro de los destinos es peor"
+    },
+    {
+     "id": "b",
+     "text": "Que no hay alternativa"
+    },
+    {
+     "id": "c",
+     "text": "Que el turismo es malo"
+    },
+    {
+     "id": "d",
+     "text": "Que los precios bajarán"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Replican que la alternativa es peor.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 25,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "Tarea 4: Un artículo sobre el turismo sostenible (B2)",
+   "passage": "El turismo es una de las principales fuentes de ingresos de España, pero su crecimiento descontrolado plantea problemas cada vez más visibles. En algunas ciudades, la llegada masiva de visitantes ha encarecido la vivienda, ha saturado los transportes y ha alterado la vida de los residentes. En respuesta, surge el concepto de turismo sostenible, que busca minimizar el impacto negativo y maximizar los beneficios para las comunidades locales.\nEntre las medidas más habituales figuran limitar el número de visitantes en lugares frágiles, fomentar el alojamiento en pequeños negocios locales y promover los viajes fuera de temporada. Algunos destinos han introducido tasas turísticas, cuyos ingresos se destinan a conservar el patrimonio y mejorar los servicios.\nLos críticos advierten, sin embargo, que estas medidas pueden encarecer los viajes y excluir a los visitantes con menos recursos. Los defensores replican que la alternativa, el deterioro de los destinos, es peor. Además, los propios viajeros pueden contribuir: elegir transportes menos contaminantes, respetar las costumbres locales y consumir productos de la zona.\nLos expertos coinciden en que la clave es el equilibrio: un turismo que respete el entorno y la población, y que siga siendo una fuente de prosperidad.",
+   "question_text": "¿Cómo pueden contribuir los viajeros?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Gastando más"
+    },
+    {
+     "id": "b",
+     "text": "Eligiendo transportes menos contaminantes y respetando costumbres"
+    },
+    {
+     "id": "c",
+     "text": "Evitando viajar"
+    },
+    {
+     "id": "d",
+     "text": "Comprando recuerdos"
+    }
+   ],
+   "correct": "b",
+   "explanation": "El texto da tres ejemplos.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 26,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "Tarea 4: Un artículo sobre el turismo sostenible (B2)",
+   "passage": "El turismo es una de las principales fuentes de ingresos de España, pero su crecimiento descontrolado plantea problemas cada vez más visibles. En algunas ciudades, la llegada masiva de visitantes ha encarecido la vivienda, ha saturado los transportes y ha alterado la vida de los residentes. En respuesta, surge el concepto de turismo sostenible, que busca minimizar el impacto negativo y maximizar los beneficios para las comunidades locales.\nEntre las medidas más habituales figuran limitar el número de visitantes en lugares frágiles, fomentar el alojamiento en pequeños negocios locales y promover los viajes fuera de temporada. Algunos destinos han introducido tasas turísticas, cuyos ingresos se destinan a conservar el patrimonio y mejorar los servicios.\nLos críticos advierten, sin embargo, que estas medidas pueden encarecer los viajes y excluir a los visitantes con menos recursos. Los defensores replican que la alternativa, el deterioro de los destinos, es peor. Además, los propios viajeros pueden contribuir: elegir transportes menos contaminantes, respetar las costumbres locales y consumir productos de la zona.\nLos expertos coinciden en que la clave es el equilibrio: un turismo que respete el entorno y la población, y que siga siendo una fuente de prosperidad.",
+   "question_text": "¿Cuál es la idea principal del texto?",
+   "options": [
+    {
+     "id": "a",
+     "text": "El turismo no tiene problemas"
+    },
+    {
+     "id": "b",
+     "text": "El turismo debe prohibirse"
+    },
+    {
+     "id": "c",
+     "text": "El turismo debe equilibrar el beneficio económico con el respeto al entorno"
+    },
+    {
+     "id": "d",
+     "text": "Los turistas no deben viajar"
+    }
+   ],
+   "correct": "c",
+   "explanation": "La idea principal resume el planteamiento global del artículo.",
+   "topic_tag": "main_idea"
+  },
+  {
+   "position": 27,
+   "category": "reading",
+   "group": "r5",
+   "group_title": "Tarea 5: Un ensayo sobre la memoria y el olvido (C1)",
+   "passage": "Solemos pensar en la memoria como un archivo donde se almacenan fielmente los recuerdos, que luego recuperamos intactos. La investigación psicológica, sin embargo, ha desmentido esta imagen. Recordar no es reproducir, sino reconstruir: cada vez que evocamos un episodio, lo recomponemos a partir de fragmentos, y en ese proceso se infiltran inferencias, expectativas e incluso información posterior al propio suceso.\nEsta naturaleza reconstructiva explica por qué los testimonios, aun los más sinceros, pueden ser inexactos. Experimentos clásicos han mostrado que la formulación de una pregunta puede alterar lo que se recuerda: preguntar a un testigo a qué velocidad «chocaron» dos coches produce estimaciones más altas que si se emplea el verbo «tocaron». De ahí que los sistemas judiciales empiecen a tratar con cautela las declaraciones basadas únicamente en el recuerdo.\nSi recordar es construir, el olvido no es simplemente un fallo. Muchos investigadores sostienen que olvidar cumple una función adaptativa: nos libera de detalles irrelevantes y permite generalizar. Una mente que lo retuviera todo, como la del célebre personaje de un cuento de Borges, tendría graves dificultades para pensar, pues pensar exige abstraer y, por tanto, descartar.\nTodo ello no autoriza a desconfiar de la memoria en bloque. Para la mayoría de las funciones cotidianas, resulta suficientemente fiable. Se trata, más bien, de ser conscientes de sus límites, de contrastar nuestros recuerdos con otras fuentes cuando las decisiones son importantes y de asumir con humildad que la certeza subjetiva no garantiza la exactitud.",
+   "question_text": "¿Qué imagen de la memoria ha desmentido la investigación?",
+   "options": [
+    {
+     "id": "a",
+     "text": "La de un proceso reconstructivo"
+    },
+    {
+     "id": "b",
+     "text": "La de un sentido"
+    },
+    {
+     "id": "c",
+     "text": "La de un órgano"
+    },
+    {
+     "id": "d",
+     "text": "La de un archivo que guarda recuerdos intactos"
+    }
+   ],
+   "correct": "d",
+   "explanation": "El texto critica la idea del archivo fiel.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 28,
+   "category": "reading",
+   "group": "r5",
+   "group_title": "Tarea 5: Un ensayo sobre la memoria y el olvido (C1)",
+   "passage": "Solemos pensar en la memoria como un archivo donde se almacenan fielmente los recuerdos, que luego recuperamos intactos. La investigación psicológica, sin embargo, ha desmentido esta imagen. Recordar no es reproducir, sino reconstruir: cada vez que evocamos un episodio, lo recomponemos a partir de fragmentos, y en ese proceso se infiltran inferencias, expectativas e incluso información posterior al propio suceso.\nEsta naturaleza reconstructiva explica por qué los testimonios, aun los más sinceros, pueden ser inexactos. Experimentos clásicos han mostrado que la formulación de una pregunta puede alterar lo que se recuerda: preguntar a un testigo a qué velocidad «chocaron» dos coches produce estimaciones más altas que si se emplea el verbo «tocaron». De ahí que los sistemas judiciales empiecen a tratar con cautela las declaraciones basadas únicamente en el recuerdo.\nSi recordar es construir, el olvido no es simplemente un fallo. Muchos investigadores sostienen que olvidar cumple una función adaptativa: nos libera de detalles irrelevantes y permite generalizar. Una mente que lo retuviera todo, como la del célebre personaje de un cuento de Borges, tendría graves dificultades para pensar, pues pensar exige abstraer y, por tanto, descartar.\nTodo ello no autoriza a desconfiar de la memoria en bloque. Para la mayoría de las funciones cotidianas, resulta suficientemente fiable. Se trata, más bien, de ser conscientes de sus límites, de contrastar nuestros recuerdos con otras fuentes cuando las decisiones son importantes y de asumir con humildad que la certeza subjetiva no garantiza la exactitud.",
+   "question_text": "En el texto, «se infiltran» significa que...",
+   "options": [
+    {
+     "id": "a",
+     "text": "Entran poco a poco y se mezclan"
+    },
+    {
+     "id": "b",
+     "text": "Salen"
+    },
+    {
+     "id": "c",
+     "text": "Se borran"
+    },
+    {
+     "id": "d",
+     "text": "Se multiplican"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Infiltrarse es introducirse sin ser notado.",
+   "topic_tag": "vocab_in_context"
+  },
+  {
+   "position": 29,
+   "category": "reading",
+   "group": "r5",
+   "group_title": "Tarea 5: Un ensayo sobre la memoria y el olvido (C1)",
+   "passage": "Solemos pensar en la memoria como un archivo donde se almacenan fielmente los recuerdos, que luego recuperamos intactos. La investigación psicológica, sin embargo, ha desmentido esta imagen. Recordar no es reproducir, sino reconstruir: cada vez que evocamos un episodio, lo recomponemos a partir de fragmentos, y en ese proceso se infiltran inferencias, expectativas e incluso información posterior al propio suceso.\nEsta naturaleza reconstructiva explica por qué los testimonios, aun los más sinceros, pueden ser inexactos. Experimentos clásicos han mostrado que la formulación de una pregunta puede alterar lo que se recuerda: preguntar a un testigo a qué velocidad «chocaron» dos coches produce estimaciones más altas que si se emplea el verbo «tocaron». De ahí que los sistemas judiciales empiecen a tratar con cautela las declaraciones basadas únicamente en el recuerdo.\nSi recordar es construir, el olvido no es simplemente un fallo. Muchos investigadores sostienen que olvidar cumple una función adaptativa: nos libera de detalles irrelevantes y permite generalizar. Una mente que lo retuviera todo, como la del célebre personaje de un cuento de Borges, tendría graves dificultades para pensar, pues pensar exige abstraer y, por tanto, descartar.\nTodo ello no autoriza a desconfiar de la memoria en bloque. Para la mayoría de las funciones cotidianas, resulta suficientemente fiable. Se trata, más bien, de ser conscientes de sus límites, de contrastar nuestros recuerdos con otras fuentes cuando las decisiones son importantes y de asumir con humildad que la certeza subjetiva no garantiza la exactitud.",
+   "question_text": "¿Qué ilustra el experimento de los coches?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Que los coches son rápidos"
+    },
+    {
+     "id": "b",
+     "text": "Que la formulación de una pregunta puede alterar lo que se recuerda"
+    },
+    {
+     "id": "c",
+     "text": "Que la memoria es perfecta"
+    },
+    {
+     "id": "d",
+     "text": "Que hay que conducir despacio"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Cambiar el verbo modifica la estimación de velocidad.",
+   "topic_tag": "inference"
+  },
+  {
+   "position": 30,
+   "category": "reading",
+   "group": "r5",
+   "group_title": "Tarea 5: Un ensayo sobre la memoria y el olvido (C1)",
+   "passage": "Solemos pensar en la memoria como un archivo donde se almacenan fielmente los recuerdos, que luego recuperamos intactos. La investigación psicológica, sin embargo, ha desmentido esta imagen. Recordar no es reproducir, sino reconstruir: cada vez que evocamos un episodio, lo recomponemos a partir de fragmentos, y en ese proceso se infiltran inferencias, expectativas e incluso información posterior al propio suceso.\nEsta naturaleza reconstructiva explica por qué los testimonios, aun los más sinceros, pueden ser inexactos. Experimentos clásicos han mostrado que la formulación de una pregunta puede alterar lo que se recuerda: preguntar a un testigo a qué velocidad «chocaron» dos coches produce estimaciones más altas que si se emplea el verbo «tocaron». De ahí que los sistemas judiciales empiecen a tratar con cautela las declaraciones basadas únicamente en el recuerdo.\nSi recordar es construir, el olvido no es simplemente un fallo. Muchos investigadores sostienen que olvidar cumple una función adaptativa: nos libera de detalles irrelevantes y permite generalizar. Una mente que lo retuviera todo, como la del célebre personaje de un cuento de Borges, tendría graves dificultades para pensar, pues pensar exige abstraer y, por tanto, descartar.\nTodo ello no autoriza a desconfiar de la memoria en bloque. Para la mayoría de las funciones cotidianas, resulta suficientemente fiable. Se trata, más bien, de ser conscientes de sus límites, de contrastar nuestros recuerdos con otras fuentes cuando las decisiones son importantes y de asumir con humildad que la certeza subjetiva no garantiza la exactitud.",
+   "question_text": "¿Cómo tratan los sistemas judiciales los testimonios, según el texto?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Los prefieren"
+    },
+    {
+     "id": "b",
+     "text": "Los prohíben"
+    },
+    {
+     "id": "c",
+     "text": "Con cautela cada vez mayor"
+    },
+    {
+     "id": "d",
+     "text": "Los ignoran"
+    }
+   ],
+   "correct": "c",
+   "explanation": "El texto habla de un tratamiento cauteloso.",
+   "topic_tag": "inference"
+  },
+  {
+   "position": 31,
+   "category": "reading",
+   "group": "r5",
+   "group_title": "Tarea 5: Un ensayo sobre la memoria y el olvido (C1)",
+   "passage": "Solemos pensar en la memoria como un archivo donde se almacenan fielmente los recuerdos, que luego recuperamos intactos. La investigación psicológica, sin embargo, ha desmentido esta imagen. Recordar no es reproducir, sino reconstruir: cada vez que evocamos un episodio, lo recomponemos a partir de fragmentos, y en ese proceso se infiltran inferencias, expectativas e incluso información posterior al propio suceso.\nEsta naturaleza reconstructiva explica por qué los testimonios, aun los más sinceros, pueden ser inexactos. Experimentos clásicos han mostrado que la formulación de una pregunta puede alterar lo que se recuerda: preguntar a un testigo a qué velocidad «chocaron» dos coches produce estimaciones más altas que si se emplea el verbo «tocaron». De ahí que los sistemas judiciales empiecen a tratar con cautela las declaraciones basadas únicamente en el recuerdo.\nSi recordar es construir, el olvido no es simplemente un fallo. Muchos investigadores sostienen que olvidar cumple una función adaptativa: nos libera de detalles irrelevantes y permite generalizar. Una mente que lo retuviera todo, como la del célebre personaje de un cuento de Borges, tendría graves dificultades para pensar, pues pensar exige abstraer y, por tanto, descartar.\nTodo ello no autoriza a desconfiar de la memoria en bloque. Para la mayoría de las funciones cotidianas, resulta suficientemente fiable. Se trata, más bien, de ser conscientes de sus límites, de contrastar nuestros recuerdos con otras fuentes cuando las decisiones son importantes y de asumir con humildad que la certeza subjetiva no garantiza la exactitud.",
+   "question_text": "¿Qué función tendría el olvido según muchos investigadores?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Un error siempre"
+    },
+    {
+     "id": "b",
+     "text": "Una enfermedad"
+    },
+    {
+     "id": "c",
+     "text": "Un castigo"
+    },
+    {
+     "id": "d",
+     "text": "Adaptativa: libera de detalles irrelevantes y permite generalizar"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Se presenta como algo útil.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 32,
+   "category": "reading",
+   "group": "r5",
+   "group_title": "Tarea 5: Un ensayo sobre la memoria y el olvido (C1)",
+   "passage": "Solemos pensar en la memoria como un archivo donde se almacenan fielmente los recuerdos, que luego recuperamos intactos. La investigación psicológica, sin embargo, ha desmentido esta imagen. Recordar no es reproducir, sino reconstruir: cada vez que evocamos un episodio, lo recomponemos a partir de fragmentos, y en ese proceso se infiltran inferencias, expectativas e incluso información posterior al propio suceso.\nEsta naturaleza reconstructiva explica por qué los testimonios, aun los más sinceros, pueden ser inexactos. Experimentos clásicos han mostrado que la formulación de una pregunta puede alterar lo que se recuerda: preguntar a un testigo a qué velocidad «chocaron» dos coches produce estimaciones más altas que si se emplea el verbo «tocaron». De ahí que los sistemas judiciales empiecen a tratar con cautela las declaraciones basadas únicamente en el recuerdo.\nSi recordar es construir, el olvido no es simplemente un fallo. Muchos investigadores sostienen que olvidar cumple una función adaptativa: nos libera de detalles irrelevantes y permite generalizar. Una mente que lo retuviera todo, como la del célebre personaje de un cuento de Borges, tendría graves dificultades para pensar, pues pensar exige abstraer y, por tanto, descartar.\nTodo ello no autoriza a desconfiar de la memoria en bloque. Para la mayoría de las funciones cotidianas, resulta suficientemente fiable. Se trata, más bien, de ser conscientes de sus límites, de contrastar nuestros recuerdos con otras fuentes cuando las decisiones son importantes y de asumir con humildad que la certeza subjetiva no garantiza la exactitud.",
+   "question_text": "¿Para qué sirve la referencia a Borges?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Para ilustrar que retenerlo todo dificultaría pensar"
+    },
+    {
+     "id": "b",
+     "text": "Para criticar la literatura"
+    },
+    {
+     "id": "c",
+     "text": "Para elogiar su estilo"
+    },
+    {
+     "id": "d",
+     "text": "Para hablar de cuentos"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Una mente sin olvido no podría abstraer.",
+   "topic_tag": "inference"
+  },
+  {
+   "position": 33,
+   "category": "reading",
+   "group": "r5",
+   "group_title": "Tarea 5: Un ensayo sobre la memoria y el olvido (C1)",
+   "passage": "Solemos pensar en la memoria como un archivo donde se almacenan fielmente los recuerdos, que luego recuperamos intactos. La investigación psicológica, sin embargo, ha desmentido esta imagen. Recordar no es reproducir, sino reconstruir: cada vez que evocamos un episodio, lo recomponemos a partir de fragmentos, y en ese proceso se infiltran inferencias, expectativas e incluso información posterior al propio suceso.\nEsta naturaleza reconstructiva explica por qué los testimonios, aun los más sinceros, pueden ser inexactos. Experimentos clásicos han mostrado que la formulación de una pregunta puede alterar lo que se recuerda: preguntar a un testigo a qué velocidad «chocaron» dos coches produce estimaciones más altas que si se emplea el verbo «tocaron». De ahí que los sistemas judiciales empiecen a tratar con cautela las declaraciones basadas únicamente en el recuerdo.\nSi recordar es construir, el olvido no es simplemente un fallo. Muchos investigadores sostienen que olvidar cumple una función adaptativa: nos libera de detalles irrelevantes y permite generalizar. Una mente que lo retuviera todo, como la del célebre personaje de un cuento de Borges, tendría graves dificultades para pensar, pues pensar exige abstraer y, por tanto, descartar.\nTodo ello no autoriza a desconfiar de la memoria en bloque. Para la mayoría de las funciones cotidianas, resulta suficientemente fiable. Se trata, más bien, de ser conscientes de sus límites, de contrastar nuestros recuerdos con otras fuentes cuando las decisiones son importantes y de asumir con humildad que la certeza subjetiva no garantiza la exactitud.",
+   "question_text": "¿Qué actitud recomienda el autor ante la memoria?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Desconfiar totalmente"
+    },
+    {
+     "id": "b",
+     "text": "Ser consciente de sus límites sin rechazarla en bloque"
+    },
+    {
+     "id": "c",
+     "text": "Confiar ciegamente"
+    },
+    {
+     "id": "d",
+     "text": "Evitarla"
+    }
+   ],
+   "correct": "b",
+   "explanation": "El último párrafo lo matiza.",
+   "topic_tag": "attitude"
+  },
+  {
+   "position": 34,
+   "category": "reading",
+   "group": "r5",
+   "group_title": "Tarea 5: Un ensayo sobre la memoria y el olvido (C1)",
+   "passage": "Solemos pensar en la memoria como un archivo donde se almacenan fielmente los recuerdos, que luego recuperamos intactos. La investigación psicológica, sin embargo, ha desmentido esta imagen. Recordar no es reproducir, sino reconstruir: cada vez que evocamos un episodio, lo recomponemos a partir de fragmentos, y en ese proceso se infiltran inferencias, expectativas e incluso información posterior al propio suceso.\nEsta naturaleza reconstructiva explica por qué los testimonios, aun los más sinceros, pueden ser inexactos. Experimentos clásicos han mostrado que la formulación de una pregunta puede alterar lo que se recuerda: preguntar a un testigo a qué velocidad «chocaron» dos coches produce estimaciones más altas que si se emplea el verbo «tocaron». De ahí que los sistemas judiciales empiecen a tratar con cautela las declaraciones basadas únicamente en el recuerdo.\nSi recordar es construir, el olvido no es simplemente un fallo. Muchos investigadores sostienen que olvidar cumple una función adaptativa: nos libera de detalles irrelevantes y permite generalizar. Una mente que lo retuviera todo, como la del célebre personaje de un cuento de Borges, tendría graves dificultades para pensar, pues pensar exige abstraer y, por tanto, descartar.\nTodo ello no autoriza a desconfiar de la memoria en bloque. Para la mayoría de las funciones cotidianas, resulta suficientemente fiable. Se trata, más bien, de ser conscientes de sus límites, de contrastar nuestros recuerdos con otras fuentes cuando las decisiones son importantes y de asumir con humildad que la certeza subjetiva no garantiza la exactitud.",
+   "question_text": "¿Qué se aconseja hacer cuando las decisiones son importantes?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Esperar"
+    },
+    {
+     "id": "b",
+     "text": "Confiar en la intuición"
+    },
+    {
+     "id": "c",
+     "text": "Contrastar los recuerdos con otras fuentes"
+    },
+    {
+     "id": "d",
+     "text": "Olvidar"
+    }
+   ],
+   "correct": "c",
+   "explanation": "El texto da este consejo de forma explícita en el último párrafo.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 35,
+   "category": "reading",
+   "group": "r5",
+   "group_title": "Tarea 5: Un ensayo sobre la memoria y el olvido (C1)",
+   "passage": "Solemos pensar en la memoria como un archivo donde se almacenan fielmente los recuerdos, que luego recuperamos intactos. La investigación psicológica, sin embargo, ha desmentido esta imagen. Recordar no es reproducir, sino reconstruir: cada vez que evocamos un episodio, lo recomponemos a partir de fragmentos, y en ese proceso se infiltran inferencias, expectativas e incluso información posterior al propio suceso.\nEsta naturaleza reconstructiva explica por qué los testimonios, aun los más sinceros, pueden ser inexactos. Experimentos clásicos han mostrado que la formulación de una pregunta puede alterar lo que se recuerda: preguntar a un testigo a qué velocidad «chocaron» dos coches produce estimaciones más altas que si se emplea el verbo «tocaron». De ahí que los sistemas judiciales empiecen a tratar con cautela las declaraciones basadas únicamente en el recuerdo.\nSi recordar es construir, el olvido no es simplemente un fallo. Muchos investigadores sostienen que olvidar cumple una función adaptativa: nos libera de detalles irrelevantes y permite generalizar. Una mente que lo retuviera todo, como la del célebre personaje de un cuento de Borges, tendría graves dificultades para pensar, pues pensar exige abstraer y, por tanto, descartar.\nTodo ello no autoriza a desconfiar de la memoria en bloque. Para la mayoría de las funciones cotidianas, resulta suficientemente fiable. Se trata, más bien, de ser conscientes de sus límites, de contrastar nuestros recuerdos con otras fuentes cuando las decisiones son importantes y de asumir con humildad que la certeza subjetiva no garantiza la exactitud.",
+   "question_text": "¿Qué significa «humildad» en el último párrafo?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Orgullo"
+    },
+    {
+     "id": "b",
+     "text": "Rapidez"
+    },
+    {
+     "id": "c",
+     "text": "Riqueza"
+    },
+    {
+     "id": "d",
+     "text": "Actitud de reconocer los propios límites"
+    }
+   ],
+   "correct": "d",
+   "explanation": "La humildad es reconocer lo que no se sabe.",
+   "topic_tag": "vocab_in_context"
+  },
+  {
+   "position": 36,
+   "category": "reading",
+   "group": "r5",
+   "group_title": "Tarea 5: Un ensayo sobre la memoria y el olvido (C1)",
+   "passage": "Solemos pensar en la memoria como un archivo donde se almacenan fielmente los recuerdos, que luego recuperamos intactos. La investigación psicológica, sin embargo, ha desmentido esta imagen. Recordar no es reproducir, sino reconstruir: cada vez que evocamos un episodio, lo recomponemos a partir de fragmentos, y en ese proceso se infiltran inferencias, expectativas e incluso información posterior al propio suceso.\nEsta naturaleza reconstructiva explica por qué los testimonios, aun los más sinceros, pueden ser inexactos. Experimentos clásicos han mostrado que la formulación de una pregunta puede alterar lo que se recuerda: preguntar a un testigo a qué velocidad «chocaron» dos coches produce estimaciones más altas que si se emplea el verbo «tocaron». De ahí que los sistemas judiciales empiecen a tratar con cautela las declaraciones basadas únicamente en el recuerdo.\nSi recordar es construir, el olvido no es simplemente un fallo. Muchos investigadores sostienen que olvidar cumple una función adaptativa: nos libera de detalles irrelevantes y permite generalizar. Una mente que lo retuviera todo, como la del célebre personaje de un cuento de Borges, tendría graves dificultades para pensar, pues pensar exige abstraer y, por tanto, descartar.\nTodo ello no autoriza a desconfiar de la memoria en bloque. Para la mayoría de las funciones cotidianas, resulta suficientemente fiable. Se trata, más bien, de ser conscientes de sus límites, de contrastar nuestros recuerdos con otras fuentes cuando las decisiones son importantes y de asumir con humildad que la certeza subjetiva no garantiza la exactitud.",
+   "question_text": "¿Cuál es el propósito del autor?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Explicar con matices cómo funciona la memoria y sus consecuencias"
+    },
+    {
+     "id": "b",
+     "text": "Vender un libro"
+    },
+    {
+     "id": "c",
+     "text": "Entretener"
+    },
+    {
+     "id": "d",
+     "text": "Criticar a los jueces"
+    }
+   ],
+   "correct": "a",
+   "explanation": "El ensayo es expositivo y reflexivo.",
+   "topic_tag": "author_purpose"
+  },
+  {
+   "position": 37,
+   "category": "reading",
+   "group": "r5",
+   "group_title": "Tarea 5: Un ensayo sobre la memoria y el olvido (C1)",
+   "passage": "Solemos pensar en la memoria como un archivo donde se almacenan fielmente los recuerdos, que luego recuperamos intactos. La investigación psicológica, sin embargo, ha desmentido esta imagen. Recordar no es reproducir, sino reconstruir: cada vez que evocamos un episodio, lo recomponemos a partir de fragmentos, y en ese proceso se infiltran inferencias, expectativas e incluso información posterior al propio suceso.\nEsta naturaleza reconstructiva explica por qué los testimonios, aun los más sinceros, pueden ser inexactos. Experimentos clásicos han mostrado que la formulación de una pregunta puede alterar lo que se recuerda: preguntar a un testigo a qué velocidad «chocaron» dos coches produce estimaciones más altas que si se emplea el verbo «tocaron». De ahí que los sistemas judiciales empiecen a tratar con cautela las declaraciones basadas únicamente en el recuerdo.\nSi recordar es construir, el olvido no es simplemente un fallo. Muchos investigadores sostienen que olvidar cumple una función adaptativa: nos libera de detalles irrelevantes y permite generalizar. Una mente que lo retuviera todo, como la del célebre personaje de un cuento de Borges, tendría graves dificultades para pensar, pues pensar exige abstraer y, por tanto, descartar.\nTodo ello no autoriza a desconfiar de la memoria en bloque. Para la mayoría de las funciones cotidianas, resulta suficientemente fiable. Se trata, más bien, de ser conscientes de sus límites, de contrastar nuestros recuerdos con otras fuentes cuando las decisiones son importantes y de asumir con humildad que la certeza subjetiva no garantiza la exactitud.",
+   "question_text": "¿Qué no garantiza la certeza subjetiva?",
+   "options": [
+    {
+     "id": "a",
+     "text": "La felicidad"
+    },
+    {
+     "id": "b",
+     "text": "La exactitud del recuerdo"
+    },
+    {
+     "id": "c",
+     "text": "La salud"
+    },
+    {
+     "id": "d",
+     "text": "La inteligencia"
+    }
+   ],
+   "correct": "b",
+   "explanation": "El autor lo dice en la conclusión.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 38,
+   "category": "reading",
+   "group": "r5",
+   "group_title": "Tarea 5: Un ensayo sobre la memoria y el olvido (C1)",
+   "passage": "Solemos pensar en la memoria como un archivo donde se almacenan fielmente los recuerdos, que luego recuperamos intactos. La investigación psicológica, sin embargo, ha desmentido esta imagen. Recordar no es reproducir, sino reconstruir: cada vez que evocamos un episodio, lo recomponemos a partir de fragmentos, y en ese proceso se infiltran inferencias, expectativas e incluso información posterior al propio suceso.\nEsta naturaleza reconstructiva explica por qué los testimonios, aun los más sinceros, pueden ser inexactos. Experimentos clásicos han mostrado que la formulación de una pregunta puede alterar lo que se recuerda: preguntar a un testigo a qué velocidad «chocaron» dos coches produce estimaciones más altas que si se emplea el verbo «tocaron». De ahí que los sistemas judiciales empiecen a tratar con cautela las declaraciones basadas únicamente en el recuerdo.\nSi recordar es construir, el olvido no es simplemente un fallo. Muchos investigadores sostienen que olvidar cumple una función adaptativa: nos libera de detalles irrelevantes y permite generalizar. Una mente que lo retuviera todo, como la del célebre personaje de un cuento de Borges, tendría graves dificultades para pensar, pues pensar exige abstraer y, por tanto, descartar.\nTodo ello no autoriza a desconfiar de la memoria en bloque. Para la mayoría de las funciones cotidianas, resulta suficientemente fiable. Se trata, más bien, de ser conscientes de sus límites, de contrastar nuestros recuerdos con otras fuentes cuando las decisiones son importantes y de asumir con humildad que la certeza subjetiva no garantiza la exactitud.",
+   "question_text": "¿Cuál es la idea principal?",
+   "options": [
+    {
+     "id": "a",
+     "text": "La memoria no sirve"
+    },
+    {
+     "id": "b",
+     "text": "La memoria es infalible"
+    },
+    {
+     "id": "c",
+     "text": "La memoria es reconstructiva, con límites, pero útil"
+    },
+    {
+     "id": "d",
+     "text": "El olvido es siempre malo"
+    }
+   ],
+   "correct": "c",
+   "explanation": "La respuesta correcta resume el argumento central del ensayo.",
+   "topic_tag": "main_idea"
+  },
+  {
+   "position": 39,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "Tarea 1: Diálogos breves (A1)",
+   "passage": "Diálogo 1. Mujer: ¿Cuánto cuesta este libro? Hombre: Doce euros.\nDiálogo 2. Hombre: ¿De dónde eres? Mujer: Soy de Chile, de Santiago.\nDiálogo 3. Mujer: ¿Qué día es hoy? Hombre: Hoy es viernes.\nDiálogo 4. Hombre: ¿Tienes mascota? Mujer: Sí, tengo un gato negro.\nDiálogo 5. Mujer: ¿A qué hora empieza la clase? Hombre: A las nueve y media.",
+   "question_text": "Diálogo 1: ¿Cuánto cuesta el libro?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Doce euros"
+    },
+    {
+     "id": "b",
+     "text": "Veinte euros"
+    },
+    {
+     "id": "c",
+     "text": "Dos euros"
+    },
+    {
+     "id": "d",
+     "text": "Quince euros"
+    }
+   ],
+   "correct": "a",
+   "explanation": "El hombre responde que cuesta doce euros.",
+   "topic_tag": "numbers_dates"
+  },
+  {
+   "position": 40,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "Tarea 1: Diálogos breves (A1)",
+   "passage": "Diálogo 1. Mujer: ¿Cuánto cuesta este libro? Hombre: Doce euros.\nDiálogo 2. Hombre: ¿De dónde eres? Mujer: Soy de Chile, de Santiago.\nDiálogo 3. Mujer: ¿Qué día es hoy? Hombre: Hoy es viernes.\nDiálogo 4. Hombre: ¿Tienes mascota? Mujer: Sí, tengo un gato negro.\nDiálogo 5. Mujer: ¿A qué hora empieza la clase? Hombre: A las nueve y media.",
+   "question_text": "Diálogo 2: ¿De dónde es la mujer?",
+   "options": [
+    {
+     "id": "a",
+     "text": "De Chile"
+    },
+    {
+     "id": "b",
+     "text": "De Perú"
+    },
+    {
+     "id": "c",
+     "text": "De México"
+    },
+    {
+     "id": "d",
+     "text": "De España"
+    }
+   ],
+   "correct": "a",
+   "explanation": "La mujer dice que es de Santiago de Chile.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 41,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "Tarea 1: Diálogos breves (A1)",
+   "passage": "Diálogo 1. Mujer: ¿Cuánto cuesta este libro? Hombre: Doce euros.\nDiálogo 2. Hombre: ¿De dónde eres? Mujer: Soy de Chile, de Santiago.\nDiálogo 3. Mujer: ¿Qué día es hoy? Hombre: Hoy es viernes.\nDiálogo 4. Hombre: ¿Tienes mascota? Mujer: Sí, tengo un gato negro.\nDiálogo 5. Mujer: ¿A qué hora empieza la clase? Hombre: A las nueve y media.",
+   "question_text": "Diálogo 3: ¿Qué día es hoy?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Lunes"
+    },
+    {
+     "id": "b",
+     "text": "Viernes"
+    },
+    {
+     "id": "c",
+     "text": "Domingo"
+    },
+    {
+     "id": "d",
+     "text": "Miércoles"
+    }
+   ],
+   "correct": "b",
+   "explanation": "El hombre dice que hoy es viernes.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 42,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "Tarea 1: Diálogos breves (A1)",
+   "passage": "Diálogo 1. Mujer: ¿Cuánto cuesta este libro? Hombre: Doce euros.\nDiálogo 2. Hombre: ¿De dónde eres? Mujer: Soy de Chile, de Santiago.\nDiálogo 3. Mujer: ¿Qué día es hoy? Hombre: Hoy es viernes.\nDiálogo 4. Hombre: ¿Tienes mascota? Mujer: Sí, tengo un gato negro.\nDiálogo 5. Mujer: ¿A qué hora empieza la clase? Hombre: A las nueve y media.",
+   "question_text": "Diálogo 4: ¿Qué mascota tiene la mujer?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Un pájaro"
+    },
+    {
+     "id": "b",
+     "text": "Un perro"
+    },
+    {
+     "id": "c",
+     "text": "Un gato negro"
+    },
+    {
+     "id": "d",
+     "text": "Un pez"
+    }
+   ],
+   "correct": "c",
+   "explanation": "La mujer tiene un gato de color negro.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 43,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "Tarea 1: Diálogos breves (A1)",
+   "passage": "Diálogo 1. Mujer: ¿Cuánto cuesta este libro? Hombre: Doce euros.\nDiálogo 2. Hombre: ¿De dónde eres? Mujer: Soy de Chile, de Santiago.\nDiálogo 3. Mujer: ¿Qué día es hoy? Hombre: Hoy es viernes.\nDiálogo 4. Hombre: ¿Tienes mascota? Mujer: Sí, tengo un gato negro.\nDiálogo 5. Mujer: ¿A qué hora empieza la clase? Hombre: A las nueve y media.",
+   "question_text": "Diálogo 5: ¿A qué hora empieza la clase?",
+   "options": [
+    {
+     "id": "a",
+     "text": "A las nueve"
+    },
+    {
+     "id": "b",
+     "text": "A las nueve y media"
+    },
+    {
+     "id": "c",
+     "text": "A las diez"
+    },
+    {
+     "id": "d",
+     "text": "A las ocho"
+    }
+   ],
+   "correct": "b",
+   "explanation": "El hombre indica que empieza a las nueve y media.",
+   "topic_tag": "numbers_dates"
+  },
+  {
+   "position": 44,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "Tarea 2: Conversación sobre unas vacaciones (A2)",
+   "passage": "Sofía: Hola, Pablo. ¿Qué tal las vacaciones?\nPablo: Muy bien. Estuve diez días en Cuba con mi familia.\nSofía: ¡Qué bien! ¿Cómo fuisteis?\nPablo: En avión, con una escala en Madrid. El vuelo duró casi quince horas en total.\nSofía: ¿Y qué hicisteis allí?\nPablo: Pasamos cuatro días en La Habana, visitando museos y paseando por el Malecón. Después fuimos a la playa de Varadero. El agua estaba muy cálida.\nSofía: ¿Qué tal la comida?\nPablo: Me encantó, sobre todo el pescado y los plátanos fritos. Lo único malo fue que hacía muchísimo calor.\nSofía: Pues yo me quedé en casa, pero el año que viene quiero ir a algún sitio parecido.",
+   "question_text": "¿Cuántos días estuvo Pablo en Cuba?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Cuatro"
+    },
+    {
+     "id": "b",
+     "text": "Diez"
+    },
+    {
+     "id": "c",
+     "text": "Quince"
+    },
+    {
+     "id": "d",
+     "text": "Siete"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Pablo dice que estuvo diez días.",
+   "topic_tag": "numbers_dates"
+  },
+  {
+   "position": 45,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "Tarea 2: Conversación sobre unas vacaciones (A2)",
+   "passage": "Sofía: Hola, Pablo. ¿Qué tal las vacaciones?\nPablo: Muy bien. Estuve diez días en Cuba con mi familia.\nSofía: ¡Qué bien! ¿Cómo fuisteis?\nPablo: En avión, con una escala en Madrid. El vuelo duró casi quince horas en total.\nSofía: ¿Y qué hicisteis allí?\nPablo: Pasamos cuatro días en La Habana, visitando museos y paseando por el Malecón. Después fuimos a la playa de Varadero. El agua estaba muy cálida.\nSofía: ¿Qué tal la comida?\nPablo: Me encantó, sobre todo el pescado y los plátanos fritos. Lo único malo fue que hacía muchísimo calor.\nSofía: Pues yo me quedé en casa, pero el año que viene quiero ir a algún sitio parecido.",
+   "question_text": "¿Cómo viajaron?",
+   "options": [
+    {
+     "id": "a",
+     "text": "En barco"
+    },
+    {
+     "id": "b",
+     "text": "En tren"
+    },
+    {
+     "id": "c",
+     "text": "En coche"
+    },
+    {
+     "id": "d",
+     "text": "En avión con escala"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Hicieron escala en Madrid.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 46,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "Tarea 2: Conversación sobre unas vacaciones (A2)",
+   "passage": "Sofía: Hola, Pablo. ¿Qué tal las vacaciones?\nPablo: Muy bien. Estuve diez días en Cuba con mi familia.\nSofía: ¡Qué bien! ¿Cómo fuisteis?\nPablo: En avión, con una escala en Madrid. El vuelo duró casi quince horas en total.\nSofía: ¿Y qué hicisteis allí?\nPablo: Pasamos cuatro días en La Habana, visitando museos y paseando por el Malecón. Después fuimos a la playa de Varadero. El agua estaba muy cálida.\nSofía: ¿Qué tal la comida?\nPablo: Me encantó, sobre todo el pescado y los plátanos fritos. Lo único malo fue que hacía muchísimo calor.\nSofía: Pues yo me quedé en casa, pero el año que viene quiero ir a algún sitio parecido.",
+   "question_text": "¿Cuántos días pasaron en La Habana?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Cuatro"
+    },
+    {
+     "id": "b",
+     "text": "Diez"
+    },
+    {
+     "id": "c",
+     "text": "Dos"
+    },
+    {
+     "id": "d",
+     "text": "Seis"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Se quedaron cuatro días en la capital.",
+   "topic_tag": "numbers_dates"
+  },
+  {
+   "position": 47,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "Tarea 2: Conversación sobre unas vacaciones (A2)",
+   "passage": "Sofía: Hola, Pablo. ¿Qué tal las vacaciones?\nPablo: Muy bien. Estuve diez días en Cuba con mi familia.\nSofía: ¡Qué bien! ¿Cómo fuisteis?\nPablo: En avión, con una escala en Madrid. El vuelo duró casi quince horas en total.\nSofía: ¿Y qué hicisteis allí?\nPablo: Pasamos cuatro días en La Habana, visitando museos y paseando por el Malecón. Después fuimos a la playa de Varadero. El agua estaba muy cálida.\nSofía: ¿Qué tal la comida?\nPablo: Me encantó, sobre todo el pescado y los plátanos fritos. Lo único malo fue que hacía muchísimo calor.\nSofía: Pues yo me quedé en casa, pero el año que viene quiero ir a algún sitio parecido.",
+   "question_text": "¿Qué le gustó de la comida?",
+   "options": [
+    {
+     "id": "a",
+     "text": "El pescado y los plátanos fritos"
+    },
+    {
+     "id": "b",
+     "text": "La pizza"
+    },
+    {
+     "id": "c",
+     "text": "Las ensaladas"
+    },
+    {
+     "id": "d",
+     "text": "Los postres"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Pablo menciona estos dos platos.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 48,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "Tarea 2: Conversación sobre unas vacaciones (A2)",
+   "passage": "Sofía: Hola, Pablo. ¿Qué tal las vacaciones?\nPablo: Muy bien. Estuve diez días en Cuba con mi familia.\nSofía: ¡Qué bien! ¿Cómo fuisteis?\nPablo: En avión, con una escala en Madrid. El vuelo duró casi quince horas en total.\nSofía: ¿Y qué hicisteis allí?\nPablo: Pasamos cuatro días en La Habana, visitando museos y paseando por el Malecón. Después fuimos a la playa de Varadero. El agua estaba muy cálida.\nSofía: ¿Qué tal la comida?\nPablo: Me encantó, sobre todo el pescado y los plátanos fritos. Lo único malo fue que hacía muchísimo calor.\nSofía: Pues yo me quedé en casa, pero el año que viene quiero ir a algún sitio parecido.",
+   "question_text": "¿Qué fue lo único malo del viaje?",
+   "options": [
+    {
+     "id": "a",
+     "text": "El hotel"
+    },
+    {
+     "id": "b",
+     "text": "El calor"
+    },
+    {
+     "id": "c",
+     "text": "La gente"
+    },
+    {
+     "id": "d",
+     "text": "El avión"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Pablo dice que hacía muchísimo calor.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 49,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "Tarea 3: Entrevista a una voluntaria (B1)",
+   "passage": "Periodista: Hoy nos acompaña Marta Gil, voluntaria en un banco de alimentos. Marta, ¿desde cuándo colaboras?\nMarta: Empecé hace tres años, cuando me jubilé. Quería sentirme útil y no quedarme en casa.\nPeriodista: ¿En qué consiste tu trabajo?\nMarta: Tres tardes a la semana clasifico los alimentos que llegan y preparo bolsas para las familias. Los sábados reparto en un barrio del sur.\nPeriodista: ¿Cuántas familias ayudáis?\nMarta: Unas quinientas cada mes. Desde la crisis, el número ha ido en aumento y cada vez vienen más personas con trabajo pero con ingresos muy bajos.\nPeriodista: ¿Qué es lo más gratificante?\nMarta: El agradecimiento de la gente, y también el ambiente entre voluntarios. Somos una pequeña familia.\nPeriodista: ¿Qué se necesita?\nMarta: Siempre faltan voluntarios jóvenes y donaciones de productos básicos como aceite, leche y legumbres.",
+   "question_text": "¿Desde hace cuánto colabora Marta?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Desde hace tres años"
+    },
+    {
+     "id": "b",
+     "text": "Desde hace un mes"
+    },
+    {
+     "id": "c",
+     "text": "Desde hace diez años"
+    },
+    {
+     "id": "d",
+     "text": "Desde ayer"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Empezó cuando se jubiló hace tres años.",
+   "topic_tag": "numbers_dates"
+  },
+  {
+   "position": 50,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "Tarea 3: Entrevista a una voluntaria (B1)",
+   "passage": "Periodista: Hoy nos acompaña Marta Gil, voluntaria en un banco de alimentos. Marta, ¿desde cuándo colaboras?\nMarta: Empecé hace tres años, cuando me jubilé. Quería sentirme útil y no quedarme en casa.\nPeriodista: ¿En qué consiste tu trabajo?\nMarta: Tres tardes a la semana clasifico los alimentos que llegan y preparo bolsas para las familias. Los sábados reparto en un barrio del sur.\nPeriodista: ¿Cuántas familias ayudáis?\nMarta: Unas quinientas cada mes. Desde la crisis, el número ha ido en aumento y cada vez vienen más personas con trabajo pero con ingresos muy bajos.\nPeriodista: ¿Qué es lo más gratificante?\nMarta: El agradecimiento de la gente, y también el ambiente entre voluntarios. Somos una pequeña familia.\nPeriodista: ¿Qué se necesita?\nMarta: Siempre faltan voluntarios jóvenes y donaciones de productos básicos como aceite, leche y legumbres.",
+   "question_text": "¿Por qué empezó a ser voluntaria?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Por dinero"
+    },
+    {
+     "id": "b",
+     "text": "Por obligación"
+    },
+    {
+     "id": "c",
+     "text": "Para sentirse útil y no quedarse en casa"
+    },
+    {
+     "id": "d",
+     "text": "Por un amigo"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Marta lo explica al principio de la entrevista.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 51,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "Tarea 3: Entrevista a una voluntaria (B1)",
+   "passage": "Periodista: Hoy nos acompaña Marta Gil, voluntaria en un banco de alimentos. Marta, ¿desde cuándo colaboras?\nMarta: Empecé hace tres años, cuando me jubilé. Quería sentirme útil y no quedarme en casa.\nPeriodista: ¿En qué consiste tu trabajo?\nMarta: Tres tardes a la semana clasifico los alimentos que llegan y preparo bolsas para las familias. Los sábados reparto en un barrio del sur.\nPeriodista: ¿Cuántas familias ayudáis?\nMarta: Unas quinientas cada mes. Desde la crisis, el número ha ido en aumento y cada vez vienen más personas con trabajo pero con ingresos muy bajos.\nPeriodista: ¿Qué es lo más gratificante?\nMarta: El agradecimiento de la gente, y también el ambiente entre voluntarios. Somos una pequeña familia.\nPeriodista: ¿Qué se necesita?\nMarta: Siempre faltan voluntarios jóvenes y donaciones de productos básicos como aceite, leche y legumbres.",
+   "question_text": "¿Cuántas tardes a la semana clasifica alimentos?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Una"
+    },
+    {
+     "id": "b",
+     "text": "Dos"
+    },
+    {
+     "id": "c",
+     "text": "Tres"
+    },
+    {
+     "id": "d",
+     "text": "Cinco"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Trabaja tres tardes a la semana.",
+   "topic_tag": "numbers_dates"
+  },
+  {
+   "position": 52,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "Tarea 3: Entrevista a una voluntaria (B1)",
+   "passage": "Periodista: Hoy nos acompaña Marta Gil, voluntaria en un banco de alimentos. Marta, ¿desde cuándo colaboras?\nMarta: Empecé hace tres años, cuando me jubilé. Quería sentirme útil y no quedarme en casa.\nPeriodista: ¿En qué consiste tu trabajo?\nMarta: Tres tardes a la semana clasifico los alimentos que llegan y preparo bolsas para las familias. Los sábados reparto en un barrio del sur.\nPeriodista: ¿Cuántas familias ayudáis?\nMarta: Unas quinientas cada mes. Desde la crisis, el número ha ido en aumento y cada vez vienen más personas con trabajo pero con ingresos muy bajos.\nPeriodista: ¿Qué es lo más gratificante?\nMarta: El agradecimiento de la gente, y también el ambiente entre voluntarios. Somos una pequeña familia.\nPeriodista: ¿Qué se necesita?\nMarta: Siempre faltan voluntarios jóvenes y donaciones de productos básicos como aceite, leche y legumbres.",
+   "question_text": "¿Cuántas familias ayudan cada mes?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Unas cien"
+    },
+    {
+     "id": "b",
+     "text": "Unas quinientas"
+    },
+    {
+     "id": "c",
+     "text": "Unas mil"
+    },
+    {
+     "id": "d",
+     "text": "Unas diez"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Marta habla de unas quinientas familias.",
+   "topic_tag": "numbers_dates"
+  },
+  {
+   "position": 53,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "Tarea 3: Entrevista a una voluntaria (B1)",
+   "passage": "Periodista: Hoy nos acompaña Marta Gil, voluntaria en un banco de alimentos. Marta, ¿desde cuándo colaboras?\nMarta: Empecé hace tres años, cuando me jubilé. Quería sentirme útil y no quedarme en casa.\nPeriodista: ¿En qué consiste tu trabajo?\nMarta: Tres tardes a la semana clasifico los alimentos que llegan y preparo bolsas para las familias. Los sábados reparto en un barrio del sur.\nPeriodista: ¿Cuántas familias ayudáis?\nMarta: Unas quinientas cada mes. Desde la crisis, el número ha ido en aumento y cada vez vienen más personas con trabajo pero con ingresos muy bajos.\nPeriodista: ¿Qué es lo más gratificante?\nMarta: El agradecimiento de la gente, y también el ambiente entre voluntarios. Somos una pequeña familia.\nPeriodista: ¿Qué se necesita?\nMarta: Siempre faltan voluntarios jóvenes y donaciones de productos básicos como aceite, leche y legumbres.",
+   "question_text": "¿Qué ha cambiado desde la crisis?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Hay menos voluntarios"
+    },
+    {
+     "id": "b",
+     "text": "Vienen menos personas"
+    },
+    {
+     "id": "c",
+     "text": "Hay más comida"
+    },
+    {
+     "id": "d",
+     "text": "Vienen más personas con trabajo pero ingresos bajos"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Describe un aumento de trabajadores con pocos ingresos.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 54,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "Tarea 3: Entrevista a una voluntaria (B1)",
+   "passage": "Periodista: Hoy nos acompaña Marta Gil, voluntaria en un banco de alimentos. Marta, ¿desde cuándo colaboras?\nMarta: Empecé hace tres años, cuando me jubilé. Quería sentirme útil y no quedarme en casa.\nPeriodista: ¿En qué consiste tu trabajo?\nMarta: Tres tardes a la semana clasifico los alimentos que llegan y preparo bolsas para las familias. Los sábados reparto en un barrio del sur.\nPeriodista: ¿Cuántas familias ayudáis?\nMarta: Unas quinientas cada mes. Desde la crisis, el número ha ido en aumento y cada vez vienen más personas con trabajo pero con ingresos muy bajos.\nPeriodista: ¿Qué es lo más gratificante?\nMarta: El agradecimiento de la gente, y también el ambiente entre voluntarios. Somos una pequeña familia.\nPeriodista: ¿Qué se necesita?\nMarta: Siempre faltan voluntarios jóvenes y donaciones de productos básicos como aceite, leche y legumbres.",
+   "question_text": "¿Qué productos faltan siempre?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Aceite, leche y legumbres"
+    },
+    {
+     "id": "b",
+     "text": "Dulces"
+    },
+    {
+     "id": "c",
+     "text": "Ropa y juguetes"
+    },
+    {
+     "id": "d",
+     "text": "Carne"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Marta cita productos básicos.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 55,
+   "category": "listening",
+   "group": "l4",
+   "group_title": "Tarea 4: Programa de radio sobre el sueño (B2)",
+   "passage": "Presentadora: Hoy hablamos del sueño, un aspecto de nuestra salud que solemos descuidar. Según los expertos, los adultos necesitan entre siete y nueve horas de sueño diarias, pero cerca de un tercio de la población duerme menos de siete.\nDoctor: Así es. La falta de sueño no solo provoca cansancio. A largo plazo se asocia con mayor riesgo de obesidad, problemas cardíacos y dificultades de concentración. También afecta al estado de ánimo, y las personas que duermen mal tienden a ser más irritables.\nPresentadora: ¿Qué podemos hacer para dormir mejor?\nDoctor: Lo primero es mantener horarios regulares, incluso los fines de semana. Después, evitar las pantallas al menos una hora antes de acostarse, porque la luz azul dificulta la producción de melatonina, la hormona que regula el sueño. Conviene también cenar ligero y evitar la cafeína por la tarde.\nPresentadora: ¿Y las siestas?\nDoctor: Son beneficiosas si son cortas, de unos veinte o treinta minutos. Más tiempo puede hacer que nos despertemos aturdidos y que luego nos cueste dormir por la noche.",
+   "question_text": "¿Cuántas horas de sueño necesitan los adultos?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Entre cuatro y cinco"
+    },
+    {
+     "id": "b",
+     "text": "Entre siete y nueve"
+    },
+    {
+     "id": "c",
+     "text": "Entre diez y doce"
+    },
+    {
+     "id": "d",
+     "text": "Entre cinco y seis"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Los expertos recomiendan entre siete y nueve horas.",
+   "topic_tag": "numbers_dates"
+  },
+  {
+   "position": 56,
+   "category": "listening",
+   "group": "l4",
+   "group_title": "Tarea 4: Programa de radio sobre el sueño (B2)",
+   "passage": "Presentadora: Hoy hablamos del sueño, un aspecto de nuestra salud que solemos descuidar. Según los expertos, los adultos necesitan entre siete y nueve horas de sueño diarias, pero cerca de un tercio de la población duerme menos de siete.\nDoctor: Así es. La falta de sueño no solo provoca cansancio. A largo plazo se asocia con mayor riesgo de obesidad, problemas cardíacos y dificultades de concentración. También afecta al estado de ánimo, y las personas que duermen mal tienden a ser más irritables.\nPresentadora: ¿Qué podemos hacer para dormir mejor?\nDoctor: Lo primero es mantener horarios regulares, incluso los fines de semana. Después, evitar las pantallas al menos una hora antes de acostarse, porque la luz azul dificulta la producción de melatonina, la hormona que regula el sueño. Conviene también cenar ligero y evitar la cafeína por la tarde.\nPresentadora: ¿Y las siestas?\nDoctor: Son beneficiosas si son cortas, de unos veinte o treinta minutos. Más tiempo puede hacer que nos despertemos aturdidos y que luego nos cueste dormir por la noche.",
+   "question_text": "¿Qué proporción duerme menos de siete horas?",
+   "options": [
+    {
+     "id": "a",
+     "text": "La mitad"
+    },
+    {
+     "id": "b",
+     "text": "Cerca de un tercio"
+    },
+    {
+     "id": "c",
+     "text": "Casi nadie"
+    },
+    {
+     "id": "d",
+     "text": "Todos"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Se menciona cerca de un tercio de la población.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 57,
+   "category": "listening",
+   "group": "l4",
+   "group_title": "Tarea 4: Programa de radio sobre el sueño (B2)",
+   "passage": "Presentadora: Hoy hablamos del sueño, un aspecto de nuestra salud que solemos descuidar. Según los expertos, los adultos necesitan entre siete y nueve horas de sueño diarias, pero cerca de un tercio de la población duerme menos de siete.\nDoctor: Así es. La falta de sueño no solo provoca cansancio. A largo plazo se asocia con mayor riesgo de obesidad, problemas cardíacos y dificultades de concentración. También afecta al estado de ánimo, y las personas que duermen mal tienden a ser más irritables.\nPresentadora: ¿Qué podemos hacer para dormir mejor?\nDoctor: Lo primero es mantener horarios regulares, incluso los fines de semana. Después, evitar las pantallas al menos una hora antes de acostarse, porque la luz azul dificulta la producción de melatonina, la hormona que regula el sueño. Conviene también cenar ligero y evitar la cafeína por la tarde.\nPresentadora: ¿Y las siestas?\nDoctor: Son beneficiosas si son cortas, de unos veinte o treinta minutos. Más tiempo puede hacer que nos despertemos aturdidos y que luego nos cueste dormir por la noche.",
+   "question_text": "¿Con qué se asocia la falta de sueño a largo plazo?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Más altura"
+    },
+    {
+     "id": "b",
+     "text": "Mejor memoria"
+    },
+    {
+     "id": "c",
+     "text": "Mayor riesgo de obesidad y problemas cardíacos"
+    },
+    {
+     "id": "d",
+     "text": "Más energía"
+    }
+   ],
+   "correct": "c",
+   "explanation": "El doctor enumera varios riesgos.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 58,
+   "category": "listening",
+   "group": "l4",
+   "group_title": "Tarea 4: Programa de radio sobre el sueño (B2)",
+   "passage": "Presentadora: Hoy hablamos del sueño, un aspecto de nuestra salud que solemos descuidar. Según los expertos, los adultos necesitan entre siete y nueve horas de sueño diarias, pero cerca de un tercio de la población duerme menos de siete.\nDoctor: Así es. La falta de sueño no solo provoca cansancio. A largo plazo se asocia con mayor riesgo de obesidad, problemas cardíacos y dificultades de concentración. También afecta al estado de ánimo, y las personas que duermen mal tienden a ser más irritables.\nPresentadora: ¿Qué podemos hacer para dormir mejor?\nDoctor: Lo primero es mantener horarios regulares, incluso los fines de semana. Después, evitar las pantallas al menos una hora antes de acostarse, porque la luz azul dificulta la producción de melatonina, la hormona que regula el sueño. Conviene también cenar ligero y evitar la cafeína por la tarde.\nPresentadora: ¿Y las siestas?\nDoctor: Son beneficiosas si son cortas, de unos veinte o treinta minutos. Más tiempo puede hacer que nos despertemos aturdidos y que luego nos cueste dormir por la noche.",
+   "question_text": "¿Por qué hay que evitar las pantallas antes de dormir?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Gastan batería"
+    },
+    {
+     "id": "b",
+     "text": "Hacen ruido"
+    },
+    {
+     "id": "c",
+     "text": "Son caras"
+    },
+    {
+     "id": "d",
+     "text": "La luz azul dificulta la producción de melatonina"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Es la razón que da el doctor.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 59,
+   "category": "listening",
+   "group": "l4",
+   "group_title": "Tarea 4: Programa de radio sobre el sueño (B2)",
+   "passage": "Presentadora: Hoy hablamos del sueño, un aspecto de nuestra salud que solemos descuidar. Según los expertos, los adultos necesitan entre siete y nueve horas de sueño diarias, pero cerca de un tercio de la población duerme menos de siete.\nDoctor: Así es. La falta de sueño no solo provoca cansancio. A largo plazo se asocia con mayor riesgo de obesidad, problemas cardíacos y dificultades de concentración. También afecta al estado de ánimo, y las personas que duermen mal tienden a ser más irritables.\nPresentadora: ¿Qué podemos hacer para dormir mejor?\nDoctor: Lo primero es mantener horarios regulares, incluso los fines de semana. Después, evitar las pantallas al menos una hora antes de acostarse, porque la luz azul dificulta la producción de melatonina, la hormona que regula el sueño. Conviene también cenar ligero y evitar la cafeína por la tarde.\nPresentadora: ¿Y las siestas?\nDoctor: Son beneficiosas si son cortas, de unos veinte o treinta minutos. Más tiempo puede hacer que nos despertemos aturdidos y que luego nos cueste dormir por la noche.",
+   "question_text": "¿Qué conviene hacer con la cafeína?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Evitarla por la tarde"
+    },
+    {
+     "id": "b",
+     "text": "Tomarla de noche"
+    },
+    {
+     "id": "c",
+     "text": "Beberla en ayunas"
+    },
+    {
+     "id": "d",
+     "text": "Beberla siempre"
+    }
+   ],
+   "correct": "a",
+   "explanation": "El doctor da ese consejo.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 60,
+   "category": "listening",
+   "group": "l4",
+   "group_title": "Tarea 4: Programa de radio sobre el sueño (B2)",
+   "passage": "Presentadora: Hoy hablamos del sueño, un aspecto de nuestra salud que solemos descuidar. Según los expertos, los adultos necesitan entre siete y nueve horas de sueño diarias, pero cerca de un tercio de la población duerme menos de siete.\nDoctor: Así es. La falta de sueño no solo provoca cansancio. A largo plazo se asocia con mayor riesgo de obesidad, problemas cardíacos y dificultades de concentración. También afecta al estado de ánimo, y las personas que duermen mal tienden a ser más irritables.\nPresentadora: ¿Qué podemos hacer para dormir mejor?\nDoctor: Lo primero es mantener horarios regulares, incluso los fines de semana. Después, evitar las pantallas al menos una hora antes de acostarse, porque la luz azul dificulta la producción de melatonina, la hormona que regula el sueño. Conviene también cenar ligero y evitar la cafeína por la tarde.\nPresentadora: ¿Y las siestas?\nDoctor: Son beneficiosas si son cortas, de unos veinte o treinta minutos. Más tiempo puede hacer que nos despertemos aturdidos y que luego nos cueste dormir por la noche.",
+   "question_text": "¿Cuánto deben durar las siestas?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Dos horas"
+    },
+    {
+     "id": "b",
+     "text": "Una hora"
+    },
+    {
+     "id": "c",
+     "text": "Unos veinte o treinta minutos"
+    },
+    {
+     "id": "d",
+     "text": "Cinco minutos"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Cortas son más beneficiosas.",
+   "topic_tag": "numbers_dates"
+  },
+  {
+   "position": 61,
+   "category": "listening",
+   "group": "l5",
+   "group_title": "Tarea 5: Presentación sobre el reciclaje (B2)",
+   "passage": "Buenas tardes. Voy a hablarles hoy del reciclaje en nuestro país. Cada español genera, de media, más de cuatrocientos kilos de residuos urbanos al año. Menos de la mitad se recicla, una cifra inferior a la de otros países europeos como Alemania.\n¿A qué se debe esta diferencia? En primer lugar, a la falta de infraestructuras en algunas regiones. En segundo lugar, a la confusión de los ciudadanos sobre qué se puede depositar en cada contenedor. Un estudio reciente reveló que casi la mitad de las personas comete errores al separar los residuos, sobre todo con los envases de plástico y los de cartón con restos de comida.\nPara mejorar, algunas ciudades han introducido el quinto contenedor, destinado a los residuos orgánicos, y sistemas de recompensas, como descuentos en impuestos municipales para quienes reciclan más. Los primeros resultados son prometedores: en las zonas piloto el reciclaje ha aumentado un veinte por ciento.\nNo obstante, los expertos recuerdan que reciclar es la última de las tres erres: reducir y reutilizar son más eficaces para disminuir el impacto ambiental. Muchas gracias.",
+   "question_text": "¿Cuántos kilos de residuos urbanos genera de media cada español al año?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Cien"
+    },
+    {
+     "id": "b",
+     "text": "Más de cuatrocientos"
+    },
+    {
+     "id": "c",
+     "text": "Mil"
+    },
+    {
+     "id": "d",
+     "text": "Cincuenta"
+    }
+   ],
+   "correct": "b",
+   "explanation": "La cifra mencionada supera los cuatrocientos kilos.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 62,
+   "category": "listening",
+   "group": "l5",
+   "group_title": "Tarea 5: Presentación sobre el reciclaje (B2)",
+   "passage": "Buenas tardes. Voy a hablarles hoy del reciclaje en nuestro país. Cada español genera, de media, más de cuatrocientos kilos de residuos urbanos al año. Menos de la mitad se recicla, una cifra inferior a la de otros países europeos como Alemania.\n¿A qué se debe esta diferencia? En primer lugar, a la falta de infraestructuras en algunas regiones. En segundo lugar, a la confusión de los ciudadanos sobre qué se puede depositar en cada contenedor. Un estudio reciente reveló que casi la mitad de las personas comete errores al separar los residuos, sobre todo con los envases de plástico y los de cartón con restos de comida.\nPara mejorar, algunas ciudades han introducido el quinto contenedor, destinado a los residuos orgánicos, y sistemas de recompensas, como descuentos en impuestos municipales para quienes reciclan más. Los primeros resultados son prometedores: en las zonas piloto el reciclaje ha aumentado un veinte por ciento.\nNo obstante, los expertos recuerdan que reciclar es la última de las tres erres: reducir y reutilizar son más eficaces para disminuir el impacto ambiental. Muchas gracias.",
+   "question_text": "¿Qué proporción se recicla en España?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Más de la mitad"
+    },
+    {
+     "id": "b",
+     "text": "Todo"
+    },
+    {
+     "id": "c",
+     "text": "Menos de la mitad"
+    },
+    {
+     "id": "d",
+     "text": "Nada"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Se recicla menos de la mitad.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 63,
+   "category": "listening",
+   "group": "l5",
+   "group_title": "Tarea 5: Presentación sobre el reciclaje (B2)",
+   "passage": "Buenas tardes. Voy a hablarles hoy del reciclaje en nuestro país. Cada español genera, de media, más de cuatrocientos kilos de residuos urbanos al año. Menos de la mitad se recicla, una cifra inferior a la de otros países europeos como Alemania.\n¿A qué se debe esta diferencia? En primer lugar, a la falta de infraestructuras en algunas regiones. En segundo lugar, a la confusión de los ciudadanos sobre qué se puede depositar en cada contenedor. Un estudio reciente reveló que casi la mitad de las personas comete errores al separar los residuos, sobre todo con los envases de plástico y los de cartón con restos de comida.\nPara mejorar, algunas ciudades han introducido el quinto contenedor, destinado a los residuos orgánicos, y sistemas de recompensas, como descuentos en impuestos municipales para quienes reciclan más. Los primeros resultados son prometedores: en las zonas piloto el reciclaje ha aumentado un veinte por ciento.\nNo obstante, los expertos recuerdan que reciclar es la última de las tres erres: reducir y reutilizar son más eficaces para disminuir el impacto ambiental. Muchas gracias.",
+   "question_text": "¿Cuál es la primera razón de la diferencia con otros países?",
+   "options": [
+    {
+     "id": "a",
+     "text": "El clima"
+    },
+    {
+     "id": "b",
+     "text": "La población"
+    },
+    {
+     "id": "c",
+     "text": "La edad"
+    },
+    {
+     "id": "d",
+     "text": "La falta de infraestructuras en algunas regiones"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Es lo que dice el orador en primer lugar.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 64,
+   "category": "listening",
+   "group": "l5",
+   "group_title": "Tarea 5: Presentación sobre el reciclaje (B2)",
+   "passage": "Buenas tardes. Voy a hablarles hoy del reciclaje en nuestro país. Cada español genera, de media, más de cuatrocientos kilos de residuos urbanos al año. Menos de la mitad se recicla, una cifra inferior a la de otros países europeos como Alemania.\n¿A qué se debe esta diferencia? En primer lugar, a la falta de infraestructuras en algunas regiones. En segundo lugar, a la confusión de los ciudadanos sobre qué se puede depositar en cada contenedor. Un estudio reciente reveló que casi la mitad de las personas comete errores al separar los residuos, sobre todo con los envases de plástico y los de cartón con restos de comida.\nPara mejorar, algunas ciudades han introducido el quinto contenedor, destinado a los residuos orgánicos, y sistemas de recompensas, como descuentos en impuestos municipales para quienes reciclan más. Los primeros resultados son prometedores: en las zonas piloto el reciclaje ha aumentado un veinte por ciento.\nNo obstante, los expertos recuerdan que reciclar es la última de las tres erres: reducir y reutilizar son más eficaces para disminuir el impacto ambiental. Muchas gracias.",
+   "question_text": "¿Qué errores cometen muchas personas?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Se equivocan al separar plástico y cartón con restos de comida"
+    },
+    {
+     "id": "b",
+     "text": "No salen de casa"
+    },
+    {
+     "id": "c",
+     "text": "Compran mucho"
+    },
+    {
+     "id": "d",
+     "text": "Tiran vidrio"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Casi la mitad comete errores al separar.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 65,
+   "category": "listening",
+   "group": "l5",
+   "group_title": "Tarea 5: Presentación sobre el reciclaje (B2)",
+   "passage": "Buenas tardes. Voy a hablarles hoy del reciclaje en nuestro país. Cada español genera, de media, más de cuatrocientos kilos de residuos urbanos al año. Menos de la mitad se recicla, una cifra inferior a la de otros países europeos como Alemania.\n¿A qué se debe esta diferencia? En primer lugar, a la falta de infraestructuras en algunas regiones. En segundo lugar, a la confusión de los ciudadanos sobre qué se puede depositar en cada contenedor. Un estudio reciente reveló que casi la mitad de las personas comete errores al separar los residuos, sobre todo con los envases de plástico y los de cartón con restos de comida.\nPara mejorar, algunas ciudades han introducido el quinto contenedor, destinado a los residuos orgánicos, y sistemas de recompensas, como descuentos en impuestos municipales para quienes reciclan más. Los primeros resultados son prometedores: en las zonas piloto el reciclaje ha aumentado un veinte por ciento.\nNo obstante, los expertos recuerdan que reciclar es la última de las tres erres: reducir y reutilizar son más eficaces para disminuir el impacto ambiental. Muchas gracias.",
+   "question_text": "¿Para qué sirve el quinto contenedor?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Para el vidrio"
+    },
+    {
+     "id": "b",
+     "text": "Para residuos orgánicos"
+    },
+    {
+     "id": "c",
+     "text": "Para ropa"
+    },
+    {
+     "id": "d",
+     "text": "Para pilas"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Se destina a restos orgánicos.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 66,
+   "category": "listening",
+   "group": "l5",
+   "group_title": "Tarea 5: Presentación sobre el reciclaje (B2)",
+   "passage": "Buenas tardes. Voy a hablarles hoy del reciclaje en nuestro país. Cada español genera, de media, más de cuatrocientos kilos de residuos urbanos al año. Menos de la mitad se recicla, una cifra inferior a la de otros países europeos como Alemania.\n¿A qué se debe esta diferencia? En primer lugar, a la falta de infraestructuras en algunas regiones. En segundo lugar, a la confusión de los ciudadanos sobre qué se puede depositar en cada contenedor. Un estudio reciente reveló que casi la mitad de las personas comete errores al separar los residuos, sobre todo con los envases de plástico y los de cartón con restos de comida.\nPara mejorar, algunas ciudades han introducido el quinto contenedor, destinado a los residuos orgánicos, y sistemas de recompensas, como descuentos en impuestos municipales para quienes reciclan más. Los primeros resultados son prometedores: en las zonas piloto el reciclaje ha aumentado un veinte por ciento.\nNo obstante, los expertos recuerdan que reciclar es la última de las tres erres: reducir y reutilizar son más eficaces para disminuir el impacto ambiental. Muchas gracias.",
+   "question_text": "¿Cuánto ha aumentado el reciclaje en las zonas piloto?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Un diez por ciento"
+    },
+    {
+     "id": "b",
+     "text": "Un cincuenta por ciento"
+    },
+    {
+     "id": "c",
+     "text": "Un veinte por ciento"
+    },
+    {
+     "id": "d",
+     "text": "Un cinco por ciento"
+    }
+   ],
+   "correct": "c",
+   "explanation": "El orador habla de un veinte por ciento.",
+   "topic_tag": "numbers_dates"
+  },
+  {
+   "position": 67,
+   "category": "listening",
+   "group": "l5",
+   "group_title": "Tarea 5: Presentación sobre el reciclaje (B2)",
+   "passage": "Buenas tardes. Voy a hablarles hoy del reciclaje en nuestro país. Cada español genera, de media, más de cuatrocientos kilos de residuos urbanos al año. Menos de la mitad se recicla, una cifra inferior a la de otros países europeos como Alemania.\n¿A qué se debe esta diferencia? En primer lugar, a la falta de infraestructuras en algunas regiones. En segundo lugar, a la confusión de los ciudadanos sobre qué se puede depositar en cada contenedor. Un estudio reciente reveló que casi la mitad de las personas comete errores al separar los residuos, sobre todo con los envases de plástico y los de cartón con restos de comida.\nPara mejorar, algunas ciudades han introducido el quinto contenedor, destinado a los residuos orgánicos, y sistemas de recompensas, como descuentos en impuestos municipales para quienes reciclan más. Los primeros resultados son prometedores: en las zonas piloto el reciclaje ha aumentado un veinte por ciento.\nNo obstante, los expertos recuerdan que reciclar es la última de las tres erres: reducir y reutilizar son más eficaces para disminuir el impacto ambiental. Muchas gracias.",
+   "question_text": "¿Qué recuerdan los expertos?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Que no hay solución"
+    },
+    {
+     "id": "b",
+     "text": "Que reciclar es lo único útil"
+    },
+    {
+     "id": "c",
+     "text": "Que reducir y reutilizar son más eficaces que reciclar"
+    },
+    {
+     "id": "d",
+     "text": "Que el reciclaje es caro"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Reciclar es la última de las tres erres.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 68,
+   "category": "listening",
+   "group": "l5",
+   "group_title": "Tarea 5: Presentación sobre el reciclaje (B2)",
+   "passage": "Buenas tardes. Voy a hablarles hoy del reciclaje en nuestro país. Cada español genera, de media, más de cuatrocientos kilos de residuos urbanos al año. Menos de la mitad se recicla, una cifra inferior a la de otros países europeos como Alemania.\n¿A qué se debe esta diferencia? En primer lugar, a la falta de infraestructuras en algunas regiones. En segundo lugar, a la confusión de los ciudadanos sobre qué se puede depositar en cada contenedor. Un estudio reciente reveló que casi la mitad de las personas comete errores al separar los residuos, sobre todo con los envases de plástico y los de cartón con restos de comida.\nPara mejorar, algunas ciudades han introducido el quinto contenedor, destinado a los residuos orgánicos, y sistemas de recompensas, como descuentos en impuestos municipales para quienes reciclan más. Los primeros resultados son prometedores: en las zonas piloto el reciclaje ha aumentado un veinte por ciento.\nNo obstante, los expertos recuerdan que reciclar es la última de las tres erres: reducir y reutilizar son más eficaces para disminuir el impacto ambiental. Muchas gracias.",
+   "question_text": "¿Cuál es la idea principal?",
+   "options": [
+    {
+     "id": "a",
+     "text": "España recicla más que Alemania"
+    },
+    {
+     "id": "b",
+     "text": "Los contenedores son iguales"
+    },
+    {
+     "id": "c",
+     "text": "El reciclaje es innecesario"
+    },
+    {
+     "id": "d",
+     "text": "El reciclaje en España es mejorable y existen medidas prometedoras"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Resume datos, causas y soluciones.",
+   "topic_tag": "main_idea"
+  },
+  {
+   "position": 69,
+   "category": "listening",
+   "group": "l6",
+   "group_title": "Tarea 6: Conferencia sobre la inteligencia artificial y el empleo (C1)",
+   "passage": "Buenas tardes. Voy a abordar una pregunta que genera tanta inquietud como entusiasmo: ¿destruirá la inteligencia artificial el empleo? La respuesta histórica a esta clase de preguntas invita a la cautela. Cada gran revolución tecnológica ha eliminado ciertas ocupaciones, pero ha creado otras que antes eran impensables.\nNo obstante, sería ingenuo extrapolar mecánicamente el pasado. Hay motivos para pensar que esta vez el cambio puede ser distinto. Las tecnologías anteriores sustituyeron sobre todo tareas físicas o rutinarias, mientras que las actuales afectan también a tareas cognitivas, que se consideraban exclusivamente humanas: redactar, traducir, analizar datos.\nLos estudios sugieren que el impacto será desigual. Más que ocupaciones enteras, lo que se automatiza son tareas concretas dentro de cada empleo. Un abogado, por ejemplo, podría delegar la revisión de documentos, pero seguirá siendo imprescindible su criterio y su responsabilidad. En este sentido, la tecnología tiende a transformar los puestos de trabajo antes que a eliminarlos.\nEl riesgo principal, por tanto, no es tanto el desempleo masivo como el desajuste: trabajadores cuyas competencias se quedan obsoletas y que no encuentran fácil el modo de reciclarse. De ahí la importancia de las políticas de formación continua y de redes de protección que faciliten las transiciones. La cuestión decisiva, en suma, no es qué hará la tecnología, sino qué decisiones colectivas tomaremos para gestionarla.",
+   "question_text": "¿Qué indica la respuesta histórica a la pregunta sobre el empleo?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Que hay que ser cautos: se eliminan ocupaciones y se crean otras"
+    },
+    {
+     "id": "b",
+     "text": "Que la tecnología no cambia nada"
+    },
+    {
+     "id": "c",
+     "text": "Que hay que prohibir las máquinas"
+    },
+    {
+     "id": "d",
+     "text": "Que habrá más paro siempre"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Las revoluciones tecnológicas han destruido y creado empleo.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 70,
+   "category": "listening",
+   "group": "l6",
+   "group_title": "Tarea 6: Conferencia sobre la inteligencia artificial y el empleo (C1)",
+   "passage": "Buenas tardes. Voy a abordar una pregunta que genera tanta inquietud como entusiasmo: ¿destruirá la inteligencia artificial el empleo? La respuesta histórica a esta clase de preguntas invita a la cautela. Cada gran revolución tecnológica ha eliminado ciertas ocupaciones, pero ha creado otras que antes eran impensables.\nNo obstante, sería ingenuo extrapolar mecánicamente el pasado. Hay motivos para pensar que esta vez el cambio puede ser distinto. Las tecnologías anteriores sustituyeron sobre todo tareas físicas o rutinarias, mientras que las actuales afectan también a tareas cognitivas, que se consideraban exclusivamente humanas: redactar, traducir, analizar datos.\nLos estudios sugieren que el impacto será desigual. Más que ocupaciones enteras, lo que se automatiza son tareas concretas dentro de cada empleo. Un abogado, por ejemplo, podría delegar la revisión de documentos, pero seguirá siendo imprescindible su criterio y su responsabilidad. En este sentido, la tecnología tiende a transformar los puestos de trabajo antes que a eliminarlos.\nEl riesgo principal, por tanto, no es tanto el desempleo masivo como el desajuste: trabajadores cuyas competencias se quedan obsoletas y que no encuentran fácil el modo de reciclarse. De ahí la importancia de las políticas de formación continua y de redes de protección que faciliten las transiciones. La cuestión decisiva, en suma, no es qué hará la tecnología, sino qué decisiones colectivas tomaremos para gestionarla.",
+   "question_text": "¿En qué podría ser distinta esta vez?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Es más lenta"
+    },
+    {
+     "id": "b",
+     "text": "Afecta también a tareas cognitivas"
+    },
+    {
+     "id": "c",
+     "text": "Afecta solo a fábricas"
+    },
+    {
+     "id": "d",
+     "text": "No afecta a nadie"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Antes se sustituían tareas físicas o rutinarias.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 71,
+   "category": "listening",
+   "group": "l6",
+   "group_title": "Tarea 6: Conferencia sobre la inteligencia artificial y el empleo (C1)",
+   "passage": "Buenas tardes. Voy a abordar una pregunta que genera tanta inquietud como entusiasmo: ¿destruirá la inteligencia artificial el empleo? La respuesta histórica a esta clase de preguntas invita a la cautela. Cada gran revolución tecnológica ha eliminado ciertas ocupaciones, pero ha creado otras que antes eran impensables.\nNo obstante, sería ingenuo extrapolar mecánicamente el pasado. Hay motivos para pensar que esta vez el cambio puede ser distinto. Las tecnologías anteriores sustituyeron sobre todo tareas físicas o rutinarias, mientras que las actuales afectan también a tareas cognitivas, que se consideraban exclusivamente humanas: redactar, traducir, analizar datos.\nLos estudios sugieren que el impacto será desigual. Más que ocupaciones enteras, lo que se automatiza son tareas concretas dentro de cada empleo. Un abogado, por ejemplo, podría delegar la revisión de documentos, pero seguirá siendo imprescindible su criterio y su responsabilidad. En este sentido, la tecnología tiende a transformar los puestos de trabajo antes que a eliminarlos.\nEl riesgo principal, por tanto, no es tanto el desempleo masivo como el desajuste: trabajadores cuyas competencias se quedan obsoletas y que no encuentran fácil el modo de reciclarse. De ahí la importancia de las políticas de formación continua y de redes de protección que faciliten las transiciones. La cuestión decisiva, en suma, no es qué hará la tecnología, sino qué decisiones colectivas tomaremos para gestionarla.",
+   "question_text": "¿Qué ejemplos de tareas cognitivas menciona?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Cocinar y limpiar"
+    },
+    {
+     "id": "b",
+     "text": "Conducir"
+    },
+    {
+     "id": "c",
+     "text": "Redactar, traducir y analizar datos"
+    },
+    {
+     "id": "d",
+     "text": "Cantar"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Son tareas que se creían exclusivamente humanas.",
+   "topic_tag": "inference"
+  },
+  {
+   "position": 72,
+   "category": "listening",
+   "group": "l6",
+   "group_title": "Tarea 6: Conferencia sobre la inteligencia artificial y el empleo (C1)",
+   "passage": "Buenas tardes. Voy a abordar una pregunta que genera tanta inquietud como entusiasmo: ¿destruirá la inteligencia artificial el empleo? La respuesta histórica a esta clase de preguntas invita a la cautela. Cada gran revolución tecnológica ha eliminado ciertas ocupaciones, pero ha creado otras que antes eran impensables.\nNo obstante, sería ingenuo extrapolar mecánicamente el pasado. Hay motivos para pensar que esta vez el cambio puede ser distinto. Las tecnologías anteriores sustituyeron sobre todo tareas físicas o rutinarias, mientras que las actuales afectan también a tareas cognitivas, que se consideraban exclusivamente humanas: redactar, traducir, analizar datos.\nLos estudios sugieren que el impacto será desigual. Más que ocupaciones enteras, lo que se automatiza son tareas concretas dentro de cada empleo. Un abogado, por ejemplo, podría delegar la revisión de documentos, pero seguirá siendo imprescindible su criterio y su responsabilidad. En este sentido, la tecnología tiende a transformar los puestos de trabajo antes que a eliminarlos.\nEl riesgo principal, por tanto, no es tanto el desempleo masivo como el desajuste: trabajadores cuyas competencias se quedan obsoletas y que no encuentran fácil el modo de reciclarse. De ahí la importancia de las políticas de formación continua y de redes de protección que faciliten las transiciones. La cuestión decisiva, en suma, no es qué hará la tecnología, sino qué decisiones colectivas tomaremos para gestionarla.",
+   "question_text": "¿Qué se automatiza, según los estudios?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Ocupaciones enteras"
+    },
+    {
+     "id": "b",
+     "text": "Solo las más caras"
+    },
+    {
+     "id": "c",
+     "text": "Solo las más simples"
+    },
+    {
+     "id": "d",
+     "text": "Tareas concretas dentro de cada empleo"
+    }
+   ],
+   "correct": "d",
+   "explanation": "El impacto es desigual y por tareas.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 73,
+   "category": "listening",
+   "group": "l6",
+   "group_title": "Tarea 6: Conferencia sobre la inteligencia artificial y el empleo (C1)",
+   "passage": "Buenas tardes. Voy a abordar una pregunta que genera tanta inquietud como entusiasmo: ¿destruirá la inteligencia artificial el empleo? La respuesta histórica a esta clase de preguntas invita a la cautela. Cada gran revolución tecnológica ha eliminado ciertas ocupaciones, pero ha creado otras que antes eran impensables.\nNo obstante, sería ingenuo extrapolar mecánicamente el pasado. Hay motivos para pensar que esta vez el cambio puede ser distinto. Las tecnologías anteriores sustituyeron sobre todo tareas físicas o rutinarias, mientras que las actuales afectan también a tareas cognitivas, que se consideraban exclusivamente humanas: redactar, traducir, analizar datos.\nLos estudios sugieren que el impacto será desigual. Más que ocupaciones enteras, lo que se automatiza son tareas concretas dentro de cada empleo. Un abogado, por ejemplo, podría delegar la revisión de documentos, pero seguirá siendo imprescindible su criterio y su responsabilidad. En este sentido, la tecnología tiende a transformar los puestos de trabajo antes que a eliminarlos.\nEl riesgo principal, por tanto, no es tanto el desempleo masivo como el desajuste: trabajadores cuyas competencias se quedan obsoletas y que no encuentran fácil el modo de reciclarse. De ahí la importancia de las políticas de formación continua y de redes de protección que faciliten las transiciones. La cuestión decisiva, en suma, no es qué hará la tecnología, sino qué decisiones colectivas tomaremos para gestionarla.",
+   "question_text": "¿Qué ejemplo da sobre un abogado?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Podría delegar la revisión de documentos, pero su criterio sería imprescindible"
+    },
+    {
+     "id": "b",
+     "text": "Dejaría de ser necesario"
+    },
+    {
+     "id": "c",
+     "text": "Cobraría menos"
+    },
+    {
+     "id": "d",
+     "text": "No cambiaría nada"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Ilustra la transformación de puestos.",
+   "topic_tag": "inference"
+  },
+  {
+   "position": 74,
+   "category": "listening",
+   "group": "l6",
+   "group_title": "Tarea 6: Conferencia sobre la inteligencia artificial y el empleo (C1)",
+   "passage": "Buenas tardes. Voy a abordar una pregunta que genera tanta inquietud como entusiasmo: ¿destruirá la inteligencia artificial el empleo? La respuesta histórica a esta clase de preguntas invita a la cautela. Cada gran revolución tecnológica ha eliminado ciertas ocupaciones, pero ha creado otras que antes eran impensables.\nNo obstante, sería ingenuo extrapolar mecánicamente el pasado. Hay motivos para pensar que esta vez el cambio puede ser distinto. Las tecnologías anteriores sustituyeron sobre todo tareas físicas o rutinarias, mientras que las actuales afectan también a tareas cognitivas, que se consideraban exclusivamente humanas: redactar, traducir, analizar datos.\nLos estudios sugieren que el impacto será desigual. Más que ocupaciones enteras, lo que se automatiza son tareas concretas dentro de cada empleo. Un abogado, por ejemplo, podría delegar la revisión de documentos, pero seguirá siendo imprescindible su criterio y su responsabilidad. En este sentido, la tecnología tiende a transformar los puestos de trabajo antes que a eliminarlos.\nEl riesgo principal, por tanto, no es tanto el desempleo masivo como el desajuste: trabajadores cuyas competencias se quedan obsoletas y que no encuentran fácil el modo de reciclarse. De ahí la importancia de las políticas de formación continua y de redes de protección que faciliten las transiciones. La cuestión decisiva, en suma, no es qué hará la tecnología, sino qué decisiones colectivas tomaremos para gestionarla.",
+   "question_text": "¿Cuál es el riesgo principal según el orador?",
+   "options": [
+    {
+     "id": "a",
+     "text": "El desempleo masivo"
+    },
+    {
+     "id": "b",
+     "text": "El desajuste de competencias obsoletas"
+    },
+    {
+     "id": "c",
+     "text": "La falta de máquinas"
+    },
+    {
+     "id": "d",
+     "text": "La falta de datos"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Más que paro masivo, habla de desajuste.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 75,
+   "category": "listening",
+   "group": "l6",
+   "group_title": "Tarea 6: Conferencia sobre la inteligencia artificial y el empleo (C1)",
+   "passage": "Buenas tardes. Voy a abordar una pregunta que genera tanta inquietud como entusiasmo: ¿destruirá la inteligencia artificial el empleo? La respuesta histórica a esta clase de preguntas invita a la cautela. Cada gran revolución tecnológica ha eliminado ciertas ocupaciones, pero ha creado otras que antes eran impensables.\nNo obstante, sería ingenuo extrapolar mecánicamente el pasado. Hay motivos para pensar que esta vez el cambio puede ser distinto. Las tecnologías anteriores sustituyeron sobre todo tareas físicas o rutinarias, mientras que las actuales afectan también a tareas cognitivas, que se consideraban exclusivamente humanas: redactar, traducir, analizar datos.\nLos estudios sugieren que el impacto será desigual. Más que ocupaciones enteras, lo que se automatiza son tareas concretas dentro de cada empleo. Un abogado, por ejemplo, podría delegar la revisión de documentos, pero seguirá siendo imprescindible su criterio y su responsabilidad. En este sentido, la tecnología tiende a transformar los puestos de trabajo antes que a eliminarlos.\nEl riesgo principal, por tanto, no es tanto el desempleo masivo como el desajuste: trabajadores cuyas competencias se quedan obsoletas y que no encuentran fácil el modo de reciclarse. De ahí la importancia de las políticas de formación continua y de redes de protección que faciliten las transiciones. La cuestión decisiva, en suma, no es qué hará la tecnología, sino qué decisiones colectivas tomaremos para gestionarla.",
+   "question_text": "¿Qué importancia da a la formación continua?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Ninguna"
+    },
+    {
+     "id": "b",
+     "text": "Es opcional"
+    },
+    {
+     "id": "c",
+     "text": "Es clave para facilitar las transiciones"
+    },
+    {
+     "id": "d",
+     "text": "Es cara"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Lo relaciona con las políticas de formación.",
+   "topic_tag": "attitude"
+  },
+  {
+   "position": 76,
+   "category": "listening",
+   "group": "l6",
+   "group_title": "Tarea 6: Conferencia sobre la inteligencia artificial y el empleo (C1)",
+   "passage": "Buenas tardes. Voy a abordar una pregunta que genera tanta inquietud como entusiasmo: ¿destruirá la inteligencia artificial el empleo? La respuesta histórica a esta clase de preguntas invita a la cautela. Cada gran revolución tecnológica ha eliminado ciertas ocupaciones, pero ha creado otras que antes eran impensables.\nNo obstante, sería ingenuo extrapolar mecánicamente el pasado. Hay motivos para pensar que esta vez el cambio puede ser distinto. Las tecnologías anteriores sustituyeron sobre todo tareas físicas o rutinarias, mientras que las actuales afectan también a tareas cognitivas, que se consideraban exclusivamente humanas: redactar, traducir, analizar datos.\nLos estudios sugieren que el impacto será desigual. Más que ocupaciones enteras, lo que se automatiza son tareas concretas dentro de cada empleo. Un abogado, por ejemplo, podría delegar la revisión de documentos, pero seguirá siendo imprescindible su criterio y su responsabilidad. En este sentido, la tecnología tiende a transformar los puestos de trabajo antes que a eliminarlos.\nEl riesgo principal, por tanto, no es tanto el desempleo masivo como el desajuste: trabajadores cuyas competencias se quedan obsoletas y que no encuentran fácil el modo de reciclarse. De ahí la importancia de las políticas de formación continua y de redes de protección que faciliten las transiciones. La cuestión decisiva, en suma, no es qué hará la tecnología, sino qué decisiones colectivas tomaremos para gestionarla.",
+   "question_text": "¿Cuál es la idea central de la conferencia?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Hay que detener la tecnología"
+    },
+    {
+     "id": "b",
+     "text": "La IA acabará con todos los empleos"
+    },
+    {
+     "id": "c",
+     "text": "La IA no tiene efectos"
+    },
+    {
+     "id": "d",
+     "text": "El impacto dependerá de las decisiones colectivas para gestionar la tecnología"
+    }
+   ],
+   "correct": "d",
+   "explanation": "La conferencia cierra con esta idea sobre las decisiones colectivas.",
+   "topic_tag": "main_idea"
+  },
+  {
+   "position": 77,
+   "category": "writing",
+   "group": "w77",
+   "group_title": null,
+   "passage": null,
+   "question_text": "Tarea 1. Usted ha perdido su mochila en un tren. Escriba un correo electrónico a la oficina de objetos perdidos. En el correo: describa la mochila y qué había dentro; diga cuándo y dónde la perdió; pida que le avisen si la encuentran. Número de palabras: entre 100 y 120.",
+   "options": {
+    "min_words": 100,
+    "minutes": 25,
+    "rubric": [
+     "Utiliza saludo y despedida adecuados",
+     "Responde a los tres puntos de la tarea",
+     "Escribe frases claras y bien conectadas",
+     "Usa vocabulario adecuado al tema",
+     "Respeta la extensión pedida"
+    ]
+   },
+   "correct": "w",
+   "explanation": "Asunto: Mochila perdida en el tren\n\nBuenos días:\n\nMe llamo Daniel Ruiz y escribo porque ayer perdí mi mochila en el tren de Sevilla a Madrid. Es una mochila negra, mediana, con una cremallera roja y un llavero en forma de estrella. Dentro llevaba un ordenador portátil, un cuaderno azul, unas gafas de sol y un cargador de móvil.\n\nViajaba en el tren de las nueve de la mañana, en el vagón número cuatro, y la dejé en la parte superior del asiento cuando me bajé en Madrid.\n\nLes agradecería que me avisaran si la encuentran. Pueden llamarme al 655 123 456 o escribirme a este correo.\n\nMuchas gracias por su ayuda.\n\nUn saludo cordial,\nDaniel Ruiz",
+   "topic_tag": "writing_task"
+  },
+  {
+   "position": 78,
+   "category": "writing",
+   "group": "w78",
+   "group_title": null,
+   "passage": null,
+   "question_text": "Tarea 2. Escriba un texto para el blog de su escuela de idiomas sobre las ventajas de aprender idiomas. Explique al menos dos ventajas y cuente brevemente su experiencia personal. Número de palabras: entre 120 y 150.",
+   "options": {
+    "min_words": 120,
+    "minutes": 25,
+    "rubric": [
+     "Explica al menos dos ventajas con claridad",
+     "Incluye una experiencia personal",
+     "Organiza el texto en párrafos con conectores",
+     "Usa vocabulario variado",
+     "Respeta la extensión pedida"
+    ]
+   },
+   "correct": "w",
+   "explanation": "¿Por qué aprender idiomas?\n\nAprender idiomas es una de las mejores inversiones que podemos hacer. En primer lugar, abre puertas en el mundo laboral: cada vez más empresas buscan empleados que hablen varias lenguas, y eso suele traducirse en mejores oportunidades y salarios. En segundo lugar, permite conocer otras culturas desde dentro, sin depender de traducciones, y entender mejor cómo piensan y viven otras personas.\n\nAdemás, los estudios demuestran que hablar más de un idioma ejercita el cerebro y puede retrasar el deterioro de la memoria con la edad.\n\nEn mi caso, empecé a estudiar español hace dos años porque quería viajar por América Latina. Al principio me costaba mucho, pero ahora puedo conversar con mis amigos y leer libros sencillos. Lo mejor ha sido hacer amigos de distintos países. Mi consejo es no tener miedo a equivocarse: se aprende hablando.",
+   "topic_tag": "writing_task"
+  }
+ ]
+}

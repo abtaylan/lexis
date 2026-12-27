@@ -1,0 +1,88 @@
+=== l1 | Tarea 1: Diálogos breves (A1)
+Diálogo 1. Hombre: ¿Tienes hermanos? Mujer: Sí, tengo dos hermanos y una hermana.
+Diálogo 2. Mujer: Perdone, ¿a qué hora sale el tren a Madrid? Empleado: Sale a las doce y diez.
+Diálogo 3. Hombre: ¿Qué quieres beber? Mujer: Un agua con gas, por favor.
+Diálogo 4. Mujer: Mi cumpleaños es el veinte de mayo. Hombre: Ah, el mío es en junio.
+Diálogo 5. Hombre: ¿Cómo vas al trabajo? Mujer: En autobús. Tardo veinte minutos.
+---
+Q|detail|a|Diálogo 1: ¿Cuántos hermanos tiene la mujer?|Tres|Dos|Uno|Cinco|Tiene dos hermanos y una hermana: tres en total.
+Q|numbers_dates|b|Diálogo 2: ¿A qué hora sale el tren?|A las diez|A las doce y diez|A la una|A las ocho|El empleado dice que sale a las doce y diez.
+Q|detail|c|Diálogo 3: ¿Qué quiere beber la mujer?|Café|Zumo|Agua con gas|Té|Pide un agua con gas por favor.
+Q|detail|a|Diálogo 4: ¿Cuándo es el cumpleaños de la mujer?|El veinte de mayo|En junio|El uno de enero|En agosto|Ella dice que es el veinte de mayo.
+Q|detail|b|Diálogo 5: ¿Cuánto tarda la mujer en llegar al trabajo?|Diez minutos|Veinte minutos|Una hora|Cinco minutos|Tarda veinte minutos en autobús.
+=== l2 | Tarea 2: Conversación en una agencia de viajes (A2)
+Cliente: Buenos días. Quiero información sobre viajes a Portugal.
+Empleada: Claro. ¿Para cuántas personas?
+Cliente: Para cuatro: mi esposa, mis dos hijos y yo.
+Empleada: ¿Cuándo quieren viajar?
+Cliente: En agosto, durante una semana. Nos gustaría ir a Lisboa y a la costa.
+Empleada: Tenemos un paquete que incluye vuelo, hotel con desayuno y alquiler de coche por mil doscientos euros por persona.
+Cliente: Es un poco caro. ¿Hay algo más barato?
+Empleada: Podemos quitar el coche y usar transporte público. Así baja a novecientos euros.
+Cliente: Eso me gusta más. Lo pensaré y volveré mañana.
+---
+Q|numbers_dates|b|¿Cuántas personas viajan?|Dos|Cuatro|Seis|Tres|Viaja con su esposa y sus dos hijos.
+Q|detail|a|¿Cuándo quieren viajar?|En agosto, una semana|En enero|En diciembre|Un mes|Quieren viajar una semana en agosto.
+Q|numbers_dates|c|¿Cuánto cuesta el paquete con coche por persona?|Novecientos euros|Quinientos euros|Mil doscientos euros|Dos mil euros|El paquete con coche cuesta 1200 euros.
+Q|detail|b|¿Cómo baja el precio?|Quitando el hotel|Quitando el coche|Quitando el vuelo|Viajando solos|Con transporte público el precio baja.
+Q|detail|c|¿Qué hará el cliente?|Comprará el paquete|Se marchará sin más|Lo pensará y volverá mañana|Cancelará el viaje|El cliente dice que volverá al día siguiente.
+=== l3 | Tarea 3: Entrevista a un cocinero (B1)
+Periodista: Hoy hablamos con Hugo Serrano, cocinero de televisión. Hugo, ¿qué le gusta de su profesión?
+Hugo: La creatividad. Cada día pruebo combinaciones nuevas. Además, me encanta ver cómo la gente se reúne alrededor de una mesa.
+Periodista: ¿Cómo aprendió a cocinar?
+Hugo: Con mi abuela. Pasaba los veranos en su pueblo y ella me enseñó a hacer lentejas y croquetas. Después estudié en una escuela de hostelería durante tres años.
+Periodista: ¿Es verdad que los cocineros trabajan muchísimas horas?
+Hugo: Sí, es una profesión sacrificada. En el restaurante, trabajaba de nueve de la mañana a medianoche. Ahora, con la televisión, mi horario es algo más flexible.
+Periodista: ¿Un truco para cocinar en casa?
+Hugo: Planificar la compra y usar productos de temporada. Son más baratos y tienen más sabor.
+Periodista: ¿Qué plato recomienda para principiantes?
+Hugo: Una tortilla de patatas. Parece sencilla, pero requiere paciencia y buen ojo.
+---
+Q|detail|a|¿Qué le gusta de su profesión?|La creatividad y ver a la gente reunida|El dinero|Viajar|Madrugar|Menciona la creatividad y las mesas llenas.
+Q|detail|b|¿Con quién aprendió a cocinar?|Con su padre|Con su abuela|Con un chef|Con una amiga|Pasaba los veranos con su abuela.
+Q|numbers_dates|c|¿Cuántos años estudió en la escuela de hostelería?|Uno|Dos|Tres|Cinco|Estudió durante tres años.
+Q|detail|a|¿Cómo era su horario en el restaurante?|De nueve de la mañana a medianoche|De ocho a cinco|Solo por la noche|Flexible|Trabajaba muchísimas horas.
+Q|detail|c|¿Qué truco da para cocinar en casa?|Comprar congelados|Cocinar rápido|Planificar la compra y usar productos de temporada|Usar mucha sal|Son más baratos y tienen más sabor.
+Q|detail|b|¿Qué plato recomienda a los principiantes?|La paella|La tortilla de patatas|El gazpacho|Las lentejas|Dice que parece sencilla pero requiere paciencia.
+=== l4 | Tarea 4: Programa de radio sobre la movilidad (B2)
+Locutora: En nuestro programa de hoy hablamos sobre cómo nos movemos por las ciudades. Un reciente estudio indica que un conductor medio pierde cuarenta horas al año atascado en el tráfico. A esto se suma el coste ambiental y el estrés que supone.
+Invitado: Efectivamente. Por eso muchas ciudades están apostando por modelos alternativos. Algunas han creado zonas de bajas emisiones, donde solo pueden entrar vehículos poco contaminantes. En otras se están ampliando los carriles bici y las aceras, y se refuerza el transporte público con más frecuencias.
+Locutora: ¿Funcionan estas medidas?
+Invitado: En general, sí, aunque con matices. Los datos muestran una reducción de la contaminación en las zonas restringidas, pero también protestas de comerciantes, que temen perder clientes. Los estudios, sin embargo, indican que los comercios suelen beneficiarse de calles más agradables para los peatones.
+Locutora: ¿Qué papel tiene el teletrabajo?
+Invitado: Es un factor importante: cada día que se teletrabaja es un desplazamiento menos. Lo ideal es combinar todas estas medidas.
+---
+Q|numbers_dates|b|¿Cuántas horas al año pierde un conductor medio en atascos?|Diez|Cuarenta|Cien|Cuatro|El estudio indica cuarenta horas.
+Q|detail|a|¿Qué son las zonas de bajas emisiones?|Zonas donde solo pueden entrar vehículos poco contaminantes|Zonas sin edificios|Zonas de aparcamiento|Zonas peatonales solo|El invitado las define así.
+Q|detail|c|¿Qué se refuerza en el transporte público?|Los precios|Los horarios nocturnos|Las frecuencias|La velocidad máxima|Se habla de más frecuencias.
+Q|detail|b|¿Qué temen los comerciantes?|Perder clientes|Pagar más impuestos|Perder empleados|Cerrar los domingos|Temen una caída de clientela.
+Q|detail|a|¿Qué indican los estudios sobre los comercios?|Suelen beneficiarse de calles más agradables|Siempre pierden|No cambian|Cierran|Los peatones compran más en calles agradables.
+Q|detail|c|¿Qué papel tiene el teletrabajo?|Aumenta el tráfico|Ninguno|Cada día de teletrabajo es un desplazamiento menos|Es obligatorio|El invitado dice que el teletrabajo es un factor importante.
+=== l5 | Tarea 5: Presentación sobre un deporte emergente (B2)
+Buenas tardes. Hoy voy a hablarles de un deporte que está ganando popularidad en España: el pádel. Aunque nació en México en los años setenta, hoy se juega en cientos de países. Solo en España hay más de seis millones de jugadores, y se construyen pistas a un ritmo de varias al día.
+¿Por qué ha tenido tanto éxito? Hay varias razones. La primera es que es fácil de aprender: tras una hora de práctica, un principiante ya puede mantener un intercambio de golpes. La segunda es su carácter social, ya que siempre se juega en parejas y favorece la conversación. Y la tercera es su accesibilidad, ya que no requiere gran forma física ni equipamiento caro.
+No obstante, su rápido crecimiento tiene aspectos negativos. En algunos barrios, las pistas generan ruido, y han surgido quejas de vecinos. Además, hay quien denuncia que la fiebre del pádel está reduciendo el espacio disponible para otros deportes en las instalaciones públicas.
+A pesar de todo, los expertos prevén que seguirá creciendo en los próximos años, sobre todo si se regula su instalación. Muchas gracias.
+---
+Q|detail|a|¿Dónde nació el pádel?|En México|En España|En Argentina|En Italia|El hablante dice que nació en México.
+Q|numbers_dates|b|¿Cuántos jugadores hay en España?|Dos millones|Más de seis millones|Cien mil|Mil|Menciona más de seis millones.
+Q|detail|c|¿Cuál es la primera razón del éxito?|Su precio|Su historia|Es fácil de aprender|Su ropa|Un principiante puede jugar tras una hora.
+Q|detail|a|¿Por qué es social?|Siempre se juega en parejas|Se juega solo|Se juega en silencio|Hay mucho público|Favorece la conversación entre jugadores.
+Q|detail|b|¿Qué queja tienen algunos vecinos?|El tráfico|El ruido de las pistas|El humo|La basura|Las pistas generan ruido.
+Q|detail|c|¿Qué denuncian algunos sobre las instalaciones públicas?|Que son caras|Que están vacías|Que el pádel reduce el espacio para otros deportes|Que cierran|Es un efecto no deseado de su éxito.
+Q|detail|a|¿Qué prevén los expertos?|Que seguirá creciendo, sobre todo si se regula|Que desaparecerá|Que no cambiará|Que será prohibido|Esperan más crecimiento con regulación.
+Q|main_idea|b|¿Cuál es la idea principal de la presentación?|El pádel es un deporte antiguo|El pádel crece mucho y plantea ventajas y problemas|El pádel es difícil|El pádel es caro|Resume éxito, razones y problemas.
+=== l6 | Tarea 6: Conferencia sobre el lenguaje no verbal (C1)
+Buenos días. Hoy quiero abordar una cuestión que, pese a su relevancia cotidiana, suele pasar desapercibida: el lenguaje no verbal. Se ha popularizado la idea de que más del noventa por ciento de la comunicación es no verbal. Sin embargo, esa cifra procede de un estudio muy específico sobre la comunicación de emociones, y se ha generalizado de forma abusiva.
+Lo que sí sabemos es que los gestos, la postura y el tono de voz influyen decisivamente en cómo se interpretan nuestras palabras. Cuando hay contradicción entre lo que decimos y cómo lo decimos, tendemos a fiarnos más de los indicios no verbales, que percibimos como más difíciles de controlar.
+Conviene, no obstante, evitar las interpretaciones simplistas. Cruzar los brazos no siempre implica una actitud defensiva; puede ser simplemente comodidad. Los gestos adquieren significado en su contexto y varían entre culturas: el contacto visual directo, por ejemplo, se considera un signo de sinceridad en unos países y una falta de respeto en otros.
+Por eso, más que aprender un diccionario de gestos, resulta útil desarrollar la atención al conjunto: la coherencia entre palabras, tono y expresión. Y, ante todo, la capacidad de adaptarse al interlocutor, comprendiendo que el significado nunca reside únicamente en lo que se dice, sino también en cómo y a quién se dice.
+---
+Q|mcq_detail|b|¿Qué idea popular cuestiona el orador?|Que el lenguaje no verbal no importa|Que más del noventa por ciento de la comunicación es no verbal|Que los gestos son culturales|Que hablar es difícil|La cifra procede de un estudio específico y se generaliza mal.
+Q|mcq_detail|a|¿De dónde procede esa cifra?|De un estudio sobre la comunicación de emociones|De una encuesta general|De un libro de gestos|De una película|Era un estudio muy concreto.
+Q|inference|c|¿En qué confiamos más si hay contradicción entre palabras y forma de decirlas?|En las palabras|En el contexto|En los indicios no verbales|En el silencio|Los percibimos como más difíciles de controlar.
+Q|mcq_detail|b|¿Qué ejemplo da sobre cruzar los brazos?|Siempre indica enfado|No siempre implica actitud defensiva|Indica alegría|Indica sinceridad|Puede ser simple comodidad.
+Q|mcq_detail|a|¿Qué ejemplo cultural menciona?|El contacto visual directo, sincero en unos países y irrespetuoso en otros|La forma de saludar|La comida|El idioma|El contacto visual varía según la cultura.
+Q|inference|c|¿Qué recomienda desarrollar el orador?|Un diccionario de gestos|Un acento neutro|La atención al conjunto: coherencia entre palabras, tono y expresión|El silencio|El orador propone desarrollar la atención al conjunto de señales.
+Q|mcq_detail|b|¿Dónde reside el significado, según la conclusión?|Solo en las palabras|En lo que se dice, cómo y a quién se dice|Solo en los gestos|En el tono|El orador cierra con esta idea.
+Q|main_idea|a|¿Cuál es la idea principal de la conferencia?|El lenguaje no verbal es importante, pero debe interpretarse con matices y en contexto|Los gestos lo explican todo|Las palabras no importan|La comunicación no verbal es universal|Resume la tesis del orador.

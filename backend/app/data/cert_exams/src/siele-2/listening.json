@@ -1,0 +1,502 @@
+{
+ "groups": [
+  {
+   "key": "l1",
+   "title": "Tarea 1: Diálogos breves (A1)",
+   "passage": "Diálogo 1. Mujer: ¿Cuántos años tienes? Hombre: Tengo veinticinco. Mujer: Yo tengo treinta.\nDiálogo 2. Hombre: Buenos días. Quiero un billete para Bilbao. Empleada: Son treinta y cinco euros. Hombre: Aquí tiene.\nDiálogo 3. Mujer: ¿Te gusta el fútbol? Hombre: No, prefiero el baloncesto. Juego los lunes con mis amigos.\nDiálogo 4. Hombre: ¿Dónde vives? Mujer: Vivo en Madrid, en una casa pequeña con mi perro.\nDiálogo 5. Mujer: Hoy hace mucho frío. Hombre: Sí, pero mañana va a hacer sol y calor.",
+   "qs": [
+    {
+     "q": "Diálogo 1: ¿Cuántos años tiene la mujer?",
+     "o": [
+      "Treinta",
+      "Veinticinco",
+      "Veinte",
+      "Cuarenta"
+     ],
+     "c": "a",
+     "e": "La mujer dice que tiene treinta años.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Diálogo 2: ¿Cuánto cuesta el billete?",
+     "o": [
+      "Veinticinco euros",
+      "Treinta y cinco euros",
+      "Cincuenta euros",
+      "Quince euros"
+     ],
+     "c": "b",
+     "e": "El billete a Bilbao cuesta treinta y cinco euros.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Diálogo 3: ¿Qué deporte prefiere el hombre?",
+     "o": [
+      "Fútbol",
+      "Tenis",
+      "Baloncesto",
+      "Natación"
+     ],
+     "c": "c",
+     "e": "Prefiere el baloncesto y juega los lunes.",
+     "t": "detail"
+    },
+    {
+     "q": "Diálogo 4: ¿Con quién vive la mujer?",
+     "o": [
+      "Con su perro",
+      "Con su hermana",
+      "Con sus padres",
+      "Sola"
+     ],
+     "c": "a",
+     "e": "Vive con su perro en una casa pequeña.",
+     "t": "detail"
+    },
+    {
+     "q": "Diálogo 5: ¿Qué tiempo hará mañana?",
+     "o": [
+      "Frío",
+      "Sol y calor",
+      "Lluvia",
+      "Nieve"
+     ],
+     "c": "b",
+     "e": "El hombre dice que mañana hará sol y calor.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "Tarea 2: Conversación sobre un viaje (A2)",
+   "passage": "Elena: ¿Qué tal tu viaje a Granada?\nTomás: Fantástico. Fui con mi hermano en coche. Salimos el viernes por la tarde y llegamos a medianoche.\nElena: ¿Qué visitasteis?\nTomás: La Alhambra, por supuesto. Compramos las entradas con un mes de antelación, porque se agotan rápido. También paseamos por el Albaicín y cenamos en una cueva del Sacromonte.\nElena: ¡Qué bien! ¿Y el hotel?\nTomás: Pequeño, pero muy limpio. Estaba cerca de la catedral y el desayuno era muy bueno.\nElena: ¿Volverías?\nTomás: Sin duda. Me quedé con ganas de ver la Sierra Nevada, así que quizá vaya en invierno para esquiar.",
+   "qs": [
+    {
+     "q": "¿Cómo viajó Tomás a Granada?",
+     "o": [
+      "En tren",
+      "En coche con su hermano",
+      "En avión",
+      "En autobús"
+     ],
+     "c": "b",
+     "e": "Fue con su hermano en coche.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Por qué compraron las entradas con antelación?",
+     "o": [
+      "Porque se agotan rápido",
+      "Porque eran baratas",
+      "Porque no había otras",
+      "Porque era obligatorio"
+     ],
+     "c": "a",
+     "e": "Las entradas de la Alhambra se agotan pronto.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Dónde cenaron?",
+     "o": [
+      "En el hotel",
+      "En un bar",
+      "En una cueva del Sacromonte",
+      "En casa"
+     ],
+     "c": "c",
+     "e": "Cenaron en una cueva del Sacromonte.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Cómo era el hotel?",
+     "o": [
+      "Grande y lujoso",
+      "Pequeño pero limpio",
+      "Sucio",
+      "Caro"
+     ],
+     "c": "b",
+     "e": "Lo describe como pequeño pero muy limpio.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Qué le gustaría hacer en el futuro?",
+     "o": [
+      "Esquiar en Sierra Nevada en invierno",
+      "Visitar Sevilla",
+      "Ir a la playa",
+      "Trabajar en Granada"
+     ],
+     "c": "a",
+     "e": "Se quedó con ganas de ver Sierra Nevada.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l3",
+   "title": "Tarea 3: Entrevista a una escritora (B1)",
+   "passage": "Periodista: Hoy nos acompaña la escritora Beatriz Lara. Beatriz, ¿cómo empezó a escribir?\nBeatriz: De niña, en un cuaderno que me regaló mi abuela. Escribía cuentos sobre animales que hablaban. Nunca pensé que sería mi profesión.\nPeriodista: ¿Cuánto tiempo tarda en escribir una novela?\nBeatriz: Entre uno y dos años. Primero investigo y hago un esquema; después escribo todos los días por la mañana, durante cuatro horas.\nPeriodista: ¿Qué hace cuando se bloquea?\nBeatriz: Salgo a caminar. Me ayuda mucho a ordenar las ideas. También leo a otros autores para inspirarme.\nPeriodista: ¿Qué opina de los libros electrónicos?\nBeatriz: Me parecen prácticos, sobre todo para viajar, pero yo sigo prefiriendo el papel. Me gusta el olor de los libros nuevos.\nPeriodista: ¿Un consejo para jóvenes escritores?\nBeatriz: Que lean mucho y escriban a diario, aunque sea poco. La constancia es más importante que la inspiración.",
+   "qs": [
+    {
+     "q": "¿Dónde escribía Beatriz de niña?",
+     "o": [
+      "En un cuaderno que le regaló su abuela",
+      "En el ordenador",
+      "En la escuela",
+      "En un blog"
+     ],
+     "c": "a",
+     "e": "Escribía cuentos en un cuaderno.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Cuánto tiempo tarda en escribir una novela?",
+     "o": [
+      "Unos meses",
+      "Entre uno y dos años",
+      "Diez años",
+      "Una semana"
+     ],
+     "c": "b",
+     "e": "Tarda entre uno y dos años.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "¿Cuántas horas escribe cada mañana?",
+     "o": [
+      "Una",
+      "Dos",
+      "Cuatro",
+      "Ocho"
+     ],
+     "c": "c",
+     "e": "Escribe cuatro horas diarias por la mañana.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "¿Qué hace cuando se bloquea?",
+     "o": [
+      "Sale a caminar",
+      "Duerme",
+      "Viaja",
+      "Deja de escribir"
+     ],
+     "c": "a",
+     "e": "Caminar le ayuda a ordenar las ideas.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Qué prefiere, papel o electrónico?",
+     "o": [
+      "Libros electrónicos",
+      "Libros en papel",
+      "Audiolibros",
+      "Ninguno"
+     ],
+     "c": "b",
+     "e": "Dice que sigue prefiriendo el papel.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Qué consejo da?",
+     "o": [
+      "Esperar la inspiración",
+      "Escribir solo en verano",
+      "Leer mucho y escribir a diario",
+      "Dejar su trabajo"
+     ],
+     "c": "c",
+     "e": "Valora más la constancia.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l4",
+   "title": "Tarea 4: Programa de radio sobre el trabajo (B2)",
+   "passage": "Locutor: Bienvenidos a nuestro espacio de economía. Hoy hablamos de los cambios en el mercado laboral. Según un informe reciente, cerca del cuarenta por ciento de los trabajadores españoles cree que su puesto cambiará de forma significativa en los próximos cinco años a causa de la automatización.\nExperta: Es una preocupación comprensible, pero conviene matizar. La historia demuestra que la tecnología destruye algunos empleos, pero también crea otros. Lo que cambia es el tipo de habilidades que se necesitan. Cada vez se valoran más la creatividad, la comunicación y la capacidad de aprender.\nLocutor: ¿Qué recomienda a quienes temen quedarse atrás?\nExperta: Formarse de manera continua. No hace falta volver a la universidad: existen cursos cortos en línea, muchos gratuitos. Además, las empresas deberían invertir en la formación de sus plantillas, porque es más rentable que contratar a personal nuevo.\nLocutor: ¿Y los jóvenes?\nExperta: Más que elegir una profesión para toda la vida, deben prepararse para cambiar de ocupación varias veces. La flexibilidad será la gran ventaja.",
+   "qs": [
+    {
+     "q": "¿Qué proporción de trabajadores cree que su puesto cambiará mucho?",
+     "o": [
+      "Cerca del cuarenta por ciento",
+      "Casi nadie",
+      "El noventa por ciento",
+      "El diez por ciento"
+     ],
+     "c": "a",
+     "e": "El informe habla de un cuarenta por ciento.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "¿Qué dice la experta sobre la tecnología y el empleo?",
+     "o": [
+      "Que solo destruye empleos",
+      "Que destruye algunos pero crea otros",
+      "Que no cambia nada",
+      "Que crea solo empleos"
+     ],
+     "c": "b",
+     "e": "Matiza que cambia el tipo de habilidades.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Qué habilidades se valoran cada vez más?",
+     "o": [
+      "Memorizar",
+      "Escribir a mano",
+      "Creatividad, comunicación y capacidad de aprender",
+      "Fuerza física"
+     ],
+     "c": "c",
+     "e": "La experta las menciona expresamente.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Qué recomienda la experta?",
+     "o": [
+      "Formarse de manera continua",
+      "Dejar de trabajar",
+      "Estudiar solo en la universidad",
+      "Esperar"
+     ],
+     "c": "a",
+     "e": "Hay cursos cortos, muchos gratuitos.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Por qué deberían las empresas formar a su plantilla?",
+     "o": [
+      "Es obligatorio",
+      "Es más rentable que contratar personal nuevo",
+      "Es más barato que pagar sueldos",
+      "Es una moda"
+     ],
+     "c": "b",
+     "e": "La experta habla de rentabilidad.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Cuál será la gran ventaja de los jóvenes?",
+     "o": [
+      "La experiencia",
+      "El dinero",
+      "La flexibilidad",
+      "La edad"
+     ],
+     "c": "c",
+     "e": "Deberán cambiar de ocupación varias veces.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l5",
+   "title": "Tarea 5: Presentación sobre las abejas urbanas (B2)",
+   "passage": "Buenas tardes. Hoy quiero contarles una iniciativa que me parece fascinante: las colmenas urbanas. En los últimos años, en ciudades como París, Madrid o Londres, se han instalado colmenas en azoteas de edificios, hoteles y hasta museos. Puede parecer extraño, pero las abejas urbanas suelen producir más miel que las del campo.\nLa razón es sencilla: en las ciudades hay mucha variedad de plantas durante todo el año, gracias a parques y jardines, y se usan menos pesticidas que en la agricultura intensiva. Además, las temperaturas son algo más altas que en el exterior, lo que alarga la temporada de actividad.\nNo obstante, hay que ser prudentes. Algunos expertos advierten de que un exceso de colmenas puede crear competencia con las abejas silvestres, que también necesitan el néctar para sobrevivir. Por eso, se recomienda instalar las colmenas de forma planificada y siempre acompañadas de plantación de flores.\n¿Qué puede hacer cada uno desde casa? Plantar flores en el balcón, evitar productos químicos y poner un pequeño recipiente con agua. Son gestos sencillos que ayudan a todos los polinizadores. Gracias.",
+   "qs": [
+    {
+     "q": "¿Dónde se instalan las colmenas urbanas?",
+     "o": [
+      "En el campo",
+      "En azoteas de edificios, hoteles y museos",
+      "En los coches",
+      "En los parques solamente"
+     ],
+     "c": "b",
+     "e": "El hablante menciona azoteas y edificios.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Qué sorprende sobre las abejas urbanas?",
+     "o": [
+      "Que suelen producir más miel que las del campo",
+      "Que no producen miel",
+      "Que son más pequeñas",
+      "Que viven menos"
+     ],
+     "c": "a",
+     "e": "Es una afirmación sorprendente.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Por qué producen más miel?",
+     "o": [
+      "Por comer azúcar",
+      "Por tener más flores artificiales",
+      "Por la variedad de plantas y menos pesticidas",
+      "Por el tráfico"
+     ],
+     "c": "c",
+     "e": "Explica dos razones principales.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Qué efecto tiene la temperatura de la ciudad?",
+     "o": [
+      "Acorta la temporada",
+      "Alarga la temporada de actividad",
+      "No tiene efecto",
+      "Mata a las abejas"
+     ],
+     "c": "b",
+     "e": "Las temperaturas más altas alargan la actividad.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Qué advierten algunos expertos?",
+     "o": [
+      "Que demasiadas colmenas pueden competir con las abejas silvestres",
+      "Que las abejas atacan",
+      "Que la miel es mala",
+      "Que las colmenas son caras"
+     ],
+     "c": "a",
+     "e": "Ese es el riesgo que señalan algunos expertos en la charla.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Qué se recomienda para instalar colmenas?",
+     "o": [
+      "Hacerlo sin planificar",
+      "Instalar muchas",
+      "Hacerlo de forma planificada y plantar flores",
+      "Cerrarlas"
+     ],
+     "c": "c",
+     "e": "Se aconseja planificación y flores.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Qué puede hacer cada persona desde casa?",
+     "o": [
+      "Tener colmenas",
+      "Plantar flores, evitar productos químicos y poner agua",
+      "Comprar miel",
+      "Cortar árboles"
+     ],
+     "c": "b",
+     "e": "Son gestos sencillos para polinizadores.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Cuál es la idea principal de la presentación?",
+     "o": [
+      "Las colmenas urbanas pueden ayudar si se gestionan con cuidado",
+      "Las abejas deben vivir solo en el campo",
+      "La miel urbana es peligrosa",
+      "Las ciudades no tienen flores"
+     ],
+     "c": "a",
+     "e": "Resume beneficios y cautelas.",
+     "t": "main_idea"
+    }
+   ]
+  },
+  {
+   "key": "l6",
+   "title": "Tarea 6: Conferencia sobre la memoria (C1)",
+   "passage": "Buenas tardes y gracias por su asistencia. Voy a hablarles de un fenómeno que todos conocemos pero que pocos comprenden: el olvido. Tradicionalmente, se ha considerado el olvido como un fallo de la memoria, una especie de defecto del cerebro. Sin embargo, las investigaciones recientes sugieren lo contrario: olvidar es una función activa y necesaria.\nPiénsese en lo que ocurriría si recordáramos absolutamente todo. El caso del escritor argentino Borges, que imaginó a un personaje incapaz de olvidar, ilustra el problema: sin la capacidad de olvidar detalles, no podemos generalizar ni pensar de forma abstracta. El cerebro, por tanto, selecciona qué conservar y qué descartar, priorizando lo que resulta relevante para nuestra supervivencia o nuestros objetivos.\nHay, además, una dimensión emocional. Los recuerdos dolorosos tienden a debilitarse con el tiempo, lo que nos permite superar experiencias difíciles. Cuando este mecanismo falla, como ocurre en algunos trastornos, la persona queda atrapada en el pasado.\n¿Significa esto que debemos despreocuparnos de la memoria? Evidentemente no. Los estudios muestran que el ejercicio físico, el sueño suficiente y las relaciones sociales favorecen su buen funcionamiento. Y, paradójicamente, aprender a olvidar mejor, es decir, a filtrar lo irrelevante, podría ser la mejor estrategia para recordar lo importante.",
+   "qs": [
+    {
+     "q": "¿Cómo se consideraba tradicionalmente el olvido?",
+     "o": [
+      "Como una virtud",
+      "Como un fallo de la memoria",
+      "Como un sueño",
+      "Como una enfermedad rara"
+     ],
+     "c": "b",
+     "e": "Se pensaba que era un defecto del cerebro.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué sugieren las investigaciones recientes?",
+     "o": [
+      "Que olvidar es una función activa y necesaria",
+      "Que olvidar es un defecto",
+      "Que recordar todo es ideal",
+      "Que la memoria no cambia"
+     ],
+     "c": "a",
+     "e": "El orador contrasta esa visión tradicional con la actual.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué ilustra el ejemplo de Borges?",
+     "o": [
+      "Que los escritores recuerdan más",
+      "Que la memoria es perfecta",
+      "Que sin olvidar no podemos generalizar ni pensar de forma abstracta",
+      "Que olvidar es malo"
+     ],
+     "c": "c",
+     "e": "El personaje incapaz de olvidar no podía abstraer.",
+     "t": "inference"
+    },
+    {
+     "q": "¿Cómo selecciona el cerebro lo que conserva?",
+     "o": [
+      "Al azar",
+      "Priorizando lo relevante para supervivencia u objetivos",
+      "Según la edad",
+      "Según el color"
+     ],
+     "c": "b",
+     "e": "El orador habla de relevancia para el individuo.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué función emocional tiene el olvido?",
+     "o": [
+      "Debilitar recuerdos dolorosos para superar experiencias difíciles",
+      "Aumentar la tristeza",
+      "Impedir la alegría",
+      "Ninguna"
+     ],
+     "c": "a",
+     "e": "El orador menciona el paso del tiempo.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué ocurre cuando ese mecanismo falla?",
+     "o": [
+      "La persona es más feliz",
+      "La persona olvida todo",
+      "La persona queda atrapada en el pasado",
+      "La persona duerme"
+     ],
+     "c": "c",
+     "e": "Se refiere a algunos trastornos.",
+     "t": "inference"
+    },
+    {
+     "q": "¿Qué favorece el buen funcionamiento de la memoria?",
+     "o": [
+      "El estrés y el café",
+      "Ejercicio, sueño suficiente y relaciones sociales",
+      "El silencio",
+      "La televisión"
+     ],
+     "c": "b",
+     "e": "Son los tres factores citados.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Cuál es la idea principal de la conferencia?",
+     "o": [
+      "Olvidar bien ayuda a recordar lo importante",
+      "Hay que recordar todo",
+      "La memoria es inútil",
+      "Olvidar es una enfermedad"
+     ],
+     "c": "a",
+     "e": "La conclusión es paradójica pero clara.",
+     "t": "main_idea"
+    }
+   ]
+  }
+ ]
+}

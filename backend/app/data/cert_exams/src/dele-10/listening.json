@@ -1,0 +1,399 @@
+{
+ "groups": [
+  {
+   "key": "l1",
+   "title": "Tarea 1: Conversaciones breves",
+   "passage": "Conversación 1. Mujer: ¿A qué hora es la reunión de mañana? Hombre: A las nueve, pero la han cambiado de sala. Ahora es en la tercera planta. Mujer: Gracias por avisarme, habría ido a la antigua.\nConversación 2. Hombre: ¿Has visto cuánto cuesta el billete de avión a Londres? Mujer: Ciento veinte euros ida y vuelta, pero solo con equipaje de mano. Hombre: Pues el equipaje facturado cuesta veinte euros más. Mujer: Entonces llevaré solo una mochila.\nConversación 3. Mujer: Me he apuntado a clases de baile. Hombre: ¿De qué tipo? Mujer: De salsa, los martes y jueves a las siete. Hombre: Yo tengo dos pies izquierdos. Mujer: Pues ven a probar, hay una clase gratuita.\nConversación 4. Hombre: ¿Qué tal el médico? Mujer: Me ha dicho que tengo que descansar una semana y beber mucha agua. No es nada grave, solo una gripe fuerte. Hombre: Menos mal. Cuídate.\nConversación 5. Mujer: Esta mañana he recibido una oferta de trabajo, pero tengo que responder antes del viernes. Hombre: ¿Estás convencida? Mujer: Todavía no, el sueldo es bueno pero el horario es largo. Hombre: Hazte una lista de pros y contras.\nConversación 6. Hombre: Perdone, ¿puedo cambiar de mesa? Hay mucha corriente. Camarero: Claro, ¿le parece bien esa de allí, junto a la ventana? Hombre: Perfecto, gracias.",
+   "qs": [
+    {
+     "q": "Conversación 1: ¿Qué ha cambiado de la reunión?",
+     "o": [
+      "La hora",
+      "La sala, ahora en la tercera planta",
+      "El día",
+      "El tema"
+     ],
+     "c": "b",
+     "e": "La reunión se traslada a la tercera planta.",
+     "t": "detail"
+    },
+    {
+     "q": "Conversación 2: ¿Qué cuesta veinte euros más?",
+     "o": [
+      "El equipaje facturado",
+      "El desayuno",
+      "El asiento",
+      "El seguro"
+     ],
+     "c": "a",
+     "e": "El equipaje facturado supone veinte euros extra.",
+     "t": "detail"
+    },
+    {
+     "q": "Conversación 3: ¿Qué ofrece la mujer al hombre?",
+     "o": [
+      "Una entrada",
+      "Un descuento",
+      "Una clase gratuita",
+      "Un vídeo"
+     ],
+     "c": "c",
+     "e": "Hay una clase gratuita para probar.",
+     "t": "detail"
+    },
+    {
+     "q": "Conversación 4: ¿Qué le ha recomendado el médico a la mujer?",
+     "o": [
+      "Tomar antibióticos",
+      "Descansar una semana y beber mucha agua",
+      "Hacer deporte",
+      "Ir al hospital"
+     ],
+     "c": "b",
+     "e": "Tiene una gripe fuerte sin gravedad.",
+     "t": "detail"
+    },
+    {
+     "q": "Conversación 5: ¿Por qué duda la mujer sobre la oferta?",
+     "o": [
+      "Por el sueldo bajo",
+      "Por el lugar",
+      "Por el horario largo, aunque el sueldo es bueno",
+      "Por la empresa"
+     ],
+     "c": "c",
+     "e": "El sueldo es bueno pero el horario es largo.",
+     "t": "detail"
+    },
+    {
+     "q": "Conversación 6: ¿Por qué quiere cambiar de mesa el hombre?",
+     "o": [
+      "Porque hay mucha corriente",
+      "Porque hay ruido",
+      "Porque está sucia",
+      "Porque es pequeña"
+     ],
+     "c": "a",
+     "e": "Explica que sufre corriente de aire.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "Tarea 2: Entrevista – Un chef de cocina tradicional",
+   "passage": "Presentadora: Hoy conversamos con Andrés Mora, chef de un restaurante de cocina tradicional en Sevilla. Andrés, ¿qué diferencia a su cocina?\nAndrés: Utilizamos productos de temporada y de proveedores locales. Preparamos los guisos como los hacían mis abuelas, a fuego lento y con mucho cariño.\nPresentadora: ¿Cuál es el plato estrella del restaurante?\nAndrés: El rabo de toro. Se cocina durante cuatro horas y se sirve con patatas. Es un plato que los clientes piden una y otra vez.\nPresentadora: ¿Cómo ha cambiado la clientela en los últimos años?\nAndrés: Ahora vienen más turistas, aunque la mitad de nuestras mesas la ocupan vecinos del barrio. Eso me hace muy feliz.\nPresentadora: ¿Cuál es el mayor reto de la profesión?\nAndrés: El ritmo. Trabajamos de pie doce horas, incluidos fines de semana y festivos. Hace falta mucha vocación.\nPresentadora: ¿Qué consejo da a quienes quieren ser cocineros?\nAndrés: Que empiecen desde abajo, aprendan los fundamentos y no se obsesionen con la fama. La mejor recompensa es ver a un cliente disfrutando de tu comida.",
+   "qs": [
+    {
+     "q": "¿Qué caracteriza la cocina de Andrés?",
+     "o": [
+      "Productos de temporada y locales, y guisos a fuego lento",
+      "Platos exóticos",
+      "Comida rápida",
+      "Cocina molecular"
+     ],
+     "c": "a",
+     "e": "Usa productos de temporada y recetas tradicionales.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Cuál es su plato estrella?",
+     "o": [
+      "La paella",
+      "El rabo de toro",
+      "El gazpacho",
+      "La tortilla"
+     ],
+     "c": "b",
+     "e": "Dice que el rabo de toro es el plato más pedido.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Cuántas horas se cocina el rabo de toro?",
+     "o": [
+      "Una",
+      "Dos",
+      "Cuatro",
+      "Diez"
+     ],
+     "c": "c",
+     "e": "Se cocina durante cuatro horas.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "¿Quién ocupa la mitad de las mesas?",
+     "o": [
+      "Los vecinos del barrio",
+      "Los turistas",
+      "Los críticos",
+      "Los famosos"
+     ],
+     "c": "a",
+     "e": "La mitad de las mesas es de vecinos del barrio.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Cuántas horas trabajan de pie?",
+     "o": [
+      "Seis",
+      "Doce",
+      "Veinte",
+      "Dos"
+     ],
+     "c": "b",
+     "e": "Trabajan unas doce horas de pie.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "¿Cuál es la mejor recompensa según Andrés?",
+     "o": [
+      "El dinero",
+      "La fama",
+      "Ver a un cliente disfrutando de su comida",
+      "Los premios"
+     ],
+     "c": "c",
+     "e": "Lo dice al final de la entrevista.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l3",
+   "title": "Tarea 3: Conversación – Reclamar en una tienda",
+   "passage": "Cliente: Buenas tardes. Compré esta lavadora hace dos semanas y ya no funciona.\nEmpleada: Lo siento mucho. ¿Qué problema tiene exactamente?\nCliente: No centrifuga y hace un ruido muy fuerte. Además, ayer perdió agua y se inundó la cocina.\nEmpleada: ¿Tiene el tique de compra?\nCliente: Sí, aquí está. También traigo la garantía.\nEmpleada: Perfecto. Tiene dos años de garantía, así que podemos repararla gratis o cambiarla por otra.\nCliente: Prefiero cambiarla. No quiero que vuelva a fallar.\nEmpleada: De acuerdo. Ese modelo está agotado, pero tenemos uno similar de mejor calidad. La diferencia de precio es de cuarenta euros.\nCliente: ¿Tengo que pagarla yo?\nEmpleada: No, dado que el fallo es de fábrica, la tienda la asumirá. Se lo enviaremos a casa el jueves.\nCliente: Muchas gracias por su ayuda.",
+   "qs": [
+    {
+     "q": "¿Cuál es el problema de la lavadora?",
+     "o": [
+      "No enciende",
+      "No centrifuga, hace ruido y perdió agua",
+      "Es pequeña",
+      "Es muy cara"
+     ],
+     "c": "b",
+     "e": "Tiene varios fallos graves.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Cuánto hace que compró la lavadora?",
+     "o": [
+      "Dos semanas",
+      "Dos años",
+      "Un mes",
+      "Un día"
+     ],
+     "c": "a",
+     "e": "Se compró hace dos semanas.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "¿Cuánto dura la garantía?",
+     "o": [
+      "Seis meses",
+      "Un mes",
+      "Dos años",
+      "Diez años"
+     ],
+     "c": "c",
+     "e": "La garantía es de dos años.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "¿Qué prefiere el cliente?",
+     "o": [
+      "Repararla",
+      "Cambiarla",
+      "Devolverla",
+      "Quedársela"
+     ],
+     "c": "b",
+     "e": "Prefiere cambiarla para evitar nuevas averías.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Cuánto cuesta la diferencia del nuevo modelo?",
+     "o": [
+      "Mil euros",
+      "Diez euros",
+      "Cuarenta euros, que asume la tienda",
+      "Doscientos euros"
+     ],
+     "c": "c",
+     "e": "La tienda asume la diferencia de cuarenta euros.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "¿Cuándo enviarán la nueva lavadora?",
+     "o": [
+      "El jueves",
+      "El lunes",
+      "Mañana",
+      "Dentro de un mes"
+     ],
+     "c": "a",
+     "e": "La entrega es el jueves a su casa.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l4",
+   "title": "Tarea 4: Noticia – Una nueva ley sobre el teletrabajo",
+   "passage": "Locutora: El Congreso ha aprobado una nueva ley que regula el teletrabajo en España. La norma establece que la empresa debe pagar los gastos derivados del trabajo en casa, como la conexión a internet o la electricidad, y garantizar el derecho a la desconexión digital, es decir, que los empleados no estén obligados a responder mensajes fuera de su horario.\nLa ley será de aplicación a aquellas personas que trabajen a distancia al menos un treinta por ciento de su jornada durante un período de tres meses. Además, el teletrabajo será siempre voluntario, y no podrá imponerse sin el acuerdo del trabajador. Los sindicatos han celebrado la medida, aunque consideran que se queda corta en el control de las horas trabajadas. Las patronales, por su parte, temen que los costes adicionales perjudiquen a las pequeñas empresas. La ley entrará en vigor dentro de veinte días y las empresas tendrán seis meses para adaptarse.",
+   "qs": [
+    {
+     "q": "¿Qué debe pagar la empresa según la nueva ley?",
+     "o": [
+      "Los gastos derivados del trabajo en casa",
+      "Nada",
+      "Los viajes",
+      "La comida"
+     ],
+     "c": "a",
+     "e": "La norma obliga a cubrir internet y electricidad.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Qué es el derecho a la desconexión digital?",
+     "o": [
+      "Trabajar más horas",
+      "No tener que responder mensajes fuera del horario laboral",
+      "Apagar el ordenador",
+      "Usar menos internet"
+     ],
+     "c": "b",
+     "e": "Así lo define la locutora.",
+     "t": "detail"
+    },
+    {
+     "q": "¿A quiénes se aplica la ley?",
+     "o": [
+      "A todos los trabajadores",
+      "A quienes trabajan fuera un día",
+      "A quienes teletrabajan al menos un treinta por ciento durante tres meses",
+      "A los autónomos"
+     ],
+     "c": "c",
+     "e": "Se aplica con un mínimo del treinta por ciento durante tres meses.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "¿Cómo será el teletrabajo?",
+     "o": [
+      "Siempre voluntario",
+      "Obligatorio",
+      "Solo para jóvenes",
+      "Solo en verano"
+     ],
+     "c": "a",
+     "e": "No podrá imponerse sin acuerdo del trabajador.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Qué critican los sindicatos?",
+     "o": [
+      "Que se queda corta en el control de las horas trabajadas",
+      "Que es demasiado larga",
+      "Que es cara",
+      "Que no existe"
+     ],
+     "c": "b",
+     "e": "Los sindicatos celebran la ley pero piden más control.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Cuánto tiempo tendrán las empresas para adaptarse?",
+     "o": [
+      "Una semana",
+      "Veinte días",
+      "Seis meses",
+      "Dos años"
+     ],
+     "c": "c",
+     "e": "Las empresas tienen seis meses para adaptarse.",
+     "t": "numbers_dates"
+    }
+   ]
+  },
+  {
+   "key": "l5",
+   "title": "Tarea 5: Monólogo – La importancia del reciclaje de ropa",
+   "passage": "Buenos días. Hoy quiero hablarles del reciclaje de ropa, un tema que preocupa cada vez más. Según datos de la Unión Europea, cada ciudadano genera al año unos once kilos de residuos textiles, y la mayor parte termina incinerada o en vertederos. Menos del treinta por ciento se recoge para su reutilización o reciclaje.\nPero hay alternativas. La primera es donar la ropa que ya no usamos: muchas organizaciones solidarias la recogen y la reparten entre familias que la necesitan. La segunda es venderla en tiendas de segunda mano o por internet. Y la tercera es transformarla: con una camiseta vieja se puede hacer una bolsa o un trapo de limpieza.\nLos expertos recomiendan, además, comprar con conciencia: preguntarse si realmente necesitamos una prenda, elegir tejidos duraderos y evitar la moda efímera. Un truco útil es la regla de las treinta veces: si no nos imaginamos poniéndonos algo al menos treinta veces, probablemente no deberíamos comprarlo.\nPor último, no tiren ropa a la basura común. En muchas ciudades hay contenedores específicos para textiles. Si cada uno de nosotros pone de su parte, podremos reducir de manera significativa el impacto de la industria de la moda. Muchas gracias por su atención.",
+   "qs": [
+    {
+     "q": "¿Cuántos kilos de residuos textiles genera cada europeo al año?",
+     "o": [
+      "Un kilo",
+      "Unos once kilos",
+      "Cien kilos",
+      "Medio kilo"
+     ],
+     "c": "b",
+     "e": "Cada ciudadano genera unos once kilos al año.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "¿Qué porcentaje se recoge para reutilización o reciclaje?",
+     "o": [
+      "Menos del treinta por ciento",
+      "Más del noventa por ciento",
+      "La mitad",
+      "Todo"
+     ],
+     "c": "a",
+     "e": "Menos de un tercio se aprovecha.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "¿Qué hacen las organizaciones solidarias con la ropa donada?",
+     "o": [
+      "La venden",
+      "La queman",
+      "La reparten entre familias que la necesitan",
+      "La exportan"
+     ],
+     "c": "c",
+     "e": "Las organizaciones distribuyen la ropa donada.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Qué se puede hacer con una camiseta vieja?",
+     "o": [
+      "Tirarla",
+      "Hacer una bolsa o un trapo de limpieza",
+      "Venderla siempre",
+      "Quemarla"
+     ],
+     "c": "b",
+     "e": "El hablante propone transformarla en otros objetos.",
+     "t": "detail"
+    },
+    {
+     "q": "¿En qué consiste la regla de las treinta veces?",
+     "o": [
+      "En no comprar algo si no nos imaginamos usándolo al menos treinta veces",
+      "En comprar treinta prendas",
+      "En lavar treinta veces",
+      "En vender treinta prendas"
+     ],
+     "c": "a",
+     "e": "Es un truco para evitar compras innecesarias.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "¿Dónde conviene depositar la ropa que no se usa?",
+     "o": [
+      "En la basura común",
+      "En la calle",
+      "En contenedores específicos para textiles",
+      "En el campo"
+     ],
+     "c": "c",
+     "e": "Se recomienda usar contenedores especiales.",
+     "t": "detail"
+    }
+   ]
+  }
+ ]
+}

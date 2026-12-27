@@ -1,0 +1,502 @@
+{
+ "groups": [
+  {
+   "key": "l1",
+   "title": "Tarea 1: Diálogos breves (A1)",
+   "passage": "Diálogo 1. Hombre: ¿Tienes hermanos? Mujer: Sí, tengo dos hermanos y una hermana.\nDiálogo 2. Mujer: Perdone, ¿a qué hora sale el tren a Madrid? Empleado: Sale a las doce y diez.\nDiálogo 3. Hombre: ¿Qué quieres beber? Mujer: Un agua con gas, por favor.\nDiálogo 4. Mujer: Mi cumpleaños es el veinte de mayo. Hombre: Ah, el mío es en junio.\nDiálogo 5. Hombre: ¿Cómo vas al trabajo? Mujer: En autobús. Tardo veinte minutos.",
+   "qs": [
+    {
+     "q": "Diálogo 1: ¿Cuántos hermanos tiene la mujer?",
+     "o": [
+      "Tres",
+      "Dos",
+      "Uno",
+      "Cinco"
+     ],
+     "c": "a",
+     "e": "Tiene dos hermanos y una hermana: tres en total.",
+     "t": "detail"
+    },
+    {
+     "q": "Diálogo 2: ¿A qué hora sale el tren?",
+     "o": [
+      "A las diez",
+      "A las doce y diez",
+      "A la una",
+      "A las ocho"
+     ],
+     "c": "b",
+     "e": "El empleado dice que sale a las doce y diez.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Diálogo 3: ¿Qué quiere beber la mujer?",
+     "o": [
+      "Café",
+      "Zumo",
+      "Agua con gas",
+      "Té"
+     ],
+     "c": "c",
+     "e": "Pide un agua con gas por favor.",
+     "t": "detail"
+    },
+    {
+     "q": "Diálogo 4: ¿Cuándo es el cumpleaños de la mujer?",
+     "o": [
+      "El veinte de mayo",
+      "En junio",
+      "El uno de enero",
+      "En agosto"
+     ],
+     "c": "a",
+     "e": "Ella dice que es el veinte de mayo.",
+     "t": "detail"
+    },
+    {
+     "q": "Diálogo 5: ¿Cuánto tarda la mujer en llegar al trabajo?",
+     "o": [
+      "Diez minutos",
+      "Veinte minutos",
+      "Una hora",
+      "Cinco minutos"
+     ],
+     "c": "b",
+     "e": "Tarda veinte minutos en autobús.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "Tarea 2: Conversación en una agencia de viajes (A2)",
+   "passage": "Cliente: Buenos días. Quiero información sobre viajes a Portugal.\nEmpleada: Claro. ¿Para cuántas personas?\nCliente: Para cuatro: mi esposa, mis dos hijos y yo.\nEmpleada: ¿Cuándo quieren viajar?\nCliente: En agosto, durante una semana. Nos gustaría ir a Lisboa y a la costa.\nEmpleada: Tenemos un paquete que incluye vuelo, hotel con desayuno y alquiler de coche por mil doscientos euros por persona.\nCliente: Es un poco caro. ¿Hay algo más barato?\nEmpleada: Podemos quitar el coche y usar transporte público. Así baja a novecientos euros.\nCliente: Eso me gusta más. Lo pensaré y volveré mañana.",
+   "qs": [
+    {
+     "q": "¿Cuántas personas viajan?",
+     "o": [
+      "Dos",
+      "Cuatro",
+      "Seis",
+      "Tres"
+     ],
+     "c": "b",
+     "e": "Viaja con su esposa y sus dos hijos.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "¿Cuándo quieren viajar?",
+     "o": [
+      "En agosto, una semana",
+      "En enero",
+      "En diciembre",
+      "Un mes"
+     ],
+     "c": "a",
+     "e": "Quieren viajar una semana en agosto.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Cuánto cuesta el paquete con coche por persona?",
+     "o": [
+      "Novecientos euros",
+      "Quinientos euros",
+      "Mil doscientos euros",
+      "Dos mil euros"
+     ],
+     "c": "c",
+     "e": "El paquete con coche cuesta 1200 euros.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "¿Cómo baja el precio?",
+     "o": [
+      "Quitando el hotel",
+      "Quitando el coche",
+      "Quitando el vuelo",
+      "Viajando solos"
+     ],
+     "c": "b",
+     "e": "Con transporte público el precio baja.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Qué hará el cliente?",
+     "o": [
+      "Comprará el paquete",
+      "Se marchará sin más",
+      "Lo pensará y volverá mañana",
+      "Cancelará el viaje"
+     ],
+     "c": "c",
+     "e": "El cliente dice que volverá al día siguiente.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l3",
+   "title": "Tarea 3: Entrevista a un cocinero (B1)",
+   "passage": "Periodista: Hoy hablamos con Hugo Serrano, cocinero de televisión. Hugo, ¿qué le gusta de su profesión?\nHugo: La creatividad. Cada día pruebo combinaciones nuevas. Además, me encanta ver cómo la gente se reúne alrededor de una mesa.\nPeriodista: ¿Cómo aprendió a cocinar?\nHugo: Con mi abuela. Pasaba los veranos en su pueblo y ella me enseñó a hacer lentejas y croquetas. Después estudié en una escuela de hostelería durante tres años.\nPeriodista: ¿Es verdad que los cocineros trabajan muchísimas horas?\nHugo: Sí, es una profesión sacrificada. En el restaurante, trabajaba de nueve de la mañana a medianoche. Ahora, con la televisión, mi horario es algo más flexible.\nPeriodista: ¿Un truco para cocinar en casa?\nHugo: Planificar la compra y usar productos de temporada. Son más baratos y tienen más sabor.\nPeriodista: ¿Qué plato recomienda para principiantes?\nHugo: Una tortilla de patatas. Parece sencilla, pero requiere paciencia y buen ojo.",
+   "qs": [
+    {
+     "q": "¿Qué le gusta de su profesión?",
+     "o": [
+      "La creatividad y ver a la gente reunida",
+      "El dinero",
+      "Viajar",
+      "Madrugar"
+     ],
+     "c": "a",
+     "e": "Menciona la creatividad y las mesas llenas.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Con quién aprendió a cocinar?",
+     "o": [
+      "Con su padre",
+      "Con su abuela",
+      "Con un chef",
+      "Con una amiga"
+     ],
+     "c": "b",
+     "e": "Pasaba los veranos con su abuela.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Cuántos años estudió en la escuela de hostelería?",
+     "o": [
+      "Uno",
+      "Dos",
+      "Tres",
+      "Cinco"
+     ],
+     "c": "c",
+     "e": "Estudió durante tres años.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "¿Cómo era su horario en el restaurante?",
+     "o": [
+      "De nueve de la mañana a medianoche",
+      "De ocho a cinco",
+      "Solo por la noche",
+      "Flexible"
+     ],
+     "c": "a",
+     "e": "Trabajaba muchísimas horas.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Qué truco da para cocinar en casa?",
+     "o": [
+      "Comprar congelados",
+      "Cocinar rápido",
+      "Planificar la compra y usar productos de temporada",
+      "Usar mucha sal"
+     ],
+     "c": "c",
+     "e": "Son más baratos y tienen más sabor.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Qué plato recomienda a los principiantes?",
+     "o": [
+      "La paella",
+      "La tortilla de patatas",
+      "El gazpacho",
+      "Las lentejas"
+     ],
+     "c": "b",
+     "e": "Dice que parece sencilla pero requiere paciencia.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l4",
+   "title": "Tarea 4: Programa de radio sobre la movilidad (B2)",
+   "passage": "Locutora: En nuestro programa de hoy hablamos sobre cómo nos movemos por las ciudades. Un reciente estudio indica que un conductor medio pierde cuarenta horas al año atascado en el tráfico. A esto se suma el coste ambiental y el estrés que supone.\nInvitado: Efectivamente. Por eso muchas ciudades están apostando por modelos alternativos. Algunas han creado zonas de bajas emisiones, donde solo pueden entrar vehículos poco contaminantes. En otras se están ampliando los carriles bici y las aceras, y se refuerza el transporte público con más frecuencias.\nLocutora: ¿Funcionan estas medidas?\nInvitado: En general, sí, aunque con matices. Los datos muestran una reducción de la contaminación en las zonas restringidas, pero también protestas de comerciantes, que temen perder clientes. Los estudios, sin embargo, indican que los comercios suelen beneficiarse de calles más agradables para los peatones.\nLocutora: ¿Qué papel tiene el teletrabajo?\nInvitado: Es un factor importante: cada día que se teletrabaja es un desplazamiento menos. Lo ideal es combinar todas estas medidas.",
+   "qs": [
+    {
+     "q": "¿Cuántas horas al año pierde un conductor medio en atascos?",
+     "o": [
+      "Diez",
+      "Cuarenta",
+      "Cien",
+      "Cuatro"
+     ],
+     "c": "b",
+     "e": "El estudio indica cuarenta horas.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "¿Qué son las zonas de bajas emisiones?",
+     "o": [
+      "Zonas donde solo pueden entrar vehículos poco contaminantes",
+      "Zonas sin edificios",
+      "Zonas de aparcamiento",
+      "Zonas peatonales solo"
+     ],
+     "c": "a",
+     "e": "El invitado las define así.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Qué se refuerza en el transporte público?",
+     "o": [
+      "Los precios",
+      "Los horarios nocturnos",
+      "Las frecuencias",
+      "La velocidad máxima"
+     ],
+     "c": "c",
+     "e": "Se habla de más frecuencias.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Qué temen los comerciantes?",
+     "o": [
+      "Perder clientes",
+      "Pagar más impuestos",
+      "Perder empleados",
+      "Cerrar los domingos"
+     ],
+     "c": "b",
+     "e": "Temen una caída de clientela.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Qué indican los estudios sobre los comercios?",
+     "o": [
+      "Suelen beneficiarse de calles más agradables",
+      "Siempre pierden",
+      "No cambian",
+      "Cierran"
+     ],
+     "c": "a",
+     "e": "Los peatones compran más en calles agradables.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Qué papel tiene el teletrabajo?",
+     "o": [
+      "Aumenta el tráfico",
+      "Ninguno",
+      "Cada día de teletrabajo es un desplazamiento menos",
+      "Es obligatorio"
+     ],
+     "c": "c",
+     "e": "El invitado dice que el teletrabajo es un factor importante.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l5",
+   "title": "Tarea 5: Presentación sobre un deporte emergente (B2)",
+   "passage": "Buenas tardes. Hoy voy a hablarles de un deporte que está ganando popularidad en España: el pádel. Aunque nació en México en los años setenta, hoy se juega en cientos de países. Solo en España hay más de seis millones de jugadores, y se construyen pistas a un ritmo de varias al día.\n¿Por qué ha tenido tanto éxito? Hay varias razones. La primera es que es fácil de aprender: tras una hora de práctica, un principiante ya puede mantener un intercambio de golpes. La segunda es su carácter social, ya que siempre se juega en parejas y favorece la conversación. Y la tercera es su accesibilidad, ya que no requiere gran forma física ni equipamiento caro.\nNo obstante, su rápido crecimiento tiene aspectos negativos. En algunos barrios, las pistas generan ruido, y han surgido quejas de vecinos. Además, hay quien denuncia que la fiebre del pádel está reduciendo el espacio disponible para otros deportes en las instalaciones públicas.\nA pesar de todo, los expertos prevén que seguirá creciendo en los próximos años, sobre todo si se regula su instalación. Muchas gracias.",
+   "qs": [
+    {
+     "q": "¿Dónde nació el pádel?",
+     "o": [
+      "En México",
+      "En España",
+      "En Argentina",
+      "En Italia"
+     ],
+     "c": "a",
+     "e": "El hablante dice que nació en México.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Cuántos jugadores hay en España?",
+     "o": [
+      "Dos millones",
+      "Más de seis millones",
+      "Cien mil",
+      "Mil"
+     ],
+     "c": "b",
+     "e": "Menciona más de seis millones.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "¿Cuál es la primera razón del éxito?",
+     "o": [
+      "Su precio",
+      "Su historia",
+      "Es fácil de aprender",
+      "Su ropa"
+     ],
+     "c": "c",
+     "e": "Un principiante puede jugar tras una hora.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Por qué es social?",
+     "o": [
+      "Siempre se juega en parejas",
+      "Se juega solo",
+      "Se juega en silencio",
+      "Hay mucho público"
+     ],
+     "c": "a",
+     "e": "Favorece la conversación entre jugadores.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Qué queja tienen algunos vecinos?",
+     "o": [
+      "El tráfico",
+      "El ruido de las pistas",
+      "El humo",
+      "La basura"
+     ],
+     "c": "b",
+     "e": "Las pistas generan ruido.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Qué denuncian algunos sobre las instalaciones públicas?",
+     "o": [
+      "Que son caras",
+      "Que están vacías",
+      "Que el pádel reduce el espacio para otros deportes",
+      "Que cierran"
+     ],
+     "c": "c",
+     "e": "Es un efecto no deseado de su éxito.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Qué prevén los expertos?",
+     "o": [
+      "Que seguirá creciendo, sobre todo si se regula",
+      "Que desaparecerá",
+      "Que no cambiará",
+      "Que será prohibido"
+     ],
+     "c": "a",
+     "e": "Esperan más crecimiento con regulación.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Cuál es la idea principal de la presentación?",
+     "o": [
+      "El pádel es un deporte antiguo",
+      "El pádel crece mucho y plantea ventajas y problemas",
+      "El pádel es difícil",
+      "El pádel es caro"
+     ],
+     "c": "b",
+     "e": "Resume éxito, razones y problemas.",
+     "t": "main_idea"
+    }
+   ]
+  },
+  {
+   "key": "l6",
+   "title": "Tarea 6: Conferencia sobre el lenguaje no verbal (C1)",
+   "passage": "Buenos días. Hoy quiero abordar una cuestión que, pese a su relevancia cotidiana, suele pasar desapercibida: el lenguaje no verbal. Se ha popularizado la idea de que más del noventa por ciento de la comunicación es no verbal. Sin embargo, esa cifra procede de un estudio muy específico sobre la comunicación de emociones, y se ha generalizado de forma abusiva.\nLo que sí sabemos es que los gestos, la postura y el tono de voz influyen decisivamente en cómo se interpretan nuestras palabras. Cuando hay contradicción entre lo que decimos y cómo lo decimos, tendemos a fiarnos más de los indicios no verbales, que percibimos como más difíciles de controlar.\nConviene, no obstante, evitar las interpretaciones simplistas. Cruzar los brazos no siempre implica una actitud defensiva; puede ser simplemente comodidad. Los gestos adquieren significado en su contexto y varían entre culturas: el contacto visual directo, por ejemplo, se considera un signo de sinceridad en unos países y una falta de respeto en otros.\nPor eso, más que aprender un diccionario de gestos, resulta útil desarrollar la atención al conjunto: la coherencia entre palabras, tono y expresión. Y, ante todo, la capacidad de adaptarse al interlocutor, comprendiendo que el significado nunca reside únicamente en lo que se dice, sino también en cómo y a quién se dice.",
+   "qs": [
+    {
+     "q": "¿Qué idea popular cuestiona el orador?",
+     "o": [
+      "Que el lenguaje no verbal no importa",
+      "Que más del noventa por ciento de la comunicación es no verbal",
+      "Que los gestos son culturales",
+      "Que hablar es difícil"
+     ],
+     "c": "b",
+     "e": "La cifra procede de un estudio específico y se generaliza mal.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿De dónde procede esa cifra?",
+     "o": [
+      "De un estudio sobre la comunicación de emociones",
+      "De una encuesta general",
+      "De un libro de gestos",
+      "De una película"
+     ],
+     "c": "a",
+     "e": "Era un estudio muy concreto.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿En qué confiamos más si hay contradicción entre palabras y forma de decirlas?",
+     "o": [
+      "En las palabras",
+      "En el contexto",
+      "En los indicios no verbales",
+      "En el silencio"
+     ],
+     "c": "c",
+     "e": "Los percibimos como más difíciles de controlar.",
+     "t": "inference"
+    },
+    {
+     "q": "¿Qué ejemplo da sobre cruzar los brazos?",
+     "o": [
+      "Siempre indica enfado",
+      "No siempre implica actitud defensiva",
+      "Indica alegría",
+      "Indica sinceridad"
+     ],
+     "c": "b",
+     "e": "Puede ser simple comodidad.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué ejemplo cultural menciona?",
+     "o": [
+      "El contacto visual directo, sincero en unos países y irrespetuoso en otros",
+      "La forma de saludar",
+      "La comida",
+      "El idioma"
+     ],
+     "c": "a",
+     "e": "El contacto visual varía según la cultura.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué recomienda desarrollar el orador?",
+     "o": [
+      "Un diccionario de gestos",
+      "Un acento neutro",
+      "La atención al conjunto: coherencia entre palabras, tono y expresión",
+      "El silencio"
+     ],
+     "c": "c",
+     "e": "El orador propone desarrollar la atención al conjunto de señales.",
+     "t": "inference"
+    },
+    {
+     "q": "¿Dónde reside el significado, según la conclusión?",
+     "o": [
+      "Solo en las palabras",
+      "En lo que se dice, cómo y a quién se dice",
+      "Solo en los gestos",
+      "En el tono"
+     ],
+     "c": "b",
+     "e": "El orador cierra con esta idea.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Cuál es la idea principal de la conferencia?",
+     "o": [
+      "El lenguaje no verbal es importante, pero debe interpretarse con matices y en contexto",
+      "Los gestos lo explican todo",
+      "Las palabras no importan",
+      "La comunicación no verbal es universal"
+     ],
+     "c": "a",
+     "e": "Resume la tesis del orador.",
+     "t": "main_idea"
+    }
+   ]
+  }
+ ]
+}

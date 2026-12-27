@@ -1,0 +1,2225 @@
+{
+ "exam_type": "siele",
+ "lang": "es",
+ "field": null,
+ "mock_no": 2,
+ "source": "Lexis ozgun icerik",
+ "questions": [
+  {
+   "position": 1,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "Tarea 1: Textos breves (A1)",
+   "passage": "Texto 1 (cartel en una tienda): ABIERTO de lunes a sábado, de 9:00 a 14:00 y de 17:00 a 20:00.\nTexto 2 (mensaje): Hola, Luis. Mañana no voy a clase. Estoy enfermo. ¿Me das los apuntes? Gracias. Jorge.\nTexto 3 (nota en la puerta): Vuelvo en 10 minutos. Pase y espere, por favor.\nTexto 4 (anuncio): Vendo bicicleta roja, casi nueva. 80 euros. Contacto: maria@correo.es.\nTexto 5 (menú): Hoy: sopa de verduras, pollo con patatas y fruta. Precio: 9 euros.",
+   "question_text": "Texto 1: ¿Cuándo está cerrada la tienda?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Los domingos"
+    },
+    {
+     "id": "b",
+     "text": "De lunes a sábado"
+    },
+    {
+     "id": "c",
+     "text": "Por la mañana"
+    },
+    {
+     "id": "d",
+     "text": "Por la tarde"
+    }
+   ],
+   "correct": "a",
+   "explanation": "La tienda abre de lunes a sábado, por lo que cierra el domingo.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 2,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "Tarea 1: Textos breves (A1)",
+   "passage": "Texto 1 (cartel en una tienda): ABIERTO de lunes a sábado, de 9:00 a 14:00 y de 17:00 a 20:00.\nTexto 2 (mensaje): Hola, Luis. Mañana no voy a clase. Estoy enfermo. ¿Me das los apuntes? Gracias. Jorge.\nTexto 3 (nota en la puerta): Vuelvo en 10 minutos. Pase y espere, por favor.\nTexto 4 (anuncio): Vendo bicicleta roja, casi nueva. 80 euros. Contacto: maria@correo.es.\nTexto 5 (menú): Hoy: sopa de verduras, pollo con patatas y fruta. Precio: 9 euros.",
+   "question_text": "Texto 2: ¿Qué le pide Jorge a Luis?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Una medicina"
+    },
+    {
+     "id": "b",
+     "text": "Los apuntes de clase"
+    },
+    {
+     "id": "c",
+     "text": "Dinero"
+    },
+    {
+     "id": "d",
+     "text": "Un libro"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Jorge está enfermo y pide los apuntes.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 3,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "Tarea 1: Textos breves (A1)",
+   "passage": "Texto 1 (cartel en una tienda): ABIERTO de lunes a sábado, de 9:00 a 14:00 y de 17:00 a 20:00.\nTexto 2 (mensaje): Hola, Luis. Mañana no voy a clase. Estoy enfermo. ¿Me das los apuntes? Gracias. Jorge.\nTexto 3 (nota en la puerta): Vuelvo en 10 minutos. Pase y espere, por favor.\nTexto 4 (anuncio): Vendo bicicleta roja, casi nueva. 80 euros. Contacto: maria@correo.es.\nTexto 5 (menú): Hoy: sopa de verduras, pollo con patatas y fruta. Precio: 9 euros.",
+   "question_text": "Texto 3: ¿Qué debe hacer el cliente?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Volver mañana"
+    },
+    {
+     "id": "b",
+     "text": "Llamar"
+    },
+    {
+     "id": "c",
+     "text": "Pasar y esperar"
+    },
+    {
+     "id": "d",
+     "text": "Irse"
+    }
+   ],
+   "correct": "c",
+   "explanation": "La nota pide que pase y espere diez minutos.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 4,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "Tarea 1: Textos breves (A1)",
+   "passage": "Texto 1 (cartel en una tienda): ABIERTO de lunes a sábado, de 9:00 a 14:00 y de 17:00 a 20:00.\nTexto 2 (mensaje): Hola, Luis. Mañana no voy a clase. Estoy enfermo. ¿Me das los apuntes? Gracias. Jorge.\nTexto 3 (nota en la puerta): Vuelvo en 10 minutos. Pase y espere, por favor.\nTexto 4 (anuncio): Vendo bicicleta roja, casi nueva. 80 euros. Contacto: maria@correo.es.\nTexto 5 (menú): Hoy: sopa de verduras, pollo con patatas y fruta. Precio: 9 euros.",
+   "question_text": "Texto 4: ¿Qué se vende?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Una mesa"
+    },
+    {
+     "id": "b",
+     "text": "Un coche"
+    },
+    {
+     "id": "c",
+     "text": "Un móvil"
+    },
+    {
+     "id": "d",
+     "text": "Una bicicleta"
+    }
+   ],
+   "correct": "d",
+   "explanation": "El anuncio vende una bicicleta roja casi nueva.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 5,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "Tarea 1: Textos breves (A1)",
+   "passage": "Texto 1 (cartel en una tienda): ABIERTO de lunes a sábado, de 9:00 a 14:00 y de 17:00 a 20:00.\nTexto 2 (mensaje): Hola, Luis. Mañana no voy a clase. Estoy enfermo. ¿Me das los apuntes? Gracias. Jorge.\nTexto 3 (nota en la puerta): Vuelvo en 10 minutos. Pase y espere, por favor.\nTexto 4 (anuncio): Vendo bicicleta roja, casi nueva. 80 euros. Contacto: maria@correo.es.\nTexto 5 (menú): Hoy: sopa de verduras, pollo con patatas y fruta. Precio: 9 euros.",
+   "question_text": "Texto 5: ¿Cuánto cuesta el menú?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Cinco euros"
+    },
+    {
+     "id": "b",
+     "text": "Nueve euros"
+    },
+    {
+     "id": "c",
+     "text": "Diez euros"
+    },
+    {
+     "id": "d",
+     "text": "Quince euros"
+    }
+   ],
+   "correct": "b",
+   "explanation": "El menú del día cuesta nueve euros.",
+   "topic_tag": "numbers_dates"
+  },
+  {
+   "position": 6,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "Tarea 2: Una entrada de diario (A2)",
+   "passage": "Hoy ha sido un día muy largo. Me he levantado a las seis de la mañana porque tenía que tomar un tren a Sevilla. El viaje ha durado casi tres horas y he podido leer un poco. Al llegar, he ido directamente al hotel, pero la habitación no estaba lista, así que he dejado la maleta en recepción y he salido a pasear por el centro.\nHe comido en un restaurante pequeño cerca de la catedral. Me han recomendado el salmorejo, una crema fría de tomate, y estaba deliciosa. Por la tarde he visitado el Real Alcázar. Había mucha gente, pero merece la pena: los jardines son preciosos y hacía buen tiempo.\nPor la noche, estoy cansada pero contenta. Mañana quiero ir a ver un espectáculo de flamenco. He reservado entradas por internet y cuestan veinticinco euros. Ahora voy a dormir, que mañana también madrugo.",
+   "question_text": "¿Por qué se levantó temprano?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Para tomar un tren a Sevilla"
+    },
+    {
+     "id": "b",
+     "text": "Para trabajar"
+    },
+    {
+     "id": "c",
+     "text": "Para ir al médico"
+    },
+    {
+     "id": "d",
+     "text": "Para ir de compras"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Tenía que tomar un tren a Sevilla.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 7,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "Tarea 2: Una entrada de diario (A2)",
+   "passage": "Hoy ha sido un día muy largo. Me he levantado a las seis de la mañana porque tenía que tomar un tren a Sevilla. El viaje ha durado casi tres horas y he podido leer un poco. Al llegar, he ido directamente al hotel, pero la habitación no estaba lista, así que he dejado la maleta en recepción y he salido a pasear por el centro.\nHe comido en un restaurante pequeño cerca de la catedral. Me han recomendado el salmorejo, una crema fría de tomate, y estaba deliciosa. Por la tarde he visitado el Real Alcázar. Había mucha gente, pero merece la pena: los jardines son preciosos y hacía buen tiempo.\nPor la noche, estoy cansada pero contenta. Mañana quiero ir a ver un espectáculo de flamenco. He reservado entradas por internet y cuestan veinticinco euros. Ahora voy a dormir, que mañana también madrugo.",
+   "question_text": "¿Qué hizo con la maleta al llegar?",
+   "options": [
+    {
+     "id": "a",
+     "text": "La llevó a la habitación"
+    },
+    {
+     "id": "b",
+     "text": "La dejó en recepción"
+    },
+    {
+     "id": "c",
+     "text": "La perdió"
+    },
+    {
+     "id": "d",
+     "text": "La envió a casa"
+    }
+   ],
+   "correct": "b",
+   "explanation": "La habitación no estaba lista.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 8,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "Tarea 2: Una entrada de diario (A2)",
+   "passage": "Hoy ha sido un día muy largo. Me he levantado a las seis de la mañana porque tenía que tomar un tren a Sevilla. El viaje ha durado casi tres horas y he podido leer un poco. Al llegar, he ido directamente al hotel, pero la habitación no estaba lista, así que he dejado la maleta en recepción y he salido a pasear por el centro.\nHe comido en un restaurante pequeño cerca de la catedral. Me han recomendado el salmorejo, una crema fría de tomate, y estaba deliciosa. Por la tarde he visitado el Real Alcázar. Había mucha gente, pero merece la pena: los jardines son preciosos y hacía buen tiempo.\nPor la noche, estoy cansada pero contenta. Mañana quiero ir a ver un espectáculo de flamenco. He reservado entradas por internet y cuestan veinticinco euros. Ahora voy a dormir, que mañana también madrugo.",
+   "question_text": "¿Qué es el salmorejo?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Un postre"
+    },
+    {
+     "id": "b",
+     "text": "Una carne"
+    },
+    {
+     "id": "c",
+     "text": "Una crema fría de tomate"
+    },
+    {
+     "id": "d",
+     "text": "Una ensalada"
+    }
+   ],
+   "correct": "c",
+   "explanation": "El texto lo describe como crema fría de tomate.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 9,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "Tarea 2: Una entrada de diario (A2)",
+   "passage": "Hoy ha sido un día muy largo. Me he levantado a las seis de la mañana porque tenía que tomar un tren a Sevilla. El viaje ha durado casi tres horas y he podido leer un poco. Al llegar, he ido directamente al hotel, pero la habitación no estaba lista, así que he dejado la maleta en recepción y he salido a pasear por el centro.\nHe comido en un restaurante pequeño cerca de la catedral. Me han recomendado el salmorejo, una crema fría de tomate, y estaba deliciosa. Por la tarde he visitado el Real Alcázar. Había mucha gente, pero merece la pena: los jardines son preciosos y hacía buen tiempo.\nPor la noche, estoy cansada pero contenta. Mañana quiero ir a ver un espectáculo de flamenco. He reservado entradas por internet y cuestan veinticinco euros. Ahora voy a dormir, que mañana también madrugo.",
+   "question_text": "¿Qué visitó por la tarde?",
+   "options": [
+    {
+     "id": "a",
+     "text": "La catedral"
+    },
+    {
+     "id": "b",
+     "text": "Un parque"
+    },
+    {
+     "id": "c",
+     "text": "Un museo"
+    },
+    {
+     "id": "d",
+     "text": "El Real Alcázar"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Por la tarde visitó el Real Alcázar.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 10,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "Tarea 2: Una entrada de diario (A2)",
+   "passage": "Hoy ha sido un día muy largo. Me he levantado a las seis de la mañana porque tenía que tomar un tren a Sevilla. El viaje ha durado casi tres horas y he podido leer un poco. Al llegar, he ido directamente al hotel, pero la habitación no estaba lista, así que he dejado la maleta en recepción y he salido a pasear por el centro.\nHe comido en un restaurante pequeño cerca de la catedral. Me han recomendado el salmorejo, una crema fría de tomate, y estaba deliciosa. Por la tarde he visitado el Real Alcázar. Había mucha gente, pero merece la pena: los jardines son preciosos y hacía buen tiempo.\nPor la noche, estoy cansada pero contenta. Mañana quiero ir a ver un espectáculo de flamenco. He reservado entradas por internet y cuestan veinticinco euros. Ahora voy a dormir, que mañana también madrugo.",
+   "question_text": "¿Cuánto cuestan las entradas del flamenco?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Diez euros"
+    },
+    {
+     "id": "b",
+     "text": "Quince euros"
+    },
+    {
+     "id": "c",
+     "text": "Veinticinco euros"
+    },
+    {
+     "id": "d",
+     "text": "Cincuenta euros"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Las entradas cuestan veinticinco euros.",
+   "topic_tag": "numbers_dates"
+  },
+  {
+   "position": 11,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "Tarea 3: Tres anuncios de empleo (B1)",
+   "passage": "EMPLEO A – Recepcionista en hotel de tres estrellas. Horario de noche, de 22:00 a 6:00. Se requiere inglés intermedio. Contrato de seis meses, con posibilidad de renovación. No se necesita experiencia.\nEMPLEO B – Profesor/a de apoyo escolar. Clases a domicilio por las tardes a niños de primaria. Se valora experiencia con niños y carné de conducir. Remuneración por hora. Posibilidad de organizar los horarios.\nEMPLEO C – Diseñador/a gráfico/a para agencia de publicidad. Jornada completa en oficina. Imprescindible dominio de programas de diseño y portfolio. Se ofrece contrato indefinido y seguro médico privado.",
+   "question_text": "¿Qué empleo exige trabajar de noche?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Empleo A"
+    },
+    {
+     "id": "b",
+     "text": "Empleo B"
+    },
+    {
+     "id": "c",
+     "text": "Empleo C"
+    }
+   ],
+   "correct": "a",
+   "explanation": "El empleo A tiene horario nocturno.",
+   "topic_tag": "matching_info"
+  },
+  {
+   "position": 12,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "Tarea 3: Tres anuncios de empleo (B1)",
+   "passage": "EMPLEO A – Recepcionista en hotel de tres estrellas. Horario de noche, de 22:00 a 6:00. Se requiere inglés intermedio. Contrato de seis meses, con posibilidad de renovación. No se necesita experiencia.\nEMPLEO B – Profesor/a de apoyo escolar. Clases a domicilio por las tardes a niños de primaria. Se valora experiencia con niños y carné de conducir. Remuneración por hora. Posibilidad de organizar los horarios.\nEMPLEO C – Diseñador/a gráfico/a para agencia de publicidad. Jornada completa en oficina. Imprescindible dominio de programas de diseño y portfolio. Se ofrece contrato indefinido y seguro médico privado.",
+   "question_text": "¿Qué empleo se realiza en casas de otras personas?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Empleo A"
+    },
+    {
+     "id": "b",
+     "text": "Empleo B"
+    },
+    {
+     "id": "c",
+     "text": "Empleo C"
+    }
+   ],
+   "correct": "b",
+   "explanation": "El empleo B son clases a domicilio.",
+   "topic_tag": "matching_info"
+  },
+  {
+   "position": 13,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "Tarea 3: Tres anuncios de empleo (B1)",
+   "passage": "EMPLEO A – Recepcionista en hotel de tres estrellas. Horario de noche, de 22:00 a 6:00. Se requiere inglés intermedio. Contrato de seis meses, con posibilidad de renovación. No se necesita experiencia.\nEMPLEO B – Profesor/a de apoyo escolar. Clases a domicilio por las tardes a niños de primaria. Se valora experiencia con niños y carné de conducir. Remuneración por hora. Posibilidad de organizar los horarios.\nEMPLEO C – Diseñador/a gráfico/a para agencia de publicidad. Jornada completa en oficina. Imprescindible dominio de programas de diseño y portfolio. Se ofrece contrato indefinido y seguro médico privado.",
+   "question_text": "¿Qué empleo incluye seguro médico?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Empleo A"
+    },
+    {
+     "id": "b",
+     "text": "Empleo B"
+    },
+    {
+     "id": "c",
+     "text": "Empleo C"
+    }
+   ],
+   "correct": "c",
+   "explanation": "El empleo C ofrece seguro médico privado.",
+   "topic_tag": "matching_info"
+  },
+  {
+   "position": 14,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "Tarea 3: Tres anuncios de empleo (B1)",
+   "passage": "EMPLEO A – Recepcionista en hotel de tres estrellas. Horario de noche, de 22:00 a 6:00. Se requiere inglés intermedio. Contrato de seis meses, con posibilidad de renovación. No se necesita experiencia.\nEMPLEO B – Profesor/a de apoyo escolar. Clases a domicilio por las tardes a niños de primaria. Se valora experiencia con niños y carné de conducir. Remuneración por hora. Posibilidad de organizar los horarios.\nEMPLEO C – Diseñador/a gráfico/a para agencia de publicidad. Jornada completa en oficina. Imprescindible dominio de programas de diseño y portfolio. Se ofrece contrato indefinido y seguro médico privado.",
+   "question_text": "¿Qué empleo se paga por horas?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Empleo A"
+    },
+    {
+     "id": "b",
+     "text": "Empleo B"
+    },
+    {
+     "id": "c",
+     "text": "Empleo C"
+    }
+   ],
+   "correct": "b",
+   "explanation": "El empleo B tiene remuneración por hora.",
+   "topic_tag": "matching_info"
+  },
+  {
+   "position": 15,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "Tarea 3: Tres anuncios de empleo (B1)",
+   "passage": "EMPLEO A – Recepcionista en hotel de tres estrellas. Horario de noche, de 22:00 a 6:00. Se requiere inglés intermedio. Contrato de seis meses, con posibilidad de renovación. No se necesita experiencia.\nEMPLEO B – Profesor/a de apoyo escolar. Clases a domicilio por las tardes a niños de primaria. Se valora experiencia con niños y carné de conducir. Remuneración por hora. Posibilidad de organizar los horarios.\nEMPLEO C – Diseñador/a gráfico/a para agencia de publicidad. Jornada completa en oficina. Imprescindible dominio de programas de diseño y portfolio. Se ofrece contrato indefinido y seguro médico privado.",
+   "question_text": "¿Qué empleo no requiere experiencia?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Empleo A"
+    },
+    {
+     "id": "b",
+     "text": "Empleo B"
+    },
+    {
+     "id": "c",
+     "text": "Empleo C"
+    }
+   ],
+   "correct": "a",
+   "explanation": "El empleo A dice que no se necesita experiencia.",
+   "topic_tag": "matching_info"
+  },
+  {
+   "position": 16,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "Tarea 3: Tres anuncios de empleo (B1)",
+   "passage": "EMPLEO A – Recepcionista en hotel de tres estrellas. Horario de noche, de 22:00 a 6:00. Se requiere inglés intermedio. Contrato de seis meses, con posibilidad de renovación. No se necesita experiencia.\nEMPLEO B – Profesor/a de apoyo escolar. Clases a domicilio por las tardes a niños de primaria. Se valora experiencia con niños y carné de conducir. Remuneración por hora. Posibilidad de organizar los horarios.\nEMPLEO C – Diseñador/a gráfico/a para agencia de publicidad. Jornada completa en oficina. Imprescindible dominio de programas de diseño y portfolio. Se ofrece contrato indefinido y seguro médico privado.",
+   "question_text": "¿Qué empleo exige un portfolio?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Empleo A"
+    },
+    {
+     "id": "b",
+     "text": "Empleo B"
+    },
+    {
+     "id": "c",
+     "text": "Empleo C"
+    }
+   ],
+   "correct": "c",
+   "explanation": "El empleo C pide dominio de programas y portfolio.",
+   "topic_tag": "matching_info"
+  },
+  {
+   "position": 17,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "Tarea 3: Tres anuncios de empleo (B1)",
+   "passage": "EMPLEO A – Recepcionista en hotel de tres estrellas. Horario de noche, de 22:00 a 6:00. Se requiere inglés intermedio. Contrato de seis meses, con posibilidad de renovación. No se necesita experiencia.\nEMPLEO B – Profesor/a de apoyo escolar. Clases a domicilio por las tardes a niños de primaria. Se valora experiencia con niños y carné de conducir. Remuneración por hora. Posibilidad de organizar los horarios.\nEMPLEO C – Diseñador/a gráfico/a para agencia de publicidad. Jornada completa en oficina. Imprescindible dominio de programas de diseño y portfolio. Se ofrece contrato indefinido y seguro médico privado.",
+   "question_text": "¿Qué empleo tiene contrato de seis meses?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Empleo A"
+    },
+    {
+     "id": "b",
+     "text": "Empleo B"
+    },
+    {
+     "id": "c",
+     "text": "Empleo C"
+    }
+   ],
+   "correct": "a",
+   "explanation": "El empleo A ofrece seis meses renovables.",
+   "topic_tag": "matching_info"
+  },
+  {
+   "position": 18,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "Tarea 3: Tres anuncios de empleo (B1)",
+   "passage": "EMPLEO A – Recepcionista en hotel de tres estrellas. Horario de noche, de 22:00 a 6:00. Se requiere inglés intermedio. Contrato de seis meses, con posibilidad de renovación. No se necesita experiencia.\nEMPLEO B – Profesor/a de apoyo escolar. Clases a domicilio por las tardes a niños de primaria. Se valora experiencia con niños y carné de conducir. Remuneración por hora. Posibilidad de organizar los horarios.\nEMPLEO C – Diseñador/a gráfico/a para agencia de publicidad. Jornada completa en oficina. Imprescindible dominio de programas de diseño y portfolio. Se ofrece contrato indefinido y seguro médico privado.",
+   "question_text": "¿Qué empleo valora tener carné de conducir?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Empleo A"
+    },
+    {
+     "id": "b",
+     "text": "Empleo B"
+    },
+    {
+     "id": "c",
+     "text": "Empleo C"
+    }
+   ],
+   "correct": "b",
+   "explanation": "El empleo B menciona el carné como un valor.",
+   "topic_tag": "matching_info"
+  },
+  {
+   "position": 19,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "Tarea 4: Un artículo sobre la alimentación (B2)",
+   "passage": "En los últimos años, la dieta mediterránea ha pasado de ser una tradición regional a convertirse en un modelo estudiado en todo el mundo. Reconocida por la UNESCO como Patrimonio Cultural Inmaterial en 2010, se basa en un consumo abundante de verduras, frutas, legumbres y aceite de oliva, y moderado de pescado, lácteos y vino. La carne roja y los dulces se reservan para ocasiones especiales.\nNumerosos estudios han vinculado esta forma de comer con una menor incidencia de enfermedades cardiovasculares y diabetes. Sin embargo, los especialistas advierten de que no se trata solo de los alimentos: también importa el estilo de vida que la acompaña, como comer despacio, en compañía y dedicar tiempo a cocinar.\nParadójicamente, en los propios países mediterráneos cada vez se sigue menos esta dieta. La vida acelerada, la comida rápida y los productos ultraprocesados han ido desplazando a los platos tradicionales, sobre todo entre los jóvenes. Varias campañas de salud pública intentan recuperar estas costumbres promoviendo la compra de productos locales y de temporada.",
+   "question_text": "¿En qué año reconoció la UNESCO la dieta mediterránea?",
+   "options": [
+    {
+     "id": "a",
+     "text": "2010"
+    },
+    {
+     "id": "b",
+     "text": "1990"
+    },
+    {
+     "id": "c",
+     "text": "2020"
+    },
+    {
+     "id": "d",
+     "text": "2000"
+    }
+   ],
+   "correct": "a",
+   "explanation": "El texto dice que fue en 2010.",
+   "topic_tag": "numbers_dates"
+  },
+  {
+   "position": 20,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "Tarea 4: Un artículo sobre la alimentación (B2)",
+   "passage": "En los últimos años, la dieta mediterránea ha pasado de ser una tradición regional a convertirse en un modelo estudiado en todo el mundo. Reconocida por la UNESCO como Patrimonio Cultural Inmaterial en 2010, se basa en un consumo abundante de verduras, frutas, legumbres y aceite de oliva, y moderado de pescado, lácteos y vino. La carne roja y los dulces se reservan para ocasiones especiales.\nNumerosos estudios han vinculado esta forma de comer con una menor incidencia de enfermedades cardiovasculares y diabetes. Sin embargo, los especialistas advierten de que no se trata solo de los alimentos: también importa el estilo de vida que la acompaña, como comer despacio, en compañía y dedicar tiempo a cocinar.\nParadójicamente, en los propios países mediterráneos cada vez se sigue menos esta dieta. La vida acelerada, la comida rápida y los productos ultraprocesados han ido desplazando a los platos tradicionales, sobre todo entre los jóvenes. Varias campañas de salud pública intentan recuperar estas costumbres promoviendo la compra de productos locales y de temporada.",
+   "question_text": "¿Qué se consume de forma moderada?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Pescado, lácteos y vino"
+    },
+    {
+     "id": "b",
+     "text": "Verduras"
+    },
+    {
+     "id": "c",
+     "text": "Frutas"
+    },
+    {
+     "id": "d",
+     "text": "Aceite de oliva"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Se menciona un consumo moderado de esos productos.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 21,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "Tarea 4: Un artículo sobre la alimentación (B2)",
+   "passage": "En los últimos años, la dieta mediterránea ha pasado de ser una tradición regional a convertirse en un modelo estudiado en todo el mundo. Reconocida por la UNESCO como Patrimonio Cultural Inmaterial en 2010, se basa en un consumo abundante de verduras, frutas, legumbres y aceite de oliva, y moderado de pescado, lácteos y vino. La carne roja y los dulces se reservan para ocasiones especiales.\nNumerosos estudios han vinculado esta forma de comer con una menor incidencia de enfermedades cardiovasculares y diabetes. Sin embargo, los especialistas advierten de que no se trata solo de los alimentos: también importa el estilo de vida que la acompaña, como comer despacio, en compañía y dedicar tiempo a cocinar.\nParadójicamente, en los propios países mediterráneos cada vez se sigue menos esta dieta. La vida acelerada, la comida rápida y los productos ultraprocesados han ido desplazando a los platos tradicionales, sobre todo entre los jóvenes. Varias campañas de salud pública intentan recuperar estas costumbres promoviendo la compra de productos locales y de temporada.",
+   "question_text": "¿Qué se reserva para ocasiones especiales?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Las legumbres"
+    },
+    {
+     "id": "b",
+     "text": "La carne roja y los dulces"
+    },
+    {
+     "id": "c",
+     "text": "La fruta"
+    },
+    {
+     "id": "d",
+     "text": "El pescado"
+    }
+   ],
+   "correct": "b",
+   "explanation": "El texto lo indica en la primera parte.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 22,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "Tarea 4: Un artículo sobre la alimentación (B2)",
+   "passage": "En los últimos años, la dieta mediterránea ha pasado de ser una tradición regional a convertirse en un modelo estudiado en todo el mundo. Reconocida por la UNESCO como Patrimonio Cultural Inmaterial en 2010, se basa en un consumo abundante de verduras, frutas, legumbres y aceite de oliva, y moderado de pescado, lácteos y vino. La carne roja y los dulces se reservan para ocasiones especiales.\nNumerosos estudios han vinculado esta forma de comer con una menor incidencia de enfermedades cardiovasculares y diabetes. Sin embargo, los especialistas advierten de que no se trata solo de los alimentos: también importa el estilo de vida que la acompaña, como comer despacio, en compañía y dedicar tiempo a cocinar.\nParadójicamente, en los propios países mediterráneos cada vez se sigue menos esta dieta. La vida acelerada, la comida rápida y los productos ultraprocesados han ido desplazando a los platos tradicionales, sobre todo entre los jóvenes. Varias campañas de salud pública intentan recuperar estas costumbres promoviendo la compra de productos locales y de temporada.",
+   "question_text": "¿Con qué se han vinculado estudios esta dieta?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Más cansancio"
+    },
+    {
+     "id": "b",
+     "text": "Más peso"
+    },
+    {
+     "id": "c",
+     "text": "Menos enfermedades cardiovasculares y diabetes"
+    },
+    {
+     "id": "d",
+     "text": "Menos sueño"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Es un beneficio señalado por numerosos estudios.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 23,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "Tarea 4: Un artículo sobre la alimentación (B2)",
+   "passage": "En los últimos años, la dieta mediterránea ha pasado de ser una tradición regional a convertirse en un modelo estudiado en todo el mundo. Reconocida por la UNESCO como Patrimonio Cultural Inmaterial en 2010, se basa en un consumo abundante de verduras, frutas, legumbres y aceite de oliva, y moderado de pescado, lácteos y vino. La carne roja y los dulces se reservan para ocasiones especiales.\nNumerosos estudios han vinculado esta forma de comer con una menor incidencia de enfermedades cardiovasculares y diabetes. Sin embargo, los especialistas advierten de que no se trata solo de los alimentos: también importa el estilo de vida que la acompaña, como comer despacio, en compañía y dedicar tiempo a cocinar.\nParadójicamente, en los propios países mediterráneos cada vez se sigue menos esta dieta. La vida acelerada, la comida rápida y los productos ultraprocesados han ido desplazando a los platos tradicionales, sobre todo entre los jóvenes. Varias campañas de salud pública intentan recuperar estas costumbres promoviendo la compra de productos locales y de temporada.",
+   "question_text": "¿Por qué importa también el estilo de vida?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Porque es caro"
+    },
+    {
+     "id": "b",
+     "text": "Porque es moderno"
+    },
+    {
+     "id": "c",
+     "text": "Porque es más rápido"
+    },
+    {
+     "id": "d",
+     "text": "Porque comer despacio y en compañía forma parte del modelo"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Los especialistas lo destacan.",
+   "topic_tag": "inference"
+  },
+  {
+   "position": 24,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "Tarea 4: Un artículo sobre la alimentación (B2)",
+   "passage": "En los últimos años, la dieta mediterránea ha pasado de ser una tradición regional a convertirse en un modelo estudiado en todo el mundo. Reconocida por la UNESCO como Patrimonio Cultural Inmaterial en 2010, se basa en un consumo abundante de verduras, frutas, legumbres y aceite de oliva, y moderado de pescado, lácteos y vino. La carne roja y los dulces se reservan para ocasiones especiales.\nNumerosos estudios han vinculado esta forma de comer con una menor incidencia de enfermedades cardiovasculares y diabetes. Sin embargo, los especialistas advierten de que no se trata solo de los alimentos: también importa el estilo de vida que la acompaña, como comer despacio, en compañía y dedicar tiempo a cocinar.\nParadójicamente, en los propios países mediterráneos cada vez se sigue menos esta dieta. La vida acelerada, la comida rápida y los productos ultraprocesados han ido desplazando a los platos tradicionales, sobre todo entre los jóvenes. Varias campañas de salud pública intentan recuperar estas costumbres promoviendo la compra de productos locales y de temporada.",
+   "question_text": "¿Qué ocurre en los países mediterráneos?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Cada vez se sigue menos"
+    },
+    {
+     "id": "b",
+     "text": "Todos la siguen"
+    },
+    {
+     "id": "c",
+     "text": "Se sigue más la dieta"
+    },
+    {
+     "id": "d",
+     "text": "Se ha prohibido"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Es la paradoja que señala el texto.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 25,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "Tarea 4: Un artículo sobre la alimentación (B2)",
+   "passage": "En los últimos años, la dieta mediterránea ha pasado de ser una tradición regional a convertirse en un modelo estudiado en todo el mundo. Reconocida por la UNESCO como Patrimonio Cultural Inmaterial en 2010, se basa en un consumo abundante de verduras, frutas, legumbres y aceite de oliva, y moderado de pescado, lácteos y vino. La carne roja y los dulces se reservan para ocasiones especiales.\nNumerosos estudios han vinculado esta forma de comer con una menor incidencia de enfermedades cardiovasculares y diabetes. Sin embargo, los especialistas advierten de que no se trata solo de los alimentos: también importa el estilo de vida que la acompaña, como comer despacio, en compañía y dedicar tiempo a cocinar.\nParadójicamente, en los propios países mediterráneos cada vez se sigue menos esta dieta. La vida acelerada, la comida rápida y los productos ultraprocesados han ido desplazando a los platos tradicionales, sobre todo entre los jóvenes. Varias campañas de salud pública intentan recuperar estas costumbres promoviendo la compra de productos locales y de temporada.",
+   "question_text": "¿Qué ha desplazado a los platos tradicionales?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Verduras"
+    },
+    {
+     "id": "b",
+     "text": "Comida rápida y ultraprocesados"
+    },
+    {
+     "id": "c",
+     "text": "Legumbres"
+    },
+    {
+     "id": "d",
+     "text": "Pescado"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Se citan la vida acelerada y los ultraprocesados.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 26,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "Tarea 4: Un artículo sobre la alimentación (B2)",
+   "passage": "En los últimos años, la dieta mediterránea ha pasado de ser una tradición regional a convertirse en un modelo estudiado en todo el mundo. Reconocida por la UNESCO como Patrimonio Cultural Inmaterial en 2010, se basa en un consumo abundante de verduras, frutas, legumbres y aceite de oliva, y moderado de pescado, lácteos y vino. La carne roja y los dulces se reservan para ocasiones especiales.\nNumerosos estudios han vinculado esta forma de comer con una menor incidencia de enfermedades cardiovasculares y diabetes. Sin embargo, los especialistas advierten de que no se trata solo de los alimentos: también importa el estilo de vida que la acompaña, como comer despacio, en compañía y dedicar tiempo a cocinar.\nParadójicamente, en los propios países mediterráneos cada vez se sigue menos esta dieta. La vida acelerada, la comida rápida y los productos ultraprocesados han ido desplazando a los platos tradicionales, sobre todo entre los jóvenes. Varias campañas de salud pública intentan recuperar estas costumbres promoviendo la compra de productos locales y de temporada.",
+   "question_text": "¿Cuál es la idea principal del texto?",
+   "options": [
+    {
+     "id": "a",
+     "text": "La dieta mediterránea es mala"
+    },
+    {
+     "id": "b",
+     "text": "Hay que comer carne"
+    },
+    {
+     "id": "c",
+     "text": "La dieta mediterránea es beneficiosa pero se está abandonando"
+    },
+    {
+     "id": "d",
+     "text": "Solo importa el aceite"
+    }
+   ],
+   "correct": "c",
+   "explanation": "El texto trata beneficios y abandono.",
+   "topic_tag": "main_idea"
+  },
+  {
+   "position": 27,
+   "category": "reading",
+   "group": "r5",
+   "group_title": "Tarea 5: Una reseña de un ensayo sobre la atención (C1)",
+   "passage": "En su último ensayo, el filósofo y divulgador Andrés Quiroga sostiene que la mayor crisis de nuestro tiempo no es económica ni política, sino atencional. A su juicio, las plataformas digitales han convertido la atención humana en la mercancía más codiciada del mercado, de modo que cada minuto que dedicamos a una pantalla se traduce en beneficios para empresas cuyo modelo de negocio depende de retenernos.\nLa tesis, aunque no es del todo novedosa, está planteada con una claridad que resulta refrescante. Quiroga evita los tonos apocalípticos y los lugares comunes del tecnopesimismo; reconoce, de hecho, que las herramientas digitales han ampliado nuestras posibilidades de acceso al conocimiento. Su preocupación es otra: que hayamos delegado en algoritmos opacos la tarea de decidir qué merece nuestro interés.\nLos capítulos más sugerentes son los dedicados a la lectura profunda. El autor sostiene que la capacidad de sostener la atención sobre un texto largo no es un hábito trivial, sino una condición del pensamiento crítico. Cuando se erosiona, advierte, nos volvemos más vulnerables a los mensajes simples y emocionales. Resulta menos convincente, en cambio, la parte final, donde propone medidas políticas con escaso desarrollo, como si el entusiasmo analítico se hubiera agotado antes de llegar a las soluciones.\nEn conjunto, el libro invita a replantearse un hábito cotidiano sin caer en la demonización. Su mérito principal quizá no resida en ofrecer respuestas, sino en formular con precisión una pregunta incómoda: ¿quién decide en qué pensamos?",
+   "question_text": "¿Qué sostiene Quiroga sobre la mayor crisis de nuestro tiempo?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Que es económica"
+    },
+    {
+     "id": "b",
+     "text": "Que es ecológica"
+    },
+    {
+     "id": "c",
+     "text": "Que es política"
+    },
+    {
+     "id": "d",
+     "text": "Que es atencional"
+    }
+   ],
+   "correct": "d",
+   "explanation": "La tesis central es que la crisis es de atención.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 28,
+   "category": "reading",
+   "group": "r5",
+   "group_title": "Tarea 5: Una reseña de un ensayo sobre la atención (C1)",
+   "passage": "En su último ensayo, el filósofo y divulgador Andrés Quiroga sostiene que la mayor crisis de nuestro tiempo no es económica ni política, sino atencional. A su juicio, las plataformas digitales han convertido la atención humana en la mercancía más codiciada del mercado, de modo que cada minuto que dedicamos a una pantalla se traduce en beneficios para empresas cuyo modelo de negocio depende de retenernos.\nLa tesis, aunque no es del todo novedosa, está planteada con una claridad que resulta refrescante. Quiroga evita los tonos apocalípticos y los lugares comunes del tecnopesimismo; reconoce, de hecho, que las herramientas digitales han ampliado nuestras posibilidades de acceso al conocimiento. Su preocupación es otra: que hayamos delegado en algoritmos opacos la tarea de decidir qué merece nuestro interés.\nLos capítulos más sugerentes son los dedicados a la lectura profunda. El autor sostiene que la capacidad de sostener la atención sobre un texto largo no es un hábito trivial, sino una condición del pensamiento crítico. Cuando se erosiona, advierte, nos volvemos más vulnerables a los mensajes simples y emocionales. Resulta menos convincente, en cambio, la parte final, donde propone medidas políticas con escaso desarrollo, como si el entusiasmo analítico se hubiera agotado antes de llegar a las soluciones.\nEn conjunto, el libro invita a replantearse un hábito cotidiano sin caer en la demonización. Su mérito principal quizá no resida en ofrecer respuestas, sino en formular con precisión una pregunta incómoda: ¿quién decide en qué pensamos?",
+   "question_text": "¿Por qué la atención es una mercancía?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Porque las plataformas obtienen beneficios al retenernos"
+    },
+    {
+     "id": "b",
+     "text": "Porque es barata"
+    },
+    {
+     "id": "c",
+     "text": "Porque se vende en tiendas"
+    },
+    {
+     "id": "d",
+     "text": "Porque no se puede medir"
+    }
+   ],
+   "correct": "a",
+   "explanation": "El modelo de negocio depende de retener usuarios.",
+   "topic_tag": "inference"
+  },
+  {
+   "position": 29,
+   "category": "reading",
+   "group": "r5",
+   "group_title": "Tarea 5: Una reseña de un ensayo sobre la atención (C1)",
+   "passage": "En su último ensayo, el filósofo y divulgador Andrés Quiroga sostiene que la mayor crisis de nuestro tiempo no es económica ni política, sino atencional. A su juicio, las plataformas digitales han convertido la atención humana en la mercancía más codiciada del mercado, de modo que cada minuto que dedicamos a una pantalla se traduce en beneficios para empresas cuyo modelo de negocio depende de retenernos.\nLa tesis, aunque no es del todo novedosa, está planteada con una claridad que resulta refrescante. Quiroga evita los tonos apocalípticos y los lugares comunes del tecnopesimismo; reconoce, de hecho, que las herramientas digitales han ampliado nuestras posibilidades de acceso al conocimiento. Su preocupación es otra: que hayamos delegado en algoritmos opacos la tarea de decidir qué merece nuestro interés.\nLos capítulos más sugerentes son los dedicados a la lectura profunda. El autor sostiene que la capacidad de sostener la atención sobre un texto largo no es un hábito trivial, sino una condición del pensamiento crítico. Cuando se erosiona, advierte, nos volvemos más vulnerables a los mensajes simples y emocionales. Resulta menos convincente, en cambio, la parte final, donde propone medidas políticas con escaso desarrollo, como si el entusiasmo analítico se hubiera agotado antes de llegar a las soluciones.\nEn conjunto, el libro invita a replantearse un hábito cotidiano sin caer en la demonización. Su mérito principal quizá no resida en ofrecer respuestas, sino en formular con precisión una pregunta incómoda: ¿quién decide en qué pensamos?",
+   "question_text": "¿Cómo valora el crítico la tesis del libro?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Como completamente nueva"
+    },
+    {
+     "id": "b",
+     "text": "Como poco novedosa pero planteada con claridad"
+    },
+    {
+     "id": "c",
+     "text": "Como falsa"
+    },
+    {
+     "id": "d",
+     "text": "Como confusa"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Dice que no es del todo novedosa pero sí clara.",
+   "topic_tag": "attitude"
+  },
+  {
+   "position": 30,
+   "category": "reading",
+   "group": "r5",
+   "group_title": "Tarea 5: Una reseña de un ensayo sobre la atención (C1)",
+   "passage": "En su último ensayo, el filósofo y divulgador Andrés Quiroga sostiene que la mayor crisis de nuestro tiempo no es económica ni política, sino atencional. A su juicio, las plataformas digitales han convertido la atención humana en la mercancía más codiciada del mercado, de modo que cada minuto que dedicamos a una pantalla se traduce en beneficios para empresas cuyo modelo de negocio depende de retenernos.\nLa tesis, aunque no es del todo novedosa, está planteada con una claridad que resulta refrescante. Quiroga evita los tonos apocalípticos y los lugares comunes del tecnopesimismo; reconoce, de hecho, que las herramientas digitales han ampliado nuestras posibilidades de acceso al conocimiento. Su preocupación es otra: que hayamos delegado en algoritmos opacos la tarea de decidir qué merece nuestro interés.\nLos capítulos más sugerentes son los dedicados a la lectura profunda. El autor sostiene que la capacidad de sostener la atención sobre un texto largo no es un hábito trivial, sino una condición del pensamiento crítico. Cuando se erosiona, advierte, nos volvemos más vulnerables a los mensajes simples y emocionales. Resulta menos convincente, en cambio, la parte final, donde propone medidas políticas con escaso desarrollo, como si el entusiasmo analítico se hubiera agotado antes de llegar a las soluciones.\nEn conjunto, el libro invita a replantearse un hábito cotidiano sin caer en la demonización. Su mérito principal quizá no resida en ofrecer respuestas, sino en formular con precisión una pregunta incómoda: ¿quién decide en qué pensamos?",
+   "question_text": "¿Qué evita el autor en el libro?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Las citas"
+    },
+    {
+     "id": "b",
+     "text": "Los ejemplos"
+    },
+    {
+     "id": "c",
+     "text": "Los tonos apocalípticos y los lugares comunes"
+    },
+    {
+     "id": "d",
+     "text": "Las críticas"
+    }
+   ],
+   "correct": "c",
+   "explanation": "El crítico destaca que evita el tecnopesimismo.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 31,
+   "category": "reading",
+   "group": "r5",
+   "group_title": "Tarea 5: Una reseña de un ensayo sobre la atención (C1)",
+   "passage": "En su último ensayo, el filósofo y divulgador Andrés Quiroga sostiene que la mayor crisis de nuestro tiempo no es económica ni política, sino atencional. A su juicio, las plataformas digitales han convertido la atención humana en la mercancía más codiciada del mercado, de modo que cada minuto que dedicamos a una pantalla se traduce en beneficios para empresas cuyo modelo de negocio depende de retenernos.\nLa tesis, aunque no es del todo novedosa, está planteada con una claridad que resulta refrescante. Quiroga evita los tonos apocalípticos y los lugares comunes del tecnopesimismo; reconoce, de hecho, que las herramientas digitales han ampliado nuestras posibilidades de acceso al conocimiento. Su preocupación es otra: que hayamos delegado en algoritmos opacos la tarea de decidir qué merece nuestro interés.\nLos capítulos más sugerentes son los dedicados a la lectura profunda. El autor sostiene que la capacidad de sostener la atención sobre un texto largo no es un hábito trivial, sino una condición del pensamiento crítico. Cuando se erosiona, advierte, nos volvemos más vulnerables a los mensajes simples y emocionales. Resulta menos convincente, en cambio, la parte final, donde propone medidas políticas con escaso desarrollo, como si el entusiasmo analítico se hubiera agotado antes de llegar a las soluciones.\nEn conjunto, el libro invita a replantearse un hábito cotidiano sin caer en la demonización. Su mérito principal quizá no resida en ofrecer respuestas, sino en formular con precisión una pregunta incómoda: ¿quién decide en qué pensamos?",
+   "question_text": "¿Qué reconoce Quiroga sobre las herramientas digitales?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Que son caras"
+    },
+    {
+     "id": "b",
+     "text": "Que son inútiles"
+    },
+    {
+     "id": "c",
+     "text": "Que son peligrosas"
+    },
+    {
+     "id": "d",
+     "text": "Que han ampliado el acceso al conocimiento"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Reconoce una ventaja de lo digital.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 32,
+   "category": "reading",
+   "group": "r5",
+   "group_title": "Tarea 5: Una reseña de un ensayo sobre la atención (C1)",
+   "passage": "En su último ensayo, el filósofo y divulgador Andrés Quiroga sostiene que la mayor crisis de nuestro tiempo no es económica ni política, sino atencional. A su juicio, las plataformas digitales han convertido la atención humana en la mercancía más codiciada del mercado, de modo que cada minuto que dedicamos a una pantalla se traduce en beneficios para empresas cuyo modelo de negocio depende de retenernos.\nLa tesis, aunque no es del todo novedosa, está planteada con una claridad que resulta refrescante. Quiroga evita los tonos apocalípticos y los lugares comunes del tecnopesimismo; reconoce, de hecho, que las herramientas digitales han ampliado nuestras posibilidades de acceso al conocimiento. Su preocupación es otra: que hayamos delegado en algoritmos opacos la tarea de decidir qué merece nuestro interés.\nLos capítulos más sugerentes son los dedicados a la lectura profunda. El autor sostiene que la capacidad de sostener la atención sobre un texto largo no es un hábito trivial, sino una condición del pensamiento crítico. Cuando se erosiona, advierte, nos volvemos más vulnerables a los mensajes simples y emocionales. Resulta menos convincente, en cambio, la parte final, donde propone medidas políticas con escaso desarrollo, como si el entusiasmo analítico se hubiera agotado antes de llegar a las soluciones.\nEn conjunto, el libro invita a replantearse un hábito cotidiano sin caer en la demonización. Su mérito principal quizá no resida en ofrecer respuestas, sino en formular con precisión una pregunta incómoda: ¿quién decide en qué pensamos?",
+   "question_text": "¿Cuál es su verdadera preocupación?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Haber delegado en algoritmos opacos qué merece nuestro interés"
+    },
+    {
+     "id": "b",
+     "text": "La velocidad"
+    },
+    {
+     "id": "c",
+     "text": "El precio de internet"
+    },
+    {
+     "id": "d",
+     "text": "La falta de libros"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Lo expresa con la frase «su preocupación es otra».",
+   "topic_tag": "inference"
+  },
+  {
+   "position": 33,
+   "category": "reading",
+   "group": "r5",
+   "group_title": "Tarea 5: Una reseña de un ensayo sobre la atención (C1)",
+   "passage": "En su último ensayo, el filósofo y divulgador Andrés Quiroga sostiene que la mayor crisis de nuestro tiempo no es económica ni política, sino atencional. A su juicio, las plataformas digitales han convertido la atención humana en la mercancía más codiciada del mercado, de modo que cada minuto que dedicamos a una pantalla se traduce en beneficios para empresas cuyo modelo de negocio depende de retenernos.\nLa tesis, aunque no es del todo novedosa, está planteada con una claridad que resulta refrescante. Quiroga evita los tonos apocalípticos y los lugares comunes del tecnopesimismo; reconoce, de hecho, que las herramientas digitales han ampliado nuestras posibilidades de acceso al conocimiento. Su preocupación es otra: que hayamos delegado en algoritmos opacos la tarea de decidir qué merece nuestro interés.\nLos capítulos más sugerentes son los dedicados a la lectura profunda. El autor sostiene que la capacidad de sostener la atención sobre un texto largo no es un hábito trivial, sino una condición del pensamiento crítico. Cuando se erosiona, advierte, nos volvemos más vulnerables a los mensajes simples y emocionales. Resulta menos convincente, en cambio, la parte final, donde propone medidas políticas con escaso desarrollo, como si el entusiasmo analítico se hubiera agotado antes de llegar a las soluciones.\nEn conjunto, el libro invita a replantearse un hábito cotidiano sin caer en la demonización. Su mérito principal quizá no resida en ofrecer respuestas, sino en formular con precisión una pregunta incómoda: ¿quién decide en qué pensamos?",
+   "question_text": "¿Qué relación establece entre lectura profunda y pensamiento crítico?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Ninguna"
+    },
+    {
+     "id": "b",
+     "text": "La capacidad de sostener la atención es una condición del pensamiento crítico"
+    },
+    {
+     "id": "c",
+     "text": "La lectura es innecesaria"
+    },
+    {
+     "id": "d",
+     "text": "El pensamiento crítico daña la lectura"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Lo plantea como condición necesaria.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 34,
+   "category": "reading",
+   "group": "r5",
+   "group_title": "Tarea 5: Una reseña de un ensayo sobre la atención (C1)",
+   "passage": "En su último ensayo, el filósofo y divulgador Andrés Quiroga sostiene que la mayor crisis de nuestro tiempo no es económica ni política, sino atencional. A su juicio, las plataformas digitales han convertido la atención humana en la mercancía más codiciada del mercado, de modo que cada minuto que dedicamos a una pantalla se traduce en beneficios para empresas cuyo modelo de negocio depende de retenernos.\nLa tesis, aunque no es del todo novedosa, está planteada con una claridad que resulta refrescante. Quiroga evita los tonos apocalípticos y los lugares comunes del tecnopesimismo; reconoce, de hecho, que las herramientas digitales han ampliado nuestras posibilidades de acceso al conocimiento. Su preocupación es otra: que hayamos delegado en algoritmos opacos la tarea de decidir qué merece nuestro interés.\nLos capítulos más sugerentes son los dedicados a la lectura profunda. El autor sostiene que la capacidad de sostener la atención sobre un texto largo no es un hábito trivial, sino una condición del pensamiento crítico. Cuando se erosiona, advierte, nos volvemos más vulnerables a los mensajes simples y emocionales. Resulta menos convincente, en cambio, la parte final, donde propone medidas políticas con escaso desarrollo, como si el entusiasmo analítico se hubiera agotado antes de llegar a las soluciones.\nEn conjunto, el libro invita a replantearse un hábito cotidiano sin caer en la demonización. Su mérito principal quizá no resida en ofrecer respuestas, sino en formular con precisión una pregunta incómoda: ¿quién decide en qué pensamos?",
+   "question_text": "¿Qué ocurre cuando esa capacidad se erosiona?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Leemos más"
+    },
+    {
+     "id": "b",
+     "text": "Pensamos mejor"
+    },
+    {
+     "id": "c",
+     "text": "Somos más vulnerables a mensajes simples y emocionales"
+    },
+    {
+     "id": "d",
+     "text": "Dormimos más"
+    }
+   ],
+   "correct": "c",
+   "explanation": "El autor lo advierte explícitamente.",
+   "topic_tag": "inference"
+  },
+  {
+   "position": 35,
+   "category": "reading",
+   "group": "r5",
+   "group_title": "Tarea 5: Una reseña de un ensayo sobre la atención (C1)",
+   "passage": "En su último ensayo, el filósofo y divulgador Andrés Quiroga sostiene que la mayor crisis de nuestro tiempo no es económica ni política, sino atencional. A su juicio, las plataformas digitales han convertido la atención humana en la mercancía más codiciada del mercado, de modo que cada minuto que dedicamos a una pantalla se traduce en beneficios para empresas cuyo modelo de negocio depende de retenernos.\nLa tesis, aunque no es del todo novedosa, está planteada con una claridad que resulta refrescante. Quiroga evita los tonos apocalípticos y los lugares comunes del tecnopesimismo; reconoce, de hecho, que las herramientas digitales han ampliado nuestras posibilidades de acceso al conocimiento. Su preocupación es otra: que hayamos delegado en algoritmos opacos la tarea de decidir qué merece nuestro interés.\nLos capítulos más sugerentes son los dedicados a la lectura profunda. El autor sostiene que la capacidad de sostener la atención sobre un texto largo no es un hábito trivial, sino una condición del pensamiento crítico. Cuando se erosiona, advierte, nos volvemos más vulnerables a los mensajes simples y emocionales. Resulta menos convincente, en cambio, la parte final, donde propone medidas políticas con escaso desarrollo, como si el entusiasmo analítico se hubiera agotado antes de llegar a las soluciones.\nEn conjunto, el libro invita a replantearse un hábito cotidiano sin caer en la demonización. Su mérito principal quizá no resida en ofrecer respuestas, sino en formular con precisión una pregunta incómoda: ¿quién decide en qué pensamos?",
+   "question_text": "¿Qué opina el crítico de la parte final?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Es la mejor del libro"
+    },
+    {
+     "id": "b",
+     "text": "Es irrelevante"
+    },
+    {
+     "id": "c",
+     "text": "Es la más larga"
+    },
+    {
+     "id": "d",
+     "text": "Es menos convincente porque las medidas están poco desarrolladas"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Lo señala como un punto débil.",
+   "topic_tag": "attitude"
+  },
+  {
+   "position": 36,
+   "category": "reading",
+   "group": "r5",
+   "group_title": "Tarea 5: Una reseña de un ensayo sobre la atención (C1)",
+   "passage": "En su último ensayo, el filósofo y divulgador Andrés Quiroga sostiene que la mayor crisis de nuestro tiempo no es económica ni política, sino atencional. A su juicio, las plataformas digitales han convertido la atención humana en la mercancía más codiciada del mercado, de modo que cada minuto que dedicamos a una pantalla se traduce en beneficios para empresas cuyo modelo de negocio depende de retenernos.\nLa tesis, aunque no es del todo novedosa, está planteada con una claridad que resulta refrescante. Quiroga evita los tonos apocalípticos y los lugares comunes del tecnopesimismo; reconoce, de hecho, que las herramientas digitales han ampliado nuestras posibilidades de acceso al conocimiento. Su preocupación es otra: que hayamos delegado en algoritmos opacos la tarea de decidir qué merece nuestro interés.\nLos capítulos más sugerentes son los dedicados a la lectura profunda. El autor sostiene que la capacidad de sostener la atención sobre un texto largo no es un hábito trivial, sino una condición del pensamiento crítico. Cuando se erosiona, advierte, nos volvemos más vulnerables a los mensajes simples y emocionales. Resulta menos convincente, en cambio, la parte final, donde propone medidas políticas con escaso desarrollo, como si el entusiasmo analítico se hubiera agotado antes de llegar a las soluciones.\nEn conjunto, el libro invita a replantearse un hábito cotidiano sin caer en la demonización. Su mérito principal quizá no resida en ofrecer respuestas, sino en formular con precisión una pregunta incómoda: ¿quién decide en qué pensamos?",
+   "question_text": "En el texto, «demonización» significa...",
+   "options": [
+    {
+     "id": "a",
+     "text": "Presentar algo como totalmente malo"
+    },
+    {
+     "id": "b",
+     "text": "Elogio"
+    },
+    {
+     "id": "c",
+     "text": "Estudio"
+    },
+    {
+     "id": "d",
+     "text": "Cambio"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Demonizar es presentar algo como completamente negativo.",
+   "topic_tag": "vocab_in_context"
+  },
+  {
+   "position": 37,
+   "category": "reading",
+   "group": "r5",
+   "group_title": "Tarea 5: Una reseña de un ensayo sobre la atención (C1)",
+   "passage": "En su último ensayo, el filósofo y divulgador Andrés Quiroga sostiene que la mayor crisis de nuestro tiempo no es económica ni política, sino atencional. A su juicio, las plataformas digitales han convertido la atención humana en la mercancía más codiciada del mercado, de modo que cada minuto que dedicamos a una pantalla se traduce en beneficios para empresas cuyo modelo de negocio depende de retenernos.\nLa tesis, aunque no es del todo novedosa, está planteada con una claridad que resulta refrescante. Quiroga evita los tonos apocalípticos y los lugares comunes del tecnopesimismo; reconoce, de hecho, que las herramientas digitales han ampliado nuestras posibilidades de acceso al conocimiento. Su preocupación es otra: que hayamos delegado en algoritmos opacos la tarea de decidir qué merece nuestro interés.\nLos capítulos más sugerentes son los dedicados a la lectura profunda. El autor sostiene que la capacidad de sostener la atención sobre un texto largo no es un hábito trivial, sino una condición del pensamiento crítico. Cuando se erosiona, advierte, nos volvemos más vulnerables a los mensajes simples y emocionales. Resulta menos convincente, en cambio, la parte final, donde propone medidas políticas con escaso desarrollo, como si el entusiasmo analítico se hubiera agotado antes de llegar a las soluciones.\nEn conjunto, el libro invita a replantearse un hábito cotidiano sin caer en la demonización. Su mérito principal quizá no resida en ofrecer respuestas, sino en formular con precisión una pregunta incómoda: ¿quién decide en qué pensamos?",
+   "question_text": "¿Cuál es el principal mérito del libro, según el crítico?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Dar todas las respuestas"
+    },
+    {
+     "id": "b",
+     "text": "Formular con precisión una pregunta incómoda"
+    },
+    {
+     "id": "c",
+     "text": "Ser breve"
+    },
+    {
+     "id": "d",
+     "text": "Ser humorístico"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Lo resume en la última frase.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 38,
+   "category": "reading",
+   "group": "r5",
+   "group_title": "Tarea 5: Una reseña de un ensayo sobre la atención (C1)",
+   "passage": "En su último ensayo, el filósofo y divulgador Andrés Quiroga sostiene que la mayor crisis de nuestro tiempo no es económica ni política, sino atencional. A su juicio, las plataformas digitales han convertido la atención humana en la mercancía más codiciada del mercado, de modo que cada minuto que dedicamos a una pantalla se traduce en beneficios para empresas cuyo modelo de negocio depende de retenernos.\nLa tesis, aunque no es del todo novedosa, está planteada con una claridad que resulta refrescante. Quiroga evita los tonos apocalípticos y los lugares comunes del tecnopesimismo; reconoce, de hecho, que las herramientas digitales han ampliado nuestras posibilidades de acceso al conocimiento. Su preocupación es otra: que hayamos delegado en algoritmos opacos la tarea de decidir qué merece nuestro interés.\nLos capítulos más sugerentes son los dedicados a la lectura profunda. El autor sostiene que la capacidad de sostener la atención sobre un texto largo no es un hábito trivial, sino una condición del pensamiento crítico. Cuando se erosiona, advierte, nos volvemos más vulnerables a los mensajes simples y emocionales. Resulta menos convincente, en cambio, la parte final, donde propone medidas políticas con escaso desarrollo, como si el entusiasmo analítico se hubiera agotado antes de llegar a las soluciones.\nEn conjunto, el libro invita a replantearse un hábito cotidiano sin caer en la demonización. Su mérito principal quizá no resida en ofrecer respuestas, sino en formular con precisión una pregunta incómoda: ¿quién decide en qué pensamos?",
+   "question_text": "¿Cuál es la idea principal de la reseña?",
+   "options": [
+    {
+     "id": "a",
+     "text": "El libro es malo."
+    },
+    {
+     "id": "b",
+     "text": "El libro habla de política."
+    },
+    {
+     "id": "c",
+     "text": "El libro plantea bien un problema relevante, aunque sus soluciones son débiles."
+    },
+    {
+     "id": "d",
+     "text": "El libro es técnico."
+    }
+   ],
+   "correct": "c",
+   "explanation": "El crítico equilibra mérito y debilidad.",
+   "topic_tag": "main_idea"
+  },
+  {
+   "position": 39,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "Tarea 1: Diálogos breves (A1)",
+   "passage": "Diálogo 1. Mujer: ¿Cuántos años tienes? Hombre: Tengo veinticinco. Mujer: Yo tengo treinta.\nDiálogo 2. Hombre: Buenos días. Quiero un billete para Bilbao. Empleada: Son treinta y cinco euros. Hombre: Aquí tiene.\nDiálogo 3. Mujer: ¿Te gusta el fútbol? Hombre: No, prefiero el baloncesto. Juego los lunes con mis amigos.\nDiálogo 4. Hombre: ¿Dónde vives? Mujer: Vivo en Madrid, en una casa pequeña con mi perro.\nDiálogo 5. Mujer: Hoy hace mucho frío. Hombre: Sí, pero mañana va a hacer sol y calor.",
+   "question_text": "Diálogo 1: ¿Cuántos años tiene la mujer?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Treinta"
+    },
+    {
+     "id": "b",
+     "text": "Veinticinco"
+    },
+    {
+     "id": "c",
+     "text": "Veinte"
+    },
+    {
+     "id": "d",
+     "text": "Cuarenta"
+    }
+   ],
+   "correct": "a",
+   "explanation": "La mujer dice que tiene treinta años.",
+   "topic_tag": "numbers_dates"
+  },
+  {
+   "position": 40,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "Tarea 1: Diálogos breves (A1)",
+   "passage": "Diálogo 1. Mujer: ¿Cuántos años tienes? Hombre: Tengo veinticinco. Mujer: Yo tengo treinta.\nDiálogo 2. Hombre: Buenos días. Quiero un billete para Bilbao. Empleada: Son treinta y cinco euros. Hombre: Aquí tiene.\nDiálogo 3. Mujer: ¿Te gusta el fútbol? Hombre: No, prefiero el baloncesto. Juego los lunes con mis amigos.\nDiálogo 4. Hombre: ¿Dónde vives? Mujer: Vivo en Madrid, en una casa pequeña con mi perro.\nDiálogo 5. Mujer: Hoy hace mucho frío. Hombre: Sí, pero mañana va a hacer sol y calor.",
+   "question_text": "Diálogo 2: ¿Cuánto cuesta el billete?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Veinticinco euros"
+    },
+    {
+     "id": "b",
+     "text": "Treinta y cinco euros"
+    },
+    {
+     "id": "c",
+     "text": "Cincuenta euros"
+    },
+    {
+     "id": "d",
+     "text": "Quince euros"
+    }
+   ],
+   "correct": "b",
+   "explanation": "El billete a Bilbao cuesta treinta y cinco euros.",
+   "topic_tag": "numbers_dates"
+  },
+  {
+   "position": 41,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "Tarea 1: Diálogos breves (A1)",
+   "passage": "Diálogo 1. Mujer: ¿Cuántos años tienes? Hombre: Tengo veinticinco. Mujer: Yo tengo treinta.\nDiálogo 2. Hombre: Buenos días. Quiero un billete para Bilbao. Empleada: Son treinta y cinco euros. Hombre: Aquí tiene.\nDiálogo 3. Mujer: ¿Te gusta el fútbol? Hombre: No, prefiero el baloncesto. Juego los lunes con mis amigos.\nDiálogo 4. Hombre: ¿Dónde vives? Mujer: Vivo en Madrid, en una casa pequeña con mi perro.\nDiálogo 5. Mujer: Hoy hace mucho frío. Hombre: Sí, pero mañana va a hacer sol y calor.",
+   "question_text": "Diálogo 3: ¿Qué deporte prefiere el hombre?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Baloncesto"
+    },
+    {
+     "id": "b",
+     "text": "Tenis"
+    },
+    {
+     "id": "c",
+     "text": "Fútbol"
+    },
+    {
+     "id": "d",
+     "text": "Natación"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Prefiere el baloncesto y juega los lunes.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 42,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "Tarea 1: Diálogos breves (A1)",
+   "passage": "Diálogo 1. Mujer: ¿Cuántos años tienes? Hombre: Tengo veinticinco. Mujer: Yo tengo treinta.\nDiálogo 2. Hombre: Buenos días. Quiero un billete para Bilbao. Empleada: Son treinta y cinco euros. Hombre: Aquí tiene.\nDiálogo 3. Mujer: ¿Te gusta el fútbol? Hombre: No, prefiero el baloncesto. Juego los lunes con mis amigos.\nDiálogo 4. Hombre: ¿Dónde vives? Mujer: Vivo en Madrid, en una casa pequeña con mi perro.\nDiálogo 5. Mujer: Hoy hace mucho frío. Hombre: Sí, pero mañana va a hacer sol y calor.",
+   "question_text": "Diálogo 4: ¿Con quién vive la mujer?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Con su hermana"
+    },
+    {
+     "id": "b",
+     "text": "Con su perro"
+    },
+    {
+     "id": "c",
+     "text": "Con sus padres"
+    },
+    {
+     "id": "d",
+     "text": "Sola"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Vive con su perro en una casa pequeña.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 43,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "Tarea 1: Diálogos breves (A1)",
+   "passage": "Diálogo 1. Mujer: ¿Cuántos años tienes? Hombre: Tengo veinticinco. Mujer: Yo tengo treinta.\nDiálogo 2. Hombre: Buenos días. Quiero un billete para Bilbao. Empleada: Son treinta y cinco euros. Hombre: Aquí tiene.\nDiálogo 3. Mujer: ¿Te gusta el fútbol? Hombre: No, prefiero el baloncesto. Juego los lunes con mis amigos.\nDiálogo 4. Hombre: ¿Dónde vives? Mujer: Vivo en Madrid, en una casa pequeña con mi perro.\nDiálogo 5. Mujer: Hoy hace mucho frío. Hombre: Sí, pero mañana va a hacer sol y calor.",
+   "question_text": "Diálogo 5: ¿Qué tiempo hará mañana?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Frío"
+    },
+    {
+     "id": "b",
+     "text": "Lluvia"
+    },
+    {
+     "id": "c",
+     "text": "Sol y calor"
+    },
+    {
+     "id": "d",
+     "text": "Nieve"
+    }
+   ],
+   "correct": "c",
+   "explanation": "El hombre dice que mañana hará sol y calor.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 44,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "Tarea 2: Conversación sobre un viaje (A2)",
+   "passage": "Elena: ¿Qué tal tu viaje a Granada?\nTomás: Fantástico. Fui con mi hermano en coche. Salimos el viernes por la tarde y llegamos a medianoche.\nElena: ¿Qué visitasteis?\nTomás: La Alhambra, por supuesto. Compramos las entradas con un mes de antelación, porque se agotan rápido. También paseamos por el Albaicín y cenamos en una cueva del Sacromonte.\nElena: ¡Qué bien! ¿Y el hotel?\nTomás: Pequeño, pero muy limpio. Estaba cerca de la catedral y el desayuno era muy bueno.\nElena: ¿Volverías?\nTomás: Sin duda. Me quedé con ganas de ver la Sierra Nevada, así que quizá vaya en invierno para esquiar.",
+   "question_text": "¿Cómo viajó Tomás a Granada?",
+   "options": [
+    {
+     "id": "a",
+     "text": "En tren"
+    },
+    {
+     "id": "b",
+     "text": "En autobús"
+    },
+    {
+     "id": "c",
+     "text": "En avión"
+    },
+    {
+     "id": "d",
+     "text": "En coche con su hermano"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Fue con su hermano en coche.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 45,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "Tarea 2: Conversación sobre un viaje (A2)",
+   "passage": "Elena: ¿Qué tal tu viaje a Granada?\nTomás: Fantástico. Fui con mi hermano en coche. Salimos el viernes por la tarde y llegamos a medianoche.\nElena: ¿Qué visitasteis?\nTomás: La Alhambra, por supuesto. Compramos las entradas con un mes de antelación, porque se agotan rápido. También paseamos por el Albaicín y cenamos en una cueva del Sacromonte.\nElena: ¡Qué bien! ¿Y el hotel?\nTomás: Pequeño, pero muy limpio. Estaba cerca de la catedral y el desayuno era muy bueno.\nElena: ¿Volverías?\nTomás: Sin duda. Me quedé con ganas de ver la Sierra Nevada, así que quizá vaya en invierno para esquiar.",
+   "question_text": "¿Por qué compraron las entradas con antelación?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Porque se agotan rápido"
+    },
+    {
+     "id": "b",
+     "text": "Porque eran baratas"
+    },
+    {
+     "id": "c",
+     "text": "Porque no había otras"
+    },
+    {
+     "id": "d",
+     "text": "Porque era obligatorio"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Las entradas de la Alhambra se agotan pronto.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 46,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "Tarea 2: Conversación sobre un viaje (A2)",
+   "passage": "Elena: ¿Qué tal tu viaje a Granada?\nTomás: Fantástico. Fui con mi hermano en coche. Salimos el viernes por la tarde y llegamos a medianoche.\nElena: ¿Qué visitasteis?\nTomás: La Alhambra, por supuesto. Compramos las entradas con un mes de antelación, porque se agotan rápido. También paseamos por el Albaicín y cenamos en una cueva del Sacromonte.\nElena: ¡Qué bien! ¿Y el hotel?\nTomás: Pequeño, pero muy limpio. Estaba cerca de la catedral y el desayuno era muy bueno.\nElena: ¿Volverías?\nTomás: Sin duda. Me quedé con ganas de ver la Sierra Nevada, así que quizá vaya en invierno para esquiar.",
+   "question_text": "¿Dónde cenaron?",
+   "options": [
+    {
+     "id": "a",
+     "text": "En el hotel"
+    },
+    {
+     "id": "b",
+     "text": "En una cueva del Sacromonte"
+    },
+    {
+     "id": "c",
+     "text": "En un bar"
+    },
+    {
+     "id": "d",
+     "text": "En casa"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Cenaron en una cueva del Sacromonte.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 47,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "Tarea 2: Conversación sobre un viaje (A2)",
+   "passage": "Elena: ¿Qué tal tu viaje a Granada?\nTomás: Fantástico. Fui con mi hermano en coche. Salimos el viernes por la tarde y llegamos a medianoche.\nElena: ¿Qué visitasteis?\nTomás: La Alhambra, por supuesto. Compramos las entradas con un mes de antelación, porque se agotan rápido. También paseamos por el Albaicín y cenamos en una cueva del Sacromonte.\nElena: ¡Qué bien! ¿Y el hotel?\nTomás: Pequeño, pero muy limpio. Estaba cerca de la catedral y el desayuno era muy bueno.\nElena: ¿Volverías?\nTomás: Sin duda. Me quedé con ganas de ver la Sierra Nevada, así que quizá vaya en invierno para esquiar.",
+   "question_text": "¿Cómo era el hotel?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Grande y lujoso"
+    },
+    {
+     "id": "b",
+     "text": "Sucio"
+    },
+    {
+     "id": "c",
+     "text": "Pequeño pero limpio"
+    },
+    {
+     "id": "d",
+     "text": "Caro"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Lo describe como pequeño pero muy limpio.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 48,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "Tarea 2: Conversación sobre un viaje (A2)",
+   "passage": "Elena: ¿Qué tal tu viaje a Granada?\nTomás: Fantástico. Fui con mi hermano en coche. Salimos el viernes por la tarde y llegamos a medianoche.\nElena: ¿Qué visitasteis?\nTomás: La Alhambra, por supuesto. Compramos las entradas con un mes de antelación, porque se agotan rápido. También paseamos por el Albaicín y cenamos en una cueva del Sacromonte.\nElena: ¡Qué bien! ¿Y el hotel?\nTomás: Pequeño, pero muy limpio. Estaba cerca de la catedral y el desayuno era muy bueno.\nElena: ¿Volverías?\nTomás: Sin duda. Me quedé con ganas de ver la Sierra Nevada, así que quizá vaya en invierno para esquiar.",
+   "question_text": "¿Qué le gustaría hacer en el futuro?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Trabajar en Granada"
+    },
+    {
+     "id": "b",
+     "text": "Visitar Sevilla"
+    },
+    {
+     "id": "c",
+     "text": "Ir a la playa"
+    },
+    {
+     "id": "d",
+     "text": "Esquiar en Sierra Nevada en invierno"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Se quedó con ganas de ver Sierra Nevada.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 49,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "Tarea 3: Entrevista a una escritora (B1)",
+   "passage": "Periodista: Hoy nos acompaña la escritora Beatriz Lara. Beatriz, ¿cómo empezó a escribir?\nBeatriz: De niña, en un cuaderno que me regaló mi abuela. Escribía cuentos sobre animales que hablaban. Nunca pensé que sería mi profesión.\nPeriodista: ¿Cuánto tiempo tarda en escribir una novela?\nBeatriz: Entre uno y dos años. Primero investigo y hago un esquema; después escribo todos los días por la mañana, durante cuatro horas.\nPeriodista: ¿Qué hace cuando se bloquea?\nBeatriz: Salgo a caminar. Me ayuda mucho a ordenar las ideas. También leo a otros autores para inspirarme.\nPeriodista: ¿Qué opina de los libros electrónicos?\nBeatriz: Me parecen prácticos, sobre todo para viajar, pero yo sigo prefiriendo el papel. Me gusta el olor de los libros nuevos.\nPeriodista: ¿Un consejo para jóvenes escritores?\nBeatriz: Que lean mucho y escriban a diario, aunque sea poco. La constancia es más importante que la inspiración.",
+   "question_text": "¿Dónde escribía Beatriz de niña?",
+   "options": [
+    {
+     "id": "a",
+     "text": "En un cuaderno que le regaló su abuela"
+    },
+    {
+     "id": "b",
+     "text": "En el ordenador"
+    },
+    {
+     "id": "c",
+     "text": "En la escuela"
+    },
+    {
+     "id": "d",
+     "text": "En un blog"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Escribía cuentos en un cuaderno.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 50,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "Tarea 3: Entrevista a una escritora (B1)",
+   "passage": "Periodista: Hoy nos acompaña la escritora Beatriz Lara. Beatriz, ¿cómo empezó a escribir?\nBeatriz: De niña, en un cuaderno que me regaló mi abuela. Escribía cuentos sobre animales que hablaban. Nunca pensé que sería mi profesión.\nPeriodista: ¿Cuánto tiempo tarda en escribir una novela?\nBeatriz: Entre uno y dos años. Primero investigo y hago un esquema; después escribo todos los días por la mañana, durante cuatro horas.\nPeriodista: ¿Qué hace cuando se bloquea?\nBeatriz: Salgo a caminar. Me ayuda mucho a ordenar las ideas. También leo a otros autores para inspirarme.\nPeriodista: ¿Qué opina de los libros electrónicos?\nBeatriz: Me parecen prácticos, sobre todo para viajar, pero yo sigo prefiriendo el papel. Me gusta el olor de los libros nuevos.\nPeriodista: ¿Un consejo para jóvenes escritores?\nBeatriz: Que lean mucho y escriban a diario, aunque sea poco. La constancia es más importante que la inspiración.",
+   "question_text": "¿Cuánto tiempo tarda en escribir una novela?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Unos meses"
+    },
+    {
+     "id": "b",
+     "text": "Entre uno y dos años"
+    },
+    {
+     "id": "c",
+     "text": "Diez años"
+    },
+    {
+     "id": "d",
+     "text": "Una semana"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Tarda entre uno y dos años.",
+   "topic_tag": "numbers_dates"
+  },
+  {
+   "position": 51,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "Tarea 3: Entrevista a una escritora (B1)",
+   "passage": "Periodista: Hoy nos acompaña la escritora Beatriz Lara. Beatriz, ¿cómo empezó a escribir?\nBeatriz: De niña, en un cuaderno que me regaló mi abuela. Escribía cuentos sobre animales que hablaban. Nunca pensé que sería mi profesión.\nPeriodista: ¿Cuánto tiempo tarda en escribir una novela?\nBeatriz: Entre uno y dos años. Primero investigo y hago un esquema; después escribo todos los días por la mañana, durante cuatro horas.\nPeriodista: ¿Qué hace cuando se bloquea?\nBeatriz: Salgo a caminar. Me ayuda mucho a ordenar las ideas. También leo a otros autores para inspirarme.\nPeriodista: ¿Qué opina de los libros electrónicos?\nBeatriz: Me parecen prácticos, sobre todo para viajar, pero yo sigo prefiriendo el papel. Me gusta el olor de los libros nuevos.\nPeriodista: ¿Un consejo para jóvenes escritores?\nBeatriz: Que lean mucho y escriban a diario, aunque sea poco. La constancia es más importante que la inspiración.",
+   "question_text": "¿Cuántas horas escribe cada mañana?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Una"
+    },
+    {
+     "id": "b",
+     "text": "Dos"
+    },
+    {
+     "id": "c",
+     "text": "Cuatro"
+    },
+    {
+     "id": "d",
+     "text": "Ocho"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Escribe cuatro horas diarias por la mañana.",
+   "topic_tag": "numbers_dates"
+  },
+  {
+   "position": 52,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "Tarea 3: Entrevista a una escritora (B1)",
+   "passage": "Periodista: Hoy nos acompaña la escritora Beatriz Lara. Beatriz, ¿cómo empezó a escribir?\nBeatriz: De niña, en un cuaderno que me regaló mi abuela. Escribía cuentos sobre animales que hablaban. Nunca pensé que sería mi profesión.\nPeriodista: ¿Cuánto tiempo tarda en escribir una novela?\nBeatriz: Entre uno y dos años. Primero investigo y hago un esquema; después escribo todos los días por la mañana, durante cuatro horas.\nPeriodista: ¿Qué hace cuando se bloquea?\nBeatriz: Salgo a caminar. Me ayuda mucho a ordenar las ideas. También leo a otros autores para inspirarme.\nPeriodista: ¿Qué opina de los libros electrónicos?\nBeatriz: Me parecen prácticos, sobre todo para viajar, pero yo sigo prefiriendo el papel. Me gusta el olor de los libros nuevos.\nPeriodista: ¿Un consejo para jóvenes escritores?\nBeatriz: Que lean mucho y escriban a diario, aunque sea poco. La constancia es más importante que la inspiración.",
+   "question_text": "¿Qué hace cuando se bloquea?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Duerme"
+    },
+    {
+     "id": "b",
+     "text": "Sale a caminar"
+    },
+    {
+     "id": "c",
+     "text": "Viaja"
+    },
+    {
+     "id": "d",
+     "text": "Deja de escribir"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Caminar le ayuda a ordenar las ideas.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 53,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "Tarea 3: Entrevista a una escritora (B1)",
+   "passage": "Periodista: Hoy nos acompaña la escritora Beatriz Lara. Beatriz, ¿cómo empezó a escribir?\nBeatriz: De niña, en un cuaderno que me regaló mi abuela. Escribía cuentos sobre animales que hablaban. Nunca pensé que sería mi profesión.\nPeriodista: ¿Cuánto tiempo tarda en escribir una novela?\nBeatriz: Entre uno y dos años. Primero investigo y hago un esquema; después escribo todos los días por la mañana, durante cuatro horas.\nPeriodista: ¿Qué hace cuando se bloquea?\nBeatriz: Salgo a caminar. Me ayuda mucho a ordenar las ideas. También leo a otros autores para inspirarme.\nPeriodista: ¿Qué opina de los libros electrónicos?\nBeatriz: Me parecen prácticos, sobre todo para viajar, pero yo sigo prefiriendo el papel. Me gusta el olor de los libros nuevos.\nPeriodista: ¿Un consejo para jóvenes escritores?\nBeatriz: Que lean mucho y escriban a diario, aunque sea poco. La constancia es más importante que la inspiración.",
+   "question_text": "¿Qué prefiere, papel o electrónico?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Libros electrónicos"
+    },
+    {
+     "id": "b",
+     "text": "Audiolibros"
+    },
+    {
+     "id": "c",
+     "text": "Libros en papel"
+    },
+    {
+     "id": "d",
+     "text": "Ninguno"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Dice que sigue prefiriendo el papel.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 54,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "Tarea 3: Entrevista a una escritora (B1)",
+   "passage": "Periodista: Hoy nos acompaña la escritora Beatriz Lara. Beatriz, ¿cómo empezó a escribir?\nBeatriz: De niña, en un cuaderno que me regaló mi abuela. Escribía cuentos sobre animales que hablaban. Nunca pensé que sería mi profesión.\nPeriodista: ¿Cuánto tiempo tarda en escribir una novela?\nBeatriz: Entre uno y dos años. Primero investigo y hago un esquema; después escribo todos los días por la mañana, durante cuatro horas.\nPeriodista: ¿Qué hace cuando se bloquea?\nBeatriz: Salgo a caminar. Me ayuda mucho a ordenar las ideas. También leo a otros autores para inspirarme.\nPeriodista: ¿Qué opina de los libros electrónicos?\nBeatriz: Me parecen prácticos, sobre todo para viajar, pero yo sigo prefiriendo el papel. Me gusta el olor de los libros nuevos.\nPeriodista: ¿Un consejo para jóvenes escritores?\nBeatriz: Que lean mucho y escriban a diario, aunque sea poco. La constancia es más importante que la inspiración.",
+   "question_text": "¿Qué consejo da?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Esperar la inspiración"
+    },
+    {
+     "id": "b",
+     "text": "Escribir solo en verano"
+    },
+    {
+     "id": "c",
+     "text": "Dejar su trabajo"
+    },
+    {
+     "id": "d",
+     "text": "Leer mucho y escribir a diario"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Valora más la constancia.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 55,
+   "category": "listening",
+   "group": "l4",
+   "group_title": "Tarea 4: Programa de radio sobre el trabajo (B2)",
+   "passage": "Locutor: Bienvenidos a nuestro espacio de economía. Hoy hablamos de los cambios en el mercado laboral. Según un informe reciente, cerca del cuarenta por ciento de los trabajadores españoles cree que su puesto cambiará de forma significativa en los próximos cinco años a causa de la automatización.\nExperta: Es una preocupación comprensible, pero conviene matizar. La historia demuestra que la tecnología destruye algunos empleos, pero también crea otros. Lo que cambia es el tipo de habilidades que se necesitan. Cada vez se valoran más la creatividad, la comunicación y la capacidad de aprender.\nLocutor: ¿Qué recomienda a quienes temen quedarse atrás?\nExperta: Formarse de manera continua. No hace falta volver a la universidad: existen cursos cortos en línea, muchos gratuitos. Además, las empresas deberían invertir en la formación de sus plantillas, porque es más rentable que contratar a personal nuevo.\nLocutor: ¿Y los jóvenes?\nExperta: Más que elegir una profesión para toda la vida, deben prepararse para cambiar de ocupación varias veces. La flexibilidad será la gran ventaja.",
+   "question_text": "¿Qué proporción de trabajadores cree que su puesto cambiará mucho?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Cerca del cuarenta por ciento"
+    },
+    {
+     "id": "b",
+     "text": "Casi nadie"
+    },
+    {
+     "id": "c",
+     "text": "El noventa por ciento"
+    },
+    {
+     "id": "d",
+     "text": "El diez por ciento"
+    }
+   ],
+   "correct": "a",
+   "explanation": "El informe habla de un cuarenta por ciento.",
+   "topic_tag": "numbers_dates"
+  },
+  {
+   "position": 56,
+   "category": "listening",
+   "group": "l4",
+   "group_title": "Tarea 4: Programa de radio sobre el trabajo (B2)",
+   "passage": "Locutor: Bienvenidos a nuestro espacio de economía. Hoy hablamos de los cambios en el mercado laboral. Según un informe reciente, cerca del cuarenta por ciento de los trabajadores españoles cree que su puesto cambiará de forma significativa en los próximos cinco años a causa de la automatización.\nExperta: Es una preocupación comprensible, pero conviene matizar. La historia demuestra que la tecnología destruye algunos empleos, pero también crea otros. Lo que cambia es el tipo de habilidades que se necesitan. Cada vez se valoran más la creatividad, la comunicación y la capacidad de aprender.\nLocutor: ¿Qué recomienda a quienes temen quedarse atrás?\nExperta: Formarse de manera continua. No hace falta volver a la universidad: existen cursos cortos en línea, muchos gratuitos. Además, las empresas deberían invertir en la formación de sus plantillas, porque es más rentable que contratar a personal nuevo.\nLocutor: ¿Y los jóvenes?\nExperta: Más que elegir una profesión para toda la vida, deben prepararse para cambiar de ocupación varias veces. La flexibilidad será la gran ventaja.",
+   "question_text": "¿Qué dice la experta sobre la tecnología y el empleo?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Que destruye algunos pero crea otros"
+    },
+    {
+     "id": "b",
+     "text": "Que solo destruye empleos"
+    },
+    {
+     "id": "c",
+     "text": "Que no cambia nada"
+    },
+    {
+     "id": "d",
+     "text": "Que crea solo empleos"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Matiza que cambia el tipo de habilidades.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 57,
+   "category": "listening",
+   "group": "l4",
+   "group_title": "Tarea 4: Programa de radio sobre el trabajo (B2)",
+   "passage": "Locutor: Bienvenidos a nuestro espacio de economía. Hoy hablamos de los cambios en el mercado laboral. Según un informe reciente, cerca del cuarenta por ciento de los trabajadores españoles cree que su puesto cambiará de forma significativa en los próximos cinco años a causa de la automatización.\nExperta: Es una preocupación comprensible, pero conviene matizar. La historia demuestra que la tecnología destruye algunos empleos, pero también crea otros. Lo que cambia es el tipo de habilidades que se necesitan. Cada vez se valoran más la creatividad, la comunicación y la capacidad de aprender.\nLocutor: ¿Qué recomienda a quienes temen quedarse atrás?\nExperta: Formarse de manera continua. No hace falta volver a la universidad: existen cursos cortos en línea, muchos gratuitos. Además, las empresas deberían invertir en la formación de sus plantillas, porque es más rentable que contratar a personal nuevo.\nLocutor: ¿Y los jóvenes?\nExperta: Más que elegir una profesión para toda la vida, deben prepararse para cambiar de ocupación varias veces. La flexibilidad será la gran ventaja.",
+   "question_text": "¿Qué habilidades se valoran cada vez más?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Memorizar"
+    },
+    {
+     "id": "b",
+     "text": "Creatividad, comunicación y capacidad de aprender"
+    },
+    {
+     "id": "c",
+     "text": "Escribir a mano"
+    },
+    {
+     "id": "d",
+     "text": "Fuerza física"
+    }
+   ],
+   "correct": "b",
+   "explanation": "La experta las menciona expresamente.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 58,
+   "category": "listening",
+   "group": "l4",
+   "group_title": "Tarea 4: Programa de radio sobre el trabajo (B2)",
+   "passage": "Locutor: Bienvenidos a nuestro espacio de economía. Hoy hablamos de los cambios en el mercado laboral. Según un informe reciente, cerca del cuarenta por ciento de los trabajadores españoles cree que su puesto cambiará de forma significativa en los próximos cinco años a causa de la automatización.\nExperta: Es una preocupación comprensible, pero conviene matizar. La historia demuestra que la tecnología destruye algunos empleos, pero también crea otros. Lo que cambia es el tipo de habilidades que se necesitan. Cada vez se valoran más la creatividad, la comunicación y la capacidad de aprender.\nLocutor: ¿Qué recomienda a quienes temen quedarse atrás?\nExperta: Formarse de manera continua. No hace falta volver a la universidad: existen cursos cortos en línea, muchos gratuitos. Además, las empresas deberían invertir en la formación de sus plantillas, porque es más rentable que contratar a personal nuevo.\nLocutor: ¿Y los jóvenes?\nExperta: Más que elegir una profesión para toda la vida, deben prepararse para cambiar de ocupación varias veces. La flexibilidad será la gran ventaja.",
+   "question_text": "¿Qué recomienda la experta?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Estudiar solo en la universidad"
+    },
+    {
+     "id": "b",
+     "text": "Dejar de trabajar"
+    },
+    {
+     "id": "c",
+     "text": "Formarse de manera continua"
+    },
+    {
+     "id": "d",
+     "text": "Esperar"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Hay cursos cortos, muchos gratuitos.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 59,
+   "category": "listening",
+   "group": "l4",
+   "group_title": "Tarea 4: Programa de radio sobre el trabajo (B2)",
+   "passage": "Locutor: Bienvenidos a nuestro espacio de economía. Hoy hablamos de los cambios en el mercado laboral. Según un informe reciente, cerca del cuarenta por ciento de los trabajadores españoles cree que su puesto cambiará de forma significativa en los próximos cinco años a causa de la automatización.\nExperta: Es una preocupación comprensible, pero conviene matizar. La historia demuestra que la tecnología destruye algunos empleos, pero también crea otros. Lo que cambia es el tipo de habilidades que se necesitan. Cada vez se valoran más la creatividad, la comunicación y la capacidad de aprender.\nLocutor: ¿Qué recomienda a quienes temen quedarse atrás?\nExperta: Formarse de manera continua. No hace falta volver a la universidad: existen cursos cortos en línea, muchos gratuitos. Además, las empresas deberían invertir en la formación de sus plantillas, porque es más rentable que contratar a personal nuevo.\nLocutor: ¿Y los jóvenes?\nExperta: Más que elegir una profesión para toda la vida, deben prepararse para cambiar de ocupación varias veces. La flexibilidad será la gran ventaja.",
+   "question_text": "¿Por qué deberían las empresas formar a su plantilla?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Es obligatorio"
+    },
+    {
+     "id": "b",
+     "text": "Es una moda"
+    },
+    {
+     "id": "c",
+     "text": "Es más barato que pagar sueldos"
+    },
+    {
+     "id": "d",
+     "text": "Es más rentable que contratar personal nuevo"
+    }
+   ],
+   "correct": "d",
+   "explanation": "La experta habla de rentabilidad.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 60,
+   "category": "listening",
+   "group": "l4",
+   "group_title": "Tarea 4: Programa de radio sobre el trabajo (B2)",
+   "passage": "Locutor: Bienvenidos a nuestro espacio de economía. Hoy hablamos de los cambios en el mercado laboral. Según un informe reciente, cerca del cuarenta por ciento de los trabajadores españoles cree que su puesto cambiará de forma significativa en los próximos cinco años a causa de la automatización.\nExperta: Es una preocupación comprensible, pero conviene matizar. La historia demuestra que la tecnología destruye algunos empleos, pero también crea otros. Lo que cambia es el tipo de habilidades que se necesitan. Cada vez se valoran más la creatividad, la comunicación y la capacidad de aprender.\nLocutor: ¿Qué recomienda a quienes temen quedarse atrás?\nExperta: Formarse de manera continua. No hace falta volver a la universidad: existen cursos cortos en línea, muchos gratuitos. Además, las empresas deberían invertir en la formación de sus plantillas, porque es más rentable que contratar a personal nuevo.\nLocutor: ¿Y los jóvenes?\nExperta: Más que elegir una profesión para toda la vida, deben prepararse para cambiar de ocupación varias veces. La flexibilidad será la gran ventaja.",
+   "question_text": "¿Cuál será la gran ventaja de los jóvenes?",
+   "options": [
+    {
+     "id": "a",
+     "text": "La flexibilidad"
+    },
+    {
+     "id": "b",
+     "text": "El dinero"
+    },
+    {
+     "id": "c",
+     "text": "La experiencia"
+    },
+    {
+     "id": "d",
+     "text": "La edad"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Deberán cambiar de ocupación varias veces.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 61,
+   "category": "listening",
+   "group": "l5",
+   "group_title": "Tarea 5: Presentación sobre las abejas urbanas (B2)",
+   "passage": "Buenas tardes. Hoy quiero contarles una iniciativa que me parece fascinante: las colmenas urbanas. En los últimos años, en ciudades como París, Madrid o Londres, se han instalado colmenas en azoteas de edificios, hoteles y hasta museos. Puede parecer extraño, pero las abejas urbanas suelen producir más miel que las del campo.\nLa razón es sencilla: en las ciudades hay mucha variedad de plantas durante todo el año, gracias a parques y jardines, y se usan menos pesticidas que en la agricultura intensiva. Además, las temperaturas son algo más altas que en el exterior, lo que alarga la temporada de actividad.\nNo obstante, hay que ser prudentes. Algunos expertos advierten de que un exceso de colmenas puede crear competencia con las abejas silvestres, que también necesitan el néctar para sobrevivir. Por eso, se recomienda instalar las colmenas de forma planificada y siempre acompañadas de plantación de flores.\n¿Qué puede hacer cada uno desde casa? Plantar flores en el balcón, evitar productos químicos y poner un pequeño recipiente con agua. Son gestos sencillos que ayudan a todos los polinizadores. Gracias.",
+   "question_text": "¿Dónde se instalan las colmenas urbanas?",
+   "options": [
+    {
+     "id": "a",
+     "text": "En el campo"
+    },
+    {
+     "id": "b",
+     "text": "En azoteas de edificios, hoteles y museos"
+    },
+    {
+     "id": "c",
+     "text": "En los coches"
+    },
+    {
+     "id": "d",
+     "text": "En los parques solamente"
+    }
+   ],
+   "correct": "b",
+   "explanation": "El hablante menciona azoteas y edificios.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 62,
+   "category": "listening",
+   "group": "l5",
+   "group_title": "Tarea 5: Presentación sobre las abejas urbanas (B2)",
+   "passage": "Buenas tardes. Hoy quiero contarles una iniciativa que me parece fascinante: las colmenas urbanas. En los últimos años, en ciudades como París, Madrid o Londres, se han instalado colmenas en azoteas de edificios, hoteles y hasta museos. Puede parecer extraño, pero las abejas urbanas suelen producir más miel que las del campo.\nLa razón es sencilla: en las ciudades hay mucha variedad de plantas durante todo el año, gracias a parques y jardines, y se usan menos pesticidas que en la agricultura intensiva. Además, las temperaturas son algo más altas que en el exterior, lo que alarga la temporada de actividad.\nNo obstante, hay que ser prudentes. Algunos expertos advierten de que un exceso de colmenas puede crear competencia con las abejas silvestres, que también necesitan el néctar para sobrevivir. Por eso, se recomienda instalar las colmenas de forma planificada y siempre acompañadas de plantación de flores.\n¿Qué puede hacer cada uno desde casa? Plantar flores en el balcón, evitar productos químicos y poner un pequeño recipiente con agua. Son gestos sencillos que ayudan a todos los polinizadores. Gracias.",
+   "question_text": "¿Qué sorprende sobre las abejas urbanas?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Que son más pequeñas"
+    },
+    {
+     "id": "b",
+     "text": "Que no producen miel"
+    },
+    {
+     "id": "c",
+     "text": "Que suelen producir más miel que las del campo"
+    },
+    {
+     "id": "d",
+     "text": "Que viven menos"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Es una afirmación sorprendente.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 63,
+   "category": "listening",
+   "group": "l5",
+   "group_title": "Tarea 5: Presentación sobre las abejas urbanas (B2)",
+   "passage": "Buenas tardes. Hoy quiero contarles una iniciativa que me parece fascinante: las colmenas urbanas. En los últimos años, en ciudades como París, Madrid o Londres, se han instalado colmenas en azoteas de edificios, hoteles y hasta museos. Puede parecer extraño, pero las abejas urbanas suelen producir más miel que las del campo.\nLa razón es sencilla: en las ciudades hay mucha variedad de plantas durante todo el año, gracias a parques y jardines, y se usan menos pesticidas que en la agricultura intensiva. Además, las temperaturas son algo más altas que en el exterior, lo que alarga la temporada de actividad.\nNo obstante, hay que ser prudentes. Algunos expertos advierten de que un exceso de colmenas puede crear competencia con las abejas silvestres, que también necesitan el néctar para sobrevivir. Por eso, se recomienda instalar las colmenas de forma planificada y siempre acompañadas de plantación de flores.\n¿Qué puede hacer cada uno desde casa? Plantar flores en el balcón, evitar productos químicos y poner un pequeño recipiente con agua. Son gestos sencillos que ayudan a todos los polinizadores. Gracias.",
+   "question_text": "¿Por qué producen más miel?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Por comer azúcar"
+    },
+    {
+     "id": "b",
+     "text": "Por tener más flores artificiales"
+    },
+    {
+     "id": "c",
+     "text": "Por el tráfico"
+    },
+    {
+     "id": "d",
+     "text": "Por la variedad de plantas y menos pesticidas"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Explica dos razones principales.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 64,
+   "category": "listening",
+   "group": "l5",
+   "group_title": "Tarea 5: Presentación sobre las abejas urbanas (B2)",
+   "passage": "Buenas tardes. Hoy quiero contarles una iniciativa que me parece fascinante: las colmenas urbanas. En los últimos años, en ciudades como París, Madrid o Londres, se han instalado colmenas en azoteas de edificios, hoteles y hasta museos. Puede parecer extraño, pero las abejas urbanas suelen producir más miel que las del campo.\nLa razón es sencilla: en las ciudades hay mucha variedad de plantas durante todo el año, gracias a parques y jardines, y se usan menos pesticidas que en la agricultura intensiva. Además, las temperaturas son algo más altas que en el exterior, lo que alarga la temporada de actividad.\nNo obstante, hay que ser prudentes. Algunos expertos advierten de que un exceso de colmenas puede crear competencia con las abejas silvestres, que también necesitan el néctar para sobrevivir. Por eso, se recomienda instalar las colmenas de forma planificada y siempre acompañadas de plantación de flores.\n¿Qué puede hacer cada uno desde casa? Plantar flores en el balcón, evitar productos químicos y poner un pequeño recipiente con agua. Son gestos sencillos que ayudan a todos los polinizadores. Gracias.",
+   "question_text": "¿Qué efecto tiene la temperatura de la ciudad?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Alarga la temporada de actividad"
+    },
+    {
+     "id": "b",
+     "text": "Acorta la temporada"
+    },
+    {
+     "id": "c",
+     "text": "No tiene efecto"
+    },
+    {
+     "id": "d",
+     "text": "Mata a las abejas"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Las temperaturas más altas alargan la actividad.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 65,
+   "category": "listening",
+   "group": "l5",
+   "group_title": "Tarea 5: Presentación sobre las abejas urbanas (B2)",
+   "passage": "Buenas tardes. Hoy quiero contarles una iniciativa que me parece fascinante: las colmenas urbanas. En los últimos años, en ciudades como París, Madrid o Londres, se han instalado colmenas en azoteas de edificios, hoteles y hasta museos. Puede parecer extraño, pero las abejas urbanas suelen producir más miel que las del campo.\nLa razón es sencilla: en las ciudades hay mucha variedad de plantas durante todo el año, gracias a parques y jardines, y se usan menos pesticidas que en la agricultura intensiva. Además, las temperaturas son algo más altas que en el exterior, lo que alarga la temporada de actividad.\nNo obstante, hay que ser prudentes. Algunos expertos advierten de que un exceso de colmenas puede crear competencia con las abejas silvestres, que también necesitan el néctar para sobrevivir. Por eso, se recomienda instalar las colmenas de forma planificada y siempre acompañadas de plantación de flores.\n¿Qué puede hacer cada uno desde casa? Plantar flores en el balcón, evitar productos químicos y poner un pequeño recipiente con agua. Son gestos sencillos que ayudan a todos los polinizadores. Gracias.",
+   "question_text": "¿Qué advierten algunos expertos?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Que las abejas atacan"
+    },
+    {
+     "id": "b",
+     "text": "Que demasiadas colmenas pueden competir con las abejas silvestres"
+    },
+    {
+     "id": "c",
+     "text": "Que la miel es mala"
+    },
+    {
+     "id": "d",
+     "text": "Que las colmenas son caras"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Ese es el riesgo que señalan algunos expertos en la charla.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 66,
+   "category": "listening",
+   "group": "l5",
+   "group_title": "Tarea 5: Presentación sobre las abejas urbanas (B2)",
+   "passage": "Buenas tardes. Hoy quiero contarles una iniciativa que me parece fascinante: las colmenas urbanas. En los últimos años, en ciudades como París, Madrid o Londres, se han instalado colmenas en azoteas de edificios, hoteles y hasta museos. Puede parecer extraño, pero las abejas urbanas suelen producir más miel que las del campo.\nLa razón es sencilla: en las ciudades hay mucha variedad de plantas durante todo el año, gracias a parques y jardines, y se usan menos pesticidas que en la agricultura intensiva. Además, las temperaturas son algo más altas que en el exterior, lo que alarga la temporada de actividad.\nNo obstante, hay que ser prudentes. Algunos expertos advierten de que un exceso de colmenas puede crear competencia con las abejas silvestres, que también necesitan el néctar para sobrevivir. Por eso, se recomienda instalar las colmenas de forma planificada y siempre acompañadas de plantación de flores.\n¿Qué puede hacer cada uno desde casa? Plantar flores en el balcón, evitar productos químicos y poner un pequeño recipiente con agua. Son gestos sencillos que ayudan a todos los polinizadores. Gracias.",
+   "question_text": "¿Qué se recomienda para instalar colmenas?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Hacerlo sin planificar"
+    },
+    {
+     "id": "b",
+     "text": "Instalar muchas"
+    },
+    {
+     "id": "c",
+     "text": "Hacerlo de forma planificada y plantar flores"
+    },
+    {
+     "id": "d",
+     "text": "Cerrarlas"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Se aconseja planificación y flores.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 67,
+   "category": "listening",
+   "group": "l5",
+   "group_title": "Tarea 5: Presentación sobre las abejas urbanas (B2)",
+   "passage": "Buenas tardes. Hoy quiero contarles una iniciativa que me parece fascinante: las colmenas urbanas. En los últimos años, en ciudades como París, Madrid o Londres, se han instalado colmenas en azoteas de edificios, hoteles y hasta museos. Puede parecer extraño, pero las abejas urbanas suelen producir más miel que las del campo.\nLa razón es sencilla: en las ciudades hay mucha variedad de plantas durante todo el año, gracias a parques y jardines, y se usan menos pesticidas que en la agricultura intensiva. Además, las temperaturas son algo más altas que en el exterior, lo que alarga la temporada de actividad.\nNo obstante, hay que ser prudentes. Algunos expertos advierten de que un exceso de colmenas puede crear competencia con las abejas silvestres, que también necesitan el néctar para sobrevivir. Por eso, se recomienda instalar las colmenas de forma planificada y siempre acompañadas de plantación de flores.\n¿Qué puede hacer cada uno desde casa? Plantar flores en el balcón, evitar productos químicos y poner un pequeño recipiente con agua. Son gestos sencillos que ayudan a todos los polinizadores. Gracias.",
+   "question_text": "¿Qué puede hacer cada persona desde casa?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Tener colmenas"
+    },
+    {
+     "id": "b",
+     "text": "Cortar árboles"
+    },
+    {
+     "id": "c",
+     "text": "Comprar miel"
+    },
+    {
+     "id": "d",
+     "text": "Plantar flores, evitar productos químicos y poner agua"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Son gestos sencillos para polinizadores.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 68,
+   "category": "listening",
+   "group": "l5",
+   "group_title": "Tarea 5: Presentación sobre las abejas urbanas (B2)",
+   "passage": "Buenas tardes. Hoy quiero contarles una iniciativa que me parece fascinante: las colmenas urbanas. En los últimos años, en ciudades como París, Madrid o Londres, se han instalado colmenas en azoteas de edificios, hoteles y hasta museos. Puede parecer extraño, pero las abejas urbanas suelen producir más miel que las del campo.\nLa razón es sencilla: en las ciudades hay mucha variedad de plantas durante todo el año, gracias a parques y jardines, y se usan menos pesticidas que en la agricultura intensiva. Además, las temperaturas son algo más altas que en el exterior, lo que alarga la temporada de actividad.\nNo obstante, hay que ser prudentes. Algunos expertos advierten de que un exceso de colmenas puede crear competencia con las abejas silvestres, que también necesitan el néctar para sobrevivir. Por eso, se recomienda instalar las colmenas de forma planificada y siempre acompañadas de plantación de flores.\n¿Qué puede hacer cada uno desde casa? Plantar flores en el balcón, evitar productos químicos y poner un pequeño recipiente con agua. Son gestos sencillos que ayudan a todos los polinizadores. Gracias.",
+   "question_text": "¿Cuál es la idea principal de la presentación?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Las colmenas urbanas pueden ayudar si se gestionan con cuidado"
+    },
+    {
+     "id": "b",
+     "text": "Las abejas deben vivir solo en el campo"
+    },
+    {
+     "id": "c",
+     "text": "La miel urbana es peligrosa"
+    },
+    {
+     "id": "d",
+     "text": "Las ciudades no tienen flores"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Resume beneficios y cautelas.",
+   "topic_tag": "main_idea"
+  },
+  {
+   "position": 69,
+   "category": "listening",
+   "group": "l6",
+   "group_title": "Tarea 6: Conferencia sobre la memoria (C1)",
+   "passage": "Buenas tardes y gracias por su asistencia. Voy a hablarles de un fenómeno que todos conocemos pero que pocos comprenden: el olvido. Tradicionalmente, se ha considerado el olvido como un fallo de la memoria, una especie de defecto del cerebro. Sin embargo, las investigaciones recientes sugieren lo contrario: olvidar es una función activa y necesaria.\nPiénsese en lo que ocurriría si recordáramos absolutamente todo. El caso del escritor argentino Borges, que imaginó a un personaje incapaz de olvidar, ilustra el problema: sin la capacidad de olvidar detalles, no podemos generalizar ni pensar de forma abstracta. El cerebro, por tanto, selecciona qué conservar y qué descartar, priorizando lo que resulta relevante para nuestra supervivencia o nuestros objetivos.\nHay, además, una dimensión emocional. Los recuerdos dolorosos tienden a debilitarse con el tiempo, lo que nos permite superar experiencias difíciles. Cuando este mecanismo falla, como ocurre en algunos trastornos, la persona queda atrapada en el pasado.\n¿Significa esto que debemos despreocuparnos de la memoria? Evidentemente no. Los estudios muestran que el ejercicio físico, el sueño suficiente y las relaciones sociales favorecen su buen funcionamiento. Y, paradójicamente, aprender a olvidar mejor, es decir, a filtrar lo irrelevante, podría ser la mejor estrategia para recordar lo importante.",
+   "question_text": "¿Cómo se consideraba tradicionalmente el olvido?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Como una virtud"
+    },
+    {
+     "id": "b",
+     "text": "Como un fallo de la memoria"
+    },
+    {
+     "id": "c",
+     "text": "Como un sueño"
+    },
+    {
+     "id": "d",
+     "text": "Como una enfermedad rara"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Se pensaba que era un defecto del cerebro.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 70,
+   "category": "listening",
+   "group": "l6",
+   "group_title": "Tarea 6: Conferencia sobre la memoria (C1)",
+   "passage": "Buenas tardes y gracias por su asistencia. Voy a hablarles de un fenómeno que todos conocemos pero que pocos comprenden: el olvido. Tradicionalmente, se ha considerado el olvido como un fallo de la memoria, una especie de defecto del cerebro. Sin embargo, las investigaciones recientes sugieren lo contrario: olvidar es una función activa y necesaria.\nPiénsese en lo que ocurriría si recordáramos absolutamente todo. El caso del escritor argentino Borges, que imaginó a un personaje incapaz de olvidar, ilustra el problema: sin la capacidad de olvidar detalles, no podemos generalizar ni pensar de forma abstracta. El cerebro, por tanto, selecciona qué conservar y qué descartar, priorizando lo que resulta relevante para nuestra supervivencia o nuestros objetivos.\nHay, además, una dimensión emocional. Los recuerdos dolorosos tienden a debilitarse con el tiempo, lo que nos permite superar experiencias difíciles. Cuando este mecanismo falla, como ocurre en algunos trastornos, la persona queda atrapada en el pasado.\n¿Significa esto que debemos despreocuparnos de la memoria? Evidentemente no. Los estudios muestran que el ejercicio físico, el sueño suficiente y las relaciones sociales favorecen su buen funcionamiento. Y, paradójicamente, aprender a olvidar mejor, es decir, a filtrar lo irrelevante, podría ser la mejor estrategia para recordar lo importante.",
+   "question_text": "¿Qué sugieren las investigaciones recientes?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Que recordar todo es ideal"
+    },
+    {
+     "id": "b",
+     "text": "Que olvidar es un defecto"
+    },
+    {
+     "id": "c",
+     "text": "Que olvidar es una función activa y necesaria"
+    },
+    {
+     "id": "d",
+     "text": "Que la memoria no cambia"
+    }
+   ],
+   "correct": "c",
+   "explanation": "El orador contrasta esa visión tradicional con la actual.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 71,
+   "category": "listening",
+   "group": "l6",
+   "group_title": "Tarea 6: Conferencia sobre la memoria (C1)",
+   "passage": "Buenas tardes y gracias por su asistencia. Voy a hablarles de un fenómeno que todos conocemos pero que pocos comprenden: el olvido. Tradicionalmente, se ha considerado el olvido como un fallo de la memoria, una especie de defecto del cerebro. Sin embargo, las investigaciones recientes sugieren lo contrario: olvidar es una función activa y necesaria.\nPiénsese en lo que ocurriría si recordáramos absolutamente todo. El caso del escritor argentino Borges, que imaginó a un personaje incapaz de olvidar, ilustra el problema: sin la capacidad de olvidar detalles, no podemos generalizar ni pensar de forma abstracta. El cerebro, por tanto, selecciona qué conservar y qué descartar, priorizando lo que resulta relevante para nuestra supervivencia o nuestros objetivos.\nHay, además, una dimensión emocional. Los recuerdos dolorosos tienden a debilitarse con el tiempo, lo que nos permite superar experiencias difíciles. Cuando este mecanismo falla, como ocurre en algunos trastornos, la persona queda atrapada en el pasado.\n¿Significa esto que debemos despreocuparnos de la memoria? Evidentemente no. Los estudios muestran que el ejercicio físico, el sueño suficiente y las relaciones sociales favorecen su buen funcionamiento. Y, paradójicamente, aprender a olvidar mejor, es decir, a filtrar lo irrelevante, podría ser la mejor estrategia para recordar lo importante.",
+   "question_text": "¿Qué ilustra el ejemplo de Borges?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Que los escritores recuerdan más"
+    },
+    {
+     "id": "b",
+     "text": "Que la memoria es perfecta"
+    },
+    {
+     "id": "c",
+     "text": "Que olvidar es malo"
+    },
+    {
+     "id": "d",
+     "text": "Que sin olvidar no podemos generalizar ni pensar de forma abstracta"
+    }
+   ],
+   "correct": "d",
+   "explanation": "El personaje incapaz de olvidar no podía abstraer.",
+   "topic_tag": "inference"
+  },
+  {
+   "position": 72,
+   "category": "listening",
+   "group": "l6",
+   "group_title": "Tarea 6: Conferencia sobre la memoria (C1)",
+   "passage": "Buenas tardes y gracias por su asistencia. Voy a hablarles de un fenómeno que todos conocemos pero que pocos comprenden: el olvido. Tradicionalmente, se ha considerado el olvido como un fallo de la memoria, una especie de defecto del cerebro. Sin embargo, las investigaciones recientes sugieren lo contrario: olvidar es una función activa y necesaria.\nPiénsese en lo que ocurriría si recordáramos absolutamente todo. El caso del escritor argentino Borges, que imaginó a un personaje incapaz de olvidar, ilustra el problema: sin la capacidad de olvidar detalles, no podemos generalizar ni pensar de forma abstracta. El cerebro, por tanto, selecciona qué conservar y qué descartar, priorizando lo que resulta relevante para nuestra supervivencia o nuestros objetivos.\nHay, además, una dimensión emocional. Los recuerdos dolorosos tienden a debilitarse con el tiempo, lo que nos permite superar experiencias difíciles. Cuando este mecanismo falla, como ocurre en algunos trastornos, la persona queda atrapada en el pasado.\n¿Significa esto que debemos despreocuparnos de la memoria? Evidentemente no. Los estudios muestran que el ejercicio físico, el sueño suficiente y las relaciones sociales favorecen su buen funcionamiento. Y, paradójicamente, aprender a olvidar mejor, es decir, a filtrar lo irrelevante, podría ser la mejor estrategia para recordar lo importante.",
+   "question_text": "¿Cómo selecciona el cerebro lo que conserva?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Priorizando lo relevante para supervivencia u objetivos"
+    },
+    {
+     "id": "b",
+     "text": "Al azar"
+    },
+    {
+     "id": "c",
+     "text": "Según la edad"
+    },
+    {
+     "id": "d",
+     "text": "Según el color"
+    }
+   ],
+   "correct": "a",
+   "explanation": "El orador habla de relevancia para el individuo.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 73,
+   "category": "listening",
+   "group": "l6",
+   "group_title": "Tarea 6: Conferencia sobre la memoria (C1)",
+   "passage": "Buenas tardes y gracias por su asistencia. Voy a hablarles de un fenómeno que todos conocemos pero que pocos comprenden: el olvido. Tradicionalmente, se ha considerado el olvido como un fallo de la memoria, una especie de defecto del cerebro. Sin embargo, las investigaciones recientes sugieren lo contrario: olvidar es una función activa y necesaria.\nPiénsese en lo que ocurriría si recordáramos absolutamente todo. El caso del escritor argentino Borges, que imaginó a un personaje incapaz de olvidar, ilustra el problema: sin la capacidad de olvidar detalles, no podemos generalizar ni pensar de forma abstracta. El cerebro, por tanto, selecciona qué conservar y qué descartar, priorizando lo que resulta relevante para nuestra supervivencia o nuestros objetivos.\nHay, además, una dimensión emocional. Los recuerdos dolorosos tienden a debilitarse con el tiempo, lo que nos permite superar experiencias difíciles. Cuando este mecanismo falla, como ocurre en algunos trastornos, la persona queda atrapada en el pasado.\n¿Significa esto que debemos despreocuparnos de la memoria? Evidentemente no. Los estudios muestran que el ejercicio físico, el sueño suficiente y las relaciones sociales favorecen su buen funcionamiento. Y, paradójicamente, aprender a olvidar mejor, es decir, a filtrar lo irrelevante, podría ser la mejor estrategia para recordar lo importante.",
+   "question_text": "¿Qué función emocional tiene el olvido?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Aumentar la tristeza"
+    },
+    {
+     "id": "b",
+     "text": "Debilitar recuerdos dolorosos para superar experiencias difíciles"
+    },
+    {
+     "id": "c",
+     "text": "Impedir la alegría"
+    },
+    {
+     "id": "d",
+     "text": "Ninguna"
+    }
+   ],
+   "correct": "b",
+   "explanation": "El orador menciona el paso del tiempo.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 74,
+   "category": "listening",
+   "group": "l6",
+   "group_title": "Tarea 6: Conferencia sobre la memoria (C1)",
+   "passage": "Buenas tardes y gracias por su asistencia. Voy a hablarles de un fenómeno que todos conocemos pero que pocos comprenden: el olvido. Tradicionalmente, se ha considerado el olvido como un fallo de la memoria, una especie de defecto del cerebro. Sin embargo, las investigaciones recientes sugieren lo contrario: olvidar es una función activa y necesaria.\nPiénsese en lo que ocurriría si recordáramos absolutamente todo. El caso del escritor argentino Borges, que imaginó a un personaje incapaz de olvidar, ilustra el problema: sin la capacidad de olvidar detalles, no podemos generalizar ni pensar de forma abstracta. El cerebro, por tanto, selecciona qué conservar y qué descartar, priorizando lo que resulta relevante para nuestra supervivencia o nuestros objetivos.\nHay, además, una dimensión emocional. Los recuerdos dolorosos tienden a debilitarse con el tiempo, lo que nos permite superar experiencias difíciles. Cuando este mecanismo falla, como ocurre en algunos trastornos, la persona queda atrapada en el pasado.\n¿Significa esto que debemos despreocuparnos de la memoria? Evidentemente no. Los estudios muestran que el ejercicio físico, el sueño suficiente y las relaciones sociales favorecen su buen funcionamiento. Y, paradójicamente, aprender a olvidar mejor, es decir, a filtrar lo irrelevante, podría ser la mejor estrategia para recordar lo importante.",
+   "question_text": "¿Qué ocurre cuando ese mecanismo falla?",
+   "options": [
+    {
+     "id": "a",
+     "text": "La persona es más feliz"
+    },
+    {
+     "id": "b",
+     "text": "La persona olvida todo"
+    },
+    {
+     "id": "c",
+     "text": "La persona queda atrapada en el pasado"
+    },
+    {
+     "id": "d",
+     "text": "La persona duerme"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Se refiere a algunos trastornos.",
+   "topic_tag": "inference"
+  },
+  {
+   "position": 75,
+   "category": "listening",
+   "group": "l6",
+   "group_title": "Tarea 6: Conferencia sobre la memoria (C1)",
+   "passage": "Buenas tardes y gracias por su asistencia. Voy a hablarles de un fenómeno que todos conocemos pero que pocos comprenden: el olvido. Tradicionalmente, se ha considerado el olvido como un fallo de la memoria, una especie de defecto del cerebro. Sin embargo, las investigaciones recientes sugieren lo contrario: olvidar es una función activa y necesaria.\nPiénsese en lo que ocurriría si recordáramos absolutamente todo. El caso del escritor argentino Borges, que imaginó a un personaje incapaz de olvidar, ilustra el problema: sin la capacidad de olvidar detalles, no podemos generalizar ni pensar de forma abstracta. El cerebro, por tanto, selecciona qué conservar y qué descartar, priorizando lo que resulta relevante para nuestra supervivencia o nuestros objetivos.\nHay, además, una dimensión emocional. Los recuerdos dolorosos tienden a debilitarse con el tiempo, lo que nos permite superar experiencias difíciles. Cuando este mecanismo falla, como ocurre en algunos trastornos, la persona queda atrapada en el pasado.\n¿Significa esto que debemos despreocuparnos de la memoria? Evidentemente no. Los estudios muestran que el ejercicio físico, el sueño suficiente y las relaciones sociales favorecen su buen funcionamiento. Y, paradójicamente, aprender a olvidar mejor, es decir, a filtrar lo irrelevante, podría ser la mejor estrategia para recordar lo importante.",
+   "question_text": "¿Qué favorece el buen funcionamiento de la memoria?",
+   "options": [
+    {
+     "id": "a",
+     "text": "El estrés y el café"
+    },
+    {
+     "id": "b",
+     "text": "La televisión"
+    },
+    {
+     "id": "c",
+     "text": "El silencio"
+    },
+    {
+     "id": "d",
+     "text": "Ejercicio, sueño suficiente y relaciones sociales"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Son los tres factores citados.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 76,
+   "category": "listening",
+   "group": "l6",
+   "group_title": "Tarea 6: Conferencia sobre la memoria (C1)",
+   "passage": "Buenas tardes y gracias por su asistencia. Voy a hablarles de un fenómeno que todos conocemos pero que pocos comprenden: el olvido. Tradicionalmente, se ha considerado el olvido como un fallo de la memoria, una especie de defecto del cerebro. Sin embargo, las investigaciones recientes sugieren lo contrario: olvidar es una función activa y necesaria.\nPiénsese en lo que ocurriría si recordáramos absolutamente todo. El caso del escritor argentino Borges, que imaginó a un personaje incapaz de olvidar, ilustra el problema: sin la capacidad de olvidar detalles, no podemos generalizar ni pensar de forma abstracta. El cerebro, por tanto, selecciona qué conservar y qué descartar, priorizando lo que resulta relevante para nuestra supervivencia o nuestros objetivos.\nHay, además, una dimensión emocional. Los recuerdos dolorosos tienden a debilitarse con el tiempo, lo que nos permite superar experiencias difíciles. Cuando este mecanismo falla, como ocurre en algunos trastornos, la persona queda atrapada en el pasado.\n¿Significa esto que debemos despreocuparnos de la memoria? Evidentemente no. Los estudios muestran que el ejercicio físico, el sueño suficiente y las relaciones sociales favorecen su buen funcionamiento. Y, paradójicamente, aprender a olvidar mejor, es decir, a filtrar lo irrelevante, podría ser la mejor estrategia para recordar lo importante.",
+   "question_text": "¿Cuál es la idea principal de la conferencia?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Olvidar bien ayuda a recordar lo importante"
+    },
+    {
+     "id": "b",
+     "text": "Hay que recordar todo"
+    },
+    {
+     "id": "c",
+     "text": "La memoria es inútil"
+    },
+    {
+     "id": "d",
+     "text": "Olvidar es una enfermedad"
+    }
+   ],
+   "correct": "a",
+   "explanation": "La conclusión es paradójica pero clara.",
+   "topic_tag": "main_idea"
+  },
+  {
+   "position": 77,
+   "category": "writing",
+   "group": "w77",
+   "group_title": null,
+   "passage": null,
+   "question_text": "Tarea 1. Usted ha perdido su mochila en el tren. Escriba un correo electrónico a la oficina de objetos perdidos. En el correo: diga cuándo y dónde la perdió; describa la mochila y lo que había dentro; pida ayuda para recuperarla. Número de palabras: entre 100 y 120.",
+   "options": {
+    "min_words": 100,
+    "minutes": 25,
+    "rubric": [
+     "Utiliza saludo y despedida adecuados",
+     "Responde a los tres puntos de la tarea",
+     "Escribe frases claras y bien conectadas",
+     "Usa vocabulario adecuado al tema",
+     "Respeta la extensión pedida"
+    ]
+   },
+   "correct": "w",
+   "explanation": "Asunto: Mochila perdida en el tren\n\nBuenos días:\n\nLes escribo porque el pasado martes perdí mi mochila en el tren de Madrid a Toledo, que salió a las ocho de la mañana. Creo que la dejé en el portaequipajes del vagón número tres.\n\nLa mochila es de color azul oscuro, de tamaño mediano, y tiene una cremallera roja en el bolsillo delantero. Dentro llevaba un portátil gris, un cargador, dos libros de español y una botella de agua. También había una cartera pequeña con mi documento de identidad.\n\nLes agradecería mucho que me ayudaran a recuperarla. Si alguien la ha entregado, por favor, díganme dónde puedo recogerla y qué documentos necesito.\n\nMuchas gracias por su atención.\n\nUn saludo,\nKarim Yildiz",
+   "topic_tag": "writing_task"
+  },
+  {
+   "position": 78,
+   "category": "writing",
+   "group": "w78",
+   "group_title": null,
+   "passage": null,
+   "question_text": "Tarea 2. Escriba un texto para un foro de estudiantes sobre las ventajas y desventajas de vivir en una residencia universitaria. Dé su opinión y diga qué consejo daría a quien tiene que elegir. Número de palabras: entre 120 y 150.",
+   "options": {
+    "min_words": 120,
+    "minutes": 25,
+    "rubric": [
+     "Presenta ventajas y desventajas con claridad",
+     "Expresa una opinión personal y da un consejo",
+     "Organiza el texto en párrafos con conectores",
+     "Usa vocabulario variado",
+     "Respeta la extensión pedida"
+    ]
+   },
+   "correct": "w",
+   "explanation": "Vivir en una residencia: ventajas y desventajas\n\nViví dos años en una residencia universitaria y quiero compartir mi experiencia. Entre las ventajas, lo mejor es que se conoce a mucha gente de distintos países y carreras, y es fácil hacer amigos. Además, suele estar cerca de la universidad y los gastos como el agua o internet están incluidos en el precio.\n\nSin embargo, también hay inconvenientes. A veces hay ruido por la noche, sobre todo en época de fiestas, y la habitación suele ser pequeña, con poca intimidad. Asimismo, hay normas que respetar, como horarios para las visitas.\n\nEn mi opinión, la experiencia merece la pena, sobre todo durante el primer año, cuando todavía no conoces la ciudad. Mi consejo es visitar la residencia antes de decidir y preguntar cómo es el ambiente. Si necesitas silencio para estudiar, quizá te convenga más un piso compartido con pocas personas.",
+   "topic_tag": "writing_task"
+  }
+ ]
+}

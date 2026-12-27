@@ -1,0 +1,32 @@
+{
+ "tasks": [
+  {
+   "prompt": "Tarea 1. Usted ha perdido su mochila en un tren. Escriba un correo electrónico a la oficina de objetos perdidos. En el correo: describa la mochila y qué había dentro; diga cuándo y dónde la perdió; pida que le avisen si la encuentran. Número de palabras: entre 100 y 120.",
+   "data": null,
+   "min_words": 100,
+   "minutes": 25,
+   "rubric": [
+    "Utiliza saludo y despedida adecuados",
+    "Responde a los tres puntos de la tarea",
+    "Escribe frases claras y bien conectadas",
+    "Usa vocabulario adecuado al tema",
+    "Respeta la extensión pedida"
+   ],
+   "model": "Asunto: Mochila perdida en el tren\n\nBuenos días:\n\nMe llamo Daniel Ruiz y escribo porque ayer perdí mi mochila en el tren de Sevilla a Madrid. Es una mochila negra, mediana, con una cremallera roja y un llavero en forma de estrella. Dentro llevaba un ordenador portátil, un cuaderno azul, unas gafas de sol y un cargador de móvil.\n\nViajaba en el tren de las nueve de la mañana, en el vagón número cuatro, y la dejé en la parte superior del asiento cuando me bajé en Madrid.\n\nLes agradecería que me avisaran si la encuentran. Pueden llamarme al 655 123 456 o escribirme a este correo.\n\nMuchas gracias por su ayuda.\n\nUn saludo cordial,\nDaniel Ruiz"
+  },
+  {
+   "prompt": "Tarea 2. Escriba un texto para el blog de su escuela de idiomas sobre las ventajas de aprender idiomas. Explique al menos dos ventajas y cuente brevemente su experiencia personal. Número de palabras: entre 120 y 150.",
+   "data": null,
+   "min_words": 120,
+   "minutes": 25,
+   "rubric": [
+    "Explica al menos dos ventajas con claridad",
+    "Incluye una experiencia personal",
+    "Organiza el texto en párrafos con conectores",
+    "Usa vocabulario variado",
+    "Respeta la extensión pedida"
+   ],
+   "model": "¿Por qué aprender idiomas?\n\nAprender idiomas es una de las mejores inversiones que podemos hacer. En primer lugar, abre puertas en el mundo laboral: cada vez más empresas buscan empleados que hablen varias lenguas, y eso suele traducirse en mejores oportunidades y salarios. En segundo lugar, permite conocer otras culturas desde dentro, sin depender de traducciones, y entender mejor cómo piensan y viven otras personas.\n\nAdemás, los estudios demuestran que hablar más de un idioma ejercita el cerebro y puede retrasar el deterioro de la memoria con la edad.\n\nEn mi caso, empecé a estudiar español hace dos años porque quería viajar por América Latina. Al principio me costaba mucho, pero ahora puedo conversar con mis amigos y leer libros sencillos. Lo mejor ha sido hacer amigos de distintos países. Mi consejo es no tener miedo a equivocarse: se aprende hablando."
+  }
+ ]
+}

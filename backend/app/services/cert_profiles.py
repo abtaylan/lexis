@@ -47,6 +47,14 @@ PROFILES: dict[str, dict] = {
             {"key": "writing", "label": "Yazma (Expresión e interacción escritas)", "minutes": 80, "count": 2, "writing_tasks": 2},
         ],
     },
+    "siele": {
+        "name": "SIELE Global", "lang": "es",
+        "sections": [
+            {"key": "reading", "label": "Okuma (Comprensión de lectura)", "minutes": 60, "count": 38, "group_sizes": [5, 5, 8, 8, 12]},
+            {"key": "listening", "label": "Dinleme (Comprensión auditiva)", "minutes": 55, "count": 38, "group_sizes": [5, 5, 6, 6, 8, 8], "tts": True},
+            {"key": "writing", "label": "Yazma (Expresión e interacción escritas)", "minutes": 50, "count": 2, "writing_tasks": 2},
+        ],
+    },
     "testdaf": {
         "name": "TestDaF", "lang": "de",
         "sections": [

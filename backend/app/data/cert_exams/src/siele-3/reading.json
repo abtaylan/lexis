@@ -1,0 +1,487 @@
+{
+ "groups": [
+  {
+   "key": "r1",
+   "title": "Tarea 1: Textos breves (A1)",
+   "passage": "Texto 1 (cartel): BIBLIOTECA. Silencio, por favor. Abierta de 9:00 a 21:00.\nTexto 2 (mensaje): Hola, mamá. Estoy en casa de Pedro. Llego a las 9. Un beso. Sara.\nTexto 3 (anuncio): Clases de inglés para niños. Martes y jueves, a las 17:00. Precio: 40 euros al mes.\nTexto 4 (nota): Juan, la llave está debajo de la maceta. Cierra la puerta al salir.\nTexto 5 (etiqueta): Leche entera. Caduca el 15 de marzo. Conservar en frío.",
+   "qs": [
+    {
+     "q": "Texto 1: ¿Qué se pide en la biblioteca?",
+     "o": [
+      "Silencio",
+      "Hablar alto",
+      "Comer",
+      "Pagar"
+     ],
+     "c": "a",
+     "e": "El cartel de la biblioteca pide silencio a los usuarios.",
+     "t": "detail"
+    },
+    {
+     "q": "Texto 2: ¿Dónde está Sara?",
+     "o": [
+      "En el colegio",
+      "En su casa",
+      "En casa de Pedro",
+      "En el parque"
+     ],
+     "c": "c",
+     "e": "Sara dice que está en casa de Pedro.",
+     "t": "detail"
+    },
+    {
+     "q": "Texto 3: ¿Cuándo son las clases de inglés?",
+     "o": [
+      "Lunes y miércoles",
+      "Martes y jueves",
+      "Sábados",
+      "Todos los días"
+     ],
+     "c": "b",
+     "e": "Las clases son martes y jueves a las cinco.",
+     "t": "detail"
+    },
+    {
+     "q": "Texto 4: ¿Dónde está la llave?",
+     "o": [
+      "Debajo de la maceta",
+      "En el bolso",
+      "En la mesa",
+      "En el coche"
+     ],
+     "c": "a",
+     "e": "La nota dice que está debajo de la maceta.",
+     "t": "detail"
+    },
+    {
+     "q": "Texto 5: ¿Cómo se debe conservar la leche?",
+     "o": [
+      "En el suelo",
+      "En frío",
+      "Al sol",
+      "En el armario"
+     ],
+     "c": "b",
+     "e": "La etiqueta indica conservar en frío.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "r2",
+   "title": "Tarea 2: Una carta de un estudiante (A2)",
+   "passage": "Querido Marcos:\nTe escribo desde Salamanca, donde estudio español desde hace un mes. La ciudad es muy bonita y tiene una universidad antiquísima. Vivo con una familia española, que es muy amable. La señora cocina muy bien y cada día me prepara platos diferentes. Mi favorito es la tortilla de patatas.\nPor las mañanas tengo clase de cuatro horas. Después como en casa y por la tarde salgo a pasear con mis compañeros de clase. Hay estudiantes de muchos países: Alemania, Japón, Brasil... Hablamos en español, aunque a veces mezclamos otros idiomas.\nEl fin de semana pasado fuimos a Segovia en autobús. Vimos el acueducto romano, que es enorme, y comimos cochinillo. Me gustó mucho, pero no me gustó el frío. ¡Qué viento hacía!\n¿Cuándo vienes a visitarme? Todavía quedan tres meses de curso. Escríbeme pronto.\nUn abrazo, Hans",
+   "qs": [
+    {
+     "q": "¿Desde cuándo estudia Hans en Salamanca?",
+     "o": [
+      "Desde hace una semana",
+      "Desde hace un mes",
+      "Desde hace un año",
+      "Desde ayer"
+     ],
+     "c": "b",
+     "e": "Hans dice que estudia allí desde hace un mes.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Con quién vive?",
+     "o": [
+      "Solo",
+      "Con amigos",
+      "Con una familia española",
+      "Con su hermano"
+     ],
+     "c": "c",
+     "e": "Vive con una familia amable.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Cuál es su plato favorito?",
+     "o": [
+      "La tortilla de patatas",
+      "La paella",
+      "El cochinillo",
+      "La sopa"
+     ],
+     "c": "a",
+     "e": "Hans cita la tortilla como favorita.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Cómo fueron a Segovia?",
+     "o": [
+      "En tren",
+      "En autobús",
+      "En coche",
+      "En bicicleta"
+     ],
+     "c": "b",
+     "e": "Hans cuenta que fueron a Segovia en autobús el fin de semana.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Qué no le gustó de Segovia?",
+     "o": [
+      "El acueducto",
+      "La comida",
+      "El frío y el viento",
+      "La gente"
+     ],
+     "c": "c",
+     "e": "Menciona que hacía frío y mucho viento.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "r3",
+   "title": "Tarea 3: Tres reseñas de restaurantes (B1)",
+   "passage": "RESEÑA A: Fuimos un sábado por la noche y tuvimos que esperar una hora, pero mereció la pena. La carne estaba en su punto y las raciones eran generosas. El camarero fue muy simpático. Eso sí, el local es muy ruidoso, así que no es adecuado para una cena tranquila.\nRESEÑA B: Un restaurante vegetariano precioso, con una decoración muy cuidada. Los platos son originales y están bien presentados. Sin embargo, los precios son bastante altos para la cantidad que sirven, y salimos con hambre.\nRESEÑA C: Lo mejor de este sitio es la relación calidad-precio. Por doce euros tienes un menú completo con postre y café. La comida es casera y el servicio, rápido. No tiene mucha decoración, pero para una comida de diario es perfecto.",
+   "qs": [
+    {
+     "q": "¿Qué reseña habla de una espera larga?",
+     "o": [
+      "Reseña A",
+      "Reseña B",
+      "Reseña C"
+     ],
+     "c": "a",
+     "e": "La reseña A menciona una hora de espera.",
+     "t": "matching_info"
+    },
+    {
+     "q": "¿Qué reseña critica los precios?",
+     "o": [
+      "Reseña A",
+      "Reseña B",
+      "Reseña C"
+     ],
+     "c": "b",
+     "e": "La reseña B dice que los precios son altos.",
+     "t": "matching_info"
+    },
+    {
+     "q": "¿Qué reseña elogia la relación calidad-precio?",
+     "o": [
+      "Reseña A",
+      "Reseña B",
+      "Reseña C"
+     ],
+     "c": "c",
+     "e": "La reseña C elogia la calidad por el precio.",
+     "t": "matching_info"
+    },
+    {
+     "q": "¿Qué reseña critica el ruido?",
+     "o": [
+      "Reseña A",
+      "Reseña B",
+      "Reseña C"
+     ],
+     "c": "a",
+     "e": "La reseña A señala que el local es ruidoso.",
+     "t": "matching_info"
+    },
+    {
+     "q": "¿Qué reseña alaba la decoración?",
+     "o": [
+      "Reseña A",
+      "Reseña B",
+      "Reseña C"
+     ],
+     "c": "b",
+     "e": "La reseña B habla de decoración muy cuidada.",
+     "t": "matching_info"
+    },
+    {
+     "q": "¿Qué reseña menciona un menú con postre y café?",
+     "o": [
+      "Reseña A",
+      "Reseña B",
+      "Reseña C"
+     ],
+     "c": "c",
+     "e": "En la reseña C el menú incluye postre y café.",
+     "t": "matching_info"
+    },
+    {
+     "q": "¿Qué reseña elogia al camarero?",
+     "o": [
+      "Reseña A",
+      "Reseña B",
+      "Reseña C"
+     ],
+     "c": "a",
+     "e": "En la reseña A el camarero fue muy simpático.",
+     "t": "matching_info"
+    },
+    {
+     "q": "¿Qué reseña es de un restaurante vegetariano?",
+     "o": [
+      "Reseña A",
+      "Reseña B",
+      "Reseña C"
+     ],
+     "c": "b",
+     "e": "La reseña B describe un restaurante vegetariano.",
+     "t": "matching_info"
+    }
+   ]
+  },
+  {
+   "key": "r4",
+   "title": "Tarea 4: Un artículo sobre el ahorro (B2)",
+   "passage": "Ahorrar dinero es, para muchos españoles, un objetivo difícil. Según una encuesta reciente, uno de cada tres hogares no logra ahorrar nada al final del mes. Los expertos señalan que, aunque los ingresos influyen, los hábitos de gasto resultan igual de decisivos. Pequeños gastos cotidianos, como el café de media mañana o las suscripciones que apenas se usan, pueden sumar cientos de euros al año.\nPara mejorar la situación, los asesores financieros recomiendan seguir la regla del cincuenta, treinta y veinte: destinar un cincuenta por ciento de los ingresos a necesidades básicas, un treinta por ciento a ocio y un veinte por ciento al ahorro. Aunque no se puede aplicar a todos los hogares, sirve como referencia.\nOtro consejo habitual es automatizar el ahorro, es decir, programar una transferencia mensual a una cuenta aparte nada más cobrar la nómina. De ese modo, el dinero ahorrado deja de estar disponible para gastar. Finalmente, conviene tener un fondo de emergencia equivalente a entre tres y seis meses de gastos, que proteja ante imprevistos como una avería o la pérdida de empleo.",
+   "qs": [
+    {
+     "q": "¿Qué proporción de hogares no ahorra nada?",
+     "o": [
+      "Uno de cada diez",
+      "Uno de cada tres",
+      "La mitad",
+      "Ninguno"
+     ],
+     "c": "b",
+     "e": "La encuesta indica uno de cada tres hogares.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "¿Qué influye tanto como los ingresos?",
+     "o": [
+      "Los hábitos de gasto",
+      "La edad",
+      "El país",
+      "El clima"
+     ],
+     "c": "a",
+     "e": "El texto dice que los hábitos son igual de decisivos.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué ejemplos de pequeños gastos se mencionan?",
+     "o": [
+      "Alquiler y comida",
+      "Ropa y viajes",
+      "El café de media mañana y suscripciones que apenas se usan",
+      "Coche y seguro"
+     ],
+     "c": "c",
+     "e": "Son gastos cotidianos que suman.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué porcentaje de ingresos propone destinar al ahorro la regla citada?",
+     "o": [
+      "Un veinte por ciento",
+      "Un cincuenta por ciento",
+      "Un treinta por ciento",
+      "Un diez por ciento"
+     ],
+     "c": "a",
+     "e": "La regla es 50/30/20: el 20 es ahorro.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "¿En qué consiste automatizar el ahorro?",
+     "o": [
+      "En gastar menos",
+      "En programar una transferencia mensual al cobrar la nómina",
+      "En usar una app de juegos",
+      "En pedir un préstamo"
+     ],
+     "c": "b",
+     "e": "El dinero deja de estar disponible para gastarlo.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Para qué sirve un fondo de emergencia?",
+     "o": [
+      "Para invertir",
+      "Para viajar",
+      "Para protegerse ante imprevistos",
+      "Para comprar coche"
+     ],
+     "c": "c",
+     "e": "Cubre averías o pérdida de empleo.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿A cuántos meses de gastos debería equivaler el fondo?",
+     "o": [
+      "De uno a dos",
+      "De tres a seis",
+      "De diez a doce",
+      "De uno a tres días"
+     ],
+     "c": "b",
+     "e": "El texto dice entre tres y seis meses.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "¿Cuál es la idea principal del texto?",
+     "o": [
+      "Ahorrar es posible con hábitos y estrategias adecuadas",
+      "Ahorrar es imposible",
+      "Solo los ricos ahorran",
+      "Los cafés son caros"
+     ],
+     "c": "a",
+     "e": "Resume causas y consejos.",
+     "t": "main_idea"
+    }
+   ]
+  },
+  {
+   "key": "r5",
+   "title": "Tarea 5: Un artículo de opinión sobre las redes y la política (C1)",
+   "passage": "Se ha convertido en un lugar común afirmar que las redes sociales han transformado la política. Lo que se discute menos es en qué sentido exacto. Durante la primera década de las plataformas, el discurso dominante celebraba su potencial democratizador: cualquiera podía expresarse, movilizarse y exigir cuentas a los poderosos sin pasar por los filtros de los medios tradicionales. Las revueltas de la llamada primavera árabe parecían confirmar el optimismo.\nCon el tiempo, sin embargo, se ha impuesto un diagnóstico más sombrío. Los algoritmos que ordenan lo que vemos tienden a premiar los contenidos que generan reacciones emocionales intensas, de modo que la indignación se propaga con más facilidad que la matización. Se forman así burbujas de opinión en las que cada cual recibe sobre todo mensajes que refuerzan sus creencias, lo que dificulta el diálogo con quienes piensan distinto.\nConviene, no obstante, no atribuir a las plataformas más poder del que tienen. Distintos estudios sugieren que su influencia sobre el voto es más limitada de lo que suele afirmarse, y que la polarización política es anterior a ellas y existe también en sociedades con escasa penetración digital. Probablemente, las redes no crean las divisiones, pero sí las amplifican y las hacen más visibles.\nAnte este panorama, resulta tentador pedir regulaciones drásticas. Pero la experiencia demuestra que las medidas simplistas, como prohibir ciertos contenidos, plantean serios riesgos para la libertad de expresión. Quizá un enfoque más prometedor consista en exigir transparencia a las plataformas sobre el funcionamiento de sus algoritmos y en fomentar la educación mediática de los ciudadanos.",
+   "qs": [
+    {
+     "q": "¿Qué celebraba el discurso dominante en la primera década de las redes?",
+     "o": [
+      "Su carácter comercial",
+      "Su potencial democratizador",
+      "Su rapidez",
+      "Su diseño"
+     ],
+     "c": "b",
+     "e": "Se valoraba que cualquiera pudiera expresarse sin filtros.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué parecían confirmar las revueltas de la primavera árabe?",
+     "o": [
+      "El optimismo sobre el papel de las redes",
+      "El pesimismo",
+      "El poder de los medios tradicionales",
+      "La censura"
+     ],
+     "c": "a",
+     "e": "El texto indica que respaldaban el entusiasmo inicial.",
+     "t": "inference"
+    },
+    {
+     "q": "¿Qué contenidos tienden a premiar los algoritmos?",
+     "o": [
+      "Los más largos",
+      "Los más cultos",
+      "Los que generan reacciones emocionales intensas",
+      "Los más antiguos"
+     ],
+     "c": "c",
+     "e": "La indignación se propaga más que la matización.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué dificultan las burbujas de opinión?",
+     "o": [
+      "La publicidad",
+      "El diálogo con quienes piensan distinto",
+      "El acceso a internet",
+      "La lectura"
+     ],
+     "c": "b",
+     "e": "Cada persona recibe mensajes que refuerzan sus creencias.",
+     "t": "inference"
+    },
+    {
+     "q": "¿Qué matiza el autor sobre el poder de las plataformas?",
+     "o": [
+      "Que no hay que atribuirles más poder del que tienen",
+      "Que son todopoderosas",
+      "Que no tienen influencia",
+      "Que solo importan en países ricos"
+     ],
+     "c": "a",
+     "e": "Dice que su influencia sobre el voto es limitada.",
+     "t": "attitude"
+    },
+    {
+     "q": "¿Qué sugiere sobre la polarización?",
+     "o": [
+      "Que la crearon las redes",
+      "Que no existe",
+      "Que es anterior a las plataformas y ellas la amplifican",
+      "Que se ha reducido"
+     ],
+     "c": "c",
+     "e": "El autor afirma que las redes la amplifican y visibilizan.",
+     "t": "inference"
+    },
+    {
+     "q": "¿Qué riesgo tienen las medidas simplistas como prohibir contenidos?",
+     "o": [
+      "Son caras",
+      "Plantean riesgos para la libertad de expresión",
+      "Son ilegales siempre",
+      "No tienen efecto"
+     ],
+     "c": "b",
+     "e": "Lo señala como problema serio.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué enfoque propone el autor?",
+     "o": [
+      "Transparencia algorítmica y educación mediática",
+      "Prohibir las redes",
+      "Cerrar plataformas",
+      "Dar más poder a las empresas"
+     ],
+     "c": "a",
+     "e": "Lo presenta como más prometedor.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "En el texto, «matización» se refiere a...",
+     "o": [
+      "Una mentira",
+      "Un insulto",
+      "Expresar algo con precisión y reconocer sus distintos aspectos",
+      "Un gesto"
+     ],
+     "c": "c",
+     "e": "Matizar significa precisar y reconocer los distintos aspectos de algo.",
+     "t": "vocab_in_context"
+    },
+    {
+     "q": "¿Cuál es el propósito del autor?",
+     "o": [
+      "Anunciar una plataforma",
+      "Analizar con matices la relación entre redes y política",
+      "Atacar a un partido",
+      "Contar su vida"
+     ],
+     "c": "b",
+     "e": "El texto es un análisis equilibrado.",
+     "t": "author_purpose"
+    },
+    {
+     "q": "¿Cuál es la actitud del autor ante la regulación drástica?",
+     "o": [
+      "Cautelosa",
+      "Entusiasta",
+      "Indiferente",
+      "Burlona"
+     ],
+     "c": "a",
+     "e": "La considera tentadora pero arriesgada.",
+     "t": "attitude"
+    },
+    {
+     "q": "¿Cuál es la idea principal del texto?",
+     "o": [
+      "Las redes son buenas siempre.",
+      "Las redes destruyen la democracia.",
+      "Las redes amplifican divisiones previas y exigen respuestas matizadas.",
+      "Las redes son neutras."
+     ],
+     "c": "c",
+     "e": "Sintetiza el análisis del autor.",
+     "t": "main_idea"
+    }
+   ]
+  }
+ ]
+}

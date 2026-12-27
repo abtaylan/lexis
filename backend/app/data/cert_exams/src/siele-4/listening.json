@@ -1,0 +1,502 @@
+{
+ "groups": [
+  {
+   "key": "l1",
+   "title": "Tarea 1: Diálogos breves (A1)",
+   "passage": "Diálogo 1. Mujer: ¿Qué estudias? Hombre: Estudio Medicina en Barcelona.\nDiálogo 2. Hombre: ¿Quieres té o café? Mujer: Té, por favor, sin azúcar.\nDiálogo 3. Mujer: ¿A qué hora cierra el banco? Hombre: A las dos de la tarde.\nDiálogo 4. Hombre: ¿Te gusta cocinar? Mujer: Sí, mucho. Cocino todos los días.\nDiálogo 5. Mujer: ¿Cuál es tu número de teléfono? Hombre: Es el seiscientos doce, treinta y cuatro, cincuenta y seis.",
+   "qs": [
+    {
+     "q": "Diálogo 1: ¿Qué estudia el hombre?",
+     "o": [
+      "Medicina",
+      "Derecho",
+      "Arte",
+      "Música"
+     ],
+     "c": "a",
+     "e": "El hombre dice que estudia Medicina en Barcelona.",
+     "t": "detail"
+    },
+    {
+     "q": "Diálogo 2: ¿Cómo quiere el té la mujer?",
+     "o": [
+      "Con azúcar",
+      "Sin azúcar",
+      "Con leche",
+      "Con limón"
+     ],
+     "c": "b",
+     "e": "La mujer pide expresamente el té sin azúcar al hombre.",
+     "t": "detail"
+    },
+    {
+     "q": "Diálogo 3: ¿A qué hora cierra el banco?",
+     "o": [
+      "A la una",
+      "A las cuatro",
+      "A las dos de la tarde",
+      "A las ocho"
+     ],
+     "c": "c",
+     "e": "El hombre indica que cierra a las dos.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Diálogo 4: ¿Con qué frecuencia cocina la mujer?",
+     "o": [
+      "Todos los días",
+      "Nunca",
+      "Una vez a la semana",
+      "Los domingos"
+     ],
+     "c": "a",
+     "e": "La mujer responde que cocina todos los días de la semana.",
+     "t": "detail"
+    },
+    {
+     "q": "Diálogo 5: ¿Cuál es el número de teléfono?",
+     "o": [
+      "612 34 56 78",
+      "612 34 56",
+      "612 78 34 56",
+      "612 56 34"
+     ],
+     "c": "b",
+     "e": "El hombre dice seiscientos doce, treinta y cuatro, cincuenta y seis.",
+     "t": "numbers_dates"
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "Tarea 2: Conversación sobre un apartamento (A2)",
+   "passage": "Marcos: Hola, Eva. He visto un apartamento que me gusta mucho. Está en el centro y tiene dos habitaciones.\nEva: ¿Cuánto cuesta el alquiler?\nMarcos: Ochocientos euros al mes, pero los gastos de agua y luz están incluidos.\nEva: Es un poco caro, ¿no?\nMarcos: Sí, pero comparto con un compañero y así pagamos cuatrocientos cada uno. Además, está muy cerca del metro y del trabajo.\nEva: ¿Tiene balcón?\nMarcos: Tiene una terraza pequeña y mucha luz. El propietario es muy amable. Mañana voy a verlo otra vez y, si todo sale bien, firmo el contrato.\nEva: ¡Qué bien! Me alegro mucho por ti.",
+   "qs": [
+    {
+     "q": "¿Dónde está el apartamento?",
+     "o": [
+      "En las afueras",
+      "En el centro",
+      "En la playa",
+      "En el campo"
+     ],
+     "c": "b",
+     "e": "Marcos dice que está en el centro.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Cuánto cuesta el alquiler al mes?",
+     "o": [
+      "Cuatrocientos euros",
+      "Seiscientos euros",
+      "Ochocientos euros",
+      "Mil euros"
+     ],
+     "c": "c",
+     "e": "Los gastos de agua y luz están incluidos en ochocientos.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "¿Cuánto pagará cada uno?",
+     "o": [
+      "Cuatrocientos euros",
+      "Ochocientos euros",
+      "Doscientos euros",
+      "Mil euros"
+     ],
+     "c": "a",
+     "e": "Comparte con un compañero y paga la mitad.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "¿Qué tiene el apartamento además de luz?",
+     "o": [
+      "Piscina",
+      "Una terraza pequeña",
+      "Garaje",
+      "Jardín"
+     ],
+     "c": "b",
+     "e": "Hay una terraza pequeña y mucha luz.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Qué hará Marcos mañana?",
+     "o": [
+      "Firmará sin ver",
+      "Se mudará",
+      "Verá otra vez el piso y firmará si todo sale bien",
+      "Pedirá un préstamo"
+     ],
+     "c": "c",
+     "e": "Lo dice al final de la conversación.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l3",
+   "title": "Tarea 3: Entrevista a un músico callejero (B1)",
+   "passage": "Periodista: Estoy con Álvaro, músico callejero en el centro de la ciudad. Álvaro, ¿desde cuándo tocas en la calle?\nÁlvaro: Desde hace seis años. Empecé cuando terminé mis estudios en el conservatorio y no encontraba trabajo en una orquesta.\nPeriodista: ¿Qué instrumento tocas?\nÁlvaro: El violín. Es el instrumento que me acompaña desde los ocho años.\nPeriodista: ¿Cómo es un día típico?\nÁlvaro: Salgo a la calle a las once y toco unas cuatro horas, con descansos. Por la tarde ensayo en casa y preparo nuevas piezas.\nPeriodista: ¿Qué es lo mejor de tocar en la calle?\nÁlvaro: El contacto directo con la gente. A veces se para una persona y me dice que la música le ha alegrado el día. Es muy gratificante.\nPeriodista: ¿Y lo peor?\nÁlvaro: La incertidumbre. Hay días buenos y días malos, y en invierno o cuando llueve no puedo tocar. Además, necesito un permiso del ayuntamiento que hay que renovar cada año.",
+   "qs": [
+    {
+     "q": "¿Desde hace cuánto toca en la calle?",
+     "o": [
+      "Desde hace dos años",
+      "Desde hace seis años",
+      "Desde hace veinte años",
+      "Desde ayer"
+     ],
+     "c": "b",
+     "e": "Dice que toca en la calle desde hace seis años.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "¿Por qué empezó a tocar en la calle?",
+     "o": [
+      "No encontraba trabajo en una orquesta",
+      "Por afición",
+      "Por dinero fácil",
+      "Por una apuesta"
+     ],
+     "c": "a",
+     "e": "Terminó el conservatorio y no tenía trabajo.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Qué instrumento toca?",
+     "o": [
+      "La guitarra",
+      "El piano",
+      "El violín",
+      "La flauta"
+     ],
+     "c": "c",
+     "e": "Lo toca desde los ocho años.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Cuántas horas toca al día aproximadamente?",
+     "o": [
+      "Una",
+      "Unas cuatro",
+      "Doce",
+      "Ninguna"
+     ],
+     "c": "b",
+     "e": "Toca unas cuatro horas con descansos.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "¿Qué es lo mejor de tocar en la calle?",
+     "o": [
+      "El contacto directo con la gente",
+      "El dinero",
+      "El clima",
+      "El silencio"
+     ],
+     "c": "a",
+     "e": "A veces la gente le agradece la música.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Qué es lo peor?",
+     "o": [
+      "El instrumento",
+      "El público",
+      "La incertidumbre y el clima",
+      "El horario"
+     ],
+     "c": "c",
+     "e": "También menciona el permiso anual del ayuntamiento.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l4",
+   "title": "Tarea 4: Programa de radio sobre la salud mental (B2)",
+   "passage": "Locutor: Bienvenidos. Hoy abordamos un tema que cada vez se menciona más: la salud mental en el entorno laboral. Según un estudio, cerca de la mitad de los empleados europeos ha sentido agotamiento emocional alguna vez en el último año.\nPsicóloga: Es una cifra preocupante, pero también refleja que se habla más del tema. Hace años, muchos sufrían en silencio por miedo al estigma. Hoy, algunas empresas han creado programas de bienestar, con servicios de apoyo psicológico y horarios flexibles.\nLocutor: ¿Cuáles son las señales de alarma?\nPsicóloga: La irritabilidad constante, la falta de motivación, los problemas para dormir y la sensación de no poder más. Si persisten durante semanas, conviene pedir ayuda.\nLocutor: ¿Qué pueden hacer las empresas?\nPsicóloga: Fomentar la comunicación abierta, evitar la sobrecarga de tareas y respetar el tiempo de descanso. Y, sobre todo, que los directivos den ejemplo. Si el jefe responde correos a medianoche, el equipo sentirá que debe hacer lo mismo.",
+   "qs": [
+    {
+     "q": "¿Qué proporción de empleados europeos ha sentido agotamiento emocional?",
+     "o": [
+      "Cerca de la mitad",
+      "Casi nadie",
+      "Todos",
+      "Un diez por ciento"
+     ],
+     "c": "a",
+     "e": "El estudio habla de cerca de la mitad.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Qué refleja que cada vez se hable más del tema?",
+     "o": [
+      "Que hay menos problemas",
+      "Que hay menos estigma",
+      "Que hay más trabajo",
+      "Que hay menos empresas"
+     ],
+     "c": "b",
+     "e": "La psicóloga dice que antes se sufría en silencio.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Qué han creado algunas empresas?",
+     "o": [
+      "Más turnos",
+      "Más horas extra",
+      "Programas de bienestar con apoyo psicológico y horarios flexibles",
+      "Menos descansos"
+     ],
+     "c": "c",
+     "e": "Son medidas positivas que se mencionan.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Cuáles son señales de alarma?",
+     "o": [
+      "Irritabilidad constante, falta de motivación y problemas para dormir",
+      "Hambre",
+      "Sueño excesivo siempre",
+      "Alegría"
+     ],
+     "c": "a",
+     "e": "La psicóloga enumera varias.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Cuándo conviene pedir ayuda?",
+     "o": [
+      "Si las señales persisten durante semanas",
+      "Nunca",
+      "Al primer día de estrés",
+      "Cuando el jefe lo diga"
+     ],
+     "c": "b",
+     "e": "La psicóloga lo dice en su respuesta sobre las señales de alarma.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Qué importancia tiene el ejemplo de los directivos?",
+     "o": [
+      "Ninguna",
+      "Es negativa",
+      "Si el jefe responde a medianoche, el equipo se siente obligado a lo mismo",
+      "Solo afecta a los jefes"
+     ],
+     "c": "c",
+     "e": "Pone el ejemplo de los correos nocturnos.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l5",
+   "title": "Tarea 5: Presentación sobre la dieta (B2)",
+   "passage": "Buenos días. Hoy les voy a hablar sobre un tema que genera mucha confusión: el ayuno intermitente. En los últimos años, esta práctica se ha hecho muy popular, y muchos famosos aseguran que les ha cambiado la vida. Consiste en alternar períodos de ingesta de alimentos con períodos de ayuno; una modalidad común es comer solo durante ocho horas al día y ayunar las dieciséis restantes.\n¿Qué dice la ciencia? Algunos estudios han encontrado que puede ayudar a perder peso y a mejorar parámetros como el azúcar en sangre. Sin embargo, los resultados no son mejores que los de una dieta convencional con la misma cantidad de calorías. Es decir, si funciona, es principalmente porque la persona come menos.\nAdemás, no es adecuado para todo el mundo. Las personas con diabetes, las mujeres embarazadas y quienes han tenido trastornos de la conducta alimentaria deberían evitarlo. Los especialistas recomiendan consultar siempre con un médico antes de empezar.\nMi consejo es no dejarse llevar por las modas y centrarse en lo básico: una dieta variada, ejercicio regular y un buen descanso. Muchas gracias.",
+   "qs": [
+    {
+     "q": "¿En qué consiste el ayuno intermitente?",
+     "o": [
+      "En alternar períodos de comida con períodos de ayuno",
+      "En comer solo fruta",
+      "En no beber",
+      "En comer más"
+     ],
+     "c": "a",
+     "e": "El hablante lo define así.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Cuántas horas de ayuno tiene la modalidad común?",
+     "o": [
+      "Ocho",
+      "Dieciséis",
+      "Veinticuatro",
+      "Cuatro"
+     ],
+     "c": "b",
+     "e": "Se come ocho horas y se ayuna dieciséis.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "¿Qué han encontrado algunos estudios?",
+     "o": [
+      "Que no sirve para nada",
+      "Que es peligroso siempre",
+      "Que puede ayudar a perder peso y mejorar el azúcar en sangre",
+      "Que cura enfermedades"
+     ],
+     "c": "c",
+     "e": "Hay beneficios, pero no mejores que otras dietas.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Por qué funciona cuando funciona?",
+     "o": [
+      "Principalmente porque la persona come menos",
+      "Por la hora",
+      "Por un secreto",
+      "Por el agua"
+     ],
+     "c": "a",
+     "e": "Los resultados dependen de las calorías.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Quién debería evitarlo?",
+     "o": [
+      "Los deportistas",
+      "Personas con diabetes, embarazadas y con trastornos alimentarios",
+      "Los jóvenes",
+      "Los mayores"
+     ],
+     "c": "b",
+     "e": "Se mencionan tres grupos.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Qué recomiendan los especialistas?",
+     "o": [
+      "Hacerlo rápido",
+      "Hacerlo sin ayuda",
+      "Consultar con un médico antes de empezar",
+      "Hacerlo por moda"
+     ],
+     "c": "c",
+     "e": "Aconsejan consulta médica previa.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Cuál es el consejo final?",
+     "o": [
+      "No dejarse llevar por las modas y centrarse en lo básico",
+      "Ayunar siempre",
+      "Comer más",
+      "Evitar el ejercicio"
+     ],
+     "c": "a",
+     "e": "El hablante recomienda hábitos básicos.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Cuál es la idea principal?",
+     "o": [
+      "El ayuno es el mejor método",
+      "El ayuno tiene beneficios limitados y no es para todos",
+      "El ayuno es peligroso para todos",
+      "Hay que comer menos"
+     ],
+     "c": "b",
+     "e": "Resume evidencias y cautelas.",
+     "t": "main_idea"
+    }
+   ]
+  },
+  {
+   "key": "l6",
+   "title": "Tarea 6: Conferencia sobre la creatividad (C1)",
+   "passage": "Buenas tardes a todos. Quisiera dedicar esta charla a desmontar un mito muy extendido: la idea de que la creatividad es un don reservado a unos pocos genios. Los estudios sobre el tema muestran que se trata más bien de una capacidad que puede entrenarse, como la memoria o la atención.\n¿En qué consiste este entrenamiento? En primer lugar, en acumular materiales: leer, viajar, conversar con personas distintas. La creatividad rara vez surge de la nada; suele ser el resultado de combinar ideas existentes de manera novedosa. Cuanto más rico es el repertorio de partida, más posibilidades de combinación hay.\nEn segundo lugar, resulta fundamental permitirse equivocarse. Las investigaciones demuestran que los equipos que generan más ideas, incluso malas, acaban produciendo también las mejores. Un ambiente donde el error se castiga limita la exploración.\nPor último, el descanso desempeña un papel esencial. Muchas soluciones aparecen mientras se pasea o se duerme, cuando la mente trabaja sin presión. Ahora bien, esto no significa que la inspiración llegue sola: suele seguir a un período de trabajo intenso sobre un problema.\nConcluyo, por tanto, con una idea optimista: no hace falta ser un genio, sino cultivar hábitos que favorezcan el pensamiento original. Muchas gracias.",
+   "qs": [
+    {
+     "q": "¿Qué mito pretende desmontar el orador?",
+     "o": [
+      "Que la creatividad se entrena",
+      "Que la creatividad es un don reservado a unos pocos genios",
+      "Que los genios no existen",
+      "Que todos son creativos"
+     ],
+     "c": "b",
+     "e": "Es el mito que menciona al empezar.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Con qué compara la creatividad?",
+     "o": [
+      "Con la memoria o la atención",
+      "Con la fuerza",
+      "Con el dinero",
+      "Con el tiempo"
+     ],
+     "c": "a",
+     "e": "Dice que puede entrenarse igual que esas capacidades.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Cómo surge la creatividad, según el orador?",
+     "o": [
+      "De la nada",
+      "De un golpe de suerte",
+      "De combinar ideas existentes de forma novedosa",
+      "De copiar"
+     ],
+     "c": "c",
+     "e": "Por eso importa tener un repertorio rico.",
+     "t": "inference"
+    },
+    {
+     "q": "¿Qué demuestran las investigaciones sobre los equipos?",
+     "o": [
+      "Que los que generan más ideas, incluso malas, producen las mejores",
+      "Que hay que evitar los errores",
+      "Que trabajar solo es mejor",
+      "Que menos ideas es mejor"
+     ],
+     "c": "b",
+     "e": "Es una conclusión de los estudios.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué efecto tiene un ambiente donde se castiga el error?",
+     "o": [
+      "Limita la exploración",
+      "Mejora la calidad",
+      "Reduce los conflictos",
+      "Aumenta la creatividad"
+     ],
+     "c": "a",
+     "e": "El orador lo dice claramente.",
+     "t": "inference"
+    },
+    {
+     "q": "¿Cuándo aparecen muchas soluciones?",
+     "o": [
+      "Durante las reuniones",
+      "Frente a la pantalla",
+      "Mientras se pasea o se duerme",
+      "En la oficina"
+     ],
+     "c": "c",
+     "e": "La mente trabaja sin presión.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué matiza sobre la inspiración?",
+     "o": [
+      "Que llega sola",
+      "Que suele seguir a un período de trabajo intenso",
+      "Que no existe",
+      "Que es inútil"
+     ],
+     "c": "b",
+     "e": "El orador corrige la idea de la inspiración espontánea.",
+     "t": "attitude"
+    },
+    {
+     "q": "¿Cuál es la conclusión del orador?",
+     "o": [
+      "No hace falta ser un genio, sino cultivar hábitos que favorezcan el pensamiento original",
+      "Solo los genios crean",
+      "La creatividad no se puede enseñar",
+      "Hay que descansar siempre"
+     ],
+     "c": "a",
+     "e": "Cierra con una idea optimista.",
+     "t": "main_idea"
+    }
+   ]
+  }
+ ]
+}

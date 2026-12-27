@@ -1,0 +1,502 @@
+{
+ "groups": [
+  {
+   "key": "l1",
+   "title": "Tarea 1: Diálogos breves (A1)",
+   "passage": "Diálogo 1. Hombre: ¿Cómo te llamas? Mujer: Me llamo Carmen. Hombre: ¿De dónde eres? Mujer: Soy de Sevilla.\nDiálogo 2. Mujer: ¿Qué hora es? Hombre: Son las cinco y media. Mujer: Gracias. Tengo clase a las seis.\nDiálogo 3. Hombre: Quiero un café y un bocadillo de jamón. Camarera: Son cuatro euros con cincuenta.\nDiálogo 4. Mujer: ¿Dónde está la farmacia? Hombre: Está al lado del supermercado, a la derecha.\nDiálogo 5. Hombre: ¿Qué haces el sábado? Mujer: Voy al cine con mi hermano. Hombre: ¿A qué hora? Mujer: A las ocho.",
+   "qs": [
+    {
+     "q": "Diálogo 1: ¿De dónde es Carmen?",
+     "o": [
+      "De Sevilla",
+      "De Madrid",
+      "De Valencia",
+      "De Bilbao"
+     ],
+     "c": "a",
+     "e": "Carmen dice que es de Sevilla.",
+     "t": "detail"
+    },
+    {
+     "q": "Diálogo 2: ¿A qué hora tiene clase la mujer?",
+     "o": [
+      "A las cinco",
+      "A las cinco y media",
+      "A las seis",
+      "A las siete"
+     ],
+     "c": "c",
+     "e": "Ella tiene clase a las seis.",
+     "t": "detail"
+    },
+    {
+     "q": "Diálogo 3: ¿Cuánto cuesta el pedido?",
+     "o": [
+      "Tres euros",
+      "Cuatro euros con cincuenta",
+      "Cinco euros",
+      "Diez euros"
+     ],
+     "c": "b",
+     "e": "La camarera indica cuatro euros con cincuenta.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Diálogo 4: ¿Dónde está la farmacia?",
+     "o": [
+      "Al lado del supermercado",
+      "Detrás del banco",
+      "Frente al parque",
+      "En la esquina"
+     ],
+     "c": "a",
+     "e": "Está al lado del supermercado, a la derecha.",
+     "t": "detail"
+    },
+    {
+     "q": "Diálogo 5: ¿Con quién va la mujer al cine?",
+     "o": [
+      "Con un amigo",
+      "Con su madre",
+      "Con su hermano",
+      "Sola"
+     ],
+     "c": "c",
+     "e": "Va al cine con su hermano a las ocho.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "Tarea 2: Conversación sobre una cena (A2)",
+   "passage": "Sofía: Hola, Miguel. ¿Qué tal si cenamos juntos el viernes?\nMiguel: Me encantaría, pero el viernes tengo que trabajar hasta las nueve. ¿Podemos cenar el sábado?\nSofía: El sábado voy a visitar a mis abuelos. Vuelvo por la noche, sobre las diez.\nMiguel: Entonces, ¿qué te parece el domingo? Podemos ir al restaurante italiano que abrieron cerca de mi casa.\nSofía: ¡Qué buena idea! Dicen que la pasta es riquísima. ¿Reservo yo?\nMiguel: No te preocupes, reservo yo. ¿A las ocho?\nSofía: Perfecto. Nos vemos allí.",
+   "qs": [
+    {
+     "q": "¿Por qué Miguel no puede cenar el viernes?",
+     "o": [
+      "Está enfermo",
+      "Tiene que trabajar hasta las nueve",
+      "Viaja",
+      "Tiene examen"
+     ],
+     "c": "b",
+     "e": "Miguel dice que trabaja hasta las nueve.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Qué hace Sofía el sábado?",
+     "o": [
+      "Visita a sus abuelos",
+      "Va al cine",
+      "Trabaja",
+      "Estudia"
+     ],
+     "c": "a",
+     "e": "El sábado va a ver a sus abuelos.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Qué día cenan finalmente?",
+     "o": [
+      "El viernes",
+      "El sábado",
+      "El domingo",
+      "El lunes"
+     ],
+     "c": "c",
+     "e": "Acuerdan cenar el domingo.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Qué tipo de restaurante eligen?",
+     "o": [
+      "Chino",
+      "Italiano",
+      "Español",
+      "Mexicano"
+     ],
+     "c": "b",
+     "e": "Eligen un restaurante italiano.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Quién reserva la mesa?",
+     "o": [
+      "Miguel",
+      "Sofía",
+      "Los abuelos",
+      "Nadie"
+     ],
+     "c": "a",
+     "e": "Miguel dice que reserva él.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l3",
+   "title": "Tarea 3: Entrevista a una deportista (B1)",
+   "passage": "Periodista: Hoy está con nosotros Laura Ibáñez, campeona de natación. Laura, ¿cuándo empezaste a nadar?\nLaura: A los seis años. Mi madre me apuntó a clases porque yo tenía miedo al agua. Con el tiempo, me encantó.\nPeriodista: ¿Cuántas horas entrenas al día?\nLaura: Unas cinco, divididas en dos sesiones: una por la mañana, antes de ir a la universidad, y otra por la tarde.\nPeriodista: ¿Es difícil compaginar deporte y estudios?\nLaura: Mucho. Tengo que organizarme muy bien y a veces renuncio a salir con mis amigos. Pero me compensa.\nPeriodista: ¿Qué es lo más duro de las competiciones?\nLaura: La presión. Los nervios antes de una final son enormes, aunque he aprendido a controlarlos con ejercicios de respiración.\nPeriodista: ¿Qué planes tienes para el futuro?\nLaura: Quiero participar en los próximos Juegos Olímpicos y, cuando acabe mi carrera deportiva, ser entrenadora de niños.",
+   "qs": [
+    {
+     "q": "¿A qué edad empezó a nadar Laura?",
+     "o": [
+      "A los tres años",
+      "A los seis años",
+      "A los diez años",
+      "A los quince años"
+     ],
+     "c": "b",
+     "e": "Empezó con seis años por consejo de su madre.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "¿Por qué la apuntó su madre a clases?",
+     "o": [
+      "Porque tenía miedo al agua",
+      "Porque era campeona",
+      "Porque le gustaba",
+      "Por dinero"
+     ],
+     "c": "a",
+     "e": "Laura tenía miedo al agua de pequeña.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Cuántas horas entrena al día?",
+     "o": [
+      "Dos",
+      "Tres",
+      "Unas cinco",
+      "Diez"
+     ],
+     "c": "c",
+     "e": "Entrena unas cinco horas al día.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "¿A qué renuncia a veces?",
+     "o": [
+      "A estudiar",
+      "A salir con sus amigos",
+      "A dormir",
+      "A entrenar"
+     ],
+     "c": "b",
+     "e": "Para organizarse a veces no sale con amigos.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Cómo controla los nervios?",
+     "o": [
+      "Con música",
+      "Con medicamentos",
+      "Con ejercicios de respiración",
+      "Con deporte extra"
+     ],
+     "c": "c",
+     "e": "Lo ha aprendido con ejercicios de respiración.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Qué quiere hacer en el futuro?",
+     "o": [
+      "Participar en los Juegos Olímpicos y ser entrenadora de niños",
+      "Dejar la natación",
+      "Viajar",
+      "Abrir un negocio"
+     ],
+     "c": "a",
+     "e": "Menciona ambos objetivos.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l4",
+   "title": "Tarea 4: Programa de radio sobre hábitos digitales (B2)",
+   "passage": "Locutora: Buenas tardes. Hoy hablamos sobre el uso del teléfono móvil. Según un estudio reciente, los españoles revisamos el móvil una media de cincuenta y ocho veces al día, y más de un tercio lo hace nada más despertarse. Los psicólogos advierten de que esta costumbre puede aumentar la ansiedad y dificultar la concentración.\nInvitado: Es cierto. El problema no es el móvil en sí, sino la forma en que lo usamos. Muchas aplicaciones están diseñadas para captar nuestra atención con notificaciones constantes, lo que nos genera una sensación de urgencia.\nLocutora: ¿Qué podemos hacer?\nInvitado: Primero, desactivar las notificaciones que no son esenciales. Segundo, establecer momentos sin pantalla, por ejemplo, durante las comidas. Y tercero, no llevar el móvil al dormitorio. Quienes lo hacen reportan que duermen mejor en pocas semanas.\nLocutora: ¿Y los niños?\nInvitado: Es fundamental dar ejemplo. Si ven a los padres pendientes del teléfono, difícilmente aceptarán límites. Lo ideal es acordar juntos normas claras y razonables.",
+   "qs": [
+    {
+     "q": "¿Cuántas veces al día revisan el móvil los españoles?",
+     "o": [
+      "Cincuenta y ocho de media",
+      "Diez",
+      "Cien",
+      "Cinco"
+     ],
+     "c": "a",
+     "e": "El estudio da esa cifra media.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "¿Qué proporción lo revisa al despertarse?",
+     "o": [
+      "Casi nadie",
+      "Más de un tercio",
+      "La mitad",
+      "Un diez por ciento"
+     ],
+     "c": "b",
+     "e": "Más de un tercio mira el móvil al despertar.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Qué advierten los psicólogos?",
+     "o": [
+      "Que mejora la memoria",
+      "Que no tiene efectos",
+      "Que puede aumentar la ansiedad y dificultar la concentración",
+      "Que da energía"
+     ],
+     "c": "c",
+     "e": "Advierten de efectos negativos.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Qué diseño tienen muchas aplicaciones?",
+     "o": [
+      "Captan la atención con notificaciones constantes",
+      "Son aburridas",
+      "Son lentas",
+      "Son gratuitas"
+     ],
+     "c": "a",
+     "e": "Generan una sensación de urgencia.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Qué recomienda el invitado respecto al dormitorio?",
+     "o": [
+      "Llevar dos móviles",
+      "No llevar el móvil",
+      "Usar el móvil de noche",
+      "Cargarlo bajo la almohada"
+     ],
+     "c": "b",
+     "e": "Quienes lo dejan fuera duermen mejor.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Qué es fundamental con los niños?",
+     "o": [
+      "Prohibir el móvil",
+      "Darles uno",
+      "Dar ejemplo y acordar normas claras",
+      "Ignorar el tema"
+     ],
+     "c": "c",
+     "e": "Si ven a los padres pendientes, no aceptan límites.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l5",
+   "title": "Tarea 5: Presentación sobre el reciclaje (B2)",
+   "passage": "Buenos días a todos. Mi charla de hoy trata sobre el reciclaje de plásticos. Cada español genera al año unos treinta y cuatro kilos de residuos plásticos de envases, y menos de la mitad se recicla de forma efectiva. Muchas personas creen que, con tirar el envase al contenedor amarillo, el problema está resuelto, pero no siempre es así.\nEl primer obstáculo es la contaminación de los envases: si un yogur todavía tiene restos, puede estropear toda una partida. Por eso conviene enjuagar los envases antes de depositarlos. El segundo es la variedad de materiales: existen decenas de tipos de plástico, y algunos no son reciclables con las tecnologías actuales.\n¿Qué podemos hacer? La mejor opción es reducir. Comprar a granel, usar bolsas reutilizables y evitar productos con envases innecesarios. En segundo lugar, reutilizar: un frasco de cristal puede servir para guardar alimentos durante años. Y solo después, reciclar.\nPara terminar, quiero destacar el papel de las empresas. Algunas ya están diseñando envases con un único material, más fáciles de reciclar. Sin embargo, el cambio será lento si los consumidores no lo exigen. Gracias por su atención.",
+   "qs": [
+    {
+     "q": "¿Cuántos kilos de envases plásticos genera cada español al año?",
+     "o": [
+      "Unos treinta y cuatro",
+      "Unos tres",
+      "Unos cien",
+      "Unos mil"
+     ],
+     "c": "a",
+     "e": "La cifra mencionada es de treinta y cuatro kilos.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "¿Qué proporción se recicla efectivamente?",
+     "o": [
+      "Casi todo",
+      "Menos de la mitad",
+      "Todo",
+      "Un noventa por ciento"
+     ],
+     "c": "b",
+     "e": "El hablante dice que menos de la mitad.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Qué puede ocurrir con un yogur con restos?",
+     "o": [
+      "Se recicla mejor",
+      "No pasa nada",
+      "Puede estropear toda una partida",
+      "Se compra más"
+     ],
+     "c": "c",
+     "e": "La contaminación afecta al lote entero.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Cuál es la mejor opción según el hablante?",
+     "o": [
+      "Reducir el consumo de plástico",
+      "Reciclar todo",
+      "Quemar los envases",
+      "Tirarlos"
+     ],
+     "c": "a",
+     "e": "Dice que la mejor opción es reducir.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Para qué puede servir un frasco de cristal?",
+     "o": [
+      "Para venderlo",
+      "Para guardar alimentos durante años",
+      "Para jugar",
+      "Para tirarlo"
+     ],
+     "c": "b",
+     "e": "Reutilizar es la segunda opción.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Qué están haciendo algunas empresas?",
+     "o": [
+      "Subir precios",
+      "Cerrar fábricas",
+      "Diseñar envases con un único material",
+      "Eliminar productos"
+     ],
+     "c": "c",
+     "e": "Así será más fácil reciclarlos.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Cuándo será lento el cambio?",
+     "o": [
+      "Si los consumidores no lo exigen",
+      "Si hay más contenedores",
+      "Si baja el precio",
+      "Si hay menos plástico"
+     ],
+     "c": "a",
+     "e": "Lo dice en su conclusión.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Cuál es la idea principal de la presentación?",
+     "o": [
+      "Reciclar es suficiente",
+      "Conviene reducir y reutilizar antes de reciclar",
+      "El plástico no contamina",
+      "Los contenedores son inútiles"
+     ],
+     "c": "b",
+     "e": "Presenta reducir, reutilizar y reciclar en orden.",
+     "t": "main_idea"
+    }
+   ]
+  },
+  {
+   "key": "l6",
+   "title": "Tarea 6: Conferencia sobre la ciudad y la naturaleza (C1)",
+   "passage": "Buenas tardes. Voy a plantear una pregunta que ha ocupado a urbanistas durante décadas: ¿pueden las ciudades ser verdaderamente sostenibles? Durante el siglo veinte, el crecimiento urbano se concibió como una expansión continua, con barrios cada vez más dispersos y dependientes del automóvil. Hoy sabemos que ese modelo es insostenible tanto en términos ambientales como sociales.\nFrente a él, ha surgido el concepto de ciudad compacta, en la que los servicios básicos se encuentran a una distancia razonable a pie. Los defensores de este modelo señalan que reduce las emisiones, fomenta la vida comunitaria y permite aprovechar mejor las infraestructuras. Sin embargo, tiene detractores, que advierten de que la densidad excesiva puede encarecer la vivienda y deteriorar la calidad de vida si no se acompaña de espacios verdes suficientes.\nEs aquí donde interviene la llamada infraestructura verde: parques, tejados vegetales y corredores ecológicos que no solo embellecen, sino que regulan la temperatura, absorben agua de lluvia y favorecen la biodiversidad. Los estudios demuestran que los barrios con más arbolado tienen temperaturas hasta cinco grados inferiores en verano.\nAhora bien, los beneficios no se reparten de manera uniforme. A menudo, las zonas verdes se concentran en barrios acomodados, lo que genera una forma de desigualdad ambiental. Por ello, cualquier estrategia seria debe garantizar un acceso equitativo. En definitiva, la sostenibilidad urbana no es una cuestión meramente técnica, sino también política y social.",
+   "qs": [
+    {
+     "q": "¿Cómo se concibió el crecimiento urbano durante el siglo veinte?",
+     "o": [
+      "Como una concentración",
+      "Como una expansión continua dependiente del automóvil",
+      "Como un retorno al campo",
+      "Como un modelo comunitario"
+     ],
+     "c": "b",
+     "e": "El orador describe barrios dispersos y dependientes del coche.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué caracteriza a la ciudad compacta?",
+     "o": [
+      "Los servicios básicos están a una distancia razonable a pie",
+      "Hay más autopistas",
+      "Hay pocos edificios",
+      "No hay parques"
+     ],
+     "c": "a",
+     "e": "Es el modelo de servicios cercanos.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué ventajas señalan sus defensores?",
+     "o": [
+      "Más tráfico",
+      "Más ruido",
+      "Menos emisiones, vida comunitaria y mejor aprovechamiento de infraestructuras",
+      "Menos servicios"
+     ],
+     "c": "c",
+     "e": "Enumera tres beneficios principales.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué advierten sus detractores?",
+     "o": [
+      "Que la densidad excesiva puede encarecer la vivienda y deteriorar la calidad de vida",
+      "Que hay poca gente",
+      "Que es barato",
+      "Que es poco denso"
+     ],
+     "c": "a",
+     "e": "La crítica se centra en el exceso de densidad.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué es la infraestructura verde?",
+     "o": [
+      "Edificios altos",
+      "Parques, tejados vegetales y corredores ecológicos",
+      "Carreteras",
+      "Fábricas"
+     ],
+     "c": "b",
+     "e": "El orador la define con esos ejemplos.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Cuánto más frescos pueden estar los barrios con más arbolado?",
+     "o": [
+      "Un grado",
+      "Hasta diez grados",
+      "Hasta cinco grados",
+      "No hay diferencia"
+     ],
+     "c": "c",
+     "e": "Los estudios hablan de cinco grados menos.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "¿Qué problema plantea la distribución de las zonas verdes?",
+     "o": [
+      "Que se concentran en barrios acomodados, generando desigualdad ambiental",
+      "Que son escasas en todos los barrios",
+      "Que son demasiado grandes",
+      "Que cuestan poco"
+     ],
+     "c": "a",
+     "e": "Se habla de desigualdad ambiental.",
+     "t": "inference"
+    },
+    {
+     "q": "¿Cuál es la conclusión del orador?",
+     "o": [
+      "La sostenibilidad es solo técnica",
+      "La sostenibilidad urbana es también una cuestión política y social",
+      "Las ciudades son insostenibles siempre",
+      "Las ciudades compactas son malas"
+     ],
+     "c": "b",
+     "e": "Lo afirma en la frase final.",
+     "t": "main_idea"
+    }
+   ]
+  }
+ ]
+}

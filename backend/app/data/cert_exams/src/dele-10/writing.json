@@ -1,0 +1,32 @@
+{
+ "tasks": [
+  {
+   "prompt": "Tarea 1. Usted ha asistido a una conferencia en otra ciudad y quiere agradecer a los organizadores y hacerles algunas sugerencias. Escriba una carta formal. En la carta: agradezca la invitación y valore lo que más le gustó; señale dos aspectos que podrían mejorar; proponga una idea para la próxima edición. Número de palabras: entre 150 y 180.",
+   "data": null,
+   "min_words": 150,
+   "minutes": 40,
+   "rubric": [
+    "Utiliza un registro formal adecuado",
+    "Cumple los tres puntos: agradecimiento y valoración, aspectos a mejorar y propuesta",
+    "Organiza el texto con párrafos y conectores",
+    "Usa vocabulario y estructuras variadas del nivel B2",
+    "Respeta la extensión pedida"
+   ],
+   "model": "Estimados organizadores:\n\nLes escribo para agradecerles la invitación a la conferencia internacional sobre educación celebrada la semana pasada en Valencia. Fue una experiencia muy enriquecedora y me gustaron especialmente los talleres prácticos, donde pude intercambiar ideas con profesionales de otros países.\n\nCon el ánimo de contribuir a mejorar futuras ediciones, me permito señalar dos aspectos. En primer lugar, el programa sufrió varios retrasos, lo que obligó a acortar algunas ponencias. En segundo lugar, las instrucciones para llegar a la sede no eran del todo claras, y varios asistentes se perdieron.\n\nAsimismo, sugeriría que, el próximo año, se ofrecieran sesiones por internet para quienes no puedan desplazarse, de modo que más personas puedan participar y aprovechar los contenidos.\n\nEstoy convencida de que estas pequeñas mejoras harían que un evento ya muy valioso resultara todavía más acogedor y eficaz para todos los participantes. Reitero mi agradecimiento por el trabajo realizado y espero poder asistir de nuevo en la próxima edición.\n\nReciban un cordial saludo,\nElif Aydın"
+  },
+  {
+   "prompt": "Tarea 2. Elija UNA de las dos opciones. Opción A: Una revista pregunta si los trabajos de casa deberían repartirse por igual entre todos los miembros de la familia. Escriba un texto con su opinión. Opción B: Escriba un artículo para el periódico de su universidad sobre qué ventajas tiene estudiar en el extranjero. Número de palabras: entre 150 y 180.",
+   "data": null,
+   "min_words": 150,
+   "minutes": 40,
+   "rubric": [
+    "Desarrolla con claridad la opción elegida",
+    "Incluye argumentos o ejemplos concretos",
+    "Organiza el texto en introducción, desarrollo y cierre",
+    "Emplea conectores y estructuras variadas",
+    "Mantiene un registro adecuado y respeta la extensión"
+   ],
+   "model": "Estudiar en el extranjero: una experiencia que merece la pena\n\nCada vez más estudiantes deciden pasar un semestre o un año en otro país. Desde mi experiencia, creo que las ventajas son muchas y van más allá de lo académico.\n\nEn primer lugar, vivir en el extranjero permite mejorar de forma notable un idioma, porque hay que utilizarlo a diario en situaciones reales, desde pedir un café hasta participar en un debate en clase. Además, se conocen otras formas de enseñar y de estudiar, lo que amplía la visión de la propia carrera.\n\nEn segundo lugar, esta experiencia fomenta la autonomía y la madurez. Hay que organizarse, resolver problemas sin ayuda de la familia y adaptarse a costumbres distintas. También se hacen amistades de todo el mundo, que pueden durar toda la vida.\n\nPor último, los empleadores valoran positivamente este tipo de experiencias, pues demuestran iniciativa y capacidad de adaptación.\n\nEs cierto que supone un esfuerzo económico, pero existen becas que lo facilitan. En definitiva, recomiendo a todos que no dejen pasar esta oportunidad."
+  }
+ ]
+}

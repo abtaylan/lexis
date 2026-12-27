@@ -47,3 +47,8 @@ IELTS 1-10 TAMAM (ielts-1..10.json). Siradaki: TOEFL 1.
 - TestDaF Mock 1–10 hazır (okuma 30, dinleme 30, yazma 1 görev; her biri 61 madde). Profil `cert_profiles.py`, build ayarları `build_cert_mock.py`, ön yüz bağlantıları (web/mobil CERT_LANG, ExamFlow hasMock) eklendi.
 - Yükleme bekliyor: `testdaf-1.json … testdaf-10.json`.
 - Kalan sınavlar (her biri 10 deneme): DELE, SIELE, DELF, TCF, CELI, CILS, JLPT, HSK, TOPIK, NT2, CAPLE, CELPE-Bras, TORFL, Arapça.
+
+## DELE B2 tamamlandı (27 Aralık 2026)
+- DELE B2 Mock 1–10 hazır (her biri 68 madde: okuma 36, dinleme 30, yazma 2 görev). Yükleme bekliyor.
+- Ön yüz: CERT_LANG (web+mobil) ve hasMock (ExamFlow, ExamFlowScreen) içine `dele` eklendi.
+- Kalan: SIELE, DELF, TCF, CELI, CILS, JLPT, HSK, TOPIK, NT2, CAPLE, CELPE-Bras, TORFL, Arapça.

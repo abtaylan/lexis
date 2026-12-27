@@ -1,0 +1,464 @@
+{
+ "groups": [
+  {
+   "key": "r1",
+   "title": "Tarea 1: El auge de las energías renovables en España",
+   "passage": "España es uno de los países europeos con mayor potencial para las energías renovables gracias a sus horas de sol y a sus costas ventosas. En los últimos años, la energía solar y la eólica han crecido de forma notable, hasta el punto de que más de la mitad de la electricidad que se consumió el año pasado procedía de fuentes renovables. En días especialmente soleados o ventosos, ese porcentaje ha llegado a superar el setenta por ciento.\nEste avance tiene ventajas claras. Reduce la dependencia de los combustibles fósiles importados, disminuye las emisiones de gases de efecto invernadero y ha creado miles de empleos, sobre todo en zonas rurales donde se instalan los parques. Además, muchos particulares han instalado placas solares en sus tejados para ahorrar en la factura.\nNo obstante, el desarrollo plantea desafíos. Las renovables dependen del clima, por lo que es necesario disponer de sistemas de almacenamiento, como baterías o centrales hidráulicas de bombeo, para garantizar el suministro cuando no hay sol ni viento. Por otro lado, algunos proyectos han generado oposición local por su impacto en el paisaje y en la biodiversidad. Los expertos insisten en que la transición energética debe ser rápida, pero también planificada y respetuosa con el territorio.",
+   "qs": [
+    {
+     "q": "¿Por qué tiene España gran potencial renovable?",
+     "o": [
+      "Por su población",
+      "Por sus horas de sol y sus costas ventosas",
+      "Por sus ríos",
+      "Por sus montañas"
+     ],
+     "c": "b",
+     "e": "El texto cita el sol y el viento como ventajas.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué porcentaje de la electricidad procedía de renovables el año pasado?",
+     "o": [
+      "Menos de un diez por ciento",
+      "Un cien por cien",
+      "Más de la mitad",
+      "Un tercio"
+     ],
+     "c": "c",
+     "e": "Se afirma que más de la mitad fue renovable.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "¿Cuánto llega a superar ese porcentaje en días soleados o ventosos?",
+     "o": [
+      "El setenta por ciento",
+      "El diez por ciento",
+      "El cien por cien",
+      "El treinta por ciento"
+     ],
+     "c": "a",
+     "e": "En días especiales supera el setenta por ciento.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "¿Qué ventaja tiene este avance?",
+     "o": [
+      "Más contaminación",
+      "Reduce la dependencia de combustibles fósiles importados",
+      "Sube el precio",
+      "Reduce el empleo"
+     ],
+     "c": "b",
+     "e": "Disminuye la dependencia energética del exterior.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Dónde se han creado empleos sobre todo?",
+     "o": [
+      "En las grandes ciudades",
+      "En el extranjero",
+      "En zonas rurales donde se instalan los parques",
+      "En las costas"
+     ],
+     "c": "c",
+     "e": "Los parques se ubican sobre todo en zonas rurales.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué han hecho muchos particulares?",
+     "o": [
+      "Instalar placas solares en sus tejados",
+      "Comprar coches eléctricos",
+      "Vender su casa",
+      "Dejar la luz"
+     ],
+     "c": "a",
+     "e": "Lo hacen para ahorrar en la factura.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Por qué se necesitan sistemas de almacenamiento?",
+     "o": [
+      "Para vender energía",
+      "Porque las renovables dependen del clima",
+      "Para ahorrar dinero",
+      "Para decorar"
+     ],
+     "c": "b",
+     "e": "Garantizan suministro cuando no hay sol ni viento.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué ha generado oposición local?",
+     "o": [
+      "El precio de la luz",
+      "Los apagones",
+      "El impacto de algunos proyectos en el paisaje y la biodiversidad",
+      "La falta de empleo"
+     ],
+     "c": "c",
+     "e": "Algunos proyectos preocupan por su impacto ambiental.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Cuál es la idea principal del texto?",
+     "o": [
+      "Las renovables avanzan en España, con ventajas y desafíos",
+      "Las renovables no funcionan",
+      "España no tiene sol",
+      "Los combustibles fósiles son mejores"
+     ],
+     "c": "a",
+     "e": "El texto resume crecimiento, beneficios y retos.",
+     "t": "main_idea"
+    }
+   ]
+  },
+  {
+   "key": "r2",
+   "title": "Tarea 2: Cuatro opiniones sobre la vida en una gran ciudad",
+   "passage": "SILVIA: Nací en Madrid y no me imagino viviendo en otro sitio. Me encanta tener todo a mano: cines, museos, restaurantes, transporte. Eso sí, el alquiler es carísimo y a veces el ruido me agota.\nMANUEL: Me mudé a un pueblo hace dos años y no me arrepiento. Respiro aire limpio, mis hijos juegan en la calle y conozco a todos los vecinos. Lo único que echo de menos es la oferta cultural.\nIRENE: Para mí lo mejor de la ciudad es la diversidad. Conoces gente de todo el mundo y puedes encontrar trabajo en casi cualquier sector. Pero me estresan las prisas de la gente.\nFERNANDO: Vivo en las afueras de una gran ciudad y trabajo en el centro. Disfruto de la tranquilidad en casa y de la actividad del centro durante el día. Para mí, es lo mejor de ambos mundos.",
+   "qs": [
+    {
+     "q": "¿Quién se queja del precio del alquiler?",
+     "o": [
+      "Silvia",
+      "Manuel",
+      "Irene",
+      "Fernando"
+     ],
+     "c": "a",
+     "e": "Silvia dice que el alquiler es carísimo.",
+     "t": "matching_info"
+    },
+    {
+     "q": "¿Quién se mudó a un pueblo?",
+     "o": [
+      "Silvia",
+      "Manuel",
+      "Irene",
+      "Fernando"
+     ],
+     "c": "b",
+     "e": "Manuel se mudó a un pueblo hace dos años.",
+     "t": "matching_info"
+    },
+    {
+     "q": "¿Quién valora la diversidad de personas?",
+     "o": [
+      "Silvia",
+      "Manuel",
+      "Irene",
+      "Fernando"
+     ],
+     "c": "c",
+     "e": "Irene destaca la diversidad de la ciudad.",
+     "t": "matching_info"
+    },
+    {
+     "q": "¿Quién combina la tranquilidad del barrio con la actividad del centro?",
+     "o": [
+      "Silvia",
+      "Manuel",
+      "Irene",
+      "Fernando"
+     ],
+     "c": "d",
+     "e": "Fernando vive en las afueras y trabaja en el centro.",
+     "t": "matching_info"
+    },
+    {
+     "q": "¿Quién echa de menos la oferta cultural?",
+     "o": [
+      "Silvia",
+      "Manuel",
+      "Irene",
+      "Fernando"
+     ],
+     "c": "b",
+     "e": "Manuel extraña la cultura de la ciudad.",
+     "t": "matching_info"
+    },
+    {
+     "q": "¿Quién valora tener cines y museos cerca?",
+     "o": [
+      "Silvia",
+      "Manuel",
+      "Irene",
+      "Fernando"
+     ],
+     "c": "a",
+     "e": "Silvia disfruta de tener todo a mano.",
+     "t": "matching_info"
+    },
+    {
+     "q": "¿Quién se estresa por las prisas de la gente?",
+     "o": [
+      "Silvia",
+      "Manuel",
+      "Irene",
+      "Fernando"
+     ],
+     "c": "c",
+     "e": "Irene dice que las prisas la estresan.",
+     "t": "matching_info"
+    },
+    {
+     "q": "¿Quién dice que sus hijos pueden jugar en la calle?",
+     "o": [
+      "Silvia",
+      "Manuel",
+      "Irene",
+      "Fernando"
+     ],
+     "c": "b",
+     "e": "Manuel menciona que sus hijos juegan en la calle.",
+     "t": "matching_info"
+    },
+    {
+     "q": "¿Quién nació en la ciudad en la que vive?",
+     "o": [
+      "Silvia",
+      "Manuel",
+      "Irene",
+      "Fernando"
+     ],
+     "c": "a",
+     "e": "Silvia nació en Madrid y sigue allí.",
+     "t": "matching_info"
+    }
+   ]
+  },
+  {
+   "key": "r3",
+   "title": "Tarea 3: Opinión – El trabajo y la felicidad",
+   "passage": "Pasamos gran parte de nuestra vida trabajando, y sin embargo muchas personas confiesan que su empleo no les hace felices. Frente a la idea clásica de que el trabajo es un mal necesario, cada vez más voces defienden que debería dar sentido a nuestra existencia. Yo creo que ambas posturas son extremas.\nEs cierto que un trabajo que nos apasiona resulta gratificante, y que sentirse útil mejora el bienestar. Sin embargo, esperar que el empleo satisfaga todas nuestras necesidades puede generar frustración. No todos los puestos pueden ser vocacionales, y exigirlo a cualquier precio puede llevarnos al agotamiento, a trabajar sin límites por una pasión que no siempre está bien remunerada.\nDesde mi punto de vista, lo importante es encontrar un equilibrio. Un buen trabajo es aquel que nos permite vivir dignamente, nos trata con respeto y nos deja tiempo para lo que de verdad importa: la familia, los amigos, las aficiones. La felicidad se construye con muchos elementos, y el trabajo es solo uno de ellos.\nPor eso, más que buscar el empleo perfecto, creo que conviene valorar las condiciones: sueldo justo, horarios razonables, buen ambiente y posibilidad de aprender. Y cuando eso no sea posible, hay que tener el valor de buscar alternativas.",
+   "qs": [
+    {
+     "q": "¿Qué confiesan muchas personas?",
+     "o": [
+      "Que su empleo no les hace felices",
+      "Que aman su trabajo",
+      "Que no trabajan",
+      "Que ganan mucho"
+     ],
+     "c": "a",
+     "e": "El texto lo dice en la primera frase.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué piensa el autor de las dos posturas sobre el trabajo?",
+     "o": [
+      "Que son correctas",
+      "Que ambas son extremas",
+      "Que una es perfecta",
+      "Que son iguales"
+     ],
+     "c": "b",
+     "e": "El autor las califica de extremas.",
+     "t": "attitude"
+    },
+    {
+     "q": "¿Qué riesgo tiene esperar que el trabajo lo satisfaga todo?",
+     "o": [
+      "Ganar poco",
+      "Cansarse menos",
+      "Generar frustración",
+      "Ser feliz"
+     ],
+     "c": "c",
+     "e": "Puede provocar frustración y agotamiento.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué problema plantea exigir un trabajo vocacional a cualquier precio?",
+     "o": [
+      "Puede llevar al agotamiento y a trabajar sin límites",
+      "Ganar más dinero",
+      "Encontrar amigos",
+      "Tener más tiempo"
+     ],
+     "c": "a",
+     "e": "El texto lo advierte con claridad.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué es un buen trabajo según el autor?",
+     "o": [
+      "El más famoso",
+      "El que permite vivir dignamente, trata con respeto y deja tiempo libre",
+      "El mejor pagado",
+      "El más fácil"
+     ],
+     "c": "b",
+     "e": "Describe condiciones de dignidad y equilibrio.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué elementos considera parte de la felicidad?",
+     "o": [
+      "Solo el dinero",
+      "Solo el trabajo",
+      "La familia, los amigos y las aficiones, además del empleo",
+      "Solo la salud"
+     ],
+     "c": "c",
+     "e": "El trabajo es solo un elemento de la felicidad.",
+     "t": "inference"
+    },
+    {
+     "q": "¿Qué condiciones sugiere valorar?",
+     "o": [
+      "Sueldo justo, horarios razonables, buen ambiente y posibilidad de aprender",
+      "Solo el sueldo",
+      "Solo el horario",
+      "Solo la vocación"
+     ],
+     "c": "a",
+     "e": "Enumera varias condiciones concretas.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "En el texto, «gratificante» significa...",
+     "o": [
+      "Aburrido",
+      "Que produce satisfacción",
+      "Difícil",
+      "Caro"
+     ],
+     "c": "b",
+     "e": "Gratificante es lo que da satisfacción.",
+     "t": "vocab_in_context"
+    },
+    {
+     "q": "¿Cuál es el propósito del texto?",
+     "o": [
+      "Anunciar ofertas de empleo",
+      "Contar una biografía",
+      "Defender una postura equilibrada sobre el trabajo",
+      "Criticar a los jefes"
+     ],
+     "c": "c",
+     "e": "El autor argumenta a favor del equilibrio.",
+     "t": "author_purpose"
+    }
+   ]
+  },
+  {
+   "key": "r4",
+   "title": "Tarea 4: Reportaje – Los idiomas en peligro",
+   "passage": "Se estima que en el mundo se hablan unas siete mil lenguas, pero casi la mitad está en peligro de desaparecer. Los especialistas calculan que, por término medio, se extingue una lengua cada dos semanas. En muchos casos, el idioma deja de transmitirse a los niños, que aprenden la lengua dominante en la escuela y en los medios de comunicación, y poco a poco los hablantes mayores se quedan sin con quién conversar.\nCuando muere una lengua, no solo desaparecen palabras. Con ella se pierde una forma de ver el mundo, además de conocimientos acumulados durante siglos sobre plantas medicinales, ecosistemas o tradiciones orales. Por eso, lingüistas y comunidades indígenas trabajan juntos para documentar y revitalizar estas lenguas.\nEntre las iniciativas de éxito destaca el caso del maorí en Nueva Zelanda, que se enseña en escuelas e incluso tiene su propia cadena de televisión. En México, existen programas para enseñar lenguas indígenas a los niños, y las nuevas tecnologías ofrecen herramientas como diccionarios digitales, aplicaciones y grabaciones de los últimos hablantes. Los expertos señalan, sin embargo, que la clave está en que las propias comunidades sientan orgullo por su lengua y quieran transmitirla a las nuevas generaciones.",
+   "qs": [
+    {
+     "q": "¿Cuántas lenguas se hablan aproximadamente en el mundo?",
+     "o": [
+      "Setenta",
+      "Unas siete mil",
+      "Un millón",
+      "Cien"
+     ],
+     "c": "b",
+     "e": "Se estima que existen unas siete mil lenguas.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "¿Qué proporción de lenguas está en peligro de desaparecer?",
+     "o": [
+      "Casi la mitad",
+      "Una décima parte",
+      "Ninguna",
+      "Todas"
+     ],
+     "c": "a",
+     "e": "Casi la mitad corre riesgo de extinguirse.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Cada cuánto tiempo se extingue una lengua por término medio?",
+     "o": [
+      "Cada día",
+      "Cada año",
+      "Cada dos semanas",
+      "Cada siglo"
+     ],
+     "c": "c",
+     "e": "Se calcula una extinción cada dos semanas.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "¿Por qué dejan de transmitirse algunas lenguas?",
+     "o": [
+      "Porque son difíciles",
+      "Porque los niños aprenden la lengua dominante",
+      "Porque están prohibidas",
+      "Porque se olvidan"
+     ],
+     "c": "b",
+     "e": "El idioma deja de pasar a las nuevas generaciones.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué se pierde cuando muere una lengua?",
+     "o": [
+      "Solo palabras",
+      "Solo gramática",
+      "Una forma de ver el mundo y conocimientos acumulados",
+      "Libros"
+     ],
+     "c": "c",
+     "e": "El texto habla de saberes y visión del mundo.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué ejemplo de éxito se menciona?",
+     "o": [
+      "El maorí en Nueva Zelanda",
+      "El inglés",
+      "El latín",
+      "El francés"
+     ],
+     "c": "a",
+     "e": "El maorí se enseña en escuelas y tiene su televisión.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué ofrecen las nuevas tecnologías?",
+     "o": [
+      "Traducciones perfectas",
+      "Diccionarios digitales, aplicaciones y grabaciones de los últimos hablantes",
+      "Dinero",
+      "Escuelas"
+     ],
+     "c": "b",
+     "e": "El texto menciona varias herramientas digitales.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Cuál es la clave según los expertos?",
+     "o": [
+      "Prohibir otras lenguas",
+      "El dinero",
+      "Que las comunidades sientan orgullo y quieran transmitir su lengua",
+      "La tecnología"
+     ],
+     "c": "c",
+     "e": "El orgullo de la comunidad es esencial.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Cuál es la idea principal del texto?",
+     "o": [
+      "Muchas lenguas están en peligro y se trabaja para revitalizarlas",
+      "Todas las lenguas son iguales",
+      "Las lenguas no cambian",
+      "Los idiomas son fáciles de aprender"
+     ],
+     "c": "a",
+     "e": "El texto presenta el problema y las soluciones.",
+     "t": "main_idea"
+    }
+   ]
+  }
+ ]
+}

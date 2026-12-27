@@ -1,0 +1,2225 @@
+{
+ "exam_type": "siele",
+ "lang": "es",
+ "field": null,
+ "mock_no": 4,
+ "source": "Lexis ozgun icerik",
+ "questions": [
+  {
+   "position": 1,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "Tarea 1: Textos breves (A1)",
+   "passage": "Texto 1 (cartel en un cine): Hoy película en español con subtítulos. Sesión a las 20:30. Entrada: 7 euros.\nTexto 2 (mensaje): Pedro, no puedo ir al fútbol hoy. Tengo que estudiar. Mañana sí. Un abrazo, Raúl.\nTexto 3 (nota en la oficina): La reunión es el miércoles a las 10:00 en la sala 2. Traer el informe.\nTexto 4 (anuncio): Se busca camarero para fines de semana. Llamar de lunes a viernes por la tarde.\nTexto 5 (cartel en una piscina): Es obligatorio ducharse antes de entrar en el agua.",
+   "question_text": "Texto 1: ¿Cuánto cuesta la entrada del cine?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Siete euros"
+    },
+    {
+     "id": "b",
+     "text": "Veinte euros"
+    },
+    {
+     "id": "c",
+     "text": "Treinta euros"
+    },
+    {
+     "id": "d",
+     "text": "Dos euros"
+    }
+   ],
+   "correct": "a",
+   "explanation": "El cartel indica que la entrada cuesta siete euros.",
+   "topic_tag": "numbers_dates"
+  },
+  {
+   "position": 2,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "Tarea 1: Textos breves (A1)",
+   "passage": "Texto 1 (cartel en un cine): Hoy película en español con subtítulos. Sesión a las 20:30. Entrada: 7 euros.\nTexto 2 (mensaje): Pedro, no puedo ir al fútbol hoy. Tengo que estudiar. Mañana sí. Un abrazo, Raúl.\nTexto 3 (nota en la oficina): La reunión es el miércoles a las 10:00 en la sala 2. Traer el informe.\nTexto 4 (anuncio): Se busca camarero para fines de semana. Llamar de lunes a viernes por la tarde.\nTexto 5 (cartel en una piscina): Es obligatorio ducharse antes de entrar en el agua.",
+   "question_text": "Texto 2: ¿Por qué no puede ir Raúl al fútbol?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Tiene que estudiar"
+    },
+    {
+     "id": "b",
+     "text": "Está enfermo"
+    },
+    {
+     "id": "c",
+     "text": "Está de viaje"
+    },
+    {
+     "id": "d",
+     "text": "No le gusta"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Raúl explica que tiene que estudiar hoy.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 3,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "Tarea 1: Textos breves (A1)",
+   "passage": "Texto 1 (cartel en un cine): Hoy película en español con subtítulos. Sesión a las 20:30. Entrada: 7 euros.\nTexto 2 (mensaje): Pedro, no puedo ir al fútbol hoy. Tengo que estudiar. Mañana sí. Un abrazo, Raúl.\nTexto 3 (nota en la oficina): La reunión es el miércoles a las 10:00 en la sala 2. Traer el informe.\nTexto 4 (anuncio): Se busca camarero para fines de semana. Llamar de lunes a viernes por la tarde.\nTexto 5 (cartel en una piscina): Es obligatorio ducharse antes de entrar en el agua.",
+   "question_text": "Texto 3: ¿Qué hay que llevar a la reunión?",
+   "options": [
+    {
+     "id": "a",
+     "text": "El móvil"
+    },
+    {
+     "id": "b",
+     "text": "El informe"
+    },
+    {
+     "id": "c",
+     "text": "Un regalo"
+    },
+    {
+     "id": "d",
+     "text": "La comida"
+    }
+   ],
+   "correct": "b",
+   "explanation": "La nota dice «Traer el informe».",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 4,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "Tarea 1: Textos breves (A1)",
+   "passage": "Texto 1 (cartel en un cine): Hoy película en español con subtítulos. Sesión a las 20:30. Entrada: 7 euros.\nTexto 2 (mensaje): Pedro, no puedo ir al fútbol hoy. Tengo que estudiar. Mañana sí. Un abrazo, Raúl.\nTexto 3 (nota en la oficina): La reunión es el miércoles a las 10:00 en la sala 2. Traer el informe.\nTexto 4 (anuncio): Se busca camarero para fines de semana. Llamar de lunes a viernes por la tarde.\nTexto 5 (cartel en una piscina): Es obligatorio ducharse antes de entrar en el agua.",
+   "question_text": "Texto 4: ¿Cuándo hay que trabajar?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Solo por la mañana"
+    },
+    {
+     "id": "b",
+     "text": "Entre semana"
+    },
+    {
+     "id": "c",
+     "text": "Los fines de semana"
+    },
+    {
+     "id": "d",
+     "text": "Todo el mes"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Se busca camarero para sábados y domingos.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 5,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "Tarea 1: Textos breves (A1)",
+   "passage": "Texto 1 (cartel en un cine): Hoy película en español con subtítulos. Sesión a las 20:30. Entrada: 7 euros.\nTexto 2 (mensaje): Pedro, no puedo ir al fútbol hoy. Tengo que estudiar. Mañana sí. Un abrazo, Raúl.\nTexto 3 (nota en la oficina): La reunión es el miércoles a las 10:00 en la sala 2. Traer el informe.\nTexto 4 (anuncio): Se busca camarero para fines de semana. Llamar de lunes a viernes por la tarde.\nTexto 5 (cartel en una piscina): Es obligatorio ducharse antes de entrar en el agua.",
+   "question_text": "Texto 5: ¿Qué es obligatorio?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Llevar gorro"
+    },
+    {
+     "id": "b",
+     "text": "Comer fuera"
+    },
+    {
+     "id": "c",
+     "text": "Pagar antes"
+    },
+    {
+     "id": "d",
+     "text": "Ducharse antes de entrar al agua"
+    }
+   ],
+   "correct": "d",
+   "explanation": "El cartel de la piscina lo exige.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 6,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "Tarea 2: Un blog sobre una excursión (A2)",
+   "passage": "El domingo pasado hicimos una excursión a la sierra de Guadarrama con un grupo de amigos. Quedamos a las siete de la mañana en la estación y fuimos en tren hasta Cercedilla. Desde allí, empezamos a caminar por un sendero que sube entre pinos. El camino era largo, de unos doce kilómetros, y yo me cansé bastante, pero las vistas merecieron la pena.\nA mediodía paramos a comer junto a un arroyo. Cada uno llevó algo: bocadillos, fruta, queso. Mi amiga Lucía llevó una tarta de manzana que estaba deliciosa. Después de comer, descansamos una hora y seguimos hasta un mirador desde donde se veía todo el valle.\nVolvimos a casa en tren a las ocho de la tarde. Llegué muy cansada, pero feliz. Para la próxima vez, quiero llevar unas botas mejores, porque con mis zapatillas me hicieron daño los pies. Si alguien quiere unirse a la próxima excursión, escríbame un comentario.",
+   "question_text": "¿Cómo llegaron a Cercedilla?",
+   "options": [
+    {
+     "id": "a",
+     "text": "En tren"
+    },
+    {
+     "id": "b",
+     "text": "En coche"
+    },
+    {
+     "id": "c",
+     "text": "En autobús"
+    },
+    {
+     "id": "d",
+     "text": "Andando"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Quedaron en la estación y viajaron en tren.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 7,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "Tarea 2: Un blog sobre una excursión (A2)",
+   "passage": "El domingo pasado hicimos una excursión a la sierra de Guadarrama con un grupo de amigos. Quedamos a las siete de la mañana en la estación y fuimos en tren hasta Cercedilla. Desde allí, empezamos a caminar por un sendero que sube entre pinos. El camino era largo, de unos doce kilómetros, y yo me cansé bastante, pero las vistas merecieron la pena.\nA mediodía paramos a comer junto a un arroyo. Cada uno llevó algo: bocadillos, fruta, queso. Mi amiga Lucía llevó una tarta de manzana que estaba deliciosa. Después de comer, descansamos una hora y seguimos hasta un mirador desde donde se veía todo el valle.\nVolvimos a casa en tren a las ocho de la tarde. Llegué muy cansada, pero feliz. Para la próxima vez, quiero llevar unas botas mejores, porque con mis zapatillas me hicieron daño los pies. Si alguien quiere unirse a la próxima excursión, escríbame un comentario.",
+   "question_text": "¿Cuántos kilómetros tenía el camino?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Dos"
+    },
+    {
+     "id": "b",
+     "text": "Cinco"
+    },
+    {
+     "id": "c",
+     "text": "Unos doce"
+    },
+    {
+     "id": "d",
+     "text": "Cincuenta"
+    }
+   ],
+   "correct": "c",
+   "explanation": "El camino era largo, de unos doce kilómetros.",
+   "topic_tag": "numbers_dates"
+  },
+  {
+   "position": 8,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "Tarea 2: Un blog sobre una excursión (A2)",
+   "passage": "El domingo pasado hicimos una excursión a la sierra de Guadarrama con un grupo de amigos. Quedamos a las siete de la mañana en la estación y fuimos en tren hasta Cercedilla. Desde allí, empezamos a caminar por un sendero que sube entre pinos. El camino era largo, de unos doce kilómetros, y yo me cansé bastante, pero las vistas merecieron la pena.\nA mediodía paramos a comer junto a un arroyo. Cada uno llevó algo: bocadillos, fruta, queso. Mi amiga Lucía llevó una tarta de manzana que estaba deliciosa. Después de comer, descansamos una hora y seguimos hasta un mirador desde donde se veía todo el valle.\nVolvimos a casa en tren a las ocho de la tarde. Llegué muy cansada, pero feliz. Para la próxima vez, quiero llevar unas botas mejores, porque con mis zapatillas me hicieron daño los pies. Si alguien quiere unirse a la próxima excursión, escríbame un comentario.",
+   "question_text": "¿Dónde comieron?",
+   "options": [
+    {
+     "id": "a",
+     "text": "En un restaurante"
+    },
+    {
+     "id": "b",
+     "text": "Junto a un arroyo"
+    },
+    {
+     "id": "c",
+     "text": "En el tren"
+    },
+    {
+     "id": "d",
+     "text": "En casa"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Pararon a comer junto a un arroyo.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 9,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "Tarea 2: Un blog sobre una excursión (A2)",
+   "passage": "El domingo pasado hicimos una excursión a la sierra de Guadarrama con un grupo de amigos. Quedamos a las siete de la mañana en la estación y fuimos en tren hasta Cercedilla. Desde allí, empezamos a caminar por un sendero que sube entre pinos. El camino era largo, de unos doce kilómetros, y yo me cansé bastante, pero las vistas merecieron la pena.\nA mediodía paramos a comer junto a un arroyo. Cada uno llevó algo: bocadillos, fruta, queso. Mi amiga Lucía llevó una tarta de manzana que estaba deliciosa. Después de comer, descansamos una hora y seguimos hasta un mirador desde donde se veía todo el valle.\nVolvimos a casa en tren a las ocho de la tarde. Llegué muy cansada, pero feliz. Para la próxima vez, quiero llevar unas botas mejores, porque con mis zapatillas me hicieron daño los pies. Si alguien quiere unirse a la próxima excursión, escríbame un comentario.",
+   "question_text": "¿Qué llevó Lucía?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Un bocadillo"
+    },
+    {
+     "id": "b",
+     "text": "Queso"
+    },
+    {
+     "id": "c",
+     "text": "Una tarta de manzana"
+    },
+    {
+     "id": "d",
+     "text": "Fruta"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Lucía llevó una tarta deliciosa.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 10,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "Tarea 2: Un blog sobre una excursión (A2)",
+   "passage": "El domingo pasado hicimos una excursión a la sierra de Guadarrama con un grupo de amigos. Quedamos a las siete de la mañana en la estación y fuimos en tren hasta Cercedilla. Desde allí, empezamos a caminar por un sendero que sube entre pinos. El camino era largo, de unos doce kilómetros, y yo me cansé bastante, pero las vistas merecieron la pena.\nA mediodía paramos a comer junto a un arroyo. Cada uno llevó algo: bocadillos, fruta, queso. Mi amiga Lucía llevó una tarta de manzana que estaba deliciosa. Después de comer, descansamos una hora y seguimos hasta un mirador desde donde se veía todo el valle.\nVolvimos a casa en tren a las ocho de la tarde. Llegué muy cansada, pero feliz. Para la próxima vez, quiero llevar unas botas mejores, porque con mis zapatillas me hicieron daño los pies. Si alguien quiere unirse a la próxima excursión, escríbame un comentario.",
+   "question_text": "¿Qué quiere cambiar la autora para la próxima vez?",
+   "options": [
+    {
+     "id": "a",
+     "text": "La hora"
+    },
+    {
+     "id": "b",
+     "text": "El lugar"
+    },
+    {
+     "id": "c",
+     "text": "Sus amigos"
+    },
+    {
+     "id": "d",
+     "text": "Su calzado"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Sus zapatillas le hicieron daño en los pies.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 11,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "Tarea 3: Tres textos sobre mudarse al extranjero (B1)",
+   "passage": "TEXTO A: Me mudé a Alemania hace tres años por trabajo. Al principio fue duro porque no hablaba el idioma, pero ahora estoy encantado. Lo que más valoro es la puntualidad y la organización. Eso sí, echo de menos la comida de mi país y las reuniones largas con amigos.\nTEXTO B: Yo me fui a Irlanda para estudiar inglés y decidí quedarme. Trabajo en un hotel y comparto piso con otros tres jóvenes. Es una experiencia muy enriquecedora, pero el clima me deprime a veces y el alquiler es carísimo.\nTEXTO C: Llevo diez años en Canadá. Vine con mi familia buscando una vida más tranquila y mejores oportunidades para mis hijos. La educación es excelente y la gente es muy amable. Lo más difícil son los inviernos, que son larguísimos y muy fríos.",
+   "question_text": "¿Quién valora la puntualidad?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Texto A"
+    },
+    {
+     "id": "b",
+     "text": "Texto B"
+    },
+    {
+     "id": "c",
+     "text": "Texto C"
+    }
+   ],
+   "correct": "a",
+   "explanation": "El texto A menciona la puntualidad y la organización.",
+   "topic_tag": "matching_info"
+  },
+  {
+   "position": 12,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "Tarea 3: Tres textos sobre mudarse al extranjero (B1)",
+   "passage": "TEXTO A: Me mudé a Alemania hace tres años por trabajo. Al principio fue duro porque no hablaba el idioma, pero ahora estoy encantado. Lo que más valoro es la puntualidad y la organización. Eso sí, echo de menos la comida de mi país y las reuniones largas con amigos.\nTEXTO B: Yo me fui a Irlanda para estudiar inglés y decidí quedarme. Trabajo en un hotel y comparto piso con otros tres jóvenes. Es una experiencia muy enriquecedora, pero el clima me deprime a veces y el alquiler es carísimo.\nTEXTO C: Llevo diez años en Canadá. Vine con mi familia buscando una vida más tranquila y mejores oportunidades para mis hijos. La educación es excelente y la gente es muy amable. Lo más difícil son los inviernos, que son larguísimos y muy fríos.",
+   "question_text": "¿Quién se queja del precio del alquiler?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Texto A"
+    },
+    {
+     "id": "b",
+     "text": "Texto B"
+    },
+    {
+     "id": "c",
+     "text": "Texto C"
+    }
+   ],
+   "correct": "b",
+   "explanation": "El texto B dice que el alquiler es carísimo.",
+   "topic_tag": "matching_info"
+  },
+  {
+   "position": 13,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "Tarea 3: Tres textos sobre mudarse al extranjero (B1)",
+   "passage": "TEXTO A: Me mudé a Alemania hace tres años por trabajo. Al principio fue duro porque no hablaba el idioma, pero ahora estoy encantado. Lo que más valoro es la puntualidad y la organización. Eso sí, echo de menos la comida de mi país y las reuniones largas con amigos.\nTEXTO B: Yo me fui a Irlanda para estudiar inglés y decidí quedarme. Trabajo en un hotel y comparto piso con otros tres jóvenes. Es una experiencia muy enriquecedora, pero el clima me deprime a veces y el alquiler es carísimo.\nTEXTO C: Llevo diez años en Canadá. Vine con mi familia buscando una vida más tranquila y mejores oportunidades para mis hijos. La educación es excelente y la gente es muy amable. Lo más difícil son los inviernos, que son larguísimos y muy fríos.",
+   "question_text": "¿Quién emigró con su familia?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Texto A"
+    },
+    {
+     "id": "b",
+     "text": "Texto B"
+    },
+    {
+     "id": "c",
+     "text": "Texto C"
+    }
+   ],
+   "correct": "c",
+   "explanation": "El texto C vino con su familia.",
+   "topic_tag": "matching_info"
+  },
+  {
+   "position": 14,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "Tarea 3: Tres textos sobre mudarse al extranjero (B1)",
+   "passage": "TEXTO A: Me mudé a Alemania hace tres años por trabajo. Al principio fue duro porque no hablaba el idioma, pero ahora estoy encantado. Lo que más valoro es la puntualidad y la organización. Eso sí, echo de menos la comida de mi país y las reuniones largas con amigos.\nTEXTO B: Yo me fui a Irlanda para estudiar inglés y decidí quedarme. Trabajo en un hotel y comparto piso con otros tres jóvenes. Es una experiencia muy enriquecedora, pero el clima me deprime a veces y el alquiler es carísimo.\nTEXTO C: Llevo diez años en Canadá. Vine con mi familia buscando una vida más tranquila y mejores oportunidades para mis hijos. La educación es excelente y la gente es muy amable. Lo más difícil son los inviernos, que son larguísimos y muy fríos.",
+   "question_text": "¿Quién echa de menos la comida de su país?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Texto A"
+    },
+    {
+     "id": "b",
+     "text": "Texto B"
+    },
+    {
+     "id": "c",
+     "text": "Texto C"
+    }
+   ],
+   "correct": "a",
+   "explanation": "El texto A extraña la comida de su tierra.",
+   "topic_tag": "matching_info"
+  },
+  {
+   "position": 15,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "Tarea 3: Tres textos sobre mudarse al extranjero (B1)",
+   "passage": "TEXTO A: Me mudé a Alemania hace tres años por trabajo. Al principio fue duro porque no hablaba el idioma, pero ahora estoy encantado. Lo que más valoro es la puntualidad y la organización. Eso sí, echo de menos la comida de mi país y las reuniones largas con amigos.\nTEXTO B: Yo me fui a Irlanda para estudiar inglés y decidí quedarme. Trabajo en un hotel y comparto piso con otros tres jóvenes. Es una experiencia muy enriquecedora, pero el clima me deprime a veces y el alquiler es carísimo.\nTEXTO C: Llevo diez años en Canadá. Vine con mi familia buscando una vida más tranquila y mejores oportunidades para mis hijos. La educación es excelente y la gente es muy amable. Lo más difícil son los inviernos, que son larguísimos y muy fríos.",
+   "question_text": "¿Quién fue a otro país para estudiar un idioma?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Texto A"
+    },
+    {
+     "id": "b",
+     "text": "Texto B"
+    },
+    {
+     "id": "c",
+     "text": "Texto C"
+    }
+   ],
+   "correct": "b",
+   "explanation": "El texto B se fue a estudiar inglés.",
+   "topic_tag": "matching_info"
+  },
+  {
+   "position": 16,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "Tarea 3: Tres textos sobre mudarse al extranjero (B1)",
+   "passage": "TEXTO A: Me mudé a Alemania hace tres años por trabajo. Al principio fue duro porque no hablaba el idioma, pero ahora estoy encantado. Lo que más valoro es la puntualidad y la organización. Eso sí, echo de menos la comida de mi país y las reuniones largas con amigos.\nTEXTO B: Yo me fui a Irlanda para estudiar inglés y decidí quedarme. Trabajo en un hotel y comparto piso con otros tres jóvenes. Es una experiencia muy enriquecedora, pero el clima me deprime a veces y el alquiler es carísimo.\nTEXTO C: Llevo diez años en Canadá. Vine con mi familia buscando una vida más tranquila y mejores oportunidades para mis hijos. La educación es excelente y la gente es muy amable. Lo más difícil son los inviernos, que son larguísimos y muy fríos.",
+   "question_text": "¿Quién habla de inviernos muy fríos?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Texto A"
+    },
+    {
+     "id": "b",
+     "text": "Texto B"
+    },
+    {
+     "id": "c",
+     "text": "Texto C"
+    }
+   ],
+   "correct": "c",
+   "explanation": "El texto C se queja de los inviernos largos.",
+   "topic_tag": "matching_info"
+  },
+  {
+   "position": 17,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "Tarea 3: Tres textos sobre mudarse al extranjero (B1)",
+   "passage": "TEXTO A: Me mudé a Alemania hace tres años por trabajo. Al principio fue duro porque no hablaba el idioma, pero ahora estoy encantado. Lo que más valoro es la puntualidad y la organización. Eso sí, echo de menos la comida de mi país y las reuniones largas con amigos.\nTEXTO B: Yo me fui a Irlanda para estudiar inglés y decidí quedarme. Trabajo en un hotel y comparto piso con otros tres jóvenes. Es una experiencia muy enriquecedora, pero el clima me deprime a veces y el alquiler es carísimo.\nTEXTO C: Llevo diez años en Canadá. Vine con mi familia buscando una vida más tranquila y mejores oportunidades para mis hijos. La educación es excelente y la gente es muy amable. Lo más difícil son los inviernos, que son larguísimos y muy fríos.",
+   "question_text": "¿Quién comparte piso con otros jóvenes?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Texto A"
+    },
+    {
+     "id": "b",
+     "text": "Texto B"
+    },
+    {
+     "id": "c",
+     "text": "Texto C"
+    }
+   ],
+   "correct": "b",
+   "explanation": "El texto B vive con tres personas más.",
+   "topic_tag": "matching_info"
+  },
+  {
+   "position": 18,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "Tarea 3: Tres textos sobre mudarse al extranjero (B1)",
+   "passage": "TEXTO A: Me mudé a Alemania hace tres años por trabajo. Al principio fue duro porque no hablaba el idioma, pero ahora estoy encantado. Lo que más valoro es la puntualidad y la organización. Eso sí, echo de menos la comida de mi país y las reuniones largas con amigos.\nTEXTO B: Yo me fui a Irlanda para estudiar inglés y decidí quedarme. Trabajo en un hotel y comparto piso con otros tres jóvenes. Es una experiencia muy enriquecedora, pero el clima me deprime a veces y el alquiler es carísimo.\nTEXTO C: Llevo diez años en Canadá. Vine con mi familia buscando una vida más tranquila y mejores oportunidades para mis hijos. La educación es excelente y la gente es muy amable. Lo más difícil son los inviernos, que son larguísimos y muy fríos.",
+   "question_text": "¿Quién se mudó por razones laborales?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Texto A"
+    },
+    {
+     "id": "b",
+     "text": "Texto B"
+    },
+    {
+     "id": "c",
+     "text": "Texto C"
+    }
+   ],
+   "correct": "a",
+   "explanation": "El texto A se mudó por trabajo.",
+   "topic_tag": "matching_info"
+  },
+  {
+   "position": 19,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "Tarea 4: Un artículo sobre la lectura en pantalla (B2)",
+   "passage": "Cada vez leemos más en pantallas: móviles, tabletas y ordenadores han sustituido en buena medida al papel. Sin embargo, la investigación sobre cómo afecta esto a la comprensión lectora arroja resultados matizados. Algunos estudios sugieren que, ante textos largos y complejos, la comprensión en papel es ligeramente superior, quizá porque la lectura en pantalla tiende a ser más superficial y rápida.\nLos expertos señalan varias razones. Por un lado, los dispositivos nos distraen con notificaciones y enlaces. Por otro, es más difícil formarse un mapa mental del texto, ya que en el papel percibimos físicamente en qué parte del libro estamos. Por último, solemos asociar la pantalla con el ocio y la lectura rápida, mientras que el papel invita a una atención más pausada.\nEso no significa que haya que rechazar lo digital. La lectura en pantalla permite aumentar el tamaño de la letra, buscar palabras y llevar cientos de libros en un solo dispositivo. Los especialistas recomiendan elegir el soporte según el tipo de texto: pantalla para consultas breves, papel para estudiar o leer con profundidad. Lo importante es ser consciente de cómo leemos.",
+   "question_text": "¿Qué sugieren algunos estudios sobre la comprensión de textos largos?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Que es ligeramente superior en papel"
+    },
+    {
+     "id": "b",
+     "text": "Que es mejor en pantalla"
+    },
+    {
+     "id": "c",
+     "text": "Que es igual"
+    },
+    {
+     "id": "d",
+     "text": "Que no se puede medir"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Los estudios mencionan una ventaja pequeña del papel.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 20,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "Tarea 4: Un artículo sobre la lectura en pantalla (B2)",
+   "passage": "Cada vez leemos más en pantallas: móviles, tabletas y ordenadores han sustituido en buena medida al papel. Sin embargo, la investigación sobre cómo afecta esto a la comprensión lectora arroja resultados matizados. Algunos estudios sugieren que, ante textos largos y complejos, la comprensión en papel es ligeramente superior, quizá porque la lectura en pantalla tiende a ser más superficial y rápida.\nLos expertos señalan varias razones. Por un lado, los dispositivos nos distraen con notificaciones y enlaces. Por otro, es más difícil formarse un mapa mental del texto, ya que en el papel percibimos físicamente en qué parte del libro estamos. Por último, solemos asociar la pantalla con el ocio y la lectura rápida, mientras que el papel invita a una atención más pausada.\nEso no significa que haya que rechazar lo digital. La lectura en pantalla permite aumentar el tamaño de la letra, buscar palabras y llevar cientos de libros en un solo dispositivo. Los especialistas recomiendan elegir el soporte según el tipo de texto: pantalla para consultas breves, papel para estudiar o leer con profundidad. Lo importante es ser consciente de cómo leemos.",
+   "question_text": "¿Cómo tiende a ser la lectura en pantalla?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Más profunda"
+    },
+    {
+     "id": "b",
+     "text": "Más superficial y rápida"
+    },
+    {
+     "id": "c",
+     "text": "Más lenta"
+    },
+    {
+     "id": "d",
+     "text": "Más cara"
+    }
+   ],
+   "correct": "b",
+   "explanation": "El texto atribuye esto a la costumbre y el medio.",
+   "topic_tag": "inference"
+  },
+  {
+   "position": 21,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "Tarea 4: Un artículo sobre la lectura en pantalla (B2)",
+   "passage": "Cada vez leemos más en pantallas: móviles, tabletas y ordenadores han sustituido en buena medida al papel. Sin embargo, la investigación sobre cómo afecta esto a la comprensión lectora arroja resultados matizados. Algunos estudios sugieren que, ante textos largos y complejos, la comprensión en papel es ligeramente superior, quizá porque la lectura en pantalla tiende a ser más superficial y rápida.\nLos expertos señalan varias razones. Por un lado, los dispositivos nos distraen con notificaciones y enlaces. Por otro, es más difícil formarse un mapa mental del texto, ya que en el papel percibimos físicamente en qué parte del libro estamos. Por último, solemos asociar la pantalla con el ocio y la lectura rápida, mientras que el papel invita a una atención más pausada.\nEso no significa que haya que rechazar lo digital. La lectura en pantalla permite aumentar el tamaño de la letra, buscar palabras y llevar cientos de libros en un solo dispositivo. Los especialistas recomiendan elegir el soporte según el tipo de texto: pantalla para consultas breves, papel para estudiar o leer con profundidad. Lo importante es ser consciente de cómo leemos.",
+   "question_text": "¿Qué distrae en los dispositivos?",
+   "options": [
+    {
+     "id": "a",
+     "text": "El silencio"
+    },
+    {
+     "id": "b",
+     "text": "La luz"
+    },
+    {
+     "id": "c",
+     "text": "Las notificaciones y los enlaces"
+    },
+    {
+     "id": "d",
+     "text": "Los libros"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Se mencionan notificaciones y enlaces.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 22,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "Tarea 4: Un artículo sobre la lectura en pantalla (B2)",
+   "passage": "Cada vez leemos más en pantallas: móviles, tabletas y ordenadores han sustituido en buena medida al papel. Sin embargo, la investigación sobre cómo afecta esto a la comprensión lectora arroja resultados matizados. Algunos estudios sugieren que, ante textos largos y complejos, la comprensión en papel es ligeramente superior, quizá porque la lectura en pantalla tiende a ser más superficial y rápida.\nLos expertos señalan varias razones. Por un lado, los dispositivos nos distraen con notificaciones y enlaces. Por otro, es más difícil formarse un mapa mental del texto, ya que en el papel percibimos físicamente en qué parte del libro estamos. Por último, solemos asociar la pantalla con el ocio y la lectura rápida, mientras que el papel invita a una atención más pausada.\nEso no significa que haya que rechazar lo digital. La lectura en pantalla permite aumentar el tamaño de la letra, buscar palabras y llevar cientos de libros en un solo dispositivo. Los especialistas recomiendan elegir el soporte según el tipo de texto: pantalla para consultas breves, papel para estudiar o leer con profundidad. Lo importante es ser consciente de cómo leemos.",
+   "question_text": "¿Qué ventaja tiene el papel para formarse un mapa mental?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Es más bonito"
+    },
+    {
+     "id": "b",
+     "text": "Pesa más"
+    },
+    {
+     "id": "c",
+     "text": "Es más barato"
+    },
+    {
+     "id": "d",
+     "text": "Se percibe físicamente en qué parte del libro estamos"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Es una razón señalada por los expertos.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 23,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "Tarea 4: Un artículo sobre la lectura en pantalla (B2)",
+   "passage": "Cada vez leemos más en pantallas: móviles, tabletas y ordenadores han sustituido en buena medida al papel. Sin embargo, la investigación sobre cómo afecta esto a la comprensión lectora arroja resultados matizados. Algunos estudios sugieren que, ante textos largos y complejos, la comprensión en papel es ligeramente superior, quizá porque la lectura en pantalla tiende a ser más superficial y rápida.\nLos expertos señalan varias razones. Por un lado, los dispositivos nos distraen con notificaciones y enlaces. Por otro, es más difícil formarse un mapa mental del texto, ya que en el papel percibimos físicamente en qué parte del libro estamos. Por último, solemos asociar la pantalla con el ocio y la lectura rápida, mientras que el papel invita a una atención más pausada.\nEso no significa que haya que rechazar lo digital. La lectura en pantalla permite aumentar el tamaño de la letra, buscar palabras y llevar cientos de libros en un solo dispositivo. Los especialistas recomiendan elegir el soporte según el tipo de texto: pantalla para consultas breves, papel para estudiar o leer con profundidad. Lo importante es ser consciente de cómo leemos.",
+   "question_text": "¿Qué ventajas tiene la pantalla?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Aumentar la letra, buscar palabras y llevar muchos libros"
+    },
+    {
+     "id": "b",
+     "text": "Más olor"
+    },
+    {
+     "id": "c",
+     "text": "Menos luz"
+    },
+    {
+     "id": "d",
+     "text": "Menos peso solamente"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Se enumeran tres ventajas.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 24,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "Tarea 4: Un artículo sobre la lectura en pantalla (B2)",
+   "passage": "Cada vez leemos más en pantallas: móviles, tabletas y ordenadores han sustituido en buena medida al papel. Sin embargo, la investigación sobre cómo afecta esto a la comprensión lectora arroja resultados matizados. Algunos estudios sugieren que, ante textos largos y complejos, la comprensión en papel es ligeramente superior, quizá porque la lectura en pantalla tiende a ser más superficial y rápida.\nLos expertos señalan varias razones. Por un lado, los dispositivos nos distraen con notificaciones y enlaces. Por otro, es más difícil formarse un mapa mental del texto, ya que en el papel percibimos físicamente en qué parte del libro estamos. Por último, solemos asociar la pantalla con el ocio y la lectura rápida, mientras que el papel invita a una atención más pausada.\nEso no significa que haya que rechazar lo digital. La lectura en pantalla permite aumentar el tamaño de la letra, buscar palabras y llevar cientos de libros en un solo dispositivo. Los especialistas recomiendan elegir el soporte según el tipo de texto: pantalla para consultas breves, papel para estudiar o leer con profundidad. Lo importante es ser consciente de cómo leemos.",
+   "question_text": "¿Qué recomiendan los especialistas?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Dejar el papel"
+    },
+    {
+     "id": "b",
+     "text": "Elegir el soporte según el tipo de texto"
+    },
+    {
+     "id": "c",
+     "text": "Dejar la pantalla"
+    },
+    {
+     "id": "d",
+     "text": "Leer menos"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Pantalla para consultas, papel para profundizar.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 25,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "Tarea 4: Un artículo sobre la lectura en pantalla (B2)",
+   "passage": "Cada vez leemos más en pantallas: móviles, tabletas y ordenadores han sustituido en buena medida al papel. Sin embargo, la investigación sobre cómo afecta esto a la comprensión lectora arroja resultados matizados. Algunos estudios sugieren que, ante textos largos y complejos, la comprensión en papel es ligeramente superior, quizá porque la lectura en pantalla tiende a ser más superficial y rápida.\nLos expertos señalan varias razones. Por un lado, los dispositivos nos distraen con notificaciones y enlaces. Por otro, es más difícil formarse un mapa mental del texto, ya que en el papel percibimos físicamente en qué parte del libro estamos. Por último, solemos asociar la pantalla con el ocio y la lectura rápida, mientras que el papel invita a una atención más pausada.\nEso no significa que haya que rechazar lo digital. La lectura en pantalla permite aumentar el tamaño de la letra, buscar palabras y llevar cientos de libros en un solo dispositivo. Los especialistas recomiendan elegir el soporte según el tipo de texto: pantalla para consultas breves, papel para estudiar o leer con profundidad. Lo importante es ser consciente de cómo leemos.",
+   "question_text": "¿Qué significa «matizados»?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Muy negativos"
+    },
+    {
+     "id": "b",
+     "text": "Muy claros"
+    },
+    {
+     "id": "c",
+     "text": "Con distintos aspectos, no tajantes"
+    },
+    {
+     "id": "d",
+     "text": "Muy positivos"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Matizado es lo que no es absoluto.",
+   "topic_tag": "vocab_in_context"
+  },
+  {
+   "position": 26,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "Tarea 4: Un artículo sobre la lectura en pantalla (B2)",
+   "passage": "Cada vez leemos más en pantallas: móviles, tabletas y ordenadores han sustituido en buena medida al papel. Sin embargo, la investigación sobre cómo afecta esto a la comprensión lectora arroja resultados matizados. Algunos estudios sugieren que, ante textos largos y complejos, la comprensión en papel es ligeramente superior, quizá porque la lectura en pantalla tiende a ser más superficial y rápida.\nLos expertos señalan varias razones. Por un lado, los dispositivos nos distraen con notificaciones y enlaces. Por otro, es más difícil formarse un mapa mental del texto, ya que en el papel percibimos físicamente en qué parte del libro estamos. Por último, solemos asociar la pantalla con el ocio y la lectura rápida, mientras que el papel invita a una atención más pausada.\nEso no significa que haya que rechazar lo digital. La lectura en pantalla permite aumentar el tamaño de la letra, buscar palabras y llevar cientos de libros en un solo dispositivo. Los especialistas recomiendan elegir el soporte según el tipo de texto: pantalla para consultas breves, papel para estudiar o leer con profundidad. Lo importante es ser consciente de cómo leemos.",
+   "question_text": "¿Cuál es la idea principal del texto?",
+   "options": [
+    {
+     "id": "a",
+     "text": "El papel es mejor siempre"
+    },
+    {
+     "id": "b",
+     "text": "Nadie lee"
+    },
+    {
+     "id": "c",
+     "text": "La pantalla es mejor siempre"
+    },
+    {
+     "id": "d",
+     "text": "El soporte influye en cómo leemos y conviene elegirlo con criterio"
+    }
+   ],
+   "correct": "d",
+   "explanation": "El texto aporta una visión equilibrada.",
+   "topic_tag": "main_idea"
+  },
+  {
+   "position": 27,
+   "category": "reading",
+   "group": "r5",
+   "group_title": "Tarea 5: Un ensayo sobre la ciudad y el tiempo (C1)",
+   "passage": "Una de las paradojas de la vida contemporánea es que, cuanto más tiempo ahorramos gracias a la tecnología, más escaso nos parece. Los electrodomésticos, el correo electrónico y los medios de transporte han reducido de forma extraordinaria el tiempo que dedicamos a tareas que antes ocupaban jornadas enteras. Sin embargo, la sensación generalizada es de prisa permanente. Los sociólogos han denominado a este fenómeno «aceleración social».\nSe han propuesto varias explicaciones. La primera es que las expectativas crecen más rápido que los recursos: si podemos hacer más cosas en menos tiempo, tendemos a querer hacer aún más. La segunda apunta a la lógica competitiva de la economía actual, que premia la rapidez y penaliza la pausa. Y la tercera sugiere que la fragmentación de la atención, provocada por la multiplicación de estímulos, nos hace percibir cada minuto como un recurso escaso, aunque objetivamente dispongamos de tiempo libre.\nFrente a esta dinámica, han surgido movimientos que reivindican la lentitud, desde la cocina tranquila hasta las ciudades que promueven el ritmo pausado. No se trata de renunciar al progreso, sino de recuperar el control sobre el propio tiempo. Algunos urbanistas, por ejemplo, defienden las ciudades de proximidad, donde los desplazamientos son cortos y la vida cotidiana se desarrolla a escala humana.\nEl reto no es solo individual. Mientras las estructuras laborales y económicas sigan exigiendo disponibilidad constante, los esfuerzos personales por desacelerar tendrán un alcance limitado. Quizá la verdadera cuestión sea qué sociedad queremos construir con el tiempo que la tecnología nos ha dado.",
+   "question_text": "¿Cuál es la paradoja que describe el texto?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Que ahorramos tiempo pero nos parece más escaso"
+    },
+    {
+     "id": "b",
+     "text": "Que tenemos menos tecnología"
+    },
+    {
+     "id": "c",
+     "text": "Que trabajamos menos"
+    },
+    {
+     "id": "d",
+     "text": "Que no hay prisa"
+    }
+   ],
+   "correct": "a",
+   "explanation": "El texto habla de una prisa permanente pese al ahorro de tiempo.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 28,
+   "category": "reading",
+   "group": "r5",
+   "group_title": "Tarea 5: Un ensayo sobre la ciudad y el tiempo (C1)",
+   "passage": "Una de las paradojas de la vida contemporánea es que, cuanto más tiempo ahorramos gracias a la tecnología, más escaso nos parece. Los electrodomésticos, el correo electrónico y los medios de transporte han reducido de forma extraordinaria el tiempo que dedicamos a tareas que antes ocupaban jornadas enteras. Sin embargo, la sensación generalizada es de prisa permanente. Los sociólogos han denominado a este fenómeno «aceleración social».\nSe han propuesto varias explicaciones. La primera es que las expectativas crecen más rápido que los recursos: si podemos hacer más cosas en menos tiempo, tendemos a querer hacer aún más. La segunda apunta a la lógica competitiva de la economía actual, que premia la rapidez y penaliza la pausa. Y la tercera sugiere que la fragmentación de la atención, provocada por la multiplicación de estímulos, nos hace percibir cada minuto como un recurso escaso, aunque objetivamente dispongamos de tiempo libre.\nFrente a esta dinámica, han surgido movimientos que reivindican la lentitud, desde la cocina tranquila hasta las ciudades que promueven el ritmo pausado. No se trata de renunciar al progreso, sino de recuperar el control sobre el propio tiempo. Algunos urbanistas, por ejemplo, defienden las ciudades de proximidad, donde los desplazamientos son cortos y la vida cotidiana se desarrolla a escala humana.\nEl reto no es solo individual. Mientras las estructuras laborales y económicas sigan exigiendo disponibilidad constante, los esfuerzos personales por desacelerar tendrán un alcance limitado. Quizá la verdadera cuestión sea qué sociedad queremos construir con el tiempo que la tecnología nos ha dado.",
+   "question_text": "¿Qué denominan los sociólogos «aceleración social»?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Un deporte"
+    },
+    {
+     "id": "b",
+     "text": "La sensación generalizada de prisa permanente"
+    },
+    {
+     "id": "c",
+     "text": "Una enfermedad"
+    },
+    {
+     "id": "d",
+     "text": "Un tipo de transporte"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Es el nombre del fenómeno descrito.",
+   "topic_tag": "vocab_in_context"
+  },
+  {
+   "position": 29,
+   "category": "reading",
+   "group": "r5",
+   "group_title": "Tarea 5: Un ensayo sobre la ciudad y el tiempo (C1)",
+   "passage": "Una de las paradojas de la vida contemporánea es que, cuanto más tiempo ahorramos gracias a la tecnología, más escaso nos parece. Los electrodomésticos, el correo electrónico y los medios de transporte han reducido de forma extraordinaria el tiempo que dedicamos a tareas que antes ocupaban jornadas enteras. Sin embargo, la sensación generalizada es de prisa permanente. Los sociólogos han denominado a este fenómeno «aceleración social».\nSe han propuesto varias explicaciones. La primera es que las expectativas crecen más rápido que los recursos: si podemos hacer más cosas en menos tiempo, tendemos a querer hacer aún más. La segunda apunta a la lógica competitiva de la economía actual, que premia la rapidez y penaliza la pausa. Y la tercera sugiere que la fragmentación de la atención, provocada por la multiplicación de estímulos, nos hace percibir cada minuto como un recurso escaso, aunque objetivamente dispongamos de tiempo libre.\nFrente a esta dinámica, han surgido movimientos que reivindican la lentitud, desde la cocina tranquila hasta las ciudades que promueven el ritmo pausado. No se trata de renunciar al progreso, sino de recuperar el control sobre el propio tiempo. Algunos urbanistas, por ejemplo, defienden las ciudades de proximidad, donde los desplazamientos son cortos y la vida cotidiana se desarrolla a escala humana.\nEl reto no es solo individual. Mientras las estructuras laborales y económicas sigan exigiendo disponibilidad constante, los esfuerzos personales por desacelerar tendrán un alcance limitado. Quizá la verdadera cuestión sea qué sociedad queremos construir con el tiempo que la tecnología nos ha dado.",
+   "question_text": "¿Cuál es la primera explicación del fenómeno?",
+   "options": [
+    {
+     "id": "a",
+     "text": "La economía"
+    },
+    {
+     "id": "b",
+     "text": "La atención"
+    },
+    {
+     "id": "c",
+     "text": "Las expectativas crecen más rápido que los recursos"
+    },
+    {
+     "id": "d",
+     "text": "Los horarios"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Lo explica con un ejemplo de querer hacer más.",
+   "topic_tag": "inference"
+  },
+  {
+   "position": 30,
+   "category": "reading",
+   "group": "r5",
+   "group_title": "Tarea 5: Un ensayo sobre la ciudad y el tiempo (C1)",
+   "passage": "Una de las paradojas de la vida contemporánea es que, cuanto más tiempo ahorramos gracias a la tecnología, más escaso nos parece. Los electrodomésticos, el correo electrónico y los medios de transporte han reducido de forma extraordinaria el tiempo que dedicamos a tareas que antes ocupaban jornadas enteras. Sin embargo, la sensación generalizada es de prisa permanente. Los sociólogos han denominado a este fenómeno «aceleración social».\nSe han propuesto varias explicaciones. La primera es que las expectativas crecen más rápido que los recursos: si podemos hacer más cosas en menos tiempo, tendemos a querer hacer aún más. La segunda apunta a la lógica competitiva de la economía actual, que premia la rapidez y penaliza la pausa. Y la tercera sugiere que la fragmentación de la atención, provocada por la multiplicación de estímulos, nos hace percibir cada minuto como un recurso escaso, aunque objetivamente dispongamos de tiempo libre.\nFrente a esta dinámica, han surgido movimientos que reivindican la lentitud, desde la cocina tranquila hasta las ciudades que promueven el ritmo pausado. No se trata de renunciar al progreso, sino de recuperar el control sobre el propio tiempo. Algunos urbanistas, por ejemplo, defienden las ciudades de proximidad, donde los desplazamientos son cortos y la vida cotidiana se desarrolla a escala humana.\nEl reto no es solo individual. Mientras las estructuras laborales y económicas sigan exigiendo disponibilidad constante, los esfuerzos personales por desacelerar tendrán un alcance limitado. Quizá la verdadera cuestión sea qué sociedad queremos construir con el tiempo que la tecnología nos ha dado.",
+   "question_text": "¿Qué premia la lógica competitiva de la economía actual?",
+   "options": [
+    {
+     "id": "a",
+     "text": "La pausa"
+    },
+    {
+     "id": "b",
+     "text": "El descanso"
+    },
+    {
+     "id": "c",
+     "text": "La calma"
+    },
+    {
+     "id": "d",
+     "text": "La rapidez"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Se premia la rapidez y se penaliza la pausa.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 31,
+   "category": "reading",
+   "group": "r5",
+   "group_title": "Tarea 5: Un ensayo sobre la ciudad y el tiempo (C1)",
+   "passage": "Una de las paradojas de la vida contemporánea es que, cuanto más tiempo ahorramos gracias a la tecnología, más escaso nos parece. Los electrodomésticos, el correo electrónico y los medios de transporte han reducido de forma extraordinaria el tiempo que dedicamos a tareas que antes ocupaban jornadas enteras. Sin embargo, la sensación generalizada es de prisa permanente. Los sociólogos han denominado a este fenómeno «aceleración social».\nSe han propuesto varias explicaciones. La primera es que las expectativas crecen más rápido que los recursos: si podemos hacer más cosas en menos tiempo, tendemos a querer hacer aún más. La segunda apunta a la lógica competitiva de la economía actual, que premia la rapidez y penaliza la pausa. Y la tercera sugiere que la fragmentación de la atención, provocada por la multiplicación de estímulos, nos hace percibir cada minuto como un recurso escaso, aunque objetivamente dispongamos de tiempo libre.\nFrente a esta dinámica, han surgido movimientos que reivindican la lentitud, desde la cocina tranquila hasta las ciudades que promueven el ritmo pausado. No se trata de renunciar al progreso, sino de recuperar el control sobre el propio tiempo. Algunos urbanistas, por ejemplo, defienden las ciudades de proximidad, donde los desplazamientos son cortos y la vida cotidiana se desarrolla a escala humana.\nEl reto no es solo individual. Mientras las estructuras laborales y económicas sigan exigiendo disponibilidad constante, los esfuerzos personales por desacelerar tendrán un alcance limitado. Quizá la verdadera cuestión sea qué sociedad queremos construir con el tiempo que la tecnología nos ha dado.",
+   "question_text": "¿Qué efecto tiene la fragmentación de la atención?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Percibimos cada minuto como un recurso escaso"
+    },
+    {
+     "id": "b",
+     "text": "Tenemos más tiempo"
+    },
+    {
+     "id": "c",
+     "text": "Dormimos mejor"
+    },
+    {
+     "id": "d",
+     "text": "Trabajamos menos"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Es la tercera explicación del texto.",
+   "topic_tag": "inference"
+  },
+  {
+   "position": 32,
+   "category": "reading",
+   "group": "r5",
+   "group_title": "Tarea 5: Un ensayo sobre la ciudad y el tiempo (C1)",
+   "passage": "Una de las paradojas de la vida contemporánea es que, cuanto más tiempo ahorramos gracias a la tecnología, más escaso nos parece. Los electrodomésticos, el correo electrónico y los medios de transporte han reducido de forma extraordinaria el tiempo que dedicamos a tareas que antes ocupaban jornadas enteras. Sin embargo, la sensación generalizada es de prisa permanente. Los sociólogos han denominado a este fenómeno «aceleración social».\nSe han propuesto varias explicaciones. La primera es que las expectativas crecen más rápido que los recursos: si podemos hacer más cosas en menos tiempo, tendemos a querer hacer aún más. La segunda apunta a la lógica competitiva de la economía actual, que premia la rapidez y penaliza la pausa. Y la tercera sugiere que la fragmentación de la atención, provocada por la multiplicación de estímulos, nos hace percibir cada minuto como un recurso escaso, aunque objetivamente dispongamos de tiempo libre.\nFrente a esta dinámica, han surgido movimientos que reivindican la lentitud, desde la cocina tranquila hasta las ciudades que promueven el ritmo pausado. No se trata de renunciar al progreso, sino de recuperar el control sobre el propio tiempo. Algunos urbanistas, por ejemplo, defienden las ciudades de proximidad, donde los desplazamientos son cortos y la vida cotidiana se desarrolla a escala humana.\nEl reto no es solo individual. Mientras las estructuras laborales y económicas sigan exigiendo disponibilidad constante, los esfuerzos personales por desacelerar tendrán un alcance limitado. Quizá la verdadera cuestión sea qué sociedad queremos construir con el tiempo que la tecnología nos ha dado.",
+   "question_text": "¿Qué reivindican algunos movimientos?",
+   "options": [
+    {
+     "id": "a",
+     "text": "La velocidad"
+    },
+    {
+     "id": "b",
+     "text": "La lentitud"
+    },
+    {
+     "id": "c",
+     "text": "El trabajo"
+    },
+    {
+     "id": "d",
+     "text": "El consumo"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Reclaman un ritmo más pausado.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 33,
+   "category": "reading",
+   "group": "r5",
+   "group_title": "Tarea 5: Un ensayo sobre la ciudad y el tiempo (C1)",
+   "passage": "Una de las paradojas de la vida contemporánea es que, cuanto más tiempo ahorramos gracias a la tecnología, más escaso nos parece. Los electrodomésticos, el correo electrónico y los medios de transporte han reducido de forma extraordinaria el tiempo que dedicamos a tareas que antes ocupaban jornadas enteras. Sin embargo, la sensación generalizada es de prisa permanente. Los sociólogos han denominado a este fenómeno «aceleración social».\nSe han propuesto varias explicaciones. La primera es que las expectativas crecen más rápido que los recursos: si podemos hacer más cosas en menos tiempo, tendemos a querer hacer aún más. La segunda apunta a la lógica competitiva de la economía actual, que premia la rapidez y penaliza la pausa. Y la tercera sugiere que la fragmentación de la atención, provocada por la multiplicación de estímulos, nos hace percibir cada minuto como un recurso escaso, aunque objetivamente dispongamos de tiempo libre.\nFrente a esta dinámica, han surgido movimientos que reivindican la lentitud, desde la cocina tranquila hasta las ciudades que promueven el ritmo pausado. No se trata de renunciar al progreso, sino de recuperar el control sobre el propio tiempo. Algunos urbanistas, por ejemplo, defienden las ciudades de proximidad, donde los desplazamientos son cortos y la vida cotidiana se desarrolla a escala humana.\nEl reto no es solo individual. Mientras las estructuras laborales y económicas sigan exigiendo disponibilidad constante, los esfuerzos personales por desacelerar tendrán un alcance limitado. Quizá la verdadera cuestión sea qué sociedad queremos construir con el tiempo que la tecnología nos ha dado.",
+   "question_text": "¿Qué defienden algunos urbanistas?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Ciudades más grandes"
+    },
+    {
+     "id": "b",
+     "text": "Más autopistas"
+    },
+    {
+     "id": "c",
+     "text": "Ciudades de proximidad con desplazamientos cortos"
+    },
+    {
+     "id": "d",
+     "text": "Menos vivienda"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Es una propuesta para vivir a escala humana.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 34,
+   "category": "reading",
+   "group": "r5",
+   "group_title": "Tarea 5: Un ensayo sobre la ciudad y el tiempo (C1)",
+   "passage": "Una de las paradojas de la vida contemporánea es que, cuanto más tiempo ahorramos gracias a la tecnología, más escaso nos parece. Los electrodomésticos, el correo electrónico y los medios de transporte han reducido de forma extraordinaria el tiempo que dedicamos a tareas que antes ocupaban jornadas enteras. Sin embargo, la sensación generalizada es de prisa permanente. Los sociólogos han denominado a este fenómeno «aceleración social».\nSe han propuesto varias explicaciones. La primera es que las expectativas crecen más rápido que los recursos: si podemos hacer más cosas en menos tiempo, tendemos a querer hacer aún más. La segunda apunta a la lógica competitiva de la economía actual, que premia la rapidez y penaliza la pausa. Y la tercera sugiere que la fragmentación de la atención, provocada por la multiplicación de estímulos, nos hace percibir cada minuto como un recurso escaso, aunque objetivamente dispongamos de tiempo libre.\nFrente a esta dinámica, han surgido movimientos que reivindican la lentitud, desde la cocina tranquila hasta las ciudades que promueven el ritmo pausado. No se trata de renunciar al progreso, sino de recuperar el control sobre el propio tiempo. Algunos urbanistas, por ejemplo, defienden las ciudades de proximidad, donde los desplazamientos son cortos y la vida cotidiana se desarrolla a escala humana.\nEl reto no es solo individual. Mientras las estructuras laborales y económicas sigan exigiendo disponibilidad constante, los esfuerzos personales por desacelerar tendrán un alcance limitado. Quizá la verdadera cuestión sea qué sociedad queremos construir con el tiempo que la tecnología nos ha dado.",
+   "question_text": "¿Qué sugiere el autor sobre el esfuerzo individual?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Que no importa"
+    },
+    {
+     "id": "b",
+     "text": "Que basta"
+    },
+    {
+     "id": "c",
+     "text": "Que es inútil"
+    },
+    {
+     "id": "d",
+     "text": "Que tendrá alcance limitado mientras las estructuras exijan disponibilidad constante"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Lo afirma en el último párrafo.",
+   "topic_tag": "attitude"
+  },
+  {
+   "position": 35,
+   "category": "reading",
+   "group": "r5",
+   "group_title": "Tarea 5: Un ensayo sobre la ciudad y el tiempo (C1)",
+   "passage": "Una de las paradojas de la vida contemporánea es que, cuanto más tiempo ahorramos gracias a la tecnología, más escaso nos parece. Los electrodomésticos, el correo electrónico y los medios de transporte han reducido de forma extraordinaria el tiempo que dedicamos a tareas que antes ocupaban jornadas enteras. Sin embargo, la sensación generalizada es de prisa permanente. Los sociólogos han denominado a este fenómeno «aceleración social».\nSe han propuesto varias explicaciones. La primera es que las expectativas crecen más rápido que los recursos: si podemos hacer más cosas en menos tiempo, tendemos a querer hacer aún más. La segunda apunta a la lógica competitiva de la economía actual, que premia la rapidez y penaliza la pausa. Y la tercera sugiere que la fragmentación de la atención, provocada por la multiplicación de estímulos, nos hace percibir cada minuto como un recurso escaso, aunque objetivamente dispongamos de tiempo libre.\nFrente a esta dinámica, han surgido movimientos que reivindican la lentitud, desde la cocina tranquila hasta las ciudades que promueven el ritmo pausado. No se trata de renunciar al progreso, sino de recuperar el control sobre el propio tiempo. Algunos urbanistas, por ejemplo, defienden las ciudades de proximidad, donde los desplazamientos son cortos y la vida cotidiana se desarrolla a escala humana.\nEl reto no es solo individual. Mientras las estructuras laborales y económicas sigan exigiendo disponibilidad constante, los esfuerzos personales por desacelerar tendrán un alcance limitado. Quizá la verdadera cuestión sea qué sociedad queremos construir con el tiempo que la tecnología nos ha dado.",
+   "question_text": "¿Con qué pregunta cierra el autor?",
+   "options": [
+    {
+     "id": "a",
+     "text": "¿Qué sociedad queremos construir con el tiempo que la tecnología nos ha dado?"
+    },
+    {
+     "id": "b",
+     "text": "¿Quién tiene más tiempo?"
+    },
+    {
+     "id": "c",
+     "text": "¿Cuánto cuesta el tiempo?"
+    },
+    {
+     "id": "d",
+     "text": "¿Qué hora es?"
+    }
+   ],
+   "correct": "a",
+   "explanation": "La conclusión es una reflexión abierta.",
+   "topic_tag": "author_purpose"
+  },
+  {
+   "position": 36,
+   "category": "reading",
+   "group": "r5",
+   "group_title": "Tarea 5: Un ensayo sobre la ciudad y el tiempo (C1)",
+   "passage": "Una de las paradojas de la vida contemporánea es que, cuanto más tiempo ahorramos gracias a la tecnología, más escaso nos parece. Los electrodomésticos, el correo electrónico y los medios de transporte han reducido de forma extraordinaria el tiempo que dedicamos a tareas que antes ocupaban jornadas enteras. Sin embargo, la sensación generalizada es de prisa permanente. Los sociólogos han denominado a este fenómeno «aceleración social».\nSe han propuesto varias explicaciones. La primera es que las expectativas crecen más rápido que los recursos: si podemos hacer más cosas en menos tiempo, tendemos a querer hacer aún más. La segunda apunta a la lógica competitiva de la economía actual, que premia la rapidez y penaliza la pausa. Y la tercera sugiere que la fragmentación de la atención, provocada por la multiplicación de estímulos, nos hace percibir cada minuto como un recurso escaso, aunque objetivamente dispongamos de tiempo libre.\nFrente a esta dinámica, han surgido movimientos que reivindican la lentitud, desde la cocina tranquila hasta las ciudades que promueven el ritmo pausado. No se trata de renunciar al progreso, sino de recuperar el control sobre el propio tiempo. Algunos urbanistas, por ejemplo, defienden las ciudades de proximidad, donde los desplazamientos son cortos y la vida cotidiana se desarrolla a escala humana.\nEl reto no es solo individual. Mientras las estructuras laborales y económicas sigan exigiendo disponibilidad constante, los esfuerzos personales por desacelerar tendrán un alcance limitado. Quizá la verdadera cuestión sea qué sociedad queremos construir con el tiempo que la tecnología nos ha dado.",
+   "question_text": "En el texto, «reivindican» significa...",
+   "options": [
+    {
+     "id": "a",
+     "text": "Rechazan"
+    },
+    {
+     "id": "b",
+     "text": "Reclaman como un derecho o valor"
+    },
+    {
+     "id": "c",
+     "text": "Olvidan"
+    },
+    {
+     "id": "d",
+     "text": "Compran"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Reivindicar es defender o reclamar algo.",
+   "topic_tag": "vocab_in_context"
+  },
+  {
+   "position": 37,
+   "category": "reading",
+   "group": "r5",
+   "group_title": "Tarea 5: Un ensayo sobre la ciudad y el tiempo (C1)",
+   "passage": "Una de las paradojas de la vida contemporánea es que, cuanto más tiempo ahorramos gracias a la tecnología, más escaso nos parece. Los electrodomésticos, el correo electrónico y los medios de transporte han reducido de forma extraordinaria el tiempo que dedicamos a tareas que antes ocupaban jornadas enteras. Sin embargo, la sensación generalizada es de prisa permanente. Los sociólogos han denominado a este fenómeno «aceleración social».\nSe han propuesto varias explicaciones. La primera es que las expectativas crecen más rápido que los recursos: si podemos hacer más cosas en menos tiempo, tendemos a querer hacer aún más. La segunda apunta a la lógica competitiva de la economía actual, que premia la rapidez y penaliza la pausa. Y la tercera sugiere que la fragmentación de la atención, provocada por la multiplicación de estímulos, nos hace percibir cada minuto como un recurso escaso, aunque objetivamente dispongamos de tiempo libre.\nFrente a esta dinámica, han surgido movimientos que reivindican la lentitud, desde la cocina tranquila hasta las ciudades que promueven el ritmo pausado. No se trata de renunciar al progreso, sino de recuperar el control sobre el propio tiempo. Algunos urbanistas, por ejemplo, defienden las ciudades de proximidad, donde los desplazamientos son cortos y la vida cotidiana se desarrolla a escala humana.\nEl reto no es solo individual. Mientras las estructuras laborales y económicas sigan exigiendo disponibilidad constante, los esfuerzos personales por desacelerar tendrán un alcance limitado. Quizá la verdadera cuestión sea qué sociedad queremos construir con el tiempo que la tecnología nos ha dado.",
+   "question_text": "¿Qué no propone el movimiento por la lentitud?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Ciudades pausadas"
+    },
+    {
+     "id": "b",
+     "text": "Recuperar el control del tiempo"
+    },
+    {
+     "id": "c",
+     "text": "Renunciar al progreso"
+    },
+    {
+     "id": "d",
+     "text": "Cocinar con calma"
+    }
+   ],
+   "correct": "c",
+   "explanation": "El texto aclara que no se trata de renunciar al progreso.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 38,
+   "category": "reading",
+   "group": "r5",
+   "group_title": "Tarea 5: Un ensayo sobre la ciudad y el tiempo (C1)",
+   "passage": "Una de las paradojas de la vida contemporánea es que, cuanto más tiempo ahorramos gracias a la tecnología, más escaso nos parece. Los electrodomésticos, el correo electrónico y los medios de transporte han reducido de forma extraordinaria el tiempo que dedicamos a tareas que antes ocupaban jornadas enteras. Sin embargo, la sensación generalizada es de prisa permanente. Los sociólogos han denominado a este fenómeno «aceleración social».\nSe han propuesto varias explicaciones. La primera es que las expectativas crecen más rápido que los recursos: si podemos hacer más cosas en menos tiempo, tendemos a querer hacer aún más. La segunda apunta a la lógica competitiva de la economía actual, que premia la rapidez y penaliza la pausa. Y la tercera sugiere que la fragmentación de la atención, provocada por la multiplicación de estímulos, nos hace percibir cada minuto como un recurso escaso, aunque objetivamente dispongamos de tiempo libre.\nFrente a esta dinámica, han surgido movimientos que reivindican la lentitud, desde la cocina tranquila hasta las ciudades que promueven el ritmo pausado. No se trata de renunciar al progreso, sino de recuperar el control sobre el propio tiempo. Algunos urbanistas, por ejemplo, defienden las ciudades de proximidad, donde los desplazamientos son cortos y la vida cotidiana se desarrolla a escala humana.\nEl reto no es solo individual. Mientras las estructuras laborales y económicas sigan exigiendo disponibilidad constante, los esfuerzos personales por desacelerar tendrán un alcance limitado. Quizá la verdadera cuestión sea qué sociedad queremos construir con el tiempo que la tecnología nos ha dado.",
+   "question_text": "¿Cuál es la idea principal?",
+   "options": [
+    {
+     "id": "a",
+     "text": "La tecnología no sirve"
+    },
+    {
+     "id": "b",
+     "text": "El tiempo no existe"
+    },
+    {
+     "id": "c",
+     "text": "Hay que trabajar más"
+    },
+    {
+     "id": "d",
+     "text": "La sensación de prisa tiene causas sociales y exige cambios colectivos además de individuales"
+    }
+   ],
+   "correct": "d",
+   "explanation": "El texto vincula la prisa con estructuras sociales.",
+   "topic_tag": "main_idea"
+  },
+  {
+   "position": 39,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "Tarea 1: Diálogos breves (A1)",
+   "passage": "Diálogo 1. Mujer: ¿Qué estudias? Hombre: Estudio Medicina en Barcelona.\nDiálogo 2. Hombre: ¿Quieres té o café? Mujer: Té, por favor, sin azúcar.\nDiálogo 3. Mujer: ¿A qué hora cierra el banco? Hombre: A las dos de la tarde.\nDiálogo 4. Hombre: ¿Te gusta cocinar? Mujer: Sí, mucho. Cocino todos los días.\nDiálogo 5. Mujer: ¿Cuál es tu número de teléfono? Hombre: Es el seiscientos doce, treinta y cuatro, cincuenta y seis.",
+   "question_text": "Diálogo 1: ¿Qué estudia el hombre?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Medicina"
+    },
+    {
+     "id": "b",
+     "text": "Derecho"
+    },
+    {
+     "id": "c",
+     "text": "Arte"
+    },
+    {
+     "id": "d",
+     "text": "Música"
+    }
+   ],
+   "correct": "a",
+   "explanation": "El hombre dice que estudia Medicina en Barcelona.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 40,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "Tarea 1: Diálogos breves (A1)",
+   "passage": "Diálogo 1. Mujer: ¿Qué estudias? Hombre: Estudio Medicina en Barcelona.\nDiálogo 2. Hombre: ¿Quieres té o café? Mujer: Té, por favor, sin azúcar.\nDiálogo 3. Mujer: ¿A qué hora cierra el banco? Hombre: A las dos de la tarde.\nDiálogo 4. Hombre: ¿Te gusta cocinar? Mujer: Sí, mucho. Cocino todos los días.\nDiálogo 5. Mujer: ¿Cuál es tu número de teléfono? Hombre: Es el seiscientos doce, treinta y cuatro, cincuenta y seis.",
+   "question_text": "Diálogo 2: ¿Cómo quiere el té la mujer?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Con azúcar"
+    },
+    {
+     "id": "b",
+     "text": "Sin azúcar"
+    },
+    {
+     "id": "c",
+     "text": "Con leche"
+    },
+    {
+     "id": "d",
+     "text": "Con limón"
+    }
+   ],
+   "correct": "b",
+   "explanation": "La mujer pide expresamente el té sin azúcar al hombre.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 41,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "Tarea 1: Diálogos breves (A1)",
+   "passage": "Diálogo 1. Mujer: ¿Qué estudias? Hombre: Estudio Medicina en Barcelona.\nDiálogo 2. Hombre: ¿Quieres té o café? Mujer: Té, por favor, sin azúcar.\nDiálogo 3. Mujer: ¿A qué hora cierra el banco? Hombre: A las dos de la tarde.\nDiálogo 4. Hombre: ¿Te gusta cocinar? Mujer: Sí, mucho. Cocino todos los días.\nDiálogo 5. Mujer: ¿Cuál es tu número de teléfono? Hombre: Es el seiscientos doce, treinta y cuatro, cincuenta y seis.",
+   "question_text": "Diálogo 3: ¿A qué hora cierra el banco?",
+   "options": [
+    {
+     "id": "a",
+     "text": "A la una"
+    },
+    {
+     "id": "b",
+     "text": "A las cuatro"
+    },
+    {
+     "id": "c",
+     "text": "A las dos de la tarde"
+    },
+    {
+     "id": "d",
+     "text": "A las ocho"
+    }
+   ],
+   "correct": "c",
+   "explanation": "El hombre indica que cierra a las dos.",
+   "topic_tag": "numbers_dates"
+  },
+  {
+   "position": 42,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "Tarea 1: Diálogos breves (A1)",
+   "passage": "Diálogo 1. Mujer: ¿Qué estudias? Hombre: Estudio Medicina en Barcelona.\nDiálogo 2. Hombre: ¿Quieres té o café? Mujer: Té, por favor, sin azúcar.\nDiálogo 3. Mujer: ¿A qué hora cierra el banco? Hombre: A las dos de la tarde.\nDiálogo 4. Hombre: ¿Te gusta cocinar? Mujer: Sí, mucho. Cocino todos los días.\nDiálogo 5. Mujer: ¿Cuál es tu número de teléfono? Hombre: Es el seiscientos doce, treinta y cuatro, cincuenta y seis.",
+   "question_text": "Diálogo 4: ¿Con qué frecuencia cocina la mujer?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Una vez a la semana"
+    },
+    {
+     "id": "b",
+     "text": "Nunca"
+    },
+    {
+     "id": "c",
+     "text": "Todos los días"
+    },
+    {
+     "id": "d",
+     "text": "Los domingos"
+    }
+   ],
+   "correct": "c",
+   "explanation": "La mujer responde que cocina todos los días de la semana.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 43,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "Tarea 1: Diálogos breves (A1)",
+   "passage": "Diálogo 1. Mujer: ¿Qué estudias? Hombre: Estudio Medicina en Barcelona.\nDiálogo 2. Hombre: ¿Quieres té o café? Mujer: Té, por favor, sin azúcar.\nDiálogo 3. Mujer: ¿A qué hora cierra el banco? Hombre: A las dos de la tarde.\nDiálogo 4. Hombre: ¿Te gusta cocinar? Mujer: Sí, mucho. Cocino todos los días.\nDiálogo 5. Mujer: ¿Cuál es tu número de teléfono? Hombre: Es el seiscientos doce, treinta y cuatro, cincuenta y seis.",
+   "question_text": "Diálogo 5: ¿Cuál es el número de teléfono?",
+   "options": [
+    {
+     "id": "a",
+     "text": "612 34 56 78"
+    },
+    {
+     "id": "b",
+     "text": "612 34 56"
+    },
+    {
+     "id": "c",
+     "text": "612 78 34 56"
+    },
+    {
+     "id": "d",
+     "text": "612 56 34"
+    }
+   ],
+   "correct": "b",
+   "explanation": "El hombre dice seiscientos doce, treinta y cuatro, cincuenta y seis.",
+   "topic_tag": "numbers_dates"
+  },
+  {
+   "position": 44,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "Tarea 2: Conversación sobre un apartamento (A2)",
+   "passage": "Marcos: Hola, Eva. He visto un apartamento que me gusta mucho. Está en el centro y tiene dos habitaciones.\nEva: ¿Cuánto cuesta el alquiler?\nMarcos: Ochocientos euros al mes, pero los gastos de agua y luz están incluidos.\nEva: Es un poco caro, ¿no?\nMarcos: Sí, pero comparto con un compañero y así pagamos cuatrocientos cada uno. Además, está muy cerca del metro y del trabajo.\nEva: ¿Tiene balcón?\nMarcos: Tiene una terraza pequeña y mucha luz. El propietario es muy amable. Mañana voy a verlo otra vez y, si todo sale bien, firmo el contrato.\nEva: ¡Qué bien! Me alegro mucho por ti.",
+   "question_text": "¿Dónde está el apartamento?",
+   "options": [
+    {
+     "id": "a",
+     "text": "En las afueras"
+    },
+    {
+     "id": "b",
+     "text": "En el campo"
+    },
+    {
+     "id": "c",
+     "text": "En la playa"
+    },
+    {
+     "id": "d",
+     "text": "En el centro"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Marcos dice que está en el centro.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 45,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "Tarea 2: Conversación sobre un apartamento (A2)",
+   "passage": "Marcos: Hola, Eva. He visto un apartamento que me gusta mucho. Está en el centro y tiene dos habitaciones.\nEva: ¿Cuánto cuesta el alquiler?\nMarcos: Ochocientos euros al mes, pero los gastos de agua y luz están incluidos.\nEva: Es un poco caro, ¿no?\nMarcos: Sí, pero comparto con un compañero y así pagamos cuatrocientos cada uno. Además, está muy cerca del metro y del trabajo.\nEva: ¿Tiene balcón?\nMarcos: Tiene una terraza pequeña y mucha luz. El propietario es muy amable. Mañana voy a verlo otra vez y, si todo sale bien, firmo el contrato.\nEva: ¡Qué bien! Me alegro mucho por ti.",
+   "question_text": "¿Cuánto cuesta el alquiler al mes?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Cuatrocientos euros"
+    },
+    {
+     "id": "b",
+     "text": "Seiscientos euros"
+    },
+    {
+     "id": "c",
+     "text": "Ochocientos euros"
+    },
+    {
+     "id": "d",
+     "text": "Mil euros"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Los gastos de agua y luz están incluidos en ochocientos.",
+   "topic_tag": "numbers_dates"
+  },
+  {
+   "position": 46,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "Tarea 2: Conversación sobre un apartamento (A2)",
+   "passage": "Marcos: Hola, Eva. He visto un apartamento que me gusta mucho. Está en el centro y tiene dos habitaciones.\nEva: ¿Cuánto cuesta el alquiler?\nMarcos: Ochocientos euros al mes, pero los gastos de agua y luz están incluidos.\nEva: Es un poco caro, ¿no?\nMarcos: Sí, pero comparto con un compañero y así pagamos cuatrocientos cada uno. Además, está muy cerca del metro y del trabajo.\nEva: ¿Tiene balcón?\nMarcos: Tiene una terraza pequeña y mucha luz. El propietario es muy amable. Mañana voy a verlo otra vez y, si todo sale bien, firmo el contrato.\nEva: ¡Qué bien! Me alegro mucho por ti.",
+   "question_text": "¿Cuánto pagará cada uno?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Cuatrocientos euros"
+    },
+    {
+     "id": "b",
+     "text": "Ochocientos euros"
+    },
+    {
+     "id": "c",
+     "text": "Doscientos euros"
+    },
+    {
+     "id": "d",
+     "text": "Mil euros"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Comparte con un compañero y paga la mitad.",
+   "topic_tag": "numbers_dates"
+  },
+  {
+   "position": 47,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "Tarea 2: Conversación sobre un apartamento (A2)",
+   "passage": "Marcos: Hola, Eva. He visto un apartamento que me gusta mucho. Está en el centro y tiene dos habitaciones.\nEva: ¿Cuánto cuesta el alquiler?\nMarcos: Ochocientos euros al mes, pero los gastos de agua y luz están incluidos.\nEva: Es un poco caro, ¿no?\nMarcos: Sí, pero comparto con un compañero y así pagamos cuatrocientos cada uno. Además, está muy cerca del metro y del trabajo.\nEva: ¿Tiene balcón?\nMarcos: Tiene una terraza pequeña y mucha luz. El propietario es muy amable. Mañana voy a verlo otra vez y, si todo sale bien, firmo el contrato.\nEva: ¡Qué bien! Me alegro mucho por ti.",
+   "question_text": "¿Qué tiene el apartamento además de luz?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Una terraza pequeña"
+    },
+    {
+     "id": "b",
+     "text": "Piscina"
+    },
+    {
+     "id": "c",
+     "text": "Garaje"
+    },
+    {
+     "id": "d",
+     "text": "Jardín"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Hay una terraza pequeña y mucha luz.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 48,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "Tarea 2: Conversación sobre un apartamento (A2)",
+   "passage": "Marcos: Hola, Eva. He visto un apartamento que me gusta mucho. Está en el centro y tiene dos habitaciones.\nEva: ¿Cuánto cuesta el alquiler?\nMarcos: Ochocientos euros al mes, pero los gastos de agua y luz están incluidos.\nEva: Es un poco caro, ¿no?\nMarcos: Sí, pero comparto con un compañero y así pagamos cuatrocientos cada uno. Además, está muy cerca del metro y del trabajo.\nEva: ¿Tiene balcón?\nMarcos: Tiene una terraza pequeña y mucha luz. El propietario es muy amable. Mañana voy a verlo otra vez y, si todo sale bien, firmo el contrato.\nEva: ¡Qué bien! Me alegro mucho por ti.",
+   "question_text": "¿Qué hará Marcos mañana?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Firmará sin ver"
+    },
+    {
+     "id": "b",
+     "text": "Verá otra vez el piso y firmará si todo sale bien"
+    },
+    {
+     "id": "c",
+     "text": "Se mudará"
+    },
+    {
+     "id": "d",
+     "text": "Pedirá un préstamo"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Lo dice al final de la conversación.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 49,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "Tarea 3: Entrevista a un músico callejero (B1)",
+   "passage": "Periodista: Estoy con Álvaro, músico callejero en el centro de la ciudad. Álvaro, ¿desde cuándo tocas en la calle?\nÁlvaro: Desde hace seis años. Empecé cuando terminé mis estudios en el conservatorio y no encontraba trabajo en una orquesta.\nPeriodista: ¿Qué instrumento tocas?\nÁlvaro: El violín. Es el instrumento que me acompaña desde los ocho años.\nPeriodista: ¿Cómo es un día típico?\nÁlvaro: Salgo a la calle a las once y toco unas cuatro horas, con descansos. Por la tarde ensayo en casa y preparo nuevas piezas.\nPeriodista: ¿Qué es lo mejor de tocar en la calle?\nÁlvaro: El contacto directo con la gente. A veces se para una persona y me dice que la música le ha alegrado el día. Es muy gratificante.\nPeriodista: ¿Y lo peor?\nÁlvaro: La incertidumbre. Hay días buenos y días malos, y en invierno o cuando llueve no puedo tocar. Además, necesito un permiso del ayuntamiento que hay que renovar cada año.",
+   "question_text": "¿Desde hace cuánto toca en la calle?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Desde hace dos años"
+    },
+    {
+     "id": "b",
+     "text": "Desde hace seis años"
+    },
+    {
+     "id": "c",
+     "text": "Desde hace veinte años"
+    },
+    {
+     "id": "d",
+     "text": "Desde ayer"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Dice que toca en la calle desde hace seis años.",
+   "topic_tag": "numbers_dates"
+  },
+  {
+   "position": 50,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "Tarea 3: Entrevista a un músico callejero (B1)",
+   "passage": "Periodista: Estoy con Álvaro, músico callejero en el centro de la ciudad. Álvaro, ¿desde cuándo tocas en la calle?\nÁlvaro: Desde hace seis años. Empecé cuando terminé mis estudios en el conservatorio y no encontraba trabajo en una orquesta.\nPeriodista: ¿Qué instrumento tocas?\nÁlvaro: El violín. Es el instrumento que me acompaña desde los ocho años.\nPeriodista: ¿Cómo es un día típico?\nÁlvaro: Salgo a la calle a las once y toco unas cuatro horas, con descansos. Por la tarde ensayo en casa y preparo nuevas piezas.\nPeriodista: ¿Qué es lo mejor de tocar en la calle?\nÁlvaro: El contacto directo con la gente. A veces se para una persona y me dice que la música le ha alegrado el día. Es muy gratificante.\nPeriodista: ¿Y lo peor?\nÁlvaro: La incertidumbre. Hay días buenos y días malos, y en invierno o cuando llueve no puedo tocar. Además, necesito un permiso del ayuntamiento que hay que renovar cada año.",
+   "question_text": "¿Por qué empezó a tocar en la calle?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Por dinero fácil"
+    },
+    {
+     "id": "b",
+     "text": "Por afición"
+    },
+    {
+     "id": "c",
+     "text": "No encontraba trabajo en una orquesta"
+    },
+    {
+     "id": "d",
+     "text": "Por una apuesta"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Terminó el conservatorio y no tenía trabajo.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 51,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "Tarea 3: Entrevista a un músico callejero (B1)",
+   "passage": "Periodista: Estoy con Álvaro, músico callejero en el centro de la ciudad. Álvaro, ¿desde cuándo tocas en la calle?\nÁlvaro: Desde hace seis años. Empecé cuando terminé mis estudios en el conservatorio y no encontraba trabajo en una orquesta.\nPeriodista: ¿Qué instrumento tocas?\nÁlvaro: El violín. Es el instrumento que me acompaña desde los ocho años.\nPeriodista: ¿Cómo es un día típico?\nÁlvaro: Salgo a la calle a las once y toco unas cuatro horas, con descansos. Por la tarde ensayo en casa y preparo nuevas piezas.\nPeriodista: ¿Qué es lo mejor de tocar en la calle?\nÁlvaro: El contacto directo con la gente. A veces se para una persona y me dice que la música le ha alegrado el día. Es muy gratificante.\nPeriodista: ¿Y lo peor?\nÁlvaro: La incertidumbre. Hay días buenos y días malos, y en invierno o cuando llueve no puedo tocar. Además, necesito un permiso del ayuntamiento que hay que renovar cada año.",
+   "question_text": "¿Qué instrumento toca?",
+   "options": [
+    {
+     "id": "a",
+     "text": "La guitarra"
+    },
+    {
+     "id": "b",
+     "text": "El piano"
+    },
+    {
+     "id": "c",
+     "text": "La flauta"
+    },
+    {
+     "id": "d",
+     "text": "El violín"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Lo toca desde los ocho años.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 52,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "Tarea 3: Entrevista a un músico callejero (B1)",
+   "passage": "Periodista: Estoy con Álvaro, músico callejero en el centro de la ciudad. Álvaro, ¿desde cuándo tocas en la calle?\nÁlvaro: Desde hace seis años. Empecé cuando terminé mis estudios en el conservatorio y no encontraba trabajo en una orquesta.\nPeriodista: ¿Qué instrumento tocas?\nÁlvaro: El violín. Es el instrumento que me acompaña desde los ocho años.\nPeriodista: ¿Cómo es un día típico?\nÁlvaro: Salgo a la calle a las once y toco unas cuatro horas, con descansos. Por la tarde ensayo en casa y preparo nuevas piezas.\nPeriodista: ¿Qué es lo mejor de tocar en la calle?\nÁlvaro: El contacto directo con la gente. A veces se para una persona y me dice que la música le ha alegrado el día. Es muy gratificante.\nPeriodista: ¿Y lo peor?\nÁlvaro: La incertidumbre. Hay días buenos y días malos, y en invierno o cuando llueve no puedo tocar. Además, necesito un permiso del ayuntamiento que hay que renovar cada año.",
+   "question_text": "¿Cuántas horas toca al día aproximadamente?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Una"
+    },
+    {
+     "id": "b",
+     "text": "Unas cuatro"
+    },
+    {
+     "id": "c",
+     "text": "Doce"
+    },
+    {
+     "id": "d",
+     "text": "Ninguna"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Toca unas cuatro horas con descansos.",
+   "topic_tag": "numbers_dates"
+  },
+  {
+   "position": 53,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "Tarea 3: Entrevista a un músico callejero (B1)",
+   "passage": "Periodista: Estoy con Álvaro, músico callejero en el centro de la ciudad. Álvaro, ¿desde cuándo tocas en la calle?\nÁlvaro: Desde hace seis años. Empecé cuando terminé mis estudios en el conservatorio y no encontraba trabajo en una orquesta.\nPeriodista: ¿Qué instrumento tocas?\nÁlvaro: El violín. Es el instrumento que me acompaña desde los ocho años.\nPeriodista: ¿Cómo es un día típico?\nÁlvaro: Salgo a la calle a las once y toco unas cuatro horas, con descansos. Por la tarde ensayo en casa y preparo nuevas piezas.\nPeriodista: ¿Qué es lo mejor de tocar en la calle?\nÁlvaro: El contacto directo con la gente. A veces se para una persona y me dice que la música le ha alegrado el día. Es muy gratificante.\nPeriodista: ¿Y lo peor?\nÁlvaro: La incertidumbre. Hay días buenos y días malos, y en invierno o cuando llueve no puedo tocar. Además, necesito un permiso del ayuntamiento que hay que renovar cada año.",
+   "question_text": "¿Qué es lo mejor de tocar en la calle?",
+   "options": [
+    {
+     "id": "a",
+     "text": "El contacto directo con la gente"
+    },
+    {
+     "id": "b",
+     "text": "El dinero"
+    },
+    {
+     "id": "c",
+     "text": "El clima"
+    },
+    {
+     "id": "d",
+     "text": "El silencio"
+    }
+   ],
+   "correct": "a",
+   "explanation": "A veces la gente le agradece la música.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 54,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "Tarea 3: Entrevista a un músico callejero (B1)",
+   "passage": "Periodista: Estoy con Álvaro, músico callejero en el centro de la ciudad. Álvaro, ¿desde cuándo tocas en la calle?\nÁlvaro: Desde hace seis años. Empecé cuando terminé mis estudios en el conservatorio y no encontraba trabajo en una orquesta.\nPeriodista: ¿Qué instrumento tocas?\nÁlvaro: El violín. Es el instrumento que me acompaña desde los ocho años.\nPeriodista: ¿Cómo es un día típico?\nÁlvaro: Salgo a la calle a las once y toco unas cuatro horas, con descansos. Por la tarde ensayo en casa y preparo nuevas piezas.\nPeriodista: ¿Qué es lo mejor de tocar en la calle?\nÁlvaro: El contacto directo con la gente. A veces se para una persona y me dice que la música le ha alegrado el día. Es muy gratificante.\nPeriodista: ¿Y lo peor?\nÁlvaro: La incertidumbre. Hay días buenos y días malos, y en invierno o cuando llueve no puedo tocar. Además, necesito un permiso del ayuntamiento que hay que renovar cada año.",
+   "question_text": "¿Qué es lo peor?",
+   "options": [
+    {
+     "id": "a",
+     "text": "El instrumento"
+    },
+    {
+     "id": "b",
+     "text": "La incertidumbre y el clima"
+    },
+    {
+     "id": "c",
+     "text": "El público"
+    },
+    {
+     "id": "d",
+     "text": "El horario"
+    }
+   ],
+   "correct": "b",
+   "explanation": "También menciona el permiso anual del ayuntamiento.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 55,
+   "category": "listening",
+   "group": "l4",
+   "group_title": "Tarea 4: Programa de radio sobre la salud mental (B2)",
+   "passage": "Locutor: Bienvenidos. Hoy abordamos un tema que cada vez se menciona más: la salud mental en el entorno laboral. Según un estudio, cerca de la mitad de los empleados europeos ha sentido agotamiento emocional alguna vez en el último año.\nPsicóloga: Es una cifra preocupante, pero también refleja que se habla más del tema. Hace años, muchos sufrían en silencio por miedo al estigma. Hoy, algunas empresas han creado programas de bienestar, con servicios de apoyo psicológico y horarios flexibles.\nLocutor: ¿Cuáles son las señales de alarma?\nPsicóloga: La irritabilidad constante, la falta de motivación, los problemas para dormir y la sensación de no poder más. Si persisten durante semanas, conviene pedir ayuda.\nLocutor: ¿Qué pueden hacer las empresas?\nPsicóloga: Fomentar la comunicación abierta, evitar la sobrecarga de tareas y respetar el tiempo de descanso. Y, sobre todo, que los directivos den ejemplo. Si el jefe responde correos a medianoche, el equipo sentirá que debe hacer lo mismo.",
+   "question_text": "¿Qué proporción de empleados europeos ha sentido agotamiento emocional?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Todos"
+    },
+    {
+     "id": "b",
+     "text": "Casi nadie"
+    },
+    {
+     "id": "c",
+     "text": "Cerca de la mitad"
+    },
+    {
+     "id": "d",
+     "text": "Un diez por ciento"
+    }
+   ],
+   "correct": "c",
+   "explanation": "El estudio habla de cerca de la mitad.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 56,
+   "category": "listening",
+   "group": "l4",
+   "group_title": "Tarea 4: Programa de radio sobre la salud mental (B2)",
+   "passage": "Locutor: Bienvenidos. Hoy abordamos un tema que cada vez se menciona más: la salud mental en el entorno laboral. Según un estudio, cerca de la mitad de los empleados europeos ha sentido agotamiento emocional alguna vez en el último año.\nPsicóloga: Es una cifra preocupante, pero también refleja que se habla más del tema. Hace años, muchos sufrían en silencio por miedo al estigma. Hoy, algunas empresas han creado programas de bienestar, con servicios de apoyo psicológico y horarios flexibles.\nLocutor: ¿Cuáles son las señales de alarma?\nPsicóloga: La irritabilidad constante, la falta de motivación, los problemas para dormir y la sensación de no poder más. Si persisten durante semanas, conviene pedir ayuda.\nLocutor: ¿Qué pueden hacer las empresas?\nPsicóloga: Fomentar la comunicación abierta, evitar la sobrecarga de tareas y respetar el tiempo de descanso. Y, sobre todo, que los directivos den ejemplo. Si el jefe responde correos a medianoche, el equipo sentirá que debe hacer lo mismo.",
+   "question_text": "¿Qué refleja que cada vez se hable más del tema?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Que hay menos problemas"
+    },
+    {
+     "id": "b",
+     "text": "Que hay menos empresas"
+    },
+    {
+     "id": "c",
+     "text": "Que hay más trabajo"
+    },
+    {
+     "id": "d",
+     "text": "Que hay menos estigma"
+    }
+   ],
+   "correct": "d",
+   "explanation": "La psicóloga dice que antes se sufría en silencio.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 57,
+   "category": "listening",
+   "group": "l4",
+   "group_title": "Tarea 4: Programa de radio sobre la salud mental (B2)",
+   "passage": "Locutor: Bienvenidos. Hoy abordamos un tema que cada vez se menciona más: la salud mental en el entorno laboral. Según un estudio, cerca de la mitad de los empleados europeos ha sentido agotamiento emocional alguna vez en el último año.\nPsicóloga: Es una cifra preocupante, pero también refleja que se habla más del tema. Hace años, muchos sufrían en silencio por miedo al estigma. Hoy, algunas empresas han creado programas de bienestar, con servicios de apoyo psicológico y horarios flexibles.\nLocutor: ¿Cuáles son las señales de alarma?\nPsicóloga: La irritabilidad constante, la falta de motivación, los problemas para dormir y la sensación de no poder más. Si persisten durante semanas, conviene pedir ayuda.\nLocutor: ¿Qué pueden hacer las empresas?\nPsicóloga: Fomentar la comunicación abierta, evitar la sobrecarga de tareas y respetar el tiempo de descanso. Y, sobre todo, que los directivos den ejemplo. Si el jefe responde correos a medianoche, el equipo sentirá que debe hacer lo mismo.",
+   "question_text": "¿Qué han creado algunas empresas?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Programas de bienestar con apoyo psicológico y horarios flexibles"
+    },
+    {
+     "id": "b",
+     "text": "Más horas extra"
+    },
+    {
+     "id": "c",
+     "text": "Más turnos"
+    },
+    {
+     "id": "d",
+     "text": "Menos descansos"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Son medidas positivas que se mencionan.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 58,
+   "category": "listening",
+   "group": "l4",
+   "group_title": "Tarea 4: Programa de radio sobre la salud mental (B2)",
+   "passage": "Locutor: Bienvenidos. Hoy abordamos un tema que cada vez se menciona más: la salud mental en el entorno laboral. Según un estudio, cerca de la mitad de los empleados europeos ha sentido agotamiento emocional alguna vez en el último año.\nPsicóloga: Es una cifra preocupante, pero también refleja que se habla más del tema. Hace años, muchos sufrían en silencio por miedo al estigma. Hoy, algunas empresas han creado programas de bienestar, con servicios de apoyo psicológico y horarios flexibles.\nLocutor: ¿Cuáles son las señales de alarma?\nPsicóloga: La irritabilidad constante, la falta de motivación, los problemas para dormir y la sensación de no poder más. Si persisten durante semanas, conviene pedir ayuda.\nLocutor: ¿Qué pueden hacer las empresas?\nPsicóloga: Fomentar la comunicación abierta, evitar la sobrecarga de tareas y respetar el tiempo de descanso. Y, sobre todo, que los directivos den ejemplo. Si el jefe responde correos a medianoche, el equipo sentirá que debe hacer lo mismo.",
+   "question_text": "¿Cuáles son señales de alarma?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Hambre"
+    },
+    {
+     "id": "b",
+     "text": "Irritabilidad constante, falta de motivación y problemas para dormir"
+    },
+    {
+     "id": "c",
+     "text": "Sueño excesivo siempre"
+    },
+    {
+     "id": "d",
+     "text": "Alegría"
+    }
+   ],
+   "correct": "b",
+   "explanation": "La psicóloga enumera varias.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 59,
+   "category": "listening",
+   "group": "l4",
+   "group_title": "Tarea 4: Programa de radio sobre la salud mental (B2)",
+   "passage": "Locutor: Bienvenidos. Hoy abordamos un tema que cada vez se menciona más: la salud mental en el entorno laboral. Según un estudio, cerca de la mitad de los empleados europeos ha sentido agotamiento emocional alguna vez en el último año.\nPsicóloga: Es una cifra preocupante, pero también refleja que se habla más del tema. Hace años, muchos sufrían en silencio por miedo al estigma. Hoy, algunas empresas han creado programas de bienestar, con servicios de apoyo psicológico y horarios flexibles.\nLocutor: ¿Cuáles son las señales de alarma?\nPsicóloga: La irritabilidad constante, la falta de motivación, los problemas para dormir y la sensación de no poder más. Si persisten durante semanas, conviene pedir ayuda.\nLocutor: ¿Qué pueden hacer las empresas?\nPsicóloga: Fomentar la comunicación abierta, evitar la sobrecarga de tareas y respetar el tiempo de descanso. Y, sobre todo, que los directivos den ejemplo. Si el jefe responde correos a medianoche, el equipo sentirá que debe hacer lo mismo.",
+   "question_text": "¿Cuándo conviene pedir ayuda?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Si las señales persisten durante semanas"
+    },
+    {
+     "id": "b",
+     "text": "Al primer día de estrés"
+    },
+    {
+     "id": "c",
+     "text": "Nunca"
+    },
+    {
+     "id": "d",
+     "text": "Cuando el jefe lo diga"
+    }
+   ],
+   "correct": "c",
+   "explanation": "La psicóloga lo dice en su respuesta sobre las señales de alarma.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 60,
+   "category": "listening",
+   "group": "l4",
+   "group_title": "Tarea 4: Programa de radio sobre la salud mental (B2)",
+   "passage": "Locutor: Bienvenidos. Hoy abordamos un tema que cada vez se menciona más: la salud mental en el entorno laboral. Según un estudio, cerca de la mitad de los empleados europeos ha sentido agotamiento emocional alguna vez en el último año.\nPsicóloga: Es una cifra preocupante, pero también refleja que se habla más del tema. Hace años, muchos sufrían en silencio por miedo al estigma. Hoy, algunas empresas han creado programas de bienestar, con servicios de apoyo psicológico y horarios flexibles.\nLocutor: ¿Cuáles son las señales de alarma?\nPsicóloga: La irritabilidad constante, la falta de motivación, los problemas para dormir y la sensación de no poder más. Si persisten durante semanas, conviene pedir ayuda.\nLocutor: ¿Qué pueden hacer las empresas?\nPsicóloga: Fomentar la comunicación abierta, evitar la sobrecarga de tareas y respetar el tiempo de descanso. Y, sobre todo, que los directivos den ejemplo. Si el jefe responde correos a medianoche, el equipo sentirá que debe hacer lo mismo.",
+   "question_text": "¿Qué importancia tiene el ejemplo de los directivos?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Ninguna"
+    },
+    {
+     "id": "b",
+     "text": "Es negativa"
+    },
+    {
+     "id": "c",
+     "text": "Solo afecta a los jefes"
+    },
+    {
+     "id": "d",
+     "text": "Si el jefe responde a medianoche, el equipo se siente obligado a lo mismo"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Pone el ejemplo de los correos nocturnos.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 61,
+   "category": "listening",
+   "group": "l5",
+   "group_title": "Tarea 5: Presentación sobre la dieta (B2)",
+   "passage": "Buenos días. Hoy les voy a hablar sobre un tema que genera mucha confusión: el ayuno intermitente. En los últimos años, esta práctica se ha hecho muy popular, y muchos famosos aseguran que les ha cambiado la vida. Consiste en alternar períodos de ingesta de alimentos con períodos de ayuno; una modalidad común es comer solo durante ocho horas al día y ayunar las dieciséis restantes.\n¿Qué dice la ciencia? Algunos estudios han encontrado que puede ayudar a perder peso y a mejorar parámetros como el azúcar en sangre. Sin embargo, los resultados no son mejores que los de una dieta convencional con la misma cantidad de calorías. Es decir, si funciona, es principalmente porque la persona come menos.\nAdemás, no es adecuado para todo el mundo. Las personas con diabetes, las mujeres embarazadas y quienes han tenido trastornos de la conducta alimentaria deberían evitarlo. Los especialistas recomiendan consultar siempre con un médico antes de empezar.\nMi consejo es no dejarse llevar por las modas y centrarse en lo básico: una dieta variada, ejercicio regular y un buen descanso. Muchas gracias.",
+   "question_text": "¿En qué consiste el ayuno intermitente?",
+   "options": [
+    {
+     "id": "a",
+     "text": "En alternar períodos de comida con períodos de ayuno"
+    },
+    {
+     "id": "b",
+     "text": "En comer solo fruta"
+    },
+    {
+     "id": "c",
+     "text": "En no beber"
+    },
+    {
+     "id": "d",
+     "text": "En comer más"
+    }
+   ],
+   "correct": "a",
+   "explanation": "El hablante lo define así.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 62,
+   "category": "listening",
+   "group": "l5",
+   "group_title": "Tarea 5: Presentación sobre la dieta (B2)",
+   "passage": "Buenos días. Hoy les voy a hablar sobre un tema que genera mucha confusión: el ayuno intermitente. En los últimos años, esta práctica se ha hecho muy popular, y muchos famosos aseguran que les ha cambiado la vida. Consiste en alternar períodos de ingesta de alimentos con períodos de ayuno; una modalidad común es comer solo durante ocho horas al día y ayunar las dieciséis restantes.\n¿Qué dice la ciencia? Algunos estudios han encontrado que puede ayudar a perder peso y a mejorar parámetros como el azúcar en sangre. Sin embargo, los resultados no son mejores que los de una dieta convencional con la misma cantidad de calorías. Es decir, si funciona, es principalmente porque la persona come menos.\nAdemás, no es adecuado para todo el mundo. Las personas con diabetes, las mujeres embarazadas y quienes han tenido trastornos de la conducta alimentaria deberían evitarlo. Los especialistas recomiendan consultar siempre con un médico antes de empezar.\nMi consejo es no dejarse llevar por las modas y centrarse en lo básico: una dieta variada, ejercicio regular y un buen descanso. Muchas gracias.",
+   "question_text": "¿Cuántas horas de ayuno tiene la modalidad común?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Ocho"
+    },
+    {
+     "id": "b",
+     "text": "Dieciséis"
+    },
+    {
+     "id": "c",
+     "text": "Veinticuatro"
+    },
+    {
+     "id": "d",
+     "text": "Cuatro"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Se come ocho horas y se ayuna dieciséis.",
+   "topic_tag": "numbers_dates"
+  },
+  {
+   "position": 63,
+   "category": "listening",
+   "group": "l5",
+   "group_title": "Tarea 5: Presentación sobre la dieta (B2)",
+   "passage": "Buenos días. Hoy les voy a hablar sobre un tema que genera mucha confusión: el ayuno intermitente. En los últimos años, esta práctica se ha hecho muy popular, y muchos famosos aseguran que les ha cambiado la vida. Consiste en alternar períodos de ingesta de alimentos con períodos de ayuno; una modalidad común es comer solo durante ocho horas al día y ayunar las dieciséis restantes.\n¿Qué dice la ciencia? Algunos estudios han encontrado que puede ayudar a perder peso y a mejorar parámetros como el azúcar en sangre. Sin embargo, los resultados no son mejores que los de una dieta convencional con la misma cantidad de calorías. Es decir, si funciona, es principalmente porque la persona come menos.\nAdemás, no es adecuado para todo el mundo. Las personas con diabetes, las mujeres embarazadas y quienes han tenido trastornos de la conducta alimentaria deberían evitarlo. Los especialistas recomiendan consultar siempre con un médico antes de empezar.\nMi consejo es no dejarse llevar por las modas y centrarse en lo básico: una dieta variada, ejercicio regular y un buen descanso. Muchas gracias.",
+   "question_text": "¿Qué han encontrado algunos estudios?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Que no sirve para nada"
+    },
+    {
+     "id": "b",
+     "text": "Que puede ayudar a perder peso y mejorar el azúcar en sangre"
+    },
+    {
+     "id": "c",
+     "text": "Que es peligroso siempre"
+    },
+    {
+     "id": "d",
+     "text": "Que cura enfermedades"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Hay beneficios, pero no mejores que otras dietas.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 64,
+   "category": "listening",
+   "group": "l5",
+   "group_title": "Tarea 5: Presentación sobre la dieta (B2)",
+   "passage": "Buenos días. Hoy les voy a hablar sobre un tema que genera mucha confusión: el ayuno intermitente. En los últimos años, esta práctica se ha hecho muy popular, y muchos famosos aseguran que les ha cambiado la vida. Consiste en alternar períodos de ingesta de alimentos con períodos de ayuno; una modalidad común es comer solo durante ocho horas al día y ayunar las dieciséis restantes.\n¿Qué dice la ciencia? Algunos estudios han encontrado que puede ayudar a perder peso y a mejorar parámetros como el azúcar en sangre. Sin embargo, los resultados no son mejores que los de una dieta convencional con la misma cantidad de calorías. Es decir, si funciona, es principalmente porque la persona come menos.\nAdemás, no es adecuado para todo el mundo. Las personas con diabetes, las mujeres embarazadas y quienes han tenido trastornos de la conducta alimentaria deberían evitarlo. Los especialistas recomiendan consultar siempre con un médico antes de empezar.\nMi consejo es no dejarse llevar por las modas y centrarse en lo básico: una dieta variada, ejercicio regular y un buen descanso. Muchas gracias.",
+   "question_text": "¿Por qué funciona cuando funciona?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Por un secreto"
+    },
+    {
+     "id": "b",
+     "text": "Por la hora"
+    },
+    {
+     "id": "c",
+     "text": "Principalmente porque la persona come menos"
+    },
+    {
+     "id": "d",
+     "text": "Por el agua"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Los resultados dependen de las calorías.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 65,
+   "category": "listening",
+   "group": "l5",
+   "group_title": "Tarea 5: Presentación sobre la dieta (B2)",
+   "passage": "Buenos días. Hoy les voy a hablar sobre un tema que genera mucha confusión: el ayuno intermitente. En los últimos años, esta práctica se ha hecho muy popular, y muchos famosos aseguran que les ha cambiado la vida. Consiste en alternar períodos de ingesta de alimentos con períodos de ayuno; una modalidad común es comer solo durante ocho horas al día y ayunar las dieciséis restantes.\n¿Qué dice la ciencia? Algunos estudios han encontrado que puede ayudar a perder peso y a mejorar parámetros como el azúcar en sangre. Sin embargo, los resultados no son mejores que los de una dieta convencional con la misma cantidad de calorías. Es decir, si funciona, es principalmente porque la persona come menos.\nAdemás, no es adecuado para todo el mundo. Las personas con diabetes, las mujeres embarazadas y quienes han tenido trastornos de la conducta alimentaria deberían evitarlo. Los especialistas recomiendan consultar siempre con un médico antes de empezar.\nMi consejo es no dejarse llevar por las modas y centrarse en lo básico: una dieta variada, ejercicio regular y un buen descanso. Muchas gracias.",
+   "question_text": "¿Quién debería evitarlo?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Los deportistas"
+    },
+    {
+     "id": "b",
+     "text": "Los mayores"
+    },
+    {
+     "id": "c",
+     "text": "Los jóvenes"
+    },
+    {
+     "id": "d",
+     "text": "Personas con diabetes, embarazadas y con trastornos alimentarios"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Se mencionan tres grupos.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 66,
+   "category": "listening",
+   "group": "l5",
+   "group_title": "Tarea 5: Presentación sobre la dieta (B2)",
+   "passage": "Buenos días. Hoy les voy a hablar sobre un tema que genera mucha confusión: el ayuno intermitente. En los últimos años, esta práctica se ha hecho muy popular, y muchos famosos aseguran que les ha cambiado la vida. Consiste en alternar períodos de ingesta de alimentos con períodos de ayuno; una modalidad común es comer solo durante ocho horas al día y ayunar las dieciséis restantes.\n¿Qué dice la ciencia? Algunos estudios han encontrado que puede ayudar a perder peso y a mejorar parámetros como el azúcar en sangre. Sin embargo, los resultados no son mejores que los de una dieta convencional con la misma cantidad de calorías. Es decir, si funciona, es principalmente porque la persona come menos.\nAdemás, no es adecuado para todo el mundo. Las personas con diabetes, las mujeres embarazadas y quienes han tenido trastornos de la conducta alimentaria deberían evitarlo. Los especialistas recomiendan consultar siempre con un médico antes de empezar.\nMi consejo es no dejarse llevar por las modas y centrarse en lo básico: una dieta variada, ejercicio regular y un buen descanso. Muchas gracias.",
+   "question_text": "¿Qué recomiendan los especialistas?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Consultar con un médico antes de empezar"
+    },
+    {
+     "id": "b",
+     "text": "Hacerlo sin ayuda"
+    },
+    {
+     "id": "c",
+     "text": "Hacerlo rápido"
+    },
+    {
+     "id": "d",
+     "text": "Hacerlo por moda"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Aconsejan consulta médica previa.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 67,
+   "category": "listening",
+   "group": "l5",
+   "group_title": "Tarea 5: Presentación sobre la dieta (B2)",
+   "passage": "Buenos días. Hoy les voy a hablar sobre un tema que genera mucha confusión: el ayuno intermitente. En los últimos años, esta práctica se ha hecho muy popular, y muchos famosos aseguran que les ha cambiado la vida. Consiste en alternar períodos de ingesta de alimentos con períodos de ayuno; una modalidad común es comer solo durante ocho horas al día y ayunar las dieciséis restantes.\n¿Qué dice la ciencia? Algunos estudios han encontrado que puede ayudar a perder peso y a mejorar parámetros como el azúcar en sangre. Sin embargo, los resultados no son mejores que los de una dieta convencional con la misma cantidad de calorías. Es decir, si funciona, es principalmente porque la persona come menos.\nAdemás, no es adecuado para todo el mundo. Las personas con diabetes, las mujeres embarazadas y quienes han tenido trastornos de la conducta alimentaria deberían evitarlo. Los especialistas recomiendan consultar siempre con un médico antes de empezar.\nMi consejo es no dejarse llevar por las modas y centrarse en lo básico: una dieta variada, ejercicio regular y un buen descanso. Muchas gracias.",
+   "question_text": "¿Cuál es el consejo final?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Ayunar siempre"
+    },
+    {
+     "id": "b",
+     "text": "No dejarse llevar por las modas y centrarse en lo básico"
+    },
+    {
+     "id": "c",
+     "text": "Comer más"
+    },
+    {
+     "id": "d",
+     "text": "Evitar el ejercicio"
+    }
+   ],
+   "correct": "b",
+   "explanation": "El hablante recomienda hábitos básicos.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 68,
+   "category": "listening",
+   "group": "l5",
+   "group_title": "Tarea 5: Presentación sobre la dieta (B2)",
+   "passage": "Buenos días. Hoy les voy a hablar sobre un tema que genera mucha confusión: el ayuno intermitente. En los últimos años, esta práctica se ha hecho muy popular, y muchos famosos aseguran que les ha cambiado la vida. Consiste en alternar períodos de ingesta de alimentos con períodos de ayuno; una modalidad común es comer solo durante ocho horas al día y ayunar las dieciséis restantes.\n¿Qué dice la ciencia? Algunos estudios han encontrado que puede ayudar a perder peso y a mejorar parámetros como el azúcar en sangre. Sin embargo, los resultados no son mejores que los de una dieta convencional con la misma cantidad de calorías. Es decir, si funciona, es principalmente porque la persona come menos.\nAdemás, no es adecuado para todo el mundo. Las personas con diabetes, las mujeres embarazadas y quienes han tenido trastornos de la conducta alimentaria deberían evitarlo. Los especialistas recomiendan consultar siempre con un médico antes de empezar.\nMi consejo es no dejarse llevar por las modas y centrarse en lo básico: una dieta variada, ejercicio regular y un buen descanso. Muchas gracias.",
+   "question_text": "¿Cuál es la idea principal?",
+   "options": [
+    {
+     "id": "a",
+     "text": "El ayuno es el mejor método"
+    },
+    {
+     "id": "b",
+     "text": "El ayuno es peligroso para todos"
+    },
+    {
+     "id": "c",
+     "text": "El ayuno tiene beneficios limitados y no es para todos"
+    },
+    {
+     "id": "d",
+     "text": "Hay que comer menos"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Resume evidencias y cautelas.",
+   "topic_tag": "main_idea"
+  },
+  {
+   "position": 69,
+   "category": "listening",
+   "group": "l6",
+   "group_title": "Tarea 6: Conferencia sobre la creatividad (C1)",
+   "passage": "Buenas tardes a todos. Quisiera dedicar esta charla a desmontar un mito muy extendido: la idea de que la creatividad es un don reservado a unos pocos genios. Los estudios sobre el tema muestran que se trata más bien de una capacidad que puede entrenarse, como la memoria o la atención.\n¿En qué consiste este entrenamiento? En primer lugar, en acumular materiales: leer, viajar, conversar con personas distintas. La creatividad rara vez surge de la nada; suele ser el resultado de combinar ideas existentes de manera novedosa. Cuanto más rico es el repertorio de partida, más posibilidades de combinación hay.\nEn segundo lugar, resulta fundamental permitirse equivocarse. Las investigaciones demuestran que los equipos que generan más ideas, incluso malas, acaban produciendo también las mejores. Un ambiente donde el error se castiga limita la exploración.\nPor último, el descanso desempeña un papel esencial. Muchas soluciones aparecen mientras se pasea o se duerme, cuando la mente trabaja sin presión. Ahora bien, esto no significa que la inspiración llegue sola: suele seguir a un período de trabajo intenso sobre un problema.\nConcluyo, por tanto, con una idea optimista: no hace falta ser un genio, sino cultivar hábitos que favorezcan el pensamiento original. Muchas gracias.",
+   "question_text": "¿Qué mito pretende desmontar el orador?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Que la creatividad se entrena"
+    },
+    {
+     "id": "b",
+     "text": "Que todos son creativos"
+    },
+    {
+     "id": "c",
+     "text": "Que los genios no existen"
+    },
+    {
+     "id": "d",
+     "text": "Que la creatividad es un don reservado a unos pocos genios"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Es el mito que menciona al empezar.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 70,
+   "category": "listening",
+   "group": "l6",
+   "group_title": "Tarea 6: Conferencia sobre la creatividad (C1)",
+   "passage": "Buenas tardes a todos. Quisiera dedicar esta charla a desmontar un mito muy extendido: la idea de que la creatividad es un don reservado a unos pocos genios. Los estudios sobre el tema muestran que se trata más bien de una capacidad que puede entrenarse, como la memoria o la atención.\n¿En qué consiste este entrenamiento? En primer lugar, en acumular materiales: leer, viajar, conversar con personas distintas. La creatividad rara vez surge de la nada; suele ser el resultado de combinar ideas existentes de manera novedosa. Cuanto más rico es el repertorio de partida, más posibilidades de combinación hay.\nEn segundo lugar, resulta fundamental permitirse equivocarse. Las investigaciones demuestran que los equipos que generan más ideas, incluso malas, acaban produciendo también las mejores. Un ambiente donde el error se castiga limita la exploración.\nPor último, el descanso desempeña un papel esencial. Muchas soluciones aparecen mientras se pasea o se duerme, cuando la mente trabaja sin presión. Ahora bien, esto no significa que la inspiración llegue sola: suele seguir a un período de trabajo intenso sobre un problema.\nConcluyo, por tanto, con una idea optimista: no hace falta ser un genio, sino cultivar hábitos que favorezcan el pensamiento original. Muchas gracias.",
+   "question_text": "¿Con qué compara la creatividad?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Con la memoria o la atención"
+    },
+    {
+     "id": "b",
+     "text": "Con la fuerza"
+    },
+    {
+     "id": "c",
+     "text": "Con el dinero"
+    },
+    {
+     "id": "d",
+     "text": "Con el tiempo"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Dice que puede entrenarse igual que esas capacidades.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 71,
+   "category": "listening",
+   "group": "l6",
+   "group_title": "Tarea 6: Conferencia sobre la creatividad (C1)",
+   "passage": "Buenas tardes a todos. Quisiera dedicar esta charla a desmontar un mito muy extendido: la idea de que la creatividad es un don reservado a unos pocos genios. Los estudios sobre el tema muestran que se trata más bien de una capacidad que puede entrenarse, como la memoria o la atención.\n¿En qué consiste este entrenamiento? En primer lugar, en acumular materiales: leer, viajar, conversar con personas distintas. La creatividad rara vez surge de la nada; suele ser el resultado de combinar ideas existentes de manera novedosa. Cuanto más rico es el repertorio de partida, más posibilidades de combinación hay.\nEn segundo lugar, resulta fundamental permitirse equivocarse. Las investigaciones demuestran que los equipos que generan más ideas, incluso malas, acaban produciendo también las mejores. Un ambiente donde el error se castiga limita la exploración.\nPor último, el descanso desempeña un papel esencial. Muchas soluciones aparecen mientras se pasea o se duerme, cuando la mente trabaja sin presión. Ahora bien, esto no significa que la inspiración llegue sola: suele seguir a un período de trabajo intenso sobre un problema.\nConcluyo, por tanto, con una idea optimista: no hace falta ser un genio, sino cultivar hábitos que favorezcan el pensamiento original. Muchas gracias.",
+   "question_text": "¿Cómo surge la creatividad, según el orador?",
+   "options": [
+    {
+     "id": "a",
+     "text": "De la nada"
+    },
+    {
+     "id": "b",
+     "text": "De combinar ideas existentes de forma novedosa"
+    },
+    {
+     "id": "c",
+     "text": "De un golpe de suerte"
+    },
+    {
+     "id": "d",
+     "text": "De copiar"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Por eso importa tener un repertorio rico.",
+   "topic_tag": "inference"
+  },
+  {
+   "position": 72,
+   "category": "listening",
+   "group": "l6",
+   "group_title": "Tarea 6: Conferencia sobre la creatividad (C1)",
+   "passage": "Buenas tardes a todos. Quisiera dedicar esta charla a desmontar un mito muy extendido: la idea de que la creatividad es un don reservado a unos pocos genios. Los estudios sobre el tema muestran que se trata más bien de una capacidad que puede entrenarse, como la memoria o la atención.\n¿En qué consiste este entrenamiento? En primer lugar, en acumular materiales: leer, viajar, conversar con personas distintas. La creatividad rara vez surge de la nada; suele ser el resultado de combinar ideas existentes de manera novedosa. Cuanto más rico es el repertorio de partida, más posibilidades de combinación hay.\nEn segundo lugar, resulta fundamental permitirse equivocarse. Las investigaciones demuestran que los equipos que generan más ideas, incluso malas, acaban produciendo también las mejores. Un ambiente donde el error se castiga limita la exploración.\nPor último, el descanso desempeña un papel esencial. Muchas soluciones aparecen mientras se pasea o se duerme, cuando la mente trabaja sin presión. Ahora bien, esto no significa que la inspiración llegue sola: suele seguir a un período de trabajo intenso sobre un problema.\nConcluyo, por tanto, con una idea optimista: no hace falta ser un genio, sino cultivar hábitos que favorezcan el pensamiento original. Muchas gracias.",
+   "question_text": "¿Qué demuestran las investigaciones sobre los equipos?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Que los que generan más ideas, incluso malas, producen las mejores"
+    },
+    {
+     "id": "b",
+     "text": "Que trabajar solo es mejor"
+    },
+    {
+     "id": "c",
+     "text": "Que hay que evitar los errores"
+    },
+    {
+     "id": "d",
+     "text": "Que menos ideas es mejor"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Es una conclusión de los estudios.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 73,
+   "category": "listening",
+   "group": "l6",
+   "group_title": "Tarea 6: Conferencia sobre la creatividad (C1)",
+   "passage": "Buenas tardes a todos. Quisiera dedicar esta charla a desmontar un mito muy extendido: la idea de que la creatividad es un don reservado a unos pocos genios. Los estudios sobre el tema muestran que se trata más bien de una capacidad que puede entrenarse, como la memoria o la atención.\n¿En qué consiste este entrenamiento? En primer lugar, en acumular materiales: leer, viajar, conversar con personas distintas. La creatividad rara vez surge de la nada; suele ser el resultado de combinar ideas existentes de manera novedosa. Cuanto más rico es el repertorio de partida, más posibilidades de combinación hay.\nEn segundo lugar, resulta fundamental permitirse equivocarse. Las investigaciones demuestran que los equipos que generan más ideas, incluso malas, acaban produciendo también las mejores. Un ambiente donde el error se castiga limita la exploración.\nPor último, el descanso desempeña un papel esencial. Muchas soluciones aparecen mientras se pasea o se duerme, cuando la mente trabaja sin presión. Ahora bien, esto no significa que la inspiración llegue sola: suele seguir a un período de trabajo intenso sobre un problema.\nConcluyo, por tanto, con una idea optimista: no hace falta ser un genio, sino cultivar hábitos que favorezcan el pensamiento original. Muchas gracias.",
+   "question_text": "¿Qué efecto tiene un ambiente donde se castiga el error?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Aumenta la creatividad"
+    },
+    {
+     "id": "b",
+     "text": "Mejora la calidad"
+    },
+    {
+     "id": "c",
+     "text": "Reduce los conflictos"
+    },
+    {
+     "id": "d",
+     "text": "Limita la exploración"
+    }
+   ],
+   "correct": "d",
+   "explanation": "El orador lo dice claramente.",
+   "topic_tag": "inference"
+  },
+  {
+   "position": 74,
+   "category": "listening",
+   "group": "l6",
+   "group_title": "Tarea 6: Conferencia sobre la creatividad (C1)",
+   "passage": "Buenas tardes a todos. Quisiera dedicar esta charla a desmontar un mito muy extendido: la idea de que la creatividad es un don reservado a unos pocos genios. Los estudios sobre el tema muestran que se trata más bien de una capacidad que puede entrenarse, como la memoria o la atención.\n¿En qué consiste este entrenamiento? En primer lugar, en acumular materiales: leer, viajar, conversar con personas distintas. La creatividad rara vez surge de la nada; suele ser el resultado de combinar ideas existentes de manera novedosa. Cuanto más rico es el repertorio de partida, más posibilidades de combinación hay.\nEn segundo lugar, resulta fundamental permitirse equivocarse. Las investigaciones demuestran que los equipos que generan más ideas, incluso malas, acaban produciendo también las mejores. Un ambiente donde el error se castiga limita la exploración.\nPor último, el descanso desempeña un papel esencial. Muchas soluciones aparecen mientras se pasea o se duerme, cuando la mente trabaja sin presión. Ahora bien, esto no significa que la inspiración llegue sola: suele seguir a un período de trabajo intenso sobre un problema.\nConcluyo, por tanto, con una idea optimista: no hace falta ser un genio, sino cultivar hábitos que favorezcan el pensamiento original. Muchas gracias.",
+   "question_text": "¿Cuándo aparecen muchas soluciones?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Mientras se pasea o se duerme"
+    },
+    {
+     "id": "b",
+     "text": "Frente a la pantalla"
+    },
+    {
+     "id": "c",
+     "text": "Durante las reuniones"
+    },
+    {
+     "id": "d",
+     "text": "En la oficina"
+    }
+   ],
+   "correct": "a",
+   "explanation": "La mente trabaja sin presión.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 75,
+   "category": "listening",
+   "group": "l6",
+   "group_title": "Tarea 6: Conferencia sobre la creatividad (C1)",
+   "passage": "Buenas tardes a todos. Quisiera dedicar esta charla a desmontar un mito muy extendido: la idea de que la creatividad es un don reservado a unos pocos genios. Los estudios sobre el tema muestran que se trata más bien de una capacidad que puede entrenarse, como la memoria o la atención.\n¿En qué consiste este entrenamiento? En primer lugar, en acumular materiales: leer, viajar, conversar con personas distintas. La creatividad rara vez surge de la nada; suele ser el resultado de combinar ideas existentes de manera novedosa. Cuanto más rico es el repertorio de partida, más posibilidades de combinación hay.\nEn segundo lugar, resulta fundamental permitirse equivocarse. Las investigaciones demuestran que los equipos que generan más ideas, incluso malas, acaban produciendo también las mejores. Un ambiente donde el error se castiga limita la exploración.\nPor último, el descanso desempeña un papel esencial. Muchas soluciones aparecen mientras se pasea o se duerme, cuando la mente trabaja sin presión. Ahora bien, esto no significa que la inspiración llegue sola: suele seguir a un período de trabajo intenso sobre un problema.\nConcluyo, por tanto, con una idea optimista: no hace falta ser un genio, sino cultivar hábitos que favorezcan el pensamiento original. Muchas gracias.",
+   "question_text": "¿Qué matiza sobre la inspiración?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Que llega sola"
+    },
+    {
+     "id": "b",
+     "text": "Que suele seguir a un período de trabajo intenso"
+    },
+    {
+     "id": "c",
+     "text": "Que no existe"
+    },
+    {
+     "id": "d",
+     "text": "Que es inútil"
+    }
+   ],
+   "correct": "b",
+   "explanation": "El orador corrige la idea de la inspiración espontánea.",
+   "topic_tag": "attitude"
+  },
+  {
+   "position": 76,
+   "category": "listening",
+   "group": "l6",
+   "group_title": "Tarea 6: Conferencia sobre la creatividad (C1)",
+   "passage": "Buenas tardes a todos. Quisiera dedicar esta charla a desmontar un mito muy extendido: la idea de que la creatividad es un don reservado a unos pocos genios. Los estudios sobre el tema muestran que se trata más bien de una capacidad que puede entrenarse, como la memoria o la atención.\n¿En qué consiste este entrenamiento? En primer lugar, en acumular materiales: leer, viajar, conversar con personas distintas. La creatividad rara vez surge de la nada; suele ser el resultado de combinar ideas existentes de manera novedosa. Cuanto más rico es el repertorio de partida, más posibilidades de combinación hay.\nEn segundo lugar, resulta fundamental permitirse equivocarse. Las investigaciones demuestran que los equipos que generan más ideas, incluso malas, acaban produciendo también las mejores. Un ambiente donde el error se castiga limita la exploración.\nPor último, el descanso desempeña un papel esencial. Muchas soluciones aparecen mientras se pasea o se duerme, cuando la mente trabaja sin presión. Ahora bien, esto no significa que la inspiración llegue sola: suele seguir a un período de trabajo intenso sobre un problema.\nConcluyo, por tanto, con una idea optimista: no hace falta ser un genio, sino cultivar hábitos que favorezcan el pensamiento original. Muchas gracias.",
+   "question_text": "¿Cuál es la conclusión del orador?",
+   "options": [
+    {
+     "id": "a",
+     "text": "La creatividad no se puede enseñar"
+    },
+    {
+     "id": "b",
+     "text": "Solo los genios crean"
+    },
+    {
+     "id": "c",
+     "text": "No hace falta ser un genio, sino cultivar hábitos que favorezcan el pensamiento original"
+    },
+    {
+     "id": "d",
+     "text": "Hay que descansar siempre"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Cierra con una idea optimista.",
+   "topic_tag": "main_idea"
+  },
+  {
+   "position": 77,
+   "category": "writing",
+   "group": "w77",
+   "group_title": null,
+   "passage": null,
+   "question_text": "Tarea 1. Usted ha comprado unos zapatos por internet, pero le han llegado de otro color. Escriba un correo electrónico a la tienda. En el correo: explique qué compró y qué ha pasado; diga qué quiere que hagan; indique cómo puede contactar con usted. Número de palabras: entre 100 y 120.",
+   "options": {
+    "min_words": 100,
+    "minutes": 25,
+    "rubric": [
+     "Utiliza saludo y despedida adecuados",
+     "Responde a los tres puntos de la tarea",
+     "Escribe frases claras y bien conectadas",
+     "Usa vocabulario adecuado al tema",
+     "Respeta la extensión pedida"
+    ]
+   },
+   "correct": "w",
+   "explanation": "Asunto: Pedido con color equivocado\n\nBuenos días:\n\nEl pasado día 5 compré unos zapatos deportivos de color negro en su tienda en línea, con el número de pedido 7841. Sin embargo, hoy he recibido unos zapatos de color azul, que no corresponden con lo que pedí.\n\nLes pido que me envíen cuanto antes el par correcto o, si no es posible, que me devuelvan el dinero. Estoy dispuesta a devolver los zapatos que he recibido si me indican cómo hacerlo.\n\nPueden contactar conmigo por correo electrónico o llamarme al teléfono 612 345 678 por las tardes, a partir de las cuatro.\n\nGracias por su atención. Espero su respuesta.\n\nAtentamente,\nNora Haddad",
+   "topic_tag": "writing_task"
+  },
+  {
+   "position": 78,
+   "category": "writing",
+   "group": "w78",
+   "group_title": null,
+   "passage": null,
+   "question_text": "Tarea 2. Escriba un comentario para un foro sobre si es mejor estudiar solo o en grupo. Explique ventajas de las dos opciones y diga cuál prefiere y por qué. Número de palabras: entre 120 y 150.",
+   "options": {
+    "min_words": 120,
+    "minutes": 25,
+    "rubric": [
+     "Presenta ventajas de las dos opciones",
+     "Expresa y justifica su preferencia",
+     "Organiza el texto en párrafos con conectores",
+     "Usa vocabulario variado",
+     "Respeta la extensión pedida"
+    ]
+   },
+   "correct": "w",
+   "explanation": "¿Estudiar solo o en grupo?\n\nCada forma de estudiar tiene sus ventajas. Estudiar solo permite concentrarse mejor y avanzar a tu ritmo, sin distracciones ni conversaciones que no tienen que ver con el tema. Además, no hay que coordinar horarios con nadie, lo que da mucha libertad.\n\nPor otro lado, estudiar en grupo es muy útil para resolver dudas y escuchar explicaciones de otros compañeros. Explicar un tema a alguien es una de las mejores maneras de comprobar si realmente lo has entendido. También ayuda a mantener la motivación, sobre todo en épocas de exámenes.\n\nPersonalmente, prefiero combinar las dos. Primero estudio solo para aprender el contenido y después me reúno con mis compañeros para repasar y practicar con preguntas. Así aprovecho lo mejor de cada método y evito perder tiempo. Mi consejo es probar ambas opciones y ver cuál te funciona mejor.",
+   "topic_tag": "writing_task"
+  }
+ ]
+}

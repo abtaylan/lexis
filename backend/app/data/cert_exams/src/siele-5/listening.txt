@@ -1,0 +1,88 @@
+=== l1 | Tarea 1: Diálogos breves (A1)
+Diálogo 1. Mujer: ¿Cuánto cuesta este libro? Hombre: Doce euros.
+Diálogo 2. Hombre: ¿De dónde eres? Mujer: Soy de Chile, de Santiago.
+Diálogo 3. Mujer: ¿Qué día es hoy? Hombre: Hoy es viernes.
+Diálogo 4. Hombre: ¿Tienes mascota? Mujer: Sí, tengo un gato negro.
+Diálogo 5. Mujer: ¿A qué hora empieza la clase? Hombre: A las nueve y media.
+---
+Q|numbers_dates|a|Diálogo 1: ¿Cuánto cuesta el libro?|Doce euros|Veinte euros|Dos euros|Quince euros|El hombre responde que cuesta doce euros.
+Q|detail|b|Diálogo 2: ¿De dónde es la mujer?|De Perú|De Chile|De México|De España|La mujer dice que es de Santiago de Chile.
+Q|detail|c|Diálogo 3: ¿Qué día es hoy?|Lunes|Domingo|Viernes|Miércoles|El hombre dice que hoy es viernes.
+Q|detail|a|Diálogo 4: ¿Qué mascota tiene la mujer?|Un gato negro|Un perro|Un pájaro|Un pez|La mujer tiene un gato de color negro.
+Q|numbers_dates|b|Diálogo 5: ¿A qué hora empieza la clase?|A las nueve|A las nueve y media|A las diez|A las ocho|El hombre indica que empieza a las nueve y media.
+=== l2 | Tarea 2: Conversación sobre unas vacaciones (A2)
+Sofía: Hola, Pablo. ¿Qué tal las vacaciones?
+Pablo: Muy bien. Estuve diez días en Cuba con mi familia.
+Sofía: ¡Qué bien! ¿Cómo fuisteis?
+Pablo: En avión, con una escala en Madrid. El vuelo duró casi quince horas en total.
+Sofía: ¿Y qué hicisteis allí?
+Pablo: Pasamos cuatro días en La Habana, visitando museos y paseando por el Malecón. Después fuimos a la playa de Varadero. El agua estaba muy cálida.
+Sofía: ¿Qué tal la comida?
+Pablo: Me encantó, sobre todo el pescado y los plátanos fritos. Lo único malo fue que hacía muchísimo calor.
+Sofía: Pues yo me quedé en casa, pero el año que viene quiero ir a algún sitio parecido.
+---
+Q|numbers_dates|b|¿Cuántos días estuvo Pablo en Cuba?|Cuatro|Diez|Quince|Siete|Pablo dice que estuvo diez días.
+Q|detail|c|¿Cómo viajaron?|En barco|En tren|En avión con escala|En coche|Hicieron escala en Madrid.
+Q|numbers_dates|a|¿Cuántos días pasaron en La Habana?|Cuatro|Diez|Dos|Seis|Se quedaron cuatro días en la capital.
+Q|detail|b|¿Qué le gustó de la comida?|La pizza|El pescado y los plátanos fritos|Las ensaladas|Los postres|Pablo menciona estos dos platos.
+Q|detail|c|¿Qué fue lo único malo del viaje?|El hotel|La gente|El calor|El avión|Pablo dice que hacía muchísimo calor.
+=== l3 | Tarea 3: Entrevista a una voluntaria (B1)
+Periodista: Hoy nos acompaña Marta Gil, voluntaria en un banco de alimentos. Marta, ¿desde cuándo colaboras?
+Marta: Empecé hace tres años, cuando me jubilé. Quería sentirme útil y no quedarme en casa.
+Periodista: ¿En qué consiste tu trabajo?
+Marta: Tres tardes a la semana clasifico los alimentos que llegan y preparo bolsas para las familias. Los sábados reparto en un barrio del sur.
+Periodista: ¿Cuántas familias ayudáis?
+Marta: Unas quinientas cada mes. Desde la crisis, el número ha ido en aumento y cada vez vienen más personas con trabajo pero con ingresos muy bajos.
+Periodista: ¿Qué es lo más gratificante?
+Marta: El agradecimiento de la gente, y también el ambiente entre voluntarios. Somos una pequeña familia.
+Periodista: ¿Qué se necesita?
+Marta: Siempre faltan voluntarios jóvenes y donaciones de productos básicos como aceite, leche y legumbres.
+---
+Q|numbers_dates|a|¿Desde hace cuánto colabora Marta?|Desde hace tres años|Desde hace un mes|Desde hace diez años|Desde ayer|Empezó cuando se jubiló hace tres años.
+Q|detail|b|¿Por qué empezó a ser voluntaria?|Por dinero|Para sentirse útil y no quedarse en casa|Por obligación|Por un amigo|Marta lo explica al principio de la entrevista.
+Q|numbers_dates|c|¿Cuántas tardes a la semana clasifica alimentos?|Una|Dos|Tres|Cinco|Trabaja tres tardes a la semana.
+Q|numbers_dates|b|¿Cuántas familias ayudan cada mes?|Unas cien|Unas quinientas|Unas mil|Unas diez|Marta habla de unas quinientas familias.
+Q|detail|a|¿Qué ha cambiado desde la crisis?|Vienen más personas con trabajo pero ingresos bajos|Vienen menos personas|Hay más comida|Hay menos voluntarios|Describe un aumento de trabajadores con pocos ingresos.
+Q|detail|c|¿Qué productos faltan siempre?|Ropa y juguetes|Dulces|Aceite, leche y legumbres|Carne|Marta cita productos básicos.
+=== l4 | Tarea 4: Programa de radio sobre el sueño (B2)
+Presentadora: Hoy hablamos del sueño, un aspecto de nuestra salud que solemos descuidar. Según los expertos, los adultos necesitan entre siete y nueve horas de sueño diarias, pero cerca de un tercio de la población duerme menos de siete.
+Doctor: Así es. La falta de sueño no solo provoca cansancio. A largo plazo se asocia con mayor riesgo de obesidad, problemas cardíacos y dificultades de concentración. También afecta al estado de ánimo, y las personas que duermen mal tienden a ser más irritables.
+Presentadora: ¿Qué podemos hacer para dormir mejor?
+Doctor: Lo primero es mantener horarios regulares, incluso los fines de semana. Después, evitar las pantallas al menos una hora antes de acostarse, porque la luz azul dificulta la producción de melatonina, la hormona que regula el sueño. Conviene también cenar ligero y evitar la cafeína por la tarde.
+Presentadora: ¿Y las siestas?
+Doctor: Son beneficiosas si son cortas, de unos veinte o treinta minutos. Más tiempo puede hacer que nos despertemos aturdidos y que luego nos cueste dormir por la noche.
+---
+Q|numbers_dates|b|¿Cuántas horas de sueño necesitan los adultos?|Entre cuatro y cinco|Entre siete y nueve|Entre diez y doce|Entre cinco y seis|Los expertos recomiendan entre siete y nueve horas.
+Q|detail|a|¿Qué proporción duerme menos de siete horas?|Cerca de un tercio|La mitad|Casi nadie|Todos|Se menciona cerca de un tercio de la población.
+Q|detail|c|¿Con qué se asocia la falta de sueño a largo plazo?|Más altura|Mejor memoria|Mayor riesgo de obesidad y problemas cardíacos|Más energía|El doctor enumera varios riesgos.
+Q|detail|b|¿Por qué hay que evitar las pantallas antes de dormir?|Gastan batería|La luz azul dificulta la producción de melatonina|Son caras|Hacen ruido|Es la razón que da el doctor.
+Q|detail|a|¿Qué conviene hacer con la cafeína?|Evitarla por la tarde|Tomarla de noche|Beberla en ayunas|Beberla siempre|El doctor da ese consejo.
+Q|numbers_dates|c|¿Cuánto deben durar las siestas?|Dos horas|Una hora|Unos veinte o treinta minutos|Cinco minutos|Cortas son más beneficiosas.
+=== l5 | Tarea 5: Presentación sobre el reciclaje (B2)
+Buenas tardes. Voy a hablarles hoy del reciclaje en nuestro país. Cada español genera, de media, más de cuatrocientos kilos de residuos urbanos al año. Menos de la mitad se recicla, una cifra inferior a la de otros países europeos como Alemania.
+¿A qué se debe esta diferencia? En primer lugar, a la falta de infraestructuras en algunas regiones. En segundo lugar, a la confusión de los ciudadanos sobre qué se puede depositar en cada contenedor. Un estudio reciente reveló que casi la mitad de las personas comete errores al separar los residuos, sobre todo con los envases de plástico y los de cartón con restos de comida.
+Para mejorar, algunas ciudades han introducido el quinto contenedor, destinado a los residuos orgánicos, y sistemas de recompensas, como descuentos en impuestos municipales para quienes reciclan más. Los primeros resultados son prometedores: en las zonas piloto el reciclaje ha aumentado un veinte por ciento.
+No obstante, los expertos recuerdan que reciclar es la última de las tres erres: reducir y reutilizar son más eficaces para disminuir el impacto ambiental. Muchas gracias.
+---
+Q|detail|a|¿Cuántos kilos de residuos urbanos genera de media cada español al año?|Más de cuatrocientos|Cien|Mil|Cincuenta|La cifra mencionada supera los cuatrocientos kilos.
+Q|detail|b|¿Qué proporción se recicla en España?|Más de la mitad|Menos de la mitad|Todo|Nada|Se recicla menos de la mitad.
+Q|detail|c|¿Cuál es la primera razón de la diferencia con otros países?|El clima|La población|La falta de infraestructuras en algunas regiones|La edad|Es lo que dice el orador en primer lugar.
+Q|detail|a|¿Qué errores cometen muchas personas?|Se equivocan al separar plástico y cartón con restos de comida|No salen de casa|Compran mucho|Tiran vidrio|Casi la mitad comete errores al separar.
+Q|detail|b|¿Para qué sirve el quinto contenedor?|Para el vidrio|Para residuos orgánicos|Para ropa|Para pilas|Se destina a restos orgánicos.
+Q|numbers_dates|c|¿Cuánto ha aumentado el reciclaje en las zonas piloto?|Un diez por ciento|Un cincuenta por ciento|Un veinte por ciento|Un cinco por ciento|El orador habla de un veinte por ciento.
+Q|detail|a|¿Qué recuerdan los expertos?|Que reducir y reutilizar son más eficaces que reciclar|Que reciclar es lo único útil|Que no hay solución|Que el reciclaje es caro|Reciclar es la última de las tres erres.
+Q|main_idea|b|¿Cuál es la idea principal?|España recicla más que Alemania|El reciclaje en España es mejorable y existen medidas prometedoras|El reciclaje es innecesario|Los contenedores son iguales|Resume datos, causas y soluciones.
+=== l6 | Tarea 6: Conferencia sobre la inteligencia artificial y el empleo (C1)
+Buenas tardes. Voy a abordar una pregunta que genera tanta inquietud como entusiasmo: ¿destruirá la inteligencia artificial el empleo? La respuesta histórica a esta clase de preguntas invita a la cautela. Cada gran revolución tecnológica ha eliminado ciertas ocupaciones, pero ha creado otras que antes eran impensables.
+No obstante, sería ingenuo extrapolar mecánicamente el pasado. Hay motivos para pensar que esta vez el cambio puede ser distinto. Las tecnologías anteriores sustituyeron sobre todo tareas físicas o rutinarias, mientras que las actuales afectan también a tareas cognitivas, que se consideraban exclusivamente humanas: redactar, traducir, analizar datos.
+Los estudios sugieren que el impacto será desigual. Más que ocupaciones enteras, lo que se automatiza son tareas concretas dentro de cada empleo. Un abogado, por ejemplo, podría delegar la revisión de documentos, pero seguirá siendo imprescindible su criterio y su responsabilidad. En este sentido, la tecnología tiende a transformar los puestos de trabajo antes que a eliminarlos.
+El riesgo principal, por tanto, no es tanto el desempleo masivo como el desajuste: trabajadores cuyas competencias se quedan obsoletas y que no encuentran fácil el modo de reciclarse. De ahí la importancia de las políticas de formación continua y de redes de protección que faciliten las transiciones. La cuestión decisiva, en suma, no es qué hará la tecnología, sino qué decisiones colectivas tomaremos para gestionarla.
+---
+Q|mcq_detail|b|¿Qué indica la respuesta histórica a la pregunta sobre el empleo?|Que la tecnología no cambia nada|Que hay que ser cautos: se eliminan ocupaciones y se crean otras|Que hay que prohibir las máquinas|Que habrá más paro siempre|Las revoluciones tecnológicas han destruido y creado empleo.
+Q|mcq_detail|a|¿En qué podría ser distinta esta vez?|Afecta también a tareas cognitivas|Es más lenta|Afecta solo a fábricas|No afecta a nadie|Antes se sustituían tareas físicas o rutinarias.
+Q|inference|c|¿Qué ejemplos de tareas cognitivas menciona?|Cocinar y limpiar|Conducir|Redactar, traducir y analizar datos|Cantar|Son tareas que se creían exclusivamente humanas.
+Q|mcq_detail|b|¿Qué se automatiza, según los estudios?|Ocupaciones enteras|Tareas concretas dentro de cada empleo|Solo las más simples|Solo las más caras|El impacto es desigual y por tareas.
+Q|inference|a|¿Qué ejemplo da sobre un abogado?|Podría delegar la revisión de documentos, pero su criterio sería imprescindible|Dejaría de ser necesario|Cobraría menos|No cambiaría nada|Ilustra la transformación de puestos.
+Q|mcq_detail|c|¿Cuál es el riesgo principal según el orador?|El desempleo masivo|La falta de máquinas|El desajuste de competencias obsoletas|La falta de datos|Más que paro masivo, habla de desajuste.
+Q|attitude|b|¿Qué importancia da a la formación continua?|Ninguna|Es clave para facilitar las transiciones|Es opcional|Es cara|Lo relaciona con las políticas de formación.
+Q|main_idea|a|¿Cuál es la idea central de la conferencia?|El impacto dependerá de las decisiones colectivas para gestionar la tecnología|La IA acabará con todos los empleos|La IA no tiene efectos|Hay que detener la tecnología|La conferencia cierra con esta idea sobre las decisiones colectivas.

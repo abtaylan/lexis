@@ -1,0 +1,464 @@
+{
+ "groups": [
+  {
+   "key": "r1",
+   "title": "Tarea 1: El futuro de los supermercados",
+   "passage": "Los supermercados están cambiando más rápido que nunca. En muchas ciudades españolas, ya existen establecimientos sin cajeros, donde el cliente escanea sus productos con el móvil y paga desde una aplicación. Otros han instalado cajas de autoservicio, que han reducido las colas, pero también han despertado inquietud por la posible pérdida de puestos de trabajo.\nAl mismo tiempo, las compras por internet han crecido de forma notable: casi uno de cada cuatro hogares españoles hace la compra de manera habitual en línea, sobre todo desde la pandemia. Las grandes cadenas compiten por ofrecer entregas en menos de dos horas, lo que ha generado un nuevo sector de repartidores, a menudo con contratos precarios.\nPor otra parte, los consumidores muestran cada vez más interés por productos locales y ecológicos, y exigen información clara sobre el origen de los alimentos. Algunas cadenas han respondido con secciones de productos a granel y con menos envases de plástico. Pese a todo, los pequeños comercios de barrio sufren la competencia y muchos han tenido que cerrar. Los expertos piensan que sobrevivirán aquellos que sepan ofrecer un trato cercano y productos diferenciados que las grandes superficies no pueden igualar.",
+   "qs": [
+    {
+     "q": "¿Cómo pagan los clientes en los supermercados sin cajeros?",
+     "o": [
+      "Desde una aplicación del móvil",
+      "Con efectivo",
+      "Con cheque",
+      "Con vales"
+     ],
+     "c": "a",
+     "e": "El cliente escanea y paga con el móvil.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué ventaja y qué inquietud generan las cajas de autoservicio?",
+     "o": [
+      "Más empleo y menos colas",
+      "Menos colas, pero preocupación por la pérdida de empleos",
+      "Más ruido y más precios",
+      "Menos productos y más espera"
+     ],
+     "c": "b",
+     "e": "Reducen colas pero inquietan por los puestos de trabajo.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué proporción de hogares hace la compra habitualmente en línea?",
+     "o": [
+      "Casi uno de cada diez",
+      "La mitad",
+      "Casi uno de cada cuatro",
+      "Todos"
+     ],
+     "c": "c",
+     "e": "El texto dice que casi uno de cada cuatro hogares compra en línea.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "¿En qué compiten las grandes cadenas?",
+     "o": [
+      "En el precio de los coches",
+      "En ofrecer entregas en menos de dos horas",
+      "En abrir de noche",
+      "En vender ropa"
+     ],
+     "c": "b",
+     "e": "Compiten por la rapidez de entrega.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué condiciones laborales tienen a menudo los repartidores?",
+     "o": [
+      "Contratos precarios",
+      "Sueldos altos",
+      "Contratos fijos",
+      "Vacaciones largas"
+     ],
+     "c": "a",
+     "e": "Se habla de un nuevo sector con contratos precarios.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué exigen cada vez más los consumidores?",
+     "o": [
+      "Más publicidad",
+      "Más ofertas",
+      "Información clara sobre el origen de los alimentos",
+      "Más plástico"
+     ],
+     "c": "c",
+     "e": "Piden transparencia sobre el origen de los alimentos.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué han hecho algunas cadenas para responder a esa demanda?",
+     "o": [
+      "Subir precios",
+      "Crear secciones a granel y reducir los envases de plástico",
+      "Cerrar tiendas",
+      "Eliminar fruta"
+     ],
+     "c": "b",
+     "e": "Ofrecen productos a granel y menos plástico.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué piensan los expertos sobre los comercios de barrio?",
+     "o": [
+      "Sobrevivirán los que ofrezcan trato cercano y productos diferenciados",
+      "Todos desaparecerán",
+      "Todos crecerán",
+      "Nada cambiará"
+     ],
+     "c": "a",
+     "e": "Los que ofrezcan algo distinto podrán resistir.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Cuál es la idea principal del texto?",
+     "o": [
+      "Los supermercados cerrarán.",
+      "Las compras en línea son un fracaso.",
+      "El comercio de alimentación está cambiando por la tecnología y las nuevas demandas.",
+      "Los repartidores ganan mucho."
+     ],
+     "c": "c",
+     "e": "El texto muestra varios cambios en el sector.",
+     "t": "main_idea"
+    }
+   ]
+  },
+  {
+   "key": "r2",
+   "title": "Tarea 2: Cuatro opiniones sobre el deporte",
+   "passage": "ROSA: Corro cada mañana antes de ir a trabajar. Me despeja la cabeza y me da energía. Pero lo mejor es que no necesito ningún material, solo unas zapatillas y ganas de salir.\nGUILLERMO: A mí me gusta el deporte en equipo. Juego al baloncesto con amigos los jueves. Más que ganar, disfruto de compartir el rato y de las risas después del partido.\nPAULA: Hago yoga en casa con vídeos. No tengo tiempo de ir al gimnasio y me gusta poder practicarlo a cualquier hora. Además, me ayuda a controlar el estrés del trabajo.\nIGNACIO: Fui muy deportista de joven, pero una lesión de rodilla me obligó a dejarlo. Ahora solo camino y nado. Echo de menos la competición, pero he aprendido a valorar la salud.",
+   "qs": [
+    {
+     "q": "¿Quién no necesita equipamiento especial para su deporte?",
+     "o": [
+      "Rosa",
+      "Guillermo",
+      "Paula",
+      "Ignacio"
+     ],
+     "c": "a",
+     "e": "Rosa solo necesita zapatillas.",
+     "t": "matching_info"
+    },
+    {
+     "q": "¿Quién disfruta del aspecto social del deporte?",
+     "o": [
+      "Rosa",
+      "Guillermo",
+      "Paula",
+      "Ignacio"
+     ],
+     "c": "b",
+     "e": "Guillermo disfruta de compartir con amigos.",
+     "t": "matching_info"
+    },
+    {
+     "q": "¿Quién practica deporte en casa?",
+     "o": [
+      "Rosa",
+      "Guillermo",
+      "Paula",
+      "Ignacio"
+     ],
+     "c": "c",
+     "e": "Paula hace yoga en casa con vídeos.",
+     "t": "matching_info"
+    },
+    {
+     "q": "¿Quién tuvo que dejar el deporte por una lesión?",
+     "o": [
+      "Rosa",
+      "Guillermo",
+      "Paula",
+      "Ignacio"
+     ],
+     "c": "d",
+     "e": "Ignacio abandonó por una lesión de rodilla.",
+     "t": "matching_info"
+    },
+    {
+     "q": "¿Quién usa el deporte para controlar el estrés?",
+     "o": [
+      "Rosa",
+      "Guillermo",
+      "Paula",
+      "Ignacio"
+     ],
+     "c": "c",
+     "e": "Paula dice que el yoga la ayuda con el estrés.",
+     "t": "matching_info"
+    },
+    {
+     "q": "¿Quién practica deporte por la mañana?",
+     "o": [
+      "Rosa",
+      "Guillermo",
+      "Paula",
+      "Ignacio"
+     ],
+     "c": "a",
+     "e": "Rosa corre antes de ir a trabajar.",
+     "t": "matching_info"
+    },
+    {
+     "q": "¿Quién echa de menos competir?",
+     "o": [
+      "Rosa",
+      "Guillermo",
+      "Paula",
+      "Ignacio"
+     ],
+     "c": "d",
+     "e": "Ignacio extraña la competición de su juventud.",
+     "t": "matching_info"
+    },
+    {
+     "q": "¿Quién juega un día fijo de la semana?",
+     "o": [
+      "Rosa",
+      "Guillermo",
+      "Paula",
+      "Ignacio"
+     ],
+     "c": "b",
+     "e": "Guillermo juega los jueves al baloncesto.",
+     "t": "matching_info"
+    },
+    {
+     "q": "¿Quién dice no tener tiempo para ir al gimnasio?",
+     "o": [
+      "Rosa",
+      "Guillermo",
+      "Paula",
+      "Ignacio"
+     ],
+     "c": "c",
+     "e": "Paula menciona que no tiene tiempo para el gimnasio.",
+     "t": "matching_info"
+    }
+   ]
+  },
+  {
+   "key": "r3",
+   "title": "Tarea 3: Opinión – Las vacaciones largas",
+   "passage": "En España, el verano supone para muchos trabajadores un mes entero de vacaciones. Sin embargo, algunos expertos defienden que sería mejor repartir el descanso en varios períodos cortos a lo largo del año. Yo no estoy del todo de acuerdo, aunque comprendo sus argumentos.\nQuienes apoyan los descansos cortos señalan que los efectos beneficiosos de unas vacaciones largas se desvanecen a las dos o tres semanas de regresar al trabajo. Si se descansa varias veces al año, dicen, el estrés no se acumula. Además, evitaría la sobrecarga de tareas que se produce antes y después de las vacaciones largas.\nMi opinión es distinta. Un mes de descanso permite desconectar realmente: durante la primera semana, uno aún piensa en el trabajo, pero a partir de la segunda se alcanza una verdadera relajación. Para quienes viven lejos de su familia, además, es la única ocasión de pasar tiempo con ella. Y para viajar a otro país, que es mi principal afición, los fines de semana largos no son suficientes.\nCon todo, lo ideal sería una combinación: un período largo en verano y algunos días sueltos durante el año. Cada persona tiene necesidades distintas, y lo más razonable es que las empresas ofrezcan flexibilidad.",
+   "qs": [
+    {
+     "q": "¿Qué defienden algunos expertos?",
+     "o": [
+      "Repartir las vacaciones en períodos cortos a lo largo del año",
+      "Eliminar las vacaciones",
+      "Alargar el verano",
+      "Trabajar más"
+     ],
+     "c": "a",
+     "e": "Proponen dividir el descanso en varios períodos.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué señalan quienes apoyan los descansos cortos?",
+     "o": [
+      "Que son más caros",
+      "Que los efectos de unas vacaciones largas se desvanecen a las dos o tres semanas",
+      "Que se descansa menos",
+      "Que son ilegales"
+     ],
+     "c": "b",
+     "e": "Dicen que el efecto relajante desaparece pronto.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué ventaja adicional mencionan?",
+     "o": [
+      "Evitar la sobrecarga antes y después de las vacaciones largas",
+      "Ahorrar dinero",
+      "Viajar más",
+      "Ganar más"
+     ],
+     "c": "c",
+     "e": "Evitaría la acumulación de trabajo.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Cuál es la postura del autor?",
+     "o": [
+      "No está del todo de acuerdo, aunque comprende los argumentos",
+      "Está totalmente de acuerdo",
+      "Está totalmente en contra",
+      "No opina"
+     ],
+     "c": "a",
+     "e": "El propio autor lo dice al comienzo.",
+     "t": "attitude"
+    },
+    {
+     "q": "¿Cuándo se alcanza la verdadera relajación, según el autor?",
+     "o": [
+      "El primer día",
+      "A partir de la segunda semana",
+      "Al final del mes",
+      "Nunca"
+     ],
+     "c": "b",
+     "e": "Dice que a partir de la segunda semana se desconecta.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué ventaja tienen las vacaciones largas para quienes viven lejos de su familia?",
+     "o": [
+      "Ahorran dinero",
+      "Cambian de trabajo",
+      "Es la única ocasión de pasar tiempo con ella",
+      "Viajan gratis"
+     ],
+     "c": "c",
+     "e": "Ofrecen tiempo para estar con familiares.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Cuál es la afición principal del autor?",
+     "o": [
+      "Viajar a otros países",
+      "Cocinar",
+      "Leer",
+      "Hacer deporte"
+     ],
+     "c": "a",
+     "e": "El autor lo menciona al hablar de los viajes.",
+     "t": "inference"
+    },
+    {
+     "q": "¿Qué solución final sugiere?",
+     "o": [
+      "Eliminar el verano",
+      "Combinar un período largo con días sueltos y ofrecer flexibilidad",
+      "Solo descansos cortos",
+      "Solo un mes"
+     ],
+     "c": "b",
+     "e": "Su propuesta es una combinación flexible.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Cuál es el propósito del texto?",
+     "o": [
+      "Informar de una ley",
+      "Contar un viaje",
+      "Exponer una opinión matizada sobre las vacaciones",
+      "Vender viajes"
+     ],
+     "c": "c",
+     "e": "El autor argumenta su propia postura.",
+     "t": "author_purpose"
+    }
+   ]
+  },
+  {
+   "key": "r4",
+   "title": "Tarea 4: Reportaje – Las abejas y la polinización",
+   "passage": "Las abejas son responsables de polinizar cerca del setenta por ciento de los cultivos que consumimos, entre ellos frutas, verduras y frutos secos. Sin embargo, su población ha descendido de forma alarmante en las últimas décadas. En Europa, se calcula que una de cada diez especies de abejas silvestres está en peligro de extinción.\nLos científicos señalan varias causas. El uso intensivo de pesticidas, la pérdida de hábitats naturales por la expansión urbana y agrícola, el cambio climático y la aparición de parásitos como la varroa han debilitado a las colonias. A esto se suma el monocultivo, que reduce la variedad de flores disponibles para alimentarse.\nFrente a esta situación, han surgido iniciativas ciudadanas. En muchas ciudades se instalan colmenas en azoteas y se plantan flores en jardines y balcones. Algunos agricultores han adoptado prácticas más sostenibles, como dejar franjas de flores silvestres entre los cultivos. La Unión Europea ha restringido varios pesticidas considerados especialmente dañinos. Los expertos advierten, no obstante, de que las medidas deben ampliarse, y recuerdan que cualquier persona puede ayudar plantando especies autóctonas y evitando productos químicos en su jardín.",
+   "qs": [
+    {
+     "q": "¿Qué porcentaje de cultivos polinizan las abejas?",
+     "o": [
+      "Un diez por ciento",
+      "Cerca del setenta por ciento",
+      "Todos",
+      "Un cinco por ciento"
+     ],
+     "c": "b",
+     "e": "Se estima que polinizan cerca del setenta por ciento.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "¿Qué proporción de especies de abejas silvestres europeas está en peligro?",
+     "o": [
+      "Una de cada diez",
+      "La mitad",
+      "Ninguna",
+      "Una de cada cien"
+     ],
+     "c": "a",
+     "e": "Se calcula que una de cada diez especies está amenazada.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "¿Cuál es una de las causas del descenso?",
+     "o": [
+      "El aumento de lluvias",
+      "La falta de flores en invierno",
+      "El uso intensivo de pesticidas",
+      "El exceso de miel"
+     ],
+     "c": "c",
+     "e": "Los pesticidas son una de las causas señaladas.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué es la varroa?",
+     "o": [
+      "Un tipo de flor",
+      "Un parásito de las abejas",
+      "Un pesticida",
+      "Un cultivo"
+     ],
+     "c": "b",
+     "e": "El texto la menciona como un parásito que debilita colonias.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué efecto tiene el monocultivo?",
+     "o": [
+      "Reduce la variedad de flores disponibles",
+      "Aumenta la miel",
+      "Mejora el suelo",
+      "Atrae más abejas"
+     ],
+     "c": "a",
+     "e": "Hay menos variedad de flores para alimentarse.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué iniciativa ciudadana se menciona?",
+     "o": [
+      "Importar abejas",
+      "Prohibir las flores",
+      "Instalar colmenas en azoteas y plantar flores en balcones",
+      "Cerrar jardines"
+     ],
+     "c": "c",
+     "e": "Se mencionan colmenas urbanas y flores.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué ha hecho la Unión Europea?",
+     "o": [
+      "Ha prohibido las abejas",
+      "Ha restringido varios pesticidas dañinos",
+      "Ha creado granjas",
+      "Ha vendido miel"
+     ],
+     "c": "b",
+     "e": "Se restringieron pesticidas considerados peligrosos.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué pueden hacer los particulares?",
+     "o": [
+      "Plantar especies autóctonas y evitar productos químicos",
+      "Matar insectos",
+      "Comprar miel",
+      "Cortar el césped"
+     ],
+     "c": "a",
+     "e": "Los expertos recomiendan esas acciones.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Cuál es la idea principal del texto?",
+     "o": [
+      "Las abejas no son importantes.",
+      "Las abejas solo producen miel.",
+      "Las abejas son vitales y están amenazadas, pero se puede actuar para protegerlas.",
+      "Los pesticidas son buenos."
+     ],
+     "c": "c",
+     "e": "El texto resume importancia, causas y soluciones.",
+     "t": "main_idea"
+    }
+   ]
+  }
+ ]
+}

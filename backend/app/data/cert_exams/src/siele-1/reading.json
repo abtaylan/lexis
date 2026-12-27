@@ -1,0 +1,487 @@
+{
+ "groups": [
+  {
+   "key": "r1",
+   "title": "Tarea 1: Textos breves (A1)",
+   "passage": "Texto 1 (cartel en una puerta): CERRADO POR VACACIONES. Volvemos el 3 de septiembre.\nTexto 2 (mensaje de móvil): Hola, Ana. Llego a las 6 a la estación. ¿Me esperas? Besos, Pablo.\nTexto 3 (nota en la nevera): Hay pizza para la cena. Yo vuelvo tarde. Mamá.\nTexto 4 (cartel en un parque): Prohibido pisar el césped. Gracias por su colaboración.\nTexto 5 (anuncio): Se alquila habitación para estudiante. 250 euros al mes. Llamar al 600 123 456.",
+   "qs": [
+    {
+     "q": "Texto 1: ¿Cuándo vuelve a abrir el local?",
+     "o": [
+      "El 1 de agosto",
+      "El 3 de septiembre",
+      "Hoy",
+      "El lunes"
+     ],
+     "c": "b",
+     "e": "El cartel dice que vuelven el 3 de septiembre.",
+     "t": "detail"
+    },
+    {
+     "q": "Texto 2: ¿Qué quiere Pablo?",
+     "o": [
+      "Que Ana lo espere en la estación",
+      "Que Ana llegue a las 6",
+      "Que Ana llame",
+      "Que Ana compre un billete"
+     ],
+     "c": "a",
+     "e": "Pablo pregunta si Ana lo espera a las 6 en la estación.",
+     "t": "detail"
+    },
+    {
+     "q": "Texto 3: ¿Qué hay para cenar?",
+     "o": [
+      "Sopa",
+      "Ensalada",
+      "Pizza",
+      "Pescado"
+     ],
+     "c": "c",
+     "e": "La nota dice que hay pizza para la cena.",
+     "t": "detail"
+    },
+    {
+     "q": "Texto 4: ¿Qué está prohibido?",
+     "o": [
+      "Entrar al parque",
+      "Pisar el césped",
+      "Comer en el parque",
+      "Jugar"
+     ],
+     "c": "b",
+     "e": "El cartel prohíbe pisar el césped.",
+     "t": "detail"
+    },
+    {
+     "q": "Texto 5: ¿Cuánto cuesta la habitación?",
+     "o": [
+      "250 euros al mes",
+      "600 euros",
+      "123 euros",
+      "Es gratis"
+     ],
+     "c": "a",
+     "e": "El anuncio indica 250 euros al mes.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "r2",
+   "title": "Tarea 2: Un correo de una amiga (A2)",
+   "passage": "Querida Laura:\n¿Cómo estás? Yo estoy muy bien en Valencia. Llevo ya dos meses aquí y me encanta la ciudad. Vivo en un piso pequeño cerca de la playa con dos compañeras de trabajo. Cada mañana voy en bicicleta a la oficina, que está a quince minutos de casa. Mi trabajo es interesante, aunque a veces termino muy tarde.\nLos fines de semana salgo con mis compañeras. El sábado pasado fuimos a un mercado donde compré fruta y unas flores para el salón. El domingo nos quedamos en casa y preparamos una paella. Me salió bastante bien, aunque un poco salada.\nEl mes que viene tengo una semana de vacaciones. ¿Quieres venir a verme? Podemos visitar la ciudad y hacer una excursión en barco. Dime algo pronto.\nUn abrazo,\nMarta",
+   "qs": [
+    {
+     "q": "¿Cuánto tiempo lleva Marta en Valencia?",
+     "o": [
+      "Un mes",
+      "Dos meses",
+      "Un año",
+      "Una semana"
+     ],
+     "c": "b",
+     "e": "Marta dice que lleva ya dos meses en la ciudad.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Cómo va Marta a la oficina?",
+     "o": [
+      "En autobús",
+      "Andando",
+      "En bicicleta",
+      "En metro"
+     ],
+     "c": "c",
+     "e": "Cada mañana va en bicicleta a la oficina.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Qué compró Marta en el mercado?",
+     "o": [
+      "Fruta y flores",
+      "Pescado",
+      "Ropa",
+      "Libros"
+     ],
+     "c": "a",
+     "e": "En el mercado compró fruta y unas flores.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Cómo le salió la paella?",
+     "o": [
+      "Muy mal",
+      "Bastante bien, aunque un poco salada",
+      "Perfecta",
+      "Quemada"
+     ],
+     "c": "b",
+     "e": "La paella le salió bien, pero algo salada.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Qué propone Marta a Laura?",
+     "o": [
+      "Escribirle una carta",
+      "Mudarse a Valencia",
+      "Visitarla y hacer una excursión en barco",
+      "Ir a la playa de noche"
+     ],
+     "c": "c",
+     "e": "Le propone visitar la ciudad y hacer una excursión.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "r3",
+   "title": "Tarea 3: Tres opiniones sobre las vacaciones (B1)",
+   "passage": "TEXTO A: Para mí las mejores vacaciones son las que paso en la montaña. Me gusta caminar, respirar aire puro y desconectar del móvil. Cada verano alquilo una cabaña con mi familia y pasamos una semana sin internet. Es el único momento del año en que realmente descanso.\nTEXTO B: Yo prefiero las ciudades. Visito museos, pruebo comida local y paseo sin rumbo. Reservo con meses de antelación para encontrar billetes baratos y suelo alojarme en hostales céntricos. Lo que menos me gusta es la playa: me aburre estar tumbada sin hacer nada.\nTEXTO C: No puedo vivir sin el mar. Todos los años voy a la misma playa del sur, donde tengo amigos que vuelven cada verano. Me levanto temprano para correr por la orilla y después me baño. Por las tardes leo y por las noches cenamos juntos en un chiringuito.",
+   "qs": [
+    {
+     "q": "¿Quién se desconecta de internet durante las vacaciones?",
+     "o": [
+      "Texto A",
+      "Texto B",
+      "Texto C"
+     ],
+     "c": "a",
+     "e": "Texto A habla de pasar una semana sin internet.",
+     "t": "matching_info"
+    },
+    {
+     "q": "¿Quién reserva con mucha antelación?",
+     "o": [
+      "Texto A",
+      "Texto B",
+      "Texto C"
+     ],
+     "c": "b",
+     "e": "El texto B reserva con meses de antelación.",
+     "t": "matching_info"
+    },
+    {
+     "q": "¿Quién vuelve cada año al mismo lugar?",
+     "o": [
+      "Texto A",
+      "Texto B",
+      "Texto C"
+     ],
+     "c": "c",
+     "e": "El texto C va siempre a la misma playa.",
+     "t": "matching_info"
+    },
+    {
+     "q": "¿A quién le aburre la playa?",
+     "o": [
+      "Texto A",
+      "Texto B",
+      "Texto C"
+     ],
+     "c": "b",
+     "e": "El texto B dice que estar tumbada le aburre.",
+     "t": "matching_info"
+    },
+    {
+     "q": "¿Quién viaja con su familia?",
+     "o": [
+      "Texto A",
+      "Texto B",
+      "Texto C"
+     ],
+     "c": "a",
+     "e": "El texto A alquila una cabaña con su familia.",
+     "t": "matching_info"
+    },
+    {
+     "q": "¿Quién hace deporte por las mañanas?",
+     "o": [
+      "Texto A",
+      "Texto B",
+      "Texto C"
+     ],
+     "c": "c",
+     "e": "El texto C corre por la orilla al levantarse.",
+     "t": "matching_info"
+    },
+    {
+     "q": "¿Quién visita museos?",
+     "o": [
+      "Texto A",
+      "Texto B",
+      "Texto C"
+     ],
+     "c": "b",
+     "e": "El texto B visita museos y prueba comida local.",
+     "t": "matching_info"
+    },
+    {
+     "q": "¿Quién tiene amigos que coinciden allí cada verano?",
+     "o": [
+      "Texto A",
+      "Texto B",
+      "Texto C"
+     ],
+     "c": "c",
+     "e": "El texto C tiene amigos que vuelven cada verano.",
+     "t": "matching_info"
+    }
+   ]
+  },
+  {
+   "key": "r4",
+   "title": "Tarea 4: Un artículo sobre el sueño (B2)",
+   "passage": "Dormir bien es una de las claves de la salud, pero muchas personas no lo logran. Según los especialistas, un adulto necesita entre siete y nueve horas de sueño para funcionar correctamente, aunque en la práctica la mayoría duerme menos. Las consecuencias no son solo el cansancio: la falta de sueño debilita las defensas, afecta a la memoria y aumenta el riesgo de enfermedades cardiovasculares.\nEntre las causas más frecuentes de los problemas de sueño se encuentran el estrés, los horarios irregulares y el uso de pantallas por la noche. La luz azul de los dispositivos engaña al cerebro y retrasa la producción de melatonina, la hormona que nos indica que es hora de dormir.\nPara mejorar el descanso, los expertos recomiendan acostarse y levantarse a la misma hora, evitar la cafeína por la tarde y mantener el dormitorio oscuro y fresco. También conviene dejar el móvil fuera de la habitación. Si el insomnio se prolonga más de un mes, es aconsejable consultar a un médico, ya que puede ser síntoma de otros trastornos.",
+   "qs": [
+    {
+     "q": "¿Cuántas horas de sueño necesita un adulto?",
+     "o": [
+      "Entre cinco y seis",
+      "Entre siete y nueve",
+      "Entre diez y doce",
+      "Cuatro"
+     ],
+     "c": "b",
+     "e": "El texto indica entre siete y nueve horas.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué consecuencia tiene la falta de sueño además del cansancio?",
+     "o": [
+      "Debilita las defensas y afecta a la memoria",
+      "Mejora la concentración",
+      "Aumenta la fuerza",
+      "Reduce el apetito"
+     ],
+     "c": "a",
+     "e": "Menciona defensas, memoria y riesgo cardiovascular.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué efecto tiene la luz azul de los dispositivos?",
+     "o": [
+      "Calienta el cerebro",
+      "Mejora la vista",
+      "Retrasa la producción de melatonina",
+      "Aumenta el sueño"
+     ],
+     "c": "c",
+     "e": "Engaña al cerebro y retrasa la melatonina.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué es la melatonina?",
+     "o": [
+      "Un medicamento",
+      "Una hormona que indica que es hora de dormir",
+      "Una vitamina",
+      "Una comida"
+     ],
+     "c": "b",
+     "e": "El texto la define como esa hormona.",
+     "t": "vocab_in_context"
+    },
+    {
+     "q": "¿Qué recomiendan los expertos?",
+     "o": [
+      "Acostarse y levantarse siempre a la misma hora",
+      "Dormir de día",
+      "Tomar café por la tarde",
+      "Usar el móvil en la cama"
+     ],
+     "c": "a",
+     "e": "Es la primera recomendación del texto.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Cómo debe ser el dormitorio?",
+     "o": [
+      "Luminoso y cálido",
+      "Ruidoso",
+      "Oscuro y fresco",
+      "Con televisión"
+     ],
+     "c": "c",
+     "e": "Se aconseja un dormitorio oscuro y fresco.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Cuándo conviene consultar a un médico?",
+     "o": [
+      "Si el insomnio dura más de un mes",
+      "Al primer día",
+      "Nunca",
+      "Si se duerme ocho horas"
+     ],
+     "c": "b",
+     "e": "El insomnio prolongado puede ser síntoma de otros trastornos.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Cuál es la idea principal del texto?",
+     "o": [
+      "Dormir bien es esencial y se puede mejorar con hábitos saludables",
+      "Dormir poco es normal",
+      "Las pantallas ayudan a dormir",
+      "Nadie tiene insomnio"
+     ],
+     "c": "a",
+     "e": "El texto trata causas, consecuencias y consejos.",
+     "t": "main_idea"
+    }
+   ]
+  },
+  {
+   "key": "r5",
+   "title": "Tarea 5: Un ensayo sobre el patrimonio lingüístico (C1)",
+   "passage": "Resulta paradójico que, en una época de comunicación global sin precedentes, la diversidad lingüística del planeta se esté reduciendo a un ritmo alarmante. Los lingüistas estiman que, de las aproximadamente siete mil lenguas existentes, casi la mitad podría desaparecer antes de que acabe el siglo. Detrás de cada cifra hay comunidades enteras cuya memoria colectiva, sus saberes sobre el entorno y su forma de interpretar la realidad dependen del idioma que las articula.\nSuele atribuirse esta pérdida a la presión de las lenguas mayoritarias, pero el fenómeno es más complejo. Con frecuencia, son los propios hablantes quienes, por razones económicas o por el estigma asociado a su lengua, deciden no transmitirla a sus hijos, convencidos de que así les abrirán mejores oportunidades. Esa elección, comprensible a título individual, tiene efectos devastadores en el plano colectivo.\nAlgunos defienden que las lenguas, como las especies, nacen y mueren de forma natural y que intentar frenar el proceso es tan inútil como costoso. Sin embargo, esta analogía resulta engañosa: a diferencia de los procesos biológicos, la extinción lingüística responde a decisiones políticas y sociales susceptibles de revertirse. El éxito de experiencias como la del galés o el hebreo moderno demuestra que la revitalización es posible cuando existe voluntad institucional y, sobre todo, un sentimiento de orgullo entre los propios hablantes.\nCabe, por último, preguntarse si la tecnología constituye una amenaza o una oportunidad. Si bien los gigantes digitales priorizan un puñado de idiomas, las herramientas de grabación y documentación abaratan el registro de lenguas que antes dependían de unos pocos ancianos. La clave estará en que estas herramientas se pongan al servicio de las comunidades y no de intereses ajenos a ellas.",
+   "qs": [
+    {
+     "q": "¿Qué considera paradójico el autor?",
+     "o": [
+      "Que haya pocas lenguas",
+      "Que la diversidad lingüística disminuya en una época de comunicación global",
+      "Que se hablen siete mil lenguas",
+      "Que la tecnología sea cara"
+     ],
+     "c": "b",
+     "e": "La paradoja es perder lenguas con más comunicación.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué proporción de lenguas podría desaparecer antes de que acabe el siglo?",
+     "o": [
+      "Casi la mitad",
+      "Una décima parte",
+      "Todas",
+      "Ninguna"
+     ],
+     "c": "a",
+     "e": "Los lingüistas estiman que casi la mitad desaparecería.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "¿Qué se pierde con cada lengua, según el texto?",
+     "o": [
+      "Solo el vocabulario",
+      "Solo la gramática",
+      "La memoria colectiva y la forma de interpretar la realidad",
+      "Los libros"
+     ],
+     "c": "c",
+     "e": "Detrás de cada lengua hay saberes y visión del mundo.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué matiza el autor sobre la causa de la pérdida?",
+     "o": [
+      "Que muchas veces los propios hablantes deciden no transmitir su lengua",
+      "Que se debe a la tecnología",
+      "Que se debe a las guerras",
+      "Que es inevitable"
+     ],
+     "c": "a",
+     "e": "Explica que hay razones económicas y de estigma.",
+     "t": "inference"
+    },
+    {
+     "q": "¿Qué efecto tiene esa decisión individual?",
+     "o": [
+      "Mejora la lengua",
+      "Efectos devastadores en el plano colectivo",
+      "Ninguno",
+      "Beneficios para todos"
+     ],
+     "c": "b",
+     "e": "El autor la califica de comprensible pero perjudicial.",
+     "t": "inference"
+    },
+    {
+     "q": "¿Qué defienden algunos sobre la extinción de lenguas?",
+     "o": [
+      "Que debe acelerarse",
+      "Que es culpa de los gobiernos",
+      "Que es natural y que frenarla es inútil y costoso",
+      "Que es imposible"
+     ],
+     "c": "c",
+     "e": "Comparan las lenguas con las especies.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Por qué considera engañosa esa analogía?",
+     "o": [
+      "Porque la extinción lingüística responde a decisiones políticas y sociales que pueden revertirse",
+      "Porque las especies no mueren",
+      "Porque las lenguas no cambian",
+      "Porque es muy antigua"
+     ],
+     "c": "a",
+     "e": "El autor sostiene que no es un proceso puramente natural.",
+     "t": "author_purpose"
+    },
+    {
+     "q": "¿Qué demuestran los casos del galés y el hebreo moderno?",
+     "o": [
+      "Que es imposible revitalizar",
+      "Que la revitalización es posible con voluntad institucional y orgullo",
+      "Que hay que usar inglés",
+      "Que son lenguas fáciles"
+     ],
+     "c": "b",
+     "e": "Son ejemplos de éxito de revitalización.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué condición considera decisiva para la revitalización?",
+     "o": [
+      "El dinero",
+      "La tecnología",
+      "El sentimiento de orgullo de los hablantes",
+      "Las leyes"
+     ],
+     "c": "c",
+     "e": "Lo dice con la expresión «sobre todo».",
+     "t": "inference"
+    },
+    {
+     "q": "¿Qué ventaja ofrecen las nuevas herramientas tecnológicas?",
+     "o": [
+      "Abaratan el registro de lenguas que dependen de pocos ancianos",
+      "Eliminan idiomas",
+      "Sustituyen a los hablantes",
+      "Aumentan el estigma"
+     ],
+     "c": "a",
+     "e": "Hacen más barato documentar lenguas.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Cuál es la actitud del autor hacia la tecnología?",
+     "o": [
+      "Totalmente negativa",
+      "Matizada: puede ser amenaza u oportunidad según su uso",
+      "Totalmente positiva",
+      "Indiferente"
+     ],
+     "c": "b",
+     "e": "El autor condiciona su utilidad a que sirva a las comunidades.",
+     "t": "attitude"
+    },
+    {
+     "q": "¿Cuál es la idea principal del texto?",
+     "o": [
+      "Las lenguas mayoritarias son mejores.",
+      "La tecnología destruye idiomas.",
+      "La pérdida de lenguas es reversible y depende de decisiones sociales y del orgullo de las comunidades.",
+      "Hay demasiadas lenguas."
+     ],
+     "c": "c",
+     "e": "Resume causas, analogía errónea y soluciones.",
+     "t": "main_idea"
+    }
+   ]
+  }
+ ]
+}
