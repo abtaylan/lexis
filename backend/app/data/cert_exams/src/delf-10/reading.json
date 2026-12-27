@@ -1,0 +1,282 @@
+{
+ "groups": [
+  {
+   "key": "r1",
+   "title": "Exercice 1 : Le sport pour tous, un défi pour les villes",
+   "passage": "À l'approche des grands événements sportifs, les villes investissent dans des équipements. Mais pour de nombreux urbanistes, le véritable enjeu est ailleurs : permettre à chaque habitant de pratiquer une activité physique au quotidien, quel que soit son âge ou son budget. Selon l'Organisation mondiale de la santé, un adulte sur trois ne bouge pas suffisamment, ce qui accroît les risques de maladies chroniques.\nPlusieurs obstacles freinent la pratique sportive. Le manque de temps arrive en tête, suivi du coût des abonnements en salle et de l'absence d'équipements de proximité. Les femmes et les personnes âgées sont moins nombreuses à pratiquer, notamment parce que certains lieux sont perçus comme peu accueillants ou peu sûrs.\nDes villes innovent pour contourner ces difficultés. Elles installent des parcours de santé dans les parcs, aménagent des pistes cyclables continues et ouvrent gratuitement les gymnases le week-end. D'autres mettent en place des « rues-jardins » où, le dimanche, la circulation est interdite et où des animateurs proposent des cours de gym ou de danse. Ces initiatives attirent un public qui ne fréquentait pas les clubs traditionnels.\nL'école joue un rôle clef. Les spécialistes recommandent au moins une heure d'activité physique par jour pour les enfants, un objectif rarement atteint. Certaines communes ont réorganisé les cours de récréation, en créant des espaces dédiés aux jeux collectifs, avec des résultats encourageants : les élèves bougent davantage et les conflits diminuent.\nLes entreprises ont aussi une part de responsabilité. Des salariés qui font de l'exercice sont moins souvent absents, et plusieurs sociétés proposent désormais des séances de sport sur le lieu de travail. Reste à garantir que ces mesures n'accentuent pas les inégalités : pour qu'il soit vraiment « pour tous », le sport doit être accessible à ceux qui en ont le moins l'habitude.",
+   "qs": [
+    {
+     "q": "Combien d'adultes ne bougent pas suffisamment selon l'OMS ?",
+     "o": [
+      "Un sur trois",
+      "Un sur dix",
+      "Tous",
+      "Un sur cent"
+     ],
+     "c": "a",
+     "e": "Cela accroît les risques de maladies chroniques.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Quel est le véritable enjeu selon les urbanistes ?",
+     "o": [
+      "Construire des stades pour les grands événements",
+      "Permettre à chacun de pratiquer une activité physique au quotidien",
+      "Vendre des abonnements",
+      "Augmenter le nombre de clubs"
+     ],
+     "c": "b",
+     "e": "L'accessibilité compte plus que le prestige.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Quel est le premier obstacle à la pratique sportive ?",
+     "o": [
+      "Le coût des abonnements",
+      "L'absence d'équipements",
+      "Le manque de temps",
+      "La météo"
+     ],
+     "c": "c",
+     "e": "Il est suivi par le coût et l'absence de proximité.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Pourquoi les femmes et les personnes âgées pratiquent-elles moins ?",
+     "o": [
+      "Certains lieux sont perçus comme peu accueillants ou peu sûrs",
+      "Elles n'aiment pas le sport",
+      "Elles n'ont pas d'argent",
+      "Elles sont malades"
+     ],
+     "c": "a",
+     "e": "Le texte parle de lieux perçus comme peu accueillants.",
+     "t": "inference"
+    },
+    {
+     "q": "Que font certaines villes dans les parcs ?",
+     "o": [
+      "Elles les ferment",
+      "Elles installent des parcours de santé",
+      "Elles les vendent",
+      "Elles y interdisent le sport"
+     ],
+     "c": "b",
+     "e": "Elles aménagent aussi des pistes cyclables.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Qu'est-ce qu'une « rue-jardin » ?",
+     "o": [
+      "Une rue fermée toute l'année",
+      "Une rue commerçante",
+      "Une rue sans voitures le dimanche avec des cours de gym ou de danse",
+      "Une rue très verte"
+     ],
+     "c": "c",
+     "e": "Des animateurs y proposent des activités.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Quelle durée d'activité est recommandée chaque jour pour les enfants ?",
+     "o": [
+      "Au moins une heure",
+      "Dix minutes",
+      "Quatre heures",
+      "Une demi-heure par semaine"
+     ],
+     "c": "a",
+     "e": "Cet objectif est rarement atteint.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Quel résultat observe-t-on avec les cours de récréation réorganisées ?",
+     "o": [
+      "Les élèves bougent moins",
+      "Les élèves bougent davantage et les conflits diminuent",
+      "Les élèves se plaignent",
+      "Les cours s'allongent"
+     ],
+     "c": "b",
+     "e": "Les résultats sont encourageants.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Pourquoi les entreprises ont-elles intérêt à promouvoir le sport ?",
+     "o": [
+      "Pour baisser les salaires",
+      "Pour ouvrir plus tôt",
+      "Les salariés qui font de l'exercice sont moins souvent absents",
+      "Pour vendre du matériel"
+     ],
+     "c": "c",
+     "e": "Certaines proposent des séances sur le lieu de travail.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Quelle réserve la conclusion exprime-t-elle ?",
+     "o": [
+      "Il ne faut pas que ces mesures accentuent les inégalités",
+      "Le sport est inutile",
+      "Le sport coûte trop cher",
+      "Le sport doit être obligatoire"
+     ],
+     "c": "a",
+     "e": "Le sport doit être accessible à ceux qui en ont le moins l'habitude.",
+     "t": "inference"
+    },
+    {
+     "q": "Quelle est l'idée principale du texte ?",
+     "o": [
+      "Les villes doivent construire plus de stades",
+      "Les villes cherchent à rendre le sport accessible à tous malgré des obstacles",
+      "Le sport est dangereux",
+      "Les entreprises doivent fermer"
+     ],
+     "c": "b",
+     "e": "Le texte présente obstacles, innovations et vigilance.",
+     "t": "main_idea"
+    }
+   ]
+  },
+  {
+   "key": "r2",
+   "title": "Exercice 2 : Peut-on encore se passer de voiture à la campagne ?",
+   "passage": "Dans les grandes villes, la voiture est de plus en plus contestée : zones à faibles émissions, pistes cyclables, transports en commun renforcés. À la campagne, la situation est tout autre. Pour les habitants des zones rurales, qui représentent près d'un Français sur cinq, la voiture reste souvent la seule solution pour aller travailler, faire ses courses ou consulter un médecin.\nLes chiffres illustrent cette dépendance. Dans les communes rurales, plus de huit foyers sur dix possèdent au moins une voiture, et un sur deux en possède deux. Les services publics se sont éloignés : fermeture de gares, de bureaux de poste et de petites écoles obligent à parcourir des distances de plus en plus longues. Les transports collectifs, quand ils existent, sont rares et peu fréquents.\nCette dépendance rend les mesures environnementales difficiles à accepter. Quand le prix du carburant augmente ou que de nouvelles normes écartent les vieux véhicules, ce sont d'abord les ruraux modestes qui en pâtissent, car ils ne peuvent pas facilement changer de voiture ni renoncer à la leur. Le sentiment d'être abandonné alimente un mécontentement qui s'est exprimé dans plusieurs mouvements sociaux.\nDes alternatives se développent pourtant. Le covoiturage organisé par les communes, les navettes à la demande réservables par téléphone, ou les petits véhicules électriques en autopartage offrent des solutions adaptées. Dans certains villages, des commerces ambulants viennent aux habitants, ce qui limite les déplacements. Le télétravail, enfin, permet à certains actifs de ne plus faire de trajets quotidiens.\nSelon les experts, la clé est d'adapter les politiques aux territoires. Imposer aux campagnes les solutions pensées pour les villes serait inefficace et injuste. Il s'agit plutôt de combiner des aides ciblées, des services de proximité et des transports flexibles, pour que la transition écologique ne se fasse pas contre les habitants des zones rurales.",
+   "qs": [
+    {
+     "q": "Quelle part des Français habite en zone rurale ?",
+     "o": [
+      "Un sur cent",
+      "Un sur deux",
+      "Près d'un sur cinq",
+      "Presque tous"
+     ],
+     "c": "c",
+     "e": "Ils dépendent souvent de la voiture.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Pourquoi la voiture reste-t-elle indispensable à la campagne ?",
+     "o": [
+      "Elle est à la mode",
+      "Elle est souvent la seule solution pour travailler, faire ses courses ou voir un médecin",
+      "Elle est gratuite",
+      "Elle est obligatoire par la loi"
+     ],
+     "c": "b",
+     "e": "Les alternatives sont rares.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Quelle proportion de foyers ruraux possède au moins une voiture ?",
+     "o": [
+      "Plus de huit sur dix",
+      "Un sur dix",
+      "La moitié",
+      "Aucun"
+     ],
+     "c": "a",
+     "e": "Un foyer sur deux en possède deux.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Quelle évolution des services publics est citée ?",
+     "o": [
+      "Ils se rapprochent",
+      "Ils augmentent",
+      "Ils s'éloignent avec la fermeture de gares, de postes et de petites écoles",
+      "Ils sont gratuits"
+     ],
+     "c": "c",
+     "e": "Les distances à parcourir s'allongent.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Pourquoi les mesures environnementales sont-elles difficiles à accepter ?",
+     "o": [
+      "Les ruraux sont indifférents",
+      "Les ruraux modestes en pâtissent d'abord car ils ne peuvent pas facilement changer de voiture",
+      "Les mesures sont gratuites",
+      "Les villes les refusent"
+     ],
+     "c": "b",
+     "e": "Le prix du carburant et les normes les touchent.",
+     "t": "inference"
+    },
+    {
+     "q": "Quel sentiment alimente le mécontentement ?",
+     "o": [
+      "Celui d'être abandonné",
+      "Celui d'être riche",
+      "Celui d'être surveillé",
+      "Celui d'être trop aidé"
+     ],
+     "c": "a",
+     "e": "Il s'est exprimé dans des mouvements sociaux.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Quelle alternative est citée ?",
+     "o": [
+      "Le tramway",
+      "Le métro",
+      "Le covoiturage organisé par les communes ou les navettes à la demande",
+      "L'avion"
+     ],
+     "c": "c",
+     "e": "Elles sont adaptées aux territoires ruraux.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Comment les commerces ambulants limitent-ils les déplacements ?",
+     "o": [
+      "Ils ferment",
+      "Ils viennent aux habitants dans les villages",
+      "Ils livrent par avion",
+      "Ils vendent des voitures"
+     ],
+     "c": "b",
+     "e": "C'est un exemple de service de proximité.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Quel rôle a le télétravail ?",
+     "o": [
+      "Il permet à certains actifs de ne plus faire de trajets quotidiens",
+      "Il oblige à déménager",
+      "Il supprime les emplois",
+      "Il coûte cher"
+     ],
+     "c": "a",
+     "e": "Il réduit les déplacements.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Que pensent les experts des solutions pensées pour les villes ?",
+     "o": [
+      "Qu'elles sont parfaites",
+      "Qu'elles sont gratuites",
+      "Qu'elles seraient inefficaces et injustes si on les imposait aux campagnes",
+      "Qu'elles sont rapides"
+     ],
+     "c": "c",
+     "e": "Il faut adapter les politiques aux territoires.",
+     "t": "inference"
+    },
+    {
+     "q": "Quel est le but de l'auteur ?",
+     "o": [
+      "Critiquer la voiture",
+      "Expliquer la dépendance rurale à la voiture et les solutions adaptées",
+      "Vendre des véhicules",
+      "Défendre les villes"
+     ],
+     "c": "b",
+     "e": "Le texte analyse un problème et propose des pistes.",
+     "t": "author_purpose"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,282 @@
+{
+ "groups": [
+  {
+   "key": "r1",
+   "title": "Exercice 1 : Le retour des trains de nuit",
+   "passage": "Pendant des années, les trains de nuit ont semblé condamnés. Jugés trop lents et peu rentables face à l'avion et au train à grande vitesse, ils ont disparu de nombreuses lignes européennes. Pourtant, depuis peu, on assiste à leur renaissance : plusieurs lignes ont rouvert entre Paris et Nice, Vienne ou Berlin, et les réservations montrent un engouement inattendu.\nCette renaissance s'explique d'abord par la prise de conscience écologique. Un trajet en train émet jusqu'à trente fois moins de gaz à effet de serre qu'un vol équivalent. De plus en plus de voyageurs, notamment les jeunes, renoncent à l'avion pour des raisons de conscience, quitte à voyager plus longtemps. Le train de nuit permet alors de ne pas perdre une journée : on s'endort à Paris et on se réveille à Vienne.\nLes opérateurs ont aussi modernisé l'offre. Les anciennes couchettes inconfortables laissent place à des cabines plus spacieuses, parfois équipées de douches, et des compartiments à tarif réduit demeurent disponibles pour les petits budgets. Les prix restent néanmoins variables et peuvent dépasser ceux de l'avion en haute saison, ce qui limite la clientèle.\nDes obstacles subsistent. Le matériel roulant est vieillissant et en nombre insuffisant, car peu de constructeurs en fabriquent encore. Les péages ferroviaires facturés aux compagnies pour utiliser le réseau sont élevés, et la coordination entre pays, qui n'ont pas tous les mêmes règles, reste complexe. Les retards, enfin, peuvent décourager les voyageurs qui doivent être à l'heure pour un rendez-vous professionnel.\nMalgré cela, plusieurs gouvernements soutiennent le mouvement, convaincus que ces trains répondent à un besoin de mobilité plus sobre. Les experts estiment que leur succès dépendra de la capacité à offrir un service fiable, confortable et abordable. Une chose est sûre : l'idée d'un voyage où le trajet fait partie de l'expérience séduit de nouveau.",
+   "qs": [
+    {
+     "q": "Pourquoi les trains de nuit avaient-ils disparu ?",
+     "o": [
+      "Ils étaient trop rapides",
+      "Ils étaient jugés trop lents et peu rentables",
+      "Ils étaient interdits",
+      "Ils manquaient de voyageurs jeunes"
+     ],
+     "c": "b",
+     "e": "Ils faisaient face à l'avion et au TGV.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Quelles lignes ont rouvert récemment ?",
+     "o": [
+      "Des lignes entre Paris et Nice, Vienne ou Berlin",
+      "Des lignes locales",
+      "Des lignes vers l'Asie",
+      "Aucune ligne"
+     ],
+     "c": "a",
+     "e": "Les réservations montrent un engouement.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Combien de fois moins de gaz à effet de serre émet un train par rapport à un vol ?",
+     "o": [
+      "Deux fois",
+      "Dix fois",
+      "Jusqu'à trente fois",
+      "Cent fois"
+     ],
+     "c": "c",
+     "e": "C'est un argument écologique important.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Quel avantage a le train de nuit pour le voyageur ?",
+     "o": [
+      "Il est toujours moins cher",
+      "On ne perd pas une journée de voyage",
+      "Il est plus rapide que l'avion",
+      "Il évite les contrôles"
+     ],
+     "c": "b",
+     "e": "On s'endort à Paris et on se réveille à Vienne.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Comment l'offre a-t-elle été modernisée ?",
+     "o": [
+      "Elle a supprimé les couchettes",
+      "Elle a augmenté la vitesse",
+      "Les cabines sont plus spacieuses, parfois avec douche",
+      "Elle n'a pas changé"
+     ],
+     "c": "c",
+     "e": "Des tarifs réduits restent disponibles.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Pourquoi la clientèle reste-t-elle limitée ?",
+     "o": [
+      "Les prix peuvent dépasser ceux de l'avion en haute saison",
+      "Les trains sont interdits aux jeunes",
+      "Il n'y a pas de cabines",
+      "Les trains sont trop rapides"
+     ],
+     "c": "a",
+     "e": "Les prix sont variables selon la saison, ce qui limite la clientèle.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Quel problème concerne le matériel roulant ?",
+     "o": [
+      "Il est trop moderne",
+      "Il est vieillissant et en nombre insuffisant",
+      "Il est trop bruyant",
+      "Il est trop cher à louer"
+     ],
+     "c": "b",
+     "e": "Peu de constructeurs en fabriquent encore.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Que facturent les péages ferroviaires ?",
+     "o": [
+      "Les billets aux voyageurs",
+      "Les bagages",
+      "L'utilisation du réseau aux compagnies",
+      "Les repas"
+     ],
+     "c": "c",
+     "e": "Ces péages sont élevés pour les compagnies, ce qui pèse sur les prix.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Pourquoi les retards sont-ils un frein ?",
+     "o": [
+      "Ils découragent ceux qui doivent être à l'heure pour un rendez-vous",
+      "Ils sont très rares",
+      "Ils réduisent les prix",
+      "Ils plaisent aux voyageurs"
+     ],
+     "c": "a",
+     "e": "Le texte cite le cas des déplacements professionnels.",
+     "t": "inference"
+    },
+    {
+     "q": "De quoi dépend le succès des trains de nuit ?",
+     "o": [
+      "De la publicité",
+      "D'un service fiable, confortable et abordable",
+      "De la météo",
+      "Du nombre de cabines de luxe"
+     ],
+     "c": "b",
+     "e": "Les experts le disent en conclusion.",
+     "t": "inference"
+    },
+    {
+     "q": "Quel est le but de l'auteur ?",
+     "o": [
+      "Critiquer les compagnies aériennes",
+      "Vendre des billets",
+      "Présenter un renouveau, ses raisons et ses limites",
+      "Raconter un voyage"
+     ],
+     "c": "c",
+     "e": "Le texte équilibre avantages et obstacles.",
+     "t": "author_purpose"
+    }
+   ]
+  },
+  {
+   "key": "r2",
+   "title": "Exercice 2 : Faut-il interdire les téléphones à l'école ?",
+   "passage": "Depuis la rentrée, les téléphones portables sont interdits dans les écoles et les collèges de plusieurs pays européens. En France, la loi prévoit déjà l'interdiction dans l'enceinte des établissements, mais son application varie beaucoup d'un établissement à l'autre. Faut-il aller plus loin, avec une interdiction stricte et partout ?\nLes partisans de cette mesure invoquent d'abord la concentration. Plusieurs études montrent que la seule présence d'un téléphone sur la table, même éteint, réduit les capacités d'attention. Ils soulignent aussi les effets sur la vie sociale : à la récréation, les élèves jouent et se parlent davantage lorsque les écrans sont absents. Enfin, l'interdiction protégerait les élèves du cyberharcèlement, qui se poursuit parfois à l'intérieur même de l'école.\nLes opposants n'ignorent pas ces arguments, mais ils jugent la mesure trop radicale. Selon eux, le téléphone peut être un outil pédagogique : dictionnaire, appareil photo pour un projet, application de calcul. Les parents, par ailleurs, souhaitent pouvoir joindre leur enfant en cas d'urgence. Surtout, ces opposants estiment qu'il vaut mieux éduquer à un usage responsable que de prohiber, car les élèves retrouveront ces écrans dès la sortie.\nEntre les deux positions, des établissements expérimentent des solutions intermédiaires : des casiers où l'on dépose les téléphones à l'arrivée, ou des moments précis où leur usage est autorisé en classe, sous la conduite du professeur. Les premiers résultats, dans un collège de Normandie, sont encourageants : les enseignants constatent un climat plus calme et moins de conflits.\nLa difficulté, pour les chefs d'établissement, est de faire respecter la règle sans transformer l'école en lieu de contrôle permanent. Cela suppose du dialogue avec les familles et des règles claires, comprises par tous. Au-delà du téléphone, le débat pose une question plus large : quelle place donner au numérique dans l'éducation ?",
+   "qs": [
+    {
+     "q": "Que prévoit déjà la loi en France ?",
+     "o": [
+      "Une interdiction totale partout",
+      "Une interdiction dans l'enceinte des établissements, appliquée de façon inégale",
+      "Aucune règle",
+      "Une autorisation en classe"
+     ],
+     "c": "b",
+     "e": "L'application varie d'un établissement à l'autre.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Quel effet la seule présence d'un téléphone a-t-elle selon les études ?",
+     "o": [
+      "Elle réduit les capacités d'attention",
+      "Elle améliore la mémoire",
+      "Elle fait gagner du temps",
+      "Elle ne change rien"
+     ],
+     "c": "a",
+     "e": "Même éteint, il distrait.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Que constate-t-on à la récréation sans écrans ?",
+     "o": [
+      "Moins de jeux",
+      "Plus de bruit",
+      "Les élèves jouent et se parlent davantage",
+      "Plus de retards"
+     ],
+     "c": "c",
+     "e": "C'est un argument social.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "De quoi l'interdiction protégerait-elle les élèves ?",
+     "o": [
+      "Du froid",
+      "Du cyberharcèlement",
+      "Des examens",
+      "Des devoirs"
+     ],
+     "c": "b",
+     "e": "Il se poursuit parfois dans l'école.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Quel usage pédagogique du téléphone est cité ?",
+     "o": [
+      "Dictionnaire, appareil photo pour un projet, application de calcul",
+      "Jeux vidéo",
+      "Réseaux sociaux",
+      "Messagerie privée"
+     ],
+     "c": "a",
+     "e": "Les opposants citent ces exemples.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Pourquoi les parents veulent-ils joindre leur enfant ?",
+     "o": [
+      "Pour le surveiller en classe",
+      "Pour des devoirs",
+      "En cas d'urgence",
+      "Pour des jeux"
+     ],
+     "c": "c",
+     "e": "C'est un argument des opposants.",
+     "t": "inference"
+    },
+    {
+     "q": "Que pensent les opposants de la prohibition ?",
+     "o": [
+      "Il faut interdire plus fort",
+      "Il vaut mieux éduquer à un usage responsable",
+      "Il faut supprimer l'école",
+      "Il faut vendre plus de téléphones"
+     ],
+     "c": "b",
+     "e": "Les élèves retrouveront les écrans à la sortie.",
+     "t": "inference"
+    },
+    {
+     "q": "Quelle solution intermédiaire est citée ?",
+     "o": [
+      "Des casiers pour déposer les téléphones à l'arrivée",
+      "Une interdiction à la maison",
+      "Une amende",
+      "Un abonnement"
+     ],
+     "c": "a",
+     "e": "Il existe aussi des moments d'usage autorisé.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Quel résultat a été observé dans un collège de Normandie ?",
+     "o": [
+      "Plus de conflits",
+      "Un climat plus calme et moins de conflits",
+      "Aucun changement",
+      "Plus d'absences"
+     ],
+     "c": "b",
+     "e": "Les résultats sont encourageants.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Quelle difficulté rencontrent les chefs d'établissement ?",
+     "o": [
+      "Trouver des élèves",
+      "Acheter des casiers",
+      "Faire respecter la règle sans créer un contrôle permanent",
+      "Former les parents"
+     ],
+     "c": "c",
+     "e": "Cela suppose du dialogue et des règles claires.",
+     "t": "inference"
+    },
+    {
+     "q": "Que fait l'auteur dans ce texte ?",
+     "o": [
+      "Il présente un débat avec arguments, nuances et exemples",
+      "Il impose son avis",
+      "Il raconte une anecdote",
+      "Il fait de la publicité"
+     ],
+     "c": "a",
+     "e": "Il élargit le débat au numérique en général.",
+     "t": "author_purpose"
+    }
+   ]
+  }
+ ]
+}

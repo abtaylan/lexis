@@ -1,0 +1,18 @@
+{
+ "tasks": [
+  {
+   "prompt": "Production écrite. Un magazine étudiant lance un débat : « Vaut-il mieux étudier dans sa ville natale ou partir étudier à l'étranger ? » Vous écrivez un article d'au moins 250 mots pour donner votre point de vue. Vous présentez des arguments pour et contre et vous concluez par votre opinion personnelle.",
+   "data": null,
+   "min_words": 250,
+   "minutes": 60,
+   "rubric": [
+    "Respecter la consigne (article de magazine) avec un titre et une structure claire",
+    "Présenter des arguments pour et contre",
+    "Conclure par une opinion personnelle justifiée",
+    "Utiliser des connecteurs logiques et un lexique varié de niveau B2",
+    "Écrire des phrases complexes correctes et atteindre 250 mots minimum"
+   ],
+   "model": "Étudier ici ou ailleurs ? Mon avis\n\nChaque année, des milliers d'étudiants se posent la même question : faut-il rester dans sa ville natale ou partir à l'étranger ? Après réflexion, je pense que partir est une expérience précieuse, même si elle n'est pas faite pour tout le monde.\n\nLes arguments en faveur du départ sont nombreux. D'abord, vivre à l'étranger permet de progresser rapidement dans une langue, car on la pratique en permanence. Ensuite, cette expérience développe l'autonomie : il faut trouver un logement, gérer un budget et se débrouiller seul. Enfin, elle ouvre des horizons professionnels, puisque les employeurs apprécient les candidats capables de s'adapter à d'autres cultures.\n\nCependant, étudier sur place présente aussi des avantages. Le coût est souvent moins élevé, car on peut rester chez ses parents ou garder son emploi étudiant. On conserve son réseau d'amis et de famille, ce qui apporte un soutien précieux en période d'examens. Par ailleurs, certaines formations locales sont d'excellente qualité et parfaitement reconnues.\n\nLe départ comporte également des risques : le mal du pays, l'isolement, les difficultés administratives ou financières. Certains étudiants abandonnent même leurs études à cause de ces obstacles.\n\nÀ mon avis, la meilleure solution est souvent intermédiaire : commencer ses études chez soi, puis partir un semestre ou une année grâce à un programme d'échange. De cette façon, on profite des bénéfices de l'expérience internationale tout en limitant les risques.\n\nEn définitive, le plus important n'est pas l'endroit où l'on étudie, mais la curiosité et l'ouverture avec lesquelles on aborde ses études."
+  }
+ ]
+}

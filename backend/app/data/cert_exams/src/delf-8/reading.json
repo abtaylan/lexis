@@ -1,0 +1,282 @@
+{
+ "groups": [
+  {
+   "key": "r1",
+   "title": "Exercice 1 : Les jeunes et l'épargne",
+   "passage": "Longtemps, l'épargne a été l'affaire des plus âgés. Aujourd'hui, les jeunes de vingt à trente ans s'y intéressent de plus en plus, malgré des revenus souvent modestes. Une enquête de la Banque de France montre que près de six jeunes sur dix mettent de l'argent de côté, contre un peu plus de quatre sur dix il y a dix ans.\nPlusieurs raisons expliquent ce changement. L'incertitude économique et la précarité de l'emploi poussent les jeunes à se constituer un filet de sécurité. Le prix du logement, qui rend l'achat d'un bien difficile sans apport, les incite aussi à épargner tôt. Enfin, l'accès simplifié aux outils financiers, grâce aux applications bancaires, a banalisé des gestes autrefois réservés aux initiés.\nLes motivations varient. Certains épargnent pour voyager, d'autres pour financer leurs études ou créer une entreprise. Une minorité s'intéresse à l'investissement, notamment dans les cryptomonnaies ou la bourse, attirée par la promesse de gains rapides. Les conseillers financiers mettent toutefois en garde : ces placements comportent des risques importants, et beaucoup de jeunes ne mesurent pas bien les pertes possibles.\nLes réseaux sociaux jouent un rôle ambivalent. Ils diffusent des conseils utiles, mais aussi des promesses trompeuses faites par des influenceurs peu scrupuleux. Une partie des jeunes avoue avoir investi après avoir vu une vidéo, sans vérifier la fiabilité de la source. Les autorités multiplient donc les campagnes de sensibilisation.\nFace à ce constat, des spécialistes recommandent quelques principes simples : constituer d'abord une réserve pour les imprévus, équivalente à trois mois de dépenses, ne placer que l'argent dont on n'a pas besoin à court terme, et diversifier ses placements. L'éducation financière, encore peu présente à l'école, devrait selon eux faire partie du programme.",
+   "qs": [
+    {
+     "q": "Quelle proportion de jeunes met de l'argent de côté aujourd'hui ?",
+     "o": [
+      "Un sur dix",
+      "Près de six sur dix",
+      "Tous",
+      "Un sur vingt"
+     ],
+     "c": "b",
+     "e": "Il y a dix ans, c'était un peu plus de quatre sur dix.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Pourquoi la précarité pousse-t-elle les jeunes à épargner ?",
+     "o": [
+      "Pour se constituer un filet de sécurité",
+      "Pour acheter des voitures",
+      "Pour payer leurs impôts",
+      "Pour partir à la retraite"
+     ],
+     "c": "a",
+     "e": "L'incertitude économique en est la cause.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Pourquoi le prix du logement incite-t-il à épargner tôt ?",
+     "o": [
+      "Les loyers baissent",
+      "Les banques ferment",
+      "L'achat est difficile sans apport",
+      "Les logements sont gratuits"
+     ],
+     "c": "c",
+     "e": "C'est une raison économique citée.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Quel rôle jouent les applications bancaires ?",
+     "o": [
+      "Elles compliquent l'épargne",
+      "Elles simplifient l'accès aux outils financiers",
+      "Elles remplacent les banques",
+      "Elles sont inutiles"
+     ],
+     "c": "b",
+     "e": "Elles ont banalisé des gestes réservés aux initiés.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Pourquoi certains jeunes épargnent-ils ?",
+     "o": [
+      "Pour voyager, financer leurs études ou créer une entreprise",
+      "Pour offrir des cadeaux",
+      "Pour payer des amendes",
+      "Pour acheter un animal"
+     ],
+     "c": "a",
+     "e": "Les motivations varient : voyage, études ou création d'entreprise.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Que craignent les conseillers financiers ?",
+     "o": [
+      "Que les jeunes épargnent trop",
+      "Que les jeunes dépensent moins",
+      "Que les jeunes ne mesurent pas bien les pertes possibles",
+      "Que les banques ferment"
+     ],
+     "c": "c",
+     "e": "Les placements risqués comportent des dangers.",
+     "t": "inference"
+    },
+    {
+     "q": "Quel est le rôle ambivalent des réseaux sociaux ?",
+     "o": [
+      "Ils informent toujours bien",
+      "Ils donnent des conseils utiles mais aussi des promesses trompeuses",
+      "Ils interdisent les placements",
+      "Ils remplacent les banques"
+     ],
+     "c": "b",
+     "e": "Des influenceurs peu scrupuleux sont cités.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Que font les autorités ?",
+     "o": [
+      "Elles multiplient les campagnes de sensibilisation",
+      "Elles interdisent les placements",
+      "Elles ferment des sites",
+      "Elles ne font rien"
+     ],
+     "c": "a",
+     "e": "C'est une réponse aux promesses trompeuses.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Quelle réserve est recommandée pour les imprévus ?",
+     "o": [
+      "Un mois de dépenses",
+      "Une semaine de dépenses",
+      "Trois mois de dépenses",
+      "Un an de dépenses"
+     ],
+     "c": "c",
+     "e": "Les spécialistes donnent ce principe simple.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Que souhaitent les spécialistes pour l'école ?",
+     "o": [
+      "La suppression des cours",
+      "Que l'éducation financière fasse partie du programme",
+      "Plus de devoirs",
+      "Moins de matières"
+     ],
+     "c": "b",
+     "e": "Elle est encore peu présente.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Quelle est l'idée principale du texte ?",
+     "o": [
+      "Les jeunes épargnent davantage mais ont besoin d'éducation financière",
+      "Les jeunes ne s'intéressent pas à l'argent",
+      "Les cryptomonnaies sont sûres",
+      "L'épargne est interdite"
+     ],
+     "c": "a",
+     "e": "Le texte décrit tendance, risques et conseils.",
+     "t": "main_idea"
+    }
+   ]
+  },
+  {
+   "key": "r2",
+   "title": "Exercice 2 : Doit-on sauver les langues menacées ?",
+   "passage": "Selon l'UNESCO, une langue disparaît en moyenne toutes les deux semaines. Sur les sept mille langues parlées dans le monde, près de la moitié pourraient s'éteindre d'ici la fin du siècle. Faut-il s'en inquiéter, ou s'agit-il d'une évolution naturelle ?\nLes défenseurs des langues menacées soulignent d'abord que chaque langue porte une vision du monde. Elle contient des savoirs, des récits, des noms de plantes ou d'animaux que les autres langues ne peuvent pas toujours traduire. Perdre une langue, c'est perdre une partie du patrimoine de l'humanité. Ils rappellent aussi que, pour ses locuteurs, la langue est un élément essentiel de l'identité et de la transmission entre générations.\nLes sceptiques ne nient pas ces arguments, mais ils s'interrogent sur les moyens. Selon eux, une langue ne survit que si ses locuteurs en ont besoin au quotidien : or, beaucoup de parents choisissent d'enseigner à leurs enfants une langue dominante pour faciliter leur avenir professionnel. Vouloir imposer le contraire, soulignent-ils, ne respecte pas la liberté des familles. Ils ajoutent que les budgets de préservation sont limités et que des priorités sociales urgentes existent.\nDes expériences réussies montrent pourtant qu'une voie est possible. En Nouvelle-Zélande, des écoles où l'on enseigne en maori ont permis de ramener cette langue à une utilisation courante. Au pays de Galles, l'enseignement obligatoire du gallois à l'école a contribué à stabiliser le nombre de locuteurs. La technologie aide également : des applications et des dictionnaires numériques permettent d'enregistrer et de transmettre des langues parlées par quelques centaines de personnes.\nReste une difficulté : sauver une langue ne signifie pas seulement la documenter, mais créer des raisons de la parler. Cela suppose des emplois, des médias, une vie culturelle dans cette langue. Sans cela, elle risque de devenir une simple curiosité de musée.",
+   "qs": [
+    {
+     "q": "À quel rythme une langue disparaît-elle selon l'UNESCO ?",
+     "o": [
+      "Chaque jour",
+      "Toutes les deux semaines en moyenne",
+      "Chaque année",
+      "Tous les dix ans"
+     ],
+     "c": "b",
+     "e": "Près de la moitié des langues pourraient s'éteindre.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Que contient chaque langue selon les défenseurs ?",
+     "o": [
+      "Une vision du monde, des savoirs et des récits",
+      "Uniquement des mots",
+      "Des lois",
+      "Des cartes"
+     ],
+     "c": "a",
+     "e": "Perdre une langue, c'est perdre une partie du patrimoine.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Pourquoi la langue est-elle importante pour ses locuteurs ?",
+     "o": [
+      "Elle sert à voyager",
+      "Elle est obligatoire",
+      "Elle est un élément essentiel d'identité et de transmission",
+      "Elle est facile"
+     ],
+     "c": "c",
+     "e": "Les défenseurs insistent sur cet aspect.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Quel est l'argument des sceptiques sur la survie d'une langue ?",
+     "o": [
+      "Elle survit toujours",
+      "Elle ne survit que si ses locuteurs en ont besoin au quotidien",
+      "Elle survit grâce aux livres",
+      "Elle survit par décret"
+     ],
+     "c": "b",
+     "e": "Les parents choisissent une langue dominante.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Pourquoi les parents choisissent-ils une langue dominante ?",
+     "o": [
+      "Pour faciliter l'avenir professionnel de leurs enfants",
+      "Pour sauver la langue",
+      "Pour économiser",
+      "Pour voyager"
+     ],
+     "c": "a",
+     "e": "C'est un choix rationnel selon les sceptiques.",
+     "t": "inference"
+    },
+    {
+     "q": "Quel autre argument avancent les sceptiques ?",
+     "o": [
+      "Les langues sont inutiles",
+      "Les langues sont faciles à sauver",
+      "Les budgets sont limités et d'autres priorités sociales existent",
+      "Les langues se protègent seules"
+     ],
+     "c": "c",
+     "e": "Ils s'interrogent sur les moyens réels de préserver les langues.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Quel exemple réussi est cité en Nouvelle-Zélande ?",
+     "o": [
+      "Des écoles où l'on enseigne en maori",
+      "Un dictionnaire",
+      "Un film",
+      "Un festival"
+     ],
+     "c": "b",
+     "e": "La langue est revenue à un usage courant.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Qu'a permis l'enseignement du gallois ?",
+     "o": [
+      "Stabiliser le nombre de locuteurs",
+      "Supprimer l'anglais",
+      "Réduire les écoles",
+      "Augmenter le chômage"
+     ],
+     "c": "a",
+     "e": "Il est obligatoire à l'école au pays de Galles.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Comment la technologie aide-t-elle ?",
+     "o": [
+      "Elle supprime les langues",
+      "Applications et dictionnaires numériques enregistrent et transmettent les langues",
+      "Elle traduit tout",
+      "Elle interdit certaines langues"
+     ],
+     "c": "b",
+     "e": "Même de petites langues peuvent être documentées.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Que signifie sauver une langue selon la conclusion ?",
+     "o": [
+      "La documenter seulement",
+      "L'enseigner à tous",
+      "Créer des raisons de la parler au quotidien",
+      "La mettre dans un musée"
+     ],
+     "c": "c",
+     "e": "Il faut des emplois, des médias et une vie culturelle.",
+     "t": "inference"
+    },
+    {
+     "q": "Quel est le but de l'auteur ?",
+     "o": [
+      "Exposer un débat avec arguments, exemples et nuance",
+      "Défendre une seule position",
+      "Critiquer l'UNESCO",
+      "Raconter une visite"
+     ],
+     "c": "a",
+     "e": "Il présente les deux camps et des exemples.",
+     "t": "author_purpose"
+    }
+   ]
+  }
+ ]
+}

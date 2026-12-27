@@ -60,3 +60,9 @@ IELTS 1-10 TAMAM (ielts-1..10.json). Siradaki: TOEFL 1.
 - Ön yüz: web + mobil `CERT_LANG` (siele: es) ve `hasMock` listesine `siele` eklendi.
 - Yükleme: `foreach ($i in 1..10) { python scripts/cert/upload_cert_mock.py app/data/cert_exams/siele-$i.json --yaz }`
 - Sıradaki: DELF, TCF, CELI, CILS, JLPT, HSK, TOPIK, NT2, CAPLE, CELPE-Bras, TORFL, Arapça.
+
+## DELF B2 tamamlandı (27 Aralık 2026)
+- DELF B2 Mock 1–10 hazır (`backend/app/data/cert_exams/delf-1.json … delf-10.json`), her biri 43 madde: Okuma 22 (2×11), Dinleme 20 (2×10, transkript TTS), Yazma 1 görev (60 dk, 250+ kelime, model cevaplı).
+- Profil: `cert_profiles.py` → `delf`; derleyici: `build_cert_mock.py` NEED/LANG; ön yüz: CERT_LANG ve hasMock'a `delf` eklendi.
+- Konuşma (production orale) kapsam dışı. Metinler yerel doğrulama olmadan hazırlanmıştır.
+- Yükleme: `foreach ($i in 1..10) { python scripts/cert/upload_cert_mock.py app/data/cert_exams/delf-$i.json --yaz }`

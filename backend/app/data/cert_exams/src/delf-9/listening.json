@@ -1,0 +1,258 @@
+{
+ "groups": [
+  {
+   "key": "l1",
+   "title": "Exercice 1 : Interview d'un chercheur en océanographie",
+   "passage": "Journaliste : Bonjour Julien Vasseur. Vous êtes océanographe et vous revenez d'une mission de trois mois en Arctique. Quel était l'objectif ?\nJulien : Mesurer l'évolution de la glace de mer et l'acidité de l'eau. Ces deux paramètres nous renseignent sur l'impact du changement climatique sur les océans. Nous avons embarqué à vingt-cinq chercheurs sur un navire brise-glace.\nJournaliste : Comment se déroule le travail à bord ?\nJulien : Par équipes de six heures, jour et nuit. Nous prélevons de l'eau à différentes profondeurs, nous forons des carottes de glace et nous lançons des capteurs. La difficulté, c'est le froid : par moins vingt-cinq degrés, le matériel gèle vite.\nJournaliste : Quelles ont été vos principales observations ?\nJulien : La banquise est plus fine qu'il y a vingt ans. Dans certaines zones, nous avons trouvé de l'eau libre là où il y avait de la glace épaisse. L'eau est aussi plus acide, ce qui menace des organismes comme les petits mollusques, à la base de la chaîne alimentaire.\nJournaliste : Ces changements concernent-ils directement les humains ?\nJulien : Oui. L'Arctique influence le climat de l'ensemble de la planète. La fonte de la glace modifie les courants marins et peut contribuer à des événements extrêmes, comme les tempêtes. Par ailleurs, les populations locales voient leur mode de vie transformé, car la chasse et la pêche deviennent plus difficiles.\nJournaliste : Que ressentez-vous face à ces résultats ?\nJulien : De l'inquiétude, mais pas de résignation. Nos données permettent d'améliorer les modèles et d'informer les décisions politiques.\nJournaliste : Un message pour le public ?\nJulien : S'informer et agir à son niveau, sans attendre : réduire sa consommation d'énergie et soutenir les décisions qui protègent les océans.",
+   "qs": [
+    {
+     "q": "Quel était l'objectif de la mission ?",
+     "o": [
+      "Mesurer l'évolution de la glace de mer et l'acidité de l'eau",
+      "Chercher du pétrole",
+      "Photographier des ours",
+      "Construire une base"
+     ],
+     "c": "a",
+     "e": "Ces paramètres renseignent sur le changement climatique.",
+     "t": "detail"
+    },
+    {
+     "q": "Combien de chercheurs étaient à bord ?",
+     "o": [
+      "Dix",
+      "Vingt-cinq",
+      "Cent",
+      "Six"
+     ],
+     "c": "b",
+     "e": "Le navire était un brise-glace.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Comment l'équipage est-il organisé ?",
+     "o": [
+      "En équipes de douze heures",
+      "En équipes de deux jours",
+      "En équipes de six heures, jour et nuit",
+      "Sans horaires"
+     ],
+     "c": "c",
+     "e": "Le travail ne s'arrête pas.",
+     "t": "detail"
+    },
+    {
+     "q": "Quelle difficulté est liée au froid ?",
+     "o": [
+      "Le matériel gèle vite",
+      "Les chercheurs ne mangent pas",
+      "Les moteurs explosent",
+      "Les écrans sont trop lumineux"
+     ],
+     "c": "a",
+     "e": "Il fait moins vingt-cinq degrés.",
+     "t": "detail"
+    },
+    {
+     "q": "Qu'a-t-on observé sur la banquise ?",
+     "o": [
+      "Elle est plus épaisse",
+      "Elle est plus fine qu'il y a vingt ans",
+      "Elle est identique",
+      "Elle a disparu partout"
+     ],
+     "c": "b",
+     "e": "On a trouvé de l'eau libre là où il y avait de la glace épaisse.",
+     "t": "detail"
+    },
+    {
+     "q": "Pourquoi l'acidité de l'eau est-elle préoccupante ?",
+     "o": [
+      "Elle abîme le navire",
+      "Elle empêche la navigation",
+      "Elle menace de petits mollusques à la base de la chaîne alimentaire",
+      "Elle réchauffe l'eau"
+     ],
+     "c": "c",
+     "e": "C'est une menace pour la vie marine.",
+     "t": "detail"
+    },
+    {
+     "q": "Comment l'Arctique influence-t-il le reste de la planète ?",
+     "o": [
+      "Il influence le climat de l'ensemble de la planète",
+      "Il est isolé",
+      "Il réchauffe l'Afrique",
+      "Il n'a aucun effet"
+     ],
+     "c": "a",
+     "e": "La fonte modifie les courants marins.",
+     "t": "detail"
+    },
+    {
+     "q": "Comment les populations locales sont-elles touchées ?",
+     "o": [
+      "Elles gagnent plus d'argent",
+      "La chasse et la pêche deviennent plus difficiles",
+      "Elles déménagent toutes",
+      "Elles ne sont pas touchées"
+     ],
+     "c": "b",
+     "e": "Leur mode de vie est transformé.",
+     "t": "detail"
+    },
+    {
+     "q": "Comment Julien réagit-il aux résultats ?",
+     "o": [
+      "Avec résignation",
+      "Avec indifférence",
+      "Avec inquiétude mais sans résignation",
+      "Avec joie"
+     ],
+     "c": "c",
+     "e": "Les données servent à améliorer les modèles.",
+     "t": "detail"
+    },
+    {
+     "q": "Quel message donne-t-il au public ?",
+     "o": [
+      "S'informer et agir à son niveau, sans attendre",
+      "Ne rien faire",
+      "Attendre les experts",
+      "Partir en Arctique"
+     ],
+     "c": "a",
+     "e": "Il invite à réduire sa consommation d'énergie.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "Exercice 2 : Débat radio sur les prix des logements étudiants",
+   "passage": "Présentatrice : La rentrée approche et les étudiants cherchent un logement. Aujourd'hui, nous accueillons Hélène, présidente d'une association étudiante, et Pascal, représentant d'un bailleur privé.\nHélène : Le problème est massif. Dans les grandes villes, un studio coûte en moyenne plus de sept cents euros par mois, alors que la bourse maximale est d'environ six cents euros. Beaucoup d'étudiants travaillent donc en parallèle, ce qui nuit à leur réussite. Certains vivent même dans des logements insalubres.\nPascal : Je comprends ce constat, mais il faut aussi comprendre les propriétaires. Les charges augmentent, les travaux de rénovation sont coûteux, et les loyers ne peuvent pas rester gelés indéfiniment. Si on plafonne trop strictement, certains propriétaires retireront leur logement du marché, ce qui aggravera la pénurie.\nHélène : Plafonner n'est pas la seule solution. Il faut construire davantage de résidences universitaires, dont les loyers sont près de deux fois moins élevés, et simplifier les démarches pour les aides au logement.\nPascal : D'accord, mais construire prend du temps. Je propose des mesures rapides : des garanties de l'État qui rassurent les propriétaires, et des avantages fiscaux pour ceux qui louent à des étudiants à un loyer raisonnable.\nPrésentatrice : Les parents ont-ils un rôle ?\nHélène : Bien sûr, mais tous ne peuvent pas aider. Environ quatre étudiants sur dix doivent financer seuls leur logement.\nPascal : C'est pourquoi la colocation se développe, même si elle ne convient pas à tout le monde.\nPrésentatrice : Merci à tous deux. Le débat est loin d'être clos.",
+   "qs": [
+    {
+     "q": "Combien coûte en moyenne un studio dans les grandes villes ?",
+     "o": [
+      "Moins de trois cents euros",
+      "Plus de sept cents euros par mois",
+      "Mille cinq cents euros",
+      "Cent euros"
+     ],
+     "c": "b",
+     "e": "La bourse maximale est d'environ six cents euros.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Quelle conséquence du coût élevé Hélène cite-t-elle ?",
+     "o": [
+      "Beaucoup d'étudiants travaillent en parallèle, ce qui nuit à leur réussite",
+      "Les étudiants voyagent",
+      "Les étudiants réussissent mieux",
+      "Les étudiants achètent"
+     ],
+     "c": "a",
+     "e": "Certains vivent dans des logements insalubres.",
+     "t": "detail"
+    },
+    {
+     "q": "Quel argument avance Pascal contre un plafonnement strict ?",
+     "o": [
+      "Il est trop généreux",
+      "Il est illégal",
+      "Des propriétaires retireraient leur logement du marché",
+      "Il fait baisser le chômage"
+     ],
+     "c": "c",
+     "e": "Cela aggraverait la pénurie.",
+     "t": "detail"
+    },
+    {
+     "q": "Que propose Hélène pour agir durablement ?",
+     "o": [
+      "Supprimer les aides",
+      "Construire davantage de résidences universitaires",
+      "Plafonner tous les loyers",
+      "Fermer les universités"
+     ],
+     "c": "b",
+     "e": "Ces loyers sont près de deux fois moins élevés.",
+     "t": "detail"
+    },
+    {
+     "q": "Quelle simplification demande-t-elle ?",
+     "o": [
+      "Celle des démarches pour les aides au logement",
+      "Celle des examens",
+      "Celle des impôts",
+      "Celle des visas"
+     ],
+     "c": "a",
+     "e": "Elle veut un accès plus facile aux aides.",
+     "t": "detail"
+    },
+    {
+     "q": "Pourquoi Pascal juge-t-il la construction insuffisante ?",
+     "o": [
+      "Elle est interdite",
+      "Elle est trop chère pour l'État",
+      "Elle prend du temps",
+      "Elle n'intéresse personne"
+     ],
+     "c": "c",
+     "e": "Il préfère des mesures rapides.",
+     "t": "detail"
+    },
+    {
+     "q": "Quelles mesures rapides propose-t-il ?",
+     "o": [
+      "Des amendes aux étudiants",
+      "Des garanties de l'État et des avantages fiscaux pour les propriétaires",
+      "Des primes aux étudiants",
+      "Des visites obligatoires"
+     ],
+     "c": "b",
+     "e": "Les loyers resteraient raisonnables.",
+     "t": "detail"
+    },
+    {
+     "q": "Combien d'étudiants doivent financer seuls leur logement ?",
+     "o": [
+      "Environ quatre sur dix",
+      "Un sur dix",
+      "Neuf sur dix",
+      "Aucun"
+     ],
+     "c": "a",
+     "e": "Tous les parents ne peuvent pas aider.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Quelle solution Pascal évoque-t-il pour les étudiants ?",
+     "o": [
+      "Le retour chez les parents",
+      "Le travail de nuit",
+      "La colocation",
+      "L'achat d'un logement"
+     ],
+     "c": "c",
+     "e": "Elle ne convient pas à tout le monde.",
+     "t": "detail"
+    },
+    {
+     "q": "Comment la présentatrice conclut-elle ?",
+     "o": [
+      "Le problème est résolu",
+      "Le débat est loin d'être clos",
+      "Pascal a raison",
+      "Hélène a raison"
+     ],
+     "c": "b",
+     "e": "Les deux invités ont des positions différentes.",
+     "t": "main_idea"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "tasks": [
+  {
+   "prompt": "Production écrite. Une radio locale invite ses auditeurs à réagir à la question : « Les réseaux sociaux rapprochent-ils vraiment les gens ? » Vous écrivez un message d'au moins 250 mots dans lequel vous donnez votre opinion, vous illustrez par des exemples personnels ou observés, et vous proposez des conseils pour un usage équilibré.",
+   "data": null,
+   "min_words": 250,
+   "minutes": 60,
+   "rubric": [
+    "Respecter la consigne (message à une radio) et le ton adapté",
+    "Donner une opinion claire et nuancée",
+    "Illustrer par des exemples et proposer des conseils",
+    "Utiliser des connecteurs logiques et un lexique varié de niveau B2",
+    "Écrire des phrases complexes correctes et atteindre 250 mots minimum"
+   ],
+   "model": "Rapprocher ou éloigner ? Mon point de vue\n\nBonjour à toute l'équipe,\n\nJe vous écoute depuis des années et je souhaite réagir à votre question sur les réseaux sociaux. Mon avis est partagé : ils rapprochent certaines personnes, mais ils peuvent aussi nous éloigner de ceux qui sont près de nous.\n\nD'un côté, il est incontestable que ces plateformes facilitent le contact. Ma sœur vit au Canada depuis cinq ans et, grâce aux messageries, nous échangeons presque chaque jour des photos et des nouvelles, ce qui aurait été impossible il y a trente ans. De plus, les réseaux permettent de retrouver d'anciens camarades, de rejoindre des groupes autour d'une passion et de s'entraider. Dans mon quartier, un groupe en ligne a organisé le soutien aux personnes isolées pendant l'hiver.\n\nD'un autre côté, j'observe que beaucoup passent plus de temps à regarder leur écran qu'à parler à leurs proches. Au restaurant, il n'est pas rare de voir une famille entière silencieuse, chacun absorbé par son téléphone. Par ailleurs, les relations en ligne restent souvent superficielles : on accumule des « amis » sans jamais les rencontrer, et la comparaison permanente avec la vie des autres peut provoquer de la tristesse.\n\nPour un usage équilibré, je propose quelques conseils simples. Premièrement, fixer des moments sans téléphone, par exemple pendant les repas. Deuxièmement, utiliser les réseaux pour préparer des rencontres réelles plutôt que pour les remplacer. Enfin, limiter le temps passé en ligne grâce aux outils de contrôle des applications.\n\nEn conclusion, les réseaux sociaux sont des outils : ils rapprochent quand on les utilise pour se retrouver, et éloignent quand ils prennent la place de la vraie conversation."
+  }
+ ]
+}

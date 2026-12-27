@@ -1,0 +1,282 @@
+{
+ "groups": [
+  {
+   "key": "r1",
+   "title": "Exercice 1 : Le bénévolat, une force pour la société",
+   "passage": "En France, plus de vingt millions de personnes s'engagent chaque année comme bénévoles dans des associations. Sport, culture, aide alimentaire, soutien scolaire : leur action est partout. Selon les économistes, le travail bénévole représente l'équivalent de plus d'un million d'emplois à temps plein, une contribution que la comptabilité nationale peine pourtant à mesurer.\nLes motivations des bénévoles sont variées. Beaucoup disent vouloir se sentir utiles et agir concrètement pour leur communauté. D'autres cherchent à rompre l'isolement, à rencontrer des gens ou à acquérir de nouvelles compétences. Les retraités, qui disposent de temps, forment une part importante des effectifs, mais les jeunes s'engagent aussi de plus en plus, souvent pour des causes ponctuelles comme l'écologie ou l'aide aux réfugiés.\nPourtant, les associations traversent des difficultés. Le bénévolat est devenu moins durable : les nouveaux engagés préfèrent des missions courtes, de quelques heures, plutôt que des responsabilités régulières. Cela complique la tâche des dirigeants, qui peinent à trouver des volontaires pour des fonctions exigeantes comme la trésorerie ou la présidence. Les bénévoles de longue date, souvent épuisés, se plaignent également d'une charge administrative croissante.\nPour redresser la situation, plusieurs pistes sont explorées. Certaines associations proposent des formations aux bénévoles et valorisent leur expérience, par exemple en la reconnaissant dans les parcours universitaires. D'autres modernisent leurs méthodes de recrutement via les réseaux sociaux, ou organisent des missions modulables, que l'on peut accomplir à son rythme.\nLes pouvoirs publics ont aussi un rôle à jouer. Un dispositif de congé pour engagement permet déjà à des salariés de s'absenter pour une mission associative, mais il reste méconnu. Les experts plaident pour une meilleure communication et pour un soutien financier plus stable, car la vitalité de la société civile en dépend.",
+   "qs": [
+    {
+     "q": "Combien de personnes s'engagent comme bénévoles chaque année en France ?",
+     "o": [
+      "Deux millions",
+      "Plus de vingt millions",
+      "Cent mille",
+      "Un milliard"
+     ],
+     "c": "b",
+     "e": "Le texte cite une action présente partout.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "À quoi correspond le travail bénévole selon les économistes ?",
+     "o": [
+      "À plus d'un million d'emplois à temps plein",
+      "À mille emplois",
+      "À aucun emploi",
+      "À un impôt"
+     ],
+     "c": "a",
+     "e": "La comptabilité nationale peine à le mesurer.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Quelle motivation est citée par beaucoup de bénévoles ?",
+     "o": [
+      "Gagner de l'argent",
+      "Voyager",
+      "Se sentir utile et agir pour sa communauté",
+      "Éviter le travail"
+     ],
+     "c": "c",
+     "e": "D'autres veulent rompre l'isolement.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Pour quelles causes les jeunes s'engagent-ils souvent ?",
+     "o": [
+      "Pour la politique",
+      "Pour des causes ponctuelles comme l'écologie ou l'aide aux réfugiés",
+      "Pour le sport professionnel",
+      "Pour la mode"
+     ],
+     "c": "b",
+     "e": "Ils s'engagent de plus en plus.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Que préfèrent les nouveaux engagés ?",
+     "o": [
+      "Des missions courtes de quelques heures",
+      "De longues responsabilités",
+      "Des postes de dirigeants",
+      "Un engagement à vie"
+     ],
+     "c": "a",
+     "e": "Cela rend le bénévolat moins durable.",
+     "t": "inference"
+    },
+    {
+     "q": "Quelles fonctions sont difficiles à pourvoir ?",
+     "o": [
+      "Les fonctions d'accueil",
+      "Les fonctions de nettoyage",
+      "Les fonctions exigeantes comme trésorier ou président",
+      "Les fonctions de chauffeur"
+     ],
+     "c": "c",
+     "e": "Les dirigeants peinent à trouver des volontaires.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "De quoi se plaignent les bénévoles de longue date ?",
+     "o": [
+      "Du manque de moyens",
+      "D'une charge administrative croissante",
+      "D'un manque de reconnaissance",
+      "D'un trop grand nombre de jeunes"
+     ],
+     "c": "b",
+     "e": "Ils sont souvent épuisés.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Que font certaines associations pour attirer des bénévoles ?",
+     "o": [
+      "Elles proposent des formations et valorisent l'expérience",
+      "Elles paient les bénévoles",
+      "Elles réduisent les missions",
+      "Elles ferment"
+     ],
+     "c": "a",
+     "e": "Elles modernisent aussi leur recrutement.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "À quoi sert le congé pour engagement ?",
+     "o": [
+      "À partir en vacances",
+      "À s'absenter pour une mission associative",
+      "À étudier",
+      "À créer une entreprise"
+     ],
+     "c": "b",
+     "e": "Il reste pourtant méconnu.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Que demandent les experts aux pouvoirs publics ?",
+     "o": [
+      "De réduire les associations",
+      "De supprimer les aides",
+      "Une meilleure communication et un soutien financier plus stable",
+      "De limiter le bénévolat"
+     ],
+     "c": "c",
+     "e": "La vitalité de la société civile en dépend.",
+     "t": "inference"
+    },
+    {
+     "q": "Quelle est l'idée principale du texte ?",
+     "o": [
+      "Le bénévolat est essentiel mais doit s'adapter aux nouveaux besoins",
+      "Le bénévolat disparaît",
+      "Les associations sont inutiles",
+      "Les jeunes ne s'engagent pas"
+     ],
+     "c": "a",
+     "e": "Le texte décrit atouts, difficultés et pistes.",
+     "t": "main_idea"
+    }
+   ]
+  },
+  {
+   "key": "r2",
+   "title": "Exercice 2 : Le prix de l'énergie : produire ou consommer moins ?",
+   "passage": "La flambée des prix de l'énergie a remis au premier plan une question ancienne : pour réduire notre dépendance, vaut-il mieux produire davantage d'énergie ou apprendre à en consommer moins ? Les réponses divergent selon les sensibilités.\nLes partisans de la production mettent en avant la nécessité de garantir un approvisionnement stable. Selon eux, la transition vers les énergies renouvelables, associée à un nucléaire modernisé, permettra à la France de maintenir son indépendance et d'exporter son électricité. Ils rappellent que l'économie, et notamment l'industrie, a besoin d'une énergie abondante et bon marché pour rester compétitive. Réduire la consommation, estiment-ils, ne serait qu'un pis-aller qui freinerait la croissance.\nLes défenseurs de la sobriété, eux, jugent cette approche insuffisante. Même propres, les énergies renouvelables exigent des matériaux dont l'extraction pollue et dont les réserves sont limitées. De plus, les chantiers de nouvelles centrales sont longs et coûteux. Pour ces experts, la solution la plus rapide et la moins chère consiste à gaspiller moins : isoler les bâtiments, privilégier les transports collectifs, réparer plutôt que remplacer. Un logement bien isolé, rappellent-ils, consomme jusqu'à moitié moins de chauffage.\nEntre les deux camps, un consensus émerge : il faut agir sur les deux leviers à la fois. L'État a ainsi lancé un plan de rénovation thermique des bâtiments en même temps qu'il soutient de nouveaux projets de production. Mais l'enjeu est aussi social : les ménages modestes, qui vivent souvent dans des logements mal isolés, sont les plus exposés à la hausse des prix et auraient besoin d'aides ciblées.\nLa question du juste équilibre entre ces approches restera au cœur des débats. Elle engage, au-delà de l'économie, des choix de société : quel mode de vie voulons-nous préserver, et à quel prix ?",
+   "qs": [
+    {
+     "q": "Quelle question pose le texte ?",
+     "o": [
+      "Comment payer moins d'impôts",
+      "Faut-il produire davantage d'énergie ou en consommer moins ?",
+      "Faut-il fermer les centrales",
+      "Faut-il importer de l'énergie"
+     ],
+     "c": "b",
+     "e": "Elle revient avec la flambée des prix.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Que veulent garantir les partisans de la production ?",
+     "o": [
+      "Un approvisionnement stable",
+      "Une énergie chère",
+      "Moins d'industries",
+      "Moins d'exportations"
+     ],
+     "c": "a",
+     "e": "Ils parlent d'indépendance et de compétitivité.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Que pensent-ils de la réduction de la consommation ?",
+     "o": [
+      "C'est la meilleure solution",
+      "C'est nécessaire",
+      "C'est un pis-aller qui freinerait la croissance",
+      "C'est inutile"
+     ],
+     "c": "c",
+     "e": "Ils craignent un frein à l'économie.",
+     "t": "inference"
+    },
+    {
+     "q": "Quel argument avancent les défenseurs de la sobriété sur les renouvelables ?",
+     "o": [
+      "Elles sont trop chères",
+      "Elles exigent des matériaux dont l'extraction pollue et dont les réserves sont limitées",
+      "Elles sont dangereuses",
+      "Elles sont rares"
+     ],
+     "c": "b",
+     "e": "Les nouvelles centrales sont aussi longues à construire.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Quelles actions concrètes proposent-ils ?",
+     "o": [
+      "Isoler les bâtiments, privilégier les transports collectifs et réparer",
+      "Fermer les usines",
+      "Importer plus",
+      "Augmenter les prix"
+     ],
+     "c": "a",
+     "e": "Ils veulent gaspiller moins.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "De combien un logement bien isolé réduit-il le chauffage ?",
+     "o": [
+      "D'un dixième",
+      "D'un quart",
+      "Jusqu'à moitié moins",
+      "De moitié plus"
+     ],
+     "c": "c",
+     "e": "C'est l'argument pour l'isolation.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Quel consensus émerge ?",
+     "o": [
+      "Agir uniquement sur la production",
+      "Agir sur les deux leviers à la fois",
+      "Agir uniquement sur la consommation",
+      "Ne rien faire"
+     ],
+     "c": "b",
+     "e": "L'État mène les deux actions en parallèle.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Qui est le plus exposé à la hausse des prix ?",
+     "o": [
+      "Les ménages modestes qui vivent dans des logements mal isolés",
+      "Les entreprises",
+      "Les propriétaires riches",
+      "Les étudiants"
+     ],
+     "c": "a",
+     "e": "Ils auraient besoin d'aides ciblées.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Que montre la dernière phrase du texte ?",
+     "o": [
+      "Que la question est réglée",
+      "Que l'énergie est gratuite",
+      "Que le débat engage des choix de société",
+      "Que le débat est technique"
+     ],
+     "c": "c",
+     "e": "Elle parle du mode de vie à préserver.",
+     "t": "inference"
+    },
+    {
+     "q": "Que signifie « pis-aller » ?",
+     "o": [
+      "Une solution idéale",
+      "Une solution de dernier recours peu satisfaisante",
+      "Un voyage",
+      "Une erreur"
+     ],
+     "c": "b",
+     "e": "Un pis-aller est un moindre mal.",
+     "t": "vocab_in_context"
+    },
+    {
+     "q": "Quel est le but de l'auteur ?",
+     "o": [
+      "Exposer des positions différentes sur un enjeu actuel",
+      "Défendre le nucléaire",
+      "Défendre la sobriété",
+      "Critiquer l'État"
+     ],
+     "c": "a",
+     "e": "Le texte présente les deux camps puis un consensus.",
+     "t": "author_purpose"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,258 @@
+{
+ "groups": [
+  {
+   "key": "l1",
+   "title": "Exercice 1 : Interview d'une apicultrice",
+   "passage": "Journaliste : Bonjour Clara. Vous êtes apicultrice dans les Cévennes. Comment êtes-vous arrivée à ce métier ?\nClara : Par hasard. Je travaillais dans la finance à Paris, et un week-end, j'ai participé à un stage d'initiation chez un ami. J'ai été fascinée par l'organisation de la ruche. Il y a six ans, j'ai tout quitté pour m'installer ici avec vingt ruches. Aujourd'hui, j'en ai cent cinquante.\nJournaliste : Comment se déroule l'année ?\nClara : Elle est rythmée par les saisons. Au printemps, je surveille que les colonies sont en bonne santé et je pose les hausses pour la récolte. En été, je récolte le miel et je déplace des ruches vers des zones de fleurs différentes : châtaigniers, lavande, bruyère. En automne, je prépare les ruches pour l'hiver, et en hiver, je répare le matériel.\nJournaliste : Quels sont les principaux défis ?\nClara : Les abeilles meurent beaucoup plus qu'avant. Les pesticides, le frelon asiatique et le changement climatique les fragilisent. L'an dernier, j'ai perdu un quart de mes colonies. Il y a aussi la concurrence de miels importés bon marché, parfois mélangés avec du sirop.\nJournaliste : Comment vous en sortez-vous ?\nClara : Je vends directement, sur les marchés et par internet, ce qui me permet de bien valoriser mon travail. Je propose aussi des visites pour les familles et des ateliers pour les écoles.\nJournaliste : Que peut faire le public pour aider les abeilles ?\nClara : Planter des fleurs mellifères sur son balcon ou dans son jardin, éviter les pesticides, et acheter du miel local en vérifiant l'étiquette.\nJournaliste : Un souvenir marquant ?\nClara : Ma première récolte : l'odeur du miel tout juste extrait, c'était magique.",
+   "qs": [
+    {
+     "q": "Que faisait Clara avant d'être apicultrice ?",
+     "o": [
+      "Elle était institutrice",
+      "Elle travaillait dans la finance à Paris",
+      "Elle était agricultrice",
+      "Elle était médecin"
+     ],
+     "c": "b",
+     "e": "Elle a participé à un stage d'initiation.",
+     "t": "detail"
+    },
+    {
+     "q": "Combien de ruches possède-t-elle aujourd'hui ?",
+     "o": [
+      "Vingt",
+      "Cent",
+      "Cent cinquante",
+      "Mille"
+     ],
+     "c": "c",
+     "e": "Elle en avait vingt au départ.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Que fait-elle en été ?",
+     "o": [
+      "Elle récolte le miel et déplace des ruches vers d'autres fleurs",
+      "Elle répare le matériel",
+      "Elle part en vacances",
+      "Elle plante des arbres"
+     ],
+     "c": "a",
+     "e": "Elle utilise châtaigniers, lavande et bruyère.",
+     "t": "detail"
+    },
+    {
+     "q": "Que fait-elle en hiver ?",
+     "o": [
+      "Elle récolte",
+      "Elle répare le matériel",
+      "Elle voyage",
+      "Elle vend des fleurs"
+     ],
+     "c": "b",
+     "e": "Les ruches sont prêtes pour l'hiver.",
+     "t": "detail"
+    },
+    {
+     "q": "Quelles menaces pèsent sur les abeilles ?",
+     "o": [
+      "Les touristes",
+      "Le bruit",
+      "Les pesticides, le frelon asiatique et le changement climatique",
+      "Les fleurs"
+     ],
+     "c": "c",
+     "e": "Les abeilles meurent plus qu'avant.",
+     "t": "detail"
+    },
+    {
+     "q": "Quelle part de ses colonies a-t-elle perdue l'an dernier ?",
+     "o": [
+      "Un quart",
+      "La moitié",
+      "Un dixième",
+      "Aucune"
+     ],
+     "c": "a",
+     "e": "Cela montre la fragilité des abeilles.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Quelle concurrence évoque-t-elle ?",
+     "o": [
+      "Celle de miels locaux",
+      "Celle de miels importés bon marché parfois mélangés avec du sirop",
+      "Celle d'autres apiculteurs",
+      "Celle de la grande distribution"
+     ],
+     "c": "b",
+     "e": "Elle regrette ces pratiques.",
+     "t": "detail"
+    },
+    {
+     "q": "Comment vend-elle son miel ?",
+     "o": [
+      "Seulement en supermarché",
+      "Seulement à l'export",
+      "Directement sur les marchés et par internet",
+      "Par un revendeur unique"
+     ],
+     "c": "c",
+     "e": "Elle valorise bien son travail.",
+     "t": "detail"
+    },
+    {
+     "q": "Que peut faire le public pour aider les abeilles ?",
+     "o": [
+      "Planter des fleurs mellifères et éviter les pesticides",
+      "Acheter des ruches",
+      "Boire du miel",
+      "Couper les arbres"
+     ],
+     "c": "a",
+     "e": "Elle conseille aussi d'acheter du miel local.",
+     "t": "detail"
+    },
+    {
+     "q": "Quel souvenir marquant évoque-t-elle ?",
+     "o": [
+      "Sa première vente",
+      "Sa première récolte et l'odeur du miel tout juste extrait",
+      "Une piqûre",
+      "Un concours"
+     ],
+     "c": "b",
+     "e": "Elle parle d'un moment magique.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "Exercice 2 : Reportage radio sur les bibliothèques de demain",
+   "passage": "Présentateur : Les bibliothèques se réinventent. Notre reporter Samir s'est rendu dans une médiathèque de Strasbourg qui vient de rouvrir après deux ans de travaux.\nSamir : Je suis dans un grand hall lumineux. Madame Keller, vous dirigez la médiathèque. Qu'est-ce qui a changé ?\nMme Keller : Beaucoup de choses. Nous avons gardé les livres, bien sûr, plus de trois cent mille documents, mais nous avons ajouté des espaces nouveaux : un atelier de fabrication numérique avec imprimantes 3D, un studio d'enregistrement, des salles de travail en groupe et un café. L'idée est de faire de la bibliothèque un lieu de vie, pas seulement de prêt.\nSamir : Qui vient aujourd'hui ?\nMme Keller : Un public très varié : des étudiants qui révisent, des retraités, des familles, des personnes sans domicile qui trouvent un endroit chaud. Nous accueillons environ mille visiteurs par jour, soit deux fois plus qu'avant les travaux.\nSamir : Et les horaires ?\nMme Keller : Nous sommes ouverts sept jours sur sept, jusqu'à vingt-deux heures en semaine. C'est une demande forte, notamment des étudiants.\nSamir : Que pensent les usagers ?\nLéo, étudiant : Je viens presque tous les jours. C'est calme, il y a du wifi et de la place, ce qui n'est pas le cas dans ma chambre.\nSamir : Y a-t-il des critiques ?\nMme Keller : Certains craignent que le livre perde sa place. Je les rassure : les prêts de livres ont augmenté de dix pour cent depuis la réouverture. Le numérique n'a pas tué le livre ; il a attiré de nouveaux lecteurs.\nPrésentateur : À retenir : l'inscription est gratuite pour tous les habitants de la ville.",
+   "qs": [
+    {
+     "q": "Depuis quand la médiathèque a-t-elle rouvert ?",
+     "o": [
+      "Après deux ans de travaux",
+      "Après deux mois",
+      "Après dix ans",
+      "Elle n'a jamais fermé"
+     ],
+     "c": "a",
+     "e": "Elle se trouve à Strasbourg.",
+     "t": "detail"
+    },
+    {
+     "q": "Combien de documents la médiathèque contient-elle ?",
+     "o": [
+      "Dix mille",
+      "Plus de trois cent mille",
+      "Un million",
+      "Mille"
+     ],
+     "c": "b",
+     "e": "Les livres sont conservés.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Quels nouveaux espaces ont été ajoutés ?",
+     "o": [
+      "Un cinéma et une piscine",
+      "Un parking",
+      "Un atelier de fabrication numérique, un studio d'enregistrement, des salles de travail et un café",
+      "Un gymnase"
+     ],
+     "c": "c",
+     "e": "Ils font de la bibliothèque un lieu de vie.",
+     "t": "detail"
+    },
+    {
+     "q": "Quel est l'objectif de ces changements ?",
+     "o": [
+      "Faire de la bibliothèque un lieu de vie, pas seulement de prêt",
+      "Supprimer les livres",
+      "Gagner de l'argent",
+      "Réduire les horaires"
+     ],
+     "c": "a",
+     "e": "Mme Keller explique que la médiathèque devient un vrai lieu de vie.",
+     "t": "detail"
+    },
+    {
+     "q": "Combien de visiteurs la médiathèque accueille-t-elle par jour ?",
+     "o": [
+      "Cent",
+      "Deux cents",
+      "Environ mille, deux fois plus qu'avant",
+      "Dix mille"
+     ],
+     "c": "c",
+     "e": "La fréquentation a doublé.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Jusqu'à quelle heure est-elle ouverte en semaine ?",
+     "o": [
+      "Jusqu'à dix-huit heures",
+      "Jusqu'à vingt-deux heures",
+      "Jusqu'à minuit",
+      "Jusqu'à midi"
+     ],
+     "c": "b",
+     "e": "Elle est ouverte sept jours sur sept.",
+     "t": "detail"
+    },
+    {
+     "q": "Pourquoi Léo vient-il presque tous les jours ?",
+     "o": [
+      "C'est calme, il y a du wifi et de la place",
+      "C'est gratuit seulement",
+      "Il y travaille",
+      "Il aime le café"
+     ],
+     "c": "a",
+     "e": "Ce n'est pas le cas dans sa chambre.",
+     "t": "detail"
+    },
+    {
+     "q": "Que craignent certaines personnes ?",
+     "o": [
+      "Que le café ferme",
+      "Que les prix augmentent",
+      "Que le livre perde sa place",
+      "Que les étudiants partent"
+     ],
+     "c": "c",
+     "e": "Mme Keller répond à cette crainte.",
+     "t": "detail"
+    },
+    {
+     "q": "De combien les prêts de livres ont-ils augmenté depuis la réouverture ?",
+     "o": [
+      "De deux pour cent",
+      "De dix pour cent",
+      "De cinquante pour cent",
+      "Ils ont baissé"
+     ],
+     "c": "b",
+     "e": "Le numérique a attiré de nouveaux lecteurs.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Que faut-il retenir de l'inscription ?",
+     "o": [
+      "Elle est gratuite pour tous les habitants de la ville",
+      "Elle coûte cher",
+      "Elle est réservée aux étudiants",
+      "Elle est impossible"
+     ],
+     "c": "a",
+     "e": "C'est la dernière information du présentateur.",
+     "t": "detail"
+    }
+   ]
+  }
+ ]
+}

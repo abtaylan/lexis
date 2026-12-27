@@ -1,0 +1,282 @@
+{
+ "groups": [
+  {
+   "key": "r1",
+   "title": "Exercice 1 : Le cinéma français face aux plateformes",
+   "passage": "Le cinéma français traverse une période de mutation. Depuis quelques années, les plateformes de streaming ont profondément changé les habitudes : on regarde des films chez soi, à toute heure, sur différents écrans. Les salles obscures, elles, ont vu leur fréquentation baisser, surtout depuis la crise sanitaire, même si certains films continuent d'attirer plusieurs millions de spectateurs.\nCette évolution suscite des inquiétudes dans le secteur. Les exploitants de salles craignent la disparition des petits cinémas, notamment en milieu rural, où la salle est souvent le seul lieu culturel. Les réalisateurs, eux, s'interrogent sur la façon dont leurs œuvres sont diffusées : un film sorti directement en ligne ne bénéficie pas du même rayonnement qu'une sortie en salle, ni des mêmes critiques dans la presse.\nPourtant, les plateformes présentent aussi des opportunités. Elles financent de nouvelles productions et offrent une audience mondiale à des films qui n'auraient jamais traversé les frontières. Une série française peut désormais être regardée dans plus de cent pays, ce qui encourage la création et fait connaître la langue et la culture françaises.\nPour préserver l'équilibre, la France a mis en place un système original : la chronologie des médias. Elle impose un délai entre la sortie d'un film en salle et sa diffusion en ligne, afin de protéger l'exploitation en cinéma. De plus, les plateformes qui opèrent en France doivent consacrer une partie de leur chiffre d'affaires au financement de la création locale.\nCe modèle, souvent cité en exemple à l'étranger, est régulièrement remis en question, car les usages évoluent vite. Le défi consiste à trouver un équilibre entre la salle, qui offre une expérience collective, et le numérique, qui offre la liberté de choisir. Beaucoup estiment que les deux peuvent coexister, à condition d'accepter de réinventer l'expérience du cinéma.",
+   "qs": [
+    {
+     "q": "Qu'ont changé les plateformes de streaming ?",
+     "o": [
+      "Le prix des billets",
+      "Les habitudes : on regarde des films chez soi, à toute heure",
+      "Le nombre d'acteurs",
+      "La durée des films"
+     ],
+     "c": "b",
+     "e": "Elles ont changé l'accès aux films.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Que craignent les exploitants de salles ?",
+     "o": [
+      "La disparition des petits cinémas, notamment en milieu rural",
+      "Une hausse des prix",
+      "Un manque de films",
+      "Un manque de personnel"
+     ],
+     "c": "a",
+     "e": "Dans les zones rurales, la salle est souvent le seul lieu culturel.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Que reprochent les réalisateurs à la sortie directe en ligne ?",
+     "o": [
+      "Son coût",
+      "Sa durée",
+      "Un rayonnement et une critique moindres qu'en salle",
+      "Son accès difficile"
+     ],
+     "c": "c",
+     "e": "Le texte compare avec la sortie en salle.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Quelle opportunité offrent les plateformes ?",
+     "o": [
+      "Elles réduisent les salles",
+      "Elles financent des productions et offrent une audience mondiale",
+      "Elles suppriment la presse",
+      "Elles baissent les salaires"
+     ],
+     "c": "b",
+     "e": "Les films peuvent traverser les frontières.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Dans combien de pays une série française peut-elle être regardée ?",
+     "o": [
+      "Plus de cent",
+      "Dix",
+      "Quinze",
+      "Trois"
+     ],
+     "c": "a",
+     "e": "Cela fait connaître la culture française.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Qu'impose la chronologie des médias ?",
+     "o": [
+      "La sortie en ligne immédiate",
+      "La fermeture des salles",
+      "Un délai entre la sortie en salle et la diffusion en ligne",
+      "La gratuité des films"
+     ],
+     "c": "c",
+     "e": "Elle protège l'exploitation en cinéma.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Que doivent faire les plateformes opérant en France ?",
+     "o": [
+      "Fermer leurs sites",
+      "Consacrer une partie de leur chiffre d'affaires à la création locale",
+      "Payer les spectateurs",
+      "Réduire leurs prix"
+     ],
+     "c": "b",
+     "e": "C'est une obligation du système français.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Pourquoi le modèle français est-il remis en question ?",
+     "o": [
+      "Parce que les usages évoluent vite",
+      "Parce qu'il est inefficace",
+      "Parce qu'il est étranger",
+      "Parce qu'il est gratuit"
+     ],
+     "c": "a",
+     "e": "Il est pourtant cité en exemple.",
+     "t": "inference"
+    },
+    {
+     "q": "Que représente la salle selon le texte ?",
+     "o": [
+      "Une expérience individuelle",
+      "Un lieu de travail",
+      "Une expérience collective",
+      "Un lieu obsolète"
+     ],
+     "c": "c",
+     "e": "Le numérique offre la liberté de choisir.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Quelle est l'opinion de beaucoup d'experts ?",
+     "o": [
+      "La salle doit disparaître",
+      "Salle et numérique peuvent coexister si on réinvente l'expérience",
+      "Le numérique doit être interdit",
+      "Rien ne changera"
+     ],
+     "c": "b",
+     "e": "C'est la conclusion du texte.",
+     "t": "inference"
+    },
+    {
+     "q": "Quel est le but de l'auteur ?",
+     "o": [
+      "Analyser une mutation avec ses menaces et ses opportunités",
+      "Critiquer le cinéma",
+      "Promouvoir une plateforme",
+      "Raconter un film"
+     ],
+     "c": "a",
+     "e": "Le texte présente deux faces du phénomène.",
+     "t": "author_purpose"
+    }
+   ]
+  },
+  {
+   "key": "r2",
+   "title": "Exercice 2 : Les robots dans les soins aux personnes âgées",
+   "passage": "Face au vieillissement de la population, le Japon, la France et d'autres pays expérimentent des robots d'assistance dans les maisons de retraite. Ces machines soulèvent des malades, rappellent la prise de médicaments, ou tiennent compagnie à des résidents isolés. Leur usage, encore limité, suscite autant d'espoirs que de réticences.\nPour les partisans, ces robots répondent à un besoin criant. Le secteur manque de personnel, les soignants sont épuisés et le travail physique provoque de nombreuses blessures. Un robot capable de porter une personne libère du temps pour les gestes qui exigent de l'attention humaine. Par ailleurs, certains robots de compagnie semblent apaiser les personnes atteintes de troubles de la mémoire, qui réagissent positivement à leur présence.\nLes critiques, eux, redoutent que la technologie ne remplace progressivement la relation humaine. Une personne âgée, disent-ils, a surtout besoin de contact, de regards et de paroles, que nulle machine ne peut véritablement offrir. Ils s'inquiètent aussi de la protection des données personnelles collectées par ces appareils, ainsi que de la tromperie possible lorsqu'un résident croit que le robot éprouve des sentiments.\nPlusieurs experts proposent une position intermédiaire. Selon eux, les robots devraient rester des outils au service des soignants et non des substituts. Les établissements qui les ont adoptés insistent sur la formation du personnel et sur l'information des familles. Ils observent d'ailleurs que les résidents acceptent mieux les robots lorsqu'ils ont été consultés.\nLa question du coût est également posée : un robot peut coûter plusieurs dizaines de milliers d'euros, ce qui est hors de portée de nombreux établissements. Le débat ne se limite donc pas à l'éthique ; il engage aussi des choix économiques sur le financement de la dépendance.",
+   "qs": [
+    {
+     "q": "Que font les robots d'assistance dans les maisons de retraite ?",
+     "o": [
+      "Ils cuisinent seulement",
+      "Ils soulèvent des malades, rappellent les médicaments et tiennent compagnie",
+      "Ils dirigent l'établissement",
+      "Ils remplacent les médecins"
+     ],
+     "c": "b",
+     "e": "Leur usage est encore limité.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Quel besoin les partisans mettent-ils en avant ?",
+     "o": [
+      "Le manque de personnel et l'épuisement des soignants",
+      "Un manque de bâtiments",
+      "Un manque de médecins étrangers",
+      "Un manque d'argent des familles"
+     ],
+     "c": "a",
+     "e": "Le travail physique cause des blessures.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Pourquoi un robot qui porte une personne est-il utile ?",
+     "o": [
+      "Il coûte moins cher",
+      "Il parle aux résidents",
+      "Il libère du temps pour les gestes qui exigent de l'attention humaine",
+      "Il remplace les familles"
+     ],
+     "c": "c",
+     "e": "C'est l'argument des partisans.",
+     "t": "inference"
+    },
+    {
+     "q": "Quel effet ont certains robots de compagnie ?",
+     "o": [
+      "Ils effraient les résidents",
+      "Ils semblent apaiser des personnes atteintes de troubles de la mémoire",
+      "Ils soignent les maladies",
+      "Ils réveillent les résidents"
+     ],
+     "c": "b",
+     "e": "Ces personnes réagissent positivement.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Que redoutent les critiques ?",
+     "o": [
+      "Que la technologie remplace progressivement la relation humaine",
+      "Que les robots tombent en panne",
+      "Que les soignants soient trop nombreux",
+      "Que les robots soient trop lents"
+     ],
+     "c": "a",
+     "e": "Les personnes âgées ont besoin de contact.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Quelle autre inquiétude est citée ?",
+     "o": [
+      "Le prix de l'électricité",
+      "Le bruit des robots",
+      "La protection des données personnelles collectées",
+      "La taille des robots"
+     ],
+     "c": "c",
+     "e": "Ils craignent aussi la tromperie sur les sentiments.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Que signifie la « tromperie » possible ?",
+     "o": [
+      "Le robot vole",
+      "Un résident croit que le robot éprouve des sentiments",
+      "Le robot ment au médecin",
+      "Le robot se trompe de chambre"
+     ],
+     "c": "b",
+     "e": "Les critiques évoquent un risque d'illusion.",
+     "t": "inference"
+    },
+    {
+     "q": "Que proposent les experts ?",
+     "o": [
+      "Des robots comme outils au service des soignants et non comme substituts",
+      "De supprimer les soignants",
+      "D'interdire les robots",
+      "De les réserver aux familles"
+     ],
+     "c": "a",
+     "e": "C'est la position intermédiaire.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Quand les résidents acceptent-ils mieux les robots ?",
+     "o": [
+      "Quand ils sont gratuits",
+      "Quand ils sont petits",
+      "Quand ils ont été consultés",
+      "Quand ils sont silencieux"
+     ],
+     "c": "c",
+     "e": "Les établissements insistent aussi sur la formation.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Pourquoi le coût est-il un obstacle ?",
+     "o": [
+      "Les robots sont fragiles",
+      "Un robot peut coûter plusieurs dizaines de milliers d'euros",
+      "Les robots sont interdits",
+      "Il faut payer les résidents"
+     ],
+     "c": "b",
+     "e": "Beaucoup d'établissements n'en ont pas les moyens.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Quelle est l'idée principale du texte ?",
+     "o": [
+      "L'usage de robots auprès des personnes âgées suscite un débat éthique et économique",
+      "Les robots sont parfaits",
+      "Les robots sont dangereux",
+      "Les soignants sont inutiles"
+     ],
+     "c": "a",
+     "e": "Le texte expose des arguments variés.",
+     "t": "main_idea"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,282 @@
+{
+ "groups": [
+  {
+   "key": "r1",
+   "title": "Exercice 1 : L'apprentissage des langues à l'âge adulte",
+   "passage": "On entend souvent qu'il est trop tard pour apprendre une langue après l'adolescence. Les recherches récentes nuancent cette idée reçue. Certes, les enfants acquièrent plus facilement l'accent et les automatismes d'une langue étrangère, mais les adultes disposent d'atouts que les plus jeunes n'ont pas : une meilleure capacité d'analyse, une expérience de l'apprentissage et, surtout, une motivation précise.\nLes linguistes distinguent ainsi plusieurs dimensions. La prononciation est effectivement plus difficile à maîtriser après quinze ou seize ans, car les sons de la langue maternelle sont fortement ancrés. En revanche, le vocabulaire et la grammaire peuvent progresser à tout âge, à condition de s'exercer régulièrement. Une étude menée auprès de retraités de soixante-dix ans a montré que, après six mois de cours hebdomadaires, leurs résultats progressaient de façon comparable à ceux de participants plus jeunes.\nQuelles méthodes se révèlent les plus efficaces ? Les spécialistes insistent sur la régularité plutôt que sur la durée : vingt minutes par jour valent mieux qu'une longue séance par semaine. L'immersion, par les films, les podcasts ou les conversations avec des locuteurs natifs, accélère les progrès, car elle place l'apprenant dans des situations réelles. Les applications numériques sont utiles pour mémoriser du vocabulaire, mais elles ne remplacent pas l'interaction humaine.\nUn obstacle fréquent est la peur de faire des erreurs. De nombreux adultes n'osent pas parler avant d'être sûrs de ne pas se tromper, alors que l'erreur fait partie du processus. Les enseignants recommandent de créer un climat bienveillant et d'encourager la prise de parole dès les premières leçons.\nEnfin, apprendre une langue présente des bénéfices au-delà de la communication. Plusieurs études suggèrent qu'être bilingue retarde l'apparition de certains signes de vieillissement cognitif. Il n'est donc jamais trop tard pour commencer, même si la route demande de la patience.",
+   "qs": [
+    {
+     "q": "Quelle idée reçue le texte nuance-t-il ?",
+     "o": [
+      "Les enfants n'apprennent pas",
+      "Il est trop tard pour apprendre une langue après l'adolescence",
+      "Les langues sont inutiles",
+      "Les adultes parlent mieux"
+     ],
+     "c": "b",
+     "e": "Les recherches récentes nuancent cette idée.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Quel atout ont les adultes par rapport aux enfants ?",
+     "o": [
+      "Une meilleure capacité d'analyse et une motivation précise",
+      "Une meilleure prononciation",
+      "Plus de temps libre",
+      "Une mémoire parfaite"
+     ],
+     "c": "a",
+     "e": "L'expérience de l'apprentissage compte aussi.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Pourquoi la prononciation est-elle plus difficile après quinze ans ?",
+     "o": [
+      "Il y a moins de cours",
+      "Les adultes sont timides",
+      "Les sons de la langue maternelle sont fortement ancrés",
+      "Les langues sont plus dures"
+     ],
+     "c": "c",
+     "e": "Le vocabulaire peut progresser à tout âge.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Quelle durée de cours a été étudiée chez les retraités de soixante-dix ans ?",
+     "o": [
+      "Un mois",
+      "Six mois de cours hebdomadaires",
+      "Cinq ans",
+      "Une semaine"
+     ],
+     "c": "b",
+     "e": "Leurs résultats étaient comparables à ceux des jeunes.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Que valent mieux, selon les spécialistes ?",
+     "o": [
+      "Vingt minutes par jour qu'une longue séance par semaine",
+      "Une longue séance par semaine",
+      "Quatre heures le dimanche",
+      "Aucune pratique"
+     ],
+     "c": "a",
+     "e": "La régularité prime sur la durée.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Pourquoi l'immersion accélère-t-elle les progrès ?",
+     "o": [
+      "Elle est gratuite",
+      "Elle est courte",
+      "Elle place l'apprenant dans des situations réelles",
+      "Elle évite les erreurs"
+     ],
+     "c": "c",
+     "e": "Films, podcasts et locuteurs natifs sont cités.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Que disent les applications selon le texte ?",
+     "o": [
+      "Elles sont inutiles",
+      "Elles aident à mémoriser le vocabulaire sans remplacer l'interaction humaine",
+      "Elles remplacent les cours",
+      "Elles sont dangereuses"
+     ],
+     "c": "b",
+     "e": "Le texte nuance leur rôle.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Pourquoi la peur de se tromper est-elle un obstacle ?",
+     "o": [
+      "Elle empêche beaucoup d'adultes de parler",
+      "Elle améliore la grammaire",
+      "Elle accélère l'apprentissage",
+      "Elle est rare"
+     ],
+     "c": "a",
+     "e": "L'erreur fait partie du processus.",
+     "t": "inference"
+    },
+    {
+     "q": "Que recommandent les enseignants ?",
+     "o": [
+      "De corriger sévèrement",
+      "De parler peu",
+      "De créer un climat bienveillant et d'encourager la prise de parole",
+      "D'éviter les conversations"
+     ],
+     "c": "c",
+     "e": "Ils insistent dès les premières leçons.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Quel bénéfice du bilinguisme est suggéré ?",
+     "o": [
+      "Un meilleur salaire",
+      "Un retard de certains signes de vieillissement cognitif",
+      "Une meilleure vue",
+      "Une plus grande taille"
+     ],
+     "c": "b",
+     "e": "Plusieurs études le suggèrent.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Quel est le message principal du texte ?",
+     "o": [
+      "Il n'est jamais trop tard pour apprendre une langue, avec patience et régularité",
+      "Les adultes ne peuvent pas apprendre",
+      "Les enfants sont toujours meilleurs",
+      "Les applications suffisent"
+     ],
+     "c": "a",
+     "e": "Le texte nuance une idée reçue.",
+     "t": "main_idea"
+    }
+   ]
+  },
+  {
+   "key": "r2",
+   "title": "Exercice 2 : Les marchés de producteurs, un modèle d'avenir ?",
+   "passage": "Dans de nombreuses villes françaises, les marchés de producteurs connaissent un succès croissant. On y vend directement des fruits, des légumes, des fromages ou du miel, sans intermédiaire entre l'agriculteur et le consommateur. Ce circuit court séduit un public de plus en plus large, soucieux de savoir d'où vient ce qu'il mange.\nLes avantages mis en avant sont multiples. Pour les producteurs, la vente directe permet de fixer eux-mêmes leurs prix et de percevoir une part plus importante de la valeur finale, alors que dans la grande distribution la marge des intermédiaires est souvent élevée. Pour les consommateurs, la fraîcheur et la qualité des produits sont des arguments décisifs, tout comme la possibilité d'échanger avec celui qui les a cultivés. Sur le plan environnemental, les distances parcourues sont plus courtes et les emballages moins nombreux.\nPourtant, ce modèle a ses limites. Les prix sont parfois plus élevés qu'en supermarché, ce qui exclut une partie de la population. Les horaires, concentrés sur une matinée par semaine, conviennent mal aux personnes qui travaillent. Par ailleurs, les petits producteurs doivent consacrer beaucoup de temps à la vente, au détriment de leur activité agricole. Enfin, certains marchés accueillent des revendeurs qui se font passer pour des producteurs, ce qui trompe les clients.\nPour répondre à ces limites, de nouvelles solutions apparaissent. Des plateformes en ligne permettent de commander auprès de producteurs locaux et de retirer son panier à un point de collecte, le soir. Des coopératives partagent les points de vente pour réduire la charge de travail. Des labels garantissent l'origine des produits.\nCes initiatives montrent que les circuits courts n'ont pas vocation à remplacer la grande distribution, mais à compléter l'offre. Reste à savoir si ces circuits pourront nourrir une population urbaine toujours plus nombreuse, ce que beaucoup d'experts jugent difficile.",
+   "qs": [
+    {
+     "q": "Qu'est-ce qu'un circuit court selon le texte ?",
+     "o": [
+      "Une vente par des supermarchés",
+      "Une vente directe sans intermédiaire entre agriculteur et consommateur",
+      "Une vente par correspondance",
+      "Une vente en gros"
+     ],
+     "c": "b",
+     "e": "Le texte décrit les marchés de producteurs.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Quel avantage les producteurs trouvent-ils à la vente directe ?",
+     "o": [
+      "Ils fixent leurs prix et perçoivent une part plus importante",
+      "Ils travaillent moins",
+      "Ils vendent plus cher à l'État",
+      "Ils évitent les clients"
+     ],
+     "c": "a",
+     "e": "Les marges d'intermédiaires sont élevées en grande distribution.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Quel argument décisif pour les consommateurs ?",
+     "o": [
+      "Le prix le plus bas",
+      "La publicité",
+      "La fraîcheur, la qualité et l'échange avec le producteur",
+      "La taille des emballages"
+     ],
+     "c": "c",
+     "e": "L'aspect humain compte aussi.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Quel avantage environnemental est cité ?",
+     "o": [
+      "Plus d'emballages",
+      "Des distances plus courtes et moins d'emballages",
+      "Moins de producteurs",
+      "Plus de camions"
+     ],
+     "c": "b",
+     "e": "Le circuit court réduit l'empreinte.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Pourquoi une partie de la population est-elle exclue ?",
+     "o": [
+      "Les prix sont parfois plus élevés qu'en supermarché",
+      "Les marchés sont fermés",
+      "Les produits sont mauvais",
+      "Les marchés sont trop loin"
+     ],
+     "c": "a",
+     "e": "C'est une limite du modèle.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Pourquoi les horaires posent-ils problème ?",
+     "o": [
+      "Ils sont trop tôt le soir",
+      "Ils sont changeants",
+      "Ils sont concentrés sur une matinée, difficile pour ceux qui travaillent",
+      "Ils sont trop longs"
+     ],
+     "c": "c",
+     "e": "Cela concerne les actifs.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Quel risque pour les petits producteurs ?",
+     "o": [
+      "Ils vendent trop",
+      "Ils consacrent beaucoup de temps à la vente au détriment de leur activité agricole",
+      "Ils sont trop riches",
+      "Ils manquent de clients"
+     ],
+     "c": "b",
+     "e": "Le texte parle d'un manque de temps.",
+     "t": "inference"
+    },
+    {
+     "q": "Quel problème certains marchés connaissent-ils ?",
+     "o": [
+      "Des revendeurs qui se font passer pour des producteurs",
+      "Des prix trop bas",
+      "Un manque de places",
+      "Des produits étrangers interdits"
+     ],
+     "c": "a",
+     "e": "Cette pratique trompe les clients sur l'origine des produits.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Quelle solution est citée ?",
+     "o": [
+      "Fermer les marchés",
+      "Baisser les prix",
+      "Des plateformes en ligne avec retrait du panier le soir",
+      "Importer des produits"
+     ],
+     "c": "c",
+     "e": "Des coopératives et des labels existent aussi.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Quelle est la place des circuits courts selon le texte ?",
+     "o": [
+      "Remplacer la grande distribution",
+      "Compléter l'offre sans remplacer la grande distribution",
+      "Disparaître",
+      "Devenir obligatoires"
+     ],
+     "c": "b",
+     "e": "C'est la conclusion équilibrée.",
+     "t": "inference"
+    },
+    {
+     "q": "Quel est le but de l'auteur ?",
+     "o": [
+      "Présenter avantages, limites et solutions des marchés de producteurs",
+      "Convaincre d'acheter en supermarché",
+      "Critiquer les agriculteurs",
+      "Raconter une visite"
+     ],
+     "c": "a",
+     "e": "Le texte est informatif et nuancé.",
+     "t": "author_purpose"
+    }
+   ]
+  }
+ ]
+}

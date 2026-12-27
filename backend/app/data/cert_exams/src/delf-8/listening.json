@@ -1,0 +1,258 @@
+{
+ "groups": [
+  {
+   "key": "l1",
+   "title": "Exercice 1 : Interview d'une vétérinaire rurale",
+   "passage": "Journaliste : Bonjour docteur Moreau. Vous exercez comme vétérinaire à la campagne depuis vingt ans. À quoi ressemble votre journée ?\nDr Moreau : Elle commence tôt, vers sept heures, avec les visites dans les fermes. Je soigne surtout des vaches et des moutons, mais aussi des chevaux. L'après-midi, je reçois à la clinique les chiens et les chats. Je ne sais jamais à l'avance comment la journée se terminera : les urgences, comme un vêlage difficile, peuvent arriver la nuit.\nJournaliste : Qu'est-ce qui vous plaît le plus ?\nDr Moreau : La diversité, et la relation de confiance avec les éleveurs. Je connais leurs animaux depuis des années, parfois même leurs grands-parents. J'aime aussi voir un animal gravement malade se rétablir.\nJournaliste : Le métier est-il difficile ?\nDr Moreau : Oui, physiquement et moralement. Il faut parfois euthanasier un animal, ce qui est toujours pénible. Et les distances sont grandes : je parcours environ trente mille kilomètres par an.\nJournaliste : Y a-t-il assez de vétérinaires à la campagne ?\nDr Moreau : Non, et c'est un vrai problème. Beaucoup de jeunes diplômés préfèrent travailler en ville avec les animaux de compagnie, où les horaires sont plus réguliers. Dans notre canton, nous ne sommes plus que trois vétérinaires pour une zone qui en comptait huit il y a vingt ans.\nJournaliste : Que faire ?\nDr Moreau : Des aides à l'installation existent, mais il faut aussi améliorer les conditions de travail, par exemple en organisant des gardes partagées. Et il faut faire connaître le métier aux lycéens.\nJournaliste : Un conseil à ceux qui hésitent ?\nDr Moreau : Faire un stage d'une semaine dans une clinique rurale. On sait vite si on est fait pour cela.",
+   "qs": [
+    {
+     "q": "Depuis combien de temps le docteur Moreau exerce-t-elle ?",
+     "o": [
+      "Vingt ans",
+      "Dix ans",
+      "Quarante ans",
+      "Cinq ans"
+     ],
+     "c": "a",
+     "e": "Elle travaille à la campagne.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Quels animaux soigne-t-elle surtout dans les fermes ?",
+     "o": [
+      "Des chiens",
+      "Des vaches et des moutons",
+      "Des oiseaux",
+      "Des poissons"
+     ],
+     "c": "b",
+     "e": "Elle soigne aussi des chevaux.",
+     "t": "detail"
+    },
+    {
+     "q": "Pourquoi ses journées sont-elles imprévisibles ?",
+     "o": [
+      "Elle change de clinique",
+      "Elle voyage souvent",
+      "Des urgences peuvent arriver la nuit",
+      "Elle n'a pas de rendez-vous"
+     ],
+     "c": "c",
+     "e": "Un vêlage difficile est cité.",
+     "t": "detail"
+    },
+    {
+     "q": "Qu'est-ce qui lui plaît le plus ?",
+     "o": [
+      "La diversité et la relation de confiance avec les éleveurs",
+      "Le salaire",
+      "Les vacances",
+      "Les horaires"
+     ],
+     "c": "a",
+     "e": "Elle aime aussi voir un animal se rétablir.",
+     "t": "detail"
+    },
+    {
+     "q": "Combien de kilomètres parcourt-elle par an ?",
+     "o": [
+      "Trois mille",
+      "Dix mille",
+      "Environ trente mille",
+      "Cent mille"
+     ],
+     "c": "c",
+     "e": "Les distances sont grandes à la campagne.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Pourquoi les jeunes diplômés préfèrent-ils la ville ?",
+     "o": [
+      "Les salaires sont plus bas à la campagne",
+      "Les horaires y sont plus réguliers",
+      "Il y a moins d'animaux",
+      "Les cliniques sont plus petites"
+     ],
+     "c": "b",
+     "e": "Ils préfèrent les animaux de compagnie.",
+     "t": "detail"
+    },
+    {
+     "q": "Combien de vétérinaires restent dans son canton ?",
+     "o": [
+      "Trois, contre huit il y a vingt ans",
+      "Huit",
+      "Vingt",
+      "Un seul"
+     ],
+     "c": "a",
+     "e": "Il y a un vrai problème de manque.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Quelle solution évoque-t-elle pour les conditions de travail ?",
+     "o": [
+      "Réduire les salaires",
+      "Fermer des cliniques",
+      "Organiser des gardes partagées",
+      "Supprimer les urgences"
+     ],
+     "c": "c",
+     "e": "Elle évoque aussi des aides à l'installation.",
+     "t": "detail"
+    },
+    {
+     "q": "À qui faut-il faire connaître le métier ?",
+     "o": [
+      "Aux éleveurs",
+      "Aux lycéens",
+      "Aux retraités",
+      "Aux ministres"
+     ],
+     "c": "b",
+     "e": "Elle pense à l'orientation des jeunes.",
+     "t": "detail"
+    },
+    {
+     "q": "Quel conseil donne-t-elle à ceux qui hésitent ?",
+     "o": [
+      "Faire un stage d'une semaine dans une clinique rurale",
+      "Lire des livres",
+      "Partir à l'étranger",
+      "Choisir la ville"
+     ],
+     "c": "a",
+     "e": "On sait vite si on est fait pour ce métier.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "Exercice 2 : Reportage radio sur la rénovation des bâtiments",
+   "passage": "Présentateur : La rénovation énergétique des logements est au cœur des politiques publiques. Notre reporter Inès s'est rendue dans un immeuble en travaux à Nantes.\nInès : Je suis devant un immeuble des années soixante-dix. Monsieur Petit, vous êtes le syndic. Pourquoi ces travaux ?\nM. Petit : Les habitants payaient des factures de chauffage très élevées, parce que l'immeuble était mal isolé. Nous avons voté l'isolation des murs extérieurs et le remplacement des fenêtres. Le chantier dure huit mois.\nInès : Quel est le coût ?\nM. Petit : Environ cinq cent mille euros pour quarante logements, financés à soixante pour cent par des aides publiques. Les propriétaires paient le reste, avec la possibilité d'un prêt à taux zéro.\nInès : Quels résultats attendez-vous ?\nM. Petit : Une baisse de la consommation de chauffage d'environ quarante pour cent. Cela se traduira par des économies sur les factures, mais aussi par un meilleur confort, avec moins de courants d'air l'hiver et moins de chaleur l'été.\nInès : Les travaux se passent bien ?\nMme Diallo, habitante : Il y a du bruit et de la poussière, c'est vrai. Mais je préfère patienter, car l'immeuble sera plus confortable.\nInès : Quelles sont les difficultés ?\nM. Petit : Convaincre tous les copropriétaires n'a pas été simple. Certains craignaient le coût, d'autres ne voulaient pas de chantier. Il a fallu organiser plusieurs réunions.\nPrésentateur : À retenir : un logement mal isolé peut perdre jusqu'à un tiers de sa chaleur par le toit.",
+   "qs": [
+    {
+     "q": "Où se trouve l'immeuble ?",
+     "o": [
+      "À Lyon",
+      "À Nantes",
+      "À Lille",
+      "À Toulouse"
+     ],
+     "c": "b",
+     "e": "Il date des années soixante-dix.",
+     "t": "detail"
+    },
+    {
+     "q": "Pourquoi ces travaux ont-ils été décidés ?",
+     "o": [
+      "Les factures de chauffage étaient très élevées à cause d'une mauvaise isolation",
+      "L'immeuble était trop vieux",
+      "Il fallait agrandir",
+      "Il y avait un incendie"
+     ],
+     "c": "a",
+     "e": "Le syndic explique que les factures étaient très élevées.",
+     "t": "detail"
+    },
+    {
+     "q": "Combien de temps dure le chantier ?",
+     "o": [
+      "Deux mois",
+      "Un an",
+      "Huit mois",
+      "Trois semaines"
+     ],
+     "c": "c",
+     "e": "Il porte sur les murs et les fenêtres.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Quelle part du coût est financée par des aides publiques ?",
+     "o": [
+      "Vingt pour cent",
+      "Soixante pour cent",
+      "Cent pour cent",
+      "Dix pour cent"
+     ],
+     "c": "b",
+     "e": "Les propriétaires paient le reste.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "De combien la consommation de chauffage devrait-elle baisser ?",
+     "o": [
+      "D'environ quarante pour cent",
+      "De dix pour cent",
+      "De quatre-vingts pour cent",
+      "De rien"
+     ],
+     "c": "a",
+     "e": "Cela se traduira par des économies.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Quel autre avantage est attendu ?",
+     "o": [
+      "Moins de bruit dans la rue",
+      "Plus d'espace",
+      "Un meilleur confort avec moins de courants d'air et moins de chaleur l'été",
+      "Des loyers plus bas"
+     ],
+     "c": "c",
+     "e": "Le confort s'améliore toute l'année.",
+     "t": "detail"
+    },
+    {
+     "q": "Que pense Mme Diallo des travaux ?",
+     "o": [
+      "Elle les refuse",
+      "Elle accepte le bruit car l'immeuble sera plus confortable",
+      "Elle déménage",
+      "Elle les trouve inutiles"
+     ],
+     "c": "b",
+     "e": "Elle préfère patienter malgré le bruit et la poussière.",
+     "t": "detail"
+    },
+    {
+     "q": "Quelle a été la difficulté principale ?",
+     "o": [
+      "Convaincre tous les copropriétaires",
+      "Trouver des ouvriers",
+      "Obtenir des aides",
+      "Changer les plans"
+     ],
+     "c": "a",
+     "e": "Certains craignaient le coût ou le chantier.",
+     "t": "detail"
+    },
+    {
+     "q": "Comment le syndic a-t-il résolu cette difficulté ?",
+     "o": [
+      "En imposant les travaux",
+      "En changeant d'immeuble",
+      "En organisant plusieurs réunions",
+      "En baissant les prix"
+     ],
+     "c": "c",
+     "e": "Le dialogue a été nécessaire.",
+     "t": "detail"
+    },
+    {
+     "q": "Quelle part de chaleur un logement mal isolé peut-il perdre par le toit ?",
+     "o": [
+      "Un dixième",
+      "Jusqu'à un tiers",
+      "La moitié",
+      "Presque rien"
+     ],
+     "c": "b",
+     "e": "Le présentateur le rappelle à la fin.",
+     "t": "numbers_dates"
+    }
+   ]
+  }
+ ]
+}

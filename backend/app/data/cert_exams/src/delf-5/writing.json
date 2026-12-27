@@ -1,0 +1,18 @@
+{
+ "tasks": [
+  {
+   "prompt": "Production écrite. Vous avez lu dans un journal un article affirmant que les jeunes d'aujourd'hui ne s'intéressent plus à la politique. Vous écrivez une lettre ouverte d'au moins 250 mots au journal pour exprimer votre désaccord ou votre accord. Présentez vos arguments avec des exemples précis.",
+   "data": null,
+   "min_words": 250,
+   "minutes": 60,
+   "rubric": [
+    "Respecter la consigne (lettre ouverte) et les formules de politesse",
+    "Exprimer clairement son accord ou son désaccord",
+    "Présenter des arguments avec des exemples précis",
+    "Utiliser des connecteurs logiques et un lexique varié de niveau B2",
+    "Écrire des phrases complexes correctes et atteindre 250 mots minimum"
+   ],
+   "model": "Les jeunes et la politique : une idée reçue\n\nMadame, Monsieur,\n\nJ'ai lu avec attention votre article affirmant que les jeunes se désintéressent de la politique. En tant que jeune de vingt-deux ans, je tiens à exprimer mon désaccord : si nous nous éloignons parfois des urnes, nous ne sommes pas pour autant indifférents aux affaires publiques.\n\nTout d'abord, les jeunes s'engagent autrement. Plutôt que d'adhérer à un parti, beaucoup militent pour des causes précises : le climat, l'égalité ou le logement étudiant. Les grandes marches pour le climat, qui ont rassemblé des dizaines de milliers de lycéens et d'étudiants, en sont la preuve. Dans mon université, une association a obtenu la création d'un restaurant universitaire à prix réduit après une pétition signée par plus de deux mille étudiants.\n\nDe plus, les réseaux sociaux sont devenus pour nous un espace de débat. Nous y partageons des informations, nous discutons des lois et nous interpellons les responsables politiques, même si cette forme de participation n'est pas toujours reconnue.\n\nIl est vrai que le taux d'abstention des jeunes est élevé. Mais il s'explique moins par le désintérêt que par la déception : beaucoup ont le sentiment que les partis ne parlent pas de leurs préoccupations réelles, comme la précarité ou le coût des études.\n\nEn conclusion, plutôt que de juger les jeunes, il serait plus constructif de leur donner la parole. Je suis convaincu que si les institutions se montraient plus à l'écoute, notre participation électorale augmenterait nettement.\n\nJe vous prie d'agréer, Madame, Monsieur, mes salutations distinguées."
+  }
+ ]
+}
