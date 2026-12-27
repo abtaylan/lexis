@@ -35,22 +35,23 @@ const buildQuiz = (items: TeachWordItem[]): Question[] => {
   }));
 };
 
-function Quiz({ items, onFinish }: { items: TeachWordItem[]; onFinish: (correct: number, total: number, sec: number) => void }) {
+function Quiz({ items, onFinish }: { items: TeachWordItem[]; onFinish: (correct: number, total: number, sec: number, wrong: string[]) => void }) {
   const { t } = useTeachT();
   const th = useWS();
   const [run, setRun] = useState<{ questions: Question[]; started: number } | null>(null);
   const [index, setIndex] = useState(0);
   const [correct, setCorrect] = useState(0);
   const [chosen, setChosen] = useState<string | null>(null);
+  const [wrong, setWrong] = useState<string[]>([]);
 
   if (!run) {
-    return <Btn label={`${t.start} (${items.length})`} onPress={() => { setRun({ questions: buildQuiz(items), started: Date.now() }); setIndex(0); setCorrect(0); setChosen(null); }} />;
+    return <Btn label={`${t.start} (${items.length})`} onPress={() => { setRun({ questions: buildQuiz(items), started: Date.now() }); setIndex(0); setCorrect(0); setChosen(null); setWrong([]); }} />;
   }
   const q = run.questions[index];
-  const pick = (o: string) => { setChosen(o); if (o === q.answer) setCorrect(correct + 1); };
+  const pick = (o: string) => { setChosen(o); if (o === q.answer) setCorrect(correct + 1); else setWrong([...wrong, q.term]); };
   const next = () => {
     if (index + 1 < run.questions.length) { setIndex(index + 1); setChosen(null); return; }
-    onFinish(correct, run.questions.length, Math.round((Date.now() - run.started) / 1000));
+    onFinish(correct, run.questions.length, Math.round((Date.now() - run.started) / 1000), wrong.slice(0, 300));
     setRun(null);
   };
 
@@ -86,10 +87,10 @@ function Detail({ id }: { id: string }) {
   const [last, setLast] = useState<number | null>(null);
   const [busy, setBusy] = useState(false);
 
-  const submit = async (correct: number, total: number, sec: number) => {
+  const submit = async (correct: number, total: number, sec: number, wrong: string[] = []) => {
     setBusy(true);
     try {
-      await teachApi.submit(String(id), { correct, total, duration_sec: sec });
+      await teachApi.submit(String(id), { correct, total, duration_sec: sec, detail: total ? { wrong } : undefined });
       if (total) setLast(Math.round((correct / total) * 100));
       await qc.invalidateQueries({ queryKey: ['teach-assignment', id] });
       qc.invalidateQueries({ queryKey: ['teach-my'] });

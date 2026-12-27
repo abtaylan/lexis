@@ -617,6 +617,12 @@ async def submit_assignment(assignment_id: UUID, body: SubmissionCreate, current
     score = round(body.correct * 100 / body.total) if body.total else None
 
     previous = _my_submission(assignment["id"], current_user.id)
+    # "Zorlanılan kelimeler" ilk denemeye bakar: sonraki denemeler onu ezmez.
+    old_detail = (previous or {}).get("detail") or {}
+    detail = dict(body.detail)
+    first_wrong = old_detail.get("first_wrong") if previous else detail.get("wrong")
+    if first_wrong is not None:
+        detail["first_wrong"] = first_wrong
     # Tekrar denemede en iyi sonuç (ve onun bitiş zamanı) korunur.
     if previous and previous.get("score") is not None and (score is None or score <= previous["score"]):
         row = {**previous, "attempts": previous["attempts"] + 1}
@@ -630,7 +636,7 @@ async def submit_assignment(assignment_id: UUID, body: SubmissionCreate, current
             "total": body.total,
             "duration_sec": body.duration_sec,
             "attempts": (previous["attempts"] if previous else 0) + 1,
-            "detail": body.detail,
+            "detail": detail,
             "finished_at": datetime.now(UTC).isoformat(),
         }
     supabase_admin.table("teach_submissions").upsert(row, on_conflict="assignment_id,user_id").execute()
@@ -1028,3 +1034,132 @@ async def save_report_note(class_id: UUID, user_id: UUID, body: ReportNote, curr
 async def my_report_cards(current_user=Depends(get_current_user)):
     classes = _my_active_classes(current_user.id)
     return {"items": [_report_card({"id": cid, "name": name}, current_user.id) for cid, name in classes.items()]}
+
+
+# ---------- analiz ----------
+def _avg(values: list[int]) -> int | None:
+    return round(sum(values) / len(values)) if values else None
+
+
+def _rate(part: int, whole: int) -> int | None:
+    return round(part * 100 / whole) if whole else None
+
+
+@router.get("/reports/analytics/{class_id}")
+async def class_analytics(class_id: UUID, current_user=Depends(get_current_user)):
+    cls = _managed_class(str(class_id), current_user.id)
+    members = _all(
+        lambda: supabase_admin.table("teach_class_members").select("user_id,group_id").eq("class_id", cls["id"])
+    )
+    student_ids = [m["user_id"] for m in members]
+    names = _usernames(student_ids)
+    rows = sorted(_in("teach_assignments", "*", "class_id", [cls["id"]]), key=lambda a: a["created_at"])
+    subs = {
+        (s["assignment_id"], s["user_id"]): s
+        for s in _in(
+            "teach_submissions",
+            "assignment_id,user_id,status,score,finished_at,detail",
+            "assignment_id",
+            [a["id"] for a in rows],
+        )
+    }
+    marks = _all(
+        lambda: supabase_admin.table("teach_attendance").select("user_id,status").eq("class_id", cls["id"])
+    )
+
+    today = datetime.now(UTC).date()
+    this_week = today - timedelta(days=today.weekday())
+    weeks = [this_week - timedelta(weeks=i) for i in range(7, -1, -1)]
+    weekly = dict.fromkeys(weeks, 0)
+    cells: dict[str, dict] = {s: {} for s in student_ids}
+    scores: dict[str, list[int]] = {s: [] for s in student_ids}
+    assigned = dict.fromkeys(student_ids, 0)
+    done_count = dict.fromkeys(student_ids, 0)
+    missing = dict.fromkeys(student_ids, 0)
+    words: dict[tuple[str, str], dict] = {}
+
+    for a in rows:
+        items = (a.get("payload") or {}).get("items") or [] if a["type"] == "word_set" else []
+        for uid in _target_ids(a, student_ids):
+            sub = subs.get((a["id"], uid)) or {}
+            done = sub.get("status") == "completed"
+            score = sub.get("score") if done else None
+            assigned[uid] += 1
+            done_count[uid] += int(done)
+            overdue = not done and _is_late(a.get("due_at"), None)
+            missing[uid] += int(overdue)
+            cells[uid][a["id"]] = {"state": "done" if done else "missing" if overdue else "pending", "score": score}
+            if score is not None:
+                scores[uid].append(score)
+            if done and sub.get("finished_at"):
+                day = datetime.fromisoformat(sub["finished_at"]).date()
+                week = day - timedelta(days=day.weekday())
+                if week in weekly:
+                    weekly[week] += 1
+            wrong = (sub.get("detail") or {}).get("first_wrong")
+            if not done or not isinstance(wrong, list):
+                continue
+            wrong_terms = {w for w in wrong if isinstance(w, str)}
+            for item in items:
+                key = (item["term"], item["meaning"])
+                word = words.setdefault(key, {"attempted": set(), "wrong": set()})
+                word["attempted"].add(uid)
+                if item["term"] in wrong_terms:
+                    word["wrong"].add(uid)
+
+    every_score = [x for s in student_ids for x in scores[s]]
+    distribution = [0, 0, 0, 0]
+    for x in every_score:
+        distribution[0 if x < 50 else 1 if x < 70 else 2 if x < 85 else 3] += 1
+
+    # İzinli günler devam oranına katılmaz.
+    counted = [m for m in marks if m["status"] != "excused"]
+    attended = sum(1 for m in counted if m["status"] != "absent")
+
+    group_rows = _all(
+        lambda: supabase_admin.table("teach_groups").select("id,name").eq("class_id", cls["id"]).order("created_at")
+    )
+    groups = []
+    for g in group_rows:
+        ids = [m["user_id"] for m in members if m.get("group_id") == g["id"]]
+        groups.append(
+            {
+                "name": g["name"],
+                "size": len(ids),
+                "completion_rate": _rate(sum(done_count[i] for i in ids), sum(assigned[i] for i in ids)),
+                "avg_score": _avg([x for i in ids for x in scores[i]]),
+            }
+        )
+
+    students = [
+        {
+            "user_id": s,
+            "username": names.get(s),
+            "missing": missing[s],
+            "absent": sum(1 for m in marks if m["user_id"] == s and m["status"] == "absent"),
+            "avg_score": _avg(scores[s]),
+        }
+        for s in student_ids
+    ]
+    students.sort(key=lambda s: (s["username"] or "").lower())
+    hard = [
+        {"term": t, "meaning": m, "wrong": len(w["wrong"]), "attempted": len(w["attempted"])}
+        for (t, m), w in words.items()
+        if w["wrong"]
+    ]
+    hard.sort(key=lambda w: (-w["wrong"] / w["attempted"], -w["wrong"], w["term"]))
+
+    return {
+        "students": students,
+        "assignments": [{"id": a["id"], "title": a["title"]} for a in rows[-20:]],
+        "cells": cells,
+        "totals": {
+            "completion_rate": _rate(sum(done_count.values()), sum(assigned.values())),
+            "avg_score": _avg(every_score),
+            "attendance_rate": _rate(attended, len(counted)),
+        },
+        "weekly": [{"week_start": w.isoformat(), "completed": n} for w, n in weekly.items()],
+        "distribution": distribution,
+        "groups": groups,
+        "hard_words": hard[:50],
+    }

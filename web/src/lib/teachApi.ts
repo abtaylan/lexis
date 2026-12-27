@@ -36,7 +36,20 @@ export interface TeachReportCard {
 }
 export interface TeachGroups { groups: { id: string; name: string }[]; students: { user_id: string; username: string | null; group_id: string | null }[] }
 
+export interface TeachCell { state: 'done' | 'pending' | 'missing'; score: number | null }
+export interface TeachAnalytics {
+  students: { user_id: string; username: string | null; missing: number; absent: number; avg_score: number | null }[];
+  assignments: { id: string; title: string }[];
+  cells: Record<string, Record<string, TeachCell>>;
+  totals: { completion_rate: number | null; avg_score: number | null; attendance_rate: number | null };
+  weekly: { week_start: string; completed: number }[];
+  distribution: number[];
+  groups: { name: string; size: number; completion_rate: number | null; avg_score: number | null }[];
+  hard_words: { term: string; meaning: string; wrong: number; attempted: number }[];
+}
+
 export const teachApi = {
+  analytics: async (classId: string) => (await api.get<TeachAnalytics>(`/teach/reports/analytics/${classId}`)).data,
   groups: async (classId: string) => (await api.get<TeachGroups>('/teach/groups', { params: { class_id: classId } })).data,
   createGroup: async (classId: string, name: string) => { await api.post('/teach/groups', { class_id: classId, name }); },
   removeGroup: async (id: string) => { await api.delete(`/teach/groups/${id}`); },
@@ -75,7 +88,7 @@ export const teachApi = {
   leaveClass: async (id: string) => { await api.delete(`/teach/my/classes/${id}`); },
   myAssignments: async () => (await api.get<{ items: TeachMyAssignment[] }>('/teach/my/assignments')).data.items,
   myAssignment: async (id: string) => (await api.get<TeachMyAssignment & { payload: TeachPayload }>(`/teach/my/assignments/${id}`)).data,
-  submit: async (id: string, b: { correct: number; total: number; duration_sec: number }) => (await api.post<TeachMyAssignment>(`/teach/my/assignments/${id}/submit`, b)).data,
+  submit: async (id: string, b: { correct: number; total: number; duration_sec: number; detail?: { wrong: string[] } }) => (await api.post<TeachMyAssignment>(`/teach/my/assignments/${id}/submit`, b)).data,
 };
 
 /** Girişten sonra: öğretmen rolündeki kullanıcı Lexis Teach'e, diğerleri verilen sayfaya gider. */

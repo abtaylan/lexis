@@ -18,6 +18,7 @@ import { useLocale, type Locale } from '@/lib/i18n';
 import { examSoon } from '@/lib/examSoon';
 import { WORD_CARDS_NAV_LABEL } from '@/lib/wordCardsLocale';
 import { XPBar } from '@/components/layout/XPBar';
+import { TeachPanelLink } from '@/components/teach/TeachPanelLink';
 import { ThemeSwitch } from '@/components/ui';
 import { stickerT } from '@/lib/stickerPacks';
 import { essayT } from '@/lib/essayStrings';
@@ -609,6 +610,9 @@ export function Sidebar() {
         }`}>
         <Crown className="w-4 h-4 shrink-0" />{user?.is_premium ? t('premiumActive') : t('premiumGet')}
       </Link>
+
+      {/* Kurumda öğretmen/yönetici olanlara Lexis Teach geçişi */}
+      <TeachPanelLink />
 
       {/* Admin için ayrı yönetim paneline kısayol */}
       {user?.is_admin && (

@@ -61,6 +61,6 @@ export const teachApi = {
   leaveClass: async (id: string) => { await api.delete(`/teach/my/classes/${id}`); },
   myAssignments: async () => (await api.get<{ items: TeachMyAssignment[] }>('/teach/my/assignments')).data.items,
   myAssignment: async (id: string) => (await api.get<TeachMyAssignment & { payload: TeachPayload }>(`/teach/my/assignments/${id}`)).data,
-  submit: async (id: string, b: { correct: number; total: number; duration_sec: number }) => (await api.post<TeachMyAssignment>(`/teach/my/assignments/${id}/submit`, b)).data,
+  submit: async (id: string, b: { correct: number; total: number; duration_sec: number; detail?: { wrong: string[] } }) => (await api.post<TeachMyAssignment>(`/teach/my/assignments/${id}/submit`, b)).data,
 };
 
