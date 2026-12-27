@@ -22,5 +22,5 @@
 ## Yukleme oncesi zorunlu migration (27 Aralik 2026)
 mock_questions.exam_type kisiti yalnizca yds/yokdil kabul ediyordu. IELTS/TOEFL/diger sinavlar yuklenmeden once
 Supabase SQL Editor'de `backend/scripts/cert/migration_mock_exam_types.sql` bir kez calistirilmali.
-Sonra: `python scripts/cert/upload_cert_mock.py app/data/cert_exams/ielts-N.json --yaz` (N=1..8).
-IELTS 5-8 hazir (ielts-5..8.json). Siradaki: IELTS 9.
+Sonra: `python scripts/cert/upload_cert_mock.py app/data/cert_exams/ielts-N.json --yaz` (N=1..9).
+IELTS 5-9 hazir (ielts-5..9.json). Siradaki: IELTS 10.

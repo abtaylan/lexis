@@ -1,0 +1,512 @@
+{
+ "groups": [
+  {
+   "key": "l1",
+   "title": "Section 1: Joining a sports centre",
+   "passage": "Receptionist: Riverside Sports Centre, how can I help?\nCaller: Hi, I'd like to find out about membership.\nReceptionist: Certainly. We have three types. Standard membership is thirty pounds a month and covers the gym and the swimming pool.\nCaller: What does the second type include?\nReceptionist: Premium is forty-five pounds and adds classes such as yoga and spinning. The third is a family membership, for two adults and up to three children, at eighty pounds.\nCaller: I'd like the standard one, please. Is there a joining fee?\nReceptionist: There's a one-off fee of twenty pounds, but it's waived if you join before the end of the month.\nCaller: Good. When is the pool open?\nReceptionist: From six thirty in the morning until ten at night on weekdays, and from eight until six at weekends.\nCaller: Do I need an induction for the gym?\nReceptionist: Yes, it's free and takes about forty minutes. You'd need to book it online or at the desk.\nCaller: Can I try the centre before I sign up?\nReceptionist: Of course. You can have a free day pass, valid for seven days.\nCaller: Great. I'm Oliver Grant, G-R-A-N-T, and I live at fourteen Mill Road.\nReceptionist: Thank you, Mr Grant. And is there anything you want to focus on, like losing weight or building strength?\nCaller: Mostly swimming. I'm training for a charity event in June.\nReceptionist: Lovely. I'll tell the swimming coach.",
+   "qs": [
+    {
+     "q": "How much does standard membership cost per month?",
+     "o": [
+      "20 pounds",
+      "30 pounds",
+      "45 pounds",
+      "80 pounds"
+     ],
+     "c": "b",
+     "e": "Standard membership is thirty pounds a month.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "What extra does premium membership include?",
+     "o": [
+      "a locker",
+      "a free towel",
+      "classes such as yoga and spinning",
+      "a personal trainer"
+     ],
+     "c": "c",
+     "e": "Premium adds classes such as yoga and spinning.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "How many children can be included in a family membership?",
+     "o": [
+      "1",
+      "2",
+      "4",
+      "3"
+     ],
+     "c": "d",
+     "e": "Family membership covers two adults and up to three children.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "How much is the joining fee?",
+     "o": [
+      "20 pounds",
+      "10 pounds",
+      "30 pounds",
+      "50 pounds"
+     ],
+     "c": "a",
+     "e": "The one-off joining fee is twenty pounds.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "When is the joining fee waived?",
+     "o": [
+      "if you join with a friend",
+      "if you join before the end of the month",
+      "if you pay a year in advance",
+      "if you are a student"
+     ],
+     "c": "b",
+     "e": "The fee is waived if you join before the end of the month.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "What time does the pool open on weekdays?",
+     "o": [
+      "6.00",
+      "6.15",
+      "6.30",
+      "8.00"
+     ],
+     "c": "c",
+     "e": "The pool opens at six thirty on weekdays.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "How long is the gym induction?",
+     "o": [
+      "about 40 minutes",
+      "about 14 minutes",
+      "about 60 minutes",
+      "about 4 minutes"
+     ],
+     "c": "a",
+     "e": "The induction takes about forty minutes.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "How long is the free day pass valid?",
+     "o": [
+      "1 day",
+      "3 days",
+      "14 days",
+      "7 days"
+     ],
+     "c": "d",
+     "e": "The free pass is valid for seven days.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "What is the caller's house number?",
+     "o": [
+      "4",
+      "14",
+      "40",
+      "41"
+     ],
+     "c": "b",
+     "e": "The caller lives at fourteen Mill Road.",
+     "t": "form_completion"
+    },
+    {
+     "q": "What is the caller training for?",
+     "o": [
+      "a marathon",
+      "a swimming exam",
+      "a charity event in June",
+      "a triathlon"
+     ],
+     "c": "c",
+     "e": "The caller says he is training for a charity event in June.",
+     "t": "mcq_detail"
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "Section 2: A museum guide introduces an exhibition",
+   "passage": "Guide: Welcome to the Maritime Museum. I'm going to tell you about the new exhibition, called Voyages of Discovery, and how to find your way around.\nYou enter on the ground floor, where the first gallery covers early navigation. On your left, you'll see a collection of old maps and instruments, including a sextant used on an expedition to the Arctic.\nPlease take the stairs or the lift to the first floor. The main hall there contains a full-size model of a sailing ship, which you can board. Children can try on costumes and steer the ship using a replica wheel. This hall is the most popular, so we recommend visiting in the morning.\nAt the end of the hall is the cinema, which shows a twenty-minute film every half hour. The film describes the first voyage around the world, and it is subtitled in four languages.\nOn the second floor, you'll find the interactive gallery, where visitors can test their knowledge with touch screens. There is a quiz for adults and another for children, and a small prize is given for correct answers.\nThe café is on the ground floor beside the shop, and it serves lunch from noon until two. The shop sells books, maps and souvenirs, and members receive a fifteen per cent discount.\nPhotography is allowed in all galleries, but flash is not permitted, because it can damage the old documents. Backpacks must be left in the cloakroom, which is free of charge.\nFinally, the museum closes at five, and the last entry is at four fifteen. Enjoy your visit.",
+   "qs": [
+    {
+     "q": "Where is the collection of old maps and instruments?",
+     "o": [
+      "on the ground floor, on the left",
+      "on the first floor",
+      "on the second floor",
+      "in the cinema"
+     ],
+     "c": "a",
+     "e": "The maps and instruments are on the left of the ground floor.",
+     "t": "map_labeling"
+    },
+    {
+     "q": "Where is the full-size model ship?",
+     "o": [
+      "on the ground floor",
+      "on the second floor",
+      "in the main hall on the first floor",
+      "in the café"
+     ],
+     "c": "c",
+     "e": "The ship is in the main hall on the first floor.",
+     "t": "map_labeling"
+    },
+    {
+     "q": "Why does the guide recommend visiting the main hall in the morning?",
+     "o": [
+      "It is cooler.",
+      "It is the most popular hall.",
+      "It is cheaper.",
+      "It closes at noon."
+     ],
+     "c": "b",
+     "e": "The guide says it is the most popular hall.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "How long is the film?",
+     "o": [
+      "10 minutes",
+      "15 minutes",
+      "30 minutes",
+      "20 minutes"
+     ],
+     "c": "d",
+     "e": "The film lasts twenty minutes.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "How often does the film start?",
+     "o": [
+      "every half hour",
+      "every hour",
+      "every ten minutes",
+      "every two hours"
+     ],
+     "c": "a",
+     "e": "The film is shown every half hour.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "In how many languages are the subtitles?",
+     "o": [
+      "2",
+      "3",
+      "4",
+      "5"
+     ],
+     "c": "c",
+     "e": "The guide says the film is subtitled in four languages.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Where is the interactive gallery?",
+     "o": [
+      "on the first floor",
+      "on the second floor",
+      "on the ground floor",
+      "in the basement"
+     ],
+     "c": "b",
+     "e": "The interactive gallery is on the second floor.",
+     "t": "map_labeling"
+    },
+    {
+     "q": "What time does lunch start in the café?",
+     "o": [
+      "11.00",
+      "11.30",
+      "12.30",
+      "12.00"
+     ],
+     "c": "d",
+     "e": "Lunch is served from noon.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "What discount do members get in the shop?",
+     "o": [
+      "15 per cent",
+      "10 per cent",
+      "25 per cent",
+      "50 per cent"
+     ],
+     "c": "a",
+     "e": "Members receive a fifteen per cent discount.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "What is NOT allowed in the galleries?",
+     "o": [
+      "photography",
+      "notes",
+      "flash photography",
+      "sketching"
+     ],
+     "c": "c",
+     "e": "Photography is allowed but flash is not.",
+     "t": "mcq_detail"
+    }
+   ]
+  },
+  {
+   "key": "l3",
+   "title": "Section 3: A seminar discussion about a study of urban gardens",
+   "passage": "Dr Lewis: Let's discuss your project on urban gardens. Sam, what's your main research question?\nSam: I want to know whether community gardens improve neighbourhood relationships.\nDr Lewis: And how will you measure that?\nSam: Through interviews with residents in three areas that have gardens and three that don't.\nDr Lewis: Six areas is a lot for one term. Would four be more realistic?\nSam: Perhaps. I could take two of each, and add more later if there's time.\nDr Lewis: Good. What is your biggest concern?\nSam: Finding people to interview. In the pilot, only one in five people I approached agreed.\nDr Lewis: That's a typical response rate. Could you work through community centres?\nSam: I hadn't thought of that. I'd need permission from the managers.\nDr Lewis: Write them a letter explaining the project, with a statement on how you'll protect participants' identities.\nSam: Right. Another issue is bias. People who volunteer in gardens might be more sociable anyway.\nDr Lewis: Exactly, and you should mention this limitation in your conclusion. Is there any way of reducing it?\nSam: I could ask the same questions in both types of area and compare the answers over time.\nDr Lewis: A comparison over time would help. But keep the interview short, around fifteen minutes.\nSam: Okay. Should I record the interviews?\nDr Lewis: With consent, yes, but get written permission first. Send me the consent form by the end of next week.",
+   "qs": [
+    {
+     "q": "What is Sam's research question?",
+     "o": [
+      "Do community gardens improve neighbourhood relationships?",
+      "Do gardens raise house prices?",
+      "Do gardens reduce crime?",
+      "Do people like gardening?"
+     ],
+     "c": "a",
+     "e": "Sam wants to know whether gardens improve neighbourhood relationships.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "How many areas does Dr Lewis think is more realistic?",
+     "o": [
+      "2",
+      "3",
+      "4",
+      "6"
+     ],
+     "c": "c",
+     "e": "Dr Lewis suggests four areas would be more realistic.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "What is Sam's biggest concern?",
+     "o": [
+      "the cost",
+      "finding people to interview",
+      "writing the report",
+      "the weather"
+     ],
+     "c": "b",
+     "e": "Sam says finding people to interview is the biggest concern.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "What response rate did Sam have in the pilot?",
+     "o": [
+      "1 in 2",
+      "1 in 3",
+      "1 in 10",
+      "1 in 5"
+     ],
+     "c": "d",
+     "e": "Only one in five people agreed.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "What does Dr Lewis suggest to find participants?",
+     "o": [
+      "advertising in newspapers",
+      "using social media",
+      "working through community centres",
+      "offering payment"
+     ],
+     "c": "c",
+     "e": "He suggests working through community centres.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "What should the letter to managers include?",
+     "o": [
+      "how participants' identities will be protected",
+      "the budget",
+      "a list of questions",
+      "the university's address"
+     ],
+     "c": "a",
+     "e": "The letter should explain how identities will be protected.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "What bias does Sam mention?",
+     "o": [
+      "Gardeners may be more sociable anyway.",
+      "Interviews are too short.",
+      "Residents dislike gardens.",
+      "Gardens are in rich areas."
+     ],
+     "c": "b",
+     "e": "Sam says people who volunteer might be more sociable anyway.",
+     "t": "opinion"
+    },
+    {
+     "q": "How can the bias be reduced, according to Sam?",
+     "o": [
+      "by choosing fewer areas",
+      "by interviewing only gardeners",
+      "by using longer interviews",
+      "by comparing answers over time"
+     ],
+     "c": "d",
+     "e": "Sam suggests comparing answers over time.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "How long should each interview be?",
+     "o": [
+      "5 minutes",
+      "15 minutes",
+      "30 minutes",
+      "60 minutes"
+     ],
+     "c": "b",
+     "e": "Dr Lewis says around fifteen minutes.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "What must Sam send by the end of next week?",
+     "o": [
+      "the research report",
+      "the interview questions",
+      "the consent form",
+      "a list of residents"
+     ],
+     "c": "c",
+     "e": "Dr Lewis asks for the consent form by the end of next week.",
+     "t": "mcq_detail"
+    }
+   ]
+  },
+  {
+   "key": "l4",
+   "title": "Section 4: A lecture on the history of glass",
+   "passage": "Lecturer: Today I want to trace the history of glass, one of the oldest man-made materials and one that we depend on every day.\nThe earliest glass objects date from around 3500 BCE in Mesopotamia and Egypt, where small beads were made from a mixture of sand, ash and minerals. At first, glass was a luxury. A major advance came about 50 BCE, when craftsmen in the Roman Empire discovered glassblowing. By blowing air into a lump of molten glass through a tube, they could make hollow shapes quickly, and glass vessels became cheap.\nGlass also spread across the Middle East, where in the Middle Ages artisans made lamps and perfume bottles of great beauty. In Venice, glassmakers working on the island of Murano were forbidden by law to leave the republic, because the city wished to protect its trade secrets.\nThe next major step was clear glass. In the fifteenth century, a Venetian maker added a chemical to remove the green or brown tint caused by impurities, and this led to mirrors and fine drinking glasses. Later, in the seventeenth century, an Englishman added lead to glass, which made it heavier and brilliant, and this type is still known as crystal.\nWindows were not common in ordinary homes until the seventeenth century, since large flat panes were hard to make. The method of floating molten glass on a bath of liquid tin, invented in the 1950s, solved this problem and made perfectly flat glass cheaply.\nToday, glass is used in fibre-optic cables, which carry internet data as pulses of light, and in screens. Glass is also easy to recycle, since it can be melted and reused indefinitely without losing quality.",
+   "qs": [
+    {
+     "q": "When do the earliest glass objects date from?",
+     "o": [
+      "about 3500 BCE",
+      "about 3500 CE",
+      "about 50 BCE",
+      "about 1500 CE"
+     ],
+     "c": "a",
+     "e": "The earliest objects date from around 3500 BCE.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "What were the first glass objects?",
+     "o": [
+      "windows",
+      "bottles",
+      "small beads",
+      "mirrors"
+     ],
+     "c": "c",
+     "e": "The first objects were small beads.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "What did glassblowing make possible?",
+     "o": [
+      "clear windows",
+      "quick production of hollow vessels",
+      "stronger glass",
+      "coloured glass"
+     ],
+     "c": "b",
+     "e": "Glassblowing allowed hollow shapes to be made quickly, so vessels became cheap.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Why were Murano glassmakers forbidden to leave Venice?",
+     "o": [
+      "They owed taxes.",
+      "They were criminals.",
+      "They were needed as soldiers.",
+      "Venice wished to protect its trade secrets."
+     ],
+     "c": "d",
+     "e": "The republic wanted to protect its trade secrets.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "What did the Venetian maker's chemical do?",
+     "o": [
+      "It removed the green or brown tint.",
+      "It made glass stronger.",
+      "It made glass cheaper.",
+      "It made glass lighter."
+     ],
+     "c": "a",
+     "e": "The chemical removed the tint caused by impurities.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "What was added to glass to make crystal?",
+     "o": [
+      "silver",
+      "salt",
+      "lead",
+      "iron"
+     ],
+     "c": "c",
+     "e": "An Englishman added lead to make crystal.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Why were windows uncommon in ordinary homes until the seventeenth century?",
+     "o": [
+      "They were illegal.",
+      "Large flat panes were hard to make.",
+      "Glass was too heavy.",
+      "Homes were too small."
+     ],
+     "c": "b",
+     "e": "Large flat panes were hard to make.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "When was the float glass method invented?",
+     "o": [
+      "1850s",
+      "1900s",
+      "1750s",
+      "1950s"
+     ],
+     "c": "d",
+     "e": "The float method was invented in the 1950s.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "What do fibre-optic cables carry?",
+     "o": [
+      "internet data as pulses of light",
+      "electricity",
+      "water",
+      "sound only"
+     ],
+     "c": "a",
+     "e": "They carry data as pulses of light.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "What does the lecturer say about recycling glass?",
+     "o": [
+      "It is expensive.",
+      "It loses quality each time.",
+      "It can be reused indefinitely without losing quality.",
+      "It is impossible."
+     ],
+     "c": "c",
+     "e": "Glass can be melted and reused indefinitely without losing quality.",
+     "t": "inference"
+    }
+   ]
+  }
+ ]
+}

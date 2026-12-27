@@ -1,0 +1,34 @@
+{
+ "tasks": [
+  {
+   "prompt": "WRITING TASK 1\nThe table shows the number of international students (in thousands) who studied in four countries in 2000, 2010 and 2020.\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+   "data": "International students (thousands)\n\nCountry | 2000 | 2010 | 2020\nUnited States | 450 | 690 | 950\nUnited Kingdom | 220 | 430 | 560\nAustralia | 90 | 270 | 440\nCanada | 45 | 180 | 640",
+   "min_words": 150,
+   "minutes": 20,
+   "rubric": [
+    "Task Achievement: you wrote an overview stating that numbers rose in all four countries and that Canada grew fastest",
+    "Task Achievement: you used accurate figures, for example Canada rising from 45 to 640 thousand",
+    "Task Achievement: you compared the countries, noting that the United States was highest throughout",
+    "Coherence and Cohesion: your paragraphs are logical, with a clear introduction, overview and details",
+    "Lexical Resource: you used varied vocabulary for increase, rapid growth and ranking",
+    "Grammatical Range: you wrote at least 150 words and used past tenses and comparatives correctly"
+   ],
+   "model": "The table shows how many international students studied in the United States, the United Kingdom, Australia and Canada in 2000, 2010 and 2020. Overall, the number of overseas students rose in every country, and Canada experienced by far the most rapid growth.\n\nThe United States attracted the largest number of students throughout the period. Its figure increased from 450 thousand in 2000 to 690 thousand in 2010 and 950 thousand in 2020. The United Kingdom was second in 2000 and 2010, with 220 and 430 thousand students respectively, and it reached 560 thousand in 2020.\n\nAustralia and Canada started from much lower levels, with 90 and 45 thousand students in 2000. Australia's numbers tripled to 270 thousand by 2010 and then grew to 440 thousand. Canada also rose steadily to 180 thousand, but the most dramatic change took place in the last decade, when its figure more than tripled to 640 thousand. As a result, Canada overtook both the United Kingdom and Australia and became the second most popular destination in 2020."
+  },
+  {
+   "prompt": "WRITING TASK 2\nIn many countries, a growing number of people choose to live alone. What are the reasons for this, and is it a positive or negative development?\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\nWrite at least 250 words.",
+   "data": null,
+   "min_words": 250,
+   "minutes": 40,
+   "rubric": [
+    "Task Response: you explained the reasons and gave a clear judgement on whether the trend is positive or negative",
+    "Task Response: you supported each main idea with explanation or an example",
+    "Coherence and Cohesion: your paragraphs are logically ordered with clear topic sentences",
+    "Lexical Resource: you used precise vocabulary such as independence, household, isolation, delay marriage, single-person",
+    "Grammatical Range and Accuracy: you used a range of complex sentences and kept errors to a minimum",
+    "Length: you wrote at least 250 words"
+   ],
+   "model": "In recent decades, the number of single-person households has risen sharply in countries as different as Japan, Germany and Brazil. This trend has several causes, and I believe that it brings both benefits and drawbacks, although on balance it is a mildly negative development.\n\nThere are three main reasons why more people live alone. First, many people now marry later or not at all, because they give priority to education and careers. Second, rising incomes mean that more people can afford their own home, and they value the independence and privacy that this offers. Third, populations are ageing, and widows and widowers often continue to live in their own homes for as long as they can.\n\nOn the positive side, living alone can allow people to organise their lives as they wish. Young professionals can concentrate on their careers, and older people can remain independent for longer, which reduces pressure on care homes. The trend has also created demand for small flats and new services, which supports the economy.\n\nHowever, there are serious disadvantages. Studies have linked living alone to loneliness, which can damage mental and physical health, especially for the elderly who may see few visitors. Single-person households also use more energy and space per person than larger ones, so housing becomes more expensive and resources are used less efficiently. In addition, family support, which traditionally helped in times of illness or unemployment, may be weaker.\n\nIn conclusion, the growth of single-person households is mainly the result of later marriage, higher incomes and longer lives. While it gives people freedom, the risks of isolation and the pressure on housing mean that governments should support community activities and affordable housing to reduce its negative effects."
+  }
+ ]
+}
