@@ -10,6 +10,8 @@ import { ScreenContainer } from '@/components/ui/ScreenContainer';
 import { Card } from '@/components/ui/Card';
 import { Button } from '@/components/ui/Button';
 import { Chip, Heading, Loading, LoadError, MiniMarkdown, useEssayT } from '@/components/essay/common';
+import { pathNext, pathPosition, pathT } from '@/lib/essayPath';
+import { useLocale } from '@/i18n';
 import { fill } from '@/i18n/essayStrings';
 import { CATEGORIES, categoryColor, type EssayCategory, type EssayExercise, type EssayLessonDetail } from '@/lib/essayTypes';
 
@@ -99,6 +101,9 @@ function Lesson({ lesson }: { lesson: EssayLessonDetail }) {
   const [step, setStep] = useState(lesson.completed ? 1 : Math.min(4, Math.max(1, lesson.step || 1)));
   const [finished, setFinished] = useState(false);
   const s = lesson.steps;
+  const { uiLocale } = useLocale();
+  const pos = pathPosition(lesson.slug);
+  const nextSlug = pos ? pathNext(lesson.slug) : lesson.next_slug;
   const titles = [t.sRule, t.sExample, t.sMistake, t.sPractice];
   const task = lesson.writing_task;
 
@@ -112,6 +117,7 @@ function Lesson({ lesson }: { lesson: EssayLessonDetail }) {
 
   return (
     <>
+      {pos ? <Text style={{ fontSize: 12, fontWeight: '800', color: c.primary, marginBottom: 4 }}>{fill(pathT(uiLocale).at, pos)}</Text> : null}
       <Heading title={lesson.title_tr} subtitle={lesson.summary_tr} />
       <View style={{ flexDirection: 'row', gap: 6 }}>
         {titles.map((title, i) => (
@@ -185,7 +191,7 @@ function Lesson({ lesson }: { lesson: EssayLessonDetail }) {
         ) : (
           <>
             <Text style={{ color: c.success, fontWeight: '800', textAlign: 'center' }}>✓ {t.done}</Text>
-            {lesson.next_slug ? <Button title={t.nextLesson} onPress={() => router.push({ pathname: '/(app)/essay-lesson', params: { slug: lesson.next_slug as string } })} /> : null}
+            {nextSlug ? <Button title={t.nextLesson} onPress={() => router.push({ pathname: '/(app)/essay-lesson', params: { slug: nextSlug } })} /> : null}
           </>
         )}
       </View>

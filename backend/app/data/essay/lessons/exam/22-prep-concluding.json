@@ -1,0 +1,71 @@
+{
+  "track": "exam",
+  "slug": "prep-concluding",
+  "title_tr": "Paragrafı bitirme",
+  "summary_tr": "Yeni fikir açmadan toparla; tam paragraf yaz.",
+  "level": "b1",
+  "exam_relevance": [],
+  "sort_order": 22,
+  "steps": {
+    "rule": {
+      "title_tr": "Sonuç cümlesi",
+      "body_md": "Sonuç cümlesi ana fikri **başka sözlerle** hatırlatır.\n\n- *In short, …* / *For these reasons, …* / *Clearly, …*\n- Öneri ya da tahmin ekleyebilirsin.\n- **Yeni neden ya da örnek açma.**\n\nTam paragraf: konu cümlesi + 2–3 destek + sonuç, yaklaşık 100–150 kelime."
+    },
+    "example": {
+      "intro_tr": "Konu ve kapanış yan yana:",
+      "segments": [
+        {
+          "category": "opening",
+          "label_tr": "Konu cümlesi",
+          "text": "Keeping a vocabulary notebook helps learners remember words."
+        },
+        {
+          "category": "conclusion",
+          "label_tr": "Kapanış",
+          "text": "In short, a small notebook can turn new words into familiar ones."
+        }
+      ]
+    },
+    "mistake": {
+      "wrong": "In conclusion, notebooks are useful. Also, films teach grammar.",
+      "correct": "In conclusion, a notebook is a simple tool that keeps words alive.",
+      "note_tr": "Kapanışta yeni konu açılmaz."
+    },
+    "exercises": [
+      {
+        "type": "choice",
+        "prompt_tr": "Hangisi iyi kapanış?",
+        "sentence": null,
+        "options": [
+          "Another reason is price.",
+          "For these reasons, early study pays off.",
+          "I don't know more."
+        ],
+        "answer": 1,
+        "explain_tr": "Toparlıyor, yeni fikir yok."
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "In ___, sleep supports learning. (kısacası)",
+        "answers": [
+          "short"
+        ],
+        "explain_tr": "In short."
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Başka sözlerle kapat.",
+        "sentence": "Volunteering builds confidence.",
+        "sample_answer": "Clearly, helping others can make students surer of themselves.",
+        "explain_tr": "Aynı fikir, yeni sözcükler."
+      }
+    ]
+  },
+  "writing_task": {
+    "prompt_en": "Write a full paragraph: an advantage of learning English.",
+    "instructions_tr": "Konu cümlesi, 2 destek, sonuç.",
+    "min_words": 100,
+    "template_slug": "prep-paragraph"
+  }
+}

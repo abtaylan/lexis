@@ -1,0 +1,94 @@
+{
+  "track": "exam",
+  "slug": "prep-outline",
+  "title_tr": "Outline çıkarma",
+  "summary_tr": "Yazmadan önce iskeleti kur.",
+  "level": "b1",
+  "exam_relevance": [],
+  "sort_order": 24,
+  "steps": {
+    "rule": {
+      "title_tr": "5 dakikalık iskelet",
+      "body_md": "1. **Thesis:** tek cümle.\n2. **Body 1:** ana fikir + 2 destek (kelime grubu yeter).\n3. **Body 2:** ana fikir + 2 destek.\n4. **Conclusion:** thesis'in yeni hali.\n\nOutline'da tam cümle kurma. Bir desteği bulamıyorsan o fikri değiştir."
+    },
+    "example": {
+      "intro_tr": "Örnek iskelet:",
+      "segments": [
+        {
+          "category": "opening",
+          "label_tr": "Thesis",
+          "text": "Part-time jobs help students: money, experience."
+        },
+        {
+          "category": "transition",
+          "label_tr": "Body 1",
+          "text": "Money: pay for books, depend less on family."
+        },
+        {
+          "category": "transition",
+          "label_tr": "Body 2",
+          "text": "Experience: talk to customers, manage time."
+        },
+        {
+          "category": "conclusion",
+          "label_tr": "Conclusion",
+          "text": "Small job, big lessons."
+        }
+      ]
+    },
+    "mistake": {
+      "wrong": "Outline olmadan yazmaya başlayıp ortada fikir değiştirmek.",
+      "correct": "Önce iskelet, sonra paragraflar.",
+      "note_tr": "Plan, tekrar ve sapmayı önler."
+    },
+    "exercises": [
+      {
+        "type": "choice",
+        "prompt_tr": "Outline'da ne gerekmez?",
+        "sentence": null,
+        "options": [
+          "Ana fikirler",
+          "Süslü tam cümleler",
+          "Destek notları"
+        ],
+        "answer": 1,
+        "explain_tr": "Kısa not yeter."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "*Money* başlığına hangisi ait değil?",
+        "sentence": null,
+        "options": [
+          "pay rent",
+          "buy books",
+          "meet new friends"
+        ],
+        "answer": 2,
+        "explain_tr": "Parayla ilgili değil."
+      },
+      {
+        "type": "order",
+        "prompt_tr": "Sıraya koy.",
+        "items": [
+          "Write the draft",
+          "Read the question",
+          "Make the outline",
+          "Check the language"
+        ],
+        "answer": [
+          1,
+          2,
+          0,
+          3
+        ],
+        "explain_tr": "Oku, planla, yaz, kontrol et."
+      }
+    ]
+  },
+  "writing_task": {
+    "prompt_en": "Make an outline for: Should attendance be compulsory at university?",
+    "instructions_tr": "Thesis, iki ana fikir, ikişer destek.",
+    "min_words": 40,
+    "template_slug": "ielts-opinion"
+  }
+}

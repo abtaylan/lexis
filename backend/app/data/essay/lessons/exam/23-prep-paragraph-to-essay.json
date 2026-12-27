@@ -1,0 +1,92 @@
+{
+  "track": "exam",
+  "slug": "prep-paragraph-to-essay",
+  "title_tr": "Paragraftan essay'e",
+  "summary_tr": "Paragraftaki parçaların essay'deki karşılığı.",
+  "level": "b1",
+  "exam_relevance": [],
+  "sort_order": 23,
+  "steps": {
+    "rule": {
+      "title_tr": "Aynı mantık, büyük ölçek",
+      "body_md": "- Konu cümlesi → **thesis statement** (girişin sonunda)\n- Destek cümlesi → **gelişme paragrafı**\n- Sonuç cümlesi → **sonuç paragrafı**\n\nTipik hazırlık essay'i: giriş + 2–3 gelişme + sonuç, **250–350 kelime**. Kelime sınırı okuldan okula değişir; sınav yönergeni oku."
+    },
+    "example": {
+      "intro_tr": "Bir essay'in omurgası:",
+      "segments": [
+        {
+          "category": "opening",
+          "label_tr": "Thesis",
+          "text": "Living in a dormitory benefits students in two ways: it saves time and builds independence."
+        },
+        {
+          "category": "transition",
+          "label_tr": "Gelişme 1",
+          "text": "To begin with, students who live on campus spend little time travelling."
+        },
+        {
+          "category": "transition",
+          "label_tr": "Gelişme 2",
+          "text": "In addition, they learn to organise their own lives."
+        },
+        {
+          "category": "conclusion",
+          "label_tr": "Sonuç",
+          "text": "All in all, dormitory life gives students both time and confidence."
+        }
+      ]
+    },
+    "mistake": {
+      "wrong": "Her gelişme paragrafında dört farklı fikir vermek.",
+      "correct": "Her gelişme paragrafında tek ana fikir vermek.",
+      "note_tr": "Bir paragraf, bir fikir."
+    },
+    "exercises": [
+      {
+        "type": "choice",
+        "prompt_tr": "Thesis genelde nerede olur?",
+        "sentence": null,
+        "options": [
+          "Girişin sonunda",
+          "Sonucun ortasında",
+          "Başlıkta"
+        ],
+        "answer": 0,
+        "explain_tr": "Okur yönü girişte öğrenir."
+      },
+      {
+        "type": "order",
+        "prompt_tr": "Sıraya koy.",
+        "items": [
+          "Body paragraphs",
+          "Conclusion",
+          "Introduction"
+        ],
+        "answer": [
+          2,
+          0,
+          1
+        ],
+        "explain_tr": "Giriş, gelişme, sonuç."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Gelişme paragrafı neyle başlar?",
+        "sentence": null,
+        "options": [
+          "Konu cümlesiyle",
+          "Alıntıyla",
+          "Özetle"
+        ],
+        "answer": 0,
+        "explain_tr": "Her gelişme paragrafı küçük bir paragraftır."
+      }
+    ]
+  },
+  "writing_task": {
+    "prompt_en": "Turn your paragraph into an essay plan: thesis, two body ideas, conclusion.",
+    "instructions_tr": "Sadece dört ana cümle yaz.",
+    "min_words": 60,
+    "template_slug": "ielts-opinion"
+  }
+}

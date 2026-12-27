@@ -1,0 +1,76 @@
+{
+  "track": "exam",
+  "slug": "prep-cause-effect",
+  "title_tr": "Neden-sonuç essay'i",
+  "summary_tr": "Nedenlere ya da sonuçlara odaklan.",
+  "level": "b2",
+  "exam_relevance": [],
+  "sort_order": 27,
+  "steps": {
+    "rule": {
+      "title_tr": "Zinciri kur",
+      "body_md": "Önce soruyu oku: **neden** mi, **sonuç** mu, ikisi mi?\n\n- Neden: *because of, due to, stem from, lead to*\n- Sonuç: *as a result, consequently, therefore*\n\n**Dikkat:** *because of* + isim, *because* + cümle.\nSırayla olan iki şey her zaman neden-sonuç değildir."
+    },
+    "example": {
+      "intro_tr": "Neden ve sonuç:",
+      "segments": [
+        {
+          "category": "opening",
+          "label_tr": "Konu",
+          "text": "Many students sleep too little."
+        },
+        {
+          "category": "transition",
+          "label_tr": "Neden",
+          "text": "One cause is late-night screen use."
+        },
+        {
+          "category": "conclusion",
+          "label_tr": "Sonuç",
+          "text": "Consequently, they struggle to focus in morning classes."
+        }
+      ]
+    },
+    "mistake": {
+      "wrong": "Because of the traffic is heavy, I am late.",
+      "correct": "Because the traffic is heavy, I am late.",
+      "note_tr": "because of sonrasına isim gelir."
+    },
+    "exercises": [
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "The match was cancelled due ___ the rain.",
+        "answers": [
+          "to"
+        ],
+        "explain_tr": "due to + isim."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Sonuç bildiren?",
+        "sentence": null,
+        "options": [
+          "consequently",
+          "although",
+          "whereas"
+        ],
+        "answer": 0,
+        "explain_tr": "consequently = bunun sonucunda."
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "lead to ile yaz.",
+        "sentence": "Students sleep little, so they make mistakes.",
+        "sample_answer": "A lack of sleep leads to mistakes.",
+        "explain_tr": "lead to + isim."
+      }
+    ]
+  },
+  "writing_task": {
+    "prompt_en": "Why do many students find it hard to manage time? What are the effects?",
+    "instructions_tr": "İki neden, iki sonuç.",
+    "min_words": 250,
+    "template_slug": "prep-cause-effect"
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "track": "exam",
+  "slug": "prep-classification",
+  "title_tr": "Sınıflandırma essay'i",
+  "summary_tr": "Konuyu tek ölçüte göre gruplara ayır.",
+  "level": "b2",
+  "exam_relevance": [],
+  "sort_order": 30,
+  "steps": {
+    "rule": {
+      "title_tr": "Tek ölçüt, örtüşmeyen gruplar",
+      "body_md": "*Students can be divided into three groups according to their study habits.*\n\n- **Tek ölçüt** kullan.\n- Gruplar **çakışmasın**.\n- Her gruba bir paragraf: tanım + örnek.\n\nKalıplar: *can be divided into…, The first type…, fall into the category of…*"
+    },
+    "example": {
+      "intro_tr": "Ölçüt: çalışma zamanı",
+      "segments": [
+        {
+          "category": "opening",
+          "label_tr": "Thesis",
+          "text": "University students can be divided into three types according to when they study."
+        },
+        {
+          "category": "transition",
+          "label_tr": "Tip 1",
+          "text": "The first type, early birds, work best before lectures."
+        },
+        {
+          "category": "transition",
+          "label_tr": "Tip 2",
+          "text": "The second type prefers quiet evenings."
+        },
+        {
+          "category": "transition",
+          "label_tr": "Tip 3",
+          "text": "The last group studies only the night before an exam."
+        }
+      ]
+    },
+    "mistake": {
+      "wrong": "Students are early birds, night workers and tall students.",
+      "correct": "Students are early birds, evening workers and last-minute workers.",
+      "note_tr": "Boy, çalışma zamanı ölçütüne uymuyor."
+    },
+    "exercises": [
+      {
+        "type": "choice",
+        "prompt_tr": "Hangi gruplama tek ölçütlü?",
+        "sentence": null,
+        "options": [
+          "cheap, expensive, red phones",
+          "cheap, mid-range, expensive phones",
+          "old, big, popular phones"
+        ],
+        "answer": 1,
+        "explain_tr": "Tek ölçüt: fiyat."
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "Teachers can be divided ___ two groups.",
+        "answers": [
+          "into"
+        ],
+        "explain_tr": "divide into."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Gruplar nasıl olmalı?",
+        "sentence": null,
+        "options": [
+          "Örtüşen",
+          "Ayrı",
+          "Rastgele"
+        ],
+        "answer": 1,
+        "explain_tr": "Her örnek tek gruba girer."
+      }
+    ]
+  },
+  "writing_task": {
+    "prompt_en": "Classify the ways students use their phones.",
+    "instructions_tr": "Tek ölçüt, üç grup, birer örnek.",
+    "min_words": 250,
+    "template_slug": "prep-classification"
+  }
+}

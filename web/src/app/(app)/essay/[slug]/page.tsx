@@ -7,6 +7,8 @@ import Link from 'next/link';
 import { useParams } from 'next/navigation';
 import { useQuery, useQueryClient } from '@tanstack/react-query';
 import { essayApi } from '@/lib/api';
+import { pathNext, pathPosition, pathT } from '@/lib/essayPath';
+import { useLocale } from '@/lib/i18n';
 import { fill } from '@/lib/essayStrings';
 import { CATEGORIES, categoryColor, type EssayCategory, type EssayExercise, type EssayLessonDetail } from '@/lib/essayTypes';
 import { BTN_PRIMARY, BTN_SOFT, CARD, CAT_KEY, Chip, Heading, Loading, LoadError, MiniMarkdown, useEssayT } from '@/components/essay/common';
@@ -100,6 +102,9 @@ function Lesson({ lesson }: { lesson: EssayLessonDetail }) {
   const [step, setStep] = useState(lesson.completed ? 1 : Math.min(4, Math.max(1, lesson.step || 1)));
   const [finished, setFinished] = useState(false);
   const s = lesson.steps;
+  const { uiLocale } = useLocale();
+  const pos = pathPosition(lesson.slug);
+  const nextSlug = pos ? pathNext(lesson.slug) : lesson.next_slug;
   const titles = [t.sRule, t.sExample, t.sMistake, t.sPractice];
   const task = lesson.writing_task;
 
@@ -112,6 +117,7 @@ function Lesson({ lesson }: { lesson: EssayLessonDetail }) {
 
   return (
     <>
+      {pos && <p className="mb-1 text-xs font-extrabold text-[#4C6FFF]">{fill(pathT(uiLocale).at, pos)}</p>}
       <Heading title={lesson.title_tr} subtitle={lesson.summary_tr} />
       <div className="flex gap-1.5">
         {titles.map((title, i) => (
@@ -176,7 +182,7 @@ function Lesson({ lesson }: { lesson: EssayLessonDetail }) {
         ) : (
           <>
             <p className="text-center font-extrabold text-green-700 dark:text-green-400">✓ {t.done}</p>
-            {lesson.next_slug && <Link href={`/essay/${lesson.next_slug}`} className={`${BTN_PRIMARY} text-center`}>{t.nextLesson}</Link>}
+            {nextSlug && <Link href={`/essay/${nextSlug}`} className={`${BTN_PRIMARY} text-center`}>{t.nextLesson}</Link>}
           </>
         )}
       </div>

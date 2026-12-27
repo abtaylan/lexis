@@ -141,3 +141,7 @@ Landing: landing/src/lib/i18n.tsx (12 dil, aynı anahtar seti), web-craft kurall
 - Alıştırma tipleri: `choice` (answer=indeks), `order` (answer=doğru sıradaki item indeksleri), `label` (answer=kategori), `fill` (answers[]), `rewrite` (sample_answer, otomatik puanlanmaz).
 - Paragraf tipleri (kalıp `blocks` ile eşleşir): intro, body, counter, conclusion, greeting, purpose, request, closing.
 - Sınav bilgisi 27 Aralık 2026 itibarıyla (TOEFL yeni format: 21 Ocak 2026).
+
+## Hazırlık Yazma Yolu (27 Aralık 2026)
+
+Ana sayfa 5 aşamalı numaralı yola çevrildi (web + mobil): Paragraf (6) → Essay iskeleti (6) → Essay türleri (7) → Argüman (9) → Sınav (6). Sıra ve 13 dil metinleri: web ve mobil `src/lib/essayPath.ts`. +15 ders (toplam 61), +5 şablon (toplam 26). Kitaplardan metin kopyalanmaz; içerik özgün yazılır. Canlı ve telefon kontrolü bekliyor.

@@ -1,0 +1,84 @@
+{
+  "track": "exam",
+  "slug": "prep-problem-solution",
+  "title_tr": "Problem-çözüm essay'i",
+  "summary_tr": "Sorunu göster, uygulanabilir çözüm öner.",
+  "level": "b2",
+  "exam_relevance": [],
+  "sort_order": 28,
+  "steps": {
+    "rule": {
+      "title_tr": "Sorun → çözüm → beklenen etki",
+      "body_md": "- **Giriş:** sorunu tanıt.\n- **Gelişme 1:** sorun(lar) ve neden önemli.\n- **Gelişme 2:** çözüm: **kim, ne yapacak?**\n- **Sonuç:** beklenen fayda.\n\nKalıplar: *A key issue is…, This could be tackled by…, Authorities should…*"
+    },
+    "example": {
+      "intro_tr": "Somut çözüm:",
+      "segments": [
+        {
+          "category": "counter",
+          "label_tr": "Sorun",
+          "text": "A key issue on many campuses is the lack of quiet study space."
+        },
+        {
+          "category": "recommend",
+          "label_tr": "Çözüm",
+          "text": "This could be tackled by opening empty classrooms in the evenings."
+        },
+        {
+          "category": "conclusion",
+          "label_tr": "Etki",
+          "text": "Students would then have somewhere calm to work."
+        }
+      ]
+    },
+    "mistake": {
+      "wrong": "The government should solve this problem.",
+      "correct": "The city council could add bus services at peak hours.",
+      "note_tr": "Kim, ne yapacak belli olmalı."
+    },
+    "exercises": [
+      {
+        "type": "choice",
+        "prompt_tr": "En somut çözüm?",
+        "sentence": null,
+        "options": [
+          "Someone should help.",
+          "The library could stay open until midnight.",
+          "It must be fixed."
+        ],
+        "answer": 1,
+        "explain_tr": "Kim ve ne belli."
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "This problem can be tackled ___ raising awareness.",
+        "answers": [
+          "by"
+        ],
+        "explain_tr": "by + -ing."
+      },
+      {
+        "type": "order",
+        "prompt_tr": "Sıraya koy.",
+        "items": [
+          "Schools could teach planning skills.",
+          "Many students miss deadlines.",
+          "As a result, fewer tasks would be late."
+        ],
+        "answer": [
+          1,
+          0,
+          2
+        ],
+        "explain_tr": "Sorun, çözüm, etki."
+      }
+    ]
+  },
+  "writing_task": {
+    "prompt_en": "What problems do new students face, and how can universities help?",
+    "instructions_tr": "İki sorun, her birine çözüm.",
+    "min_words": 250,
+    "template_slug": "ielts-problem-solution"
+  }
+}

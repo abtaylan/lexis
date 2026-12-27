@@ -1,0 +1,76 @@
+{
+  "track": "exam",
+  "slug": "prep-opinion",
+  "title_tr": "Görüş essay'i (opinion)",
+  "summary_tr": "Tarafını seç ve sonuna kadar savun.",
+  "level": "b1",
+  "exam_relevance": [],
+  "sort_order": 25,
+  "steps": {
+    "rule": {
+      "title_tr": "Net taraf, iki güçlü neden",
+      "body_md": "Soru: *Do you agree or disagree? What is your opinion?*\n\n- **Giriş:** konuyu kendi sözlerinle tanıt + thesis'te tarafını söyle.\n- **Gelişme 1–2:** birer neden + örnek.\n- **İstersen:** karşı görüş + cevap.\n- **Sonuç:** görüşünü yinele.\n\nKalıplar: *I firmly believe that…, From my point of view…*"
+    },
+    "example": {
+      "intro_tr": "Thesis ve bir gerekçe:",
+      "segments": [
+        {
+          "category": "opening",
+          "label_tr": "Thesis",
+          "text": "I believe that universities should offer evening classes."
+        },
+        {
+          "category": "transition",
+          "label_tr": "Neden",
+          "text": "The main reason is that many students work during the day."
+        },
+        {
+          "category": "recommend",
+          "label_tr": "Örnek",
+          "text": "A student with a morning job could still attend an evening seminar."
+        }
+      ]
+    },
+    "mistake": {
+      "wrong": "There are good and bad sides and I don't know.",
+      "correct": "Although there are drawbacks, I support evening classes.",
+      "note_tr": "Görüş essay'inde tarafın belli olmalı."
+    },
+    "exercises": [
+      {
+        "type": "choice",
+        "prompt_tr": "Hangisi opinion thesis'i?",
+        "sentence": null,
+        "options": [
+          "Some people like it.",
+          "I strongly believe homework should be shorter.",
+          "Homework is a task."
+        ],
+        "answer": 1,
+        "explain_tr": "Açık taraf."
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "From my point of ___, this is unfair.",
+        "answers": [
+          "view"
+        ],
+        "explain_tr": "From my point of view."
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Tarafını netleştir.",
+        "sentence": "Uniforms can be good or bad.",
+        "sample_answer": "I believe school uniforms do more good than harm.",
+        "explain_tr": "Tek taraf."
+      }
+    ]
+  },
+  "writing_task": {
+    "prompt_en": "Do you agree that first-year students should live on campus?",
+    "instructions_tr": "Tarafını seç; iki neden, iki örnek.",
+    "min_words": 250,
+    "template_slug": "ielts-opinion"
+  }
+}

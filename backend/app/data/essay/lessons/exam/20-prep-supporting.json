@@ -1,0 +1,80 @@
+{
+  "track": "exam",
+  "slug": "prep-supporting",
+  "title_tr": "Destek cümleleri",
+  "summary_tr": "Neden, örnek ve ayrıntıyla fikri kanıtla.",
+  "level": "b1",
+  "exam_relevance": [],
+  "sort_order": 20,
+  "steps": {
+    "rule": {
+      "title_tr": "Neden → örnek → ayrıntı",
+      "body_md": "Güçlü bir paragrafta genelde **2–3 ana destek** olur; her biri açılır:\n\n1. **Destek:** *First, …*\n2. **Açıklama:** *This means that …*\n3. **Örnek:** *For example, …*\n\nAynı fikri başka sözlerle tekrar etmek destek değildir."
+    },
+    "example": {
+      "intro_tr": "Bir desteğin açılması:",
+      "segments": [
+        {
+          "category": "opening",
+          "label_tr": "Destek",
+          "text": "First, students who cook spend less."
+        },
+        {
+          "category": "transition",
+          "label_tr": "Açıklama",
+          "text": "A single meal at home often costs far less than one bought outside."
+        },
+        {
+          "category": "recommend",
+          "label_tr": "Örnek",
+          "text": "For instance, a pot of lentil soup can feed a student for two days."
+        }
+      ]
+    },
+    "mistake": {
+      "wrong": "Cooking is cheap because it does not cost much money.",
+      "correct": "Cooking is cheap because basic ingredients such as rice and lentils cost little.",
+      "note_tr": "Fikri tekrarlama; kanıtla."
+    },
+    "exercises": [
+      {
+        "type": "order",
+        "prompt_tr": "Sıraya koy.",
+        "items": [
+          "For example, a short walk before an exam can calm nerves.",
+          "Exercise helps students handle stress.",
+          "This happens because movement gives the mind a break."
+        ],
+        "answer": [
+          1,
+          2,
+          0
+        ],
+        "explain_tr": "Fikir, neden, örnek."
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "For ___, many cities offer student discounts.",
+        "answers": [
+          "example",
+          "instance"
+        ],
+        "explain_tr": "For example / For instance."
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Örnek ekle.",
+        "sentence": "The campus offers free help.",
+        "sample_answer": "The campus offers free help; for instance, the writing centre checks drafts.",
+        "explain_tr": "Somut örnek."
+      }
+    ]
+  },
+  "writing_task": {
+    "prompt_en": "Support this idea with two reasons and two examples: Public transport helps students.",
+    "instructions_tr": "Her nedene bir örnek.",
+    "min_words": 80,
+    "template_slug": "prep-paragraph"
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "track": "exam",
+  "slug": "prep-unity",
+  "title_tr": "Bütünlük ve akıcılık",
+  "summary_tr": "Konudan sapma, cümleleri sırala ve bağla.",
+  "level": "b1",
+  "exam_relevance": [],
+  "sort_order": 21,
+  "steps": {
+    "rule": {
+      "title_tr": "Unity ve coherence",
+      "body_md": "- **Unity:** her cümle konu cümlesine hizmet eder. Hizmet etmeyeni sil.\n- **Coherence:** cümleler mantıklı sırada akar.\n\nSıralama yolları: zaman, mekân, önem.\nBağlar: *first, moreover, as a result, finally*; zamirler; anahtar kelime tekrarı."
+    },
+    "example": {
+      "intro_tr": "Akan bir zincir:",
+      "segments": [
+        {
+          "category": "opening",
+          "label_tr": "Konu",
+          "text": "A study plan reduces stress."
+        },
+        {
+          "category": "transition",
+          "label_tr": "İlk",
+          "text": "First, it shows what to do each day."
+        },
+        {
+          "category": "transition",
+          "label_tr": "Ekleme",
+          "text": "Moreover, this daily list makes large tasks look smaller."
+        },
+        {
+          "category": "conclusion",
+          "label_tr": "Sonuç",
+          "text": "As a result, the student feels less lost."
+        }
+      ]
+    },
+    "mistake": {
+      "wrong": "A study plan reduces stress. My sister has a blue notebook. It shows daily tasks.",
+      "correct": "A study plan reduces stress. It shows daily tasks.",
+      "note_tr": "Defterin rengi konuya hizmet etmiyor."
+    },
+    "exercises": [
+      {
+        "type": "choice",
+        "prompt_tr": "Konu: *Cycling is healthy.* Hangisi fazlalık?",
+        "sentence": null,
+        "options": [
+          "It strengthens the legs.",
+          "My bike was made in Italy.",
+          "It improves breathing."
+        ],
+        "answer": 1,
+        "explain_tr": "Sağlıkla ilgisi yok."
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "He did not revise. As a ___, he failed.",
+        "answers": [
+          "result"
+        ],
+        "explain_tr": "As a result."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Önem sırasında son destek genelde ne olur?",
+        "sentence": null,
+        "options": [
+          "En zayıf",
+          "En güçlü",
+          "Konu dışı"
+        ],
+        "answer": 1,
+        "explain_tr": "Okurda en güçlü iz kalsın."
+      }
+    ]
+  },
+  "writing_task": {
+    "prompt_en": "Write a paragraph about your morning routine in time order.",
+    "instructions_tr": "Zaman bağlaçları kullan; konu dışı cümle olmasın.",
+    "min_words": 80,
+    "template_slug": "prep-paragraph"
+  }
+}

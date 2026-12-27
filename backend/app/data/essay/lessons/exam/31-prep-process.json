@@ -1,0 +1,86 @@
+{
+  "track": "exam",
+  "slug": "prep-process",
+  "title_tr": "Süreç essay'i",
+  "summary_tr": "Bir işin adımlarını sırayla anlat.",
+  "level": "b1",
+  "exam_relevance": [],
+  "sort_order": 31,
+  "steps": {
+    "rule": {
+      "title_tr": "Adım sırası",
+      "body_md": "- **Thesis:** süreç ve kaç aşama olduğu.\n- Her paragrafta bir aşama.\n- Sıra sözcükleri: *first, next, after that, once, finally*.\n- Talimatta emir kipi (*Choose a topic*), anlatımda edilgen (*The data are collected*) kullanılır."
+    },
+    "example": {
+      "intro_tr": "Üç adım:",
+      "segments": [
+        {
+          "category": "opening",
+          "label_tr": "Thesis",
+          "text": "Preparing for a presentation involves three stages."
+        },
+        {
+          "category": "transition",
+          "label_tr": "1",
+          "text": "First, choose one clear message."
+        },
+        {
+          "category": "transition",
+          "label_tr": "2",
+          "text": "Next, arrange your points and examples."
+        },
+        {
+          "category": "conclusion",
+          "label_tr": "3",
+          "text": "Finally, practise aloud with a timer."
+        }
+      ]
+    },
+    "mistake": {
+      "wrong": "First, finally practise; after that choose a topic.",
+      "correct": "First, choose a topic; finally, practise.",
+      "note_tr": "Sıra sözcükleri gerçek sırayı göstermeli."
+    },
+    "exercises": [
+      {
+        "type": "order",
+        "prompt_tr": "Sıraya koy.",
+        "items": [
+          "Finally, check your spelling.",
+          "First, read the question.",
+          "Then write your draft."
+        ],
+        "answer": [
+          1,
+          2,
+          0
+        ],
+        "explain_tr": "Oku, yaz, kontrol et."
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "___ you have a plan, start writing. (olunca)",
+        "answers": [
+          "Once",
+          "When",
+          "After"
+        ],
+        "explain_tr": "Once = -dikten sonra."
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Edilgen yap.",
+        "sentence": "Students submit the forms online.",
+        "sample_answer": "The forms are submitted online.",
+        "explain_tr": "be + V3."
+      }
+    ]
+  },
+  "writing_task": {
+    "prompt_en": "Explain how to prepare for a proficiency exam.",
+    "instructions_tr": "En az üç aşama.",
+    "min_words": 200,
+    "template_slug": "prep-process"
+  }
+}

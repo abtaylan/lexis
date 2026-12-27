@@ -1,0 +1,76 @@
+{
+  "track": "exam",
+  "slug": "prep-sentences",
+  "title_tr": "Cümle türleri",
+  "summary_tr": "Basit, birleşik ve bağımlı cümle; yarım cümle tuzağı.",
+  "level": "a2",
+  "exam_relevance": [],
+  "sort_order": 17,
+  "steps": {
+    "rule": {
+      "title_tr": "Her cümlede özne ve fiil",
+      "body_md": "Paragraftan önce cümle sağlam olmalı.\n\n- **Basit:** bir özne + fiil. *I study at night.*\n- **Birleşik:** iki tam cümle + *and, but, so, or*. *I was tired, but I studied.*\n- **Bağımlı:** *because, when, although, if* ile başlayan parça tek başına duramaz. *Although I was tired, I studied.*\n\n**Kural:** *Because it was late.* tek başına cümle değildir."
+    },
+    "example": {
+      "intro_tr": "Aynı fikir, üç yapı:",
+      "segments": [
+        {
+          "category": "opening",
+          "label_tr": "Basit",
+          "text": "The library is quiet."
+        },
+        {
+          "category": "transition",
+          "label_tr": "Birleşik",
+          "text": "The library is quiet, so I work there."
+        },
+        {
+          "category": "counter",
+          "label_tr": "Bağımlı",
+          "text": "Although my room is larger, I work in the library."
+        }
+      ]
+    },
+    "mistake": {
+      "wrong": "Because the buses are crowded. I walk to school.",
+      "correct": "Because the buses are crowded, I walk to school.",
+      "note_tr": "Because ile başlayan parça ana cümleye bağlanır."
+    },
+    "exercises": [
+      {
+        "type": "choice",
+        "prompt_tr": "Hangisi tam cümle?",
+        "sentence": null,
+        "options": [
+          "When the class ends.",
+          "The class ends at noon.",
+          "Although very long."
+        ],
+        "answer": 1,
+        "explain_tr": "Özne ve fiil var, tek başına anlamlı."
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "It was raining, ___ we stayed inside.",
+        "answers": [
+          "so"
+        ],
+        "explain_tr": "Sonuç bildiren so."
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Tek cümle yap.",
+        "sentence": "I like maths. It is difficult.",
+        "sample_answer": "I like maths although it is difficult.",
+        "explain_tr": "although zıtlığı bağlar."
+      }
+    ]
+  },
+  "writing_task": {
+    "prompt_en": "Write five sentences about your school day using all three patterns.",
+    "instructions_tr": "Her yapıdan en az bir tane.",
+    "min_words": 40,
+    "template_slug": "prep-paragraph"
+  }
+}

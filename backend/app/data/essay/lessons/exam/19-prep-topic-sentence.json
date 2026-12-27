@@ -1,0 +1,79 @@
+{
+  "track": "exam",
+  "slug": "prep-topic-sentence",
+  "title_tr": "Konu cümlesi (topic sentence)",
+  "summary_tr": "Paragrafın yönünü tek cümleyle belirle.",
+  "level": "a2",
+  "exam_relevance": [],
+  "sort_order": 19,
+  "steps": {
+    "rule": {
+      "title_tr": "Konu + ana fikir",
+      "body_md": "Konu cümlesi iki şey söyler:\n\n- **Konu:** neden bahsediyorsun?\n- **Ana fikir (controlling idea):** onun hakkında ne diyorsun?\n\n*Living in a dormitory* (konu) *teaches students to manage money* (ana fikir).\n\nÇok genel (*Dormitories are important*) ya da salt bilgi (*There are dormitories in Ankara*) olmasın."
+    },
+    "example": {
+      "intro_tr": "Zayıftan güçlüye:",
+      "segments": [
+        {
+          "category": "counter",
+          "label_tr": "Çok genel",
+          "text": "Sports are good."
+        },
+        {
+          "category": "transition",
+          "label_tr": "Daha iyi",
+          "text": "Team sports are good for students."
+        },
+        {
+          "category": "opening",
+          "label_tr": "Güçlü",
+          "text": "Team sports teach students to cooperate under pressure."
+        }
+      ]
+    },
+    "mistake": {
+      "wrong": "In this paragraph, I will talk about my city.",
+      "correct": "My city is an easy place for students to live.",
+      "note_tr": "Ne yapacağını duyurma; fikrini söyle."
+    },
+    "exercises": [
+      {
+        "type": "choice",
+        "prompt_tr": "En iyi konu cümlesi?",
+        "sentence": null,
+        "options": [
+          "Phones exist.",
+          "Phones can weaken students' concentration.",
+          "I will write about phones."
+        ],
+        "answer": 1,
+        "explain_tr": "Konu + tartışılabilir fikir."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "*Cooking at home saves students money.* Ana fikir hangisi?",
+        "sentence": null,
+        "options": [
+          "cooking",
+          "saves money",
+          "students"
+        ],
+        "answer": 1,
+        "explain_tr": "Konu cooking at home, fikir saves money."
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Ana fikir ekle.",
+        "sentence": "Online courses are popular.",
+        "sample_answer": "Online courses help working students study at flexible hours.",
+        "explain_tr": "Ne açıklanacağı belli."
+      }
+    ]
+  },
+  "writing_task": {
+    "prompt_en": "Write three topic sentences: about dormitories, exercise and social media.",
+    "instructions_tr": "Her birinde konu + ana fikir.",
+    "min_words": 30,
+    "template_slug": "prep-paragraph"
+  }
+}

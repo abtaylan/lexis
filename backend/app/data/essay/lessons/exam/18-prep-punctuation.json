@@ -1,0 +1,77 @@
+{
+  "track": "exam",
+  "slug": "prep-punctuation",
+  "title_tr": "Noktalama ve birleşen cümle hataları",
+  "summary_tr": "Comma splice ve run-on hatasından kurtul.",
+  "level": "b1",
+  "exam_relevance": [],
+  "sort_order": 18,
+  "steps": {
+    "rule": {
+      "title_tr": "İki tam cümle virgülle birleşmez",
+      "body_md": "- **Comma splice:** *I woke up late, I missed the bus.* ✗\n- **Run-on:** *I woke up late I missed the bus.* ✗\n\nDört çözüm:\n1. Nokta: *I woke up late. I missed the bus.*\n2. Bağlaç: *…late, **so** I missed…*\n3. Noktalı virgül: *…late; **therefore**, I missed…*\n4. Bağımlı yapı: ***Because** I woke up late, I missed…*"
+    },
+    "example": {
+      "intro_tr": "Dört doğru çözüm:",
+      "segments": [
+        {
+          "category": "opening",
+          "label_tr": "Nokta",
+          "text": "The fees rose. Many students left."
+        },
+        {
+          "category": "transition",
+          "label_tr": "Bağlaç",
+          "text": "The fees rose, so many students left."
+        },
+        {
+          "category": "conclusion",
+          "label_tr": "Noktalı virgül",
+          "text": "The fees rose; as a result, many students left."
+        }
+      ]
+    },
+    "mistake": {
+      "wrong": "The test was long, however, I finished it.",
+      "correct": "The test was long; however, I finished it.",
+      "note_tr": "however virgülle iki cümleyi bağlayamaz."
+    },
+    "exercises": [
+      {
+        "type": "choice",
+        "prompt_tr": "Hangisi doğru?",
+        "sentence": null,
+        "options": [
+          "He is shy, he speaks little.",
+          "He is shy, so he speaks little.",
+          "He is shy he speaks little."
+        ],
+        "answer": 1,
+        "explain_tr": "Virgül + so."
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "Prices are high; ___, people still buy. (ancak)",
+        "answers": [
+          "however",
+          "nevertheless"
+        ],
+        "explain_tr": "; however,"
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Düzelt.",
+        "sentence": "My phone died I could not call you.",
+        "sample_answer": "My phone died, so I could not call you.",
+        "explain_tr": "Run-on cümleye bağlaç."
+      }
+    ]
+  },
+  "writing_task": {
+    "prompt_en": "Write four sentences about a bad morning. Join them correctly.",
+    "instructions_tr": "En az üç farklı bağlama yolu kullan.",
+    "min_words": 40,
+    "template_slug": "prep-paragraph"
+  }
+}

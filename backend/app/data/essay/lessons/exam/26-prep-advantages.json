@@ -1,0 +1,81 @@
+{
+  "track": "exam",
+  "slug": "prep-advantages",
+  "title_tr": "Avantaj ve dezavantaj",
+  "summary_tr": "İki tarafı dengeli ver.",
+  "level": "b1",
+  "exam_relevance": [],
+  "sort_order": 26,
+  "steps": {
+    "rule": {
+      "title_tr": "Dengeli yapı",
+      "body_md": "- **Giriş:** konu + her iki yönün ele alınacağı.\n- **Gelişme 1:** avantajlar.\n- **Gelişme 2:** dezavantajlar.\n- **Sonuç:** hangisi ağır basıyor (soru istiyorsa).\n\nKalıplar: *One major benefit is…, A serious drawback is…, On the other hand…*\n\n*Do the advantages outweigh the disadvantages?* sorusunda mutlaka karar ver."
+    },
+    "example": {
+      "intro_tr": "İki yön:",
+      "segments": [
+        {
+          "category": "transition",
+          "label_tr": "Avantaj",
+          "text": "One major benefit of online study is flexibility."
+        },
+        {
+          "category": "counter",
+          "label_tr": "Dezavantaj",
+          "text": "A serious drawback, however, is that learners may feel alone."
+        },
+        {
+          "category": "conclusion",
+          "label_tr": "Karar",
+          "text": "On balance, the benefits are greater if tutors stay in contact."
+        }
+      ]
+    },
+    "mistake": {
+      "wrong": "Sadece avantajları yazıp bitirmek.",
+      "correct": "İki tarafı da geliştirip sonra karar vermek.",
+      "note_tr": "Soru iki yönü istiyor."
+    },
+    "exercises": [
+      {
+        "type": "choice",
+        "prompt_tr": "Dezavantaj açan ifade?",
+        "sentence": null,
+        "options": [
+          "One benefit is",
+          "A drawback is",
+          "Furthermore"
+        ],
+        "answer": 1,
+        "explain_tr": "drawback = sakınca."
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "On the other ___, it is expensive.",
+        "answers": [
+          "hand"
+        ],
+        "explain_tr": "On the other hand."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "*outweigh* ne demek?",
+        "sentence": null,
+        "options": [
+          "ağır basmak",
+          "ölçmek",
+          "beklemek"
+        ],
+        "answer": 0,
+        "explain_tr": "Avantajlar ağır basıyor mu?"
+      }
+    ]
+  },
+  "writing_task": {
+    "prompt_en": "What are the advantages and disadvantages of studying abroad?",
+    "instructions_tr": "İki avantaj, iki dezavantaj, kısa karar.",
+    "min_words": 250,
+    "template_slug": "ielts-advantages"
+  }
+}

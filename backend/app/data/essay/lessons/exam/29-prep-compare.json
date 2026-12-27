@@ -1,0 +1,78 @@
+{
+  "track": "exam",
+  "slug": "prep-compare",
+  "title_tr": "Karşılaştırma essay'i",
+  "summary_tr": "Benzerlik ve farkları düzenli ver.",
+  "level": "b2",
+  "exam_relevance": [],
+  "sort_order": 29,
+  "steps": {
+    "rule": {
+      "title_tr": "Block ya da point-by-point",
+      "body_md": "- **Block:** önce A'nın tüm özellikleri, sonra B'nin.\n- **Point-by-point:** her ölçütte A ve B birlikte (fiyat, süre…).\n\nBenzerlik: *both, similarly, likewise*\nFark: *whereas, while, in contrast, unlike*\n\nThesis, **neden** karşılaştırdığını da söylesin."
+    },
+    "example": {
+      "intro_tr": "Ölçüt ölçüt:",
+      "segments": [
+        {
+          "category": "opening",
+          "label_tr": "Thesis",
+          "text": "Printed and digital books both serve readers, but they differ in cost and comfort."
+        },
+        {
+          "category": "transition",
+          "label_tr": "Benzerlik",
+          "text": "Both can hold the same stories and information."
+        },
+        {
+          "category": "counter",
+          "label_tr": "Fark",
+          "text": "Printed books are often dearer, whereas digital copies are usually cheaper."
+        }
+      ]
+    },
+    "mistake": {
+      "wrong": "Unlike to online classes, face-to-face classes are social.",
+      "correct": "Unlike online classes, face-to-face classes are social.",
+      "note_tr": "unlike sonrası 'to' gelmez."
+    },
+    "exercises": [
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "Ali likes tea, ___ his brother prefers coffee.",
+        "answers": [
+          "whereas",
+          "while",
+          "but"
+        ],
+        "explain_tr": "whereas zıtlık."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Benzerlik bildiren?",
+        "sentence": null,
+        "options": [
+          "similarly",
+          "in contrast",
+          "however"
+        ],
+        "answer": 0,
+        "explain_tr": "similarly = benzer şekilde."
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "both ile birleştir.",
+        "sentence": "Football is popular. Basketball is popular.",
+        "sample_answer": "Both football and basketball are popular.",
+        "explain_tr": "both … and …"
+      }
+    ]
+  },
+  "writing_task": {
+    "prompt_en": "Compare studying alone and studying in a group.",
+    "instructions_tr": "İki ölçüt seç; point-by-point yaz.",
+    "min_words": 250,
+    "template_slug": "prep-compare"
+  }
+}

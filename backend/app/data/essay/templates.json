@@ -1726,5 +1726,394 @@
     "exam": null,
     "time_limit_minutes": null,
     "sort_order": 21
+  },
+  {
+    "slug": "prep-paragraph",
+    "track": "exam",
+    "title_tr": "Tek paragraf",
+    "description_tr": "Konu cümlesi, destekler, kapanış.",
+    "word_target": 120,
+    "time_limit_minutes": null,
+    "exam": null,
+    "sample_prompt": "Write a paragraph about one benefit of keeping a study plan.",
+    "blocks": [
+      {
+        "key": "topic",
+        "type": "intro",
+        "name_tr": "Konu cümlesi",
+        "color": "opening",
+        "categories": [
+          "opening"
+        ],
+        "word_target": 20,
+        "hint_tr": "Konu + ana fikir."
+      },
+      {
+        "key": "support",
+        "type": "body",
+        "name_tr": "Destekler",
+        "color": "transition",
+        "categories": [
+          "transition"
+        ],
+        "word_target": 80,
+        "hint_tr": "2 destek, her birine örnek."
+      },
+      {
+        "key": "close",
+        "type": "conclusion",
+        "name_tr": "Kapanış",
+        "color": "conclusion",
+        "categories": [
+          "conclusion"
+        ],
+        "word_target": 20,
+        "hint_tr": "Yeni fikir açma."
+      }
+    ],
+    "model_essay": {
+      "segments": [
+        {
+          "block": "topic",
+          "category": "opening",
+          "text": "Keeping a weekly study plan can make student life far less stressful."
+        },
+        {
+          "block": "support",
+          "category": "transition",
+          "text": "First, a plan shows what needs to be done and when. A student who writes down three reading tasks for Monday does not have to carry them in her head all week. Moreover, a plan breaks large jobs into small ones. For example, an essay that seems frightening on Sunday looks manageable when it is divided into reading, outlining and drafting. Finally, ticking off each step gives a sense of progress, which encourages the student to continue. It also shows when free time is available, so rest can be enjoyed without guilt."
+        },
+        {
+          "block": "close",
+          "category": "conclusion",
+          "text": "In short, a simple plan turns a heavy week into a series of steps that can actually be taken."
+        }
+      ]
+    },
+    "sort_order": 22
+  },
+  {
+    "slug": "prep-cause-effect",
+    "track": "exam",
+    "title_tr": "Neden-sonuç essay'i",
+    "description_tr": "Giriş, nedenler, sonuçlar, kapanış.",
+    "word_target": 260,
+    "time_limit_minutes": null,
+    "exam": null,
+    "sample_prompt": "Why do many students sleep too little, and what are the effects?",
+    "blocks": [
+      {
+        "key": "intro",
+        "type": "intro",
+        "name_tr": "Giriş",
+        "color": "opening",
+        "categories": [
+          "opening"
+        ],
+        "word_target": 50,
+        "hint_tr": "Konu ve thesis."
+      },
+      {
+        "key": "body1",
+        "type": "body",
+        "name_tr": "Nedenler",
+        "color": "transition",
+        "categories": [
+          "transition"
+        ],
+        "word_target": 90,
+        "hint_tr": "İki neden, örnekli."
+      },
+      {
+        "key": "body2",
+        "type": "body",
+        "name_tr": "Sonuçlar",
+        "color": "counter",
+        "categories": [
+          "transition"
+        ],
+        "word_target": 80,
+        "hint_tr": "İki sonuç."
+      },
+      {
+        "key": "close",
+        "type": "conclusion",
+        "name_tr": "Sonuç",
+        "color": "conclusion",
+        "categories": [
+          "conclusion"
+        ],
+        "word_target": 40,
+        "hint_tr": "Toparla, öneri ekle."
+      }
+    ],
+    "model_essay": {
+      "segments": [
+        {
+          "block": "intro",
+          "category": "opening",
+          "text": "University life offers freedom, but that freedom often comes at the cost of sleep. Many students go to bed long after midnight and rise early for class. This habit has clear causes, and it affects both their studies and their health. Understanding both sides of the problem is the first step towards solving it."
+        },
+        {
+          "block": "body1",
+          "category": "transition",
+          "text": "One major cause is the evening use of phones. A student may intend to check a single message and then watch videos for an hour. Another cause is poor planning. When reading and assignments are left until the last day, the only free time seems to be the night. In dormitories, noise and late conversations can make the problem even worse. A third reason is the habit of drinking coffee or energy drinks late in the day. Students use them to stay alert for one more chapter and then lie awake long after the book is closed."
+        },
+        {
+          "block": "body2",
+          "category": "transition",
+          "text": "As a result, students find it hard to concentrate in morning lectures and forget much of what they hear. They may also feel irritable and catch colds more easily. In the long run, tiredness can lead to lower grades, which creates more stress and therefore even less sleep. The effects also reach friendships, because an exhausted person has little patience for other people and often prefers to stay in their room."
+        },
+        {
+          "block": "close",
+          "category": "conclusion",
+          "text": "To sum up, screens and weak planning rob many students of rest. A fixed bedtime and an earlier start on assignments would be a sensible way to break this cycle. Universities could help too, for example by teaching new students how to plan their week."
+        }
+      ]
+    },
+    "sort_order": 23
+  },
+  {
+    "slug": "prep-compare",
+    "track": "exam",
+    "title_tr": "Karşılaştırma essay'i",
+    "description_tr": "Point-by-point düzen.",
+    "word_target": 260,
+    "time_limit_minutes": null,
+    "exam": null,
+    "sample_prompt": "Compare studying alone with studying in a group.",
+    "blocks": [
+      {
+        "key": "intro",
+        "type": "intro",
+        "name_tr": "Giriş",
+        "color": "opening",
+        "categories": [
+          "opening"
+        ],
+        "word_target": 50,
+        "hint_tr": "A, B ve ölçütler."
+      },
+      {
+        "key": "body1",
+        "type": "body",
+        "name_tr": "Ölçüt 1",
+        "color": "transition",
+        "categories": [
+          "transition"
+        ],
+        "word_target": 85,
+        "hint_tr": "İkisini birlikte ver."
+      },
+      {
+        "key": "body2",
+        "type": "body",
+        "name_tr": "Ölçüt 2",
+        "color": "counter",
+        "categories": [
+          "transition"
+        ],
+        "word_target": 85,
+        "hint_tr": "İkisini birlikte ver."
+      },
+      {
+        "key": "close",
+        "type": "conclusion",
+        "name_tr": "Sonuç",
+        "color": "conclusion",
+        "categories": [
+          "conclusion"
+        ],
+        "word_target": 40,
+        "hint_tr": "Hangi durumda hangisi?"
+      }
+    ],
+    "model_essay": {
+      "segments": [
+        {
+          "block": "intro",
+          "category": "opening",
+          "text": "Before an exam, some students lock themselves in a quiet room, while others gather around a table with classmates. Both methods can work, but they differ greatly in concentration and in the kind of understanding they build."
+        },
+        {
+          "block": "body1",
+          "category": "transition",
+          "text": "As far as concentration is concerned, studying alone usually has the advantage. A single learner can choose the time, the pace and the topic. In contrast, a group may spend the first half hour chatting or arguing about where to start. Nevertheless, a group can keep a tired student from giving up, because the others expect him to stay. For this reason, students who are easily distracted often prefer a desk of their own, while those who lack motivation may gain from company."
+        },
+        {
+          "block": "body2",
+          "category": "transition",
+          "text": "With regard to understanding, group study is often stronger. When students explain an idea to one another, they quickly discover what they do not really know. A person who studies alone, on the other hand, may read the same page several times and believe that it is clear. Solitary study is, however, better for memorising lists and practising writing. It also gives each member a chance to hear a different way of solving the same problem, which is useful when an exam question is unfamiliar."
+        },
+        {
+          "block": "close",
+          "category": "conclusion",
+          "text": "All in all, neither method is best for every task. Students might first learn the material alone and then meet to test one another, which combines the focus of the former with the feedback of the latter. What matters is matching the method to the task rather than following a habit."
+        }
+      ]
+    },
+    "sort_order": 24
+  },
+  {
+    "slug": "prep-classification",
+    "track": "exam",
+    "title_tr": "Sınıflandırma essay'i",
+    "description_tr": "Tek ölçüt, üç grup.",
+    "word_target": 250,
+    "time_limit_minutes": null,
+    "exam": null,
+    "sample_prompt": "Classify students according to their study habits.",
+    "blocks": [
+      {
+        "key": "intro",
+        "type": "intro",
+        "name_tr": "Giriş",
+        "color": "opening",
+        "categories": [
+          "opening"
+        ],
+        "word_target": 45,
+        "hint_tr": "Ölçüt ve gruplar."
+      },
+      {
+        "key": "body1",
+        "type": "body",
+        "name_tr": "1. ve 2. grup",
+        "color": "transition",
+        "categories": [
+          "transition"
+        ],
+        "word_target": 100,
+        "hint_tr": "Tanım + örnek."
+      },
+      {
+        "key": "body2",
+        "type": "body",
+        "name_tr": "3. grup",
+        "color": "counter",
+        "categories": [
+          "transition"
+        ],
+        "word_target": 70,
+        "hint_tr": "Tanım + örnek."
+      },
+      {
+        "key": "close",
+        "type": "conclusion",
+        "name_tr": "Sonuç",
+        "color": "conclusion",
+        "categories": [
+          "conclusion"
+        ],
+        "word_target": 35,
+        "hint_tr": "Ne öğreniyoruz?"
+      }
+    ],
+    "model_essay": {
+      "segments": [
+        {
+          "block": "intro",
+          "category": "opening",
+          "text": "Every class contains students who prepare for the same exam in completely different ways. According to when they do most of their work, they can be divided into three groups: daily workers, weekend workers and last-night workers."
+        },
+        {
+          "block": "body1",
+          "category": "transition",
+          "text": "Daily workers study a little after almost every lesson. Their notes are short but frequent, and they ask questions while the topic is still fresh. They may not spend long hours at a desk, yet they are rarely surprised by an exam. Weekend workers belong to the second group. During the week they attend classes and simply collect materials. On Saturday they sit down with everything at once. This method can succeed, but one busy weekend leaves a large gap. Since their work is spread across many days, one bad evening does little harm. Weekend workers, however, often discover too late that they do not understand a topic and that the teacher cannot be reached until Monday."
+        },
+        {
+          "block": "body2",
+          "category": "transition",
+          "text": "The third group, last-night workers, wait until the evening before the test. Armed with coffee and a friend's notes, they try to cover weeks of material in a few hours. Some of them pass, but they tend to forget what they learned almost as soon as they leave the hall. They often promise themselves that next time will be different, but without a plan the same scene is usually repeated a few weeks later."
+        },
+        {
+          "block": "close",
+          "category": "conclusion",
+          "text": "These three types show that the timing of study matters as much as its length. A student who recognises his own type can decide whether it is time to change it."
+        }
+      ]
+    },
+    "sort_order": 25
+  },
+  {
+    "slug": "prep-process",
+    "track": "exam",
+    "title_tr": "Süreç essay'i",
+    "description_tr": "Adım adım anlatım.",
+    "word_target": 220,
+    "time_limit_minutes": null,
+    "exam": null,
+    "sample_prompt": "Explain how to prepare for an English proficiency exam.",
+    "blocks": [
+      {
+        "key": "intro",
+        "type": "intro",
+        "name_tr": "Giriş",
+        "color": "opening",
+        "categories": [
+          "opening"
+        ],
+        "word_target": 40,
+        "hint_tr": "Süreç ve aşama sayısı."
+      },
+      {
+        "key": "body1",
+        "type": "body",
+        "name_tr": "1. aşama",
+        "color": "transition",
+        "categories": [
+          "transition"
+        ],
+        "word_target": 65,
+        "hint_tr": "Ne yapılır, neden?"
+      },
+      {
+        "key": "body2",
+        "type": "body",
+        "name_tr": "2. ve 3. aşama",
+        "color": "counter",
+        "categories": [
+          "transition"
+        ],
+        "word_target": 85,
+        "hint_tr": "Sıra sözcükleri kullan."
+      },
+      {
+        "key": "close",
+        "type": "conclusion",
+        "name_tr": "Sonuç",
+        "color": "conclusion",
+        "categories": [
+          "conclusion"
+        ],
+        "word_target": 30,
+        "hint_tr": "Son öneri."
+      }
+    ],
+    "model_essay": {
+      "segments": [
+        {
+          "block": "intro",
+          "category": "opening",
+          "text": "Passing an English proficiency exam may look like a matter of luck, but careful preparation makes a great difference. The process can be divided into three stages: finding out, practising and rehearsing."
+        },
+        {
+          "block": "body1",
+          "category": "transition",
+          "text": "First, learn exactly what the exam asks you to do. Read the official description and try one sample paper without any help. This first attempt will probably be uncomfortable, but it shows which sections need the most work. Write these weak points down and use them to make a weekly plan. It also helps to ask students who have already taken the exam which part surprised them."
+        },
+        {
+          "block": "body2",
+          "category": "transition",
+          "text": "Next, practise a little every day, giving more time to the weakest skill. For writing, this means producing one paragraph or essay, checking it and rewriting it. After several weeks, move on to the final stage, which is rehearsal. Sit a complete paper under real time limits, with your phone in another room. Once you have finished, look at your mistakes before you look at your score. During these weeks, keep a small notebook of repeated errors, such as missing articles or weak openings, and read it before each new task."
+        },
+        {
+          "block": "close",
+          "category": "conclusion",
+          "text": "Finally, sleep well the night before. A rested mind can use what it has practised far better than an exhausted one. Preparing a pen, identification and the route to the exam hall the evening before will also remove unnecessary worry."
+        }
+      ]
+    },
+    "sort_order": 26
   }
 ]
