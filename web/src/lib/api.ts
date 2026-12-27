@@ -175,12 +175,12 @@ api.interceptors.response.use(
       // dönülüyor (bkz. (auth)/login/page.tsx, (auth)/verify-otp/page.tsx).
       // Zaten bir auth sayfasındaysak (ör. token'sız bir istek burada asla
       // hadAuthHeader=true olmaz ama yine de savunma amaçlı) next eklenmiyor.
-      const AUTH_PATHS = ['/login', '/register', '/verify-otp', '/forgot-password', '/reset-password'];
+      const AUTH_PATHS = ['/login', '/register', '/verify-otp', '/forgot-password', '/reset-password', '/teach/login', '/teach/register'];
       const onAuthPath = AUTH_PATHS.some((p) => window.location.pathname.startsWith(p));
       const next = onAuthPath ? '' : `?next=${encodeURIComponent(window.location.pathname + window.location.search)}`;
       // eslint-disable-next-line @next/next/no-location-assign-relative-destination -- axios interceptor React ağacının dışında çalışıyor (useRouter() burada yok); 401'de auth state'in (React Query cache, store) tam sıfırlanması için kasıtlı tam sayfa yenilemesi
       const loginPath = window.location.pathname.startsWith('/teach') ? '/teach/login' : '/login';
-      window.location.href = `${loginPath}${window.location.pathname === '/teach/login' ? '' : next}`;
+      window.location.href = `${loginPath}${next}`;
     }
     // Premium kilidi / kota dolu: tek noktadan modal göster (components/layout/PremiumLimitModal.tsx)
     const d = error.response?.data?.detail;

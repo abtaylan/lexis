@@ -320,7 +320,7 @@ function VerifyOtpContent() {
     return (
       <Card padding="lg" className="border-0 shadow-xl shadow-slate-200/60 text-center">
         <p className="text-slate-600 dark:text-slate-300">{t.invalidLink}</p>
-        <Link href="/login" className="text-sky-600 dark:text-sky-400 font-medium hover:underline mt-4 inline-block">
+        <Link href={safeNext?.startsWith('/teach') ? '/teach/login' : '/login'} className="text-sky-600 dark:text-sky-400 font-medium hover:underline mt-4 inline-block">
           {t.backToLogin}
         </Link>
       </Card>
@@ -386,7 +386,7 @@ function VerifyOtpContent() {
       </div>
 
       <p className="text-center text-sm text-slate-400 mt-6">
-        <Link href="/login" className="text-sky-600 dark:text-sky-400 font-medium hover:underline">
+        <Link href={safeNext?.startsWith('/teach') ? '/teach/login' : '/login'} className="text-sky-600 dark:text-sky-400 font-medium hover:underline">
           {t.backToLogin}
         </Link>
       </p>

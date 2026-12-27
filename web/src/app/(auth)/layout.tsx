@@ -129,7 +129,8 @@ export default function AuthLayout({ children }: { children: React.ReactNode }) 
   const router = useRouter();
 
   useEffect(() => {
-    if (!isLoading && isAuthenticated) {
+    // Öğretmen sayfaları yetkiyi kendisi denetler.
+    if (!isLoading && isAuthenticated && !window.location.pathname.startsWith('/teach/')) {
       // `next` varsa (ör. Teach girişinden OTP'ye gelindiyse) oraya dönülür.
       const next = new URLSearchParams(window.location.search).get('next');
       router.replace(next && next.startsWith('/') && !next.startsWith('//') ? next : '/dashboard');
