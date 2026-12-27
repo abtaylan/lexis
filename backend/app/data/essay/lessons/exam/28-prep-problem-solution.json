@@ -2,83 +2,410 @@
   "track": "exam",
   "slug": "prep-problem-solution",
   "title_tr": "Problem-çözüm essay'i",
-  "summary_tr": "Sorunu göster, uygulanabilir çözüm öner.",
+  "summary_tr": "Problem–çözüm essay'i: sorunu tanımlama, gerçekçi çözüm üretme, eşleştirme, modal dili; tam model essay ve 16 alıştırma.",
   "level": "b2",
   "exam_relevance": [],
   "sort_order": 28,
   "steps": {
     "rule": {
-      "title_tr": "Sorun → çözüm → beklenen etki",
-      "body_md": "- **Giriş:** sorunu tanıt.\n- **Gelişme 1:** sorun(lar) ve neden önemli.\n- **Gelişme 2:** çözüm: **kim, ne yapacak?**\n- **Sonuç:** beklenen fayda.\n\nKalıplar: *A key issue is…, This could be tackled by…, Authorities should…*"
+      "title_tr": "Bu essay ne ister?",
+      "body_md": "Bir **sorunu** tanımlar ve **uygulanabilir çözümler** önerirsin.\n\nTipik sorular:\n- *What problems does this cause, and how can they be solved?*\n- *What can be done to reduce…?*\n- *Why is this a problem and what is the best solution?*\n\nPuan getiren şey çözüm sayısı değil, çözümün **soruna uyması** ve **nasıl işleyeceğinin** anlatılmasıdır."
     },
+    "sections": [
+      {
+        "title_tr": "Sorunu netleştir",
+        "body_md": "Dört soru:\n- **Kim** etkileniyor?\n- **Ne** oluyor?\n- **Neden** oluyor?\n- Çözülmezse **ne olur?**\n\n*Food waste is a problem* yerine: *University canteens throw away large amounts of cooked food every evening.*"
+      },
+      {
+        "title_tr": "Çözüm üretmek",
+        "body_md": "Kim bir şey yapabilir?\n- **Birey:** alışkanlık değiştirir\n- **Okul / işyeri:** kural, hizmet, eğitim\n- **Belediye / devlet:** yatırım, yasa, teşvik\n- **Teknoloji:** uygulama, hatırlatma\n\nHer çözüm için: **Kim? Ne yapacak? Nasıl? Neden işe yarar? Sınırı ne?**"
+      },
+      {
+        "title_tr": "Eşleştirme kuralı",
+        "body_md": "Her çözüm, söylediğin bir nedene/soruna cevap vermeli:\n\n- Sorun: *portions are too large* → Çözüm: *offer half portions*\n- Sorun: *students do not know the menu* → Çözüm: *publish it in advance*\n\nEşleşmeyen çözüm (**sorun gürültü, çözüm ücretsiz yemek**) essay'i dağıtır."
+      },
+      {
+        "title_tr": "İki düzen",
+        "body_md": "**Blok düzeni**\n- P2: sorunlar/nedenler · P3: çözümler\n\n**Nokta düzeni**\n- P2: sorun 1 + çözümü · P3: sorun 2 + çözümü\n\nNokta düzeni eşleşmeyi kendiliğinden sağlar; blok düzeninde sırayı korumayı unutma."
+      },
+      {
+        "title_tr": "Çözüm dili: modal ve koşul",
+        "body_md": "- *could, might* (öneri) · *should, ought to* (tavsiye) · *must* (zorunluluk — az kullan)\n- *One way to tackle this is to…*\n- *If canteens offered smaller portions, less food would be wasted.* (Type 2: öneri)\n- *Edilgen:* *Surplus food could be donated.*\n\n*would / could* önerinin sonucunu ölçülü gösterir; *will* kesinlik iddiasıdır."
+      },
+      {
+        "title_tr": "Çözümü değerlendirmek",
+        "body_md": "Güçlü yazar çözümün zorluğunu da söyler:\n\n*This would require extra staff time; however, the cost is likely to be recovered through lower food bills.*\n\nKaçın: *The government must solve this* (nasıl?), *People should be more careful* (belirsiz)."
+      },
+      {
+        "title_tr": "Sonuç ve kontrol",
+        "body_md": "Sonuç: sorunun özü + en etkili çözüm + sorumlu.\n\n**Kontrol**\n- Sorun somut mu?\n- Her çözümün uygulayıcısı ve yöntemi belli mi?\n- Çözümler sorunlarla eşleşiyor mu?\n- Gerçekçi mi?\n- *solve the problem, tackle, address* dönüşümlü mü?"
+      }
+    ],
+    "vocab": [
+      {
+        "term": "tackle",
+        "meaning_tr": "üstesinden gelmek",
+        "example": "Schools can tackle this issue."
+      },
+      {
+        "term": "address",
+        "meaning_tr": "ele almak",
+        "example": "The plan addresses the main cause."
+      },
+      {
+        "term": "solve",
+        "meaning_tr": "çözmek",
+        "example": "No single step will solve it."
+      },
+      {
+        "term": "measure",
+        "meaning_tr": "önlem",
+        "example": "This measure is easy to apply."
+      },
+      {
+        "term": "take action",
+        "meaning_tr": "harekete geçmek",
+        "example": "Councils should take action."
+      },
+      {
+        "term": "reduce",
+        "meaning_tr": "azaltmak",
+        "example": "Small portions reduce waste."
+      },
+      {
+        "term": "prevent",
+        "meaning_tr": "önlemek",
+        "example": "Clear signs prevent confusion."
+      },
+      {
+        "term": "raise awareness",
+        "meaning_tr": "farkındalık yaratmak",
+        "example": "Posters raise awareness."
+      },
+      {
+        "term": "introduce",
+        "meaning_tr": "getirmek, başlatmak",
+        "example": "The school introduced a new rule."
+      },
+      {
+        "term": "funding",
+        "meaning_tr": "ödenek",
+        "example": "The project needs funding."
+      },
+      {
+        "term": "feasible",
+        "meaning_tr": "uygulanabilir",
+        "example": "This is a feasible idea."
+      },
+      {
+        "term": "effective",
+        "meaning_tr": "etkili",
+        "example": "Effective steps are often simple."
+      },
+      {
+        "term": "incentive",
+        "meaning_tr": "teşvik",
+        "example": "A discount is a strong incentive."
+      },
+      {
+        "term": "surplus",
+        "meaning_tr": "fazla",
+        "example": "Surplus bread can be donated."
+      },
+      {
+        "term": "drawback",
+        "meaning_tr": "sakınca",
+        "example": "The drawback is the cost."
+      },
+      {
+        "term": "in the short term",
+        "meaning_tr": "kısa vadede",
+        "example": "It is costly in the short term."
+      }
+    ],
     "example": {
-      "intro_tr": "Somut çözüm:",
+      "intro_tr": "Eşleşen çift:",
       "segments": [
         {
           "category": "counter",
           "label_tr": "Sorun",
-          "text": "A key issue on many campuses is the lack of quiet study space."
+          "text": "Many students drive to campus alone, so parking areas are full by nine."
         },
         {
           "category": "recommend",
           "label_tr": "Çözüm",
-          "text": "This could be tackled by opening empty classrooms in the evenings."
+          "text": "The university could reward car sharing with reserved spaces."
+        },
+        {
+          "category": "transition",
+          "label_tr": "İşleyiş",
+          "text": "Drivers would register in pairs or groups through a simple app."
         },
         {
           "category": "conclusion",
-          "label_tr": "Etki",
-          "text": "Students would then have somewhere calm to work."
+          "label_tr": "Sonuç",
+          "text": "As a result, fewer cars would arrive at the busiest hour."
         }
       ]
     },
+    "models": [
+      {
+        "title_tr": "Model essay: Kampüste yemek israfı",
+        "prompt_en": "Food waste is a growing problem in university canteens. What causes it, and what can be done?",
+        "comment_tr": "Nokta düzeni: her paragrafta bir neden ve ona uygun çözüm.",
+        "segments": [
+          {
+            "category": "opening",
+            "label_tr": "Giriş",
+            "text": "At closing time, many university canteens throw away trays of food that were cooked only a few hours earlier. This wastes money and resources at a time when some students struggle to pay for meals. The two main causes are fixed portion sizes and poor planning, and both can be addressed without great expense."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Sorun 1 + çözüm",
+            "text": "The first cause is that every customer receives the same amount. A student with a small appetite cannot ask for less, so part of the meal ends up in the bin. Canteens could solve this by offering two sizes at different prices. The lower price would act as an incentive, and people would pay only for what they are likely to eat. Staff would need a short period to adapt, but no new equipment would be required."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Sorun 2 + çözüm",
+            "text": "The second cause is that kitchens cannot predict demand. On a day when many classes are cancelled, the same quantity is still prepared. One feasible answer is a simple online booking system, where students choose their lunch by ten in the morning. Cooks would then know roughly how many meals to make. Any food that remained could be sold cheaply in the last half hour or given to a local charity, provided that hygiene rules were followed. Over a whole term, even this modest change could keep a large quantity of good food out of the bin."
+          },
+          {
+            "category": "conclusion",
+            "label_tr": "Sonuç",
+            "text": "In conclusion, canteen waste results largely from decisions that can be changed. Smaller portions and advance booking would save money while treating food with more respect."
+          }
+        ]
+      }
+    ],
     "mistake": {
       "wrong": "The government should solve this problem.",
-      "correct": "The city council could add bus services at peak hours.",
-      "note_tr": "Kim, ne yapacak belli olmalı."
+      "correct": "The council could add night buses on the two busiest routes.",
+      "note_tr": "Kim, ne, nasıl."
     },
+    "mistakes": [
+      {
+        "wrong": "One solution is to raising awareness.",
+        "correct": "One solution is to raise awareness.",
+        "note_tr": "to + yalın fiil."
+      },
+      {
+        "wrong": "If the school will offer lockers, students would be happier.",
+        "correct": "If the school offered lockers, students would be happier.",
+        "note_tr": "Type 2 koşul."
+      },
+      {
+        "wrong": "People should to recycle more.",
+        "correct": "People should recycle more.",
+        "note_tr": "Modal sonrası \"to\" yok."
+      },
+      {
+        "wrong": "The solution of this problem is cheap.",
+        "correct": "The solution to this problem is cheap.",
+        "note_tr": "solution to"
+      },
+      {
+        "wrong": "It can be prevent easily.",
+        "correct": "It can be prevented easily.",
+        "note_tr": "Edilgen: be + V3."
+      },
+      {
+        "wrong": "Problem: traffic. Solution: better school food.",
+        "correct": "Problem: traffic. Solution: safe cycle lanes.",
+        "note_tr": "Eşleşme."
+      }
+    ],
     "exercises": [
       {
         "type": "choice",
-        "prompt_tr": "En somut çözüm?",
+        "prompt_tr": "En somut sorun cümlesi?",
         "sentence": null,
         "options": [
-          "Someone should help.",
-          "The library could stay open until midnight.",
-          "It must be fixed."
+          "Pollution is bad.",
+          "Morning traffic outside the school makes walking unsafe.",
+          "There are problems."
         ],
         "answer": 1,
-        "explain_tr": "Kim ve ne belli."
+        "explain_tr": "Kim, ne, nerede."
       },
       {
-        "type": "fill",
-        "prompt_tr": "Boşluğu doldur.",
-        "sentence": "This problem can be tackled ___ raising awareness.",
-        "answers": [
-          "by"
+        "type": "choice",
+        "prompt_tr": "Sorun: \"Students forget deadlines.\" Eşleşen çözüm?",
+        "sentence": null,
+        "options": [
+          "Cheaper books",
+          "Automatic weekly reminders",
+          "Longer holidays"
         ],
-        "explain_tr": "by + -ing."
+        "answer": 1,
+        "explain_tr": "Unutmaya cevap."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Doğru yapı?",
+        "sentence": null,
+        "options": [
+          "the solution of the problem",
+          "the solution to the problem",
+          "the solution for to problem"
+        ],
+        "answer": 1,
+        "explain_tr": "solution to"
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "En ölçülü öneri?",
+        "sentence": null,
+        "options": [
+          "This will end all waste.",
+          "This could significantly reduce waste.",
+          "Waste must vanish."
+        ],
+        "answer": 1,
+        "explain_tr": "could."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Nokta düzeni nedir?",
+        "sentence": null,
+        "options": [
+          "Her paragrafta sorun + çözümü",
+          "Tüm sorunlar sonra tüm çözümler",
+          "Yalnız çözümler"
+        ],
+        "answer": 0,
+        "explain_tr": "Eşleşme kolay."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Çözümü güçlendiren?",
+        "sentence": null,
+        "options": [
+          "Kimin uygulayacağını söylemek",
+          "Ünlem eklemek",
+          "Üç kez tekrar etmek"
+        ],
+        "answer": 0,
+        "explain_tr": "Uygulanabilirlik."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "\"feasible\" ne demek?",
+        "sentence": null,
+        "options": [
+          "pahalı",
+          "uygulanabilir",
+          "zararlı"
+        ],
+        "answer": 1,
+        "explain_tr": "Yapılabilir."
       },
       {
         "type": "order",
-        "prompt_tr": "Sıraya koy.",
+        "prompt_tr": "Çözüm paragrafını sırala.",
         "items": [
-          "Schools could teach planning skills.",
-          "Many students miss deadlines.",
-          "As a result, fewer tasks would be late."
+          "This would cost little, since the rooms already exist.",
+          "Universities could open classrooms in the evenings.",
+          "As a result, students would have a quiet place to work.",
+          "Those without space at home could then study there."
         ],
         "answer": [
           1,
           0,
+          3,
           2
         ],
-        "explain_tr": "Sorun, çözüm, etki."
+        "explain_tr": "Öneri, maliyet, kullanım, sonuç."
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "One way to ___ this issue is to limit car access.",
+        "answers": [
+          "tackle",
+          "address",
+          "solve"
+        ],
+        "explain_tr": "tackle / address / solve"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "The council should take ___ before winter.",
+        "answers": [
+          "action"
+        ],
+        "explain_tr": "take action"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "Surplus food could ___ donated to charities.",
+        "answers": [
+          "be"
+        ],
+        "explain_tr": "Edilgen."
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "If tickets were cheaper, more people ___ use the train.",
+        "answers": [
+          "would",
+          "might"
+        ],
+        "explain_tr": "Type 2: would / might."
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "Campaigns can raise ___ of the problem.",
+        "answers": [
+          "awareness"
+        ],
+        "explain_tr": "raise awareness"
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Edilgen yap.",
+        "sentence": "The city could plant trees along main roads.",
+        "sample_answer": "Trees could be planted along main roads.",
+        "explain_tr": "Nesne öne gelir."
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Somutlaştır.",
+        "sentence": "People should do something about noise.",
+        "sample_answer": "The library could create a separate room for group work so that other areas stay quiet.",
+        "explain_tr": "Kim, ne, neden."
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Type 2 koşulla yaz.",
+        "sentence": "Offer free water bottles. Plastic waste falls.",
+        "sample_answer": "If the university offered free refill points, plastic waste would probably fall.",
+        "explain_tr": "if + past, would."
       }
     ]
   },
   "writing_task": {
-    "prompt_en": "What problems do new students face, and how can universities help?",
-    "instructions_tr": "İki sorun, her birine çözüm.",
+    "prompt_en": "Write a problem–solution essay (250–300 words): \"Many students find it difficult to manage their money. What problems does this cause, and how can it be solved?\"",
+    "instructions_tr": "Her çözümde kim/ne/nasıl sorularını cevapla.",
     "min_words": 250,
-    "template_slug": "ielts-problem-solution"
+    "template_slug": "ielts-problem-solution",
+    "checklist_tr": [
+      "Sorun somut",
+      "İki sorun/neden",
+      "Her birine eşleşen çözüm",
+      "Uygulayıcı ve yöntem belli",
+      "would/could ile ölçülü",
+      "Sonuç en etkili çözümü söylüyor",
+      "250–300 kelime"
+    ],
+    "extra_prompts_en": [
+      "City centres are too noisy. What can be done?",
+      "Many people do not take enough exercise. Suggest solutions.",
+      "Plastic litter is damaging beaches. How can this be addressed?",
+      "New students often feel lonely. What can universities do?"
+    ]
   }
 }

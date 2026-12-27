@@ -2,75 +2,412 @@
   "track": "exam",
   "slug": "prep-opinion",
   "title_tr": "Görüş essay'i (opinion)",
-  "summary_tr": "Tarafını seç ve sonuna kadar savun.",
+  "summary_tr": "Görüş essay'i: soru tipleri, tutum seçme, iki güçlü gerekçe, itiraza cevap; tam model essay ve 16 alıştırma.",
   "level": "b1",
   "exam_relevance": [],
   "sort_order": 25,
   "steps": {
     "rule": {
-      "title_tr": "Net taraf, iki güçlü neden",
-      "body_md": "Soru: *Do you agree or disagree? What is your opinion?*\n\n- **Giriş:** konuyu kendi sözlerinle tanıt + thesis'te tarafını söyle.\n- **Gelişme 1–2:** birer neden + örnek.\n- **İstersen:** karşı görüş + cevap.\n- **Sonuç:** görüşünü yinele.\n\nKalıplar: *I firmly believe that…, From my point of view…*"
+      "title_tr": "Görüş essay'i ne ister?",
+      "body_md": "**Opinion essay** senden bir ifadeye karşı **kendi tutumunu** açıklamanı ve gerekçelendirmeni ister.\n\nTipik sorular:\n- *Do you agree or disagree?*\n- *To what extent do you agree?*\n- *What is your opinion?*\n- *Some people believe that… Do you think this is true?*\n\nPuanlayan kişi görüşünün \"doğru\" olmasına bakmaz; **net**, **tutarlı** ve **desteklenmiş** olmasına bakar."
     },
+    "sections": [
+      {
+        "title_tr": "Tutumunu seç",
+        "body_md": "Üç güvenli seçenek:\n1. **Tam katılıyorum:** iki gerekçe.\n2. **Katılmıyorum:** iki gerekçe.\n3. **Kısmen:** bir yanı kabul et, bir yanı reddet, **hangisinin ağır bastığını söyle**.\n\n\"İkisi de olabilir\" bir tutum değildir.\n\n**Hangisini seçmeli?** Gerçekten inandığını değil, **daha kolay örnekleyebildiğini** seç. İki tarafa da 1 dakika not al, zengin olanı al."
+      },
+      {
+        "title_tr": "Plan: dört ya da beş paragraf",
+        "body_md": "**Dört paragraf**\n- Giriş: arka plan + thesis\n- Gelişme 1: en güçlü ikinci gerekçe\n- Gelişme 2: en güçlü gerekçe\n- Sonuç\n\n**Beş paragraf (itirazlı)**\n- Giriş · Gerekçe 1 · Gerekçe 2 · **İtiraz + cevap** · Sonuç\n\nEn güçlü gerekçeyi sona koymak iyi bir iz bırakır. 250 kelimede dört paragraf yeter."
+      },
+      {
+        "title_tr": "Giriş ve thesis",
+        "body_md": "Kalıplar:\n- *I strongly believe that X, because A and B.*\n- *Although there are reasons for …, I disagree with this view.*\n- *I agree to some extent; however, …*\n\nSorudaki mutlak ifadelere dikkat: *only, always, the best*. Çoğu zaman bunlar tartışmanın kilididir: Exams are **the only** fair way… → \"adil olabilir ama tek yol değil\"."
+      },
+      {
+        "title_tr": "Gelişme: gerekçeyi ispatla",
+        "body_md": "Her paragraf: **Point → Explain → Example → Link** (PEEL).\n\nÜç gerekçe türü:\n- **Sonuç:** *If schools did this, pupils would…*\n- **Adalet:** *It gives everyone the same chance.*\n- **Pratiklik:** *It costs little and is easy to organise.*\n\nİki paragraf **farklı türden** gerekçe kullanırsa essay daha zengin olur."
+      },
+      {
+        "title_tr": "İtirazı karşılamak",
+        "body_md": "Karşı görüşü görmezden gelmeyen yazı daha inandırıcıdır. Üç hamle:\n\n1. **Aktar:** *Opponents argue that…*\n2. **Hakkını ver:** *It is true that…*\n3. **Cevapla:** *However, this problem can be solved by… / this overlooks…*\n\nİtirazı küçümseme ya da karikatürleştirme; karşı tarafın gerçekten söyleyeceği biçimde yaz. İtiraz paragrafı gerekçelerinden **uzun olmasın**."
+      },
+      {
+        "title_tr": "Görüş dili",
+        "body_md": "- Görüş: *In my view, / I would argue that / It seems to me that*\n- Güç: *clearly, strongly* — Ölçü: *arguably, in many cases*\n- Katılma: *I agree with* (**I am agree** yanlış)\n- Karşı: *This argument is not convincing because…*\n\n*I think* her cümlede tekrarlanmaz; görüş zaten senin yazından anlaşılır."
+      },
+      {
+        "title_tr": "Sonuç ve kontrol",
+        "body_md": "Sonuç: tutum (yeni sözcüklerle) + iki gerekçe + kısa öneri.\n\n**Kontrol**\n- Sorunun tamamına cevap verdim mi?\n- Girişten sonuca kadar aynı tarafta mıyım?\n- Her gerekçenin örneği var mı?\n- *I am agree, according to me* gibi hatalar var mı?\n- 250 kelimeyi geçtim mi?"
+      }
+    ],
+    "vocab": [
+      {
+        "term": "agree with",
+        "meaning_tr": "katılmak",
+        "example": "I agree with this statement."
+      },
+      {
+        "term": "oppose",
+        "meaning_tr": "karşı çıkmak",
+        "example": "Many parents oppose the change."
+      },
+      {
+        "term": "argue that",
+        "meaning_tr": "savunmak",
+        "example": "Some argue that exams are fair."
+      },
+      {
+        "term": "in my view",
+        "meaning_tr": "bence",
+        "example": "In my view, the rule is too strict."
+      },
+      {
+        "term": "convincing",
+        "meaning_tr": "ikna edici",
+        "example": "The second reason is more convincing."
+      },
+      {
+        "term": "opponent",
+        "meaning_tr": "karşı görüşteki kişi",
+        "example": "Opponents claim it is expensive."
+      },
+      {
+        "term": "admittedly",
+        "meaning_tr": "kabul etmek gerekir",
+        "example": "Admittedly, it takes time."
+      },
+      {
+        "term": "however",
+        "meaning_tr": "ancak",
+        "example": "However, the benefit is greater."
+      },
+      {
+        "term": "compulsory",
+        "meaning_tr": "zorunlu",
+        "example": "Attendance is compulsory."
+      },
+      {
+        "term": "voluntary",
+        "meaning_tr": "gönüllü",
+        "example": "Voluntary work builds skills."
+      },
+      {
+        "term": "beneficial",
+        "meaning_tr": "faydalı",
+        "example": "Reading is beneficial for all ages."
+      },
+      {
+        "term": "unfair",
+        "meaning_tr": "adaletsiz",
+        "example": "It would be unfair to poorer pupils."
+      },
+      {
+        "term": "encourage",
+        "meaning_tr": "teşvik etmek",
+        "example": "Rewards encourage effort."
+      },
+      {
+        "term": "restrict",
+        "meaning_tr": "kısıtlamak",
+        "example": "The rule restricts choice."
+      },
+      {
+        "term": "responsibility",
+        "meaning_tr": "sorumluluk",
+        "example": "Students should take responsibility."
+      },
+      {
+        "term": "to a certain extent",
+        "meaning_tr": "bir ölçüde",
+        "example": "I agree to a certain extent."
+      }
+    ],
     "example": {
-      "intro_tr": "Thesis ve bir gerekçe:",
+      "intro_tr": "Tutum → gerekçe → itiraz:",
       "segments": [
         {
           "category": "opening",
-          "label_tr": "Thesis",
-          "text": "I believe that universities should offer evening classes."
+          "label_tr": "Tutum",
+          "text": "I disagree that attendance at university lectures should be compulsory."
         },
         {
           "category": "transition",
-          "label_tr": "Neden",
-          "text": "The main reason is that many students work during the day."
+          "label_tr": "Gerekçe",
+          "text": "Adults learn in different ways and should be free to choose."
+        },
+        {
+          "category": "counter",
+          "label_tr": "İtiraz",
+          "text": "Admittedly, some students may skip classes and fall behind."
         },
         {
           "category": "recommend",
-          "label_tr": "Örnek",
-          "text": "A student with a morning job could still attend an evening seminar."
+          "label_tr": "Cevap",
+          "text": "However, regular short tasks can solve this without forcing anyone to attend."
         }
       ]
     },
+    "models": [
+      {
+        "title_tr": "Model essay: Zorunlu devam",
+        "prompt_en": "University students should be required to attend all lectures. To what extent do you agree?",
+        "comment_tr": "Tutum girişte belli; itiraz ayrı paragrafta karşılanmış; sonuç yeni fikir eklemiyor.",
+        "segments": [
+          {
+            "category": "opening",
+            "label_tr": "Giriş",
+            "text": "Many universities record attendance as carefully as schools do. Supporters believe that this keeps students on the right path. While I understand this aim, I disagree that every lecture should be compulsory, because adults learn in different ways and because presence alone does not guarantee learning."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Gelişme 1",
+            "text": "First, university students are adults who need to manage their own time. Some understand a topic better by reading it slowly, while others learn most from discussion. A student who works in the evenings, for example, may gain more from studying a recorded lecture when she is rested than from sitting through a morning class half asleep. Choosing how to study is also a skill that graduates will need at work."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Gelişme 2",
+            "text": "Second, a full hall is not the same as an active one. Students who attend only to sign a list often spend the hour looking at their phones. They may distract those around them, and the lecturer receives no honest sign of which classes are useful. When attendance is free, teachers have a good reason to make lessons worth the journey, with questions, examples and group tasks."
+          },
+          {
+            "category": "counter",
+            "label_tr": "İtiraz",
+            "text": "It is often argued that without a rule, weaker students will disappear and fail. This risk is real, especially in the first year. However, it can be reduced through weekly tasks and early meetings with a tutor, which show who is struggling far better than a signature does."
+          },
+          {
+            "category": "conclusion",
+            "label_tr": "Sonuç",
+            "text": "In conclusion, compulsory attendance treats a complex problem too simply. Universities should invest in engaging lessons and regular support, and then let students decide how to use them."
+          }
+        ]
+      }
+    ],
     "mistake": {
-      "wrong": "There are good and bad sides and I don't know.",
-      "correct": "Although there are drawbacks, I support evening classes.",
-      "note_tr": "Görüş essay'inde tarafın belli olmalı."
+      "wrong": "I am agree with this idea.",
+      "correct": "I agree with this idea.",
+      "note_tr": "agree bir fiildir; \"am\" gelmez."
     },
+    "mistakes": [
+      {
+        "wrong": "According to me, exams are bad.",
+        "correct": "In my view, exams have serious limits.",
+        "note_tr": "\"According to me\" kullanılmaz."
+      },
+      {
+        "wrong": "There are two sides and both are right.",
+        "correct": "Although both sides have a point, I find the second stronger.",
+        "note_tr": "Tutum belli olmalı."
+      },
+      {
+        "wrong": "People who disagree are wrong and ignorant.",
+        "correct": "Opponents raise a fair concern about cost.",
+        "note_tr": "Karşı tarafa saygılı ol."
+      },
+      {
+        "wrong": "(Girişte katılıyor) In conclusion, it is a bad idea.",
+        "correct": "In conclusion, the plan deserves support.",
+        "note_tr": "Tutarlılık."
+      },
+      {
+        "wrong": "For example, everyone knows it.",
+        "correct": "For example, a student with a part-time job may need recorded lectures.",
+        "note_tr": "Somut örnek ver."
+      },
+      {
+        "wrong": "I think that I think this is good.",
+        "correct": "This measure would be beneficial.",
+        "note_tr": "Dolgu ifadelerden kaçın."
+      }
+    ],
     "exercises": [
       {
         "type": "choice",
-        "prompt_tr": "Hangisi opinion thesis'i?",
+        "prompt_tr": "\"To what extent do you agree?\" ne sorar?",
         "sentence": null,
         "options": [
-          "Some people like it.",
-          "I strongly believe homework should be shorter.",
-          "Homework is a task."
+          "Ne kadar katıldığını",
+          "Konunun tarihini",
+          "Yalnız karşı görüşü"
+        ],
+        "answer": 0,
+        "explain_tr": "Derece ve gerekçe ister."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Hangisi bir tutumdur?",
+        "sentence": null,
+        "options": [
+          "There are many views.",
+          "I partly agree, but the costs matter more.",
+          "This topic is popular."
         ],
         "answer": 1,
-        "explain_tr": "Açık taraf."
+        "explain_tr": "Taraf ve ağırlık belli."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Tutum seçerken en iyi ölçüt?",
+        "sentence": null,
+        "options": [
+          "Daha kolay örnekleyebildiğin",
+          "Daha kısa olan",
+          "Herkesin seçtiği"
+        ],
+        "answer": 0,
+        "explain_tr": "Geliştirilebilirlik."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "\"Exams are the only fair way…\" sorusunda kilit sözcük?",
+        "sentence": null,
+        "options": [
+          "exams",
+          "only",
+          "way"
+        ],
+        "answer": 1,
+        "explain_tr": "only tartışmayı belirler."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Doğru cümle?",
+        "sentence": null,
+        "options": [
+          "I am disagree.",
+          "I disagree.",
+          "I am not agree."
+        ],
+        "answer": 1,
+        "explain_tr": "disagree fiildir."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "İtiraz paragrafında sıra?",
+        "sentence": null,
+        "options": [
+          "Cevap, aktarma",
+          "Aktarma, hakkını verme, cevap",
+          "Yalnız aktarma"
+        ],
+        "answer": 1,
+        "explain_tr": "Üç hamle."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "En ikna edici destek?",
+        "sentence": null,
+        "options": [
+          "Everybody agrees.",
+          "A concrete case that shows the effect.",
+          "It is obviously true."
+        ],
+        "answer": 1,
+        "explain_tr": "Somutluk."
+      },
+      {
+        "type": "order",
+        "prompt_tr": "Paragrafı sırala.",
+        "items": [
+          "For example, a club member meets new people every week.",
+          "Joining clubs should be encouraged.",
+          "In short, clubs help newcomers settle in.",
+          "This is because they create regular contact."
+        ],
+        "answer": [
+          1,
+          3,
+          0,
+          2
+        ],
+        "explain_tr": "Point, Explain, Example, Link."
       },
       {
         "type": "fill",
         "prompt_tr": "Boşluğu doldur.",
-        "sentence": "From my point of ___, this is unfair.",
+        "sentence": "I agree ___ this statement to some extent.",
         "answers": [
-          "view"
+          "with"
         ],
-        "explain_tr": "From my point of view."
+        "explain_tr": "agree with"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "___, the plan would cost money, but it is worth it.",
+        "answers": [
+          "admittedly"
+        ],
+        "explain_tr": "Admittedly ile hak verirsin."
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "Opponents argue ___ the rule limits freedom.",
+        "answers": [
+          "that"
+        ],
+        "explain_tr": "argue that"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "Students should take ___ for their own learning.",
+        "answers": [
+          "responsibility"
+        ],
+        "explain_tr": "take responsibility"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "Attendance should be voluntary rather than ___.",
+        "answers": [
+          "compulsory"
+        ],
+        "explain_tr": "Zıt anlamlısı."
       },
       {
         "type": "rewrite",
-        "prompt_tr": "Tarafını netleştir.",
-        "sentence": "Uniforms can be good or bad.",
-        "sample_answer": "I believe school uniforms do more good than harm.",
-        "explain_tr": "Tek taraf."
+        "prompt_tr": "Görüşü akademik yap.",
+        "sentence": "I think homework is really really bad.",
+        "sample_answer": "In my view, excessive homework can do more harm than good.",
+        "explain_tr": "Ölçülü ve resmi."
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "İtirazı adil yaz.",
+        "sentence": "Silly people say uniforms kill creativity.",
+        "sample_answer": "Some people are concerned that uniforms may limit self-expression.",
+        "explain_tr": "Saygılı aktarım."
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Cevap cümlesi ekle.",
+        "sentence": "It is true that recorded lessons reduce contact. ___",
+        "sample_answer": "However, this can be balanced by weekly small-group meetings.",
+        "explain_tr": "However + çözüm."
       }
     ]
   },
   "writing_task": {
-    "prompt_en": "Do you agree that first-year students should live on campus?",
-    "instructions_tr": "Tarafını seç; iki neden, iki örnek.",
+    "prompt_en": "Write an opinion essay (250–300 words): \"Mobile phones should be banned in all classrooms. To what extent do you agree?\"",
+    "instructions_tr": "5 dk plan, 30 dk yazı, 5 dk kontrol. İtiraz paragrafı eklemeyi dene.",
     "min_words": 250,
-    "template_slug": "ielts-opinion"
+    "template_slug": "ielts-opinion",
+    "checklist_tr": [
+      "Tutum girişte açık",
+      "İki farklı türde gerekçe",
+      "Her gerekçenin örneği var",
+      "İtiraz adil aktarılıp cevaplandı",
+      "Sonuç aynı tarafta",
+      "I am agree / according to me yok",
+      "250–300 kelime"
+    ],
+    "extra_prompts_en": [
+      "Public libraries are no longer necessary. Do you agree?",
+      "Children should start school at the age of seven. Discuss your opinion.",
+      "Advertising aimed at children should be illegal. To what extent do you agree?",
+      "Exams are the fairest way to measure ability. Do you agree?"
+    ]
   }
 }

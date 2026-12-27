@@ -2,75 +2,408 @@
   "track": "exam",
   "slug": "prep-cause-effect",
   "title_tr": "Neden-sonuç essay'i",
-  "summary_tr": "Nedenlere ya da sonuçlara odaklan.",
+  "summary_tr": "Neden–sonuç essay'i: odak seçme, zincir kurma, mantık tuzakları, neden-sonuç dili; tam model essay ve 16 alıştırma.",
   "level": "b2",
   "exam_relevance": [],
   "sort_order": 27,
   "steps": {
     "rule": {
-      "title_tr": "Zinciri kur",
-      "body_md": "Önce soruyu oku: **neden** mi, **sonuç** mu, ikisi mi?\n\n- Neden: *because of, due to, stem from, lead to*\n- Sonuç: *as a result, consequently, therefore*\n\n**Dikkat:** *because of* + isim, *because* + cümle.\nSırayla olan iki şey her zaman neden-sonuç değildir."
+      "title_tr": "Neden–sonuç essay'i nedir?",
+      "body_md": "Bir olayın **neden** olduğunu (causes) ya da **neye yol açtığını** (effects) açıklar.\n\nTipik sorular:\n- *What are the causes of…?*\n- *What effects does… have?*\n- *Why is this happening? What are the results?*\n\nAmaç taraf tutmak değil, **ilişkiyi açıklamak**tır."
     },
+    "sections": [
+      {
+        "title_tr": "Odak seç: neden mi, sonuç mu?",
+        "body_md": "Üç düzen vardır:\n- **Cause essay:** bir sonuç, birkaç neden\n- **Effect essay:** bir neden, birkaç sonuç\n- **Karma:** bir gelişme paragrafı nedenler, biri sonuçlar (soru ikisini de istiyorsa)\n\nSoru yalnız neden istiyorsa sonuçlara paragraf ayırma."
+      },
+      {
+        "title_tr": "Nedenleri bulmak",
+        "body_md": "Kendine art arda **Why?** sor:\n\n*Students are tired.* → Why? *They sleep late.* → Why? *They use phones in bed.* → Why? *Apps are designed to keep them scrolling.*\n\nTürler:\n- **Doğrudan neden** (yakın) ve **kök neden** (uzak)\n- Bireysel · toplumsal · ekonomik · teknolojik\n\nİki paragraf için **farklı türden** iki neden seç."
+      },
+      {
+        "title_tr": "Zincirleme açıklama",
+        "body_md": "En değerli paragraf zinciri gösterir:\n\n*Rents rise → students live far away → journeys take longer → they miss early classes → grades fall.*\n\nHer halkayı yaz; atlarsan okuyucu bağı göremez. Bağlayıcılar: *which means that, as a result, this in turn, consequently*."
+      },
+      {
+        "title_tr": "Neden–sonuç dili",
+        "body_md": "**Neden:** *because + cümle · because of / due to / owing to + isim*\n\n**Sonuç:** *as a result, therefore, consequently* (yeni cümlenin başında) · *so* (virgülden sonra)\n\n**Fiiller**\n- neden → sonuç: *cause, lead to, result in, contribute to, trigger*\n- sonuç → neden: *result from, stem from, arise from*\n\n**lead to** + isim/-ing: *leads to losing sleep* (*leads to lose* yanlış)."
+      },
+      {
+        "title_tr": "Ölçülü olmak ve mantık tuzakları",
+        "body_md": "- **Tek neden tuzağı:** *Phones are the reason for low grades.* → *one of the reasons*\n- **Sıra neden kanıtlamaz:** B, A'dan sonra olduysa A'nın neden olduğu kanıtlanmaz.\n- **Birlikte görülme neden değildir:** İki şey birlikte artabilir.\n\nGüvenli dil: *may, can, is likely to, tends to, contributes to*."
+      },
+      {
+        "title_tr": "Plan ve paragraf yapısı",
+        "body_md": "- Giriş: olgu + daraltma + thesis (*This is mainly due to A and B.*)\n- Gelişme 1: Neden A → mekanizma → örnek → sonuç\n- Gelişme 2: Neden B → mekanizma → örnek → sonuç\n- Sonuç: özet + neden önemli olduğu\n\nThesis nedenleri **adıyla** söylesin; *There are many reasons* yetmez."
+      },
+      {
+        "title_tr": "Kontrol listesi",
+        "body_md": "- Soru neden mi sonuç mu istiyor, ona uydum mu?\n- Her nedenin **nasıl** işlediğini açıkladım mı?\n- *because of* + isim, *because* + cümle mi?\n- Kesin hükümleri yumuşattım mı?\n- Sonuçta yeni neden eklemedim mi?"
+      }
+    ],
+    "vocab": [
+      {
+        "term": "cause",
+        "meaning_tr": "neden / yol açmak",
+        "example": "Stress can cause headaches."
+      },
+      {
+        "term": "effect",
+        "meaning_tr": "etki",
+        "example": "The effect on sleep is clear."
+      },
+      {
+        "term": "lead to",
+        "meaning_tr": "-e yol açmak",
+        "example": "Low pay leads to high staff turnover."
+      },
+      {
+        "term": "result in",
+        "meaning_tr": "ile sonuçlanmak",
+        "example": "Poor planning results in delays."
+      },
+      {
+        "term": "result from",
+        "meaning_tr": "-den kaynaklanmak",
+        "example": "Many errors result from haste."
+      },
+      {
+        "term": "due to",
+        "meaning_tr": "yüzünden",
+        "example": "Classes were cancelled due to snow."
+      },
+      {
+        "term": "owing to",
+        "meaning_tr": "nedeniyle",
+        "example": "Owing to high rents, students live far away."
+      },
+      {
+        "term": "consequently",
+        "meaning_tr": "dolayısıyla",
+        "example": "Consequently, they arrive tired."
+      },
+      {
+        "term": "trigger",
+        "meaning_tr": "tetiklemek",
+        "example": "A small change can trigger complaints."
+      },
+      {
+        "term": "factor",
+        "meaning_tr": "etken",
+        "example": "Cost is a key factor."
+      },
+      {
+        "term": "root cause",
+        "meaning_tr": "kök neden",
+        "example": "We should find the root cause."
+      },
+      {
+        "term": "contribute to",
+        "meaning_tr": "katkıda bulunmak",
+        "example": "Noise contributes to poor focus."
+      },
+      {
+        "term": "be linked to",
+        "meaning_tr": "ile ilişkili olmak",
+        "example": "Lack of sleep is linked to low mood."
+      },
+      {
+        "term": "decline",
+        "meaning_tr": "düşüş",
+        "example": "There is a decline in reading."
+      },
+      {
+        "term": "rise",
+        "meaning_tr": "artış",
+        "example": "A rise in prices followed."
+      },
+      {
+        "term": "impact on",
+        "meaning_tr": "üzerindeki etki",
+        "example": "The impact on families is large."
+      }
+    ],
     "example": {
-      "intro_tr": "Neden ve sonuç:",
+      "intro_tr": "Zincir:",
       "segments": [
         {
           "category": "opening",
-          "label_tr": "Konu",
-          "text": "Many students sleep too little."
+          "label_tr": "Neden",
+          "text": "Many students use their phones late at night."
         },
         {
           "category": "transition",
-          "label_tr": "Neden",
-          "text": "One cause is late-night screen use."
+          "label_tr": "Halka 1",
+          "text": "As a result, they fall asleep much later than they plan to."
+        },
+        {
+          "category": "transition",
+          "label_tr": "Halka 2",
+          "text": "This, in turn, makes it harder to concentrate in morning classes."
         },
         {
           "category": "conclusion",
           "label_tr": "Sonuç",
-          "text": "Consequently, they struggle to focus in morning classes."
+          "text": "Poor sleep can therefore contribute to weaker results."
         }
       ]
     },
+    "models": [
+      {
+        "title_tr": "Model essay: Kahvaltıyı atlamak",
+        "prompt_en": "Many university students skip breakfast. What are the causes and effects of this habit?",
+        "comment_tr": "Soru ikisini de istiyor: bir paragraf nedenler, biri sonuçlar.",
+        "segments": [
+          {
+            "category": "opening",
+            "label_tr": "Giriş",
+            "text": "An empty stomach is a familiar companion in early lectures. A large number of students leave home without eating anything, and many see this as perfectly normal. This habit mainly results from poor time management and limited money, and it can affect both concentration and long-term health."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Nedenler",
+            "text": "The most immediate cause is lack of time. Students who go to bed late usually sleep until the last possible minute, so preparing food seems impossible. Living arrangements add to the problem. In a shared flat, for instance, the kitchen may be crowded or untidy, which makes a quick meal even less attractive. Money also plays a role. Those on a small budget often save it for lunch and regard breakfast as the easiest meal to give up."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Sonuçlar",
+            "text": "The effects appear within hours. Without food, many people find it difficult to follow a long explanation, and they may feel irritable or weak before the lesson ends. Consequently, they reach for sweet snacks, which give a short burst of energy followed by another drop. Over months, this pattern can lead to irregular eating in general, and such a routine is linked to weight problems and constant tiredness. None of these effects appears overnight, which is perhaps why so many students ignore them until they begin to affect their marks."
+          },
+          {
+            "category": "conclusion",
+            "label_tr": "Sonuç",
+            "text": "To sum up, students skip breakfast largely because they are short of time and money, and the price is paid in attention and health. Cheap food in campus canteens before the first class would be a practical way to break this cycle."
+          }
+        ]
+      }
+    ],
     "mistake": {
-      "wrong": "Because of the traffic is heavy, I am late.",
-      "correct": "Because the traffic is heavy, I am late.",
-      "note_tr": "because of sonrasına isim gelir."
+      "wrong": "The traffic is bad because of there are many cars.",
+      "correct": "The traffic is bad because there are many cars.",
+      "note_tr": "because + cümle; because of + isim."
     },
+    "mistakes": [
+      {
+        "wrong": "This leads to lose sleep.",
+        "correct": "This leads to losing sleep.",
+        "note_tr": "lead to + -ing / isim."
+      },
+      {
+        "wrong": "The problem results in poor planning. (neden kastediliyor)",
+        "correct": "The problem results from poor planning.",
+        "note_tr": "result from = -den kaynaklanır."
+      },
+      {
+        "wrong": "Video games are the only cause of failure.",
+        "correct": "Video games may be one cause of poor results.",
+        "note_tr": "Tek neden tuzağı."
+      },
+      {
+        "wrong": "It was raining therefore the streets were wet.",
+        "correct": "It was raining; therefore, the streets were wet.",
+        "note_tr": "Noktalama."
+      },
+      {
+        "wrong": "The affect of noise is serious.",
+        "correct": "The effect of noise is serious.",
+        "note_tr": "effect isim, affect fiil."
+      },
+      {
+        "wrong": "There are many reasons. First reason is money.",
+        "correct": "There are many reasons. The first reason is money.",
+        "note_tr": "Artikel."
+      }
+    ],
     "exercises": [
       {
-        "type": "fill",
-        "prompt_tr": "Boşluğu doldur.",
-        "sentence": "The match was cancelled due ___ the rain.",
-        "answers": [
-          "to"
+        "type": "choice",
+        "prompt_tr": "\"Why are fewer people reading newspapers?\" hangi tür?",
+        "sentence": null,
+        "options": [
+          "Cause",
+          "Effect",
+          "Opinion"
         ],
-        "explain_tr": "due to + isim."
+        "answer": 0,
+        "explain_tr": "Neden soruluyor."
       },
       {
         "type": "choice",
-        "prompt_tr": "Sonuç bildiren?",
+        "prompt_tr": "Doğru yapı?",
         "sentence": null,
         "options": [
-          "consequently",
-          "although",
-          "whereas"
+          "because of prices rise",
+          "because prices rise",
+          "because of prices are rising"
+        ],
+        "answer": 1,
+        "explain_tr": "because + cümle."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "\"result from\" ne gösterir?",
+        "sentence": null,
+        "options": [
+          "Sonucu",
+          "Kaynağı (nedeni)",
+          "Zamanı"
+        ],
+        "answer": 1,
+        "explain_tr": "A results from B: B neden."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "En ölçülü cümle?",
+        "sentence": null,
+        "options": [
+          "Social media causes loneliness.",
+          "Social media may contribute to loneliness in some users.",
+          "Social media is loneliness."
+        ],
+        "answer": 1,
+        "explain_tr": "may + contribute + some."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Mantık hatası olan?",
+        "sentence": null,
+        "options": [
+          "I wore red and passed, so red caused my success.",
+          "Lack of revision can lower marks.",
+          "Heavy rain can cause floods."
         ],
         "answer": 0,
-        "explain_tr": "consequently = bunun sonucunda."
+        "explain_tr": "Sıra neden kanıtlamaz."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "En iyi thesis?",
+        "sentence": null,
+        "options": [
+          "There are many reasons for stress.",
+          "Exam stress stems mainly from last-minute study and high expectations.",
+          "Stress is bad."
+        ],
+        "answer": 1,
+        "explain_tr": "Nedenleri adıyla söylüyor."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Kök neden ne demek?",
+        "sentence": null,
+        "options": [
+          "Zincirin en sonundaki sonuç",
+          "Diğerlerini doğuran temel neden",
+          "Bir örnek"
+        ],
+        "answer": 1,
+        "explain_tr": "root cause."
+      },
+      {
+        "type": "order",
+        "prompt_tr": "Zinciri sırala.",
+        "items": [
+          "so they leave the area,",
+          "The factory closes,",
+          "and local shops lose customers.",
+          "many workers lose their jobs,"
+        ],
+        "answer": [
+          1,
+          3,
+          0,
+          2
+        ],
+        "explain_tr": "Neden → sonuç zinciri."
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "The match was cancelled due ___ heavy rain.",
+        "answers": [
+          "to"
+        ],
+        "explain_tr": "due to"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "Smoking can lead ___ serious illness.",
+        "answers": [
+          "to"
+        ],
+        "explain_tr": "lead to"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "Many accidents result ___ driver tiredness.",
+        "answers": [
+          "from"
+        ],
+        "explain_tr": "result from"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "The new law had a positive impact ___ air quality.",
+        "answers": [
+          "on"
+        ],
+        "explain_tr": "impact on"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "Prices rose; ___, people bought less.",
+        "answers": [
+          "consequently",
+          "therefore"
+        ],
+        "explain_tr": "Sonuç bağlacı."
       },
       {
         "type": "rewrite",
-        "prompt_tr": "lead to ile yaz.",
-        "sentence": "Students sleep little, so they make mistakes.",
-        "sample_answer": "A lack of sleep leads to mistakes.",
-        "explain_tr": "lead to + isim."
+        "prompt_tr": "\"because of\" ile yeniden yaz.",
+        "sentence": "Flights were delayed because it was foggy.",
+        "sample_answer": "Flights were delayed because of the fog.",
+        "explain_tr": "Cümle → isim."
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Ölçülü yap.",
+        "sentence": "Fast food makes everyone ill.",
+        "sample_answer": "A diet high in fast food can increase the risk of health problems.",
+        "explain_tr": "Kesinlik azaltıldı."
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Zinciri iki cümlede yaz.",
+        "sentence": "no sleep → no focus → mistakes",
+        "sample_answer": "Lack of sleep can reduce concentration. As a result, a driver or student is more likely to make mistakes.",
+        "explain_tr": "As a result."
       }
     ]
   },
   "writing_task": {
-    "prompt_en": "Why do many students find it hard to manage time? What are the effects?",
-    "instructions_tr": "İki neden, iki sonuç.",
+    "prompt_en": "Write a cause-and-effect essay (250–300 words): \"Fewer young people read books for pleasure. What are the causes of this, and what effects might it have?\"",
+    "instructions_tr": "Bir gelişme paragrafı neden, biri sonuç olsun. En az bir zincir kur.",
     "min_words": 250,
-    "template_slug": "prep-cause-effect"
+    "template_slug": "prep-cause-effect",
+    "checklist_tr": [
+      "Thesis nedenleri adıyla söylüyor",
+      "Her neden için mekanizma açık",
+      "En az bir zincir var",
+      "because / because of doğru",
+      "Kesin hüküm yok",
+      "Sonuçta yeni neden yok",
+      "250–300 kelime"
+    ],
+    "extra_prompts_en": [
+      "Why do many people move from villages to cities?",
+      "What effects has online shopping had on high streets?",
+      "Why do students leave assignments to the last minute?",
+      "What are the effects of too much screen time on children?"
+    ]
   }
 }

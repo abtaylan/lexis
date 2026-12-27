@@ -2,78 +2,427 @@
   "track": "exam",
   "slug": "prep-topic-sentence",
   "title_tr": "Konu cümlesi (topic sentence)",
-  "summary_tr": "Paragrafın yönünü tek cümleyle belirle.",
+  "summary_tr": "Topic sentence: konu ve yönlendirici fikir, daraltma, yerleşim, sık hatalar; model paragraflar ve 16 alıştırma.",
   "level": "a2",
   "exam_relevance": [],
   "sort_order": 19,
   "steps": {
     "rule": {
-      "title_tr": "Konu + ana fikir",
-      "body_md": "Konu cümlesi iki şey söyler:\n\n- **Konu:** neden bahsediyorsun?\n- **Ana fikir (controlling idea):** onun hakkında ne diyorsun?\n\n*Living in a dormitory* (konu) *teaches students to manage money* (ana fikir).\n\nÇok genel (*Dormitories are important*) ya da salt bilgi (*There are dormitories in Ankara*) olmasın."
+      "title_tr": "Topic sentence nedir?",
+      "body_md": "Paragrafın **ne hakkında olduğunu ve ne söylediğini** bildiren cümledir. Akademik yazıda genellikle **ilk cümle**dir.\n\nİki parçası vardır:\n- **Topic:** konu (*Learning a language*)\n- **Controlling idea:** o konu hakkında söylediğin şey (*improves memory*)"
     },
+    "sections": [
+      {
+        "title_tr": "Controlling idea paragrafı yönetir",
+        "body_md": "Living in a dormitory **teaches students to share**.\n\nBu cümleden sonra gelen her şey **paylaşmayı** anlatmalı. Yurt yemeklerinin fiyatı konu dışıdır.\n\n**Sınama:** Controlling idea'yı daire içine al; her destek cümlesine \"bu onu gösteriyor mu?\" diye sor."
+      },
+      {
+        "title_tr": "Ne çok geniş ne çok dar",
+        "body_md": "- Çok geniş: *Sport is important.* (tek paragrafa sığmaz)\n- Çok dar: *The match starts at five.* (söylenecek bir şey kalmaz)\n- Uygun: *Team sports help shy students make friends.*\n\nDaraltma soruları: **hangi** spor, **kime**, **nasıl** yarar?"
+      },
+      {
+        "title_tr": "Gerçek cümlesi ile fikir cümlesi",
+        "body_md": "Tartışılmaz bir gerçek geliştirilemez: *Istanbul is a city in Türkiye.*\n\nGeliştirilebilir: *Istanbul is a tiring city for daily commuters.*\n\nİyi topic sentence \"Neden?\" ya da \"Nasıl?\" sorusunu davet eder."
+      },
+      {
+        "title_tr": "Duyuru tuzağı",
+        "body_md": "✗ *I am going to write about my hobby.*\n✗ *This paragraph is about pollution.*\n\n✓ *Cooking has taught me patience.*\n✓ *Plastic pollution harms sea animals in two ways.*\n\nOkuyucuya ne yapacağını değil, **ne düşündüğünü** söyle."
+      },
+      {
+        "title_tr": "Kalıplar",
+        "body_md": "- *There are two main reasons why…*\n- *One of the biggest advantages of… is…*\n- *…can affect… in several ways.*\n- *For many students, … is more than …*\n- *Although …, …* (karşıtlık paragrafı)\n\nSayı verdiysen (*two reasons*) paragrafta **tam o kadar** olmalı."
+      },
+      {
+        "title_tr": "Yerleşim ve ima edilen fikir",
+        "body_md": "- **Başta:** en güvenli; sınavda bunu kullan.\n- **Ortada/sonda:** merak uyandırır ama kaybolması kolaydır.\n\nEdebi metinlerde topic sentence ima edilebilir; akademik paragrafta **açık** yazılır."
+      },
+      {
+        "title_tr": "Topic sentence yazma adımları",
+        "body_md": "1. Konuyu yaz: *online shopping*\n2. Beş gözlem üret.\n3. Ortak noktayı bul: *it saves time but increases spending*\n4. Birini seç: *Online shopping can lead people to spend more than they planned.*\n5. Test: iddia mı, tek fikir mi, örneklenebilir mi?"
+      }
+    ],
+    "vocab": [
+      {
+        "term": "topic sentence",
+        "meaning_tr": "konu cümlesi",
+        "example": "Start with a topic sentence."
+      },
+      {
+        "term": "controlling idea",
+        "meaning_tr": "yönlendirici fikir",
+        "example": "The controlling idea limits the paragraph."
+      },
+      {
+        "term": "narrow",
+        "meaning_tr": "dar; daraltmak",
+        "example": "Narrow the topic."
+      },
+      {
+        "term": "broad",
+        "meaning_tr": "geniş",
+        "example": "The topic is too broad."
+      },
+      {
+        "term": "claim",
+        "meaning_tr": "iddia",
+        "example": "Make a clear claim."
+      },
+      {
+        "term": "advantage",
+        "meaning_tr": "avantaj",
+        "example": "One advantage is speed."
+      },
+      {
+        "term": "reason",
+        "meaning_tr": "neden",
+        "example": "There are two reasons."
+      },
+      {
+        "term": "affect",
+        "meaning_tr": "etkilemek",
+        "example": "Noise can affect memory."
+      },
+      {
+        "term": "improve",
+        "meaning_tr": "geliştirmek",
+        "example": "Practice improves fluency."
+      },
+      {
+        "term": "benefit from",
+        "meaning_tr": "-den yararlanmak",
+        "example": "Children benefit from play."
+      },
+      {
+        "term": "in several ways",
+        "meaning_tr": "çeşitli yollarla",
+        "example": "It helps in several ways."
+      },
+      {
+        "term": "more than",
+        "meaning_tr": "-den fazlası",
+        "example": "It is more than a hobby."
+      },
+      {
+        "term": "valuable",
+        "meaning_tr": "değerli",
+        "example": "Volunteering is a valuable experience."
+      },
+      {
+        "term": "challenge",
+        "meaning_tr": "zorluk",
+        "example": "Living alone is a challenge."
+      },
+      {
+        "term": "confidence",
+        "meaning_tr": "özgüven",
+        "example": "Speaking builds confidence."
+      },
+      {
+        "term": "independent",
+        "meaning_tr": "bağımsız",
+        "example": "Students become independent."
+      }
+    ],
     "example": {
-      "intro_tr": "Zayıftan güçlüye:",
+      "intro_tr": "Konudan cümleye:",
       "segments": [
         {
           "category": "counter",
-          "label_tr": "Çok genel",
-          "text": "Sports are good."
+          "label_tr": "Yalnız konu",
+          "text": "Volunteering"
         },
         {
           "category": "transition",
-          "label_tr": "Daha iyi",
-          "text": "Team sports are good for students."
+          "label_tr": "Daha dar",
+          "text": "Volunteering at an animal shelter"
         },
         {
-          "category": "opening",
-          "label_tr": "Güçlü",
-          "text": "Team sports teach students to cooperate under pressure."
+          "category": "transition",
+          "label_tr": "Fikir ekle",
+          "text": "teaches young people responsibility"
+        },
+        {
+          "category": "conclusion",
+          "label_tr": "Topic sentence",
+          "text": "Volunteering at an animal shelter teaches young people responsibility."
         }
       ]
     },
+    "models": [
+      {
+        "title_tr": "Model paragraf 1",
+        "prompt_en": "A skill I am glad I learned",
+        "comment_tr": "İlk cümle paragrafın sınırını çiziyor; her cümle \"bağımsızlık\" fikrine bağlı.",
+        "segments": [
+          {
+            "category": "opening",
+            "label_tr": "Topic",
+            "text": "Learning to cook has made me far more independent.",
+            "note_tr": "Konu: cooking. Fikir: independent."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Destek",
+            "text": "Before university, I depended on my mother for every meal. Now I can plan a week of dinners, buy what I need and keep to a small budget. When a friend visits, I no longer have to order food. I have also discovered that simple meals do not take as long as I feared. While the rice is cooking, I can wash the dishes or look over my notes. My parents were surprised when I prepared dinner for them during the holiday."
+          },
+          {
+            "category": "conclusion",
+            "label_tr": "Kapanış",
+            "text": "A few simple recipes have given me control over my own daily life."
+          }
+        ]
+      },
+      {
+        "title_tr": "Model paragraf 2",
+        "prompt_en": "Public libraries",
+        "comment_tr": "\"two reasons\" sözü tutuluyor.",
+        "segments": [
+          {
+            "category": "opening",
+            "label_tr": "Topic",
+            "text": "Public libraries are still useful to students for two reasons."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Neden 1",
+            "text": "First, they offer quiet desks to those who cannot study at home."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Neden 2",
+            "text": "Second, they lend expensive books that many cannot afford to buy. Third-year students, for instance, often share a single medical textbook by borrowing it in turn. The staff also show newcomers how to search for reliable sources."
+          },
+          {
+            "category": "conclusion",
+            "label_tr": "Kapanış",
+            "text": "Both services help students with limited means to keep up."
+          }
+        ]
+      }
+    ],
     "mistake": {
-      "wrong": "In this paragraph, I will talk about my city.",
-      "correct": "My city is an easy place for students to live.",
-      "note_tr": "Ne yapacağını duyurma; fikrini söyle."
+      "wrong": "I will talk about my school.",
+      "correct": "My school encourages students to think for themselves.",
+      "note_tr": "Duyuru değil fikir."
     },
+    "mistakes": [
+      {
+        "wrong": "Water is a liquid.",
+        "correct": "Saving water at home is easier than most people think.",
+        "note_tr": "Gerçek yerine iddia."
+      },
+      {
+        "wrong": "Technology.",
+        "correct": "Technology has changed the way students take notes.",
+        "note_tr": "Tam cümle."
+      },
+      {
+        "wrong": "Sport is good and food is important.",
+        "correct": "Regular sport helps students sleep better.",
+        "note_tr": "Tek fikir."
+      },
+      {
+        "wrong": "There are two reasons. (üç neden yazılıyor)",
+        "correct": "There are three reasons.",
+        "note_tr": "Sayı tutmalı."
+      },
+      {
+        "wrong": "Social media is very very important in the world.",
+        "correct": "Social media can make it hard for teenagers to concentrate.",
+        "note_tr": "Daralt."
+      },
+      {
+        "wrong": "My city has a park.",
+        "correct": "The park in my city brings different generations together.",
+        "note_tr": "Geliştirilebilir olsun."
+      }
+    ],
     "exercises": [
       {
         "type": "choice",
-        "prompt_tr": "En iyi konu cümlesi?",
+        "prompt_tr": "En iyi topic sentence?",
         "sentence": null,
         "options": [
-          "Phones exist.",
-          "Phones can weaken students' concentration.",
-          "I will write about phones."
+          "Dogs are animals.",
+          "Keeping a dog can improve an old person's daily life.",
+          "I will write about dogs."
         ],
         "answer": 1,
-        "explain_tr": "Konu + tartışılabilir fikir."
+        "explain_tr": "Konu + geliştirilebilir fikir."
       },
       {
         "type": "choice",
-        "prompt_tr": "*Cooking at home saves students money.* Ana fikir hangisi?",
+        "prompt_tr": "\"Online classes require strong self-discipline.\" controlling idea?",
         "sentence": null,
         "options": [
-          "cooking",
-          "saves money",
-          "students"
+          "online classes",
+          "require strong self-discipline",
+          "classes"
         ],
         "answer": 1,
-        "explain_tr": "Konu cooking at home, fikir saves money."
+        "explain_tr": "Söylenen şey."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Çok geniş olan?",
+        "sentence": null,
+        "options": [
+          "Education is important.",
+          "Peer tutoring helps weak readers.",
+          "A short quiz can improve memory."
+        ],
+        "answer": 0,
+        "explain_tr": "Tek paragrafa sığmaz."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Çok dar olan?",
+        "sentence": null,
+        "options": [
+          "My class begins at 9.00.",
+          "Early classes are hard for many students.",
+          "Sleep affects learning."
+        ],
+        "answer": 0,
+        "explain_tr": "Geliştirilemez."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Topic sentence: \"Walking is a cheap way to stay healthy.\" Konu dışı cümle?",
+        "sentence": null,
+        "options": [
+          "It needs no equipment.",
+          "No membership fee is paid.",
+          "Some famous athletes swim."
+        ],
+        "answer": 2,
+        "explain_tr": "Yürüyüş ve ucuzlukla ilgisiz."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Sınavda topic sentence en güvenli nerede?",
+        "sentence": null,
+        "options": [
+          "Sonda",
+          "Başta",
+          "Yazılmaz"
+        ],
+        "answer": 1,
+        "explain_tr": "Açıklık."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "\"three benefits\" dediysen?",
+        "sentence": null,
+        "options": [
+          "Üç yarar anlatırsın",
+          "İki yeter",
+          "Sayı önemsiz"
+        ],
+        "answer": 0,
+        "explain_tr": "Söz tutulmalı."
+      },
+      {
+        "type": "order",
+        "prompt_tr": "Genelden özele sırala.",
+        "items": [
+          "Team sports help shy students make friends.",
+          "Sport",
+          "Team sports"
+        ],
+        "answer": [
+          1,
+          2,
+          0
+        ],
+        "explain_tr": "Daraltma."
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "Regular reading can ___ (geliştirmek) your vocabulary.",
+        "answers": [
+          "improve"
+        ],
+        "explain_tr": "improve"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "Children benefit ___ outdoor play.",
+        "answers": [
+          "from"
+        ],
+        "explain_tr": "benefit from"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "Noise can ___ (etkilemek) concentration.",
+        "answers": [
+          "affect"
+        ],
+        "explain_tr": "affect fiil."
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "There are two main ___ why I enjoy this course.",
+        "answers": [
+          "reasons"
+        ],
+        "explain_tr": "reasons"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "A topic that is too ___ cannot be covered in one paragraph.",
+        "answers": [
+          "broad"
+        ],
+        "explain_tr": "broad = geniş"
       },
       {
         "type": "rewrite",
-        "prompt_tr": "Ana fikir ekle.",
-        "sentence": "Online courses are popular.",
-        "sample_answer": "Online courses help working students study at flexible hours.",
-        "explain_tr": "Ne açıklanacağı belli."
+        "prompt_tr": "Duyuruyu fikre çevir.",
+        "sentence": "This paragraph is about my grandmother.",
+        "sample_answer": "My grandmother has taught me to stay calm in difficult moments.",
+        "explain_tr": "Fikir cümlesi."
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Daralt.",
+        "sentence": "Cars are a problem.",
+        "sample_answer": "Cars parked outside primary schools make the road dangerous for children.",
+        "explain_tr": "Hangi, kime, nasıl."
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Gerçeği iddiaya çevir.",
+        "sentence": "Many students have part-time jobs.",
+        "sample_answer": "A part-time job can teach students to manage their time.",
+        "explain_tr": "Geliştirilebilir."
       }
     ]
   },
   "writing_task": {
-    "prompt_en": "Write three topic sentences: about dormitories, exercise and social media.",
-    "instructions_tr": "Her birinde konu + ana fikir.",
-    "min_words": 30,
-    "template_slug": "prep-paragraph"
+    "prompt_en": "Write three topic sentences (dormitory life, social media, learning English). Then develop one of them into a paragraph of 100–130 words.",
+    "instructions_tr": "Her topic sentence için controlling idea'yı işaretle.",
+    "min_words": 100,
+    "template_slug": "prep-paragraph",
+    "checklist_tr": [
+      "Her cümlede konu + fikir",
+      "Duyuru yok",
+      "Ne çok geniş ne çok dar",
+      "Paragraftaki her cümle fikre bağlı",
+      "Verilen sayı tutuyor",
+      "100–130 kelime"
+    ],
+    "extra_prompts_en": [
+      "Topic sentences: public transport, exams, friendship",
+      "A habit that changed you",
+      "One advantage of small classes",
+      "Why a hobby matters"
+    ]
   }
 }

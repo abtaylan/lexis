@@ -2,70 +2,423 @@
   "track": "exam",
   "slug": "prep-concluding",
   "title_tr": "Paragrafı bitirme",
-  "summary_tr": "Yeni fikir açmadan toparla; tam paragraf yaz.",
+  "summary_tr": "Paragrafı bitirmek: özet, yeniden söyleme, sonuç, öneri, tahmin; kaçınılacaklar, modeller ve 16 alıştırma.",
   "level": "b1",
   "exam_relevance": [],
   "sort_order": 22,
   "steps": {
     "rule": {
-      "title_tr": "Sonuç cümlesi",
-      "body_md": "Sonuç cümlesi ana fikri **başka sözlerle** hatırlatır.\n\n- *In short, …* / *For these reasons, …* / *Clearly, …*\n- Öneri ya da tahmin ekleyebilirsin.\n- **Yeni neden ya da örnek açma.**\n\nTam paragraf: konu cümlesi + 2–3 destek + sonuç, yaklaşık 100–150 kelime."
+      "title_tr": "Concluding sentence ne yapar?",
+      "body_md": "Paragrafın **bittiğini** gösterir ve ana fikri okuyucunun aklında bırakır. Bir paragrafta genellikle **bir cümle**dir.\n\nEssay içindeki gelişme paragrafında bu cümle aynı zamanda **thesis'e bağlanır**."
     },
+    "sections": [
+      {
+        "title_tr": "Dört yol",
+        "body_md": "1. **Yeniden söyleme:** ana fikri yeni sözcüklerle\n2. **Özet:** ana noktaları bir cümlede\n3. **Sonuç/yorum:** *Bu neden önemli?*\n4. **Öneri ya da tahmin:** *…should… / …is likely to…*"
+      },
+      {
+        "title_tr": "Yeniden söyleme teknikleri",
+        "body_md": "Topic: *Keeping a pet teaches children responsibility.*\n\n- Eş anlamlı: *Caring for an animal helps a child become dependable.*\n- Sıra değiştirme: *A sense of duty often begins with a pet.*\n- Olumsuzdan: *Few toys can teach duty as well as a living animal.*"
+      },
+      {
+        "title_tr": "Kalıplar",
+        "body_md": "- *For these reasons, …*\n- *In short, …*\n- *Clearly, …*\n- *That is why …*\n- *As these examples show, …*\n\nTek paragraflık yazıda *In conclusion* kullanılabilir; essay'in ara paragraflarında **kullanma**, o sonuç paragrafına aittir."
+      },
+      {
+        "title_tr": "Yapılmaması gerekenler",
+        "body_md": "- Yeni fikir açmak\n- Topic sentence'ı kopyalamak\n- *That is all I want to say.*\n- Soru sorup bırakmak\n- Aşırı genelleme: *So everyone must do this.*\n- Özür: *I hope my paragraph is good.*"
+      },
+      {
+        "title_tr": "Gücü doğru ayarlamak",
+        "body_md": "Kanıtın kadar iddia et:\n\n- *This proves that all jobs are useful.* (fazla)\n- *This suggests that a suitable job can be useful.* (ölçülü)\n\n*suggest, show, may, can, is likely to*."
+      },
+      {
+        "title_tr": "\"So what?\" sınaması",
+        "body_md": "Son cümlene sor: **Peki ne olmuş?** Cevap yalnız \"aynısını söyledim\" ise bir adım ileri git:\n\n- *So sport is good.*\n- *A free hour of sport each week could therefore be one of the cheapest ways a university can support its students.*"
+      },
+      {
+        "title_tr": "Paragraf bütününü kontrol",
+        "body_md": "- Topic sentence ile son cümle **aynı yöne** mi bakıyor?\n- Aradaki her cümle ikisine bağlı mı?\n- Son cümleyi silsen paragraf eksik kalır mı? Kalmıyorsa güçlendir."
+      }
+    ],
+    "vocab": [
+      {
+        "term": "concluding sentence",
+        "meaning_tr": "bitiriş cümlesi",
+        "example": "Add a concluding sentence."
+      },
+      {
+        "term": "in short",
+        "meaning_tr": "kısacası",
+        "example": "In short, it pays off."
+      },
+      {
+        "term": "clearly",
+        "meaning_tr": "açıkça",
+        "example": "Clearly, the habit helps."
+      },
+      {
+        "term": "that is why",
+        "meaning_tr": "bu yüzden",
+        "example": "That is why I recommend it."
+      },
+      {
+        "term": "for these reasons",
+        "meaning_tr": "bu nedenlerle",
+        "example": "For these reasons, I enjoy it."
+      },
+      {
+        "term": "as these examples show",
+        "meaning_tr": "bu örneklerin gösterdiği gibi",
+        "example": "As these examples show, it matters."
+      },
+      {
+        "term": "suggest",
+        "meaning_tr": "düşündürmek; önermek",
+        "example": "This suggests a simple solution."
+      },
+      {
+        "term": "prove",
+        "meaning_tr": "kanıtlamak",
+        "example": "One case cannot prove it."
+      },
+      {
+        "term": "worth",
+        "meaning_tr": "değer",
+        "example": "It is worth trying."
+      },
+      {
+        "term": "recommend",
+        "meaning_tr": "tavsiye etmek",
+        "example": "I recommend this method."
+      },
+      {
+        "term": "likely",
+        "meaning_tr": "olası",
+        "example": "Habits are likely to last."
+      },
+      {
+        "term": "therefore",
+        "meaning_tr": "dolayısıyla",
+        "example": "Schools should therefore help."
+      },
+      {
+        "term": "simply",
+        "meaning_tr": "yalnızca, kısaca",
+        "example": "It is simply worth it."
+      },
+      {
+        "term": "lasting",
+        "meaning_tr": "kalıcı",
+        "example": "It has a lasting effect."
+      },
+      {
+        "term": "dependable",
+        "meaning_tr": "güvenilir",
+        "example": "She became more dependable."
+      },
+      {
+        "term": "duty",
+        "meaning_tr": "görev, sorumluluk",
+        "example": "Children learn a sense of duty."
+      }
+    ],
     "example": {
-      "intro_tr": "Konu ve kapanış yan yana:",
+      "intro_tr": "Dört yol, tek konu:",
       "segments": [
         {
-          "category": "opening",
-          "label_tr": "Konu cümlesi",
-          "text": "Keeping a vocabulary notebook helps learners remember words."
+          "category": "conclusion",
+          "label_tr": "Yeniden söyleme",
+          "text": "Caring for an animal helps a child become dependable."
         },
         {
           "category": "conclusion",
-          "label_tr": "Kapanış",
-          "text": "In short, a small notebook can turn new words into familiar ones."
+          "label_tr": "Özet",
+          "text": "Daily feeding, walking and cleaning all build a sense of duty."
+        },
+        {
+          "category": "recommend",
+          "label_tr": "Öneri",
+          "text": "Parents who can offer this experience may find it worthwhile."
+        },
+        {
+          "category": "recommend",
+          "label_tr": "Tahmin",
+          "text": "Habits learned in this way are likely to last."
         }
       ]
     },
+    "models": [
+      {
+        "title_tr": "Model paragraf 1: Öneriyle bitiş",
+        "prompt_en": "Should students keep a budget?",
+        "comment_tr": "Son cümle öneriyle bir adım ileri.",
+        "segments": [
+          {
+            "category": "opening",
+            "label_tr": "Topic",
+            "text": "A simple budget can save a student from a great deal of worry."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Destek",
+            "text": "Money sent at the beginning of the month often disappears by the third week. Writing down each payment shows where it goes. A student who sees that snacks cost as much as books can decide what to change. The student can then set a small weekly limit for extras and keep some money aside for emergencies. A notebook or a free phone app is enough for this. After two or three months, the figures show a clear pattern, and the last week of the month becomes much less stressful."
+          },
+          {
+            "category": "recommend",
+            "label_tr": "Bitiş",
+            "text": "Ten minutes of record keeping each week is therefore well worth the effort."
+          }
+        ]
+      },
+      {
+        "title_tr": "Model paragraf 2: Yeniden söylemeyle bitiş",
+        "prompt_en": "What makes a good neighbour?",
+        "comment_tr": "Kopyalamadan aynı fikir.",
+        "segments": [
+          {
+            "category": "opening",
+            "label_tr": "Topic",
+            "text": "A good neighbour is someone who helps without interfering."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Destek",
+            "text": "Ours waters the plants when we are away and takes in parcels. Yet he never asks where we have been or why we came home late. When my mother was ill last winter, he brought soup and offered to drive her to the clinic. He stayed only a few minutes and did not ask questions about our private affairs. In return, we clear the snow from his path and feed his cat when he visits his daughter."
+          },
+          {
+            "category": "conclusion",
+            "label_tr": "Bitiş",
+            "text": "He is close enough to rely on and distant enough to leave us our privacy."
+          }
+        ]
+      }
+    ],
     "mistake": {
-      "wrong": "In conclusion, notebooks are useful. Also, films teach grammar.",
-      "correct": "In conclusion, a notebook is a simple tool that keeps words alive.",
-      "note_tr": "Kapanışta yeni konu açılmaz."
+      "wrong": "(Son cümle) Another reason is that it is fun.",
+      "correct": "(Son cümle) These reasons make the hobby worth keeping.",
+      "note_tr": "Yeni fikir açma."
     },
+    "mistakes": [
+      {
+        "wrong": "That is all about my hobby.",
+        "correct": "For these reasons, painting remains my favourite hobby.",
+        "note_tr": "Boş bitiş."
+      },
+      {
+        "wrong": "So everybody in the world must cycle.",
+        "correct": "So cycling is worth trying for short journeys.",
+        "note_tr": "Aşırı genelleme."
+      },
+      {
+        "wrong": "What do you think?",
+        "correct": "Clearly, the habit deserves a chance.",
+        "note_tr": "Soruyla bırakma."
+      },
+      {
+        "wrong": "(Topic sentence'ın aynısı)",
+        "correct": "(Aynı fikir, yeni sözcüklerle)",
+        "note_tr": "Kopyalama."
+      },
+      {
+        "wrong": "This example proves that all students are lazy.",
+        "correct": "This example suggests that some students need support.",
+        "note_tr": "Kanıt kadar iddia."
+      },
+      {
+        "wrong": "In a short, it is useful.",
+        "correct": "In short, it is useful.",
+        "note_tr": "in short"
+      }
+    ],
     "exercises": [
       {
         "type": "choice",
-        "prompt_tr": "Hangisi iyi kapanış?",
+        "prompt_tr": "Bitiriş cümlesi ne yapmaz?",
         "sentence": null,
         "options": [
-          "Another reason is price.",
-          "For these reasons, early study pays off.",
-          "I don't know more."
+          "Ana fikri hatırlatır",
+          "Yeni konu açar",
+          "Bir öneri verir"
         ],
         "answer": 1,
-        "explain_tr": "Toparlıyor, yeni fikir yok."
+        "explain_tr": "Yeni konu yeni paragraf."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Topic: \"Gardening calms the mind.\" En iyi bitiş?",
+        "sentence": null,
+        "options": [
+          "Gardening calms the mind.",
+          "An hour among plants can be a quiet cure for a noisy week.",
+          "Tomatoes are red."
+        ],
+        "answer": 1,
+        "explain_tr": "Yeni sözcük + yorum."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "En ölçülü ifade?",
+        "sentence": null,
+        "options": [
+          "proves for everyone",
+          "suggests",
+          "always guarantees"
+        ],
+        "answer": 1,
+        "explain_tr": "suggests."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Öneriyle biten cümle?",
+        "sentence": null,
+        "options": [
+          "Schools could offer a weekly cookery class.",
+          "Cooking is cooking.",
+          "I am finished."
+        ],
+        "answer": 0,
+        "explain_tr": "could."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Essay'in ara paragrafında kaçınılacak açış?",
+        "sentence": null,
+        "options": [
+          "For these reasons",
+          "In conclusion",
+          "Clearly"
+        ],
+        "answer": 1,
+        "explain_tr": "Sonuç paragrafına ait."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Özet türü bitiş?",
+        "sentence": null,
+        "options": [
+          "Cheap, healthy and simple, walking is hard to beat.",
+          "Also, buses exist.",
+          "Why not?"
+        ],
+        "answer": 0,
+        "explain_tr": "Noktaları topluyor."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "\"So what?\" sınaması neye yarar?",
+        "sentence": null,
+        "options": [
+          "Cümleyi uzatmaya",
+          "Yorum ekleyip ileri gitmeye",
+          "Bağlaç seçmeye"
+        ],
+        "answer": 1,
+        "explain_tr": "Anlam."
+      },
+      {
+        "type": "order",
+        "prompt_tr": "Paragrafı sırala.",
+        "items": [
+          "In short, a few pages a day can go a long way.",
+          "Daily reading builds vocabulary.",
+          "Readers meet the same words again and again.",
+          "Eventually these words appear in their own writing."
+        ],
+        "answer": [
+          1,
+          2,
+          3,
+          0
+        ],
+        "explain_tr": "Topic, destek, destek, bitiş."
       },
       {
         "type": "fill",
         "prompt_tr": "Boşluğu doldur.",
-        "sentence": "In ___, sleep supports learning. (kısacası)",
+        "sentence": "In ___, the method is cheap and effective.",
         "answers": [
           "short"
         ],
-        "explain_tr": "In short."
+        "explain_tr": "in short"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "For these ___, I would recommend the course.",
+        "answers": [
+          "reasons"
+        ],
+        "explain_tr": "for these reasons"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "The trip is well ___ the money.",
+        "answers": [
+          "worth"
+        ],
+        "explain_tr": "worth"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "Good habits are ___ to last.",
+        "answers": [
+          "likely"
+        ],
+        "explain_tr": "likely to"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "That is ___ I always carry a notebook.",
+        "answers": [
+          "why"
+        ],
+        "explain_tr": "that is why"
       },
       {
         "type": "rewrite",
-        "prompt_tr": "Başka sözlerle kapat.",
-        "sentence": "Volunteering builds confidence.",
-        "sample_answer": "Clearly, helping others can make students surer of themselves.",
-        "explain_tr": "Aynı fikir, yeni sözcükler."
+        "prompt_tr": "Kopyalamadan bitir.",
+        "sentence": "Topic: Swimming is a complete form of exercise.",
+        "sample_answer": "Few activities work as much of the body at once as time in the pool.",
+        "explain_tr": "Yeniden söyleme."
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Öneriyle bitir.",
+        "sentence": "Topic: Many students sleep too little.",
+        "sample_answer": "Universities could help by avoiding midnight deadlines.",
+        "explain_tr": "could + eylem."
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Aşırılığı yumuşat.",
+        "sentence": "Therefore, phones must be banned forever.",
+        "sample_answer": "Therefore, limiting phone use during lessons seems sensible.",
+        "explain_tr": "Ölçü."
       }
     ]
   },
   "writing_task": {
-    "prompt_en": "Write a full paragraph: an advantage of learning English.",
-    "instructions_tr": "Konu cümlesi, 2 destek, sonuç.",
+    "prompt_en": "Write a paragraph (100–130 words) about something you do to stay healthy. Then write two different concluding sentences for it.",
+    "instructions_tr": "Biri yeniden söyleme, biri öneri olsun; daha güçlüsünü seç.",
     "min_words": 100,
-    "template_slug": "prep-paragraph"
+    "template_slug": "prep-paragraph",
+    "checklist_tr": [
+      "Bitiş cümlesi ana fikre dönüyor",
+      "Yeni fikir yok",
+      "Topic kopyalanmadı",
+      "İddia kanıtla orantılı",
+      "So what? sınamasından geçti",
+      "100–130 kelime"
+    ],
+    "extra_prompts_en": [
+      "Why a weekend hobby matters",
+      "A rule that makes life easier",
+      "The best way to meet new people",
+      "Why I like my hometown"
+    ]
   }
 }

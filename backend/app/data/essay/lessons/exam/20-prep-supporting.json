@@ -2,79 +2,449 @@
   "track": "exam",
   "slug": "prep-supporting",
   "title_tr": "Destek cümleleri",
-  "summary_tr": "Neden, örnek ve ayrıntıyla fikri kanıtla.",
+  "summary_tr": "Destek cümleleri: ana ve ikincil destek, örnek, açıklama, kanıt türleri, sıralama; modeller ve 16 alıştırma.",
   "level": "b1",
   "exam_relevance": [],
   "sort_order": 20,
   "steps": {
     "rule": {
-      "title_tr": "Neden → örnek → ayrıntı",
-      "body_md": "Güçlü bir paragrafta genelde **2–3 ana destek** olur; her biri açılır:\n\n1. **Destek:** *First, …*\n2. **Açıklama:** *This means that …*\n3. **Örnek:** *For example, …*\n\nAynı fikri başka sözlerle tekrar etmek destek değildir."
+      "title_tr": "Destek cümleleri ne yapar?",
+      "body_md": "Topic sentence bir söz verir; destek cümleleri o sözü **tutar**. Bir paragrafta genellikle 4–6 destek cümlesi bulunur.\n\nDesteksiz fikir yalnızca iddiadır: *Sport is useful. It is very useful.* Tekrar destek değildir."
     },
+    "sections": [
+      {
+        "title_tr": "Ana destek ve ikincil destek",
+        "body_md": "- **Ana destek:** topic sentence'ı kanıtlayan büyük nokta\n- **İkincil destek:** ana noktayı açıklayan ayrıntı ya da örnek\n\n*Topic:* A part-time job helps students.\n- Ana 1: it teaches time management\n  - ikincil: a waiter must plan study around shifts\n- Ana 2: it brings money\n  - ikincil: books and transport become affordable"
+      },
+      {
+        "title_tr": "Destek türleri",
+        "body_md": "1. **Açıklama:** *This means that…*\n2. **Örnek:** *For example, …*\n3. **Neden:** *This is because…*\n4. **Sonuç:** *As a result, …*\n5. **Kişisel deneyim:** *Last year, I…*\n6. **Karşılaştırma:** *Unlike…, …*\n\nİyi paragraf en az **iki farklı tür** kullanır."
+      },
+      {
+        "title_tr": "Somutluk merdiveni",
+        "body_md": "Genelden özele in:\n\n*Technology helps students.* → *Apps help students learn words.* → *A flashcard app reminds a student of a forgotten word three days later.*\n\nEn alt basamakta okuyucu **bir sahne görür**."
+      },
+      {
+        "title_tr": "Soruyla destek üretmek",
+        "body_md": "Topic sentence'ına sor:\n- **Ne demek?**\n- **Neden?**\n- **Nasıl?**\n- **Örneğin?**\n- **Ne sonuç doğurur?**\n\nHer cevap bir destek cümlesi adayıdır."
+      },
+      {
+        "title_tr": "Sıralama biçimleri",
+        "body_md": "- **Önem sırası:** en güçlü sona\n- **Zaman sırası:** süreç ve anı anlatımında\n- **Mekân sırası:** betimlemede\n- **Genelden özele:** açıklamada\n\nSırayı bağlaçlarla göster: *first, in addition, most importantly*."
+      },
+      {
+        "title_tr": "Bağlayıcılar",
+        "body_md": "- Örnek: *for example, for instance, such as*\n- Ekleme: *also, in addition, moreover*\n- Açıklama: *in other words, that is*\n- Sonuç: *as a result, so, therefore*\n\n*such as* + isim listesi; *for example* + tam cümle."
+      },
+      {
+        "title_tr": "Zayıf desteği tanımak",
+        "body_md": "- Tekrar: aynı fikri başka sözcükle söylemek\n- Genelleme: *Everybody knows…*\n- Uydurma veri\n- İlgisiz ayrıntı\n- Açıklanmamış örnek\n\n**Kontrol:** Her cümlenin yanına türünü yaz (açıklama, örnek…). Tür yazamıyorsan cümle büyük olasılıkla boş."
+      }
+    ],
+    "vocab": [
+      {
+        "term": "support",
+        "meaning_tr": "destek; desteklemek",
+        "example": "Each detail should support the idea."
+      },
+      {
+        "term": "detail",
+        "meaning_tr": "ayrıntı",
+        "example": "Add a concrete detail."
+      },
+      {
+        "term": "for example",
+        "meaning_tr": "örneğin",
+        "example": "For example, he cooks twice a week."
+      },
+      {
+        "term": "for instance",
+        "meaning_tr": "mesela",
+        "example": "Some jobs, for instance waiting, are tiring."
+      },
+      {
+        "term": "such as",
+        "meaning_tr": "gibi",
+        "example": "Skills such as planning are useful."
+      },
+      {
+        "term": "in addition",
+        "meaning_tr": "ayrıca",
+        "example": "In addition, it saves money."
+      },
+      {
+        "term": "moreover",
+        "meaning_tr": "üstelik",
+        "example": "Moreover, it is healthy."
+      },
+      {
+        "term": "in other words",
+        "meaning_tr": "yani",
+        "example": "In other words, habits matter."
+      },
+      {
+        "term": "as a result",
+        "meaning_tr": "sonuç olarak",
+        "example": "As a result, grades rose."
+      },
+      {
+        "term": "most importantly",
+        "meaning_tr": "en önemlisi",
+        "example": "Most importantly, it is free."
+      },
+      {
+        "term": "experience",
+        "meaning_tr": "deneyim",
+        "example": "My own experience shows this."
+      },
+      {
+        "term": "evidence",
+        "meaning_tr": "kanıt",
+        "example": "The evidence is clear."
+      },
+      {
+        "term": "specific",
+        "meaning_tr": "belirli, somut",
+        "example": "Give a specific case."
+      },
+      {
+        "term": "general",
+        "meaning_tr": "genel",
+        "example": "This statement is too general."
+      },
+      {
+        "term": "relevant",
+        "meaning_tr": "ilgili",
+        "example": "Keep relevant details only."
+      },
+      {
+        "term": "explain",
+        "meaning_tr": "açıklamak",
+        "example": "Explain your example."
+      }
+    ],
     "example": {
-      "intro_tr": "Bir desteğin açılması:",
+      "intro_tr": "Somutlaşan destek:",
       "segments": [
         {
           "category": "opening",
-          "label_tr": "Destek",
-          "text": "First, students who cook spend less."
+          "label_tr": "Topic",
+          "text": "A diary can help a language learner."
         },
         {
           "category": "transition",
           "label_tr": "Açıklama",
-          "text": "A single meal at home often costs far less than one bought outside."
+          "text": "It makes the learner use new words about real events."
         },
         {
-          "category": "recommend",
+          "category": "transition",
           "label_tr": "Örnek",
-          "text": "For instance, a pot of lentil soup can feed a student for two days."
+          "text": "For instance, after a trip to the market, she writes the names of what she bought."
+        },
+        {
+          "category": "conclusion",
+          "label_tr": "Sonuç",
+          "text": "As a result, the words stay in her memory longer."
         }
       ]
     },
+    "models": [
+      {
+        "title_tr": "Model paragraf 1: Yarı zamanlı iş",
+        "prompt_en": "How can a part-time job help a student?",
+        "comment_tr": "İki ana destek, her birinin ikincil desteği var.",
+        "segments": [
+          {
+            "category": "opening",
+            "label_tr": "Topic",
+            "text": "A part-time job can prepare a student for adult life."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Ana 1",
+            "text": "First of all, it teaches time management.",
+            "note_tr": "Ana destek."
+          },
+          {
+            "category": "transition",
+            "label_tr": "İkincil",
+            "text": "A student who works in a café on Saturdays quickly learns to finish assignments during the week.",
+            "note_tr": "Örnek."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Ana 2",
+            "text": "In addition, it gives a sense of the value of money.",
+            "note_tr": "Ana destek."
+          },
+          {
+            "category": "transition",
+            "label_tr": "İkincil",
+            "text": "Someone who has stood for eight hours to earn a day's wage is likely to think twice before spending it. Such students also learn which small pleasures are really worth paying for.",
+            "note_tr": "Açıklama."
+          },
+          {
+            "category": "conclusion",
+            "label_tr": "Kapanış",
+            "text": "These lessons are hard to learn from a textbook."
+          }
+        ]
+      },
+      {
+        "title_tr": "Model paragraf 2: Sabah yürüyüşü",
+        "prompt_en": "Why is a morning walk worthwhile?",
+        "comment_tr": "Neden, örnek ve sonuç birlikte.",
+        "segments": [
+          {
+            "category": "opening",
+            "label_tr": "Topic",
+            "text": "A short walk before class can make the whole morning easier."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Neden",
+            "text": "This is because fresh air and movement help a sleepy mind to wake up."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Örnek",
+            "text": "I used to spend the first lesson yawning; now I walk from a stop farther away and arrive ready to listen. My notes from those early classes are also clearer than before. On rainy days I still walk, although I choose a shorter route. The habit costs nothing and needs no special clothes or equipment."
+          },
+          {
+            "category": "conclusion",
+            "label_tr": "Sonuç",
+            "text": "Twenty minutes is a small price for a clearer head."
+          }
+        ]
+      }
+    ],
     "mistake": {
-      "wrong": "Cooking is cheap because it does not cost much money.",
-      "correct": "Cooking is cheap because basic ingredients such as rice and lentils cost little.",
-      "note_tr": "Fikri tekrarlama; kanıtla."
+      "wrong": "Sport is good. It is very good. It is good for all.",
+      "correct": "Sport is good for health. It strengthens the heart.",
+      "note_tr": "Tekrar destek değildir."
     },
+    "mistakes": [
+      {
+        "wrong": "For example such as apples.",
+        "correct": "Fruit such as apples is healthy.",
+        "note_tr": "for example ve such as karışmaz."
+      },
+      {
+        "wrong": "Such as, my friend studies at night.",
+        "correct": "For example, my friend studies at night.",
+        "note_tr": "Tam cümle önünde for example."
+      },
+      {
+        "wrong": "Everybody knows that phones are bad.",
+        "correct": "Phones can distract students during a lesson.",
+        "note_tr": "Genelleme yerine gözlem."
+      },
+      {
+        "wrong": "In addition of this, it is cheap.",
+        "correct": "In addition to this, it is cheap.",
+        "note_tr": "in addition to"
+      },
+      {
+        "wrong": "Libraries are useful. My city has a nice stadium.",
+        "correct": "Libraries are useful. They offer free books.",
+        "note_tr": "İlgisiz ayrıntı."
+      },
+      {
+        "wrong": "Because this, students are happy.",
+        "correct": "Because of this, students are happy.",
+        "note_tr": "because of + isim."
+      }
+    ],
     "exercises": [
       {
+        "type": "choice",
+        "prompt_tr": "Hangisi destek türü örnektir?",
+        "sentence": null,
+        "options": [
+          "This means that habits matter.",
+          "For instance, he walks to work.",
+          "Therefore, it is useful."
+        ],
+        "answer": 1,
+        "explain_tr": "Somut durum."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "İkincil destek ne yapar?",
+        "sentence": null,
+        "options": [
+          "Yeni paragraf açar",
+          "Ana desteği ayrıntılandırır",
+          "Başlığı yazar"
+        ],
+        "answer": 1,
+        "explain_tr": "Alt ayrıntı."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "En somut cümle?",
+        "sentence": null,
+        "options": [
+          "Music helps people.",
+          "Music can help students.",
+          "Soft piano music helps me stay at my desk for an hour."
+        ],
+        "answer": 2,
+        "explain_tr": "Bir sahne."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "\"such as\" sonrası ne gelir?",
+        "sentence": null,
+        "options": [
+          "Tam cümle",
+          "İsim ya da isim listesi",
+          "Fiil çekimi"
+        ],
+        "answer": 1,
+        "explain_tr": "such as + isim."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Zayıf destek hangisi?",
+        "sentence": null,
+        "options": [
+          "It is nice because it is nice.",
+          "It saves bus fare.",
+          "It takes only ten minutes."
+        ],
+        "answer": 0,
+        "explain_tr": "Döngü/tekrar."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Topic: \"Cycling saves money.\" İlgili destek?",
+        "sentence": null,
+        "options": [
+          "No fuel is needed.",
+          "Bicycles have two wheels.",
+          "I like blue bikes."
+        ],
+        "answer": 0,
+        "explain_tr": "Para ile ilgili."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Önem sırasında en güçlü nokta genellikle nerede?",
+        "sentence": null,
+        "options": [
+          "Sonda",
+          "Ortada",
+          "Yazılmaz"
+        ],
+        "answer": 0,
+        "explain_tr": "Son iz."
+      },
+      {
         "type": "order",
-        "prompt_tr": "Sıraya koy.",
+        "prompt_tr": "Sırala: topic, açıklama, örnek, sonuç.",
         "items": [
-          "For example, a short walk before an exam can calm nerves.",
-          "Exercise helps students handle stress.",
-          "This happens because movement gives the mind a break."
+          "For example, a new member plays with five others each week.",
+          "Joining a team helps newcomers.",
+          "Soon these players become familiar faces.",
+          "It puts them in regular contact with the same people."
         ],
         "answer": [
           1,
-          2,
-          0
+          3,
+          0,
+          2
         ],
-        "explain_tr": "Fikir, neden, örnek."
+        "explain_tr": "Destek akışı."
       },
       {
         "type": "fill",
         "prompt_tr": "Boşluğu doldur.",
-        "sentence": "For ___, many cities offer student discounts.",
+        "sentence": "She enjoys outdoor activities ___ as hiking.",
+        "answers": [
+          "such"
+        ],
+        "explain_tr": "such as"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "It is cheap. In ___, it is healthy.",
+        "answers": [
+          "addition"
+        ],
+        "explain_tr": "in addition"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "For ___, my cousin learnt to drive at eighteen.",
         "answers": [
           "example",
           "instance"
         ],
-        "explain_tr": "For example / For instance."
+        "explain_tr": "for example/instance"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "He missed the bus. As a ___, he was late.",
+        "answers": [
+          "result"
+        ],
+        "explain_tr": "as a result"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "Most ___, the service is free for students.",
+        "answers": [
+          "importantly"
+        ],
+        "explain_tr": "most importantly"
       },
       {
         "type": "rewrite",
-        "prompt_tr": "Örnek ekle.",
-        "sentence": "The campus offers free help.",
-        "sample_answer": "The campus offers free help; for instance, the writing centre checks drafts.",
-        "explain_tr": "Somut örnek."
+        "prompt_tr": "Somut örnek ekle.",
+        "sentence": "Volunteering is useful. ___",
+        "sample_answer": "For example, a student who helps at a food bank learns to speak with people of all ages.",
+        "explain_tr": "Kim, ne yapıyor."
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Tekrarı açıklamaya çevir.",
+        "sentence": "Reading is useful. It is really useful.",
+        "sample_answer": "Reading is useful because it shows learners how words are used in real sentences.",
+        "explain_tr": "Neden ekle."
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Bağlayıcı ekle.",
+        "sentence": "The flat is far from campus. I spend two hours on the bus.",
+        "sample_answer": "The flat is far from campus. As a result, I spend two hours on the bus.",
+        "explain_tr": "Sonuç bağlayıcısı."
       }
     ]
   },
   "writing_task": {
-    "prompt_en": "Support this idea with two reasons and two examples: Public transport helps students.",
-    "instructions_tr": "Her nedene bir örnek.",
-    "min_words": 80,
-    "template_slug": "prep-paragraph"
+    "prompt_en": "Write a paragraph (120–150 words): \"What is one good habit for university students?\" Use two main supports, each with a secondary detail.",
+    "instructions_tr": "Önce taslak: topic, ana 1 + ayrıntı, ana 2 + ayrıntı.",
+    "min_words": 120,
+    "template_slug": "prep-paragraph",
+    "checklist_tr": [
+      "İki ana destek",
+      "Her birinin ikincil ayrıntısı",
+      "En az iki destek türü",
+      "Somut örnek var",
+      "for example / such as doğru",
+      "Tekrar ve ilgisiz cümle yok",
+      "120–150 kelime"
+    ],
+    "extra_prompts_en": [
+      "Why is it good to learn a musical instrument?",
+      "What makes a café a good place to study?",
+      "How can travel change a person?",
+      "Why should people drink more water?"
+    ]
   }
 }

@@ -2,85 +2,437 @@
   "track": "exam",
   "slug": "prep-unity",
   "title_tr": "Bütünlük ve akıcılık",
-  "summary_tr": "Konudan sapma, cümleleri sırala ve bağla.",
+  "summary_tr": "Birlik ve akış: konu dışı cümleyi ayıklama, mantıklı sıra, zamir, tekrar ve bağlaçlarla bağlantı; 16 alıştırma.",
   "level": "b1",
   "exam_relevance": [],
   "sort_order": 21,
   "steps": {
     "rule": {
       "title_tr": "Unity ve coherence",
-      "body_md": "- **Unity:** her cümle konu cümlesine hizmet eder. Hizmet etmeyeni sil.\n- **Coherence:** cümleler mantıklı sırada akar.\n\nSıralama yolları: zaman, mekân, önem.\nBağlar: *first, moreover, as a result, finally*; zamirler; anahtar kelime tekrarı."
+      "body_md": "- **Unity (birlik):** paragraftaki her cümle **tek ana fikre** hizmet eder.\n- **Coherence (tutarlılık, akış):** cümleler **mantıklı sırada** ve **birbirine bağlı**dır.\n\nBir paragraf birlikli ama dağınık, ya da akıcı ama konu dışı olabilir. İkisi de gerekir."
     },
+    "sections": [
+      {
+        "title_tr": "Konu dışı cümleyi bulmak",
+        "body_md": "Topic sentence'ın controlling idea'sını yaz. Her cümleye sor: **\"Bunu kanıtlıyor mu?\"**\n\n*Topic: Our campus library is a good place to study.*\n- *It is quiet.* ✓\n- *Desks are large.* ✓\n- *The librarian has two children.* ✗\n\nİlginç olması yetmez; **ilgili** olması gerekir."
+      },
+      {
+        "title_tr": "Mantıklı sıra",
+        "body_md": "- Zaman: *first → then → finally*\n- Önem: az → çok\n- Mekân: yakın → uzak\n- Genel → özel\n- Problem → çözüm\n\nBir düzen seç ve sonuna kadar koru."
+      },
+      {
+        "title_tr": "Zamirlerle bağlama",
+        "body_md": "Students need sleep. **They** also need **it** to remember what **they** learn.\n\nDikkat:\n- Zamirin neye gittiği belli olmalı.\n- Tekil/çoğul uyumu: *a student … he or she / they*\n- Aynı cümlede iki *they* farklı kişileri göstermesin."
+      },
+      {
+        "title_tr": "Anahtar sözcük tekrarı ve eş anlamlı",
+        "body_md": "Ana kavramı ara sıra tekrar etmek okuyucuyu konuda tutar. Çeşitlilik için:\n\n- eş anlamlı: *job → work*\n- üst kavram: *bicycles → this form of transport*\n- *this + özet isim*: *this habit, this change, these problems*"
+      },
+      {
+        "title_tr": "Geçiş ifadeleri",
+        "body_md": "- Ekleme: *also, furthermore*\n- Karşıtlık: *however, on the other hand*\n- Neden/sonuç: *because, therefore*\n- Örnek: *for instance*\n- Zaman: *meanwhile, afterwards*\n- Özet: *in short*\n\nHer cümleye koyma; **ilişki görünmüyorsa** koy. Yanlış bağlaç, hiç bağlaç olmamasından kötüdür."
+      },
+      {
+        "title_tr": "Eski bilgiden yeni bilgiye",
+        "body_md": "Cümleye bilinenle başla, yeniyi sona koy:\n\nMany students skip **breakfast**. **This meal**, however, affects **concentration**. **Poor concentration** then lowers marks.\n\nBu zincir bağlaçsız bile akar."
+      },
+      {
+        "title_tr": "Düzenleme yöntemi",
+        "body_md": "1. Controlling idea'yı işaretle.\n2. İlgisizleri sil.\n3. Cümleleri numaralayıp sırayı sına.\n4. Zamirlerin karşılığını okla göster.\n5. Yüksek sesle oku; takıldığın yerde bağ eksiktir."
+      }
+    ],
+    "vocab": [
+      {
+        "term": "unity",
+        "meaning_tr": "birlik",
+        "example": "Unity means one idea per paragraph."
+      },
+      {
+        "term": "coherence",
+        "meaning_tr": "tutarlılık",
+        "example": "Coherence depends on order."
+      },
+      {
+        "term": "transition",
+        "meaning_tr": "geçiş ifadesi",
+        "example": "Use a transition here."
+      },
+      {
+        "term": "furthermore",
+        "meaning_tr": "ayrıca",
+        "example": "Furthermore, it is free."
+      },
+      {
+        "term": "on the other hand",
+        "meaning_tr": "öte yandan",
+        "example": "On the other hand, it takes time."
+      },
+      {
+        "term": "meanwhile",
+        "meaning_tr": "bu arada",
+        "example": "Meanwhile, costs rose."
+      },
+      {
+        "term": "afterwards",
+        "meaning_tr": "sonrasında",
+        "example": "Afterwards, we reviewed it."
+      },
+      {
+        "term": "in short",
+        "meaning_tr": "kısacası",
+        "example": "In short, the plan works."
+      },
+      {
+        "term": "refer to",
+        "meaning_tr": "-e gönderme yapmak",
+        "example": "\"It\" refers to the plan."
+      },
+      {
+        "term": "pronoun",
+        "meaning_tr": "zamir",
+        "example": "The pronoun is unclear."
+      },
+      {
+        "term": "logical order",
+        "meaning_tr": "mantıklı sıra",
+        "example": "Arrange ideas in logical order."
+      },
+      {
+        "term": "off topic",
+        "meaning_tr": "konu dışı",
+        "example": "This sentence is off topic."
+      },
+      {
+        "term": "remove",
+        "meaning_tr": "çıkarmak",
+        "example": "Remove the extra sentence."
+      },
+      {
+        "term": "link",
+        "meaning_tr": "bağlantı; bağlamak",
+        "example": "Link the two ideas."
+      },
+      {
+        "term": "repetition",
+        "meaning_tr": "tekrar",
+        "example": "Some repetition helps."
+      },
+      {
+        "term": "habit",
+        "meaning_tr": "alışkanlık",
+        "example": "This habit saves time."
+      }
+    ],
     "example": {
-      "intro_tr": "Akan bir zincir:",
+      "intro_tr": "Zincir:",
       "segments": [
         {
           "category": "opening",
-          "label_tr": "Konu",
-          "text": "A study plan reduces stress."
+          "label_tr": "Topic",
+          "text": "Keeping a weekly plan reduces stress."
         },
         {
           "category": "transition",
-          "label_tr": "İlk",
-          "text": "First, it shows what to do each day."
+          "label_tr": "Bilinen → yeni",
+          "text": "Such a plan shows every task in one place."
         },
         {
           "category": "transition",
-          "label_tr": "Ekleme",
-          "text": "Moreover, this daily list makes large tasks look smaller."
+          "label_tr": "Zamir",
+          "text": "Because they can see it, students are not surprised by deadlines."
         },
         {
           "category": "conclusion",
-          "label_tr": "Sonuç",
-          "text": "As a result, the student feels less lost."
+          "label_tr": "Özet isim",
+          "text": "This sense of control makes the week feel lighter."
         }
       ]
     },
+    "models": [
+      {
+        "title_tr": "Model paragraf 1: Akıcı metin",
+        "prompt_en": "Why is sleep important before an exam?",
+        "comment_tr": "Her cümle bir öncekinin sonunu alıyor.",
+        "segments": [
+          {
+            "category": "opening",
+            "label_tr": "Topic",
+            "text": "A good night's sleep is one of the best forms of exam preparation."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Zincir",
+            "text": "During sleep, the brain organises what it has studied during the day."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Zincir",
+            "text": "This organised knowledge is much easier to find in the exam room. Their attention lasts longer, too, so they read each question more carefully. This care can prevent simple mistakes, such as missing the word 'not'. Of course, sleep cannot replace study; it helps students use what they have already learned."
+          },
+          {
+            "category": "counter",
+            "label_tr": "Karşıtlık",
+            "text": "A student who stays up all night, on the other hand, may recognise a question but fail to recall the answer."
+          },
+          {
+            "category": "conclusion",
+            "label_tr": "Özet",
+            "text": "In short, closing the book in time can be as useful as opening it."
+          }
+        ]
+      },
+      {
+        "title_tr": "Model paragraf 2: Onarılmış paragraf",
+        "prompt_en": "Our campus garden",
+        "comment_tr": "Konu dışı cümleler çıkarıldı; mekân sırası kullanıldı.",
+        "segments": [
+          {
+            "category": "opening",
+            "label_tr": "Topic",
+            "text": "The garden behind our faculty is a calm place to rest."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Yakın",
+            "text": "Near the door, there are wooden benches under two old trees."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Orta",
+            "text": "Beyond them lies a small pool, where the sound of water covers the noise of the road. Small yellow flowers grow along its edge in spring. Students often sit there to read or to eat a quick lunch."
+          },
+          {
+            "category": "conclusion",
+            "label_tr": "Uzak",
+            "text": "At the far end, a narrow path leads to a corner that few people know."
+          }
+        ]
+      }
+    ],
     "mistake": {
-      "wrong": "A study plan reduces stress. My sister has a blue notebook. It shows daily tasks.",
-      "correct": "A study plan reduces stress. It shows daily tasks.",
-      "note_tr": "Defterin rengi konuya hizmet etmiyor."
+      "wrong": "Exercise is healthy. My trainer drives a red car.",
+      "correct": "Exercise is healthy. It strengthens the heart.",
+      "note_tr": "Konu dışı cümle."
     },
+    "mistakes": [
+      {
+        "wrong": "Ali met Can after he finished work.",
+        "correct": "Ali met Can after Can finished work.",
+        "note_tr": "Zamir belirsiz."
+      },
+      {
+        "wrong": "A student should check their timetable, or he will miss it.",
+        "correct": "Students should check their timetable, or they will miss classes.",
+        "note_tr": "Zamir uyumu."
+      },
+      {
+        "wrong": "It is cheap. However, it is also affordable.",
+        "correct": "It is cheap. Moreover, it is easy to find.",
+        "note_tr": "Yanlış bağlaç."
+      },
+      {
+        "wrong": "Finally, open the file. First, turn on the computer.",
+        "correct": "First, turn on the computer. Finally, open the file.",
+        "note_tr": "Sıra."
+      },
+      {
+        "wrong": "Also, moreover, in addition, it is nice.",
+        "correct": "In addition, it is pleasant.",
+        "note_tr": "Bağlaç yığılması."
+      },
+      {
+        "wrong": "Many people use bikes. This is good. This helps this.",
+        "correct": "Many people use bikes. This habit reduces traffic.",
+        "note_tr": "this + özet isim."
+      }
+    ],
     "exercises": [
       {
         "type": "choice",
-        "prompt_tr": "Konu: *Cycling is healthy.* Hangisi fazlalık?",
+        "prompt_tr": "Unity ne demek?",
         "sentence": null,
         "options": [
-          "It strengthens the legs.",
-          "My bike was made in Italy.",
-          "It improves breathing."
+          "Tek ana fikir",
+          "Uzun cümleler",
+          "Çok bağlaç"
+        ],
+        "answer": 0,
+        "explain_tr": "Birlik."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Topic: \"Online banking saves time.\" Konu dışı?",
+        "sentence": null,
+        "options": [
+          "No queue is needed.",
+          "Payments take seconds.",
+          "Banks often have large buildings."
+        ],
+        "answer": 2,
+        "explain_tr": "Zamanla ilgisiz."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Karşıtlık bağlacı?",
+        "sentence": null,
+        "options": [
+          "furthermore",
+          "on the other hand",
+          "for instance"
         ],
         "answer": 1,
-        "explain_tr": "Sağlıkla ilgisi yok."
+        "explain_tr": "on the other hand."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "\"Sara told Mia that she had passed.\" sorun?",
+        "sentence": null,
+        "options": [
+          "Zaman",
+          "Zamir belirsiz",
+          "Noktalama"
+        ],
+        "answer": 1,
+        "explain_tr": "she kim?"
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "En akıcı ikinci cümle? İlki: \"The city built new cycle lanes.\"",
+        "sentence": null,
+        "options": [
+          "Cycle lanes are a thing.",
+          "These lanes have made many riders feel safer.",
+          "However, rain is wet."
+        ],
+        "answer": 1,
+        "explain_tr": "Bilinen → yeni."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Sonuç bağlacı?",
+        "sentence": null,
+        "options": [
+          "therefore",
+          "meanwhile",
+          "for example"
+        ],
+        "answer": 0,
+        "explain_tr": "therefore."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Süreç anlatımında uygun sıra?",
+        "sentence": null,
+        "options": [
+          "Zaman",
+          "Mekân",
+          "Önem"
+        ],
+        "answer": 0,
+        "explain_tr": "Zaman sırası."
+      },
+      {
+        "type": "order",
+        "prompt_tr": "Akışa göre sırala.",
+        "items": [
+          "This money can then be spent on books.",
+          "Cooking at home is cheaper than eating out.",
+          "A student who cooks may save a good sum each month."
+        ],
+        "answer": [
+          1,
+          2,
+          0
+        ],
+        "explain_tr": "Genel → örnek → sonuç."
       },
       {
         "type": "fill",
         "prompt_tr": "Boşluğu doldur.",
-        "sentence": "He did not revise. As a ___, he failed.",
+        "sentence": "The first plan was cheap. On the other ___, it was slow.",
         "answers": [
-          "result"
+          "hand"
         ],
-        "explain_tr": "As a result."
+        "explain_tr": "on the other hand"
       },
       {
-        "type": "choice",
-        "prompt_tr": "Önem sırasında son destek genelde ne olur?",
-        "sentence": null,
-        "options": [
-          "En zayıf",
-          "En güçlü",
-          "Konu dışı"
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "Many users complain. These ___ (şikâyetler) are increasing.",
+        "answers": [
+          "complaints"
         ],
-        "answer": 1,
-        "explain_tr": "Okurda en güçlü iz kalsın."
+        "explain_tr": "this/these + özet isim"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "The pronoun \"it\" refers ___ the museum.",
+        "answers": [
+          "to"
+        ],
+        "explain_tr": "refer to"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "___ short, the idea is simple and useful.",
+        "answers": [
+          "in"
+        ],
+        "explain_tr": "in short"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "He studied all day. ___, his sister cooked dinner.",
+        "answers": [
+          "meanwhile"
+        ],
+        "explain_tr": "Aynı anda."
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Zamirle bağla.",
+        "sentence": "The library is new. The library is quiet. Students like the library.",
+        "sample_answer": "The new library is quiet, so students like it.",
+        "explain_tr": "Tekrar azaltıldı."
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Sırayı ve bağlaçları ekle.",
+        "sentence": "Save the file. Write the text. Open the program.",
+        "sample_answer": "First, open the program. Then write the text. Finally, save the file.",
+        "explain_tr": "Zaman sırası."
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "this + isim kullan.",
+        "sentence": "Phones ring in lessons. It is a problem.",
+        "sample_answer": "Phones often ring in lessons. This interruption disturbs everyone.",
+        "explain_tr": "Özet isim."
       }
     ]
   },
   "writing_task": {
-    "prompt_en": "Write a paragraph about your morning routine in time order.",
-    "instructions_tr": "Zaman bağlaçları kullan; konu dışı cümle olmasın.",
-    "min_words": 80,
-    "template_slug": "prep-paragraph"
+    "prompt_en": "Write a paragraph (120–150 words) describing how you prepare for a busy week. Use one clear order and at least three different linking devices.",
+    "instructions_tr": "Bitince konu dışı cümle avı yap.",
+    "min_words": 120,
+    "template_slug": "prep-paragraph",
+    "checklist_tr": [
+      "Tek ana fikir",
+      "Konu dışı cümle yok",
+      "Sıra düzeni belli",
+      "Zamirlerin karşılığı açık",
+      "Üç farklı bağlantı aracı",
+      "Bağlaç yığılması yok",
+      "120–150 kelime"
+    ],
+    "extra_prompts_en": [
+      "Describe your favourite room from the door to the window.",
+      "Explain how you learn new words.",
+      "Why is teamwork sometimes difficult?",
+      "Describe a good day from morning to night."
+    ]
   }
 }

@@ -2,75 +2,435 @@
   "track": "exam",
   "slug": "prep-sentences",
   "title_tr": "Cümle türleri",
-  "summary_tr": "Basit, birleşik ve bağımlı cümle; yarım cümle tuzağı.",
+  "summary_tr": "Sağlam İngilizce cümle: özne–fiil, cümle türleri, kopuk ve kaynaşık cümle, çeşitlilik; modeller ve 16 alıştırma.",
   "level": "a2",
   "exam_relevance": [],
   "sort_order": 17,
   "steps": {
     "rule": {
-      "title_tr": "Her cümlede özne ve fiil",
-      "body_md": "Paragraftan önce cümle sağlam olmalı.\n\n- **Basit:** bir özne + fiil. *I study at night.*\n- **Birleşik:** iki tam cümle + *and, but, so, or*. *I was tired, but I studied.*\n- **Bağımlı:** *because, when, although, if* ile başlayan parça tek başına duramaz. *Although I was tired, I studied.*\n\n**Kural:** *Because it was late.* tek başına cümle değildir."
+      "title_tr": "Cümlenin iskeleti",
+      "body_md": "Her İngilizce cümlede en az bir **özne** ve bir **çekimli fiil** bulunur ve cümle tam bir düşünce bildirir.\n\n- *Students study.* (özne + fiil)\n- *Students study grammar.* (+ nesne)\n- *Students study grammar in the evening.* (+ zarf)\n\nTürkçedeki gibi özne düşmez: *Is important to read* yanlış, **It** is important to read doğru.\n\nSıra: **Özne – Fiil – Nesne – Yer – Zaman**."
     },
+    "sections": [
+      {
+        "title_tr": "Basit, birleşik, karmaşık cümle",
+        "body_md": "- **Basit:** bir ana cümle. *The library closes early.*\n- **Birleşik (compound):** iki ana cümle + *and, but, or, so, yet*. The library closes early, **so** I study at home.\n- **Karmaşık (complex):** ana cümle + yan cümle (*because, although, when, if, while, who, which*). **Although** the library closes early, I often study there.\n\nİyi yazı üçünü **karıştırır**."
+      },
+      {
+        "title_tr": "Kopuk cümle (fragment)",
+        "body_md": "Yan cümle tek başına duramaz:\n\n- ✗ *Because the exam was difficult.*\n- ✓ *Many students failed because the exam was difficult.*\n\n- ✗ *For example, reading novels.*\n- ✓ *For example, they can read novels.*\n\n**Sınama:** Cümlenin başında *because, which, such as, for example* varsa, ana cümle var mı?"
+      },
+      {
+        "title_tr": "Kaynaşık cümle ve virgül hatası",
+        "body_md": "İki ana cümle yalnız virgülle birleştirilemez:\n\n- ✗ *I woke up late, I missed the bus.*\n\nDört çözüm:\n1. Nokta: *I woke up late. I missed the bus.*\n2. Bağlaç: I woke up late, **so** I missed the bus.\n3. Noktalı virgül: I woke up late; **therefore**, I missed the bus.\n4. Yan cümle: **Because** I woke up late, I missed the bus."
+      },
+      {
+        "title_tr": "Özne–fiil uyumu",
+        "body_md": "- Tekil özne + **-s**: The number of students **is** rising.\n- Araya giren öbek özneyi değiştirmez: The price of the books **is** high.\n- *Everyone, each, every* **tekildir**: Everyone **has** a phone.\n- *People, children, police* **çoğuldur**.\n- There **is** a problem / There **are** two problems."
+      },
+      {
+        "title_tr": "Zaman tutarlılığı",
+        "body_md": "- Genel doğrular: **geniş zaman** (*Exercise improves sleep.*)\n- Bitmiş olay: **geçmiş** (*I started university in September.*)\n- Geçmişten bugüne: **present perfect** (*Prices have risen.*)\n\nBir paragraf içinde nedensiz zaman değiştirme."
+      },
+      {
+        "title_tr": "Cümle çeşitliliği",
+        "body_md": "Her cümle *I …* ya da *It is …* ile başlarsa yazı tekdüze olur.\n\nBaşlangıç seçenekleri:\n- Zarf: *Usually, …*\n- Edat öbeği: *In small classes, …*\n- Yan cümle: *When students feel safe, …*\n- -ing: *Living alone, students learn to cook.* (özne aynı olmalı)\n\nUzun cümlelerin arasına **kısa bir cümle** koymak vurgu yaratır."
+      },
+      {
+        "title_tr": "Zincirleme cümleyi bölmek",
+        "body_md": "*and… and… because… which…* ile uzayan cümle okunmaz.\n\nKural: bir cümlede en fazla **iki yan cümle**. 30 kelimeyi geçtiyse bölmeyi düşün.\n\n**Kontrol:** özne var mı, fiil var mı, fiil uyumlu mu, cümle nerede bitiyor?"
+      }
+    ],
+    "vocab": [
+      {
+        "term": "subject",
+        "meaning_tr": "özne",
+        "example": "The subject comes before the verb."
+      },
+      {
+        "term": "verb",
+        "meaning_tr": "fiil",
+        "example": "Every sentence needs a verb."
+      },
+      {
+        "term": "clause",
+        "meaning_tr": "yan/ana cümlecik",
+        "example": "This clause cannot stand alone."
+      },
+      {
+        "term": "fragment",
+        "meaning_tr": "kopuk cümle",
+        "example": "A fragment is incomplete."
+      },
+      {
+        "term": "run-on sentence",
+        "meaning_tr": "kaynaşık cümle",
+        "example": "Divide the run-on sentence."
+      },
+      {
+        "term": "although",
+        "meaning_tr": "-e rağmen",
+        "example": "Although tired, she finished."
+      },
+      {
+        "term": "unless",
+        "meaning_tr": "-medikçe",
+        "example": "You will fail unless you revise."
+      },
+      {
+        "term": "whereas",
+        "meaning_tr": "oysa",
+        "example": "He is calm, whereas I am not."
+      },
+      {
+        "term": "so that",
+        "meaning_tr": "-sin diye",
+        "example": "Speak slowly so that all can follow."
+      },
+      {
+        "term": "therefore",
+        "meaning_tr": "bu yüzden",
+        "example": "It rained; therefore, we stayed."
+      },
+      {
+        "term": "agreement",
+        "meaning_tr": "uyum",
+        "example": "Check subject–verb agreement."
+      },
+      {
+        "term": "consistent",
+        "meaning_tr": "tutarlı",
+        "example": "Keep the tense consistent."
+      },
+      {
+        "term": "usually",
+        "meaning_tr": "genellikle",
+        "example": "Usually, classes start at nine."
+      },
+      {
+        "term": "several",
+        "meaning_tr": "birkaç",
+        "example": "Several students were absent."
+      },
+      {
+        "term": "each",
+        "meaning_tr": "her biri",
+        "example": "Each student has a card."
+      },
+      {
+        "term": "the number of",
+        "meaning_tr": "-in sayısı",
+        "example": "The number of users is growing."
+      }
+    ],
     "example": {
-      "intro_tr": "Aynı fikir, üç yapı:",
+      "intro_tr": "Dört onarım:",
       "segments": [
         {
-          "category": "opening",
-          "label_tr": "Basit",
-          "text": "The library is quiet."
+          "category": "counter",
+          "label_tr": "Hata",
+          "text": "The bus was late, I missed the class."
         },
         {
           "category": "transition",
-          "label_tr": "Birleşik",
-          "text": "The library is quiet, so I work there."
+          "label_tr": "Bağlaç",
+          "text": "The bus was late, so I missed the class."
         },
         {
-          "category": "counter",
-          "label_tr": "Bağımlı",
-          "text": "Although my room is larger, I work in the library."
+          "category": "transition",
+          "label_tr": "Yan cümle",
+          "text": "I missed the class because the bus was late."
+        },
+        {
+          "category": "conclusion",
+          "label_tr": "Noktalı virgül",
+          "text": "The bus was late; as a result, I missed the class."
         }
       ]
     },
+    "models": [
+      {
+        "title_tr": "Model paragraf 1: Çeşitli cümleler",
+        "prompt_en": "My study routine",
+        "comment_tr": "Basit, birleşik ve karmaşık cümleler bir arada.",
+        "segments": [
+          {
+            "category": "opening",
+            "label_tr": "Açılış",
+            "text": "My study routine is simple, but it took me a year to find it.",
+            "note_tr": "Birleşik cümle."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Gelişme",
+            "text": "When I started university, I used to revise late at night. I was tired and easily distracted. Now I get up early and work for an hour before my first lesson.",
+            "note_tr": "Karmaşık + basit + birleşik."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Gelişme",
+            "text": "The house is quiet then. Because my phone stays in another room, I can read a whole chapter without stopping. I also write down two questions that I want to ask in class. If I finish early, I make breakfast and listen to a short English programme while I eat. My friends think that six o'clock is far too early, but I no longer feel that I am fighting against the clock.",
+            "note_tr": "Kısa cümle vurgu yapıyor."
+          },
+          {
+            "category": "conclusion",
+            "label_tr": "Kapanış",
+            "text": "This small change has made a clear difference to my marks.",
+            "note_tr": "Present perfect."
+          }
+        ]
+      },
+      {
+        "title_tr": "Model paragraf 2: Onarılmış metin",
+        "prompt_en": "A weekend in my city",
+        "comment_tr": "Her cümlenin öznesi ve fiili var; kaynaşık cümle yok.",
+        "segments": [
+          {
+            "category": "opening",
+            "label_tr": "Açılış",
+            "text": "Weekends in my city follow a pleasant pattern."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Gelişme",
+            "text": "On Saturday morning, the market fills with families who buy vegetables for the week. The cafés near the river are busy as well, although prices there are higher. At noon, people who have finished their shopping often walk along the water, and children feed the ducks. Sunday is different. Most shops are closed, so families stay at home or visit relatives. Although the city is not large, it never feels empty."
+          },
+          {
+            "category": "conclusion",
+            "label_tr": "Kapanış",
+            "text": "By Sunday evening, the streets become calm again."
+          }
+        ]
+      }
+    ],
     "mistake": {
-      "wrong": "Because the buses are crowded. I walk to school.",
-      "correct": "Because the buses are crowded, I walk to school.",
-      "note_tr": "Because ile başlayan parça ana cümleye bağlanır."
+      "wrong": "Is important to sleep well.",
+      "correct": "It is important to sleep well.",
+      "note_tr": "Özne zorunlu."
     },
+    "mistakes": [
+      {
+        "wrong": "Because I was ill.",
+        "correct": "I stayed at home because I was ill.",
+        "note_tr": "Yan cümle tek başına durmaz."
+      },
+      {
+        "wrong": "I like my city, it is very green.",
+        "correct": "I like my city because it is very green.",
+        "note_tr": "Virgül hatası."
+      },
+      {
+        "wrong": "Everyone have a different opinion.",
+        "correct": "Everyone has a different opinion.",
+        "note_tr": "everyone tekil."
+      },
+      {
+        "wrong": "The number of cars are increasing.",
+        "correct": "The number of cars is increasing.",
+        "note_tr": "the number of → tekil."
+      },
+      {
+        "wrong": "People is often busy.",
+        "correct": "People are often busy.",
+        "note_tr": "people çoğul."
+      },
+      {
+        "wrong": "Walking to school, the rain started.",
+        "correct": "While I was walking to school, the rain started.",
+        "note_tr": "-ing öbeğinin öznesi uyumlu olmalı."
+      }
+    ],
     "exercises": [
       {
         "type": "choice",
         "prompt_tr": "Hangisi tam cümle?",
         "sentence": null,
         "options": [
-          "When the class ends.",
-          "The class ends at noon.",
-          "Although very long."
+          "Although it was late.",
+          "The shop closed.",
+          "Such as apples and pears."
         ],
         "answer": 1,
-        "explain_tr": "Özne ve fiil var, tek başına anlamlı."
+        "explain_tr": "Özne + fiil + tam düşünce."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Hangisi kaynaşık cümle?",
+        "sentence": null,
+        "options": [
+          "It was cold, we stayed in.",
+          "It was cold, so we stayed in.",
+          "Because it was cold, we stayed in."
+        ],
+        "answer": 0,
+        "explain_tr": "Yalnız virgülle bağlanmış."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Karmaşık cümle hangisi?",
+        "sentence": null,
+        "options": [
+          "I read and I wrote.",
+          "I read the book that you gave me.",
+          "I read the book."
+        ],
+        "answer": 1,
+        "explain_tr": "Yan cümle içeriyor."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Doğru uyum?",
+        "sentence": null,
+        "options": [
+          "The list of names are long.",
+          "The list of names is long.",
+          "The list of names be long."
+        ],
+        "answer": 1,
+        "explain_tr": "Özne: list."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Doğru cümle?",
+        "sentence": null,
+        "options": [
+          "There is many reasons.",
+          "There are many reasons.",
+          "Are many reasons."
+        ],
+        "answer": 1,
+        "explain_tr": "there are + çoğul."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Zaman doğru olan?",
+        "sentence": null,
+        "options": [
+          "Prices have risen since 2020.",
+          "Prices rise since 2020.",
+          "Prices rose since 2020."
+        ],
+        "answer": 0,
+        "explain_tr": "since + present perfect."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Doğru -ing cümlesi?",
+        "sentence": null,
+        "options": [
+          "Reading the news, the phone rang.",
+          "Reading the news, I heard the phone ring.",
+          "Reading the news, it was long."
+        ],
+        "answer": 1,
+        "explain_tr": "Özne aynı."
+      },
+      {
+        "type": "order",
+        "prompt_tr": "Sözcükleri sırala.",
+        "items": [
+          "in the library",
+          "Many students",
+          "on Fridays",
+          "revise"
+        ],
+        "answer": [
+          1,
+          3,
+          0,
+          2
+        ],
+        "explain_tr": "Özne, fiil, yer, zaman."
       },
       {
         "type": "fill",
         "prompt_tr": "Boşluğu doldur.",
-        "sentence": "It was raining, ___ we stayed inside.",
+        "sentence": "___ is difficult to study with noise.",
+        "answers": [
+          "it"
+        ],
+        "explain_tr": "Özne: it."
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "Each of the classes ___ (have) a tutor.",
+        "answers": [
+          "has"
+        ],
+        "explain_tr": "each tekil."
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "I was tired, ___ I went to bed early.",
         "answers": [
           "so"
         ],
-        "explain_tr": "Sonuç bildiren so."
+        "explain_tr": "Neden → sonuç bağlacı."
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "___ it was raining, they played football.",
+        "answers": [
+          "although",
+          "though",
+          "even though"
+        ],
+        "explain_tr": "Zıtlık."
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "You will not improve ___ you practise.",
+        "answers": [
+          "unless"
+        ],
+        "explain_tr": "-medikçe."
       },
       {
         "type": "rewrite",
-        "prompt_tr": "Tek cümle yap.",
-        "sentence": "I like maths. It is difficult.",
-        "sample_answer": "I like maths although it is difficult.",
-        "explain_tr": "although zıtlığı bağlar."
+        "prompt_tr": "Kaynaşık cümleyi düzelt.",
+        "sentence": "My flat is small it is comfortable.",
+        "sample_answer": "Although my flat is small, it is comfortable.",
+        "explain_tr": "Yan cümle."
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Kopuk cümleyi tamamla.",
+        "sentence": "For example, learning to cook.",
+        "sample_answer": "For example, students can learn to cook simple meals.",
+        "explain_tr": "Özne + fiil."
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Birleştir.",
+        "sentence": "The museum is free. Many families visit it.",
+        "sample_answer": "Because the museum is free, many families visit it.",
+        "explain_tr": "because."
       }
     ]
   },
   "writing_task": {
-    "prompt_en": "Write five sentences about your school day using all three patterns.",
-    "instructions_tr": "Her yapıdan en az bir tane.",
-    "min_words": 40,
-    "template_slug": "prep-paragraph"
+    "prompt_en": "Write a paragraph (100–130 words) about your morning routine. Use at least two compound and two complex sentences.",
+    "instructions_tr": "Yazdıktan sonra her cümlede özne ve fiilin altını çiz.",
+    "min_words": 100,
+    "template_slug": "prep-paragraph",
+    "checklist_tr": [
+      "Her cümlede özne ve fiil var",
+      "Kopuk cümle yok",
+      "Virgülle kaynaşma yok",
+      "Özne–fiil uyumlu",
+      "En az 2 birleşik, 2 karmaşık cümle",
+      "Farklı cümle başlangıçları",
+      "100–130 kelime"
+    ],
+    "extra_prompts_en": [
+      "Describe your neighbourhood.",
+      "What do you usually do after class?",
+      "Write about a person who helps you.",
+      "Describe a meal you can cook."
+    ]
   }
 }

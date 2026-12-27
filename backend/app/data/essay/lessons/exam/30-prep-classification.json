@@ -2,85 +2,412 @@
   "track": "exam",
   "slug": "prep-classification",
   "title_tr": "Sınıflandırma essay'i",
-  "summary_tr": "Konuyu tek ölçüte göre gruplara ayır.",
+  "summary_tr": "Sınıflandırma essay'i: tek ölçüt, örtüşmeyen ve eksiksiz gruplar, sınıflandırma dili; tam model essay ve 16 alıştırma.",
   "level": "b2",
   "exam_relevance": [],
   "sort_order": 30,
   "steps": {
     "rule": {
-      "title_tr": "Tek ölçüt, örtüşmeyen gruplar",
-      "body_md": "*Students can be divided into three groups according to their study habits.*\n\n- **Tek ölçüt** kullan.\n- Gruplar **çakışmasın**.\n- Her gruba bir paragraf: tanım + örnek.\n\nKalıplar: *can be divided into…, The first type…, fall into the category of…*"
+      "title_tr": "Sınıflandırma essay'i nedir?",
+      "body_md": "Bir bütünü **tek bir ölçüte göre** gruplara ayırır ve her grubu açıklar.\n\nTipik sorular:\n- *What are the different types of…?*\n- *Classify the students in your class according to…*\n- *There are several kinds of … Describe them.*\n\nAmaç yalnız saymak değil; grupların **neyle ayrıştığını** göstermek."
     },
+    "sections": [
+      {
+        "title_tr": "Ölçüt (classifying principle)",
+        "body_md": "Her şey ölçütle başlar:\n\n- Öğrenciler → **çalışma zamanı**na göre: erkenciler, gececiler, son dakikacılar\n- Öğrenciler → **not alma biçimi**ne göre\n\nÖlçütü değiştirme. *Morning students, night students and lazy students* yanlış: üçüncü grup başka ölçütten."
+      },
+      {
+        "title_tr": "Gruplar: örtüşmesin, eksik kalmasın",
+        "body_md": "İki sınama:\n- **Örtüşme:** Bir örnek iki gruba birden girebiliyor mu? Sınırları netleştir.\n- **Kapsam:** Önemli bir grup dışarıda mı? Ekle ya da \"three main types\" de.\n\nSınav uzunluğunda **3 grup** idealdir: her biri bir paragraf."
+      },
+      {
+        "title_tr": "Sıralama",
+        "body_md": "Grupları bir düzenle ver:\n- az → çok (sıklık, yoğunluk)\n- basit → karmaşık\n- en yaygın → en az bilinen\n\nSırayı thesis'te de aynı kullan."
+      },
+      {
+        "title_tr": "Paragraf içi yapı",
+        "body_md": "Her grup için aynı dört bilgi:\n1. **Ad:** *The first group are the planners.*\n2. **Tanım:** ölçüte göre ne yaparlar\n3. **Örnek:** tipik bir kişi ya da durum\n4. **Sonuç/özellik:** güçlü ve zayıf yanı\n\nAynı yapı okuyucunun karşılaştırmasını sağlar."
+      },
+      {
+        "title_tr": "Sınıflandırma dili",
+        "body_md": "- *can be divided into / classified into / grouped into*\n- *according to, on the basis of, depending on*\n- *types of, kinds of, categories of*\n- *The first category consists of… / The second group is made up of… / A third type includes…*\n- *consist of* (**consist from** yanlış), *include*"
+      },
+      {
+        "title_tr": "Thesis ve sonuç",
+        "body_md": "Thesis: ölçüt + grup sayısı + grup adları.\n\n*According to the way they prepare for exams, students fall into three types: planners, crammers and group learners.*\n\nSonuç: grupları kısaca hatırlat + bir çıkarım (*No single type is always best.*)."
+      },
+      {
+        "title_tr": "Kontrol",
+        "body_md": "- Tek ölçüt mü?\n- Gruplar örtüşüyor mu?\n- Her grup eşit derinlikte mi?\n- Kalıp yargı ya da küçümseme var mı? (*stupid ones* gibi)\n- Thesis'teki sıra paragraflarla aynı mı?"
+      }
+    ],
+    "vocab": [
+      {
+        "term": "classify",
+        "meaning_tr": "sınıflandırmak",
+        "example": "Scientists classify animals."
+      },
+      {
+        "term": "category",
+        "meaning_tr": "kategori",
+        "example": "This category is the largest."
+      },
+      {
+        "term": "type",
+        "meaning_tr": "tür",
+        "example": "There are three types of learner."
+      },
+      {
+        "term": "group",
+        "meaning_tr": "grup",
+        "example": "The second group studies at night."
+      },
+      {
+        "term": "divide into",
+        "meaning_tr": "-e ayırmak",
+        "example": "Films can be divided into genres."
+      },
+      {
+        "term": "consist of",
+        "meaning_tr": "-den oluşmak",
+        "example": "The team consists of five people."
+      },
+      {
+        "term": "include",
+        "meaning_tr": "içermek",
+        "example": "This type includes part-time workers."
+      },
+      {
+        "term": "according to",
+        "meaning_tr": "-e göre",
+        "example": "According to their habits, …"
+      },
+      {
+        "term": "on the basis of",
+        "meaning_tr": "temelinde",
+        "example": "Groups are formed on the basis of age."
+      },
+      {
+        "term": "depending on",
+        "meaning_tr": "-e bağlı olarak",
+        "example": "Users differ depending on their goals."
+      },
+      {
+        "term": "characteristic",
+        "meaning_tr": "özellik",
+        "example": "One characteristic is patience."
+      },
+      {
+        "term": "typical",
+        "meaning_tr": "tipik",
+        "example": "A typical member plans ahead."
+      },
+      {
+        "term": "overlap",
+        "meaning_tr": "örtüşmek",
+        "example": "The categories should not overlap."
+      },
+      {
+        "term": "distinct",
+        "meaning_tr": "belirgin, ayrı",
+        "example": "They are three distinct styles."
+      },
+      {
+        "term": "the former",
+        "meaning_tr": "ilki",
+        "example": "The former saves time."
+      },
+      {
+        "term": "the latter",
+        "meaning_tr": "sonuncusu",
+        "example": "The latter is more reliable."
+      }
+    ],
     "example": {
-      "intro_tr": "Ölçüt: çalışma zamanı",
+      "intro_tr": "Ölçüt → gruplar:",
       "segments": [
         {
           "category": "opening",
           "label_tr": "Thesis",
-          "text": "University students can be divided into three types according to when they study."
+          "text": "According to when they study, students fall into three groups."
         },
         {
           "category": "transition",
-          "label_tr": "Tip 1",
-          "text": "The first type, early birds, work best before lectures."
+          "label_tr": "Grup 1",
+          "text": "Early birds finish their reading before classes begin."
         },
         {
           "category": "transition",
-          "label_tr": "Tip 2",
-          "text": "The second type prefers quiet evenings."
+          "label_tr": "Grup 2",
+          "text": "Evening workers prefer the quiet hours after dinner."
         },
         {
-          "category": "transition",
-          "label_tr": "Tip 3",
-          "text": "The last group studies only the night before an exam."
+          "category": "conclusion",
+          "label_tr": "Grup 3",
+          "text": "Last-minute learners start the night before the exam."
         }
       ]
     },
+    "models": [
+      {
+        "title_tr": "Model essay: Telefon kullanıcıları",
+        "prompt_en": "Classify smartphone users according to the way they use their phones.",
+        "comment_tr": "Ölçüt tek (kullanım biçimi); her grupta tanım, örnek, sonuç; sıra az → çok.",
+        "segments": [
+          {
+            "category": "opening",
+            "label_tr": "Giriş",
+            "text": "Almost everyone on a university campus carries a smartphone, yet people do not treat it in the same way. Some forget it in their bags for hours, while others cannot cross a room without looking at it. According to the way they use their phones, students can be divided into three groups: practical users, social users and constant checkers."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Grup 1",
+            "text": "Practical users see the phone mainly as a tool. They open it to read a timetable, pay for a ticket or look up a word, and then put it away. A typical member of this group may not reply to a message until the evening. Friends sometimes find this frustrating, but such students are rarely distracted during lessons."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Grup 2",
+            "text": "The second group consists of social users, for whom the phone is above all a way of keeping in touch. They send voice messages on the bus, share photographs at lunch and organise most of their plans in group chats. This habit helps them to maintain friendships, especially with people far away, although it can take up more time than they expect."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Grup 3",
+            "text": "Constant checkers form the third group. Their attention returns to the screen every few minutes, even when nothing new has arrived. Such a student might pick up the phone in the middle of a paragraph and then have to read the whole page again. Unlike the first two groups, they often use it without a clear purpose."
+          },
+          {
+            "category": "conclusion",
+            "label_tr": "Sonuç",
+            "text": "In short, the same device plays very different roles. Recognising which group we belong to can be the first step towards using it more wisely."
+          }
+        ]
+      }
+    ],
     "mistake": {
-      "wrong": "Students are early birds, night workers and tall students.",
-      "correct": "Students are early birds, evening workers and last-minute workers.",
-      "note_tr": "Boy, çalışma zamanı ölçütüne uymuyor."
+      "wrong": "Students can be divided to three groups.",
+      "correct": "Students can be divided into three groups.",
+      "note_tr": "divide into"
     },
+    "mistakes": [
+      {
+        "wrong": "The group consists from four types.",
+        "correct": "The group consists of four types.",
+        "note_tr": "consist of"
+      },
+      {
+        "wrong": "There are three kind of films.",
+        "correct": "There are three kinds of film.",
+        "note_tr": "çoğul: kinds of"
+      },
+      {
+        "wrong": "Types: morning people, night people and rich people.",
+        "correct": "Types: morning, afternoon and night people.",
+        "note_tr": "Tek ölçüt."
+      },
+      {
+        "wrong": "According to me there are three types.",
+        "correct": "In my view, there are three types.",
+        "note_tr": "according to me kullanılmaz."
+      },
+      {
+        "wrong": "The first category are the lazy and stupid ones.",
+        "correct": "The first category consists of students who postpone work.",
+        "note_tr": "Küçümseyici dil yok."
+      },
+      {
+        "wrong": "One of the type is the planner.",
+        "correct": "One of the types is the planner.",
+        "note_tr": "one of the + çoğul."
+      }
+    ],
     "exercises": [
       {
         "type": "choice",
-        "prompt_tr": "Hangi gruplama tek ölçütlü?",
+        "prompt_tr": "Sınıflandırmada önce ne belirlenir?",
         "sentence": null,
         "options": [
-          "cheap, expensive, red phones",
-          "cheap, mid-range, expensive phones",
-          "old, big, popular phones"
+          "Ölçüt",
+          "Sonuç",
+          "Başlık"
+        ],
+        "answer": 0,
+        "explain_tr": "Ölçüt her şeyi belirler."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Ölçütü bozan liste?",
+        "sentence": null,
+        "options": [
+          "buses, trains, ferries",
+          "short, medium, long films",
+          "morning, evening and clever students"
+        ],
+        "answer": 2,
+        "explain_tr": "clever başka ölçüt."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Gruplar örtüşürse ne olur?",
+        "sentence": null,
+        "options": [
+          "Essay güçlenir",
+          "Sınıflandırma belirsizleşir",
+          "Bir şey olmaz"
         ],
         "answer": 1,
-        "explain_tr": "Tek ölçüt: fiyat."
+        "explain_tr": "Ayrım netliği."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Sınav uzunluğunda ideal grup sayısı?",
+        "sentence": null,
+        "options": [
+          "3",
+          "9",
+          "1"
+        ],
+        "answer": 0,
+        "explain_tr": "Her birine bir paragraf."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Doğru?",
+        "sentence": null,
+        "options": [
+          "consist of",
+          "consist from",
+          "consist with of"
+        ],
+        "answer": 0,
+        "explain_tr": "consist of."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "En iyi thesis?",
+        "sentence": null,
+        "options": [
+          "There are many drivers.",
+          "According to how they react to delays, drivers fall into three types: the calm, the complaining and the risky.",
+          "Driving is hard."
+        ],
+        "answer": 1,
+        "explain_tr": "Ölçüt + gruplar."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "\"the latter\" neyi gösterir?",
+        "sentence": null,
+        "options": [
+          "İlk söyleneni",
+          "Son söyleneni",
+          "Hepsini"
+        ],
+        "answer": 1,
+        "explain_tr": "İkiliden sonuncusu."
+      },
+      {
+        "type": "order",
+        "prompt_tr": "Grup paragrafını sırala.",
+        "items": [
+          "A typical member makes a list every Sunday.",
+          "The first type is the planner.",
+          "As a result, they rarely feel rushed.",
+          "These students organise tasks in advance."
+        ],
+        "answer": [
+          1,
+          3,
+          0,
+          2
+        ],
+        "explain_tr": "Ad, tanım, örnek, sonuç."
       },
       {
         "type": "fill",
         "prompt_tr": "Boşluğu doldur.",
-        "sentence": "Teachers can be divided ___ two groups.",
+        "sentence": "Books can be divided ___ fiction and non-fiction.",
         "answers": [
           "into"
         ],
-        "explain_tr": "divide into."
+        "explain_tr": "divide into"
       },
       {
-        "type": "choice",
-        "prompt_tr": "Gruplar nasıl olmalı?",
-        "sentence": null,
-        "options": [
-          "Örtüşen",
-          "Ayrı",
-          "Rastgele"
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "The committee consists ___ six members.",
+        "answers": [
+          "of"
         ],
-        "answer": 1,
-        "explain_tr": "Her örnek tek gruba girer."
+        "explain_tr": "consist of"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "Customers differ depending ___ their budget.",
+        "answers": [
+          "on"
+        ],
+        "explain_tr": "depending on"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "Groups were formed on the ___ of test scores.",
+        "answers": [
+          "basis"
+        ],
+        "explain_tr": "on the basis of"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "One of the main ___ of learner is the visual learner.",
+        "answers": [
+          "types"
+        ],
+        "explain_tr": "one of the + çoğul"
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Sınıflandırma cümlesine çevir.",
+        "sentence": "There are online, offline and mixed courses.",
+        "sample_answer": "Courses can be classified into three types: online, face-to-face and blended.",
+        "explain_tr": "classified into."
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Ölçütü ekle.",
+        "sentence": "Students are of three types.",
+        "sample_answer": "According to their study habits, students fall into three types.",
+        "explain_tr": "Ölçüt belirtildi."
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Nötr dile çevir.",
+        "sentence": "Lazy people never do sports.",
+        "sample_answer": "Some people take very little exercise.",
+        "explain_tr": "Yargısız anlatım."
       }
     ]
   },
   "writing_task": {
-    "prompt_en": "Classify the ways students use their phones.",
-    "instructions_tr": "Tek ölçüt, üç grup, birer örnek.",
+    "prompt_en": "Write a classification essay (250–300 words): \"Classify university students according to the way they prepare for exams.\"",
+    "instructions_tr": "Ölçütünü thesis'te söyle; üç gruba eşit yer ver.",
     "min_words": 250,
-    "template_slug": "prep-classification"
+    "template_slug": "prep-classification",
+    "checklist_tr": [
+      "Tek ölçüt",
+      "Gruplar örtüşmüyor",
+      "Her grupta ad, tanım, örnek, sonuç",
+      "consist of / divide into doğru",
+      "Küçümseyici dil yok",
+      "Sonuçta çıkarım var",
+      "250–300 kelime"
+    ],
+    "extra_prompts_en": [
+      "What types of friends do people have?",
+      "Classify online videos according to their purpose.",
+      "Describe three kinds of teacher.",
+      "What kinds of shoppers can be seen in a supermarket?"
+    ]
   }
 }

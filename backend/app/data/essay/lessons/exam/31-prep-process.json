@@ -2,85 +2,434 @@
   "track": "exam",
   "slug": "prep-process",
   "title_tr": "Süreç essay'i",
-  "summary_tr": "Bir işin adımlarını sırayla anlat.",
+  "summary_tr": "Süreç essay'i: adımları sıralama, yönerge ve açıklama üslubu, zaman bağlaçları, edilgen yapı; iki model ve 16 alıştırma.",
   "level": "b1",
   "exam_relevance": [],
   "sort_order": 31,
   "steps": {
     "rule": {
-      "title_tr": "Adım sırası",
-      "body_md": "- **Thesis:** süreç ve kaç aşama olduğu.\n- Her paragrafta bir aşama.\n- Sıra sözcükleri: *first, next, after that, once, finally*.\n- Talimatta emir kipi (*Choose a topic*), anlatımda edilgen (*The data are collected*) kullanılır."
+      "title_tr": "Süreç essay'i nedir?",
+      "body_md": "Bir işin **nasıl yapıldığını** ya da bir şeyin **nasıl gerçekleştiğini** adım adım anlatır.\n\nİki tür:\n- **How-to (yönerge):** okuyucu yapacak. *How to prepare for a presentation.*\n- **Açıklayıcı:** okuyucu anlayacak. *How paper is recycled.*\n\nTür, kullanacağın özneyi ve fiil biçimini belirler."
     },
+    "sections": [
+      {
+        "title_tr": "Adımları belirlemek",
+        "body_md": "1. Tüm adımları alt alta yaz.\n2. Sıraya koy.\n3. Küçükleri **3 aşamada** grupla: hazırlık · uygulama · bitirme/kontrol.\n\nHer aşama bir paragraf olur. 12 ayrı madde yerine 3 dolu paragraf."
+      },
+      {
+        "title_tr": "Thesis",
+        "body_md": "Süreç + değeri ya da aşamaları:\n\n*Preparing a short presentation is much easier when it is divided into three stages: planning, building and rehearsing.*\n\n*In this essay I will explain how…* duyurusundan kaçın."
+      },
+      {
+        "title_tr": "Zaman ve sıra dili",
+        "body_md": "- *first, to begin with, at the start*\n- *next, then, after that, at this stage*\n- *once / as soon as / after / before + cümle ya da -ing*\n- *meanwhile, at the same time*\n- *finally, in the last step*\n\n*After finishing the draft, …* (aynı özne). *Once the glass has been sorted, …*\n\nGelecek anlamlı zaman cümlesinde *will* kullanılmaz: *When you finish, …*"
+      },
+      {
+        "title_tr": "Yönerge üslubu",
+        "body_md": "- İkinci kişi ve emir: *Choose a topic. Do not read from the screen.*\n- Akademik ödevde daha resmi: *The speaker should…*\n- Uyarı ve neden ekle: Keep each slide short, **otherwise** the audience will read instead of listening.\n\nHer adımda **ne** + **neden/nasıl**."
+      },
+      {
+        "title_tr": "Açıklayıcı süreçte edilgen",
+        "body_md": "Yapan önemli değilse edilgen kullan:\n\n- The paper **is collected** and **sorted**.\n- It **is then mixed** with water.\n- Ink **is removed**…\n- New sheets **are produced**.\n\nKuruluş: **be + V3**. Geniş zaman: süreç genel doğrudur."
+      },
+      {
+        "title_tr": "Ayrıntı ve sorun giderme",
+        "body_md": "İyi süreç yazısı okuyucunun takılacağı yeri öngörür:\n\n- *If you run out of time, …*\n- *A common mistake at this point is…*\n- *Make sure that… / Be careful not to…*\n\nTanım gereken sözcüğü ilk geçtiği yerde açıkla."
+      },
+      {
+        "title_tr": "Sonuç ve kontrol",
+        "body_md": "Sonuç: sonuçta elde edilen + en önemli adım/öğüt.\n\n**Kontrol**\n- Adımlar doğru sırada ve eksiksiz mi?\n- Üslup tutarlı mı (you / edilgen karışmasın)?\n- Her adımda nasıl/neden var mı?\n- *Firstly, secondly*'den başka bağlaç kullandım mı?"
+      }
+    ],
+    "vocab": [
+      {
+        "term": "process",
+        "meaning_tr": "süreç",
+        "example": "The process takes three days."
+      },
+      {
+        "term": "stage",
+        "meaning_tr": "aşama",
+        "example": "At this stage, check your work."
+      },
+      {
+        "term": "step",
+        "meaning_tr": "adım",
+        "example": "The first step is to choose a topic."
+      },
+      {
+        "term": "procedure",
+        "meaning_tr": "işlem yolu",
+        "example": "Follow the procedure carefully."
+      },
+      {
+        "term": "once",
+        "meaning_tr": "-ince, -dikten sonra",
+        "example": "Once it cools, remove the lid."
+      },
+      {
+        "term": "meanwhile",
+        "meaning_tr": "bu sırada",
+        "example": "Meanwhile, prepare the slides."
+      },
+      {
+        "term": "eventually",
+        "meaning_tr": "sonunda",
+        "example": "Eventually, the material is reused."
+      },
+      {
+        "term": "rehearse",
+        "meaning_tr": "prova yapmak",
+        "example": "Rehearse aloud twice."
+      },
+      {
+        "term": "collect",
+        "meaning_tr": "toplamak",
+        "example": "Waste is collected weekly."
+      },
+      {
+        "term": "sort",
+        "meaning_tr": "ayırmak",
+        "example": "Bottles are sorted by colour."
+      },
+      {
+        "term": "remove",
+        "meaning_tr": "çıkarmak",
+        "example": "Labels are removed."
+      },
+      {
+        "term": "produce",
+        "meaning_tr": "üretmek",
+        "example": "New paper is produced."
+      },
+      {
+        "term": "make sure",
+        "meaning_tr": "emin olmak",
+        "example": "Make sure the file opens."
+      },
+      {
+        "term": "avoid + -ing",
+        "meaning_tr": "-mekten kaçınmak",
+        "example": "Avoid reading every line."
+      },
+      {
+        "term": "in advance",
+        "meaning_tr": "önceden",
+        "example": "Book the room in advance."
+      },
+      {
+        "term": "otherwise",
+        "meaning_tr": "yoksa",
+        "example": "Save often; otherwise you may lose work."
+      }
+    ],
     "example": {
-      "intro_tr": "Üç adım:",
+      "intro_tr": "Sıra ve neden:",
       "segments": [
         {
           "category": "opening",
-          "label_tr": "Thesis",
-          "text": "Preparing for a presentation involves three stages."
+          "label_tr": "Adım 1",
+          "text": "First, choose one clear question that your talk will answer."
         },
         {
           "category": "transition",
-          "label_tr": "1",
-          "text": "First, choose one clear message."
+          "label_tr": "Adım 2",
+          "text": "Next, note three points, so that the audience can follow easily."
         },
         {
           "category": "transition",
-          "label_tr": "2",
-          "text": "Next, arrange your points and examples."
+          "label_tr": "Adım 3",
+          "text": "Once the slides are ready, rehearse aloud with a timer."
         },
         {
           "category": "conclusion",
-          "label_tr": "3",
-          "text": "Finally, practise aloud with a timer."
+          "label_tr": "Son",
+          "text": "Finally, prepare an answer for the most likely question."
         }
       ]
     },
+    "models": [
+      {
+        "title_tr": "Model essay 1 (yönerge): Sunum hazırlamak",
+        "prompt_en": "How can a student prepare a good five-minute presentation?",
+        "comment_tr": "Üç aşama; her adımda neden ya da uyarı var.",
+        "segments": [
+          {
+            "category": "opening",
+            "label_tr": "Giriş",
+            "text": "For many students, five minutes in front of a class can feel longer than a two-hour exam. Much of this fear comes from not knowing where to start. A short talk becomes far easier when it is prepared in three stages: planning, building and rehearsing."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Planlama",
+            "text": "The first stage is to decide what you want the audience to remember. Write this message in a single sentence. Then choose three points that support it and find one example for each. Do not collect every fact you can find, otherwise you will not know what to leave out. It also helps to ask a friend to read the plan, because someone else will quickly notice a point that is unclear or unnecessary."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Hazırlama",
+            "text": "Once the plan is clear, prepare the slides. Use one slide for each point, with a picture or a few key words. Full sentences should be avoided, because listeners will read them and stop paying attention to you. At the same time, write brief notes on a card in case you forget what comes next."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Prova",
+            "text": "After building the slides, rehearse aloud at least three times. Time the first attempt; most speakers discover that they have too much material. Cut an example rather than speaking faster. During the last rehearsal, stand up and look at an imaginary audience, which will make the real moment less strange."
+          },
+          {
+            "category": "conclusion",
+            "label_tr": "Sonuç",
+            "text": "Following these stages will not remove every trace of nerves, but it will give you something solid to rely on. Of the three, rehearsal is the one that students skip most often and benefit from most."
+          }
+        ]
+      },
+      {
+        "title_tr": "Model 2 (açıklayıcı, paragraf): Kâğıt geri dönüşümü",
+        "prompt_en": "How is paper recycled?",
+        "comment_tr": "Edilgen yapı; yapan kişi önemsiz.",
+        "segments": [
+          {
+            "category": "opening",
+            "label_tr": "Başlangıç",
+            "text": "Recycling turns old paper into new sheets through a series of simple stages."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Orta",
+            "text": "First, used paper is collected and sorted by quality. It is then mixed with water until it becomes a soft pulp, and ink, glue and metal clips are removed."
+          },
+          {
+            "category": "conclusion",
+            "label_tr": "Son",
+            "text": "The clean pulp is spread on large screens, pressed and dried. Finally, the paper is rolled and sent to factories, where it is made into new products."
+          }
+        ]
+      }
+    ],
     "mistake": {
-      "wrong": "First, finally practise; after that choose a topic.",
-      "correct": "First, choose a topic; finally, practise.",
-      "note_tr": "Sıra sözcükleri gerçek sırayı göstermeli."
+      "wrong": "When you will finish, check the text.",
+      "correct": "When you finish, check the text.",
+      "note_tr": "Zaman cümlesinde will yok."
     },
+    "mistakes": [
+      {
+        "wrong": "The bottles is sorted by colour.",
+        "correct": "The bottles are sorted by colour.",
+        "note_tr": "Uyum: çoğul özne."
+      },
+      {
+        "wrong": "After to boil the water, add the rice.",
+        "correct": "After boiling the water, add the rice.",
+        "note_tr": "after + -ing"
+      },
+      {
+        "wrong": "The paper is collect every week.",
+        "correct": "The paper is collected every week.",
+        "note_tr": "be + V3"
+      },
+      {
+        "wrong": "Avoid to read from the screen.",
+        "correct": "Avoid reading from the screen.",
+        "note_tr": "avoid + -ing"
+      },
+      {
+        "wrong": "First you choose a topic, then the slides are preparing by you.",
+        "correct": "First, choose a topic; then prepare the slides.",
+        "note_tr": "Üslup tutarlı olsun."
+      },
+      {
+        "wrong": "At first, open the file. (ilk adım anlamında)",
+        "correct": "First, open the file.",
+        "note_tr": "At first = başlangıçta (sonra değişen durum)."
+      }
+    ],
     "exercises": [
       {
+        "type": "choice",
+        "prompt_tr": "\"How glass is made\" hangi türdür?",
+        "sentence": null,
+        "options": [
+          "Yönerge",
+          "Açıklayıcı süreç",
+          "Görüş"
+        ],
+        "answer": 1,
+        "explain_tr": "Okuyucu anlayacak."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Doğru cümle?",
+        "sentence": null,
+        "options": [
+          "Once you will arrive, call me.",
+          "Once you arrive, call me.",
+          "Once you arriving, call me."
+        ],
+        "answer": 1,
+        "explain_tr": "Zaman cümlesinde geniş zaman."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Edilgen doğru olan?",
+        "sentence": null,
+        "options": [
+          "The fruit is wash.",
+          "The fruit is washed.",
+          "The fruit washed is."
+        ],
+        "answer": 1,
+        "explain_tr": "be + V3"
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "12 adımı nasıl düzenlersin?",
+        "sentence": null,
+        "options": [
+          "12 paragraf",
+          "3 aşamada gruplayarak",
+          "Tek paragraf liste"
+        ],
+        "answer": 1,
+        "explain_tr": "Gruplama."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Aynı anda olan iş için?",
+        "sentence": null,
+        "options": [
+          "meanwhile",
+          "finally",
+          "previously"
+        ],
+        "answer": 0,
+        "explain_tr": "bu sırada."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "En iyi thesis?",
+        "sentence": null,
+        "options": [
+          "I will tell you about cooking.",
+          "A good soup depends on three stages: preparing, simmering and seasoning.",
+          "Soup is food."
+        ],
+        "answer": 1,
+        "explain_tr": "Aşamaları söylüyor."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "\"At first\" ne anlatır?",
+        "sentence": null,
+        "options": [
+          "Listede birinci adım",
+          "Başlangıçtaki, sonra değişen durum",
+          "Son adım"
+        ],
+        "answer": 1,
+        "explain_tr": "First ile karıştırma."
+      },
+      {
         "type": "order",
-        "prompt_tr": "Sıraya koy.",
+        "prompt_tr": "Çay demleme adımlarını sırala.",
         "items": [
-          "Finally, check your spelling.",
-          "First, read the question.",
-          "Then write your draft."
+          "Once it boils, pour it over the leaves.",
+          "Fill the kettle with fresh water.",
+          "Finally, serve it in small glasses.",
+          "Leave it to brew for about fifteen minutes."
         ],
         "answer": [
           1,
-          2,
-          0
+          0,
+          3,
+          2
         ],
-        "explain_tr": "Oku, yaz, kontrol et."
+        "explain_tr": "Zaman sırası."
       },
       {
         "type": "fill",
         "prompt_tr": "Boşluğu doldur.",
-        "sentence": "___ you have a plan, start writing. (olunca)",
+        "sentence": "After ___ the form, sign it at the bottom.",
         "answers": [
-          "Once",
-          "When",
-          "After"
+          "completing"
         ],
-        "explain_tr": "Once = -dikten sonra."
+        "explain_tr": "after + -ing"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "The waste ___ collected every Monday.",
+        "answers": [
+          "is"
+        ],
+        "explain_tr": "Tekil özne: is."
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "Save your work often; ___ you may lose it.",
+        "answers": [
+          "otherwise"
+        ],
+        "explain_tr": "yoksa"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "Make ___ that the projector works.",
+        "answers": [
+          "sure"
+        ],
+        "explain_tr": "make sure"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "Avoid ___ too quickly during a talk.",
+        "answers": [
+          "speaking"
+        ],
+        "explain_tr": "avoid + -ing"
       },
       {
         "type": "rewrite",
-        "prompt_tr": "Edilgen yap.",
-        "sentence": "Students submit the forms online.",
-        "sample_answer": "The forms are submitted online.",
-        "explain_tr": "be + V3."
+        "prompt_tr": "Edilgene çevir.",
+        "sentence": "Workers sort the bottles by colour.",
+        "sample_answer": "The bottles are sorted by colour.",
+        "explain_tr": "Yapan gereksiz."
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Once ile birleştir.",
+        "sentence": "You finish the draft. Then read it aloud.",
+        "sample_answer": "Once you have finished the draft, read it aloud.",
+        "explain_tr": "Once + present perfect."
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Neden ekle.",
+        "sentence": "Do not put long sentences on slides.",
+        "sample_answer": "Do not put long sentences on slides, as the audience will read them instead of listening.",
+        "explain_tr": "Adım + neden."
       }
     ]
   },
   "writing_task": {
-    "prompt_en": "Explain how to prepare for a proficiency exam.",
-    "instructions_tr": "En az üç aşama.",
-    "min_words": 200,
-    "template_slug": "prep-process"
+    "prompt_en": "Write a process essay (250–300 words): \"How can a student prepare effectively for an end-of-term exam?\"",
+    "instructions_tr": "Adımları üç aşamada grupla; her adımda nasıl/neden ver.",
+    "min_words": 250,
+    "template_slug": "prep-process",
+    "checklist_tr": [
+      "Üç aşama net",
+      "Sıra mantıklı",
+      "Her adımda neden ya da uyarı",
+      "Üslup tutarlı",
+      "Sıra bağlaçları çeşitli",
+      "When/once cümlesinde will yok",
+      "250–300 kelime"
+    ],
+    "extra_prompts_en": [
+      "How can you make a simple weekly budget?",
+      "How is drinking water cleaned? (açıklayıcı)",
+      "How can a newcomer make friends at university?",
+      "How is a book borrowed from your library?"
+    ]
   }
 }

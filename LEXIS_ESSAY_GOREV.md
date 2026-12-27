@@ -155,5 +155,5 @@ Ana sayfa 5 aşamalı numaralı yola çevrildi (web + mobil): Paragraf (6) → E
 ## Bölümlü ders yapısı (27 Aralık 2026, gece)
 - 4 adım kaldırıldı. Ders = İçindekiler + bölümler (konu, kelime, örnek, model, sık hata, alıştırma x8, yazı görevi). Kod: `lessonUnits` (essayPath.ts), ilerleme sınırı 1-60 (migration 177, canlıya uygulandı).
 - Tam kapsamlı ders ölçüsü: en az 8 konu bölümü, 14 kelime, 16 alıştırma, 6 sık hata, model metin, kontrol listesi, 4 ek konu.
-- Tam kapsamlı (7/61): Aşama 2'nin tamamı (6) + prep-advantages.
-- Sırada: Aşama 3'ün kalan 6 dersi, Aşama 1 (6), Aşama 4 (9), Aşama 5 (6), sonra İş / Akademik / Günlük yolları.
+- Tam kapsamlı (19/61): Hazırlık yolunun Aşama 1, 2, 3 dersleri.
+- Sırada: Aşama 4 (9), Aşama 5 (6), yol dışı sınav dersleri, İş (10) / Akademik / Günlük (7); sonra kalıp kütüphanesi ve taslaklar.

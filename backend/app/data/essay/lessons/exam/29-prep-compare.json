@@ -2,77 +2,412 @@
   "track": "exam",
   "slug": "prep-compare",
   "title_tr": "Karşılaştırma essay'i",
-  "summary_tr": "Benzerlik ve farkları düzenli ver.",
+  "summary_tr": "Karşılaştırma essay'i: ölçüt seçme, blok ve nokta düzeni, benzerlik ve fark dili; tam model essay ve 16 alıştırma.",
   "level": "b2",
   "exam_relevance": [],
   "sort_order": 29,
   "steps": {
     "rule": {
-      "title_tr": "Block ya da point-by-point",
-      "body_md": "- **Block:** önce A'nın tüm özellikleri, sonra B'nin.\n- **Point-by-point:** her ölçütte A ve B birlikte (fiyat, süre…).\n\nBenzerlik: *both, similarly, likewise*\nFark: *whereas, while, in contrast, unlike*\n\nThesis, **neden** karşılaştırdığını da söylesin."
+      "title_tr": "Compare ve contrast",
+      "body_md": "**Compare** = benzerlikleri, **contrast** = farkları göster. Sınavda çoğu zaman ikisi birlikte istenir.\n\nTipik sorular:\n- *Compare and contrast online and face-to-face learning.*\n- *What are the similarities and differences between…?*\n- *Which is better?* (karar da gerekir)\n\nİyi bir karşılaştırma **bir şey söyler**: yalnız liste değil, \"bu fark neden önemli?\""
     },
+    "sections": [
+      {
+        "title_tr": "Ölçüt seçmek",
+        "body_md": "İki şeyi **aynı ölçütlerle** karşılaştır: maliyet, zaman, esneklik, sosyal etki, sonuç…\n\n*City / village:* iş olanakları · yaşam maliyeti · ilişkiler · ulaşım\n\n2-3 ölçüt yeter. A için fiyat, B için manzara anlatmak karşılaştırma değildir."
+      },
+      {
+        "title_tr": "Venn ile beyin fırtınası",
+        "body_md": "İki daire düşün: sol A'ya özgü, sağ B'ye özgü, orta ortak.\n\nOrtadaki maddeler **benzerlik paragrafı**, kenarlar **fark paragrafı** olur. Kenardaki maddeleri **karşılıklı çiftler** hâline getir."
+      },
+      {
+        "title_tr": "Blok düzeni",
+        "body_md": "- Giriş\n- P2: **A** (ölçüt 1, 2, 3)\n- P3: **B** (ölçüt 1, 2, 3 — aynı sırayla)\n- Sonuç\n\nKolay yazılır; riski iki ayrı betimlemeye dönüşmesidir. P3'te sürekli A'ya gönderme yap: *Unlike a flat, …*"
+      },
+      {
+        "title_tr": "Nokta nokta düzeni",
+        "body_md": "- Giriş\n- P2: ölçüt 1 → A, B\n- P3: ölçüt 2 → A, B\n- P4: ölçüt 3 → A, B\n- Sonuç\n\nKarşılaştırma daha görünür olur; akademik yazıda genellikle tercih edilir."
+      },
+      {
+        "title_tr": "Benzerlik dili",
+        "body_md": "- *both A and B · neither A nor B*\n- *similarly, likewise, in the same way*\n- *just as…, so…*\n- *A is similar to B in that…*\n- *as … as*: *Online courses can be as demanding as traditional ones.*"
+      },
+      {
+        "title_tr": "Fark dili",
+        "body_md": "- *whereas, while* (tek cümlede): *A is cheap, whereas B is costly.*\n- *however, on the other hand, in contrast, by contrast* (yeni cümle)\n- *unlike + isim*: *Unlike a car, a bicycle needs no fuel.*\n- *differ from… in…*\n- karşılaştırma sıfatı: *cheaper than, far more flexible than, slightly less*\n\n*more cheaper* yanlış; *than* yerine *then* yazma."
+      },
+      {
+        "title_tr": "Thesis, sonuç ve kontrol",
+        "body_md": "Thesis: *Although both offer…, they differ greatly in cost and flexibility.*\n\nSonuç: ana benzerlik + en önemli fark + (istenirse) kime hangisi uygun.\n\n**Kontrol:** aynı ölçütler mi, iki taraf dengeli mi, bağlaçlar doğru mu, karar istenmişse verdim mi?"
+      }
+    ],
+    "vocab": [
+      {
+        "term": "similarity",
+        "meaning_tr": "benzerlik",
+        "example": "There is one clear similarity."
+      },
+      {
+        "term": "difference",
+        "meaning_tr": "fark",
+        "example": "The main difference is cost."
+      },
+      {
+        "term": "whereas",
+        "meaning_tr": "oysa",
+        "example": "Trains are fast, whereas buses are cheap."
+      },
+      {
+        "term": "unlike",
+        "meaning_tr": "-den farklı olarak",
+        "example": "Unlike a flat, a hall includes meals."
+      },
+      {
+        "term": "similarly",
+        "meaning_tr": "benzer biçimde",
+        "example": "Similarly, both require discipline."
+      },
+      {
+        "term": "in contrast",
+        "meaning_tr": "buna karşılık",
+        "example": "In contrast, villages are quiet."
+      },
+      {
+        "term": "both … and",
+        "meaning_tr": "hem … hem",
+        "example": "Both options save time and money."
+      },
+      {
+        "term": "neither … nor",
+        "meaning_tr": "ne … ne",
+        "example": "Neither choice is free nor easy."
+      },
+      {
+        "term": "differ from",
+        "meaning_tr": "-den farklı olmak",
+        "example": "Spoken English differs from written English."
+      },
+      {
+        "term": "in that",
+        "meaning_tr": "şu bakımdan",
+        "example": "They are alike in that both need practice."
+      },
+      {
+        "term": "criterion",
+        "meaning_tr": "ölçüt",
+        "example": "Cost is one criterion."
+      },
+      {
+        "term": "by comparison",
+        "meaning_tr": "kıyasla",
+        "example": "By comparison, the second is slower."
+      },
+      {
+        "term": "share",
+        "meaning_tr": "paylaşmak, ortak olmak",
+        "example": "The two systems share a goal."
+      },
+      {
+        "term": "far more",
+        "meaning_tr": "çok daha",
+        "example": "It is far more flexible."
+      },
+      {
+        "term": "slightly",
+        "meaning_tr": "biraz",
+        "example": "Rent is slightly higher."
+      },
+      {
+        "term": "suit",
+        "meaning_tr": "uymak",
+        "example": "Each option suits a different student."
+      }
+    ],
     "example": {
-      "intro_tr": "Ölçüt ölçüt:",
+      "intro_tr": "Nokta karşılaştırma:",
       "segments": [
         {
           "category": "opening",
-          "label_tr": "Thesis",
-          "text": "Printed and digital books both serve readers, but they differ in cost and comfort."
+          "label_tr": "Ölçüt",
+          "text": "The two differ most clearly in cost."
         },
         {
           "category": "transition",
-          "label_tr": "Benzerlik",
-          "text": "Both can hold the same stories and information."
+          "label_tr": "A",
+          "text": "A room in a hall usually includes heating and internet in one payment."
         },
         {
           "category": "counter",
-          "label_tr": "Fark",
-          "text": "Printed books are often dearer, whereas digital copies are usually cheaper."
+          "label_tr": "B",
+          "text": "A private flat, by contrast, brings several separate bills."
+        },
+        {
+          "category": "conclusion",
+          "label_tr": "Anlamı",
+          "text": "For a student on a fixed budget, the hall is therefore easier to plan."
         }
       ]
     },
+    "models": [
+      {
+        "title_tr": "Model essay: Yurt mu, ev mi?",
+        "prompt_en": "Compare and contrast living in university halls and renting a shared flat.",
+        "comment_tr": "Nokta nokta düzeni; her paragrafta iki taraf ve farkın anlamı.",
+        "segments": [
+          {
+            "category": "opening",
+            "label_tr": "Giriş",
+            "text": "Finding a place to live is one of the first decisions a new student has to make. Most choose between a room in university halls and a flat shared with friends. Although both options offer independence from parents and a chance to live with people of the same age, they differ considerably in cost, freedom and social life."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Maliyet",
+            "text": "The first difference concerns money. In halls, a single fee normally covers rent, heating and internet, so students know in advance what they will pay. Renting a flat may look cheaper at first. However, tenants must also pay several bills, buy basic furniture and sometimes leave a large deposit. A flat therefore rewards careful planners, whereas halls protect those who have little experience with money."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Özgürlük",
+            "text": "The two also differ in the freedom they allow. Halls usually have rules about noise, visitors and cooking, which some residents find childish. A shared flat, by contrast, lets people arrange daily life as they wish. This freedom has a price: unlike residents of halls, who can turn to staff when something breaks, flatmates have to solve problems themselves."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Sosyal hayat",
+            "text": "Social life is where they appear most alike, since both involve sharing space with others. Yet a hall brings students into contact with dozens of neighbours, while a flat offers closer relationships with only two or three."
+          },
+          {
+            "category": "conclusion",
+            "label_tr": "Sonuç",
+            "text": "Overall, neither choice is better for everyone. Halls suit newcomers who want security and company, whereas a flat is likely to suit older students who are ready to manage a home."
+          }
+        ]
+      }
+    ],
     "mistake": {
-      "wrong": "Unlike to online classes, face-to-face classes are social.",
-      "correct": "Unlike online classes, face-to-face classes are social.",
-      "note_tr": "unlike sonrası 'to' gelmez."
+      "wrong": "A car is more faster than a bus.",
+      "correct": "A car is faster than a bus.",
+      "note_tr": "Çift karşılaştırma yapılmaz."
     },
+    "mistakes": [
+      {
+        "wrong": "Life in a city is different than village life.",
+        "correct": "Life in a city differs from village life.",
+        "note_tr": "differ from"
+      },
+      {
+        "wrong": "Unlike of flats, halls include meals.",
+        "correct": "Unlike flats, halls include meals.",
+        "note_tr": "unlike + isim; \"of\" yok."
+      },
+      {
+        "wrong": "Trains are faster then buses.",
+        "correct": "Trains are faster than buses.",
+        "note_tr": "than ≠ then"
+      },
+      {
+        "wrong": "Both of options are good.",
+        "correct": "Both options are good.",
+        "note_tr": "both + çoğul isim."
+      },
+      {
+        "wrong": "A is cheap, whereas. B is dear.",
+        "correct": "A is cheap, whereas B is expensive.",
+        "note_tr": "whereas cümleleri bağlar."
+      },
+      {
+        "wrong": "Neither the flat or the hall is perfect.",
+        "correct": "Neither the flat nor the hall is perfect.",
+        "note_tr": "neither … nor"
+      }
+    ],
     "exercises": [
       {
-        "type": "fill",
-        "prompt_tr": "Boşluğu doldur.",
-        "sentence": "Ali likes tea, ___ his brother prefers coffee.",
-        "answers": [
-          "whereas",
-          "while",
-          "but"
+        "type": "choice",
+        "prompt_tr": "\"Contrast\" ne ister?",
+        "sentence": null,
+        "options": [
+          "Benzerlik",
+          "Fark",
+          "Neden"
         ],
-        "explain_tr": "whereas zıtlık."
+        "answer": 1,
+        "explain_tr": "Farkları göster."
       },
       {
         "type": "choice",
-        "prompt_tr": "Benzerlik bildiren?",
+        "prompt_tr": "Geçerli karşılaştırma?",
         "sentence": null,
         "options": [
-          "similarly",
-          "in contrast",
-          "however"
+          "A'nın fiyatı, B'nin rengi",
+          "A ve B'nin fiyatı",
+          "Yalnız A"
+        ],
+        "answer": 1,
+        "explain_tr": "Ortak ölçüt."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Blok düzeninde P3 ne yapmalı?",
+        "sentence": null,
+        "options": [
+          "Aynı ölçütleri aynı sırayla ele almalı",
+          "Yeni ölçütler seçmeli",
+          "A'yı tekrar anlatmalı"
         ],
         "answer": 0,
-        "explain_tr": "similarly = benzer şekilde."
+        "explain_tr": "Koşutluk."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Tek cümlede fark gösteren?",
+        "sentence": null,
+        "options": [
+          "whereas",
+          "moreover",
+          "for example"
+        ],
+        "answer": 0,
+        "explain_tr": "whereas."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Doğru cümle?",
+        "sentence": null,
+        "options": [
+          "It is more cheaper.",
+          "It is much cheaper.",
+          "It is cheap than."
+        ],
+        "answer": 1,
+        "explain_tr": "much + karşılaştırma."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "En iyi thesis?",
+        "sentence": null,
+        "options": [
+          "This essay compares two things.",
+          "Though both teach grammar, apps and classes differ greatly in feedback and motivation.",
+          "Apps are nice."
+        ],
+        "answer": 1,
+        "explain_tr": "Benzerlik + fark + ölçüt."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "\"Which is better?\" sorusunda gereken?",
+        "sentence": null,
+        "options": [
+          "Karar",
+          "Yalnız liste",
+          "Tarihçe"
+        ],
+        "answer": 0,
+        "explain_tr": "Sonuçta seç."
+      },
+      {
+        "type": "order",
+        "prompt_tr": "Sırala.",
+        "items": [
+          "A printed book, by contrast, needs no battery.",
+          "The two formats differ in convenience.",
+          "For long journeys, this can matter a great deal.",
+          "An e-reader can hold hundreds of titles."
+        ],
+        "answer": [
+          1,
+          3,
+          0,
+          2
+        ],
+        "explain_tr": "Ölçüt, A, B, anlam."
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "___ cats, dogs need a daily walk.",
+        "answers": [
+          "unlike"
+        ],
+        "explain_tr": "unlike + isim"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "Neither the price ___ the location is ideal.",
+        "answers": [
+          "nor"
+        ],
+        "explain_tr": "neither … nor"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "The two courses differ ___ each other in length.",
+        "answers": [
+          "from"
+        ],
+        "explain_tr": "differ from"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "They are similar in ___ both require practice.",
+        "answers": [
+          "that"
+        ],
+        "explain_tr": "in that"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "Both the library ___ the café are open late.",
+        "answers": [
+          "and"
+        ],
+        "explain_tr": "both … and"
       },
       {
         "type": "rewrite",
-        "prompt_tr": "both ile birleştir.",
-        "sentence": "Football is popular. Basketball is popular.",
-        "sample_answer": "Both football and basketball are popular.",
-        "explain_tr": "both … and …"
+        "prompt_tr": "whereas ile birleştir.",
+        "sentence": "Buses are cheap. Taxis are expensive.",
+        "sample_answer": "Buses are cheap, whereas taxis are expensive.",
+        "explain_tr": "Virgül + whereas."
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "\"as … as\" kullan.",
+        "sentence": "Evening classes are demanding. Day classes are equally demanding.",
+        "sample_answer": "Evening classes are as demanding as day classes.",
+        "explain_tr": "Eşitlik."
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Unlike ile yaz.",
+        "sentence": "A tablet has no keyboard, but a laptop has one.",
+        "sample_answer": "Unlike a laptop, a tablet has no built-in keyboard.",
+        "explain_tr": "unlike + isim."
       }
     ]
   },
   "writing_task": {
-    "prompt_en": "Compare studying alone and studying in a group.",
-    "instructions_tr": "İki ölçüt seç; point-by-point yaz.",
+    "prompt_en": "Write a compare-and-contrast essay (250–300 words): \"Compare learning a language with a mobile app and learning it in a classroom.\"",
+    "instructions_tr": "Üç ölçüt seç, nokta nokta düzeni dene.",
     "min_words": 250,
-    "template_slug": "prep-compare"
+    "template_slug": "prep-compare",
+    "checklist_tr": [
+      "Thesis benzerlik ve farkı söylüyor",
+      "İki taraf aynı ölçütlerle",
+      "Her farkın anlamı açıklandı",
+      "whereas/unlike/in contrast doğru",
+      "Denge var",
+      "Sonuç kime ne uygun söylüyor",
+      "250–300 kelime"
+    ],
+    "extra_prompts_en": [
+      "Compare life in a big city and in a small town.",
+      "Compare reading a novel and watching its film.",
+      "What are the similarities and differences between school and university?",
+      "Compare working alone and working in a team."
+    ]
   }
 }

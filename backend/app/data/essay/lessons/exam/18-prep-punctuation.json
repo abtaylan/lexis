@@ -2,76 +2,429 @@
   "track": "exam",
   "slug": "prep-punctuation",
   "title_tr": "Noktalama ve birleşen cümle hataları",
-  "summary_tr": "Comma splice ve run-on hatasından kurtul.",
+  "summary_tr": "Noktalama ve yazım kuralları: virgül, noktalı virgül, iki nokta, kesme, büyük harf; modeller ve 16 alıştırma.",
   "level": "b1",
   "exam_relevance": [],
   "sort_order": 18,
   "steps": {
     "rule": {
-      "title_tr": "İki tam cümle virgülle birleşmez",
-      "body_md": "- **Comma splice:** *I woke up late, I missed the bus.* ✗\n- **Run-on:** *I woke up late I missed the bus.* ✗\n\nDört çözüm:\n1. Nokta: *I woke up late. I missed the bus.*\n2. Bağlaç: …late, **so** I missed…\n3. Noktalı virgül: …late; **therefore**, I missed…\n4. Bağımlı yapı: **Because** I woke up late, I missed…"
+      "title_tr": "Noktalama neden puan getirir?",
+      "body_md": "Noktalama okuyucuya cümlenin **nerede bölündüğünü** gösterir. Sınavlarda *grammatical range and accuracy* ve *mechanics* puanı doğrudan bundan etkilenir.\n\nEn sık sorunlar: virgülle kaynaşan cümleler, unutulan giriş virgülü, *its / it's* karışıklığı ve büyük harf."
     },
+    "sections": [
+      {
+        "title_tr": "Virgül: kullanman gereken yerler",
+        "body_md": "1. **Giriş öğesinden sonra:** *However, … / In 2025, … / When the class ended, …*\n2. **Listelerde:** *books, pens, and paper*\n3. **İki ana cümle + and/but/so:** *I was tired, but I stayed.*\n4. **Ek bilgi (tanımlamayan):** *My brother, who lives in Izmir, is a nurse.*\n5. **Araya giren ifade:** *This, however, is not true.*"
+      },
+      {
+        "title_tr": "Virgül: kullanmaman gereken yerler",
+        "body_md": "- Özne ile fiil arasına: ✗ *The students in my class, are friendly.*\n- *that* yan cümlesinden önce: ✗ *I think, that…*\n- Sondaki *because* cümlesinden önce genellikle gerekmez.\n- Tanımlayan ilgi cümleciğine: Students **who revise** pass. (hangi öğrenciler olduğunu söylüyor)"
+      },
+      {
+        "title_tr": "Noktalı virgül ve iki nokta",
+        "body_md": "**Noktalı virgül (;)** iki ilişkili tam cümleyi bağlar:\n- *The plan is cheap; it is also quick.*\n- *…; however, …* / *…; therefore, …*\n\n**İki nokta (:)** açıklama ya da liste açar; öncesi **tam cümle** olmalı:\n- *There are two problems: cost and time.*\n- ✗ *The problems are: cost and time.*"
+      },
+      {
+        "title_tr": "Kesme işareti",
+        "body_md": "- **Sahiplik:** *the student's bag* (bir öğrenci) · *the students' room* (çok öğrenci) · *children's books*\n- **Kısaltma:** *don't, it's* — akademik yazıda **açık yaz**: *do not, it is*\n- **its** = onun · **it's** = it is\n- Çoğul için kesme **yok**: ✗ *many car's*"
+      },
+      {
+        "title_tr": "Büyük harf",
+        "body_md": "Büyük: cümle başı, **I**, özel adlar, ülke–dil–milliyet (*Turkey, English, Turkish*), gün ve ay (*Monday, May*), unvan + ad (*Professor Kaya*).\n\nKüçük: mevsimler (*summer*), genel ders adları (*biology*, ama *Turkish*), meslekler (*a doctor*)."
+      },
+      {
+        "title_tr": "Alıntı, parantez, ünlem ve sayılar",
+        "body_md": "- Alıntı: *The notice said, \"The library is closed.\"*\n- Akademik yazıda **ünlem** ve üç nokta kullanılmaz.\n- Parantez az ve kısa.\n- Küçük sayılar yazıyla (*three students*), büyük ve kesin veriler rakamla (*250 students*). Cümle rakamla başlamaz."
+      },
+      {
+        "title_tr": "Yazım ve düzeltme yöntemi",
+        "body_md": "Sık yanlış yazılanlar: *because, which, different, environment, government, necessary, successful, beginning, their/there/they're, than/then, lose/loose*.\n\n**Düzeltme yöntemi:** Metni **sondan başa** cümle cümle oku; anlam değil biçim görürsün. Her turda tek şeye bak: önce virgüller, sonra büyük harf, sonra yazım.\n\nİngiliz ya da Amerikan yazımından birini seç (*organise / organize*) ve karıştırma."
+      }
+    ],
+    "vocab": [
+      {
+        "term": "comma",
+        "meaning_tr": "virgül",
+        "example": "Add a comma after however."
+      },
+      {
+        "term": "full stop",
+        "meaning_tr": "nokta",
+        "example": "End with a full stop."
+      },
+      {
+        "term": "semicolon",
+        "meaning_tr": "noktalı virgül",
+        "example": "A semicolon joins two sentences."
+      },
+      {
+        "term": "colon",
+        "meaning_tr": "iki nokta",
+        "example": "Use a colon before the list."
+      },
+      {
+        "term": "apostrophe",
+        "meaning_tr": "kesme işareti",
+        "example": "The apostrophe shows ownership."
+      },
+      {
+        "term": "capital letter",
+        "meaning_tr": "büyük harf",
+        "example": "Names need capital letters."
+      },
+      {
+        "term": "proofread",
+        "meaning_tr": "son okuma yapmak",
+        "example": "Proofread before you submit."
+      },
+      {
+        "term": "spelling",
+        "meaning_tr": "yazım",
+        "example": "Check your spelling."
+      },
+      {
+        "term": "necessary",
+        "meaning_tr": "gerekli",
+        "example": "It is necessary to revise."
+      },
+      {
+        "term": "environment",
+        "meaning_tr": "çevre",
+        "example": "We protect the environment."
+      },
+      {
+        "term": "government",
+        "meaning_tr": "hükümet",
+        "example": "The government funds schools."
+      },
+      {
+        "term": "their",
+        "meaning_tr": "onların",
+        "example": "Their results improved."
+      },
+      {
+        "term": "than",
+        "meaning_tr": "-den",
+        "example": "It is cheaper than before."
+      },
+      {
+        "term": "lose",
+        "meaning_tr": "kaybetmek",
+        "example": "Do not lose your notes."
+      },
+      {
+        "term": "its",
+        "meaning_tr": "onun",
+        "example": "The city has its own style."
+      },
+      {
+        "term": "beginning",
+        "meaning_tr": "başlangıç",
+        "example": "Read the beginning again."
+      }
+    ],
     "example": {
-      "intro_tr": "Dört doğru çözüm:",
+      "intro_tr": "Aynı cümle, doğru noktalama:",
       "segments": [
         {
-          "category": "opening",
-          "label_tr": "Nokta",
-          "text": "The fees rose. Many students left."
+          "category": "counter",
+          "label_tr": "Hata",
+          "text": "however the students in my class, dont like monday exams"
         },
         {
           "category": "transition",
-          "label_tr": "Bağlaç",
-          "text": "The fees rose, so many students left."
+          "label_tr": "Büyük harf + virgül",
+          "text": "However, the students in my class"
+        },
+        {
+          "category": "transition",
+          "label_tr": "Kesme ve gün adı",
+          "text": "do not like Monday exams."
         },
         {
           "category": "conclusion",
-          "label_tr": "Noktalı virgül",
-          "text": "The fees rose; as a result, many students left."
+          "label_tr": "Sonuç",
+          "text": "However, the students in my class do not like Monday exams."
         }
       ]
     },
+    "models": [
+      {
+        "title_tr": "Model paragraf 1",
+        "prompt_en": "A new study habit",
+        "comment_tr": "Giriş virgülleri, noktalı virgül ve iki nokta doğru yerlerde.",
+        "segments": [
+          {
+            "category": "opening",
+            "label_tr": "Açılış",
+            "text": "Last September, I changed two things about the way I study."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Gelişme",
+            "text": "First, I made a weekly plan. Second, I stopped using my phone at my desk; this was far harder than I had expected."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Gelişme",
+            "text": "My classmate Elif, who shares my timetable, joined me. We now meet in the library on Mondays, Wednesdays, and Fridays. Finally, I started to write a short summary after each lesson; it takes only ten minutes, but it saves hours before an exam. When I miss a day, I do not give up. Instead, I return to the plan the next morning."
+          },
+          {
+            "category": "conclusion",
+            "label_tr": "Kapanış",
+            "text": "The result is clear: we finish our work earlier."
+          }
+        ]
+      },
+      {
+        "title_tr": "Model paragraf 2",
+        "prompt_en": "Why my town is worth visiting",
+        "comment_tr": "Özel adlar büyük; ek bilgi virgüller arasında.",
+        "segments": [
+          {
+            "category": "opening",
+            "label_tr": "Açılış",
+            "text": "My town, which lies near the Black Sea, is quiet for most of the year."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Gelişme",
+            "text": "In summer, however, visitors arrive from Ankara and Istanbul. They come for three things: the beaches, the fish, and the cool evenings. If you walk to the old harbour, you will find small boats, friendly cafés, and a museum. The museum, which opened in 2015, tells the story of local fishing families. Entry is free on Sundays; however, it is often crowded then."
+          },
+          {
+            "category": "conclusion",
+            "label_tr": "Kapanış",
+            "text": "If you prefer calm, come in May."
+          }
+        ]
+      }
+    ],
     "mistake": {
-      "wrong": "The test was long, however, I finished it.",
-      "correct": "The test was long; however, I finished it.",
-      "note_tr": "however virgülle iki cümleyi bağlayamaz."
+      "wrong": "However the price is high.",
+      "correct": "However, the price is high.",
+      "note_tr": "Giriş bağlacından sonra virgül."
     },
+    "mistakes": [
+      {
+        "wrong": "I think, that sport helps.",
+        "correct": "I think that sport helps.",
+        "note_tr": "that öncesi virgül yok."
+      },
+      {
+        "wrong": "The company changed it's logo.",
+        "correct": "The company changed its logo.",
+        "note_tr": "its = onun."
+      },
+      {
+        "wrong": "My favourite subjects are: maths and art.",
+        "correct": "My favourite subjects are maths and art.",
+        "note_tr": "İki noktadan önce tam cümle olmalı."
+      },
+      {
+        "wrong": "I study english on mondays.",
+        "correct": "I study English on Mondays.",
+        "note_tr": "Dil ve gün adı büyük."
+      },
+      {
+        "wrong": "There are many student's here.",
+        "correct": "There are many students here.",
+        "note_tr": "Çoğulda kesme yok."
+      },
+      {
+        "wrong": "The bus was full, however we got on.",
+        "correct": "The bus was full; however, we got on.",
+        "note_tr": "; however,"
+      }
+    ],
     "exercises": [
       {
         "type": "choice",
-        "prompt_tr": "Hangisi doğru?",
+        "prompt_tr": "Doğru virgül?",
         "sentence": null,
         "options": [
-          "He is shy, he speaks little.",
-          "He is shy, so he speaks little.",
-          "He is shy he speaks little."
+          "After the lesson we left.",
+          "After the lesson, we left.",
+          "After, the lesson we left."
         ],
         "answer": 1,
-        "explain_tr": "Virgül + so."
+        "explain_tr": "Giriş öğesi."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Doğru iki nokta kullanımı?",
+        "sentence": null,
+        "options": [
+          "I need: a pen.",
+          "I need two things: a pen and paper.",
+          "I: need a pen."
+        ],
+        "answer": 1,
+        "explain_tr": "Öncesi tam cümle."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "\"Birden çok öğrencinin odası\"?",
+        "sentence": null,
+        "options": [
+          "the student's room",
+          "the students' room",
+          "the students room's"
+        ],
+        "answer": 1,
+        "explain_tr": "Çoğul sahiplik."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Doğru olan?",
+        "sentence": null,
+        "options": [
+          "It's colour is red.",
+          "Its colour is red.",
+          "Its' colour is red."
+        ],
+        "answer": 1,
+        "explain_tr": "its."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Büyük harfle yazılmaz:",
+        "sentence": null,
+        "options": [
+          "tuesday",
+          "summer",
+          "turkish"
+        ],
+        "answer": 1,
+        "explain_tr": "Mevsim küçük."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Tanımlayan ilgi cümlesi (virgülsüz) hangisi?",
+        "sentence": null,
+        "options": [
+          "Students who revise usually pass.",
+          "Students, who revise usually pass.",
+          "Students who revise, usually pass."
+        ],
+        "answer": 0,
+        "explain_tr": "Hangi öğrenciler?"
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Doğru bağlama?",
+        "sentence": null,
+        "options": [
+          "It rained, therefore we stayed.",
+          "It rained; therefore, we stayed.",
+          "It rained therefore, we stayed."
+        ],
+        "answer": 1,
+        "explain_tr": "; therefore,"
+      },
+      {
+        "type": "order",
+        "prompt_tr": "Cümleyi sırala.",
+        "items": [
+          "however,",
+          "is not free.",
+          "The course,",
+          "is very useful; it"
+        ],
+        "answer": [
+          2,
+          0,
+          3,
+          1
+        ],
+        "explain_tr": "Araya giren \"however\" virgüller arasında."
       },
       {
         "type": "fill",
         "prompt_tr": "Boşluğu doldur.",
-        "sentence": "Prices are high; ___, people still buy. (ancak)",
+        "sentence": "We bought bread, milk, ___ eggs.",
         "answers": [
-          "however",
-          "nevertheless"
+          "and"
         ],
-        "explain_tr": "; however,"
+        "explain_tr": "Liste."
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "The team lost ___ (onun) first match.",
+        "answers": [
+          "its"
+        ],
+        "explain_tr": "its"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "This phone is cheaper ___ that one.",
+        "answers": [
+          "than"
+        ],
+        "explain_tr": "than"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "The students left ___ (onların) bags outside.",
+        "answers": [
+          "their"
+        ],
+        "explain_tr": "their"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "It is ___ (gerekli) to sleep well.",
+        "answers": [
+          "necessary"
+        ],
+        "explain_tr": "Yazım: bir c, iki s."
       },
       {
         "type": "rewrite",
-        "prompt_tr": "Düzelt.",
-        "sentence": "My phone died I could not call you.",
-        "sample_answer": "My phone died, so I could not call you.",
-        "explain_tr": "Run-on cümleye bağlaç."
+        "prompt_tr": "Noktalamayı düzelt.",
+        "sentence": "in may my sister who is a nurse moved to izmir",
+        "sample_answer": "In May, my sister, who is a nurse, moved to Izmir.",
+        "explain_tr": "Giriş virgülü, ek bilgi, özel adlar."
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Resmi yaz.",
+        "sentence": "We can't ignore it!",
+        "sample_answer": "We cannot ignore this problem.",
+        "explain_tr": "Kısaltma ve ünlem yok."
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Noktalı virgülle birleştir.",
+        "sentence": "The room is small. It is very bright.",
+        "sample_answer": "The room is small; it is very bright.",
+        "explain_tr": "İlişkili iki cümle."
       }
     ]
   },
   "writing_task": {
-    "prompt_en": "Write four sentences about a bad morning. Join them correctly.",
-    "instructions_tr": "En az üç farklı bağlama yolu kullan.",
-    "min_words": 40,
-    "template_slug": "prep-paragraph"
+    "prompt_en": "Write a paragraph (100–130 words) about a place you like. Use: two introductory commas, one semicolon and one colon.",
+    "instructions_tr": "Bitince metni sondan başa okuyarak kontrol et.",
+    "min_words": 100,
+    "template_slug": "prep-paragraph",
+    "checklist_tr": [
+      "Giriş öğelerinden sonra virgül",
+      "Virgülle kaynaşma yok",
+      "Noktalı virgül iki tam cümle arasında",
+      "İki noktadan önce tam cümle",
+      "its/it's doğru",
+      "Büyük harfler doğru",
+      "Kısaltma ve ünlem yok"
+    ],
+    "extra_prompts_en": [
+      "Describe a festival in your country.",
+      "Write about your favourite teacher.",
+      "Describe your room.",
+      "What did you do last summer?"
+    ]
   }
 }
