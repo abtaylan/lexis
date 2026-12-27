@@ -69,3 +69,39 @@ const EXTRA: Record<string, ExtraStrings> = {
   zh: { lesson: '课程', lessons: '课程', stages: '阶段', done: '已完成', doing: '进行中', fresh: '新', open: '打开课程', practice: '练习', level: '级别', vocab: '词汇与表达', checklist: '提交前检查', moreTasks: '更多写作题目', model: '范文' },
 };
 export const extraT = (locale: string): ExtraStrings => EXTRA[locale] ?? EXTRA.en;
+
+// Ders bölümleri: her konu, kelime listesi, model metin, alıştırma grubu ve yazı görevi ayrı bölümdür.
+export type UnitKind = 'topic' | 'vocab' | 'example' | 'model' | 'mistakes' | 'practice' | 'task';
+export interface LessonUnit { kind: UnitKind; i: number; }
+export const PRACTICE_SIZE = 8;
+
+export function lessonUnits(s: { rule?: unknown; sections?: unknown[]; vocab?: unknown[]; example?: unknown; models?: unknown[]; mistake?: unknown; mistakes?: unknown[]; exercises?: unknown[] }, hasTask: boolean): LessonUnit[] {
+  const out: LessonUnit[] = [];
+  const add = (kind: UnitKind, n: number) => { for (let i = 0; i < n; i++) out.push({ kind, i }); };
+  add('topic', (s.rule ? 1 : 0) + (s.sections?.length ?? 0));
+  add('vocab', s.vocab?.length ? 1 : 0);
+  add('example', s.example ? 1 : 0);
+  add('model', s.models?.length ?? 0);
+  add('mistakes', s.mistake || s.mistakes?.length ? 1 : 0);
+  add('practice', Math.ceil((s.exercises?.length ?? 0) / PRACTICE_SIZE));
+  add('task', hasTask ? 1 : 0);
+  return out;
+}
+
+export type PartStrings = Record<'part' | 'parts' | 'contents' | 'prev', string>;
+const PARTS: Record<string, PartStrings> = {
+  tr: { part: 'Bölüm', parts: 'Bölüm', contents: 'İçindekiler', prev: 'Önceki' },
+  en: { part: 'Part', parts: 'Parts', contents: 'Contents', prev: 'Previous' },
+  ar: { part: 'القسم', parts: 'الأقسام', contents: 'المحتويات', prev: 'السابق' },
+  ru: { part: 'Раздел', parts: 'Разделы', contents: 'Содержание', prev: 'Назад' },
+  de: { part: 'Teil', parts: 'Teile', contents: 'Inhalt', prev: 'Vorheriger' },
+  fr: { part: 'Partie', parts: 'Parties', contents: 'Sommaire', prev: 'Précédent' },
+  es: { part: 'Parte', parts: 'Partes', contents: 'Contenido', prev: 'Anterior' },
+  it: { part: 'Parte', parts: 'Parti', contents: 'Indice', prev: 'Precedente' },
+  ja: { part: 'セクション', parts: 'セクション', contents: '目次', prev: '前へ' },
+  pt: { part: 'Parte', parts: 'Partes', contents: 'Conteúdo', prev: 'Anterior' },
+  nl: { part: 'Onderdeel', parts: 'Onderdelen', contents: 'Inhoud', prev: 'Vorige' },
+  ko: { part: '부분', parts: '부분', contents: '목차', prev: '이전' },
+  zh: { part: '部分', parts: '部分', contents: '目录', prev: '上一步' },
+};
+export const partT = (locale: string): PartStrings => PARTS[locale] ?? PARTS.en;

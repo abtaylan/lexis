@@ -1,93 +1,450 @@
 {
- "track": "exam",
- "slug": "introduction-paragraph",
- "title_tr": "Giriş paragrafı",
- "summary_tr": "Hook, arka plan ve thesis ile 40–50 kelimelik giriş.",
- "level": "b1",
- "exam_relevance": [
-  "ielts",
-  "toefl",
-  "cambridge"
- ],
- "sort_order": 5,
- "steps": {
-  "rule": {
-   "title_tr": "Üç parçalı giriş",
-   "body_md": "1. **Hook / konu cümlesi:** konuyu kendi sözlerinle aktar.\n2. **Arka plan:** neden tartışılıyor?\n3. **Thesis:** görüşün.\n\nSınavda dramatik hook gerekmez; sorunun iyi bir **paraphrase**'i yeterlidir. Sorudaki cümleyi kopyalama."
-  },
-  "example": {
-   "intro_tr": "Soru: \"Children spend too much time on screens.\"",
-   "segments": [
-    {
-     "category": "opening",
-     "label_tr": "Konu",
-     "text": "In recent years, screens have become part of almost every childhood."
+  "track": "exam",
+  "slug": "introduction-paragraph",
+  "title_tr": "Giriş paragrafı",
+  "summary_tr": "Giriş paragrafı: açılış türleri, soruyu yeniden ifade etme, daraltma, thesis; üç model ve 16 alıştırma.",
+  "level": "b1",
+  "exam_relevance": [
+    "ielts",
+    "toefl",
+    "cambridge"
+  ],
+  "sort_order": 5,
+  "steps": {
+    "rule": {
+      "title_tr": "Girişin görevi",
+      "body_md": "Giriş okuyucuya üç soruyu cevaplar: **Konu ne? Sorun/tartışma ne? Sen ne diyorsun?**\n\nStandart yapı (3 adım, 40–60 kelime):\n1. **Arka plan:** konuyu tanıtan bir cümle\n2. **Daraltma:** tartışmanın hangi yanıyla ilgilendiğini gösteren cümle\n3. **Thesis:** cevabın\n\nHuni gibi düşün: genişten dara. Ama **çok geniş başlama**; insanlık tarihinden açılan giriş zaman kaybıdır."
     },
-    {
-     "category": "transition",
-     "label_tr": "Arka plan",
-     "text": "This has led many parents to worry about health and study habits."
+    "sections": [
+      {
+        "title_tr": "Açılış cümlesi türleri",
+        "body_md": "- **Gözlem:** *In many cities, the morning journey now takes longer than it did a few years ago.*\n- **Karşıtlık:** *Libraries are full of free books, yet many young people rarely enter them.*\n- **Değişim:** *Not long ago, a job usually meant a desk in an office.*\n- **Tartışma:** *Few school policies divide parents as sharply as uniforms.*\n\nSınavda **gözlem** ve **değişim** en güvenlisidir.\n\nKaçın: sözlük tanımı (*According to the dictionary…*), atasözü, *Since the beginning of time…*, okuyucuya art arda soru sormak."
+      },
+      {
+        "title_tr": "Soruyu yeniden ifade etmek (paraphrase)",
+        "body_md": "Soruyu aynen kopyalarsan o kelimeler puana sayılmaz. Dört araç birlikte kullan:\n\n1. **Eş anlamlı:** *children → young people*, *important → essential*\n2. **Kelime türü:** *people consume more → consumption has risen*\n3. **Yapı:** *The government should ban cars → Cars should be banned by the government*\n4. **Sıra:** cümlenin sonunu başa al\n\nSoru: *More and more people are choosing to work from home.*\nYeniden: *Home has become the workplace of a growing number of employees.*\n\nTeknik terimleri (*internet, university*) zorla değiştirme; yanlış eş anlamlı, tekrardan daha kötüdür."
+      },
+      {
+        "title_tr": "Daraltma cümlesi",
+        "body_md": "Arka plan ile thesis arasındaki köprü. Şunlardan birini yapar:\n\n- **Kim** için: *For first-year students in particular, …*\n- **Hangi tartışma:** *This has raised the question of whether…*\n- **İki görüş:** *Some welcome this change, while others fear…*\n\nBu cümlede henüz gerekçe verme; gerekçeler gelişme paragraflarının işidir."
+      },
+      {
+        "title_tr": "Soru tipine göre giriş",
+        "body_md": "- **Opinion:** arka plan → tartışma → *I agree/disagree because…*\n- **Both views:** arka plan → iki görüş → kendi yerin\n- **Advantages/disadvantages:** değişim → *This has clear benefits but also costs* + karar (soru istiyorsa)\n- **Problem/solution:** sorunun görünümü → *This essay's answer*: ana neden ve çözüm\n- **Cause/effect:** olgu → ana nedenler ya da sonuçlar\n\nHer tipte thesis, sorunun **bütün parçalarını** cevaplar."
+      },
+      {
+        "title_tr": "Ne uzunlukta, ne kadar sürede?",
+        "body_md": "250 kelimelik essay'de giriş **40–60 kelime** (toplamın yaklaşık %15-20'si). Uzun giriş, gelişmeden çalar.\n\nSüre: **5 dakika**. Takılırsan önce thesis'i yaz, arka planı sonra ekle.\n\nKural: Girişte **örnek verme**, ayrıntıya girme, özür dileme (*I am not an expert but…*)."
+      },
+      {
+        "title_tr": "Zayıf girişi adım adım düzeltmek",
+        "body_md": "Soru: *Is it good for teenagers to have smartphones?*\n\n**Zayıf:** *Nowadays smartphones are very popular. Everybody uses smartphones. In this essay I will discuss if it is good or bad.*\n\nSorunlar: boş kalıp, tekrar, abartı, görüş yok.\n\n**Düzeltilmiş:** *For many teenagers, a smartphone is now the first thing they touch in the morning. While it offers quick access to friends and information, it can also disturb sleep and study. In my view, teenagers benefit from having one only if there are clear limits on its use.*"
+      },
+      {
+        "title_tr": "Girişi kontrol et",
+        "body_md": "- İlk cümle konuya mı ait, yoksa her essay'e uyar mı? (*Nowadays there are many problems* her yere uyar: sil.)\n- Sorudaki cümleyi kopyaladım mı?\n- Okuyucu girişten sonra iki gelişme paragrafını tahmin edebiliyor mu?\n- Thesis sorunun tamamını cevaplıyor mu?\n- *Nowadays* ile mi başlıyorum? Yanlış değil ama çok yıpranmış; *Today / In many countries / Increasingly* dene."
+      }
+    ],
+    "vocab": [
+      {
+        "term": "increasingly",
+        "meaning_tr": "giderek",
+        "example": "Increasingly, shoppers buy food online."
+      },
+      {
+        "term": "a growing number of",
+        "meaning_tr": "giderek artan sayıda",
+        "example": "A growing number of adults study part-time."
+      },
+      {
+        "term": "it is widely believed that",
+        "meaning_tr": "yaygın olarak inanılır ki",
+        "example": "It is widely believed that sport builds character."
+      },
+      {
+        "term": "this raises the question of whether",
+        "meaning_tr": "bu … sorusunu doğurur",
+        "example": "This raises the question of whether fees are fair."
+      },
+      {
+        "term": "in recent years",
+        "meaning_tr": "son yıllarda",
+        "example": "In recent years, rents have risen sharply."
+      },
+      {
+        "term": "has become",
+        "meaning_tr": "haline geldi",
+        "example": "Screen work has become normal."
+      },
+      {
+        "term": "a matter of debate",
+        "meaning_tr": "tartışma konusu",
+        "example": "The ideal school age is a matter of debate."
+      },
+      {
+        "term": "at first sight",
+        "meaning_tr": "ilk bakışta",
+        "example": "At first sight, the idea seems simple."
+      },
+      {
+        "term": "yet",
+        "meaning_tr": "ama/oysa",
+        "example": "Parks are free, yet many stay empty."
+      },
+      {
+        "term": "in particular",
+        "meaning_tr": "özellikle",
+        "example": "Commuters, in particular, feel the cost."
+      },
+      {
+        "term": "concern",
+        "meaning_tr": "kaygı",
+        "example": "There is concern about children's screen time."
+      },
+      {
+        "term": "trend",
+        "meaning_tr": "eğilim",
+        "example": "This trend is unlikely to stop."
+      },
+      {
+        "term": "individuals",
+        "meaning_tr": "bireyler",
+        "example": "Many individuals now live alone."
+      },
+      {
+        "term": "consume",
+        "meaning_tr": "tüketmek",
+        "example": "We consume more news than before."
+      },
+      {
+        "term": "access",
+        "meaning_tr": "erişim",
+        "example": "Access to courses has widened."
+      },
+      {
+        "term": "be faced with",
+        "meaning_tr": "ile karşı karşıya olmak",
+        "example": "Graduates are faced with a hard choice."
+      }
+    ],
+    "example": {
+      "intro_tr": "Huni yapısı:",
+      "segments": [
+        {
+          "category": "opening",
+          "label_tr": "Arka plan",
+          "text": "Online shopping has changed the way many families buy everyday goods."
+        },
+        {
+          "category": "transition",
+          "label_tr": "Daraltma",
+          "text": "This is convenient for busy people, but it threatens small local shops."
+        },
+        {
+          "category": "conclusion",
+          "label_tr": "Thesis",
+          "text": "I believe the convenience is real, yet towns should take steps to keep their high streets alive."
+        }
+      ]
     },
-    {
-     "category": "opening",
-     "label_tr": "Thesis",
-     "text": "I agree that the amount of time should be limited, although not all screen use is harmful."
-    }
-   ]
+    "models": [
+      {
+        "title_tr": "Model 1: Görüş",
+        "prompt_en": "Children should help with housework. Do you agree?",
+        "comment_tr": "Gözlem → daraltma → thesis; 50 kelime civarı.",
+        "segments": [
+          {
+            "category": "opening",
+            "label_tr": "Arka plan",
+            "text": "In many homes, parents cook, clean and tidy while their children study or play.",
+            "note_tr": "Gözlemle açılış."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Daraltma",
+            "text": "This arrangement may seem kind, but it leaves young people unprepared for independent life.",
+            "note_tr": "\"may seem…, but\" gerilim yaratır."
+          },
+          {
+            "category": "conclusion",
+            "label_tr": "Thesis",
+            "text": "I firmly agree that children should share the housework, as it teaches them responsibility and practical skills."
+          }
+        ]
+      },
+      {
+        "title_tr": "Model 2: Avantaj–dezavantaj",
+        "prompt_en": "More people are choosing to study abroad. Do the advantages outweigh the disadvantages?",
+        "comment_tr": "Soru karar istiyor; thesis kararı veriyor.",
+        "segments": [
+          {
+            "category": "opening",
+            "label_tr": "Arka plan",
+            "text": "A university place in another country is no longer a dream reserved for a few wealthy families.",
+            "note_tr": "Soruyu kopyalamadan değişim."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Daraltma",
+            "text": "Students who go gain independence, yet they also face high costs and long periods away from home."
+          },
+          {
+            "category": "conclusion",
+            "label_tr": "Thesis",
+            "text": "On balance, I consider the experience worthwhile, provided that students prepare carefully for both pressures."
+          }
+        ]
+      },
+      {
+        "title_tr": "Model 3: Problem–çözüm",
+        "prompt_en": "Traffic is getting worse in many cities. What are the causes and solutions?",
+        "comment_tr": "Thesis neden ve çözümü özetliyor.",
+        "segments": [
+          {
+            "category": "opening",
+            "label_tr": "Arka plan",
+            "text": "For millions of commuters, the working day now begins and ends in a queue of slow-moving cars."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Daraltma",
+            "text": "The delay wastes fuel and patience, and widening roads has often failed to end it."
+          },
+          {
+            "category": "conclusion",
+            "label_tr": "Thesis",
+            "text": "The main cause is heavy dependence on private cars, and the most promising answer is frequent, affordable public transport."
+          }
+        ]
+      }
+    ],
+    "mistake": {
+      "wrong": "Nowadays there are many problems in the world.",
+      "correct": "Air pollution has become a daily concern in many large cities.",
+      "note_tr": "Konuya özel başla."
+    },
+    "mistakes": [
+      {
+        "wrong": "Some people think university education should be free. I will discuss this.",
+        "correct": "Whether students should pay for university is a matter of debate. I believe they should not.",
+        "note_tr": "Kopyalama ve duyuru yerine paraphrase + görüş."
+      },
+      {
+        "wrong": "Since the beginning of human history, people have communicated.",
+        "correct": "Social media has changed how young people keep in touch.",
+        "note_tr": "Fazla geniş açılış."
+      },
+      {
+        "wrong": "For example, my friend studies in Italy. Studying abroad is good.",
+        "correct": "Studying abroad is an increasingly common choice.",
+        "note_tr": "Girişte örnek verme."
+      },
+      {
+        "wrong": "I am not sure about this topic, but I will try.",
+        "correct": "This question deserves careful thought, and my view is that…",
+        "note_tr": "Özür dileme."
+      },
+      {
+        "wrong": "Are you happy with your city? Do you like traffic? What can we do?",
+        "correct": "Traffic has become a serious problem in many cities.",
+        "note_tr": "Art arda soru sorma."
+      },
+      {
+        "wrong": "According to the dictionary, sport means physical activity.",
+        "correct": "Sport takes up a large part of many children's week.",
+        "note_tr": "Sözlük tanımıyla açma."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "choice",
+        "prompt_tr": "Girişin son cümlesi genellikle ne olur?",
+        "sentence": null,
+        "options": [
+          "Örnek",
+          "Thesis",
+          "Yeni bir soru"
+        ],
+        "answer": 1,
+        "explain_tr": "Arka plan → daraltma → thesis."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "En iyi açılış cümlesi hangisi?",
+        "sentence": null,
+        "options": [
+          "Since ancient times, humans have eaten food.",
+          "Ready meals now fill more supermarket shelves than many people realise.",
+          "In this essay food is discussed."
+        ],
+        "answer": 1,
+        "explain_tr": "Konuya özel gözlem."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "\"Many people are moving to big cities\" için en iyi paraphrase?",
+        "sentence": null,
+        "options": [
+          "Many people are moving to big cities.",
+          "Large urban areas are attracting a growing number of residents.",
+          "Big cities are big."
+        ],
+        "answer": 1,
+        "explain_tr": "Yapı + eş anlamlı."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "250 kelimelik essay'de ideal giriş uzunluğu?",
+        "sentence": null,
+        "options": [
+          "10–15 kelime",
+          "40–60 kelime",
+          "120–150 kelime"
+        ],
+        "answer": 1,
+        "explain_tr": "Gelişmeye yer kalsın."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Girişte hangisi OLMAMALI?",
+        "sentence": null,
+        "options": [
+          "Arka plan",
+          "Uzun bir kişisel örnek",
+          "Thesis"
+        ],
+        "answer": 1,
+        "explain_tr": "Örnekler gelişmeye ait."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Daraltma cümlesi hangisi?",
+        "sentence": null,
+        "options": [
+          "Water is a liquid.",
+          "For farmers in dry regions, in particular, this shortage threatens their income.",
+          "I will now conclude."
+        ],
+        "answer": 1,
+        "explain_tr": "Kim için sorun olduğunu gösteriyor."
+      },
+      {
+        "type": "order",
+        "prompt_tr": "Girişi sırala (1).",
+        "items": [
+          "I believe the change is mostly positive.",
+          "Cash is disappearing from many shops.",
+          "Some welcome the speed of card payments, while others worry about privacy."
+        ],
+        "answer": [
+          1,
+          2,
+          0
+        ],
+        "explain_tr": "Arka plan, iki görüş, görüş."
+      },
+      {
+        "type": "order",
+        "prompt_tr": "Girişi sırala (2).",
+        "items": [
+          "This has raised the question of whether zoos are still needed.",
+          "I argue that well-run zoos remain valuable for protecting species.",
+          "Wildlife films can now bring rare animals into any living room."
+        ],
+        "answer": [
+          2,
+          0,
+          1
+        ],
+        "explain_tr": "Değişim → soru → thesis."
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "A growing ___ of students now work part-time.",
+        "answers": [
+          "number"
+        ],
+        "explain_tr": "a growing number of"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "In recent ___, house prices have risen quickly.",
+        "answers": [
+          "years"
+        ],
+        "explain_tr": "in recent years"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "This raises the question of ___ homework is really useful.",
+        "answers": [
+          "whether"
+        ],
+        "explain_tr": "the question of whether"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "The best age to start school is a matter of ___.",
+        "answers": [
+          "debate"
+        ],
+        "explain_tr": "a matter of debate"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "Libraries are free, ___ many people never visit them.",
+        "answers": [
+          "yet"
+        ],
+        "explain_tr": "Karşıtlık: yet / but"
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Paraphrase et.",
+        "sentence": "Governments should spend more money on public health.",
+        "sample_answer": "More public funding ought to be directed towards healthcare.",
+        "explain_tr": "should → ought to; spend money → funding."
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Paraphrase et.",
+        "sentence": "Young people today read fewer books than in the past.",
+        "sample_answer": "Book reading appears to be less common among the younger generation than it once was.",
+        "explain_tr": "Kelime türü ve yapı değişti."
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Bu girişi düzelt.",
+        "sentence": "Nowadays technology is very popular. In this essay I will talk about it.",
+        "sample_answer": "Screens now play a part in almost every lesson. While they can make study more engaging, I believe they should support teachers rather than replace them.",
+        "explain_tr": "Konu daraldı, görüş geldi."
+      }
+    ]
   },
-  "mistake": {
-   "wrong": "Since the beginning of humanity, technology has been important.",
-   "correct": "Over the last decade, smartphones have changed the way children spend their free time.",
-   "note_tr": "Aşırı genel açılışlar hiçbir şey söylemez ve ezber izlenimi verir."
-  },
-  "exercises": [
-   {
-    "type": "order",
-    "prompt_tr": "Cümleleri giriş sırasına koy.",
-    "items": [
-     "I therefore believe cycling should be encouraged.",
-     "Traffic is a growing problem in many cities.",
-     "As a result, people are looking for other ways to travel."
+  "writing_task": {
+    "prompt_en": "Write an introduction (45–60 words) for: \"Some people believe that shops should not be allowed to open on Sundays. To what extent do you agree?\"",
+    "instructions_tr": "Üç cümle yaz: arka plan, daraltma, thesis. Sorudaki cümleyi kopyalama.",
+    "min_words": 45,
+    "template_slug": "ielts-opinion",
+    "checklist_tr": [
+      "Üç adım da var",
+      "Açılış konuya özel",
+      "Soru cümlesi kopyalanmadı",
+      "Daraltma cümlesi tartışmayı gösteriyor",
+      "Thesis soruyu tam cevaplıyor",
+      "45–60 kelime",
+      "Örnek yok"
     ],
-    "answer": [
-     1,
-     2,
-     0
-    ],
-    "explain_tr": "Konu, arka plan, görüş."
-   },
-   {
-    "type": "label",
-    "prompt_tr": "Bu cümle hangi kalıp türü?",
-    "text": "In recent years, online courses have become increasingly common.",
-    "options": [
-     "opening",
-     "transition",
-     "counter",
-     "recommend",
-     "conclusion"
-    ],
-    "answer": "opening",
-    "explain_tr": "Konuyu tanıtan bir başlangıç kalıbı."
-   },
-   {
-    "type": "choice",
-    "prompt_tr": "Sorudaki cümleyi ne yapmalısın?",
-    "sentence": null,
-    "options": [
-     "Aynen kopyalamak",
-     "Kendi sözlerimle aktarmak",
-     "Atlamak"
-    ],
-    "answer": 1,
-    "explain_tr": "Kopyalanan kelimeler senin dil becerini göstermez."
-   }
-  ]
- },
- "writing_task": {
-  "prompt_en": "Write an introduction for: Some people think museums should be free. Do you agree?",
-  "instructions_tr": "Konu, arka plan ve thesis içeren 40–60 kelimelik giriş yaz.",
-  "min_words": 40,
-  "template_slug": "ielts-opinion"
- }
+    "extra_prompts_en": [
+      "Everyone should learn to swim. Do you agree?",
+      "More people are eating alone. Is this a positive or negative development?",
+      "Plastic waste is increasing. What problems does this cause and how can they be solved?",
+      "Some prefer to learn from teachers, others from the internet. Discuss both views."
+    ]
+  }
 }

@@ -151,3 +151,9 @@ Ana sayfa 5 aşamalı numaralı yola çevrildi (web + mobil): Paragraf (6) → E
 - Ders formatı genişledi: steps.sections, vocab, models, mistakes; writing_task.checklist_tr, extra_prompts_en.
 - Derinlik ölçüsü: exam/prep-advantages (9 bölüm, 16 kalıp, 2 model essay, 8 hata, 16 alıştırma). Kullanıcı onayından sonra diğer yol dersleri aynı derinliğe taşınacak.
 - Açık lisanslı kitaplardan (OpenStax, LibreTexts ESL) metin alınmadı: görülen lisanslar ticari kullanıma kapalı. İçerik özgün.
+
+## Bölümlü ders yapısı (27 Aralık 2026, gece)
+- 4 adım kaldırıldı. Ders = İçindekiler + bölümler (konu, kelime, örnek, model, sık hata, alıştırma x8, yazı görevi). Kod: `lessonUnits` (essayPath.ts), ilerleme sınırı 1-60 (migration 177, canlıya uygulandı).
+- Tam kapsamlı ders ölçüsü: en az 8 konu bölümü, 14 kelime, 16 alıştırma, 6 sık hata, model metin, kontrol listesi, 4 ek konu.
+- Tam kapsamlı (7/61): Aşama 2'nin tamamı (6) + prep-advantages.
+- Sırada: Aşama 3'ün kalan 6 dersi, Aşama 1 (6), Aşama 4 (9), Aşama 5 (6), sonra İş / Akademik / Günlük yolları.

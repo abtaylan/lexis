@@ -10,7 +10,7 @@ import { ScreenContainer } from '@/components/ui/ScreenContainer';
 import { Card } from '@/components/ui/Card';
 import { Button } from '@/components/ui/Button';
 import { Chip, Loading, LoadError, MiniMarkdown, useEssayT } from '@/components/essay/common';
-import { STAGES, extraT, pathNext, pathPosition, pathT } from '@/lib/essayPath';
+import { PRACTICE_SIZE, STAGES, extraT, lessonUnits, partT, pathNext, pathPosition, pathT } from '@/lib/essayPath';
 import { useLocale } from '@/i18n';
 import { fill } from '@/i18n/essayStrings';
 import { CATEGORIES, categoryColor, type EssayCategory, type EssayExercise, type EssayLessonDetail } from '@/lib/essayTypes';
@@ -98,19 +98,39 @@ function Lesson({ lesson }: { lesson: EssayLessonDetail }) {
   const t = useEssayT();
   const c = useThemeColors();
   const qc = useQueryClient();
-  const asked = Number(useLocalSearchParams<{ step?: string }>().step);
-  const [step, setStep] = useState(asked >= 1 && asked <= 4 ? asked : lesson.completed ? 1 : Math.min(4, Math.max(1, lesson.step || 1)));
+  const { part: asked } = useLocalSearchParams<{ part?: string }>();
   const [finished, setFinished] = useState(false);
   const s = lesson.steps;
   const { uiLocale } = useLocale();
   const pos = pathPosition(lesson.slug);
   const nextSlug = pos ? pathNext(lesson.slug) : lesson.next_slug;
-  const titles = [t.sRule, t.sExample, t.sMistake, t.sPractice];
   const task = lesson.writing_task;
   const x = extraT(uiLocale);
   const color = pos ? STAGES[pos.s - 1].color : '#378ADD';
   const models = s.models ?? [];
   const mistakes = [...(s.mistake ? [s.mistake] : []), ...(s.mistakes ?? [])];
+
+  const topics = [...(s.rule ? [s.rule] : []), ...(s.sections ?? [])];
+  const units = lessonUnits(s, !!task);
+  const total = units.length;
+  const [at, setAt] = useState(() => {
+    if (asked === 'practice') return Math.max(0, units.findIndex((u) => u.kind === 'practice'));
+    return lesson.completed ? 0 : Math.min(total - 1, Math.max(0, (lesson.step || 1) - 1));
+  });
+  const [reached, setReached] = useState(() => (lesson.completed ? total : lesson.step || 0));
+  const [open, setOpen] = useState(() => at === 0);
+  const unit = units[at];
+  const p = partT(uiLocale);
+  const titleOf = (u: (typeof units)[number]) => {
+    const many = units.filter((v) => v.kind === u.kind).length > 1 ? ` ${u.i + 1}` : '';
+    if (u.kind === 'topic') return topics[u.i].title_tr;
+    if (u.kind === 'vocab') return x.vocab;
+    if (u.kind === 'example') return t.sExample;
+    if (u.kind === 'model') return `${x.model}${many}`;
+    if (u.kind === 'mistakes') return t.sMistake;
+    if (u.kind === 'practice') return `${x.practice}${many}`;
+    return t.writingTask;
+  };
 
   const report = (n: number, completed: boolean) => {
     essayApi
@@ -118,7 +138,7 @@ function Lesson({ lesson }: { lesson: EssayLessonDetail }) {
       .then(() => qc.invalidateQueries({ queryKey: ['essay-tracks'] }))
       .catch(() => {});
   };
-  const go = (n: number) => { setStep(n); report(n, false); };
+  const go = (i: number) => { setAt(i); setReached(Math.max(reached, i + 1)); setOpen(false); report(i + 1, false); };
 
   return (
     <>
@@ -127,7 +147,7 @@ function Lesson({ lesson }: { lesson: EssayLessonDetail }) {
         <Text accessibilityRole="header" style={{ fontSize: 22, fontWeight: '800', color: '#FFFFFF', marginTop: 4 }}>{lesson.title_tr}</Text>
         <Text style={{ fontSize: 13, lineHeight: 19, color: '#FFFFFFB3', marginTop: 6 }}>{lesson.summary_tr}</Text>
         <View style={{ flexDirection: 'row', gap: spacing.sm, marginTop: spacing.md }}>
-          {[[lesson.level.toUpperCase(), x.level], [String(s.vocab?.length ?? (s.example?.segments.length ?? 0)), x.vocab], [String((s.exercises ?? []).length), x.practice]].map(([v, l]) => (
+          {[[lesson.level.toUpperCase(), x.level], [String(total), p.parts], [String((s.exercises ?? []).length), x.practice]].map(([v, l]) => (
             <View key={l} style={{ flex: 1, borderRadius: radius.md, backgroundColor: '#FFFFFF1A', paddingVertical: 10, alignItems: 'center' }}>
               <Text style={{ fontSize: 18, fontWeight: '800', color: '#FFFFFF' }}>{v}</Text>
               <Text style={{ fontSize: 10, color: '#FFFFFF99' }}>{l}</Text>
@@ -135,30 +155,36 @@ function Lesson({ lesson }: { lesson: EssayLessonDetail }) {
           ))}
         </View>
       </View>
-      <View style={{ flexDirection: 'row', gap: 6 }}>
-        {titles.map((title, i) => (
-          <Pressable key={title} accessibilityRole="button" accessibilityLabel={title} onPress={() => setStep(i + 1)} style={{ flex: 1, minHeight: 44, justifyContent: 'center' }}>
-            <View style={{ height: 6, borderRadius: 3, backgroundColor: i < step ? c.primary : c.border }} />
-          </Pressable>
-        ))}
-      </View>
-      <Text style={{ color: c.textMuted, fontSize: 12, fontWeight: '800', marginBottom: spacing.sm }}>
-        {fill(t.stepN, { n: step })} · {titles[step - 1]}
-      </Text>
-
-      {step === 1 && s.rule ? (
-        <View style={{ gap: spacing.md }}>
-          {[s.rule, ...(s.sections ?? [])].map((sec, i) => (
-            <Card key={i} style={{ gap: spacing.sm }}>
-              <View style={{ flexDirection: 'row', alignItems: 'center', gap: spacing.md }}>
-                <View style={{ width: 36, height: 36, borderRadius: 12, backgroundColor: color, alignItems: 'center', justifyContent: 'center' }}>
-                  <Text style={{ color: '#FFFFFF', fontWeight: '800' }}>{i + 1}</Text>
+      <Card style={{ gap: spacing.sm, marginBottom: spacing.sm }}>
+        <Pressable accessibilityRole="button" accessibilityState={{ expanded: open }} onPress={() => setOpen(!open)} style={{ minHeight: 44, flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' }}>
+          <Text style={{ color: c.text, fontSize: 14, fontWeight: '800' }}>{p.contents}</Text>
+          <Text style={{ color: c.textMuted, fontSize: 12, fontWeight: '700' }}>{p.part} {at + 1}/{total} {open ? '▲' : '▼'}</Text>
+        </Pressable>
+        <View style={{ height: 6, borderRadius: 3, backgroundColor: c.border, overflow: 'hidden' }}>
+          <View style={{ height: 6, borderRadius: 3, backgroundColor: c.primary, width: `${((at + 1) / total) * 100}%` }} />
+        </View>
+        {open
+          ? units.map((u, i) => (
+              <Pressable key={i} accessibilityRole="button" accessibilityState={{ selected: i === at }} onPress={() => { setAt(i); setOpen(false); }} style={{ minHeight: 44, flexDirection: 'row', alignItems: 'center', gap: spacing.md }}>
+                <View style={{ width: 28, height: 28, borderRadius: 8, backgroundColor: color, alignItems: 'center', justifyContent: 'center' }}>
+                  <Text style={{ color: '#FFFFFF', fontSize: 12, fontWeight: '800' }}>{i + 1}</Text>
                 </View>
-                <Text style={{ flex: 1, color: c.text, fontSize: 17, fontWeight: '800' }}>{sec.title_tr}</Text>
-              </View>
-              <MiniMarkdown source={sec.body_md} color={c.text} />
-            </Card>
-          ))}
+                <Text style={{ flex: 1, color: c.text, fontSize: 14, fontWeight: i === at ? '800' : '400' }}>{titleOf(u)}</Text>
+                {i < reached - 1 || lesson.completed ? <Text style={{ color: c.success }}>✓</Text> : null}
+              </Pressable>
+            ))
+          : null}
+      </Card>
+
+      {unit?.kind === 'topic' ? (
+        <Card style={{ gap: spacing.sm }}>
+          <Text style={{ color: c.text, fontSize: 17, fontWeight: '800' }}>{topics[unit.i].title_tr}</Text>
+          <MiniMarkdown source={topics[unit.i].body_md} color={c.text} />
+        </Card>
+      ) : null}
+
+      {unit?.kind === 'vocab' ? (
+        <View>
           {s.vocab?.length ? (
             <Card style={{ gap: spacing.sm }}>
               <Text style={{ color: c.text, fontSize: 17, fontWeight: '800' }}>{x.vocab}</Text>
@@ -174,12 +200,13 @@ function Lesson({ lesson }: { lesson: EssayLessonDetail }) {
         </View>
       ) : null}
 
-      {step === 2 ? (
+      {unit?.kind === 'example' || unit?.kind === 'model' ? (
         <View style={{ gap: spacing.sm }}>
-          {s.example?.intro_tr ? <Text style={{ color: c.textSecondary, fontSize: 14 }}>{s.example.intro_tr}</Text> : null}
+          {unit.kind === 'example' && s.example?.intro_tr ? <Text style={{ color: c.textSecondary, fontSize: 14 }}>{s.example.intro_tr}</Text> : null}
           {[
-            ...(s.example ? [{ title_tr: '', prompt_en: '', comment_tr: '', segments: s.example.segments.map((g) => ({ ...g, note_tr: '' })) }] : []),
-            ...models,
+            ...(unit.kind === 'example'
+              ? [{ title_tr: '', prompt_en: '', comment_tr: '', segments: (s.example?.segments ?? []).map((g) => ({ ...g, note_tr: '' })) }]
+              : models.slice(unit.i, unit.i + 1)),
           ].map((m, j) => (
             <View key={j} style={{ gap: spacing.sm }}>
               {m.title_tr ? (
@@ -205,7 +232,7 @@ function Lesson({ lesson }: { lesson: EssayLessonDetail }) {
         </View>
       ) : null}
 
-      {step === 3 ? (
+      {unit?.kind === 'mistakes' ? (
         <View style={{ gap: spacing.sm }}>
           {mistakes.map((m, i) => (
             <View key={i} style={{ borderRadius: radius.lg, padding: spacing.lg, backgroundColor: '#FFE3C2', gap: spacing.sm }}>
@@ -218,12 +245,14 @@ function Lesson({ lesson }: { lesson: EssayLessonDetail }) {
         </View>
       ) : null}
 
-      {step === 4 ? (
+      {unit?.kind === 'practice' || unit?.kind === 'task' ? (
         <View style={{ gap: spacing.md }}>
-          {(s.exercises ?? []).map((ex, i) => (
-            <Exercise key={i} ex={ex} />
-          ))}
-          {task ? (
+          {unit.kind === 'practice'
+            ? (s.exercises ?? []).slice(unit.i * PRACTICE_SIZE, (unit.i + 1) * PRACTICE_SIZE).map((ex, i) => (
+                <Exercise key={unit.i * PRACTICE_SIZE + i} ex={ex} />
+              ))
+            : null}
+          {unit.kind === 'task' && task ? (
             <Card style={{ gap: spacing.sm }}>
               <Text style={{ color: c.text, fontWeight: '800', fontSize: 15 }}>{t.writingTask}</Text>
               {task.instructions_tr ? <Text style={{ color: c.textSecondary, fontSize: 14, lineHeight: 20 }}>{task.instructions_tr}</Text> : null}
@@ -253,10 +282,11 @@ function Lesson({ lesson }: { lesson: EssayLessonDetail }) {
       ) : null}
 
       <View style={{ marginTop: spacing.lg, gap: spacing.sm }}>
-        {step < 4 ? (
-          <Button title={t.next} onPress={() => go(step + 1)} />
+        {at > 0 && !finished ? <Button title={p.prev} variant="secondary" onPress={() => setAt(at - 1)} /> : null}
+        {at < total - 1 ? (
+          <Button title={t.next} onPress={() => go(at + 1)} />
         ) : !finished ? (
-          <Button title={t.finish} onPress={() => { setFinished(true); report(4, true); }} />
+          <Button title={t.finish} onPress={() => { setFinished(true); report(total, true); }} />
         ) : (
           <>
             <Text style={{ color: c.success, fontWeight: '800', textAlign: 'center' }}>✓ {t.done}</Text>
@@ -269,11 +299,11 @@ function Lesson({ lesson }: { lesson: EssayLessonDetail }) {
 }
 
 export default function EssayLessonScreen() {
-  const { slug } = useLocalSearchParams<{ slug: string }>();
+  const { slug, part } = useLocalSearchParams<{ slug: string; part?: string }>();
   const q = useQuery({ queryKey: ['essay-lesson', slug], queryFn: () => essayApi.lesson(slug), enabled: !!slug });
   return (
     <ScreenContainer>
-      {q.isLoading ? <Loading /> : q.data ? <Lesson key={q.data.slug} lesson={q.data} /> : <LoadError onRetry={() => q.refetch()} />}
+      {q.isLoading ? <Loading /> : q.data ? <Lesson key={`${q.data.slug}-${part ?? ''}`} lesson={q.data} /> : <LoadError onRetry={() => q.refetch()} />}
     </ScreenContainer>
   );
 }

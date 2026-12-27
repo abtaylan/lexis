@@ -9,7 +9,7 @@
   "steps": {
     "rule": {
       "title_tr": "İki tam cümle virgülle birleşmez",
-      "body_md": "- **Comma splice:** *I woke up late, I missed the bus.* ✗\n- **Run-on:** *I woke up late I missed the bus.* ✗\n\nDört çözüm:\n1. Nokta: *I woke up late. I missed the bus.*\n2. Bağlaç: *…late, **so** I missed…*\n3. Noktalı virgül: *…late; **therefore**, I missed…*\n4. Bağımlı yapı: ***Because** I woke up late, I missed…*"
+      "body_md": "- **Comma splice:** *I woke up late, I missed the bus.* ✗\n- **Run-on:** *I woke up late I missed the bus.* ✗\n\nDört çözüm:\n1. Nokta: *I woke up late. I missed the bus.*\n2. Bağlaç: …late, **so** I missed…\n3. Noktalı virgül: …late; **therefore**, I missed…\n4. Bağımlı yapı: **Because** I woke up late, I missed…"
     },
     "example": {
       "intro_tr": "Dört doğru çözüm:",

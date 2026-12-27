@@ -1,75 +1,426 @@
 {
- "track": "exam",
- "slug": "thesis-statement",
- "title_tr": "Thesis cümlesi",
- "summary_tr": "Yazının yönünü tek cümleyle ver.",
- "level": "b1",
- "exam_relevance": [
-  "ielts",
-  "toefl",
-  "cambridge"
- ],
- "sort_order": 4,
- "steps": {
-  "rule": {
-   "title_tr": "İyi thesis ne yapar?",
-   "body_md": "Thesis, girişin sonunda **görüşünü** ve çoğu zaman **yol haritanı** verir.\n\n- Soruya doğrudan cevap verir.\n- Tartışılabilir bir şey söyler (*\"This essay is about phones\"* thesis değildir).\n- Essay boyunca değişmez.\n\nKalıp: **I believe that X because A and B.** veya **Although A, I would argue that B.**"
-  },
-  "example": {
-   "intro_tr": "Güçlü bir thesis:",
-   "segments": [
-    {
-     "category": "counter",
-     "label_tr": "Kabul",
-     "text": "Although school uniforms limit personal expression,"
+  "track": "exam",
+  "slug": "thesis-statement",
+  "title_tr": "Thesis cümlesi",
+  "summary_tr": "Thesis cümlesini sıfırdan kur: soru tipine göre kalıplar, daraltma, ölçülü görüş; model girişler ve 16 alıştırma.",
+  "level": "b1",
+  "exam_relevance": [
+    "ielts",
+    "toefl",
+    "cambridge"
+  ],
+  "sort_order": 4,
+  "steps": {
+    "rule": {
+      "title_tr": "Thesis nedir, neden her şeyi belirler?",
+      "body_md": "**Thesis statement**, essay'in tamamında neyi savunacağını söyleyen cümledir. Genellikle **giriş paragrafının son cümlesi**dir.\n\nThesis üç iş görür:\n- okuyucuya cevabını söyler,\n- gelişme paragraflarının sırasını belirler,\n- senin konu dışına çıkmanı engeller.\n\nThesis yazmadan yazıya başlamak, adres bilmeden yola çıkmaktır. Sınavda ilk 5 dakikanın en önemli ürünü bu cümledir.\n\nBir thesis **konu** (ne hakkında) + **görüş** (ne söylüyorsun) içerir. Yalnız konu söyleyen cümle thesis değildir."
     },
-    {
-     "category": "opening",
-     "label_tr": "Görüş",
-     "text": "I believe they create a fairer and calmer learning environment."
-    }
-   ]
-  },
-  "mistake": {
-   "wrong": "In this essay I will talk about uniforms.",
-   "correct": "I believe uniforms should be compulsory because they reduce social pressure.",
-   "note_tr": "İlk cümle yalnız konuyu söylüyor; görüş yok."
-  },
-  "exercises": [
-   {
-    "type": "choice",
-    "prompt_tr": "Hangisi thesis cümlesidir?",
-    "sentence": null,
-    "options": [
-     "Uniforms are clothes worn at school.",
-     "I strongly believe that uniforms reduce pressure on students.",
-     "Many schools have uniforms."
+    "sections": [
+      {
+        "title_tr": "Thesis olmayanlar",
+        "body_md": "Dört yaygın tuzak:\n\n1. **Duyuru:** *In this essay I will discuss social media.* → Görüş yok.\n2. **Gerçek bilgi:** *Millions of people use social media.* → Tartışılacak bir şey yok.\n3. **Soru:** *Is social media good or bad?* → Cevabı sen vereceksin.\n4. **Fazla geniş ve boş:** *Social media has many good and bad sides.* → Her essay'e uyar, hiçbir şey söylemez.\n\n**Sınama:** Makul bir insan bu cümleye karşı çıkabiliyor mu? Çıkamıyorsa henüz thesis değildir. (Yalnız \"açıkla\" sorularında ise cümle, **hangi** noktaları açıklayacağını net söylemelidir.)"
+      },
+      {
+        "title_tr": "Soruyu oku: thesis soruya göre değişir",
+        "body_md": "- **Agree / disagree:** Ne kadar katıldığını söyle. *I strongly agree that… because…*\n- **Discuss both views + your opinion:** İki görüşü ve kendi yerini söyle. *Although X has some appeal, I believe Y…*\n- **Advantages outweigh disadvantages?:** Kararını ver. *The benefits clearly outweigh the drawbacks.*\n- **Causes / solutions:** Neden ve çözümleri özetle. *This problem stems mainly from…, and it can be reduced by…*\n- **Two questions:** İkisine de cevap ver. Birini atlamak ağır puan kaybıdır.\n\nSorudaki sınır sözcüklerine dikkat et: *only, all, the best way, more than*. Thesis bunlara cevap vermeli."
+      },
+      {
+        "title_tr": "Üç adımda thesis kurmak",
+        "body_md": "Soru: *Some people think university education should be free. Do you agree?*\n\n1. **Kısa cevabını ver:** Yes, mostly.\n2. **İki gerekçe bul:** fırsat eşitliği; toplumun eğitimli insana ihtiyacı.\n3. **Birleştir:** *University education should be free because it gives talented students from poor families a fair chance and provides society with the skilled workers it needs.*\n\nİki gerekçe = iki gelişme paragrafı. Paragrafların sırası thesis'teki sırayla **aynı** olmalı."
+      },
+      {
+        "title_tr": "Cümle yapıları",
+        "body_md": "**Because yapısı:** *X should … because A and B.*\n\n**Although yapısı (karşı görüşü içerir):** *Although X is expensive, it is worth funding because…*\n\n**Sonuç odaklı:** *X harms Y by …-ing and …-ing.*\n\n**Ölçülü onay:** *While X is useful in some cases, it should not replace Y.*\n\n**Paralel yapı şart:** because it **saves** money and **reduces** traffic (doğru), *because it saves money and traffic reduction* (yanlış).\n\nUzunluk: 20–30 kelime yeterli. İki cümleye taşan thesis genellikle henüz netleşmemiştir."
+      },
+      {
+        "title_tr": "Görüşü ölçülü ifade etmek",
+        "body_md": "Aşırı genellemeler (*always, never, everyone, completely*) kolay çürütülür.\n\n- *Phones destroy concentration.* → Phones **can** seriously weaken concentration.\n- *Everyone prefers online shopping.* → **Many** people now prefer online shopping.\n\nÖlçülü olmak kararsız olmak değildir. *There are good and bad sides* bir görüş değil; *The benefits are greater, provided that…* hem net hem ölçülüdür.\n\n*I think / In my opinion*: sınav essay'inde bir kez kullanmak sorun değildir; her cümlede kullanma."
+      },
+      {
+        "title_tr": "Güçsüz thesis'i onarmak",
+        "body_md": "Aşama aşama:\n\n- v1: *Technology is important in education.* (çok genel)\n- v2: *Tablets are useful in primary schools.* (daraldı)\n- v3: *Tablets can help primary pupils practise reading.* (ne konuda?)\n- v4: *Tablets can support reading practice in primary schools, but they should not replace handwriting lessons.* (sınır + karşı nokta)\n\nOnarım soruları: **Hangi** teknoloji? **Kim** için? **Ne** bakımdan? **Ne ölçüde?**"
+      },
+      {
+        "title_tr": "Thesis ile paragrafların uyumu",
+        "body_md": "Thesis bir **söz**dür. Yazdıktan sonra kontrol et:\n\n- Thesis'teki 1. gerekçe → 1. gelişme paragrafının ilk cümlesi\n- Thesis'teki 2. gerekçe → 2. gelişme paragrafının ilk cümlesi\n- Sonuç → thesis'in başka kelimelerle yeniden söylenişi\n\nYazarken fikrin değişirse **thesis'i güncelle**. Girişte bir şey, sonuçta başka bir şey söylemek en ağır tutarlılık hatasıdır."
+      }
     ],
-    "answer": 1,
-    "explain_tr": "Yalnız bu cümle savunulabilir bir görüş veriyor."
-   },
-   {
-    "type": "fill",
-    "prompt_tr": "Boşluğu doldur.",
-    "sentence": "I firmly ___ that libraries should stay open at weekends.",
-    "answers": [
-     "believe"
+    "vocab": [
+      {
+        "term": "thesis statement",
+        "meaning_tr": "ana görüş cümlesi",
+        "example": "Her thesis statement is clear and short."
+      },
+      {
+        "term": "I firmly believe that",
+        "meaning_tr": "kesin olarak inanıyorum ki",
+        "example": "I firmly believe that museums should be free."
+      },
+      {
+        "term": "to a large extent",
+        "meaning_tr": "büyük ölçüde",
+        "example": "I agree to a large extent."
+      },
+      {
+        "term": "to some extent",
+        "meaning_tr": "bir ölçüde",
+        "example": "This is true to some extent."
+      },
+      {
+        "term": "partly",
+        "meaning_tr": "kısmen",
+        "example": "I partly agree with this view."
+      },
+      {
+        "term": "outweigh",
+        "meaning_tr": "ağır basmak",
+        "example": "The gains outweigh the costs."
+      },
+      {
+        "term": "stem from",
+        "meaning_tr": "-den kaynaklanmak",
+        "example": "The problem stems from poor planning."
+      },
+      {
+        "term": "be worth + -ing",
+        "meaning_tr": "-meye değer",
+        "example": "The service is worth funding."
+      },
+      {
+        "term": "provided that",
+        "meaning_tr": "şartıyla",
+        "example": "It works, provided that teachers are trained."
+      },
+      {
+        "term": "rather than",
+        "meaning_tr": "-den ziyade",
+        "example": "Cities should repair roads rather than widen them."
+      },
+      {
+        "term": "whereas",
+        "meaning_tr": "oysa",
+        "example": "Some favour exams, whereas others prefer projects."
+      },
+      {
+        "term": "nevertheless",
+        "meaning_tr": "yine de",
+        "example": "Costs are high; nevertheless, the plan is sensible."
+      },
+      {
+        "term": "on balance",
+        "meaning_tr": "tartıp bakınca",
+        "example": "On balance, the change is positive."
+      },
+      {
+        "term": "a significant role",
+        "meaning_tr": "önemli bir rol",
+        "example": "Teachers play a significant role."
+      },
+      {
+        "term": "be likely to",
+        "meaning_tr": "muhtemel olmak",
+        "example": "Free entry is likely to attract families."
+      },
+      {
+        "term": "tend to",
+        "meaning_tr": "eğiliminde olmak",
+        "example": "Tired drivers tend to react slowly."
+      }
     ],
-    "explain_tr": "\"I firmly believe that\" görüşü net söyler."
-   },
-   {
-    "type": "rewrite",
-    "prompt_tr": "Bu cümleyi thesis yap.",
-    "sentence": "This essay is about working from home.",
-    "sample_answer": "This essay argues that working from home benefits both employees and employers.",
-    "explain_tr": "Görüş eklemek cümleyi thesis yapar."
-   }
-  ]
- },
- "writing_task": {
-  "prompt_en": "Write a thesis statement answering: Should students have part-time jobs?",
-  "instructions_tr": "Görüşünü ve bir nedenini içeren tek cümle yaz.",
-  "min_words": 12,
-  "template_slug": "ielts-opinion"
- }
+    "example": {
+      "intro_tr": "Aynı konu, üç farklı thesis:",
+      "segments": [
+        {
+          "category": "counter",
+          "label_tr": "Zayıf: duyuru",
+          "text": "This essay will discuss school uniforms."
+        },
+        {
+          "category": "transition",
+          "label_tr": "Orta: görüş var, gerekçe yok",
+          "text": "School uniforms are a good idea."
+        },
+        {
+          "category": "conclusion",
+          "label_tr": "Güçlü",
+          "text": "School uniforms are worthwhile because they reduce pressure to wear expensive clothes and help pupils feel part of one community."
+        }
+      ]
+    },
+    "models": [
+      {
+        "title_tr": "Model giriş 1: Katılıyor musun?",
+        "prompt_en": "Museums should not charge an entrance fee. To what extent do you agree?",
+        "comment_tr": "Thesis iki gerekçe veriyor; gelişme paragrafları aynı sırayla gelmeli.",
+        "segments": [
+          {
+            "category": "opening",
+            "label_tr": "Arka plan",
+            "text": "Museums keep the objects that tell a country how it has lived, yet a ticket can stand between those objects and the public.",
+            "note_tr": "Soruyu kopyalamadan konuya giriş."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Daraltma",
+            "text": "This is especially true for large families and students, for whom one visit may be a real expense.",
+            "note_tr": "Kimler için sorun?"
+          },
+          {
+            "category": "conclusion",
+            "label_tr": "Thesis",
+            "text": "I largely agree that entry should be free, because it widens access to culture and encourages people to return instead of visiting only once.",
+            "note_tr": "Görüş + derece + iki gerekçe."
+          }
+        ]
+      },
+      {
+        "title_tr": "Model giriş 2: İki görüşü tartış",
+        "prompt_en": "Some think children should learn a foreign language at primary school; others say they should wait. Discuss both views and give your opinion.",
+        "comment_tr": "\"Although\" yapısı karşı görüşü de thesis'e alıyor.",
+        "segments": [
+          {
+            "category": "opening",
+            "label_tr": "Arka plan",
+            "text": "Parents and teachers often disagree about the best age to start a second language."
+          },
+          {
+            "category": "transition",
+            "label_tr": "İki görüş",
+            "text": "Some argue that young children absorb new sounds easily, while others fear that the extra subject will weaken their first language.",
+            "note_tr": "İki taraf tarafsızca."
+          },
+          {
+            "category": "conclusion",
+            "label_tr": "Thesis",
+            "text": "Although this concern deserves attention, I believe that an early start is beneficial when lessons are short, playful and well supported.",
+            "note_tr": "Kendi yerin + şart."
+          }
+        ]
+      }
+    ],
+    "mistake": {
+      "wrong": "In this essay I will talk about pollution.",
+      "correct": "Air pollution in cities can be reduced mainly by improving public transport.",
+      "note_tr": "Duyuru yerine görüş."
+    },
+    "mistakes": [
+      {
+        "wrong": "Is homework useful?",
+        "correct": "Homework is useful when it is short and followed by feedback.",
+        "note_tr": "Thesis soru olmaz."
+      },
+      {
+        "wrong": "There are many advantages and disadvantages of tourism.",
+        "correct": "Although tourism creates jobs, uncontrolled growth can damage the places people come to see.",
+        "note_tr": "Boş cümle yerine ilişki kur."
+      },
+      {
+        "wrong": "Cars are bad because pollution and they are expensive.",
+        "correct": "Cars are a poor choice in city centres because they pollute the air and cost a great deal to run.",
+        "note_tr": "Paralel yapı."
+      },
+      {
+        "wrong": "Everyone knows that reading is completely essential for every person.",
+        "correct": "Regular reading is one of the most effective ways to widen vocabulary.",
+        "note_tr": "Aşırı genelleme."
+      },
+      {
+        "wrong": "I think maybe both sides could be right in some ways.",
+        "correct": "On balance, I believe the second view is more convincing.",
+        "note_tr": "Kararsız görüş puan getirmez."
+      },
+      {
+        "wrong": "Many students use laptops in class.",
+        "correct": "Laptops should be allowed in class only when the task requires them.",
+        "note_tr": "Gerçek bilgi thesis değildir."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "choice",
+        "prompt_tr": "Hangisi thesis statement?",
+        "sentence": null,
+        "options": [
+          "Many people travel abroad every year.",
+          "Travelling abroad teaches young people to solve problems on their own.",
+          "What are the benefits of travel?"
+        ],
+        "answer": 1,
+        "explain_tr": "Konu + savunulabilir görüş."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "\"Do you agree or disagree?\" sorusunda thesis ne içermeli?",
+        "sentence": null,
+        "options": [
+          "Yalnız konunun adını",
+          "Katılma derecen ve gerekçen",
+          "Sorunun aynen tekrarı"
+        ],
+        "answer": 1,
+        "explain_tr": "Cevap net olmalı."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Soruda iki soru var: \"Why is this? Is it positive?\" İyi thesis hangisi?",
+        "sentence": null,
+        "options": [
+          "People move to cities for work.",
+          "This trend is mainly caused by the search for jobs, and in my view it brings more problems than benefits.",
+          "This essay is about cities."
+        ],
+        "answer": 1,
+        "explain_tr": "İki soruya da cevap."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Paralel yapı doğru olan hangisi?",
+        "sentence": null,
+        "options": [
+          "It saves time and the reduction of stress.",
+          "It saves time and reduces stress.",
+          "It is saving time and reduce stress."
+        ],
+        "answer": 1,
+        "explain_tr": "saves … reduces"
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "En ölçülü thesis hangisi?",
+        "sentence": null,
+        "options": [
+          "Television ruins all children.",
+          "Too much television can limit the time children spend playing.",
+          "Television is never educational."
+        ],
+        "answer": 1,
+        "explain_tr": "can + too much."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Thesis: \"…because it is cheap and healthy.\" 1. gelişme paragrafı neyle başlamalı?",
+        "sentence": null,
+        "options": [
+          "Sağlık",
+          "Ucuzluk",
+          "Tarihçe"
+        ],
+        "answer": 1,
+        "explain_tr": "Sıra thesis ile aynı olmalı."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Thesis girişte genellikle nerede durur?",
+        "sentence": null,
+        "options": [
+          "İlk cümlede",
+          "Giriş paragrafının son cümlesinde",
+          "Başlıkta"
+        ],
+        "answer": 1,
+        "explain_tr": "Okuyucu arkadan planı izler."
+      },
+      {
+        "type": "order",
+        "prompt_tr": "Girişi sırala.",
+        "items": [
+          "I believe these lessons should be compulsory, as they build practical independence.",
+          "Many young people leave home without knowing how to prepare a meal.",
+          "This has led some to suggest cookery classes in secondary schools."
+        ],
+        "answer": [
+          1,
+          2,
+          0
+        ],
+        "explain_tr": "Arka plan, daraltma, thesis."
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "I agree with this statement to a large ___.",
+        "answers": [
+          "extent"
+        ],
+        "explain_tr": "to a large extent"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "The benefits of the scheme clearly ___ its costs.",
+        "answers": [
+          "outweigh"
+        ],
+        "explain_tr": "outweigh = ağır basmak"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "Many health problems stem ___ a lack of sleep.",
+        "answers": [
+          "from"
+        ],
+        "explain_tr": "stem from"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "Online lessons can work well, provided ___ students join in actively.",
+        "answers": [
+          "that"
+        ],
+        "explain_tr": "provided that"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "The council should invest in buses ___ than new car parks.",
+        "answers": [
+          "rather"
+        ],
+        "explain_tr": "rather than"
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Thesis'e çevir.",
+        "sentence": "In this essay I will discuss fast food.",
+        "sample_answer": "Fast food is a serious health concern because it is high in salt and easy to eat too often.",
+        "explain_tr": "Görüş + iki gerekçe."
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Daralt ve ölçülü yap.",
+        "sentence": "Technology is very bad.",
+        "sample_answer": "Constant phone notifications can make it difficult for students to study for long periods.",
+        "explain_tr": "Hangi teknoloji, kim, ne bakımdan?"
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "\"Although\" kullanarak birleştir.",
+        "sentence": "Zoos are expensive. They help protect rare animals.",
+        "sample_answer": "Although zoos are expensive to run, they deserve support when they help protect rare species.",
+        "explain_tr": "Karşı noktayı yan cümleye al."
+      }
+    ]
+  },
+  "writing_task": {
+    "prompt_en": "Write a thesis statement and a short introduction (50–70 words) for: \"Schools should teach students how to manage money. To what extent do you agree?\"",
+    "instructions_tr": "Önce iki gerekçeni bul, thesis'i yaz, sonra arka plan cümlesini ekle.",
+    "min_words": 50,
+    "template_slug": "ielts-opinion",
+    "checklist_tr": [
+      "Thesis girişin son cümlesi",
+      "Katılma derecem belli",
+      "İki gerekçe paralel yapıda",
+      "Soruyu kopyalamadım",
+      "always/never gibi aşırılık yok",
+      "Thesis 20–30 kelime civarında"
+    ],
+    "extra_prompts_en": [
+      "Public transport should be free. Do you agree?",
+      "Is it better to live in a flat or a house? Give your opinion.",
+      "Why do many adults find it hard to sleep, and what can be done?",
+      "Exams are the fairest way to assess students. Discuss."
+    ]
+  }
 }

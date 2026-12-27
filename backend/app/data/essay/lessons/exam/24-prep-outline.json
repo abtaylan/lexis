@@ -2,93 +2,463 @@
   "track": "exam",
   "slug": "prep-outline",
   "title_tr": "Outline çıkarma",
-  "summary_tr": "Yazmadan önce iskeleti kur.",
+  "summary_tr": "Essay planı: soruyu çözme, fikir üretme ve eleme, taslak biçimleri, plan kontrolü; örnek planlar ve 16 alıştırma.",
   "level": "b1",
   "exam_relevance": [],
   "sort_order": 24,
   "steps": {
     "rule": {
-      "title_tr": "5 dakikalık iskelet",
-      "body_md": "1. **Thesis:** tek cümle.\n2. **Body 1:** ana fikir + 2 destek (kelime grubu yeter).\n3. **Body 2:** ana fikir + 2 destek.\n4. **Conclusion:** thesis'in yeni hali.\n\nOutline'da tam cümle kurma. Bir desteği bulamıyorsan o fikri değiştir."
+      "title_tr": "Plan neden şart?",
+      "body_md": "Plan, yazmadan önce **düşünmeyi** bitirir; yazarken yalnız dille uğraşırsın.\n\nPlansız yazının belirtileri:\n- İkinci paragraf birincinin tekrarı\n- Ortada fikir değiştirmek\n- Sonunda sorunun bir parçasını unutmuş olmak\n\n5 dakikalık plan, 40 dakikalık görevde en kârlı yatırımdır."
     },
+    "sections": [
+      {
+        "title_tr": "1. adım: soruyu çöz",
+        "body_md": "Sorunun altını üç renkle çizdiğini düşün:\n\n- **Konu:** ne hakkında? (*online learning*)\n- **Sınır:** kimin için, nerede, hangi yanı? (*for university students*)\n- **Görev:** ne isteniyor? (*agree? / causes? / both views?*)\n\n*Discuss the advantages of online learning for university students.* → yalnız avantaj, yalnız üniversite öğrencisi. Çocuklardan ya da dezavantajlardan söz etmek konu dışıdır."
+      },
+      {
+        "title_tr": "2. adım: fikir üret",
+        "body_md": "2 dakika, hüküm vermeden, Türkçe bile olsa yaz. Tıkanırsan **bakış açısı listesi**:\n\n- **Para** (maliyet, tasarruf)\n- **Zaman**\n- **Sağlık** (beden, zihin)\n- **Eğitim / beceri**\n- **İlişkiler**\n- **Çevre**\n- **Güvenlik / adalet**\n\nYa da **kim etkileniyor?**: birey, aile, okul/işyeri, toplum."
+      },
+      {
+        "title_tr": "3. adım: ele ve grupla",
+        "body_md": "En iyi fikir **en ilginç** olan değil, **örnek verip açıklayabildiğin** fikirdir.\n\nHer fikre iki soru sor:\n1. Somut bir örneğim var mı?\n2. En az üç cümle açıklayabilir miyim?\n\nBenzer fikirleri birleştir: *cheaper* + *no rent* → **maliyet**. İki ana başlık seç; kalanları sil."
+      },
+      {
+        "title_tr": "4. adım: taslağı yaz",
+        "body_md": "Taslak tam cümle değil, **not**tur. Yalnız thesis'i tam cümle yaz.\n\n- **T:** thesis\n- **B1:** fikir → neden → örnek\n- **B2:** fikir → neden → örnek\n- **C:** karar + öneri\n\nÖrnek:\n- T: Online courses help students who work, but need self-discipline.\n- B1: time → watch at night → café job\n- B2: risk → easy to delay → weeks of videos pile up\n- C: useful + weekly deadlines"
+      },
+      {
+        "title_tr": "Soru tipine göre iskeletler",
+        "body_md": "- **Opinion:** B1 gerekçe 1 · B2 gerekçe 2 (isteğe bağlı: itiraz + cevap)\n- **Both views:** B1 görüş A · B2 görüş B + neden bunu seçtiğin\n- **Advantages/disadvantages:** B1 avantajlar · B2 dezavantajlar\n- **Causes/effects:** B1 neden(ler) · B2 sonuç(lar)\n- **Problem/solution:** B1 sorun · B2 çözüm(ler), her çözüm bir soruna\n- **Compare/contrast:** ya blok (önce A, sonra B) ya nokta nokta (ücret: A/B, süre: A/B)"
+      },
+      {
+        "title_tr": "5. adım: planı sına",
+        "body_md": "Yazmadan 30 saniye kontrol:\n\n- Planım sorunun **her parçasını** cevaplıyor mu?\n- B1 ve B2 gerçekten **farklı** mı?\n- Her birinin örneği var mı?\n- Sonucum thesis ile aynı yönde mi?\n\nBir sorun varsa **şimdi** düzelt; yazının ortasında düzeltmek çok pahalıdır."
+      },
+      {
+        "title_tr": "Ayrıntılı (formal) taslak",
+        "body_md": "Ödevlerde hocalar numaralı taslak isteyebilir:\n\nI. Introduction (hook, background, thesis)\nII. Body 1\n A. Topic sentence\n B. Explanation\n C. Example\nIII. Body 2 (aynı)\nIV. Conclusion\n\nKural: aynı düzeydeki maddeler **aynı biçimde** yazılır (hepsi isim öbeği ya da hepsi cümle). A varsa B de olmalı."
+      }
+    ],
+    "vocab": [
+      {
+        "term": "brainstorm",
+        "meaning_tr": "beyin fırtınası yapmak",
+        "example": "Brainstorm for two minutes."
+      },
+      {
+        "term": "outline",
+        "meaning_tr": "taslak",
+        "example": "My outline has four parts."
+      },
+      {
+        "term": "draft",
+        "meaning_tr": "müsvedde",
+        "example": "Revise your first draft."
+      },
+      {
+        "term": "relevant",
+        "meaning_tr": "konuyla ilgili",
+        "example": "Keep only relevant ideas."
+      },
+      {
+        "term": "irrelevant",
+        "meaning_tr": "ilgisiz",
+        "example": "Cross out irrelevant points."
+      },
+      {
+        "term": "overlap",
+        "meaning_tr": "örtüşmek",
+        "example": "Your two ideas overlap."
+      },
+      {
+        "term": "group",
+        "meaning_tr": "gruplamak",
+        "example": "Group similar points together."
+      },
+      {
+        "term": "prioritise",
+        "meaning_tr": "öncelik vermek",
+        "example": "Prioritise ideas you can support."
+      },
+      {
+        "term": "point by point",
+        "meaning_tr": "nokta nokta",
+        "example": "Compare them point by point."
+      },
+      {
+        "term": "issue",
+        "meaning_tr": "mesele",
+        "example": "Cost is the main issue."
+      },
+      {
+        "term": "factor",
+        "meaning_tr": "etken",
+        "example": "Price is one factor."
+      },
+      {
+        "term": "impact",
+        "meaning_tr": "etki",
+        "example": "Consider the impact on families."
+      },
+      {
+        "term": "solution",
+        "meaning_tr": "çözüm",
+        "example": "Each solution should match a problem."
+      },
+      {
+        "term": "measure",
+        "meaning_tr": "önlem",
+        "example": "This measure is cheap."
+      },
+      {
+        "term": "viewpoint",
+        "meaning_tr": "bakış açısı",
+        "example": "Present both viewpoints fairly."
+      },
+      {
+        "term": "self-discipline",
+        "meaning_tr": "öz disiplin",
+        "example": "Online study requires self-discipline."
+      }
+    ],
     "example": {
-      "intro_tr": "Örnek iskelet:",
+      "intro_tr": "Beyin fırtınasından plana:",
       "segments": [
         {
           "category": "opening",
-          "label_tr": "Thesis",
-          "text": "Part-time jobs help students: money, experience."
+          "label_tr": "Soru",
+          "text": "Should university students live in halls of residence?"
         },
         {
           "category": "transition",
-          "label_tr": "Body 1",
-          "text": "Money: pay for books, depend less on family."
+          "label_tr": "Ham fikirler",
+          "text": "friends · cheap? · noise · close to class · no cooking · independence"
         },
         {
           "category": "transition",
-          "label_tr": "Body 2",
-          "text": "Experience: talk to customers, manage time."
+          "label_tr": "Gruplar",
+          "text": "1) zaman ve yakınlık  2) sosyal hayat  (gürültü = karşı nokta)"
         },
         {
           "category": "conclusion",
-          "label_tr": "Conclusion",
-          "text": "Small job, big lessons."
+          "label_tr": "Thesis",
+          "text": "Halls are a good choice for first-year students because they save time and make it easier to form friendships."
         }
       ]
     },
+    "models": [
+      {
+        "title_tr": "Örnek plan 1: Görüş",
+        "prompt_en": "Should physical education be compulsory at university?",
+        "comment_tr": "Her gelişme satırı: fikir → neden → örnek.",
+        "segments": [
+          {
+            "category": "opening",
+            "label_tr": "T",
+            "text": "PE should not be compulsory, but universities should make sport easy to join.",
+            "note_tr": "Ölçülü karar."
+          },
+          {
+            "category": "transition",
+            "label_tr": "B1",
+            "text": "choice → adults, different bodies and timetables → a student who works evenings cannot attend a fixed class"
+          },
+          {
+            "category": "transition",
+            "label_tr": "B2",
+            "text": "better alternative → free clubs, flexible hours → people continue what they choose"
+          },
+          {
+            "category": "conclusion",
+            "label_tr": "C",
+            "text": "encourage, do not force; fund clubs"
+          }
+        ]
+      },
+      {
+        "title_tr": "Örnek plan 2: Problem–çözüm",
+        "prompt_en": "Many students do not sleep enough. Why, and what can be done?",
+        "comment_tr": "Çözümler nedenlerle birebir eşleşiyor.",
+        "segments": [
+          {
+            "category": "opening",
+            "label_tr": "T",
+            "text": "Poor sleep comes mainly from late screen use and poor planning, and both can be changed."
+          },
+          {
+            "category": "transition",
+            "label_tr": "B1 nedenler",
+            "text": "(a) phone in bed → scrolling until 2 a.m. (b) deadlines left late → night before"
+          },
+          {
+            "category": "transition",
+            "label_tr": "B2 çözümler",
+            "text": "(a) charge phone outside bedroom (b) weekly plan with small daily tasks"
+          },
+          {
+            "category": "conclusion",
+            "label_tr": "C",
+            "text": "small habits; universities can spread deadlines"
+          }
+        ]
+      },
+      {
+        "title_tr": "Örnek plan 3: Karşılaştırma (nokta nokta)",
+        "prompt_en": "Compare studying in a library and studying at home.",
+        "comment_tr": "Aynı ölçütler iki taraf için kullanılıyor.",
+        "segments": [
+          {
+            "category": "opening",
+            "label_tr": "T",
+            "text": "Libraries are better for long tasks, while home suits short revision."
+          },
+          {
+            "category": "transition",
+            "label_tr": "B1 dikkat",
+            "text": "library: quiet, others working / home: phone, family"
+          },
+          {
+            "category": "transition",
+            "label_tr": "B2 rahatlık",
+            "text": "library: travel, closing time / home: any hour, free tea"
+          },
+          {
+            "category": "conclusion",
+            "label_tr": "C",
+            "text": "choose by task"
+          }
+        ]
+      }
+    ],
     "mistake": {
-      "wrong": "Outline olmadan yazmaya başlayıp ortada fikir değiştirmek.",
-      "correct": "Önce iskelet, sonra paragraflar.",
-      "note_tr": "Plan, tekrar ve sapmayı önler."
+      "wrong": "Soru avantaj istiyor; planda dezavantajlar da var.",
+      "correct": "Yalnız avantajlar planlanır.",
+      "note_tr": "Görev sözcüğüne uy."
     },
+    "mistakes": [
+      {
+        "wrong": "B1: cheap. B2: saves money.",
+        "correct": "B1: saves money. B2: saves time.",
+        "note_tr": "Fikirler örtüşmemeli."
+      },
+      {
+        "wrong": "Planı tam cümlelerle yazmaya 15 dakika harcamak.",
+        "correct": "Anahtar kelimelerle 5 dakikada planlamak.",
+        "note_tr": "Plan nottur."
+      },
+      {
+        "wrong": "Yedi fikrin hepsini yazıya koymak.",
+        "correct": "İki güçlü fikri geliştirmek.",
+        "note_tr": "Derinlik puan getirir."
+      },
+      {
+        "wrong": "Problem: noise. Solution: cheaper food.",
+        "correct": "Problem: noise. Solution: quiet hours.",
+        "note_tr": "Çözüm soruna cevap vermeli."
+      },
+      {
+        "wrong": "A: dikkat ve fiyat, B: hava durumu.",
+        "correct": "A ve B aynı ölçütlerle karşılaştırılır.",
+        "note_tr": "Karşılaştırmada ortak ölçüt."
+      },
+      {
+        "wrong": "Plan yapmadan girişe başlamak.",
+        "correct": "Önce thesis ve iki fikri not etmek.",
+        "note_tr": "Sıra: soru, fikir, plan, yazı."
+      }
+    ],
     "exercises": [
       {
         "type": "choice",
-        "prompt_tr": "Outline'da ne gerekmez?",
+        "prompt_tr": "Plan yaparken ilk adım?",
         "sentence": null,
         "options": [
-          "Ana fikirler",
-          "Süslü tam cümleler",
-          "Destek notları"
+          "Giriş yazmak",
+          "Soruyu çözmek (konu, sınır, görev)",
+          "Kelime saymak"
         ],
         "answer": 1,
-        "explain_tr": "Kısa not yeter."
+        "explain_tr": "Yanlış okunan soru her şeyi bozar."
       },
       {
         "type": "choice",
-        "prompt_tr": "*Money* başlığına hangisi ait değil?",
+        "prompt_tr": "\"Discuss the causes of food waste in restaurants.\" Konu dışı olan?",
         "sentence": null,
         "options": [
-          "pay rent",
-          "buy books",
-          "meet new friends"
+          "Portions are too large.",
+          "Menus are too long.",
+          "Families forget food in their fridge."
         ],
         "answer": 2,
-        "explain_tr": "Parayla ilgili değil."
+        "explain_tr": "Soru restoranlarla sınırlı."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "En iyi fikir hangisidir?",
+        "sentence": null,
+        "options": [
+          "En alışılmadık olan",
+          "Örnek verip açıklayabildiğin",
+          "En uzun kelimeli olan"
+        ],
+        "answer": 1,
+        "explain_tr": "Geliştirilebilirlik."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Örtüşen çift hangisi?",
+        "sentence": null,
+        "options": [
+          "cost / health",
+          "less traffic / fewer cars on roads",
+          "friends / skills"
+        ],
+        "answer": 1,
+        "explain_tr": "Aynı fikir."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Planda tam cümle yazılması gereken?",
+        "sentence": null,
+        "options": [
+          "Her madde",
+          "Thesis",
+          "Hiçbiri"
+        ],
+        "answer": 1,
+        "explain_tr": "Thesis yönü belirler."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "\"Both views\" sorusunda B1 ve B2?",
+        "sentence": null,
+        "options": [
+          "İki örnek",
+          "Görüş A ve görüş B",
+          "Giriş ve sonuç"
+        ],
+        "answer": 1,
+        "explain_tr": "Her görüşe bir paragraf."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Nokta nokta karşılaştırma ne demek?",
+        "sentence": null,
+        "options": [
+          "Önce A'nın her şeyi",
+          "Her ölçüt için A ve B birlikte",
+          "Yalnız benzerlikler"
+        ],
+        "answer": 1,
+        "explain_tr": "Ölçüt bazlı düzen."
       },
       {
         "type": "order",
-        "prompt_tr": "Sıraya koy.",
+        "prompt_tr": "Plan adımlarını sırala.",
         "items": [
-          "Write the draft",
-          "Read the question",
-          "Make the outline",
-          "Check the language"
+          "Fikirleri ele ve grupla",
+          "Soruyu çöz",
+          "Planı sına",
+          "Fikir üret",
+          "Taslağı yaz"
         ],
         "answer": [
           1,
-          2,
+          3,
           0,
-          3
+          4,
+          2
         ],
-        "explain_tr": "Oku, planla, yaz, kontrol et."
+        "explain_tr": "Çöz, üret, ele, yaz, sına."
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "Spend two minutes to ___ ideas before choosing.",
+        "answers": [
+          "brainstorm"
+        ],
+        "explain_tr": "brainstorm = fikir üretmek"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "Cross out any point that is not ___ to the question.",
+        "answers": [
+          "relevant"
+        ],
+        "explain_tr": "relevant to"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "The two ideas ___, so combine them.",
+        "answers": [
+          "overlap"
+        ],
+        "explain_tr": "örtüşmek"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "Cost is one ___ that affects the choice.",
+        "answers": [
+          "factor"
+        ],
+        "explain_tr": "factor = etken"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "Each solution should match a ___.",
+        "answers": [
+          "problem"
+        ],
+        "explain_tr": "Çözüm–sorun eşleşmesi."
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Notu thesis'e çevir.",
+        "sentence": "T: library yes – quiet, books",
+        "sample_answer": "Libraries are worth visiting because they offer quiet and free access to books.",
+        "explain_tr": "Tam ve paralel cümle."
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Geniş fikri örneklendirilebilir yap.",
+        "sentence": "B1: good for life",
+        "sample_answer": "B1: saves time → no commute → two extra hours for a part-time job",
+        "explain_tr": "Fikir → neden → örnek."
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Eşleşen çözüm yaz.",
+        "sentence": "Problem: students skip breakfast because classes start early.",
+        "sample_answer": "Solution: canteens could sell cheap, quick breakfasts before the first class.",
+        "explain_tr": "Nedene yanıt."
       }
     ]
   },
   "writing_task": {
-    "prompt_en": "Make an outline for: Should attendance be compulsory at university?",
-    "instructions_tr": "Thesis, iki ana fikir, ikişer destek.",
-    "min_words": 40,
-    "template_slug": "ielts-opinion"
+    "prompt_en": "Make a five-line outline (T, B1, B2, C, check) for: \"Should first-year students be required to attend all lectures?\"",
+    "instructions_tr": "5 dakika tut. Thesis dışında tam cümle yazma. Ardından dört soruyla planını sına.",
+    "min_words": 30,
+    "template_slug": "ielts-opinion",
+    "checklist_tr": [
+      "Soru: konu, sınır, görev belirlendi",
+      "Thesis tam cümle",
+      "B1 ve B2 farklı fikir",
+      "Her fikrin örneği var",
+      "Sonuç thesis ile aynı yönde",
+      "5 dakikayı aşmadım"
+    ],
+    "extra_prompts_en": [
+      "Why do many people find it hard to save money?",
+      "Advantages and disadvantages of group projects",
+      "Compare learning from films and from textbooks",
+      "Should cities ban fireworks?"
+    ]
   }
 }

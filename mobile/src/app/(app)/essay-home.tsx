@@ -35,8 +35,8 @@ export default function EssayHomeScreen() {
     }, [available, refetchTracks, refetchLessons]),
   );
 
-  const openLesson = (slug: string, step?: number) =>
-    router.push({ pathname: '/(app)/essay-lesson', params: { slug, step: step ? String(step) : '' } } as never);
+  const openLesson = (slug: string, part?: string) =>
+    router.push({ pathname: '/(app)/essay-lesson', params: { slug, part: part ?? '' } } as never);
   const all = lessons.data ?? [];
   const bySlug = new Map(all.map((l) => [l.slug, l]));
   const next = pathResume(all);
@@ -139,7 +139,7 @@ export default function EssayHomeScreen() {
                 </View>
               </View>
               <View style={{ flexDirection: 'row', gap: spacing.sm }}>
-                <Pressable accessibilityRole="button" onPress={() => openLesson(l.slug, 4)} style={{ flex: 1, minHeight: 44, borderRadius: radius.md, backgroundColor: '#E4E9FF', alignItems: 'center', justifyContent: 'center' }}>
+                <Pressable accessibilityRole="button" onPress={() => openLesson(l.slug, 'practice')} style={{ flex: 1, minHeight: 44, borderRadius: radius.md, backgroundColor: '#E4E9FF', alignItems: 'center', justifyContent: 'center' }}>
                   <Text style={{ color: '#1E2F8A', fontSize: 13, fontWeight: '700' }}>{x.practice}</Text>
                 </Pressable>
                 <Pressable accessibilityRole="button" onPress={() => openLesson(l.slug)} style={{ flex: 1, minHeight: 44, borderRadius: radius.md, backgroundColor: '#4C6FFF', alignItems: 'center', justifyContent: 'center' }}>

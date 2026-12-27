@@ -106,7 +106,7 @@ export default function EssayHomePage() {
               <p className="mt-3 font-bold text-gray-900 dark:text-white">{l.title_tr}</p>
               <p className="flex-1 text-xs text-gray-400">{l.summary_tr} · {l.level.toUpperCase()}</p>
               <div className="mt-3 flex gap-2">
-                <Link href={`/essay/${l.slug}?step=4`} className="flex-1 rounded-xl bg-blue-50 py-2.5 text-center text-xs font-bold text-[#378ADD] hover:bg-blue-100 dark:bg-blue-500/10">{x.practice}</Link>
+                <Link href={`/essay/${l.slug}?part=practice`} className="flex-1 rounded-xl bg-blue-50 py-2.5 text-center text-xs font-bold text-[#378ADD] hover:bg-blue-100 dark:bg-blue-500/10">{x.practice}</Link>
                 <Link href={`/essay/${l.slug}`} className="flex-1 rounded-xl bg-gradient-to-r from-[#4C6FFF] to-[#7B5CFA] py-2.5 text-center text-xs font-bold text-white">{x.open}</Link>
               </div>
             </div>

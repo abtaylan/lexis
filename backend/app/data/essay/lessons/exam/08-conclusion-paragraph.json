@@ -1,80 +1,445 @@
 {
- "track": "exam",
- "slug": "conclusion-paragraph",
- "title_tr": "Sonuç paragrafı",
- "summary_tr": "Görüşünü yinele, ana noktaları topla, yeni fikir ekleme.",
- "level": "b1",
- "exam_relevance": [
-  "ielts",
-  "toefl",
-  "cambridge"
- ],
- "sort_order": 8,
- "steps": {
-  "rule": {
-   "title_tr": "Kısa ve net sonuç",
-   "body_md": "- Sonuç kalıbıyla başla: *In conclusion, / All things considered,*\n- Thesis'i **farklı kelimelerle** yinele.\n- İstersen bir öneri ya da öngörü ekle.\n- **Yeni argüman açma.** 2 cümle çoğu zaman yeter."
-  },
-  "example": {
-   "intro_tr": "Örnek sonuç:",
-   "segments": [
-    {
-     "category": "conclusion",
-     "label_tr": "Özet",
-     "text": "All things considered, limiting cars in city centres seems a wise policy."
+  "track": "exam",
+  "slug": "conclusion-paragraph",
+  "title_tr": "Sonuç paragrafı",
+  "summary_tr": "Sonuç paragrafı: görüşü yeniden söyleme, ana noktaları toplama, etkili kapanış; modeller ve 16 alıştırma.",
+  "level": "b1",
+  "exam_relevance": [
+    "ielts",
+    "toefl",
+    "cambridge"
+  ],
+  "sort_order": 8,
+  "steps": {
+    "rule": {
+      "title_tr": "Sonucun görevi",
+      "body_md": "Sonuç, okuyucuda kalan son izdir. Üç iş yapar:\n\n1. **Cevabını hatırlatır** (thesis'i yeni kelimelerle)\n2. **Ana gerekçeleri tek cümlede toplar**\n3. **Kapanış** yapar: öneri, sonuç ya da sınırlı bir öngörü\n\nUzunluk: **35–55 kelime**, 2–3 cümle. Sonuçsuz essay yarım sayılır; süre azalıyorsa gelişmeyi kısalt, sonucu mutlaka yaz."
     },
-    {
-     "category": "recommend",
-     "label_tr": "Son söz",
-     "text": "Councils should, however, improve bus services before they introduce it."
-    }
-   ]
-  },
-  "mistake": {
-   "wrong": "In conclusion, uniforms are good. Another reason is that they are cheap.",
-   "correct": "In conclusion, uniforms bring clear benefits for both pupils and families.",
-   "note_tr": "Sonuçta yeni neden eklemek paragrafı dağıtır."
-  },
-  "exercises": [
-   {
-    "type": "choice",
-    "prompt_tr": "Sonuçta ne yapılmaz?",
-    "sentence": null,
-    "options": [
-     "Görüşü yinelemek",
-     "Yeni argüman açmak",
-     "Öneri vermek"
+    "sections": [
+      {
+        "title_tr": "Thesis'i yeniden söylemek",
+        "body_md": "Kopyalama; yeniden kur.\n\n- Thesis: *School uniforms are worthwhile because they reduce pressure and build community.*\n- Sonuç: *In short, a shared form of dress eases one source of rivalry and helps pupils feel that they belong.*\n\nAraçlar: eş anlamlı (*reduce → ease*), isimleştirme (*pressure → source of rivalry*), cümle yapısını ters çevirmek.\n\nGörüşün **gücü aynı kalmalı**: girişte *partly agree* deyip sonuçta *completely* deme."
+      },
+      {
+        "title_tr": "Ana noktaları toplamak",
+        "body_md": "Paragrafları sırayla anlatma (*First I said…, then I said…*). İki gerekçeyi **tek cümlede birleştir**:\n\nBy saving commuters time **and** cutting traffic, remote work benefits both the individual and the city.\n\nİki taraflı essay'de tartıyı göster: *Although the cost is considerable, the long-term gain in health is greater.*"
+      },
+      {
+        "title_tr": "Kapanış cümlesi türleri",
+        "body_md": "- **Öneri:** *Schools should therefore offer at least one cookery lesson a week.*\n- **Koşul:** *The benefit will be real only if the service is frequent.*\n- **Sonuç uyarısı:** *Otherwise, the poorest students are likely to fall further behind.*\n- **Sorumluluk:** *The task belongs not only to governments but also to each household.*\n- **Ölçülü öngörü:** *This trend is likely to continue, so planning should begin now.*\n\nKapanış cümlesi isteğe bağlıdır; iyi bir tane bulamıyorsan iki cümle yeter."
+      },
+      {
+        "title_tr": "Yapılmaması gerekenler",
+        "body_md": "- **Yeni fikir ya da örnek** eklemek\n- Özür ya da belirsizlik: *This is just my opinion, I may be wrong.*\n- Boş soru: *What do you think?*\n- Slogan: *Let us save our beautiful world!*\n- *In conclusion, I want to say that in conclusion…* gibi dolgu\n- Girişi kelime kelime tekrar\n\nYeni fikrin varsa ya gelişmeye koy ya da bırak."
+      },
+      {
+        "title_tr": "Sonuç kalıpları",
+        "body_md": "Açış: *In conclusion, / To sum up, / Overall, / On balance, / All things considered,*\n\nGörüş: *I remain convinced that… / it seems clear that… / the case for … is stronger*\n\n*In a nutshell, all in all, last but not least* gibi konuşma kalıplarından kaçın; *Lastly* sonuç açmaz, listedeki son maddeyi açar.\n\nVirgül: In conclusion**,** …"
+      },
+      {
+        "title_tr": "Soru tipine göre sonuç",
+        "body_md": "- **Opinion:** görüş + iki gerekçe\n- **Both views:** iki görüşün özü + hangisi neden daha güçlü\n- **Advantages/disadvantages:** tartının sonucu (+ koşul)\n- **Problem/solution:** ana neden + en etkili çözüm\n- **Cause/effect:** nedenlerin özü + neden önemli olduğu\n\nSoru görüş istemiyorsa sonuca yeni bir kişisel görüş sokma; yalnız özetle."
+      },
+      {
+        "title_tr": "Süre baskısında sonuç",
+        "body_md": "Son 4 dakikan kaldıysa şu iki cümleyi yaz:\n\n1. *In conclusion, [görüş, yeni kelimelerle], mainly because [1] and [2].*\n2. *[Öznе] should therefore [eylem].*\n\nSonra 2 dakikada **kontrol**: özne–fiil uyumu, çoğul -s, the/a, tamamlanmamış cümle."
+      }
     ],
-    "answer": 1,
-    "explain_tr": "Yeni argümanın yeri gelişme paragraflarıdır."
-   },
-   {
-    "type": "label",
-    "prompt_tr": "Bu kalıp hangi türden?",
-    "text": "On balance, the benefits are greater than the costs.",
-    "options": [
-     "opening",
-     "transition",
-     "counter",
-     "recommend",
-     "conclusion"
+    "vocab": [
+      {
+        "term": "in conclusion",
+        "meaning_tr": "sonuç olarak",
+        "example": "In conclusion, the scheme deserves support."
+      },
+      {
+        "term": "to sum up",
+        "meaning_tr": "özetle",
+        "example": "To sum up, both habits matter."
+      },
+      {
+        "term": "overall",
+        "meaning_tr": "genel olarak",
+        "example": "Overall, the gains are greater."
+      },
+      {
+        "term": "all things considered",
+        "meaning_tr": "her şey düşünülünce",
+        "example": "All things considered, I favour the plan."
+      },
+      {
+        "term": "on balance",
+        "meaning_tr": "tartınca",
+        "example": "On balance, the risk is small."
+      },
+      {
+        "term": "therefore",
+        "meaning_tr": "bu yüzden",
+        "example": "Schools should therefore act."
+      },
+      {
+        "term": "otherwise",
+        "meaning_tr": "aksi halde",
+        "example": "Otherwise, costs will rise."
+      },
+      {
+        "term": "only if",
+        "meaning_tr": "ancak … ise",
+        "example": "It will work only if people trust it."
+      },
+      {
+        "term": "not only … but also",
+        "meaning_tr": "yalnız … değil aynı zamanda",
+        "example": "It helps not only pupils but also parents."
+      },
+      {
+        "term": "in the long run",
+        "meaning_tr": "uzun vadede",
+        "example": "In the long run, prevention is cheaper."
+      },
+      {
+        "term": "remain convinced",
+        "meaning_tr": "hâlâ inanmak",
+        "example": "I remain convinced that the law is needed."
+      },
+      {
+        "term": "deserve",
+        "meaning_tr": "hak etmek",
+        "example": "The idea deserves a trial."
+      },
+      {
+        "term": "take measures",
+        "meaning_tr": "önlem almak",
+        "example": "Councils should take measures soon."
+      },
+      {
+        "term": "a sensible step",
+        "meaning_tr": "mantıklı bir adım",
+        "example": "A trial year would be a sensible step."
+      },
+      {
+        "term": "the case for",
+        "meaning_tr": "lehine gerekçe",
+        "example": "The case for free entry is strong."
+      },
+      {
+        "term": "far outweigh",
+        "meaning_tr": "açıkça ağır basmak",
+        "example": "The benefits far outweigh the harm."
+      }
     ],
-    "answer": "conclusion",
-    "explain_tr": "Tartıp karar veren bir sonuç kalıbı."
-   },
-   {
-    "type": "rewrite",
-    "prompt_tr": "Daha resmî bir sonuç cümlesi yaz.",
-    "sentence": "So yeah, I think parks are good.",
-    "sample_answer": "In conclusion, I believe that parks greatly improve city life.",
-    "explain_tr": "\"So yeah\" konuşma dilidir."
-   }
-  ]
- },
- "writing_task": {
-  "prompt_en": "Write a conclusion for an essay arguing that reading for pleasure matters.",
-  "instructions_tr": "2 cümlelik sonuç yaz.",
-  "min_words": 25,
-  "template_slug": "ielts-opinion"
- }
+    "example": {
+      "intro_tr": "Üç hamle:",
+      "segments": [
+        {
+          "category": "conclusion",
+          "label_tr": "Görüş",
+          "text": "In conclusion, I believe children gain a great deal from doing housework."
+        },
+        {
+          "category": "conclusion",
+          "label_tr": "Gerekçeler",
+          "text": "It gives them practical skills and a sense of duty to the people they live with."
+        },
+        {
+          "category": "recommend",
+          "label_tr": "Kapanış",
+          "text": "Parents should therefore share simple tasks from an early age."
+        }
+      ]
+    },
+    "models": [
+      {
+        "title_tr": "Model 1: Görüş essay'i",
+        "prompt_en": "Thesis: Entry to museums should be free because it widens access and encourages repeat visits.",
+        "comment_tr": "Girişteki iki gerekçe yeni kelimelerle döndü.",
+        "segments": [
+          {
+            "category": "conclusion",
+            "label_tr": "Görüş",
+            "text": "In conclusion, removing the ticket price is a sensible way to bring museums closer to the public.",
+            "note_tr": "\"free entry\" yerine \"removing the ticket price\"."
+          },
+          {
+            "category": "conclusion",
+            "label_tr": "Gerekçeler",
+            "text": "More families could afford to come, and visitors would feel free to return for a single room or exhibit."
+          },
+          {
+            "category": "recommend",
+            "label_tr": "Koşul",
+            "text": "Governments must, however, provide stable funding, or free entry may lead to poorer service.",
+            "note_tr": "Yeni tartışma açmayan sınır."
+          }
+        ]
+      },
+      {
+        "title_tr": "Model 2: İki görüş",
+        "prompt_en": "Question: Should languages be taught at primary school or later? Discuss both views.",
+        "comment_tr": "Tartı açık: kaygı kabul ediliyor, karar veriliyor.",
+        "segments": [
+          {
+            "category": "conclusion",
+            "label_tr": "Tartı",
+            "text": "To sum up, the fear that a second language may burden young children is understandable."
+          },
+          {
+            "category": "conclusion",
+            "label_tr": "Karar",
+            "text": "Nevertheless, the advantages of an early, playful start seem considerably greater."
+          },
+          {
+            "category": "recommend",
+            "label_tr": "Kapanış",
+            "text": "Primary schools would do well to introduce short and regular lessons."
+          }
+        ]
+      },
+      {
+        "title_tr": "Model 3: Problem–çözüm",
+        "prompt_en": "Question: Causes of city traffic and solutions.",
+        "comment_tr": "Görüş değil, neden + çözüm özeti.",
+        "segments": [
+          {
+            "category": "conclusion",
+            "label_tr": "Neden",
+            "text": "Overall, congestion grows largely because private cars are the easiest choice for too many journeys."
+          },
+          {
+            "category": "conclusion",
+            "label_tr": "Çözüm",
+            "text": "Making buses and trains frequent, cheap and reliable would change that choice."
+          },
+          {
+            "category": "recommend",
+            "label_tr": "Kapanış",
+            "text": "Without such alternatives, wider roads are likely to fill up again."
+          }
+        ]
+      }
+    ],
+    "mistake": {
+      "wrong": "In conclusion, also public transport is good for tourists.",
+      "correct": "In conclusion, public transport deserves investment for the reasons above.",
+      "note_tr": "Sonuca yeni fikir ekleme."
+    },
+    "mistakes": [
+      {
+        "wrong": "In conclusion, this is only my idea and maybe I am wrong.",
+        "correct": "In conclusion, I remain convinced that the change is positive.",
+        "note_tr": "Kendi görüşünü zayıflatma."
+      },
+      {
+        "wrong": "As I said in the first paragraph and the second paragraph…",
+        "correct": "By saving time and money, the service helps both commuters and the city.",
+        "note_tr": "Paragrafları anlatma, birleştir."
+      },
+      {
+        "wrong": "Last but not least, everything is clear.",
+        "correct": "All things considered, the argument for reform is strong.",
+        "note_tr": "Lastly/last but not least sonuç açmaz."
+      },
+      {
+        "wrong": "In conclusion school uniforms are useful.",
+        "correct": "In conclusion, school uniforms are useful.",
+        "note_tr": "Bağlayıcı ifadeden sonra virgül."
+      },
+      {
+        "wrong": "To sum up, what do you think about this?",
+        "correct": "To sum up, the decision should depend on the needs of pupils.",
+        "note_tr": "Soruyla bitirme."
+      },
+      {
+        "wrong": "(Girişte \"partly agree\") In conclusion, I completely agree.",
+        "correct": "In conclusion, I agree only to a certain extent.",
+        "note_tr": "Görüş tutarlı kalmalı."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "choice",
+        "prompt_tr": "Sonuçta hangisi olmamalı?",
+        "sentence": null,
+        "options": [
+          "Görüşün yeniden söylenmesi",
+          "Yeni bir örnek",
+          "Kısa bir öneri"
+        ],
+        "answer": 1,
+        "explain_tr": "Yeni bilgi gelişmeye ait."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Thesis'in en iyi yeniden söylenişi? \"Cycling should be encouraged as it improves health.\"",
+        "sentence": null,
+        "options": [
+          "Cycling should be encouraged as it improves health.",
+          "Promoting the bicycle would be a simple way to keep people fitter.",
+          "Cars are fast."
+        ],
+        "answer": 1,
+        "explain_tr": "Aynı anlam, yeni kelime ve yapı."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Hangisi sonuç açar?",
+        "sentence": null,
+        "options": [
+          "For instance,",
+          "All things considered,",
+          "Firstly,"
+        ],
+        "answer": 1,
+        "explain_tr": "Genel değerlendirme."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Avantaj–dezavantaj essay'inde sonuç ne yapmalı?",
+        "sentence": null,
+        "options": [
+          "Listeyi tekrar saymak",
+          "Tartının sonucunu söylemek",
+          "Yeni dezavantaj eklemek"
+        ],
+        "answer": 1,
+        "explain_tr": "Hangisi ağır basıyor?"
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "En iyi kapanış hangisi?",
+        "sentence": null,
+        "options": [
+          "Save the world now!!!",
+          "Local councils should therefore test the scheme for a year.",
+          "That is all."
+        ],
+        "answer": 1,
+        "explain_tr": "Gerçekçi öneri."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Sonuç için uygun uzunluk?",
+        "sentence": null,
+        "options": [
+          "5–10 kelime",
+          "35–55 kelime",
+          "150 kelime"
+        ],
+        "answer": 1,
+        "explain_tr": "2–3 cümle."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Virgül doğru olan hangisi?",
+        "sentence": null,
+        "options": [
+          "Overall the plan is sound.",
+          "Overall, the plan is sound.",
+          "Overall the plan, is sound."
+        ],
+        "answer": 1,
+        "explain_tr": "Açış ifadesinden sonra virgül."
+      },
+      {
+        "type": "order",
+        "prompt_tr": "Sonucu sırala.",
+        "items": [
+          "Schools should therefore give pupils time to read every day.",
+          "Reading for pleasure widens vocabulary and builds concentration.",
+          "In conclusion, a short daily reading period is well worth the time."
+        ],
+        "answer": [
+          2,
+          1,
+          0
+        ],
+        "explain_tr": "Görüş, gerekçe, öneri."
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "All things ___, I believe the policy is fair.",
+        "answers": [
+          "considered"
+        ],
+        "explain_tr": "All things considered"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "The plan will succeed only ___ residents support it.",
+        "answers": [
+          "if"
+        ],
+        "explain_tr": "only if"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "It benefits not only drivers but ___ pedestrians.",
+        "answers": [
+          "also"
+        ],
+        "explain_tr": "not only … but also"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "In the long ___, repairing is cheaper than replacing.",
+        "answers": [
+          "run"
+        ],
+        "explain_tr": "in the long run"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "The city must take ___ to protect its water supply.",
+        "answers": [
+          "measures"
+        ],
+        "explain_tr": "take measures"
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Kopyalamadan yeniden söyle.",
+        "sentence": "Online learning is useful because it is flexible.",
+        "sample_answer": "The main strength of studying online is the freedom to choose when to work.",
+        "explain_tr": "İsimleştirme ve yeni yapı."
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Zayıf sonucu düzelt.",
+        "sentence": "In conclusion there are good and bad things.",
+        "sample_answer": "In conclusion, although tourism brings some crowding, its contribution to local jobs is more significant.",
+        "explain_tr": "Karar ver."
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "İki gerekçeyi tek cümlede topla.",
+        "sentence": "Walking is free. Walking is healthy.",
+        "sample_answer": "By costing nothing and keeping people active, walking offers a double benefit.",
+        "explain_tr": "By + -ing yapısı."
+      }
+    ]
+  },
+  "writing_task": {
+    "prompt_en": "Write a conclusion (35–55 words) for an essay whose thesis is: \"Students should be allowed to choose some of their subjects, as this raises motivation and reveals their talents.\"",
+    "instructions_tr": "Thesis'i kopyalamadan yeniden söyle, iki gerekçeyi birleştir, kısa bir öneri ekle.",
+    "min_words": 35,
+    "template_slug": "ielts-opinion",
+    "checklist_tr": [
+      "Yeni fikir ya da örnek yok",
+      "Thesis kopyalanmadı",
+      "İki gerekçe de anıldı",
+      "Görüş gücü aynı",
+      "Açış ifadesinden sonra virgül",
+      "35–55 kelime"
+    ],
+    "extra_prompts_en": [
+      "Thesis: Plastic bags should be charged for, as this cuts waste and changes habits.",
+      "Thesis: Working in a team teaches more than working alone.",
+      "Thesis: City centres should be closed to cars at weekends.",
+      "Thesis: Parents, not schools, should teach children manners."
+    ]
+  }
 }

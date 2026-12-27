@@ -106,5 +106,5 @@ class EssayDraft(BaseModel):
 
 class EssayProgressUpdate(BaseModel):
     lesson_slug: str
-    step: int = Field(ge=1, le=4)
+    step: int = Field(ge=1, le=60)
     completed: bool = False

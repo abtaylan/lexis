@@ -1,95 +1,469 @@
 {
- "track": "exam",
- "slug": "peel-paragraph",
- "title_tr": "Gelişme paragrafı: PEEL",
- "summary_tr": "Point, Evidence, Explain, Link ile fikri geliştir.",
- "level": "b2",
- "exam_relevance": [
-  "ielts",
-  "toefl",
-  "cambridge"
- ],
- "sort_order": 6,
- "steps": {
-  "rule": {
-   "title_tr": "PEEL",
-   "body_md": "- **Point:** paragrafın tek ana fikri.\n- **Evidence:** örnek ya da kanıt.\n- **Explain:** bu örnek fikrini *neden* destekliyor?\n- **Link:** soruya / thesis'e geri bağla.\n\nUydurma istatistik yazma; gerçekçi bir örnek yeter."
-  },
-  "example": {
-   "intro_tr": "Fikir: okul bahçeleri",
-   "segments": [
-    {
-     "category": "opening",
-     "label_tr": "Point",
-     "text": "Firstly, school gardens make science lessons more meaningful."
+  "track": "exam",
+  "slug": "peel-paragraph",
+  "title_tr": "Gelişme paragrafı: PEEL",
+  "summary_tr": "Gelişme paragrafını dört adımda kur: fikir bulma, kanıt, açıklama, bağlama; iki model ve 16 alıştırma.",
+  "level": "b2",
+  "exam_relevance": [
+    "ielts",
+    "toefl",
+    "cambridge"
+  ],
+  "sort_order": 6,
+  "steps": {
+    "rule": {
+      "title_tr": "Gelişme paragrafı ne işe yarar?",
+      "body_md": "Essay'in puanı büyük ölçüde **gelişme paragraflarında** belirlenir. Giriş ne söyleyeceğini duyurur, sonuç toparlar; asıl düşünme gelişmede görülür.\n\nİyi bir gelişme paragrafı:\n- **tek** bir ana fikir taşır,\n- o fikri açıklar ve somut bir durumla gösterir,\n- okuyucuyu essay'in ana görüşüne geri getirir.\n\nSınav uzunluğunda (250–300 kelimelik essay) iki gelişme paragrafı, her biri 90–110 kelime, sağlam bir hedeftir. Cümle sayısı olarak 5–7 cümle.\n\n**PEEL** bu işin iskeletidir: Point → Evidence → Explain → Link. İskelet bir kalıp doldurma işi değildir; her harf okuyucunun sorduğu bir soruya cevap verir: *Ne diyorsun? Nereden biliyorsun? Ne demek bu? Konuyla ilgisi ne?*"
     },
-    {
-     "category": "transition",
-     "label_tr": "Evidence",
-     "text": "For example, pupils who grow beans can watch how light affects plants."
+    "sections": [
+      {
+        "title_tr": "P: Point (ana fikir cümlesi)",
+        "body_md": "Paragrafın ilk cümlesi **iddia** olmalı; konu başlığı ya da gerçek bilgi değil.\n\n- Zayıf (yalnız konu): *Now let's talk about public libraries.*\n- Zayıf (tartışılmaz gerçek): *Many cities have libraries.*\n- Güçlü (iddia): *Public libraries reduce the gap between rich and poor students.*\n\nİyi bir Point cümlesinde iki parça vardır: **konu** (public libraries) + **söylediğin şey** (reduce the gap). İkinci parçaya *controlling idea* denir; paragrafın geri kalanı yalnız onu kanıtlar.\n\n**Sınama:** Cümlene \"Nasıl?\" ya da \"Neden?\" diye sorabiliyorsan geliştirilecek bir iddian var demektir.\n\nBaşlangıç kalıpları: *The main reason is that…* / *Another important point is that…* / *One clear benefit of… is…*"
+      },
+      {
+        "title_tr": "E: Evidence (kanıt ve örnek)",
+        "body_md": "Sınavda kaynak kullanman beklenmez; **inandırıcı ve somut** bir örnek yeter. Dört güvenli kanıt türü:\n\n1. **Tipik durum:** *A student who shares a bedroom with two brothers…*\n2. **Kendi gözlemin:** *In my preparatory class, several students…*\n3. **Genel bilinen olgu:** *Many universities now record their lectures.*\n4. **Varsayımsal senaryo:** *Imagine a worker who spends two hours on the bus.*\n\n**Uydurma istatistik ve kurum adı yazma** (*A Harvard study shows 87%…*). Puan getirmez, inandırıcılığı düşürür.\n\nÖrnek, Point'i **tekrar etmez**, onu küçültüp görünür kılar: genel \"students\" yerine tek bir öğrenci, genel \"helps\" yerine yaptığı bir iş."
+      },
+      {
+        "title_tr": "E: Explain (açıklama): en çok puan getiren kısım",
+        "body_md": "Öğrencilerin en sık atladığı yer burası. Örneği verip geçersen okuyucu bağı kendisi kurmak zorunda kalır.\n\nÜç soruyla açıklama üret:\n- **So what?** Bu örnek neyi gösteriyor?\n- **Why?** Neden böyle oluyor?\n- **What happens next?** Sonucu ne?\n\n**Zincir kurma:** neden → sonuç → daha büyük sonuç.\nA quiet desk lets her concentrate. **As a result,** she finishes her homework on time, **which** gradually builds her confidence.\n\nAçıklama kalıpları: *This means that…* / *In other words,…* / *This is because…* / *As a result,…* / *…, which in turn…*\n\nKural: açıklama cümlelerin toplamı örnekten **kısa olmamalı**."
+      },
+      {
+        "title_tr": "L: Link (geri bağlama)",
+        "body_md": "Son cümle paragrafı essay'in **thesis**'ine bağlar. Point'i kelimesi kelimesine tekrar etme; bir adım ileri götür.\n\n- Tekrar: *So libraries reduce the gap.*\n- Bağlama: *For this reason, cutting library budgets would harm precisely those students who have the fewest alternatives.*\n\nKalıplar: *For this reason,…* / *This is why…* / *It is therefore clear that…* / *Seen in this light,…*\n\nLink cümlesine **yeni bir fikir koyma**; yeni fikir yeni paragraf ister."
+      },
+      {
+        "title_tr": "Fikri adım adım büyütmek",
+        "body_md": "Boş sayfada kalıyorsan paragrafı soru–cevapla üret.\n\nSoru: *Should students do part-time jobs?*\n\n- İddia? → Part-time work teaches time management.\n- Nasıl? → Students must fit study around fixed shifts.\n- Örnek? → A student who works on Saturdays plans assignments on weekdays.\n- Sonra ne olur? → She stops leaving work to the last night.\n- Neden önemli? → The habit is useful after graduation.\n\nBeş cevap, beş cümle: paragraf hazır. Sonra bağlaçları ekle ve tekrar eden kelimeleri değiştir.\n\n**Derinlik mi genişlik mi?** Bir paragrafta üç fikri birer cümleyle saymak yerine **bir fikri beş cümleyle** geliştir."
+      },
+      {
+        "title_tr": "Bağlantı ve akış",
+        "body_md": "Bağlaç tek başına akış sağlamaz. Üç araç birlikte çalışır:\n\n1. **Eski bilgiden yeniye:** Her cümle bir öncekinin sonundaki fikirle başlasın. …students need **a quiet space**. **Such a space** is rare in crowded homes.\n2. **this / these + özet isim:** *this problem, this habit, these costs*. Tek başına *this* belirsiz kalır.\n3. **Gerekli yerde bağlaç:** Her cümleye *Moreover* koyma.\n\nAynı kelimeyi tekrar etmemek için sınıf adı kullan: *libraries → these public spaces*, *smartphones → such devices*."
+      },
+      {
+        "title_tr": "Paragraf uzunluğu ve süre planı",
+        "body_md": "Sınavda bir gelişme paragrafına yaklaşık **10–12 dakika** ayır:\n\n- 2 dk: PEEL notları (yalnız anahtar kelimeler)\n- 8 dk: yazma\n- 1–2 dk: kontrol\n\n**Kontrol soruları**\n- İlk cümleyi okuyan paragrafın ne kanıtlayacağını biliyor mu?\n- Her cümle o iddiaya hizmet ediyor mu? Etmeyeni sil.\n- Örnek somut mu?\n- Açıklama var mı, yoksa örnekten sonra hemen bitiyor mu?\n- Son cümle soruya dönüyor mu?\n\n**Çeşitlemeler:** PEEL tek yol değildir. Güçlü yazarlar bazen iki kanıt kullanır (PEEEL) ya da itirazı ekler (Point–Explain–Objection–Reply). Önce temel dört adımı otomatik hale getir."
+      }
+    ],
+    "vocab": [
+      {
+        "term": "claim",
+        "meaning_tr": "iddia",
+        "example": "The writer makes a clear claim in the first sentence."
+      },
+      {
+        "term": "evidence",
+        "meaning_tr": "kanıt",
+        "example": "Her evidence comes from daily school life."
+      },
+      {
+        "term": "controlling idea",
+        "meaning_tr": "paragrafın yönlendirici fikri",
+        "example": "The controlling idea here is cost."
+      },
+      {
+        "term": "to illustrate",
+        "meaning_tr": "örneklemek için",
+        "example": "To illustrate, consider a night-shift worker."
+      },
+      {
+        "term": "for instance",
+        "meaning_tr": "örneğin",
+        "example": "Some skills, for instance cooking, are learned by doing."
+      },
+      {
+        "term": "this means that",
+        "meaning_tr": "bu şu demektir",
+        "example": "This means that learners can study at their own speed."
+      },
+      {
+        "term": "as a result",
+        "meaning_tr": "sonuç olarak (neden–sonuç)",
+        "example": "As a result, fewer people drive to work."
+      },
+      {
+        "term": "which in turn",
+        "meaning_tr": "bu da sırayla",
+        "example": "Fees rise, which in turn discourages applicants."
+      },
+      {
+        "term": "consequently",
+        "meaning_tr": "dolayısıyla",
+        "example": "Consequently, the streets become quieter."
+      },
+      {
+        "term": "in other words",
+        "meaning_tr": "başka bir deyişle",
+        "example": "In other words, access is not the same as use."
+      },
+      {
+        "term": "this is because",
+        "meaning_tr": "bunun nedeni",
+        "example": "This is because feedback arrives too late."
+      },
+      {
+        "term": "for this reason",
+        "meaning_tr": "bu nedenle",
+        "example": "For this reason, the policy deserves support."
+      },
+      {
+        "term": "access to",
+        "meaning_tr": "-e erişim",
+        "example": "Rural pupils may lack access to fast internet."
+      },
+      {
+        "term": "contribute to",
+        "meaning_tr": "katkıda bulunmak",
+        "example": "Regular walks contribute to better sleep."
+      },
+      {
+        "term": "play a role in",
+        "meaning_tr": "rol oynamak",
+        "example": "Parents play a role in forming reading habits."
+      },
+      {
+        "term": "in particular",
+        "meaning_tr": "özellikle",
+        "example": "First-year students, in particular, need guidance."
+      }
+    ],
+    "example": {
+      "intro_tr": "PEEL tek cümlelik adımlarla:",
+      "segments": [
+        {
+          "category": "opening",
+          "label_tr": "Point",
+          "text": "Public libraries help to reduce the gap between students."
+        },
+        {
+          "category": "transition",
+          "label_tr": "Evidence",
+          "text": "A pupil who shares a small flat can use a quiet desk and a free computer there."
+        },
+        {
+          "category": "transition",
+          "label_tr": "Explain",
+          "text": "This means that her results depend less on what her family can afford."
+        },
+        {
+          "category": "conclusion",
+          "label_tr": "Link",
+          "text": "For this reason, libraries are a matter of equal opportunity."
+        }
+      ]
     },
-    {
-     "category": "transition",
-     "label_tr": "Explain",
-     "text": "This means that abstract ideas become something they have seen themselves."
+    "models": [
+      {
+        "title_tr": "Model paragraf 1: Uzaktan çalışma",
+        "prompt_en": "Do you think working from home is good for employees?",
+        "comment_tr": "Tek fikir (zaman) baştan sona izleniyor; açıklama örnekten uzun.",
+        "segments": [
+          {
+            "category": "opening",
+            "label_tr": "Point",
+            "text": "The clearest benefit of working from home is that it gives employees control over a part of the day which used to be lost.",
+            "note_tr": "İddia + controlling idea: control over lost time."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Evidence",
+            "text": "Consider an office worker who lives on the edge of a large city and spends ninety minutes on two buses each way.",
+            "note_tr": "Tek ve görünür bir kişi."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Explain",
+            "text": "When she works at her kitchen table, those three hours do not simply disappear into extra tasks; she can sleep a little longer, take her child to school or cook a proper meal.",
+            "note_tr": "Zaman neye dönüşüyor?"
+          },
+          {
+            "category": "transition",
+            "label_tr": "Explain",
+            "text": "These may seem like small changes, but repeated several times a week they reduce the constant feeling of hurry that makes many people tired before their job has even begun.",
+            "note_tr": "So what? Daha büyük sonuç."
+          },
+          {
+            "category": "conclusion",
+            "label_tr": "Link",
+            "text": "Remote work is therefore valuable not because it makes people work less, but because it lets them arrive at their work with more energy.",
+            "note_tr": "Thesis'e dönüş, tekrar etmeden."
+          }
+        ]
+      },
+      {
+        "title_tr": "Model paragraf 2: Sınav notları",
+        "prompt_en": "Should universities give less importance to final exams?",
+        "comment_tr": "İkinci model bir itirazı da karşılıyor.",
+        "segments": [
+          {
+            "category": "opening",
+            "label_tr": "Point",
+            "text": "One serious weakness of a single final exam is that it measures a student on only one day.",
+            "note_tr": "Dar ve savunulabilir iddia."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Evidence",
+            "text": "A learner who has worked steadily for four months may sleep badly, fall ill or simply panic on the morning of the test.",
+            "note_tr": "Üç somut durum."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Explain",
+            "text": "In such a case, the grade records that bad morning far more than it records the term's learning.",
+            "note_tr": "Notun neyi ölçtüğünü açıklıyor."
+          },
+          {
+            "category": "counter",
+            "label_tr": "İtiraz",
+            "text": "It is true that exams are difficult to cheat in and easy to compare.",
+            "note_tr": "Karşı tarafı dürüstçe kabul."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Cevap",
+            "text": "However, this advantage can be kept if the final counts for part of the grade and the rest comes from shorter tasks spread across the term.",
+            "note_tr": "İtiraza çözümlü cevap."
+          },
+          {
+            "category": "conclusion",
+            "label_tr": "Link",
+            "text": "Universities should therefore reduce the weight of the final exam rather than abolish it.",
+            "note_tr": "Ölçülü sonuç."
+          }
+        ]
+      }
+    ],
+    "mistake": {
+      "wrong": "Exercise is good. For example, exercise is very good for people.",
+      "correct": "Exercise improves concentration. For example, a short walk before an exam helps many students feel alert.",
+      "note_tr": "Örnek iddiayı tekrar etmemeli."
     },
-    {
-     "category": "conclusion",
-     "label_tr": "Link",
-     "text": "For this reason, a garden is more than decoration."
-    }
-   ]
+    "mistakes": [
+      {
+        "wrong": "Now I will talk about the second advantage of the internet.",
+        "correct": "A second advantage of the internet is that it makes expert knowledge cheap.",
+        "note_tr": "Duyuru değil iddia yaz."
+      },
+      {
+        "wrong": "Online courses are cheap, flexible and popular, and they also save time.",
+        "correct": "The main attraction of online courses is their flexibility.",
+        "note_tr": "Bir paragraf, bir fikir."
+      },
+      {
+        "wrong": "For example, a study shows that 93% of students love libraries.",
+        "correct": "For example, students with noisy homes often revise in the library.",
+        "note_tr": "Uydurma istatistik yazma."
+      },
+      {
+        "wrong": "Many people live in cities. For instance, my cousin lives in Ankara. So pollution is bad.",
+        "correct": "City air can damage health. For instance, a child who walks beside heavy traffic breathes exhaust fumes daily.",
+        "note_tr": "Örnek iddiaya bağlanmalı."
+      },
+      {
+        "wrong": "This shows it. This is important.",
+        "correct": "This habit shows why early practice matters.",
+        "note_tr": "\"this\" tek başına bırakılmamalı."
+      },
+      {
+        "wrong": "Cycling is cheap. In addition, governments should also ban cars from all cities.",
+        "correct": "Cycling is cheap. This matters most to students, who have little money for transport.",
+        "note_tr": "Link cümlesine yeni iddia koyma."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "choice",
+        "prompt_tr": "Hangisi iyi bir Point cümlesi?",
+        "sentence": null,
+        "options": [
+          "This paragraph is about sports.",
+          "Team sports teach children to accept defeat.",
+          "Many schools have a football pitch."
+        ],
+        "answer": 1,
+        "explain_tr": "Tartışılabilir bir iddia ve controlling idea içeriyor."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "\"Team sports teach children to accept defeat\" cümlesinde controlling idea hangisi?",
+        "sentence": null,
+        "options": [
+          "team sports",
+          "children",
+          "teach to accept defeat"
+        ],
+        "answer": 2,
+        "explain_tr": "Paragraf bunu kanıtlayacak."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Bu iddiaya en uygun örnek hangisi?",
+        "sentence": null,
+        "options": [
+          "Football is popular all over the world.",
+          "A ten-year-old loses a match and is training again two days later.",
+          "Sports equipment can be expensive."
+        ],
+        "answer": 1,
+        "explain_tr": "Yenilgiyi kabul etmeyi gösteren somut durum."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "\"Explain\" cümlesi hangisi?",
+        "sentence": null,
+        "options": [
+          "For instance, she plays volleyball.",
+          "This repeated experience shows her that one loss is not the end.",
+          "Firstly, sport is healthy."
+        ],
+        "answer": 1,
+        "explain_tr": "Örneğin ne anlama geldiğini söylüyor."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Hangi cümle paragrafa ait değil? (Konu: bisiklet ucuz ulaşımdır)",
+        "sentence": null,
+        "options": [
+          "A bicycle needs no fuel.",
+          "Repairs usually cost little.",
+          "Cycling is an Olympic sport."
+        ],
+        "answer": 2,
+        "explain_tr": "Ucuzlukla ilgisi yok: unity bozuluyor."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "En iyi Link cümlesi hangisi?",
+        "sentence": null,
+        "options": [
+          "So cycling is cheap.",
+          "For students on small budgets, this saving can make daily travel to class possible.",
+          "Another point is health."
+        ],
+        "answer": 1,
+        "explain_tr": "Tekrar etmeden bir adım ileri gidiyor."
+      },
+      {
+        "type": "order",
+        "prompt_tr": "Paragrafı sırala.",
+        "items": [
+          "As a result, small problems are solved before they grow.",
+          "Regular feedback helps students improve faster.",
+          "This allows a learner to correct a mistake while the task is still fresh.",
+          "For example, a tutor may comment on a draft within two days."
+        ],
+        "answer": [
+          1,
+          3,
+          2,
+          0
+        ],
+        "explain_tr": "Point, Evidence, Explain, Link."
+      },
+      {
+        "type": "order",
+        "prompt_tr": "Açıklama zincirini sırala.",
+        "items": [
+          "which in turn makes roads safer.",
+          "Cheaper bus tickets attract more passengers,",
+          "so fewer private cars enter the centre,"
+        ],
+        "answer": [
+          1,
+          2,
+          0
+        ],
+        "explain_tr": "Neden → sonuç → daha büyük sonuç."
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "Homework is set every week. This ___ that students revise regularly.",
+        "answers": [
+          "means"
+        ],
+        "explain_tr": "This means that = açıklama başlatır."
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "The fees are high, which in ___ puts off many applicants.",
+        "answers": [
+          "turn"
+        ],
+        "explain_tr": "which in turn: zincirin devamı."
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "Many villages lack access ___ a public library.",
+        "answers": [
+          "to"
+        ],
+        "explain_tr": "access to"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "A balanced diet contributes ___ better concentration.",
+        "answers": [
+          "to"
+        ],
+        "explain_tr": "contribute to"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "___ this reason, the city should extend library opening hours.",
+        "answers": [
+          "for"
+        ],
+        "explain_tr": "For this reason: Link cümlesi."
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Konu cümlesini iddiaya çevir.",
+        "sentence": "I am going to write about social media.",
+        "sample_answer": "Social media can make it harder for teenagers to concentrate on long tasks.",
+        "explain_tr": "Duyuru yerine savunulacak bir iddia."
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Örneği somutlaştır.",
+        "sentence": "Technology helps people in many ways.",
+        "sample_answer": "For instance, a patient in a small village can show a test result to a specialist on a video call.",
+        "explain_tr": "Tek kişi, tek eylem."
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Bir açıklama cümlesi ekle.",
+        "sentence": "Some students eat only snacks before class. ___",
+        "sample_answer": "As a result, their energy falls in the middle of the lesson and they stop following the explanation.",
+        "explain_tr": "So what? sorusuna cevap."
+      }
+    ]
   },
-  "mistake": {
-   "wrong": "Exercise is good. For example, exercise is very good for people.",
-   "correct": "Exercise improves concentration. For example, a short walk before an exam helps many students feel calm and alert.",
-   "note_tr": "Örnek, fikri tekrar etmemeli; somut bir durum göstermeli."
-  },
-  "exercises": [
-   {
-    "type": "order",
-    "prompt_tr": "PEEL sırasını kur.",
-    "items": [
-     "This shows why libraries still matter.",
-     "Many students have no quiet room at home.",
-     "Libraries give people a place to study.",
-     "Without that space, their homework suffers."
+  "writing_task": {
+    "prompt_en": "Write one PEEL paragraph (100–130 words) answering: Why is it useful for university students to learn to cook?",
+    "instructions_tr": "Önce dört anahtar kelimeyle plan yap, sonra yaz. Açıklaman örneğinden kısa olmasın.",
+    "min_words": 100,
+    "template_slug": "ielts-opinion",
+    "checklist_tr": [
+      "İlk cümle tek bir iddia söylüyor",
+      "Controlling idea açık",
+      "Örnek somut bir kişi ya da durum",
+      "En az iki açıklama cümlesi var",
+      "Uydurma sayı ya da araştırma yok",
+      "Son cümle tekrar etmeden konuya dönüyor",
+      "this/these yanında isim var",
+      "Kelime sayısı 100–130"
     ],
-    "answer": [
-     2,
-     1,
-     3,
-     0
-    ],
-    "explain_tr": "Point, Evidence, Explain, Link."
-   },
-   {
-    "type": "choice",
-    "prompt_tr": "\"Explain\" adımı ne yapar?",
-    "sentence": null,
-    "options": [
-     "Yeni bir fikir açar",
-     "Örneğin fikri neden desteklediğini söyler",
-     "Essay'i bitirir"
-    ],
-    "answer": 1,
-    "explain_tr": "Örnekle fikir arasındaki bağı kurar."
-   },
-   {
-    "type": "fill",
-    "prompt_tr": "Boşluğu doldur.",
-    "sentence": "Firstly, cycling is cheap. This ___ that almost anyone can afford it.",
-    "answers": [
-     "means"
-    ],
-    "explain_tr": "\"This means that\" açıklama adımını başlatır."
-   }
-  ]
- },
- "writing_task": {
-  "prompt_en": "Write one PEEL paragraph about why learning to cook is useful.",
-  "instructions_tr": "Dört adımı da içeren tek paragraf yaz.",
-  "min_words": 60,
-  "template_slug": "ielts-opinion"
- }
+    "extra_prompts_en": [
+      "Why do some students prefer studying in groups?",
+      "What is one benefit of keeping a diary in English?",
+      "Why should cities build more parks?",
+      "How can reading fiction help a language learner?"
+    ]
+  }
 }

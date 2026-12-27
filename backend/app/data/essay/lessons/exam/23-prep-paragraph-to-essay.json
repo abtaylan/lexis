@@ -2,91 +2,408 @@
   "track": "exam",
   "slug": "prep-paragraph-to-essay",
   "title_tr": "Paragraftan essay'e",
-  "summary_tr": "Paragraftaki parçaların essay'deki karşılığı.",
+  "summary_tr": "Paragraftan essay'e geçiş: bölümlerin eşleşmesi, paragrafı büyütme, tam model essay ve 16 alıştırma.",
   "level": "b1",
   "exam_relevance": [],
   "sort_order": 23,
   "steps": {
     "rule": {
-      "title_tr": "Aynı mantık, büyük ölçek",
-      "body_md": "- Konu cümlesi → **thesis statement** (girişin sonunda)\n- Destek cümlesi → **gelişme paragrafı**\n- Sonuç cümlesi → **sonuç paragrafı**\n\nTipik hazırlık essay'i: giriş + 2–3 gelişme + sonuç, **250–350 kelime**. Kelime sınırı okuldan okula değişir; sınav yönergeni oku."
+      "title_tr": "Paragraf ile essay aynı mantıkta",
+      "body_md": "Paragraf yazabiliyorsan essay'in mantığını biliyorsun. Parçalar birebir eşleşir:\n\n- Topic sentence → **Thesis statement** (tüm essay'in ana fikri)\n- Supporting sentences → **Gelişme paragrafları**\n- Concluding sentence → **Sonuç paragrafı**\n\nFark ölçekte: paragraf 100–150 kelime ve tek fikir; essay 250–350 kelime, **bir ana görüş + onu destekleyen 2-3 alt fikir**."
     },
+    "sections": [
+      {
+        "title_tr": "Standart essay iskeleti",
+        "body_md": "- **Giriş** (40–60 kelime): arka plan, daraltma, thesis\n- **Gelişme 1** (90–110): topic sentence, açıklama, örnek, bağlama\n- **Gelişme 2** (90–110): aynı yapı, ikinci fikir\n- **Sonuç** (35–55): görüş + gerekçeler + kapanış\n\nToplam yaklaşık 260–330 kelime. Üç gelişme paragrafı yazılabilir ama her biri sığ kalacaksa **iki güçlü paragraf** daha iyidir."
+      },
+      {
+        "title_tr": "Bir paragrafı essay'e büyütmek",
+        "body_md": "Büyütmek cümle eklemek değil, **fikri dallara ayırmak**tır.\n\nParagraf fikri: *Exercise is good for students* (health, mood, friends).\n\nEssay:\n- Thesis: *Regular exercise helps students both mentally and socially.*\n- Gelişme 1: zihinsel etki (stres, dikkat)\n- Gelişme 2: sosyal etki (takım, arkadaşlık)\n\nParagraftaki her \"bir cümlelik madde\" essay'de **açıklaması ve örneği olan bir paragrafa** dönüşür."
+      },
+      {
+        "title_tr": "Konuyu daraltmak",
+        "body_md": "Geniş konu yazılamaz.\n\n*Environment* → *pollution* → *plastic waste* → *reducing single-use plastic in university canteens*\n\n**Sınama:** 300 kelimede inandırıcı biçimde anlatabilir miyim? İki alt fikir bulabiliyor muyum? Birine somut örnek verebiliyor muyum?\n\nSınavda konu verilir; daraltma işini **thesis** yapar."
+      },
+      {
+        "title_tr": "Her gelişme paragrafının ilk cümlesi",
+        "body_md": "Essay'de topic sentence iki iş yapar: yeni fikri söyler **ve** önceki paragrafa bağlanır.\n\n- *The first benefit concerns mental health.*\n- *Exercise does not only calm the mind; it also helps students form friendships.*\n\nYalnız bu cümleleri alt alta okuduğunda essay'in özeti çıkmalı. Buna **ters taslak** testi denir."
+      },
+      {
+        "title_tr": "Paragraflar arası geçiş",
+        "body_md": "- Ekleme: *A further benefit is… / Equally important is…*\n- Karşıtlık: *That said, … / On the other hand, …*\n- Neden–sonuç: *This improvement in mood also affects…*\n\nEn doğal geçiş, önceki paragrafın fikrini yeni cümleye taşımaktır: *Calmer students are also easier to work with.*"
+      },
+      {
+        "title_tr": "Yazım sırası ve süre",
+        "body_md": "40 dakikalık görev için:\n\n1. **5 dk:** soruyu oku, thesis ve iki fikri not et\n2. **5 dk:** giriş\n3. **20 dk:** iki gelişme paragrafı\n4. **5 dk:** sonuç\n5. **5 dk:** kontrol\n\nÖnce plan; plansız yazılan essay'de ikinci paragraf genellikle birincinin tekrarı olur."
+      },
+      {
+        "title_tr": "Biçim kuralları",
+        "body_md": "- Paragraflar arasında boş satır **ya da** ilk satır girintisi (birini seç)\n- Sınavda başlık gerekmez\n- Madde işareti ve liste kullanılmaz\n- Kısaltma yok: *don't → do not*\n- Tek cümlelik paragraf bırakma\n- *etc.* yerine *and so on* bile zayıftır; örnekleri say"
+      }
+    ],
+    "vocab": [
+      {
+        "term": "essay",
+        "meaning_tr": "kompozisyon",
+        "example": "The essay has four paragraphs."
+      },
+      {
+        "term": "body paragraph",
+        "meaning_tr": "gelişme paragrafı",
+        "example": "Each body paragraph has one idea."
+      },
+      {
+        "term": "outline",
+        "meaning_tr": "taslak",
+        "example": "Write an outline first."
+      },
+      {
+        "term": "narrow down",
+        "meaning_tr": "daraltmak",
+        "example": "Narrow down the topic."
+      },
+      {
+        "term": "expand",
+        "meaning_tr": "genişletmek",
+        "example": "Expand the idea with an example."
+      },
+      {
+        "term": "support",
+        "meaning_tr": "desteklemek",
+        "example": "Two reasons support the view."
+      },
+      {
+        "term": "firstly",
+        "meaning_tr": "öncelikle",
+        "example": "Firstly, exercise lowers stress."
+      },
+      {
+        "term": "a further benefit",
+        "meaning_tr": "bir diğer fayda",
+        "example": "A further benefit is better sleep."
+      },
+      {
+        "term": "that said",
+        "meaning_tr": "bununla birlikte",
+        "example": "That said, there are limits."
+      },
+      {
+        "term": "equally important",
+        "meaning_tr": "aynı derecede önemli",
+        "example": "Equally important is the social side."
+      },
+      {
+        "term": "not only … but also",
+        "meaning_tr": "hem … hem",
+        "example": "It not only calms but also connects people."
+      },
+      {
+        "term": "mental health",
+        "meaning_tr": "ruh sağlığı",
+        "example": "Sleep affects mental health."
+      },
+      {
+        "term": "a sense of belonging",
+        "meaning_tr": "aidiyet duygusu",
+        "example": "Clubs give a sense of belonging."
+      },
+      {
+        "term": "manage stress",
+        "meaning_tr": "stresi yönetmek",
+        "example": "Students need ways to manage stress."
+      },
+      {
+        "term": "concentrate on",
+        "meaning_tr": "odaklanmak",
+        "example": "It is easier to concentrate on a task after a walk."
+      },
+      {
+        "term": "encourage",
+        "meaning_tr": "teşvik etmek",
+        "example": "Universities should encourage sport."
+      }
+    ],
     "example": {
-      "intro_tr": "Bir essay'in omurgası:",
+      "intro_tr": "Eşleşmeyi gör:",
       "segments": [
         {
           "category": "opening",
-          "label_tr": "Thesis",
-          "text": "Living in a dormitory benefits students in two ways: it saves time and builds independence."
+          "label_tr": "Thesis (topic sentence'ın büyüğü)",
+          "text": "Regular exercise helps students both mentally and socially."
         },
         {
           "category": "transition",
-          "label_tr": "Gelişme 1",
-          "text": "To begin with, students who live on campus spend little time travelling."
+          "label_tr": "Gelişme 1 ilk cümle",
+          "text": "First, physical activity makes it easier to manage stress."
         },
         {
           "category": "transition",
-          "label_tr": "Gelişme 2",
-          "text": "In addition, they learn to organise their own lives."
+          "label_tr": "Gelişme 2 ilk cümle",
+          "text": "Exercise also creates chances to meet people."
         },
         {
           "category": "conclusion",
           "label_tr": "Sonuç",
-          "text": "All in all, dormitory life gives students both time and confidence."
+          "text": "For both reasons, universities should make sport easy to join."
         }
       ]
     },
+    "models": [
+      {
+        "title_tr": "Model essay: Üniversitede egzersiz",
+        "prompt_en": "Why should university students exercise regularly?",
+        "comment_tr": "Dört paragraf, iki fikir. İlk cümleleri alt alta okuyup özeti çıkar.",
+        "segments": [
+          {
+            "category": "opening",
+            "label_tr": "Giriş",
+            "text": "For many university students, the day is spent sitting in lectures, at a desk or in front of a screen. Exercise is often the first thing to be dropped when deadlines approach. However, regular physical activity deserves a place in student life because it supports both mental well-being and social contact."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Gelişme 1",
+            "text": "The first benefit is that exercise helps students to manage stress. A young person who has spent the whole afternoon worrying about an exam may find it impossible to read one more page. Half an hour of swimming or brisk walking interrupts this circle of worry, because attention moves to breathing and movement. Afterwards, the same chapter usually looks less frightening, and it is easier to concentrate on it. Time spent exercising is therefore not simply taken away from study; it can improve the quality of the hours that remain."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Gelişme 2",
+            "text": "Exercise is also a simple way to build friendships. Many first-year students arrive in a new city where they know nobody, and starting a conversation in a crowded lecture hall can be difficult. A weekly volleyball group or running club solves this problem, since its members meet often and share an activity from the first day. Over time, familiar faces become friends who can offer help and company during difficult weeks. This sense of belonging matters, particularly for those who live far from their families."
+          },
+          {
+            "category": "conclusion",
+            "label_tr": "Sonuç",
+            "text": "In conclusion, regular activity helps students to stay calm and to feel less alone. Universities should therefore offer cheap and flexible sports sessions, so that even the busiest learners can take part. The cost of doing so is small, while the gain for students is real."
+          }
+        ]
+      }
+    ],
     "mistake": {
-      "wrong": "Her gelişme paragrafında dört farklı fikir vermek.",
-      "correct": "Her gelişme paragrafında tek ana fikir vermek.",
-      "note_tr": "Bir paragraf, bir fikir."
+      "wrong": "Body paragraph: Sport is healthy. It is fun. It is social. It is cheap.",
+      "correct": "Sport supports mental health. (ardından açıklama ve örnek)",
+      "note_tr": "Liste değil, geliştirme."
     },
+    "mistakes": [
+      {
+        "wrong": "Thesis: Environment is important.",
+        "correct": "Universities can cut plastic waste by changing what their canteens sell.",
+        "note_tr": "Konuyu daralt."
+      },
+      {
+        "wrong": "Gelişme 2, gelişme 1 ile aynı fikri başka kelimelerle anlatır.",
+        "correct": "Gelişme 2 yeni bir alt fikir açar.",
+        "note_tr": "Plan yapmadan yazınca olur."
+      },
+      {
+        "wrong": "Exercise isn't only for athletes.",
+        "correct": "Exercise is not only for athletes.",
+        "note_tr": "Akademik yazıda kısaltma yok."
+      },
+      {
+        "wrong": "Secondly. (tek cümlelik paragraf)",
+        "correct": "Secondly, exercise creates friendships. For example, …",
+        "note_tr": "Paragraf geliştirilmeli."
+      },
+      {
+        "wrong": "There are many sports such as football, tennis, etc.",
+        "correct": "Team sports such as football and volleyball are especially social.",
+        "note_tr": "etc. kullanma."
+      },
+      {
+        "wrong": "(Sonuçta) Another benefit is better sleep.",
+        "correct": "(Sonuçta) For both reasons, students should stay active.",
+        "note_tr": "Sonuç yeni madde açmaz."
+      }
+    ],
     "exercises": [
       {
         "type": "choice",
-        "prompt_tr": "Thesis genelde nerede olur?",
+        "prompt_tr": "Paragraftaki topic sentence'ın essay'deki karşılığı?",
         "sentence": null,
         "options": [
-          "Girişin sonunda",
-          "Sonucun ortasında",
-          "Başlıkta"
+          "Başlık",
+          "Thesis statement",
+          "Son cümle"
         ],
-        "answer": 0,
-        "explain_tr": "Okur yönü girişte öğrenir."
-      },
-      {
-        "type": "order",
-        "prompt_tr": "Sıraya koy.",
-        "items": [
-          "Body paragraphs",
-          "Conclusion",
-          "Introduction"
-        ],
-        "answer": [
-          2,
-          0,
-          1
-        ],
-        "explain_tr": "Giriş, gelişme, sonuç."
+        "answer": 1,
+        "explain_tr": "Tüm metni yönetir."
       },
       {
         "type": "choice",
-        "prompt_tr": "Gelişme paragrafı neyle başlar?",
+        "prompt_tr": "300 kelimelik essay için en sağlam plan?",
         "sentence": null,
         "options": [
-          "Konu cümlesiyle",
-          "Alıntıyla",
-          "Özetle"
+          "1 giriş + 2 gelişme + 1 sonuç",
+          "6 kısa paragraf",
+          "1 uzun paragraf"
         ],
         "answer": 0,
-        "explain_tr": "Her gelişme paragrafı küçük bir paragraftır."
+        "explain_tr": "Dört paragraf."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "En iyi daraltılmış konu?",
+        "sentence": null,
+        "options": [
+          "Education",
+          "Problems",
+          "Free tutoring in first-year maths courses"
+        ],
+        "answer": 2,
+        "explain_tr": "Yazılabilir ve somut."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "İkinci gelişme paragrafı için en iyi açılış? (1. fikir: stres)",
+        "sentence": null,
+        "options": [
+          "Exercise reduces stress.",
+          "Exercise also helps students make friends.",
+          "In conclusion, sport is good."
+        ],
+        "answer": 1,
+        "explain_tr": "Yeni fikir + bağlantı."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "\"Ters taslak\" testi nedir?",
+        "sentence": null,
+        "options": [
+          "Essay'i sondan yazmak",
+          "İlk cümleleri okuyup özetin çıkıp çıkmadığına bakmak",
+          "Kelime saymak"
+        ],
+        "answer": 1,
+        "explain_tr": "Yapı kontrolü."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Hangisi resmi yazıya uygun?",
+        "sentence": null,
+        "options": [
+          "Students don't sleep enough.",
+          "Students do not sleep enough.",
+          "Students ain't sleeping."
+        ],
+        "answer": 1,
+        "explain_tr": "Kısaltma yok."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "40 dakikalık görevde plana ne kadar süre?",
+        "sentence": null,
+        "options": [
+          "0 dk",
+          "yaklaşık 5 dk",
+          "20 dk"
+        ],
+        "answer": 1,
+        "explain_tr": "Kısa ama şart."
+      },
+      {
+        "type": "order",
+        "prompt_tr": "Essay bölümlerini sırala.",
+        "items": [
+          "Gelişme 2",
+          "Giriş",
+          "Sonuç",
+          "Gelişme 1"
+        ],
+        "answer": [
+          1,
+          3,
+          0,
+          2
+        ],
+        "explain_tr": "Giriş, gelişme 1, gelişme 2, sonuç."
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "It is hard to concentrate ___ one task for hours.",
+        "answers": [
+          "on"
+        ],
+        "explain_tr": "concentrate on"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "Clubs give newcomers a sense of ___.",
+        "answers": [
+          "belonging"
+        ],
+        "explain_tr": "a sense of belonging"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "Exercise not only improves health ___ also builds friendships.",
+        "answers": [
+          "but"
+        ],
+        "explain_tr": "not only … but also"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "A ___ benefit of walking is better sleep.",
+        "answers": [
+          "further",
+          "second"
+        ],
+        "explain_tr": "a further benefit"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "You should narrow ___ a broad topic before writing.",
+        "answers": [
+          "down"
+        ],
+        "explain_tr": "narrow down"
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Geniş konuyu daralt.",
+        "sentence": "Technology",
+        "sample_answer": "How phone use before bedtime affects students' sleep",
+        "explain_tr": "Kim, ne, hangi yön."
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Maddeyi topic sentence'a çevir.",
+        "sentence": "sport → friends",
+        "sample_answer": "Joining a sports team is one of the easiest ways for a new student to make friends.",
+        "explain_tr": "Tam cümle + iddia."
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "İki cümleyi geçişli yap.",
+        "sentence": "Exercise reduces stress. Exercise helps students meet people.",
+        "sample_answer": "Besides calming the mind, exercise brings students into regular contact with one another.",
+        "explain_tr": "Önceki fikri taşıyarak geçiş."
       }
     ]
   },
   "writing_task": {
-    "prompt_en": "Turn your paragraph into an essay plan: thesis, two body ideas, conclusion.",
-    "instructions_tr": "Sadece dört ana cümle yaz.",
-    "min_words": 60,
-    "template_slug": "ielts-opinion"
+    "prompt_en": "Choose one paragraph idea (\"Why is sleep important for students?\") and turn it into a four-paragraph essay of 260–320 words.",
+    "instructions_tr": "Önce thesis ve iki alt fikri yaz; sonra dört paragraf.",
+    "min_words": 260,
+    "template_slug": "ielts-opinion",
+    "checklist_tr": [
+      "Dört paragraf var",
+      "Thesis iki fikri içeriyor",
+      "Her gelişme paragrafında tek fikir + örnek",
+      "İlk cümleler alt alta okununca özet çıkıyor",
+      "Sonuçta yeni fikir yok",
+      "Kısaltma ve liste yok",
+      "260–320 kelime"
+    ],
+    "extra_prompts_en": [
+      "Why do some people enjoy living in small towns?",
+      "How can learning a language change a person's life?",
+      "What makes a good classmate?",
+      "Why are public libraries still useful?"
+    ]
   }
 }
