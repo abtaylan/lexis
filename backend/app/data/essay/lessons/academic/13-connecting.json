@@ -1,0 +1,82 @@
+{
+  "track": "academic",
+  "slug": "academic-connecting",
+  "title_tr": "Cümleleri bağla",
+  "summary_tr": "Geçiş sözü, gösterme sözü, anahtar terim.",
+  "level": "b2",
+  "exam_relevance": [],
+  "sort_order": 13,
+  "steps": {
+    "rule": {
+      "title_tr": "Dört bağ",
+      "body_md": "- **Geçiş:** *therefore, yet, for instance*\n- **Gösterme + isim:** *this delay*, *these figures* (tek başına *this* bulanıktır)\n- **Anahtar terimi yinele** ya da yakın anlamlısını kullan.\n- **Yol göster:** *My point is not that… but that…*"
+    },
+    "example": {
+      "intro_tr": "Kopuk değil, zincir:",
+      "segments": [
+        {
+          "category": "opening",
+          "label_tr": "Fikir",
+          "text": "The library closes at five."
+        },
+        {
+          "category": "transition",
+          "label_tr": "Gösterme",
+          "text": "This early closing affects students with part-time jobs."
+        },
+        {
+          "category": "conclusion",
+          "label_tr": "Sonuç",
+          "text": "As a result, those students study where they can."
+        },
+        {
+          "category": "counter",
+          "label_tr": "Yol gösterme",
+          "text": "My point is not that staff should work longer, but that hours could shift."
+        }
+      ]
+    },
+    "mistake": {
+      "wrong": "The fee rose. This is bad.",
+      "correct": "The fee rose. This increase may keep poorer students away.",
+      "note_tr": "“This”ten sonra isim yaz."
+    },
+    "exercises": [
+      {
+        "type": "choice",
+        "prompt_tr": "Daha açık olan?",
+        "sentence": null,
+        "options": [
+          "This shows it.",
+          "This fall in numbers shows the problem.",
+          "It shows that."
+        ],
+        "answer": 1,
+        "explain_tr": "this + isim."
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "The test was hard. ___, most students passed. (yine de)",
+        "answers": [
+          "Nevertheless",
+          "However"
+        ],
+        "explain_tr": "Zıt sonuç."
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Bağla.",
+        "sentence": "Bikes are cheap. Roads are unsafe. Few people cycle.",
+        "sample_answer": "Although bikes are cheap, few people cycle because the roads are unsafe.",
+        "explain_tr": "Although ve because ilişkiyi gösterir."
+      }
+    ]
+  },
+  "writing_task": {
+    "prompt_en": "Write a linked paragraph about a problem at your school or workplace.",
+    "instructions_tr": "Geçiş, this + isim, anahtar terim.",
+    "min_words": 70,
+    "template_slug": "academic-argument"
+  }
+}

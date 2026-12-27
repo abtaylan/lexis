@@ -1562,5 +1562,169 @@
       }
     ],
     "sort_order": 19
+  },
+  {
+    "slug": "exam-response",
+    "track": "exam",
+    "title_tr": "Karşılık essay'i (Onlar der ki / Bence)",
+    "description_tr": "Bir görüşü aktar, sonra katıl, karşı çık ya da kısmen katıl.",
+    "word_target": 260,
+    "time_limit_minutes": 40,
+    "sample_prompt": "Some people say that reading paper books is no longer necessary in a digital age. How far do you agree?",
+    "blocks": [
+      {
+        "key": "they",
+        "type": "intro",
+        "name_tr": "Onlar ne diyor?",
+        "color": "opening",
+        "categories": [
+          "opening"
+        ],
+        "word_target": 50,
+        "hint_tr": "Tartışmayı ve cevap vereceğin görüşü anlat."
+      },
+      {
+        "key": "reply",
+        "type": "body",
+        "name_tr": "Cevabın",
+        "color": "transition",
+        "categories": [
+          "transition",
+          "opening"
+        ],
+        "word_target": 90,
+        "hint_tr": "Katıl / karşı çık / kısmen; gerekçe ve örnek ver."
+      },
+      {
+        "key": "objection",
+        "type": "counter",
+        "name_tr": "İtiraz ve cevap",
+        "color": "counter",
+        "categories": [
+          "counter"
+        ],
+        "word_target": 80,
+        "hint_tr": "Güçlü bir itirazı adil anlat, sonra cevapla."
+      },
+      {
+        "key": "why",
+        "type": "conclusion",
+        "name_tr": "Neden önemli?",
+        "color": "conclusion",
+        "categories": [
+          "conclusion"
+        ],
+        "word_target": 40,
+        "hint_tr": "Kimi ilgilendiriyor, ne değişir?"
+      }
+    ],
+    "model_essay": {
+      "segments": [
+        {
+          "block": "they",
+          "category": "opening",
+          "text": "It is often claimed that printed books have had their day. A phone can hold a whole library, and many readers see little reason to carry paper. Although I accept that screens are extremely convenient, I do not believe that they have made books unnecessary."
+        },
+        {
+          "block": "reply",
+          "category": "transition",
+          "text": "To see why, consider a student who is preparing for an examination. On a phone, a chapter competes with messages, videos and games, each of which is only one touch away. A printed page offers no such escape. In addition, readers can mark a margin, leave a finger between two sections and remember roughly where an idea appeared. These small actions may seem trivial, but they help many people stay with a long text. Paper also needs no battery and can be passed from one child to another. My point is not that screens are bad for study, but that they ask for more self-control than a tired teenager may have at the end of the day."
+        },
+        {
+          "block": "objection",
+          "category": "counter",
+          "text": "A sceptical reader might ask whether these habits justify the cost of printing and storing millions of books. The worry is understandable, since digital copies are often cheaper and can be adjusted for people with poor eyesight. Yet this is an argument for offering both formats, not for removing one. A library that lends tablets and paperbacks serves more people than a library that insists on either."
+        },
+        {
+          "block": "why",
+          "category": "conclusion",
+          "text": "This matters because decisions about school and library budgets are being made now. If we treat paper as merely old, we may give up a tool that still helps some learners concentrate. The same point applies to families who are deciding what to put in a child's room."
+        }
+      ]
+    },
+    "exam": null,
+    "sort_order": 20
+  },
+  {
+    "slug": "academic-response",
+    "track": "academic",
+    "title_tr": "Özet ve yanıt",
+    "description_tr": "Bir metni adil özetle, sonra gerekçeli yanıt ver.",
+    "word_target": 220,
+    "sample_prompt": "Summarise a text you have read and respond to its main claim.",
+    "blocks": [
+      {
+        "key": "summary",
+        "type": "intro",
+        "name_tr": "Adil özet",
+        "color": "opening",
+        "categories": [
+          "opening",
+          "transition"
+        ],
+        "word_target": 70,
+        "hint_tr": "Yazarın ana iddiası; liste yapma."
+      },
+      {
+        "key": "response",
+        "type": "body",
+        "name_tr": "Yanıtın",
+        "color": "transition",
+        "categories": [
+          "transition"
+        ],
+        "word_target": 70,
+        "hint_tr": "Neye, neden katılıyorsun ya da katılmıyorsun?"
+      },
+      {
+        "key": "limit",
+        "type": "counter",
+        "name_tr": "Sınır / itiraz",
+        "color": "counter",
+        "categories": [
+          "counter"
+        ],
+        "word_target": 50,
+        "hint_tr": "Kendi yanıtına gelebilecek itiraz."
+      },
+      {
+        "key": "close",
+        "type": "conclusion",
+        "name_tr": "Neden önemli?",
+        "color": "conclusion",
+        "categories": [
+          "conclusion"
+        ],
+        "word_target": 30,
+        "hint_tr": "Tek cümlelik çıkarım."
+      }
+    ],
+    "model_essay": {
+      "segments": [
+        {
+          "block": "summary",
+          "category": "opening",
+          "text": "In a short opinion article, a teacher (a fictional example) argues that schools should stop giving marks in the first weeks of a new course. Her concern is that early grades tell beginners who is “good” before they have had time to practise. Instead, she recommends written comments that name one strength and one next step."
+        },
+        {
+          "block": "response",
+          "category": "transition",
+          "text": "I find the central idea persuasive. Beginners often look at a number and ignore the advice beside it. A comment without a mark leaves them with something to do rather than something to feel. To see why, consider a learner who receives a low score on a first speaking task and then avoids speaking in the following lesson. What this suggests is that a comment should arrive while there is still a chance to act on it. I would add that students need a few minutes in class to use the advice, because a next step that is never taken helps nobody."
+        },
+        {
+          "block": "limit",
+          "category": "counter",
+          "text": "Granted, some students want a clear measure of where they stand, and comments take longer to write. Even so, a simple checklist could give that information during the opening weeks without ranking anyone. Teachers could also share the work by choosing a single focus for each task."
+        },
+        {
+          "block": "close",
+          "category": "conclusion",
+          "text": "The wider lesson is that the timing of feedback may matter as much as its content."
+        }
+      ]
+    },
+    "exam": null,
+    "time_limit_minutes": null,
+    "sort_order": 21
   }
 ]

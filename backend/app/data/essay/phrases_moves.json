@@ -1,0 +1,386 @@
+[
+  {
+    "category": "opening",
+    "text": "Many people assume that ...",
+    "meaning_tr": "Pek çok kişi ... olduğunu varsayar.",
+    "formality": "neutral",
+    "example": "Many people assume that money guarantees comfort.",
+    "tip_tr": "Ardından kendi görüşünle karşılık ver.",
+    "tracks": [
+      "exam",
+      "academic",
+      "daily"
+    ],
+    "blocks": [
+      "intro"
+    ],
+    "sort_order": 151
+  },
+  {
+    "category": "opening",
+    "text": "Opinion is divided over ...",
+    "meaning_tr": "... konusunda görüşler ayrılıyor.",
+    "formality": "formal",
+    "example": "Opinion is divided over school uniforms.",
+    "tip_tr": "Tartışmayı açmanın kısa yolu.",
+    "tracks": [
+      "exam",
+      "academic"
+    ],
+    "blocks": [
+      "intro"
+    ],
+    "sort_order": 152
+  },
+  {
+    "category": "opening",
+    "text": "A common view today is that ...",
+    "meaning_tr": "Bugün yaygın görüş ... yönünde.",
+    "formality": "formal",
+    "example": "A common view today is that everyone needs a degree.",
+    "tip_tr": "Önce yaygın görüş, sonra sen.",
+    "tracks": [
+      "exam",
+      "academic"
+    ],
+    "blocks": [
+      "intro"
+    ],
+    "sort_order": 153
+  },
+  {
+    "category": "opening",
+    "text": "I used to think that ..., but ...",
+    "meaning_tr": "Eskiden ... sanırdım ama ...",
+    "formality": "neutral",
+    "example": "I used to think that walking was dull, but I was wrong.",
+    "tip_tr": "Blog ve görüş yazısına çok uyar.",
+    "tracks": [
+      "daily"
+    ],
+    "blocks": [
+      "intro"
+    ],
+    "sort_order": 154
+  },
+  {
+    "category": "opening",
+    "text": "This essay responds to the claim that ...",
+    "meaning_tr": "Bu yazı ... iddiasına cevap veriyor.",
+    "formality": "formal",
+    "example": "This essay responds to the claim that art lessons waste time.",
+    "tip_tr": "Neye cevap verdiğini baştan söyler.",
+    "tracks": [
+      "exam",
+      "academic"
+    ],
+    "blocks": [
+      "intro"
+    ],
+    "sort_order": 155
+  },
+  {
+    "category": "opening",
+    "text": "My own view is rather different: ...",
+    "meaning_tr": "Benim görüşüm biraz farklı: ...",
+    "formality": "neutral",
+    "example": "My own view is rather different: the problem is time, not money.",
+    "tip_tr": "Başkasını aktardıktan sonra kullan.",
+    "tracks": [
+      "exam",
+      "academic"
+    ],
+    "blocks": [
+      "intro",
+      "body"
+    ],
+    "sort_order": 156
+  },
+  {
+    "category": "counter",
+    "text": "A sceptical reader might ask whether ...",
+    "meaning_tr": "Şüpheci bir okuyucu ... diye sorabilir.",
+    "formality": "formal",
+    "example": "A sceptical reader might ask whether this is affordable.",
+    "tip_tr": "İtirazı sen getir, sonra cevapla.",
+    "tracks": [
+      "exam",
+      "academic"
+    ],
+    "blocks": [
+      "counter",
+      "body"
+    ],
+    "sort_order": 157
+  },
+  {
+    "category": "counter",
+    "text": "This worry is understandable; yet ...",
+    "meaning_tr": "Bu kaygı anlaşılır; yine de ...",
+    "formality": "formal",
+    "example": "This worry is understandable; yet the risk is small.",
+    "tip_tr": "Hak ver, sonra cevapla.",
+    "tracks": [
+      "exam",
+      "academic",
+      "business"
+    ],
+    "blocks": [
+      "counter",
+      "body"
+    ],
+    "sort_order": 158
+  },
+  {
+    "category": "counter",
+    "text": "I share the view that ..., but I cannot accept that ...",
+    "meaning_tr": "... görüşüne katılıyorum ama ... kabul edemem.",
+    "formality": "formal",
+    "example": "I share the view that sport matters, but I cannot accept that it should be compulsory.",
+    "tip_tr": "Kısmen katılmanın net yolu.",
+    "tracks": [
+      "exam",
+      "academic"
+    ],
+    "blocks": [
+      "counter",
+      "body"
+    ],
+    "sort_order": 159
+  },
+  {
+    "category": "counter",
+    "text": "Supporters of this idea argue that ...",
+    "meaning_tr": "Bu fikri savunanlar ... diyor.",
+    "formality": "formal",
+    "example": "Supporters of this idea argue that it saves money.",
+    "tip_tr": "Sesin kime ait olduğunu gösterir.",
+    "tracks": [
+      "exam",
+      "academic"
+    ],
+    "blocks": [
+      "counter",
+      "body"
+    ],
+    "sort_order": 160
+  },
+  {
+    "category": "counter",
+    "text": "What this view misses is ...",
+    "meaning_tr": "Bu görüşün kaçırdığı şey ...",
+    "formality": "neutral",
+    "example": "What this view misses is the cost to families.",
+    "tip_tr": "Eksik noktayı somut söyle.",
+    "tracks": [
+      "exam",
+      "academic"
+    ],
+    "blocks": [
+      "counter",
+      "body"
+    ],
+    "sort_order": 161
+  },
+  {
+    "category": "counter",
+    "text": "My point is not that ..., but that ...",
+    "meaning_tr": "Demek istediğim ... değil, ... olduğu.",
+    "formality": "neutral",
+    "example": "My point is not that phones are bad, but that timing matters.",
+    "tip_tr": "Yanlış anlaşılmayı önler.",
+    "tracks": [
+      "exam",
+      "academic",
+      "daily"
+    ],
+    "blocks": [
+      "counter",
+      "body"
+    ],
+    "sort_order": 162
+  },
+  {
+    "category": "counter",
+    "text": "Granted, ...; even so, ...",
+    "meaning_tr": "Doğru, ...; yine de ...",
+    "formality": "formal",
+    "example": "Granted, trains cost more; even so, they save time.",
+    "tip_tr": "Kısa hak verme ve dönüş.",
+    "tracks": [
+      "exam",
+      "academic"
+    ],
+    "blocks": [
+      "counter",
+      "body"
+    ],
+    "sort_order": 163
+  },
+  {
+    "category": "transition",
+    "text": "According to this view, ...",
+    "meaning_tr": "Bu görüşe göre ...",
+    "formality": "formal",
+    "example": "According to this view, children learn best by playing.",
+    "tip_tr": "Aktardığını belli eder.",
+    "tracks": [
+      "exam",
+      "academic"
+    ],
+    "blocks": [
+      "body"
+    ],
+    "sort_order": 164
+  },
+  {
+    "category": "transition",
+    "text": "Put simply, ...",
+    "meaning_tr": "Basitçe söylersek ...",
+    "formality": "neutral",
+    "example": "Put simply, people copy what they see.",
+    "tip_tr": "Alıntı ya da zor fikirden sonra.",
+    "tracks": [
+      "exam",
+      "academic",
+      "daily",
+      "business"
+    ],
+    "blocks": [
+      "body"
+    ],
+    "sort_order": 165
+  },
+  {
+    "category": "transition",
+    "text": "What this suggests is that ...",
+    "meaning_tr": "Bunun gösterdiği şu: ...",
+    "formality": "formal",
+    "example": "What this suggests is that habits form early.",
+    "tip_tr": "Kanıttan sonra yorumun gelir.",
+    "tracks": [
+      "exam",
+      "academic"
+    ],
+    "blocks": [
+      "body"
+    ],
+    "sort_order": 166
+  },
+  {
+    "category": "transition",
+    "text": "To see why, consider ...",
+    "meaning_tr": "Nedenini görmek için ... düşünün.",
+    "formality": "neutral",
+    "example": "To see why, consider a student with a long journey.",
+    "tip_tr": "Örneğe doğal geçiş.",
+    "tracks": [
+      "exam",
+      "academic"
+    ],
+    "blocks": [
+      "body"
+    ],
+    "sort_order": 167
+  },
+  {
+    "category": "transition",
+    "text": "The same point applies to ...",
+    "meaning_tr": "Aynı şey ... için de geçerli.",
+    "formality": "neutral",
+    "example": "The same point applies to adult learners.",
+    "tip_tr": "Fikri yeni bir alana taşır.",
+    "tracks": [
+      "exam",
+      "academic"
+    ],
+    "blocks": [
+      "body"
+    ],
+    "sort_order": 168
+  },
+  {
+    "category": "transition",
+    "text": "This raises a further question: ...",
+    "meaning_tr": "Bu, yeni bir soru doğuruyor: ...",
+    "formality": "formal",
+    "example": "This raises a further question: who should pay?",
+    "tip_tr": "Sonraki paragrafa köprü.",
+    "tracks": [
+      "exam",
+      "academic"
+    ],
+    "blocks": [
+      "body"
+    ],
+    "sort_order": 169
+  },
+  {
+    "category": "conclusion",
+    "text": "This matters because ...",
+    "meaning_tr": "Bu önemli, çünkü ...",
+    "formality": "neutral",
+    "example": "This matters because small habits shape health.",
+    "tip_tr": "“Ne fark eder” sorusunun cevabı.",
+    "tracks": [
+      "exam",
+      "academic",
+      "daily",
+      "business"
+    ],
+    "blocks": [
+      "conclusion",
+      "body"
+    ],
+    "sort_order": 170
+  },
+  {
+    "category": "conclusion",
+    "text": "The issue is of particular concern to ...",
+    "meaning_tr": "Konu özellikle ...i ilgilendiriyor.",
+    "formality": "formal",
+    "example": "The issue is of particular concern to working parents.",
+    "tip_tr": "Kimi ilgilendirdiğini söyler.",
+    "tracks": [
+      "exam",
+      "academic"
+    ],
+    "blocks": [
+      "conclusion"
+    ],
+    "sort_order": 171
+  },
+  {
+    "category": "conclusion",
+    "text": "If this is right, then ... may need to ...",
+    "meaning_tr": "Bu doğruysa ...in ... yapması gerekebilir.",
+    "formality": "formal",
+    "example": "If this is right, then schools may need to rethink homework.",
+    "tip_tr": "Sonucun etkisini gösterir.",
+    "tracks": [
+      "exam",
+      "academic"
+    ],
+    "blocks": [
+      "conclusion"
+    ],
+    "sort_order": 172
+  },
+  {
+    "category": "conclusion",
+    "text": "The wider lesson is that ...",
+    "meaning_tr": "Daha geniş ders şu: ...",
+    "formality": "neutral",
+    "example": "The wider lesson is that convenience has a price.",
+    "tip_tr": "Yeni kanıt ekleme.",
+    "tracks": [
+      "exam",
+      "academic",
+      "daily"
+    ],
+    "blocks": [
+      "conclusion"
+    ],
+    "sort_order": 173
+  }
+]

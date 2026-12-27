@@ -1,0 +1,81 @@
+{
+  "track": "exam",
+  "slug": "exam-why-it-matters",
+  "title_tr": "Neden önemli?",
+  "summary_tr": "“Ne fark eder, kimi ilgilendirir” sorusunu cevapla.",
+  "level": "c1",
+  "exam_relevance": [
+    "ielts",
+    "toefl",
+    "cambridge"
+  ],
+  "sort_order": 16,
+  "steps": {
+    "rule": {
+      "title_tr": "İki soru",
+      "body_md": "1. **Kimi ilgilendiriyor?** *This matters for parents, who…*\n2. **Ne değişir?** *If this is true, schools may need to…*\n\nGiriş ya da sonuçta tek cümle yeter; abartma."
+    },
+    "example": {
+      "intro_tr": "Sonuca önem eklemek:",
+      "segments": [
+        {
+          "category": "conclusion",
+          "label_tr": "Görüş",
+          "text": "In short, sleep deserves a place in the school timetable debate."
+        },
+        {
+          "category": "transition",
+          "label_tr": "Kimi",
+          "text": "This matters not only to teenagers but also to their teachers,"
+        },
+        {
+          "category": "recommend",
+          "label_tr": "Ne değişir",
+          "text": "who could plan demanding lessons for later in the morning."
+        }
+      ]
+    },
+    "mistake": {
+      "wrong": "This topic is very important for everyone in the world.",
+      "correct": "This matters to commuters, who lose several hours a week in traffic.",
+      "note_tr": "“Herkes için önemli” bir şey söylemez."
+    },
+    "exercises": [
+      {
+        "type": "choice",
+        "prompt_tr": "En iyi “neden önemli” cümlesi?",
+        "sentence": null,
+        "options": [
+          "It is important.",
+          "If buses improve, elderly residents can stay independent.",
+          "Everyone knows it matters."
+        ],
+        "answer": 1,
+        "explain_tr": "Kim ve ne değişir belli."
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "This matters ___ anyone who rents a home.",
+        "answers": [
+          "to",
+          "for"
+        ],
+        "explain_tr": "matter to / for."
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Somutlaştır.",
+        "sentence": "Clean water is important.",
+        "sample_answer": "Clean water matters to families, whose children otherwise miss school through illness.",
+        "explain_tr": "Kim etkileniyor, ne oluyor."
+      }
+    ]
+  },
+  "writing_task": {
+    "prompt_en": "Add a why-it-matters sentence to an essay about recycling.",
+    "instructions_tr": "Kimi ilgilendirdiğini ve neyin değişeceğini söyle.",
+    "min_words": 30,
+    "template_slug": "ielts-problem-solution"
+  }
+}

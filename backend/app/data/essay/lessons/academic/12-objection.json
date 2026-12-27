@@ -1,0 +1,85 @@
+{
+  "track": "academic",
+  "slug": "academic-naysayer",
+  "title_tr": "İtirazı sen getir",
+  "summary_tr": "Şüpheci okuyucuyu yazının içine al.",
+  "level": "c1",
+  "exam_relevance": [],
+  "sort_order": 12,
+  "steps": {
+    "rule": {
+      "title_tr": "Dört adım",
+      "body_md": "1. **İtirazı kur:** *A sceptical reader might ask…*\n2. **Adil anlat:** güçlü halini yaz, alay etme.\n3. **Hakkını ver:** *This worry is reasonable.*\n4. **Cevapla:** *Yet…*\n\nCevaplayamıyorsan iddianı daralt."
+    },
+    "example": {
+      "intro_tr": "İtiraz ve cevap:",
+      "segments": [
+        {
+          "category": "counter",
+          "label_tr": "İtiraz",
+          "text": "A sceptical reader might ask whether small schools can afford such support."
+        },
+        {
+          "category": "transition",
+          "label_tr": "Hakkını verme",
+          "text": "The worry is reasonable, as budgets are tight."
+        },
+        {
+          "category": "conclusion",
+          "label_tr": "Cevap",
+          "text": "Yet the first step, a weekly reading hour, costs nothing but planning."
+        }
+      ]
+    },
+    "mistake": {
+      "wrong": "Only a fool would disagree with this plan.",
+      "correct": "Some may fear that the plan is costly; this concern deserves an answer.",
+      "note_tr": "Alay, kararsız okuyucuyu kaybettirir."
+    },
+    "exercises": [
+      {
+        "type": "choice",
+        "prompt_tr": "Hangisi itirazı adil anlatıyor?",
+        "sentence": null,
+        "options": [
+          "Silly people say it is bad.",
+          "Some parents worry that the change will lengthen the day.",
+          "There is no real objection."
+        ],
+        "answer": 1,
+        "explain_tr": "Kim, neden kaygılı belli."
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "This concern is understandable; ___, the evidence is limited. (ancak)",
+        "answers": [
+          "however",
+          "nevertheless"
+        ],
+        "explain_tr": "; however,"
+      },
+      {
+        "type": "order",
+        "prompt_tr": "Sıraya koy.",
+        "items": [
+          "That risk is real.",
+          "Someone may object that online courses isolate learners.",
+          "Regular group tasks, however, can reduce it."
+        ],
+        "answer": [
+          1,
+          0,
+          2
+        ],
+        "explain_tr": "İtiraz, hak verme, cevap."
+      }
+    ]
+  },
+  "writing_task": {
+    "prompt_en": "Write an objection to your own idea and answer it.",
+    "instructions_tr": "Adil anlat, hak ver, cevapla.",
+    "min_words": 70,
+    "template_slug": "academic-argument"
+  }
+}

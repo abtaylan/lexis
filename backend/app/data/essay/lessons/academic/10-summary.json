@@ -1,0 +1,72 @@
+{
+  "track": "academic",
+  "slug": "academic-summary",
+  "title_tr": "Adil özet yazma",
+  "summary_tr": "Önce hakkını ver, sonra cevap ver.",
+  "level": "c1",
+  "exam_relevance": [],
+  "sort_order": 10,
+  "steps": {
+    "rule": {
+      "title_tr": "İyi özetin ölçüsü",
+      "body_md": "- Yazar özeti okusa **“evet, bunu dedim”** diyebilmeli.\n- Her şeyi değil, **cevap vereceğin noktayı** öne çıkar.\n- Liste yapma (*then he says, then he says*).\n- Doğru fiil seç: **argues, warns, questions, recommends**.\n\nÖrnekteki yazar kurgusaldır."
+    },
+    "example": {
+      "intro_tr": "Odaklı özet:",
+      "segments": [
+        {
+          "category": "transition",
+          "label_tr": "Özet",
+          "text": "In her article, Demir (2024) warns that free apps collect more data than users realise."
+        },
+        {
+          "category": "counter",
+          "label_tr": "Cevap",
+          "text": "While this warning is timely, it says little about what schools can do."
+        }
+      ]
+    },
+    "mistake": {
+      "wrong": "Demir talks about apps. Then she talks about data. Then she talks about children.",
+      "correct": "Demir argues that popular apps put children's data at risk.",
+      "note_tr": "Sırayla sayma; ana iddiayı ver."
+    },
+    "exercises": [
+      {
+        "type": "choice",
+        "prompt_tr": "Uyarı bildiren fiil?",
+        "sentence": null,
+        "options": [
+          "warns",
+          "describes",
+          "mentions"
+        ],
+        "answer": 0,
+        "explain_tr": "warn = uyarmak."
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "The author ___ that cities should plant more trees. (tavsiye eder)",
+        "answers": [
+          "recommends",
+          "suggests"
+        ],
+        "explain_tr": "recommend that…"
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Tek iddiaya indir.",
+        "sentence": "He writes about buses, then about prices, then about delays.",
+        "sample_answer": "He argues that unreliable and costly buses push people towards cars.",
+        "explain_tr": "Noktalar tek iddiada birleşir."
+      }
+    ]
+  },
+  "writing_task": {
+    "prompt_en": "Summarise an article you have read in three sentences.",
+    "instructions_tr": "Ana iddia, iki destek; doğru fiiller.",
+    "min_words": 50,
+    "template_slug": "academic-response"
+  }
+}

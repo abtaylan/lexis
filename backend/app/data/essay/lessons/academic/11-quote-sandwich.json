@@ -1,0 +1,84 @@
+{
+  "track": "academic",
+  "slug": "academic-quote-sandwich",
+  "title_tr": "Alıntıyı sarmalama",
+  "summary_tr": "Tanıt, alıntıla, açıkla.",
+  "level": "c1",
+  "exam_relevance": [],
+  "sort_order": 11,
+  "steps": {
+    "rule": {
+      "title_tr": "Üç katman",
+      "body_md": "1. **Tanıt:** kim, hangi bağlamda?\n2. **Alıntı:** kısa tut, tırnak içinde, kaynağıyla.\n3. **Açıkla:** kendi sözlerinle ne demek, neden burada?\n\nAlıntıyı bırakıp kaçma. Örnekteki yazar ve cümle kurgusaldır."
+    },
+    "example": {
+      "intro_tr": "Üç katman birlikte:",
+      "segments": [
+        {
+          "category": "opening",
+          "label_tr": "Tanıt",
+          "text": "Writing about remote study, Kaya (2023) makes a blunt observation:"
+        },
+        {
+          "category": "transition",
+          "label_tr": "Alıntı",
+          "text": "“A quiet screen is not the same as a learning student” (p. 14)."
+        },
+        {
+          "category": "conclusion",
+          "label_tr": "Açıklama",
+          "text": "In other words, attendance online tells us little about attention."
+        }
+      ]
+    },
+    "mistake": {
+      "wrong": "Kaya (2023): “Screens are quiet.” Next, homework is another topic.",
+      "correct": "Kaya (2023) notes that “screens are quiet”; her point is that silence can hide disengagement.",
+      "note_tr": "Alıntıdan sonra açıklama gerekir."
+    },
+    "exercises": [
+      {
+        "type": "order",
+        "prompt_tr": "Sıraya koy.",
+        "items": [
+          "Put simply, habit matters more than talent.",
+          "One researcher describes the problem clearly.",
+          "She states that “practice beats promise” (Aydin, 2022, p. 3)."
+        ],
+        "answer": [
+          1,
+          2,
+          0
+        ],
+        "explain_tr": "Tanıt, alıntı, açıklama."
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "In other ___, the rule does not work.",
+        "answers": [
+          "words"
+        ],
+        "explain_tr": "In other words = yani."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Alıntıdan sonra ne gelir?",
+        "sentence": null,
+        "options": [
+          "Yeni konu",
+          "Kendi açıklaman",
+          "Başka alıntı"
+        ],
+        "answer": 1,
+        "explain_tr": "Okuyana ne anladığını göster."
+      }
+    ]
+  },
+  "writing_task": {
+    "prompt_en": "Choose a short quotation from a text and build the three layers.",
+    "instructions_tr": "Gerçek kaynağını yaz.",
+    "min_words": 45,
+    "template_slug": "academic-response"
+  }
+}

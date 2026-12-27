@@ -1,0 +1,83 @@
+{
+  "track": "exam",
+  "slug": "exam-whose-voice",
+  "title_tr": "Kim konuşuyor?",
+  "summary_tr": "Kendi görüşünle aktardığını karıştırma.",
+  "level": "c1",
+  "exam_relevance": [
+    "ielts",
+    "toefl",
+    "cambridge"
+  ],
+  "sort_order": 15,
+  "steps": {
+    "rule": {
+      "title_tr": "Ses işaretleri",
+      "body_md": "Aktarırken sahibini söyle: *supporters argue*, *according to this view*.\nKendine dönerken işaret ver: *In my view*, *My own concern is…*\n\nİşaret yoksa okuyan, karşı çıktığın fikri **senin** sanabilir."
+    },
+    "example": {
+      "intro_tr": "İki sesin ayrılışı:",
+      "segments": [
+        {
+          "category": "transition",
+          "label_tr": "Onlar",
+          "text": "Supporters of the plan argue that a longer school day raises results."
+        },
+        {
+          "category": "counter",
+          "label_tr": "Dönüş",
+          "text": "My own concern, however, is that tired pupils stop paying attention."
+        }
+      ]
+    },
+    "mistake": {
+      "wrong": "Phones distract students. They should be banned. This is too strict.",
+      "correct": "Some teachers say phones distract students and should be banned. In my view, this is too strict.",
+      "note_tr": "Kimin hangi cümleyi söylediği belli olmalı."
+    },
+    "exercises": [
+      {
+        "type": "choice",
+        "prompt_tr": "Hangisi kendi sesine dönüş?",
+        "sentence": null,
+        "options": [
+          "Critics claim that…",
+          "To my mind, this misses a key point.",
+          "According to the report,"
+        ],
+        "answer": 1,
+        "explain_tr": "To my mind = bence."
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "___ to supporters, the change saves time.",
+        "answers": [
+          "According"
+        ],
+        "explain_tr": "According to…"
+      },
+      {
+        "type": "order",
+        "prompt_tr": "Sıraya koy.",
+        "items": [
+          "I find this hard to accept.",
+          "Advertisers often claim that their products change lives.",
+          "Most of them only add to our clutter."
+        ],
+        "answer": [
+          1,
+          0,
+          2
+        ],
+        "explain_tr": "Aktarım, tavır, gerekçe."
+      }
+    ]
+  },
+  "writing_task": {
+    "prompt_en": "Report one argument for school uniforms, then give your own view.",
+    "instructions_tr": "İki sesi açıkça ayır.",
+    "min_words": 50,
+    "template_slug": "ielts-discussion"
+  }
+}

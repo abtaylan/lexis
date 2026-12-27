@@ -1,0 +1,81 @@
+{
+  "track": "exam",
+  "slug": "exam-enter-the-debate",
+  "title_tr": "Tartışmaya katıl",
+  "summary_tr": "Önce başkaları ne diyor, sonra sen ne diyorsun.",
+  "level": "b2",
+  "exam_relevance": [
+    "ielts",
+    "toefl",
+    "cambridge"
+  ],
+  "sort_order": 13,
+  "steps": {
+    "rule": {
+      "title_tr": "Yazı bir sohbettir",
+      "body_md": "Görüşünü boşluğa söyleme. Önce **neye cevap verdiğini** göster:\n\n- Yaygın kanı: *Many people assume that…*\n- Süren tartışma: *Opinion is divided over…*\n- Sonra sen: *I see it differently: …*\n\nOkuyan, görüşünün **neden gerekli** olduğunu anlar."
+    },
+    "example": {
+      "intro_tr": "Önce karşıdaki ses, sonra sen:",
+      "segments": [
+        {
+          "category": "counter",
+          "label_tr": "Yaygın kanı",
+          "text": "Many parents assume that more homework means more learning."
+        },
+        {
+          "category": "opening",
+          "label_tr": "Senin görüşün",
+          "text": "I would argue instead that short, regular tasks teach children more."
+        }
+      ]
+    },
+    "mistake": {
+      "wrong": "I think homework should be short.",
+      "correct": "Many schools still give long homework; however, I believe short tasks work better.",
+      "note_tr": "İlk cümle doğru ama neye karşı çıktığı belli değil."
+    },
+    "exercises": [
+      {
+        "type": "choice",
+        "prompt_tr": "Hangisi bir tartışmayı açıyor?",
+        "sentence": null,
+        "options": [
+          "Cars are vehicles.",
+          "Many drivers believe new roads end traffic jams.",
+          "I have a car."
+        ],
+        "answer": 1,
+        "explain_tr": "Cevap verilebilecek bir görüş sunuyor."
+      },
+      {
+        "type": "order",
+        "prompt_tr": "Sıraya koy.",
+        "items": [
+          "I doubt that this is the whole story.",
+          "People often say that young people no longer read.",
+          "They may simply be reading on different devices."
+        ],
+        "answer": [
+          1,
+          0,
+          2
+        ],
+        "explain_tr": "Onların görüşü, senin tavrın, gerekçen."
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Önüne karşı sesi ekle.",
+        "sentence": "Public libraries are still useful.",
+        "sample_answer": "Some say libraries are outdated; in my view, they are still useful.",
+        "explain_tr": "Neye cevap verdiğin görünüyor."
+      }
+    ]
+  },
+  "writing_task": {
+    "prompt_en": "Write two sentences: what many people think about online shopping, then your view.",
+    "instructions_tr": "Önce yaygın görüş, sonra seninki.",
+    "min_words": 30,
+    "template_slug": "ielts-opinion"
+  }
+}

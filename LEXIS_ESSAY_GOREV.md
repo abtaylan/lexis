@@ -123,7 +123,7 @@ Landing: landing/src/lib/i18n.tsx (12 dil, aynı anahtar seti), web-craft kurall
 |---|---|
 | Tasarım (Seçenek D, mobil D1-D4 + web D5) | TAMAM |
 | 1 Şema/backend | TAMAM (27 Ara): migration 173 canlıda, `essay.py`, `essay_seed.py`, sahte DB testi geçti; commit 16a116e7 push edildi |
-| 2 İçerik (kalıplar, taslaklar, Yol 1-4) | TAMAM (27 Ara): 150 kalıp, 19 şablon (hepsinde model metin), 38 ders (Yol 1: 12, Yol 2: 10, Yol 3: 9, Yol 4: 7). Yazma ekranı düzeltmeleri (kalıp kartı ezilmesi, kontrol mesajları, kelime sayısı, boş "..." uyarısı, "Şablonlar" adı). Push bekliyor |
+| 2 İçerik (kalıplar, taslaklar, Yol 1-4) | TAMAM (27 Ara): 173 kalıp, 21 şablon (hepsinde model metin), 46 ders (Yol 1: 16, Yol 2: 10, Yol 3: 13, Yol 4: 7), +23 kalıp (173), +2 şablon (21); argümana cevap verme hamleleri özgün metinle eklendi. Yazma ekranı düzeltmeleri (kalıp kartı ezilmesi, kontrol mesajları, kelime sayısı, boş "..." uyarısı, "Şablonlar" adı). Push bekliyor |
 | 3 Mobil | KOD TAMAM (27 Ara): 6 ekran `essay-*`, `api/essay.ts`, `lib/essayCheck.ts`, `lib/essayTypes.ts`, `i18n/essayStrings.ts` (13 dil), pano + Sınav Hazırlık girişi, Geri çubuğu. Kontrol motoru test edildi; cihazda denenmedi; commit 7ccf9918 ile depoda |
 | 4 Web | KOD TAMAM (27 Ara): `/essay`, `/essay/[slug]`, `/essay/sablonlar`, `/essay/yaz` (3 sütun), `/essay/kaliplar`, `/essay/taslaklar`; sol menü + Sınav Hazırlık kartı; Geri kuralları. tsc ve eslint temiz; tarayıcıda denenmedi; commit 8f31b61c push edildi |
 | 5 Landing | KOD TAMAM (27 Ara): `EssayWorkshop` bölümü (13 dil), SSS 7. soru, IELTS/TOEFL essay anahtar kelimeleri, FAQPage JSON-LD; tsc ve eslint temiz. Sosyal medya fikri: "1 dakikada renkli paragraf" serisi (giriş-örnek-sonuç kalıpları renk renk) |

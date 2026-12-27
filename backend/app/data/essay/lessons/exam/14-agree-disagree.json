@@ -1,0 +1,80 @@
+{
+  "track": "exam",
+  "slug": "exam-agree-disagree",
+  "title_tr": "Katıl, karşı çık ya da kısmen katıl",
+  "summary_tr": "Evet ya da hayır yetmez; neden de.",
+  "level": "b2",
+  "exam_relevance": [
+    "ielts",
+    "toefl",
+    "cambridge"
+  ],
+  "sort_order": 14,
+  "steps": {
+    "rule": {
+      "title_tr": "Üç cevap yolu",
+      "body_md": "- **Katılıyorum + yeni bir şey:** tekrar etme, örnek ya da yeni neden ekle.\n- **Katılmıyorum + gerekçe:** *because* olmadan itiraz yarım kalır.\n- **Kısmen:** neyi kabul ettiğini ve nerede ayrıldığını **ayrı ayrı** söyle."
+    },
+    "example": {
+      "intro_tr": "Kısmen katılmak:",
+      "segments": [
+        {
+          "category": "transition",
+          "label_tr": "Kabul",
+          "text": "I share the view that exams encourage students to revise,"
+        },
+        {
+          "category": "counter",
+          "label_tr": "Ayrılma",
+          "text": "but I cannot accept that they are the fairest way to measure ability,"
+        },
+        {
+          "category": "opening",
+          "label_tr": "Neden",
+          "text": "since one bad morning can hide a year of effort."
+        }
+      ]
+    },
+    "mistake": {
+      "wrong": "I disagree with this idea. It is wrong.",
+      "correct": "I disagree with this idea because it ignores people who live far from the city.",
+      "note_tr": "Gerekçesiz itiraz ikna etmez."
+    },
+    "exercises": [
+      {
+        "type": "choice",
+        "prompt_tr": "Hangisi “kısmen katılma”?",
+        "sentence": null,
+        "options": [
+          "I fully agree.",
+          "This is right about cost, but wrong about quality.",
+          "This is nonsense."
+        ],
+        "answer": 1,
+        "explain_tr": "Kabul ve itiraz ayrı ayrı."
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "I agree, and I would ___ that it also saves money. (eklemek)",
+        "answers": [
+          "add"
+        ],
+        "explain_tr": "I would add that…"
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Gerekçe ekle.",
+        "sentence": "I do not agree that cities should ban all cars.",
+        "sample_answer": "I do not agree that cities should ban all cars, because disabled residents may depend on them.",
+        "explain_tr": "because ile neden."
+      }
+    ]
+  },
+  "writing_task": {
+    "prompt_en": "Do you agree that university should be free? Answer partly.",
+    "instructions_tr": "Kabul ettiğin ve etmediğin noktayı yaz.",
+    "min_words": 60,
+    "template_slug": "ielts-opinion"
+  }
+}
