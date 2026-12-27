@@ -42,7 +42,12 @@ class PlanItem(BaseModel):
 
 
 class PlanCreate(BaseModel):
-    exam_calendar_id: str
+    # Takvimdeki sınav için exam_calendar_id; takvimde olmayan (IELTS, TOEFL, Goethe...)
+    # sınav için kullanıcı kendi tarihini girer: custom_exam_name + custom_exam_date.
+    exam_calendar_id: str | None = None
+    custom_exam_name: str | None = None
+    custom_exam_code: str | None = None
+    custom_exam_date: date | None = None
     start_date: date
     template_kind: str  # ready | custom
     template_name: str
@@ -92,16 +97,27 @@ async def list_plans(current_user=Depends(get_current_user)):
 
 @router.post("/plans", status_code=201)
 async def create_plan(data: PlanCreate, current_user=Depends(get_current_user)):
-    cal = (
-        supabase_admin.table("exam_calendar")
-        .select("*")
-        .eq("id", data.exam_calendar_id)
-        .limit(1)
-        .execute()
-    )
-    if not cal.data:
-        raise HTTPException(status_code=404, detail="Sınav bulunamadı.")
-    exam = cal.data[0]
+    if data.exam_calendar_id:
+        cal = (
+            supabase_admin.table("exam_calendar")
+            .select("*")
+            .eq("id", data.exam_calendar_id)
+            .limit(1)
+            .execute()
+        )
+        if not cal.data:
+            raise HTTPException(status_code=404, detail="Sınav bulunamadı.")
+        exam = cal.data[0]
+    else:
+        name = (data.custom_exam_name or "").strip()[:100]
+        if not name or not data.custom_exam_date:
+            raise HTTPException(status_code=400, detail="Sınav adı ve tarihi gerekli.")
+        exam = {
+            "id": None,
+            "name": name,
+            "code": (data.custom_exam_code or "").strip()[:40] or None,
+            "exam_at": f"{data.custom_exam_date.isoformat()}T09:00:00+03:00",
+        }
     exam_at = datetime.fromisoformat(exam["exam_at"].replace("Z", "+00:00"))
     # ÖSYM saatleri Europe/Istanbul (UTC+3); takvim gününü bulmak için +3 saat kaydır
     exam_local = datetime.fromtimestamp(exam_at.timestamp() + 3 * 3600, tz=timezone.utc).date()
@@ -111,6 +127,7 @@ async def create_plan(data: PlanCreate, current_user=Depends(get_current_user)):
     payload = {
         "user_id": current_user.id,
         "exam_calendar_id": exam["id"],
+        "exam_code": exam.get("code"),
         "exam_name": exam["name"],
         "exam_at": exam["exam_at"],
         "start_date": data.start_date.isoformat(),
@@ -120,9 +137,12 @@ async def create_plan(data: PlanCreate, current_user=Depends(get_current_user)):
     }
     try:
         # Aynı sınava ikinci plan: eskisi güncellenir (kullanıcı şablon değiştirebilir).
-        supabase_admin.table("user_exam_plans").delete().eq("user_id", current_user.id).eq(
-            "exam_calendar_id", exam["id"]
-        ).execute()
+        old = supabase_admin.table("user_exam_plans").delete().eq("user_id", current_user.id)
+        if exam["id"]:
+            old = old.eq("exam_calendar_id", exam["id"])
+        else:
+            old = old.is_("exam_calendar_id", "null").eq("exam_name", exam["name"]).eq("exam_at", exam["exam_at"])
+        old.execute()
         result = supabase_admin.table("user_exam_plans").insert(payload).execute()
         plan = result.data[0]
     except Exception as e:
@@ -146,7 +166,7 @@ async def create_plan(data: PlanCreate, current_user=Depends(get_current_user)):
                     "user_id": current_user.id,
                     "exam_name": exam["name"],
                     "exam_date": exam_local.isoformat(),
-                    "note": "ÖSYM takviminden eklendi",
+                    "note": "Sınav takviminden eklendi",
                 }
             ).execute()
     except Exception as e:  # hatırlatıcı eklenemese de plan kalır

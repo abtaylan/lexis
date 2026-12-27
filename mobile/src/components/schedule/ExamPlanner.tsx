@@ -36,6 +36,12 @@ const STR = {
     apply: 'Başvuru', result: 'Sonuç',
     hasPlan: 'Planım var',
     selected: 'sınav seçildi',
+    customTitle: 'Listede yok mu? Kendi sınav tarihini ekle',
+    customSub: 'IELTS, TOEFL, Goethe, TestDaF, DELF, TCF… sürekli tarihli sınavlar için tarihi sen gir.',
+    customName: 'Sınav adı',
+    customDate: 'Sınav tarihi (YYYY-AA-GG)',
+    customGo: 'Devam et',
+    customBad: 'Sınav adı ve gelecekte bir tarih (YYYY-AA-GG) gir.',
     create: 'Program oluştur',
     showAll: 'Tüm sınavları göster',
     showLess: 'Daha az göster',
@@ -82,6 +88,12 @@ const STR = {
     apply: 'Application', result: 'Results',
     hasPlan: 'Has plan',
     selected: 'exam(s) selected',
+    customTitle: 'Not listed? Add your own exam date',
+    customSub: 'For rolling exams like IELTS, TOEFL, Goethe, TestDaF, DELF, TCF enter your own date.',
+    customName: 'Exam name',
+    customDate: 'Exam date (YYYY-MM-DD)',
+    customGo: 'Continue',
+    customBad: 'Enter an exam name and a future date (YYYY-MM-DD).',
     create: 'Create plan',
     showAll: 'Show all exams',
     showLess: 'Show less',
@@ -119,8 +131,9 @@ const STR = {
   },
 };
 
-const CODE_LABEL: Record<string, string> = { yds: 'YDS', yokdil: 'YÖKDİL', 'e-yds': 'e-YDS', 'e-yokdil': 'e-YÖKDİL', 'e-tep': 'e-TEP' };
-const CODE_COLOR: Record<string, string> = { yds: '#185FA5', yokdil: '#534AB7', 'e-yds': '#0F6E56', 'e-yokdil': '#9A3412', 'e-tep': '#B7791F' };
+const CODE_LABEL: Record<string, string> = { yds: 'YDS', yokdil: 'YÖKDİL', 'e-yds': 'e-YDS', 'e-yokdil': 'e-YÖKDİL', 'e-tep': 'e-TEP', jlpt: 'JLPT', hsk: 'HSK', topik: 'TOPIK', dele: 'DELE', celi: 'CELI', cils: 'CILS' };
+const CUSTOM_EXAMS = ['IELTS', 'TOEFL', 'Goethe-Zertifikat', 'TestDaF', 'DELF/DALF', 'TCF', 'SIELE', 'CAPLE', 'Celpe-Bras', 'TORFL', 'NT2', 'Arabic Proficiency', 'DELE', 'CILS', 'CELI', 'JLPT', 'TOPIK', 'HSK'];
+const CODE_COLOR: Record<string, string> = { yds: '#185FA5', yokdil: '#534AB7', 'e-yds': '#0F6E56', 'e-yokdil': '#9A3412', 'e-tep': '#B7791F', jlpt: '#BE185D', hsk: '#B91C1C', topik: '#0369A1', dele: '#C2410C', celi: '#15803D', cils: '#6D28D9' };
 
 function parts(ms: number) {
   const t = Math.max(0, ms);
@@ -210,8 +223,11 @@ function PlanWizard({ visible, exams, templates, onClose, onDone }: {
     try {
       for (const e of exams) {
         const day = istanbulDay(e.exam_at);
+        const isCustom = e.id.startsWith('custom:');
         await examCalendarApi.createPlan({
-          exam_calendar_id: e.id,
+          ...(isCustom
+            ? { custom_exam_name: e.name, custom_exam_code: e.code, custom_exam_date: day }
+            : { exam_calendar_id: e.id }),
           start_date: start > day ? day : start,
           template_kind: picked.kind,
           template_name: chosen.name,
@@ -384,6 +400,11 @@ export function ExamPlanner({ templates }: { templates: PlanTemplate[] }) {
   const [selected, setSelected] = useState<string[]>([]);
   const [showAll, setShowAll] = useState(false);
   const [wizard, setWizard] = useState(false);
+  const [customOpen, setCustomOpen] = useState(false);
+  const [customName, setCustomName] = useState('');
+  const [customDate, setCustomDate] = useState('');
+  const [customErr, setCustomErr] = useState('');
+  const [customExam, setCustomExam] = useState<ExamCalendarItem | null>(null);
   const [now, setNow] = useState(Date.now());
 
   const { data: exams = [], isLoading, isError } = useQuery({ queryKey: ['exam-calendar'], queryFn: examCalendarApi.list });
@@ -521,6 +542,45 @@ export function ExamPlanner({ templates }: { templates: PlanTemplate[] }) {
         )}
       </Card>
 
+      <Card style={{ marginBottom: spacing.md }}>
+        <Pressable onPress={() => setCustomOpen((o) => !o)} style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', gap: spacing.sm }}>
+          <View style={{ flex: 1 }}>
+            <Text style={{ color: c.text, fontSize: 13, fontWeight: '800' }}>{L.customTitle}</Text>
+            <Text style={{ color: c.textMuted, fontSize: 11, marginTop: 2 }}>{L.customSub}</Text>
+          </View>
+          {customOpen ? <ChevronUp color={c.textMuted} size={16} /> : <ChevronDown color={c.textMuted} size={16} />}
+        </Pressable>
+        {customOpen && (
+          <View style={{ marginTop: spacing.sm, gap: spacing.xs }}>
+            <ScrollView horizontal showsHorizontalScrollIndicator={false}>
+              <View style={{ flexDirection: 'row', gap: 6 }}>
+                {CUSTOM_EXAMS.map((n) => (
+                  <Pressable key={n} onPress={() => setCustomName(n)} style={{ paddingHorizontal: 12, paddingVertical: 6, borderRadius: 999, backgroundColor: customName === n ? c.primary : c.border }}>
+                    <Text style={{ color: customName === n ? '#fff' : c.textSecondary, fontSize: 12, fontWeight: '700' }}>{n}</Text>
+                  </Pressable>
+                ))}
+              </View>
+            </ScrollView>
+            <TextField placeholder={L.customName} value={customName} onChangeText={setCustomName} />
+            <TextField placeholder={L.customDate} value={customDate} onChangeText={setCustomDate} keyboardType="numbers-and-punctuation" />
+            {!!customErr && <Text style={{ color: c.danger, fontSize: 12 }}>{customErr}</Text>}
+            <Button
+              title={L.customGo}
+              onPress={() => {
+                const name = customName.trim();
+                if (!name || !/^\d{4}-\d{2}-\d{2}$/.test(customDate) || customDate < ymd(new Date())) { setCustomErr(L.customBad); return; }
+                setCustomErr('');
+                setCustomExam({
+                  id: `custom:${name}:${customDate}`, code: name.toLowerCase().replace(/[^a-z0-9]+/g, '-'), name, language: null,
+                  exam_at: `${customDate}T09:00:00+03:00`, time_approx: true, apply_start: null, apply_end: null,
+                  late_apply: null, result_date: null, source_name: '', source_url: '', verified: false,
+                });
+              }}
+            />
+          </View>
+        )}
+      </Card>
+
       {plans.length > 0 && (
         <Card>
           <Text style={{ color: c.text, fontSize: 14, fontWeight: '800', marginBottom: spacing.sm }}>{L.plansTitle}</Text>
@@ -529,6 +589,14 @@ export function ExamPlanner({ templates }: { templates: PlanTemplate[] }) {
           ))}
         </Card>
       )}
+
+      <PlanWizard
+        visible={!!customExam}
+        exams={customExam ? [customExam] : []}
+        templates={templates}
+        onClose={() => setCustomExam(null)}
+        onDone={() => { setCustomExam(null); setCustomName(''); setCustomDate(''); qc.invalidateQueries({ queryKey: ['exam-plans'] }); qc.invalidateQueries({ queryKey: ['exam-reminders'] }); }}
+      />
 
       <PlanWizard
         visible={wizard && selectedExams.length > 0}

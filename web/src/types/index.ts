@@ -2077,7 +2077,11 @@ export interface ExamPlan {
 }
 
 export interface ExamPlanCreate {
-  exam_calendar_id: string;
+  exam_calendar_id?: string | null;
+  // Takvimde olmayan sınav (IELTS, TOEFL, Goethe...) için kullanıcının kendi tarihi
+  custom_exam_name?: string;
+  custom_exam_code?: string;
+  custom_exam_date?: string; // YYYY-MM-DD
   start_date: string;
   template_kind: 'ready' | 'custom';
   template_name: string;

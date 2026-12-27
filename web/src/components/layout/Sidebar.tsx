@@ -15,6 +15,8 @@ import { FOCUS_STRINGS } from '@/lib/focusStrings';
 import { CHARACTER_STRINGS } from '@/lib/characterStrings';
 import { useAuth } from '@/store/auth';
 import { organizationsApi } from '@/lib/api';
+import { teachApi } from '@/lib/teachApi';
+import { teachT } from '@/lib/teachStrings';
 import { useLocale, type Locale } from '@/lib/i18n';
 import { examSoon } from '@/lib/examSoon';
 import { WORD_CARDS_NAV_LABEL } from '@/lib/wordCardsLocale';
@@ -331,7 +333,7 @@ const NAV_GROUP_HREFS: Record<string, string[]> = {
   social: ['/hub/social', '/duels', '/bluff', '/arena', '/babel', '/phone', '/gold', '/team-live', '/lava', '/escape', '/league', '/quests', '/friends'],
   lexo: ['/hub/lexo', '/lexo-lexa', '/digital-book', '/lexo-games', '/stickers'],
   progress: ['/hub/progress', '/report', '/stats', '/rewards'],
-  account: ['/hub/account', '/profile', '/social', '/organizations'],
+  account: ['/hub/account', '/profile', '/social', '/organizations', '/teach', '/homework', '/join'],
 };
 
 function findGroupForPath(path: string): string | null {
@@ -356,6 +358,14 @@ export function useNavGroups() {
   // bu yüzden link artık SADECE kullanıcı zaten bir kurumun üyesiyse
   // gösteriliyor — aksi halde tıklanamaz bir menu maddesi olarak kalırdı.
   const [hasOrganizations, setHasOrganizations] = useState(false);
+  // Lexis Teach: öğretmene "Lexis Teach", sınıfa katılmış öğrenciye "Ödevlerim".
+  const [teach, setTeach] = useState({ teacher: false, student: false });
+
+  useEffect(() => {
+    teachApi.me()
+      .then((me) => setTeach({ teacher: me.organizations.some((o) => ['owner', 'admin', 'teacher'].includes(o.role)), student: me.is_student }))
+      .catch(() => setTeach({ teacher: false, student: false }));
+  }, []);
 
   useEffect(() => {
     organizationsApi.list()
@@ -475,6 +485,8 @@ export function useNavGroups() {
       items: [
         { href: '/profile', label: t('profile'), icon: User },
         { href: '/social', label: socialT(locale).title, icon: Share2 },
+        ...(teach.teacher ? [{ href: '/teach', label: 'Lexis Teach', icon: GraduationCap }] : []),
+        ...(teach.student ? [{ href: '/homework', label: teachT(locale).homework, icon: ClipboardList }] : []),
         // Sadece zaten bir kurumun üyesi olan kullanıcıya görünür (yukarıdaki effect).
         ...(hasOrganizations ? [{ href: '/organizations', label: ORGANIZATIONS_LABEL[locale], icon: Building2 }] : []),
       ],

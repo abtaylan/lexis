@@ -1325,6 +1325,7 @@ export const adminApi = {
       member_limit: input.memberLimit,
       expires_at: input.expiresAt,
       notes: input.notes,
+      teach_enabled: input.teachEnabled ?? false,
     });
     return res.data;
   },
@@ -1339,6 +1340,7 @@ export const adminApi = {
       ...(input.memberLimit !== undefined && { member_limit: input.memberLimit }),
       ...(input.expiresAt !== undefined && { expires_at: input.expiresAt }),
       ...(input.notes !== undefined && { notes: input.notes }),
+      ...(input.teachEnabled !== undefined && { teach_enabled: input.teachEnabled }),
     });
     return res.data;
   },
@@ -1970,6 +1972,7 @@ export interface AdminOrganizationItem {
   expires_at: string | null;
   is_expired: boolean;
   notes: string | null;
+  teach_enabled?: boolean;
 }
 
 // adminApi.createOrganization / updateOrganization girişi — plan/limit/
@@ -1981,6 +1984,7 @@ export interface OrganizationCreateAdminInput {
   memberLimit?: number | null;
   expiresAt?: string | null;
   notes?: string | null;
+  teachEnabled?: boolean;
 }
 
 export interface OrganizationListItem {
@@ -1996,6 +2000,7 @@ export interface OrganizationListItem {
   member_limit: number | null;
   expires_at: string | null;
   is_expired: boolean;
+  teach_enabled?: boolean;
 }
 
 export interface OrganizationMember {
@@ -2048,7 +2053,7 @@ export const organizationsApi = {
     const res = await api.get<{ items: OrganizationMember[] }>(`/organizations/${orgId}/members`);
     return res.data.items;
   },
-  inviteMember: async (orgId: string, email: string, role: 'admin' | 'member'): Promise<OrganizationMember> => {
+  inviteMember: async (orgId: string, email: string, role: 'admin' | 'teacher' | 'member'): Promise<OrganizationMember> => {
     const res = await api.post<OrganizationMember>(`/organizations/${orgId}/members`, { email, role });
     return res.data;
   },
