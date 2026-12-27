@@ -30,7 +30,7 @@ export default function TeachClassPage() {
 
   const copy = async (path: string) => {
     try {
-      await navigator.clipboard.writeText(`${window.location.origin}${path.replace(/^\/j\//, '/join/')}`);
+      await navigator.clipboard.writeText(`https://www.lexiswords.com/j/${path.split('/').pop()}`);
       setCopied(true);
     } catch { /* pano izni yoksa kod ekranda zaten görünüyor */ }
   };

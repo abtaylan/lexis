@@ -111,6 +111,7 @@ export function Footer() {
           <div>
             <div className="text-xs font-semibold uppercase tracking-wide text-gray-400 mb-3">Yasal</div>
             <ul className="space-y-2.5 text-sm">
+              <li><a href="/teach" className="text-gray-600 hover:text-gray-900 transition-colors">Lexis Teach</a></li>
               <li><a href={LEGAL_URLS.kvkk} className="text-gray-600 hover:text-gray-900 transition-colors">KVKK</a></li>
               <li><a href={LEGAL_URLS.termsOfUse} className="text-gray-600 hover:text-gray-900 transition-colors">Kullanım Şartları</a></li>
               <li><a href={LEGAL_URLS.privacy} className="text-gray-600 hover:text-gray-900 transition-colors">Gizlilik Politikası</a></li>

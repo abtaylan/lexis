@@ -9,6 +9,8 @@ const nextConfig: NextConfig = {
   async redirects() {
     return [
       { source: "/indir", destination: "https://app.lexiswords.com/indir", permanent: false },
+      // Lexis Teach davet bağlantısı: lexiswords.com/j/KOD
+      { source: "/j/:code", destination: "https://app.lexiswords.com/join/:code", permanent: false },
       { source: "/a/:slug", destination: "https://app.lexiswords.com/a/:slug", permanent: false },
     ];
   },

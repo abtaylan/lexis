@@ -35,7 +35,7 @@ export default function Teach() {
               {c.invite ? (
                 <View style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' }}>
                   <Text selectable style={{ color: th.primary, fontSize: 22, fontWeight: '800', letterSpacing: 3 }}>{c.invite.code}</Text>
-                  <Btn small label={t.copyLink} onPress={() => { Share.share({ message: `https://app.lexiswords.com/join/${c.invite!.code}` }).catch(() => {}); }} />
+                  <Btn small label={t.copyLink} onPress={() => { Share.share({ message: `https://www.lexiswords.com/j/${c.invite!.code}` }).catch(() => {}); }} />
                 </View>
               ) : null}
             </Card>

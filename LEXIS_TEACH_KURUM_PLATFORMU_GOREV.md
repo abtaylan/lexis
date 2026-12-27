@@ -135,7 +135,7 @@ Tasarım: önce renkli seçenek tuvali (kullanıcı seçer), sonra uygulama. Web
 | 5 | Mobil öğrenci tarafı + sade öğretmen ekranları (Geri standardı, 13 dil) | Kod tamam (27 Aralık): Ödevlerim, ödev çözme, kodla katılma, öğretmen sınıf kodu + sonuç görünümü; telefonda denenmedi |
 | 6 | Ders programı + sınav takvimi (otomatik çekme) + çalışma programı yeniden tasarımı | Kod tamam (27 Aralık): ders programı (web sürükle-bırak), sınıfa çalışma programı, sınav tarihleri sayfası, öğrenci görünümü (web+mobil); migration 178. Yapılmadı: tarihlerin otomatik çekilmesi (176 ile elle girildi), zayıf konuya göre kişiselleştirme. Denenmedi |
 | 7 | Raporlar + dışa aktarma + rıza/gizlilik | Kod tamam (27 Aralık): sınıf raporu (dönem, CSV, yazdır), çocuk modundan katılımda veli PIN onayı (migration 179). Yapılmadı: öğrenci karnesi, ısı haritası, zor kelimeler. Not: sunucu çocuk hesabını tanımıyor, onay istemcideki çocuk moduna bağlı. Denenmedi |
-| 8 | Landing `/teach` sayfası (12 dil, web-craft) + `/j/{kod}` kısa bağlantı | Bekliyor |
+| 8 | Landing `/teach` sayfası (12 dil, web-craft) + `/j/{kod}` kısa bağlantı | Kod tamam (27 Aralık): /teach (13 dil), /j/{kod} yönlendirmesi, footer + sitemap, davet linkleri kısa adrese çevrildi. Yapılmadı: mobil deep link, QR. Tarayıcıda denenmedi |
 | 9 | Ders Takip bağlantısı (opsiyonel), OTA/build gereksinimi kontrolü | Bekliyor |
 
 Not: Mobil değişiklik JS ise OTA yeterli; native modül gerekirse build gerekir (iOS Expo kotası 1 Ocak 2027'de yenileniyor).
