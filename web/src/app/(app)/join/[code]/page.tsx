@@ -6,7 +6,8 @@ import Link from 'next/link';
 import { useParams, useRouter } from 'next/navigation';
 import { teachApi } from '@/lib/teachApi';
 import { getErrorMessage } from '@/lib/errors';
-import { ErrorNote, Note, Panel, primaryBtn, useLoad, useTeachT } from '@/components/teach/ui';
+import { useKidMode } from '@/store/kidMode';
+import { ErrorNote, Note, Panel, fieldClass, primaryBtn, useLoad, useTeachT } from '@/components/teach/ui';
 
 export default function JoinClassPage() {
   const { code } = useParams<{ code: string }>();
@@ -17,11 +18,15 @@ export default function JoinClassPage() {
   const [accept, setAccept] = useState(false);
   const [busy, setBusy] = useState(false);
   const [sendError, setSendError] = useState('');
+  const { kidMode, verifyPin } = useKidMode();
+  const [pin, setPin] = useState('');
 
   const join = async () => {
     setBusy(true);
     setSendError('');
-    try { await teachApi.join(code); router.push('/homework'); }
+    // Çocuk modunda katılım veli PIN'i ister.
+    if (kidMode && !(await verifyPin(pin))) { setSendError(t.wrongPin); setBusy(false); return; }
+    try { await teachApi.join(code, kidMode); router.push('/homework'); }
     catch (e: unknown) { setSendError(getErrorMessage(e, t.error)); setBusy(false); }
   };
 
@@ -43,7 +48,13 @@ export default function JoinClassPage() {
                 <input type="checkbox" className="mt-1" checked={accept} onChange={(e) => setAccept(e.target.checked)} />
                 {t.consent}
               </label>
-              <button type="button" className={primaryBtn} disabled={!accept || busy} onClick={join}>{t.join}</button>
+              {kidMode && (
+                <label className="mb-3 block text-sm text-slate-600 dark:text-slate-300">
+                  {t.parentConsent}
+                  <input type="password" inputMode="numeric" maxLength={8} autoComplete="off" className={`${fieldClass} mt-1`} value={pin} onChange={(e) => setPin(e.target.value)} placeholder={t.parentPin} />
+                </label>
+              )}
+              <button type="button" className={primaryBtn} disabled={!accept || busy || (kidMode && !pin)} onClick={join}>{t.join}</button>
             </>
           )}
           <div className="mt-3"><ErrorNote>{sendError}</ErrorNote></div>

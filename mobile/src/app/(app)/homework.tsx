@@ -1,9 +1,10 @@
 // src/app/(app)/homework.tsx — Öğrenci: Ödevlerim + sınıflarım + kodla katılma. Web: web/src/app/(app)/homework + join.
 import React, { useCallback, useState } from 'react';
-import { Alert, Pressable, Text, View } from 'react-native';
+import { Alert, Pressable, Text, TextInput, View } from 'react-native';
 import { router, useFocusEffect } from 'expo-router';
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
 import { teachApi, type TeachJoinPreview } from '@/api/teach';
+import { useKidMode } from '@/store/kidMode';
 import { spacing } from '@/constants/theme';
 import { Btn, Card, Input, Label, useWS } from '@/components/wordsets/ws';
 import { ClassProgram } from '@/components/teach/ClassProgram';
@@ -21,11 +22,13 @@ export default function Homework() {
   const [preview, setPreview] = useState<TeachJoinPreview | null>(null);
   const [accept, setAccept] = useState(false);
   const fail = () => Alert.alert(t.error);
+  const { kidMode, verifyPin } = useKidMode();
+  const [pin, setPin] = useState('');
 
   const look = useMutation({ mutationFn: () => teachApi.joinPreview(code.trim()), onSuccess: (p) => { setPreview(p); setAccept(false); }, onError: fail });
   const join = useMutation({
-    mutationFn: () => teachApi.join(code.trim()),
-    onSuccess: () => { setPreview(null); setCode(''); qc.invalidateQueries({ queryKey: ['teach-my'] }); },
+    mutationFn: () => teachApi.join(code.trim(), kidMode),
+    onSuccess: () => { setPreview(null); setCode(''); setPin(''); qc.invalidateQueries({ queryKey: ['teach-my'] }); },
     onError: fail,
   });
   const leave = (id: string) => Alert.alert(t.leave, t.confirm, [
@@ -35,6 +38,12 @@ export default function Homework() {
 
   const { refetch } = q;
   useFocusEffect(useCallback(() => { refetch(); }, [refetch]));
+  // Çocuk modunda katılım veli PIN'i ister.
+  const submitJoin = async () => {
+    if (kidMode && !(await verifyPin(pin))) { Alert.alert(t.wrongPin); return; }
+    join.mutate();
+  };
+
   const d = q.data;
   return (
     <TeachShell title={t.homework} back="/(app)/dashboard" loading={q.isLoading} error={q.isError} onRetry={() => q.refetch()}>
@@ -79,7 +88,14 @@ export default function Homework() {
                     <Text style={{ color: th.primary, fontSize: 18 }}>{accept ? '☑' : '☐'}</Text>
                     <Text style={{ color: th.text, flex: 1, fontSize: 13 }}>{t.consent}</Text>
                   </Pressable>
-                  <Btn label={t.join} disabled={!accept || join.isPending} onPress={() => join.mutate()} />
+                  {kidMode ? (
+                    <View style={{ gap: spacing.sm, marginBottom: spacing.sm }}>
+                      <Text style={{ color: th.text, fontSize: 13 }}>{t.parentConsent}</Text>
+                      <TextInput value={pin} onChangeText={setPin} secureTextEntry keyboardType="number-pad" maxLength={8} placeholder={t.parentPin} placeholderTextColor={th.muted}
+                        style={{ borderWidth: 1, borderColor: th.border, borderRadius: 12, padding: spacing.md, color: th.text }} />
+                    </View>
+                  ) : null}
+                  <Btn label={t.join} disabled={!accept || join.isPending || (kidMode && !pin)} onPress={() => { submitJoin(); }} />
                 </>
               )}
             </Card>

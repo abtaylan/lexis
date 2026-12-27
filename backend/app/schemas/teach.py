@@ -39,6 +39,8 @@ class JoinRequest(BaseModel):
     code: str = Field(min_length=4, max_length=16)
     # Öğrenci, öğretmenin kullanıcı adını ve ödev sonuçlarını göreceğini onaylar.
     accept_share: bool = False
+    # Çocuk modundan katılımda istemci veli PIN'ini doğruladıysa True.
+    guardian_consent: bool = False
 
 
 class AssignmentCreate(BaseModel):

@@ -23,7 +23,10 @@ export interface TeachStudyItem { day_of_week: number; time_slot: string; activi
 export interface TeachStudyPlan { class_id: string; class_name?: string; exam_calendar_id: string | null; exam_name: string; exam_at: string; start_date: string; items: TeachStudyItem[] }
 export interface TeachStudyPlanIn { exam_calendar_id: string | null; exam_name: string | null; exam_date: string | null; start_date: string; items: TeachStudyItem[] }
 
+export interface TeachReport { class_name: string; students: { user_id: string; username: string | null; last_seen_at: string | null; assigned: number; completed: number; late: number; avg_score: number | null }[]; totals: { assignments: number; completion_rate: number; avg_score: number | null } }
+
 export const teachApi = {
+  classReport: async (classId: string, days: number) => (await api.get<TeachReport>(`/teach/reports/class/${classId}`, { params: { days } })).data,
   timetable: async (classId: string) => (await api.get<{ items: TeachLesson[] }>('/teach/timetable', { params: { class_id: classId } })).data.items,
   saveTimetable: async (classId: string, entries: TeachLesson[]) => (await api.put<{ items: TeachLesson[] }>(`/teach/timetable/${classId}`, { entries })).data.items,
   myTimetable: async () => (await api.get<{ items: TeachLesson[] }>('/teach/my/timetable')).data.items,
@@ -43,7 +46,7 @@ export const teachApi = {
   results: async (id: string) => (await api.get<{ assignment: TeachAssignment; items: TeachResultRow[] }>(`/teach/assignments/${id}/results`)).data,
   removeAssignment: async (id: string) => { await api.delete(`/teach/assignments/${id}`); },
   joinPreview: async (code: string) => (await api.get<TeachJoinPreview>(`/teach/join/${encodeURIComponent(code)}`)).data,
-  join: async (code: string) => (await api.post<{ class_id: string }>('/teach/join', { code, accept_share: true })).data,
+  join: async (code: string, guardian = false) => (await api.post<{ class_id: string }>('/teach/join', { code, accept_share: true, guardian_consent: guardian })).data,
   myClasses: async () => (await api.get<{ items: TeachMyClass[] }>('/teach/my/classes')).data.items,
   leaveClass: async (id: string) => { await api.delete(`/teach/my/classes/${id}`); },
   myAssignments: async () => (await api.get<{ items: TeachMyAssignment[] }>('/teach/my/assignments')).data.items,

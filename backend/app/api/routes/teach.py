@@ -23,6 +23,7 @@ döndürmez.
   POST   /my/assignments/{id}/submit
   GET    /timetable?class_id=, PUT /timetable/{class_id}, GET /my/timetable
   GET/PUT/DELETE /study-plans/{class_id}, GET /my/study-plans
+  GET    /reports/class/{class_id}?days=
 """
 
 import json
@@ -30,7 +31,7 @@ import secrets
 from datetime import UTC, datetime, timedelta, timezone
 from uuid import UUID
 
-from fastapi import APIRouter, Depends, HTTPException
+from fastapi import APIRouter, Depends, HTTPException, Query
 
 from app.core.auth import get_current_user
 from app.core.database import supabase_admin
@@ -360,6 +361,10 @@ async def join_class(body: JoinRequest, current_user=Depends(get_current_user)):
             if name in str(e):
                 raise HTTPException(status_code=status_code, detail=message) from e
         raise
+    if body.guardian_consent:
+        supabase_admin.table("teach_class_members").update(
+            {"guardian_consent_at": datetime.now(UTC).isoformat()}
+        ).eq("class_id", class_id).eq("user_id", current_user.id).execute()
     return {"class_id": class_id}
 
 
@@ -727,3 +732,59 @@ async def my_study_plans(current_user=Depends(get_current_user)):
     classes = _my_active_classes(current_user.id)
     rows = _in("teach_study_plans", "*", "class_id", list(classes))
     return {"items": [{**r, "class_name": classes[r["class_id"]]} for r in sorted(rows, key=lambda r: r["exam_at"])]}
+
+
+# ---------- raporlar ----------
+@router.get("/reports/class/{class_id}")
+async def class_report(class_id: UUID, days: int = Query(default=0, ge=0, le=730), current_user=Depends(get_current_user)):
+    """Sınıf raporu. days=0: tüm zamanlar; aksi halde son N günde verilen ödevler."""
+    cls = _managed_class(str(class_id), current_user.id)
+    student_ids = _student_ids(cls["id"])
+    profiles = {p["id"]: p for p in _in("profiles", "id,username,last_seen_at", "id", student_ids)}
+    rows = _in("teach_assignments", "*", "class_id", [cls["id"]])
+    if days:
+        since = datetime.now(UTC) - timedelta(days=days)
+        rows = [a for a in rows if datetime.fromisoformat(a["created_at"]) >= since]
+    subs = {
+        (s["assignment_id"], s["user_id"]): s
+        for s in _in("teach_submissions", "assignment_id,user_id,status,score,finished_at", "assignment_id", [a["id"] for a in rows])
+    }
+    stats = {uid: {"assigned": 0, "completed": 0, "late": 0, "scores": []} for uid in student_ids}
+    for a in rows:
+        for uid in _target_ids(a, student_ids):
+            st = stats[uid]
+            sub = subs.get((a["id"], uid)) or {}
+            done = sub.get("status") == "completed"
+            st["assigned"] += 1
+            st["completed"] += int(done)
+            st["late"] += int(_is_late(a.get("due_at"), sub.get("finished_at") if done else None))
+            if done and sub.get("score") is not None:
+                st["scores"].append(sub["score"])
+
+    def avg(values: list[int]) -> int | None:
+        return round(sum(values) / len(values)) if values else None
+
+    students = [
+        {
+            "user_id": uid,
+            "username": profiles.get(uid, {}).get("username"),
+            "last_seen_at": profiles.get(uid, {}).get("last_seen_at"),
+            "assigned": st["assigned"],
+            "completed": st["completed"],
+            "late": st["late"],
+            "avg_score": avg(st["scores"]),
+        }
+        for uid, st in stats.items()
+    ]
+    students.sort(key=lambda s: (s["username"] or "").lower())
+    assigned = sum(s["assigned"] for s in students)
+    completed = sum(s["completed"] for s in students)
+    return {
+        "class_name": cls["name"],
+        "students": students,
+        "totals": {
+            "assignments": len(rows),
+            "completion_rate": round(completed * 100 / assigned) if assigned else 0,
+            "avg_score": avg([x for st in stats.values() for x in st["scores"]]),
+        },
+    }
