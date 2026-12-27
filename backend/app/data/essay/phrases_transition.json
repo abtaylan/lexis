@@ -1,0 +1,497 @@
+[
+ {
+  "category": "transition",
+  "text": "Firstly, ...",
+  "meaning_tr": "İlk olarak ...",
+  "formality": "neutral",
+  "example": "Firstly, regular exercise improves sleep.",
+  "tip_tr": "Kullanırsan \"Secondly\" ile devam et.",
+  "tracks": [
+   "exam",
+   "business",
+   "academic",
+   "daily"
+  ],
+  "blocks": [
+   "body"
+  ],
+  "sort_order": 31
+ },
+ {
+  "category": "transition",
+  "text": "In addition, ...",
+  "meaning_tr": "Buna ek olarak ...",
+  "formality": "formal",
+  "example": "In addition, public transport reduces pollution.",
+  "tip_tr": null,
+  "tracks": [
+   "exam",
+   "business",
+   "academic"
+  ],
+  "blocks": [
+   "body"
+  ],
+  "sort_order": 32
+ },
+ {
+  "category": "transition",
+  "text": "Furthermore, ...",
+  "meaning_tr": "Ayrıca ...",
+  "formality": "formal",
+  "example": "Furthermore, the policy would create new jobs.",
+  "tip_tr": "\"In addition\" ile dönüşümlü kullan.",
+  "tracks": [
+   "exam",
+   "academic"
+  ],
+  "blocks": [
+   "body"
+  ],
+  "sort_order": 33
+ },
+ {
+  "category": "transition",
+  "text": "Moreover, ...",
+  "meaning_tr": "Üstelik ...",
+  "formality": "formal",
+  "example": "Moreover, the data support this view.",
+  "tip_tr": "Önceki noktadan daha güçlü bir ek için.",
+  "tracks": [
+   "exam",
+   "academic"
+  ],
+  "blocks": [
+   "body"
+  ],
+  "sort_order": 34
+ },
+ {
+  "category": "transition",
+  "text": "What is more, ...",
+  "meaning_tr": "Dahası ...",
+  "formality": "neutral",
+  "example": "What is more, the course is completely free.",
+  "tip_tr": null,
+  "tracks": [
+   "exam",
+   "daily"
+  ],
+  "blocks": [
+   "body"
+  ],
+  "sort_order": 35
+ },
+ {
+  "category": "transition",
+  "text": "For example, ...",
+  "meaning_tr": "Örneğin ...",
+  "formality": "neutral",
+  "example": "For example, many cities now offer shared bikes.",
+  "tip_tr": "Ardından tam cümle gelir.",
+  "tracks": [
+   "exam",
+   "business",
+   "academic",
+   "daily"
+  ],
+  "blocks": [
+   "body"
+  ],
+  "sort_order": 36
+ },
+ {
+  "category": "transition",
+  "text": "For instance, ...",
+  "meaning_tr": "Mesela ...",
+  "formality": "neutral",
+  "example": "For instance, Finland invests heavily in teacher training.",
+  "tip_tr": null,
+  "tracks": [
+   "exam",
+   "business",
+   "academic"
+  ],
+  "blocks": [
+   "body"
+  ],
+  "sort_order": 37
+ },
+ {
+  "category": "transition",
+  "text": "A clear illustration of this is ...",
+  "meaning_tr": "Bunun açık bir örneği ...",
+  "formality": "formal",
+  "example": "A clear illustration of this is the rise of online banking.",
+  "tip_tr": null,
+  "tracks": [
+   "exam",
+   "academic"
+  ],
+  "blocks": [
+   "body"
+  ],
+  "sort_order": 38
+ },
+ {
+  "category": "transition",
+  "text": "This is particularly true of ...",
+  "meaning_tr": "Bu özellikle ... için geçerlidir.",
+  "formality": "formal",
+  "example": "This is particularly true of small towns.",
+  "tip_tr": null,
+  "tracks": [
+   "exam",
+   "academic"
+  ],
+  "blocks": [
+   "body"
+  ],
+  "sort_order": 39
+ },
+ {
+  "category": "transition",
+  "text": "As a result, ...",
+  "meaning_tr": "Sonuç olarak (bunun etkisiyle) ...",
+  "formality": "neutral",
+  "example": "As a result, fewer people visit high-street shops.",
+  "tip_tr": "Neden-sonuç; yazıyı bitirmek için değil.",
+  "tracks": [
+   "exam",
+   "business",
+   "academic",
+   "daily"
+  ],
+  "blocks": [
+   "body"
+  ],
+  "sort_order": 40
+ },
+ {
+  "category": "transition",
+  "text": "Consequently, ...",
+  "meaning_tr": "Dolayısıyla ...",
+  "formality": "formal",
+  "example": "Consequently, demand for electricity has grown.",
+  "tip_tr": null,
+  "tracks": [
+   "exam",
+   "business",
+   "academic"
+  ],
+  "blocks": [
+   "body"
+  ],
+  "sort_order": 41
+ },
+ {
+  "category": "transition",
+  "text": "Therefore, ...",
+  "meaning_tr": "Bu nedenle ...",
+  "formality": "formal",
+  "example": "Therefore, governments should plan ahead.",
+  "tip_tr": null,
+  "tracks": [
+   "exam",
+   "business",
+   "academic"
+  ],
+  "blocks": [
+   "body"
+  ],
+  "sort_order": 42
+ },
+ {
+  "category": "transition",
+  "text": "This means that ...",
+  "meaning_tr": "Bu, ... anlamına gelir.",
+  "formality": "neutral",
+  "example": "This means that students can learn at their own pace.",
+  "tip_tr": "PEEL'in Explain adımı için.",
+  "tracks": [
+   "exam",
+   "business",
+   "academic",
+   "daily"
+  ],
+  "blocks": [
+   "body"
+  ],
+  "sort_order": 43
+ },
+ {
+  "category": "transition",
+  "text": "The reason for this is that ...",
+  "meaning_tr": "Bunun nedeni ...",
+  "formality": "neutral",
+  "example": "The reason for this is that rents have risen sharply.",
+  "tip_tr": "\"The reason is because\" deme.",
+  "tracks": [
+   "exam",
+   "business",
+   "academic",
+   "daily"
+  ],
+  "blocks": [
+   "body"
+  ],
+  "sort_order": 44
+ },
+ {
+  "category": "transition",
+  "text": "This leads to ...",
+  "meaning_tr": "Bu durum ... yol açar.",
+  "formality": "neutral",
+  "example": "This leads to higher levels of stress.",
+  "tip_tr": "\"Leads to\" sonrası isim veya -ing gelir.",
+  "tracks": [
+   "exam",
+   "academic"
+  ],
+  "blocks": [
+   "body"
+  ],
+  "sort_order": 45
+ },
+ {
+  "category": "transition",
+  "text": "In other words, ...",
+  "meaning_tr": "Başka bir deyişle ...",
+  "formality": "neutral",
+  "example": "In other words, the plan is too expensive.",
+  "tip_tr": null,
+  "tracks": [
+   "exam",
+   "business",
+   "academic",
+   "daily"
+  ],
+  "blocks": [
+   "body"
+  ],
+  "sort_order": 46
+ },
+ {
+  "category": "transition",
+  "text": "Similarly, ...",
+  "meaning_tr": "Benzer şekilde ...",
+  "formality": "formal",
+  "example": "Similarly, adults benefit from regular practice.",
+  "tip_tr": null,
+  "tracks": [
+   "exam",
+   "academic"
+  ],
+  "blocks": [
+   "body"
+  ],
+  "sort_order": 47
+ },
+ {
+  "category": "transition",
+  "text": "In the same way, ...",
+  "meaning_tr": "Aynı şekilde ...",
+  "formality": "neutral",
+  "example": "In the same way, a team needs clear goals.",
+  "tip_tr": null,
+  "tracks": [
+   "exam",
+   "daily"
+  ],
+  "blocks": [
+   "body"
+  ],
+  "sort_order": 48
+ },
+ {
+  "category": "transition",
+  "text": "By contrast, ...",
+  "meaning_tr": "Buna karşılık ...",
+  "formality": "formal",
+  "example": "By contrast, rural schools have smaller classes.",
+  "tip_tr": "İki farklı durumu karşılaştırır.",
+  "tracks": [
+   "exam",
+   "academic"
+  ],
+  "blocks": [
+   "body",
+   "counter"
+  ],
+  "sort_order": 49
+ },
+ {
+  "category": "transition",
+  "text": "Meanwhile, ...",
+  "meaning_tr": "Bu arada ...",
+  "formality": "neutral",
+  "example": "Meanwhile, the sales team prepared the demo.",
+  "tip_tr": null,
+  "tracks": [
+   "business",
+   "daily"
+  ],
+  "blocks": [
+   "body"
+  ],
+  "sort_order": 50
+ },
+ {
+  "category": "transition",
+  "text": "Turning to ..., ...",
+  "meaning_tr": "... konusuna gelirsek ...",
+  "formality": "formal",
+  "example": "Turning to costs, the picture is less positive.",
+  "tip_tr": "Yeni alt konuya geçiş.",
+  "tracks": [
+   "exam",
+   "academic",
+   "business"
+  ],
+  "blocks": [
+   "body"
+  ],
+  "sort_order": 51
+ },
+ {
+  "category": "transition",
+  "text": "With regard to ..., ...",
+  "meaning_tr": "... ile ilgili olarak ...",
+  "formality": "formal",
+  "example": "With regard to the budget, no changes are needed.",
+  "tip_tr": null,
+  "tracks": [
+   "business",
+   "academic"
+  ],
+  "blocks": [
+   "body"
+  ],
+  "sort_order": 52
+ },
+ {
+  "category": "transition",
+  "text": "As far as ... is concerned, ...",
+  "meaning_tr": "... açısından bakıldığında ...",
+  "formality": "neutral",
+  "example": "As far as safety is concerned, the new design is better.",
+  "tip_tr": "\"is concerned\" kısmını unutma.",
+  "tracks": [
+   "exam",
+   "business"
+  ],
+  "blocks": [
+   "body"
+  ],
+  "sort_order": 53
+ },
+ {
+  "category": "transition",
+  "text": "More importantly, ...",
+  "meaning_tr": "Daha da önemlisi ...",
+  "formality": "neutral",
+  "example": "More importantly, the service saves lives.",
+  "tip_tr": null,
+  "tracks": [
+   "exam",
+   "daily"
+  ],
+  "blocks": [
+   "body"
+  ],
+  "sort_order": 54
+ },
+ {
+  "category": "transition",
+  "text": "Above all, ...",
+  "meaning_tr": "Her şeyden önce ...",
+  "formality": "neutral",
+  "example": "Above all, the instructions must be clear.",
+  "tip_tr": null,
+  "tracks": [
+   "business",
+   "daily"
+  ],
+  "blocks": [
+   "body"
+  ],
+  "sort_order": 55
+ },
+ {
+  "category": "transition",
+  "text": "In particular, ...",
+  "meaning_tr": "Özellikle ...",
+  "formality": "formal",
+  "example": "In particular, the findings apply to first-year students.",
+  "tip_tr": null,
+  "tracks": [
+   "academic",
+   "business"
+  ],
+  "blocks": [
+   "body"
+  ],
+  "sort_order": 56
+ },
+ {
+  "category": "transition",
+  "text": "After that, ...",
+  "meaning_tr": "Ondan sonra ...",
+  "formality": "neutral",
+  "example": "After that, we walked to the old harbour.",
+  "tip_tr": "Hikâye sıralaması için.",
+  "tracks": [
+   "daily"
+  ],
+  "blocks": [
+   "body"
+  ],
+  "sort_order": 57
+ },
+ {
+  "category": "transition",
+  "text": "Eventually, ...",
+  "meaning_tr": "Sonunda ...",
+  "formality": "neutral",
+  "example": "Eventually, the rain stopped.",
+  "tip_tr": "\"Finally\" değil, uzun sürecin sonu.",
+  "tracks": [
+   "daily"
+  ],
+  "blocks": [
+   "body"
+  ],
+  "sort_order": 58
+ },
+ {
+  "category": "transition",
+  "text": "As mentioned earlier, ...",
+  "meaning_tr": "Daha önce belirtildiği gibi ...",
+  "formality": "formal",
+  "example": "As mentioned earlier, the sample was small.",
+  "tip_tr": null,
+  "tracks": [
+   "academic"
+  ],
+  "blocks": [
+   "body"
+  ],
+  "sort_order": 59
+ },
+ {
+  "category": "transition",
+  "text": "Taking this a step further, ...",
+  "meaning_tr": "Bunu bir adım ileri götürürsek ...",
+  "formality": "neutral",
+  "example": "Taking this a step further, schools could share their resources.",
+  "tip_tr": null,
+  "tracks": [
+   "exam",
+   "academic"
+  ],
+  "blocks": [
+   "body"
+  ],
+  "sort_order": 60
+ }
+]

@@ -1,0 +1,93 @@
+{
+ "track": "exam",
+ "slug": "introduction-paragraph",
+ "title_tr": "Giriş paragrafı",
+ "summary_tr": "Hook, arka plan ve thesis ile 40–50 kelimelik giriş.",
+ "level": "b1",
+ "exam_relevance": [
+  "ielts",
+  "toefl",
+  "cambridge"
+ ],
+ "sort_order": 5,
+ "steps": {
+  "rule": {
+   "title_tr": "Üç parçalı giriş",
+   "body_md": "1. **Hook / konu cümlesi:** konuyu kendi sözlerinle aktar.\n2. **Arka plan:** neden tartışılıyor?\n3. **Thesis:** görüşün.\n\nSınavda dramatik hook gerekmez; sorunun iyi bir **paraphrase**'i yeterlidir. Sorudaki cümleyi kopyalama."
+  },
+  "example": {
+   "intro_tr": "Soru: \"Children spend too much time on screens.\"",
+   "segments": [
+    {
+     "category": "opening",
+     "label_tr": "Konu",
+     "text": "In recent years, screens have become part of almost every childhood."
+    },
+    {
+     "category": "transition",
+     "label_tr": "Arka plan",
+     "text": "This has led many parents to worry about health and study habits."
+    },
+    {
+     "category": "opening",
+     "label_tr": "Thesis",
+     "text": "I agree that the amount of time should be limited, although not all screen use is harmful."
+    }
+   ]
+  },
+  "mistake": {
+   "wrong": "Since the beginning of humanity, technology has been important.",
+   "correct": "Over the last decade, smartphones have changed the way children spend their free time.",
+   "note_tr": "Aşırı genel açılışlar hiçbir şey söylemez ve ezber izlenimi verir."
+  },
+  "exercises": [
+   {
+    "type": "order",
+    "prompt_tr": "Cümleleri giriş sırasına koy.",
+    "items": [
+     "I therefore believe cycling should be encouraged.",
+     "Traffic is a growing problem in many cities.",
+     "As a result, people are looking for other ways to travel."
+    ],
+    "answer": [
+     1,
+     2,
+     0
+    ],
+    "explain_tr": "Konu, arka plan, görüş."
+   },
+   {
+    "type": "label",
+    "prompt_tr": "Bu cümle hangi kalıp türü?",
+    "text": "In recent years, online courses have become increasingly common.",
+    "options": [
+     "opening",
+     "transition",
+     "counter",
+     "recommend",
+     "conclusion"
+    ],
+    "answer": "opening",
+    "explain_tr": "Konuyu tanıtan bir başlangıç kalıbı."
+   },
+   {
+    "type": "choice",
+    "prompt_tr": "Sorudaki cümleyi ne yapmalısın?",
+    "sentence": null,
+    "options": [
+     "Aynen kopyalamak",
+     "Kendi sözlerimle aktarmak",
+     "Atlamak"
+    ],
+    "answer": 1,
+    "explain_tr": "Kopyalanan kelimeler senin dil becerini göstermez."
+   }
+  ]
+ },
+ "writing_task": {
+  "prompt_en": "Write an introduction for: Some people think museums should be free. Do you agree?",
+  "instructions_tr": "Konu, arka plan ve thesis içeren 40–60 kelimelik giriş yaz.",
+  "min_words": 40,
+  "template_slug": "ielts-opinion"
+ }
+}

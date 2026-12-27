@@ -1,0 +1,87 @@
+{
+ "track": "exam",
+ "slug": "counter-argument",
+ "title_tr": "Karşı görüş ve cevap",
+ "summary_tr": "Kabul et, sonra neden yetersiz kaldığını göster.",
+ "level": "b2",
+ "exam_relevance": [
+  "ielts",
+  "toefl",
+  "cambridge"
+ ],
+ "sort_order": 7,
+ "steps": {
+  "rule": {
+   "title_tr": "Concession + refutation",
+   "body_md": "Karşı görüşü görmezden gelmek yazıyı zayıf gösterir.\n\n1. **Kabul:** *Admittedly, ...* / *It could be argued that ...*\n2. **Dönüş:** *However, ...* / *Nevertheless, ...*\n3. **Cevap:** neden seni ikna etmiyor, bir gerekçe ver.\n\nKarşı görüşü kendi görüşünden **daha uzun** anlatma."
+  },
+  "example": {
+   "intro_tr": "Konu: evden çalışma",
+   "segments": [
+    {
+     "category": "counter",
+     "label_tr": "Kabul",
+     "text": "Admittedly, some employees feel isolated when they work from home."
+    },
+    {
+     "category": "counter",
+     "label_tr": "Dönüş",
+     "text": "However, this problem can be reduced considerably."
+    },
+    {
+     "category": "recommend",
+     "label_tr": "Cevap",
+     "text": "One effective way to do so is to meet in the office once a week."
+    }
+   ]
+  },
+  "mistake": {
+   "wrong": "Although it is expensive, but it is useful.",
+   "correct": "Although it is expensive, it is useful.",
+   "note_tr": "Türkçedeki \"her ne kadar... ama\" alışkanlığı: \"although\" ile \"but\" aynı cümlede kullanılmaz."
+  },
+  "exercises": [
+   {
+    "type": "choice",
+    "prompt_tr": "Doğru cümle hangisi?",
+    "sentence": null,
+    "options": [
+     "Despite of the rain, we walked.",
+     "Despite the rain, we walked.",
+     "Despite it rained, we walked."
+    ],
+    "answer": 1,
+    "explain_tr": "\"Despite\" ardından isim ya da -ing alır, \"of\" almaz."
+   },
+   {
+    "type": "label",
+    "prompt_tr": "Bu kalıp hangi türden?",
+    "text": "It could be argued that exams motivate students.",
+    "options": [
+     "opening",
+     "transition",
+     "counter",
+     "recommend",
+     "conclusion"
+    ],
+    "answer": "counter",
+    "explain_tr": "Karşı görüşü tanıtır."
+   },
+   {
+    "type": "fill",
+    "prompt_tr": "Boşluğu doldur.",
+    "sentence": "___, electric cars are expensive. However, they are cheap to run.",
+    "answers": [
+     "Admittedly"
+    ],
+    "explain_tr": "\"Admittedly\" karşı görüşe hak verir."
+   }
+  ]
+ },
+ "writing_task": {
+  "prompt_en": "Give one argument against free public transport and answer it.",
+  "instructions_tr": "Kabul + dönüş + cevap yapısında 2–3 cümle yaz.",
+  "min_words": 40,
+  "template_slug": "ielts-opinion"
+ }
+}

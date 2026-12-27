@@ -1,0 +1,80 @@
+{
+ "track": "exam",
+ "slug": "conclusion-paragraph",
+ "title_tr": "Sonuç paragrafı",
+ "summary_tr": "Görüşünü yinele, ana noktaları topla, yeni fikir ekleme.",
+ "level": "b1",
+ "exam_relevance": [
+  "ielts",
+  "toefl",
+  "cambridge"
+ ],
+ "sort_order": 8,
+ "steps": {
+  "rule": {
+   "title_tr": "Kısa ve net sonuç",
+   "body_md": "- Sonuç kalıbıyla başla: *In conclusion, / All things considered,*\n- Thesis'i **farklı kelimelerle** yinele.\n- İstersen bir öneri ya da öngörü ekle.\n- **Yeni argüman açma.** 2 cümle çoğu zaman yeter."
+  },
+  "example": {
+   "intro_tr": "Örnek sonuç:",
+   "segments": [
+    {
+     "category": "conclusion",
+     "label_tr": "Özet",
+     "text": "All things considered, limiting cars in city centres seems a wise policy."
+    },
+    {
+     "category": "recommend",
+     "label_tr": "Son söz",
+     "text": "Councils should, however, improve bus services before they introduce it."
+    }
+   ]
+  },
+  "mistake": {
+   "wrong": "In conclusion, uniforms are good. Another reason is that they are cheap.",
+   "correct": "In conclusion, uniforms bring clear benefits for both pupils and families.",
+   "note_tr": "Sonuçta yeni neden eklemek paragrafı dağıtır."
+  },
+  "exercises": [
+   {
+    "type": "choice",
+    "prompt_tr": "Sonuçta ne yapılmaz?",
+    "sentence": null,
+    "options": [
+     "Görüşü yinelemek",
+     "Yeni argüman açmak",
+     "Öneri vermek"
+    ],
+    "answer": 1,
+    "explain_tr": "Yeni argümanın yeri gelişme paragraflarıdır."
+   },
+   {
+    "type": "label",
+    "prompt_tr": "Bu kalıp hangi türden?",
+    "text": "On balance, the benefits are greater than the costs.",
+    "options": [
+     "opening",
+     "transition",
+     "counter",
+     "recommend",
+     "conclusion"
+    ],
+    "answer": "conclusion",
+    "explain_tr": "Tartıp karar veren bir sonuç kalıbı."
+   },
+   {
+    "type": "rewrite",
+    "prompt_tr": "Daha resmî bir sonuç cümlesi yaz.",
+    "sentence": "So yeah, I think parks are good.",
+    "sample_answer": "In conclusion, I believe that parks greatly improve city life.",
+    "explain_tr": "\"So yeah\" konuşma dilidir."
+   }
+  ]
+ },
+ "writing_task": {
+  "prompt_en": "Write a conclusion for an essay arguing that reading for pleasure matters.",
+  "instructions_tr": "2 cümlelik sonuç yaz.",
+  "min_words": 25,
+  "template_slug": "ielts-opinion"
+ }
+}

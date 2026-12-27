@@ -25,6 +25,7 @@ from app.api.routes import (
     duels,
     error_workshop,
     escape,
+    essay,
     exam_reminders,
     exams,
     fishing,
@@ -136,6 +137,8 @@ app.include_router(cert_mocks.router, prefix="/api/v1/cert-mock", tags=["CertMoc
 app.include_router(error_workshop.router, prefix="/api/v1/mock/workshop", tags=["ErrorWorkshop"])
 app.include_router(live_exams.router, prefix="/api/v1/live", tags=["LiveExams"])
 app.include_router(grammar.router, prefix="/api/v1/grammar", tags=["Grammar"])
+# Yazma Atölyesi (Essay Dersleri) — bkz. LEXIS_ESSAY_GOREV.md
+app.include_router(essay.router, prefix="/api/v1/essay", tags=["Essay"])
 # V2 Faz 3b — haftalık kademe ligleri (bkz. leagues.py modül docstring'i;
 # haftalık kapanış/terfi-düşme burada DEĞİL, Claude scheduled task ile).
 app.include_router(leagues.router, prefix="/api/v1/leagues", tags=["Leagues"])

@@ -1,0 +1,75 @@
+{
+ "track": "exam",
+ "slug": "thesis-statement",
+ "title_tr": "Thesis cümlesi",
+ "summary_tr": "Yazının yönünü tek cümleyle ver.",
+ "level": "b1",
+ "exam_relevance": [
+  "ielts",
+  "toefl",
+  "cambridge"
+ ],
+ "sort_order": 4,
+ "steps": {
+  "rule": {
+   "title_tr": "İyi thesis ne yapar?",
+   "body_md": "Thesis, girişin sonunda **görüşünü** ve çoğu zaman **yol haritanı** verir.\n\n- Soruya doğrudan cevap verir.\n- Tartışılabilir bir şey söyler (*\"This essay is about phones\"* thesis değildir).\n- Essay boyunca değişmez.\n\nKalıp: **I believe that X because A and B.** veya **Although A, I would argue that B.**"
+  },
+  "example": {
+   "intro_tr": "Güçlü bir thesis:",
+   "segments": [
+    {
+     "category": "counter",
+     "label_tr": "Kabul",
+     "text": "Although school uniforms limit personal expression,"
+    },
+    {
+     "category": "opening",
+     "label_tr": "Görüş",
+     "text": "I believe they create a fairer and calmer learning environment."
+    }
+   ]
+  },
+  "mistake": {
+   "wrong": "In this essay I will talk about uniforms.",
+   "correct": "I believe uniforms should be compulsory because they reduce social pressure.",
+   "note_tr": "İlk cümle yalnız konuyu söylüyor; görüş yok."
+  },
+  "exercises": [
+   {
+    "type": "choice",
+    "prompt_tr": "Hangisi thesis cümlesidir?",
+    "sentence": null,
+    "options": [
+     "Uniforms are clothes worn at school.",
+     "I strongly believe that uniforms reduce pressure on students.",
+     "Many schools have uniforms."
+    ],
+    "answer": 1,
+    "explain_tr": "Yalnız bu cümle savunulabilir bir görüş veriyor."
+   },
+   {
+    "type": "fill",
+    "prompt_tr": "Boşluğu doldur.",
+    "sentence": "I firmly ___ that libraries should stay open at weekends.",
+    "answers": [
+     "believe"
+    ],
+    "explain_tr": "\"I firmly believe that\" görüşü net söyler."
+   },
+   {
+    "type": "rewrite",
+    "prompt_tr": "Bu cümleyi thesis yap.",
+    "sentence": "This essay is about working from home.",
+    "sample_answer": "This essay argues that working from home benefits both employees and employers.",
+    "explain_tr": "Görüş eklemek cümleyi thesis yapar."
+   }
+  ]
+ },
+ "writing_task": {
+  "prompt_en": "Write a thesis statement answering: Should students have part-time jobs?",
+  "instructions_tr": "Görüşünü ve bir nedenini içeren tek cümle yaz.",
+  "min_words": 12,
+  "template_slug": "ielts-opinion"
+ }
+}

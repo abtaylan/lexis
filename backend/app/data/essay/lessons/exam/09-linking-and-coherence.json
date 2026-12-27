@@ -1,0 +1,80 @@
+{
+ "track": "exam",
+ "slug": "linking-and-coherence",
+ "title_tr": "Bağlaçlar ve tutarlılık",
+ "summary_tr": "Coherence & Cohesion: fikirleri mantıklı sırayla bağla.",
+ "level": "b2",
+ "exam_relevance": [
+  "ielts",
+  "toefl",
+  "cambridge"
+ ],
+ "sort_order": 9,
+ "steps": {
+  "rule": {
+   "title_tr": "Bağlaç süs değil, yön tabelasıdır",
+   "body_md": "- **Ekleme:** *In addition, Moreover*\n- **Sonuç:** *Therefore, As a result*\n- **Karşıtlık:** *However, By contrast*\n- **Örnek:** *For example, For instance*\n\nHer cümleye bağlaç koyma. *This, these, such a problem* gibi gönderimler de metni bağlar. İki bağımsız cümleyi **however** öncesinde yalnız virgülle bağlama."
+  },
+  "example": {
+   "intro_tr": "Akıcı bağlantı:",
+   "segments": [
+    {
+     "category": "transition",
+     "label_tr": "Sebep",
+     "text": "Rents have risen sharply in many cities."
+    },
+    {
+     "category": "transition",
+     "label_tr": "Sonuç",
+     "text": "As a result, young workers often live far from their jobs."
+    },
+    {
+     "category": "transition",
+     "label_tr": "Gönderim",
+     "text": "This daily journey leaves them less time to rest."
+    }
+   ]
+  },
+  "mistake": {
+   "wrong": "The city is busy, however, it is safe.",
+   "correct": "The city is busy; however, it is safe.",
+   "note_tr": "\"However\" bir bağlaç (and/but) değildir; nokta ya da noktalı virgül ister."
+  },
+  "exercises": [
+   {
+    "type": "choice",
+    "prompt_tr": "Boşluğa hangisi gelir?",
+    "sentence": "The course is short. ___, it is very demanding.",
+    "options": [
+     "Therefore",
+     "However",
+     "For example"
+    ],
+    "answer": 1,
+    "explain_tr": "İkinci cümle beklentinin tersini söylüyor."
+   },
+   {
+    "type": "choice",
+    "prompt_tr": "Neden-sonuç bildiren hangisi?",
+    "sentence": null,
+    "options": [
+     "Consequently",
+     "Similarly",
+     "Admittedly"
+    ],
+    "answer": 0,
+    "explain_tr": "\"Consequently\" sonucu bildirir."
+   },
+   {
+    "type": "fill",
+    "prompt_tr": "Boşluğu doldur.",
+    "sentence": "Many foods contain hidden sugar. ___ instance, some breakfast cereals are very sweet.",
+    "answers": [
+     "For"
+    ],
+    "explain_tr": "\"For instance\" örnek verir."
+   }
+  ]
+ },
+ "writing_task": null
+}

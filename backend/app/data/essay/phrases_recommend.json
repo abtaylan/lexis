@@ -1,0 +1,480 @@
+[
+ {
+  "category": "recommend",
+  "text": "I would recommend that ...",
+  "meaning_tr": "... yapılmasını tavsiye ederim.",
+  "formality": "formal",
+  "example": "I would recommend that the team test the system first.",
+  "tip_tr": "İş yazısında \"should\" yerine daha yumuşaktır.",
+  "tracks": [
+   "business",
+   "exam",
+   "academic"
+  ],
+  "blocks": [
+   "body",
+   "request",
+   "conclusion"
+  ],
+  "sort_order": 91
+ },
+ {
+  "category": "recommend",
+  "text": "One effective way to ... is to ...",
+  "meaning_tr": "...nin etkili yollarından biri ...",
+  "formality": "neutral",
+  "example": "One effective way to reduce traffic is to improve bus routes.",
+  "tip_tr": "Problem-çözüm essay'inin temel kalıbı.",
+  "tracks": [
+   "exam",
+   "business"
+  ],
+  "blocks": [
+   "body"
+  ],
+  "sort_order": 92
+ },
+ {
+  "category": "recommend",
+  "text": "A possible solution would be to ...",
+  "meaning_tr": "Olası bir çözüm ... olabilir.",
+  "formality": "formal",
+  "example": "A possible solution would be to offer flexible hours.",
+  "tip_tr": null,
+  "tracks": [
+   "exam",
+   "business"
+  ],
+  "blocks": [
+   "body"
+  ],
+  "sort_order": 93
+ },
+ {
+  "category": "recommend",
+  "text": "Governments should ...",
+  "meaning_tr": "Hükümetler ... yapmalıdır.",
+  "formality": "neutral",
+  "example": "Governments should invest in renewable energy.",
+  "tip_tr": "Kimin yapacağını belirtmek çözümü güçlendirir.",
+  "tracks": [
+   "exam"
+  ],
+  "blocks": [
+   "body"
+  ],
+  "sort_order": 94
+ },
+ {
+  "category": "recommend",
+  "text": "It would be advisable to ...",
+  "meaning_tr": "... yapmak yerinde olur.",
+  "formality": "formal",
+  "example": "It would be advisable to check the figures again.",
+  "tip_tr": null,
+  "tracks": [
+   "business",
+   "academic"
+  ],
+  "blocks": [
+   "body",
+   "conclusion"
+  ],
+  "sort_order": 95
+ },
+ {
+  "category": "recommend",
+  "text": "Would it be possible to ...?",
+  "meaning_tr": "... mümkün olur mu?",
+  "formality": "formal",
+  "example": "Would it be possible to move the meeting to Friday?",
+  "tip_tr": "En güvenli rica kalıbı.",
+  "tracks": [
+   "business",
+   "exam"
+  ],
+  "blocks": [
+   "request"
+  ],
+  "sort_order": 96
+ },
+ {
+  "category": "recommend",
+  "text": "Could you please ...?",
+  "meaning_tr": "Lütfen ... misiniz?",
+  "formality": "business",
+  "example": "Could you please send me the latest version?",
+  "tip_tr": null,
+  "tracks": [
+   "business",
+   "exam"
+  ],
+  "blocks": [
+   "request"
+  ],
+  "sort_order": 97
+ },
+ {
+  "category": "recommend",
+  "text": "I would be grateful if you could ...",
+  "meaning_tr": "... yapabilirseniz minnettar olurum.",
+  "formality": "formal",
+  "example": "I would be grateful if you could reply by Thursday.",
+  "tip_tr": "\"if you could\" kullan, \"if you can\" daha zayıf.",
+  "tracks": [
+   "business",
+   "exam"
+  ],
+  "blocks": [
+   "request"
+  ],
+  "sort_order": 98
+ },
+ {
+  "category": "recommend",
+  "text": "I would appreciate it if you could ...",
+  "meaning_tr": "... yapabilirseniz sevinirim.",
+  "formality": "formal",
+  "example": "I would appreciate it if you could confirm the booking.",
+  "tip_tr": "\"it\" kelimesini unutma.",
+  "tracks": [
+   "business",
+   "exam"
+  ],
+  "blocks": [
+   "request"
+  ],
+  "sort_order": 99
+ },
+ {
+  "category": "recommend",
+  "text": "Would you mind ...ing?",
+  "meaning_tr": "... sakıncası olur mu?",
+  "formality": "neutral",
+  "example": "Would you mind sharing your slides?",
+  "tip_tr": "Ardından -ing gelir.",
+  "tracks": [
+   "business",
+   "daily"
+  ],
+  "blocks": [
+   "request"
+  ],
+  "sort_order": 100
+ },
+ {
+  "category": "recommend",
+  "text": "We suggest ...ing ...",
+  "meaning_tr": "... yapmayı öneriyoruz.",
+  "formality": "business",
+  "example": "We suggest starting with a small pilot.",
+  "tip_tr": "\"suggest to do\" yanlıştır.",
+  "tracks": [
+   "business"
+  ],
+  "blocks": [
+   "body",
+   "request"
+  ],
+  "sort_order": 101
+ },
+ {
+  "category": "recommend",
+  "text": "I propose that we ...",
+  "meaning_tr": "... yapmamızı öneriyorum.",
+  "formality": "business",
+  "example": "I propose that we review the process monthly.",
+  "tip_tr": null,
+  "tracks": [
+   "business"
+  ],
+  "blocks": [
+   "request",
+   "body"
+  ],
+  "sort_order": 102
+ },
+ {
+  "category": "recommend",
+  "text": "This could be achieved by ...ing ...",
+  "meaning_tr": "Bu, ... yoluyla sağlanabilir.",
+  "formality": "formal",
+  "example": "This could be achieved by training staff online.",
+  "tip_tr": null,
+  "tracks": [
+   "exam",
+   "academic",
+   "business"
+  ],
+  "blocks": [
+   "body"
+  ],
+  "sort_order": 103
+ },
+ {
+  "category": "recommend",
+  "text": "To address this problem, ...",
+  "meaning_tr": "Bu sorunu çözmek için ...",
+  "formality": "formal",
+  "example": "To address this problem, schools need more counsellors.",
+  "tip_tr": null,
+  "tracks": [
+   "exam",
+   "academic"
+  ],
+  "blocks": [
+   "body"
+  ],
+  "sort_order": 104
+ },
+ {
+  "category": "recommend",
+  "text": "Another option would be to ...",
+  "meaning_tr": "Bir başka seçenek ... olurdu.",
+  "formality": "neutral",
+  "example": "Another option would be to rent the equipment.",
+  "tip_tr": null,
+  "tracks": [
+   "business"
+  ],
+  "blocks": [
+   "body"
+  ],
+  "sort_order": 105
+ },
+ {
+  "category": "recommend",
+  "text": "It is essential that ...",
+  "meaning_tr": "... şarttır.",
+  "formality": "formal",
+  "example": "It is essential that data be stored securely.",
+  "tip_tr": null,
+  "tracks": [
+   "exam",
+   "academic"
+  ],
+  "blocks": [
+   "body",
+   "conclusion"
+  ],
+  "sort_order": 106
+ },
+ {
+  "category": "recommend",
+  "text": "Priority should be given to ...",
+  "meaning_tr": "... öncelik verilmelidir.",
+  "formality": "formal",
+  "example": "Priority should be given to public health.",
+  "tip_tr": null,
+  "tracks": [
+   "exam",
+   "academic",
+   "business"
+  ],
+  "blocks": [
+   "body"
+  ],
+  "sort_order": 107
+ },
+ {
+  "category": "recommend",
+  "text": "The most practical step would be to ...",
+  "meaning_tr": "En pratik adım ... olur.",
+  "formality": "neutral",
+  "example": "The most practical step would be to update the website.",
+  "tip_tr": null,
+  "tracks": [
+   "business"
+  ],
+  "blocks": [
+   "body"
+  ],
+  "sort_order": 108
+ },
+ {
+  "category": "recommend",
+  "text": "If I were you, I would ...",
+  "meaning_tr": "Senin yerinde olsam ... yapardım.",
+  "formality": "neutral",
+  "example": "If I were you, I would book early.",
+  "tip_tr": "Yalnızca samimi yazılarda.",
+  "tracks": [
+   "daily"
+  ],
+  "blocks": [
+   "body"
+  ],
+  "sort_order": 109
+ },
+ {
+  "category": "recommend",
+  "text": "You might want to ...",
+  "meaning_tr": "... isteyebilirsin.",
+  "formality": "neutral",
+  "example": "You might want to bring a jacket.",
+  "tip_tr": null,
+  "tracks": [
+   "daily"
+  ],
+  "blocks": [
+   "body"
+  ],
+  "sort_order": 110
+ },
+ {
+  "category": "recommend",
+  "text": "I highly recommend ...",
+  "meaning_tr": "... şiddetle tavsiye ederim.",
+  "formality": "neutral",
+  "example": "I highly recommend this book to anyone who likes history.",
+  "tip_tr": "İnceleme kapanışı.",
+  "tracks": [
+   "daily"
+  ],
+  "blocks": [
+   "conclusion"
+  ],
+  "sort_order": 111
+ },
+ {
+  "category": "recommend",
+  "text": "It is worth ...ing ...",
+  "meaning_tr": "... yapmaya değer.",
+  "formality": "neutral",
+  "example": "It is worth visiting the museum early.",
+  "tip_tr": null,
+  "tracks": [
+   "daily"
+  ],
+  "blocks": [
+   "body"
+  ],
+  "sort_order": 112
+ },
+ {
+  "category": "recommend",
+  "text": "May I suggest that ...?",
+  "meaning_tr": "... önerebilir miyim?",
+  "formality": "formal",
+  "example": "May I suggest that we invite the client as well?",
+  "tip_tr": null,
+  "tracks": [
+   "business"
+  ],
+  "blocks": [
+   "request"
+  ],
+  "sort_order": 113
+ },
+ {
+  "category": "recommend",
+  "text": "Please let me know which option you prefer.",
+  "meaning_tr": "Hangi seçeneği tercih ettiğinizi bildirin.",
+  "formality": "business",
+  "example": "Please let me know which option you prefer by Monday.",
+  "tip_tr": null,
+  "tracks": [
+   "business",
+   "exam"
+  ],
+  "blocks": [
+   "request",
+   "closing"
+  ],
+  "sort_order": 114
+ },
+ {
+  "category": "recommend",
+  "text": "Could we arrange a short call to discuss this?",
+  "meaning_tr": "Bunu konuşmak için kısa bir görüşme ayarlayabilir miyiz?",
+  "formality": "business",
+  "example": "Could we arrange a short call to discuss this next week?",
+  "tip_tr": null,
+  "tracks": [
+   "business"
+  ],
+  "blocks": [
+   "request"
+  ],
+  "sort_order": 115
+ },
+ {
+  "category": "recommend",
+  "text": "Further research should ...",
+  "meaning_tr": "İleride yapılacak araştırmalar ... olmalıdır.",
+  "formality": "formal",
+  "example": "Further research should include a larger sample.",
+  "tip_tr": "Akademik sonuç bölümünde.",
+  "tracks": [
+   "academic"
+  ],
+  "blocks": [
+   "conclusion"
+  ],
+  "sort_order": 116
+ },
+ {
+  "category": "recommend",
+  "text": "Steps should be taken to ...",
+  "meaning_tr": "... için adımlar atılmalıdır.",
+  "formality": "formal",
+  "example": "Steps should be taken to protect local wildlife.",
+  "tip_tr": null,
+  "tracks": [
+   "exam",
+   "academic"
+  ],
+  "blocks": [
+   "body",
+   "conclusion"
+  ],
+  "sort_order": 117
+ },
+ {
+  "category": "recommend",
+  "text": "We would like to offer ...",
+  "meaning_tr": "... teklif etmek istiyoruz.",
+  "formality": "business",
+  "example": "We would like to offer a three-month trial.",
+  "tip_tr": null,
+  "tracks": [
+   "business"
+  ],
+  "blocks": [
+   "purpose",
+   "body"
+  ],
+  "sort_order": 118
+ },
+ {
+  "category": "recommend",
+  "text": "This would enable us to ...",
+  "meaning_tr": "Bu, ... yapmamızı sağlar.",
+  "formality": "business",
+  "example": "This would enable us to answer customers faster.",
+  "tip_tr": "Teklifte fayda cümlesi.",
+  "tracks": [
+   "business"
+  ],
+  "blocks": [
+   "body"
+  ],
+  "sort_order": 119
+ },
+ {
+  "category": "recommend",
+  "text": "Why not ...?",
+  "meaning_tr": "Neden ... olmasın?",
+  "formality": "neutral",
+  "example": "Why not try cooking it at home?",
+  "tip_tr": null,
+  "tracks": [
+   "daily"
+  ],
+  "blocks": [
+   "body",
+   "conclusion"
+  ],
+  "sort_order": 120
+ }
+]

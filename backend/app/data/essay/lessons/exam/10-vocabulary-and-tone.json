@@ -1,0 +1,72 @@
+{
+ "track": "exam",
+ "slug": "vocabulary-and-tone",
+ "title_tr": "Kelime ve akademik ton",
+ "summary_tr": "Lexical Resource: doğru, doğal ve ölçülü kelime seç.",
+ "level": "b2",
+ "exam_relevance": [
+  "ielts",
+  "toefl",
+  "cambridge"
+ ],
+ "sort_order": 10,
+ "steps": {
+  "rule": {
+   "title_tr": "Süslü değil, yerinde",
+   "body_md": "- Konuşma dilinden kaçın: *kids → children, a lot of → many/much, get → obtain/become*.\n- Kısaltma yazma: *don't → do not*.\n- **Collocation** öğren: *make a decision, pose a threat, raise awareness*.\n- Aşırı kesinlikten kaçın: *always, everybody* yerine *often, many people*.\n- Emin olmadığın nadir kelimeyi kullanma."
+  },
+  "example": {
+   "intro_tr": "Aynı fikir, iki ton:",
+   "segments": [
+    {
+     "category": "counter",
+     "label_tr": "Gündelik",
+     "text": "Kids get lots of stuff from the net."
+    },
+    {
+     "category": "recommend",
+     "label_tr": "Akademik",
+     "text": "Children obtain a great deal of information from the internet."
+    }
+   ]
+  },
+  "mistake": {
+   "wrong": "We must do a research about this.",
+   "correct": "We must carry out research on this.",
+   "note_tr": "\"Research\" sayılamaz; \"a research\" olmaz ve \"do\" yerine \"carry out / conduct\" daha doğaldır."
+  },
+  "exercises": [
+   {
+    "type": "choice",
+    "prompt_tr": "Doğal birliktelik hangisi?",
+    "sentence": null,
+    "options": [
+     "do a decision",
+     "make a decision",
+     "give a decision to"
+    ],
+    "answer": 1,
+    "explain_tr": "\"Make a decision\" doğru kullanımdır."
+   },
+   {
+    "type": "rewrite",
+    "prompt_tr": "Akademik tona çevir.",
+    "sentence": "Lots of kids don't do sports.",
+    "sample_answer": "Many children do not take part in sport.",
+    "explain_tr": "Kısaltma ve gündelik kelimeler değiştirildi."
+   },
+   {
+    "type": "choice",
+    "prompt_tr": "Hangisi daha ölçülü?",
+    "sentence": null,
+    "options": [
+     "Everyone hates exams.",
+     "Many students find exams stressful."
+    ],
+    "answer": 1,
+    "explain_tr": "Genelleme yerine savunulabilir bir ifade."
+   }
+  ]
+ },
+ "writing_task": null
+}

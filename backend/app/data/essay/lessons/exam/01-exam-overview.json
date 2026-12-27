@@ -1,0 +1,83 @@
+{
+ "track": "exam",
+ "slug": "exam-overview",
+ "title_tr": "Sınavları tanı",
+ "summary_tr": "IELTS, yeni TOEFL ve Cambridge yazmada senden ne ister?",
+ "level": "b1",
+ "exam_relevance": [
+  "ielts",
+  "toefl",
+  "cambridge"
+ ],
+ "sort_order": 1,
+ "steps": {
+  "rule": {
+   "title_tr": "Üç sınav, üç farklı beklenti",
+   "body_md": "**IELTS Writing Task 2:** en az **250 kelime**, yaklaşık **40 dakika**. Dört kriter eşit ağırlıkta (%25): *Task Response, Coherence & Cohesion, Lexical Resource, Grammatical Range & Accuracy*.\n\n**TOEFL iBT (21 Ocak 2026'dan beri):** uzun essay kalktı. Üç görev var: *Build a Sentence* (10 soru), *Write an Email* (7 dk), *Write for an Academic Discussion* (10 dk, en az 100 kelime).\n\n**Cambridge C1 Advanced:** zorunlu essay, **220–260 kelime**. **C2 Proficiency:** iki metni özetleyip değerlendiren essay, **240–280 kelime**. Ölçütler: *Content, Communicative Achievement, Organisation, Language*.\n\n*Bilgiler Aralık 2026 itibarıyladır; başvurmadan önce sınavın resmî sayfasını kontrol et.*"
+  },
+  "example": {
+   "intro_tr": "Aynı konu, farklı görevler:",
+   "segments": [
+    {
+     "category": "opening",
+     "label_tr": "IELTS tarzı soru",
+     "text": "Some people think exams should be replaced. To what extent do you agree?"
+    },
+    {
+     "category": "transition",
+     "label_tr": "TOEFL tartışma sorusu",
+     "text": "Your professor asks whether exams help students learn. Post your view."
+    },
+    {
+     "category": "conclusion",
+     "label_tr": "Cambridge tarzı görev",
+     "text": "Discuss two ways of assessing students and say which is better."
+    }
+   ]
+  },
+  "mistake": {
+   "wrong": "I prepared a 250-word essay for the new TOEFL.",
+   "correct": "I practised the Email and Academic Discussion tasks for the new TOEFL.",
+   "note_tr": "Eski TOEFL kaynakları hâlâ uzun essay anlatıyor. 2026 formatında essay görevi yok."
+  },
+  "exercises": [
+   {
+    "type": "choice",
+    "prompt_tr": "IELTS Task 2 için en az kaç kelime yazmalısın?",
+    "sentence": null,
+    "options": [
+     "150",
+     "250",
+     "400"
+    ],
+    "answer": 1,
+    "explain_tr": "Alt sınır 250 kelimedir; altında kalmak puan kaybettirir."
+   },
+   {
+    "type": "choice",
+    "prompt_tr": "Hangisi 2026 TOEFL yazma görevlerinden biri DEĞİL?",
+    "sentence": null,
+    "options": [
+     "Write an Email",
+     "Integrated Essay",
+     "Build a Sentence"
+    ],
+    "answer": 1,
+    "explain_tr": "Integrated Essay eski formattaydı."
+   },
+   {
+    "type": "choice",
+    "prompt_tr": "IELTS'te dört kriterin ağırlığı nasıldır?",
+    "sentence": null,
+    "options": [
+     "Hepsi eşit (%25)",
+     "Gramer en ağır",
+     "İçerik en ağır"
+    ],
+    "answer": 0,
+    "explain_tr": "Her kriter puanın dörtte biridir."
+   }
+  ]
+ },
+ "writing_task": null
+}

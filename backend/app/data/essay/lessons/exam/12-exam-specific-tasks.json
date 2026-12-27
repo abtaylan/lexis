@@ -1,0 +1,101 @@
+{
+ "track": "exam",
+ "slug": "exam-specific-tasks",
+ "title_tr": "Sınava özel görevler ve zamanlı deneme",
+ "summary_tr": "TOEFL görevleri, Cambridge register'ı ve süre yönetimi.",
+ "level": "c1",
+ "exam_relevance": [
+  "ielts",
+  "toefl",
+  "cambridge"
+ ],
+ "sort_order": 12,
+ "steps": {
+  "rule": {
+   "title_tr": "Her görevin kendi oyunu var",
+   "body_md": "- **TOEFL Build a Sentence:** önce özne ve fiili bul, soru cümlesinde sözcük sırasına dikkat et.\n- **TOEFL Email:** durumda istenen her maddeyi karşıla; tonu alıcıya göre ayarla.\n- **TOEFL Academic Discussion:** görüşünü hemen söyle, bir neden ve örnek ver; 100 kelimenin altında kalma.\n- **Cambridge essay:** yarı resmî–resmî ton; verilen maddeleri kopyalamadan işle.\n- **Zamanlı deneme (IELTS):** 5 dk plan, 30 dk yazı, 5 dk kontrol. Sonra model essay ile karşılaştır."
+  },
+  "example": {
+   "intro_tr": "TOEFL e-postası:",
+   "segments": [
+    {
+     "category": "opening",
+     "label_tr": "Selamlama ve amaç",
+     "text": "Dear Ms Lee, I am writing to ask for a short extension."
+    },
+    {
+     "category": "transition",
+     "label_tr": "Neden",
+     "text": "The reason for this is that my laptop stopped working yesterday."
+    },
+    {
+     "category": "recommend",
+     "label_tr": "Rica",
+     "text": "Would it be possible to submit the work on Friday?"
+    },
+    {
+     "category": "conclusion",
+     "label_tr": "Kapanış",
+     "text": "Thank you for your time and consideration."
+    }
+   ]
+  },
+  "mistake": {
+   "wrong": "Hey prof, give me more time.",
+   "correct": "Dear Professor Kaya, would it be possible to have two more days?",
+   "note_tr": "Alıcı bir hoca; emir ve \"hey\" uygun değil."
+  },
+  "exercises": [
+   {
+    "type": "order",
+    "prompt_tr": "Cümleyi kur.",
+    "items": [
+     "the library",
+     "do you know",
+     "closes",
+     "what time"
+    ],
+    "answer": [
+     1,
+     3,
+     0,
+     2
+    ],
+    "explain_tr": "Dolaylı soruda düz cümle sırası: what time the library closes."
+   },
+   {
+    "type": "choice",
+    "prompt_tr": "Academic Discussion için önerilen en az uzunluk?",
+    "sentence": null,
+    "options": [
+     "50 kelime",
+     "100 kelime",
+     "250 kelime"
+    ],
+    "answer": 1,
+    "explain_tr": "Görev en az 100 kelime ister."
+   },
+   {
+    "type": "order",
+    "prompt_tr": "IELTS 40 dakikasını sırala.",
+    "items": [
+     "Yazı",
+     "Kontrol",
+     "Plan"
+    ],
+    "answer": [
+     2,
+     0,
+     1
+    ],
+    "explain_tr": "Plan, yazı, kontrol."
+   }
+  ]
+ },
+ "writing_task": {
+  "prompt_en": "You cannot attend a study group this week. Write to the organiser, explain why and suggest another time.",
+  "instructions_tr": "7 dakika tut; selamlama, neden, öneri, kapanış olsun.",
+  "min_words": 80,
+  "template_slug": "toefl-email"
+ }
+}

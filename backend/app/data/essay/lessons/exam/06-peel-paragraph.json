@@ -1,0 +1,95 @@
+{
+ "track": "exam",
+ "slug": "peel-paragraph",
+ "title_tr": "Gelişme paragrafı: PEEL",
+ "summary_tr": "Point, Evidence, Explain, Link ile fikri geliştir.",
+ "level": "b2",
+ "exam_relevance": [
+  "ielts",
+  "toefl",
+  "cambridge"
+ ],
+ "sort_order": 6,
+ "steps": {
+  "rule": {
+   "title_tr": "PEEL",
+   "body_md": "- **Point:** paragrafın tek ana fikri.\n- **Evidence:** örnek ya da kanıt.\n- **Explain:** bu örnek fikrini *neden* destekliyor?\n- **Link:** soruya / thesis'e geri bağla.\n\nUydurma istatistik yazma; gerçekçi bir örnek yeter."
+  },
+  "example": {
+   "intro_tr": "Fikir: okul bahçeleri",
+   "segments": [
+    {
+     "category": "opening",
+     "label_tr": "Point",
+     "text": "Firstly, school gardens make science lessons more meaningful."
+    },
+    {
+     "category": "transition",
+     "label_tr": "Evidence",
+     "text": "For example, pupils who grow beans can watch how light affects plants."
+    },
+    {
+     "category": "transition",
+     "label_tr": "Explain",
+     "text": "This means that abstract ideas become something they have seen themselves."
+    },
+    {
+     "category": "conclusion",
+     "label_tr": "Link",
+     "text": "For this reason, a garden is more than decoration."
+    }
+   ]
+  },
+  "mistake": {
+   "wrong": "Exercise is good. For example, exercise is very good for people.",
+   "correct": "Exercise improves concentration. For example, a short walk before an exam helps many students feel calm and alert.",
+   "note_tr": "Örnek, fikri tekrar etmemeli; somut bir durum göstermeli."
+  },
+  "exercises": [
+   {
+    "type": "order",
+    "prompt_tr": "PEEL sırasını kur.",
+    "items": [
+     "This shows why libraries still matter.",
+     "Many students have no quiet room at home.",
+     "Libraries give people a place to study.",
+     "Without that space, their homework suffers."
+    ],
+    "answer": [
+     2,
+     1,
+     3,
+     0
+    ],
+    "explain_tr": "Point, Evidence, Explain, Link."
+   },
+   {
+    "type": "choice",
+    "prompt_tr": "\"Explain\" adımı ne yapar?",
+    "sentence": null,
+    "options": [
+     "Yeni bir fikir açar",
+     "Örneğin fikri neden desteklediğini söyler",
+     "Essay'i bitirir"
+    ],
+    "answer": 1,
+    "explain_tr": "Örnekle fikir arasındaki bağı kurar."
+   },
+   {
+    "type": "fill",
+    "prompt_tr": "Boşluğu doldur.",
+    "sentence": "Firstly, cycling is cheap. This ___ that almost anyone can afford it.",
+    "answers": [
+     "means"
+    ],
+    "explain_tr": "\"This means that\" açıklama adımını başlatır."
+   }
+  ]
+ },
+ "writing_task": {
+  "prompt_en": "Write one PEEL paragraph about why learning to cook is useful.",
+  "instructions_tr": "Dört adımı da içeren tek paragraf yaz.",
+  "min_words": 60,
+  "template_slug": "ielts-opinion"
+ }
+}

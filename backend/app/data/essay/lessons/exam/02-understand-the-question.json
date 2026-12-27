@@ -1,0 +1,82 @@
+{
+ "track": "exam",
+ "slug": "understand-the-question",
+ "title_tr": "Soruyu oku, tipini bul",
+ "summary_tr": "IELTS Task 2 soru tipleri ve her birinin istediği yapı.",
+ "level": "b1",
+ "exam_relevance": [
+  "ielts",
+  "cambridge"
+ ],
+ "sort_order": 2,
+ "steps": {
+  "rule": {
+   "title_tr": "Beş temel soru tipi",
+   "body_md": "1. **Opinion** (*To what extent do you agree?*): görüşünü söyle ve savun.\n2. **Discussion** (*Discuss both views*): iki görüş + senin görüşün.\n3. **Advantages / Disadvantages:** artı ve eksi; *outweigh* diyorsa hangisi ağır basıyor?\n4. **Problem / Solution:** sorunlar ya da nedenler + çözümler.\n5. **Two-part:** iki ayrı soru; ikisine de cevap ver.\n\nYazmadan önce sorudaki **konu**, **sınırlayan kelimeler** (*young children, in cities*) ve **talimatı** işaretle."
+  },
+  "example": {
+   "intro_tr": "Soruyu üç parçaya ayır:",
+   "segments": [
+    {
+     "category": "opening",
+     "label_tr": "Konu",
+     "text": "Many people now shop online."
+    },
+    {
+     "category": "counter",
+     "label_tr": "Sınır",
+     "text": "especially young adults in large cities"
+    },
+    {
+     "category": "recommend",
+     "label_tr": "Talimat",
+     "text": "Do the advantages outweigh the disadvantages?"
+    }
+   ]
+  },
+  "mistake": {
+   "wrong": "Online shopping is very popular. There are many websites.",
+   "correct": "Although online shopping saves time, I believe its drawbacks for local businesses are more serious.",
+   "note_tr": "Konu hakkında genel şeyler yazmak soruya cevap vermek değildir. Talimat hangi tarafın ağır bastığını soruyor."
+  },
+  "exercises": [
+   {
+    "type": "choice",
+    "prompt_tr": "\"Discuss both views and give your own opinion\" hangi tip?",
+    "sentence": null,
+    "options": [
+     "Opinion",
+     "Discussion",
+     "Two-part"
+    ],
+    "answer": 1,
+    "explain_tr": "İki görüşü tartışman ve kendi görüşünü vermen isteniyor."
+   },
+   {
+    "type": "choice",
+    "prompt_tr": "\"Why is this? What can be done?\" hangi yapıyı ister?",
+    "sentence": null,
+    "options": [
+     "Neden + çözüm",
+     "İki görüş",
+     "Sadece görüş"
+    ],
+    "answer": 0,
+    "explain_tr": "İlk soru nedeni, ikincisi çözümü soruyor."
+   },
+   {
+    "type": "choice",
+    "prompt_tr": "\"Outweigh\" geçen bir soruda ne yapmalısın?",
+    "sentence": null,
+    "options": [
+     "Yalnız avantajları yazmak",
+     "Hangi tarafın ağır bastığını söylemek",
+     "İki tarafı eşit bırakmak"
+    ],
+    "answer": 1,
+    "explain_tr": "Karar vermeden soru cevaplanmış sayılmaz."
+   }
+  ]
+ },
+ "writing_task": null
+}

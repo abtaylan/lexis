@@ -1,0 +1,494 @@
+[
+ {
+  "category": "counter",
+  "text": "However, ...",
+  "meaning_tr": "Ancak ...",
+  "formality": "neutral",
+  "example": "However, this approach has serious limitations.",
+  "tip_tr": "Öncesine nokta veya noktalı virgül koy.",
+  "tracks": [
+   "exam",
+   "business",
+   "academic",
+   "daily"
+  ],
+  "blocks": [
+   "counter",
+   "body"
+  ],
+  "sort_order": 61
+ },
+ {
+  "category": "counter",
+  "text": "Nevertheless, ...",
+  "meaning_tr": "Yine de ...",
+  "formality": "formal",
+  "example": "Nevertheless, the overall trend is positive.",
+  "tip_tr": "Kabul ettiğin bir noktaya rağmen devam etmek için.",
+  "tracks": [
+   "exam",
+   "business",
+   "academic"
+  ],
+  "blocks": [
+   "counter"
+  ],
+  "sort_order": 62
+ },
+ {
+  "category": "counter",
+  "text": "On the other hand, ...",
+  "meaning_tr": "Öte yandan ...",
+  "formality": "neutral",
+  "example": "On the other hand, cars offer more freedom.",
+  "tip_tr": "\"On the one hand\" ile eşleşir.",
+  "tracks": [
+   "exam",
+   "business",
+   "academic",
+   "daily"
+  ],
+  "blocks": [
+   "counter"
+  ],
+  "sort_order": 63
+ },
+ {
+  "category": "counter",
+  "text": "Admittedly, ...",
+  "meaning_tr": "Kabul etmek gerekir ki ...",
+  "formality": "formal",
+  "example": "Admittedly, online courses require self-discipline.",
+  "tip_tr": "Karşı görüşe hak verip sonra cevapla.",
+  "tracks": [
+   "exam",
+   "academic"
+  ],
+  "blocks": [
+   "counter"
+  ],
+  "sort_order": 64
+ },
+ {
+  "category": "counter",
+  "text": "It could be argued that ...",
+  "meaning_tr": "... olduğu ileri sürülebilir.",
+  "formality": "formal",
+  "example": "It could be argued that zoos protect rare animals.",
+  "tip_tr": null,
+  "tracks": [
+   "exam",
+   "academic"
+  ],
+  "blocks": [
+   "counter"
+  ],
+  "sort_order": 65
+ },
+ {
+  "category": "counter",
+  "text": "Some people claim that ...",
+  "meaning_tr": "Bazıları ... olduğunu iddia ediyor.",
+  "formality": "neutral",
+  "example": "Some people claim that homework is useless.",
+  "tip_tr": null,
+  "tracks": [
+   "exam",
+   "daily"
+  ],
+  "blocks": [
+   "counter"
+  ],
+  "sort_order": 66
+ },
+ {
+  "category": "counter",
+  "text": "Opponents of this view point out that ...",
+  "meaning_tr": "Bu görüşe karşı çıkanlar ... olduğuna dikkat çeker.",
+  "formality": "formal",
+  "example": "Opponents of this view point out that taxes would rise.",
+  "tip_tr": null,
+  "tracks": [
+   "exam",
+   "academic"
+  ],
+  "blocks": [
+   "counter"
+  ],
+  "sort_order": 67
+ },
+ {
+  "category": "counter",
+  "text": "While it is true that ..., this does not mean that ...",
+  "meaning_tr": "... doğru olsa da bu ... anlamına gelmez.",
+  "formality": "formal",
+  "example": "While it is true that machines replace some jobs, this does not mean that work will disappear.",
+  "tip_tr": "Kabul + çürütme tek cümlede.",
+  "tracks": [
+   "exam",
+   "academic"
+  ],
+  "blocks": [
+   "counter"
+  ],
+  "sort_order": 68
+ },
+ {
+  "category": "counter",
+  "text": "Although ..., ...",
+  "meaning_tr": "...e rağmen ...",
+  "formality": "neutral",
+  "example": "Although the plan is costly, it is necessary.",
+  "tip_tr": "\"Although ... but\" birlikte kullanılmaz.",
+  "tracks": [
+   "exam",
+   "business",
+   "academic",
+   "daily"
+  ],
+  "blocks": [
+   "counter"
+  ],
+  "sort_order": 69
+ },
+ {
+  "category": "counter",
+  "text": "Despite ..., ...",
+  "meaning_tr": "...e rağmen ...",
+  "formality": "formal",
+  "example": "Despite the high price, demand remains strong.",
+  "tip_tr": "\"Despite of\" yanlıştır; ardından isim/-ing gelir.",
+  "tracks": [
+   "exam",
+   "business",
+   "academic"
+  ],
+  "blocks": [
+   "counter"
+  ],
+  "sort_order": 70
+ },
+ {
+  "category": "counter",
+  "text": "Even so, ...",
+  "meaning_tr": "Buna rağmen ...",
+  "formality": "neutral",
+  "example": "The task was hard. Even so, we finished on time.",
+  "tip_tr": null,
+  "tracks": [
+   "exam",
+   "business",
+   "daily"
+  ],
+  "blocks": [
+   "counter"
+  ],
+  "sort_order": 71
+ },
+ {
+  "category": "counter",
+  "text": "That said, ...",
+  "meaning_tr": "Bununla birlikte ...",
+  "formality": "business",
+  "example": "The draft is strong. That said, the ending needs work.",
+  "tip_tr": "Eleştiriyi yumuşatır.",
+  "tracks": [
+   "business",
+   "daily"
+  ],
+  "blocks": [
+   "counter"
+  ],
+  "sort_order": 72
+ },
+ {
+  "category": "counter",
+  "text": "This argument overlooks the fact that ...",
+  "meaning_tr": "Bu argüman ... gerçeğini gözden kaçırıyor.",
+  "formality": "formal",
+  "example": "This argument overlooks the fact that not everyone has internet access.",
+  "tip_tr": "Refutation cümlesi.",
+  "tracks": [
+   "exam",
+   "academic"
+  ],
+  "blocks": [
+   "counter"
+  ],
+  "sort_order": 73
+ },
+ {
+  "category": "counter",
+  "text": "This view is not entirely convincing because ...",
+  "meaning_tr": "Bu görüş tam olarak ikna edici değil çünkü ...",
+  "formality": "formal",
+  "example": "This view is not entirely convincing because it ignores long-term costs.",
+  "tip_tr": null,
+  "tracks": [
+   "exam",
+   "academic"
+  ],
+  "blocks": [
+   "counter"
+  ],
+  "sort_order": 74
+ },
+ {
+  "category": "counter",
+  "text": "The problem with this reasoning is that ...",
+  "meaning_tr": "Bu mantığın sorunu ...",
+  "formality": "neutral",
+  "example": "The problem with this reasoning is that it assumes people never change.",
+  "tip_tr": null,
+  "tracks": [
+   "exam",
+   "academic"
+  ],
+  "blocks": [
+   "counter"
+  ],
+  "sort_order": 75
+ },
+ {
+  "category": "counter",
+  "text": "Critics may object that ...",
+  "meaning_tr": "Eleştirenler ... diye itiraz edebilir.",
+  "formality": "formal",
+  "example": "Critics may object that the sample is too small.",
+  "tip_tr": null,
+  "tracks": [
+   "academic"
+  ],
+  "blocks": [
+   "counter"
+  ],
+  "sort_order": 76
+ },
+ {
+  "category": "counter",
+  "text": "In contrast to this view, ...",
+  "meaning_tr": "Bu görüşün aksine ...",
+  "formality": "formal",
+  "example": "In contrast to this view, recent data show a decline.",
+  "tip_tr": null,
+  "tracks": [
+   "academic"
+  ],
+  "blocks": [
+   "counter"
+  ],
+  "sort_order": 77
+ },
+ {
+  "category": "counter",
+  "text": "Whereas ..., ...",
+  "meaning_tr": "... iken ...",
+  "formality": "formal",
+  "example": "Whereas older users prefer email, younger users prefer chat.",
+  "tip_tr": null,
+  "tracks": [
+   "exam",
+   "academic"
+  ],
+  "blocks": [
+   "counter",
+   "body"
+  ],
+  "sort_order": 78
+ },
+ {
+  "category": "counter",
+  "text": "Instead, ...",
+  "meaning_tr": "Bunun yerine ...",
+  "formality": "neutral",
+  "example": "Instead, we should improve bus services.",
+  "tip_tr": null,
+  "tracks": [
+   "exam",
+   "business",
+   "daily"
+  ],
+  "blocks": [
+   "counter"
+  ],
+  "sort_order": 79
+ },
+ {
+  "category": "counter",
+  "text": "Yet ...",
+  "meaning_tr": "Oysa ...",
+  "formality": "neutral",
+  "example": "The idea sounds simple. Yet it is difficult to apply.",
+  "tip_tr": "Kısa ve etkili bir karşıtlık.",
+  "tracks": [
+   "exam",
+   "academic",
+   "daily"
+  ],
+  "blocks": [
+   "counter"
+  ],
+  "sort_order": 80
+ },
+ {
+  "category": "counter",
+  "text": "I understand your concern; however, ...",
+  "meaning_tr": "Endişenizi anlıyorum; ancak ...",
+  "formality": "business",
+  "example": "I understand your concern; however, the deadline cannot move.",
+  "tip_tr": "İş yazışmasında \"hayır\" demenin nazik yolu.",
+  "tracks": [
+   "business"
+  ],
+  "blocks": [
+   "counter"
+  ],
+  "sort_order": 81
+ },
+ {
+  "category": "counter",
+  "text": "Unfortunately, ...",
+  "meaning_tr": "Maalesef ...",
+  "formality": "neutral",
+  "example": "Unfortunately, the item is out of stock.",
+  "tip_tr": null,
+  "tracks": [
+   "business",
+   "daily"
+  ],
+  "blocks": [
+   "counter"
+  ],
+  "sort_order": 82
+ },
+ {
+  "category": "counter",
+  "text": "I appreciate the suggestion, but ...",
+  "meaning_tr": "Öneri için teşekkürler, ancak ...",
+  "formality": "business",
+  "example": "I appreciate the suggestion, but our budget is limited.",
+  "tip_tr": null,
+  "tracks": [
+   "business"
+  ],
+  "blocks": [
+   "counter"
+  ],
+  "sort_order": 83
+ },
+ {
+  "category": "counter",
+  "text": "To some extent this is true, but ...",
+  "meaning_tr": "Bir ölçüde doğru, ama ...",
+  "formality": "neutral",
+  "example": "To some extent this is true, but there are exceptions.",
+  "tip_tr": "Kısmen katıldığını gösterir.",
+  "tracks": [
+   "exam",
+   "daily"
+  ],
+  "blocks": [
+   "counter"
+  ],
+  "sort_order": 84
+ },
+ {
+  "category": "counter",
+  "text": "This may be the case; nonetheless, ...",
+  "meaning_tr": "Durum böyle olabilir; yine de ...",
+  "formality": "formal",
+  "example": "This may be the case; nonetheless, action is still needed.",
+  "tip_tr": null,
+  "tracks": [
+   "exam",
+   "academic"
+  ],
+  "blocks": [
+   "counter"
+  ],
+  "sort_order": 85
+ },
+ {
+  "category": "counter",
+  "text": "Not everyone would agree with this.",
+  "meaning_tr": "Herkes buna katılmaz.",
+  "formality": "neutral",
+  "example": "Not everyone would agree with this, and I can see why.",
+  "tip_tr": null,
+  "tracks": [
+   "daily"
+  ],
+  "blocks": [
+   "counter"
+  ],
+  "sort_order": 86
+ },
+ {
+  "category": "counter",
+  "text": "Rather than ..., ...",
+  "meaning_tr": "... yerine ...",
+  "formality": "neutral",
+  "example": "Rather than banning phones, schools could teach responsible use.",
+  "tip_tr": null,
+  "tracks": [
+   "exam",
+   "business",
+   "academic",
+   "daily"
+  ],
+  "blocks": [
+   "counter",
+   "body"
+  ],
+  "sort_order": 87
+ },
+ {
+  "category": "counter",
+  "text": "A counterargument is that ...",
+  "meaning_tr": "Bir karşı argüman şudur: ...",
+  "formality": "formal",
+  "example": "A counterargument is that the policy is difficult to enforce.",
+  "tip_tr": null,
+  "tracks": [
+   "exam",
+   "academic"
+  ],
+  "blocks": [
+   "counter"
+  ],
+  "sort_order": 88
+ },
+ {
+  "category": "counter",
+  "text": "Having said that, ...",
+  "meaning_tr": "Bunu söylemekle birlikte ...",
+  "formality": "neutral",
+  "example": "I loved the food. Having said that, the service was slow.",
+  "tip_tr": "İnceleme yazılarında çok doğal.",
+  "tracks": [
+   "business",
+   "daily"
+  ],
+  "blocks": [
+   "counter"
+  ],
+  "sort_order": 89
+ },
+ {
+  "category": "counter",
+  "text": "Contrary to popular belief, ...",
+  "meaning_tr": "Yaygın inanışın aksine ...",
+  "formality": "neutral",
+  "example": "Contrary to popular belief, cold weather does not cause colds.",
+  "tip_tr": null,
+  "tracks": [
+   "academic",
+   "daily"
+  ],
+  "blocks": [
+   "counter",
+   "intro"
+  ],
+  "sort_order": 90
+ }
+]

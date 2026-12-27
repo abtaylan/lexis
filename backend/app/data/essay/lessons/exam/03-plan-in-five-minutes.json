@@ -1,0 +1,93 @@
+{
+ "track": "exam",
+ "slug": "plan-in-five-minutes",
+ "title_tr": "Fikir üret, 5 dakikada planla",
+ "summary_tr": "Yazmadan önce görüşünü, iki ana fikrini ve örneklerini belirle.",
+ "level": "b1",
+ "exam_relevance": [
+  "ielts",
+  "toefl",
+  "cambridge"
+ ],
+ "sort_order": 3,
+ "steps": {
+  "rule": {
+   "title_tr": "5 dakikalık plan",
+   "body_md": "- **1. dk:** Soruyu işaretle, görüşünü seç.\n- **2.–3. dk:** Fikir üret: *Kim etkilenir? Para, zaman, sağlık, eğitim açısından ne olur?*\n- **4. dk:** En kolay açıklayabildiğin **iki** fikri seç, her birine bir örnek ekle.\n- **5. dk:** Paragraf sırasını yaz (Giriş, Gelişme 1, Gelişme 2, Sonuç).\n\nSınavda en \"doğru\" görüşü değil, **en iyi anlatabildiğin** görüşü seç."
+  },
+  "example": {
+   "intro_tr": "Örnek plan: \"Toplu taşıma ücretsiz olmalı mı?\"",
+   "segments": [
+    {
+     "category": "opening",
+     "label_tr": "Görüş",
+     "text": "Yes, at least for students and pensioners."
+    },
+    {
+     "category": "transition",
+     "label_tr": "Fikir 1 + örnek",
+     "text": "Less traffic: fewer parents would drive teenagers to school."
+    },
+    {
+     "category": "counter",
+     "label_tr": "Fikir 2 (itiraz + cevap)",
+     "text": "Cost is high, but cleaner air reduces health spending."
+    },
+    {
+     "category": "conclusion",
+     "label_tr": "Sonuç",
+     "text": "Start with limited groups."
+    }
+   ]
+  },
+  "mistake": {
+   "wrong": "Six ideas listed in six short sentences.",
+   "correct": "Two ideas, each explained and supported with an example.",
+   "note_tr": "Çok fikir saymak puan getirmez; fikri geliştirmek getirir."
+  },
+  "exercises": [
+   {
+    "type": "order",
+    "prompt_tr": "Plan adımlarını sırala.",
+    "items": [
+     "Örnek ekle",
+     "Soruyu işaretle",
+     "Fikir üret",
+     "Görüş seç"
+    ],
+    "answer": [
+     1,
+     3,
+     2,
+     0
+    ],
+    "explain_tr": "Önce soru, sonra görüş, fikir ve örnek."
+   },
+   {
+    "type": "choice",
+    "prompt_tr": "250 kelimelik essay için kaç ana fikir idealdir?",
+    "sentence": null,
+    "options": [
+     "2",
+     "5",
+     "7"
+    ],
+    "answer": 0,
+    "explain_tr": "İki fikir rahatça geliştirilebilir."
+   },
+   {
+    "type": "choice",
+    "prompt_tr": "Hangi görüşü seçmelisin?",
+    "sentence": null,
+    "options": [
+     "En havalı olanı",
+     "İyi anlatabildiğini",
+     "Herkesin seçtiğini"
+    ],
+    "answer": 1,
+    "explain_tr": "Puan görüşten değil anlatımdan gelir."
+   }
+  ]
+ },
+ "writing_task": null
+}

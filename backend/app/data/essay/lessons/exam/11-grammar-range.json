@@ -1,0 +1,70 @@
+{
+ "track": "exam",
+ "slug": "grammar-range",
+ "title_tr": "Gramer çeşitliliği ve doğruluk",
+ "summary_tr": "Grammatical Range: karma cümleler kur, temel hataları avla.",
+ "level": "b2",
+ "exam_relevance": [
+  "ielts",
+  "toefl",
+  "cambridge"
+ ],
+ "sort_order": 11,
+ "steps": {
+  "rule": {
+   "title_tr": "Çeşitlilik + kontrol",
+   "body_md": "Karışım kullan: basit cümle, **relative clause** (*people who...*), **koşul** (*If cities invested...*), **edilgen** (*can be reduced*).\n\nSon 3 dakikada şunları kontrol et:\n- Özne–fiil uyumu (*the number of cars **is***)\n- Artikeller (*a, an, the*)\n- Tekil/çoğul ve sayılamayanlar (*information, advice*)\n- Zaman tutarlılığı"
+  },
+  "example": {
+   "intro_tr": "Basitten zengine:",
+   "segments": [
+    {
+     "category": "transition",
+     "label_tr": "Basit",
+     "text": "Cities build cycle lanes. More people cycle."
+    },
+    {
+     "category": "recommend",
+     "label_tr": "Zengin",
+     "text": "If cities built safer cycle lanes, more people would be likely to cycle."
+    }
+   ]
+  },
+  "mistake": {
+   "wrong": "The number of students are increasing.",
+   "correct": "The number of students is increasing.",
+   "note_tr": "Özne \"the number\"dır ve tekildir; \"students\" özne değildir."
+  },
+  "exercises": [
+   {
+    "type": "choice",
+    "prompt_tr": "Doğru olan hangisi?",
+    "sentence": null,
+    "options": [
+     "She gave me many advices.",
+     "She gave me a lot of advice."
+    ],
+    "answer": 1,
+    "explain_tr": "\"Advice\" sayılamaz."
+   },
+   {
+    "type": "fill",
+    "prompt_tr": "Boşluğu doldur.",
+    "sentence": "People ___ live in cities often walk less.",
+    "answers": [
+     "who",
+     "that"
+    ],
+    "explain_tr": "İnsanları niteleyen relative clause \"who/that\" ister."
+   },
+   {
+    "type": "rewrite",
+    "prompt_tr": "İki cümleyi birleştir.",
+    "sentence": "Trees cool the streets. They also clean the air.",
+    "sample_answer": "Trees, which cool the streets, also clean the air.",
+    "explain_tr": "Relative clause tekrarı azaltır."
+   }
+  ]
+ },
+ "writing_task": null
+}
