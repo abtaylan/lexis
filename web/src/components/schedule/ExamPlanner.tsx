@@ -23,10 +23,10 @@ export interface PlanTemplate {
 
 const STR = {
   tr: {
-    title: 'Sınav Takvimi (ÖSYM)',
-    sub: 'Yaklaşan sınavlar için kalan süre. Girmek istediğin sınav(lar)ı seç, şablonuna göre program otomatik oluşsun.',
+    title: 'Sınav Takvimi',
+    sub: 'Tüm sınavlar (ÖSYM, JLPT, HSK, TOPIK, DELE, CELI, CILS) için kalan süre. Girmek istediğin sınav(lar)ı seç, şablonuna göre program otomatik oluşsun.',
     verify: 'ÖSYM takvimini aç',
-    approx: 'saat yaklaşık, ÖSYM kılavuzunda kesinleşir',
+    approx: 'saat yaklaşık, sınav kılavuzunda kesinleşir',
     all: 'Tümü',
     next: 'Sıradaki sınav',
     d: 'gün', h: 'saat', m: 'dk', s: 'sn',
@@ -71,10 +71,10 @@ const STR = {
     pickTpl: 'Önce bir şablon seç.',
   },
   en: {
-    title: 'Exam Calendar (ÖSYM)',
-    sub: 'Time left for upcoming exams. Pick the exam(s) you will take and a study plan is built from your template.',
+    title: 'Exam Calendar',
+    sub: 'Time left for all exams (ÖSYM, JLPT, HSK, TOPIK, DELE, CELI, CILS). Pick the exam(s) you will take and a study plan is built from your template.',
     verify: 'Open the ÖSYM calendar',
-    approx: 'time is approximate, confirmed in the ÖSYM guide',
+    approx: 'time is approximate, confirmed in the exam guide',
     all: 'All',
     next: 'Next exam',
     d: 'days', h: 'hrs', m: 'min', s: 'sec',
@@ -403,7 +403,12 @@ export function ExamPlanner({ templates }: { templates: PlanTemplate[] }) {
   const codes = useMemo(() => Array.from(new Set(exams.map((e) => e.code))), [exams]);
   const filtered = useMemo(() => exams.filter((e) => filter === 'all' || e.code === filter), [exams, filter]);
   const shown = showAll ? filtered : filtered.slice(0, 6);
-  const next = exams[0];
+  const pickedLast = selected.length ? exams.find((e) => e.id === selected[selected.length - 1]) : undefined;
+  const next = pickedLast
+    ?? (filter !== 'all' ? exams.find((e) => e.code === filter) : undefined)
+    ?? exams.find((e) => e.code === 'yds')
+    ?? exams.find((e) => e.code === 'e-yds')
+    ?? exams[0];
   const selectedExams = exams.filter((e) => selected.includes(e.id));
 
   const toggle = (id: string) => setSelected((s) => (s.includes(id) ? s.filter((x) => x !== id) : [...s, id]));

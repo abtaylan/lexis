@@ -26,10 +26,10 @@ export interface PlanTemplate {
 
 const STR = {
   tr: {
-    title: 'Sınav Takvimi (ÖSYM)',
+    title: 'Sınav Takvimi',
     sub: 'Girmek istediğin sınav(lar)ı seç, şablonuna göre program otomatik oluşsun.',
     verify: 'ÖSYM takvimini aç ↗',
-    approx: 'Saat yaklaşıktır, ÖSYM kılavuzunda kesinleşir.',
+    approx: 'Saat yaklaşıktır, sınav kılavuzunda kesinleşir.',
     all: 'Tümü',
     next: 'Sıradaki sınav',
     d: 'gün', h: 'sa', m: 'dk', s: 'sn',
@@ -78,10 +78,10 @@ const STR = {
     fail: 'Plan oluşturulamadı.',
   },
   en: {
-    title: 'Exam Calendar (ÖSYM)',
+    title: 'Exam Calendar',
     sub: 'Pick the exam(s) you will take and a study plan is built from your template.',
     verify: 'Open the ÖSYM calendar ↗',
-    approx: 'Time is approximate, confirmed in the ÖSYM guide.',
+    approx: 'Time is approximate, confirmed in the exam guide.',
     all: 'All',
     next: 'Next exam',
     d: 'd', h: 'h', m: 'm', s: 's',
@@ -424,7 +424,12 @@ export function ExamPlanner({ templates }: { templates: PlanTemplate[] }) {
   const codes = useMemo(() => Array.from(new Set(exams.map((e) => e.code))), [exams]);
   const filtered = exams.filter((e) => filter === 'all' || e.code === filter);
   const shown = showAll ? filtered : filtered.slice(0, 6);
-  const next = exams[0];
+  const pickedLast = selected.length ? exams.find((e) => e.id === selected[selected.length - 1]) : undefined;
+  const next = pickedLast
+    ?? (filter !== 'all' ? exams.find((e) => e.code === filter) : undefined)
+    ?? exams.find((e) => e.code === 'yds')
+    ?? exams.find((e) => e.code === 'e-yds')
+    ?? exams[0];
   const nextParts = next ? parts(new Date(next.exam_at).getTime() - now) : null;
   const selectedExams = exams.filter((e) => selected.includes(e.id));
   const toggle = (id: string) => setSelected((s) => (s.includes(id) ? s.filter((x) => x !== id) : [...s, id]));
