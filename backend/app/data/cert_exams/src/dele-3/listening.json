@@ -1,0 +1,399 @@
+{
+ "groups": [
+  {
+   "key": "l1",
+   "title": "Tarea 1: Conversaciones breves",
+   "passage": "Conversación 1. Hombre: ¿Has visto cómo ha subido el precio de la fruta? Mujer: Sí, el kilo de naranjas está a tres euros. Hombre: Antes pagaba la mitad. Mujer: Dicen que es por la sequía. Yo ahora compro en el mercado del barrio, que es más barato.\nConversación 2. Mujer: Buenos días, quería cambiar este jersey. Es de la talla equivocada. Empleado: ¿Tiene el tique de compra? Mujer: Sí, aquí está. Empleado: Perfecto. Tiene treinta días para cambiarlo, así que no hay problema, pero solo puedo dárselo en otra talla, no devolverle el dinero.\nConversación 3. Hombre: Mañana tengo examen de conducir. Mujer: ¿Estás nervioso? Hombre: Mucho. Es la tercera vez que me presento. Mujer: Seguro que hoy lo consigues; ya conoces la ruta.\nConversación 4. Mujer: He pensado en apuntarme a clases de natación. Hombre: Yo voy los martes y jueves por la tarde. Hay un grupo para adultos principiantes. Mujer: ¿Cuánto cuesta? Hombre: Treinta euros al mes, pero si te apuntas con un amigo, tienes un descuento.\nConversación 5. Hombre: Me han dicho que han cancelado el concierto del sábado por la lluvia. Mujer: ¿Y qué pasa con las entradas? Hombre: Las devuelven o las puedes usar para la nueva fecha, que será el quince de julio.\nConversación 6. Mujer: ¿Podrías cuidar de mi gato este fin de semana? Hombre: Claro. ¿Qué tengo que hacer? Mujer: Darle de comer dos veces al día y cambiarle el agua. Te dejo las llaves y una nota con el teléfono del veterinario.",
+   "qs": [
+    {
+     "q": "Conversación 1: ¿Por qué ha subido el precio de la fruta?",
+     "o": [
+      "Por una huelga",
+      "Por la sequía",
+      "Por los impuestos",
+      "Por el transporte"
+     ],
+     "c": "b",
+     "e": "Dicen que la subida se debe a la sequía.",
+     "t": "detail"
+    },
+    {
+     "q": "Conversación 2: ¿Qué puede hacer la mujer con el jersey?",
+     "o": [
+      "Devolverlo y recibir el dinero",
+      "Cambiarlo por otro jersey igual",
+      "Cambiarlo por otra talla",
+      "Nada, es tarde"
+     ],
+     "c": "c",
+     "e": "Solo puede cambiarlo por otra talla, no recibir el dinero.",
+     "t": "detail"
+    },
+    {
+     "q": "Conversación 3: ¿Cuántas veces se presenta el hombre al examen de conducir?",
+     "o": [
+      "Es la tercera vez",
+      "Es la primera vez",
+      "Es la segunda vez",
+      "Es la quinta vez"
+     ],
+     "c": "a",
+     "e": "Es la tercera vez que se presenta.",
+     "t": "detail"
+    },
+    {
+     "q": "Conversación 4: ¿Qué descuento hay en las clases de natación?",
+     "o": [
+      "Por ser estudiante",
+      "Por apuntarse con un amigo",
+      "Por pagar el año",
+      "No hay descuento"
+     ],
+     "c": "b",
+     "e": "Hay descuento si te apuntas con un amigo.",
+     "t": "detail"
+    },
+    {
+     "q": "Conversación 5: ¿Qué pasa con las entradas del concierto?",
+     "o": [
+      "Se pierden",
+      "Solo se devuelven",
+      "Se devuelven o se usan en la nueva fecha",
+      "Se cambian por discos"
+     ],
+     "c": "c",
+     "e": "Pueden devolverse o usarse el quince de julio.",
+     "t": "detail"
+    },
+    {
+     "q": "Conversación 6: ¿Qué tendrá que hacer el hombre?",
+     "o": [
+      "Darle de comer al gato dos veces al día y cambiarle el agua",
+      "Llevarlo al veterinario",
+      "Sacarlo a pasear",
+      "Bañarlo"
+     ],
+     "c": "a",
+     "e": "Debe alimentar al gato y cambiarle el agua.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "Tarea 2: Entrevista – Un chef y la cocina de aprovechamiento",
+   "passage": "Presentadora: Hoy conversamos con Julián Herrera, chef y autor de un libro sobre cocina de aprovechamiento. Julián, ¿en qué consiste?\nJulián: Es cocinar sin desperdiciar. En España tiramos cada año unos mil trescientos millones de kilos de comida, buena parte en los hogares. Se trata de usar las sobras, las pieles o los tallos para crear platos nuevos.\nPresentadora: ¿Un ejemplo?\nJulián: Con las cáscaras de la naranja puedes hacer mermelada, y con el pan duro, sopas como las de ajo o torrijas. Muchos platos tradicionales nacieron así.\nPresentadora: ¿Qué errores cometemos al comprar?\nJulián: Comprar sin lista y dejarnos llevar por las ofertas. Y confundir la fecha de consumo preferente con la de caducidad: muchos alimentos son seguros después de la primera.\nPresentadora: ¿Qué consejo daría para empezar?\nJulián: Planificar el menú semanal, mirar la nevera antes de comprar y congelar lo que no se vaya a consumir pronto.\nPresentadora: ¿Y la reacción de los comensales?\nJulián: Al principio hay reticencias, pero cuando prueban un plato bien hecho, cambian de opinión. Es cuestión de creatividad.",
+   "qs": [
+    {
+     "q": "¿En qué consiste la cocina de aprovechamiento?",
+     "o": [
+      "En cocinar sin desperdiciar comida",
+      "En cocinar muy rápido",
+      "En usar solo productos caros",
+      "En cocinar sin fuego"
+     ],
+     "c": "a",
+     "e": "Consiste en usar sobras, pieles y tallos.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Cuánta comida se tira en España al año aproximadamente?",
+     "o": [
+      "Mil millones de euros",
+      "Mil trescientos millones de kilos",
+      "Trece mil kilos",
+      "Un millón de kilos"
+     ],
+     "c": "b",
+     "e": "Se tiran unos mil trescientos millones de kilos.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "¿Qué ejemplo da con las cáscaras de naranja?",
+     "o": [
+      "Un zumo",
+      "Una sopa",
+      "Mermelada",
+      "Un pastel"
+     ],
+     "c": "c",
+     "e": "Con cáscaras de naranja se hace mermelada.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Qué error comete mucha gente al comprar?",
+     "o": [
+      "Comprar sin lista y dejarse llevar por las ofertas",
+      "Comprar demasiado poco",
+      "Comprar solo en mercados",
+      "Pagar con efectivo"
+     ],
+     "c": "a",
+     "e": "Menciona comprar sin lista y dejarse llevar por las ofertas.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Qué dice sobre la fecha de consumo preferente?",
+     "o": [
+      "Que es igual a la de caducidad",
+      "Que muchos alimentos son seguros después de esa fecha",
+      "Que no debe leerse",
+      "Que solo vale para lácteos"
+     ],
+     "c": "b",
+     "e": "Muchos alimentos son seguros después de esa fecha.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Qué consejo da para empezar?",
+     "o": [
+      "Comprar más",
+      "Cocinar menos",
+      "Planificar el menú, mirar la nevera y congelar lo que no se consuma pronto",
+      "Tirar lo caducado"
+     ],
+     "c": "c",
+     "e": "Recomienda planificar, revisar la nevera y congelar.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l3",
+   "title": "Tarea 3: Conversación – Elegir un portátil",
+   "passage": "Carla: Necesito un portátil nuevo para la universidad. El mío tarda un minuto en arrancar.\nDavid: ¿Qué presupuesto tienes?\nCarla: Unos setecientos euros. Pero no sé qué es más importante: la memoria, el procesador o la pantalla.\nDavid: Para estudiar, lo esencial es una buena memoria, de ocho gigas como mínimo, y un disco SSD, que hace que arranque en segundos. El procesador tampoco necesita ser de lo más potente.\nCarla: ¿Y la batería? Paso muchas horas en la biblioteca.\nDavid: Eso es clave. Busca una que dure al menos diez horas. Y que no pese más de un kilo y medio, porque lo llevarás en la mochila.\nCarla: Vi uno de seiscientos cincuenta euros con todo eso. Pero es de una marca poco conocida.\nDavid: Mira las opiniones y la garantía. Dos años es lo mínimo. Y compra en una tienda que te permita devolverlo si no te convence.\nCarla: Vale, lo miraré esta tarde. Gracias por el consejo.",
+   "qs": [
+    {
+     "q": "¿Por qué quiere Carla un portátil nuevo?",
+     "o": [
+      "Se le ha roto",
+      "El actual tarda un minuto en arrancar",
+      "Es muy pesado",
+      "No le gusta"
+     ],
+     "c": "b",
+     "e": "Su portátil tarda un minuto en arrancar.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Cuál es el presupuesto de Carla?",
+     "o": [
+      "Unos setecientos euros",
+      "Quinientos euros",
+      "Mil euros",
+      "Trescientos euros"
+     ],
+     "c": "a",
+     "e": "Tiene unos setecientos euros.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "¿Qué es lo esencial para estudiar según David?",
+     "o": [
+      "Una pantalla grande",
+      "Un procesador muy potente",
+      "Buena memoria y disco SSD",
+      "Una tarjeta gráfica"
+     ],
+     "c": "c",
+     "e": "Aconseja memoria de ocho gigas y SSD.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Cuánto debe durar la batería como mínimo?",
+     "o": [
+      "Diez horas",
+      "Dos horas",
+      "Veinte horas",
+      "Cinco horas"
+     ],
+     "c": "a",
+     "e": "David recomienda que dure al menos diez horas.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Cuánto debe pesar como máximo?",
+     "o": [
+      "Un kilo",
+      "Un kilo y medio",
+      "Dos kilos",
+      "Tres kilos"
+     ],
+     "c": "b",
+     "e": "No debe pesar más de un kilo y medio.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "¿Qué recomienda David sobre la tienda?",
+     "o": [
+      "Comprar online sin mirar",
+      "Comprar en cualquier sitio",
+      "Elegir una que permita devolverlo si no convence",
+      "Comprar usado"
+     ],
+     "c": "c",
+     "e": "Pide poder devolverlo si no convence.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l4",
+   "title": "Tarea 4: Noticia – Nuevo plan de transporte",
+   "passage": "Locutor: La Comunidad de Madrid ha anunciado un nuevo plan de transporte público que incluye la ampliación de dos líneas de metro y la creación de cinco nuevas rutas de autobús en la periferia. El proyecto, que contará con un presupuesto de seiscientos millones de euros, pretende reducir en un diez por ciento el tráfico de vehículos privados en la capital en los próximos cuatro años.\nLos usuarios han recibido la noticia con cautela. Algunas asociaciones vecinales señalan que se trata de promesas ya anunciadas en el pasado que nunca se cumplieron. Los representantes del Gobierno regional aseguran que esta vez habrá un calendario público con plazos de ejecución. El plan incluye también una rebaja del precio del abono para menores de veintiséis años y mayores de sesenta y cinco. Las obras de la primera fase comenzarán en enero.",
+   "qs": [
+    {
+     "q": "¿Qué incluye el nuevo plan de transporte?",
+     "o": [
+      "Ampliar dos líneas de metro y crear cinco rutas de autobús",
+      "Cerrar líneas de metro",
+      "Eliminar autobuses",
+      "Construir un aeropuerto"
+     ],
+     "c": "a",
+     "e": "Incluye dos ampliaciones de metro y cinco rutas de autobús.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Cuál es el presupuesto del proyecto?",
+     "o": [
+      "Sesenta millones de euros",
+      "Seiscientos millones de euros",
+      "Seis mil millones de euros",
+      "Seis millones de euros"
+     ],
+     "c": "b",
+     "e": "El presupuesto es de seiscientos millones.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "¿Cuánto pretende reducir el tráfico privado?",
+     "o": [
+      "Un uno por ciento",
+      "Un cincuenta por ciento",
+      "Un diez por ciento",
+      "Un treinta por ciento"
+     ],
+     "c": "c",
+     "e": "Pretende reducirlo en un diez por ciento.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "¿Cómo ha recibido la noticia la gente?",
+     "o": [
+      "Con cautela",
+      "Con entusiasmo total",
+      "Con indiferencia",
+      "Con protestas violentas"
+     ],
+     "c": "a",
+     "e": "Los usuarios la han recibido con cautela.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Qué asegura el Gobierno regional?",
+     "o": [
+      "Que no habrá obras",
+      "Que habrá un calendario público con plazos",
+      "Que subirán los precios",
+      "Que se cancelará el plan"
+     ],
+     "c": "b",
+     "e": "El Gobierno promete un calendario público de ejecución.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Qué grupos se beneficiarán de una rebaja en el abono?",
+     "o": [
+      "Los turistas",
+      "Los trabajadores",
+      "Menores de veintiséis años y mayores de sesenta y cinco",
+      "Los estudiantes extranjeros"
+     ],
+     "c": "c",
+     "e": "La rebaja es para menores de 26 y mayores de 65.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l5",
+   "title": "Tarea 5: Monólogo – La importancia del desayuno",
+   "passage": "Buenos días. Voy a hablarles hoy sobre el desayuno, que se ha dicho muchas veces que es la comida más importante del día. Conviene matizar esa afirmación. Los estudios señalan que desayunar bien, sobre todo en niños y adolescentes, se asocia a un mejor rendimiento escolar y a una menor probabilidad de obesidad. Sin embargo, en adultos las pruebas son menos claras, y para algunas personas el ayuno intermitente puede ser adecuado.\nLo que sí está demostrado es que importa más la calidad que la cantidad. Un desayuno saludable debería incluir cereales integrales, fruta y algún alimento con proteínas, como huevo o yogur. Por el contrario, la bollería industrial y los zumos envasados aportan mucho azúcar y poca saciedad, lo que provoca hambre de nuevo a media mañana.\nEn España, un tercio de los niños no desayuna adecuadamente. Una razón frecuente es la falta de tiempo por las mañanas. Algunas familias han encontrado solución preparando parte del desayuno la noche anterior, por ejemplo, avena con leche en la nevera. En resumen: más que seguir una norma rígida, se trata de escuchar al cuerpo y elegir alimentos de calidad.",
+   "qs": [
+    {
+     "q": "¿Qué afirma el hablante sobre la idea de que el desayuno es la comida más importante?",
+     "o": [
+      "Que es totalmente cierta",
+      "Que conviene matizarla",
+      "Que es falsa",
+      "Que nadie la conoce"
+     ],
+     "c": "b",
+     "e": "Dice que conviene matizar esa afirmación.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Con qué se asocia desayunar bien en niños y adolescentes?",
+     "o": [
+      "Con mejor rendimiento escolar y menor probabilidad de obesidad",
+      "Con más sueño",
+      "Con peor humor",
+      "Con más gasto"
+     ],
+     "c": "a",
+     "e": "Se asocia a mejor rendimiento y menos obesidad.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Qué dice sobre los adultos?",
+     "o": [
+      "Que deben desayunar siempre",
+      "Que no deben desayunar",
+      "Que las pruebas son menos claras y el ayuno puede ser adecuado para algunos",
+      "Que desayunan mal"
+     ],
+     "c": "c",
+     "e": "Las pruebas en adultos son menos claras.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Qué importa más según el hablante?",
+     "o": [
+      "La cantidad",
+      "La calidad",
+      "El precio",
+      "La hora"
+     ],
+     "c": "b",
+     "e": "Importa más la calidad que la cantidad.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Qué aportan la bollería industrial y los zumos envasados?",
+     "o": [
+      "Mucho azúcar y poca saciedad",
+      "Muchas vitaminas",
+      "Mucha fibra",
+      "Mucha proteína"
+     ],
+     "c": "a",
+     "e": "Aportan mucho azúcar y poca saciedad.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Qué proporción de niños españoles no desayuna adecuadamente?",
+     "o": [
+      "Una décima parte",
+      "La mitad",
+      "Un tercio",
+      "Casi todos"
+     ],
+     "c": "c",
+     "e": "Un tercio de los niños no desayuna bien.",
+     "t": "numbers_dates"
+    }
+   ]
+  }
+ ]
+}

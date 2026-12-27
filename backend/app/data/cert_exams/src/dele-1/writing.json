@@ -1,0 +1,32 @@
+{
+ "tasks": [
+  {
+   "prompt": "Tarea 1. Usted ha visto en el tablón de su universidad un anuncio de un intercambio con una universidad española y quiere participar. Escriba un correo electrónico formal a la coordinadora del programa, la señora Martínez. En el correo: presente brevemente su perfil académico; explique por qué le interesa el intercambio; pregunte por los requisitos de idioma, las fechas y las posibles ayudas económicas. Número de palabras: entre 150 y 180.",
+   "data": null,
+   "min_words": 150,
+   "minutes": 40,
+   "rubric": [
+    "Utiliza el registro formal adecuado (saludo, despedida, tratamiento de usted)",
+    "Cumple los tres puntos exigidos: perfil, motivos y preguntas",
+    "Estructura el texto con conectores y párrafos claros",
+    "Usa vocabulario y gramática variados propios del nivel B2",
+    "Respeta la extensión pedida"
+   ],
+   "model": "Asunto: Consulta sobre el programa de intercambio\n\nEstimada señora Martínez:\n\nMe llamo Ali Demir y estudio el tercer curso de Ingeniería Industrial en la Universidad de Estambul. He visto en el tablón de mi facultad el anuncio del programa de intercambio con su universidad y me gustaría participar.\n\nMe interesa especialmente esta experiencia porque quiero mejorar mi español y conocer un sistema educativo diferente. Además, creo que estudiar un semestre en España me ayudará a desarrollar mi autonomía y a ampliar mis oportunidades profesionales. Mi expediente académico es bueno y he participado en varios proyectos de grupo, lo que me ha enseñado a trabajar en equipo.\n\nLe agradecería que me informara sobre los requisitos de idioma, ya que dispongo de un certificado de nivel B1 y estoy preparando el B2. También quisiera saber cuáles son las fechas del programa y si existe alguna beca o ayuda económica para estudiantes internacionales.\n\nQuedo a su disposición para enviarle la documentación que necesite. Le agradezco de antemano su atención y espero su respuesta.\n\nAtentamente,\nAli Demir"
+  },
+  {
+   "prompt": "Tarea 2. Elija UNA de las dos opciones. Opción A: Un periódico digital ha publicado un artículo sobre las ventajas y los inconvenientes de las redes sociales para los jóvenes. Escriba una carta al director dando su opinión. Opción B: Usted ha vivido una experiencia positiva viajando solo. Escriba un artículo para el blog de una agencia de viajes contando lo que ha aprendido. Número de palabras: entre 150 y 180.",
+   "data": null,
+   "min_words": 150,
+   "minutes": 40,
+   "rubric": [
+    "Desarrolla con claridad la opción elegida y expresa una opinión argumentada",
+    "Ofrece al menos dos argumentos o ejemplos concretos",
+    "Organiza el texto con introducción, desarrollo y conclusión",
+    "Emplea conectores y estructuras variadas (subjuntivo, oraciones concesivas)",
+    "Mantiene un registro adecuado y respeta la extensión"
+   ],
+   "model": "Estimado director:\n\nLe escribo a propósito del artículo sobre las redes sociales y los jóvenes publicado la semana pasada. Aunque comparto algunas de las preocupaciones que menciona, creo que el texto presenta una imagen demasiado negativa.\n\nEs cierto que muchos adolescentes pasan demasiadas horas conectados y que existen riesgos como el acoso o la comparación constante con los demás. Sin embargo, las redes también ofrecen ventajas importantes: permiten mantener el contacto con amigos que viven lejos, acceder a información y descubrir intereses nuevos. Yo mismo aprendí a programar gracias a un canal de vídeos.\n\nEn mi opinión, el problema no es la tecnología, sino el uso que se hace de ella. Por eso, considero fundamental que las familias y los colegios eduquen a los jóvenes para que utilicen las redes de manera crítica y responsable, y que establezcan límites de tiempo razonables.\n\nEn conclusión, prohibir no es la solución; lo más eficaz es acompañar y enseñar a los jóvenes a sacar partido de estas herramientas de forma equilibrada.\n\nAtentamente,\nUn lector preocupado"
+  }
+ ]
+}

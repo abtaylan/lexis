@@ -1,0 +1,399 @@
+{
+ "groups": [
+  {
+   "key": "l1",
+   "title": "Tarea 1: Conversaciones breves",
+   "passage": "Conversación 1. Mujer: ¿Has pensado ya qué vas a regalarle a Lucía por su cumpleaños? Hombre: Estaba pensando en un libro, pero me ha dicho que ahora lee en el móvil. Mujer: Entonces mejor una tarjeta regalo para una librería digital. Hombre: Buena idea, así podrá elegir lo que quiera.\nConversación 2. Hombre: Perdone, ¿sabe a qué hora sale el próximo tren a Sevilla? Empleada: El siguiente sale a las cuatro y veinte, pero va con retraso de unos quince minutos por una avería. Hombre: Vaya, entonces tendré que avisar a mi hermano para que no me espere en la estación a la hora prevista. Empleada: Sí, le recomiendo escuchar los avisos por megafonía.\nConversación 3. Mujer: Esta semana he empezado a ir al gimnasio por las mañanas. Hombre: ¿Y cómo te va? Mujer: Estoy agotada, pero me siento con más energía durante el día. Me han dicho que lo normal es que el cansancio desaparezca en dos semanas.\nConversación 4. Hombre: El piso está muy bien, pero el alquiler es algo alto. Mujer: Podemos intentar negociar con el propietario. Quizá acepte bajarlo si firmamos por dos años. Hombre: Sí, pero me preocupa tener que pagar la fianza de golpe. Mujer: Preguntaremos si podemos pagarla en dos veces.\nConversación 5. Mujer: Mañana tenemos reunión con el cliente a las diez. Hombre: Yo no podré llegar antes de las once, tengo cita en el médico. Mujer: Entonces pediré que la retrasen hasta las doce, que además es mejor para el cliente. Hombre: Gracias, te lo agradezco mucho.\nConversación 6. Hombre: ¿Has visto el aviso en el portal? Van a cortar el agua el jueves por obras. Mujer: ¿Durante todo el día? Hombre: No, solo de nueve a doce de la mañana. Mujer: Entonces me ducharé temprano y llenaré unas botellas.",
+   "qs": [
+    {
+     "q": "Conversación 1: ¿Qué va a regalar el hombre a Lucía?",
+     "o": [
+      "Un libro de papel",
+      "Una tarjeta regalo de una librería digital",
+      "Un teléfono móvil",
+      "Una entrada de cine"
+     ],
+     "c": "b",
+     "e": "Deciden regalar una tarjeta para una librería digital.",
+     "t": "detail"
+    },
+    {
+     "q": "Conversación 2: ¿Qué problema tiene el tren?",
+     "o": [
+      "Va lleno",
+      "Ha sido cancelado",
+      "Sale con retraso por una avería",
+      "Cambia de andén"
+     ],
+     "c": "c",
+     "e": "El tren sale con unos quince minutos de retraso por una avería.",
+     "t": "detail"
+    },
+    {
+     "q": "Conversación 3: ¿Cómo se siente la mujer tras empezar el gimnasio?",
+     "o": [
+      "Cansada, pero con más energía durante el día",
+      "Muy mal",
+      "Aburrida",
+      "Enferma"
+     ],
+     "c": "a",
+     "e": "Está agotada pero con más energía durante el día.",
+     "t": "detail"
+    },
+    {
+     "q": "Conversación 4: ¿Qué quieren negociar con el propietario?",
+     "o": [
+      "Los muebles",
+      "Una rebaja del alquiler y pagar la fianza en dos veces",
+      "El barrio",
+      "La fecha de entrada"
+     ],
+     "c": "b",
+     "e": "Quieren bajar el alquiler y fraccionar la fianza.",
+     "t": "detail"
+    },
+    {
+     "q": "Conversación 5: ¿A qué hora se propone retrasar la reunión?",
+     "o": [
+      "A las diez",
+      "A las once",
+      "A las doce",
+      "A las dos"
+     ],
+     "c": "c",
+     "e": "La mujer pedirá retrasarla hasta las doce.",
+     "t": "detail"
+    },
+    {
+     "q": "Conversación 6: ¿Qué va a ocurrir el jueves?",
+     "o": [
+      "Se cortará el agua de nueve a doce por obras",
+      "Se cortará la luz",
+      "Habrá una reunión de vecinos",
+      "Se limpiará el portal"
+     ],
+     "c": "a",
+     "e": "Cortarán el agua por obras de nueve a doce.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "Tarea 2: Entrevista – La vuelta a la agricultura ecológica",
+   "passage": "Presentador: Hoy hablamos con Elena Ruiz, ingeniera agrónoma, sobre el auge de la agricultura ecológica. Elena, ¿por qué crece tanto?\nElena: Hay una demanda creciente de alimentos sin pesticidas. Los consumidores están más informados y quieren saber de dónde viene lo que comen. En España, la superficie dedicada a cultivo ecológico se ha duplicado en diez años.\nPresentador: ¿Es realmente más saludable?\nElena: La evidencia científica es matizada. Estos alimentos tienen menos residuos de pesticidas, pero no está claro que aporten más nutrientes. Su principal ventaja es medioambiental: protegen el suelo y la biodiversidad.\nPresentador: Entonces, ¿por qué son más caros?\nElena: Porque los rendimientos por hectárea son menores y se necesita más mano de obra. Además, los controles y certificados tienen un coste que el agricultor debe asumir.\nPresentador: ¿Qué consejo daría a quien quiera empezar?\nElena: Que no lo haga solo. Conviene unirse a una cooperativa, que ofrece formación y ayuda a vender la producción. Y que tenga paciencia: la transición de un cultivo convencional a uno ecológico dura unos tres años.\nPresentador: ¿Y el futuro?\nElena: Creo que seguirá creciendo, sobre todo si las ayudas públicas se mantienen y si los supermercados ofrecen precios más razonables.",
+   "qs": [
+    {
+     "q": "¿Por qué crece la agricultura ecológica según Elena?",
+     "o": [
+      "Porque es más barata",
+      "Por una demanda creciente de alimentos sin pesticidas",
+      "Por una nueva ley",
+      "Por el clima"
+     ],
+     "c": "b",
+     "e": "Hay una demanda creciente de alimentos sin pesticidas.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Qué ha pasado con la superficie de cultivo ecológico en diez años?",
+     "o": [
+      "Se ha duplicado",
+      "Se ha reducido a la mitad",
+      "Se ha triplicado",
+      "No ha cambiado"
+     ],
+     "c": "a",
+     "e": "La superficie se ha duplicado en diez años.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "¿Cuál es la principal ventaja de estos alimentos según Elena?",
+     "o": [
+      "Aportan más vitaminas",
+      "Duran más",
+      "Son más respetuosos con el medioambiente",
+      "Son más baratos"
+     ],
+     "c": "c",
+     "e": "Su principal ventaja es medioambiental.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Por qué son más caros?",
+     "o": [
+      "Por la publicidad",
+      "Por menores rendimientos, más mano de obra y costes de certificación",
+      "Por los impuestos",
+      "Por el transporte"
+     ],
+     "c": "b",
+     "e": "Los rendimientos son menores y hay costes de certificados.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Qué consejo da a quien quiera empezar?",
+     "o": [
+      "Unirse a una cooperativa",
+      "Trabajar solo",
+      "Pedir un préstamo grande",
+      "Cambiar de ciudad"
+     ],
+     "c": "a",
+     "e": "Aconseja unirse a una cooperativa.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Cuánto dura la transición de cultivo convencional a ecológico?",
+     "o": [
+      "Unos tres meses",
+      "Un año",
+      "Unos tres años",
+      "Diez años"
+     ],
+     "c": "c",
+     "e": "La transición de cultivo convencional a ecológico dura unos tres años.",
+     "t": "numbers_dates"
+    }
+   ]
+  },
+  {
+   "key": "l3",
+   "title": "Tarea 3: Conversación – Planear unas vacaciones",
+   "passage": "Marta: He estado mirando opciones para las vacaciones de verano. Podríamos ir a la costa de Cádiz o a los Picos de Europa.\nPablo: A mí me apetece más la montaña, pero con este calor prefiero la playa. ¿Cuánto cuesta el alojamiento en Cádiz?\nMarta: Un apartamento para cuatro personas ronda los ochenta euros la noche, pero en agosto sube mucho. Si vamos en la primera semana de septiembre, es casi la mitad.\nPablo: Septiembre me va bien, aunque tengo que pedir los días con tiempo. ¿Y el viaje?\nMarta: En coche son siete horas desde aquí, pero en tren, con transbordo, casi nueve. Me parece mejor ir en coche y compartir gastos con mis hermanos.\nPablo: De acuerdo, pero yo conduciré la mitad del camino. ¿Y qué podemos hacer allí?\nMarta: Hay rutas en bicicleta por la costa, y se puede visitar Jerez, que tiene bodegas y espectáculos de flamenco.\nPablo: Perfecto. Entonces reservo yo el apartamento esta noche, y tú miras el coche.",
+   "qs": [
+    {
+     "q": "¿Qué prefiere Pablo para estas vacaciones?",
+     "o": [
+      "La montaña",
+      "La playa por el calor",
+      "Una ciudad grande",
+      "Un crucero"
+     ],
+     "c": "b",
+     "e": "Aunque le apetece la montaña, prefiere la playa por el calor.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Cuándo es más barato el alojamiento?",
+     "o": [
+      "En la primera semana de septiembre",
+      "En agosto",
+      "En julio",
+      "En Navidad"
+     ],
+     "c": "a",
+     "e": "En septiembre cuesta casi la mitad.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Cuánto tarda el viaje en coche?",
+     "o": [
+      "Cinco horas",
+      "Nueve horas",
+      "Siete horas",
+      "Tres horas"
+     ],
+     "c": "c",
+     "e": "En coche son siete horas.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "¿Por qué prefiere Marta ir en coche?",
+     "o": [
+      "Es más rápido y se pueden compartir gastos",
+      "Es más barato por persona",
+      "No hay trenes",
+      "Le gusta conducir"
+     ],
+     "c": "b",
+     "e": "Menciona la rapidez y compartir gastos con sus hermanos.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Qué actividad proponen?",
+     "o": [
+      "Rutas en bicicleta por la costa y visitar Jerez",
+      "Esquiar",
+      "Ir a un parque temático",
+      "Pescar"
+     ],
+     "c": "a",
+     "e": "Hay rutas en bicicleta y se puede visitar Jerez.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Qué hará Pablo esta noche?",
+     "o": [
+      "Comprar los billetes de tren",
+      "Pedir los días libres",
+      "Reservar el apartamento",
+      "Alquilar el coche"
+     ],
+     "c": "c",
+     "e": "Pablo reservará el apartamento esta noche.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l4",
+   "title": "Tarea 4: Noticia – Un colegio sin deberes",
+   "passage": "Locutora: Un colegio de Valencia ha eliminado los deberes para sus alumnos de primaria desde el pasado septiembre. La directora, Carmen Soler, explica que la medida responde a la idea de que el tiempo libre es esencial para el desarrollo de los niños. En lugar de tareas para casa, el centro ha ampliado media hora el horario lectivo, durante la cual los alumnos repasan lo aprendido con el apoyo de los profesores.\nLos resultados del primer trimestre muestran que las notas medias se han mantenido estables, y las familias valoran positivamente la mejora del ambiente en casa. Sin embargo, algunos padres se muestran preocupados por si sus hijos no adquirirán el hábito de estudio necesario para la secundaria. La directora responde que ese hábito se trabaja en clase mediante proyectos y lecturas. El centro realizará una evaluación completa al final del curso y presentará sus conclusiones a la Consejería de Educación.",
+   "qs": [
+    {
+     "q": "¿Qué ha hecho el colegio de Valencia?",
+     "o": [
+      "Eliminar los deberes en primaria",
+      "Ampliar los deberes",
+      "Cambiar de director",
+      "Cerrar por obras"
+     ],
+     "c": "a",
+     "e": "El colegio ha eliminado los deberes en primaria.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Qué ha hecho el centro en lugar de los deberes?",
+     "o": [
+      "Ha reducido las clases",
+      "Ha ampliado media hora el horario lectivo con apoyo de profesores",
+      "Ha contratado más conserjes",
+      "Ha organizado excursiones diarias"
+     ],
+     "c": "b",
+     "e": "Se amplía media hora el horario para repasar con profesores.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Qué muestran los resultados del primer trimestre?",
+     "o": [
+      "Las notas han bajado mucho.",
+      "Las notas han mejorado mucho.",
+      "Las notas medias se han mantenido estables.",
+      "No hay resultados."
+     ],
+     "c": "c",
+     "e": "Las notas medias se han mantenido estables.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Qué opinan las familias en general?",
+     "o": [
+      "Valoran positivamente la mejora del ambiente en casa",
+      "Están en contra",
+      "No opinan",
+      "Piden volver a los deberes"
+     ],
+     "c": "a",
+     "e": "Las familias valoran el mejor ambiente en casa.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Qué preocupa a algunos padres?",
+     "o": [
+      "El coste",
+      "Que sus hijos no adquieran el hábito de estudio",
+      "La distancia",
+      "El horario"
+     ],
+     "c": "b",
+     "e": "Les preocupa el hábito de estudio para secundaria.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Qué hará el centro al final del curso?",
+     "o": [
+      "Cerrar el proyecto",
+      "Cambiar las notas",
+      "Evaluar la medida y presentar conclusiones a la Consejería",
+      "Pedir ayuda a los padres"
+     ],
+     "c": "c",
+     "e": "Realizará una evaluación completa y presentará conclusiones.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l5",
+   "title": "Tarea 5: Monólogo – Una exposición sobre el reciclaje del vidrio",
+   "passage": "Buenos días a todos. Voy a hablarles hoy del reciclaje del vidrio. El vidrio es un material que puede reciclarse infinitas veces sin perder calidad, lo que lo convierte en un recurso excepcional. Sin embargo, en nuestro país solo se recicla alrededor del setenta por ciento de los envases de vidrio que se consumen. El resto acaba en vertederos, donde tarda cuatro mil años en degradarse.\nReciclar una botella ahorra la energía necesaria para mantener encendida una bombilla durante cuatro horas, y por cada kilo de vidrio reciclado se evita la extracción de más de un kilo de materias primas. En los últimos años, algunas comunidades han introducido sistemas de devolución de envases con incentivo económico, que han elevado la tasa de reciclaje hasta el noventa por ciento en pocos años.\nQuiero recordarles que para reciclar correctamente no deben echarse al contenedor verde ni cristales de ventanas, ni espejos, ni vajilla, ni bombillas, porque tienen una composición distinta y estropean el proceso. Con pequeños gestos como estos, todos podemos contribuir a que el vidrio vuelva a convertirse en nuevos envases.",
+   "qs": [
+    {
+     "q": "¿Qué característica tiene el vidrio?",
+     "o": [
+      "Se recicla solo una vez",
+      "Puede reciclarse infinitas veces sin perder calidad",
+      "Es muy caro de producir",
+      "Es difícil de transportar"
+     ],
+     "c": "b",
+     "e": "Puede reciclarse infinitas veces sin perder calidad.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Qué porcentaje de los envases de vidrio se recicla en el país?",
+     "o": [
+      "Alrededor del setenta por ciento",
+      "Alrededor del noventa por ciento",
+      "Alrededor del cincuenta por ciento",
+      "Alrededor del diez por ciento"
+     ],
+     "c": "a",
+     "e": "Se recicla alrededor del setenta por ciento.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "¿Cuánto tarda en degradarse el vidrio en un vertedero?",
+     "o": [
+      "Cuarenta años",
+      "Cuatrocientos años",
+      "Cuatro mil años",
+      "Cuatro millones de años"
+     ],
+     "c": "c",
+     "e": "Tarda cuatro mil años en degradarse.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "¿Qué ha elevado la tasa de reciclaje en algunas comunidades?",
+     "o": [
+      "Multas",
+      "Sistemas de devolución de envases con incentivo económico",
+      "Más contenedores",
+      "Campañas de radio"
+     ],
+     "c": "b",
+     "e": "La devolución con incentivo elevó la tasa al noventa por ciento.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Qué no debe echarse al contenedor verde?",
+     "o": [
+      "Cristales de ventanas, espejos, vajilla o bombillas",
+      "Botellas",
+      "Frascos",
+      "Tarros de conserva"
+     ],
+     "c": "a",
+     "e": "Esos objetos tienen otra composición y estropean el proceso.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Cuál es el objetivo de la exposición?",
+     "o": [
+      "Vender envases",
+      "Criticar al gobierno",
+      "Informar y concienciar sobre cómo reciclar bien el vidrio",
+      "Anunciar una ley"
+     ],
+     "c": "c",
+     "e": "La charla informa y anima a reciclar correctamente.",
+     "t": "main_idea"
+    }
+   ]
+  }
+ ]
+}

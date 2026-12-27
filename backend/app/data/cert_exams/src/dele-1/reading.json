@@ -1,0 +1,455 @@
+{
+ "groups": [
+  {
+   "key": "r1",
+   "title": "Tarea 1: El auge del teletrabajo en las zonas rurales",
+   "passage": "Durante la última década, muchos pueblos españoles que parecían condenados a perder habitantes han empezado a recibir a un nuevo tipo de vecino: el trabajador a distancia. Gracias a la mejora de las conexiones de internet y a la generalización del teletrabajo, cada vez más profesionales de ciudades como Madrid o Barcelona deciden trasladarse a localidades de menos de cinco mil habitantes, donde el alquiler es un tercio más barato y el ritmo de vida resulta menos estresante.\nSin embargo, el fenómeno no está exento de dificultades. Los recién llegados echan en falta servicios básicos como centros de salud con horario amplio o transporte público frecuente. Además, la llegada de población con mayor poder adquisitivo ha encarecido la vivienda en algunos lugares, lo que dificulta que los jóvenes del pueblo puedan independizarse. Algunos alcaldes han reaccionado ofreciendo viviendas municipales a precios reducidos y facilitando espacios de trabajo compartido.\nLos expertos coinciden en que el éxito de esta tendencia dependerá de que las administraciones inviertan en infraestructuras. De poco sirve atraer a nuevos habitantes si, al cabo de un año, se marchan por falta de servicios. Por eso, varios municipios han creado programas de acogida que incluyen ayuda para encontrar casa, becas de guardería y actividades para integrar a las familias. Los resultados son prometedores, aunque todavía es pronto para hablar de una solución definitiva a la despoblación.",
+   "qs": [
+    {
+     "q": "Según el texto, ¿qué ha cambiado en muchos pueblos españoles?",
+     "o": [
+      "Han perdido más habitantes que nunca.",
+      "Reciben a trabajadores que teletrabajan.",
+      "Han cerrado sus conexiones de internet.",
+      "Solo viven personas mayores."
+     ],
+     "c": "b",
+     "e": "El texto dice que muchos pueblos reciben a trabajadores a distancia.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué ventaja encuentran los nuevos vecinos?",
+     "o": [
+      "El alquiler es más barato y el ritmo de vida menos estresante.",
+      "Hay más transporte público.",
+      "Los sueldos son mayores.",
+      "Hay más oferta cultural."
+     ],
+     "c": "a",
+     "e": "Se mencionan el alquiler más barato y el ritmo de vida tranquilo.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué echan en falta los recién llegados?",
+     "o": [
+      "Ofertas de trabajo",
+      "Zonas verdes",
+      "Servicios básicos como sanidad y transporte",
+      "Colegios privados"
+     ],
+     "c": "c",
+     "e": "Se menciona la falta de centros de salud y transporte frecuente.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué problema ha causado la llegada de población con más poder adquisitivo?",
+     "o": [
+      "Ha bajado el precio de la vivienda.",
+      "Ha encarecido la vivienda y dificulta la independencia de los jóvenes.",
+      "Ha cerrado negocios locales.",
+      "Ha aumentado el paro."
+     ],
+     "c": "b",
+     "e": "La vivienda se ha encarecido en algunos lugares.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué han hecho algunos alcaldes?",
+     "o": [
+      "Ofrecer viviendas municipales a precios reducidos y espacios de trabajo compartido",
+      "Prohibir el teletrabajo",
+      "Subir los impuestos",
+      "Cerrar el centro de salud"
+     ],
+     "c": "a",
+     "e": "Los alcaldes ofrecen viviendas y espacios de coworking.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Según los expertos, ¿de qué dependerá el éxito de la tendencia?",
+     "o": [
+      "De la publicidad",
+      "Del precio del petróleo",
+      "De la inversión de las administraciones en infraestructuras",
+      "Del clima"
+     ],
+     "c": "c",
+     "e": "Los expertos piden inversión en infraestructuras.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Por qué sirve de poco atraer a nuevos habitantes?",
+     "o": [
+      "Porque no hay casas",
+      "Porque pueden marcharse si faltan servicios",
+      "Porque los vecinos protestan",
+      "Porque no pagan impuestos"
+     ],
+     "c": "b",
+     "e": "Si faltan servicios, los nuevos habitantes se van al cabo de un año.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué incluyen los programas de acogida?",
+     "o": [
+      "Ayuda para encontrar casa, becas de guardería y actividades para familias",
+      "Solo ayudas económicas",
+      "Cursos de idiomas",
+      "Transporte gratuito"
+     ],
+     "c": "a",
+     "e": "El texto menciona ayuda con la vivienda, guardería y actividades.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Cuál es la idea principal del texto?",
+     "o": [
+      "El teletrabajo es perjudicial.",
+      "Los pueblos son mejores que las ciudades.",
+      "El teletrabajo ofrece una oportunidad contra la despoblación, pero exige servicios.",
+      "Los alcaldes no hacen nada."
+     ],
+     "c": "c",
+     "e": "El texto presenta oportunidad y dificultades del fenómeno.",
+     "t": "main_idea"
+    }
+   ]
+  },
+  {
+   "key": "r2",
+   "title": "Tarea 2: Tres anuncios de cursos",
+   "passage": "TEXTO A – Taller de cocina mediterránea. Aprende a preparar platos tradicionales de la costa con un chef profesional. Las clases se imparten los sábados por la mañana, en grupos de ocho personas. El precio incluye los ingredientes y un recetario. No se requiere experiencia previa. Para inscribirse es necesario llamar por teléfono con una semana de antelación.\nTEXTO B – Curso de fotografía digital. Dirigido a quienes ya dominan lo básico y desean perfeccionar la composición y la edición. Cuatro sesiones por las tardes, entre semana, con salidas prácticas por la ciudad. Cada alumno debe traer su propia cámara. La inscripción se realiza únicamente por internet y las plazas se asignan por orden de llegada.\nTEXTO C – Iniciación al senderismo. Tres excursiones de fin de semana por la sierra con un guía titulado. Se recomienda llevar calzado adecuado y agua; el transporte en autobús está incluido en el precio. Los menores de dieciséis años deben ir acompañados de un adulto. En caso de mal tiempo, la actividad se pospone sin coste adicional.",
+   "qs": [
+    {
+     "q": "¿Qué texto es adecuado para alguien sin experiencia que quiere aprender a cocinar?",
+     "o": [
+      "Texto A",
+      "Texto B",
+      "Texto C"
+     ],
+     "c": "a",
+     "e": "Es el Texto A: no se requiere experiencia previa.",
+     "t": "matching_info"
+    },
+    {
+     "q": "¿Qué curso exige traer un equipo propio?",
+     "o": [
+      "Texto A",
+      "Texto B",
+      "Texto C"
+     ],
+     "c": "b",
+     "e": "En el Texto B cada alumno debe traer su cámara.",
+     "t": "matching_info"
+    },
+    {
+     "q": "¿Qué actividad incluye el transporte?",
+     "o": [
+      "Texto A",
+      "Texto B",
+      "Texto C"
+     ],
+     "c": "c",
+     "e": "El Texto C incluye el autobús en el precio.",
+     "t": "matching_info"
+    },
+    {
+     "q": "¿Qué curso se imparte en grupos reducidos?",
+     "o": [
+      "Texto A",
+      "Texto B",
+      "Texto C"
+     ],
+     "c": "a",
+     "e": "El Texto A menciona grupos de ocho personas.",
+     "t": "matching_info"
+    },
+    {
+     "q": "¿Dónde es obligatorio inscribirse por internet?",
+     "o": [
+      "Texto A",
+      "Texto B",
+      "Texto C"
+     ],
+     "c": "b",
+     "e": "El Texto B indica inscripción únicamente por internet.",
+     "t": "matching_info"
+    },
+    {
+     "q": "¿Qué texto habla de condiciones para menores de edad?",
+     "o": [
+      "Texto A",
+      "Texto B",
+      "Texto C"
+     ],
+     "c": "c",
+     "e": "El Texto C menciona a los menores de dieciséis años.",
+     "t": "matching_info"
+    },
+    {
+     "q": "¿Qué curso exige reservar con una semana de antelación?",
+     "o": [
+      "Texto A",
+      "Texto B",
+      "Texto C"
+     ],
+     "c": "a",
+     "e": "El Texto A pide llamar con una semana de antelación.",
+     "t": "matching_info"
+    },
+    {
+     "q": "¿Qué actividad se pospone si hace mal tiempo?",
+     "o": [
+      "Texto A",
+      "Texto B",
+      "Texto C"
+     ],
+     "c": "c",
+     "e": "El Texto C se pospone sin coste adicional.",
+     "t": "matching_info"
+    },
+    {
+     "q": "¿Qué curso es para personas con conocimientos previos?",
+     "o": [
+      "Texto A",
+      "Texto B",
+      "Texto C"
+     ],
+     "c": "b",
+     "e": "El Texto B está dirigido a quienes dominan lo básico.",
+     "t": "matching_info"
+    }
+   ]
+  },
+  {
+   "key": "r3",
+   "title": "Tarea 3: Opinión – ¿Hay que enseñar a perder?",
+   "passage": "En los últimos años se ha extendido en algunos colegios la costumbre de eliminar las clasificaciones en competiciones infantiles para evitar que los niños que pierden se sientan mal. Quienes defienden esta práctica sostienen que la competición temprana genera ansiedad y que lo importante es participar. Sin embargo, no estoy de acuerdo con ese planteamiento.\nPerder forma parte de la vida, y aprender a gestionarlo desde pequeños es una habilidad esencial. Un niño que nunca experimenta la derrota difícilmente desarrollará la tolerancia a la frustración que necesitará más adelante, cuando no le den un trabajo o suspenda un examen. Proteger a los menores de cualquier disgusto no los hace más felices; los hace más frágiles.\nEsto no significa que haya que fomentar una competitividad extrema. Los adultos deben enseñar a los niños a celebrar el esfuerzo, a felicitar al ganador y a analizar qué se puede mejorar. Una derrota bien acompañada puede ser una oportunidad de aprendizaje. Además, la ausencia de resultados no engaña a los niños: ellos saben perfectamente quién ha ganado, y ocultarlo les transmite la idea de que no son capaces de soportar la verdad.\nPor todo ello, creo que las escuelas deberían mantener las competiciones, siempre que se cuide el modo en que se plantean y se priorice el respeto entre los participantes.",
+   "qs": [
+    {
+     "q": "¿Qué costumbre se ha extendido en algunos colegios?",
+     "o": [
+      "Eliminar las clasificaciones en competiciones infantiles",
+      "Aumentar las competiciones",
+      "Premiar solo al ganador",
+      "Prohibir los deportes"
+     ],
+     "c": "a",
+     "e": "El texto habla de eliminar las clasificaciones.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué argumento dan quienes defienden esa práctica?",
+     "o": [
+      "Que los niños deben ganar siempre",
+      "Que la competición temprana genera ansiedad",
+      "Que los premios son caros",
+      "Que los padres lo exigen"
+     ],
+     "c": "b",
+     "e": "Dicen que la competición temprana genera ansiedad.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Cuál es la postura del autor?",
+     "o": [
+      "Está totalmente de acuerdo.",
+      "Es indiferente.",
+      "No está de acuerdo con eliminar las clasificaciones.",
+      "Propone prohibir las competiciones."
+     ],
+     "c": "c",
+     "e": "El autor dice que no está de acuerdo con ese planteamiento.",
+     "t": "attitude"
+    },
+    {
+     "q": "Según el autor, ¿qué ocurre si un niño nunca experimenta la derrota?",
+     "o": [
+      "No desarrollará tolerancia a la frustración.",
+      "Será más feliz.",
+      "Será más competitivo.",
+      "Ganará siempre."
+     ],
+     "c": "a",
+     "e": "Difícilmente desarrollará la tolerancia a la frustración.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "En el texto, «frágiles» significa...",
+     "o": [
+      "Fuertes",
+      "Poco resistentes ante las dificultades",
+      "Muy educados",
+      "Muy rápidos"
+     ],
+     "c": "b",
+     "e": "Proteger de todo disgusto hace a los niños poco resistentes.",
+     "t": "vocab_in_context"
+    },
+    {
+     "q": "¿Qué deben enseñar los adultos según el texto?",
+     "o": [
+      "A ganar a cualquier precio",
+      "A evitar a los rivales",
+      "A celebrar el esfuerzo, felicitar al ganador y analizar qué mejorar",
+      "A no competir"
+     ],
+     "c": "c",
+     "e": "Esa es la propuesta del autor.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Por qué dice el autor que ocultar los resultados no engaña a los niños?",
+     "o": [
+      "Porque ellos saben quién ha ganado.",
+      "Porque los resultados son públicos.",
+      "Porque los padres se lo cuentan.",
+      "Porque no les importa."
+     ],
+     "c": "a",
+     "e": "Los niños saben perfectamente quién ha ganado.",
+     "t": "inference"
+    },
+    {
+     "q": "¿Qué condición pone el autor para mantener las competiciones?",
+     "o": [
+      "Que sean más caras",
+      "Que se cuide cómo se plantean y se priorice el respeto",
+      "Que solo participen los mayores",
+      "Que haya más premios"
+     ],
+     "c": "b",
+     "e": "Pide cuidar el planteamiento y el respeto.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Cuál es el propósito del texto?",
+     "o": [
+      "Informar de una nueva ley",
+      "Describir un deporte",
+      "Defender una opinión sobre las competiciones escolares",
+      "Anunciar un evento"
+     ],
+     "c": "c",
+     "e": "El autor argumenta a favor de mantener las competiciones.",
+     "t": "author_purpose"
+    }
+   ]
+  },
+  {
+   "key": "r4",
+   "title": "Tarea 4: Reportaje – El regreso del tren nocturno",
+   "passage": "Hace unos años parecía que el tren nocturno estaba condenado a desaparecer. La competencia de las aerolíneas de bajo coste y de los trenes de alta velocidad había llevado a muchas compañías a retirar sus coches cama. Hoy, sin embargo, la tendencia se ha invertido en buena parte de Europa. La creciente preocupación por el cambio climático ha impulsado a viajeros que buscan alternativas al avión, y varios países han anunciado nuevas rutas nocturnas entre grandes capitales.\nLos promotores destacan varias ventajas. El tren nocturno permite ahorrar una noche de hotel y llegar al centro de la ciudad por la mañana, sin los desplazamientos habituales a los aeropuertos. Además, las emisiones por pasajero son notablemente inferiores a las de un vuelo equivalente. No obstante, el billete suele ser más caro que el avión, y los trayectos largos pueden resultar incómodos para quienes no duermen bien en movimiento.\nLos operadores admiten que la recuperación del servicio exige grandes inversiones, ya que muchos de los coches existentes tienen más de cuarenta años. Algunos gobiernos han empezado a subvencionar las líneas para hacerlas competitivas, mientras que otros prefieren dejar que sea el mercado quien decida. Los especialistas creen que el futuro del tren nocturno dependerá de que se logre ofrecer un servicio cómodo y a un precio asequible, y de que las rutas se coordinen entre varios países.",
+   "qs": [
+    {
+     "q": "¿Por qué parecía que el tren nocturno iba a desaparecer?",
+     "o": [
+      "Por falta de pasajeros en verano",
+      "Por la competencia de las aerolíneas de bajo coste y los trenes de alta velocidad",
+      "Por accidentes",
+      "Por la prohibición de los gobiernos"
+     ],
+     "c": "b",
+     "e": "La competencia llevó a retirar los coches cama.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué ha impulsado el regreso del tren nocturno?",
+     "o": [
+      "La preocupación por el cambio climático",
+      "El precio del combustible",
+      "La falta de aeropuertos",
+      "El turismo de cruceros"
+     ],
+     "c": "a",
+     "e": "La preocupación climática ha impulsado a los viajeros.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué ventaja se menciona?",
+     "o": [
+      "El billete es más barato.",
+      "Se llega más rápido.",
+      "Se ahorra una noche de hotel y se llega al centro de la ciudad",
+      "Hay menos paradas"
+     ],
+     "c": "c",
+     "e": "Se ahorra una noche de hotel y no hay que ir al aeropuerto.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué inconveniente señala el texto?",
+     "o": [
+      "Pocas rutas",
+      "El billete suele ser más caro que el avión",
+      "Mucho ruido",
+      "Retrasos constantes"
+     ],
+     "c": "b",
+     "e": "El billete suele ser más caro que el avión.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Por qué se necesitan grandes inversiones?",
+     "o": [
+      "Muchos coches tienen más de cuarenta años.",
+      "Faltan maquinistas.",
+      "Faltan estaciones.",
+      "Hay pocos pasajeros."
+     ],
+     "c": "a",
+     "e": "El texto menciona coches de más de cuarenta años.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué se deduce sobre la actitud de los gobiernos?",
+     "o": [
+      "Todos subvencionan las líneas.",
+      "Ninguno se interesa.",
+      "Hay opiniones distintas sobre subvencionar.",
+      "Todos las prohíben."
+     ],
+     "c": "c",
+     "e": "Algunos subvencionan y otros dejan decidir al mercado.",
+     "t": "inference"
+    },
+    {
+     "q": "¿De qué depende el futuro del tren nocturno según los especialistas?",
+     "o": [
+      "De la publicidad",
+      "De un servicio cómodo, a precio asequible y coordinado entre países",
+      "De la llegada de nuevas aerolíneas",
+      "De la altura de los trenes"
+     ],
+     "c": "b",
+     "e": "Dependerá del confort, el precio y la coordinación.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "En el texto, «asequible» significa...",
+     "o": [
+      "Que se puede pagar",
+      "Muy lujoso",
+      "Muy lento",
+      "Muy antiguo"
+     ],
+     "c": "a",
+     "e": "Asequible se refiere a un precio al alcance de los viajeros.",
+     "t": "vocab_in_context"
+    },
+    {
+     "q": "¿Cuál es la idea principal del texto?",
+     "o": [
+      "El tren nocturno desaparecerá definitivamente.",
+      "El tren nocturno vuelve a ganar importancia, aunque con retos.",
+      "Los aviones son mejores.",
+      "Los trenes son siempre más baratos."
+     ],
+     "c": "b",
+     "e": "El texto muestra el regreso del tren nocturno y sus retos.",
+     "t": "main_idea"
+    }
+   ]
+  }
+ ]
+}

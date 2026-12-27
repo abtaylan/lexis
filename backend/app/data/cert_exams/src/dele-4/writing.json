@@ -1,0 +1,32 @@
+{
+ "tasks": [
+  {
+   "prompt": "Tarea 1. Usted ha asistido a un curso de idiomas en una academia y no está satisfecho con el servicio. Escriba una carta a la dirección de la academia. En la carta: explique en qué consistía el curso que contrató; describa los problemas que ha tenido; proponga una solución. Número de palabras: entre 150 y 180.",
+   "data": null,
+   "min_words": 150,
+   "minutes": 40,
+   "rubric": [
+    "Utiliza un registro formal adecuado (saludo, despedida)",
+    "Cumple los tres puntos: curso contratado, problemas y solución propuesta",
+    "Organiza el texto con párrafos y conectores",
+    "Usa vocabulario y estructuras variadas del nivel B2",
+    "Respeta la extensión pedida"
+   ],
+   "model": "Estimado director:\n\nLe escribo para expresarle mi insatisfacción con el curso intensivo de alemán que contraté en su academia el pasado mes de septiembre. Según la información de su página web, el curso incluía veinte horas semanales, grupos reducidos de ocho personas y material didáctico gratuito.\n\nSin embargo, la realidad ha sido muy distinta. En primer lugar, nuestro grupo tiene quince alumnos, lo que impide que todos podamos practicar la conversación. En segundo lugar, el profesor ha faltado a cuatro clases sin que nadie lo sustituyera. Por último, el material se entregó con tres semanas de retraso y varios libros llegaron incompletos.\n\nPor todo ello, le solicito que reduzca el número de alumnos por grupo, que garantice un profesor sustituto en caso de ausencia y que me compense con una rebaja del veinte por ciento en la próxima mensualidad. Confío en que atenderá mi petición y quedo a la espera de su respuesta.\n\nAtentamente,\nMarta Ríos"
+  },
+  {
+   "prompt": "Tarea 2. Elija UNA de las dos opciones. Opción A: Un periódico digital pregunta a sus lectores si las redes sociales mejoran o empeoran las relaciones personales. Escriba un comentario con su opinión. Opción B: Un amigo extranjero va a visitar su ciudad por primera vez. Escriba un correo electrónico recomendándole qué ver, dónde comer y cómo moverse. Número de palabras: entre 150 y 180.",
+   "data": null,
+   "min_words": 150,
+   "minutes": 40,
+   "rubric": [
+    "Desarrolla con claridad la opción elegida",
+    "Incluye argumentos o ejemplos concretos",
+    "Organiza el texto en introducción, desarrollo y cierre",
+    "Emplea conectores y estructuras variadas",
+    "Mantiene un registro adecuado y respeta la extensión"
+   ],
+   "model": "Redes sociales y relaciones personales\n\nCreo que las redes sociales tienen un efecto doble sobre nuestras relaciones: pueden acercarnos, pero también alejarnos si no las usamos con sensatez.\n\nPor un lado, gracias a ellas mantengo el contacto con amigos que viven en otros países y que, de otro modo, habría perdido. Además, permiten organizar encuentros, compartir noticias importantes y sentirse acompañado en momentos difíciles.\n\nPor otro lado, no se puede ignorar que muchas veces sustituyen a la conversación real. Es frecuente ver a grupos de amigos en una cafetería, cada uno mirando su móvil, sin hablar entre ellos. Asimismo, la comparación constante con la vida aparentemente perfecta de los demás puede generar ansiedad y sensación de soledad.\n\nEn mi opinión, la clave está en el equilibrio. Conviene utilizar las redes como una herramienta para complementar el contacto personal, no para reemplazarlo. Si dedicamos tiempo de calidad a las personas que nos importan, las redes sociales seguirán siendo un recurso muy valioso y no un obstáculo."
+  }
+ ]
+}

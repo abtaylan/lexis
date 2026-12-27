@@ -1,0 +1,464 @@
+{
+ "groups": [
+  {
+   "key": "r1",
+   "title": "Tarea 1: La agricultura vertical",
+   "passage": "En varias ciudades europeas están surgiendo granjas verticales: naves o edificios donde las verduras se cultivan en estantes apilados, sin tierra y bajo luz artificial. Este sistema, llamado hidroponía, utiliza hasta un noventa por ciento menos de agua que la agricultura tradicional, y no necesita pesticidas, ya que el ambiente está controlado. Además, permite producir alimentos cerca de los consumidores, lo que reduce el transporte y las emisiones.\nSus defensores sostienen que será clave para alimentar a una población mundial en aumento, sobre todo en lugares con poca tierra cultivable. Los productos, como lechugas, hierbas aromáticas y fresas, pueden cosecharse durante todo el año, sin depender del clima.\nSin embargo, la tecnología tiene limitaciones. El consumo de electricidad para la iluminación y la climatización es elevado, de modo que su sostenibilidad depende de que la energía proceda de fuentes renovables. Además, por ahora solo resulta rentable para ciertas hortalizas de hoja y hierbas; cultivos básicos como el trigo o el arroz siguen necesitando grandes extensiones de campo. Varias empresas del sector han cerrado en los últimos años por no alcanzar la rentabilidad esperada. Los expertos creen que las granjas verticales serán un complemento, no un sustituto, de la agricultura convencional.",
+   "qs": [
+    {
+     "q": "¿Cómo se cultivan las verduras en las granjas verticales?",
+     "o": [
+      "En tierra y con sol",
+      "En estantes apilados sin tierra y con luz artificial",
+      "En el mar",
+      "En invernaderos de plástico"
+     ],
+     "c": "b",
+     "e": "Se cultivan en estantes, sin tierra y bajo luz artificial.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Cuánta agua menos se utiliza que en la agricultura tradicional?",
+     "o": [
+      "Un diez por ciento",
+      "La mitad",
+      "Hasta un noventa por ciento menos",
+      "Un cien por cien"
+     ],
+     "c": "c",
+     "e": "Se ahorra hasta un noventa por ciento de agua.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "¿Por qué no necesitan pesticidas?",
+     "o": [
+      "Porque el ambiente está controlado",
+      "Porque usan sal",
+      "Porque cultivan poco",
+      "Porque son pequeñas"
+     ],
+     "c": "a",
+     "e": "El ambiente controlado evita las plagas.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué ventaja ambiental tiene producir cerca de los consumidores?",
+     "o": [
+      "Menos ruido",
+      "Menos transporte y menos emisiones",
+      "Más empleo",
+      "Más agua"
+     ],
+     "c": "b",
+     "e": "Se reduce el transporte de los alimentos.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué sostienen sus defensores?",
+     "o": [
+      "Que será clave para alimentar a una población en aumento",
+      "Que sustituirá al campo",
+      "Que es barato",
+      "Que es fácil"
+     ],
+     "c": "a",
+     "e": "Piensan que ayudará a alimentar a más personas.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué limitación se menciona sobre la energía?",
+     "o": [
+      "No usan electricidad",
+      "Usan solo gas",
+      "El consumo eléctrico es elevado",
+      "Dependen del viento"
+     ],
+     "c": "c",
+     "e": "La iluminación y climatización consumen mucha electricidad.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué cultivos resultan rentables por ahora?",
+     "o": [
+      "Trigo y arroz",
+      "Hortalizas de hoja y hierbas",
+      "Frutas tropicales",
+      "Cereales"
+     ],
+     "c": "b",
+     "e": "Solo son rentables ciertos cultivos de hoja.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué ha ocurrido con varias empresas del sector?",
+     "o": [
+      "Han cerrado por no alcanzar la rentabilidad esperada",
+      "Han crecido mucho",
+      "Se han fusionado",
+      "Se han mudado"
+     ],
+     "c": "a",
+     "e": "Varias han cerrado por falta de rentabilidad.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Cuál es la idea principal del texto?",
+     "o": [
+      "La agricultura tradicional desaparecerá.",
+      "Las granjas verticales no sirven.",
+      "Las granjas verticales tienen ventajas pero límites, y serán un complemento.",
+      "Los alimentos son peligrosos."
+     ],
+     "c": "c",
+     "e": "Resume ventajas, límites y la opinión de expertos.",
+     "t": "main_idea"
+    }
+   ]
+  },
+  {
+   "key": "r2",
+   "title": "Tarea 2: Cuatro opiniones sobre los libros electrónicos",
+   "passage": "CARMEN: Yo no cambio un libro de papel por nada del mundo. Me encanta el olor de las páginas y subrayar con lápiz. Además, mirar una pantalla me cansa la vista después de un rato.\nJAVIER: Viajo mucho por trabajo y mi lector electrónico es perfecto: llevo cientos de libros en un dispositivo que pesa menos que una novela. Y puedo ajustar el tamaño de la letra, algo que agradezco desde que uso gafas.\nINÉS: Soy estudiante y los libros de texto son carísimos. Compro las versiones digitales y me ahorro bastante dinero. Eso sí, echo de menos poder hojear para encontrar una página con rapidez.\nRAÚL: Leo en los dos formatos. Para novelas en el sofá prefiero papel, pero cuando estoy en el tren utilizo el móvil. Lo importante es leer, da igual el soporte.",
+   "qs": [
+    {
+     "q": "¿Quién menciona la fatiga visual al usar pantallas?",
+     "o": [
+      "Carmen",
+      "Javier",
+      "Inés",
+      "Raúl"
+     ],
+     "c": "a",
+     "e": "Carmen dice que mirar una pantalla le cansa la vista.",
+     "t": "matching_info"
+    },
+    {
+     "q": "¿Quién valora poder llevar muchos libros en un dispositivo ligero?",
+     "o": [
+      "Carmen",
+      "Javier",
+      "Inés",
+      "Raúl"
+     ],
+     "c": "b",
+     "e": "Javier lleva cientos de libros en un lector ligero.",
+     "t": "matching_info"
+    },
+    {
+     "q": "¿Quién se ahorra dinero comprando versiones digitales?",
+     "o": [
+      "Carmen",
+      "Javier",
+      "Inés",
+      "Raúl"
+     ],
+     "c": "c",
+     "e": "Inés compra versiones digitales de los libros de texto.",
+     "t": "matching_info"
+    },
+    {
+     "q": "¿Quién cree que lo importante es leer sin importar el soporte?",
+     "o": [
+      "Carmen",
+      "Javier",
+      "Inés",
+      "Raúl"
+     ],
+     "c": "d",
+     "e": "Raúl dice que da igual el soporte.",
+     "t": "matching_info"
+    },
+    {
+     "q": "¿Quién agradece poder cambiar el tamaño de la letra?",
+     "o": [
+      "Carmen",
+      "Javier",
+      "Inés",
+      "Raúl"
+     ],
+     "c": "b",
+     "e": "Javier ajusta el tamaño de letra por sus gafas.",
+     "t": "matching_info"
+    },
+    {
+     "q": "¿Quién echa de menos poder hojear un libro?",
+     "o": [
+      "Carmen",
+      "Javier",
+      "Inés",
+      "Raúl"
+     ],
+     "c": "c",
+     "e": "Inés extraña hojear para encontrar una página.",
+     "t": "matching_info"
+    },
+    {
+     "q": "¿Quién disfruta del olor de las páginas?",
+     "o": [
+      "Carmen",
+      "Javier",
+      "Inés",
+      "Raúl"
+     ],
+     "c": "a",
+     "e": "Carmen habla del olor de las páginas de papel.",
+     "t": "matching_info"
+    },
+    {
+     "q": "¿Quién lee con el móvil en el tren?",
+     "o": [
+      "Carmen",
+      "Javier",
+      "Inés",
+      "Raúl"
+     ],
+     "c": "d",
+     "e": "Raúl usa el móvil cuando está en el tren.",
+     "t": "matching_info"
+    },
+    {
+     "q": "¿Quién viaja mucho por trabajo?",
+     "o": [
+      "Carmen",
+      "Javier",
+      "Inés",
+      "Raúl"
+     ],
+     "c": "b",
+     "e": "Javier menciona que viaja mucho por trabajo.",
+     "t": "matching_info"
+    }
+   ]
+  },
+  {
+   "key": "r3",
+   "title": "Tarea 3: Opinión – Aprender a cocinar en el colegio",
+   "passage": "Hace poco leí que en algunos países la cocina forma parte del currículo escolar desde primaria. Me parece una idea excelente y creo que España debería seguir ese ejemplo.\nEn primer lugar, cocinar es una habilidad básica para la vida. Muchos jóvenes llegan a la universidad sin saber preparar ni un huevo frito, y acaban dependiendo de comida rápida o precocinada, con consecuencias para su salud. Aprender a cocinar fomenta, además, una alimentación más variada y equilibrada.\nEn segundo lugar, la cocina es una asignatura muy completa. Se aplican matemáticas al medir cantidades, ciencias al comprender los cambios químicos de los alimentos e incluso historia y geografía al descubrir platos de distintas culturas. Y se trabaja en equipo, algo que a muchos niños les cuesta.\nEs cierto que implantar esta asignatura requeriría inversión en equipamiento y formación de profesores, y que el horario escolar ya está muy cargado. Pero creo que podría sustituir a materias menos útiles o impartirse en talleres optativos por la tarde.\nComo conclusión, enseñar a cocinar no es un capricho, sino una inversión en salud, autonomía y convivencia.",
+   "qs": [
+    {
+     "q": "¿Qué opina el autor sobre incluir la cocina en el colegio?",
+     "o": [
+      "Que es una idea excelente",
+      "Que es innecesaria",
+      "Que es peligrosa",
+      "Que es cara y mala"
+     ],
+     "c": "a",
+     "e": "Califica la propuesta de excelente.",
+     "t": "attitude"
+    },
+    {
+     "q": "¿Qué problema tienen muchos jóvenes al llegar a la universidad?",
+     "o": [
+      "Falta de dinero",
+      "No saben preparar comidas sencillas",
+      "Falta de tiempo",
+      "No tienen cocina"
+     ],
+     "c": "b",
+     "e": "Muchos no saben cocinar ni un huevo frito.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué consecuencia tiene depender de comida rápida?",
+     "o": [
+      "Ahorro",
+      "Más energía",
+      "Consecuencias para la salud",
+      "Más amigos"
+     ],
+     "c": "c",
+     "e": "Se mencionan consecuencias para la salud.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Por qué dice que la cocina es una asignatura completa?",
+     "o": [
+      "Porque se aplican matemáticas, ciencias, historia y geografía",
+      "Porque es fácil",
+      "Porque es corta",
+      "Porque es divertida"
+     ],
+     "c": "a",
+     "e": "Integra varios conocimientos.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué habilidad social se trabaja?",
+     "o": [
+      "La competición",
+      "El trabajo en equipo",
+      "El silencio",
+      "La puntualidad"
+     ],
+     "c": "b",
+     "e": "Se trabaja en equipo, algo que cuesta a algunos niños.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué dificultad reconoce el autor?",
+     "o": [
+      "Falta de alumnos",
+      "Falta de interés",
+      "Inversión en equipamiento y formación, y horario cargado",
+      "Falta de recetas"
+     ],
+     "c": "c",
+     "e": "Reconoce que hay obstáculos económicos y de horario.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Cómo propone resolver el problema del horario?",
+     "o": [
+      "Sustituyendo materias menos útiles o con talleres optativos",
+      "Alargando el curso",
+      "Eliminando recreos",
+      "Dando deberes"
+     ],
+     "c": "a",
+     "e": "Propone sustituir materias o crear talleres.",
+     "t": "inference"
+    },
+    {
+     "q": "En el texto, «precocinada» significa...",
+     "o": [
+      "Cocinada mal",
+      "Preparada de antemano para calentar y comer",
+      "Muy picante",
+      "Fría"
+     ],
+     "c": "b",
+     "e": "Precocinada es comida ya preparada.",
+     "t": "vocab_in_context"
+    },
+    {
+     "q": "¿Cuál es el propósito del texto?",
+     "o": [
+      "Dar una receta",
+      "Contar una anécdota",
+      "Defender la enseñanza de la cocina en las escuelas",
+      "Criticar a los profesores"
+     ],
+     "c": "c",
+     "e": "Argumenta a favor de una propuesta educativa.",
+     "t": "author_purpose"
+    }
+   ]
+  },
+  {
+   "key": "r4",
+   "title": "Tarea 4: Reportaje – La gripe aviar y el comercio de huevos",
+   "passage": "Cada año, al llegar el invierno, los avicultores españoles viven con inquietud la llegada de nuevos brotes de gripe aviar. Esta enfermedad, que afecta a las aves y rara vez a los humanos, puede obligar a sacrificar miles de gallinas en pocas horas para evitar su propagación. El año pasado se detectaron brotes en seis comunidades autónomas y se sacrificaron más de dos millones de aves.\nLas consecuencias económicas son importantes. Con menos gallinas, la producción de huevos baja y el precio sube. De hecho, el precio de la docena aumentó casi un treinta por ciento en pocos meses. Para evitar la crisis, algunos países han importado huevos de otras zonas, aunque los productores advierten de que la competencia exterior puede perjudicar a las granjas locales.\nLos veterinarios insisten en las medidas de prevención: impedir el contacto de las aves de corral con las silvestres, desinfectar las instalaciones y vigilar los síntomas. Algunas granjas han optado por mantener a las gallinas dentro de naves cerradas durante los meses de más riesgo, lo que ha generado un debate sobre el bienestar animal. Los expertos subrayan que no existe riesgo para los consumidores si los huevos se cocinan correctamente.",
+   "qs": [
+    {
+     "q": "¿Cuántas aves se sacrificaron el año pasado?",
+     "o": [
+      "Doscientas",
+      "Más de dos millones",
+      "Diez mil",
+      "Mil"
+     ],
+     "c": "b",
+     "e": "Se menciona el sacrificio de más de dos millones de aves.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "¿Cuántas comunidades tuvieron brotes?",
+     "o": [
+      "Seis",
+      "Dos",
+      "Diez",
+      "Una"
+     ],
+     "c": "a",
+     "e": "Se detectaron brotes en seis comunidades.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿A quién afecta principalmente la gripe aviar?",
+     "o": [
+      "A todos los animales",
+      "A los humanos",
+      "A las aves y raramente a humanos",
+      "A los peces"
+     ],
+     "c": "c",
+     "e": "Afecta a las aves y rara vez a los humanos.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Cuánto subió el precio de la docena de huevos?",
+     "o": [
+      "Un cinco por ciento",
+      "Casi un treinta por ciento",
+      "Un cien por cien",
+      "No subió"
+     ],
+     "c": "b",
+     "e": "El precio aumentó casi un treinta por ciento.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "¿Qué advierten los productores sobre las importaciones?",
+     "o": [
+      "Que la competencia exterior puede perjudicar a las granjas locales",
+      "Que son más baratas siempre",
+      "Que son de mejor calidad",
+      "Que no existen"
+     ],
+     "c": "a",
+     "e": "Temen una competencia que dañe a las granjas locales.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué recomiendan los veterinarios?",
+     "o": [
+      "Vender las aves",
+      "Cocinar menos",
+      "Impedir el contacto con aves silvestres, desinfectar y vigilar síntomas",
+      "Cambiar de raza"
+     ],
+     "c": "c",
+     "e": "Piden medidas de prevención concretas.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué debate ha generado mantener a las gallinas en naves cerradas?",
+     "o": [
+      "Sobre el precio",
+      "Sobre el bienestar animal",
+      "Sobre el espacio",
+      "Sobre la electricidad"
+     ],
+     "c": "b",
+     "e": "El debate gira en torno al bienestar animal.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué dicen los expertos sobre los consumidores?",
+     "o": [
+      "Que no hay riesgo si los huevos se cocinan correctamente",
+      "Que deben dejar de comer huevos",
+      "Que hay riesgo alto",
+      "Que es mejor comerlos crudos"
+     ],
+     "c": "a",
+     "e": "Aseguran que cocinados no suponen riesgo.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Cuál es la idea principal del texto?",
+     "o": [
+      "Los huevos son peligrosos.",
+      "Los avicultores ganan mucho.",
+      "La gripe aviar causa sacrificios, subida de precios y debate sobre prevención.",
+      "Se debe importar todo."
+     ],
+     "c": "c",
+     "e": "El texto aborda causas, consecuencias y medidas.",
+     "t": "main_idea"
+    }
+   ]
+  }
+ ]
+}

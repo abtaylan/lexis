@@ -1,0 +1,464 @@
+{
+ "groups": [
+  {
+   "key": "r1",
+   "title": "Tarea 1: Los coches compartidos",
+   "passage": "En las grandes ciudades españolas, el coche compartido ha dejado de ser una rareza. Aplicaciones que permiten alquilar un vehículo por minutos o por horas cuentan ya con más de dos millones de usuarios. Las empresas que ofrecen el servicio afirman que cada coche compartido sustituye a entre cinco y diez coches privados, lo que reduce la presión sobre el aparcamiento.\nEl sistema es sencillo: el usuario localiza un vehículo cercano con el móvil, lo abre con la aplicación y lo deja en cualquier plaza autorizada al terminar. El pago se hace por tiempo de uso, e incluye combustible y seguro. Para quienes utilizan el coche pocas veces a la semana, resulta más barato que tener uno propio, que exige pagar seguro, impuestos, mantenimiento y garaje.\nNo obstante, no todo son ventajas. Los coches suelen concentrarse en el centro, por lo que los barrios periféricos quedan desatendidos. Además, algunos usuarios dejan los vehículos mal aparcados o sucios, y las empresas deben invertir en limpieza y vigilancia. Los ayuntamientos, por su parte, debaten si deben cobrar tasas a las empresas por ocupar espacio público.\nLos expertos consideran que el servicio es un complemento válido del transporte público, pero no una solución definitiva al problema del tráfico.",
+   "qs": [
+    {
+     "q": "¿Cuántos usuarios tienen las aplicaciones de coche compartido?",
+     "o": [
+      "Cien mil",
+      "Más de dos millones",
+      "Diez millones",
+      "Mil"
+     ],
+     "c": "b",
+     "e": "Se indica que superan los dos millones de usuarios.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué afirman las empresas sobre cada coche compartido?",
+     "o": [
+      "Que sustituye a entre cinco y diez coches privados",
+      "Que no contamina",
+      "Que es gratuito",
+      "Que es más rápido"
+     ],
+     "c": "a",
+     "e": "Cada coche compartido reduce la presión sobre el aparcamiento.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Cómo se abre el vehículo?",
+     "o": [
+      "Con una llave",
+      "Con una tarjeta de banco",
+      "Con la aplicación del móvil",
+      "Con un código postal"
+     ],
+     "c": "c",
+     "e": "El usuario abre el coche con la aplicación.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué incluye el pago?",
+     "o": [
+      "Solo el tiempo",
+      "Combustible y seguro además del tiempo de uso",
+      "El garaje",
+      "El mantenimiento anual"
+     ],
+     "c": "b",
+     "e": "El pago incluye combustible y seguro.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Para quién resulta más barato?",
+     "o": [
+      "Para quienes usan el coche pocas veces por semana",
+      "Para quienes viajan a diario",
+      "Para quienes viven fuera",
+      "Para las empresas"
+     ],
+     "c": "a",
+     "e": "Tener un coche propio exige muchos gastos fijos.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué problema afecta a los barrios periféricos?",
+     "o": [
+      "Demasiado tráfico",
+      "Precios altos",
+      "Quedan desatendidos porque los coches se concentran en el centro",
+      "Falta de seguros"
+     ],
+     "c": "c",
+     "e": "Los coches se concentran en el centro.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué problema causan algunos usuarios?",
+     "o": [
+      "Rompen las aplicaciones",
+      "Dejan los vehículos mal aparcados o sucios",
+      "No pagan",
+      "Los roban"
+     ],
+     "c": "b",
+     "e": "Esto obliga a las empresas a invertir en limpieza.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué debaten los ayuntamientos?",
+     "o": [
+      "Si cobrar tasas a las empresas por ocupar espacio público",
+      "Si prohibir los coches",
+      "Si bajar impuestos",
+      "Si construir garajes"
+     ],
+     "c": "a",
+     "e": "Se discute cobrar tasas por el uso del espacio público.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué opinan los expertos del servicio?",
+     "o": [
+      "Que resuelve el tráfico",
+      "Que debe prohibirse",
+      "Que complementa al transporte público pero no resuelve el tráfico por sí solo",
+      "Que es peligroso"
+     ],
+     "c": "c",
+     "e": "El texto concluye que no es una solución definitiva.",
+     "t": "main_idea"
+    }
+   ]
+  },
+  {
+   "key": "r2",
+   "title": "Tarea 2: Cuatro anuncios de cursos",
+   "passage": "CURSO A – Fotografía digital. Cuatro semanas, dos tardes por semana. Se necesita cámara propia. Incluye una salida fotográfica al campo y una exposición final. Precio: 180 euros.\nCURSO B – Cocina vegetariana. Un sábado al mes durante medio año. Todos los ingredientes incluidos. Recetas para llevar a casa. Grupos de diez personas como máximo. Precio: 240 euros.\nCURSO C – Inglés para viajar. Curso online, a tu ritmo, con acceso durante un año. Incluye una clase de conversación semanal en directo con profesor nativo. Precio: 120 euros.\nCURSO D – Teatro para principiantes. Dos horas por semana durante tres meses. No se requiere experiencia. Al final se representa una obra ante el público. Precio: 210 euros.",
+   "qs": [
+    {
+     "q": "¿Qué curso se hace por internet?",
+     "o": [
+      "Curso A",
+      "Curso B",
+      "Curso C",
+      "Curso D"
+     ],
+     "c": "c",
+     "e": "El curso C es un curso online con acceso durante un año.",
+     "t": "matching_info"
+    },
+    {
+     "q": "¿Qué curso termina con una representación ante el público?",
+     "o": [
+      "Curso A",
+      "Curso B",
+      "Curso C",
+      "Curso D"
+     ],
+     "c": "d",
+     "e": "El curso D acaba con una obra de teatro.",
+     "t": "matching_info"
+    },
+    {
+     "q": "¿Qué curso se realiza un día al mes?",
+     "o": [
+      "Curso A",
+      "Curso B",
+      "Curso C",
+      "Curso D"
+     ],
+     "c": "b",
+     "e": "El curso B es un sábado al mes.",
+     "t": "matching_info"
+    },
+    {
+     "q": "¿Qué curso exige llevar equipo propio?",
+     "o": [
+      "Curso A",
+      "Curso B",
+      "Curso C",
+      "Curso D"
+     ],
+     "c": "a",
+     "e": "En el curso A se necesita cámara propia.",
+     "t": "matching_info"
+    },
+    {
+     "q": "¿Qué curso es el más barato?",
+     "o": [
+      "Curso A",
+      "Curso B",
+      "Curso C",
+      "Curso D"
+     ],
+     "c": "c",
+     "e": "El curso C cuesta 120 euros, el más económico.",
+     "t": "matching_info"
+    },
+    {
+     "q": "¿Qué curso incluye los ingredientes?",
+     "o": [
+      "Curso A",
+      "Curso B",
+      "Curso C",
+      "Curso D"
+     ],
+     "c": "b",
+     "e": "El curso B incluye todos los ingredientes.",
+     "t": "matching_info"
+    },
+    {
+     "q": "¿Qué curso incluye una salida al campo?",
+     "o": [
+      "Curso A",
+      "Curso B",
+      "Curso C",
+      "Curso D"
+     ],
+     "c": "a",
+     "e": "El curso A incluye una salida fotográfica.",
+     "t": "matching_info"
+    },
+    {
+     "q": "¿Qué curso dura tres meses?",
+     "o": [
+      "Curso A",
+      "Curso B",
+      "Curso C",
+      "Curso D"
+     ],
+     "c": "d",
+     "e": "El curso D dura tres meses.",
+     "t": "matching_info"
+    },
+    {
+     "q": "¿Qué curso ofrece clases en directo con profesor nativo?",
+     "o": [
+      "Curso A",
+      "Curso B",
+      "Curso C",
+      "Curso D"
+     ],
+     "c": "c",
+     "e": "El curso C incluye clase semanal con nativo.",
+     "t": "matching_info"
+    }
+   ]
+  },
+  {
+   "key": "r3",
+   "title": "Tarea 3: Opinión – Las mascotas en los pisos",
+   "passage": "Cada vez más familias viven con perros, gatos y otras mascotas en pisos pequeños, y esto genera conflictos entre vecinos. Algunas comunidades de propietarios han llegado a prohibir tener animales en los estatutos, pero esa medida es, a mi juicio, excesiva e injusta.\nEn primer lugar, está demostrado que las mascotas aportan compañía y bienestar emocional, sobre todo a personas mayores o que viven solas. Para los niños, además, convivir con un animal enseña responsabilidad y respeto. Prohibirlo de manera general sería privar a muchas personas de un beneficio importante.\nAhora bien, entiendo las quejas de quienes sufren ladridos continuos o suciedad en las zonas comunes. Por eso, considero que la solución no es la prohibición, sino un conjunto de normas claras y sensatas: obligar a recoger los excrementos, exigir que los perros no se queden solos durante horas ladrando y establecer sanciones razonables para quienes incumplan. Sería recomendable, asimismo, que los dueños recibieran información sobre el cuidado adecuado de sus animales.\nEn definitiva, la convivencia depende más del civismo que de las prohibiciones. Si todos asumimos nuestras responsabilidades, los pisos pueden ser lugares agradables tanto para las personas como para sus animales.",
+   "qs": [
+    {
+     "q": "¿Qué han hecho algunas comunidades de propietarios?",
+     "o": [
+      "Prohibir los animales en los estatutos",
+      "Pagar a los dueños",
+      "Construir parques",
+      "Vender pisos"
+     ],
+     "c": "a",
+     "e": "Algunas comunidades prohíben los animales.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué piensa el autor de esa prohibición?",
+     "o": [
+      "Que es necesaria",
+      "Que es excesiva e injusta",
+      "Que es útil",
+      "Que es positiva"
+     ],
+     "c": "b",
+     "e": "Dice que la medida es excesiva e injusta.",
+     "t": "attitude"
+    },
+    {
+     "q": "¿Qué aportan las mascotas, según el autor?",
+     "o": [
+      "Ruido",
+      "Gastos",
+      "Compañía y bienestar emocional",
+      "Problemas"
+     ],
+     "c": "c",
+     "e": "Beneficia sobre todo a mayores y personas solas.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué enseña a los niños convivir con un animal?",
+     "o": [
+      "Responsabilidad y respeto",
+      "Miedo",
+      "Pereza",
+      "Competir"
+     ],
+     "c": "a",
+     "e": "El texto indica que enseña responsabilidad y respeto.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué quejas entiende el autor?",
+     "o": [
+      "El precio de los pisos",
+      "Ladridos continuos y suciedad en zonas comunes",
+      "La falta de aparcamiento",
+      "El ruido de obras"
+     ],
+     "c": "b",
+     "e": "Comprende las quejas de los vecinos.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué solución propone?",
+     "o": [
+      "Prohibir los perros",
+      "Cambiar de vivienda",
+      "Normas claras y sanciones razonables",
+      "Dar subvenciones"
+     ],
+     "c": "c",
+     "e": "Propone normas y sanciones razonables.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿De qué cree el autor que depende la convivencia?",
+     "o": [
+      "Más del civismo que de las prohibiciones",
+      "De la ley",
+      "Del tamaño del piso",
+      "Del precio"
+     ],
+     "c": "a",
+     "e": "Lo dice en la conclusión del texto.",
+     "t": "inference"
+    },
+    {
+     "q": "En el texto, «civismo» significa...",
+     "o": [
+      "Enfado",
+      "Respeto a las normas de convivencia",
+      "Riqueza",
+      "Costumbre antigua"
+     ],
+     "c": "b",
+     "e": "Civismo es comportamiento respetuoso con los demás.",
+     "t": "vocab_in_context"
+    },
+    {
+     "q": "¿Cuál es el propósito del texto?",
+     "o": [
+      "Anunciar una nueva ley",
+      "Contar una anécdota",
+      "Defender una postura sobre la convivencia con mascotas",
+      "Vender comida"
+     ],
+     "c": "c",
+     "e": "El autor argumenta una opinión.",
+     "t": "author_purpose"
+    }
+   ]
+  },
+  {
+   "key": "r4",
+   "title": "Tarea 4: Reportaje – El flamenco, patrimonio de la humanidad",
+   "passage": "En 2010, la UNESCO declaró el flamenco Patrimonio Cultural Inmaterial de la Humanidad. Este arte, que combina cante, baile y toque de guitarra, nació en Andalucía en el siglo dieciocho de la mezcla de tradiciones gitanas, moriscas, judías y castellanas. Durante mucho tiempo se interpretó en reuniones familiares y en ambientes marginales, hasta que a finales del siglo diecinueve empezó a representarse en los cafés cantantes.\nHoy el flamenco vive una época de gran proyección internacional. Escuelas de Japón, Estados Unidos o Alemania forman a cientos de bailaores, y festivales como la Bienal de Sevilla reúnen a artistas de todo el mundo. Sin embargo, algunos puristas temen que la fusión con otros géneros, como el pop o el jazz, diluya su esencia.\nLos artistas jóvenes defienden la innovación. Argumentan que el flamenco siempre ha sido un arte vivo, y que su capacidad para integrar influencias es precisamente lo que ha permitido su supervivencia. Una de las mayores preocupaciones actuales es la falta de apoyo público: muchos tablaos tradicionales cierran por el aumento de los alquileres. Los responsables culturales prometen más ayudas, aunque los artistas piden medidas concretas.",
+   "qs": [
+    {
+     "q": "¿En qué año fue declarado Patrimonio de la Humanidad?",
+     "o": [
+      "2010",
+      "1900",
+      "1990",
+      "2020"
+     ],
+     "c": "a",
+     "e": "Se menciona la declaración de la UNESCO en 2010.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "¿Qué combina el flamenco?",
+     "o": [
+      "Poesía y pintura",
+      "Cante, baile y toque de guitarra",
+      "Teatro y música clásica",
+      "Solo guitarra"
+     ],
+     "c": "b",
+     "e": "El texto describe sus tres elementos.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿De qué tradiciones nació?",
+     "o": [
+      "Solo gitanas",
+      "Solo castellanas",
+      "Gitanas, moriscas, judías y castellanas",
+      "Francesas"
+     ],
+     "c": "c",
+     "e": "Nació de la mezcla de varias tradiciones.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Dónde se interpretaba el flamenco al principio?",
+     "o": [
+      "En reuniones familiares y ambientes marginales",
+      "En teatros",
+      "En la radio",
+      "En iglesias"
+     ],
+     "c": "a",
+     "e": "Al principio era un arte de ambientes familiares.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Cuándo empezó a representarse en los cafés cantantes?",
+     "o": [
+      "A principios del siglo XVIII",
+      "A finales del siglo diecinueve",
+      "En 2010",
+      "En el siglo XX"
+     ],
+     "c": "b",
+     "e": "Se menciona finales del siglo diecinueve.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué temen los puristas?",
+     "o": [
+      "Que se pierda la guitarra",
+      "Que desaparezcan los festivales",
+      "Que la fusión con otros géneros diluya su esencia",
+      "Que suba el precio"
+     ],
+     "c": "c",
+     "e": "Temen que la fusión diluya su esencia.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué argumentan los artistas jóvenes?",
+     "o": [
+      "Que el flamenco siempre ha sido un arte vivo que integra influencias",
+      "Que debe mantenerse igual",
+      "Que hay que prohibir fusiones",
+      "Que no tiene futuro"
+     ],
+     "c": "a",
+     "e": "Defienden que la integración permitió su supervivencia.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Por qué cierran muchos tablaos tradicionales?",
+     "o": [
+      "Por falta de artistas",
+      "Por el aumento de los alquileres",
+      "Por falta de público",
+      "Por una ley"
+     ],
+     "c": "b",
+     "e": "El aumento de alquileres es la causa mencionada.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Cuál es la idea principal del texto?",
+     "o": [
+      "El flamenco es un baile moderno.",
+      "El flamenco ha desaparecido.",
+      "El flamenco goza de proyección internacional, pero afronta debates y dificultades.",
+      "El flamenco solo se baila en Japón."
+     ],
+     "c": "c",
+     "e": "El texto presenta éxito, debate y retos.",
+     "t": "main_idea"
+    }
+   ]
+  }
+ ]
+}

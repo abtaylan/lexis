@@ -1,0 +1,399 @@
+{
+ "groups": [
+  {
+   "key": "l1",
+   "title": "Tarea 1: Conversaciones breves",
+   "passage": "Conversación 1. Mujer: ¿Qué vas a pedir de postre? Hombre: Creo que una tarta de queso. Mujer: Yo prefiero algo ligero, tomaré fruta. Hombre: Estás a dieta, ¿verdad? Mujer: No, es que he comido demasiado.\nConversación 2. Hombre: Perdone, ¿dónde está la oficina de correos más cercana? Mujer: Siga recto hasta el semáforo y gire a la izquierda. Está al lado del banco. Hombre: ¿Estará abierta ahora? Mujer: Sí, cierra a las ocho.\nConversación 3. Mujer: Mi móvil se ha quedado sin batería y no encuentro el cargador. Hombre: Toma el mío, pero cuidado, es un modelo antiguo. Mujer: Gracias, lo probaré. Si no funciona, compraré uno nuevo.\nConversación 4. Hombre: Me han subido el alquiler cien euros. Mujer: ¡Qué barbaridad! ¿Qué vas a hacer? Hombre: Buscar otro piso, pero está muy difícil. Mujer: Podrías compartir con alguien.\nConversación 5. Mujer: Mañana empiezo a trabajar en la nueva empresa. Hombre: ¿Estás nerviosa? Mujer: Un poco. No conozco a nadie. Hombre: Verás que enseguida te sentirás como en casa.\nConversación 6. Hombre: He decidido apuntarme a un curso de pintura. Mujer: ¿Cuándo empieza? Hombre: El mes que viene. Son clases de dos horas, los miércoles por la tarde. Mujer: Me encantaría acompañarte.",
+   "qs": [
+    {
+     "q": "Conversación 1: ¿Por qué pide la mujer fruta de postre?",
+     "o": [
+      "Porque ha comido demasiado",
+      "Porque está a dieta",
+      "Porque no le gusta la tarta",
+      "Porque está enferma"
+     ],
+     "c": "a",
+     "e": "Explica que ha comido demasiado.",
+     "t": "detail"
+    },
+    {
+     "q": "Conversación 2: ¿Dónde está la oficina de correos?",
+     "o": [
+      "Frente al banco",
+      "Al lado del banco",
+      "Detrás del semáforo",
+      "En el parque"
+     ],
+     "c": "b",
+     "e": "La mujer indica que la oficina está al lado del banco.",
+     "t": "detail"
+    },
+    {
+     "q": "Conversación 3: ¿Qué problema tiene la mujer?",
+     "o": [
+      "Ha perdido el móvil",
+      "Se le ha roto el móvil",
+      "Se ha quedado sin batería y no encuentra el cargador",
+      "No tiene dinero"
+     ],
+     "c": "c",
+     "e": "El móvil no tiene batería.",
+     "t": "detail"
+    },
+    {
+     "q": "Conversación 4: ¿Qué le ha ocurrido al hombre?",
+     "o": [
+      "Le han subido el alquiler cien euros",
+      "Ha perdido el trabajo",
+      "Se ha mudado",
+      "Ha comprado un piso"
+     ],
+     "c": "a",
+     "e": "Le subieron el alquiler cien euros.",
+     "t": "detail"
+    },
+    {
+     "q": "Conversación 5: ¿Cómo se siente la mujer ante el nuevo trabajo?",
+     "o": [
+      "Muy tranquila",
+      "Un poco nerviosa",
+      "Muy contenta",
+      "Enfadada"
+     ],
+     "c": "b",
+     "e": "Reconoce estar un poco nerviosa.",
+     "t": "detail"
+    },
+    {
+     "q": "Conversación 6: ¿Cuándo son las clases de pintura?",
+     "o": [
+      "Los lunes",
+      "Los viernes por la mañana",
+      "Los miércoles por la tarde",
+      "Los domingos"
+     ],
+     "c": "c",
+     "e": "Las clases son los miércoles por la tarde.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "Tarea 2: Entrevista – Una cantante de ópera",
+   "passage": "Periodista: Nos acompaña hoy la soprano Marta Linares. Marta, ¿cuándo descubrió su vocación?\nMarta: Con ocho años, en el coro del colegio. Mi profesora de música me dijo que tenía una voz especial y me animó a estudiar canto.\nPeriodista: ¿Cómo es un día normal de ensayos?\nMarta: Empiezo con ejercicios vocales y una hora de estudio de la partitura. Después hay ensayos con la orquesta, que pueden durar cinco horas. Es agotador, pero apasionante.\nPeriodista: ¿Cómo cuida la voz?\nMarta: Duermo ocho horas, bebo mucha agua, evito el alcohol y los lugares con humo. Y no hablo mucho el día de la función.\nPeriodista: ¿Qué obra le gustaría cantar?\nMarta: Siempre he soñado con interpretar «La Traviata». Es un papel muy exigente, pero me emociona.\nPeriodista: ¿Qué diría a quienes creen que la ópera es elitista?\nMarta: Que la prueben. Hoy hay funciones con entradas económicas y retransmisiones gratuitas. La ópera es una historia contada con música, y puede emocionar a cualquiera.",
+   "qs": [
+    {
+     "q": "¿A qué edad descubrió su vocación?",
+     "o": [
+      "A los ocho años",
+      "A los veinte",
+      "A los quince",
+      "A los cuarenta"
+     ],
+     "c": "a",
+     "e": "Fue con ocho años en el coro del colegio.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "¿Cuánto pueden durar los ensayos con la orquesta?",
+     "o": [
+      "Dos horas",
+      "Cinco horas",
+      "Diez horas",
+      "Treinta minutos"
+     ],
+     "c": "b",
+     "e": "Pueden durar cinco horas.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Qué hace para cuidar su voz?",
+     "o": [
+      "Beber mucho alcohol",
+      "Dormir cuatro horas",
+      "Dormir ocho horas, beber agua y evitar el humo",
+      "Hablar mucho"
+     ],
+     "c": "c",
+     "e": "Cuida su voz con hábitos saludables.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Qué obra sueña con interpretar?",
+     "o": [
+      "La Traviata",
+      "Carmen",
+      "Aida",
+      "La Flauta Mágica"
+     ],
+     "c": "a",
+     "e": "Siempre soñó con cantar La Traviata.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Por qué la ópera no es elitista, según Marta?",
+     "o": [
+      "Porque es corta",
+      "Porque hay entradas económicas y retransmisiones gratuitas",
+      "Porque es gratis siempre",
+      "Porque es antigua"
+     ],
+     "c": "b",
+     "e": "Menciona funciones accesibles.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Cómo define la ópera?",
+     "o": [
+      "Una tradición antigua",
+      "Un deporte",
+      "Una historia contada con música",
+      "Un baile"
+     ],
+     "c": "c",
+     "e": "La define como historia contada con música.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l3",
+   "title": "Tarea 3: Conversación – Elegir un regalo",
+   "passage": "Ricardo: Elena, necesito tu consejo. El cumpleaños de mi hermana es la semana que viene y no sé qué regalarle.\nElena: ¿Qué le gusta?\nRicardo: Le encanta la cocina, pero ya tiene de todo. Pensé en una batidora nueva, pero cuesta cien euros y es mucho para mi presupuesto.\nElena: Podrías regalarle un curso de cocina. Yo hice uno de repostería y fue una experiencia genial.\nRicardo: ¿Cuánto cuesta?\nElena: El mío costó sesenta euros por cuatro sesiones. Además, puedes pagarlo con un cheque regalo.\nRicardo: Me parece buena idea. Pero ¿y si no puede ir en esas fechas?\nElena: El cheque regalo es válido seis meses, así que podrá elegir cuándo.\nRicardo: Perfecto. Esta tarde lo compro.",
+   "qs": [
+    {
+     "q": "¿Para quién es el regalo?",
+     "o": [
+      "Para su hermana",
+      "Para su madre",
+      "Para Elena",
+      "Para un amigo"
+     ],
+     "c": "a",
+     "e": "El cumpleaños es de la hermana de Ricardo.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Qué le gusta a la hermana?",
+     "o": [
+      "El deporte",
+      "La cocina",
+      "El teatro",
+      "La música"
+     ],
+     "c": "b",
+     "e": "Ricardo dice que a su hermana le encanta la cocina.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Cuánto cuesta la batidora?",
+     "o": [
+      "Veinte euros",
+      "Sesenta euros",
+      "Cien euros",
+      "Cinco euros"
+     ],
+     "c": "c",
+     "e": "La batidora cuesta cien euros.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "¿Qué sugiere Elena?",
+     "o": [
+      "Un curso de cocina",
+      "Un libro",
+      "Una batidora",
+      "Un viaje"
+     ],
+     "c": "a",
+     "e": "Elena propone un curso de cocina.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Cuánto costó el curso de Elena?",
+     "o": [
+      "Cien euros",
+      "Sesenta euros por cuatro sesiones",
+      "Treinta euros",
+      "Doscientos euros"
+     ],
+     "c": "b",
+     "e": "El curso de Elena costó sesenta euros.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "¿Cuánto tiempo es válido el cheque regalo?",
+     "o": [
+      "Un mes",
+      "Un año",
+      "Seis meses",
+      "Una semana"
+     ],
+     "c": "c",
+     "e": "El cheque regalo vale seis meses.",
+     "t": "numbers_dates"
+    }
+   ]
+  },
+  {
+   "key": "l4",
+   "title": "Tarea 4: Noticia – Una nueva biblioteca digital",
+   "passage": "Locutor: El Ministerio de Cultura ha presentado una nueva biblioteca digital que permitirá a los ciudadanos acceder gratuitamente a más de cien mil libros, revistas y documentos históricos desde cualquier dispositivo. El proyecto, en el que se han invertido doce millones de euros, estará disponible a partir del próximo uno de marzo.\nLa plataforma incluirá obras de dominio público, así como títulos recientes cedidos por editoriales a cambio de una compensación económica. Para acceder, bastará con registrarse con el número de documento de identidad. Se podrán prestar hasta cinco libros a la vez durante un máximo de veintiún días. Además, la biblioteca ofrecerá una sección especial para estudiantes con manuales universitarios y un servicio de audiolibros para personas con discapacidad visual. Los responsables confían en que el proyecto fomente la lectura, especialmente en zonas rurales donde hay pocas librerías.",
+   "qs": [
+    {
+     "q": "¿Cuántos libros y documentos tendrá la biblioteca digital?",
+     "o": [
+      "Más de cien mil",
+      "Mil",
+      "Diez mil",
+      "Un millón"
+     ],
+     "c": "a",
+     "e": "Contará con más de cien mil títulos.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "¿Cuánto se ha invertido?",
+     "o": [
+      "Dos millones",
+      "Doce millones de euros",
+      "Cien mil euros",
+      "Mil millones"
+     ],
+     "c": "b",
+     "e": "La inversión es de doce millones de euros.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "¿Cuándo estará disponible?",
+     "o": [
+      "En enero",
+      "En verano",
+      "El uno de marzo",
+      "El próximo año"
+     ],
+     "c": "c",
+     "e": "Estará disponible a partir del uno de marzo.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Qué se necesita para acceder?",
+     "o": [
+      "Registrarse con el documento de identidad",
+      "Pagar una cuota",
+      "Ir a una biblioteca",
+      "Tener un título"
+     ],
+     "c": "a",
+     "e": "Bastará con registrarse con el documento de identidad.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Cuántos libros se pueden prestar a la vez?",
+     "o": [
+      "Uno",
+      "Hasta cinco",
+      "Veinte",
+      "Cien"
+     ],
+     "c": "b",
+     "e": "Se podrán prestar hasta cinco libros a la vez.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "¿Qué servicio habrá para personas con discapacidad visual?",
+     "o": [
+      "Un servicio de braille",
+      "Una app de vídeo",
+      "Un servicio de audiolibros",
+      "Un servicio de fotocopias"
+     ],
+     "c": "c",
+     "e": "Se ofrecerá un servicio de audiolibros.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l5",
+   "title": "Tarea 5: Monólogo – La importancia del agua",
+   "passage": "Buenos días. Hoy quiero hablarles del agua, un recurso que damos por sentado, pero que es cada vez más escaso. Según Naciones Unidas, más de dos mil millones de personas en el mundo no tienen acceso a agua potable segura. En España, aunque parezca que tenemos mucha, el país sufre sequías cada vez más frecuentes.\nEl consumo medio de un español es de unos ciento treinta litros diarios. Gran parte se gasta en la ducha, el váter y la cocina. Pero hay formas sencillas de ahorrar. Por ejemplo, cerrar el grifo mientras nos cepillamos los dientes puede ahorrar hasta doce litros por minuto. También ayuda instalar un cabezal de ducha de bajo consumo, que reduce el gasto hasta un cuarenta por ciento sin perder comodidad.\nY no olvidemos el agua invisible: producir un kilo de carne de vacuno requiere unos quince mil litros, mucho más que un kilo de verduras. Por eso, reducir el consumo de carne también contribuye al ahorro. Cada pequeño gesto cuenta, y si todos lo hacemos, la diferencia será enorme. Gracias por su atención.",
+   "qs": [
+    {
+     "q": "¿Cuántas personas no tienen acceso a agua potable segura?",
+     "o": [
+      "Cien mil",
+      "Más de dos mil millones",
+      "Un millón",
+      "Cincuenta"
+     ],
+     "c": "b",
+     "e": "Según la ONU, son más de dos mil millones.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "¿Cuántos litros diarios consume de media un español?",
+     "o": [
+      "Unos ciento treinta",
+      "Unos diez",
+      "Unos mil",
+      "Unos cincuenta"
+     ],
+     "c": "a",
+     "e": "El consumo medio es de unos ciento treinta litros.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "¿Cuánto ahorra cerrar el grifo mientras nos cepillamos los dientes?",
+     "o": [
+      "Un litro",
+      "Hasta tres litros",
+      "Hasta doce litros por minuto",
+      "Cien litros"
+     ],
+     "c": "c",
+     "e": "Se ahorran hasta doce litros por minuto.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Cuánto reduce el consumo un cabezal de ducha de bajo consumo?",
+     "o": [
+      "Un cinco por ciento",
+      "Hasta un cuarenta por ciento",
+      "Un cien por cien",
+      "Nada"
+     ],
+     "c": "b",
+     "e": "Reduce hasta un cuarenta por ciento.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "¿Cuánta agua requiere un kilo de carne de vacuno?",
+     "o": [
+      "Unos quince mil litros",
+      "Unos cien litros",
+      "Diez litros",
+      "Un litro"
+     ],
+     "c": "a",
+     "e": "La carne de vacuno requiere unos quince mil litros.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "¿Qué mensaje final transmite?",
+     "o": [
+      "Que no se puede hacer nada",
+      "Que el agua es infinita",
+      "Que cada pequeño gesto cuenta",
+      "Que hay que viajar menos"
+     ],
+     "c": "c",
+     "e": "Concluye que los pequeños gestos suman.",
+     "t": "detail"
+    }
+   ]
+  }
+ ]
+}

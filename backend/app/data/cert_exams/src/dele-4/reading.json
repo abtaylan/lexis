@@ -1,0 +1,464 @@
+{
+ "groups": [
+  {
+   "key": "r1",
+   "title": "Tarea 1: El auge de los pódcast",
+   "passage": "Hace una década, los pódcast eran un fenómeno minoritario, escuchado sobre todo por aficionados a la tecnología. Hoy, en España, más de la mitad de los internautas escucha alguno cada mes, y la oferta se ha diversificado: hay programas de humor, historia, actualidad, salud mental o cocina. Las plataformas han invertido grandes sumas para contratar a creadores conocidos, lo que ha convertido el sector en un negocio relevante.\nEntre las razones del éxito, los expertos citan la comodidad: se puede escuchar mientras se conduce, se cocina o se hace deporte. Además, la relación con el oyente es más íntima que la de la radio tradicional, y muchos seguidores sienten que conocen personalmente a los presentadores. También ayuda que cualquiera con un micrófono y un ordenador puede empezar a producir su propio programa con costes muy bajos.\nSin embargo, el crecimiento plantea desafíos. La competencia es enorme y la mayoría de los programas desaparece antes de cumplir un año. Pocos consiguen ingresos suficientes para vivir de ello, y la publicidad, principal fuente de financiación, depende de audiencias muy numerosas. Algunos creadores exploran modelos de suscripción, en los que los seguidores pagan una cuota a cambio de contenidos exclusivos. Los analistas creen que el mercado se consolidará en torno a unos pocos grandes productores.",
+   "qs": [
+    {
+     "q": "¿Qué porcentaje de internautas escucha pódcast cada mes en España?",
+     "o": [
+      "Menos de una cuarta parte",
+      "Más de la mitad",
+      "Casi todos",
+      "Una décima parte"
+     ],
+     "c": "b",
+     "e": "El texto dice que más de la mitad escucha alguno cada mes.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué ha hecho que el sector sea un negocio relevante?",
+     "o": [
+      "Que las plataformas hayan invertido y contratado a creadores conocidos",
+      "Que haya menos competencia",
+      "Que las emisoras cierren",
+      "Que los oyentes paguen más"
+     ],
+     "c": "a",
+     "e": "Las plataformas invierten grandes sumas en creadores famosos.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué ventaja de comodidad se menciona?",
+     "o": [
+      "Se pueden ver mientras se trabaja",
+      "Son gratuitos siempre",
+      "Se escuchan mientras se conduce, se cocina o se hace deporte",
+      "Duran poco"
+     ],
+     "c": "c",
+     "e": "La comodidad radica en escucharlos haciendo otras actividades.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿En qué se diferencia de la radio tradicional?",
+     "o": [
+      "En que es más cara",
+      "En que la relación con el oyente es más íntima",
+      "En que es más corta",
+      "En que no tiene presentadores"
+     ],
+     "c": "b",
+     "e": "Los seguidores sienten que conocen a los presentadores.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué facilita empezar a crear un programa?",
+     "o": [
+      "Que bastan un micrófono y un ordenador con costes bajos",
+      "Que haya ayudas del Gobierno",
+      "Que no haya competencia",
+      "Que existan estudios gratuitos"
+     ],
+     "c": "a",
+     "e": "Se puede empezar con medios muy económicos.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué ocurre con la mayoría de los programas?",
+     "o": [
+      "Alcanzan millones de oyentes",
+      "Se convierten en radio",
+      "Desaparecen antes de cumplir un año",
+      "Cambian de plataforma"
+     ],
+     "c": "c",
+     "e": "La mayoría desaparece antes de su primer año.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿De qué depende la publicidad?",
+     "o": [
+      "De la calidad del sonido",
+      "De tener audiencias muy numerosas",
+      "Del tema del programa",
+      "Del precio de la suscripción"
+     ],
+     "c": "b",
+     "e": "La publicidad requiere audiencias muy grandes.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué alternativa exploran algunos creadores?",
+     "o": [
+      "Los modelos de suscripción con contenidos exclusivos",
+      "Dejar de emitir",
+      "Emitir solo por radio",
+      "Cobrar por cada episodio suelto"
+     ],
+     "c": "a",
+     "e": "Los seguidores pagan cuota por contenido exclusivo.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Cuál es la idea principal del texto?",
+     "o": [
+      "Los pódcast están desapareciendo.",
+      "Los pódcast solo interesan a los jóvenes.",
+      "Los pódcast han crecido mucho, pero afrontan retos económicos y de competencia.",
+      "La radio es mejor que los pódcast."
+     ],
+     "c": "c",
+     "e": "El texto describe auge y dificultades.",
+     "t": "main_idea"
+    }
+   ]
+  },
+  {
+   "key": "r2",
+   "title": "Tarea 2: Cuatro opiniones sobre trabajar desde casa",
+   "passage": "LUCÍA: Trabajar desde casa me ha cambiado la vida. Ahorro dos horas de transporte al día y puedo organizar mejor el tiempo para atender a mis hijos. Lo único malo es que a veces no sé cuándo termina mi jornada.\nPABLO: Yo echo de menos la oficina. Vivo solo y, sin compañeros, paso días enteros sin hablar con nadie. Además, mi piso es pequeño y no tengo un espacio adecuado para trabajar.\nMARTA: Para mí lo ideal es un sistema mixto. Dos días en casa para concentrarme y tres en la oficina para reuniones y trabajo en equipo. Así combino lo mejor de ambos mundos.\nÁLVARO: Mi empresa nos obliga a estar conectados todo el día para demostrar que trabajamos. Me siento vigilado y eso me agobia más que cualquier atasco. Prefiero volver a la oficina y que juzguen mi trabajo por resultados.",
+   "qs": [
+    {
+     "q": "¿Quién valora el ahorro de tiempo en transporte?",
+     "o": [
+      "Lucía",
+      "Pablo",
+      "Marta",
+      "Álvaro"
+     ],
+     "c": "a",
+     "e": "Lucía ahorra dos horas diarias de transporte.",
+     "t": "matching_info"
+    },
+    {
+     "q": "¿Quién se queja de la soledad?",
+     "o": [
+      "Lucía",
+      "Pablo",
+      "Marta",
+      "Álvaro"
+     ],
+     "c": "b",
+     "e": "Pablo pasa días sin hablar con nadie.",
+     "t": "matching_info"
+    },
+    {
+     "q": "¿Quién defiende un sistema que combine casa y oficina?",
+     "o": [
+      "Lucía",
+      "Pablo",
+      "Marta",
+      "Álvaro"
+     ],
+     "c": "c",
+     "e": "Marta propone un sistema mixto.",
+     "t": "matching_info"
+    },
+    {
+     "q": "¿Quién se siente controlado por su empresa?",
+     "o": [
+      "Lucía",
+      "Pablo",
+      "Marta",
+      "Álvaro"
+     ],
+     "c": "d",
+     "e": "Álvaro se siente vigilado.",
+     "t": "matching_info"
+    },
+    {
+     "q": "¿Quién tiene dificultad para separar trabajo y descanso?",
+     "o": [
+      "Lucía",
+      "Pablo",
+      "Marta",
+      "Álvaro"
+     ],
+     "c": "a",
+     "e": "Lucía no sabe cuándo termina su jornada.",
+     "t": "matching_info"
+    },
+    {
+     "q": "¿Quién carece de un espacio adecuado en casa?",
+     "o": [
+      "Lucía",
+      "Pablo",
+      "Marta",
+      "Álvaro"
+     ],
+     "c": "b",
+     "e": "Pablo dice que su piso es pequeño.",
+     "t": "matching_info"
+    },
+    {
+     "q": "¿Quién prefiere ser evaluado por resultados?",
+     "o": [
+      "Lucía",
+      "Pablo",
+      "Marta",
+      "Álvaro"
+     ],
+     "c": "d",
+     "e": "Álvaro quiere que juzguen su trabajo por resultados.",
+     "t": "matching_info"
+    },
+    {
+     "q": "¿Quién usa la casa para concentrarse y la oficina para el equipo?",
+     "o": [
+      "Lucía",
+      "Pablo",
+      "Marta",
+      "Álvaro"
+     ],
+     "c": "c",
+     "e": "Marta reparte los días entre casa y oficina.",
+     "t": "matching_info"
+    },
+    {
+     "q": "¿Quién menciona a sus hijos?",
+     "o": [
+      "Lucía",
+      "Pablo",
+      "Marta",
+      "Álvaro"
+     ],
+     "c": "a",
+     "e": "Lucía organiza mejor el tiempo para atender a sus hijos.",
+     "t": "matching_info"
+    }
+   ]
+  },
+  {
+   "key": "r3",
+   "title": "Tarea 3: Opinión – Los deberes escolares",
+   "passage": "Cada septiembre vuelve el debate: ¿son útiles los deberes? Muchos padres se quejan de que sus hijos pasan las tardes haciendo tareas que les quitan tiempo de juego, deporte o descanso. Algunos países, como Finlandia, han reducido drásticamente las tareas para casa sin que sus resultados académicos empeoren.\nA mi juicio, el problema no es tanto la cantidad como la calidad de los deberes. Un trabajo repetitivo, como copiar frases o rellenar fichas, difícilmente fomenta el aprendizaje. En cambio, una tarea breve que invite a investigar, leer o resolver un problema real puede resultar motivadora y ayudar a consolidar lo aprendido. Además, los deberes pueden enseñar a organizarse y a ser responsable, algo que no siempre se aprende en el aula.\nAhora bien, hay un factor que me preocupa: la desigualdad. Los niños cuyas familias pueden ayudarles, o pagarles clases particulares, se benefician más que los que no tienen apoyo en casa. Por eso, creo que los colegios deberían ofrecer espacios de estudio guiado en horario escolar, de modo que todos tengan las mismas oportunidades.\nEn definitiva, no se trata de eliminar los deberes, sino de repensarlos: menos cantidad, más sentido y más equidad.",
+   "qs": [
+    {
+     "q": "¿De qué se quejan muchos padres?",
+     "o": [
+      "De que los deberes quitan tiempo de juego, deporte o descanso",
+      "De que no hay deberes",
+      "De que los profesores faltan",
+      "De que los libros son caros"
+     ],
+     "c": "a",
+     "e": "Los deberes les quitan tiempo libre a los niños.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué ha ocurrido en Finlandia?",
+     "o": [
+      "Han aumentado las tareas",
+      "Han reducido las tareas sin que empeoren los resultados",
+      "Han prohibido la escuela",
+      "Han eliminado los exámenes"
+     ],
+     "c": "b",
+     "e": "Finlandia redujo las tareas y no empeoraron los resultados.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Cuál es el problema principal según el autor?",
+     "o": [
+      "La cantidad de deberes",
+      "La falta de profesores",
+      "La calidad de los deberes",
+      "El precio de los libros"
+     ],
+     "c": "c",
+     "e": "Para el autor importa más la calidad que la cantidad.",
+     "t": "attitude"
+    },
+    {
+     "q": "¿Qué tipo de tarea fomenta poco el aprendizaje?",
+     "o": [
+      "Las repetitivas, como copiar frases o rellenar fichas",
+      "Las que invitan a investigar",
+      "Las de lectura",
+      "Las orales"
+     ],
+     "c": "a",
+     "e": "El texto señala que lo repetitivo no fomenta el aprendizaje.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué ventaja tienen los deberes bien planteados, según el autor?",
+     "o": [
+      "Ahorrar dinero",
+      "Enseñar a organizarse y a ser responsable",
+      "Reducir la jornada escolar",
+      "Evitar exámenes"
+     ],
+     "c": "b",
+     "e": "Ayudan a la responsabilidad y la organización.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué factor le preocupa al autor?",
+     "o": [
+      "El ruido",
+      "El precio",
+      "La desigualdad entre familias",
+      "La tecnología"
+     ],
+     "c": "c",
+     "e": "Le preocupa que unos niños tengan más apoyo que otros.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué solución propone?",
+     "o": [
+      "Espacios de estudio guiado en horario escolar",
+      "Prohibir las tareas",
+      "Más deberes",
+      "Más clases particulares"
+     ],
+     "c": "a",
+     "e": "Propone estudio guiado dentro del horario del colegio.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "En el texto, «repensarlos» significa...",
+     "o": [
+      "Eliminarlos",
+      "Reflexionar sobre ellos para cambiarlos",
+      "Repetirlos",
+      "Aumentarlos"
+     ],
+     "c": "b",
+     "e": "Repensar es reflexionar para replantear.",
+     "t": "vocab_in_context"
+    },
+    {
+     "q": "¿Cuál es el propósito del texto?",
+     "o": [
+      "Informar de una ley",
+      "Contar una anécdota",
+      "Defender una postura matizada sobre los deberes",
+      "Criticar a los maestros"
+     ],
+     "c": "c",
+     "e": "Es un texto de opinión con propuestas.",
+     "t": "author_purpose"
+    }
+   ]
+  },
+  {
+   "key": "r4",
+   "title": "Tarea 4: Reportaje – El camino de Santiago",
+   "passage": "Cada año, cientos de miles de personas recorren alguna de las rutas del Camino de Santiago, un itinerario de peregrinación que culmina en la catedral de Santiago de Compostela. En 2019, por primera vez, se superaron los trescientos cincuenta mil peregrinos. Aunque su origen es religioso, hoy muchos lo hacen por motivos diversos: deporte, turismo, reflexión personal o simplemente curiosidad.\nEl más popular es el Camino Francés, que atraviesa el norte de España a lo largo de unos ochocientos kilómetros. Se suele completar en unas cinco semanas, a un ritmo de veinte a treinta kilómetros diarios. Para acreditar el recorrido, los peregrinos sellan una credencial en albergues, iglesias y bares, y al llegar reciben la «compostela», un certificado que exige haber recorrido al menos los últimos cien kilómetros a pie o doscientos en bicicleta.\nEl éxito del Camino ha generado beneficios económicos en pequeños pueblos, donde han surgido albergues y restaurantes. Pero también trae problemas: en verano, algunos tramos se saturan, y los vecinos reclaman más control para proteger el entorno. Los responsables de turismo trabajan para promover rutas menos conocidas y repartir mejor la afluencia a lo largo del año.",
+   "qs": [
+    {
+     "q": "¿Cuántos peregrinos hubo en 2019?",
+     "o": [
+      "Más de trescientos cincuenta mil",
+      "Diez mil",
+      "Un millón",
+      "Doscientos mil"
+     ],
+     "c": "a",
+     "e": "En 2019 se superaron los 350.000.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "¿Cuál era el origen del Camino?",
+     "o": [
+      "Deportivo",
+      "Religioso",
+      "Comercial",
+      "Militar"
+     ],
+     "c": "b",
+     "e": "El texto explica que el origen del Camino es religioso.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué motivos tienen hoy muchos peregrinos?",
+     "o": [
+      "Solo religiosos",
+      "Solo turísticos",
+      "Diversos: deporte, turismo, reflexión o curiosidad",
+      "Ninguno"
+     ],
+     "c": "c",
+     "e": "Hoy los motivos son muy variados.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Cuántos kilómetros tiene aproximadamente el Camino Francés?",
+     "o": [
+      "Unos cien",
+      "Unos ochocientos",
+      "Unos dos mil",
+      "Unos cincuenta"
+     ],
+     "c": "b",
+     "e": "Atraviesa el norte con unos 800 kilómetros.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "¿Para qué sirve sellar la credencial?",
+     "o": [
+      "Para acreditar el recorrido",
+      "Para pagar los albergues",
+      "Para reservar alojamiento",
+      "Para obtener descuentos"
+     ],
+     "c": "a",
+     "e": "Los sellos acreditan el recorrido realizado.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué exige la «compostela»?",
+     "o": [
+      "Recorrer todo el camino",
+      "Pagar una tasa",
+      "Haber hecho al menos los últimos cien kilómetros a pie",
+      "Ir en grupo"
+     ],
+     "c": "c",
+     "e": "Se exigen al menos cien kilómetros a pie.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué beneficio ha traído a los pueblos?",
+     "o": [
+      "Menos turismo",
+      "Albergues y restaurantes",
+      "Más tráfico",
+      "Menos empleo"
+     ],
+     "c": "b",
+     "e": "Surgieron albergues y restaurantes.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué problema se menciona en verano?",
+     "o": [
+      "Que algunos tramos se saturan",
+      "Que cierran los albergues",
+      "Que hay poca gente",
+      "Que no hay señales"
+     ],
+     "c": "a",
+     "e": "En verano algunos tramos se saturan.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Cuál es la idea principal del texto?",
+     "o": [
+      "El Camino solo es para religiosos.",
+      "El Camino está desapareciendo.",
+      "El Camino de Santiago es muy popular y aporta beneficios, pero plantea problemas de saturación.",
+      "El Camino es fácil."
+     ],
+     "c": "c",
+     "e": "El texto muestra popularidad, beneficios y problemas.",
+     "t": "main_idea"
+    }
+   ]
+  }
+ ]
+}

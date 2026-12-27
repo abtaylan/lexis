@@ -1,0 +1,32 @@
+{
+ "tasks": [
+  {
+   "prompt": "Tarea 1. Usted compró hace diez días un electrodoméstico por internet, pero ha llegado con un defecto y la empresa no responde a sus mensajes. Escriba una carta de reclamación al servicio de atención al cliente. En la carta: explique qué compró y cuál es el problema; cuente qué ha hecho hasta ahora; exija una solución concreta. Número de palabras: entre 150 y 180.",
+   "data": null,
+   "min_words": 150,
+   "minutes": 40,
+   "rubric": [
+    "Utiliza un registro formal adecuado (saludo, despedida, usted)",
+    "Cumple los tres puntos: descripción del problema, gestiones realizadas y solución exigida",
+    "Organiza la carta con conectores y párrafos claros",
+    "Usa vocabulario y estructuras variadas del nivel B2",
+    "Respeta la extensión pedida"
+   ],
+   "model": "Estimados señores:\n\nLes escribo para presentar una reclamación sobre el pedido número 48215, que realicé el pasado día 3 en su página web. Se trata de una cafetera automática que, al recibirla, presentaba una grieta en el depósito de agua y no funcionaba correctamente.\n\nDesde entonces, he intentado ponerme en contacto con ustedes en tres ocasiones: envié dos mensajes a través del formulario de la web y llamé una vez al teléfono de atención al cliente, sin recibir ninguna respuesta satisfactoria. Además, he conservado la factura y varias fotografías que demuestran el defecto.\n\nPor todo ello, les pido que, en un plazo máximo de siete días, me envíen un producto nuevo o me devuelvan el importe íntegro de la compra, incluidos los gastos de envío. De lo contrario, me veré obligado a presentar una reclamación ante la oficina de consumo.\n\nQuedo a la espera de su respuesta y les agradezco de antemano su atención.\n\nAtentamente,\nJuan Pérez"
+  },
+  {
+   "prompt": "Tarea 2. Elija UNA de las dos opciones. Opción A: En su ciudad se va a cerrar al tráfico el centro histórico. Escriba un artículo para el periódico local explicando su opinión. Opción B: Usted participó como voluntario en un proyecto social. Escriba una entrada para el blog de la organización contando su experiencia. Número de palabras: entre 150 y 180.",
+   "data": null,
+   "min_words": 150,
+   "minutes": 40,
+   "rubric": [
+    "Desarrolla la opción elegida con ideas claras y bien argumentadas",
+    "Incluye ejemplos concretos y una conclusión",
+    "Organiza el texto en introducción, desarrollo y cierre",
+    "Emplea conectores y estructuras variadas",
+    "Mantiene un registro adecuado y respeta la extensión"
+   ],
+   "model": "Un centro histórico para las personas\n\nLa decisión de cerrar al tráfico el centro histórico de nuestra ciudad ha generado opiniones enfrentadas. Yo, personalmente, la considero una medida acertada, aunque exige acompañarse de otras actuaciones.\n\nEn primer lugar, reducir el tráfico mejorará la calidad del aire y disminuirá el ruido, lo que beneficiará a vecinos y visitantes. Además, las calles peatonales invitan a pasear y pueden favorecer al comercio local, como ha ocurrido en otras ciudades europeas donde las ventas aumentaron tras la peatonalización.\n\nSin embargo, es necesario atender las quejas de algunos comerciantes y residentes, que temen perder clientes o tener dificultades para acceder a sus casas. Por eso, el ayuntamiento debería ofrecer aparcamientos disuasorios en las afueras, reforzar el transporte público y permitir el acceso de vehículos de carga en horarios concretos.\n\nEn conclusión, creo que el cierre es una oportunidad para recuperar el espacio público, siempre que se planifique con diálogo y con soluciones para quienes se vean afectados."
+  }
+ ]
+}

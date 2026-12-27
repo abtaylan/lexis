@@ -1,0 +1,399 @@
+{
+ "groups": [
+  {
+   "key": "l1",
+   "title": "Tarea 1: Conversaciones breves",
+   "passage": "Conversación 1. Mujer: Voy a comprar una bicicleta nueva. Hombre: ¿Eléctrica? Mujer: No, normal. La eléctrica es muy cara y vivo cerca del trabajo. Hombre: Pues en la tienda de la calle Mayor hay ofertas este mes.\nConversación 2. Hombre: ¿Has visto la película de la que todos hablan? Mujer: No me convenció. El principio era interesante, pero el final me pareció previsible. Hombre: Pues a mí me emocionó. Mujer: Cada persona es un mundo.\nConversación 3. Mujer: Lo siento, llego tarde. Había un atasco enorme por un accidente. Hombre: No te preocupes, la reunión empieza dentro de quince minutos. Mujer: Menos mal. Pensé que me la perdía.\nConversación 4. Hombre: ¿Qué vas a hacer en Navidad? Mujer: Iré a casa de mis padres, en Asturias. Hombre: ¿Cómo viajas? Mujer: En tren, porque en coche son muchas horas y las carreteras suelen estar mal por la nieve.\nConversación 5. Mujer: Necesito una caja para enviar esto a mi hermana. Empleado: Tenemos de varios tamaños. ¿Qué es? Mujer: Unos zapatos. Empleado: Esta mediana le irá bien. Cuesta dos euros con cincuenta.\nConversación 6. Hombre: Mi vecino toca la batería por las noches. Mujer: ¿Has hablado con él? Hombre: Sí, pero dice que no hace ruido. Mujer: Entonces tendrás que avisar a la comunidad o a la policía local.",
+   "qs": [
+    {
+     "q": "Conversación 1: ¿Por qué no quiere una bicicleta eléctrica?",
+     "o": [
+      "Por su peso",
+      "Porque es muy cara y vive cerca del trabajo",
+      "Por el diseño",
+      "Porque ya tiene una"
+     ],
+     "c": "b",
+     "e": "La mujer explica que es cara y no la necesita.",
+     "t": "detail"
+    },
+    {
+     "q": "Conversación 2: ¿Qué le pareció el final de la película a la mujer?",
+     "o": [
+      "Emocionante",
+      "Triste",
+      "Previsible",
+      "Confuso"
+     ],
+     "c": "c",
+     "e": "Le pareció previsible aunque el principio era interesante.",
+     "t": "detail"
+    },
+    {
+     "q": "Conversación 3: ¿Por qué llegó tarde la mujer?",
+     "o": [
+      "Por un atasco debido a un accidente",
+      "Por el tren",
+      "Por la lluvia",
+      "Por una avería"
+     ],
+     "c": "a",
+     "e": "Había un atasco enorme por un accidente.",
+     "t": "detail"
+    },
+    {
+     "q": "Conversación 4: ¿Por qué viajará en tren?",
+     "o": [
+      "Es más barato",
+      "En coche son muchas horas y las carreteras suelen estar mal",
+      "No tiene coche",
+      "Le gusta"
+     ],
+     "c": "b",
+     "e": "Evita carreteras con nieve y muchas horas.",
+     "t": "detail"
+    },
+    {
+     "q": "Conversación 5: ¿Cuánto cuesta la caja?",
+     "o": [
+      "Un euro",
+      "Cinco euros",
+      "Dos euros con cincuenta",
+      "Diez euros"
+     ],
+     "c": "c",
+     "e": "La caja mediana cuesta dos euros con cincuenta.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Conversación 6: ¿Qué le aconseja la mujer al hombre?",
+     "o": [
+      "Avisar a la comunidad o a la policía local",
+      "Mudarse",
+      "Comprar tapones",
+      "Hablar con el jefe"
+     ],
+     "c": "a",
+     "e": "Le sugiere avisar a la comunidad o a la policía.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "Tarea 2: Entrevista – Un arquitecto sostenible",
+   "passage": "Presentadora: Esta mañana hablamos con Raúl Ibáñez, arquitecto especializado en casas ecológicas. Raúl, ¿qué es una casa sostenible?\nRaúl: Es una vivienda diseñada para consumir lo mínimo posible de energía y agua, usando materiales con poco impacto ambiental. Por ejemplo, aprovechamos la orientación al sol para reducir la calefacción.\nPresentadora: ¿Es más cara de construir?\nRaúl: Al principio, entre un diez y un quince por ciento más. Pero el ahorro en facturas permite recuperar esa inversión en unos ocho años.\nPresentadora: ¿Qué materiales usan?\nRaúl: Madera certificada, corcho, paja y materiales reciclados. La madera, además, guarda el carbono que absorbió el árbol.\nPresentadora: ¿Cree que las ciudades cambiarán?\nRaúl: Sin duda. Veremos más tejados verdes y paneles solares. Pero la mayor tarea es rehabilitar los edificios antiguos, que son los que más energía desperdician.\nPresentadora: ¿Qué consejo da a quien quiera construir?\nRaúl: Que piense en el largo plazo. La casa más barata hoy puede ser la más cara dentro de veinte años.",
+   "qs": [
+    {
+     "q": "¿Qué es una casa sostenible, según Raúl?",
+     "o": [
+      "Una vivienda que consume lo mínimo de energía y agua",
+      "Una casa pequeña",
+      "Una casa de madera",
+      "Una casa antigua"
+     ],
+     "c": "a",
+     "e": "La define como diseñada para ahorrar energía y agua.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Cuánto más cara es al construirla?",
+     "o": [
+      "Entre un uno y un dos por ciento",
+      "Entre un diez y un quince por ciento",
+      "Un cincuenta por ciento",
+      "Nada"
+     ],
+     "c": "b",
+     "e": "Es más cara entre un diez y un quince por ciento.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "¿En cuántos años se recupera la inversión?",
+     "o": [
+      "En dos",
+      "En veinte",
+      "En unos ocho",
+      "En cien"
+     ],
+     "c": "c",
+     "e": "El ahorro en facturas amortiza en unos ocho años.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "¿Qué ventaja tiene la madera?",
+     "o": [
+      "Guarda el carbono que absorbió el árbol",
+      "Es barata",
+      "Es resistente al fuego",
+      "Es ligera"
+     ],
+     "c": "a",
+     "e": "Dice que almacena el carbono absorbido.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Cuál es la mayor tarea para las ciudades?",
+     "o": [
+      "Construir más edificios",
+      "Rehabilitar los edificios antiguos",
+      "Plantar árboles",
+      "Eliminar el tráfico"
+     ],
+     "c": "b",
+     "e": "Los edificios antiguos desperdician más energía.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Qué consejo da a quien quiera construir?",
+     "o": [
+      "Construir barato",
+      "Construir rápido",
+      "Pensar en el largo plazo",
+      "Copiar a otros"
+     ],
+     "c": "c",
+     "e": "La casa barata hoy puede ser cara dentro de veinte años.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l3",
+   "title": "Tarea 3: Conversación – Un malentendido en el hotel",
+   "passage": "Recepcionista: Buenas noches, ¿en qué puedo ayudarle?\nCliente: Buenas noches. Tengo una reserva para tres noches a nombre de Ortega, pero en mi habitación solo hay una cama individual y yo pedí una doble.\nRecepcionista: Déjeme comprobar. Sí, aquí figura una habitación doble reservada, pero actualmente no tenemos ninguna libre.\nCliente: Es un problema. Viajo con mi esposa y no cabemos en una cama individual.\nRecepcionista: Lo comprendo. Podemos ofrecerle una suite con cama doble y vistas al mar, sin coste adicional, a partir de mañana. Esta noche, si quiere, le subimos una cama supletoria.\nCliente: ¿Y el desayuno estará incluido en la suite?\nRecepcionista: Por supuesto. Además, le invitaremos a una cena en nuestro restaurante como disculpa.\nCliente: De acuerdo. Acepto la propuesta. Gracias por su amabilidad.",
+   "qs": [
+    {
+     "q": "¿Cuál es el problema del cliente?",
+     "o": [
+      "Hay ruido",
+      "La habitación tiene una cama individual y pidió una doble",
+      "No hay agua caliente",
+      "La habitación está sucia"
+     ],
+     "c": "b",
+     "e": "Reservó una doble y le dieron una individual.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Cuántas noches tiene reservadas?",
+     "o": [
+      "Tres",
+      "Una",
+      "Siete",
+      "Dos"
+     ],
+     "c": "a",
+     "e": "Tiene una reserva para tres noches.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "¿Qué le ofrecen para mañana?",
+     "o": [
+      "Un descuento",
+      "Una habitación individual",
+      "Una suite con cama doble y vistas al mar sin coste adicional",
+      "Un cambio de hotel"
+     ],
+     "c": "c",
+     "e": "Le ofrecen una suite gratuita.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Qué le ofrecen para esta noche?",
+     "o": [
+      "Una cama supletoria",
+      "Una suite",
+      "Una cena",
+      "Un reembolso"
+     ],
+     "c": "a",
+     "e": "Pueden subirle una cama supletoria.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Qué incluye además la compensación?",
+     "o": [
+      "Un viaje",
+      "Una cena en el restaurante",
+      "Un coche",
+      "Una excursión"
+     ],
+     "c": "b",
+     "e": "Le invitan a cenar en el restaurante del hotel.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Cómo reacciona el cliente?",
+     "o": [
+      "Protesta más",
+      "Se marcha",
+      "Acepta la propuesta",
+      "Pide hablar con el director"
+     ],
+     "c": "c",
+     "e": "El cliente acepta y da las gracias.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l4",
+   "title": "Tarea 4: Noticia – Un maratón solidario",
+   "passage": "Locutora: Más de quince mil corredores participaron ayer en el maratón solidario de Bilbao, cuyo objetivo era recaudar fondos para la investigación de enfermedades raras. Los organizadores informaron de que se logró reunir más de ochocientos mil euros, una cifra superior a la del año anterior.\nLa prueba, que cuenta con modalidades de cinco, diez y cuarenta y dos kilómetros, contó con la presencia de varios deportistas famosos. El ganador de la categoría principal completó el recorrido en dos horas y diez minutos. Los organizadores destacaron la participación de personas con discapacidad, que recorrieron un circuito adaptado. El dinero recaudado se repartirá entre cuatro asociaciones. Para la próxima edición, prevista para el mes de octubre, se espera superar los veinte mil participantes, y se ampliará el recorrido para incluir una zona de picnic familiar.",
+   "qs": [
+    {
+     "q": "¿Cuántos corredores participaron?",
+     "o": [
+      "Más de quince mil",
+      "Cien",
+      "Dos mil",
+      "Cincuenta mil"
+     ],
+     "c": "a",
+     "e": "Participaron más de quince mil corredores.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "¿Para qué se recaudaron fondos?",
+     "o": [
+      "Para un parque",
+      "Para la investigación de enfermedades raras",
+      "Para un hospital",
+      "Para un equipo"
+     ],
+     "c": "b",
+     "e": "El objetivo era la investigación médica.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Cuánto dinero se recaudó?",
+     "o": [
+      "Más de ocho mil euros",
+      "Dos millones",
+      "Más de ochocientos mil euros",
+      "Cien mil euros"
+     ],
+     "c": "c",
+     "e": "La cifra superó los ochocientos mil euros.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "¿Cuánto tardó el ganador?",
+     "o": [
+      "Una hora",
+      "Dos horas y diez minutos",
+      "Cuatro horas",
+      "Treinta minutos"
+     ],
+     "c": "b",
+     "e": "El ganador completó en dos horas y diez minutos.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "¿Qué se destacó sobre los participantes con discapacidad?",
+     "o": [
+      "Que recorrieron un circuito adaptado",
+      "Que no participaron",
+      "Que ganaron",
+      "Que fueron pocos"
+     ],
+     "c": "a",
+     "e": "Hubo un circuito adaptado para ellos.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Qué se espera de la próxima edición?",
+     "o": [
+      "Menos participantes",
+      "Que se cancele",
+      "Superar los veinte mil participantes",
+      "Que cambie de ciudad"
+     ],
+     "c": "c",
+     "e": "Se espera superar los veinte mil corredores.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l5",
+   "title": "Tarea 5: Monólogo – La importancia de los idiomas",
+   "passage": "Buenas tardes. Voy a hablarles de por qué conviene aprender idiomas, un tema que me apasiona. Según un estudio europeo, solo la mitad de los ciudadanos de la Unión es capaz de mantener una conversación en una lengua extranjera. Sin embargo, saber idiomas abre muchas puertas: los profesionales bilingües ganan, de media, entre un cinco y un veinte por ciento más que los monolingües.\nPero los beneficios no son solo laborales. Aprender un idioma entrena el cerebro, mejora la memoria y retrasa la aparición de enfermedades como el alzhéimer. Además, nos permite comprender otras culturas desde dentro y viajar con más autonomía.\nLes doy tres consejos para aprender. Primero, fíjense metas realistas y concretas, como mantener una conversación de cinco minutos. Segundo, dediquen un poco de tiempo todos los días en vez de estudiar mucho un solo día. Y tercero, hablen desde el principio, aunque cometan errores. Perder el miedo al error es la clave del progreso. Muchas gracias por su atención.",
+   "qs": [
+    {
+     "q": "¿Qué proporción de ciudadanos de la Unión puede conversar en otra lengua?",
+     "o": [
+      "Todos",
+      "La mitad",
+      "Una décima parte",
+      "Casi nadie"
+     ],
+     "c": "b",
+     "e": "El estudio dice que solo la mitad puede conversar.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "¿Cuánto más ganan de media los bilingües?",
+     "o": [
+      "Entre un cinco y un veinte por ciento más",
+      "El doble",
+      "Lo mismo",
+      "Un cien por cien más"
+     ],
+     "c": "a",
+     "e": "Los profesionales bilingües ganan entre un cinco y un veinte por ciento más.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "¿Qué beneficio para la salud se menciona?",
+     "o": [
+      "Mejor vista",
+      "Mejor oído",
+      "Retrasar enfermedades como el alzhéimer",
+      "Más fuerza"
+     ],
+     "c": "c",
+     "e": "Se dice que retrasa la aparición del alzhéimer.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Cuál es el primer consejo?",
+     "o": [
+      "Viajar mucho",
+      "Fijarse metas realistas y concretas",
+      "Comprar libros",
+      "Ver series"
+     ],
+     "c": "b",
+     "e": "El primer consejo es poner metas concretas.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Qué prefiere el hablante respecto al estudio?",
+     "o": [
+      "Un poco de tiempo todos los días",
+      "Estudiar mucho un solo día",
+      "Estudiar de noche",
+      "Estudiar en grupo"
+     ],
+     "c": "a",
+     "e": "Recomienda constancia diaria.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Cuál es la clave del progreso?",
+     "o": [
+      "Memorizar",
+      "Leer",
+      "Perder el miedo al error",
+      "Viajar"
+     ],
+     "c": "c",
+     "e": "Dice que perder el miedo al error es la clave.",
+     "t": "detail"
+    }
+   ]
+  }
+ ]
+}

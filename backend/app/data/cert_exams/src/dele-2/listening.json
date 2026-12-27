@@ -1,0 +1,399 @@
+{
+ "groups": [
+  {
+   "key": "l1",
+   "title": "Tarea 1: Conversaciones breves",
+   "passage": "Conversación 1. Mujer: Oye, ¿te has enterado de que han cambiado el horario de la biblioteca? Hombre: No, ¿a qué hora cierran ahora? Mujer: A las nueve y media, pero solo hasta el fin de los exámenes. Hombre: Pues me viene fenomenal, así puedo estudiar después de trabajar.\nConversación 2. Hombre: Disculpe, el pedido que hice la semana pasada todavía no ha llegado. Empleada: Déjeme ver. Parece que se ha retrasado por una huelga de transportes. Debería llegar mañana a lo largo del día. Hombre: Vale, esperaré, pero si no llega, volveré a llamar.\nConversación 3. Mujer: Mañana empiezo el curso de cerámica. Hombre: ¿De verdad? Siempre has dicho que no eres creativa. Mujer: Ya, pero mi hermana me lo regaló y me da curiosidad. Además, dura solo un mes.\nConversación 4. Hombre: He pensado en cambiar de coche. El mío gasta mucho y ya tiene doce años. Mujer: ¿Piensas comprar uno eléctrico? Hombre: Me gustaría, pero no sé si hay suficientes puntos de carga cerca de casa. Mujer: Infórmate en el ayuntamiento, están dando ayudas.\nConversación 5. Mujer: ¿Qué tal la entrevista de trabajo? Hombre: Creo que bien, aunque me preguntaron por mi experiencia en gestión de equipos, y ahí no tengo mucha. Mujer: No te preocupes, valoran también la actitud. Hombre: Esperemos. Me llamarán el viernes.\nConversación 6. Hombre: Mira, he encontrado una oferta de vuelos a Lisboa por cuarenta euros. Mujer: ¡Qué barato! ¿Para qué fechas? Hombre: Para el puente de mayo. Mujer: Reservemos ya, que seguro que se acaban.",
+   "qs": [
+    {
+     "q": "Conversación 1: ¿Hasta cuándo cierra la biblioteca más tarde?",
+     "o": [
+      "Hasta el fin de los exámenes",
+      "Todo el año",
+      "Solo los viernes",
+      "Solo en verano"
+     ],
+     "c": "a",
+     "e": "El horario ampliado es hasta el fin de los exámenes.",
+     "t": "detail"
+    },
+    {
+     "q": "Conversación 2: ¿Por qué se ha retrasado el pedido?",
+     "o": [
+      "Por un error en la dirección",
+      "Por una huelga de transportes",
+      "Por falta de existencias",
+      "Por el mal tiempo"
+     ],
+     "c": "b",
+     "e": "Se ha retrasado por una huelga de transportes.",
+     "t": "detail"
+    },
+    {
+     "q": "Conversación 3: ¿Por qué se ha apuntado la mujer al curso de cerámica?",
+     "o": [
+      "Por obligación",
+      "Por trabajo",
+      "Por curiosidad, tras un regalo de su hermana",
+      "Por consejo médico"
+     ],
+     "c": "c",
+     "e": "Se lo regaló su hermana y le da curiosidad.",
+     "t": "detail"
+    },
+    {
+     "q": "Conversación 4: ¿Qué duda tiene el hombre sobre el coche eléctrico?",
+     "o": [
+      "Si hay suficientes puntos de carga cerca de casa",
+      "Si es caro de mantener",
+      "Si es seguro",
+      "Si tiene garantía"
+     ],
+     "c": "a",
+     "e": "Le preocupan los puntos de carga.",
+     "t": "detail"
+    },
+    {
+     "q": "Conversación 5: ¿Qué cree el hombre de su entrevista?",
+     "o": [
+      "Que ha ido mal",
+      "Que ha ido bien aunque tiene poca experiencia en gestión de equipos",
+      "Que no le interesa el puesto",
+      "Que ya tiene el empleo"
+     ],
+     "c": "b",
+     "e": "Cree que ha ido bien, aunque le falta experiencia en gestión.",
+     "t": "detail"
+    },
+    {
+     "q": "Conversación 6: ¿Para cuándo es la oferta de vuelos?",
+     "o": [
+      "Para Navidad",
+      "Para el verano",
+      "Para el puente de mayo",
+      "Para marzo"
+     ],
+     "c": "c",
+     "e": "La oferta es para el puente de mayo.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "Tarea 2: Entrevista – Una escritora de novela histórica",
+   "passage": "Periodista: Hoy nos acompaña Clara Montero, autora de la novela «La costurera de Toledo». Clara, ¿cómo surgió la idea?\nClara: Siempre me han fascinado las vidas anónimas. Un día, en un archivo, encontré el testamento de una costurera del siglo dieciséis y me di cuenta de que apenas sabemos nada de las mujeres que trabajaban entonces.\nPeriodista: ¿Cuánto tiempo le llevó documentarse?\nClara: Casi dos años. Visité archivos, leí cartas y consulté con historiadores. Pero lo difícil es decidir qué datos incluir sin que la novela parezca una clase de historia.\nPeriodista: ¿Se ha permitido licencias?\nClara: Algunas, claro. Es ficción. Pero procuro que los hechos principales sean fieles a la época y aviso al final del libro de lo que he inventado.\nPeriodista: ¿Qué le dice a quienes piensan que la novela histórica es un género menor?\nClara: Que se equivocan. Puede enseñar más sobre una época que un manual, porque permite entender cómo se sentía la gente.\nPeriodista: ¿Qué está escribiendo ahora?\nClara: Una novela ambientada en Sevilla durante el comercio con América. Espero terminarla el año que viene.",
+   "qs": [
+    {
+     "q": "¿Cómo surgió la idea de la novela?",
+     "o": [
+      "Por una conversación",
+      "Al encontrar el testamento de una costurera en un archivo",
+      "Por una película",
+      "Por un viaje"
+     ],
+     "c": "b",
+     "e": "Encontró el testamento en un archivo.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Cuánto tiempo le llevó documentarse?",
+     "o": [
+      "Casi dos años",
+      "Seis meses",
+      "Diez años",
+      "Una semana"
+     ],
+     "c": "a",
+     "e": "La documentación de la novela le llevó casi dos años de trabajo.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "¿Qué es lo más difícil, según Clara?",
+     "o": [
+      "Encontrar editor",
+      "Viajar a los archivos",
+      "Decidir qué datos incluir sin que parezca una clase de historia",
+      "Escribir los diálogos"
+     ],
+     "c": "c",
+     "e": "Lo difícil es dosificar los datos históricos.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Qué hace con las licencias que se permite?",
+     "o": [
+      "Las oculta",
+      "Avisa al final del libro de lo que ha inventado",
+      "Las elimina",
+      "Las cobra aparte"
+     ],
+     "c": "b",
+     "e": "Informa al final del libro de lo inventado.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Qué opina del género de la novela histórica?",
+     "o": [
+      "Que puede enseñar más que un manual porque muestra cómo se sentía la gente",
+      "Que es un género menor",
+      "Que es aburrido",
+      "Que está en decadencia"
+     ],
+     "c": "a",
+     "e": "Cree que puede enseñar más que un manual.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Dónde se ambienta su próxima novela?",
+     "o": [
+      "En Toledo",
+      "En Madrid",
+      "En Sevilla durante el comercio con América",
+      "En Barcelona"
+     ],
+     "c": "c",
+     "e": "La nueva novela transcurre en Sevilla.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l3",
+   "title": "Tarea 3: Conversación – Organizar una fiesta de despedida",
+   "passage": "Ana: Tenemos que organizar la despedida de Roberto. Se jubila a finales de mes.\nLuis: Podríamos hacerla en el restaurante de al lado de la oficina. Tienen un salón privado para treinta personas.\nAna: Somos unos cuarenta contando a los antiguos compañeros. Quizá mejor alquilar una sala en el centro cultural.\nLuis: Buena idea, pero habría que contratar un servicio de catering. ¿Cuánto crees que costará por persona?\nAna: Unos veinte euros. Podemos pedir una pequeña aportación a cada uno, de unos quince euros, y que la empresa pague la diferencia.\nLuis: ¿Y qué le regalamos?\nAna: Roberto siempre ha dicho que quiere aprender a tocar la guitarra. Podemos regalarle una y unas clases.\nLuis: Me parece perfecto. Yo me encargo de pasar la hoja para recoger el dinero. Tú habla con el centro cultural.\nAna: De acuerdo. Y que sea sorpresa; no le digamos nada hasta el día antes.",
+   "qs": [
+    {
+     "q": "¿Por qué se organiza la fiesta?",
+     "o": [
+      "Por un cumpleaños",
+      "Por la jubilación de Roberto",
+      "Por un ascenso",
+      "Por una boda"
+     ],
+     "c": "b",
+     "e": "Roberto se jubila a finales de mes.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Cuántas personas serán aproximadamente?",
+     "o": [
+      "Treinta",
+      "Veinte",
+      "Unas cuarenta",
+      "Cien"
+     ],
+     "c": "c",
+     "e": "Serán unos cuarenta invitados.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "¿Dónde deciden hacer la fiesta?",
+     "o": [
+      "En una sala del centro cultural",
+      "En el restaurante",
+      "En casa de Roberto",
+      "En la oficina"
+     ],
+     "c": "a",
+     "e": "Prefieren alquilar una sala en el centro cultural.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Cuánto pedirán a cada persona?",
+     "o": [
+      "Veinte euros",
+      "Unos quince euros",
+      "Cinco euros",
+      "Cincuenta euros"
+     ],
+     "c": "b",
+     "e": "Pedirán unos quince euros por persona.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "¿Qué regalo eligen?",
+     "o": [
+      "Un viaje",
+      "Un reloj",
+      "Una guitarra y unas clases",
+      "Un libro"
+     ],
+     "c": "c",
+     "e": "Roberto quiere aprender a tocar la guitarra.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Qué hará Luis?",
+     "o": [
+      "Pasar la hoja para recoger el dinero",
+      "Hablar con el centro cultural",
+      "Comprar la guitarra",
+      "Avisar a Roberto"
+     ],
+     "c": "a",
+     "e": "Luis se encarga de recoger el dinero.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l4",
+   "title": "Tarea 4: Noticia – Un parque solar en la sierra",
+   "passage": "Locutora: El Ayuntamiento de Villanueva ha aprobado la construcción de un parque solar de cincuenta hectáreas en la sierra, un proyecto que producirá energía suficiente para abastecer a unas veinte mil viviendas. La obra, que costará treinta millones de euros, comenzará en primavera y creará unos doscientos empleos temporales durante la construcción.\nSin embargo, la iniciativa ha generado división entre los vecinos. Una asociación ecologista denuncia que el proyecto afectará a una zona de nidificación de aves protegidas y ha pedido un estudio de impacto ambiental independiente. El alcalde, por su parte, defiende que los terrenos son de escaso valor ecológico y que la instalación incluirá corredores para la fauna. La empresa promotora se ha comprometido a destinar parte de los beneficios a un fondo para el desarrollo local. El proyecto saldrá a información pública durante un mes, y los ciudadanos podrán presentar alegaciones.",
+   "qs": [
+    {
+     "q": "¿Cuántas hectáreas ocupará el parque solar?",
+     "o": [
+      "Cincuenta",
+      "Quinientas",
+      "Veinte",
+      "Doscientas"
+     ],
+     "c": "a",
+     "e": "El parque tendrá cincuenta hectáreas.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "¿A cuántas viviendas abastecerá aproximadamente?",
+     "o": [
+      "Dos mil",
+      "Unas veinte mil",
+      "Doscientas",
+      "Cien mil"
+     ],
+     "c": "b",
+     "e": "Abastecerá a unas veinte mil viviendas.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Cuándo comenzará la obra?",
+     "o": [
+      "En invierno",
+      "En verano",
+      "En primavera",
+      "En otoño"
+     ],
+     "c": "c",
+     "e": "La obra comenzará en primavera.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Qué denuncia la asociación ecologista?",
+     "o": [
+      "Que afectará a una zona de nidificación de aves protegidas",
+      "Que es muy caro",
+      "Que no creará empleo",
+      "Que es demasiado pequeño"
+     ],
+     "c": "a",
+     "e": "Piden un estudio de impacto ambiental independiente.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Qué defiende el alcalde?",
+     "o": [
+      "Que se retire el proyecto",
+      "Que los terrenos son de escaso valor ecológico y habrá corredores para la fauna",
+      "Que habrá más empleos",
+      "Que el proyecto es gratis"
+     ],
+     "c": "b",
+     "e": "El alcalde habla de escaso valor ecológico y corredores.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Qué podrán hacer los ciudadanos durante el mes de información pública?",
+     "o": [
+      "Votar el proyecto",
+      "Visitar las obras",
+      "Presentar alegaciones",
+      "Pedir dinero"
+     ],
+     "c": "c",
+     "e": "Podrán presentar alegaciones.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l5",
+   "title": "Tarea 5: Monólogo – Una charla sobre el sueño",
+   "passage": "Buenas tardes. Hoy quiero hablarles de un tema que a todos nos afecta: el sueño. Los expertos recomiendan dormir entre siete y nueve horas diarias, pero uno de cada tres españoles duerme menos de seis. Esta falta de descanso se asocia a problemas de concentración, mayor riesgo de accidentes y, a largo plazo, a enfermedades cardiovasculares.\nAlgunas costumbres ayudan a dormir mejor. La primera es mantener horarios regulares, incluso los fines de semana. La segunda, evitar las pantallas al menos una hora antes de acostarse, porque la luz azul interfiere con la producción de melatonina, la hormona que regula el sueño. La tercera, no tomar café ni bebidas energéticas después de las cuatro de la tarde.\nTambién es importante el entorno: el dormitorio debe estar oscuro, silencioso y a una temperatura de entre dieciocho y veinte grados. Y una advertencia: aunque mucha gente lo cree, el alcohol no mejora el sueño; ayuda a conciliarlo, pero empeora su calidad durante la noche. Si, a pesar de todo, el insomnio persiste durante más de un mes, conviene consultar con un médico.",
+   "qs": [
+    {
+     "q": "¿Cuántas horas recomiendan los expertos dormir?",
+     "o": [
+      "Entre cinco y seis",
+      "Entre siete y nueve",
+      "Entre diez y doce",
+      "Cuatro"
+     ],
+     "c": "b",
+     "e": "Recomiendan dormir entre siete y nueve horas.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "¿Cuántos españoles duermen menos de seis horas?",
+     "o": [
+      "Uno de cada tres",
+      "Uno de cada diez",
+      "La mitad",
+      "Casi nadie"
+     ],
+     "c": "a",
+     "e": "Uno de cada tres duerme menos de seis horas.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "¿Con qué se asocia la falta de descanso?",
+     "o": [
+      "Con mejor memoria",
+      "Con más energía",
+      "Con problemas de concentración, accidentes y enfermedades cardiovasculares",
+      "Con mejor humor"
+     ],
+     "c": "c",
+     "e": "Se asocia a esos riesgos.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Por qué se deben evitar las pantallas antes de dormir?",
+     "o": [
+      "Por el ruido",
+      "Porque la luz azul interfiere con la melatonina",
+      "Porque cansan la vista",
+      "Porque gastan batería"
+     ],
+     "c": "b",
+     "e": "La luz azul interfiere con la producción de melatonina.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Qué temperatura se recomienda en el dormitorio?",
+     "o": [
+      "Entre dieciocho y veinte grados",
+      "Entre veinticinco y treinta",
+      "Menos de diez",
+      "Más de veintidós"
+     ],
+     "c": "a",
+     "e": "Se recomiendan entre dieciocho y veinte grados.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Qué dice sobre el alcohol?",
+     "o": [
+      "Que mejora el sueño",
+      "Que no afecta",
+      "Que ayuda a conciliarlo pero empeora su calidad",
+      "Que cura el insomnio"
+     ],
+     "c": "c",
+     "e": "El alcohol ayuda a dormirse pero empeora la calidad del sueño.",
+     "t": "detail"
+    }
+   ]
+  }
+ ]
+}

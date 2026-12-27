@@ -1,0 +1,399 @@
+{
+ "groups": [
+  {
+   "key": "l1",
+   "title": "Tarea 1: Conversaciones breves",
+   "passage": "Conversación 1. Mujer: ¿Has visto el cartel? Cierran la piscina municipal por obras. Hombre: ¿Hasta cuándo? Mujer: Hasta el quince de septiembre. Hombre: Qué pena, yo iba todos los días. Tendré que apuntarme a la del polideportivo.\nConversación 2. Hombre: Buenos días, tengo hora con la doctora Ramos. Recepcionista: Su cita es a las diez, pero lleva retraso. Tendrá que esperar unos veinte minutos. Hombre: No hay problema. Aprovecharé para leer.\nConversación 3. Mujer: Mira, me han ofrecido trabajo en Barcelona. Hombre: ¿Y vas a aceptar? Mujer: Todavía no lo sé. El sueldo es mejor, pero tendría que mudarme y dejar a mi familia. Hombre: Es una decisión difícil. Tómate tu tiempo.\nConversación 4. Hombre: Perdone, ¿sabe a qué hora sale el último autobús al aeropuerto? Empleada: A las once y cuarto de la noche. Hombre: ¿Y cuánto tarda? Empleada: Unos cuarenta minutos, dependiendo del tráfico.\nConversación 5. Mujer: Mi hijo ha sacado muy buenas notas este trimestre. Hombre: ¡Enhorabuena! ¿Le vais a hacer algún regalo? Mujer: Sí, le prometimos una bicicleta nueva si aprobaba todo. Hombre: Se la ha ganado.\nConversación 6. Hombre: Esta noche no puedo cenar con vosotros. Mujer: ¿Por qué? Hombre: Mi jefe me ha pedido que termine un informe urgente. Mujer: Qué lástima. Lo dejamos para el viernes entonces.",
+   "qs": [
+    {
+     "q": "Conversación 1: ¿Por qué cierran la piscina?",
+     "o": [
+      "Por obras",
+      "Por una avería",
+      "Por falta de agua",
+      "Por vacaciones"
+     ],
+     "c": "a",
+     "e": "Se cierra por obras hasta el quince de septiembre.",
+     "t": "detail"
+    },
+    {
+     "q": "Conversación 2: ¿Cuánto tendrá que esperar el hombre?",
+     "o": [
+      "Cinco minutos",
+      "Unos veinte minutos",
+      "Una hora",
+      "Nada"
+     ],
+     "c": "b",
+     "e": "La recepcionista habla de veinte minutos de espera.",
+     "t": "detail"
+    },
+    {
+     "q": "Conversación 3: ¿Por qué duda la mujer sobre el trabajo?",
+     "o": [
+      "Por el sueldo bajo",
+      "Por el horario",
+      "Tendría que mudarse y dejar a su familia",
+      "Por el idioma"
+     ],
+     "c": "c",
+     "e": "Tendría que dejar a su familia y mudarse.",
+     "t": "detail"
+    },
+    {
+     "q": "Conversación 4: ¿A qué hora sale el último autobús al aeropuerto?",
+     "o": [
+      "A las once y cuarto de la noche",
+      "A las diez",
+      "A medianoche",
+      "A las seis"
+     ],
+     "c": "a",
+     "e": "Sale a las once y cuarto de la noche.",
+     "t": "detail"
+    },
+    {
+     "q": "Conversación 5: ¿Qué le regalarán al hijo?",
+     "o": [
+      "Un ordenador",
+      "Una bicicleta nueva",
+      "Un móvil",
+      "Un viaje"
+     ],
+     "c": "b",
+     "e": "Prometieron una bicicleta si aprobaba todo.",
+     "t": "detail"
+    },
+    {
+     "q": "Conversación 6: ¿Cuándo dejan la cena?",
+     "o": [
+      "Para mañana",
+      "Para el sábado",
+      "Para el viernes",
+      "Para el lunes"
+     ],
+     "c": "c",
+     "e": "Lo dejan para el viernes.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "Tarea 2: Entrevista – Una médica de familia",
+   "passage": "Periodista: Hoy nos acompaña la doctora Elena Vidal, médica de familia con veinte años de experiencia. Doctora, ¿cuáles son los problemas de salud más comunes?\nDoctora: En mi consulta veo mucho estrés, problemas de espalda por pasar muchas horas sentado y trastornos del sueño. Casi todos relacionados con el estilo de vida.\nPeriodista: ¿Qué recomienda para prevenirlos?\nDoctora: Tres cosas sencillas: moverse al menos treinta minutos al día, comer de forma variada y dormir lo suficiente. No hace falta apuntarse a un gimnasio; caminar a buen paso es suficiente.\nPeriodista: ¿Y qué opina de buscar síntomas en internet?\nDoctora: Es un arma de doble filo. Informarse está bien, pero muchos pacientes llegan alarmados por diagnósticos que no corresponden. Internet no sustituye a un médico.\nPeriodista: ¿Qué es lo más difícil de su trabajo?\nDoctora: Tener poco tiempo por paciente. Con diez minutos por consulta es difícil escuchar bien. Pero intento que cada persona se sienta atendida.\nPeriodista: ¿Un último consejo?\nDoctora: Que no esperen a estar muy mal para consultar. Detectar un problema a tiempo lo cambia todo.",
+   "qs": [
+    {
+     "q": "¿Cuántos años de experiencia tiene la doctora?",
+     "o": [
+      "Diez",
+      "Veinte",
+      "Treinta",
+      "Cinco"
+     ],
+     "c": "b",
+     "e": "La doctora tiene veinte años de experiencia.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "¿Qué problemas ve con más frecuencia?",
+     "o": [
+      "Estrés, problemas de espalda y trastornos del sueño",
+      "Heridas",
+      "Fracturas",
+      "Alergias"
+     ],
+     "c": "a",
+     "e": "Menciona esos tres problemas como los más comunes.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Cuánto ejercicio recomienda al día?",
+     "o": [
+      "Diez minutos",
+      "Una hora",
+      "Al menos treinta minutos",
+      "Dos horas"
+     ],
+     "c": "c",
+     "e": "Recomienda moverse al menos treinta minutos.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "¿Qué opina de buscar síntomas en internet?",
+     "o": [
+      "Que siempre es útil",
+      "Que es un arma de doble filo",
+      "Que está prohibido",
+      "Que sustituye al médico"
+     ],
+     "c": "b",
+     "e": "Dice que informarse está bien pero puede alarmar.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Qué es lo más difícil de su trabajo?",
+     "o": [
+      "Tener poco tiempo por paciente",
+      "Los horarios nocturnos",
+      "Los viajes",
+      "Los papeles"
+     ],
+     "c": "a",
+     "e": "Cada consulta dura unos diez minutos.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Qué consejo final da?",
+     "o": [
+      "No tomar medicinas",
+      "Hacer deporte",
+      "No esperar a estar muy mal para consultar",
+      "Visitar hospitales"
+     ],
+     "c": "c",
+     "e": "Detectar un problema a tiempo lo cambia todo.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l3",
+   "title": "Tarea 3: Conversación – Una cena sorpresa",
+   "passage": "Mónica: Sergio, necesito tu ayuda. El sábado es el cumpleaños de mi madre y quiero darle una sorpresa.\nSergio: ¿Qué tienes pensado?\nMónica: Una cena en casa con la familia. Seremos doce personas. Mi madre cree que vamos a un restaurante.\nSergio: ¿Y cómo la vamos a engañar?\nMónica: Le diré que la llevo a cenar fuera a las nueve. Tú y mis hermanos tendréis que llegar antes y esconderos. Tú trae la tarta.\nSergio: Perfecto. ¿La compro de chocolate?\nMónica: Mejor de fresa; es su favorita. Y yo me encargo de la comida: preparo una paella.\nSergio: Entonces yo llevo las bebidas también.\nMónica: Genial. Pero que nadie diga nada por teléfono. Mi madre es muy curiosa.\nSergio: No te preocupes. Seré una tumba.",
+   "qs": [
+    {
+     "q": "¿Qué celebran?",
+     "o": [
+      "La boda de Mónica",
+      "El cumpleaños de la madre",
+      "Una graduación",
+      "Un aniversario"
+     ],
+     "c": "b",
+     "e": "El sábado es el cumpleaños de la madre de Mónica.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Cuántas personas serán?",
+     "o": [
+      "Seis",
+      "Ocho",
+      "Doce",
+      "Veinte"
+     ],
+     "c": "c",
+     "e": "Serán doce personas en la cena.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "¿Qué cree la madre?",
+     "o": [
+      "Que irán a un restaurante",
+      "Que no habrá fiesta",
+      "Que será en un parque",
+      "Que vendrán amigos"
+     ],
+     "c": "a",
+     "e": "Piensa que la llevarán a un restaurante.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Qué tarta comprará Sergio?",
+     "o": [
+      "De chocolate",
+      "De fresa",
+      "De limón",
+      "De vainilla"
+     ],
+     "c": "b",
+     "e": "Mónica prefiere la de fresa, que es la favorita.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Qué preparará Mónica?",
+     "o": [
+      "Una ensalada",
+      "Un pastel",
+      "Una paella",
+      "Una sopa"
+     ],
+     "c": "c",
+     "e": "Mónica se encarga de preparar una paella.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Qué se pide a todos?",
+     "o": [
+      "No decir nada por teléfono",
+      "Llevar regalos",
+      "Llegar tarde",
+      "Vestir de gala"
+     ],
+     "c": "a",
+     "e": "La madre es muy curiosa y podría descubrirlo.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l4",
+   "title": "Tarea 4: Noticia – Un nuevo museo",
+   "passage": "Locutor: La ciudad de Málaga inaugurará el próximo mes un nuevo museo dedicado al arte contemporáneo, que ocupará un antiguo edificio industrial en el puerto. El proyecto, que ha tardado cinco años en completarse, ha supuesto una inversión de cuarenta millones de euros, financiados a partes iguales por el Ayuntamiento y una fundación privada.\nEl museo contará con tres plantas y una colección permanente de más de mil obras de artistas españoles e internacionales. Entre sus novedades, destaca un espacio educativo dedicado a niños y jóvenes, así como una terraza con vistas a la bahía que se utilizará para conciertos en verano. La entrada será gratuita los domingos por la tarde y a precio reducido para estudiantes y mayores de sesenta y cinco años. Los responsables esperan recibir unos quinientos mil visitantes en el primer año, lo que reforzaría el atractivo cultural de la ciudad.",
+   "qs": [
+    {
+     "q": "¿Dónde estará el nuevo museo?",
+     "o": [
+      "En un antiguo edificio industrial del puerto",
+      "En el centro histórico",
+      "En un castillo",
+      "En la playa"
+     ],
+     "c": "a",
+     "e": "Ocupará un antiguo edificio industrial.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Cuánto ha costado el proyecto?",
+     "o": [
+      "Cuatro millones",
+      "Cuarenta millones de euros",
+      "Quinientos mil euros",
+      "Cien millones"
+     ],
+     "c": "b",
+     "e": "La inversión es de cuarenta millones.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "¿Cuántas obras tendrá la colección permanente?",
+     "o": [
+      "Cien",
+      "Quinientas",
+      "Más de mil",
+      "Diez mil"
+     ],
+     "c": "c",
+     "e": "La colección permanente tendrá más de mil obras de artistas.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "¿Qué novedad destaca?",
+     "o": [
+      "Una piscina",
+      "Un espacio educativo para niños y jóvenes",
+      "Un cine",
+      "Un hotel"
+     ],
+     "c": "b",
+     "e": "Se menciona un espacio educativo.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Cuándo es gratuita la entrada?",
+     "o": [
+      "Los domingos por la tarde",
+      "Todos los días",
+      "Los lunes",
+      "Nunca"
+     ],
+     "c": "a",
+     "e": "La entrada es gratis los domingos por la tarde.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Cuántos visitantes esperan el primer año?",
+     "o": [
+      "Cien mil",
+      "Un millón",
+      "Unos quinientos mil",
+      "Cincuenta mil"
+     ],
+     "c": "c",
+     "e": "Esperan unos quinientos mil visitantes.",
+     "t": "numbers_dates"
+    }
+   ]
+  },
+  {
+   "key": "l5",
+   "title": "Tarea 5: Monólogo – El valor del voluntariado",
+   "passage": "Buenas tardes y gracias por venir. Me gustaría hablarles hoy del voluntariado, una actividad que en España realizan más de dos millones de personas. Y es que dedicar parte de nuestro tiempo a los demás tiene beneficios para quienes reciben la ayuda, pero también para quienes la ofrecen.\nSegún varios estudios, los voluntarios se sienten más felices y tienen menos riesgo de depresión. Además, aprenden habilidades útiles, como el trabajo en equipo, la comunicación o la gestión del tiempo, que valoran mucho las empresas en los procesos de selección.\n¿Cómo empezar? Primero, piensen qué les gusta o qué causa les importa: la infancia, los animales, el medioambiente o los mayores. Segundo, busquen una organización de confianza y pregunten por su funcionamiento. Y tercero, empiecen con un compromiso pequeño: dos o tres horas al mes es suficiente para comenzar. Con el tiempo, quizá descubran que reciben más de lo que dan. Recuerden: no hace falta tener experiencia previa, solo ganas de ayudar. Muchas gracias.",
+   "qs": [
+    {
+     "q": "¿Cuántas personas hacen voluntariado en España?",
+     "o": [
+      "Más de dos millones",
+      "Mil",
+      "Diez millones",
+      "Cien mil"
+     ],
+     "c": "a",
+     "e": "Se mencionan más de dos millones de voluntarios.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "¿Qué beneficio tienen los voluntarios según los estudios?",
+     "o": [
+      "Ganan dinero",
+      "Se sienten más felices y tienen menos riesgo de depresión",
+      "Duermen menos",
+      "Viajan más"
+     ],
+     "c": "b",
+     "e": "Los estudios hablan de felicidad y bienestar.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Qué habilidades se aprenden?",
+     "o": [
+      "Cocinar y coser",
+      "Idiomas",
+      "Trabajo en equipo, comunicación y gestión del tiempo",
+      "Informática"
+     ],
+     "c": "c",
+     "e": "Las empresas valoran estas habilidades.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Qué primer paso recomienda?",
+     "o": [
+      "Pensar qué les gusta o qué causa les importa",
+      "Buscar dinero",
+      "Pedir vacaciones",
+      "Leer libros"
+     ],
+     "c": "a",
+     "e": "Primero hay que elegir una causa afín.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Cuántas horas al mes bastan para empezar?",
+     "o": [
+      "Una",
+      "Dos o tres",
+      "Veinte",
+      "Cien"
+     ],
+     "c": "b",
+     "e": "Basta con dos o tres horas al mes.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "¿Qué se necesita para ser voluntario?",
+     "o": [
+      "Experiencia previa",
+      "Un título",
+      "Solo ganas de ayudar",
+      "Mucho dinero"
+     ],
+     "c": "c",
+     "e": "No hace falta experiencia, solo ganas.",
+     "t": "detail"
+    }
+   ]
+  }
+ ]
+}

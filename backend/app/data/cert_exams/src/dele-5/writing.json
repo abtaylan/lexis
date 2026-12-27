@@ -1,0 +1,32 @@
+{
+ "tasks": [
+  {
+   "prompt": "Tarea 1. Usted ha organizado un viaje con una agencia y ha tenido varios problemas con el alojamiento. Escriba una carta de reclamación a la agencia. En la carta: describa el viaje contratado; explique los problemas con el hotel; solicite una compensación. Número de palabras: entre 150 y 180.",
+   "data": null,
+   "min_words": 150,
+   "minutes": 40,
+   "rubric": [
+    "Utiliza un registro formal adecuado",
+    "Cumple los tres puntos: viaje contratado, problemas del hotel y compensación solicitada",
+    "Organiza el texto con párrafos y conectores",
+    "Usa vocabulario y estructuras variadas del nivel B2",
+    "Respeta la extensión pedida"
+   ],
+   "model": "Estimados señores:\n\nMe dirijo a ustedes para presentar una queja formal por el viaje que contraté en su agencia a Mallorca del 10 al 17 de agosto. El paquete incluía vuelo, siete noches en un hotel de cuatro estrellas con vistas al mar y desayuno buffet.\n\nLamentablemente, el alojamiento no se correspondía con lo anunciado. En primer lugar, la habitación que nos asignaron daba a un patio interior, sin vistas al mar. Además, el aire acondicionado no funcionaba, a pesar de que lo comuniqué a recepción en tres ocasiones. Por último, el desayuno era muy escaso y a menudo se terminaba antes de las nueve.\n\nPor todo ello, les solicito una compensación económica equivalente al treinta por ciento del precio total del viaje, ya que mis vacaciones se vieron seriamente afectadas. Adjunto copia del contrato y varias fotografías de la habitación.\n\nQuedo a la espera de su respuesta en un plazo máximo de quince días.\n\nAtentamente,\nCarlos Mendoza"
+  },
+  {
+   "prompt": "Tarea 2. Elija UNA de las dos opciones. Opción A: Una revista pide a sus lectores opiniones sobre si debería prohibirse el uso del móvil en los colegios. Escriba un texto con su opinión. Opción B: Escriba un artículo para el blog de su universidad contando una experiencia de intercambio o de viaje que le haya enseñado algo importante. Número de palabras: entre 150 y 180.",
+   "data": null,
+   "min_words": 150,
+   "minutes": 40,
+   "rubric": [
+    "Desarrolla con claridad la opción elegida",
+    "Incluye argumentos o ejemplos concretos",
+    "Organiza el texto en introducción, desarrollo y conclusión",
+    "Emplea conectores y estructuras variadas",
+    "Mantiene un registro adecuado y respeta la extensión"
+   ],
+   "model": "Móviles en el colegio: ¿prohibir o educar?\n\nEl debate sobre si debe prohibirse el móvil en los colegios divide a profesores y familias. En mi opinión, una prohibición total no es la mejor solución, aunque sí necesitamos reglas claras.\n\nEs cierto que el móvil distrae. Muchos estudiantes miran notificaciones durante las clases y pierden la concentración. Además, en los recreos, algunos niños se aíslan frente a la pantalla en lugar de jugar con sus compañeros.\n\nSin embargo, el móvil también puede ser una herramienta útil. Permite consultar información, usar diccionarios o realizar proyectos en grupo. Prohibirlo por completo privaría a los alumnos de aprender a utilizarlo de forma responsable, una habilidad esencial hoy en día.\n\nPor eso, propongo un término medio: que los móviles permanezcan guardados durante las clases, salvo cuando el profesor los autorice con fines educativos, y que se organicen talleres sobre el uso responsable de la tecnología.\n\nEn conclusión, más que prohibir, debemos educar. Solo así los jóvenes aprenderán a convivir de manera equilibrada con las pantallas."
+  }
+ ]
+}

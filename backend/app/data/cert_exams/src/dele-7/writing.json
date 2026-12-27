@@ -1,0 +1,32 @@
+{
+ "tasks": [
+  {
+   "prompt": "Tarea 1. Usted ha visto en una página web una oferta para participar como voluntario en un proyecto de ayuda a niños en un país latinoamericano. Escriba una carta de solicitud. En la carta: preséntese brevemente; explique qué experiencia o habilidades tiene; indique por qué quiere participar. Número de palabras: entre 150 y 180.",
+   "data": null,
+   "min_words": 150,
+   "minutes": 40,
+   "rubric": [
+    "Utiliza un registro formal adecuado",
+    "Cumple los tres puntos: presentación, experiencia o habilidades y motivación",
+    "Organiza el texto con párrafos y conectores",
+    "Usa vocabulario y estructuras variadas del nivel B2",
+    "Respeta la extensión pedida"
+   ],
+   "model": "Estimados señores:\n\nMe dirijo a ustedes con motivo de la oferta de voluntariado publicada en su página web para colaborar en un proyecto educativo con niños en Perú. Me llamo Sara Demir, tengo veintiséis años y soy maestra de educación primaria.\n\nCuento con tres años de experiencia en el aula y he trabajado como monitora en campamentos de verano, lo que me ha enseñado a organizar actividades lúdicas y a resolver conflictos entre los niños. Además, hablo español con fluidez, inglés y turco, y tengo conocimientos básicos de primeros auxilios.\n\nQuiero participar en el proyecto porque creo firmemente que la educación puede transformar la vida de las personas. Siempre he deseado poner mis conocimientos al servicio de quienes tienen menos oportunidades y, al mismo tiempo, aprender de otra cultura.\n\nDispongo de tres meses libres a partir de enero y estoy dispuesta a asumir los gastos del viaje. Adjunto mi currículum y quedo a su disposición para una entrevista.\n\nAtentamente,\nSara Demir"
+  },
+  {
+   "prompt": "Tarea 2. Elija UNA de las dos opciones. Opción A: Una revista pregunta a sus lectores si los ciudadanos deberían pagar por el uso del centro de las grandes ciudades en coche. Escriba un comentario con su opinión. Opción B: Escriba un artículo para un blog sobre un hábito que le ha ayudado a mejorar su vida diaria. Número de palabras: entre 150 y 180.",
+   "data": null,
+   "min_words": 150,
+   "minutes": 40,
+   "rubric": [
+    "Desarrolla con claridad la opción elegida",
+    "Incluye argumentos o ejemplos concretos",
+    "Organiza el texto en introducción, desarrollo y cierre",
+    "Emplea conectores y estructuras variadas",
+    "Mantiene un registro adecuado y respeta la extensión"
+   ],
+   "model": "Pagar por entrar en coche al centro: una medida necesaria\n\nEstoy a favor de que se cobre una tasa a los coches que entran en el centro de las grandes ciudades, aunque con matices.\n\nEn primer lugar, la medida reduce el tráfico y la contaminación, como ha ocurrido en ciudades como Londres o Estocolmo, donde el aire es más limpio desde su aplicación. En segundo lugar, el dinero recaudado puede invertirse en mejorar el transporte público, de modo que haya alternativas reales al coche.\n\nSin embargo, es fundamental que la medida sea justa. No debería perjudicar a los vecinos del centro ni a quienes, por motivos laborales o de salud, necesitan el coche. Por eso, convendría ofrecer exenciones y descuentos para estos casos, y asegurar que haya aparcamientos disuasorios en las afueras con buena conexión.\n\nAsimismo, es preciso informar bien a los ciudadanos antes de aplicarla, para evitar rechazos.\n\nEn conclusión, si se diseña con cuidado y se acompaña de un transporte público eficaz, una tasa de acceso puede mejorar la calidad de vida en las ciudades sin dejar a nadie atrás."
+  }
+ ]
+}

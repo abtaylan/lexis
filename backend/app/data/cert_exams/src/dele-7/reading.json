@@ -1,0 +1,464 @@
+{
+ "groups": [
+  {
+   "key": "r1",
+   "title": "Tarea 1: El auge del turismo rural",
+   "passage": "En los últimos quince años, el turismo rural ha experimentado en España un crecimiento notable. Cada vez más viajeros, cansados del bullicio de las grandes ciudades, optan por pasar sus vacaciones en casas de pueblo, alojamientos en plena naturaleza o antiguas masías rehabilitadas. Según los datos del sector, la ocupación media de estos alojamientos superó el cuarenta por ciento el año pasado, una cifra récord.\nEste fenómeno ha supuesto un balón de oxígeno para zonas afectadas por el despoblamiento. En algunas comarcas de Aragón y Castilla y León, el turismo ya representa una fuente de ingresos fundamental, pues ha permitido abrir pequeños comercios y restaurantes, y ha evitado el cierre de escuelas. Muchos jóvenes que se habían marchado han regresado para gestionar un alojamiento familiar.\nSin embargo, no todo son beneficios. Algunos vecinos denuncian que la llegada masiva de visitantes en fines de semana y puentes altera la tranquilidad de los pueblos y encarece los precios. Además, existe el riesgo de que se construyan alojamientos sin control, dañando el paisaje que atrae a los turistas. Los expertos reclaman una planificación que combine el desarrollo económico con la conservación del entorno y la identidad local.",
+   "qs": [
+    {
+     "q": "¿Por qué eligen los viajeros el turismo rural?",
+     "o": [
+      "Porque es más lujoso",
+      "Porque están cansados del bullicio de las ciudades",
+      "Porque es gratuito",
+      "Porque está de moda en la televisión"
+     ],
+     "c": "b",
+     "e": "El texto menciona el cansancio del ruido urbano.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Cuál fue la ocupación media de los alojamientos rurales?",
+     "o": [
+      "Menos del diez por ciento",
+      "La mitad",
+      "Más del cuarenta por ciento",
+      "El cien por cien"
+     ],
+     "c": "c",
+     "e": "La ocupación superó el cuarenta por ciento.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "¿Qué ha supuesto el turismo para zonas despobladas?",
+     "o": [
+      "Un balón de oxígeno económico",
+      "Una amenaza",
+      "Un gasto",
+      "Nada importante"
+     ],
+     "c": "a",
+     "e": "Se compara con un balón de oxígeno.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué ha permitido en algunas comarcas?",
+     "o": [
+      "Cerrar tiendas",
+      "Abrir pequeños comercios y restaurantes y evitar el cierre de escuelas",
+      "Construir fábricas",
+      "Cambiar el idioma"
+     ],
+     "c": "b",
+     "e": "Los ingresos del turismo han tenido efectos positivos.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué han hecho algunos jóvenes?",
+     "o": [
+      "Han emigrado",
+      "Han estudiado más",
+      "Han regresado para gestionar un alojamiento familiar",
+      "Han abandonado el pueblo"
+     ],
+     "c": "c",
+     "e": "Muchos jóvenes regresan para gestionar alojamientos.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿De qué se quejan algunos vecinos?",
+     "o": [
+      "De que los visitantes alteran la tranquilidad y encarecen los precios",
+      "De que hay pocos turistas",
+      "De que no hay alojamientos",
+      "De que hay mucho paro"
+     ],
+     "c": "a",
+     "e": "Denuncian molestias y subidas de precios.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué riesgo existe respecto al paisaje?",
+     "o": [
+      "Que desaparezca por el clima",
+      "Que se construyan alojamientos sin control",
+      "Que se venda",
+      "Que se cubra de nieve"
+     ],
+     "c": "b",
+     "e": "El riesgo es la construcción descontrolada.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué reclaman los expertos?",
+     "o": [
+      "Prohibir el turismo",
+      "Más turistas",
+      "Planificar combinando desarrollo y conservación",
+      "Subir los precios"
+     ],
+     "c": "c",
+     "e": "Piden planificación que proteja el entorno.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Cuál es la idea principal del texto?",
+     "o": [
+      "El turismo rural crece y aporta beneficios, pero requiere planificación",
+      "El turismo rural es un fracaso",
+      "Los pueblos están vacíos",
+      "Las ciudades son mejores"
+     ],
+     "c": "a",
+     "e": "Resume crecimiento, beneficios y riesgos.",
+     "t": "main_idea"
+    }
+   ]
+  },
+  {
+   "key": "r2",
+   "title": "Tarea 2: Cuatro ofertas de empleo",
+   "passage": "OFERTA A – Camarero/a de verano en hotel de playa. Contrato de tres meses. Se valora conocimiento de inglés y alemán. Alojamiento y manutención incluidos. No se requiere experiencia previa.\nOFERTA B – Técnico/a informático/a para empresa en Madrid. Jornada completa, contrato indefinido. Se exige titulación universitaria y al menos dos años de experiencia. Posibilidad de teletrabajo dos días por semana.\nOFERTA C – Monitor/a de tiempo libre para campamento infantil. Dos semanas en julio. Se requiere título de monitor y carné de conducir. Remuneración simbólica más alojamiento.\nOFERTA D – Traductor/a autónomo/a. Trabajo desde casa, pago por proyecto. Imprescindible dominio de inglés y francés y experiencia en traducción técnica. Plazo de entrega flexible.",
+   "qs": [
+    {
+     "q": "¿Qué oferta ofrece contrato indefinido?",
+     "o": [
+      "Oferta A",
+      "Oferta B",
+      "Oferta C",
+      "Oferta D"
+     ],
+     "c": "b",
+     "e": "La oferta B es un contrato indefinido.",
+     "t": "matching_info"
+    },
+    {
+     "q": "¿Qué oferta no requiere experiencia previa?",
+     "o": [
+      "Oferta A",
+      "Oferta B",
+      "Oferta C",
+      "Oferta D"
+     ],
+     "c": "a",
+     "e": "La oferta A dice que no hace falta experiencia.",
+     "t": "matching_info"
+    },
+    {
+     "q": "¿Qué oferta permite trabajar desde casa siempre?",
+     "o": [
+      "Oferta A",
+      "Oferta B",
+      "Oferta C",
+      "Oferta D"
+     ],
+     "c": "d",
+     "e": "La oferta D es trabajo autónomo desde casa.",
+     "t": "matching_info"
+    },
+    {
+     "q": "¿Qué oferta exige carné de conducir?",
+     "o": [
+      "Oferta A",
+      "Oferta B",
+      "Oferta C",
+      "Oferta D"
+     ],
+     "c": "c",
+     "e": "La oferta C exige título de monitor y carné.",
+     "t": "matching_info"
+    },
+    {
+     "q": "¿Qué oferta incluye alojamiento y manutención?",
+     "o": [
+      "Oferta A",
+      "Oferta B",
+      "Oferta C",
+      "Oferta D"
+     ],
+     "c": "a",
+     "e": "La oferta A incluye ambas cosas.",
+     "t": "matching_info"
+    },
+    {
+     "q": "¿Qué oferta paga por proyecto?",
+     "o": [
+      "Oferta A",
+      "Oferta B",
+      "Oferta C",
+      "Oferta D"
+     ],
+     "c": "d",
+     "e": "La oferta D se cobra por proyecto.",
+     "t": "matching_info"
+    },
+    {
+     "q": "¿Qué oferta exige titulación universitaria?",
+     "o": [
+      "Oferta A",
+      "Oferta B",
+      "Oferta C",
+      "Oferta D"
+     ],
+     "c": "b",
+     "e": "La oferta B exige titulación y experiencia.",
+     "t": "matching_info"
+    },
+    {
+     "q": "¿Qué oferta dura solo dos semanas?",
+     "o": [
+      "Oferta A",
+      "Oferta B",
+      "Oferta C",
+      "Oferta D"
+     ],
+     "c": "c",
+     "e": "La oferta C dura dos semanas en julio.",
+     "t": "matching_info"
+    },
+    {
+     "q": "¿Qué oferta valora el conocimiento de alemán?",
+     "o": [
+      "Oferta A",
+      "Oferta B",
+      "Oferta C",
+      "Oferta D"
+     ],
+     "c": "a",
+     "e": "La oferta A valora inglés y alemán.",
+     "t": "matching_info"
+    }
+   ]
+  },
+  {
+   "key": "r3",
+   "title": "Tarea 3: Opinión – La moda rápida",
+   "passage": "Entrar en una tienda de ropa barata y salir con tres camisetas por el precio de una comida es hoy algo habitual. La llamada «moda rápida» ha democratizado la ropa, pero a un precio que no siempre se refleja en la etiqueta.\nPara empezar, la industria textil es una de las más contaminantes del planeta: consume enormes cantidades de agua y genera una gran parte de las emisiones de carbono. Además, las prendas baratas suelen fabricarse en países con condiciones laborales precarias, donde los trabajadores cobran sueldos de miseria. Y cuando nos cansamos de la ropa, que a menudo dura poco, termina en vertederos.\nSoy consciente de que no todos pueden permitirse ropa de calidad, más cara. Sin embargo, creo que muchos podemos reducir el consumo sin sacrificar nuestro bienestar. Comprar menos pero mejor, intercambiar o adquirir prendas de segunda mano, y reparar en lugar de tirar son hábitos accesibles y cada vez más extendidos entre los jóvenes.\nEs responsabilidad de las empresas, de los gobiernos y también nuestra. Las marcas deben ser transparentes sobre su producción y los gobiernos, regular mejor el sector. Y nosotros, preguntarnos antes de comprar: ¿realmente lo necesito?",
+   "qs": [
+    {
+     "q": "¿Qué ha hecho la moda rápida, según el autor?",
+     "o": [
+      "Ha democratizado la ropa, pero con costes ocultos",
+      "Ha mejorado la calidad",
+      "Ha subido los precios",
+      "Ha reducido el consumo"
+     ],
+     "c": "a",
+     "e": "Dice que no siempre se refleja el precio real.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Por qué es contaminante la industria textil?",
+     "o": [
+      "Porque usa mucho plástico",
+      "Porque consume mucha agua y genera muchas emisiones de carbono",
+      "Porque usa mucha electricidad",
+      "Porque quema ropa"
+     ],
+     "c": "b",
+     "e": "Se menciona el consumo de agua y las emisiones.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué ocurre con las prendas baratas?",
+     "o": [
+      "Se regalan",
+      "Se reciclan siempre",
+      "Suelen fabricarse con condiciones laborales precarias",
+      "Duran toda la vida"
+     ],
+     "c": "c",
+     "e": "Se fabrican en países con trabajadores mal pagados.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Dónde termina la ropa cuando nos cansamos?",
+     "o": [
+      "En vertederos",
+      "En tiendas",
+      "En museos",
+      "En fábricas"
+     ],
+     "c": "a",
+     "e": "El texto afirma que a menudo acaba en vertederos.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué reconoce el autor?",
+     "o": [
+      "Que la ropa cara es siempre mejor",
+      "Que no todos pueden permitirse ropa de calidad",
+      "Que nadie compra ropa",
+      "Que la moda rápida es positiva"
+     ],
+     "c": "b",
+     "e": "Reconoce las limitaciones económicas de muchas personas.",
+     "t": "attitude"
+    },
+    {
+     "q": "¿Qué hábitos propone?",
+     "o": [
+      "Comprar más barato",
+      "Tirar más",
+      "Comprar menos pero mejor, intercambiar, segunda mano y reparar",
+      "Comprar online"
+     ],
+     "c": "c",
+     "e": "Propone consumir de forma más responsable.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué deben hacer las marcas?",
+     "o": [
+      "Ser transparentes sobre su producción",
+      "Bajar precios",
+      "Cerrar fábricas",
+      "Vender más"
+     ],
+     "c": "a",
+     "e": "Se les pide transparencia.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué pregunta propone hacerse antes de comprar?",
+     "o": [
+      "¿Es barato?",
+      "¿Realmente lo necesito?",
+      "¿Está de moda?",
+      "¿Es grande?"
+     ],
+     "c": "b",
+     "e": "La conclusión del texto lo plantea.",
+     "t": "inference"
+    },
+    {
+     "q": "¿Cuál es el propósito del texto?",
+     "o": [
+      "Anunciar una tienda",
+      "Describir una fábrica",
+      "Concienciar sobre un consumo responsable de ropa",
+      "Criticar a los jóvenes"
+     ],
+     "c": "c",
+     "e": "El autor busca persuadir sobre el consumo.",
+     "t": "author_purpose"
+    }
+   ]
+  },
+  {
+   "key": "r4",
+   "title": "Tarea 4: Reportaje – La Alhambra",
+   "passage": "La Alhambra de Granada, declarada Patrimonio de la Humanidad en 1984, es uno de los monumentos más visitados de España. Cada año recibe casi tres millones de turistas, que hacen largas colas para recorrer sus palacios, jardines y fortaleza. Este conjunto, construido principalmente entre los siglos trece y catorce por la dinastía nazarí, combina la arquitectura islámica con una sofisticada ingeniería hidráulica que lleva el agua a fuentes y estanques.\nEl número de visitantes, sin embargo, plantea un reto de conservación. Para evitar el deterioro de los espacios más frágiles, como el Palacio de los Leones, se limita el acceso a seis mil personas diarias y se establecen turnos horarios para entrar en los Palacios Nazaríes. Las entradas, que pueden comprarse con meses de antelación, se agotan con rapidez en temporada alta.\nLos responsables del monumento trabajan en proyectos de digitalización que permiten recorrerlo de forma virtual, y en la restauración de las inscripciones y yeserías, que se ven afectadas por la humedad y la contaminación. Además, se intenta que el turismo beneficie a la ciudad en su conjunto, incentivando la visita a otros barrios históricos como el Albaicín, para evitar la concentración excesiva de visitantes en un único lugar.",
+   "qs": [
+    {
+     "q": "¿En qué año fue declarada Patrimonio de la Humanidad?",
+     "o": [
+      "1984",
+      "1500",
+      "2000",
+      "1200"
+     ],
+     "c": "a",
+     "e": "Se menciona que fue declarada en 1984.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "¿Cuántos turistas recibe al año aproximadamente?",
+     "o": [
+      "Un millón",
+      "Casi tres millones",
+      "Diez millones",
+      "Cien mil"
+     ],
+     "c": "b",
+     "e": "Recibe casi tres millones de turistas anuales.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "¿Quién construyó principalmente la Alhambra?",
+     "o": [
+      "Los romanos",
+      "Los reyes católicos",
+      "La dinastía nazarí",
+      "Los visigodos"
+     ],
+     "c": "c",
+     "e": "La construyó principalmente la dinastía nazarí.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué combina el conjunto, según el texto?",
+     "o": [
+      "Arquitectura islámica con ingeniería hidráulica",
+      "Arquitectura romana y gótica",
+      "Arte moderno",
+      "Cerámica y pintura"
+     ],
+     "c": "a",
+     "e": "El texto resalta su sofisticada ingeniería hidráulica.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Cuántas personas pueden entrar diariamente?",
+     "o": [
+      "Mil",
+      "Seis mil",
+      "Cien mil",
+      "Treinta"
+     ],
+     "c": "b",
+     "e": "Se limita el acceso a seis mil personas diarias.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "¿Qué ocurre con las entradas en temporada alta?",
+     "o": [
+      "Sobran",
+      "Son gratuitas",
+      "Se agotan con rapidez",
+      "Se venden en la puerta"
+     ],
+     "c": "c",
+     "e": "Se agotan aunque se compren con antelación.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué daña las inscripciones y yeserías?",
+     "o": [
+      "La humedad y la contaminación",
+      "Los turistas",
+      "El sol",
+      "Los terremotos"
+     ],
+     "c": "a",
+     "e": "Se citan estos factores en el texto.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Por qué se incentiva la visita a otros barrios?",
+     "o": [
+      "Para cerrar la Alhambra",
+      "Para evitar la concentración excesiva de visitantes",
+      "Para ganar más dinero",
+      "Para construir hoteles"
+     ],
+     "c": "b",
+     "e": "Se busca repartir los visitantes.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Cuál es la idea principal del texto?",
+     "o": [
+      "La Alhambra está cerrada.",
+      "La Alhambra es gratis.",
+      "La Alhambra es muy visitada y se gestiona para conservarla y repartir el turismo.",
+      "La Alhambra es nueva."
+     ],
+     "c": "c",
+     "e": "El texto trata visitas, conservación y gestión.",
+     "t": "main_idea"
+    }
+   ]
+  }
+ ]
+}

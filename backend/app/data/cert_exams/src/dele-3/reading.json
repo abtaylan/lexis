@@ -1,0 +1,464 @@
+{
+ "groups": [
+  {
+   "key": "r1",
+   "title": "Tarea 1: El auge de las bicicletas eléctricas",
+   "passage": "Las bicicletas eléctricas han pasado en pocos años de ser un producto minoritario a convertirse en uno de los medios de transporte que más crece en las ciudades españolas. Según los fabricantes, las ventas se han multiplicado por cuatro desde 2018, y cada vez más personas las utilizan para ir al trabajo, ya que permiten recorrer distancias de hasta quince kilómetros sin llegar sudando ni cansado.\nLos defensores destacan que estas bicicletas contribuyen a reducir el tráfico y la contaminación, y que resultan más económicas que el coche o el transporte público a largo plazo. Además, han permitido que personas mayores o con problemas físicos retomen la actividad de pedalear. No obstante, el precio inicial es elevado: un modelo de calidad cuesta entre mil y dos mil euros, lo que limita su acceso a quienes disponen de menos ingresos.\nOtro motivo de preocupación es la seguridad. Los hospitales han registrado un aumento de accidentes, en muchos casos por exceso de velocidad o por falta de experiencia. Varias ciudades han comenzado a exigir el uso de casco y a limitar la velocidad en carriles compartidos con peatones. También se discute la necesidad de crear más carriles bici seguros. Los expertos coinciden en que, para que la bicicleta eléctrica cumpla su potencial, es imprescindible acompañarla de una infraestructura adecuada.",
+   "qs": [
+    {
+     "q": "¿Qué ha ocurrido con las ventas desde 2018?",
+     "o": [
+      "Han bajado",
+      "Se han multiplicado por cuatro",
+      "Se han duplicado",
+      "Se han mantenido"
+     ],
+     "c": "b",
+     "e": "Según los fabricantes, las ventas se han multiplicado por cuatro.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Para qué las usan cada vez más personas?",
+     "o": [
+      "Para ir al trabajo",
+      "Para hacer deporte extremo",
+      "Para viajar a otras ciudades",
+      "Para repartir mercancías"
+     ],
+     "c": "a",
+     "e": "Se usan sobre todo para desplazarse al trabajo.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué ventaja permiten recorrer quince kilómetros?",
+     "o": [
+      "Gastar menos tiempo en el semáforo",
+      "Aparcar gratis",
+      "Llegar sin sudar ni cansarse",
+      "Evitar peajes"
+     ],
+     "c": "c",
+     "e": "Permiten recorrer hasta quince kilómetros sin cansarse.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué beneficio para el medio ambiente destacan los defensores?",
+     "o": [
+      "Reducen el ruido de aviones",
+      "Reducen el tráfico y la contaminación",
+      "Aumentan los árboles",
+      "Ahorran agua"
+     ],
+     "c": "b",
+     "e": "Contribuyen a reducir tráfico y contaminación.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué ventaja social se menciona?",
+     "o": [
+      "Que mayores o personas con problemas físicos retomen la actividad de pedalear",
+      "Que los niños aprendan antes",
+      "Que bajen los precios",
+      "Que haya más taxis"
+     ],
+     "c": "a",
+     "e": "El texto indica que han permitido retomar la actividad a mayores.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Cuál es un inconveniente?",
+     "o": [
+      "El peso",
+      "El diseño",
+      "El precio inicial elevado",
+      "La falta de modelos"
+     ],
+     "c": "c",
+     "e": "Un modelo de calidad cuesta entre mil y dos mil euros.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué han registrado los hospitales?",
+     "o": [
+      "Menos accidentes",
+      "Un aumento de accidentes",
+      "Más ciclistas con casco",
+      "Nada"
+     ],
+     "c": "b",
+     "e": "Los hospitales registran más accidentes.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué medidas han adoptado algunas ciudades?",
+     "o": [
+      "Exigir casco y limitar la velocidad en carriles compartidos",
+      "Prohibir las bicicletas",
+      "Subir los impuestos",
+      "Cerrar carriles bici"
+     ],
+     "c": "a",
+     "e": "Se exige casco y se limita la velocidad.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Cuál es la idea principal del texto?",
+     "o": [
+      "Las bicicletas eléctricas son peligrosas y deben prohibirse.",
+      "Son una moda pasajera.",
+      "Las bicicletas eléctricas crecen y ofrecen ventajas, pero necesitan infraestructura y seguridad.",
+      "Son más baratas que andar."
+     ],
+     "c": "c",
+     "e": "El texto equilibra ventajas, precio y seguridad.",
+     "t": "main_idea"
+    }
+   ]
+  },
+  {
+   "key": "r2",
+   "title": "Tarea 2: Cuatro opiniones sobre las series de televisión",
+   "passage": "ELENA: Para mí, las series son el mejor invento de la televisión. Puedes seguir a un personaje durante años y conoces su evolución. Eso en una película es imposible. Eso sí, a veces me paso la noche en vela viendo capítulos seguidos.\nMARCOS: No tengo tiempo para series. Prefiero una película de dos horas, que tiene principio y final. Las series se alargan innecesariamente para que dure el negocio, y muchas pierden la calidad en la tercera temporada.\nSOFÍA: Lo que me gusta de las series es poder comentarlas con amigos al día siguiente. Es como un tema de conversación común. Pero estoy harta de las plataformas: necesito tres suscripciones para ver lo que quiero, y es carísimo.\nTOMÁS: Veo series sobre todo para aprender idiomas. Las veo en versión original con subtítulos en el mismo idioma. Me ha servido más que muchas clases. Solo evito las que usan mucha jerga.",
+   "qs": [
+    {
+     "q": "¿Quién valora la evolución de los personajes a lo largo del tiempo?",
+     "o": [
+      "Elena",
+      "Marcos",
+      "Sofía",
+      "Tomás"
+     ],
+     "c": "a",
+     "e": "Elena valora seguir a un personaje durante años.",
+     "t": "matching_info"
+    },
+    {
+     "q": "¿Quién critica que las series se alarguen innecesariamente?",
+     "o": [
+      "Elena",
+      "Marcos",
+      "Sofía",
+      "Tomás"
+     ],
+     "c": "b",
+     "e": "Marcos dice que se alargan para que dure el negocio.",
+     "t": "matching_info"
+    },
+    {
+     "q": "¿Quién se queja del coste de las plataformas?",
+     "o": [
+      "Elena",
+      "Marcos",
+      "Sofía",
+      "Tomás"
+     ],
+     "c": "c",
+     "e": "Sofía dice que necesita tres suscripciones y es carísimo.",
+     "t": "matching_info"
+    },
+    {
+     "q": "¿Quién usa las series para aprender idiomas?",
+     "o": [
+      "Elena",
+      "Marcos",
+      "Sofía",
+      "Tomás"
+     ],
+     "c": "d",
+     "e": "Tomás ve series en versión original para aprender.",
+     "t": "matching_info"
+    },
+    {
+     "q": "¿Quién reconoce que a veces ve demasiados capítulos seguidos?",
+     "o": [
+      "Elena",
+      "Marcos",
+      "Sofía",
+      "Tomás"
+     ],
+     "c": "a",
+     "e": "Elena admite pasar la noche en vela.",
+     "t": "matching_info"
+    },
+    {
+     "q": "¿Quién habla de las series como tema de conversación con amigos?",
+     "o": [
+      "Elena",
+      "Marcos",
+      "Sofía",
+      "Tomás"
+     ],
+     "c": "c",
+     "e": "Sofía comenta las series con amigos al día siguiente.",
+     "t": "matching_info"
+    },
+    {
+     "q": "¿Quién prefiere películas con principio y final?",
+     "o": [
+      "Elena",
+      "Marcos",
+      "Sofía",
+      "Tomás"
+     ],
+     "c": "b",
+     "e": "Marcos prefiere una película de dos horas.",
+     "t": "matching_info"
+    },
+    {
+     "q": "¿Quién evita contenidos con mucha jerga?",
+     "o": [
+      "Elena",
+      "Marcos",
+      "Sofía",
+      "Tomás"
+     ],
+     "c": "d",
+     "e": "Tomás evita las series con mucha jerga.",
+     "t": "matching_info"
+    },
+    {
+     "q": "¿Quién piensa que muchas series pierden calidad en la tercera temporada?",
+     "o": [
+      "Elena",
+      "Marcos",
+      "Sofía",
+      "Tomás"
+     ],
+     "c": "b",
+     "e": "Marcos lo afirma de forma explícita.",
+     "t": "matching_info"
+    }
+   ]
+  },
+  {
+   "key": "r3",
+   "title": "Tarea 3: Opinión – La memoria en la era digital",
+   "passage": "Hace unos años, cualquiera era capaz de recordar de memoria una docena de números de teléfono. Hoy, muchos apenas sabemos el nuestro. Con un buscador en el bolsillo, ya no tenemos que memorizar datos, fechas ni direcciones. Algunos hablan de «amnesia digital» y alertan de que estamos perdiendo la capacidad de recordar.\nCreo que el temor es en parte exagerado. Es cierto que delegamos en los dispositivos tareas de memoria, pero eso no es nuevo: ya lo hicimos con la escritura, la imprenta o la agenda. Lo que cambia es la velocidad con que accedemos a la información. Liberarnos de memorizar datos puede dejar espacio para tareas más complejas, como relacionar ideas o resolver problemas.\nAhora bien, tampoco conviene ser ingenuo. Estudios recientes sugieren que, cuando sabemos que podemos consultar algo después, lo recordamos peor, y que la dependencia del móvil puede reducir la capacidad de concentrarnos. Además, recordar no es solo almacenar información: es el modo en que construimos nuestra identidad y aprendemos a pensar críticamente.\nPor eso, propongo un uso equilibrado de la tecnología: aprovecharla para lo accesorio, pero seguir ejercitando la memoria con la lectura, el aprendizaje de idiomas o simplemente conversando sin mirar la pantalla.",
+   "qs": [
+    {
+     "q": "¿Qué ha cambiado respecto a hace unos años?",
+     "o": [
+      "Muchos apenas recuerdan sus propios números de teléfono",
+      "Todos recuerdan más datos",
+      "Hay menos teléfonos",
+      "Nadie usa buscadores"
+     ],
+     "c": "a",
+     "e": "El texto contrasta la memoria de antes con la de hoy.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué significa «amnesia digital»?",
+     "o": [
+      "Un virus informático",
+      "La pérdida de capacidad de recordar por depender de dispositivos",
+      "Una enfermedad grave",
+      "Un olvido total"
+     ],
+     "c": "b",
+     "e": "Se refiere a recordar menos por depender de la tecnología.",
+     "t": "vocab_in_context"
+    },
+    {
+     "q": "¿Qué opina el autor del temor a perder la memoria?",
+     "o": [
+      "Es totalmente cierto.",
+      "Es completamente falso.",
+      "Es en parte exagerado.",
+      "No le importa."
+     ],
+     "c": "c",
+     "e": "El autor afirma que el temor es en parte exagerado.",
+     "t": "attitude"
+    },
+    {
+     "q": "¿Con qué compara el autor el uso actual de dispositivos?",
+     "o": [
+      "Con la escritura, la imprenta o la agenda",
+      "Con la televisión",
+      "Con el teléfono fijo",
+      "Con los coches"
+     ],
+     "c": "b",
+     "e": "Menciona que ya delegamos memoria en la escritura o la imprenta.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué ventaja ve el autor en no memorizar datos?",
+     "o": [
+      "Que deja espacio para tareas complejas como relacionar ideas",
+      "Que ahorra dinero",
+      "Que mejora la salud",
+      "Que reduce el trabajo"
+     ],
+     "c": "a",
+     "e": "Libera espacio para relacionar ideas y resolver problemas.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué sugieren algunos estudios recientes?",
+     "o": [
+      "Que recordamos mejor si sabemos que podemos consultar",
+      "Que el móvil mejora la concentración",
+      "Que recordamos peor lo que sabemos que podemos consultar después",
+      "Que no hay efecto"
+     ],
+     "c": "c",
+     "e": "Recordamos peor lo que podemos consultar después.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Por qué dice el autor que recordar no es solo almacenar información?",
+     "o": [
+      "Porque es más fácil",
+      "Porque influye en nuestra identidad y en el pensamiento crítico",
+      "Porque cansa",
+      "Porque es innecesario"
+     ],
+     "c": "b",
+     "e": "La memoria construye identidad y pensamiento crítico.",
+     "t": "inference"
+    },
+    {
+     "q": "¿Qué propone el autor?",
+     "o": [
+      "Un uso equilibrado de la tecnología y ejercitar la memoria",
+      "Dejar el móvil",
+      "Usar más aplicaciones",
+      "Memorizar todo"
+     ],
+     "c": "a",
+     "e": "Propone equilibrio y ejercicio de la memoria.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Cuál es el propósito del texto?",
+     "o": [
+      "Vender dispositivos",
+      "Describir la historia de la escritura",
+      "Reflexionar con matices sobre la tecnología y la memoria",
+      "Anunciar un estudio"
+     ],
+     "c": "c",
+     "e": "Es un texto de opinión matizada.",
+     "t": "author_purpose"
+    }
+   ]
+  },
+  {
+   "key": "r4",
+   "title": "Tarea 4: Reportaje – Los huertos urbanos",
+   "passage": "En los últimos diez años, los huertos urbanos han florecido en las ciudades españolas, desde azoteas hasta solares abandonados. Madrid cuenta ya con más de cincuenta huertos comunitarios, y en Barcelona se han creado redes de cultivo en terrazas de edificios públicos. Sus impulsores explican que no se trata solo de cultivar tomates: son espacios donde los vecinos se conocen, comparten saberes y recuperan la relación con la naturaleza.\nLos beneficios son diversos. Para muchos mayores, el huerto supone una actividad física moderada y un motivo para salir de casa. Para los niños, es una oportunidad de entender de dónde vienen los alimentos. Algunos colegios han incorporado estos huertos a su programa educativo. Además, estos espacios verdes ayudan a reducir el calor en verano y favorecen la presencia de insectos polinizadores.\nSin embargo, los huertos urbanos no están exentos de retos. El primero es el terreno: muchos solares se ceden de forma temporal y pueden desaparecer cuando el propietario decide construir. También hay que controlar la calidad del suelo, que a veces contiene metales pesados. Por último, la gestión colectiva exige organización y compromiso, y no siempre es fácil mantener la participación a lo largo del tiempo. Aun así, los responsables municipales aseguran que seguirán apoyando este tipo de iniciativas.",
+   "qs": [
+    {
+     "q": "¿Cuántos huertos comunitarios tiene Madrid?",
+     "o": [
+      "Unos diez",
+      "Más de cincuenta",
+      "Más de quinientos",
+      "Ninguno"
+     ],
+     "c": "b",
+     "e": "Madrid cuenta con más de cincuenta huertos comunitarios.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "¿Qué son los huertos para sus impulsores?",
+     "o": [
+      "Espacios donde los vecinos se conocen y comparten saberes",
+      "Solo un negocio",
+      "Un sitio para jugar",
+      "Una moda pasajera"
+     ],
+     "c": "a",
+     "e": "No se trata solo de cultivar sino de convivir.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué beneficio tienen para los mayores?",
+     "o": [
+      "Ganan dinero",
+      "Aprenden idiomas",
+      "Hacen actividad física moderada y salen de casa",
+      "Viajan más"
+     ],
+     "c": "c",
+     "e": "El huerto es un motivo para salir de casa.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué aprenden los niños en los huertos?",
+     "o": [
+      "A conducir",
+      "De dónde vienen los alimentos",
+      "A cocinar",
+      "A contar"
+     ],
+     "c": "b",
+     "e": "Entienden el origen de los alimentos.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué ventaja ambiental se menciona?",
+     "o": [
+      "Reducen el calor en verano y favorecen a los polinizadores",
+      "Eliminan ruido",
+      "Reducen el tráfico",
+      "Limpian el agua"
+     ],
+     "c": "a",
+     "e": "Ayudan a reducir el calor y favorecen a los insectos polinizadores.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Cuál es un reto relacionado con el terreno?",
+     "o": [
+      "Que es demasiado grande",
+      "Que es muy caro",
+      "Que muchos solares se ceden temporalmente",
+      "Que no hay agua"
+     ],
+     "c": "c",
+     "e": "Algunos solares pueden desaparecer cuando el propietario construya.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué problema puede tener el suelo?",
+     "o": [
+      "Falta de nutrientes",
+      "Presencia de metales pesados",
+      "Exceso de agua",
+      "Piedras"
+     ],
+     "c": "b",
+     "e": "El suelo a veces contiene metales pesados.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué dificultad plantea la gestión colectiva?",
+     "o": [
+      "Mantener la participación a lo largo del tiempo",
+      "Encontrar semillas",
+      "Pagar impuestos",
+      "Encontrar vecinos"
+     ],
+     "c": "a",
+     "e": "No siempre es fácil mantener la participación.",
+     "t": "inference"
+    },
+    {
+     "q": "¿Cuál es la idea principal del texto?",
+     "o": [
+      "Los huertos son un negocio.",
+      "Los huertos son un peligro.",
+      "Los huertos urbanos aportan beneficios sociales y ambientales, aunque tienen retos.",
+      "Los huertos están desapareciendo."
+     ],
+     "c": "c",
+     "e": "El texto muestra beneficios y retos.",
+     "t": "main_idea"
+    }
+   ]
+  }
+ ]
+}
