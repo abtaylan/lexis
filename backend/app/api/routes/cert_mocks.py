@@ -14,11 +14,25 @@ from pydantic import BaseModel
 
 from app.core.auth import _is_premium, get_current_user
 from app.core.database import supabase_admin
-from app.services.cert_profiles import FREE_MOCKS, MOCKS_PER_EXAM, PROFILES, scored_items, total_items, total_minutes
+from app.services.cert_profiles import FREE_MOCKS, MOCKS_PER_EXAM, PROFILES
 from app.services.exam_analysis import analyze
 
 
 _CJK_RE = re.compile(r"[\u3040-\u30ff\u3400-\u9fff\uac00-\ud7af]")
+
+
+# Bu yardımcılar bilerek burada: cert_profiles.py yeniden üretilirken iki kez silindi
+# ve backend açılışta ImportError verdi.
+def total_items(exam: str) -> int:
+    return sum(s["count"] for s in PROFILES[exam]["sections"])
+
+
+def scored_items(exam: str) -> int:
+    return sum(s["count"] - s.get("writing_tasks", 0) for s in PROFILES[exam]["sections"])
+
+
+def total_minutes(exam: str) -> int:
+    return sum(s["minutes"] for s in PROFILES[exam]["sections"])
 
 
 def _count_words(text: str) -> int:
