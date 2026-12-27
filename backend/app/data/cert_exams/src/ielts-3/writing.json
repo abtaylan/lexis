@@ -1,0 +1,34 @@
+{
+ "tasks": [
+  {
+   "prompt": "WRITING TASK 1\nThe table shows the average number of hours per week that adults in four countries spent on three kinds of unpaid activity in 2019.\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+   "data": "Average hours per week spent on unpaid activities, by country\n\nCountry | Housework | Childcare | Volunteering\nCountry A | 14 | 8 | 3\nCountry B | 11 | 10 | 1\nCountry C | 19 | 6 | 2\nCountry D | 8 | 4 | 5",
+   "min_words": 150,
+   "minutes": 20,
+   "rubric": [
+    "Task Achievement: you wrote an overview of the main pattern (housework takes the most time in three of the four countries, volunteering the least) without giving an opinion",
+    "Task Achievement: you reported key figures, for example 19 hours of housework in Country C against 8 in Country D",
+    "Task Achievement: you compared countries and activities, and noted the exception, Country D, where volunteering exceeds childcare",
+    "Coherence and Cohesion: your paragraphs are organised logically, by activity or by country, and not as a list of numbers",
+    "Lexical Resource: you used varied comparison language, such as whereas, in contrast, the highest, considerably more than",
+    "Grammatical Range: you wrote at least 150 words with correct tenses and a range of structures"
+   ],
+   "model": "The table compares the weekly time that adults in four countries devoted to housework, childcare and volunteering in 2019. Overall, housework occupied the most hours in every country, while volunteering took the least time in all but one.\n\nHousework showed the greatest variation. Adults in Country C spent the longest on it, at 19 hours a week, followed by Country A with 14 hours and Country B with 11. Country D was well below the others at only 8 hours.\n\nChildcare followed a different pattern. The highest figure was recorded in Country B, where adults spent 10 hours a week, slightly more than the 8 hours in Country A. Country C reported 6 hours, and Country D the lowest figure of 4 hours.\n\nVolunteering accounted for very little time in most countries. Country B reported just 1 hour a week and Country C 2 hours, while Country A reached 3 hours. The exception was Country D, where adults volunteered for 5 hours a week, which was more than the time they gave to childcare and the highest figure for volunteering overall.\n\nIn summary, domestic work dominated everywhere, but Country D stood out as the only place where volunteering was relatively significant."
+  },
+  {
+   "prompt": "WRITING TASK 2\nSome people think that governments should spend money on improving public transport, while others believe building more roads is the better way to reduce traffic problems.\nDiscuss both views and give your own opinion.\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\nWrite at least 250 words.",
+   "data": null,
+   "min_words": 250,
+   "minutes": 40,
+   "rubric": [
+    "Task Response: you discussed both views and clearly stated your own position in the introduction and conclusion",
+    "Task Response: your arguments are explained and supported by specific examples, for example cities with successful tram or metro systems",
+    "Coherence and Cohesion: you used paragraphs with a clear main idea each, and linking words that show contrast, cause and result",
+    "Lexical Resource: you used topic vocabulary such as congestion, commuters, infrastructure, emissions, capacity, and avoided repeating the same words",
+    "Grammatical Range and Accuracy: you used complex sentences with correct punctuation, and made few errors",
+    "Length: you wrote at least 250 words and left time to proofread"
+   ],
+   "model": "Traffic congestion is a problem in almost every large city, and governments must decide how to address it. Some people favour building more roads, while others believe public transport deserves the investment. Although both approaches have merits, I think improving public transport is the more effective long-term solution.\n\nSupporters of road building argue that wider roads and new bypasses allow vehicles to move faster. For people who live in rural areas or who must carry heavy equipment, a car is often the only practical option, so good roads are essential. Moreover, new roads can open up remote regions to trade and employment.\n\nHowever, experience shows that new roads rarely cure congestion in cities. When a motorway is widened, driving becomes more attractive, and within a few years traffic grows until the road is full again. In addition, roads take up valuable land and increase emissions, which harms public health.\n\nBy contrast, a reliable metro, tram or bus network can carry far more passengers in the same space. A single train can replace hundreds of cars, and commuters who travel by rail are not delayed by traffic jams. In cities such as Singapore, heavy taxes on car ownership combined with an efficient public transport system have kept congestion under control. Cheaper fares would also help low-income families who cannot afford a vehicle.\n\nIt is true that public transport requires a large initial investment, and that it will not serve every village. For this reason, governments should still maintain existing roads and provide special services such as shared taxis in remote areas.\n\nIn conclusion, while roads have a role, I believe that investing mainly in public transport is the better choice, because it moves more people, uses less space and protects the environment."
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "tasks": [
+  {
+   "prompt": "WRITING TASK 1\nThe table shows the percentage of commuters in one city who used five different ways of travelling to work in 1990, 2005 and 2020.\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+   "data": "Main way of travelling to work (% of commuters)\n\nMode | 1990 | 2005 | 2020\nCar | 62 | 55 | 38\nBus | 20 | 22 | 21\nTrain | 10 | 12 | 18\nBicycle | 4 | 7 | 16\nWalking | 4 | 4 | 7",
+   "min_words": 150,
+   "minutes": 20,
+   "rubric": [
+    "Task Achievement: you wrote an overview that states the biggest changes (a large fall in car use and a rise in cycling and train use) without giving opinions",
+    "Task Achievement: you included key figures with the correct years, for example car use 62% in 1990 against 38% in 2020",
+    "Task Achievement: you compared modes, for example noting that the bus stayed almost stable while the bicycle quadrupled",
+    "Coherence and Cohesion: your information is grouped logically (for example falling modes, then rising modes) with clear linking words",
+    "Lexical Resource: you used varied vocabulary for change, such as fell, declined, rose, climbed, remained stable",
+    "Grammatical Range: you wrote at least 150 words and used a mix of complex and simple sentences with correct tenses"
+   ],
+   "model": "The table compares how commuters in one city travelled to work in 1990, 2005 and 2020. Overall, the car remained the most popular choice throughout the period but lost a great deal of ground, while cycling and rail travel became far more common.\n\nIn 1990, nearly two thirds of commuters (62%) drove to work, and this figure fell gradually to 55% in 2005 before dropping sharply to 38% in 2020. Despite this decline, the car was still used by more people than any other mode at the end of the period.\n\nBy contrast, the bicycle showed the most dramatic growth. Starting at just 4% in 1990, cycling rose to 7% in 2005 and then more than doubled to 16% in 2020, a fourfold increase overall. Train travel also became more popular, climbing steadily from 10% to 12% and finally to 18%. Walking increased only slightly, from 4% to 7%, with most of the change occurring after 2005.\n\nThe bus was the only mode that stayed almost the same. It accounted for about a fifth of commuters in every year, moving only between 20% and 22%. As a result, by 2020 buses were used by slightly more people than bicycles, although the gap between the two was small."
+  },
+  {
+   "prompt": "WRITING TASK 2\nSome people believe that children should begin learning a foreign language at primary school, while others think it is better to wait until secondary school.\nDiscuss both views and give your own opinion.\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\nWrite at least 250 words.",
+   "data": null,
+   "min_words": 250,
+   "minutes": 40,
+   "rubric": [
+    "Task Response: you discussed BOTH views fairly and gave a clear personal opinion in the introduction and the conclusion",
+    "Task Response: your main ideas are developed with explanations and at least one example, not only listed",
+    "Coherence and Cohesion: you used clear paragraphs (introduction, one view, the other view, conclusion) and a range of linking devices",
+    "Lexical Resource: you used topic vocabulary accurately, for example acquire, fluency, curriculum, pronunciation, cognitive benefits",
+    "Grammatical Range and Accuracy: you used complex sentences (conditionals, relative clauses, concessions) with few errors",
+    "Length: you wrote at least 250 words and checked spelling and punctuation"
+   ],
+   "model": "Education systems differ on the question of when children should start learning a foreign language. While some argue that primary school is the ideal time, others prefer to postpone it until the teenage years. In my opinion, early exposure is more beneficial, provided that the lessons are well designed.\n\nThose who favour starting later usually make two points. First, young children are still developing literacy in their own language, and adding a second language could overload the curriculum and confuse them. Second, secondary school students can understand grammar rules more easily, so they may learn certain structures faster than younger pupils. A teenager who studies intensively for a year can sometimes catch up with a younger child who has studied slowly for several years.\n\nHowever, the case for early learning seems stronger to me. Research on language acquisition suggests that children are better at hearing and reproducing new sounds, so those who begin early are more likely to develop natural pronunciation. In addition, a young child has more years available, which means that vocabulary can be built up gradually through songs, games and stories without the pressure of examinations. For example, in several European countries where English lessons begin at the age of six, teenagers often speak with a high level of fluency. There are also cognitive benefits, because learning a second language appears to improve attention and memory.\n\nIt is true that early lessons will not work if teachers are poorly trained or if the classes are only a few minutes a week. For that reason, governments must invest in qualified staff and enough teaching time.\n\nIn conclusion, although a later start has some advantages, I believe that children should begin a foreign language in primary school, because it gives them more time, better pronunciation and lasting cognitive benefits."
+  }
+ ]
+}

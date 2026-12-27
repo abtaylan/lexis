@@ -1,0 +1,490 @@
+{
+ "groups": [
+  {
+   "key": "r1",
+   "title": "Passage 1: The Craft of Dry-Stone Walling",
+   "passage": "A  Walk through the uplands of northern England and you will see them everywhere: grey walls running over hills and down into valleys, dividing the land into fields. Many are several hundred years old, and they were built without a single spoonful of mortar. Dry-stone walling is the craft of fitting stones together so tightly that gravity and friction alone hold the structure in place. A well-built wall can stand for more than a century with little repair.\n\nB  The method sounds simple but takes years to master. A waller begins by digging a shallow trench and laying large foundation stones along it. The wall is then raised in two separate faces that lean slightly inwards, so that the whole structure is wider at the base than at the top. The space between the faces is packed with small stones, known as hearting, which stops the faces from moving apart. At regular intervals long 'through stones' are laid across the whole width of the wall to bind the two faces together. Finally the top is finished with capstones, which protect the structure from rain.\n\nC  Selecting each stone is the real skill. An experienced waller will pick up a stone, turn it over, and know within seconds where in the wall it should go. Stones must be laid so that every joint is crossed by the stone above it, in the same way that bricks are staggered in a house, because a vertical crack running through several layers would weaken the wall. Beginners often find they spend more time searching for the right stone than placing it.\n\nD  Although the walls were built mainly for practical reasons, to keep sheep in and to clear stones from the fields, they have become valuable to wildlife. Lichens and mosses grow on the surfaces, small mammals such as stoats and voles shelter in the gaps, and in spring wrens and wheatears nest in the crevices. Because there is no cement, the wall breathes: rainwater drains freely through it, so it is less likely to crack in frost than a mortared wall.\n\nE  In the twentieth century the craft nearly disappeared. Farmers could put up a wire fence in an afternoon for a fraction of the cost, and the number of skilled wallers declined sharply. Today, however, there is renewed interest. Heritage organisations now run training courses, and a national competition is held every year in which wallers are judged on the neatness and strength of a section built within a fixed time. Many of the younger participants have come to the craft from office jobs and describe it as a welcome contrast to screen work.",
+   "qs": [
+    {
+     "q": "Mortar is not used in the construction of a dry-stone wall.",
+     "o": [
+      "True",
+      "False",
+      "Not Given"
+     ],
+     "c": "a",
+     "e": "Paragraph A says the walls were built without a single spoonful of mortar. True.",
+     "t": "tfng"
+    },
+    {
+     "q": "A well-built dry-stone wall usually needs frequent repair.",
+     "o": [
+      "True",
+      "False",
+      "Not Given"
+     ],
+     "c": "b",
+     "e": "Paragraph A says a good wall can stand for over a century with little repair. False.",
+     "t": "tfng"
+    },
+    {
+     "q": "A dry-stone wall is wider at the bottom than at the top.",
+     "o": [
+      "True",
+      "False",
+      "Not Given"
+     ],
+     "c": "a",
+     "e": "Paragraph B says the faces lean inwards so the wall is wider at the base. True.",
+     "t": "tfng"
+    },
+    {
+     "q": "Wallers prefer to use stone from the local area.",
+     "o": [
+      "True",
+      "False",
+      "Not Given"
+     ],
+     "c": "c",
+     "e": "The passage never says where wallers get their stones. Not Given.",
+     "t": "tfng"
+    },
+    {
+     "q": "Joints in a dry-stone wall should line up vertically for strength.",
+     "o": [
+      "True",
+      "False",
+      "Not Given"
+     ],
+     "c": "b",
+     "e": "Paragraph C says every joint should be crossed by the stone above, as a vertical crack would weaken the wall. False.",
+     "t": "tfng"
+    },
+    {
+     "q": "The absence of mortar makes dry-stone walls less likely to crack in frost.",
+     "o": [
+      "True",
+      "False",
+      "Not Given"
+     ],
+     "c": "a",
+     "e": "Paragraph D says rainwater drains freely through the wall, so it is less likely to crack in frost than a mortared wall. True.",
+     "t": "tfng"
+    },
+    {
+     "q": "What is the function of 'hearting' according to paragraph B?",
+     "o": [
+      "It protects the wall from rain.",
+      "It stops the two faces from moving apart.",
+      "It forms the foundation of the wall.",
+      "It makes the wall lean inwards."
+     ],
+     "c": "b",
+     "e": "Paragraph B says the small stones between the faces stop the faces from moving apart.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "What is the purpose of capstones?",
+     "o": [
+      "to protect the structure from rain",
+      "to join the two faces",
+      "to give the wall a flat base",
+      "to mark the owner's land"
+     ],
+     "c": "a",
+     "e": "Paragraph B says the top is finished with capstones, which protect the structure from rain.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "According to paragraph C, what do beginners find difficult?",
+     "o": [
+      "lifting heavy stones",
+      "digging foundations",
+      "finding the right stone to use",
+      "building straight lines"
+     ],
+     "c": "c",
+     "e": "Beginners often spend more time searching for the right stone than placing it.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Which animals are mentioned as sheltering in the gaps of walls?",
+     "o": [
+      "rabbits and foxes",
+      "snakes and lizards",
+      "mice and rats",
+      "stoats and voles"
+     ],
+     "c": "d",
+     "e": "Paragraph D lists small mammals such as stoats and voles.",
+     "t": "inference"
+    },
+    {
+     "q": "Why did the craft nearly disappear in the twentieth century?",
+     "o": [
+      "Stone became too expensive.",
+      "Wire fences were quicker and cheaper to put up.",
+      "Farmers stopped keeping sheep.",
+      "The government banned the walls."
+     ],
+     "c": "b",
+     "e": "Paragraph E says farmers could put up a wire fence in an afternoon for a fraction of the cost.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "What is judged in the national competition?",
+     "o": [
+      "the neatness and strength of a section built in a set time",
+      "the age of the wall",
+      "the number of stones used",
+      "the speed of the fastest waller only"
+     ],
+     "c": "a",
+     "e": "Paragraph E says wallers are judged on neatness and strength of a section built within a fixed time.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "What is the writer's main purpose in the passage?",
+     "o": [
+      "to argue that wire fences should be banned",
+      "to compare walls in different countries",
+      "to describe a traditional craft and its present value",
+      "to teach readers how to build a wall at home"
+     ],
+     "c": "c",
+     "e": "The passage explains how the craft works, why it matters to wildlife and heritage, and its revival.",
+     "t": "author_purpose"
+    }
+   ]
+  },
+  {
+   "key": "r2",
+   "title": "Passage 2: Farming in the City",
+   "passage": "A  By 2050, it is predicted that two thirds of the world's population will live in cities, and most of their food will still be grown far away. Urban agriculture, the growing of food within or close to cities, is being promoted as one way to shorten supply chains, but its supporters disagree about what form it should take.\n\nB  The simplest form is the community garden, in which residents rent small plots on vacant land. Such gardens produce relatively little food in total, but they bring neighbours together and give city children a chance to see where vegetables come from. In some cities, the land is lent by the council for a symbolic rent, on the condition that it can be reclaimed if it is wanted for building.\n\nC  A more ambitious form is the rooftop farm, in which crops are grown in shallow beds on the flat roofs of warehouses and shops. These farms can supply restaurants and markets within minutes of harvesting, which means that leafy vegetables reach customers fresher than those transported over long distances. However, the beds are heavy when wet, and many older buildings cannot support them.\n\nD  The most technologically advanced method is the vertical farm, in which plants are grown in stacked trays inside buildings, under artificial light, with their roots in nutrient-rich water instead of soil. Yields per square metre can be many times higher than in a field, and no pesticides are needed because the environment is sealed. But the electricity used for the lamps is considerable, and critics point out that if that power comes from fossil fuels, the carbon footprint of the lettuce may be greater than that of one imported from a distant farm.\n\nE  Economists add that most urban farms struggle financially. Land and labour in cities are expensive, and many vertical farms have closed after failing to repay their investors. Those that survive tend to grow high-value herbs and salad leaves, rather than staple crops such as wheat or potatoes, which would need far more space than any city can offer.\n\nF  Even so, planners argue that the value of urban farming cannot be measured in kilograms alone. Gardens and green roofs absorb rainwater, reduce heat and create habitat. Schools use them to teach nutrition. Perhaps the most realistic view is that urban agriculture will complement, rather than replace, conventional farming, supplying a small share of fresh food while changing how citizens think about the food system.",
+   "qs": [
+    {
+     "q": "The writer thinks most food for city dwellers will be grown locally by 2050.",
+     "o": [
+      "Yes",
+      "No",
+      "Not Given"
+     ],
+     "c": "c",
+     "e": "Paragraph A says most of their food will still be grown far away, which contradicts the statement. No.",
+     "t": "ynng"
+    },
+    {
+     "q": "The writer believes that community gardens should receive more money from governments.",
+     "o": [
+      "Yes",
+      "No",
+      "Not Given"
+     ],
+     "c": "c",
+     "e": "The writer describes how councils lend land but gives no opinion about funding. Not Given.",
+     "t": "ynng"
+    },
+    {
+     "q": "The writer considers the environmental benefits of vertical farming to be uncertain.",
+     "o": [
+      "Yes",
+      "No",
+      "Not Given"
+     ],
+     "c": "a",
+     "e": "Paragraph D explains that if the power comes from fossil fuels the footprint could be greater than imported lettuce, which makes the benefit uncertain. Yes.",
+     "t": "ynng"
+    },
+    {
+     "q": "The writer suggests that urban farming is unlikely to feed cities completely.",
+     "o": [
+      "Yes",
+      "No",
+      "Not Given"
+     ],
+     "c": "a",
+     "e": "Paragraphs E and F say urban farms cannot grow staples and will complement conventional farming only. Yes.",
+     "t": "ynng"
+    },
+    {
+     "q": "The writer thinks that school nutrition programmes are the best use of urban farms.",
+     "o": [
+      "Yes",
+      "No",
+      "Not Given"
+     ],
+     "c": "c",
+     "e": "Paragraph F says schools use gardens to teach nutrition but does not rank the uses. Not Given.",
+     "t": "ynng"
+    },
+    {
+     "q": "Which paragraph mentions a problem with weight?",
+     "o": [
+      "paragraph A",
+      "paragraph C",
+      "paragraph E",
+      "paragraph F"
+     ],
+     "c": "b",
+     "e": "Paragraph C notes that the beds are heavy when wet and many older buildings cannot support them.",
+     "t": "matching_info"
+    },
+    {
+     "q": "Which paragraph discusses the financial difficulties of urban farms?",
+     "o": [
+      "paragraph B",
+      "paragraph C",
+      "paragraph D",
+      "paragraph E"
+     ],
+     "c": "d",
+     "e": "Paragraph E says that most urban farms struggle financially and many vertical farms have closed.",
+     "t": "matching_info"
+    },
+    {
+     "q": "Which paragraph describes a type of farming that avoids the use of soil?",
+     "o": [
+      "paragraph D",
+      "paragraph B",
+      "paragraph F",
+      "paragraph A"
+     ],
+     "c": "a",
+     "e": "Paragraph D says vertical farm plants have their roots in nutrient-rich water instead of soil.",
+     "t": "matching_info"
+    },
+    {
+     "q": "Which paragraph refers to benefits that are not about food production?",
+     "o": [
+      "paragraph B",
+      "paragraph D",
+      "paragraph F",
+      "paragraph E"
+     ],
+     "c": "c",
+     "e": "Paragraph F says value cannot be measured in kilograms alone and mentions rainwater, heat reduction and teaching.",
+     "t": "matching_info"
+    },
+    {
+     "q": "Community gardens are valuable mainly because they",
+     "o": [
+      "bring neighbours together",
+      "produce a large amount of food",
+      "pay a high rent to councils",
+      "replace conventional farms"
+     ],
+     "c": "a",
+     "e": "Paragraph B says they produce little food in total but bring neighbours together.",
+     "t": "sentence_completion"
+    },
+    {
+     "q": "Rooftop farms can supply customers with vegetables that are",
+     "o": [
+      "cheaper than all other vegetables",
+      "fresher than those transported far",
+      "free of any carbon footprint",
+      "grown without any water"
+     ],
+     "c": "b",
+     "e": "Paragraph C says leafy vegetables reach customers fresher than those transported over long distances.",
+     "t": "sentence_completion"
+    },
+    {
+     "q": "Vertical farms do not need pesticides because",
+     "o": [
+      "plants grow in the open air",
+      "the crops are not edible",
+      "farmers use organic seeds",
+      "the environment is sealed"
+     ],
+     "c": "d",
+     "e": "Paragraph D states that no pesticides are needed because the environment is sealed.",
+     "t": "sentence_completion"
+    },
+    {
+     "q": "Surviving urban farms tend to grow",
+     "o": [
+      "wheat and potatoes",
+      "large fruit trees",
+      "high-value herbs and salad leaves",
+      "cotton and flax"
+     ],
+     "c": "c",
+     "e": "Paragraph E says survivors grow high-value herbs and salad leaves rather than staple crops.",
+     "t": "sentence_completion"
+    }
+   ]
+  },
+  {
+   "key": "r3",
+   "title": "Passage 3: Can Machines Replace Translators?",
+   "passage": "A  Machine translation has a longer history than most people realise. In 1954 a demonstration at an American university used a computer to translate sixty Russian sentences into English, and its organisers confidently predicted that the problem would be solved within a few years. It was not. Early systems relied on dictionaries and hand-written grammar rules, and the results were often absurd. A famous, possibly invented, example has a system turning the phrase 'out of sight, out of mind' into a sentence about 'invisible idiots'.\n\nB  The breakthrough came with statistics. Instead of being given rules, systems were fed millions of sentences already translated by humans and learned which words and phrases tended to correspond. Later, neural networks improved matters again by processing whole sentences at once rather than one phrase at a time, so that the output became noticeably more fluent. Today a traveller can point a phone at a menu and read it in their own language in a second.\n\nC  For everyday purposes, the quality is often good enough. Yet professional translators point out that fluency can be misleading. A neural system will produce smooth sentences even when it has misunderstood the original, and the errors are harder to spot because they read so naturally. In legal, medical or technical documents, a small error may have serious consequences, so a human translator still checks the result.\n\nD  Literary and advertising translation present further difficulties. A poem depends on rhythm, sound and cultural allusion, and a slogan may rely on a pun that has no equivalent in another language. A translator in these fields is more of a re-writer, deciding what effect the text should have on its new readers and finding words that create it. Machines, which have no experience of the cultures concerned, find such decisions much harder.\n\nE  What is changing is the nature of the job. Many translators now spend their time on 'post-editing', correcting machine output rather than starting from nothing. Some welcome the speed; others feel that the work is less creative and that rates of pay have fallen. Language educators, meanwhile, see a different effect: learners are increasingly tempted to use translation tools for their homework, which makes it harder for teachers to judge what students actually know.\n\nF  The likeliest future is therefore a partnership. Machines will handle the large volume of routine material, while human experts concentrate on texts in which accuracy, style or sensitivity matter. The question is not whether machines will replace translators, but which of the translators' tasks will remain theirs.",
+   "qs": [
+    {
+     "q": "Choose the best heading for paragraph A.",
+     "o": [
+      "A new invention changes education",
+      "A perfect system at last",
+      "An optimistic start and early failures",
+      "The most absurd translation ever made"
+     ],
+     "c": "c",
+     "e": "Paragraph A describes the 1954 demonstration, the confident prediction that failed, and the poor early results.",
+     "t": "matching_headings"
+    },
+    {
+     "q": "Choose the best heading for paragraph B.",
+     "o": [
+      "How statistics and neural networks improved translation",
+      "Why translators should learn statistics",
+      "The problem of translating menus",
+      "The end of dictionaries"
+     ],
+     "c": "a",
+     "e": "Paragraph B explains the shift to statistical learning and then neural networks.",
+     "t": "matching_headings"
+    },
+    {
+     "q": "Choose the best heading for paragraph C.",
+     "o": [
+      "The cost of professional translators",
+      "Why everyday translation is poor",
+      "Machines that can read faster than humans",
+      "The risk hidden behind fluent output"
+     ],
+     "c": "d",
+     "e": "Paragraph C warns that fluency can hide misunderstanding and errors in important documents.",
+     "t": "matching_headings"
+    },
+    {
+     "q": "Choose the best heading for paragraph D.",
+     "o": [
+      "The role of poetry in advertising",
+      "Fields in which cultural judgement is needed",
+      "The history of slogans",
+      "Translators who write their own books"
+     ],
+     "c": "b",
+     "e": "Paragraph D says literary and advertising translation need cultural judgement that machines lack.",
+     "t": "matching_headings"
+    },
+    {
+     "q": "Choose the best heading for paragraph E.",
+     "o": [
+      "The disappearance of translators",
+      "A new kind of language school",
+      "How the work of translators and learners is changing",
+      "The dangers of homework"
+     ],
+     "c": "c",
+     "e": "Paragraph E covers post-editing for translators and the effect on learners and teachers.",
+     "t": "matching_headings"
+    },
+    {
+     "q": "The 1954 demonstration involved translating sentences from Russian into English.",
+     "o": [
+      "True",
+      "False",
+      "Not Given"
+     ],
+     "c": "a",
+     "e": "Paragraph A says sixty Russian sentences were translated into English. True.",
+     "t": "tfng"
+    },
+    {
+     "q": "Neural networks translate one phrase at a time.",
+     "o": [
+      "True",
+      "False",
+      "Not Given"
+     ],
+     "c": "b",
+     "e": "Paragraph B says they process whole sentences at once rather than phrase by phrase. False.",
+     "t": "tfng"
+    },
+    {
+     "q": "Professional translators in legal fields earn more than those in advertising.",
+     "o": [
+      "True",
+      "False",
+      "Not Given"
+     ],
+     "c": "c",
+     "e": "The passage never compares the pay of different fields. Not Given.",
+     "t": "tfng"
+    },
+    {
+     "q": "Translators now often correct machine output instead of translating from nothing.",
+     "o": [
+      "True",
+      "False",
+      "Not Given"
+     ],
+     "c": "a",
+     "e": "Paragraph E says many translators now spend their time on post-editing machine output. True.",
+     "t": "tfng"
+    },
+    {
+     "q": "What does the writer say about the 'invisible idiots' example?",
+     "o": [
+      "It is definitely true.",
+      "It may have been invented.",
+      "It was produced by a neural system.",
+      "It was published in a dictionary."
+     ],
+     "c": "b",
+     "e": "Paragraph A says it is 'possibly invented'.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Why are fluent machine errors a problem, according to paragraph C?",
+     "o": [
+      "They are harder to notice because they read naturally.",
+      "They are always about numbers.",
+      "They are more frequent than rough errors.",
+      "They only appear in medical texts."
+     ],
+     "c": "a",
+     "e": "Paragraph C says the errors are harder to spot because they read so naturally.",
+     "t": "inference"
+    },
+    {
+     "q": "What does the writer imply about translating a slogan?",
+     "o": [
+      "It can be done by a dictionary.",
+      "It is always easy to find an equivalent pun.",
+      "It never needs a human translator.",
+      "It often requires creating a similar effect rather than copying the words."
+     ],
+     "c": "d",
+     "e": "Paragraph D says a translator decides what effect the slogan should have on new readers and finds words that create it.",
+     "t": "inference"
+    },
+    {
+     "q": "What concern about learners is mentioned in paragraph E?",
+     "o": [
+      "They no longer wish to study languages.",
+      "They are unable to use phones.",
+      "It becomes harder for teachers to judge what students know.",
+      "They translate slowly."
+     ],
+     "c": "c",
+     "e": "Paragraph E says learners use translation tools for homework, making it harder to judge their knowledge.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Which sentence best expresses the writer's conclusion?",
+     "o": [
+      "Machines will soon replace all translators.",
+      "The key question is which tasks will remain for human translators.",
+      "Translators should avoid using any technology.",
+      "Neural networks are too inaccurate to be used."
+     ],
+     "c": "b",
+     "e": "The final paragraph says the question is which of the translators' tasks will remain theirs.",
+     "t": "main_idea"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,490 @@
+{
+ "groups": [
+  {
+   "key": "r1",
+   "title": "Passage 1: A Short History of Chocolate",
+   "passage": "A  The cacao tree is native to the rainforests of Central and South America, and people there were using its seeds long before Europeans arrived. Archaeologists have found traces of cacao on pottery that is more than three thousand years old. The Maya and later the Aztecs prepared it as a bitter, frothy drink, often flavoured with chilli, and served it at ceremonies. The beans were so valuable that the Aztecs used them as a form of currency.\n\nB  Chocolate reached Spain in the sixteenth century, after the Spanish conquest of Mexico. At first it was prepared in the traditional way, but the Spanish found it too bitter and began to sweeten it with sugar and to flavour it with cinnamon and vanilla. For nearly a century the recipe was kept a closely guarded secret in Spain. When it did spread to the rest of Europe, chocolate became a fashionable drink of the aristocracy, drunk hot in elegant cafes and houses.\n\nC  For the next two hundred years chocolate remained expensive, because the beans had to be ground by hand. Everything changed in the nineteenth century with a series of inventions. In 1828 a Dutch chemist developed a press that squeezed most of the fat, called cocoa butter, from roasted beans, leaving a fine powder that dissolved easily in water. A few years later, an English company discovered that if the cocoa butter was mixed back into the powder with sugar, the result could be moulded into a solid bar.\n\nD  The next advance came in Switzerland, where a manufacturer added condensed milk to the mixture in the 1870s and created milk chocolate, which was smoother and sweeter than the dark bars before it. Another Swiss inventor developed a machine called a conche, which stirred the chocolate for many hours and gave it a silky texture. Chocolate was now cheap enough to be enjoyed by ordinary people and not only the wealthy.\n\nE  Today, the world's cocoa is grown mainly by small farmers in West Africa, many of whom earn very little. Campaigners have drawn attention to low prices and, in some regions, to child labour on farms. In response, several chocolate companies have introduced certification schemes that promise a minimum price to farmers, although critics argue that the premium paid is too small to make a real difference. Meanwhile, climate change threatens the regions where cacao grows best, and scientists are working on varieties that can resist heat and disease.",
+   "qs": [
+    {
+     "q": "The Aztecs used cacao beans as money.",
+     "o": [
+      "True",
+      "False",
+      "Not Given"
+     ],
+     "c": "a",
+     "e": "Paragraph A says the beans were so valuable that the Aztecs used them as a form of currency. True.",
+     "t": "tfng"
+    },
+    {
+     "q": "The Maya drank cacao sweetened with sugar.",
+     "o": [
+      "True",
+      "False",
+      "Not Given"
+     ],
+     "c": "b",
+     "e": "Paragraph A says the Maya and Aztecs prepared it as a bitter drink, often with chilli. The sugar was added later by the Spanish. False.",
+     "t": "tfng"
+    },
+    {
+     "q": "Spain tried to keep its chocolate recipe secret.",
+     "o": [
+      "True",
+      "False",
+      "Not Given"
+     ],
+     "c": "a",
+     "e": "Paragraph B says the recipe was a closely guarded secret in Spain for nearly a century. True.",
+     "t": "tfng"
+    },
+    {
+     "q": "Cinnamon was the most popular flavouring in sixteenth-century Spain.",
+     "o": [
+      "True",
+      "False",
+      "Not Given"
+     ],
+     "c": "c",
+     "e": "Cinnamon is mentioned as one flavouring, but the passage does not compare popularity. Not Given.",
+     "t": "tfng"
+    },
+    {
+     "q": "The press invented in 1828 left most of the fat in the cocoa.",
+     "o": [
+      "True",
+      "False",
+      "Not Given"
+     ],
+     "c": "b",
+     "e": "Paragraph C says the press squeezed most of the fat from the beans. False.",
+     "t": "tfng"
+    },
+    {
+     "q": "Milk chocolate was first made in Switzerland.",
+     "o": [
+      "True",
+      "False",
+      "Not Given"
+     ],
+     "c": "a",
+     "e": "Paragraph D says a Swiss manufacturer added condensed milk and created milk chocolate. True.",
+     "t": "tfng"
+    },
+    {
+     "q": "Why did chocolate stay expensive for two hundred years after its arrival in Europe?",
+     "o": [
+      "Cacao trees were rare.",
+      "It was taxed heavily.",
+      "The beans had to be ground by hand.",
+      "Cocoa butter was unavailable."
+     ],
+     "c": "c",
+     "e": "Paragraph C says it remained expensive because the beans had to be ground by hand.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "What was the effect of mixing cocoa butter back into the powder with sugar?",
+     "o": [
+      "It could be moulded into a solid bar.",
+      "It became a drink.",
+      "It became cheaper than milk.",
+      "It tasted bitter."
+     ],
+     "c": "a",
+     "e": "Paragraph C says the result could be moulded into a solid bar.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "What was the purpose of the conche?",
+     "o": [
+      "to squeeze out cocoa butter",
+      "to roast the beans",
+      "to add milk",
+      "to give chocolate a silky texture"
+     ],
+     "c": "d",
+     "e": "Paragraph D says the conche stirred the chocolate for many hours, giving it a silky texture.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "What does paragraph D suggest about chocolate after these inventions?",
+     "o": [
+      "It became less popular.",
+      "It was affordable for ordinary people.",
+      "It was only made in Spain.",
+      "It was restricted to ceremonies."
+     ],
+     "c": "b",
+     "e": "Paragraph D says chocolate was now cheap enough for ordinary people.",
+     "t": "inference"
+    },
+    {
+     "q": "Where is most of the world's cocoa grown today?",
+     "o": [
+      "in Central America",
+      "in Switzerland",
+      "in West Africa",
+      "in the Netherlands"
+     ],
+     "c": "c",
+     "e": "Paragraph E says it is grown mainly by small farmers in West Africa.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "What do critics say about certification schemes?",
+     "o": [
+      "The extra money paid to farmers is too small.",
+      "They are too expensive for companies.",
+      "They encourage child labour.",
+      "They have been abandoned."
+     ],
+     "c": "a",
+     "e": "Paragraph E says critics argue that the premium is too small to make a real difference.",
+     "t": "inference"
+    },
+    {
+     "q": "What is the main focus of the passage?",
+     "o": [
+      "how to grow cacao",
+      "the dangers of sugar",
+      "the biography of one inventor",
+      "how chocolate developed from a ceremonial drink to a modern product"
+     ],
+     "c": "d",
+     "e": "The passage follows chocolate from ancient drink to industrial product and today's issues.",
+     "t": "main_idea"
+    }
+   ]
+  },
+  {
+   "key": "r2",
+   "title": "Passage 2: The Psychology of Waiting in Line",
+   "passage": "A  Few experiences are as universally disliked as standing in a queue. Yet research suggests that the annoyance we feel is only partly related to how long we actually wait. Psychologists who study queues have found that the same wait can feel short or long depending on what is happening during it, and a good deal of their work has been taken up by businesses eager to keep customers happy.\n\nB  One of the most reliable findings is that unoccupied time feels longer than occupied time. In a well-known case, the management of an office building received complaints about the slow lifts. Rather than replacing them at great expense, they installed mirrors in the lobbies. Complaints almost disappeared, because people occupied themselves by looking at their reflections, and the wait seemed shorter. Airports have used a similar approach: when passengers waited at the baggage carousel for eight minutes, there were many complaints, but when the airline moved the arrival gate further from the carousel, so that passengers spent most of the eight minutes walking, the complaints fell sharply.\n\nC  Uncertainty is another factor. A wait feels longer when we do not know how long it will be, which is why theme parks display signs telling visitors that the delay is 'forty minutes from this point'. Interestingly, parks often overstate the wait a little, so that visitors feel pleased when they are admitted sooner than expected. A related effect concerns fairness: people accept a long wait more easily if they believe that everyone is treated equally. A single queue feeding several counters, as is common in banks, is judged fairer than separate lines for each counter, even though the average waiting time is the same.\n\nD  The final minutes matter most. Studies of the way people remember experiences show that we tend to judge them by their peak and by their ending, rather than by their average. A queue that moves quickly at the end leaves a better impression than one that moves quickly at the start and then stalls. Some restaurants take advantage of this by seating guests quickly after they have been waiting a long time, offering a drink at the end of the wait.\n\nE  There are limits to what psychology can achieve. A shorter wait is almost always better than a cleverly disguised long one, and a business that relies on mirrors and signs without improving its service will eventually frustrate its customers. Still, the research is a reminder that waiting is an experience, not just a measurement, and that the way it is designed can change how people feel.",
+   "qs": [
+    {
+     "q": "The writer thinks that the length of a wait is not the only thing that affects how annoying it feels.",
+     "o": [
+      "Yes",
+      "No",
+      "Not Given"
+     ],
+     "c": "a",
+     "e": "Paragraph A says annoyance is only partly related to how long we actually wait. Yes.",
+     "t": "ynng"
+    },
+    {
+     "q": "The writer believes that installing mirrors was a more expensive solution than replacing the lifts.",
+     "o": [
+      "Yes",
+      "No",
+      "Not Given"
+     ],
+     "c": "c",
+     "e": "Paragraph B says the management installed mirrors rather than replace the lifts at great expense, so mirrors were cheaper. No.",
+     "t": "ynng"
+    },
+    {
+     "q": "The writer suggests that airlines should always place the arrival gate far from the baggage carousel.",
+     "o": [
+      "Yes",
+      "No",
+      "Not Given"
+     ],
+     "c": "c",
+     "e": "The airline example is described, but no general recommendation is made. Not Given.",
+     "t": "ynng"
+    },
+    {
+     "q": "The writer considers it unwise for a business to use psychological tricks as a substitute for better service.",
+     "o": [
+      "Yes",
+      "No",
+      "Not Given"
+     ],
+     "c": "a",
+     "e": "Paragraph E says relying on mirrors and signs without improving service will frustrate customers. Yes.",
+     "t": "ynng"
+    },
+    {
+     "q": "The writer thinks theme parks are dishonest when they overstate waiting times.",
+     "o": [
+      "Yes",
+      "No",
+      "Not Given"
+     ],
+     "c": "c",
+     "e": "The writer reports that parks overstate the wait slightly but gives no moral judgement. Not Given.",
+     "t": "ynng"
+    },
+    {
+     "q": "Which paragraph mentions the way people remember an experience?",
+     "o": [
+      "paragraph A",
+      "paragraph D",
+      "paragraph C",
+      "paragraph B"
+     ],
+     "c": "b",
+     "e": "Paragraph D says we judge experiences by their peak and their ending rather than their average.",
+     "t": "matching_info"
+    },
+    {
+     "q": "Which paragraph gives an example of reducing complaints without shortening the wait?",
+     "o": [
+      "paragraph B",
+      "paragraph D",
+      "paragraph E",
+      "paragraph A"
+     ],
+     "c": "a",
+     "e": "Paragraph B describes mirrors in lobbies reducing complaints about slow lifts.",
+     "t": "matching_info"
+    },
+    {
+     "q": "Which paragraph discusses the importance of fairness?",
+     "o": [
+      "paragraph B",
+      "paragraph D",
+      "paragraph C",
+      "paragraph E"
+     ],
+     "c": "c",
+     "e": "Paragraph C says people accept a long wait more easily if everyone is treated equally.",
+     "t": "matching_info"
+    },
+    {
+     "q": "Which paragraph reminds the reader of a limit to the research?",
+     "o": [
+      "paragraph A",
+      "paragraph C",
+      "paragraph B",
+      "paragraph E"
+     ],
+     "c": "d",
+     "e": "Paragraph E begins by saying there are limits to what psychology can achieve.",
+     "t": "matching_info"
+    },
+    {
+     "q": "What happened when the airline moved the arrival gate further from the baggage carousel?",
+     "o": [
+      "Passengers walked more slowly.",
+      "Complaints fell sharply.",
+      "The baggage arrived sooner.",
+      "More passengers complained."
+     ],
+     "c": "b",
+     "e": "Paragraph B says complaints fell sharply because passengers spent most of the eight minutes walking.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Why do theme parks give an estimated waiting time?",
+     "o": [
+      "to save money on staff",
+      "to advertise new rides",
+      "because uncertainty makes a wait feel longer",
+      "to stop visitors queuing"
+     ],
+     "c": "c",
+     "e": "Paragraph C says a wait feels longer when we do not know its length.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Why is a single queue feeding several counters judged fairer?",
+     "o": [
+      "People believe that everyone is treated equally.",
+      "It makes the wait shorter on average.",
+      "It requires fewer staff.",
+      "It uses less space."
+     ],
+     "c": "a",
+     "e": "Paragraph C says it is judged fairer even though the average wait is the same.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "What do restaurants do to improve the ending of a long wait?",
+     "o": [
+      "They give refunds.",
+      "They shorten the menu.",
+      "They reduce prices.",
+      "They seat guests quickly and may offer a drink."
+     ],
+     "c": "d",
+     "e": "Paragraph D says some restaurants seat guests quickly after a long wait and offer a drink at the end.",
+     "t": "inference"
+    }
+   ]
+  },
+  {
+   "key": "r3",
+   "title": "Passage 3: Glaciers and Rising Seas",
+   "passage": "A  Glaciers are rivers of ice that move slowly downhill under their own weight. They form where more snow falls in winter than melts in summer, so that the snow gradually compacts into dense ice. Around ten per cent of the land on Earth is covered by glaciers or ice sheets, and they hold about three quarters of the planet's fresh water. When they melt, the water flows into rivers and eventually reaches the sea.\n\nB  Because of their size, glaciers respond slowly to changes in temperature, and their retreat is a sensitive indicator of climate. Records from the Alps, where measurements began in the nineteenth century, show that glaciers there have lost about half of their volume since 1900. Photographs taken from the same spot a century apart reveal valleys once filled with ice that are now bare rock.\n\nC  The impact on sea level, however, depends on where the ice is. The melting of floating ice, such as sea ice, adds almost nothing to the sea, in the same way that a melting ice cube does not make a full glass overflow. It is the ice resting on land, in mountain glaciers and in the great ice sheets of Greenland and Antarctica, that matters, because its meltwater is a new addition to the oceans. Together, the world's mountain glaciers hold enough ice to raise the sea level by about thirty centimetres, while the ice sheets contain enough to raise it by many metres.\n\nD  Sea-level rise is caused by two things. The first is the meltwater from land ice. The second is thermal expansion: as the oceans absorb heat, the water itself expands. In recent decades, these two causes have contributed about equally to the rise, which has averaged just over three millimetres a year. This may seem small, but the rate has more than doubled since the early twentieth century, and it is expected to increase further.\n\nE  For many communities the consequences are serious. Low-lying islands and river deltas, where millions of people live, face flooding and the contamination of freshwater supplies by salt. Cities such as Jakarta have already begun to relocate parts of their administration, while others invest in sea walls. Some regions that depend on glacial meltwater for drinking and irrigation face the opposite problem: once the glaciers have vanished, the rivers they feed may run dry in summer.\n\nF  Scientists emphasise that the pace of future change depends on the amount of greenhouse gases released. Under low-emission scenarios, the rise by the end of the century might be limited to a few tens of centimetres, whereas under high-emission scenarios it could reach a metre or more. The uncertainty lies mainly in the behaviour of the Antarctic ice sheet, which is hard to measure and could change in sudden ways.",
+   "qs": [
+    {
+     "q": "Choose the best heading for paragraph A.",
+     "o": [
+      "How to measure glaciers",
+      "What glaciers are and how they form",
+      "The causes of snowfall",
+      "Why the Earth is warming"
+     ],
+     "c": "b",
+     "e": "Paragraph A defines glaciers and explains how snow compacts into ice.",
+     "t": "matching_headings"
+    },
+    {
+     "q": "Choose the best heading for paragraph B.",
+     "o": [
+      "Mountains that have disappeared",
+      "Why the Alps are popular",
+      "Photographs as a scientific tool",
+      "Evidence of long-term glacier retreat"
+     ],
+     "c": "d",
+     "e": "Paragraph B gives records and photographs showing the Alpine glaciers have lost half their volume.",
+     "t": "matching_headings"
+    },
+    {
+     "q": "Choose the best heading for paragraph C.",
+     "o": [
+      "Why only land ice affects sea level",
+      "The danger of floating ice",
+      "Why ice cubes melt",
+      "How ice sheets are measured"
+     ],
+     "c": "a",
+     "e": "Paragraph C explains that melting floating ice adds almost nothing, whereas land ice raises sea level.",
+     "t": "matching_headings"
+    },
+    {
+     "q": "Choose the best heading for paragraph D.",
+     "o": [
+      "The speed of ice movement",
+      "Rising temperatures in Antarctica",
+      "Two causes of rising seas",
+      "The history of tide measurement"
+     ],
+     "c": "c",
+     "e": "Paragraph D identifies meltwater and thermal expansion as the two causes.",
+     "t": "matching_headings"
+    },
+    {
+     "q": "Choose the best heading for paragraph E.",
+     "o": [
+      "Cities that have vanished",
+      "The effects on people and water supplies",
+      "New building materials",
+      "Salt production in deltas"
+     ],
+     "c": "b",
+     "e": "Paragraph E describes flooding, salt contamination and drying rivers.",
+     "t": "matching_headings"
+    },
+    {
+     "q": "About three quarters of the world's fresh water is held in glaciers and ice sheets.",
+     "o": [
+      "True",
+      "False",
+      "Not Given"
+     ],
+     "c": "a",
+     "e": "Paragraph A says glaciers and ice sheets hold about three quarters of the planet's fresh water. True.",
+     "t": "tfng"
+    },
+    {
+     "q": "Alpine glaciers have lost most of their volume since 1900.",
+     "o": [
+      "True",
+      "False",
+      "Not Given"
+     ],
+     "c": "b",
+     "e": "Paragraph B says they have lost about half, not most. False.",
+     "t": "tfng"
+    },
+    {
+     "q": "The melting of sea ice adds almost nothing to sea level.",
+     "o": [
+      "True",
+      "False",
+      "Not Given"
+     ],
+     "c": "a",
+     "e": "Paragraph C says melting floating ice adds almost nothing. True.",
+     "t": "tfng"
+    },
+    {
+     "q": "Thermal expansion has been greater than meltwater over the last decade.",
+     "o": [
+      "True",
+      "False",
+      "Not Given"
+     ],
+     "c": "c",
+     "e": "Paragraph D says the two contributed about equally in recent decades; no separate decade is compared. Not Given.",
+     "t": "tfng"
+    },
+    {
+     "q": "According to paragraph D, the rate of sea-level rise",
+     "o": [
+      "has fallen slightly",
+      "has stayed the same",
+      "has more than doubled since the early twentieth century",
+      "is now about ten millimetres a year"
+     ],
+     "c": "c",
+     "e": "Paragraph D says the rate has more than doubled since the early twentieth century.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "What problem could regions that rely on glacial meltwater face?",
+     "o": [
+      "rivers running dry in summer",
+      "too much rain",
+      "salty rivers",
+      "more floods"
+     ],
+     "c": "a",
+     "e": "Paragraph E says once the glaciers have vanished, the rivers may run dry in summer.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "What does paragraph F say will decide how much the sea rises?",
+     "o": [
+      "the size of the ocean",
+      "the number of glaciers",
+      "the speed of the wind",
+      "the quantity of greenhouse gases emitted"
+     ],
+     "c": "d",
+     "e": "Paragraph F says the pace of change depends on the amount of greenhouse gases released.",
+     "t": "inference"
+    },
+    {
+     "q": "Where does the main uncertainty about future sea-level rise lie?",
+     "o": [
+      "in the Alps",
+      "in the Antarctic ice sheet",
+      "in the Arctic Ocean",
+      "in mountain lakes"
+     ],
+     "c": "b",
+     "e": "Paragraph F says the uncertainty lies mainly in the behaviour of the Antarctic ice sheet.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "What is the main message of the passage?",
+     "o": [
+      "Melting land ice and warming oceans are raising sea levels, with serious consequences.",
+      "Glaciers will disappear within ten years.",
+      "Sea level rise is not a serious problem.",
+      "Mountain glaciers hold more water than the Antarctic ice sheet."
+     ],
+     "c": "a",
+     "e": "The passage explains the causes of sea-level rise and its human consequences.",
+     "t": "main_idea"
+    }
+   ]
+  }
+ ]
+}

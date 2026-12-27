@@ -1,0 +1,512 @@
+{
+ "groups": [
+  {
+   "key": "l1",
+   "title": "Section 1: Booking bicycles for a family ride",
+   "passage": "Clerk: Greenway Cycle Hire, good morning. How can I help?\nCustomer: Good morning. I'd like to hire some bicycles for a family outing, please. It's for my daughter's tenth birthday.\nClerk: Lovely. Which day were you thinking of?\nCustomer: This Saturday, the fourteenth. Or actually, would Sunday be possible? Hmm, no, Saturday is better, because the weather forecast for Sunday is poor.\nClerk: Saturday the fourteenth is fine. How many bikes do you need?\nCustomer: Four altogether. Two adult bikes, for my husband and me, and two children's bikes, one for my daughter and one for my son. He's only five, though.\nClerk: For a five-year-old I'd suggest a small bike with stabilisers. Would you like those?\nCustomer: Yes please, that would be ideal.\nClerk: No problem. What time would you like to collect them?\nCustomer: We'd like to start early, so nine o'clock. Is that possible?\nClerk: We don't open until nine thirty on Saturdays, I'm afraid.\nCustomer: Then nine thirty will be fine.\nClerk: And you'd like to bring them back the same day?\nCustomer: Yes, by six in the evening at the latest.\nClerk: That's fine, we close at six thirty. The adult bikes are fourteen pounds each for the day and the children's bikes are nine pounds. Helmets are included in the price.\nCustomer: That's good. Is there a deposit?\nClerk: Yes, a deposit of fifty pounds for the whole booking, which we return when the bikes come back undamaged. You can pay by card when you collect.\nCustomer: Perfect. We're planning to follow the canal path to Ashby Mill and have lunch there. Is that route suitable for children?\nClerk: It's very suitable, it's flat and traffic-free all the way, about eight miles each way. Our shop is on Wharf Lane, right beside the canal, not on the main street, so you can set off straight from our door.\nCustomer: Wonderful. The booking is in the name of Okafor, O-K-A-F-O-R.\nClerk: Thank you, Mrs Okafor. We'll see you on Saturday at half past nine.",
+   "qs": [
+    {
+     "q": "What is the occasion for the family outing?",
+     "o": [
+      "a wedding anniversary",
+      "a birthday",
+      "a school trip",
+      "a charity ride"
+     ],
+     "c": "b",
+     "e": "The customer says the outing is for her daughter's tenth birthday.",
+     "t": "form_completion"
+    },
+    {
+     "q": "Which day does the customer finally choose?",
+     "o": [
+      "Friday the thirteenth",
+      "Sunday the fifteenth",
+      "Saturday the fourteenth",
+      "Monday the sixteenth"
+     ],
+     "c": "c",
+     "e": "She considers Sunday but decides Saturday is better because Sunday's forecast is poor.",
+     "t": "form_completion"
+    },
+    {
+     "q": "How many children's bikes does the customer need?",
+     "o": [
+      "2",
+      "3",
+      "4",
+      "1"
+     ],
+     "c": "a",
+     "e": "She needs four bikes altogether: two adult and two children's.",
+     "t": "form_completion"
+    },
+    {
+     "q": "What extra does the clerk suggest for the younger child's bike?",
+     "o": [
+      "a basket",
+      "a bell",
+      "a child seat",
+      "stabilisers"
+     ],
+     "c": "d",
+     "e": "The clerk suggests a small bike with stabilisers for a five-year-old, and the customer accepts.",
+     "t": "form_completion"
+    },
+    {
+     "q": "What time will the customer collect the bikes?",
+     "o": [
+      "9.00 am",
+      "9.15 am",
+      "9.30 am",
+      "10.00 am"
+     ],
+     "c": "c",
+     "e": "The customer first suggests nine o'clock but the shop opens at nine thirty, so she chooses 9.30.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "By what time must the bikes be returned?",
+     "o": [
+      "5.30 pm",
+      "6.00 pm",
+      "6.30 pm",
+      "7.00 pm"
+     ],
+     "c": "b",
+     "e": "The customer says by six in the evening; 6.30 is only the closing time.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "How much does one adult bike cost for the day?",
+     "o": [
+      "14 pounds",
+      "9 pounds",
+      "12 pounds",
+      "50 pounds"
+     ],
+     "c": "a",
+     "e": "The clerk says adult bikes are fourteen pounds each; nine pounds is for children's bikes and fifty is the deposit.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "How much is the deposit for the whole booking?",
+     "o": [
+      "14 pounds",
+      "15 pounds",
+      "40 pounds",
+      "50 pounds"
+     ],
+     "c": "d",
+     "e": "The clerk states a deposit of fifty pounds for the whole booking.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "How will the customer pay?",
+     "o": [
+      "by cash when she returns the bikes",
+      "by card when she collects them",
+      "by bank transfer in advance",
+      "by cheque at the shop"
+     ],
+     "c": "b",
+     "e": "The clerk says she can pay by card when she collects the bikes.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Where is the cycle hire shop?",
+     "o": [
+      "on Wharf Lane next to the canal",
+      "on the main street",
+      "at Ashby Mill",
+      "beside the railway station"
+     ],
+     "c": "a",
+     "e": "The clerk says the shop is on Wharf Lane, right beside the canal, not on the main street.",
+     "t": "map_labeling"
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "Section 2: Orientation tour of the university campus",
+   "passage": "Guide: Welcome, everyone, to your orientation tour. We'll start here at the Main Gate, which is at the southern end of the campus. Please look at the map in your welcome pack as I describe where everything is.\nIf you walk straight ahead, north, you come to Central Square. In the middle of the square is a fountain, which is a popular meeting point. On the west side of the square, on your left as you walk north, is the Library, the big brick building with the glass front. The Library has long opening hours: it's open from eight in the morning until ten at night on weekdays. The IT help desk is on the first floor of the Library, so if you have trouble with your account, go up there.\nOn the east side of the square, on your right, is the Students' Union. The campus cafe is on the ground floor of the Union, and the campus bookshop is right next to the Union's entrance, directly opposite the fountain. If you walk past the Union, heading east, you'll come to the Health Centre, which stands between the Union and the car park. It's open every weekday, and you can register there for free.\nAt the northern end of the square is the Science Block. Printing and photocopying are on the ground floor of the Science Block, and the vending machines are there too. Behind the Library, at the north-west corner of the campus, you'll find the Sports Hall and the swimming pool. You can join the gym at the front desk with your student card.\nNow, a few other places. Student Services is not in the square. It's in the Administration Building, which is just inside the Main Gate on the left, to the west. That's where you collect your student card if you haven't already. Lost property is at the Gatehouse, next to where we are standing now, and the Gatehouse also has a campus security officer on duty twenty-four hours a day.\nFinally, the tour will end at the cafe, where there will be free drinks, so please follow me. If you get lost, anyone in a yellow jacket is a student helper who can point you in the right direction.",
+   "qs": [
+    {
+     "q": "Where is Student Services?",
+     "o": [
+      "in the Library",
+      "in the Science Block",
+      "in the Administration Building inside the Main Gate",
+      "in the Students' Union"
+     ],
+     "c": "c",
+     "e": "The guide says Student Services is in the Administration Building, just inside the Main Gate on the left.",
+     "t": "map_labeling"
+    },
+    {
+     "q": "Where is the Library?",
+     "o": [
+      "on the west side of Central Square",
+      "on the east side of Central Square",
+      "north of the Science Block",
+      "next to the car park"
+     ],
+     "c": "a",
+     "e": "The guide says the Library is on the west side of the square, on your left as you walk north.",
+     "t": "map_labeling"
+    },
+    {
+     "q": "Where is the campus cafe?",
+     "o": [
+      "in the Science Block",
+      "in the Health Centre",
+      "beside the Sports Hall",
+      "on the ground floor of the Students' Union"
+     ],
+     "c": "d",
+     "e": "The guide says the cafe is on the ground floor of the Union.",
+     "t": "map_labeling"
+    },
+    {
+     "q": "Where is the bookshop?",
+     "o": [
+      "inside the Library",
+      "next to the entrance of the Students' Union",
+      "at the Main Gate",
+      "beside the swimming pool"
+     ],
+     "c": "b",
+     "e": "The bookshop is right next to the Union's entrance, opposite the fountain.",
+     "t": "map_labeling"
+    },
+    {
+     "q": "Where is the Health Centre?",
+     "o": [
+      "north of the Science Block",
+      "behind the Library",
+      "between the Students' Union and the car park",
+      "inside the Gatehouse"
+     ],
+     "c": "c",
+     "e": "The guide says it stands between the Union and the car park, east of the Union.",
+     "t": "map_labeling"
+    },
+    {
+     "q": "Where are the Sports Hall and swimming pool?",
+     "o": [
+      "behind the Library at the north-west corner",
+      "next to the fountain",
+      "beside the Main Gate",
+      "east of the car park"
+     ],
+     "c": "a",
+     "e": "The guide says they are behind the Library at the north-west corner of the campus.",
+     "t": "map_labeling"
+    },
+    {
+     "q": "Where is the IT help desk?",
+     "o": [
+      "in the Science Block",
+      "at the Gatehouse",
+      "in the Administration Building",
+      "on the first floor of the Library"
+     ],
+     "c": "d",
+     "e": "The guide says the IT help desk is on the first floor of the Library.",
+     "t": "map_labeling"
+    },
+    {
+     "q": "Where can students print and photocopy?",
+     "o": [
+      "in the Library basement",
+      "on the ground floor of the Science Block",
+      "in the Students' Union",
+      "in the Gatehouse"
+     ],
+     "c": "b",
+     "e": "The guide says printing and photocopying are on the ground floor of the Science Block.",
+     "t": "map_labeling"
+    },
+    {
+     "q": "What time does the Library close on weekdays?",
+     "o": [
+      "8 pm",
+      "9 pm",
+      "10 pm",
+      "midnight"
+     ],
+     "c": "c",
+     "e": "The guide says the Library is open from eight in the morning until ten at night on weekdays.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Who can help a student who gets lost on campus?",
+     "o": [
+      "a student helper in a yellow jacket",
+      "a security officer in the Library",
+      "the bookshop assistant",
+      "the staff in the Health Centre"
+     ],
+     "c": "a",
+     "e": "The guide says anyone in a yellow jacket is a student helper who can point you in the right direction.",
+     "t": "mcq_detail"
+    }
+   ]
+  },
+  {
+   "key": "l3",
+   "title": "Section 3: Two students discuss their project on urban foxes",
+   "passage": "Tutor: Come in, both of you. Let's talk about your project on urban foxes. Have you decided on a research question?\nMaya: Yes. At first we wanted to ask whether foxes in the city are healthier than those in the countryside, but we realised we couldn't get enough data in one term.\nLeon: So now we're looking at what urban foxes eat. We think that most of their food comes from human waste, and we want to test that.\nTutor: That's a more realistic question. How will you collect your data?\nMaya: We'd planned to use trail cameras in gardens, but the department only has two, and they have to be booked weeks ahead.\nLeon: So instead we're going to analyse droppings collected in the park and along the canal path. A local wildlife charity has agreed to train us to identify what's in them.\nTutor: Good. That's a well-established method. Remember to wear gloves and to follow the safety instructions the charity gives you.\nMaya: We will. We also thought we could compare two areas, the old town and the new housing estate, because the estate has fewer bins left out on the street.\nTutor: Excellent idea. What difficulties do you expect?\nLeon: Mainly the weather. Rain breaks the samples down, so we can only collect on dry days.\nMaya: And we'll need a lot of samples. We're aiming for at least eighty from each area to make the results reliable.\nTutor: That sounds sensible. Have you thought about how to present your results?\nLeon: I think a chart with the main food types as a percentage of each sample would be clearest.\nMaya: I'd prefer to use a map showing where each sample was found, and then a table of the food types. Maps are more interesting for an audience.\nTutor: Perhaps you could do both, as long as the presentation stays within fifteen minutes. Now, who is doing what?\nLeon: I'll do the sample analysis and the chart, and Maya will write the literature review.\nTutor: Fine. Please send me an outline by Friday. If the charity cannot train you before the end of the month, come and see me and we will find another approach.",
+   "qs": [
+    {
+     "q": "Why did the students change their original research question?",
+     "o": [
+      "The tutor disliked it.",
+      "They could not collect enough data in one term.",
+      "The charity refused to help.",
+      "It had been done before."
+     ],
+     "c": "b",
+     "e": "Maya says they could not get enough data in one term to compare the health of foxes.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "What do the students now want to find out?",
+     "o": [
+      "where foxes sleep",
+      "how many foxes live in the city",
+      "what urban foxes eat",
+      "how foxes cross roads"
+     ],
+     "c": "c",
+     "e": "Leon says they are looking at what urban foxes eat.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Why will they not use trail cameras?",
+     "o": [
+      "There are only two and they must be booked weeks ahead.",
+      "The cameras are too expensive.",
+      "Foxes avoid cameras.",
+      "The tutor forbids their use."
+     ],
+     "c": "a",
+     "e": "Maya says the department has only two cameras and they must be booked in advance.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "How will the students learn to identify the contents of droppings?",
+     "o": [
+      "from a library book",
+      "from a video online",
+      "from the tutor",
+      "from training by a wildlife charity"
+     ],
+     "c": "d",
+     "e": "Leon says a local wildlife charity has agreed to train them.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Why will they compare the old town with the new housing estate?",
+     "o": [
+      "The estate is closer to the university.",
+      "The estate has fewer bins left out on the street.",
+      "There are more foxes on the estate.",
+      "The old town is easier to visit."
+     ],
+     "c": "b",
+     "e": "Maya says the estate has fewer bins left out on the street, which may affect what foxes eat.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "What problem does Leon expect with the weather?",
+     "o": [
+      "It is too hot for the samples.",
+      "Foxes will not appear in cold weather.",
+      "Rain breaks down the samples.",
+      "Wind will blow the samples away."
+     ],
+     "c": "c",
+     "e": "Leon says rain breaks the samples down, so they can only collect on dry days.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "How many samples do they hope to collect from each area?",
+     "o": [
+      "at least 15",
+      "at least 40",
+      "at least 60",
+      "at least 80"
+     ],
+     "c": "d",
+     "e": "Maya says they are aiming for at least eighty from each area.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "How does Maya feel about presenting results on a map?",
+     "o": [
+      "She thinks it will interest the audience.",
+      "She thinks it is too difficult to make.",
+      "She thinks it should replace the table.",
+      "She thinks it will take too long."
+     ],
+     "c": "a",
+     "e": "Maya says maps are more interesting for an audience.",
+     "t": "opinion"
+    },
+    {
+     "q": "What does the tutor say about the presentation?",
+     "o": [
+      "It must contain only charts.",
+      "It must last no more than fifteen minutes.",
+      "It should be given to the charity.",
+      "It should be sent by Friday."
+     ],
+     "c": "b",
+     "e": "The tutor says they can do both as long as the presentation stays within fifteen minutes.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "What must the students send to the tutor by Friday?",
+     "o": [
+      "their sample results",
+      "a draft of the chart",
+      "an outline of the project",
+      "a safety form"
+     ],
+     "c": "c",
+     "e": "The tutor asks them to send an outline by Friday.",
+     "t": "mcq_detail"
+    }
+   ]
+  },
+  {
+   "key": "l4",
+   "title": "Section 4: A lecture on green roofs",
+   "passage": "Lecturer: Today I'd like to talk about green roofs, that is, roofs partly or completely covered with vegetation. They are not a new idea. Turf roofs have been used in northern Europe for centuries, but in the last thirty years they have become popular again as cities try to cope with heat, flooding and loss of wildlife habitat.\nLet me start with the benefits. The first is insulation. A green roof acts like a blanket, keeping a building cooler in summer and reducing the energy needed for heating in winter. In one study of a school building, the temperature beneath the roof's surface was up to twenty degrees lower than on a neighbouring conventional roof on a hot day.\nThe second benefit is the management of rainwater. In a heavy storm, a conventional roof sends water straight into the drains, which can overflow. A green roof soaks up much of the rain, and in some studies it retained over half of the water from an average shower, releasing it slowly afterwards.\nThe third benefit is biodiversity. Even a thin layer of soil can support insects, and these in turn attract birds. Some city roofs now support rare species of beetle that have almost vanished from the ground below.\nOf course, there are costs. A green roof is heavier than a normal roof, so the building must be strong enough to carry it. That is why they are much easier to include in a new building than to add to an old one. Installation also costs more, perhaps two or three times as much as a conventional roof, although the extra expense is often recovered over time through lower energy bills and a longer roof life.\nAs for planting, the most common choice is sedum, a low-growing succulent plant that needs very little water and survives drought and frost. Grasses and wildflowers can be used on deeper roofs, but they need more maintenance, including watering in dry weather.\nSeveral cities now encourage green roofs by law. In one German city, new flat-roofed buildings must have vegetation on top, and in another city in North America, owners receive a tax reduction if they install one.\nFinally, I should mention a limitation. A green roof does not by itself make a city cooler. The effect is strongest when many roofs are planted. For the best results, planners need to think of roofs as part of a network and not as isolated features.",
+   "qs": [
+    {
+     "q": "According to the lecturer, green roofs have become popular again because cities want to",
+     "o": [
+      "deal with heat, flooding and habitat loss",
+      "reduce the number of tall buildings",
+      "copy ancient northern European towns",
+      "increase the size of gardens"
+     ],
+     "c": "a",
+     "e": "The lecturer says they have returned as cities try to cope with heat, flooding and loss of wildlife habitat.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "How does a green roof help a building in winter?",
+     "o": [
+      "It melts the snow.",
+      "It lets more light in.",
+      "It reduces the energy needed for heating.",
+      "It makes the walls thicker."
+     ],
+     "c": "c",
+     "e": "The lecturer says it acts like a blanket, reducing the energy needed for heating in winter.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "In the school study, how much cooler was the surface temperature beneath the green roof on a hot day?",
+     "o": [
+      "up to 2 degrees",
+      "up to 5 degrees",
+      "up to 10 degrees",
+      "up to 20 degrees"
+     ],
+     "c": "d",
+     "e": "The lecturer says the temperature beneath the roof's surface was up to twenty degrees lower.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "What happens to rainwater on a green roof?",
+     "o": [
+      "It runs straight into the drains.",
+      "Much of it is soaked up and released slowly.",
+      "It is stored in tanks for drinking.",
+      "It freezes on the surface."
+     ],
+     "c": "b",
+     "e": "The lecturer says a green roof soaks up much of the rain and releases it slowly.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "What example of biodiversity does the lecturer give?",
+     "o": [
+      "rare beetles living on city roofs",
+      "large mammals visiting gardens",
+      "fish in roof ponds",
+      "rare trees growing in thin soil"
+     ],
+     "c": "a",
+     "e": "He says some city roofs support rare beetles that have almost vanished from the ground below.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Why are green roofs easier to include in new buildings?",
+     "o": [
+      "The law only allows them on new buildings.",
+      "New buildings are always taller.",
+      "The structure can be designed to carry the extra weight.",
+      "Plants grow better on new roofs."
+     ],
+     "c": "c",
+     "e": "The lecturer says a green roof is heavier, so the building must be strong enough, which is easier to plan in a new building.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "How much more can installation cost compared with a conventional roof?",
+     "o": [
+      "about the same",
+      "two or three times as much",
+      "ten times as much",
+      "half as much"
+     ],
+     "c": "b",
+     "e": "The lecturer says installation costs perhaps two or three times as much.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Why is sedum the most common plant choice?",
+     "o": [
+      "It has bright flowers.",
+      "It grows very tall.",
+      "It attracts many birds.",
+      "It needs little water and survives drought and frost."
+     ],
+     "c": "d",
+     "e": "The lecturer describes sedum as needing very little water and surviving drought and frost.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "What does one North American city offer to owners who install a green roof?",
+     "o": [
+      "a tax reduction",
+      "a free survey",
+      "a cash prize",
+      "a longer building permit"
+     ],
+     "c": "a",
+     "e": "The lecturer says owners in one North American city receive a tax reduction.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "What limitation of green roofs does the lecturer mention at the end?",
+     "o": [
+      "They cannot be used on flat roofs.",
+      "One planted roof alone does not cool a city; many are needed.",
+      "They attract too many insects.",
+      "They are not allowed by law in Europe."
+     ],
+     "c": "b",
+     "e": "He says a green roof does not by itself make a city cooler; the effect is strongest when many roofs are planted.",
+     "t": "inference"
+    }
+   ]
+  }
+ ]
+}

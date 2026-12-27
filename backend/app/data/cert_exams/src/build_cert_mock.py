@@ -84,7 +84,7 @@ def build(exam: str, no: int) -> Path:
     if errs:
         print("HATA:\n - " + "\n - ".join(errs))
         sys.exit(1)
-    out = ROOT / f"{exam}-{no}.json"
+    out = ROOT.parent / f"{exam}-{no}.json"
     out.write_text(json.dumps({"exam_type": exam, "lang": "en", "field": None, "mock_no": no, "source": "Lexis ozgun icerik",
                                "questions": rows}, ensure_ascii=False, indent=1), encoding="utf-8")
     dist = {}

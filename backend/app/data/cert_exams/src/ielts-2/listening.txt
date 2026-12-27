@@ -1,0 +1,103 @@
+=== l1 | Section 1: Booking bicycles for a family ride
+Clerk: Greenway Cycle Hire, good morning. How can I help?
+Customer: Good morning. I'd like to hire some bicycles for a family outing, please. It's for my daughter's tenth birthday.
+Clerk: Lovely. Which day were you thinking of?
+Customer: This Saturday, the fourteenth. Or actually, would Sunday be possible? Hmm, no, Saturday is better, because the weather forecast for Sunday is poor.
+Clerk: Saturday the fourteenth is fine. How many bikes do you need?
+Customer: Four altogether. Two adult bikes, for my husband and me, and two children's bikes, one for my daughter and one for my son. He's only five, though.
+Clerk: For a five-year-old I'd suggest a small bike with stabilisers. Would you like those?
+Customer: Yes please, that would be ideal.
+Clerk: No problem. What time would you like to collect them?
+Customer: We'd like to start early, so nine o'clock. Is that possible?
+Clerk: We don't open until nine thirty on Saturdays, I'm afraid.
+Customer: Then nine thirty will be fine.
+Clerk: And you'd like to bring them back the same day?
+Customer: Yes, by six in the evening at the latest.
+Clerk: That's fine, we close at six thirty. The adult bikes are fourteen pounds each for the day and the children's bikes are nine pounds. Helmets are included in the price.
+Customer: That's good. Is there a deposit?
+Clerk: Yes, a deposit of fifty pounds for the whole booking, which we return when the bikes come back undamaged. You can pay by card when you collect.
+Customer: Perfect. We're planning to follow the canal path to Ashby Mill and have lunch there. Is that route suitable for children?
+Clerk: It's very suitable, it's flat and traffic-free all the way, about eight miles each way. Our shop is on Wharf Lane, right beside the canal, not on the main street, so you can set off straight from our door.
+Customer: Wonderful. The booking is in the name of Okafor, O-K-A-F-O-R.
+Clerk: Thank you, Mrs Okafor. We'll see you on Saturday at half past nine.
+---
+Q|form_completion|b|What is the occasion for the family outing?|a wedding anniversary|a birthday|a school trip|a charity ride|The customer says the outing is for her daughter's tenth birthday.
+Q|form_completion|c|Which day does the customer finally choose?|Friday the thirteenth|Sunday the fifteenth|Saturday the fourteenth|Monday the sixteenth|She considers Sunday but decides Saturday is better because Sunday's forecast is poor.
+Q|form_completion|a|How many children's bikes does the customer need?|2|3|4|1|She needs four bikes altogether: two adult and two children's.
+Q|form_completion|d|What extra does the clerk suggest for the younger child's bike?|a basket|a bell|a child seat|stabilisers|The clerk suggests a small bike with stabilisers for a five-year-old, and the customer accepts.
+Q|numbers_dates|c|What time will the customer collect the bikes?|9.00 am|9.15 am|9.30 am|10.00 am|The customer first suggests nine o'clock but the shop opens at nine thirty, so she chooses 9.30.
+Q|numbers_dates|b|By what time must the bikes be returned?|5.30 pm|6.00 pm|6.30 pm|7.00 pm|The customer says by six in the evening; 6.30 is only the closing time.
+Q|numbers_dates|a|How much does one adult bike cost for the day?|14 pounds|9 pounds|12 pounds|50 pounds|The clerk says adult bikes are fourteen pounds each; nine pounds is for children's bikes and fifty is the deposit.
+Q|numbers_dates|d|How much is the deposit for the whole booking?|14 pounds|15 pounds|40 pounds|50 pounds|The clerk states a deposit of fifty pounds for the whole booking.
+Q|mcq_detail|b|How will the customer pay?|by cash when she returns the bikes|by card when she collects them|by bank transfer in advance|by cheque at the shop|The clerk says she can pay by card when she collects the bikes.
+Q|map_labeling|a|Where is the cycle hire shop?|on Wharf Lane next to the canal|on the main street|at Ashby Mill|beside the railway station|The clerk says the shop is on Wharf Lane, right beside the canal, not on the main street.
+
+=== l2 | Section 2: Orientation tour of the university campus
+Guide: Welcome, everyone, to your orientation tour. We'll start here at the Main Gate, which is at the southern end of the campus. Please look at the map in your welcome pack as I describe where everything is.
+If you walk straight ahead, north, you come to Central Square. In the middle of the square is a fountain, which is a popular meeting point. On the west side of the square, on your left as you walk north, is the Library, the big brick building with the glass front. The Library has long opening hours: it's open from eight in the morning until ten at night on weekdays. The IT help desk is on the first floor of the Library, so if you have trouble with your account, go up there.
+On the east side of the square, on your right, is the Students' Union. The campus cafe is on the ground floor of the Union, and the campus bookshop is right next to the Union's entrance, directly opposite the fountain. If you walk past the Union, heading east, you'll come to the Health Centre, which stands between the Union and the car park. It's open every weekday, and you can register there for free.
+At the northern end of the square is the Science Block. Printing and photocopying are on the ground floor of the Science Block, and the vending machines are there too. Behind the Library, at the north-west corner of the campus, you'll find the Sports Hall and the swimming pool. You can join the gym at the front desk with your student card.
+Now, a few other places. Student Services is not in the square. It's in the Administration Building, which is just inside the Main Gate on the left, to the west. That's where you collect your student card if you haven't already. Lost property is at the Gatehouse, next to where we are standing now, and the Gatehouse also has a campus security officer on duty twenty-four hours a day.
+Finally, the tour will end at the cafe, where there will be free drinks, so please follow me. If you get lost, anyone in a yellow jacket is a student helper who can point you in the right direction.
+---
+Q|map_labeling|c|Where is Student Services?|in the Library|in the Science Block|in the Administration Building inside the Main Gate|in the Students' Union|The guide says Student Services is in the Administration Building, just inside the Main Gate on the left.
+Q|map_labeling|a|Where is the Library?|on the west side of Central Square|on the east side of Central Square|north of the Science Block|next to the car park|The guide says the Library is on the west side of the square, on your left as you walk north.
+Q|map_labeling|d|Where is the campus cafe?|in the Science Block|in the Health Centre|beside the Sports Hall|on the ground floor of the Students' Union|The guide says the cafe is on the ground floor of the Union.
+Q|map_labeling|b|Where is the bookshop?|inside the Library|next to the entrance of the Students' Union|at the Main Gate|beside the swimming pool|The bookshop is right next to the Union's entrance, opposite the fountain.
+Q|map_labeling|c|Where is the Health Centre?|north of the Science Block|behind the Library|between the Students' Union and the car park|inside the Gatehouse|The guide says it stands between the Union and the car park, east of the Union.
+Q|map_labeling|a|Where are the Sports Hall and swimming pool?|behind the Library at the north-west corner|next to the fountain|beside the Main Gate|east of the car park|The guide says they are behind the Library at the north-west corner of the campus.
+Q|map_labeling|d|Where is the IT help desk?|in the Science Block|at the Gatehouse|in the Administration Building|on the first floor of the Library|The guide says the IT help desk is on the first floor of the Library.
+Q|map_labeling|b|Where can students print and photocopy?|in the Library basement|on the ground floor of the Science Block|in the Students' Union|in the Gatehouse|The guide says printing and photocopying are on the ground floor of the Science Block.
+Q|numbers_dates|c|What time does the Library close on weekdays?|8 pm|9 pm|10 pm|midnight|The guide says the Library is open from eight in the morning until ten at night on weekdays.
+Q|mcq_detail|a|Who can help a student who gets lost on campus?|a student helper in a yellow jacket|a security officer in the Library|the bookshop assistant|the staff in the Health Centre|The guide says anyone in a yellow jacket is a student helper who can point you in the right direction.
+
+=== l3 | Section 3: Two students discuss their project on urban foxes
+Tutor: Come in, both of you. Let's talk about your project on urban foxes. Have you decided on a research question?
+Maya: Yes. At first we wanted to ask whether foxes in the city are healthier than those in the countryside, but we realised we couldn't get enough data in one term.
+Leon: So now we're looking at what urban foxes eat. We think that most of their food comes from human waste, and we want to test that.
+Tutor: That's a more realistic question. How will you collect your data?
+Maya: We'd planned to use trail cameras in gardens, but the department only has two, and they have to be booked weeks ahead.
+Leon: So instead we're going to analyse droppings collected in the park and along the canal path. A local wildlife charity has agreed to train us to identify what's in them.
+Tutor: Good. That's a well-established method. Remember to wear gloves and to follow the safety instructions the charity gives you.
+Maya: We will. We also thought we could compare two areas, the old town and the new housing estate, because the estate has fewer bins left out on the street.
+Tutor: Excellent idea. What difficulties do you expect?
+Leon: Mainly the weather. Rain breaks the samples down, so we can only collect on dry days.
+Maya: And we'll need a lot of samples. We're aiming for at least eighty from each area to make the results reliable.
+Tutor: That sounds sensible. Have you thought about how to present your results?
+Leon: I think a chart with the main food types as a percentage of each sample would be clearest.
+Maya: I'd prefer to use a map showing where each sample was found, and then a table of the food types. Maps are more interesting for an audience.
+Tutor: Perhaps you could do both, as long as the presentation stays within fifteen minutes. Now, who is doing what?
+Leon: I'll do the sample analysis and the chart, and Maya will write the literature review.
+Tutor: Fine. Please send me an outline by Friday. If the charity cannot train you before the end of the month, come and see me and we will find another approach.
+---
+Q|mcq_detail|b|Why did the students change their original research question?|The tutor disliked it.|They could not collect enough data in one term.|The charity refused to help.|It had been done before.|Maya says they could not get enough data in one term to compare the health of foxes.
+Q|mcq_detail|c|What do the students now want to find out?|where foxes sleep|how many foxes live in the city|what urban foxes eat|how foxes cross roads|Leon says they are looking at what urban foxes eat.
+Q|mcq_detail|a|Why will they not use trail cameras?|There are only two and they must be booked weeks ahead.|The cameras are too expensive.|Foxes avoid cameras.|The tutor forbids their use.|Maya says the department has only two cameras and they must be booked in advance.
+Q|mcq_detail|d|How will the students learn to identify the contents of droppings?|from a library book|from a video online|from the tutor|from training by a wildlife charity|Leon says a local wildlife charity has agreed to train them.
+Q|mcq_detail|b|Why will they compare the old town with the new housing estate?|The estate is closer to the university.|The estate has fewer bins left out on the street.|There are more foxes on the estate.|The old town is easier to visit.|Maya says the estate has fewer bins left out on the street, which may affect what foxes eat.
+Q|mcq_detail|c|What problem does Leon expect with the weather?|It is too hot for the samples.|Foxes will not appear in cold weather.|Rain breaks down the samples.|Wind will blow the samples away.|Leon says rain breaks the samples down, so they can only collect on dry days.
+Q|numbers_dates|d|How many samples do they hope to collect from each area?|at least 15|at least 40|at least 60|at least 80|Maya says they are aiming for at least eighty from each area.
+Q|opinion|a|How does Maya feel about presenting results on a map?|She thinks it will interest the audience.|She thinks it is too difficult to make.|She thinks it should replace the table.|She thinks it will take too long.|Maya says maps are more interesting for an audience.
+Q|mcq_detail|b|What does the tutor say about the presentation?|It must contain only charts.|It must last no more than fifteen minutes.|It should be given to the charity.|It should be sent by Friday.|The tutor says they can do both as long as the presentation stays within fifteen minutes.
+Q|mcq_detail|c|What must the students send to the tutor by Friday?|their sample results|a draft of the chart|an outline of the project|a safety form|The tutor asks them to send an outline by Friday.
+
+=== l4 | Section 4: A lecture on green roofs
+Lecturer: Today I'd like to talk about green roofs, that is, roofs partly or completely covered with vegetation. They are not a new idea. Turf roofs have been used in northern Europe for centuries, but in the last thirty years they have become popular again as cities try to cope with heat, flooding and loss of wildlife habitat.
+Let me start with the benefits. The first is insulation. A green roof acts like a blanket, keeping a building cooler in summer and reducing the energy needed for heating in winter. In one study of a school building, the temperature beneath the roof's surface was up to twenty degrees lower than on a neighbouring conventional roof on a hot day.
+The second benefit is the management of rainwater. In a heavy storm, a conventional roof sends water straight into the drains, which can overflow. A green roof soaks up much of the rain, and in some studies it retained over half of the water from an average shower, releasing it slowly afterwards.
+The third benefit is biodiversity. Even a thin layer of soil can support insects, and these in turn attract birds. Some city roofs now support rare species of beetle that have almost vanished from the ground below.
+Of course, there are costs. A green roof is heavier than a normal roof, so the building must be strong enough to carry it. That is why they are much easier to include in a new building than to add to an old one. Installation also costs more, perhaps two or three times as much as a conventional roof, although the extra expense is often recovered over time through lower energy bills and a longer roof life.
+As for planting, the most common choice is sedum, a low-growing succulent plant that needs very little water and survives drought and frost. Grasses and wildflowers can be used on deeper roofs, but they need more maintenance, including watering in dry weather.
+Several cities now encourage green roofs by law. In one German city, new flat-roofed buildings must have vegetation on top, and in another city in North America, owners receive a tax reduction if they install one.
+Finally, I should mention a limitation. A green roof does not by itself make a city cooler. The effect is strongest when many roofs are planted. For the best results, planners need to think of roofs as part of a network and not as isolated features.
+---
+Q|mcq_detail|a|According to the lecturer, green roofs have become popular again because cities want to|deal with heat, flooding and habitat loss|reduce the number of tall buildings|copy ancient northern European towns|increase the size of gardens|The lecturer says they have returned as cities try to cope with heat, flooding and loss of wildlife habitat.
+Q|mcq_detail|c|How does a green roof help a building in winter?|It melts the snow.|It lets more light in.|It reduces the energy needed for heating.|It makes the walls thicker.|The lecturer says it acts like a blanket, reducing the energy needed for heating in winter.
+Q|numbers_dates|d|In the school study, how much cooler was the surface temperature beneath the green roof on a hot day?|up to 2 degrees|up to 5 degrees|up to 10 degrees|up to 20 degrees|The lecturer says the temperature beneath the roof's surface was up to twenty degrees lower.
+Q|mcq_detail|b|What happens to rainwater on a green roof?|It runs straight into the drains.|Much of it is soaked up and released slowly.|It is stored in tanks for drinking.|It freezes on the surface.|The lecturer says a green roof soaks up much of the rain and releases it slowly.
+Q|mcq_detail|a|What example of biodiversity does the lecturer give?|rare beetles living on city roofs|large mammals visiting gardens|fish in roof ponds|rare trees growing in thin soil|He says some city roofs support rare beetles that have almost vanished from the ground below.
+Q|mcq_detail|c|Why are green roofs easier to include in new buildings?|The law only allows them on new buildings.|New buildings are always taller.|The structure can be designed to carry the extra weight.|Plants grow better on new roofs.|The lecturer says a green roof is heavier, so the building must be strong enough, which is easier to plan in a new building.
+Q|numbers_dates|b|How much more can installation cost compared with a conventional roof?|about the same|two or three times as much|ten times as much|half as much|The lecturer says installation costs perhaps two or three times as much.
+Q|mcq_detail|d|Why is sedum the most common plant choice?|It has bright flowers.|It grows very tall.|It attracts many birds.|It needs little water and survives drought and frost.|The lecturer describes sedum as needing very little water and surviving drought and frost.
+Q|mcq_detail|a|What does one North American city offer to owners who install a green roof?|a tax reduction|a free survey|a cash prize|a longer building permit|The lecturer says owners in one North American city receive a tax reduction.
+Q|inference|b|What limitation of green roofs does the lecturer mention at the end?|They cannot be used on flat roofs.|One planted roof alone does not cool a city; many are needed.|They attract too many insects.|They are not allowed by law in Europe.|He says a green roof does not by itself make a city cooler; the effect is strongest when many roofs are planted.

@@ -1,0 +1,103 @@
+=== l1 | Section 1: Enquiry about gym membership
+Receptionist: Hillside Fitness Centre, Anna speaking.
+Caller: Hello. I'm interested in joining the gym. Could you give me some information about membership?
+Receptionist: Of course. We have two types. Standard membership includes the gym and the swimming pool, and Premium also includes unlimited classes such as yoga and spinning.
+Caller: What are the prices?
+Receptionist: Standard is thirty-two pounds a month and Premium is forty-five. There's also a joining fee of twenty pounds, but at the moment we're waiving it for anyone who signs up before the end of March.
+Caller: That's good to know. I'm a student. Is there a discount?
+Receptionist: Yes, students get fifteen per cent off the monthly price if you show a valid student card.
+Caller: Great. What are your opening hours?
+Receptionist: We're open from six in the morning to ten at night on weekdays, and from eight until six at the weekend.
+Caller: I'd probably come in the early evening. Is it very busy then?
+Receptionist: It's busiest between five and seven, so if you'd prefer somewhere quieter, I'd suggest coming after eight.
+Caller: Thanks. And do you offer a trial?
+Receptionist: Yes, a free three-day pass. You can collect it from reception, and we'll show you around the facilities. Please bring a form of identification.
+Caller: Can I choose which days to use it?
+Receptionist: Of course, any three days within a fortnight.
+Caller: Lovely. My name is Peter Lindqvist, that's L-I-N-D-Q-V-I-S-T, and my mobile number is oh seven seven one two, three four five, six seven eight.
+Receptionist: Thank you, Mr Lindqvist. I'll leave a pass for you at reception. Just ask for me, Anna.
+---
+Q|form_completion|b|What does Standard membership include?|only the gym|the gym and the swimming pool|unlimited classes only|the gym and a personal trainer|The receptionist says Standard includes the gym and the swimming pool.
+Q|numbers_dates|c|How much does Premium membership cost per month?|32 pounds|20 pounds|45 pounds|40 pounds|Premium is forty-five pounds a month; thirty-two is Standard and twenty is the joining fee.
+Q|form_completion|a|When is the joining fee waived?|if you sign up before the end of March|for all students|for Premium members only|if you bring a friend|The receptionist says it is waived for anyone who signs up before the end of March.
+Q|numbers_dates|d|What percentage discount do students receive?|5 per cent|10 per cent|20 per cent|15 per cent|Students get fifteen per cent off the monthly price.
+Q|numbers_dates|b|What time does the gym close on weekdays?|9 pm|10 pm|6 pm|11 pm|The gym is open from six in the morning to ten at night on weekdays.
+Q|form_completion|c|When does the receptionist advise the caller to come for a quieter visit?|before 8 am|between 5 and 7 pm|after 8 pm|at the weekend|It is busiest between five and seven, so she suggests coming after eight.
+Q|numbers_dates|a|How long is the free trial pass valid for?|three days|a week|one month|one day|The pass is a free three-day pass, usable on any three days within a fortnight.
+Q|form_completion|d|What must the caller bring when collecting the pass?|a student card|a payment card|a medical form|a form of identification|The receptionist asks him to bring a form of identification.
+Q|form_completion|b|How is the caller's surname spelled?|L-I-N-D-K-V-I-S-T|L-I-N-D-Q-V-I-S-T|L-I-N-D-G-V-I-S-T|L-Y-N-D-Q-V-I-S-T|The caller spells his surname as L-I-N-D-Q-V-I-S-T.
+Q|mcq_detail|c|Who should the caller ask for at reception?|the manager|Peter|Anna|the personal trainer|The receptionist says to just ask for her, Anna.
+
+=== l2 | Section 2: A talk at a local museum
+Guide: Good afternoon, everyone, and welcome to the Harbour Museum. Before you explore, let me tell you what we have on offer today.
+The museum is on three floors. On the ground floor you'll find the entrance hall, the shop and the cafe. The first floor is devoted to the history of the harbour, including a model of the port as it was in the eighteenth century. The second floor has our maritime art collection, and it also holds the children's activity room.
+This month we have a special exhibition on the ground floor called 'Lighthouses of the Coast'. It features photographs, old lamps and a full-size section of a lighthouse tower. It runs until the end of June, and entry is free with your museum ticket.
+We also run guided tours. The general tour starts at eleven and two every day and lasts about an hour. If you'd prefer something different, we have a behind-the-scenes tour on Wednesdays, which shows you the conservation workshop where objects are repaired. You need to book that in advance because places are limited to ten people.
+For families, there is a trail for children aged between five and ten. They collect stamps on a card at six stations around the museum, and anyone who completes it receives a small prize at the shop. On Saturday mornings there is a craft workshop in the activity room where children can make a model boat. It is free, but we ask you to arrive fifteen minutes early.
+A few practical points. Photography is allowed, but please switch off the flash in the art gallery, because it can damage the paintings. Bags and large coats can be left in lockers near the entrance. You'll need a one-pound coin for the lockers, which is returned to you afterwards.
+Finally, the cafe is open until half past four and serves local specialities, such as fish pie. The museum itself closes at five. Enjoy your visit, and if you have any questions, please ask any member of staff in a blue shirt.
+---
+Q|mcq_detail|b|Where is the special exhibition on lighthouses?|on the first floor|on the ground floor|on the second floor|in the activity room|The guide says the special exhibition is on the ground floor.
+Q|mcq_detail|d|What is on the first floor?|the maritime art collection|the cafe|the children's activity room|the history of the harbour|The first floor is devoted to the history of the harbour.
+Q|numbers_dates|a|Until when does the lighthouse exhibition run?|the end of June|the end of May|the end of July|the end of April|The guide says it runs until the end of June.
+Q|numbers_dates|c|At what times does the general tour start each day?|10 and 1|11 and 3|11 and 2|12 and 2|The guide says the general tour starts at eleven and two.
+Q|mcq_detail|b|Why must people book the behind-the-scenes tour in advance?|It is very expensive.|Places are limited to ten people.|It happens on Saturdays only.|Children are not allowed.|She says it is limited to ten people.
+Q|numbers_dates|d|How many stations are there on the children's trail?|three|four|ten|six|The children's trail has six stations.
+Q|mcq_detail|a|What can children make at the Saturday workshop?|a model boat|a lighthouse|a painting|a map|The Saturday workshop is for making a model boat.
+Q|mcq_detail|c|Why must visitors turn off the flash in the art gallery?|It disturbs other visitors.|It is against the law.|It can damage the paintings.|It uses too much battery.|The guide says the flash can damage the paintings.
+Q|numbers_dates|b|How much is needed for a locker?|nothing|a one-pound coin|two pounds|a pound note|The guide says you need a one-pound coin, which is returned afterwards.
+Q|numbers_dates|a|At what time does the museum close?|five o'clock|half past four|six o'clock|half past five|The museum closes at five; the cafe closes at half past four.
+
+=== l3 | Section 3: A student and her tutor discuss an experiment on colour and memory
+Tutor: Hello Sophie. Tell me how your psychology experiment is going.
+Sophie: Quite well, thank you. I've decided to investigate whether the background colour of a page affects how many words people remember.
+Tutor: Interesting. What made you choose that topic?
+Sophie: I read an article saying that red is associated with alertness, whereas blue is associated with calm. I wondered whether that would show up in a memory task.
+Tutor: Good. How will you set up the experiment?
+Sophie: I'll have sixty participants and divide them into three groups. Each group will see the same list of twenty words for two minutes, but the first group will see them on a red background, the second on blue and the third on white.
+Tutor: Why white?
+Sophie: As a control. It gives me a neutral comparison.
+Tutor: Good thinking. Then what?
+Sophie: After the two minutes, they do a short arithmetic task for five minutes, so that they can't keep rehearsing the words. Then I ask them to write down all the words they remember.
+Tutor: Excellent. What's your hypothesis?
+Sophie: I think the blue group will remember the most, because they'll be calmer.
+Tutor: Be careful. The literature is mixed, so you shouldn't assume. How will you recruit participants?
+Sophie: I'd planned to ask students in my halls of residence, but the problem is that they're all in the same age group.
+Tutor: That could limit how far you can generalise. Could you ask in the staff canteen as well?
+Sophie: I hadn't thought of that. I'll try.
+Tutor: Another issue: some people are colour-blind. You should ask about that on the consent form and exclude those participants, or at least record it.
+Sophie: Good point. I'll add a question.
+Tutor: And ethical approval? You'll need it before you start.
+Sophie: I've submitted the form and I'm waiting for a reply, which should come next Monday.
+Tutor: Fine. Don't begin collecting data until you have it.
+---
+Q|mcq_detail|a|What does Sophie want to investigate?|whether background colour affects memory for words|whether colour affects reading speed|whether people prefer red or blue|whether colours affect mood|She says she will investigate whether the background colour of a page affects how many words people remember.
+Q|mcq_detail|c|Why did Sophie choose this topic?|Her tutor suggested it.|She likes painting.|She read an article about colours and alertness.|She noticed it in a previous experiment.|She read an article saying red is linked with alertness and blue with calm.
+Q|numbers_dates|b|How many participants will Sophie have altogether?|20|60|40|100|She will have sixty participants divided into three groups.
+Q|mcq_detail|d|What is the purpose of the white background?|to make the words easier to read|to attract more participants|to reduce eye strain|to provide a neutral comparison|Sophie says white is a control that gives a neutral comparison.
+Q|mcq_detail|a|Why do participants do an arithmetic task?|to stop them from rehearsing the words|to test their intelligence|to give them a break from the experiment|to make the experiment more fun|Sophie says it prevents them from keeping rehearsing the words.
+Q|opinion|b|What does the tutor say about Sophie's hypothesis?|It is certainly correct.|She should not assume it, since the literature is mixed.|It has already been proved.|It is too complicated.|The tutor says the literature is mixed so she shouldn't assume.
+Q|mcq_detail|c|What problem does Sophie mention about recruiting participants?|They would be unwilling to take part.|There are too few students.|They would all be of a similar age.|She cannot offer payment.|Sophie says the students are all in the same age group.
+Q|mcq_detail|d|Where does the tutor suggest she could find other participants?|in the library|in the sports centre|in the first-year lecture|in the staff canteen|The tutor suggests asking in the staff canteen as well.
+Q|mcq_detail|a|What should Sophie add to the consent form?|a question about colour-blindness|a request for payment details|a list of the words|a note about the results|The tutor says she should ask about colour-blindness on the consent form.
+Q|mcq_detail|b|What must Sophie have before she collects data?|a laboratory key|ethical approval|a second tutor's signature|a copy of the literature|The tutor tells her not to begin collecting data until she has ethical approval.
+
+=== l4 | Section 4: A lecture on how Polynesians navigated the Pacific
+Lecturer: Today we will look at one of the great achievements in human history: the settlement of the Pacific islands by Polynesian navigators, who crossed thousands of kilometres of open ocean without compasses, charts or instruments.
+Their canoes were remarkable. The double-hulled voyaging canoe consisted of two long hulls joined by a platform, and it could carry families, plants and animals for several weeks. These vessels were fast and stable, and experiments with replicas have shown that they could sail at an average speed of around eight knots.
+How did the navigators find their way? The first tool was the stars. A navigator memorised the rising and setting points of dozens of stars on the horizon, which formed what is sometimes called a 'star compass'. As one star rose too high in the sky to be useful, the navigator would turn to the next star that rose at the same point on the horizon.
+During the day, the sun was used in the same way, but its position was less reliable at midday, so navigators relied more on swells. Ocean swells are long, regular waves driven by distant weather systems, and they keep a constant direction over many days. A skilled navigator would sense the movement of the swells through the hull of the canoe, even in the dark, by lying down and feeling the motion.
+As a canoe approached land, other signs appeared. Certain seabirds, such as terns, fly out to sea in the morning to feed and return to land in the evening, so the direction of their flight toward dusk suggests the location of an island. Clouds can also help, since they often form over land and may have a greenish tint from the lagoon below.
+For a long time, western scholars doubted that the voyages were deliberate, and suggested that the canoes were merely blown by chance across the ocean. This view was challenged in the 1970s, when a replica canoe sailed from Hawaii to Tahiti, a journey of about four thousand kilometres, guided entirely by traditional methods. The success of that voyage convinced many researchers that the settlement was planned, and it inspired a revival of traditional navigation across the Pacific.
+Today, young people are learning these skills again, and sailing canoes between islands, as a way of connecting with their heritage.
+---
+Q|mcq_detail|a|How did the double-hulled canoe carry people on long voyages?|It could carry families, plants and animals for weeks.|It was powered by engines.|It carried only men.|It was built for short journeys.|The lecturer says it could carry families, plants and animals for several weeks.
+Q|numbers_dates|c|What average speed did replicas of the canoe achieve?|about 2 knots|about 4 knots|about 8 knots|about 20 knots|Replicas sailed at an average of around eight knots.
+Q|mcq_detail|b|What is a 'star compass'?|a device made of shell|a mental map of where stars rise and set|a type of sail|a drawing on a canoe|It is the memorised rising and setting points of stars on the horizon.
+Q|mcq_detail|d|Why did navigators rely on swells more than on the sun at midday?|Swells are brighter.|The sun gives no heat.|The sun is hidden by clouds.|The sun is less reliable at midday.|The lecturer says the sun's position was less reliable at midday.
+Q|mcq_detail|a|How could a navigator feel the swells in the dark?|by lying down and sensing the canoe's motion|by listening to the water|by looking at the stars|by tasting the water|The lecturer says a navigator would feel the motion by lying down.
+Q|inference|c|What does the flight of terns at dusk suggest?|bad weather|a storm|the direction of an island|the presence of fish|Terns return to land in the evening, so their flight at dusk points to land.
+Q|mcq_detail|b|What can the colour of clouds indicate?|the temperature of the sea|a lagoon beneath them|the speed of the wind|the time of day|Clouds may have a greenish tint from the lagoon below.
+Q|mcq_detail|d|What did western scholars once believe about the voyages?|They were made only by warriors.|They were recorded in writing.|They were impossible to repeat.|The canoes were blown across the ocean by chance.|The lecturer says scholars suggested the canoes were merely blown by chance.
+Q|numbers_dates|a|How long was the voyage from Hawaii to Tahiti in the 1970s?|about four thousand kilometres|about four hundred kilometres|about forty thousand kilometres|about fourteen hundred kilometres|The lecturer says it was about four thousand kilometres.
+Q|opinion|c|What effect did the successful voyage have?|It ended all research.|It proved the canoes were slow.|It convinced researchers that settlement was planned.|It showed that compasses are needed.|The lecturer says it convinced many researchers that the settlement was planned.

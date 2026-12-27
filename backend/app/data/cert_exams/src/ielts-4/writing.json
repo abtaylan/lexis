@@ -1,0 +1,34 @@
+{
+ "tasks": [
+  {
+   "prompt": "WRITING TASK 1\nThe table shows the sources of electricity in one country in 2000 and in 2020, as a percentage of total production.\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+   "data": "Sources of electricity (% of total production)\n\nSource | 2000 | 2020\nCoal | 48 | 15\nNatural gas | 22 | 31\nNuclear | 18 | 14\nWind | 2 | 21\nSolar | 0 | 12\nOther | 10 | 7",
+   "min_words": 150,
+   "minutes": 20,
+   "rubric": [
+    "Task Achievement: you wrote a clear overview, stating that coal fell dramatically while wind and solar grew from very small bases",
+    "Task Achievement: you included key figures with the correct years, for example coal 48% to 15% and wind 2% to 21%",
+    "Task Achievement: you compared sources, for example noting that gas became the largest source in 2020",
+    "Coherence and Cohesion: you grouped the information logically (falling sources, rising sources) and used linking devices",
+    "Lexical Resource: you varied your vocabulary for change and avoided repeating the same verbs",
+    "Grammatical Range: you wrote at least 150 words with accurate past tenses and a range of sentence structures"
+   ],
+   "model": "The table shows how the country produced its electricity in 2000 and in 2020. Overall, coal, which had been by far the most important source, declined dramatically, while wind and solar power, which barely existed in 2000, grew to supply about a third of the total.\n\nIn 2000, nearly half of all electricity (48%) came from coal, followed by natural gas with 22% and nuclear power with 18%. Wind contributed only 2%, solar nothing at all, and other sources accounted for 10%.\n\nBy 2020 the picture had changed greatly. Coal had fallen to just 15%, a decrease of 33 percentage points, and natural gas had become the largest source at 31%. Wind power increased more than tenfold to 21%, and solar power, which had been absent in 2000, reached 12%. Together these two renewable sources supplied 33% of the country's electricity.\n\nNuclear power and the other sources both declined slightly, from 18% to 14% and from 10% to 7% respectively.\n\nIn summary, the country shifted away from coal towards gas and renewable sources over the twenty-year period, whereas nuclear power remained a relatively stable contributor."
+  },
+  {
+   "prompt": "WRITING TASK 2\nSome people believe that parents should strictly limit the amount of time that children spend using screens, such as phones, tablets and computers. Others think that children should be free to use technology as much as they like.\nTo what extent do you agree or disagree?\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\nWrite at least 250 words.",
+   "data": null,
+   "min_words": 250,
+   "minutes": 40,
+   "rubric": [
+    "Task Response: you stated your position clearly in the introduction and kept it consistent throughout",
+    "Task Response: you considered at least one opposing argument and responded to it",
+    "Coherence and Cohesion: each paragraph has one clear central idea and you used cohesive devices without overusing them",
+    "Lexical Resource: you used precise vocabulary, for example sedentary, addiction, supervision, digital literacy, concentration",
+    "Grammatical Range and Accuracy: you used a variety of complex structures and kept errors to a minimum",
+    "Length: you wrote at least 250 words and reread your essay for mistakes"
+   ],
+   "model": "The use of screens by children is a subject of growing concern. While some people claim that children should be able to use technology freely, I largely agree that parents ought to set limits, although a total ban would be neither realistic nor desirable.\n\nThe main reason for limiting screen time is children's health. Spending many hours in front of a screen is a sedentary activity, and it has been linked to poor sleep, eye strain and obesity. In addition, young children who use devices excessively often find it hard to concentrate in class, because games and videos are designed to hold attention with constant stimulation. Without limits, a child may become dependent on a device in the same way that some adults do.\n\nFurthermore, there is the question of content. The internet contains material that is unsuitable for young people, and children may not have the judgement to recognise misleading information or to avoid strangers. Parents who supervise and restrict use can protect them from these risks.\n\nHowever, those who oppose limits do make a valid point. Technology is an essential part of modern life, and children who never use it may fall behind in digital literacy. Many schools set homework online, and educational programmes can teach languages, mathematics and coding in an interesting way. For this reason, parents should aim for balance and not strict prohibition. A sensible rule might be a fixed daily allowance, with exceptions for homework and with devices kept out of bedrooms at night.\n\nIn conclusion, I believe that parents should limit their children's screen time, because unrestricted use damages health, concentration and safety. At the same time, the limits should be flexible enough to allow children to benefit from the educational potential of technology."
+  }
+ ]
+}
