@@ -230,6 +230,48 @@
             "text": "If the new heater does not solve the problem, we will refund you in full. Kind regards, Ayla Demir"
           }
         ]
+      },
+      {
+        "title_tr": "Tam uzunlukta model: Şikâyet ve özür yanıtı",
+        "prompt_en": "Complain about an online course that was not as described, then reply as the provider.",
+        "comment_tr": "Şikâyet: gerçekler, etki, istenen çözüm. Yanıt: özür, neden, somut adım.",
+        "segments": [
+          {
+            "category": "opening",
+            "label_tr": "Şikâyet: konu",
+            "text": "Dear Course Team, I am writing to complain about the Business English course I bought on 3 March (order 4821)."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Gerçekler",
+            "text": "The course page promised weekly live speaking sessions with a teacher. During the first four weeks, two of these sessions were cancelled on the day itself and no replacement was offered. The other two lasted only twenty minutes instead of sixty."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Etki",
+            "text": "I chose this course specifically to practise speaking before a job interview, so I have not received the main thing I paid for."
+          },
+          {
+            "category": "recommend",
+            "label_tr": "İstenen çözüm",
+            "text": "I would like either a refund of half the fee or four full replacement sessions before the end of April. I attach my receipt and the cancellation messages. I look forward to your reply within ten days. Yours sincerely, E. Aydın"
+          },
+          {
+            "category": "opening",
+            "label_tr": "Yanıt: özür",
+            "text": "Dear Mr Aydın, thank you for setting out the problem so clearly. I am sorry that the live sessions did not match our description."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Neden ve adım",
+            "text": "Two teachers were unavailable, and we failed to arrange cover. We have booked four full sessions for you on Tuesdays in April at 7 p.m."
+          },
+          {
+            "category": "conclusion",
+            "label_tr": "Alternatif ve kapanış",
+            "text": "If these times do not suit you, we will refund half of your fee within five working days. Please let us know which you prefer. Kind regards, Maya Collins"
+          }
+        ]
       }
     ],
     "mistake": {

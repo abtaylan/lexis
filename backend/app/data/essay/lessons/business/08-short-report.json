@@ -222,6 +222,48 @@
             "note_tr": "İki öneri."
           }
         ]
+      },
+      {
+        "title_tr": "Tam uzunlukta model: Başlıklı kısa rapor",
+        "prompt_en": "Report on the university bus service (invented findings).",
+        "comment_tr": "Amaç, yöntem, bulgular, sonuç ve öneriler başlıklı; bulgular yorumdan ayrı. Veriler örnek amaçlı uydurmadır.",
+        "segments": [
+          {
+            "category": "opening",
+            "label_tr": "Purpose",
+            "text": "Purpose: This report describes how well the campus bus service meets the needs of students and suggests two improvements."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Method",
+            "text": "Method: The information comes from a short questionnaire completed by forty-two students and from arrival times recorded at the main gate on five weekday mornings."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Findings: reliability",
+            "text": "Findings – reliability: Most buses arrived within five minutes of the timetable. Delays were longer on rainy days and between 8.30 and 9.00."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Findings: capacity",
+            "text": "Findings – capacity: More than half of those questioned said that they had been unable to board a full bus at least once during the month."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Findings: information",
+            "text": "Findings – information: Many students did not know where the current timetable was published, and several relied on a photograph taken the previous term."
+          },
+          {
+            "category": "conclusion",
+            "label_tr": "Conclusion",
+            "text": "Conclusion: The service is generally punctual, but it does not have enough space at the busiest time."
+          },
+          {
+            "category": "recommend",
+            "label_tr": "Recommendations",
+            "text": "Recommendations: First, one additional bus should be trialled between 8.30 and 9.00 for a month. Second, the timetable should be displayed at each stop with a code that links to the latest version."
+          }
+        ]
       }
     ],
     "mistake": {

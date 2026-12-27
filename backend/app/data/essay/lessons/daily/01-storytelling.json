@@ -222,6 +222,43 @@
             "note_tr": "Görüntü."
           }
         ]
+      },
+      {
+        "title_tr": "Tam uzunlukta model: Planın ters gittiği gün",
+        "prompt_en": "Tell a story about a day when something did not go as planned (invented).",
+        "comment_tr": "Sahne, sorun, yükselen gerilim, çözüm ve küçük bir ders; geçmiş zamanlar karışık kullanılmış.",
+        "segments": [
+          {
+            "category": "opening",
+            "label_tr": "Sahne",
+            "text": "I had been planning the picnic for two weeks. By Saturday morning the sandwiches were packed, the blanket was folded and six friends had promised to meet me at the lake at noon."
+          },
+          {
+            "category": "transition",
+            "label_tr": "İlk sorun",
+            "text": "I was waiting for the bus when the sky turned the colour of an old saucepan. Ten minutes later, it was pouring. My paper bag gave way, and two apples rolled into the road."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Gerilim",
+            "text": "Then my phone started buzzing. \"Are we still going?\" wrote Ece. \"I'm already soaked,\" wrote Mert. I stood under a shop awning, holding a wet blanket, and seriously considered going home."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Dönüm noktası",
+            "text": "Instead, I sent one message: \"My flat. Bring dry socks.\""
+          },
+          {
+            "category": "recommend",
+            "label_tr": "Çözüm",
+            "text": "An hour later, seven people were sitting on my floor, eating slightly squashed sandwiches while the rain hammered on the window. Someone had brought a cake."
+          },
+          {
+            "category": "conclusion",
+            "label_tr": "Kapanış",
+            "text": "We never reached the lake that summer, but my friends still ask when the next picnic is."
+          }
+        ]
       }
     ],
     "mistake": {

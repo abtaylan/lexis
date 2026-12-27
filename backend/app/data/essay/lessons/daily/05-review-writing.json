@@ -222,6 +222,43 @@
             "note_tr": "Net."
           }
         ]
+      },
+      {
+        "title_tr": "Tam uzunlukta model: Dürüst ve dengeli yorum",
+        "prompt_en": "Review a neighbourhood library (invented).",
+        "comment_tr": "Bağlam, iyi yönler, zayıf yön, kime uygun olduğu ve kısa yargı.",
+        "segments": [
+          {
+            "category": "opening",
+            "label_tr": "Bağlam",
+            "text": "I have been studying at the Hillside neighbourhood library two or three times a week since September."
+          },
+          {
+            "category": "transition",
+            "label_tr": "İyi yön 1",
+            "text": "The best thing about it is the reading room upstairs. It has long wooden tables, a lamp at every seat and windows that look onto a small garden. Even in exam season I have usually found a place before ten."
+          },
+          {
+            "category": "transition",
+            "label_tr": "İyi yön 2",
+            "text": "The staff are another strength: when I needed an old grammar book, one of them ordered it from another branch without being asked twice."
+          },
+          {
+            "category": "counter",
+            "label_tr": "Zayıf yön",
+            "text": "It is not perfect. The wireless connection drops in the afternoons, there are only four sockets on the upper floor and the building closes at six, which is too early for anyone with a job."
+          },
+          {
+            "category": "recommend",
+            "label_tr": "Kime uygun",
+            "text": "I would recommend it to students who want to read and write without distraction, rather than to those who need to work online for hours."
+          },
+          {
+            "category": "conclusion",
+            "label_tr": "Yargı",
+            "text": "Four out of five: bring a charged laptop and arrive early."
+          }
+        ]
       }
     ],
     "mistake": {

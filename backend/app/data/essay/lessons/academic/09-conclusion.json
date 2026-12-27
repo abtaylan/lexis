@@ -216,6 +216,38 @@
             "note_tr": "Somut öneri."
           }
         ]
+      },
+      {
+        "title_tr": "Tam uzunlukta model: Soruyu yanıtlayan sonuç",
+        "prompt_en": "Conclude a small study of how students use lecture recordings (invented).",
+        "comment_tr": "Önce cevap, sonra anlamı, sınırlılık ve tek bir sonraki adım; yeni kanıt yok. Çalışma örnek amaçlı uydurmadır.",
+        "segments": [
+          {
+            "category": "opening",
+            "label_tr": "Cevap",
+            "text": "This study asked how students in one course used recorded lectures. The answer is that most used them selectively, returning to particular explanations rather than watching whole sessions again."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Anlamı",
+            "text": "This pattern suggests that recordings served mainly as a tool for repair: students went back to the points they had not followed the first time. If so, clear section titles and time markers may be more useful to them than higher video quality."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Katkı",
+            "text": "The study also indicates that concern about recordings replacing attendance was not reflected in this particular group."
+          },
+          {
+            "category": "counter",
+            "label_tr": "Sınırlılık",
+            "text": "The evidence is limited to one course and to students' own reports, which may not match their actual viewing. It also says nothing about students in other subjects."
+          },
+          {
+            "category": "recommend",
+            "label_tr": "Sonraki adım",
+            "text": "A follow-up study could compare these reports with anonymised viewing records, provided that students give informed consent."
+          }
+        ]
       }
     ],
     "mistake": {

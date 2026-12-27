@@ -220,6 +220,43 @@
             "note_tr": "unless."
           }
         ]
+      },
+      {
+        "title_tr": "Tam uzunlukta model: Dört yapıyla kasaba paragrafı",
+        "prompt_en": "How could your town be improved?",
+        "comment_tr": "İşaretleyin: 'where many people' (ilgi cümlesi), 'If there were ... would' (ikinci koşul), 'could be planted' (edilgen), 'which means'.",
+        "segments": [
+          {
+            "category": "opening",
+            "label_tr": "Konu cümlesi",
+            "text": "The most useful change in my town would be a safer and greener main street."
+          },
+          {
+            "category": "transition",
+            "label_tr": "İlgi cümlesi",
+            "text": "At present, the street, where many people do their daily shopping, is narrow and crowded with parked cars, which means that pedestrians often have to step into the road."
+          },
+          {
+            "category": "transition",
+            "label_tr": "İkinci koşul",
+            "text": "If there were a car park near the bus station, drivers would not need to stop outside every shop."
+          },
+          {
+            "category": "recommend",
+            "label_tr": "Edilgen",
+            "text": "The space that became free could be used for wider pavements, and trees could be planted to provide shade in summer."
+          },
+          {
+            "category": "counter",
+            "label_tr": "Sınır",
+            "text": "Some shop owners might fear losing customers, so a short trial at weekends would be a sensible first step."
+          },
+          {
+            "category": "conclusion",
+            "label_tr": "Sonuç",
+            "text": "A street that people enjoy walking along is likely to be good for residents and businesses alike."
+          }
+        ]
       }
     ],
     "mistake": {

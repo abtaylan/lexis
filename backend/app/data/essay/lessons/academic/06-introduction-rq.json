@@ -216,6 +216,38 @@
             "note_tr": "Cevaplanabilir."
           }
         ]
+      },
+      {
+        "title_tr": "Tam uzunlukta model: Araştırma sorusuyla biten giriş",
+        "prompt_en": "Introduce a small study of vocabulary notebooks.",
+        "comment_tr": "Genişten dara: alan, bilinenler, boşluk, amaç ve tek bir araştırma sorusu.",
+        "segments": [
+          {
+            "category": "opening",
+            "label_tr": "Genel alan",
+            "text": "Vocabulary is one of the most persistent challenges for students who study their subject through English. Preparatory programmes therefore encourage learners to keep some form of record of new words."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Bilinen",
+            "text": "A vocabulary notebook is a common form of such a record. Teachers often recommend it on the grounds that writing a word down, adding an example and returning to it later should support memory."
+          },
+          {
+            "category": "counter",
+            "label_tr": "Boşluk",
+            "text": "Recommending a notebook, however, does not tell us how students actually use it. A notebook may be filled carefully during the first weeks and then left unopened, or it may consist only of translated word lists that are never reviewed."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Amaç",
+            "text": "The present project examines the habits of one preparatory class over a single term. It looks at what students write in their notebooks, how often they return to these entries and what they say prevents them from doing so."
+          },
+          {
+            "category": "conclusion",
+            "label_tr": "Araştırma sorusu",
+            "text": "It asks the following question: how do students in one preparatory class record and review new vocabulary over a ten-week period?"
+          }
+        ]
       }
     ],
     "mistake": {

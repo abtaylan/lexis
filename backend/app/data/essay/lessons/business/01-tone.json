@@ -228,6 +228,58 @@
             "note_tr": "Ton uyumlu."
           }
         ]
+      },
+      {
+        "title_tr": "Tam uzunlukta model: Aynı istek, iki ton",
+        "prompt_en": "Ask to move a meeting: once to a close colleague, once to a new client.",
+        "comment_tr": "Bilgi aynı, ton farklı: yakın iş arkadaşına kısa; yeni müşteriye daha resmî ve seçenekli.",
+        "segments": [
+          {
+            "category": "opening",
+            "label_tr": "E-posta 1: selam",
+            "text": "Hi Sam,"
+          },
+          {
+            "category": "transition",
+            "label_tr": "İstek ve neden",
+            "text": "Could we move Thursday's catch-up? The supplier has just asked to visit at the same time, and I need to be there."
+          },
+          {
+            "category": "recommend",
+            "label_tr": "Seçenek",
+            "text": "Friday morning or Monday after lunch would both work for me. Which is easier for you? Sorry for the late change, and thanks for being flexible."
+          },
+          {
+            "category": "conclusion",
+            "label_tr": "Kapanış",
+            "text": "Best, Deniz"
+          },
+          {
+            "category": "opening",
+            "label_tr": "E-posta 2: selam",
+            "text": "Dear Ms Carter,"
+          },
+          {
+            "category": "transition",
+            "label_tr": "İstek",
+            "text": "I am writing to ask whether it would be possible to reschedule our meeting planned for Thursday at 2 p.m."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Neden",
+            "text": "Unfortunately, an urgent supplier visit has been arranged for the same afternoon."
+          },
+          {
+            "category": "recommend",
+            "label_tr": "Seçenek",
+            "text": "I could offer Friday at 10 a.m. or Monday at 2 p.m.; however, I would be happy to work around your schedule if neither time is convenient."
+          },
+          {
+            "category": "conclusion",
+            "label_tr": "Kapanış",
+            "text": "Please accept my apologies for any inconvenience. I look forward to hearing from you. Kind regards, Deniz Kaya"
+          }
+        ]
       }
     ],
     "mistake": {

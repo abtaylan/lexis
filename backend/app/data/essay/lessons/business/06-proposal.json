@@ -228,6 +228,43 @@
             "note_tr": "Küçük adım."
           }
         ]
+      },
+      {
+        "title_tr": "Tam uzunlukta model: Okulda bir iyileştirme önerisi",
+        "prompt_en": "Propose a shared study-room booking sheet for a language school.",
+        "comment_tr": "Sorun, öneri, maliyet, risk ve karar isteği başlıklarla ayrılmış.",
+        "segments": [
+          {
+            "category": "opening",
+            "label_tr": "Başlık ve amaç",
+            "text": "Proposal: a simple booking system for the study rooms. The purpose of this proposal is to make our two study rooms easier to use during busy weeks."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Sorun",
+            "text": "At present, rooms are taken on a first-come basis. Students sometimes arrive as a group and find one person using a room for six, while others wait in the corridor without knowing when it will be free."
+          },
+          {
+            "category": "recommend",
+            "label_tr": "Öneri",
+            "text": "We propose a shared online sheet on which groups of three or more can reserve a room for up to ninety minutes. Unreserved hours would remain open to anyone, and a booking would lapse if the group had not arrived within ten minutes."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Maliyet ve plan",
+            "text": "The system could be set up with tools the school already uses, so the main cost would be a few hours of staff time. We suggest a four-week trial next term."
+          },
+          {
+            "category": "counter",
+            "label_tr": "Risk",
+            "text": "Some students may book rooms and not use them; the ten-minute rule and a limit of two bookings a week should reduce this."
+          },
+          {
+            "category": "conclusion",
+            "label_tr": "Karar isteği",
+            "text": "We would be grateful if you could approve the trial before registration week."
+          }
+        ]
       }
     ],
     "mistake": {

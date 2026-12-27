@@ -222,6 +222,43 @@
             "note_tr": "could."
           }
         ]
+      },
+      {
+        "title_tr": "Tam uzunlukta model: Tamamlanmış küçük çalışma özeti",
+        "prompt_en": "Abstract on students' use of online course forums (invented study).",
+        "comment_tr": "Bağlam, amaç, yöntem, bulgu, sınırlılık ve anlam sırasıyla verilmiş. Çalışma ve sayılar örnek amaçlı uydurmadır.",
+        "segments": [
+          {
+            "category": "opening",
+            "label_tr": "Bağlam",
+            "text": "Online course forums are intended to support discussion between classes, but many appear to be used mainly for practical announcements."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Amaç",
+            "text": "This study examined what kinds of messages students posted on the forum of one first-year course and which messages received replies."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Yöntem",
+            "text": "All 214 posts written during a fourteen-week term were collected, anonymised and sorted into four categories: administration, course content, technical problems and social messages. Replies received within three days were counted for each category."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Bulgular",
+            "text": "Administrative questions formed the largest group, while questions about course content made up less than a quarter of all posts. Content questions that included the student's own attempt at an answer received replies more often than short, general requests."
+          },
+          {
+            "category": "counter",
+            "label_tr": "Sınırlılık",
+            "text": "Because the data come from a single course and do not include private messages, the findings cannot be generalised."
+          },
+          {
+            "category": "conclusion",
+            "label_tr": "Anlamı",
+            "text": "They nevertheless suggest that showing students how to frame a question may be a simple way to encourage discussion."
+          }
+        ]
       }
     ],
     "mistake": {

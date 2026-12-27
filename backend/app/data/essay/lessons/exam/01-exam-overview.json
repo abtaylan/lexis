@@ -208,6 +208,33 @@
             "note_tr": "Cevap."
           }
         ]
+      },
+      {
+        "title_tr": "Tam uzunlukta model: Teşhis yazısına örnek cevap",
+        "prompt_en": "Some people think that practice is more important than talent. To what extent do you agree?",
+        "comment_tr": "Teşhis yazınızla karşılaştırın: görüş girişte, her gövde paragrafında tek fikir, sonuçta yeni fikir yok.",
+        "segments": [
+          {
+            "category": "opening",
+            "label_tr": "Giriş",
+            "text": "It is often argued that what a person achieves depends far more on practice than on natural talent. I largely agree with this view, although I believe that talent can affect how quickly someone improves and how far they can go at the very highest level."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Gövde 1",
+            "text": "The main reason for favouring practice is that most useful skills are built gradually. A student who writes a paragraph every day, receives comments and corrects the same errors is likely to become a clearer writer within a year, whether or not writing came easily at the start. Practice of this kind does not simply repeat what a person can already do; it directs attention to what they cannot yet do. Without it, even a gifted beginner tends to remain a beginner, because early ease can create the impression that no further effort is needed."
+          },
+          {
+            "category": "counter",
+            "label_tr": "Gövde 2",
+            "text": "Nevertheless, it would be unrealistic to claim that talent makes no difference. Two children may follow the same music lessons and practise for the same number of hours, yet one may recognise melodies or control rhythm far sooner than the other. In elite sport, physical features such as height can also limit what training is able to achieve. These examples suggest that practice works on a starting point which is not identical for everyone."
+          },
+          {
+            "category": "conclusion",
+            "label_tr": "Sonuç",
+            "text": "In conclusion, I believe that practice matters more than talent for the great majority of goals, such as speaking a language or cooking well, because it is the part that learners can control. Talent may shape the speed of progress and the final limit, but it rarely replaces regular and thoughtful effort."
+          }
+        ]
       }
     ],
     "mistake": {

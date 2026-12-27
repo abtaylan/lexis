@@ -222,6 +222,48 @@
             "note_tr": "Dürüst."
           }
         ]
+      },
+      {
+        "title_tr": "Tam uzunlukta model: İki gerekçeli argüman",
+        "prompt_en": "Should universities offer more evening classes?",
+        "comment_tr": "İddia, iki gerekçe, dürüst kanıt, itiraz, yanıt ve sınırlılık açıkça ayrılıyor.",
+        "segments": [
+          {
+            "category": "opening",
+            "label_tr": "İddia",
+            "text": "Universities should offer a limited number of core courses in the evening as well as during the day."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Gerekçe 1",
+            "text": "The first reason concerns access. Students who work during office hours are often forced to choose between their income and their attendance, and an evening section would remove that choice for at least some courses."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Gerekçe 2",
+            "text": "The second reason concerns the use of space. In many departments, classrooms that are crowded at midday seem to stand largely empty after six o'clock, so additional sections might be arranged without new buildings."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Kanıt",
+            "text": "In my own programme, several classmates have postponed a required course because it clashed with paid shifts, although this small observation cannot show how common the problem is."
+          },
+          {
+            "category": "counter",
+            "label_tr": "İtiraz",
+            "text": "It may be objected that evening teaching places an unfair burden on staff and that tired students learn less."
+          },
+          {
+            "category": "recommend",
+            "label_tr": "Yanıt",
+            "text": "Both concerns are reasonable; for this reason, evening sections should be voluntary for students and counted fully within teaching hours for lecturers."
+          },
+          {
+            "category": "conclusion",
+            "label_tr": "Sınırlılık",
+            "text": "The case would be weaker in campuses with poor transport at night, where a survey of students should come first."
+          }
+        ]
       }
     ],
     "mistake": {

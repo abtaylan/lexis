@@ -216,6 +216,43 @@
             "text": "Twenty minutes is a small price for a clearer head."
           }
         ]
+      },
+      {
+        "title_tr": "Tam uzunlukta model: İki ana destek, iki ikincil ayrıntı",
+        "prompt_en": "What is one good habit for university students?",
+        "comment_tr": "Her ana destekten sonra bir ikincil ayrıntı (örnek) geliyor.",
+        "segments": [
+          {
+            "category": "opening",
+            "label_tr": "Konu cümlesi",
+            "text": "One habit that every university student should develop is reviewing lecture notes on the same day."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Ana destek 1",
+            "text": "First, an early review helps students to repair gaps while the lesson is still fresh."
+          },
+          {
+            "category": "transition",
+            "label_tr": "İkincil ayrıntı 1",
+            "text": "For example, a student who finds an unfinished sentence about a formula in the evening can often complete it from memory or ask a classmate, whereas the same line may mean nothing three weeks later."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Ana destek 2",
+            "text": "Second, this habit makes preparing for exams much less stressful."
+          },
+          {
+            "category": "transition",
+            "label_tr": "İkincil ayrıntı 2",
+            "text": "Spending fifteen minutes a day on headings and short summaries produces a clear set of revision notes by the end of the term, so there is no need to reorganise months of material in a single night."
+          },
+          {
+            "category": "conclusion",
+            "label_tr": "Sonuç",
+            "text": "A short daily review is therefore a small effort that brings a large and lasting benefit."
+          }
+        ]
       }
     ],
     "mistake": {

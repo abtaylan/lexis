@@ -222,6 +222,38 @@
             "note_tr": "explain → sonuç."
           }
         ]
+      },
+      {
+        "title_tr": "Tam uzunlukta model: Dört bağlantı türüyle paragraf",
+        "prompt_en": "Explain why a regular sleep schedule helps students study.",
+        "comment_tr": "Geçiş ifadesi, işaret sözcüğü (This, These), anahtar sözcük tekrarı ve paralel yapı birlikte kullanılmış.",
+        "segments": [
+          {
+            "category": "opening",
+            "label_tr": "Konu cümlesi",
+            "text": "A regular sleep schedule can make studying noticeably easier for university students."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Gerekçe 1",
+            "text": "First, regular sleep supports attention. A student who has slept for a similar length of time each night is less likely to struggle to follow a morning lecture. This attention matters because notes taken in a tired state are often incomplete."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Gerekçe 2",
+            "text": "Moreover, a fixed bedtime shapes the rest of the day. It limits late-night work, it encourages an earlier start and it makes long, tiring sessions before deadlines less necessary. These effects build on one another."
+          },
+          {
+            "category": "counter",
+            "label_tr": "Sınır",
+            "text": "Of course, such a schedule is not equally easy for everyone, particularly for those with night shifts. Students in that position may need to plan shorter periods of rest."
+          },
+          {
+            "category": "conclusion",
+            "label_tr": "Sonuç",
+            "text": "Even so, keeping sleep as regular as circumstances allow is a modest habit that protects the time spent studying."
+          }
+        ]
       }
     ],
     "mistake": {

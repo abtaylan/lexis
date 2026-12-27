@@ -222,6 +222,48 @@
             "note_tr": "Sonuç."
           }
         ]
+      },
+      {
+        "title_tr": "Tam uzunlukta model: Günlük hayattan görüş yazısı",
+        "prompt_en": "Should shops stay open late at night?",
+        "comment_tr": "Kancalı giriş, net görüş, iki gerekçe, karşı görüş ve akılda kalan son.",
+        "segments": [
+          {
+            "category": "opening",
+            "label_tr": "Kanca",
+            "text": "At half past ten last Tuesday, I needed milk and found every shop on my street in darkness."
+          },
+          {
+            "category": "opening",
+            "label_tr": "Görüş",
+            "text": "I was annoyed for a moment, but I have come to think that most shops are right to close."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Gerekçe 1",
+            "text": "Late opening is not free. Someone has to stand behind the counter, travel home after the buses have thinned out and miss dinner with their family. My convenience is paid for with another person's evening."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Gerekçe 2",
+            "text": "It also changes what we expect. When everything is always available, we stop planning, and a forgotten carton becomes an emergency rather than a small mistake."
+          },
+          {
+            "category": "counter",
+            "label_tr": "Karşı görüş",
+            "text": "There is a fair objection. Nurses, drivers and others who work at night need to buy food too, and a city with nothing open would fail them."
+          },
+          {
+            "category": "recommend",
+            "label_tr": "Yanıt",
+            "text": "The answer is not to keep every door open, but to make sure that a few shops in each district stay open, with properly paid night staff."
+          },
+          {
+            "category": "conclusion",
+            "label_tr": "Kapanış",
+            "text": "As for me, I now buy two cartons."
+          }
+        ]
       }
     ],
     "mistake": {

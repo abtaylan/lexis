@@ -222,6 +222,43 @@
             "note_tr": "Güçlü son."
           }
         ]
+      },
+      {
+        "title_tr": "Tam uzunlukta model: Tek izlenimli betimleme",
+        "prompt_en": "Describe a kitchen. Dominant impression: warm.",
+        "comment_tr": "Her ayrıntı 'sıcaklık' izlenimini besliyor; uzamsal sıra ve beş duyu kullanılmış.",
+        "segments": [
+          {
+            "category": "opening",
+            "label_tr": "İzlenim",
+            "text": "My aunt's kitchen is the warmest room I know, and not only because of the oven."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Kapıdan bakış",
+            "text": "From the doorway, the first thing you notice is the yellow light above the table, which stays on even at midday in winter. Beneath it lies a cloth worn soft from years of washing."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Ocak tarafı",
+            "text": "To the left, a dented pot mutters on the stove, filling the air with the smell of lentils and cumin. The window beside it is so clouded with steam that the street outside has become a grey blur."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Raflar",
+            "text": "On the shelves opposite, mismatched cups lean against jars of dried mint, each labelled in her careful, slanting handwriting."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Hareket ve ses",
+            "text": "Chairs scrape, the radio murmurs, and someone is always being told to sit down and eat something."
+          },
+          {
+            "category": "conclusion",
+            "label_tr": "Kapanış",
+            "text": "I have visited larger and tidier kitchens, but none where it is so difficult to stand up and leave."
+          }
+        ]
       }
     ],
     "mistake": {

@@ -220,6 +220,38 @@
             "note_tr": "Consequently + may."
           }
         ]
+      },
+      {
+        "title_tr": "Tam uzunlukta model: Köprü cümlesiyle iki paragraf",
+        "prompt_en": "One advantage and one problem of studying abroad.",
+        "comment_tr": "İkinci paragrafın ilk cümlesi öncekine döner (This independence) ve yeni fikre geçer: köprü cümlesi.",
+        "segments": [
+          {
+            "category": "opening",
+            "label_tr": "Paragraf 1: konu",
+            "text": "One clear advantage of studying abroad is that it forces students to become independent."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Gelişme",
+            "text": "Far from their families, they have to find accommodation, manage a budget and deal with official offices, often in a second language. Tasks of this kind may seem minor, but each one requires a decision that someone else used to make. As a result, many students discover that they can solve problems which would previously have worried them."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Köprü cümlesi",
+            "text": "This independence, however, can come at a price, particularly in the first months."
+          },
+          {
+            "category": "counter",
+            "label_tr": "Paragraf 2: sorun",
+            "text": "Students who must organise everything alone often have little time or energy left for making friends. Classes may be large, local students may already have their own circles and speaking a foreign language all day is tiring. Some therefore spend their evenings online with people at home, which makes it even harder to settle."
+          },
+          {
+            "category": "recommend",
+            "label_tr": "Çözüm",
+            "text": "Universities could reduce this problem by pairing newcomers with an experienced student, so that learning to cope alone does not mean being alone."
+          }
+        ]
       }
     ],
     "mistake": {

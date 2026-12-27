@@ -222,6 +222,38 @@
             "note_tr": "Gerekçeli."
           }
         ]
+      },
+      {
+        "title_tr": "Tam uzunlukta model: İki yöntemin karşılaştırmalı eleştirisi",
+        "prompt_en": "Compare flashcards and extensive reading as ways of learning vocabulary.",
+        "comment_tr": "İki ölçüt her iki yönteme de uygulanmış; yargı ölçütlerden çıkıyor.",
+        "segments": [
+          {
+            "category": "opening",
+            "label_tr": "Giriş",
+            "text": "Flashcards and extensive reading are both recommended for learning vocabulary. This comparison judges them by two criteria: how reliably they help a learner remember a chosen word, and how much they teach about the way the word is used."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Ölçüt 1: hatırlama",
+            "text": "On the first criterion, flashcards have a clear advantage. The learner decides which words to study, meets each one repeatedly and tests recall before seeing the answer. Extensive reading offers no such control, because an unfamiliar word may appear once and not return for weeks."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Ölçüt 2: kullanım",
+            "text": "The position is reversed on the second criterion. A card usually pairs a word with a single meaning, whereas a long text shows which words tend to accompany it, how formal it is and where it sits in a sentence."
+          },
+          {
+            "category": "counter",
+            "label_tr": "Sınır",
+            "text": "Neither judgement holds in every case. A card that includes a full example sentence narrows the gap, and reading that is far above the learner's level may teach very little."
+          },
+          {
+            "category": "conclusion",
+            "label_tr": "Yargı",
+            "text": "For a student facing an examination in a few weeks, flashcards are probably the stronger choice; for one who has a full year and wants to write naturally, reading should carry most of the weight, with cards used to secure the most useful words."
+          }
+        ]
       }
     ],
     "mistake": {

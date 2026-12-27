@@ -216,6 +216,38 @@
             "note_tr": "Dürüstlük."
           }
         ]
+      },
+      {
+        "title_tr": "Tam uzunlukta model: Akademik paragraf",
+        "prompt_en": "Rewrite an informal opinion about group study as an academic paragraph. Define one key term.",
+        "comment_tr": "Birinci tekil kişi ve abartı yok; terim tanımlanmış, iddia sınırlanmış.",
+        "segments": [
+          {
+            "category": "opening",
+            "label_tr": "Konu cümlesi",
+            "text": "Group study is widely recommended to university students, yet its value appears to depend on how the sessions are organised."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Tanım",
+            "text": "In this paragraph, group study refers to a planned meeting in which three to five students work on the same course material without a teacher."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Gelişme",
+            "text": "Such meetings can require members to explain ideas aloud, which may reveal gaps that silent reading leaves hidden. A student who cannot describe a process clearly, for instance, receives an immediate signal that further revision is needed. The presence of others may also encourage regular preparation, since each member is expected to contribute."
+          },
+          {
+            "category": "counter",
+            "label_tr": "Sınır",
+            "text": "These benefits are unlikely to follow automatically. Sessions without an agreed goal can easily turn into social conversation, and quieter members may listen without testing their own understanding."
+          },
+          {
+            "category": "conclusion",
+            "label_tr": "Sonuç",
+            "text": "Group study is therefore best treated as a complement to individual work rather than as a replacement for it, particularly when the material is new to all participants."
+          }
+        ]
       }
     ],
     "mistake": {

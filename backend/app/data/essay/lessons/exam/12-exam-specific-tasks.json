@@ -226,6 +226,53 @@
             "note_tr": "Ölçü."
           }
         ]
+      },
+      {
+        "title_tr": "Tam uzunlukta model: İki süreli görev",
+        "prompt_en": "(1) Email to a landlord about a broken water heater. (2) Should universities make first-year students live on campus?",
+        "comment_tr": "E-posta: sorun, etki, net istek, kibar kapanış. Tartışma: görüş, başkasının fikrine yanıt, gerekçe ve örnek.",
+        "segments": [
+          {
+            "category": "opening",
+            "label_tr": "Görev 1: selam",
+            "text": "Dear Mr Demir, I am writing to let you know that the water heater in Flat 6 stopped working on Monday evening."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Sorun ve etki",
+            "text": "The red light flashes, but the water stays cold. I have checked the fuse and restarted the heater twice without success. We have now been without hot water for two days."
+          },
+          {
+            "category": "recommend",
+            "label_tr": "İstek",
+            "text": "Could you arrange for a technician to visit this week? I am at home after 4 p.m. every day and all day on Friday."
+          },
+          {
+            "category": "conclusion",
+            "label_tr": "Kapanış",
+            "text": "Thank you for your help. Kind regards, Selin"
+          },
+          {
+            "category": "opening",
+            "label_tr": "Görev 2: görüş",
+            "text": "I see why Professor Hill raises the idea of requiring first-year students to live on campus, but I would not make it compulsory."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Yanıt",
+            "text": "Maria is right that campus housing helps newcomers to meet people. However, friendships can also grow through clubs and study groups, which are open to everyone."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Gerekçe ve örnek",
+            "text": "My main concern is cost. A student whose family lives twenty minutes away should not have to pay rent simply to attend. That money could cover books or reduce the hours spent in a part-time job."
+          },
+          {
+            "category": "conclusion",
+            "label_tr": "Sonuç",
+            "text": "Universities should therefore offer places to first-year students first, but leave the decision to them."
+          }
+        ]
       }
     ],
     "mistake": {

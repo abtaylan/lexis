@@ -222,6 +222,38 @@
             "note_tr": "Uzlaşı."
           }
         ]
+      },
+      {
+        "title_tr": "Tam uzunlukta model: İtirazı karşılayan paragraf",
+        "prompt_en": "Defend the view that students should receive written feedback before final grades.",
+        "comment_tr": "İtirazcı adlandırılmış ama gerçek bir kişiye söz atfedilmemiş; hak verilip yanıtlanıyor.",
+        "segments": [
+          {
+            "category": "opening",
+            "label_tr": "Görüş",
+            "text": "Students should receive written feedback on at least one draft before a final grade is given, because advice is most useful while the work can still be changed."
+          },
+          {
+            "category": "counter",
+            "label_tr": "Kuşkucu",
+            "text": "A busy lecturer with two hundred students might well reply that this proposal is unrealistic, since reading every draft would double the marking load."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Hak verme",
+            "text": "The concern is a serious one. Detailed comments take time, and feedback that is rushed in order to cover everyone may help no one."
+          },
+          {
+            "category": "recommend",
+            "label_tr": "Yanıt",
+            "text": "Yet feedback on a draft need not be detailed to be useful. A short checklist and two sentences on the main weakness would often be enough, and comments on the final version could then be reduced."
+          },
+          {
+            "category": "conclusion",
+            "label_tr": "Sonuç",
+            "text": "The objection therefore shows that draft feedback must be designed carefully, not that it should be abandoned."
+          }
+        ]
       }
     ],
     "mistake": {

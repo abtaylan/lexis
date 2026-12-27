@@ -216,6 +216,38 @@
             "note_tr": "İlke."
           }
         ]
+      },
+      {
+        "title_tr": "Tam uzunlukta model: Temkinli gözlem raporu",
+        "prompt_en": "Report a pattern you noticed in the library.",
+        "comment_tr": "Gözlem net; yorum temkinli; alternatif açıklama ve bir sonraki adım var.",
+        "segments": [
+          {
+            "category": "opening",
+            "label_tr": "Gözlem",
+            "text": "Over the past three weeks, I have noticed that the quiet floor of our library tends to fill earlier than the group study floor, especially in the mornings."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Olası açıklama",
+            "text": "One possible explanation is that students prefer silence when they are preparing for individual examinations, several of which fall in this period."
+          },
+          {
+            "category": "counter",
+            "label_tr": "Alternatif",
+            "text": "It is also possible, however, that the difference reflects the building rather than student preference, since the quiet floor appears to have more power sockets and better natural light."
+          },
+          {
+            "category": "recommend",
+            "label_tr": "Sonraki adım",
+            "text": "A simple count taken at the same hours outside the examination period might help to separate these two explanations."
+          },
+          {
+            "category": "conclusion",
+            "label_tr": "Sınır",
+            "text": "Until then, the pattern should be read as an impression from one building, not as evidence about how students in general like to study."
+          }
+        ]
       }
     ],
     "mistake": {
