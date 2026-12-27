@@ -2,7 +2,7 @@
   "track": "exam",
   "slug": "exam-why-it-matters",
   "title_tr": "Neden önemli?",
-  "summary_tr": "“Ne fark eder, kimi ilgilendirir” sorusunu cevapla.",
+  "summary_tr": "\"Ne fark eder, kimi ilgilendirir?\" sorusuna cevap vererek argümana ağırlık kazandırmak.",
   "level": "c1",
   "exam_relevance": [
     "ielts",
@@ -13,69 +13,434 @@
   "steps": {
     "rule": {
       "title_tr": "İki soru",
-      "body_md": "1. **Kimi ilgilendiriyor?** *This matters for parents, who…*\n2. **Ne değişir?** *If this is true, schools may need to…*\n\nGiriş ya da sonuçta tek cümle yeter; abartma."
+      "body_md": "Haklı olmak yetmez; okuyucu **neden umursaması gerektiğini** de bilmek ister.\n\n- **So what?** — Bu doğruysa ne olur?\n- **Who cares?** — Kimin hayatını etkiler?"
     },
+    "sections": [
+      {
+        "title_tr": "Kimi ilgilendirir?",
+        "body_md": "Grubu adlandır: *first-year students, parents of young children, small shop owners, night-shift workers*.\n\n*Everyone* demek **hiç kimseyi** göstermemektir.\n\nKalıplar:\n- *This matters to anyone who…*\n- *Those most affected are…*"
+      },
+      {
+        "title_tr": "Ne sonuç doğurur?",
+        "body_md": "- Kısa vade ↔ uzun vade\n- Kişi ↔ toplum\n- Para, zaman, sağlık, güven, fırsat\n\nKalıplar:\n- *If this is true, then…*\n- *The consequences go beyond…*\n- *What is at stake is…*"
+      },
+      {
+        "title_tr": "Yaygın inancı değiştirmek",
+        "body_md": "*So what?* cevabının güçlü biçimi:\n\n*We usually treat X as a minor matter. In fact, it affects Y.*\n\nOkuyucuya yeni bir bakış verir."
+      },
+      {
+        "title_tr": "Nereye yazılır?",
+        "body_md": "- **Girişte:** konuyu neden açtığını göster\n- **Gelişme paragrafının sonunda:** örneğin anlamını söyle\n- **Sonuçta:** en geniş etkiyi bir cümleyle ver"
+      },
+      {
+        "title_tr": "Zincir kurmak",
+        "body_md": "Bir sonraki sonuca **bir adım** ilerle: *late buses → students miss first lessons → they fall behind → some give up the course*.\n\nHer halka inandırıcı olmalı. Üç halkadan fazlası abartı olur."
+      },
+      {
+        "title_tr": "Abartıdan kaçınmak",
+        "body_md": "✗ *This will destroy society.*\n✓ *Over time, this may weaken trust between neighbours.*\n\n*may, can, is likely to* ile ölçülü ol."
+      },
+      {
+        "title_tr": "Kontrol sorusu",
+        "body_md": "Sonuç cümleni oku ve \"**Peki?**\" de. Cevabın yoksa: kim etkileniyor, ne kaybediyor ya da kazanıyor, onu ekle."
+      }
+    ],
+    "vocab": [
+      {
+        "term": "matter",
+        "meaning_tr": "önem taşımak",
+        "example": "This matters to parents."
+      },
+      {
+        "term": "at stake",
+        "meaning_tr": "söz konusu, risk altında",
+        "example": "Much is at stake."
+      },
+      {
+        "term": "consequence",
+        "meaning_tr": "sonuç",
+        "example": "The consequences are wider."
+      },
+      {
+        "term": "affect",
+        "meaning_tr": "etkilemek",
+        "example": "It affects night workers."
+      },
+      {
+        "term": "go beyond",
+        "meaning_tr": "-in ötesine geçmek",
+        "example": "The effects go beyond cost."
+      },
+      {
+        "term": "minor",
+        "meaning_tr": "önemsiz",
+        "example": "It seems a minor issue."
+      },
+      {
+        "term": "far-reaching",
+        "meaning_tr": "geniş etkili",
+        "example": "The change is far-reaching."
+      },
+      {
+        "term": "trust",
+        "meaning_tr": "güven",
+        "example": "Trust may weaken."
+      },
+      {
+        "term": "opportunity",
+        "meaning_tr": "fırsat",
+        "example": "They lose an opportunity."
+      },
+      {
+        "term": "long-term",
+        "meaning_tr": "uzun vadeli",
+        "example": "Think of long-term effects."
+      },
+      {
+        "term": "society",
+        "meaning_tr": "toplum",
+        "example": "Society also pays."
+      },
+      {
+        "term": "individual",
+        "meaning_tr": "birey",
+        "example": "Each individual gains."
+      },
+      {
+        "term": "give up",
+        "meaning_tr": "vazgeçmek",
+        "example": "Some give up the course."
+      },
+      {
+        "term": "fall behind",
+        "meaning_tr": "geride kalmak",
+        "example": "Absent students fall behind."
+      },
+      {
+        "term": "concern",
+        "meaning_tr": "ilgilendirmek; kaygı",
+        "example": "This concerns every tenant."
+      },
+      {
+        "term": "therefore",
+        "meaning_tr": "dolayısıyla",
+        "example": "It therefore deserves attention."
+      }
+    ],
     "example": {
-      "intro_tr": "Sonuca önem eklemek:",
+      "intro_tr": "Bir adım ileri:",
       "segments": [
         {
-          "category": "conclusion",
-          "label_tr": "Görüş",
-          "text": "In short, sleep deserves a place in the school timetable debate."
+          "category": "opening",
+          "label_tr": "İddia",
+          "text": "The last bus leaves our campus at eight."
         },
         {
           "category": "transition",
-          "label_tr": "Kimi",
-          "text": "This matters not only to teenagers but also to their teachers,"
+          "label_tr": "Kim?",
+          "text": "Students who work late in the laboratory must either leave early or pay for a taxi."
         },
         {
-          "category": "recommend",
-          "label_tr": "Ne değişir",
-          "text": "who could plan demanding lessons for later in the morning."
+          "category": "transition",
+          "label_tr": "Sonuç",
+          "text": "Those who cannot pay do less practical work."
+        },
+        {
+          "category": "conclusion",
+          "label_tr": "Neden önemli?",
+          "text": "A timetable for buses can therefore decide who is able to do research."
         }
       ]
     },
+    "models": [
+      {
+        "title_tr": "Model: Girişte önem",
+        "prompt_en": "Why should a city care about benches?",
+        "comment_tr": "Küçük görünen konunun büyük etkisi.",
+        "segments": [
+          {
+            "category": "opening",
+            "label_tr": "Küçümsenen konu",
+            "text": "Few subjects sound less important than public benches. They rarely appear in election speeches, and most of us notice them only when we want to tie a shoe.",
+            "note_tr": "Yaygın bakış."
+          },
+          {
+            "category": "counter",
+            "label_tr": "Dönüş",
+            "text": "For some people, however, a place to sit decides whether they leave the house at all.",
+            "note_tr": "So what."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Kim",
+            "text": "An old man with painful knees, a woman in the last months of pregnancy or a parent carrying a small child may be able to walk to the market only if they can rest on the way.",
+            "note_tr": "Adlandırılmış gruplar."
+          },
+          {
+            "category": "conclusion",
+            "label_tr": "Neden önemli",
+            "text": "Removing seats to keep streets tidy can therefore mean removing part of the public from those streets.",
+            "note_tr": "Geniş etki."
+          }
+        ]
+      },
+      {
+        "title_tr": "Model: Gelişme paragrafı sonu",
+        "prompt_en": "Argue that reading aloud to children matters.",
+        "comment_tr": "Zincir iki adım; ölçülü dil.",
+        "segments": [
+          {
+            "category": "opening",
+            "label_tr": "Topic",
+            "text": "Reading aloud to a small child builds far more than vocabulary.",
+            "note_tr": "İddia."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Destek",
+            "text": "During a story, the child asks why a character is sad and guesses what will happen next. An adult who pauses to answer is showing that questions are welcome.",
+            "note_tr": "Somut."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Zincir 1",
+            "text": "A child who is used to asking at home is likely to find it easier to ask in class.",
+            "note_tr": "likely."
+          },
+          {
+            "category": "conclusion",
+            "label_tr": "Neden önemli",
+            "text": "What looks like ten quiet minutes before bed may therefore shape how confidently a person learns for years.",
+            "note_tr": "may; uzun vade."
+          }
+        ]
+      }
+    ],
     "mistake": {
-      "wrong": "This topic is very important for everyone in the world.",
-      "correct": "This matters to commuters, who lose several hours a week in traffic.",
-      "note_tr": "“Herkes için önemli” bir şey söylemez."
+      "wrong": "This is important for everyone.",
+      "correct": "This matters most to people who work at night.",
+      "note_tr": "Grubu adlandır."
     },
+    "mistakes": [
+      {
+        "wrong": "This will destroy the world.",
+        "correct": "This may harm local wildlife.",
+        "note_tr": "Ölçü."
+      },
+      {
+        "wrong": "It effects students.",
+        "correct": "It affects students.",
+        "note_tr": "affect fiil."
+      },
+      {
+        "wrong": "The consequences goes beyond money.",
+        "correct": "The consequences go beyond money.",
+        "note_tr": "Çoğul özne."
+      },
+      {
+        "wrong": "It concerns about parents.",
+        "correct": "It concerns parents.",
+        "note_tr": "concern + nesne."
+      },
+      {
+        "wrong": "They fall behind of others.",
+        "correct": "They fall behind the others.",
+        "note_tr": "fall behind + isim."
+      },
+      {
+        "wrong": "Much is in stake.",
+        "correct": "Much is at stake.",
+        "note_tr": "at stake."
+      }
+    ],
     "exercises": [
       {
         "type": "choice",
-        "prompt_tr": "En iyi “neden önemli” cümlesi?",
+        "prompt_tr": "\"So what?\" neyi sorar?",
         "sentence": null,
         "options": [
-          "It is important.",
-          "If buses improve, elderly residents can stay independent.",
-          "Everyone knows it matters."
+          "Sonucun önemini",
+          "Yazım kuralını",
+          "Kelime sayısını"
+        ],
+        "answer": 0,
+        "explain_tr": "Ne fark eder."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "En iyi \"kim\" cevabı?",
+        "sentence": null,
+        "options": [
+          "everyone",
+          "commuters who start work before six",
+          "people"
         ],
         "answer": 1,
-        "explain_tr": "Kim ve ne değişir belli."
+        "explain_tr": "Belirli grup."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Doğru sözcük?",
+        "sentence": null,
+        "options": [
+          "Noise effects sleep.",
+          "Noise affects sleep.",
+          "Noise affect sleep."
+        ],
+        "answer": 1,
+        "explain_tr": "affect."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Ölçülü ifade?",
+        "sentence": null,
+        "options": [
+          "will certainly ruin",
+          "may weaken",
+          "destroys forever"
+        ],
+        "answer": 1,
+        "explain_tr": "may."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Zincirde kaç halkadan fazlası riskli?",
+        "sentence": null,
+        "options": [
+          "Üç",
+          "On",
+          "Sınır yok"
+        ],
+        "answer": 0,
+        "explain_tr": "Abartı."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Doğru kalıp?",
+        "sentence": null,
+        "options": [
+          "What is at stake is public health.",
+          "What is in stake is health.",
+          "What stakes is health."
+        ],
+        "answer": 0,
+        "explain_tr": "at stake."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Önem cümlesi nereye yazılabilir?",
+        "sentence": null,
+        "options": [
+          "Yalnız başlığa",
+          "Giriş, paragraf sonu ya da sonuç",
+          "Hiçbir yere"
+        ],
+        "answer": 1,
+        "explain_tr": "Üç yer."
+      },
+      {
+        "type": "order",
+        "prompt_tr": "Zinciri sırala.",
+        "items": [
+          "They arrive late to class.",
+          "The morning train is often delayed.",
+          "Some of them fail the course.",
+          "Over weeks, they fall behind."
+        ],
+        "answer": [
+          1,
+          0,
+          3,
+          2
+        ],
+        "explain_tr": "Neden-sonuç."
       },
       {
         "type": "fill",
         "prompt_tr": "Boşluğu doldur.",
-        "sentence": "This matters ___ anyone who rents a home.",
+        "sentence": "This ___ (önemli) to anyone who rents a flat.",
         "answers": [
-          "to",
-          "for"
+          "matters"
         ],
-        "explain_tr": "matter to / for."
+        "explain_tr": "matters"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "The effects go ___ money.",
+        "answers": [
+          "beyond"
+        ],
+        "explain_tr": "go beyond"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "Much is at ___.",
+        "answers": [
+          "stake"
+        ],
+        "explain_tr": "at stake"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "Pupils who miss lessons fall ___.",
+        "answers": [
+          "behind"
+        ],
+        "explain_tr": "fall behind"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "Think about the long-___ effects.",
+        "answers": [
+          "term"
+        ],
+        "explain_tr": "long-term"
       },
       {
         "type": "rewrite",
-        "prompt_tr": "Somutlaştır.",
-        "sentence": "Clean water is important.",
-        "sample_answer": "Clean water matters to families, whose children otherwise miss school through illness.",
-        "explain_tr": "Kim etkileniyor, ne oluyor."
+        "prompt_tr": "Grubu adlandır.",
+        "sentence": "Expensive dental care is bad for people.",
+        "sample_answer": "Expensive dental care is hardest on families with low incomes, who may delay treatment until it becomes painful.",
+        "explain_tr": "Kim + sonuç."
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Abartıyı yumuşat.",
+        "sentence": "Video games destroy every child.",
+        "sample_answer": "Long hours of gaming may reduce the sleep of some children.",
+        "explain_tr": "Ölçü."
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "So what ekle.",
+        "sentence": "Many shops close early in my town.",
+        "sample_answer": "Many shops close early in my town, so people who work late must buy their food from more expensive places.",
+        "explain_tr": "Sonuç."
       }
     ]
   },
   "writing_task": {
-    "prompt_en": "Add a why-it-matters sentence to an essay about recycling.",
-    "instructions_tr": "Kimi ilgilendirdiğini ve neyin değişeceğini söyle.",
-    "min_words": 30,
-    "template_slug": "ielts-problem-solution"
+    "prompt_en": "Write a paragraph (100–140 words) showing why a \"small\" problem in your daily life actually matters.",
+    "instructions_tr": "Kimi etkilediğini ve iki adımlık sonucu yaz.",
+    "min_words": 100,
+    "template_slug": "ielts-problem-solution",
+    "checklist_tr": [
+      "Grup adlandırıldı",
+      "Sonuç zinciri inandırıcı",
+      "Ölçülü dil",
+      "affect/effect doğru",
+      "Son cümle so what cevaplıyor",
+      "Yeni konu açılmadı"
+    ],
+    "extra_prompts_en": [
+      "Broken lifts",
+      "Litter near the campus",
+      "Slow internet in dormitories",
+      "Noisy neighbours"
+    ]
   }
 }

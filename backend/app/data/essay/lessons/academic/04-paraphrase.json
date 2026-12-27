@@ -2,78 +2,440 @@
   "track": "academic",
   "slug": "academic-paraphrase",
   "title_tr": "Paraphrase ve intihal",
-  "summary_tr": "Anla, kapat, kendi cümlenle yaz, atıf ver.",
+  "summary_tr": "Paraphrase ve intihal: anla, kapat, kendi cümlenle yaz, karşılaştır, atıf ver.",
   "level": "c1",
   "exam_relevance": [],
   "sort_order": 4,
   "steps": {
     "rule": {
-      "title_tr": "Güvenli paraphrase",
-      "body_md": "1. Metni oku ve **kapat**.\n2. Fikri kendi sözlerinle yaz.\n3. Yapıyı da değiştir; yalnız eş anlamlı koymak yetmez.\n4. **Yine atıf ver.**\n\nAynen alıyorsan tırnak + sayfa numarası."
+      "title_tr": "Paraphrase nedir?",
+      "body_md": "Bir fikri **anlamını koruyarak** kendi sözcük ve cümle yapınla yeniden söylemektir. Özetten farkı: kısaltmak şart değildir."
     },
+    "sections": [
+      {
+        "title_tr": "İntihal nedir?",
+        "body_md": "Başkasının sözünü ya da fikrini **kendininmiş gibi** sunmak:\n- kopyalayıp kaynak vermemek\n- birkaç sözcüğü değiştirip yapıyı aynen tutmak (patchwriting)\n- fikri alıp atıf vermemek\n\nÜniversitelerde ciddi yaptırımı vardır. **Kendi cümlenle yazsan da atıf gerekir.**"
+      },
+      {
+        "title_tr": "Güvenli paraphrase: beş adım",
+        "body_md": "1. Anlayana kadar oku.\n2. Metni **kapat**.\n3. Birine anlatır gibi yaz.\n4. Asılla karşılaştır.\n5. Kaynağı yaz."
+      },
+      {
+        "title_tr": "Teknik 1: Yapıyı değiştir",
+        "body_md": "- etken ↔ edilgen: *Researchers tested the tool* → *The tool was tested*\n- cümle birleştir ya da böl\n- neden–sonuç sırasını ters çevir: *Because A, B* → *B results from A*"
+      },
+      {
+        "title_tr": "Teknik 2: Sözcük türünü değiştir",
+        "body_md": "- *Prices rose sharply* → *There was a sharp rise in prices*\n- *They decided to…* → *Their decision was to…*\n\nYalnız eş anlamlı değiştirmek **yetmez**."
+      },
+      {
+        "title_tr": "Değiştirilmeyenler",
+        "body_md": "Terimler, özel adlar, sayılar ve birimler **aynen** kalır: *climate change, DNA, 2026, 40 per cent*.\n\nKesinlik derecesi de korunur: *may* → *will* yapma; *some* → *all* yapma."
+      },
+      {
+        "title_tr": "Alıntı ne zaman?",
+        "body_md": "- Sözün biçimi önemliyse\n- Bir tanımı aynen vermek gerekiyorsa\n\nKısa tut, tırnak içine al, sayfa/kaynak ver. Yazın alıntı yığınına dönmesin."
+      },
+      {
+        "title_tr": "Atıf biçimi",
+        "body_md": "Metin içi: *(Yazar, yıl)* — APA · *(Yazar sayfa)* — MLA.\n\nHocanın ya da bölümün istediği biçimi kullan ve tutarlı kal. Görmediğin kaynağı **asla** uydurma."
+      }
+    ],
+    "vocab": [
+      {
+        "term": "paraphrase",
+        "meaning_tr": "başka sözcüklerle anlatmak",
+        "example": "Paraphrase the sentence."
+      },
+      {
+        "term": "plagiarism",
+        "meaning_tr": "intihal",
+        "example": "Plagiarism has serious results."
+      },
+      {
+        "term": "source",
+        "meaning_tr": "kaynak",
+        "example": "Cite the source."
+      },
+      {
+        "term": "cite",
+        "meaning_tr": "atıf vermek",
+        "example": "You must cite the idea."
+      },
+      {
+        "term": "citation",
+        "meaning_tr": "atıf",
+        "example": "Add a citation."
+      },
+      {
+        "term": "quotation",
+        "meaning_tr": "alıntı",
+        "example": "Keep quotations short."
+      },
+      {
+        "term": "quotation marks",
+        "meaning_tr": "tırnak işareti",
+        "example": "Use quotation marks."
+      },
+      {
+        "term": "original",
+        "meaning_tr": "asıl, özgün",
+        "example": "Compare with the original."
+      },
+      {
+        "term": "meaning",
+        "meaning_tr": "anlam",
+        "example": "Keep the meaning."
+      },
+      {
+        "term": "structure",
+        "meaning_tr": "yapı",
+        "example": "Change the structure."
+      },
+      {
+        "term": "synonym",
+        "meaning_tr": "eş anlamlı",
+        "example": "A synonym is not enough."
+      },
+      {
+        "term": "rise",
+        "meaning_tr": "artış",
+        "example": "There was a rise in cost."
+      },
+      {
+        "term": "decline",
+        "meaning_tr": "düşüş",
+        "example": "Numbers show a decline."
+      },
+      {
+        "term": "result from",
+        "meaning_tr": "-den kaynaklanmak",
+        "example": "Delays result from poor planning."
+      },
+      {
+        "term": "lead to",
+        "meaning_tr": "-e yol açmak",
+        "example": "Poor planning leads to delays."
+      },
+      {
+        "term": "term",
+        "meaning_tr": "terim",
+        "example": "Do not change technical terms."
+      }
+    ],
     "example": {
-      "intro_tr": "Kaynak cümle ve paraphrase:",
+      "intro_tr": "Yama ile gerçek paraphrase:",
       "segments": [
         {
-          "category": "counter",
-          "label_tr": "Kaynak",
-          "text": "Regular exercise can reduce stress among students."
+          "category": "opening",
+          "label_tr": "Asıl",
+          "text": "Because many students sleep too little, they find it hard to concentrate in morning classes."
         },
         {
-          "category": "opening",
-          "label_tr": "Paraphrase",
-          "text": "Students who are physically active on a regular basis may feel less pressure"
+          "category": "counter",
+          "label_tr": "Yama (kabul edilmez)",
+          "text": "Because lots of pupils sleep too little, they find it difficult to focus in morning lessons."
         },
         {
           "category": "transition",
+          "label_tr": "Yapı değişti",
+          "text": "Poor concentration early in the day often results from a lack of sleep among students."
+        },
+        {
+          "category": "conclusion",
           "label_tr": "Atıf",
-          "text": "(Arslan, 2023)."
+          "text": "Poor morning concentration among students is often linked to short sleep (author, year)."
         }
       ]
     },
+    "models": [
+      {
+        "title_tr": "Model: Üç paraphrase denemesi",
+        "prompt_en": "Paraphrase: \"Public parks give city residents a free place to exercise and meet others.\"",
+        "comment_tr": "İlki yama, ikincisi ve üçüncüsü yapıyı değiştiriyor.",
+        "segments": [
+          {
+            "category": "opening",
+            "label_tr": "Asıl",
+            "text": "Public parks give city residents a free place to exercise and meet others."
+          },
+          {
+            "category": "counter",
+            "label_tr": "Zayıf",
+            "text": "Public gardens offer city people a free area to train and meet others. This version only swaps words and keeps every part of the sentence in the same order, so it is still too close to the original.",
+            "note_tr": "Yama."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Daha iyi",
+            "text": "For people who live in cities, parks are somewhere to keep fit and to make social contact without paying.",
+            "note_tr": "Yapı ve sıra değişti."
+          },
+          {
+            "category": "conclusion",
+            "label_tr": "Akademik",
+            "text": "Access to parks allows urban residents to combine physical activity with social life at no cost (author, year).",
+            "note_tr": "İsimleştirme + atıf."
+          }
+        ]
+      },
+      {
+        "title_tr": "Model: Paragraf içinde kullanım",
+        "prompt_en": "Use a paraphrased idea inside your own argument.",
+        "comment_tr": "Kaynağın fikri, yazarın yorumu ve ayrım açık.",
+        "segments": [
+          {
+            "category": "opening",
+            "label_tr": "Topic",
+            "text": "Universities should treat student sleep as an academic matter rather than a private one.",
+            "note_tr": "Kendi iddiam."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Paraphrase",
+            "text": "It is widely reported in research on learning that the memory of new material is strengthened during sleep, which suggests that a late night may undo part of an afternoon's study (author, year).",
+            "note_tr": "Temkin korunmuş; atıf."
+          },
+          {
+            "category": "counter",
+            "label_tr": "Yorum",
+            "text": "If this is so, a deadline set at midnight does more than inconvenience students: it encourages the very habit that makes learning less effective.",
+            "note_tr": "Benim sesim."
+          },
+          {
+            "category": "conclusion",
+            "label_tr": "Sonuç",
+            "text": "Moving such deadlines to the early evening would be a simple and inexpensive step.",
+            "note_tr": "Öneri."
+          }
+        ]
+      }
+    ],
     "mistake": {
-      "wrong": "Regular workout can decrease stress among pupils.",
-      "correct": "Arslan (2023) suggests that staying active may help students manage pressure.",
-      "note_tr": "Yalnız sözcük değiştirmek intihal sayılabilir."
+      "wrong": "(Eş anlamlı değiştirip kaynak vermemek)",
+      "correct": "(Yapıyı değiştirip kaynak vermek)",
+      "note_tr": "Yama intihaldir."
     },
+    "mistakes": [
+      {
+        "wrong": "The study says phones may harm → Phones harm.",
+        "correct": "Phones may be harmful.",
+        "note_tr": "Kesinliği koru."
+      },
+      {
+        "wrong": "There was a sharp rise of prices.",
+        "correct": "There was a sharp rise in prices.",
+        "note_tr": "rise in."
+      },
+      {
+        "wrong": "It results of poor planning.",
+        "correct": "It results from poor planning.",
+        "note_tr": "result from."
+      },
+      {
+        "wrong": "It leads poor marks.",
+        "correct": "It leads to poor marks.",
+        "note_tr": "lead to."
+      },
+      {
+        "wrong": "\"Parks are useful\" he said, without source.",
+        "correct": "Cite the author and year.",
+        "note_tr": "Alıntıya kaynak."
+      },
+      {
+        "wrong": "Some people agree → Everyone agrees.",
+        "correct": "Some people agree.",
+        "note_tr": "Kapsamı büyütme."
+      }
+    ],
     "exercises": [
       {
         "type": "choice",
-        "prompt_tr": "Paraphrase'da atıf gerekir mi?",
+        "prompt_tr": "Kendi sözcüklerinle yazınca atıf gerekir mi?",
         "sentence": null,
         "options": [
           "Hayır",
           "Evet",
-          "Yalnız uzun metinde"
+          "Yalnız sayı varsa"
         ],
         "answer": 1,
-        "explain_tr": "Fikir hâlâ başkasının."
+        "explain_tr": "Fikir kaynağın."
       },
       {
         "type": "choice",
-        "prompt_tr": "Hangisi daha iyi paraphrase? Kaynak: Cities are growing rapidly.",
+        "prompt_tr": "Patchwriting nedir?",
         "sentence": null,
         "options": [
-          "Cities are expanding quickly.",
-          "Urban areas have been gaining residents at a fast pace.",
-          "Cities are growing fast."
+          "Birkaç sözcük değiştirip yapıyı tutmak",
+          "Alıntıyı tırnağa almak",
+          "Özet yazmak"
+        ],
+        "answer": 0,
+        "explain_tr": "Yama."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Doğru yapı?",
+        "sentence": null,
+        "options": [
+          "result from",
+          "result of from",
+          "result by"
+        ],
+        "answer": 0,
+        "explain_tr": "result from."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "\"Prices fell\" için doğru isimleştirme?",
+        "sentence": null,
+        "options": [
+          "There was a fall in prices.",
+          "There was fall of price.",
+          "A fall was prices."
+        ],
+        "answer": 0,
+        "explain_tr": "fall in."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Hangisi değiştirilmez?",
+        "sentence": null,
+        "options": [
+          "Teknik terim",
+          "Cümle sırası",
+          "Fiil"
+        ],
+        "answer": 0,
+        "explain_tr": "Terimler kalır."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "\"may cause\" nasıl aktarılır?",
+        "sentence": null,
+        "options": [
+          "causes",
+          "might lead to",
+          "always causes"
         ],
         "answer": 1,
-        "explain_tr": "Sözcük ve yapı birlikte değişmiş."
+        "explain_tr": "Temkin."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "İlk adımlardan sonra metin?",
+        "sentence": null,
+        "options": [
+          "Açık tutulup kopyalanır",
+          "Kapatılıp yazılır",
+          "Silinir"
+        ],
+        "answer": 1,
+        "explain_tr": "Kapat ve yaz."
+      },
+      {
+        "type": "order",
+        "prompt_tr": "Adımları sırala.",
+        "items": [
+          "Asılla karşılaştır.",
+          "Anlayana kadar oku.",
+          "Kaynağı ekle.",
+          "Metni kapatıp yaz."
+        ],
+        "answer": [
+          1,
+          3,
+          0,
+          2
+        ],
+        "explain_tr": "Oku, yaz, karşılaştır, atıf."
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "Stress can lead ___ poor sleep.",
+        "answers": [
+          "to"
+        ],
+        "explain_tr": "lead to"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "There has been a rise ___ the number of users.",
+        "answers": [
+          "in"
+        ],
+        "explain_tr": "rise in"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "The delay resulted ___ a technical fault.",
+        "answers": [
+          "from"
+        ],
+        "explain_tr": "result from"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "Put the exact words in quotation ___.",
+        "answers": [
+          "marks"
+        ],
+        "explain_tr": "quotation marks"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "You must ___ (atıf vermek) your source.",
+        "answers": [
+          "cite"
+        ],
+        "explain_tr": "cite"
       },
       {
         "type": "rewrite",
-        "prompt_tr": "Kendi yapınla yaz.",
-        "sentence": "Technology has changed the way people learn.",
-        "sample_answer": "The ways in which people learn have been transformed by technology.",
-        "explain_tr": "Cümle yapısını değiştir."
+        "prompt_tr": "Yapıyı değiştir.",
+        "sentence": "Scientists have studied the lake for years.",
+        "sample_answer": "The lake has been the subject of scientific study for years.",
+        "explain_tr": "edilgen/isim."
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Neden-sonuç sırasını çevir.",
+        "sentence": "Heavy traffic causes dirty air.",
+        "sample_answer": "Much of the dirty air results from heavy traffic.",
+        "explain_tr": "result from."
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Temkini koru.",
+        "sentence": "Exercise may improve mood in some people.",
+        "sample_answer": "For certain individuals, physical activity might lift their spirits.",
+        "explain_tr": "may → might, some → certain."
       }
     ]
   },
   "writing_task": {
-    "prompt_en": "Paraphrase a sentence from an article and cite it.",
-    "instructions_tr": "Yapıyı değiştir, atıfı unutma.",
-    "min_words": 25,
-    "template_slug": "academic-argument"
+    "prompt_en": "Choose three sentences from a textbook. Paraphrase each with a different technique and add an in-text citation.",
+    "instructions_tr": "Her birinde hangi tekniği kullandığını not et.",
+    "min_words": 60,
+    "template_slug": "academic-argument",
+    "checklist_tr": [
+      "Anlam korundu",
+      "Yapı değişti",
+      "Terim ve sayılar aynı",
+      "Kesinlik derecesi aynı",
+      "Atıf eklendi",
+      "Uydurma kaynak yok"
+    ],
+    "extra_prompts_en": [
+      "Paraphrase a definition from your field.",
+      "Paraphrase a warning notice.",
+      "Paraphrase a rule of your dormitory.",
+      "Paraphrase a sentence with a number."
+    ]
   }
 }

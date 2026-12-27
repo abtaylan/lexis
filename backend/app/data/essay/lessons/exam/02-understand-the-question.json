@@ -1,82 +1,443 @@
 {
- "track": "exam",
- "slug": "understand-the-question",
- "title_tr": "Soruyu oku, tipini bul",
- "summary_tr": "IELTS Task 2 soru tipleri ve her birinin istediği yapı.",
- "level": "b1",
- "exam_relevance": [
-  "ielts",
-  "cambridge"
- ],
- "sort_order": 2,
- "steps": {
-  "rule": {
-   "title_tr": "Beş temel soru tipi",
-   "body_md": "1. **Opinion** (*To what extent do you agree?*): görüşünü söyle ve savun.\n2. **Discussion** (*Discuss both views*): iki görüş + senin görüşün.\n3. **Advantages / Disadvantages:** artı ve eksi; *outweigh* diyorsa hangisi ağır basıyor?\n4. **Problem / Solution:** sorunlar ya da nedenler + çözümler.\n5. **Two-part:** iki ayrı soru; ikisine de cevap ver.\n\nYazmadan önce sorudaki **konu**, **sınırlayan kelimeler** (*young children, in cities*) ve **talimatı** işaretle."
-  },
-  "example": {
-   "intro_tr": "Soruyu üç parçaya ayır:",
-   "segments": [
-    {
-     "category": "opening",
-     "label_tr": "Konu",
-     "text": "Many people now shop online."
+  "track": "exam",
+  "slug": "understand-the-question",
+  "title_tr": "Soruyu oku, tipini bul",
+  "summary_tr": "Soru tipini tanımak: anahtar sözcükler, sınırlayıcılar, talimat fiilleri ve konu dışına çıkmamak.",
+  "level": "b1",
+  "exam_relevance": [
+    "ielts",
+    "cambridge"
+  ],
+  "sort_order": 2,
+  "steps": {
+    "rule": {
+      "title_tr": "Beş temel soru tipi",
+      "body_md": "1. **Opinion:** *To what extent do you agree?*\n2. **Discussion:** *Discuss both views and give your opinion*\n3. **Advantages/Disadvantages:** *outweigh* diyorsa karar ver\n4. **Problem/Solution** ya da **Cause/Solution**\n5. **Two-part:** iki ayrı soru"
     },
-    {
-     "category": "counter",
-     "label_tr": "Sınır",
-     "text": "especially young adults in large cities"
+    "sections": [
+      {
+        "title_tr": "Soruyu üçe ayır",
+        "body_md": "*Should **young children** use **tablets** **at school**? To what extent do you agree?*\n\n- **Konu:** tablet kullanımı\n- **Sınır:** küçük çocuklar, okulda\n- **Talimat:** ne ölçüde katılıyorsun"
+      },
+      {
+        "title_tr": "Sınırlayıcı sözcükler",
+        "body_md": "*children, only, all, in cities, nowadays, the best way, the main cause*\n\n*the best way* diyorsa başka yollarla **karşılaştırman** gerekir."
+      },
+      {
+        "title_tr": "Tipe göre yapı",
+        "body_md": "- Opinion: giriş + 2 neden + sonuç\n- Discussion: giriş + görüş A + görüş B + sonuç\n- Adv/Dis: giriş + artı + eksi + sonuç\n- Problem/Solution: giriş + sorunlar + çözümler + sonuç\n- Two-part: giriş + soru 1 + soru 2 + sonuç"
+      },
+      {
+        "title_tr": "Gizli ikinci soru",
+        "body_md": "*Why is this happening? Is it a positive development?* → **iki** cevap.\n\n*What are the causes and what can be done?* → neden **ve** çözüm."
+      },
+      {
+        "title_tr": "Benzer görünen tipler",
+        "body_md": "- *Do you agree?* → konum\n- *Discuss both views* → iki taraf zorunlu\n- *Positive or negative development?* → değerlendirme\n- *Do advantages outweigh?* → tartım ve karar"
+      },
+      {
+        "title_tr": "Konu dışına çıkmanın yolları",
+        "body_md": "- Genel konuyu yazmak\n- Ezber paragraf kullanmak\n- Sorunun bir parçasını unutmak\n- Sınırlayıcıyı görmezden gelmek"
+      },
+      {
+        "title_tr": "İki dakikalık okuma",
+        "body_md": "1. Soruyu iki kez oku.\n2. Konuyu daire içine al.\n3. Sınırlayıcıların altını çiz.\n4. Talimatı kutuya al.\n5. Soruyu kendi sözcüklerinle söyle."
+      }
+    ],
+    "vocab": [
+      {
+        "term": "to what extent",
+        "meaning_tr": "ne ölçüde",
+        "example": "To what extent do you agree?"
+      },
+      {
+        "term": "discuss",
+        "meaning_tr": "tartışmak",
+        "example": "Discuss both views."
+      },
+      {
+        "term": "outweigh",
+        "meaning_tr": "ağır basmak",
+        "example": "Do benefits outweigh costs?"
+      },
+      {
+        "term": "cause",
+        "meaning_tr": "neden",
+        "example": "What causes this?"
+      },
+      {
+        "term": "solution",
+        "meaning_tr": "çözüm",
+        "example": "Suggest a solution."
+      },
+      {
+        "term": "measure",
+        "meaning_tr": "önlem",
+        "example": "What measures can be taken?"
+      },
+      {
+        "term": "development",
+        "meaning_tr": "gelişme",
+        "example": "Is it a positive development?"
+      },
+      {
+        "term": "instead of",
+        "meaning_tr": "yerine",
+        "example": "Use trains instead of cars."
+      },
+      {
+        "term": "nowadays",
+        "meaning_tr": "günümüzde",
+        "example": "Nowadays, many work at home."
+      },
+      {
+        "term": "main",
+        "meaning_tr": "başlıca",
+        "example": "What is the main reason?"
+      },
+      {
+        "term": "both",
+        "meaning_tr": "her ikisi",
+        "example": "Answer both questions."
+      },
+      {
+        "term": "view",
+        "meaning_tr": "görüş",
+        "example": "Give your own view."
+      },
+      {
+        "term": "address",
+        "meaning_tr": "ele almak",
+        "example": "Address every part."
+      },
+      {
+        "term": "relevant",
+        "meaning_tr": "ilgili",
+        "example": "Keep ideas relevant."
+      },
+      {
+        "term": "limit",
+        "meaning_tr": "sınır",
+        "example": "Notice the limits."
+      },
+      {
+        "term": "instruction",
+        "meaning_tr": "talimat",
+        "example": "Follow the instruction."
+      }
+    ],
+    "example": {
+      "intro_tr": "Çözümleme:",
+      "segments": [
+        {
+          "category": "opening",
+          "label_tr": "Soru",
+          "text": "In many cities, young adults cannot afford homes. Why is this, and what can governments do?"
+        },
+        {
+          "category": "transition",
+          "label_tr": "Konu",
+          "text": "Housing costs"
+        },
+        {
+          "category": "transition",
+          "label_tr": "Sınır",
+          "text": "Cities, young adults"
+        },
+        {
+          "category": "conclusion",
+          "label_tr": "Talimat",
+          "text": "Causes and government measures: two answers"
+        }
+      ]
     },
-    {
-     "category": "recommend",
-     "label_tr": "Talimat",
-     "text": "Do the advantages outweigh the disadvantages?"
-    }
-   ]
+    "models": [
+      {
+        "title_tr": "Model giriş: Discussion",
+        "prompt_en": "Should children start school at four or at seven? Discuss both views and give your opinion.",
+        "comment_tr": "İki görüş ve konum.",
+        "segments": [
+          {
+            "category": "opening",
+            "label_tr": "Konu",
+            "text": "Parents and teachers often disagree about the age at which formal schooling ought to begin.",
+            "note_tr": "Paraphrase."
+          },
+          {
+            "category": "transition",
+            "label_tr": "İki görüş",
+            "text": "While an early start is said to give children useful habits and prepare them for reading, a later one is thought to protect the time for free play that young minds need.",
+            "note_tr": "Dengeli."
+          },
+          {
+            "category": "counter",
+            "label_tr": "Konum",
+            "text": "Both positions deserve attention, but I am inclined to favour a later start, provided that good play-based centres are available before it.",
+            "note_tr": "Koşullu görüş."
+          },
+          {
+            "category": "conclusion",
+            "label_tr": "Yol haritası",
+            "text": "This essay will examine each argument before explaining that condition.",
+            "note_tr": "Plan."
+          }
+        ]
+      },
+      {
+        "title_tr": "Model giriş: Two-part",
+        "prompt_en": "Many people change careers several times. Why is this? Is it a positive development?",
+        "comment_tr": "İki sorunun ikisine de cevap sözü.",
+        "segments": [
+          {
+            "category": "opening",
+            "label_tr": "Konu",
+            "text": "It is no longer unusual for a person to move between quite different kinds of work during one lifetime.",
+            "note_tr": "Paraphrase."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Soru 1",
+            "text": "This seems to be happening largely because technology removes some jobs while creating others, and because people expect more from work than a salary.",
+            "note_tr": "Nedenler."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Soru 2",
+            "text": "On balance, I regard the change as positive, although it places a real burden on those who cannot afford to retrain.",
+            "note_tr": "Değerlendirme."
+          },
+          {
+            "category": "conclusion",
+            "label_tr": "Bağlantı",
+            "text": "Support for adult learning therefore matters more than ever.",
+            "note_tr": "Sonuç sözü."
+          }
+        ]
+      }
+    ],
+    "mistake": {
+      "wrong": "(İki sorudan biri cevaplanmış)",
+      "correct": "(Her iki soru cevaplanmış)",
+      "note_tr": "Task response."
+    },
+    "mistakes": [
+      {
+        "wrong": "(Soru çocuklar, yazı herkes hakkında)",
+        "correct": "(Yazı çocuklara odaklı)",
+        "note_tr": "Sınırlayıcı."
+      },
+      {
+        "wrong": "(Discuss both views: tek görüş)",
+        "correct": "(İki görüş + kendi görüşün)",
+        "note_tr": "Talimat."
+      },
+      {
+        "wrong": "(outweigh: yalnız liste)",
+        "correct": "(Hangisinin ağır bastığı)",
+        "note_tr": "Karar iste."
+      },
+      {
+        "wrong": "(What measures: nedenler)",
+        "correct": "(Önlemler)",
+        "note_tr": "Talimat fiili."
+      },
+      {
+        "wrong": "(Soru aynen kopyalanmış)",
+        "correct": "(Kendi sözcüklerinle)",
+        "note_tr": "Kopya."
+      },
+      {
+        "wrong": "In nowadays …",
+        "correct": "Nowadays, …",
+        "note_tr": "nowadays tek başına."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "choice",
+        "prompt_tr": "\"To what extent do you agree?\" tipi?",
+        "sentence": null,
+        "options": [
+          "Opinion",
+          "Problem/solution",
+          "Two-part"
+        ],
+        "answer": 0,
+        "explain_tr": "Görüş."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "\"Discuss both views\" ne ister?",
+        "sentence": null,
+        "options": [
+          "Yalnız kendi görüşün",
+          "İki görüş ve senin görüşün",
+          "Grafik"
+        ],
+        "answer": 1,
+        "explain_tr": "İkisi + sen."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "\"Why… and what can be done?\" tipi?",
+        "sentence": null,
+        "options": [
+          "Cause/solution",
+          "Advantages",
+          "Opinion"
+        ],
+        "answer": 0,
+        "explain_tr": "Neden + çözüm."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "\"outweigh\" görürsen?",
+        "sentence": null,
+        "options": [
+          "Karar verirsin",
+          "Yalnız listelersin",
+          "Konu değiştirirsin"
+        ],
+        "answer": 0,
+        "explain_tr": "Tartım."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "\"Should elderly people in rural areas get free transport?\" sınırlayıcı?",
+        "sentence": null,
+        "options": [
+          "free",
+          "elderly, rural areas",
+          "get"
+        ],
+        "answer": 1,
+        "explain_tr": "Kime, nerede."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "\"the best way\" diyorsa?",
+        "sentence": null,
+        "options": [
+          "Başka yollarla karşılaştır",
+          "Tek yolu öv",
+          "Tanım yaz"
+        ],
+        "answer": 0,
+        "explain_tr": "Karşılaştırma."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Konu dışı yazmanın sebebi?",
+        "sentence": null,
+        "options": [
+          "Talimatı okumamak",
+          "Plan yapmak",
+          "Kontrol etmek"
+        ],
+        "answer": 0,
+        "explain_tr": "Talimat."
+      },
+      {
+        "type": "order",
+        "prompt_tr": "Okuma adımları.",
+        "items": [
+          "Talimatı işaretle.",
+          "Soruyu iki kez oku.",
+          "Sınırlayıcıları çiz.",
+          "Konuyu belirle."
+        ],
+        "answer": [
+          1,
+          3,
+          2,
+          0
+        ],
+        "explain_tr": "Oku, konu, sınır, talimat."
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "To what ___ do you agree?",
+        "answers": [
+          "extent"
+        ],
+        "explain_tr": "to what extent"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "Do the benefits ___ the drawbacks?",
+        "answers": [
+          "outweigh"
+        ],
+        "explain_tr": "outweigh"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "What ___ (önlemler) can be taken?",
+        "answers": [
+          "measures"
+        ],
+        "explain_tr": "measures"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "___ both views and give your opinion.",
+        "answers": [
+          "discuss"
+        ],
+        "explain_tr": "Discuss"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "Is this a positive or negative ___?",
+        "answers": [
+          "development"
+        ],
+        "explain_tr": "development"
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Soruyu paraphrase et.",
+        "sentence": "Many people think cars should be banned from city centres.",
+        "sample_answer": "It is often suggested that private vehicles ought to be kept out of the middle of cities.",
+        "explain_tr": "Kendi sözcüklerin."
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "İki parçayı ayır.",
+        "sentence": "Why do people move to cities and is this good?",
+        "sample_answer": "First: the reasons for moving. Second: whether this trend is beneficial.",
+        "explain_tr": "İki görev."
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Sınıra dön.",
+        "sentence": "(Soru: tablets for young children) Technology is changing the world.",
+        "sample_answer": "Tablets can make it harder for young children to practise writing by hand.",
+        "explain_tr": "Sınır."
+      }
+    ]
   },
-  "mistake": {
-   "wrong": "Online shopping is very popular. There are many websites.",
-   "correct": "Although online shopping saves time, I believe its drawbacks for local businesses are more serious.",
-   "note_tr": "Konu hakkında genel şeyler yazmak soruya cevap vermek değildir. Talimat hangi tarafın ağır bastığını soruyor."
-  },
-  "exercises": [
-   {
-    "type": "choice",
-    "prompt_tr": "\"Discuss both views and give your own opinion\" hangi tip?",
-    "sentence": null,
-    "options": [
-     "Opinion",
-     "Discussion",
-     "Two-part"
+  "writing_task": {
+    "prompt_en": "Soruyu çözümle ve yalnız girişini yaz (50–70 kelime): \"In many countries people eat more fast food. What problems does this cause and how can they be solved?\"",
+    "instructions_tr": "Önce konu, sınır ve talimatı ayrı ayrı yaz.",
+    "min_words": 50,
+    "checklist_tr": [
+      "Konu doğru",
+      "Sınırlar korunmuş",
+      "İki görev de var",
+      "Soru kopyalanmadı",
+      "Plan açık"
     ],
-    "answer": 1,
-    "explain_tr": "İki görüşü tartışman ve kendi görüşünü vermen isteniyor."
-   },
-   {
-    "type": "choice",
-    "prompt_tr": "\"Why is this? What can be done?\" hangi yapıyı ister?",
-    "sentence": null,
-    "options": [
-     "Neden + çözüm",
-     "İki görüş",
-     "Sadece görüş"
-    ],
-    "answer": 0,
-    "explain_tr": "İlk soru nedeni, ikincisi çözümü soruyor."
-   },
-   {
-    "type": "choice",
-    "prompt_tr": "\"Outweigh\" geçen bir soruda ne yapmalısın?",
-    "sentence": null,
-    "options": [
-     "Yalnız avantajları yazmak",
-     "Hangi tarafın ağır bastığını söylemek",
-     "İki tarafı eşit bırakmak"
-    ],
-    "answer": 1,
-    "explain_tr": "Karar vermeden soru cevaplanmış sayılmaz."
-   }
-  ]
- },
- "writing_task": null
+    "extra_prompts_en": [
+      "Some think art is less important than science. Discuss both views.",
+      "Do the advantages of tourism outweigh the disadvantages?",
+      "Why are fewer people reading books, and is this a problem?",
+      "To what extent should parents control screen time?"
+    ]
+  }
 }

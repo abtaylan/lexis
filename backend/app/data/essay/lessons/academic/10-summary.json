@@ -2,71 +2,448 @@
   "track": "academic",
   "slug": "academic-summary",
   "title_tr": "Adil özet yazma",
-  "summary_tr": "Önce hakkını ver, sonra cevap ver.",
+  "summary_tr": "Adil özet: ana iddiayı kendi sözcüklerinle, yorum katmadan ve kaynağını belirterek aktarmak.",
   "level": "c1",
   "exam_relevance": [],
   "sort_order": 10,
   "steps": {
     "rule": {
-      "title_tr": "İyi özetin ölçüsü",
-      "body_md": "- Yazar özeti okusa **“evet, bunu dedim”** diyebilmeli.\n- Her şeyi değil, **cevap vereceğin noktayı** öne çıkar.\n- Liste yapma (*then he says, then he says*).\n- Doğru fiil seç: **argues, warns, questions, recommends**.\n\nÖrnekteki yazar kurgusaldır."
+      "title_tr": "Özet nedir?",
+      "body_md": "Uzun bir metnin **ana iddiasını ve temel gerekçelerini** kısaca, **kendi sözcüklerinle** aktarmaktır.\n\nÖzet yorum değildir: önce yazarın hakkını verirsin, sonra ayrı bir cümlede cevap verirsin."
     },
+    "sections": [
+      {
+        "title_tr": "İyi özetin ölçüsü",
+        "body_md": "- **Doğru:** yazar bunu gerçekten söylüyor\n- **Adil:** yazar okusa kabul eder\n- **Kısa:** genellikle aslın dörtte biri ya da daha az\n- **Bağımsız:** metni okumayan da anlar"
+      },
+      {
+        "title_tr": "Okuma adımları",
+        "body_md": "1. Başlık ve son paragrafa bak.\n2. Her paragrafın ana cümlesini işaretle.\n3. **Ana iddiayı** tek cümleyle yaz.\n4. İki-üç temel gerekçeyi not et.\n5. Metni kapat ve notlarından yaz."
+      },
+      {
+        "title_tr": "Ne atılır?",
+        "body_md": "- Örnekler ve anekdotlar\n- Ayrıntılı sayılar\n- Tekrarlar\n- Süslü açıklamalar\n\n**Kalır:** iddia, gerekçe, önemli koşul ya da sınır (*only for adults*, *in small classes*). Koşulu atmak anlamı değiştirir."
+      },
+      {
+        "title_tr": "Açılış cümlesi",
+        "body_md": "Kaynak + yazar + fiil + ana iddia:\n\n*In \"…\", X argues that…*\n*The article examines… and concludes that…*\n\nSonra: *The writer supports this by…*, *She also notes that…*, *Finally, …*"
+      },
+      {
+        "title_tr": "Fiil seçimi",
+        "body_md": "*describe, explain, argue, compare, question, warn, recommend, conclude*\n\n\"*talks about*\" konuyu söyler, iddiayı söylemez: ✗ *The article talks about sleep.* ✓ *The article argues that teenagers need later school hours.*"
+      },
+      {
+        "title_tr": "Özet + cevap",
+        "body_md": "*X argues that… While I agree that…, the article does not consider…*\n\nÖzet ile cevap arasına **açık sınır** koy. Özetin içine *unfortunately, wrongly* gibi yargı sözcükleri sokma."
+      },
+      {
+        "title_tr": "Kontrol listesi",
+        "body_md": "- Ana iddia ilk cümlede mi?\n- Kendi görüşüm karışmış mı?\n- Aslından ardışık sözcük kopyaladım mı?\n- Koşullar korunmuş mu?\n- Kaynak belli mi?"
+      }
+    ],
+    "vocab": [
+      {
+        "term": "summary",
+        "meaning_tr": "özet",
+        "example": "Write a short summary."
+      },
+      {
+        "term": "summarise",
+        "meaning_tr": "özetlemek",
+        "example": "Summarise the main claim."
+      },
+      {
+        "term": "main claim",
+        "meaning_tr": "ana iddia",
+        "example": "Find the main claim."
+      },
+      {
+        "term": "conclude",
+        "meaning_tr": "sonuca varmak",
+        "example": "The author concludes that habits matter."
+      },
+      {
+        "term": "examine",
+        "meaning_tr": "incelemek",
+        "example": "The article examines city noise."
+      },
+      {
+        "term": "note",
+        "meaning_tr": "belirtmek",
+        "example": "She notes an exception."
+      },
+      {
+        "term": "condition",
+        "meaning_tr": "koşul",
+        "example": "Keep the condition."
+      },
+      {
+        "term": "omit",
+        "meaning_tr": "çıkarmak",
+        "example": "Omit minor examples."
+      },
+      {
+        "term": "accurate",
+        "meaning_tr": "doğru",
+        "example": "An accurate summary is essential."
+      },
+      {
+        "term": "fair",
+        "meaning_tr": "adil",
+        "example": "Be fair to the writer."
+      },
+      {
+        "term": "neutral",
+        "meaning_tr": "tarafsız",
+        "example": "Use neutral language."
+      },
+      {
+        "term": "recommend",
+        "meaning_tr": "önermek",
+        "example": "The report recommends training."
+      },
+      {
+        "term": "warn",
+        "meaning_tr": "uyarmak",
+        "example": "He warns against haste."
+      },
+      {
+        "term": "compare",
+        "meaning_tr": "karşılaştırmak",
+        "example": "The study compares two methods."
+      },
+      {
+        "term": "according to",
+        "meaning_tr": "-e göre",
+        "example": "According to the author, …"
+      },
+      {
+        "term": "overall",
+        "meaning_tr": "genel olarak",
+        "example": "Overall, the text is cautious."
+      }
+    ],
     "example": {
-      "intro_tr": "Odaklı özet:",
+      "intro_tr": "Kısa bir metinden özet:",
       "segments": [
         {
-          "category": "transition",
-          "label_tr": "Özet",
-          "text": "In her article, Demir (2024) warns that free apps collect more data than users realise."
+          "category": "opening",
+          "label_tr": "Asıl",
+          "text": "Our town library now lends tools as well as books. Drills and ladders are the most popular. Staff say most people need them once a year, so buying them makes little sense. The scheme works only because volunteers repair broken items."
         },
         {
-          "category": "counter",
-          "label_tr": "Cevap",
-          "text": "While this warning is timely, it says little about what schools can do."
+          "category": "transition",
+          "label_tr": "Ana iddia",
+          "text": "The writer presents tool lending as a sensible use of the town library."
+        },
+        {
+          "category": "transition",
+          "label_tr": "Gerekçe",
+          "text": "Most equipment is needed too rarely to be worth buying."
+        },
+        {
+          "category": "conclusion",
+          "label_tr": "Koşul korunur",
+          "text": "However, the scheme depends on volunteers who carry out repairs."
         }
       ]
     },
+    "models": [
+      {
+        "title_tr": "Model özet",
+        "prompt_en": "Summarise: an article arguing that schools should teach basic cooking.",
+        "comment_tr": "Kaynak, iddia, iki gerekçe, koşul; yorum yok.",
+        "segments": [
+          {
+            "category": "opening",
+            "label_tr": "Açılış",
+            "text": "In an article on school timetables, the author argues that every pupil should learn to prepare simple meals before leaving school.",
+            "note_tr": "Kaynak + iddia."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Gerekçe 1",
+            "text": "The first reason offered is health: young people who cannot cook tend to rely on ready-made food, which they have little power to control.",
+            "note_tr": "Kendi sözcüklerimle."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Gerekçe 2",
+            "text": "The writer also presents cooking as a practical form of mathematics and science, since pupils have to measure, time and observe what happens to ingredients.",
+            "note_tr": "also presents."
+          },
+          {
+            "category": "counter",
+            "label_tr": "Koşul",
+            "text": "The proposal is, however, limited. It does not call for a new subject, but for a few hours each term within existing lessons.",
+            "note_tr": "Sınır korunmuş."
+          },
+          {
+            "category": "conclusion",
+            "label_tr": "Sonuç",
+            "text": "Overall, the article treats cooking as a basic life skill rather than an optional hobby.",
+            "note_tr": "Genel bakış."
+          }
+        ]
+      },
+      {
+        "title_tr": "Model özet + cevap",
+        "prompt_en": "Summarise the view, then respond.",
+        "comment_tr": "Özet ve cevap arasında açık sınır.",
+        "segments": [
+          {
+            "category": "opening",
+            "label_tr": "Özet",
+            "text": "The writer of a recent opinion column maintains that cafés should ban laptops at weekends. According to the column, people who work for hours over a single coffee prevent others from finding a seat, and rows of screens make a social place feel like an office.",
+            "note_tr": "Tarafsız."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Özet (devam)",
+            "text": "The writer makes an exception for weekday mornings, when most tables are empty.",
+            "note_tr": "Koşul."
+          },
+          {
+            "category": "counter",
+            "label_tr": "Cevap",
+            "text": "I share the concern about crowded tables, but a complete ban seems too strong.",
+            "note_tr": "Sınır: I…"
+          },
+          {
+            "category": "conclusion",
+            "label_tr": "Cevap (devam)",
+            "text": "A time limit at busy hours would protect other customers without turning away students who have nowhere else to sit.",
+            "note_tr": "Öneri."
+          }
+        ]
+      }
+    ],
     "mistake": {
-      "wrong": "Demir talks about apps. Then she talks about data. Then she talks about children.",
-      "correct": "Demir argues that popular apps put children's data at risk.",
-      "note_tr": "Sırayla sayma; ana iddiayı ver."
+      "wrong": "The text talks about phones.",
+      "correct": "The text argues that phones disturb sleep.",
+      "note_tr": "İddiayı söyle."
     },
+    "mistakes": [
+      {
+        "wrong": "The author wrongly says that…",
+        "correct": "The author says that…",
+        "note_tr": "Özette yargı yok."
+      },
+      {
+        "wrong": "According to the author says…",
+        "correct": "According to the author, …",
+        "note_tr": "Çift yapı olmaz."
+      },
+      {
+        "wrong": "The author suggest that…",
+        "correct": "The author suggests that…",
+        "note_tr": "-s."
+      },
+      {
+        "wrong": "He explains about the problem.",
+        "correct": "He explains the problem.",
+        "note_tr": "explain + nesne."
+      },
+      {
+        "wrong": "In the article, it argues that…",
+        "correct": "The article argues that…",
+        "note_tr": "Çift özne."
+      },
+      {
+        "wrong": "(Koşul atlanmış) Exercise helps everyone.",
+        "correct": "Exercise helps most healthy adults.",
+        "note_tr": "Koşulu koru."
+      }
+    ],
     "exercises": [
       {
         "type": "choice",
-        "prompt_tr": "Uyarı bildiren fiil?",
+        "prompt_tr": "Özette ne bulunmaz?",
         "sentence": null,
         "options": [
-          "warns",
-          "describes",
-          "mentions"
+          "Ana iddia",
+          "Kişisel yargı",
+          "Temel gerekçe"
+        ],
+        "answer": 1,
+        "explain_tr": "Tarafsızlık."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "En iyi açılış?",
+        "sentence": null,
+        "options": [
+          "The article is about water.",
+          "The article argues that cities waste water through old pipes.",
+          "I like this article."
+        ],
+        "answer": 1,
+        "explain_tr": "İddia."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Atılabilecek olan?",
+        "sentence": null,
+        "options": [
+          "Anekdot",
+          "Ana iddia",
+          "Önemli koşul"
         ],
         "answer": 0,
-        "explain_tr": "warn = uyarmak."
+        "explain_tr": "Ayrıntı."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Doğru yapı?",
+        "sentence": null,
+        "options": [
+          "According to the writer says,",
+          "According to the writer,",
+          "According the writer,"
+        ],
+        "answer": 1,
+        "explain_tr": "according to."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Tarafsız fiil?",
+        "sentence": null,
+        "options": [
+          "boasts",
+          "states",
+          "pretends"
+        ],
+        "answer": 1,
+        "explain_tr": "states."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "\"explain\" doğru kullanımı?",
+        "sentence": null,
+        "options": [
+          "explains about it",
+          "explains it",
+          "explains to about it"
+        ],
+        "answer": 1,
+        "explain_tr": "explain it."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Özetten sonra cevap nasıl verilir?",
+        "sentence": null,
+        "options": [
+          "Özetin içine gizlenir",
+          "Ayrı ve işaretli cümleyle",
+          "Hiç verilemez"
+        ],
+        "answer": 1,
+        "explain_tr": "Sınır."
+      },
+      {
+        "type": "order",
+        "prompt_tr": "Özeti sırala.",
+        "items": [
+          "It adds that the change should be gradual.",
+          "The report argues that school days should start later.",
+          "Its main reason is that teenagers fall asleep late.",
+          "Overall, it presents sleep as a matter of learning."
+        ],
+        "answer": [
+          1,
+          2,
+          0,
+          3
+        ],
+        "explain_tr": "İddia, gerekçe, koşul, genel."
       },
       {
         "type": "fill",
         "prompt_tr": "Boşluğu doldur.",
-        "sentence": "The author ___ that cities should plant more trees. (tavsiye eder)",
+        "sentence": "The writer ___ (savunuyor) that parks reduce stress.",
         "answers": [
-          "recommends",
-          "suggests"
+          "argues",
+          "maintains"
         ],
-        "explain_tr": "recommend that…"
+        "explain_tr": "argues"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "The article ___ (inceliyor) the causes of traffic.",
+        "answers": [
+          "examines"
+        ],
+        "explain_tr": "examines"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "___ to the report, fewer people read newspapers.",
+        "answers": [
+          "according"
+        ],
+        "explain_tr": "According to"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "She ___ (uyarır) against quick solutions.",
+        "answers": [
+          "warns"
+        ],
+        "explain_tr": "warns"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "___, the author supports the plan.",
+        "answers": [
+          "overall"
+        ],
+        "explain_tr": "Genel olarak."
       },
       {
         "type": "rewrite",
-        "prompt_tr": "Tek iddiaya indir.",
-        "sentence": "He writes about buses, then about prices, then about delays.",
-        "sample_answer": "He argues that unreliable and costly buses push people towards cars.",
-        "explain_tr": "Noktalar tek iddiada birleşir."
+        "prompt_tr": "İddiaya çevir.",
+        "sentence": "The text talks about online shopping.",
+        "sample_answer": "The text argues that online shopping increases unnecessary spending.",
+        "explain_tr": "İddia cümlesi."
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Yargıyı çıkar.",
+        "sentence": "The writer foolishly claims that cats are better pets.",
+        "sample_answer": "The writer argues that cats make better pets.",
+        "explain_tr": "Tarafsız."
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Koşulu geri koy.",
+        "sentence": "(Asıl: Small classes help when teachers change their methods.) Small classes help.",
+        "sample_answer": "Small classes help, provided that teachers adapt their methods.",
+        "explain_tr": "provided that."
       }
     ]
   },
   "writing_task": {
-    "prompt_en": "Summarise an article you have read in three sentences.",
-    "instructions_tr": "Ana iddia, iki destek; doğru fiiller.",
-    "min_words": 50,
-    "template_slug": "academic-response"
+    "prompt_en": "Read a short article of your choice (or a textbook section) and summarise it in 80–110 words. Then add two sentences of response.",
+    "instructions_tr": "Metni kapatıp notlarından yaz.",
+    "min_words": 90,
+    "template_slug": "academic-response",
+    "checklist_tr": [
+      "Kaynak belirtildi",
+      "Ana iddia ilk cümlede",
+      "Koşullar korundu",
+      "Yorum özete karışmadı",
+      "Kopyalanan cümle yok",
+      "Cevap ayrı işaretli"
+    ],
+    "extra_prompts_en": [
+      "Summarise a film review.",
+      "Summarise your university's rule on attendance.",
+      "Summarise a news item about your town.",
+      "Summarise the last lesson you read."
+    ]
   }
 }

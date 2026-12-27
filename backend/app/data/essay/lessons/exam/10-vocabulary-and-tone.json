@@ -1,72 +1,445 @@
 {
- "track": "exam",
- "slug": "vocabulary-and-tone",
- "title_tr": "Kelime ve akademik ton",
- "summary_tr": "Lexical Resource: doğru, doğal ve ölçülü kelime seç.",
- "level": "b2",
- "exam_relevance": [
-  "ielts",
-  "toefl",
-  "cambridge"
- ],
- "sort_order": 10,
- "steps": {
-  "rule": {
-   "title_tr": "Süslü değil, yerinde",
-   "body_md": "- Konuşma dilinden kaçın: *kids → children, a lot of → many/much, get → obtain/become*.\n- Kısaltma yazma: *don't → do not*.\n- **Collocation** öğren: *make a decision, pose a threat, raise awareness*.\n- Aşırı kesinlikten kaçın: *always, everybody* yerine *often, many people*.\n- Emin olmadığın nadir kelimeyi kullanma."
-  },
-  "example": {
-   "intro_tr": "Aynı fikir, iki ton:",
-   "segments": [
-    {
-     "category": "counter",
-     "label_tr": "Gündelik",
-     "text": "Kids get lots of stuff from the net."
+  "track": "exam",
+  "slug": "vocabulary-and-tone",
+  "title_tr": "Kelime ve akademik ton",
+  "summary_tr": "Lexical Resource: akademik ton, eşdizim, doğru sözcük seçimi, temkin ve paraphrase.",
+  "level": "b2",
+  "exam_relevance": [
+    "ielts",
+    "toefl",
+    "cambridge"
+  ],
+  "sort_order": 10,
+  "steps": {
+    "rule": {
+      "title_tr": "Süslü değil, yerinde",
+      "body_md": "Puan getiren **doğru ve doğal** sözcüktür. Emin olmadığın nadir sözcük, basit ve doğru olandan kötüdür."
     },
-    {
-     "category": "recommend",
-     "label_tr": "Akademik",
-     "text": "Children obtain a great deal of information from the internet."
-    }
-   ]
-  },
-  "mistake": {
-   "wrong": "We must do a research about this.",
-   "correct": "We must carry out research on this.",
-   "note_tr": "\"Research\" sayılamaz; \"a research\" olmaz ve \"do\" yerine \"carry out / conduct\" daha doğaldır."
-  },
-  "exercises": [
-   {
-    "type": "choice",
-    "prompt_tr": "Doğal birliktelik hangisi?",
-    "sentence": null,
-    "options": [
-     "do a decision",
-     "make a decision",
-     "give a decision to"
+    "sections": [
+      {
+        "title_tr": "Resmî ton",
+        "body_md": "- *kids → children*\n- *a lot of → many, much, a great deal of*\n- *get → obtain, receive, become*\n- *don't → do not*\n- *things → factors, issues, aspects* (daha iyisi: tam adını yaz)\n- *gonna, stuff, you know* yok"
+      },
+      {
+        "title_tr": "Eşdizim (collocation)",
+        "body_md": "Birlikte kullanılan sözcükler:\n- *make a decision / progress / an effort*\n- *do research / homework*\n- *pose a threat · raise awareness · meet a need*\n- *heavy traffic · strong evidence · high cost*\n\n✗ *do a mistake* ✓ *make a mistake*"
+      },
+      {
+        "title_tr": "Temkinli dil",
+        "body_md": "- *may, might, can*\n- *tend to, is likely to*\n- *often, in many cases, for some people*\n\n✗ *Everybody always…* ✓ *Many people often…*"
+      },
+      {
+        "title_tr": "Karışan sözcükler",
+        "body_md": "- *affect* (fiil) / *effect* (isim)\n- *rise* (yükselmek) / *raise* (yükseltmek)\n- *economic* (ekonomiyle ilgili) / *economical* (tutumlu)\n- *amount of* (sayılamayan) / *number of* (sayılabilen)"
+      },
+      {
+        "title_tr": "Tekrarı azaltmak",
+        "body_md": "*students → learners, young people* · *problem → difficulty, issue*\n\nEş anlamlı **tam** aynı anlamda değilse kullanma. Anahtar terimi tekrar etmek hata değildir."
+      },
+      {
+        "title_tr": "Sözcük ailesi",
+        "body_md": "*decide – decision – decisive*\n*pollute – pollution – polluted*\n*benefit – beneficial – beneficiary*\n\nAile bilmek cümle yapını değiştirmeni sağlar."
+      },
+      {
+        "title_tr": "Kelime çalışma yöntemi",
+        "body_md": "1. Sözcüğü **cümle içinde** yaz.\n2. Eşdizimini not et.\n3. Bir hafta içinde kendi yazında kullan.\n4. Hata defteri tut."
+      }
     ],
-    "answer": 1,
-    "explain_tr": "\"Make a decision\" doğru kullanımdır."
-   },
-   {
-    "type": "rewrite",
-    "prompt_tr": "Akademik tona çevir.",
-    "sentence": "Lots of kids don't do sports.",
-    "sample_answer": "Many children do not take part in sport.",
-    "explain_tr": "Kısaltma ve gündelik kelimeler değiştirildi."
-   },
-   {
-    "type": "choice",
-    "prompt_tr": "Hangisi daha ölçülü?",
-    "sentence": null,
-    "options": [
-     "Everyone hates exams.",
-     "Many students find exams stressful."
+    "vocab": [
+      {
+        "term": "obtain",
+        "meaning_tr": "elde etmek",
+        "example": "Obtain permission first."
+      },
+      {
+        "term": "a great deal of",
+        "meaning_tr": "büyük miktarda",
+        "example": "It takes a great deal of time."
+      },
+      {
+        "term": "factor",
+        "meaning_tr": "etken",
+        "example": "Price is one factor."
+      },
+      {
+        "term": "collocation",
+        "meaning_tr": "eşdizim",
+        "example": "Learn each collocation."
+      },
+      {
+        "term": "make progress",
+        "meaning_tr": "ilerlemek",
+        "example": "She made progress."
+      },
+      {
+        "term": "pose a threat",
+        "meaning_tr": "tehdit oluşturmak",
+        "example": "Waste poses a threat."
+      },
+      {
+        "term": "raise awareness",
+        "meaning_tr": "farkındalık yaratmak",
+        "example": "Campaigns raise awareness."
+      },
+      {
+        "term": "tend to",
+        "meaning_tr": "eğiliminde olmak",
+        "example": "Children tend to copy."
+      },
+      {
+        "term": "affect",
+        "meaning_tr": "etkilemek",
+        "example": "Noise affects sleep."
+      },
+      {
+        "term": "effect",
+        "meaning_tr": "etki",
+        "example": "It has a clear effect."
+      },
+      {
+        "term": "economic",
+        "meaning_tr": "ekonomik",
+        "example": "Economic growth slowed."
+      },
+      {
+        "term": "economical",
+        "meaning_tr": "tutumlu",
+        "example": "A small car is economical."
+      },
+      {
+        "term": "beneficial",
+        "meaning_tr": "yararlı",
+        "example": "Exercise is beneficial."
+      },
+      {
+        "term": "issue",
+        "meaning_tr": "mesele",
+        "example": "This is a serious issue."
+      },
+      {
+        "term": "significant",
+        "meaning_tr": "önemli",
+        "example": "There was a significant change."
+      },
+      {
+        "term": "approximately",
+        "meaning_tr": "yaklaşık",
+        "example": "Approximately half agreed."
+      }
     ],
-    "answer": 1,
-    "explain_tr": "Genelleme yerine savunulabilir bir ifade."
-   }
-  ]
- },
- "writing_task": null
+    "example": {
+      "intro_tr": "Tonu yükseltmek:",
+      "segments": [
+        {
+          "category": "counter",
+          "label_tr": "Konuşma dili",
+          "text": "Kids get a lot of stuff from the net and it is super bad."
+        },
+        {
+          "category": "transition",
+          "label_tr": "Sözcükler",
+          "text": "Children receive a great deal of information online,"
+        },
+        {
+          "category": "transition",
+          "label_tr": "Temkin",
+          "text": "and some of it may be harmful."
+        },
+        {
+          "category": "conclusion",
+          "label_tr": "Sonuç",
+          "text": "Children receive a great deal of information online, and some of it may be harmful."
+        }
+      ]
+    },
+    "models": [
+      {
+        "title_tr": "Model: Resmî paragraf",
+        "prompt_en": "Discuss the effects of traffic on health.",
+        "comment_tr": "Doğal eşdizimler ve temkin.",
+        "segments": [
+          {
+            "category": "opening",
+            "label_tr": "Topic",
+            "text": "Heavy traffic poses a serious threat to public health in many cities.",
+            "note_tr": "pose a threat."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Destek",
+            "text": "Fumes from vehicles can affect the lungs, and children, who breathe faster than adults, tend to be particularly exposed.",
+            "note_tr": "affect, tend to."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Destek",
+            "text": "Constant noise is another factor. It may disturb sleep, which in turn has an effect on concentration at work and at school.",
+            "note_tr": "factor, effect."
+          },
+          {
+            "category": "conclusion",
+            "label_tr": "Sonuç",
+            "text": "Raising awareness is useful, but significant progress is unlikely without cleaner and more frequent public transport.",
+            "note_tr": "raise awareness, make progress."
+          }
+        ]
+      },
+      {
+        "title_tr": "Model: Önce / sonra",
+        "prompt_en": "Rewrite an informal opinion.",
+        "comment_tr": "Aynı fikir iki tonda.",
+        "segments": [
+          {
+            "category": "counter",
+            "label_tr": "Informal",
+            "text": "I reckon phones are a big deal. Loads of kids can't stop using them and they don't sleep, which is really bad, you know.",
+            "note_tr": "Konuşma dili."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Köprü",
+            "text": "The same view can be expressed far more convincingly.",
+            "note_tr": "Geçiş."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Formal",
+            "text": "In my view, mobile phones present a genuine difficulty. A considerable number of children find it hard to put them down at night, and the resulting loss of sleep is likely to harm their performance the following day.",
+            "note_tr": "Resmî, temkinli."
+          },
+          {
+            "category": "conclusion",
+            "label_tr": "Not",
+            "text": "The second version claims less, explains more and is therefore easier to believe.",
+            "note_tr": "Ton."
+          }
+        ]
+      }
+    ],
+    "mistake": {
+      "wrong": "do a mistake",
+      "correct": "make a mistake",
+      "note_tr": "Eşdizim."
+    },
+    "mistakes": [
+      {
+        "wrong": "The economical crisis",
+        "correct": "The economic crisis",
+        "note_tr": "economic."
+      },
+      {
+        "wrong": "It effects our health.",
+        "correct": "It affects our health.",
+        "note_tr": "affect fiil."
+      },
+      {
+        "wrong": "a large number of water",
+        "correct": "a large amount of water",
+        "note_tr": "Sayılamayan."
+      },
+      {
+        "wrong": "Prices raised.",
+        "correct": "Prices rose.",
+        "note_tr": "rise nesne almaz."
+      },
+      {
+        "wrong": "many informations",
+        "correct": "much information",
+        "note_tr": "Sayılamayan."
+      },
+      {
+        "wrong": "very unique",
+        "correct": "unique",
+        "note_tr": "Derecesi olmaz."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "choice",
+        "prompt_tr": "Resmî karşılık: \"a lot of problems\"",
+        "sentence": null,
+        "options": [
+          "many problems",
+          "loads of problems",
+          "tons of problems"
+        ],
+        "answer": 0,
+        "explain_tr": "many."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Doğru eşdizim?",
+        "sentence": null,
+        "options": [
+          "do a decision",
+          "make a decision",
+          "give a decision to"
+        ],
+        "answer": 1,
+        "explain_tr": "make."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "\"Smoking has a bad ___.\"",
+        "sentence": null,
+        "options": [
+          "affect",
+          "effect",
+          "effecting"
+        ],
+        "answer": 1,
+        "explain_tr": "isim: effect."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Tutumlu anlamında?",
+        "sentence": null,
+        "options": [
+          "economic",
+          "economical",
+          "economy"
+        ],
+        "answer": 1,
+        "explain_tr": "economical."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Doğru cümle?",
+        "sentence": null,
+        "options": [
+          "The government rose taxes.",
+          "The government raised taxes.",
+          "Taxes raised."
+        ],
+        "answer": 1,
+        "explain_tr": "raise + nesne."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Temkinli olan?",
+        "sentence": null,
+        "options": [
+          "All teenagers hate books.",
+          "Some teenagers may avoid books.",
+          "Nobody reads."
+        ],
+        "answer": 1,
+        "explain_tr": "may, some."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "\"___ of students\"",
+        "sentence": null,
+        "options": [
+          "amount",
+          "number",
+          "much"
+        ],
+        "answer": 1,
+        "explain_tr": "sayılabilen."
+      },
+      {
+        "type": "order",
+        "prompt_tr": "Cümleyi sırala.",
+        "items": [
+          "a serious threat",
+          "Plastic waste",
+          "to marine life",
+          "poses"
+        ],
+        "answer": [
+          1,
+          3,
+          0,
+          2
+        ],
+        "explain_tr": "pose a threat to."
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "We should ___ awareness of the risk.",
+        "answers": [
+          "raise"
+        ],
+        "explain_tr": "raise awareness"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "She has ___ great progress.",
+        "answers": [
+          "made"
+        ],
+        "explain_tr": "make progress"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "Young people ___ to sleep late.",
+        "answers": [
+          "tend"
+        ],
+        "explain_tr": "tend to"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "Regular exercise is ___ (yararlı) to health.",
+        "answers": [
+          "beneficial"
+        ],
+        "explain_tr": "beneficial"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "I need to ___ research before writing.",
+        "answers": [
+          "do"
+        ],
+        "explain_tr": "do research"
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Resmî yaz.",
+        "sentence": "Kids dont get enough sleep.",
+        "sample_answer": "Many children do not get enough sleep.",
+        "explain_tr": "children, do not."
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Temkin ekle.",
+        "sentence": "Cars cause all health problems.",
+        "sample_answer": "Cars contribute to a number of health problems.",
+        "explain_tr": "contribute to."
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "\"things\" yerine tam ad.",
+        "sentence": "Money and other things affect the choice.",
+        "sample_answer": "Cost, distance and reputation affect the choice.",
+        "explain_tr": "Somut ad."
+      }
+    ]
+  },
+  "writing_task": {
+    "prompt_en": "Rewrite this in formal English and expand it to 90–120 words: \"Social media is super bad for kids, they get loads of stuff and can't stop.\"",
+    "instructions_tr": "En az üç eşdizim kullan.",
+    "min_words": 90,
+    "checklist_tr": [
+      "Konuşma dili yok",
+      "Kısaltma yok",
+      "En az üç eşdizim",
+      "Temkinli ifade",
+      "affect/effect doğru",
+      "90–120 kelime"
+    ],
+    "extra_prompts_en": [
+      "Formal: \"Fast food is really bad.\"",
+      "Formal: \"Old people get lonely a lot.\"",
+      "Formal: \"Phones help us do loads of things.\"",
+      "Formal: \"Traffic here is crazy.\""
+    ]
+  }
 }

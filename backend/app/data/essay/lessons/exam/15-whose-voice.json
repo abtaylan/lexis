@@ -2,7 +2,7 @@
   "track": "exam",
   "slug": "exam-whose-voice",
   "title_tr": "Kim konuşuyor?",
-  "summary_tr": "Kendi görüşünle aktardığını karıştırma.",
+  "summary_tr": "Kimin sesi? Aktarılan görüş ile kendi görüşünü okuyucuya her cümlede belli etmek.",
   "level": "c1",
   "exam_relevance": [
     "ielts",
@@ -12,72 +12,435 @@
   "sort_order": 15,
   "steps": {
     "rule": {
-      "title_tr": "Ses işaretleri",
-      "body_md": "Aktarırken sahibini söyle: *supporters argue*, *according to this view*.\nKendine dönerken işaret ver: *In my view*, *My own concern is…*\n\nİşaret yoksa okuyan, karşı çıktığın fikri **senin** sanabilir."
+      "title_tr": "Sorun",
+      "body_md": "Essay'de birkaç görüş yan yana gelince okuyucu \"Bunu **yazar mı** söylüyor, **başkası mı**?\" diye sorar.\n\nSes karışırsa kendi tezinle çelişiyor gibi görünürsün."
     },
+    "sections": [
+      {
+        "title_tr": "Başkasının sesini işaretlemek",
+        "body_md": "- *Supporters argue that…*\n- *According to this view, …*\n- *In their opinion, …*\n- *The report suggests that…*\n\nAktarma birkaç cümle sürüyorsa işareti **yenile**: *They also point out…*"
+      },
+      {
+        "title_tr": "Kendi sesini işaretlemek",
+        "body_md": "- *In my view, …*\n- *I would argue that…*\n- *My own position is that…*\n- Kişisiz ama net: *In fact, …* / *The truth is more complicated.*\n\nHer cümleye *I think* koyma; dönüş noktalarında yeter."
+      },
+      {
+        "title_tr": "Sesler arasında geçiş",
+        "body_md": "Some claim that grades motivate students. **This may be true for** those who already do well. **For others, however,** a low mark can end their effort.\n\nGeçiş sözü: *however, but in fact, I am not convinced*."
+      },
+      {
+        "title_tr": "Aktarma fiili tutumunu gösterir",
+        "body_md": "- X **shows** that… → sen doğru kabul ediyorsun\n- X **argues** that… → X'in görüşü\n- X **claims** that… → kuşkun var\n- X **assumes** that… → dayanağı tartışmalı buluyorsun\n\nYanlış fiil seni istemeden taraf yapar."
+      },
+      {
+        "title_tr": "Kesinlik ve temkin (hedging)",
+        "body_md": "- *may, might, can*\n- *often, in many cases*\n- *suggests, appears to*\n- *is likely to*\n\nAktarırken kaynağın temkinini **koru**: *may help* cümlesini *helps* yapma."
+      },
+      {
+        "title_tr": "Zamirlerle karışıklık",
+        "body_md": "*Teachers say students dislike them.* — kimleri?\n\nİki grup varsa zamir yerine ismi tekrar et: Teachers say that students dislike **tests**."
+      },
+      {
+        "title_tr": "Kontrol yöntemi",
+        "body_md": "Paragrafındaki her cümlenin yanına **B** (ben) ya da **O** (onlar) yaz.\n\nYazamadığın cümle belirsizdir: bir işaret ekle. O'dan B'ye geçişte **dönüş sözü** var mı bak."
+      }
+    ],
+    "vocab": [
+      {
+        "term": "voice",
+        "meaning_tr": "ses, söz sahibi",
+        "example": "Keep your voice clear."
+      },
+      {
+        "term": "source",
+        "meaning_tr": "kaynak",
+        "example": "Name the source."
+      },
+      {
+        "term": "suggest",
+        "meaning_tr": "göstermek, düşündürmek",
+        "example": "The study suggests a link."
+      },
+      {
+        "term": "point out",
+        "meaning_tr": "dikkat çekmek",
+        "example": "She points out a risk."
+      },
+      {
+        "term": "maintain",
+        "meaning_tr": "savunmak",
+        "example": "He maintains that it is safe."
+      },
+      {
+        "term": "acknowledge",
+        "meaning_tr": "kabul etmek",
+        "example": "They acknowledge the limits."
+      },
+      {
+        "term": "appear",
+        "meaning_tr": "görünmek",
+        "example": "It appears to work."
+      },
+      {
+        "term": "likely",
+        "meaning_tr": "olası",
+        "example": "It is likely to help."
+      },
+      {
+        "term": "position",
+        "meaning_tr": "konum, görüş",
+        "example": "My position is different."
+      },
+      {
+        "term": "in fact",
+        "meaning_tr": "aslında",
+        "example": "In fact, the opposite happens."
+      },
+      {
+        "term": "convinced",
+        "meaning_tr": "ikna olmuş",
+        "example": "I am not convinced."
+      },
+      {
+        "term": "opinion",
+        "meaning_tr": "görüş",
+        "example": "In their opinion, it failed."
+      },
+      {
+        "term": "researcher",
+        "meaning_tr": "araştırmacı",
+        "example": "Researchers note a pattern."
+      },
+      {
+        "term": "report",
+        "meaning_tr": "rapor; bildirmek",
+        "example": "The report describes the change."
+      },
+      {
+        "term": "attribute",
+        "meaning_tr": "atfetmek",
+        "example": "Attribute each idea correctly."
+      },
+      {
+        "term": "distinguish",
+        "meaning_tr": "ayırmak",
+        "example": "Distinguish your view from theirs."
+      }
+    ],
     "example": {
-      "intro_tr": "İki sesin ayrılışı:",
+      "intro_tr": "İşaretli sesler:",
       "segments": [
         {
-          "category": "transition",
+          "category": "counter",
           "label_tr": "Onlar",
-          "text": "Supporters of the plan argue that a longer school day raises results."
+          "text": "Supporters of school uniforms argue that they hide differences in income."
         },
         {
           "category": "counter",
-          "label_tr": "Dönüş",
-          "text": "My own concern, however, is that tired pupils stop paying attention."
+          "label_tr": "Onlar (devam)",
+          "text": "They also point out that mornings become easier."
+        },
+        {
+          "category": "transition",
+          "label_tr": "Geçiş",
+          "text": "There is something in the second point."
+        },
+        {
+          "category": "conclusion",
+          "label_tr": "Ben",
+          "text": "The first, in my view, is less convincing, since shoes and bags still show who has money."
         }
       ]
     },
+    "models": [
+      {
+        "title_tr": "Model paragraf: Üç ses işareti",
+        "prompt_en": "Do grades motivate students?",
+        "comment_tr": "Her cümlede söz sahibi belli.",
+        "segments": [
+          {
+            "category": "counter",
+            "label_tr": "Onlar",
+            "text": "Defenders of grading maintain that marks give students a clear goal. Without them, they say, many would not know whether they were making progress, and some would see no reason to work hard.",
+            "note_tr": "maintain / they say."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Geçiş",
+            "text": "I accept that students need to know where they stand.",
+            "note_tr": "Kabul, benim sesim."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Ben",
+            "text": "What I doubt is that a single number can tell them. A mark of sixty does not show whether the problem lies in the argument, the grammar or the time spent. Two students may receive the same figure for entirely different reasons.",
+            "note_tr": "What I doubt."
+          },
+          {
+            "category": "conclusion",
+            "label_tr": "Ben: sonuç",
+            "text": "In my view, a short written comment does more to move a learner forward than the number at the top of the page.",
+            "note_tr": "Net konum."
+          }
+        ]
+      },
+      {
+        "title_tr": "Model paragraf: Temkinli aktarım",
+        "prompt_en": "Report a finding and respond to it.",
+        "comment_tr": "Kaynağın temkini korunuyor; uydurma veri yok.",
+        "segments": [
+          {
+            "category": "counter",
+            "label_tr": "Aktarım",
+            "text": "A common argument in favour of open-plan offices is that they encourage cooperation. According to this view, people who can see one another are more likely to share ideas and solve problems together.",
+            "note_tr": "According to this view."
+          },
+          {
+            "category": "counter",
+            "label_tr": "Devam",
+            "text": "Its supporters also suggest that newcomers may learn faster by listening to experienced colleagues.",
+            "note_tr": "may korunmuş."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Geçiş",
+            "text": "This sounds reasonable, but it leaves something out.",
+            "note_tr": "Benim sesim."
+          },
+          {
+            "category": "conclusion",
+            "label_tr": "Ben",
+            "text": "In my experience of shared study halls, being visible often makes people wear headphones and speak less, not more. Openness in the furniture does not guarantee openness in conversation.",
+            "note_tr": "Kişisel gözlem, genelleme yok."
+          }
+        ]
+      }
+    ],
     "mistake": {
-      "wrong": "Phones distract students. They should be banned. This is too strict.",
-      "correct": "Some teachers say phones distract students and should be banned. In my view, this is too strict.",
-      "note_tr": "Kimin hangi cümleyi söylediği belli olmalı."
+      "wrong": "According to me, …",
+      "correct": "In my view, …",
+      "note_tr": "according to başkası için."
     },
+    "mistakes": [
+      {
+        "wrong": "The writer says that he think…",
+        "correct": "The writer says that he thinks…",
+        "note_tr": "he thinks."
+      },
+      {
+        "wrong": "They say it is good. It is cheap. It is bad.",
+        "correct": "They say it is good and cheap. In my view, however, it is poor value.",
+        "note_tr": "Ses değişimi işaretlenmeli."
+      },
+      {
+        "wrong": "The study proves it may help.",
+        "correct": "The study suggests it may help.",
+        "note_tr": "Temkini koru."
+      },
+      {
+        "wrong": "He said me that…",
+        "correct": "He told me that…",
+        "note_tr": "say / tell."
+      },
+      {
+        "wrong": "As the report is saying, …",
+        "correct": "As the report says, …",
+        "note_tr": "Geniş zaman."
+      },
+      {
+        "wrong": "In their opinion, they think…",
+        "correct": "In their opinion, …",
+        "note_tr": "Çift işaret gereksiz."
+      }
+    ],
     "exercises": [
       {
         "type": "choice",
-        "prompt_tr": "Hangisi kendi sesine dönüş?",
+        "prompt_tr": "Hangisi yazarın sesi?",
         "sentence": null,
         "options": [
-          "Critics claim that…",
-          "To my mind, this misses a key point.",
-          "According to the report,"
+          "Critics say it failed.",
+          "In my view, it was only partly successful.",
+          "According to them, it failed."
         ],
         "answer": 1,
-        "explain_tr": "To my mind = bence."
+        "explain_tr": "In my view."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Kuşku sezdiren fiil?",
+        "sentence": null,
+        "options": [
+          "claims",
+          "shows",
+          "explains"
+        ],
+        "answer": 0,
+        "explain_tr": "claims."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Kendin için kullanılmayan?",
+        "sentence": null,
+        "options": [
+          "In my opinion",
+          "According to me",
+          "I would argue"
+        ],
+        "answer": 1,
+        "explain_tr": "according to başkası."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Temkinli ifade?",
+        "sentence": null,
+        "options": [
+          "It always works.",
+          "It may help in some cases.",
+          "It proves everything."
+        ],
+        "answer": 1,
+        "explain_tr": "may."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Doğru yapı?",
+        "sentence": null,
+        "options": [
+          "She told that it is late.",
+          "She said that it was late.",
+          "She said me it was late."
+        ],
+        "answer": 1,
+        "explain_tr": "say that."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Aktarma üç cümle sürüyorsa?",
+        "sentence": null,
+        "options": [
+          "Hiç işaret gerekmez",
+          "İşareti yenile",
+          "Paragrafı sil"
+        ],
+        "answer": 1,
+        "explain_tr": "They also…"
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "O sesinden B sesine geçiş sözü?",
+        "sentence": null,
+        "options": [
+          "However, I am not convinced.",
+          "Also they say.",
+          "Moreover, according to them."
+        ],
+        "answer": 0,
+        "explain_tr": "Dönüş."
+      },
+      {
+        "type": "order",
+        "prompt_tr": "Sırala.",
+        "items": [
+          "I see it differently.",
+          "Some argue that zoos protect rare animals.",
+          "For most species on display, this is not the case.",
+          "They add that zoos educate children."
+        ],
+        "answer": [
+          1,
+          3,
+          0,
+          2
+        ],
+        "explain_tr": "Onlar, onlar, ben, gerekçe."
       },
       {
         "type": "fill",
         "prompt_tr": "Boşluğu doldur.",
-        "sentence": "___ to supporters, the change saves time.",
+        "sentence": "According ___ the report, costs have risen.",
         "answers": [
-          "According"
+          "to"
         ],
-        "explain_tr": "According to…"
+        "explain_tr": "according to"
       },
       {
-        "type": "order",
-        "prompt_tr": "Sıraya koy.",
-        "items": [
-          "I find this hard to accept.",
-          "Advertisers often claim that their products change lives.",
-          "Most of them only add to our clutter."
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "The author points ___ that data are limited.",
+        "answers": [
+          "out"
         ],
-        "answer": [
-          1,
-          0,
-          2
+        "explain_tr": "point out"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "I am not ___ (ikna olmuş) by this argument.",
+        "answers": [
+          "convinced"
         ],
-        "explain_tr": "Aktarım, tavır, gerekçe."
+        "explain_tr": "convinced"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "The findings ___ (düşündürüyor) a possible link.",
+        "answers": [
+          "suggest"
+        ],
+        "explain_tr": "suggest"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "He ___ me that the course was full.",
+        "answers": [
+          "told"
+        ],
+        "explain_tr": "tell + kişi"
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Ses işareti ekle.",
+        "sentence": "Homework is useless. It teaches nothing.",
+        "sample_answer": "Some parents argue that homework is useless and teaches nothing.",
+        "explain_tr": "Aktarım."
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Kendi sesine dön.",
+        "sentence": "(Önceki: Critics say the plan is too costly.)",
+        "sample_answer": "I would argue, however, that doing nothing would cost even more.",
+        "explain_tr": "however + I would argue."
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Temkin ekle.",
+        "sentence": "Music improves memory.",
+        "sample_answer": "Music may help some people to remember information.",
+        "explain_tr": "may, some."
       }
     ]
   },
   "writing_task": {
-    "prompt_en": "Report one argument for school uniforms, then give your own view.",
-    "instructions_tr": "İki sesi açıkça ayır.",
-    "min_words": 50,
-    "template_slug": "ielts-discussion"
+    "prompt_en": "Write 120–150 words: report two arguments for banning cars near schools, then give your own view. Make every voice clear.",
+    "instructions_tr": "Her cümlenin yanına B/O yazarak kontrol et.",
+    "min_words": 120,
+    "template_slug": "ielts-discussion",
+    "checklist_tr": [
+      "Aktarılan görüş işaretli",
+      "Uzayan aktarımda işaret yenilendi",
+      "Geçiş sözü var",
+      "Kendi konumum net",
+      "Temkin korunmuş",
+      "according to me yok"
+    ],
+    "extra_prompts_en": [
+      "Are exams the best way to assess students?",
+      "Should public transport be free?",
+      "Is fast fashion harmful?",
+      "Do children need smartphones?"
+    ]
   }
 }

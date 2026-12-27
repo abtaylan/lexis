@@ -2,7 +2,7 @@
   "track": "exam",
   "slug": "exam-enter-the-debate",
   "title_tr": "Tartışmaya katıl",
-  "summary_tr": "Önce başkaları ne diyor, sonra sen ne diyorsun.",
+  "summary_tr": "Tartışmaya katılmak: önce başkalarının ne dediğini ver, sonra kendi görüşünü konumlandır.",
   "level": "b2",
   "exam_relevance": [
     "ielts",
@@ -13,69 +13,436 @@
   "steps": {
     "rule": {
       "title_tr": "Yazı bir sohbettir",
-      "body_md": "Görüşünü boşluğa söyleme. Önce **neye cevap verdiğini** göster:\n\n- Yaygın kanı: *Many people assume that…*\n- Süren tartışma: *Opinion is divided over…*\n- Sonra sen: *I see it differently: …*\n\nOkuyan, görüşünün **neden gerekli** olduğunu anlar."
+      "body_md": "Akademik yazı boşlukta söylenmez. Bir konu hakkında zaten konuşulmaktadır; sen o konuşmaya **katılırsın**.\n\nİyi bir giriş iki hamle yapar:\n1. **Onlar ne diyor?** (yaygın görüş, bir araştırma, karşı taraf)\n2. **Ben ne diyorum?** (katılıyorum, karşı çıkıyorum, ekliyorum)\n\nYalnız \"I think\" ile başlayan yazıda okuyucu **neden** konuştuğunu anlamaz."
     },
+    "sections": [
+      {
+        "title_tr": "Yaygın görüşle açmak",
+        "body_md": "- *Many people assume that…*\n- *It is often said that…*\n- *A common belief is that…*\n- *Most of us take it for granted that…*\n\nArdından dönüş: *However, … / Yet … / This view overlooks…*"
+      },
+      {
+        "title_tr": "Belirli bir görüşle açmak",
+        "body_md": "Sınav sorusu çoğu zaman bir görüş verir: *Some people believe that university should be free.*\n\nOnu **kendi sözcüklerinle** aktar:\n- *Supporters of free university education argue that…*\n- *According to this view, …*\n\nSoruyu kelime kelime kopyalama; kopyalanan sözcükler sayılmaz."
+      },
+      {
+        "title_tr": "Bir tartışmayı iki taraflı kurmak",
+        "body_md": "- *When it comes to…, opinions are divided. Some argue that…, while others insist that…*\n\nSonra **kendi yerini** söyle: *My own view is closer to the second, although…*\n\nİki tarafı sayıp ortada kalmak cevap değildir."
+      },
+      {
+        "title_tr": "Karşı tarafı dürüst aktar",
+        "body_md": "Karşı görüşü aptalca göstermek seni zayıf gösterir.\n\n- ✗ *Some silly people think phones are good.*\n- ✓ *Some teachers argue that phones give students quick access to information.*\n\n**Sınama:** Karşı görüşün sahibi özetini okusa \"evet, bunu kastettim\" der mi?"
+      },
+      {
+        "title_tr": "Dönüş cümlesi",
+        "body_md": "\"Onlar\" ile \"ben\" arasındaki köprü:\n- *I disagree, because…*\n- *While this is partly true, …*\n- *This is a reasonable concern, but…*\n- *I would go further: …*\n\nDönüş cümlesi **thesis** olarak da çalışabilir."
+      },
+      {
+        "title_tr": "Aktarma fiilleri",
+        "body_md": "- Tarafsız: *say, state, note*\n- İddia: *argue, claim, maintain*\n- Uyarı: *warn*\n- Kabul: *admit, concede*\n- Öneri: *suggest, recommend*\n\n*claim* sözcüğü kuşku sezdirir; tarafsız kalmak istiyorsan *argue* ya da *say* kullan."
+      },
+      {
+        "title_tr": "Üç cümlelik giriş planı",
+        "body_md": "1. Konu ve yaygın görüş\n2. Bu görüşün gerekçesi\n3. Senin cevabın + nedenlerin\n\nKontrol: Okuyucu **kime cevap verdiğini** ve **ne savunduğunu** üç cümlede anlıyor mu?"
+      }
+    ],
+    "vocab": [
+      {
+        "term": "assume",
+        "meaning_tr": "varsaymak",
+        "example": "Many people assume that exams are fair."
+      },
+      {
+        "term": "argue",
+        "meaning_tr": "savunmak",
+        "example": "Supporters argue that it saves money."
+      },
+      {
+        "term": "claim",
+        "meaning_tr": "öne sürmek",
+        "example": "Some claim that homework is useless."
+      },
+      {
+        "term": "belief",
+        "meaning_tr": "inanç, kanı",
+        "example": "It is a common belief."
+      },
+      {
+        "term": "view",
+        "meaning_tr": "görüş",
+        "example": "This view is popular."
+      },
+      {
+        "term": "overlook",
+        "meaning_tr": "gözden kaçırmak",
+        "example": "This overlooks the cost."
+      },
+      {
+        "term": "divided",
+        "meaning_tr": "bölünmüş",
+        "example": "Opinions are divided."
+      },
+      {
+        "term": "debate",
+        "meaning_tr": "tartışma",
+        "example": "The debate is not new."
+      },
+      {
+        "term": "supporter",
+        "meaning_tr": "destekçi",
+        "example": "Supporters point to the savings."
+      },
+      {
+        "term": "critic",
+        "meaning_tr": "eleştiren",
+        "example": "Critics warn of the risks."
+      },
+      {
+        "term": "concern",
+        "meaning_tr": "kaygı",
+        "example": "This concern is understandable."
+      },
+      {
+        "term": "insist",
+        "meaning_tr": "ısrar etmek",
+        "example": "Others insist that it works."
+      },
+      {
+        "term": "take for granted",
+        "meaning_tr": "sorgusuz kabul etmek",
+        "example": "We take clean water for granted."
+      },
+      {
+        "term": "according to",
+        "meaning_tr": "-e göre",
+        "example": "According to this view, age matters."
+      },
+      {
+        "term": "however",
+        "meaning_tr": "ancak",
+        "example": "However, evidence is limited."
+      },
+      {
+        "term": "closer to",
+        "meaning_tr": "-e daha yakın",
+        "example": "My view is closer to theirs."
+      }
+    ],
     "example": {
-      "intro_tr": "Önce karşıdaki ses, sonra sen:",
+      "intro_tr": "Onlar söylüyor, ben cevap veriyorum:",
       "segments": [
         {
-          "category": "counter",
-          "label_tr": "Yaygın kanı",
-          "text": "Many parents assume that more homework means more learning."
+          "category": "opening",
+          "label_tr": "Yaygın görüş",
+          "text": "Many people assume that students who sit at the back are not interested."
         },
         {
-          "category": "opening",
-          "label_tr": "Senin görüşün",
-          "text": "I would argue instead that short, regular tasks teach children more."
+          "category": "counter",
+          "label_tr": "Dönüş",
+          "text": "However, this overlooks several ordinary reasons."
+        },
+        {
+          "category": "transition",
+          "label_tr": "Gerekçe",
+          "text": "Some arrive late from another building, and others simply feel shy."
+        },
+        {
+          "category": "conclusion",
+          "label_tr": "Görüşüm",
+          "text": "Seating tells us very little about motivation."
         }
       ]
     },
+    "models": [
+      {
+        "title_tr": "Model giriş: Yaygın görüşten",
+        "prompt_en": "Some people say that students should not work while studying.",
+        "comment_tr": "Karşı tarafın gerekçesi verildi, sonra net bir konum alındı.",
+        "segments": [
+          {
+            "category": "opening",
+            "label_tr": "Onlar",
+            "text": "It is often said that a university student has only one job, which is to study. Those who hold this view point out that lectures, reading and assignments already fill the week, and that every hour spent behind a shop counter is an hour taken from the library.",
+            "note_tr": "Dürüst aktarım."
+          },
+          {
+            "category": "counter",
+            "label_tr": "Dönüş",
+            "text": "This concern is understandable, particularly in demanding subjects such as medicine or engineering. Yet it treats all paid work as if it were the same.",
+            "note_tr": "Kabul + itiraz."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Görüşüm",
+            "text": "In my opinion, a limited number of hours in a suitable job can support study instead of damaging it.",
+            "note_tr": "Thesis."
+          },
+          {
+            "category": "conclusion",
+            "label_tr": "Yol haritası",
+            "text": "It can teach students to plan their time, and it can ease the money worries that often disturb concentration.",
+            "note_tr": "İki neden."
+          }
+        ]
+      },
+      {
+        "title_tr": "Model giriş: Bölünmüş tartışma",
+        "prompt_en": "Should city centres be closed to private cars?",
+        "comment_tr": "İki taraf tek paragrafta, yazarın yeri açık.",
+        "segments": [
+          {
+            "category": "opening",
+            "label_tr": "Tartışma",
+            "text": "When it comes to banning cars from city centres, opinions are sharply divided. Residents who suffer from noise and dirty air tend to welcome the idea, while many shop owners fear that their customers will simply go elsewhere.",
+            "note_tr": "İki taraf."
+          },
+          {
+            "category": "counter",
+            "label_tr": "Tartım",
+            "text": "Both worries are real, and neither side should be dismissed.",
+            "note_tr": "Saygılı ton."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Görüşüm",
+            "text": "Nevertheless, I believe that a ban can work, provided that buses run frequently and delivery vehicles are allowed in during the early morning.",
+            "note_tr": "Koşullu konum."
+          },
+          {
+            "category": "conclusion",
+            "label_tr": "Yol haritası",
+            "text": "Without these two conditions, the policy would deserve much of the criticism it receives.",
+            "note_tr": "Sınır."
+          }
+        ]
+      }
+    ],
     "mistake": {
-      "wrong": "I think homework should be short.",
-      "correct": "Many schools still give long homework; however, I believe short tasks work better.",
-      "note_tr": "İlk cümle doğru ama neye karşı çıktığı belli değil."
+      "wrong": "I think phones are bad.",
+      "correct": "Many students believe phones help them study, but I think they often do the opposite.",
+      "note_tr": "Önce neye cevap verdiğini söyle."
     },
+    "mistakes": [
+      {
+        "wrong": "Some people argues that…",
+        "correct": "Some people argue that…",
+        "note_tr": "people çoğul."
+      },
+      {
+        "wrong": "According to me, …",
+        "correct": "In my opinion, …",
+        "note_tr": "according to kendin için kullanılmaz."
+      },
+      {
+        "wrong": "Some silly people think so.",
+        "correct": "Some people take a different view.",
+        "note_tr": "Hakaret ve küçümseme yok."
+      },
+      {
+        "wrong": "I am agree with this.",
+        "correct": "I agree with this.",
+        "note_tr": "agree fiildir."
+      },
+      {
+        "wrong": "There are two views. (ve biter)",
+        "correct": "There are two views; I find the second more convincing.",
+        "note_tr": "Kendi yerini söyle."
+      },
+      {
+        "wrong": "People claim, however I disagree.",
+        "correct": "People claim this; however, I disagree.",
+        "note_tr": "; however,"
+      }
+    ],
     "exercises": [
       {
         "type": "choice",
-        "prompt_tr": "Hangisi bir tartışmayı açıyor?",
+        "prompt_tr": "İyi girişin iki hamlesi?",
         "sentence": null,
         "options": [
-          "Cars are vehicles.",
-          "Many drivers believe new roads end traffic jams.",
-          "I have a car."
+          "Başkaları ne diyor + ben ne diyorum",
+          "İki soru + bir ünlem",
+          "Tanım + sözlük alıntısı"
+        ],
+        "answer": 0,
+        "explain_tr": "Tartışmaya katılmak."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "En tarafsız aktarma fiili?",
+        "sentence": null,
+        "options": [
+          "claim",
+          "say",
+          "boast"
         ],
         "answer": 1,
-        "explain_tr": "Cevap verilebilecek bir görüş sunuyor."
+        "explain_tr": "say nötr."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Dürüst aktarım hangisi?",
+        "sentence": null,
+        "options": [
+          "Lazy students want no exams.",
+          "Some students argue that exams cause too much stress.",
+          "Only fools like exams."
+        ],
+        "answer": 1,
+        "explain_tr": "Sahibi kabul eder."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Doğru kendi görüş ifadesi?",
+        "sentence": null,
+        "options": [
+          "According to me",
+          "In my view",
+          "As for my according"
+        ],
+        "answer": 1,
+        "explain_tr": "In my view."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Dönüş cümlesi hangisi?",
+        "sentence": null,
+        "options": [
+          "This view overlooks the cost of transport.",
+          "For example, buses.",
+          "Firstly, cars."
+        ],
+        "answer": 0,
+        "explain_tr": "Onlardan bene köprü."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Soru cümlesini girişte nasıl kullanırsın?",
+        "sentence": null,
+        "options": [
+          "Aynen kopyalarım",
+          "Kendi sözcüklerimle aktarırım",
+          "Hiç değinmem"
+        ],
+        "answer": 1,
+        "explain_tr": "Paraphrase."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Kısmen katılma bildiren?",
+        "sentence": null,
+        "options": [
+          "While this is partly true, it is not the whole story.",
+          "I totally reject it.",
+          "It is exactly right."
+        ],
+        "answer": 0,
+        "explain_tr": "partly true."
       },
       {
         "type": "order",
-        "prompt_tr": "Sıraya koy.",
+        "prompt_tr": "Girişi sırala.",
         "items": [
-          "I doubt that this is the whole story.",
-          "People often say that young people no longer read.",
-          "They may simply be reading on different devices."
+          "However, this ignores the needs of older users.",
+          "Many people assume that paper forms are outdated.",
+          "Cities should therefore keep both options.",
+          "After all, online forms are faster."
         ],
         "answer": [
           1,
+          3,
           0,
           2
         ],
-        "explain_tr": "Onların görüşü, senin tavrın, gerekçen."
+        "explain_tr": "Onlar, gerekçe, dönüş, görüş."
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "Many people ___ that expensive means better.",
+        "answers": [
+          "assume",
+          "believe",
+          "think"
+        ],
+        "explain_tr": "Yaygın görüş."
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "Opinions on this issue are ___.",
+        "answers": [
+          "divided"
+        ],
+        "explain_tr": "divided"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "According ___ this view, age matters most.",
+        "answers": [
+          "to"
+        ],
+        "explain_tr": "according to"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "This argument ___ (gözden kaçırır) one important fact.",
+        "answers": [
+          "overlooks"
+        ],
+        "explain_tr": "overlooks"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "We often take electricity for ___.",
+        "answers": [
+          "granted"
+        ],
+        "explain_tr": "take for granted"
       },
       {
         "type": "rewrite",
-        "prompt_tr": "Önüne karşı sesi ekle.",
-        "sentence": "Public libraries are still useful.",
-        "sample_answer": "Some say libraries are outdated; in my view, they are still useful.",
-        "explain_tr": "Neye cevap verdiğin görünüyor."
+        "prompt_tr": "Yaygın görüş ekle.",
+        "sentence": "Homework is useful.",
+        "sample_answer": "Many parents complain that homework leaves no time for play, but a short task can strengthen what children learn at school.",
+        "explain_tr": "Onlar + ben."
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Küçümsemeyi düzelt.",
+        "sentence": "Some ignorant people oppose recycling.",
+        "sample_answer": "Some people doubt that recycling makes a real difference.",
+        "explain_tr": "Saygılı aktarım."
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Ortada kalma.",
+        "sentence": "Some like cities and some like villages.",
+        "sample_answer": "Some prefer cities and others villages; for young people starting a career, I believe the city offers more.",
+        "explain_tr": "Konum al."
       }
     ]
   },
   "writing_task": {
-    "prompt_en": "Write two sentences: what many people think about online shopping, then your view.",
-    "instructions_tr": "Önce yaygın görüş, sonra seninki.",
-    "min_words": 30,
-    "template_slug": "ielts-opinion"
+    "prompt_en": "Write an introduction (90–120 words) to this question: \"Some people think that all first-year students should live in dormitories. Do you agree?\" Begin with what others say, then give your own position.",
+    "instructions_tr": "Üç hamle: görüş, gerekçe, cevabın.",
+    "min_words": 90,
+    "template_slug": "ielts-opinion",
+    "checklist_tr": [
+      "Başkalarının görüşü aktarıldı",
+      "Gerekçesi verildi",
+      "Aktarım dürüst",
+      "Dönüş cümlesi açık",
+      "Kendi konumum net",
+      "Soru kopyalanmadı"
+    ],
+    "extra_prompts_en": [
+      "Should attendance at lectures be optional?",
+      "Is online shopping harming local shops?",
+      "Should children learn coding at primary school?",
+      "Are printed books still necessary?"
+    ]
   }
 }

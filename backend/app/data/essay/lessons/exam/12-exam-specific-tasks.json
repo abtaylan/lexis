@@ -1,101 +1,458 @@
 {
- "track": "exam",
- "slug": "exam-specific-tasks",
- "title_tr": "Sınava özel görevler ve zamanlı deneme",
- "summary_tr": "TOEFL görevleri, Cambridge register'ı ve süre yönetimi.",
- "level": "c1",
- "exam_relevance": [
-  "ielts",
-  "toefl",
-  "cambridge"
- ],
- "sort_order": 12,
- "steps": {
-  "rule": {
-   "title_tr": "Her görevin kendi oyunu var",
-   "body_md": "- **TOEFL Build a Sentence:** önce özne ve fiili bul, soru cümlesinde sözcük sırasına dikkat et.\n- **TOEFL Email:** durumda istenen her maddeyi karşıla; tonu alıcıya göre ayarla.\n- **TOEFL Academic Discussion:** görüşünü hemen söyle, bir neden ve örnek ver; 100 kelimenin altında kalma.\n- **Cambridge essay:** yarı resmî–resmî ton; verilen maddeleri kopyalamadan işle.\n- **Zamanlı deneme (IELTS):** 5 dk plan, 30 dk yazı, 5 dk kontrol. Sonra model essay ile karşılaştır."
-  },
-  "example": {
-   "intro_tr": "TOEFL e-postası:",
-   "segments": [
-    {
-     "category": "opening",
-     "label_tr": "Selamlama ve amaç",
-     "text": "Dear Ms Lee, I am writing to ask for a short extension."
+  "track": "exam",
+  "slug": "exam-specific-tasks",
+  "title_tr": "Sınava özel görevler ve zamanlı deneme",
+  "summary_tr": "Sınava özel görevler: TOEFL e-posta ve tartışma, Cambridge register’ı ve süreli deneme yöntemi.",
+  "level": "c1",
+  "exam_relevance": [
+    "ielts",
+    "toefl",
+    "cambridge"
+  ],
+  "sort_order": 12,
+  "steps": {
+    "rule": {
+      "title_tr": "Her görevin kendi oyunu var",
+      "body_md": "Aynı İngilizce, farklı beklenti. Göreve başlamadan sor: **kime** yazıyorum, **ne amaçla**, **kaç dakikada**?"
     },
-    {
-     "category": "transition",
-     "label_tr": "Neden",
-     "text": "The reason for this is that my laptop stopped working yesterday."
+    "sections": [
+      {
+        "title_tr": "TOEFL: Build a Sentence",
+        "body_md": "- Önce **özne ve fiili** bul\n- Soru mu düz cümle mi? Noktalamaya bak\n- Yardımcı fiil sırası: Could you tell me where the office **is**?\n- Sıklık zarfı: *usually* ana fiilden önce, *be*'den sonra"
+      },
+      {
+        "title_tr": "TOEFL: Write an Email",
+        "body_md": "Yapı:\n1. Selamlama\n2. Neden yazdığın (tek cümle)\n3. Durumda istenen **her madde**\n4. Rica ya da sonraki adım\n5. Kapanış ve ad\n\nKonu satırı ve ton alıcıya uygun olmalı."
+      },
+      {
+        "title_tr": "E-posta tonu",
+        "body_md": "- Hocaya: *I am writing to ask whether…* / *Would it be possible to…?*\n- Arkadaşa: *Could you help me with…?*\n- Şikâyet: önce gerçek, sonra istek; suçlama yok"
+      },
+      {
+        "title_tr": "TOEFL: Academic Discussion",
+        "body_md": "- Görüşünü **ilk cümlede** söyle\n- Bir arkadaşının fikrine bağlan, tekrar etme\n- Bir neden + bir somut örnek\n- En az 100 kelime; yaklaşık 10 dakika"
+      },
+      {
+        "title_tr": "Cambridge register",
+        "body_md": "- Essay: yarı resmî–resmî\n- Verilen maddeleri **kendi sözcüklerinle** işle\n- Rapor ve teklif: başlıklar\n- İnceleme (*review*): okuyucuya tavsiye"
+      },
+      {
+        "title_tr": "Süreli deneme yöntemi",
+        "body_md": "- Gerçek süre, sözlük yok\n- 5 dk plan, 30 dk yazı, 5 dk kontrol (40 dk için)\n- Bitince model ile **karşılaştır**: yapı, örnek, sözcük\n- Aynı soruyu bir hafta sonra yeniden yaz"
+      },
+      {
+        "title_tr": "Öz değerlendirme",
+        "body_md": "Her denemede dört not:\n- Soruyu cevapladım mı?\n- Paragraflarım düzenli mi?\n- Tekrar ettiğim sözcük?\n- En sık hatam?\n\nBir sonraki denemede **tek** hedef seç."
+      }
+    ],
+    "vocab": [
+      {
+        "term": "arrange",
+        "meaning_tr": "düzenlemek, sıralamak",
+        "example": "Arrange the words."
+      },
+      {
+        "term": "whether",
+        "meaning_tr": "-ip -mediği",
+        "example": "I wonder whether it is open."
+      },
+      {
+        "term": "request",
+        "meaning_tr": "rica",
+        "example": "Make a polite request."
+      },
+      {
+        "term": "attach",
+        "meaning_tr": "eklemek",
+        "example": "I attach the form."
+      },
+      {
+        "term": "appreciate",
+        "meaning_tr": "minnettar olmak",
+        "example": "I would appreciate your help."
+      },
+      {
+        "term": "deadline",
+        "meaning_tr": "son teslim",
+        "example": "The deadline is Friday."
+      },
+      {
+        "term": "extension",
+        "meaning_tr": "süre uzatma",
+        "example": "May I ask for an extension?"
+      },
+      {
+        "term": "colleague",
+        "meaning_tr": "iş arkadaşı",
+        "example": "A colleague agreed."
+      },
+      {
+        "term": "classmate",
+        "meaning_tr": "sınıf arkadaşı",
+        "example": "My classmate disagrees."
+      },
+      {
+        "term": "contribute",
+        "meaning_tr": "katkıda bulunmak",
+        "example": "Contribute to the discussion."
+      },
+      {
+        "term": "proposal",
+        "meaning_tr": "öneri, teklif",
+        "example": "Write a proposal."
+      },
+      {
+        "term": "review",
+        "meaning_tr": "inceleme",
+        "example": "Write a film review."
+      },
+      {
+        "term": "heading",
+        "meaning_tr": "ara başlık",
+        "example": "Use headings in a report."
+      },
+      {
+        "term": "regards",
+        "meaning_tr": "saygılar",
+        "example": "Kind regards,"
+      },
+      {
+        "term": "polite",
+        "meaning_tr": "kibar",
+        "example": "Keep a polite tone."
+      },
+      {
+        "term": "feedback",
+        "meaning_tr": "geri bildirim",
+        "example": "Ask for feedback."
+      }
+    ],
+    "example": {
+      "intro_tr": "E-postanın iskeleti:",
+      "segments": [
+        {
+          "category": "opening",
+          "label_tr": "Selam",
+          "text": "Dear Dr Kaya,"
+        },
+        {
+          "category": "transition",
+          "label_tr": "Neden",
+          "text": "I am writing about the report that is due on Friday."
+        },
+        {
+          "category": "transition",
+          "label_tr": "Rica",
+          "text": "Would it be possible to submit it on Monday?"
+        },
+        {
+          "category": "conclusion",
+          "label_tr": "Kapanış",
+          "text": "Kind regards, Elif"
+        }
+      ]
     },
-    {
-     "category": "recommend",
-     "label_tr": "Rica",
-     "text": "Would it be possible to submit the work on Friday?"
+    "models": [
+      {
+        "title_tr": "Model e-posta",
+        "prompt_en": "You missed a lab session because of illness. Write to your instructor: explain, ask what you missed, ask about a make-up session.",
+        "comment_tr": "Üç maddenin üçü de karşılanıyor.",
+        "segments": [
+          {
+            "category": "opening",
+            "label_tr": "Selam",
+            "text": "Dear Dr Yilmaz,",
+            "note_tr": "Unvan."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Neden",
+            "text": "I am writing to let you know why I did not attend the laboratory session on Tuesday. I had a high temperature and was advised to stay at home.",
+            "note_tr": "Madde 1."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Soru",
+            "text": "Could you tell me which experiment the group carried out, so that I can read about it before next week?",
+            "note_tr": "Madde 2."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Rica",
+            "text": "I would also be grateful to know whether there is a make-up session that I could join. I am free on Thursday and Friday afternoons.",
+            "note_tr": "Madde 3 + bilgi."
+          },
+          {
+            "category": "conclusion",
+            "label_tr": "Kapanış",
+            "text": "Thank you for your help. Kind regards, Mert Demir",
+            "note_tr": "Kapanış."
+          }
+        ]
+      },
+      {
+        "title_tr": "Model tartışma yanıtı",
+        "prompt_en": "Professor: Which matters more in a first job, salary or training? Reply to the discussion.",
+        "comment_tr": "Görüş, bağlantı, neden, örnek.",
+        "segments": [
+          {
+            "category": "opening",
+            "label_tr": "Görüş",
+            "text": "For a first job, I would choose good training over a higher salary.",
+            "note_tr": "İlk cümle."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Bağlantı",
+            "text": "Ayse points out that graduates often have debts, and that is a real pressure which should not be ignored.",
+            "note_tr": "Arkadaşa bağlan."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Neden",
+            "text": "However, the skills learned in the first two years can affect what a person earns for decades.",
+            "note_tr": "Neden."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Örnek",
+            "text": "My cousin accepted a modest post at a small software firm where an experienced developer checked her work every week. When she moved on, she was offered a position that she could not have obtained otherwise.",
+            "note_tr": "Somut."
+          },
+          {
+            "category": "conclusion",
+            "label_tr": "Sınır",
+            "text": "If the pay does not cover rent, of course, the choice is much harder.",
+            "note_tr": "Ölçü."
+          }
+        ]
+      }
+    ],
+    "mistake": {
+      "wrong": "Hey teacher, send me the notes.",
+      "correct": "Dear Dr Kaya, could you please send me the notes?",
+      "note_tr": "Ton."
     },
-    {
-     "category": "conclusion",
-     "label_tr": "Kapanış",
-     "text": "Thank you for your time and consideration."
-    }
-   ]
+    "mistakes": [
+      {
+        "wrong": "Could you tell me where is the office?",
+        "correct": "Could you tell me where the office is?",
+        "note_tr": "Dolaylı soruda sıra."
+      },
+      {
+        "wrong": "I am writing for ask…",
+        "correct": "I am writing to ask…",
+        "note_tr": "to + fiil."
+      },
+      {
+        "wrong": "I look forward to hear from you.",
+        "correct": "I look forward to hearing from you.",
+        "note_tr": "to + -ing."
+      },
+      {
+        "wrong": "I attached you the file.",
+        "correct": "I have attached the file.",
+        "note_tr": "attach."
+      },
+      {
+        "wrong": "I usually am late.",
+        "correct": "I am usually late.",
+        "note_tr": "be + zarf."
+      },
+      {
+        "wrong": "(Maddelerden biri unutulmuş)",
+        "correct": "(Tüm maddeler karşılanmış)",
+        "note_tr": "Görev."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "choice",
+        "prompt_tr": "Akademik tartışmada görüş nerede?",
+        "sentence": null,
+        "options": [
+          "İlk cümlede",
+          "Hiç yazılmaz",
+          "Yalnız sonda"
+        ],
+        "answer": 0,
+        "explain_tr": "Hemen."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Hocaya uygun rica?",
+        "sentence": null,
+        "options": [
+          "Give me more time.",
+          "Would it be possible to have more time?",
+          "I want time now."
+        ],
+        "answer": 1,
+        "explain_tr": "Kibar."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Doğru dolaylı soru?",
+        "sentence": null,
+        "options": [
+          "Do you know when does it start?",
+          "Do you know when it starts?",
+          "Do you know when starts it?"
+        ],
+        "answer": 1,
+        "explain_tr": "özne + fiil."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Doğru yapı?",
+        "sentence": null,
+        "options": [
+          "look forward to meeting you",
+          "look forward to meet you",
+          "look forward meet you"
+        ],
+        "answer": 0,
+        "explain_tr": "-ing."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Raporda ne yardımcı olur?",
+        "sentence": null,
+        "options": [
+          "Ara başlıklar",
+          "Emoji",
+          "Ünlem"
+        ],
+        "answer": 0,
+        "explain_tr": "Heading."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "E-postada görev üç madde istiyorsa?",
+        "sentence": null,
+        "options": [
+          "İkisi yeter",
+          "Üçü de karşılanır",
+          "Yalnız selam"
+        ],
+        "answer": 1,
+        "explain_tr": "Hepsi."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Süreli denemede sözlük?",
+        "sentence": null,
+        "options": [
+          "Kullanılmaz",
+          "Her cümlede",
+          "Yalnız girişte"
+        ],
+        "answer": 0,
+        "explain_tr": "Gerçek koşul."
+      },
+      {
+        "type": "order",
+        "prompt_tr": "E-postayı sırala.",
+        "items": [
+          "Kind regards, Can",
+          "Could you let me know the new date?",
+          "Dear Ms Aydin,",
+          "I am writing about the postponed exam."
+        ],
+        "answer": [
+          2,
+          3,
+          1,
+          0
+        ],
+        "explain_tr": "Selam, neden, rica, kapanış."
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "I am writing to ask ___ the library is open on Sunday.",
+        "answers": [
+          "whether"
+        ],
+        "explain_tr": "whether"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "I would ___ (minnettar olurum) your advice.",
+        "answers": [
+          "appreciate"
+        ],
+        "explain_tr": "appreciate"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "Could I have an ___ (süre uzatma)?",
+        "answers": [
+          "extension"
+        ],
+        "explain_tr": "extension"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "I look forward to ___ (hear) from you.",
+        "answers": [
+          "hearing"
+        ],
+        "explain_tr": "to + -ing"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "Could you tell me where the lab ___?",
+        "answers": [
+          "is"
+        ],
+        "explain_tr": "Dolaylı soru."
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Kibarlaştır.",
+        "sentence": "Send me the form today.",
+        "sample_answer": "Could you possibly send me the form today?",
+        "explain_tr": "Could you."
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Sırayı düzelt.",
+        "sentence": "I don't know what time does it close.",
+        "sample_answer": "I do not know what time it closes.",
+        "explain_tr": "özne + fiil."
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Tartışmaya bağlan.",
+        "sentence": "I think training is important.",
+        "sample_answer": "Unlike Ali, who focuses on pay, I think training matters most in a first job.",
+        "explain_tr": "Arkadaşa atıf."
+      }
+    ]
   },
-  "mistake": {
-   "wrong": "Hey prof, give me more time.",
-   "correct": "Dear Professor Kaya, would it be possible to have two more days?",
-   "note_tr": "Alıcı bir hoca; emir ve \"hey\" uygun değil."
-  },
-  "exercises": [
-   {
-    "type": "order",
-    "prompt_tr": "Cümleyi kur.",
-    "items": [
-     "the library",
-     "do you know",
-     "closes",
-     "what time"
+  "writing_task": {
+    "prompt_en": "Two timed tasks: (1) 7 minutes: email your landlord about a broken heater, explain the problem and ask for a repair date. (2) 10 minutes: \"Should first-year students have part-time jobs?\" reply to a class discussion (at least 100 words).",
+    "instructions_tr": "Süreyi ayrı ayrı tut.",
+    "min_words": 180,
+    "template_slug": "toefl-email",
+    "checklist_tr": [
+      "E-postada tüm maddeler var",
+      "Ton alıcıya uygun",
+      "Tartışmada görüş ilk cümlede",
+      "Arkadaş fikrine bağlanıldı",
+      "Somut örnek",
+      "Süre tutuldu"
     ],
-    "answer": [
-     1,
-     3,
-     0,
-     2
-    ],
-    "explain_tr": "Dolaylı soruda düz cümle sırası: what time the library closes."
-   },
-   {
-    "type": "choice",
-    "prompt_tr": "Academic Discussion için önerilen en az uzunluk?",
-    "sentence": null,
-    "options": [
-     "50 kelime",
-     "100 kelime",
-     "250 kelime"
-    ],
-    "answer": 1,
-    "explain_tr": "Görev en az 100 kelime ister."
-   },
-   {
-    "type": "order",
-    "prompt_tr": "IELTS 40 dakikasını sırala.",
-    "items": [
-     "Yazı",
-     "Kontrol",
-     "Plan"
-    ],
-    "answer": [
-     2,
-     0,
-     1
-    ],
-    "explain_tr": "Plan, yazı, kontrol."
-   }
-  ]
- },
- "writing_task": {
-  "prompt_en": "You cannot attend a study group this week. Write to the organiser, explain why and suggest another time.",
-  "instructions_tr": "7 dakika tut; selamlama, neden, öneri, kapanış olsun.",
-  "min_words": 80,
-  "template_slug": "toefl-email"
- }
+    "extra_prompts_en": [
+      "Email a library about a lost card.",
+      "Email a club leader to join.",
+      "Discussion: online or printed textbooks?",
+      "Discussion: should attendance count?"
+    ]
+  }
 }

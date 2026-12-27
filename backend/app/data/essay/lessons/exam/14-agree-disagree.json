@@ -2,7 +2,7 @@
   "track": "exam",
   "slug": "exam-agree-disagree",
   "title_tr": "Katıl, karşı çık ya da kısmen katıl",
-  "summary_tr": "Evet ya da hayır yetmez; neden de.",
+  "summary_tr": "Katılma, karşı çıkma, kısmen katılma: üç yolu gerekçeyle kurmak ve thesis’e dönüştürmek.",
   "level": "b2",
   "exam_relevance": [
     "ielts",
@@ -13,68 +13,434 @@
   "steps": {
     "rule": {
       "title_tr": "Üç cevap yolu",
-      "body_md": "- **Katılıyorum + yeni bir şey:** tekrar etme, örnek ya da yeni neden ekle.\n- **Katılmıyorum + gerekçe:** *because* olmadan itiraz yarım kalır.\n- **Kısmen:** neyi kabul ettiğini ve nerede ayrıldığını **ayrı ayrı** söyle."
+      "body_md": "1. **Katılıyorum** — ama başkasının cümlesini tekrar etme, **yeni bir neden** ekle.\n2. **Katılmıyorum** — neyin **yanlış ya da eksik** olduğunu göster.\n3. **Kısmen** — hangi parça doğru, hangisi değil, **sınırı** çiz.\n\n\"Evet\" ya da \"hayır\" tek başına puan getirmez."
     },
+    "sections": [
+      {
+        "title_tr": "Katılmanın güçlü biçimi",
+        "body_md": "- *I agree, and my own experience as a … confirms it.*\n- *This is true for another reason as well: …*\n- *X is right that…, which matters because…*\n\nYeni kanıt, yeni grup ya da yeni sonuç ekle."
+      },
+      {
+        "title_tr": "Karşı çıkmanın güçlü biçimi",
+        "body_md": "- **Varsayım yanlış:** *This assumes that all students have a quiet home.*\n- **Kanıt yetersiz:** *One successful school does not show that…*\n- **Sonuç çıkmıyor:** *Even if this is true, it does not follow that…*\n- **Önemli bir şey atlanmış:** *What this leaves out is…*\n\nKişiye değil **düşünceye** itiraz et."
+      },
+      {
+        "title_tr": "Kısmen katılma",
+        "body_md": "- *I agree that…, but not that…*\n- *This holds for…, but not for…*\n- *Although I accept…, I doubt…*\n\nKararsızlık değildir: **koşulu** açıkça söylersin."
+      },
+      {
+        "title_tr": "Soru tipine göre cevap",
+        "body_md": "- *To what extent do you agree?* → derece belirt: *largely, partly, only to a limited extent*\n- *Do you agree or disagree?* → bir taraf ya da açık koşul\n- *Discuss both views and give your opinion* → iki tarafı da işle, sonunda seç"
+      },
+      {
+        "title_tr": "Derece ifadeleri",
+        "body_md": "- *I completely agree* (dikkatli kullan)\n- *I largely agree*\n- *I agree to some extent*\n- *I find this only partly convincing*\n- *I strongly disagree*\n\nSeçtiğin derece **gelişme paragraflarıyla uyumlu** olmalı."
+      },
+      {
+        "title_tr": "Tutarlılık",
+        "body_md": "Girişte \"largely agree\" dedin, sonra iki paragraf karşı tarafı savundun → tutarsız.\n\nPlan: ağırlığı savunduğun tarafa ver. Karşı görüşe **bir kısa alan** yeter."
+      },
+      {
+        "title_tr": "Thesis’e dönüştürmek",
+        "body_md": "Formül: **derece + konu + neden(ler)**\n\n*I largely agree that museums should be free, because they educate people who could not otherwise afford to visit, although special exhibitions may reasonably charge.*"
+      }
+    ],
+    "vocab": [
+      {
+        "term": "agree with",
+        "meaning_tr": "-e katılmak",
+        "example": "I agree with this idea."
+      },
+      {
+        "term": "disagree",
+        "meaning_tr": "katılmamak",
+        "example": "I disagree for two reasons."
+      },
+      {
+        "term": "to some extent",
+        "meaning_tr": "bir ölçüde",
+        "example": "I agree to some extent."
+      },
+      {
+        "term": "largely",
+        "meaning_tr": "büyük ölçüde",
+        "example": "I largely agree."
+      },
+      {
+        "term": "entirely",
+        "meaning_tr": "tamamen",
+        "example": "I do not entirely accept it."
+      },
+      {
+        "term": "convincing",
+        "meaning_tr": "ikna edici",
+        "example": "The argument is not convincing."
+      },
+      {
+        "term": "assumption",
+        "meaning_tr": "varsayım",
+        "example": "This assumption is doubtful."
+      },
+      {
+        "term": "it does not follow",
+        "meaning_tr": "bu sonuç çıkmaz",
+        "example": "It does not follow that all gain."
+      },
+      {
+        "term": "leave out",
+        "meaning_tr": "dışarıda bırakmak",
+        "example": "This leaves out poorer families."
+      },
+      {
+        "term": "confirm",
+        "meaning_tr": "doğrulamak",
+        "example": "My experience confirms it."
+      },
+      {
+        "term": "doubt",
+        "meaning_tr": "kuşku duymak",
+        "example": "I doubt that it is enough."
+      },
+      {
+        "term": "hold for",
+        "meaning_tr": "için geçerli olmak",
+        "example": "This holds for adults."
+      },
+      {
+        "term": "reasonably",
+        "meaning_tr": "makul olarak",
+        "example": "They may reasonably charge."
+      },
+      {
+        "term": "otherwise",
+        "meaning_tr": "aksi halde",
+        "example": "They could not otherwise go."
+      },
+      {
+        "term": "strongly",
+        "meaning_tr": "kesinlikle",
+        "example": "I strongly disagree."
+      },
+      {
+        "term": "although",
+        "meaning_tr": "-e rağmen",
+        "example": "Although I see the point, I disagree."
+      }
+    ],
     "example": {
-      "intro_tr": "Kısmen katılmak:",
+      "intro_tr": "Aynı soru, üç cevap (ücretsiz müze):",
       "segments": [
         {
+          "category": "opening",
+          "label_tr": "Soru",
+          "text": "Museums should be free for everyone."
+        },
+        {
           "category": "transition",
-          "label_tr": "Kabul",
-          "text": "I share the view that exams encourage students to revise,"
+          "label_tr": "Katılma + yeni neden",
+          "text": "I agree, because free entry also encourages short, repeated visits."
         },
         {
           "category": "counter",
-          "label_tr": "Ayrılma",
-          "text": "but I cannot accept that they are the fairest way to measure ability,"
+          "label_tr": "Karşı çıkma",
+          "text": "I disagree, since someone still has to pay for repairs and staff."
         },
         {
-          "category": "opening",
-          "label_tr": "Neden",
-          "text": "since one bad morning can hide a year of effort."
+          "category": "conclusion",
+          "label_tr": "Kısmen",
+          "text": "Permanent collections should be free, but special exhibitions need not be."
         }
       ]
     },
+    "models": [
+      {
+        "title_tr": "Model: Kısmen katılma",
+        "prompt_en": "To what extent do you agree that university education should be free?",
+        "comment_tr": "Sınır açıkça çizildi: kim, hangi koşulda.",
+        "segments": [
+          {
+            "category": "opening",
+            "label_tr": "Konum",
+            "text": "I agree to a considerable extent that higher education should be free, though not without conditions.",
+            "note_tr": "Derece + koşul."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Kabul edilen kısım",
+            "text": "The strongest argument for free tuition is that talent is not limited to wealthy families. A gifted student who has to refuse a place because of fees is a loss not only to that person but also to the society that could have benefited from her work. Loans do not fully solve this, since people from poorer homes are often more afraid of debt.",
+            "note_tr": "Gerekçe."
+          },
+          {
+            "category": "counter",
+            "label_tr": "İtiraz edilen kısım",
+            "text": "It does not follow, however, that the state should pay for any number of years. Where places are limited, a student who fails the same courses repeatedly prevents someone else from entering.",
+            "note_tr": "Sınır."
+          },
+          {
+            "category": "conclusion",
+            "label_tr": "Sonuç",
+            "text": "Free tuition for the normal length of a programme, with a modest charge afterwards, seems to me a fair balance.",
+            "note_tr": "Koşullu sonuç."
+          }
+        ]
+      },
+      {
+        "title_tr": "Model: Karşı çıkma",
+        "prompt_en": "Homework should be abolished in primary schools. Do you agree?",
+        "comment_tr": "Varsayım hedef alındı; saygılı ton.",
+        "segments": [
+          {
+            "category": "opening",
+            "label_tr": "Konum",
+            "text": "Although I understand why tired families would welcome this, I disagree with abolishing homework altogether.",
+            "note_tr": "Kabul + konum."
+          },
+          {
+            "category": "counter",
+            "label_tr": "Varsayım",
+            "text": "The proposal assumes that homework must be long and dull. Some of it certainly is, but the fault lies in the design of the task rather than in the idea of practising at home.",
+            "note_tr": "Varsayıma itiraz."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Alternatif",
+            "text": "Ten minutes of reading with a parent, or counting the change after shopping, can show a child that school knowledge is useful outside the classroom.",
+            "note_tr": "Somut örnek."
+          },
+          {
+            "category": "conclusion",
+            "label_tr": "Sonuç",
+            "text": "Schools should therefore shorten and improve homework instead of removing it.",
+            "note_tr": "Öneri."
+          }
+        ]
+      }
+    ],
     "mistake": {
-      "wrong": "I disagree with this idea. It is wrong.",
-      "correct": "I disagree with this idea because it ignores people who live far from the city.",
-      "note_tr": "Gerekçesiz itiraz ikna etmez."
+      "wrong": "I am disagree.",
+      "correct": "I disagree.",
+      "note_tr": "disagree fiildir."
     },
+    "mistakes": [
+      {
+        "wrong": "I agree to this opinion.",
+        "correct": "I agree with this opinion.",
+        "note_tr": "agree with."
+      },
+      {
+        "wrong": "I partly completely agree.",
+        "correct": "I largely agree.",
+        "note_tr": "Tek derece."
+      },
+      {
+        "wrong": "You are wrong because…",
+        "correct": "This argument is weak because…",
+        "note_tr": "Fikre itiraz."
+      },
+      {
+        "wrong": "I agree. Because it is true.",
+        "correct": "I agree because it saves time.",
+        "note_tr": "Neden somut olmalı."
+      },
+      {
+        "wrong": "In some extent, it is right.",
+        "correct": "To some extent, it is right.",
+        "note_tr": "to some extent."
+      },
+      {
+        "wrong": "Although I agree, but it is costly.",
+        "correct": "Although I agree, it is costly.",
+        "note_tr": "although ile but birlikte olmaz."
+      }
+    ],
     "exercises": [
       {
         "type": "choice",
-        "prompt_tr": "Hangisi “kısmen katılma”?",
+        "prompt_tr": "\"To what extent\" ne ister?",
         "sentence": null,
         "options": [
-          "I fully agree.",
-          "This is right about cost, but wrong about quality.",
-          "This is nonsense."
+          "Derece belirtmeni",
+          "Yalnız evet/hayır",
+          "Tanım"
+        ],
+        "answer": 0,
+        "explain_tr": "Ne ölçüde."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Güçlü katılma?",
+        "sentence": null,
+        "options": [
+          "I agree. It is right.",
+          "I agree, and it also helps people who work at night.",
+          "Yes, very."
         ],
         "answer": 1,
-        "explain_tr": "Kabul ve itiraz ayrı ayrı."
+        "explain_tr": "Yeni neden ekler."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "\"Varsayım yanlış\" itirazı?",
+        "sentence": null,
+        "options": [
+          "This assumes everyone has internet access.",
+          "I do not like it.",
+          "It is boring."
+        ],
+        "answer": 0,
+        "explain_tr": "Assumes…"
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Kısmen katılma?",
+        "sentence": null,
+        "options": [
+          "This holds for adults, but not for children.",
+          "It is totally true.",
+          "It is nonsense."
+        ],
+        "answer": 0,
+        "explain_tr": "Sınır."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Doğru yapı?",
+        "sentence": null,
+        "options": [
+          "I am agree with you.",
+          "I agree with you.",
+          "I agree to you."
+        ],
+        "answer": 1,
+        "explain_tr": "agree with."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Girişte \"largely agree\" dedin; gelişmede?",
+        "sentence": null,
+        "options": [
+          "Ağırlık karşı tarafta",
+          "Ağırlık katıldığın tarafta",
+          "Konu değişir"
+        ],
+        "answer": 1,
+        "explain_tr": "Tutarlılık."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "\"Discuss both views\" görevi?",
+        "sentence": null,
+        "options": [
+          "Tek taraf yazılır",
+          "İki taraf + kendi görüşün",
+          "Yalnız kendi görüşün"
+        ],
+        "answer": 1,
+        "explain_tr": "İkisi de işlenir."
+      },
+      {
+        "type": "order",
+        "prompt_tr": "Kısmen katılma paragrafını sırala.",
+        "items": [
+          "It does not follow that every course must be online.",
+          "Recorded lectures help students who work.",
+          "A mix therefore seems best.",
+          "Laboratory skills, for instance, need a real room."
+        ],
+        "answer": [
+          1,
+          0,
+          3,
+          2
+        ],
+        "explain_tr": "Kabul, sınır, örnek, sonuç."
       },
       {
         "type": "fill",
         "prompt_tr": "Boşluğu doldur.",
-        "sentence": "I agree, and I would ___ that it also saves money. (eklemek)",
+        "sentence": "I agree ___ some extent.",
         "answers": [
-          "add"
+          "to"
         ],
-        "explain_tr": "I would add that…"
+        "explain_tr": "to some extent"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "I ___ (büyük ölçüde) agree with the writer.",
+        "answers": [
+          "largely"
+        ],
+        "explain_tr": "largely"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "Even if this is true, it does not ___ that all will benefit.",
+        "answers": [
+          "follow"
+        ],
+        "explain_tr": "it does not follow"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "This view leaves ___ people with low incomes.",
+        "answers": [
+          "out"
+        ],
+        "explain_tr": "leave out"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "I do not find the argument ___ (ikna edici).",
+        "answers": [
+          "convincing"
+        ],
+        "explain_tr": "convincing"
       },
       {
         "type": "rewrite",
-        "prompt_tr": "Gerekçe ekle.",
-        "sentence": "I do not agree that cities should ban all cars.",
-        "sample_answer": "I do not agree that cities should ban all cars, because disabled residents may depend on them.",
-        "explain_tr": "because ile neden."
+        "prompt_tr": "Yeni neden ekle.",
+        "sentence": "I agree that parks are important.",
+        "sample_answer": "I agree that parks are important, not least because they give children without gardens somewhere to run.",
+        "explain_tr": "Yeni grup/neden."
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Fikre yönelt.",
+        "sentence": "People who say this are wrong.",
+        "sample_answer": "This claim is weak because it rests on a single example.",
+        "explain_tr": "Kişi değil düşünce."
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Sınır çiz.",
+        "sentence": "Technology is good for education.",
+        "sample_answer": "Technology helps students to revise, but it cannot replace feedback from a teacher.",
+        "explain_tr": "Kısmen."
       }
     ]
   },
   "writing_task": {
-    "prompt_en": "Do you agree that university should be free? Answer partly.",
-    "instructions_tr": "Kabul ettiğin ve etmediğin noktayı yaz.",
-    "min_words": 60,
-    "template_slug": "ielts-opinion"
+    "prompt_en": "Write 130–170 words: \"Companies should let employees work from home. To what extent do you agree?\"",
+    "instructions_tr": "Dereceyi ilk cümlede söyle; en az bir sınır ya da karşı nokta ekle.",
+    "min_words": 130,
+    "template_slug": "ielts-opinion",
+    "checklist_tr": [
+      "Derece açık",
+      "Yeni bir neden eklendi",
+      "İtiraz fikre yönelik",
+      "Sınır/koşul belirtildi",
+      "Giriş ve gelişme tutarlı",
+      "although…but hatası yok"
+    ],
+    "extra_prompts_en": [
+      "Zoos should be closed. Do you agree?",
+      "To what extent should advertising to children be limited?",
+      "Is it better to study alone?",
+      "Should voting be compulsory?"
+    ]
   }
 }

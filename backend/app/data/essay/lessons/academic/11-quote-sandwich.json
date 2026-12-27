@@ -2,83 +2,447 @@
   "track": "academic",
   "slug": "academic-quote-sandwich",
   "title_tr": "Alıntıyı sarmalama",
-  "summary_tr": "Tanıt, alıntıla, açıkla.",
+  "summary_tr": "Alıntıyı sarmalamak: tanıt, alıntıla, açıkla ve kendi argümanına bağla.",
   "level": "c1",
   "exam_relevance": [],
   "sort_order": 11,
   "steps": {
     "rule": {
-      "title_tr": "Üç katman",
-      "body_md": "1. **Tanıt:** kim, hangi bağlamda?\n2. **Alıntı:** kısa tut, tırnak içinde, kaynağıyla.\n3. **Açıkla:** kendi sözlerinle ne demek, neden burada?\n\nAlıntıyı bırakıp kaçma. Örnekteki yazar ve cümle kurgusaldır."
+      "title_tr": "Sorun: düşen alıntı",
+      "body_md": "Kendi cümlen olmadan paragrafa bırakılan alıntıya **dropped quotation** denir. Okuyucu kimin, neden söylediğini anlamaz.\n\nAlıntı kendi adına konuşmaz; onu **sen** konuşturursun."
     },
+    "sections": [
+      {
+        "title_tr": "Üç katman",
+        "body_md": "1. **Tanıt:** kim, hangi bağlamda\n2. **Alıntıla:** kısa ve tam\n3. **Açıkla:** ne demek ve senin iddiana neden yarıyor"
+      },
+      {
+        "title_tr": "Tanıtma kalıpları",
+        "body_md": "- *As X puts it, \"…\"*\n- *X argues that \"…\"*\n- *According to X, \"…\"*\n- *In the words of X, \"…\"*\n- Tam cümle + iki nokta: *The notice leaves no doubt: \"…\"*"
+      },
+      {
+        "title_tr": "Açıklama kalıpları",
+        "body_md": "- *In other words, …*\n- *The point here is that…*\n- *This matters because…*\n- *What X is really saying is…*\n\nAçıklama **alıntıdan uzun** olabilir; tekrarı değil, yorumu olmalı."
+      },
+      {
+        "title_tr": "Alıntıyı seçmek",
+        "body_md": "Alıntıla: tanım, çarpıcı ifade, tartışacağın tam söz.\n\nParaphrase et: sıradan bilgi, sayı, uzun açıklama.\n\nKısa alıntı (birkaç sözcük) cümlene daha kolay oturur."
+      },
+      {
+        "title_tr": "Cümleye yerleştirmek",
+        "body_md": "Alıntı cümlenin dilbilgisine uymalı:\n\n✗ *He says that \"I am tired\".*\n✓ *He says that he is \"completely exhausted\".*\n\nDeğişiklik için köşeli parantez: *[they]*; atlanan yer için *…*. Anlamı bozma."
+      },
+      {
+        "title_tr": "Noktalama",
+        "body_md": "- Giriş ifadesinden sonra virgül: *She said, \"…\"*\n- *that* varsa virgül yok: *She said that \"…\"*\n- Amerikan yazımında nokta ve virgül tırnağın **içine** girer; İngiliz yazımında çoğu zaman dışında kalır. Birini seç."
+      },
+      {
+        "title_tr": "Kaynak ve dürüstlük",
+        "body_md": "Her alıntıya kaynak ver. **Uydurma söz** ya da gerçek bir kişiye atfedilmiş hayali cümle yazma.\n\nAlıştırmalarda \"a student\", \"the notice\" gibi açıkça kurgusal kaynak kullanabilirsin."
+      }
+    ],
+    "vocab": [
+      {
+        "term": "quote",
+        "meaning_tr": "alıntılamak",
+        "example": "Quote only key words."
+      },
+      {
+        "term": "quotation",
+        "meaning_tr": "alıntı",
+        "example": "Explain each quotation."
+      },
+      {
+        "term": "introduce",
+        "meaning_tr": "tanıtmak",
+        "example": "Introduce the speaker."
+      },
+      {
+        "term": "context",
+        "meaning_tr": "bağlam",
+        "example": "Give the context."
+      },
+      {
+        "term": "explain",
+        "meaning_tr": "açıklamak",
+        "example": "Explain its meaning."
+      },
+      {
+        "term": "put it",
+        "meaning_tr": "ifade etmek",
+        "example": "As the guide puts it, …"
+      },
+      {
+        "term": "in other words",
+        "meaning_tr": "başka deyişle",
+        "example": "In other words, time matters."
+      },
+      {
+        "term": "the point is",
+        "meaning_tr": "asıl mesele",
+        "example": "The point is that habits grow."
+      },
+      {
+        "term": "notice",
+        "meaning_tr": "duyuru, ilan",
+        "example": "The notice was clear."
+      },
+      {
+        "term": "respondent",
+        "meaning_tr": "anket yanıtlayan",
+        "example": "One respondent wrote this."
+      },
+      {
+        "term": "exact",
+        "meaning_tr": "tam, aynen",
+        "example": "Copy the exact words."
+      },
+      {
+        "term": "bracket",
+        "meaning_tr": "köşeli/yuvarlak parantez",
+        "example": "Use square brackets."
+      },
+      {
+        "term": "omit",
+        "meaning_tr": "atlamak",
+        "example": "Dots show omitted words."
+      },
+      {
+        "term": "fit",
+        "meaning_tr": "uymak",
+        "example": "The quotation must fit the sentence."
+      },
+      {
+        "term": "relevant",
+        "meaning_tr": "ilgili",
+        "example": "Choose a relevant line."
+      },
+      {
+        "term": "connect",
+        "meaning_tr": "bağlamak",
+        "example": "Connect it to your claim."
+      }
+    ],
     "example": {
-      "intro_tr": "Üç katman birlikte:",
+      "intro_tr": "Sandviç:",
       "segments": [
         {
           "category": "opening",
           "label_tr": "Tanıt",
-          "text": "Writing about remote study, Kaya (2023) makes a blunt observation:"
+          "text": "The notice on our library door leaves little room for doubt:"
         },
         {
           "category": "transition",
           "label_tr": "Alıntı",
-          "text": "“A quiet screen is not the same as a learning student” (p. 14)."
+          "text": "\"Silence is a service we provide to one another.\""
+        },
+        {
+          "category": "transition",
+          "label_tr": "Açıkla",
+          "text": "In other words, quiet is not a rule imposed by the staff but something each user gives to the next."
         },
         {
           "category": "conclusion",
-          "label_tr": "Açıklama",
-          "text": "In other words, attendance online tells us little about attention."
+          "label_tr": "Bağla",
+          "text": "This is why a ban on calls is reasonable."
         }
       ]
     },
+    "models": [
+      {
+        "title_tr": "Model paragraf",
+        "prompt_en": "Use a line from a (fictional) student survey in an argument about evening classes.",
+        "comment_tr": "Kaynak açıkça kurgusal bir anket; alıntı kısa, yorum uzun.",
+        "segments": [
+          {
+            "category": "opening",
+            "label_tr": "Topic",
+            "text": "Evening classes should be offered for at least some compulsory courses.",
+            "note_tr": "İddia."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Tanıt",
+            "text": "In a small survey carried out for a class project, one student who works in a bakery described her week as follows:",
+            "note_tr": "Bağlam."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Alıntı",
+            "text": "\"I am not missing lectures; lectures are missing the hours when I am free.\"",
+            "note_tr": "Kısa."
+          },
+          {
+            "category": "counter",
+            "label_tr": "Açıkla",
+            "text": "The point of her remark is that absence is not always a sign of low interest. A timetable built entirely around the daytime assumes that every student is supported by someone else, and those who are not must choose between their rent and their attendance.",
+            "note_tr": "Yorum."
+          },
+          {
+            "category": "conclusion",
+            "label_tr": "Bağla",
+            "text": "Repeating even two courses after six o'clock would remove that choice for many of them.",
+            "note_tr": "Argümana dönüş."
+          }
+        ]
+      },
+      {
+        "title_tr": "Model: Alıntıyı cümleye yerleştirme",
+        "prompt_en": "Blend short quoted words into your own sentence.",
+        "comment_tr": "Alıntı dilbilgisine uyuyor.",
+        "segments": [
+          {
+            "category": "opening",
+            "label_tr": "Tanıt",
+            "text": "The welcome leaflet of a fictional language club promises members a place \"where mistakes are expected\".",
+            "note_tr": "Sözcükler cümleye oturmuş."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Açıkla",
+            "text": "The choice of the word \"expected\" rather than \"forgiven\" is significant. To forgive an error is still to treat it as a fault, whereas to expect it is to treat it as a normal stage of learning.",
+            "note_tr": "Sözcük yorumu."
+          },
+          {
+            "category": "counter",
+            "label_tr": "Karşı nokta",
+            "text": "Some learners may still feel shy, since a sentence on a leaflet cannot change years of habit.",
+            "note_tr": "Dürüstlük."
+          },
+          {
+            "category": "conclusion",
+            "label_tr": "Sonuç",
+            "text": "Yet by saying in advance that errors are part of the evening, the club makes the first attempt to speak a little less costly.",
+            "note_tr": "Bağlantı."
+          }
+        ]
+      }
+    ],
     "mistake": {
-      "wrong": "Kaya (2023): “Screens are quiet.” Next, homework is another topic.",
-      "correct": "Kaya (2023) notes that “screens are quiet”; her point is that silence can hide disengagement.",
-      "note_tr": "Alıntıdan sonra açıklama gerekir."
+      "wrong": "\"Sleep is vital.\" This shows my point.",
+      "correct": "As one doctor in our survey put it, \"sleep is vital\", which explains why…",
+      "note_tr": "Tanıtsız alıntı."
     },
+    "mistakes": [
+      {
+        "wrong": "She said that, \"it helps\".",
+        "correct": "She said that \"it helps\".",
+        "note_tr": "that sonrası virgül yok."
+      },
+      {
+        "wrong": "He says that \"I am busy\".",
+        "correct": "He says that he is \"busy\".",
+        "note_tr": "Zamir uyumu."
+      },
+      {
+        "wrong": "According to X says, …",
+        "correct": "According to X, …",
+        "note_tr": "Çift yapı."
+      },
+      {
+        "wrong": "As X puts, \"…\"",
+        "correct": "As X puts it, \"…\"",
+        "note_tr": "put it."
+      },
+      {
+        "wrong": "(Alıntıdan sonra yeni konu)",
+        "correct": "(Alıntıdan sonra açıklama)",
+        "note_tr": "Sandviç kapanmalı."
+      },
+      {
+        "wrong": "In other word, …",
+        "correct": "In other words, …",
+        "note_tr": "words."
+      }
+    ],
     "exercises": [
       {
+        "type": "choice",
+        "prompt_tr": "Sandviçin üç katmanı?",
+        "sentence": null,
+        "options": [
+          "Tanıt, alıntıla, açıkla",
+          "Alıntıla, alıntıla, bitir",
+          "Başlık, soru, ünlem"
+        ],
+        "answer": 0,
+        "explain_tr": "ICE."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Doğru ifade?",
+        "sentence": null,
+        "options": [
+          "As the author puts,",
+          "As the author puts it,",
+          "As the author puts that,"
+        ],
+        "answer": 1,
+        "explain_tr": "puts it."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Neyi alıntılamak daha uygun?",
+        "sentence": null,
+        "options": [
+          "Çarpıcı bir tanım",
+          "Sıradan bir sayı",
+          "Uzun bir özet"
+        ],
+        "answer": 0,
+        "explain_tr": "Sözün biçimi önemli."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Doğru noktalama?",
+        "sentence": null,
+        "options": [
+          "He wrote that, \"it works\".",
+          "He wrote that \"it works\".",
+          "He wrote, that \"it works\"."
+        ],
+        "answer": 1,
+        "explain_tr": "that ile virgül yok."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Köşeli parantez ne için?",
+        "sentence": null,
+        "options": [
+          "Alıntıda yaptığın küçük değişikliği göstermek",
+          "Süs",
+          "Kaynak gizlemek"
+        ],
+        "answer": 0,
+        "explain_tr": "[ ]."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Açıklama cümlesi hangisi?",
+        "sentence": null,
+        "options": [
+          "The point here is that cost is not only money.",
+          "\"Cost matters.\"",
+          "The end."
+        ],
+        "answer": 0,
+        "explain_tr": "Yorum."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Kurgusal örnekte kaynak?",
+        "sentence": null,
+        "options": [
+          "Ünlü birine atfet",
+          "Açıkça kurgusal de",
+          "Kaynak uydur"
+        ],
+        "answer": 1,
+        "explain_tr": "Dürüstlük."
+      },
+      {
         "type": "order",
-        "prompt_tr": "Sıraya koy.",
+        "prompt_tr": "Sırala.",
         "items": [
-          "Put simply, habit matters more than talent.",
-          "One researcher describes the problem clearly.",
-          "She states that “practice beats promise” (Aydin, 2022, p. 3)."
+          "\"We learn slowly.\"",
+          "This suggests that patience is part of the method.",
+          "As the club's motto puts it,",
+          "It is a reason to avoid weekly tests."
         ],
         "answer": [
-          1,
           2,
-          0
+          0,
+          1,
+          3
         ],
-        "explain_tr": "Tanıt, alıntı, açıklama."
+        "explain_tr": "Tanıt, alıntı, açıkla, bağla."
       },
       {
         "type": "fill",
         "prompt_tr": "Boşluğu doldur.",
-        "sentence": "In other ___, the rule does not work.",
+        "sentence": "As the writer puts ___, habits are quiet teachers.",
+        "answers": [
+          "it"
+        ],
+        "explain_tr": "puts it"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "In other ___, practice must be regular.",
         "answers": [
           "words"
         ],
-        "explain_tr": "In other words = yani."
+        "explain_tr": "in other words"
       },
       {
-        "type": "choice",
-        "prompt_tr": "Alıntıdan sonra ne gelir?",
-        "sentence": null,
-        "options": [
-          "Yeni konu",
-          "Kendi açıklaman",
-          "Başka alıntı"
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "According ___ one respondent, the bus is \"never on time\".",
+        "answers": [
+          "to"
         ],
-        "answer": 1,
-        "explain_tr": "Okuyana ne anladığını göster."
+        "explain_tr": "according to"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "This ___ (önemli) because students pay for it.",
+        "answers": [
+          "matters"
+        ],
+        "explain_tr": "This matters"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "Always ___ (tanıtmak) the speaker before the quotation.",
+        "answers": [
+          "introduce"
+        ],
+        "explain_tr": "introduce"
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Tanıt ekle.",
+        "sentence": "\"The queue is too long.\"",
+        "sample_answer": "A first-year student in our survey complained that \"the queue is too long\".",
+        "explain_tr": "Kim, nerede."
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Açıklama ekle.",
+        "sentence": "The sign says, \"Take only what you need.\"",
+        "sample_answer": "The sign says, \"Take only what you need.\" In other words, the free food is meant to prevent waste, not to fill cupboards.",
+        "explain_tr": "Yorum."
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Cümleye oturt.",
+        "sentence": "He said: \"I feel nervous.\"",
+        "sample_answer": "He admitted that he felt \"nervous\".",
+        "explain_tr": "Zamir ve zaman."
       }
     ]
   },
   "writing_task": {
-    "prompt_en": "Choose a short quotation from a text and build the three layers.",
-    "instructions_tr": "Gerçek kaynağını yaz.",
-    "min_words": 45,
-    "template_slug": "academic-response"
+    "prompt_en": "Write a paragraph (100–130 words) that uses one short quotation from a textbook, notice or your own mini survey. Introduce it, quote it and explain it.",
+    "instructions_tr": "Açıklaman alıntıdan uzun olsun.",
+    "min_words": 100,
+    "template_slug": "academic-response",
+    "checklist_tr": [
+      "Alıntı tanıtıldı",
+      "Kısa ve aynen",
+      "Açıklandı",
+      "Argümana bağlandı",
+      "Kaynak dürüst",
+      "Noktalama tutarlı"
+    ],
+    "extra_prompts_en": [
+      "Use a sentence from a course handbook.",
+      "Use a line from a public sign.",
+      "Use a classmate's answer to one question.",
+      "Use a definition from a dictionary."
+    ]
   }
 }

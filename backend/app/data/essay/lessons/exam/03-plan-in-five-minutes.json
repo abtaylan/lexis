@@ -1,93 +1,451 @@
 {
- "track": "exam",
- "slug": "plan-in-five-minutes",
- "title_tr": "Fikir üret, 5 dakikada planla",
- "summary_tr": "Yazmadan önce görüşünü, iki ana fikrini ve örneklerini belirle.",
- "level": "b1",
- "exam_relevance": [
-  "ielts",
-  "toefl",
-  "cambridge"
- ],
- "sort_order": 3,
- "steps": {
-  "rule": {
-   "title_tr": "5 dakikalık plan",
-   "body_md": "- **1. dk:** Soruyu işaretle, görüşünü seç.\n- **2.–3. dk:** Fikir üret: *Kim etkilenir? Para, zaman, sağlık, eğitim açısından ne olur?*\n- **4. dk:** En kolay açıklayabildiğin **iki** fikri seç, her birine bir örnek ekle.\n- **5. dk:** Paragraf sırasını yaz (Giriş, Gelişme 1, Gelişme 2, Sonuç).\n\nSınavda en \"doğru\" görüşü değil, **en iyi anlatabildiğin** görüşü seç."
-  },
-  "example": {
-   "intro_tr": "Örnek plan: \"Toplu taşıma ücretsiz olmalı mı?\"",
-   "segments": [
-    {
-     "category": "opening",
-     "label_tr": "Görüş",
-     "text": "Yes, at least for students and pensioners."
+  "track": "exam",
+  "slug": "plan-in-five-minutes",
+  "title_tr": "Fikir üret, 5 dakikada planla",
+  "summary_tr": "Fikir üretme teknikleri ve 5 dakikalık plan: konum, iki ana fikir, örnek ve paragraf sırası.",
+  "level": "b1",
+  "exam_relevance": [
+    "ielts",
+    "toefl",
+    "cambridge"
+  ],
+  "sort_order": 3,
+  "steps": {
+    "rule": {
+      "title_tr": "Neden planlıyoruz?",
+      "body_md": "Plansız yazı yarıda yön değiştirir, tekrar eder ve sonuca yetişemez. Beş dakikalık plan yazma süresini **kısaltır**."
     },
-    {
-     "category": "transition",
-     "label_tr": "Fikir 1 + örnek",
-     "text": "Less traffic: fewer parents would drive teenagers to school."
+    "sections": [
+      {
+        "title_tr": "5 dakikalık plan",
+        "body_md": "- **1. dk:** Soruyu işaretle, konum seç\n- **2.–3. dk:** Fikir üret\n- **4. dk:** En iyi **iki** fikri seç, örnek ekle\n- **5. dk:** Paragraf sırasını yaz\n\nEn \"doğru\" görüşü değil, **en iyi anlatabildiğin** görüşü seç."
+      },
+      {
+        "title_tr": "Fikir üretme: paydaşlar",
+        "body_md": "**Kim etkilenir?** öğrenci, aile, işveren, devlet, yaşlılar, çevre…\n\nHer biri için: ne kazanır, ne kaybeder?"
+      },
+      {
+        "title_tr": "Fikir üretme: mercekler",
+        "body_md": "Konuya şu açılardan bak:\n- para · zaman · sağlık\n- eğitim · güvenlik · çevre\n- ilişkiler · fırsat eşitliği\n\nSekiz merceğin ikisi sana mutlaka fikir verir."
+      },
+      {
+        "title_tr": "Fikirleri elemek",
+        "body_md": "İyi fikir:\n- soruyu doğrudan cevaplar\n- diğer fikirden **farklıdır**\n- örneğini bulabilirsin\n- İngilizce anlatacak sözcüğün vardır"
+      },
+      {
+        "title_tr": "Fikri genişletmek",
+        "body_md": "Her ana fikir için **PEEL**:\n- **P**oint: iddia\n- **E**xplanation: neden\n- **E**xample: somut durum\n- **L**ink: soruya bağla\n\nPlanda her harf için 2–3 sözcük yeter."
+      },
+      {
+        "title_tr": "Plan nasıl görünür?",
+        "body_md": "- T: largely agree (health, cost)\n- G1: health – sit all day – bus + walk\n- G2: cost – family budget – fuel\n- Karşı: rain → shelters\n- S: invest first, then limit cars\n\nTam cümle yazma."
+      },
+      {
+        "title_tr": "Süre dağılımı (40 dk)",
+        "body_md": "- 5 dk plan\n- 30 dk yazı (giriş 5, gelişme 20, sonuç 5)\n- 5 dk kontrol\n\nBir paragrafta takılırsan geç; boş paragraf bırakmak en pahalı hatadır."
+      }
+    ],
+    "vocab": [
+      {
+        "term": "brainstorm",
+        "meaning_tr": "fikir üretmek",
+        "example": "Brainstorm for two minutes."
+      },
+      {
+        "term": "outline",
+        "meaning_tr": "taslak",
+        "example": "Write a short outline."
+      },
+      {
+        "term": "stakeholder",
+        "meaning_tr": "paydaş",
+        "example": "List the stakeholders."
+      },
+      {
+        "term": "angle",
+        "meaning_tr": "açı",
+        "example": "Look from another angle."
+      },
+      {
+        "term": "cost",
+        "meaning_tr": "maliyet",
+        "example": "Consider the cost."
+      },
+      {
+        "term": "health",
+        "meaning_tr": "sağlık",
+        "example": "Think about health."
+      },
+      {
+        "term": "safety",
+        "meaning_tr": "güvenlik",
+        "example": "Safety is another angle."
+      },
+      {
+        "term": "environment",
+        "meaning_tr": "çevre",
+        "example": "The environment benefits."
+      },
+      {
+        "term": "equality",
+        "meaning_tr": "eşitlik",
+        "example": "It affects equality."
+      },
+      {
+        "term": "select",
+        "meaning_tr": "seçmek",
+        "example": "Select two ideas."
+      },
+      {
+        "term": "expand",
+        "meaning_tr": "genişletmek",
+        "example": "Expand each point."
+      },
+      {
+        "term": "example",
+        "meaning_tr": "örnek",
+        "example": "Add one example."
+      },
+      {
+        "term": "allocate",
+        "meaning_tr": "ayırmak",
+        "example": "Allocate your time."
+      },
+      {
+        "term": "draft",
+        "meaning_tr": "taslak yazmak",
+        "example": "Draft the body first."
+      },
+      {
+        "term": "proofread",
+        "meaning_tr": "son okuma",
+        "example": "Leave time to proofread."
+      },
+      {
+        "term": "stick to",
+        "meaning_tr": "bağlı kalmak",
+        "example": "Stick to your plan."
+      }
+    ],
+    "example": {
+      "intro_tr": "Fikirden plana:",
+      "segments": [
+        {
+          "category": "opening",
+          "label_tr": "Soru",
+          "text": "Should city centres ban cars?"
+        },
+        {
+          "category": "transition",
+          "label_tr": "Fikirler",
+          "text": "clean air, shop sales, delivery, elderly access, noise"
+        },
+        {
+          "category": "transition",
+          "label_tr": "Seçim",
+          "text": "clean air + elderly access"
+        },
+        {
+          "category": "conclusion",
+          "label_tr": "Plan",
+          "text": "G1 health; G2 access problem and solution"
+        }
+      ]
     },
-    {
-     "category": "counter",
-     "label_tr": "Fikir 2 (itiraz + cevap)",
-     "text": "Cost is high, but cleaner air reduces health spending."
+    "models": [
+      {
+        "title_tr": "Model: Plan ve ondan doğan paragraf",
+        "prompt_en": "Should schools teach cooking? Agree.",
+        "comment_tr": "Plandaki sözcükler paragrafa dönüşüyor.",
+        "segments": [
+          {
+            "category": "opening",
+            "label_tr": "Plan",
+            "text": "Point: health. Why: young adults rely on ready food. Example: a student who can make soup. Link: school duty.",
+            "note_tr": "Kısa notlar."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Point",
+            "text": "The first reason for teaching cooking at school is that it protects health.",
+            "note_tr": "P"
+          },
+          {
+            "category": "transition",
+            "label_tr": "Explanation",
+            "text": "Young people who leave home without knowing how to prepare a meal tend to depend on ready-made food, which is often high in salt and fat.",
+            "note_tr": "E"
+          },
+          {
+            "category": "transition",
+            "label_tr": "Example",
+            "text": "A student who can make a simple vegetable soup, by contrast, has a cheap and nourishing dinner for several evenings.",
+            "note_tr": "E"
+          },
+          {
+            "category": "conclusion",
+            "label_tr": "Link",
+            "text": "Since not every family can pass on this skill, schools are well placed to do so.",
+            "note_tr": "L"
+          }
+        ]
+      },
+      {
+        "title_tr": "Model: İki fikri sıralamak",
+        "prompt_en": "Why is exercise important for office workers?",
+        "comment_tr": "Zayıf fikir önce, güçlü fikir sonda.",
+        "segments": [
+          {
+            "category": "opening",
+            "label_tr": "Thesis",
+            "text": "Regular exercise matters for office workers both for their bodies and, above all, for their ability to concentrate.",
+            "note_tr": "Sıra belli."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Fikir 1",
+            "text": "Sitting for eight hours leaves the back and neck stiff. A brisk walk at lunchtime gives these muscles some relief and may prevent small aches from becoming lasting problems.",
+            "note_tr": "Beden."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Fikir 2",
+            "text": "Even more valuable is the effect on attention. After twenty minutes outdoors, many people return to a difficult report with fresh eyes and notice mistakes that they had read past all morning.",
+            "note_tr": "Güçlü fikir."
+          },
+          {
+            "category": "conclusion",
+            "label_tr": "Sonuç",
+            "text": "Employers therefore gain as much as staff from a proper break.",
+            "note_tr": "So what."
+          }
+        ]
+      }
+    ],
+    "mistake": {
+      "wrong": "(Plan yapmadan yazmaya başlamak)",
+      "correct": "(Önce 5 dakika plan)",
+      "note_tr": "Yön kaybı."
     },
-    {
-     "category": "conclusion",
-     "label_tr": "Sonuç",
-     "text": "Start with limited groups."
-    }
-   ]
+    "mistakes": [
+      {
+        "wrong": "(Planda tam cümleler)",
+        "correct": "(Planda anahtar sözcükler)",
+        "note_tr": "Zaman kaybı."
+      },
+      {
+        "wrong": "(Altı ana fikir)",
+        "correct": "(İki ana fikir, iyi geliştirilmiş)",
+        "note_tr": "Derinlik."
+      },
+      {
+        "wrong": "(İki fikir aynı şeyi söylüyor)",
+        "correct": "(İki fikir farklı açıdan)",
+        "note_tr": "Tekrar."
+      },
+      {
+        "wrong": "(Yazarken görüş değiştirmek)",
+        "correct": "(Plandaki konuma bağlı kalmak)",
+        "note_tr": "Tutarlılık."
+      },
+      {
+        "wrong": "I will stick on my plan.",
+        "correct": "I will stick to my plan.",
+        "note_tr": "stick to."
+      },
+      {
+        "wrong": "It depends of the city.",
+        "correct": "It depends on the city.",
+        "note_tr": "depend on."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "choice",
+        "prompt_tr": "Planın ilk adımı?",
+        "sentence": null,
+        "options": [
+          "Sonucu yazmak",
+          "Soruyu işaretleyip konum seçmek",
+          "Kelime saymak"
+        ],
+        "answer": 1,
+        "explain_tr": "Soru."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Kaç ana gelişme fikri çoğu essay için yeterli?",
+        "sentence": null,
+        "options": [
+          "Altı",
+          "İki",
+          "Bir sözcük"
+        ],
+        "answer": 1,
+        "explain_tr": "İki iyi fikir."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "PEEL’de L?",
+        "sentence": null,
+        "options": [
+          "Link",
+          "List",
+          "Length"
+        ],
+        "answer": 0,
+        "explain_tr": "Soruya bağla."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Paydaş sorusu?",
+        "sentence": null,
+        "options": [
+          "Kim etkilenir?",
+          "Kaç kelime?",
+          "Hangi kalem?"
+        ],
+        "answer": 0,
+        "explain_tr": "Kim."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "İyi planın biçimi?",
+        "sentence": null,
+        "options": [
+          "Anahtar sözcükler",
+          "Tam essay",
+          "Yalnız başlık"
+        ],
+        "answer": 0,
+        "explain_tr": "Kısa."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Fikir seçme ölçütü?",
+        "sentence": null,
+        "options": [
+          "Örneğini bulabilmek",
+          "En uzun sözcük",
+          "En tuhaf olmak"
+        ],
+        "answer": 0,
+        "explain_tr": "Geliştirilebilirlik."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Paragrafta takılınca?",
+        "sentence": null,
+        "options": [
+          "Boş bırak ve bitir",
+          "Sade cümleyle ilerle",
+          "Her şeyi sil"
+        ],
+        "answer": 1,
+        "explain_tr": "İlerle."
+      },
+      {
+        "type": "order",
+        "prompt_tr": "5 dakikayı sırala.",
+        "items": [
+          "Paragraf sırasını yaz.",
+          "Konumunu seç.",
+          "İki fikir ve örnek seç.",
+          "Fikir üret."
+        ],
+        "answer": [
+          1,
+          3,
+          2,
+          0
+        ],
+        "explain_tr": "Konum, fikir, seçim, sıra."
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "___ (fikir üretmek) for two minutes before you choose.",
+        "answers": [
+          "brainstorm"
+        ],
+        "explain_tr": "brainstorm"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "Stick ___ your plan.",
+        "answers": [
+          "to"
+        ],
+        "explain_tr": "stick to"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "It depends ___ the age of the child.",
+        "answers": [
+          "on"
+        ],
+        "explain_tr": "depend on"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "Leave five minutes to ___.",
+        "answers": [
+          "proofread"
+        ],
+        "explain_tr": "proofread"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "Write a short ___ (taslak) first.",
+        "answers": [
+          "outline"
+        ],
+        "explain_tr": "outline"
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Plan notunu cümleye çevir.",
+        "sentence": "health – less sitting – walk to bus",
+        "sample_answer": "Using the bus can improve health because people sit less and walk to the stop.",
+        "explain_tr": "Genişletme."
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "İkinci fikri farklılaştır.",
+        "sentence": "G1: saves money. G2: cheaper.",
+        "sample_answer": "G1: saves money. G2: reduces traffic near schools.",
+        "explain_tr": "Farklı açı."
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "PEEL ile genişlet.",
+        "sentence": "Libraries help students.",
+        "sample_answer": "Libraries help students because they offer quiet desks; a pupil from a crowded home, for instance, can finish homework there, which narrows the gap between children.",
+        "explain_tr": "P-E-E-L."
+      }
+    ]
   },
-  "mistake": {
-   "wrong": "Six ideas listed in six short sentences.",
-   "correct": "Two ideas, each explained and supported with an example.",
-   "note_tr": "Çok fikir saymak puan getirmez; fikri geliştirmek getirir."
-  },
-  "exercises": [
-   {
-    "type": "order",
-    "prompt_tr": "Plan adımlarını sırala.",
-    "items": [
-     "Örnek ekle",
-     "Soruyu işaretle",
-     "Fikir üret",
-     "Görüş seç"
+  "writing_task": {
+    "prompt_en": "Set a timer for five minutes and plan (do not write) this essay: \"Should public transport be free?\" Then write one body paragraph from your plan (90–120 words).",
+    "instructions_tr": "Planını da kutuya ekle.",
+    "min_words": 90,
+    "checklist_tr": [
+      "Konum seçildi",
+      "İki farklı fikir",
+      "Her fikrin örneği var",
+      "Sıra belli",
+      "Paragraf plana uyuyor",
+      "Süre tutuldu"
     ],
-    "answer": [
-     1,
-     3,
-     2,
-     0
-    ],
-    "explain_tr": "Önce soru, sonra görüş, fikir ve örnek."
-   },
-   {
-    "type": "choice",
-    "prompt_tr": "250 kelimelik essay için kaç ana fikir idealdir?",
-    "sentence": null,
-    "options": [
-     "2",
-     "5",
-     "7"
-    ],
-    "answer": 0,
-    "explain_tr": "İki fikir rahatça geliştirilebilir."
-   },
-   {
-    "type": "choice",
-    "prompt_tr": "Hangi görüşü seçmelisin?",
-    "sentence": null,
-    "options": [
-     "En havalı olanı",
-     "İyi anlatabildiğini",
-     "Herkesin seçtiğini"
-    ],
-    "answer": 1,
-    "explain_tr": "Puan görüşten değil anlatımdan gelir."
-   }
-  ]
- },
- "writing_task": null
+    "extra_prompts_en": [
+      "Plan: Should homework be banned?",
+      "Plan: Is working from home good?",
+      "Plan: Why do people travel?",
+      "Plan: Should zoos close?"
+    ]
+  }
 }

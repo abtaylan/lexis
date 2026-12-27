@@ -1,83 +1,439 @@
 {
- "track": "exam",
- "slug": "exam-overview",
- "title_tr": "Sınavları tanı",
- "summary_tr": "IELTS, yeni TOEFL ve Cambridge yazmada senden ne ister?",
- "level": "b1",
- "exam_relevance": [
-  "ielts",
-  "toefl",
-  "cambridge"
- ],
- "sort_order": 1,
- "steps": {
-  "rule": {
-   "title_tr": "Üç sınav, üç farklı beklenti",
-   "body_md": "**IELTS Writing Task 2:** en az **250 kelime**, yaklaşık **40 dakika**. Dört kriter eşit ağırlıkta (%25): *Task Response, Coherence & Cohesion, Lexical Resource, Grammatical Range & Accuracy*.\n\n**TOEFL iBT (21 Ocak 2026'dan beri):** uzun essay kalktı. Üç görev var: *Build a Sentence* (10 soru), *Write an Email* (7 dk), *Write for an Academic Discussion* (10 dk, en az 100 kelime).\n\n**Cambridge C1 Advanced:** zorunlu essay, **220–260 kelime**. **C2 Proficiency:** iki metni özetleyip değerlendiren essay, **240–280 kelime**. Ölçütler: *Content, Communicative Achievement, Organisation, Language*.\n\n*Bilgiler Aralık 2026 itibarıyladır; başvurmadan önce sınavın resmî sayfasını kontrol et.*"
-  },
-  "example": {
-   "intro_tr": "Aynı konu, farklı görevler:",
-   "segments": [
-    {
-     "category": "opening",
-     "label_tr": "IELTS tarzı soru",
-     "text": "Some people think exams should be replaced. To what extent do you agree?"
+  "track": "exam",
+  "slug": "exam-overview",
+  "title_tr": "Sınavları tanı",
+  "summary_tr": "IELTS, yeni TOEFL ve Cambridge yazma: görev, süre, uzunluk, ölçütler ve çalışma planı.",
+  "level": "b1",
+  "exam_relevance": [
+    "ielts",
+    "toefl",
+    "cambridge"
+  ],
+  "sort_order": 1,
+  "steps": {
+    "rule": {
+      "title_tr": "Üç sınav, üç beklenti",
+      "body_md": "- **IELTS:** uzun bir essay (Task 2) ve ayrıca Task 1\n- **TOEFL iBT:** kısa, amaca yönelik görevler\n- **Cambridge:** kelime aralığı verilen iki yazı\n\nBaşvurmadan önce güncel formatı **sınavın resmî sitesinden** doğrula."
     },
-    {
-     "category": "transition",
-     "label_tr": "TOEFL tartışma sorusu",
-     "text": "Your professor asks whether exams help students learn. Post your view."
+    "sections": [
+      {
+        "title_tr": "IELTS Writing",
+        "body_md": "- Toplam **60 dakika**\n- **Task 1:** en az 150 kelime, yaklaşık 20 dk\n- **Task 2:** en az 250 kelime, yaklaşık 40 dk\n- Task 2'nin ağırlığı Task 1'in **iki katıdır**."
+      },
+      {
+        "title_tr": "IELTS ölçütleri",
+        "body_md": "Eşit ağırlıkta dört ölçüt:\n1. **Task Response**\n2. **Coherence and Cohesion**\n3. **Lexical Resource**\n4. **Grammatical Range and Accuracy**"
+      },
+      {
+        "title_tr": "TOEFL iBT (21 Ocak 2026 sonrası)",
+        "body_md": "Uzun essay görevleri kalktı:\n- **Build a Sentence**\n- **Write an Email:** yaklaşık 7 dk\n- **Write for an Academic Discussion:** yaklaşık 10 dk\n\nEski kitaplar bu formatı anlatmaz."
+      },
+      {
+        "title_tr": "Cambridge",
+        "body_md": "- **B2 First:** 80 dk; iki yazı, her biri **140–190** kelime\n- **C1 Advanced:** 90 dk; iki yazı, her biri **220–260** kelime\n- **C2 Proficiency:** iki metne dayalı essay, **240–280** kelime\n- Ölçütler: *Content, Communicative Achievement, Organisation, Language*"
+      },
+      {
+        "title_tr": "Ortak beceriler",
+        "body_md": "- soruyu tam cevaplamak\n- açık bir konum\n- düzenli paragraflar\n- örnekle geliştirme\n- doğru ve çeşitli dil"
+      },
+      {
+        "title_tr": "Sık yanılgılar",
+        "body_md": "- \"Uzun yazarsam puan artar\" → hata da artar\n- \"Zor sözcük puan getirir\" → yanlış sözcük götürür\n- \"Essay ezberlerim\" → ezber metin soruya uymaz\n- \"Görüşüm doğru olmalı\" → önemli olan savunman"
+      },
+      {
+        "title_tr": "Çalışma planı",
+        "body_md": "1. Teşhis yazısı yaz.\n2. Paragraf ve yapı çalış.\n3. Soru tiplerini çalış.\n4. Haftada en az iki **süreli** deneme yap.\n5. Her denemede tek bir hata hedefle."
+      }
+    ],
+    "vocab": [
+      {
+        "term": "task",
+        "meaning_tr": "görev",
+        "example": "Read the task twice."
+      },
+      {
+        "term": "band",
+        "meaning_tr": "puan düzeyi",
+        "example": "She needs band seven."
+      },
+      {
+        "term": "criterion",
+        "meaning_tr": "ölçüt",
+        "example": "Each criterion matters."
+      },
+      {
+        "term": "requirement",
+        "meaning_tr": "şart",
+        "example": "Meet the length requirement."
+      },
+      {
+        "term": "compulsory",
+        "meaning_tr": "zorunlu",
+        "example": "Part one is compulsory."
+      },
+      {
+        "term": "discursive",
+        "meaning_tr": "tartışma türünde",
+        "example": "Write a discursive essay."
+      },
+      {
+        "term": "register",
+        "meaning_tr": "dil düzeyi",
+        "example": "Use a formal register."
+      },
+      {
+        "term": "response",
+        "meaning_tr": "yanıt",
+        "example": "Plan your response."
+      },
+      {
+        "term": "range",
+        "meaning_tr": "çeşitlilik",
+        "example": "Show a range of structures."
+      },
+      {
+        "term": "accuracy",
+        "meaning_tr": "doğruluk",
+        "example": "Accuracy matters."
+      },
+      {
+        "term": "timed",
+        "meaning_tr": "süreli",
+        "example": "Do a timed practice."
+      },
+      {
+        "term": "diagnose",
+        "meaning_tr": "teşhis etmek",
+        "example": "Diagnose your weak points."
+      },
+      {
+        "term": "paragraph",
+        "meaning_tr": "paragraf",
+        "example": "One idea per paragraph."
+      },
+      {
+        "term": "official",
+        "meaning_tr": "resmî",
+        "example": "Check the official website."
+      },
+      {
+        "term": "format",
+        "meaning_tr": "biçim",
+        "example": "The format changed."
+      },
+      {
+        "term": "weighting",
+        "meaning_tr": "ağırlık",
+        "example": "Note the weighting."
+      }
+    ],
+    "example": {
+      "intro_tr": "Aynı konu, farklı görev:",
+      "segments": [
+        {
+          "category": "opening",
+          "label_tr": "IELTS",
+          "text": "Write at least 250 words giving your opinion on online learning."
+        },
+        {
+          "category": "transition",
+          "label_tr": "TOEFL",
+          "text": "Reply to a class discussion about online learning."
+        },
+        {
+          "category": "transition",
+          "label_tr": "Cambridge",
+          "text": "Write an essay discussing two points and decide which matters more."
+        },
+        {
+          "category": "conclusion",
+          "label_tr": "Ortak",
+          "text": "Answer the question, support your view and organise clearly."
+        }
+      ]
     },
-    {
-     "category": "conclusion",
-     "label_tr": "Cambridge tarzı görev",
-     "text": "Discuss two ways of assessing students and say which is better."
-    }
-   ]
+    "models": [
+      {
+        "title_tr": "Model: IELTS tarzı giriş ve gelişme",
+        "prompt_en": "Some think online courses will replace classrooms. To what extent do you agree?",
+        "comment_tr": "Konum ve geliştirilmiş neden.",
+        "segments": [
+          {
+            "category": "opening",
+            "label_tr": "Giriş",
+            "text": "It is sometimes predicted that classrooms will disappear as more courses move online. Although I accept that the internet will take over many kinds of teaching, I do not believe that it will replace the classroom altogether.",
+            "note_tr": "Paraphrase + konum."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Gelişme",
+            "text": "The main reason is that learning depends partly on the presence of other people. In a room, a teacher can see confusion on a face and explain an idea again before anyone asks. Classmates also keep one another going, whereas a learner who studies alone may stop without anybody noticing.",
+            "note_tr": "Açıklanmış neden."
+          },
+          {
+            "category": "conclusion",
+            "label_tr": "Sonuç",
+            "text": "For these reasons, online study seems likely to share the work of schools rather than end it.",
+            "note_tr": "Ara sonuç."
+          }
+        ]
+      },
+      {
+        "title_tr": "Model: Tartışma yanıtı",
+        "prompt_en": "Should universities record all lectures?",
+        "comment_tr": "Kısa ve doğrudan.",
+        "segments": [
+          {
+            "category": "opening",
+            "label_tr": "Konum",
+            "text": "I think recording lectures is worthwhile, though not only for the reason Deniz gives.",
+            "note_tr": "İlk cümle."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Bağlantı",
+            "text": "Deniz is right that recordings help students who are ill, but that is a fairly small group.",
+            "note_tr": "Arkadaşa cevap."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Gerekçe",
+            "text": "The larger benefit is for people studying in a second language. I often miss a sentence while I am still writing the previous one, and hearing it again lets me follow the argument.",
+            "note_tr": "Kişisel örnek."
+          },
+          {
+            "category": "counter",
+            "label_tr": "İtiraz",
+            "text": "Elif worries about empty halls; lively discussion in class would answer that concern.",
+            "note_tr": "Cevap."
+          }
+        ]
+      }
+    ],
+    "mistake": {
+      "wrong": "I am preparing for TOEFL with an old essay book.",
+      "correct": "I have checked the current TOEFL format.",
+      "note_tr": "Format değişti."
+    },
+    "mistakes": [
+      {
+        "wrong": "In Task 2, 200 words is enough.",
+        "correct": "Write at least 250 words.",
+        "note_tr": "Alt sınır."
+      },
+      {
+        "wrong": "I memorised an essay for any topic.",
+        "correct": "I practise answering each question.",
+        "note_tr": "Ezber işe yaramaz."
+      },
+      {
+        "wrong": "Task 1 deserves most of the time.",
+        "correct": "Give Task 2 about forty minutes.",
+        "note_tr": "Ağırlık."
+      },
+      {
+        "wrong": "Kids dont like it, you know.",
+        "correct": "Many children do not enjoy it.",
+        "note_tr": "Resmî ton."
+      },
+      {
+        "wrong": "I write 450 words in C1.",
+        "correct": "I aim for 220–260 words.",
+        "note_tr": "Aralık."
+      },
+      {
+        "wrong": "I ignored the second part of the question.",
+        "correct": "I answered every part of the question.",
+        "note_tr": "Task response."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "choice",
+        "prompt_tr": "IELTS Task 2 için en az kaç kelime?",
+        "sentence": null,
+        "options": [
+          "150",
+          "250",
+          "350"
+        ],
+        "answer": 1,
+        "explain_tr": "250."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Task 2 için önerilen süre?",
+        "sentence": null,
+        "options": [
+          "20 dk",
+          "40 dk",
+          "60 dk"
+        ],
+        "answer": 1,
+        "explain_tr": "40."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Güncel TOEFL yazma görevlerinden biri?",
+        "sentence": null,
+        "options": [
+          "Write an Email",
+          "Uzun integrated essay",
+          "Grafik raporu"
+        ],
+        "answer": 0,
+        "explain_tr": "2026 formatı."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "C1 Advanced yazı uzunluğu?",
+        "sentence": null,
+        "options": [
+          "140–190",
+          "220–260",
+          "300–400"
+        ],
+        "answer": 1,
+        "explain_tr": "220–260."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "B2 First yazı uzunluğu?",
+        "sentence": null,
+        "options": [
+          "140–190",
+          "en az 250",
+          "en fazla 100"
+        ],
+        "answer": 0,
+        "explain_tr": "140–190."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "IELTS ölçütü olmayan?",
+        "sentence": null,
+        "options": [
+          "Lexical Resource",
+          "Handwriting style",
+          "Task Response"
+        ],
+        "answer": 1,
+        "explain_tr": "Ölçüt değil."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Task 2, Task 1'e göre?",
+        "sentence": null,
+        "options": [
+          "Eşit",
+          "İki kat ağırlıklı",
+          "Yarı ağırlıklı"
+        ],
+        "answer": 1,
+        "explain_tr": "İki kat."
+      },
+      {
+        "type": "order",
+        "prompt_tr": "Çalışma sırası.",
+        "items": [
+          "Süreli denemeler yap.",
+          "Zayıf noktanı teşhis et.",
+          "Soru tiplerini çalış.",
+          "Paragraf yapısını oturt."
+        ],
+        "answer": [
+          1,
+          3,
+          2,
+          0
+        ],
+        "explain_tr": "Teşhis, temel, tip, süre."
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "Task 2 requires at ___ 250 words.",
+        "answers": [
+          "least"
+        ],
+        "explain_tr": "at least"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "Part one of the paper is ___ (zorunlu).",
+        "answers": [
+          "compulsory"
+        ],
+        "explain_tr": "compulsory"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "Use a formal ___ (dil düzeyi).",
+        "answers": [
+          "register"
+        ],
+        "explain_tr": "register"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "In TOEFL you may be asked to write an ___.",
+        "answers": [
+          "email"
+        ],
+        "explain_tr": "Write an Email."
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "Do a ___ (süreli) practice every week.",
+        "answers": [
+          "timed"
+        ],
+        "explain_tr": "timed"
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Resmî yaz.",
+        "sentence": "Loads of kids are on their phones.",
+        "sample_answer": "Many children spend a great deal of time on their phones.",
+        "explain_tr": "Register."
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Ölçülü yap.",
+        "sentence": "Online courses will definitely end schools.",
+        "sample_answer": "Online courses may reduce the role of some classrooms.",
+        "explain_tr": "Temkin."
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Konumu netleştir.",
+        "sentence": "There are good and bad sides.",
+        "sample_answer": "Although there are drawbacks, I believe the advantages are greater.",
+        "explain_tr": "Konum."
+      }
+    ]
   },
-  "mistake": {
-   "wrong": "I prepared a 250-word essay for the new TOEFL.",
-   "correct": "I practised the Email and Academic Discussion tasks for the new TOEFL.",
-   "note_tr": "Eski TOEFL kaynakları hâlâ uzun essay anlatıyor. 2026 formatında essay görevi yok."
-  },
-  "exercises": [
-   {
-    "type": "choice",
-    "prompt_tr": "IELTS Task 2 için en az kaç kelime yazmalısın?",
-    "sentence": null,
-    "options": [
-     "150",
-     "250",
-     "400"
+  "writing_task": {
+    "prompt_en": "Teşhis yazısı: 40 dakika tut ve cevapla: \"Some people think students learn more from mistakes than from success. To what extent do you agree?\"",
+    "instructions_tr": "Bitince dört ölçüte göre kendine not ver.",
+    "min_words": 250,
+    "checklist_tr": [
+      "Sorunun tamamı cevaplandı",
+      "Konum açık",
+      "Paragraflar ayrı",
+      "Örnek var",
+      "Süre tutuldu",
+      "250+ kelime"
     ],
-    "answer": 1,
-    "explain_tr": "Alt sınır 250 kelimedir; altında kalmak puan kaybettirir."
-   },
-   {
-    "type": "choice",
-    "prompt_tr": "Hangisi 2026 TOEFL yazma görevlerinden biri DEĞİL?",
-    "sentence": null,
-    "options": [
-     "Write an Email",
-     "Integrated Essay",
-     "Build a Sentence"
-    ],
-    "answer": 1,
-    "explain_tr": "Integrated Essay eski formattaydı."
-   },
-   {
-    "type": "choice",
-    "prompt_tr": "IELTS'te dört kriterin ağırlığı nasıldır?",
-    "sentence": null,
-    "options": [
-     "Hepsi eşit (%25)",
-     "Gramer en ağır",
-     "İçerik en ağır"
-    ],
-    "answer": 0,
-    "explain_tr": "Her kriter puanın dörtte biridir."
-   }
-  ]
- },
- "writing_task": null
+    "extra_prompts_en": [
+      "Should cities invest in bicycles?",
+      "Is it better to work in a team?",
+      "Do advertisements control what we buy?",
+      "Should music be taught at school?"
+    ]
+  }
 }

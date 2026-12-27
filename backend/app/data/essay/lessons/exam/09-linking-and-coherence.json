@@ -1,80 +1,454 @@
 {
- "track": "exam",
- "slug": "linking-and-coherence",
- "title_tr": "Bağlaçlar ve tutarlılık",
- "summary_tr": "Coherence & Cohesion: fikirleri mantıklı sırayla bağla.",
- "level": "b2",
- "exam_relevance": [
-  "ielts",
-  "toefl",
-  "cambridge"
- ],
- "sort_order": 9,
- "steps": {
-  "rule": {
-   "title_tr": "Bağlaç süs değil, yön tabelasıdır",
-   "body_md": "- **Ekleme:** *In addition, Moreover*\n- **Sonuç:** *Therefore, As a result*\n- **Karşıtlık:** *However, By contrast*\n- **Örnek:** *For example, For instance*\n\nHer cümleye bağlaç koyma. *This, these, such a problem* gibi gönderimler de metni bağlar. İki bağımsız cümleyi **however** öncesinde yalnız virgülle bağlama."
-  },
-  "example": {
-   "intro_tr": "Akıcı bağlantı:",
-   "segments": [
-    {
-     "category": "transition",
-     "label_tr": "Sebep",
-     "text": "Rents have risen sharply in many cities."
+  "track": "exam",
+  "slug": "linking-and-coherence",
+  "title_tr": "Bağlaçlar ve tutarlılık",
+  "summary_tr": "Bağlaçlar ve tutarlılık (Coherence & Cohesion): paragraf düzeni, bağlantı araçları ve aşırı bağlaçtan kaçınma.",
+  "level": "b2",
+  "exam_relevance": [
+    "ielts",
+    "toefl",
+    "cambridge"
+  ],
+  "sort_order": 9,
+  "steps": {
+    "rule": {
+      "title_tr": "Bağlaç süs değil, yön tabelasıdır",
+      "body_md": "Bağlaç okuyucuya **bir sonraki cümlenin nasıl okunacağını** söyler: ekleme mi, itiraz mı, sonuç mu?\n\n- **Coherence:** fikirlerin düzeni mantıklı\n- **Cohesion:** cümleler dil araçlarıyla bağlı"
     },
-    {
-     "category": "transition",
-     "label_tr": "Sonuç",
-     "text": "As a result, young workers often live far from their jobs."
+    "sections": [
+      {
+        "title_tr": "Ekleme ve örnek",
+        "body_md": "- *also, in addition, moreover, furthermore, what is more*\n- *for example, for instance, such as, in particular*\n\n*moreover* yeni ve **daha güçlü** bir nokta ekler; her eklemede kullanılmaz."
+      },
+      {
+        "title_tr": "Zıtlık",
+        "body_md": "- Cümle içinde: *although, even though, while, whereas, but*\n- İsimle: *despite, in spite of*\n- Cümle başında: *however, nevertheless, on the other hand, in contrast*\n\n*on the other hand* iki taraflı karşılaştırma içindir; *on the contrary* bir iddiayı **tersine çevirir**."
+      },
+      {
+        "title_tr": "Neden ve sonuç",
+        "body_md": "- Neden: *because, since, as* + cümle · *because of, due to, owing to* + isim\n- Sonuç: *so, therefore, as a result, consequently, thus*\n- *which means that…*"
+      },
+      {
+        "title_tr": "Bağlaçsız bağlantı",
+        "body_md": "- Zamir: *it, they, this*\n- **this + özet isim:** *this trend, this problem, this approach*\n- Eş anlamlı ve üst kavram\n- Eski bilgiden yeniye zincir\n\nGüçlü yazıda bağlantının çoğu bunlarla kurulur."
+      },
+      {
+        "title_tr": "Essay düzeyinde tutarlılık",
+        "body_md": "- Giriş thesis'i nedenleri **hangi sırayla** verdiyse gelişme o sırayı izler.\n- Her gelişme paragrafı önceki paragrafa bir **köprü** ile bağlanır: *Cost is not the only concern.*\n- Sonuç yeni konu açmaz."
+      },
+      {
+        "title_tr": "Aşırı ve yanlış kullanım",
+        "body_md": "- Her cümleye bağlaç → mekanik\n- *Besides* ve *on the other hand* yerli yersiz\n- *Firstly… Secondly…* dışında hiçbir bağ yok\n- *however* virgülsüz"
+      },
+      {
+        "title_tr": "Sınavda nasıl puanlanır?",
+        "body_md": "Değerlendiriciler yalnız bağlaç sayısına değil, **doğru ve çeşitli** kullanıma ve paragraf düzenine bakar.\n\nKural: her bağlaç için sor: \"Silersem anlam ilişkisi kaybolur mu?\" Hayırsa sil."
+      }
+    ],
+    "vocab": [
+      {
+        "term": "cohesion",
+        "meaning_tr": "bağdaşıklık",
+        "example": "Cohesion links sentences."
+      },
+      {
+        "term": "coherence",
+        "meaning_tr": "tutarlılık",
+        "example": "Coherence links ideas."
+      },
+      {
+        "term": "furthermore",
+        "meaning_tr": "ayrıca",
+        "example": "Furthermore, it is safe."
+      },
+      {
+        "term": "moreover",
+        "meaning_tr": "üstelik",
+        "example": "Moreover, it is cheap."
+      },
+      {
+        "term": "whereas",
+        "meaning_tr": "oysa",
+        "example": "He drives, whereas she walks."
+      },
+      {
+        "term": "despite",
+        "meaning_tr": "-e rağmen",
+        "example": "Despite the rain, we went."
+      },
+      {
+        "term": "nevertheless",
+        "meaning_tr": "yine de",
+        "example": "Nevertheless, it failed."
+      },
+      {
+        "term": "in contrast",
+        "meaning_tr": "buna karşılık",
+        "example": "In contrast, villages are quiet."
+      },
+      {
+        "term": "due to",
+        "meaning_tr": "nedeniyle",
+        "example": "Delays were due to fog."
+      },
+      {
+        "term": "consequently",
+        "meaning_tr": "sonuç olarak",
+        "example": "Consequently, fares rose."
+      },
+      {
+        "term": "thus",
+        "meaning_tr": "böylece",
+        "example": "Thus, the plan stopped."
+      },
+      {
+        "term": "in particular",
+        "meaning_tr": "özellikle",
+        "example": "Children, in particular, benefit."
+      },
+      {
+        "term": "on the contrary",
+        "meaning_tr": "tam tersine",
+        "example": "On the contrary, it helps."
+      },
+      {
+        "term": "trend",
+        "meaning_tr": "eğilim",
+        "example": "This trend is recent."
+      },
+      {
+        "term": "approach",
+        "meaning_tr": "yaklaşım",
+        "example": "This approach saves time."
+      },
+      {
+        "term": "what is more",
+        "meaning_tr": "dahası",
+        "example": "What is more, it is free."
+      }
+    ],
+    "example": {
+      "intro_tr": "Aynı bilgi, bağlantıyla:",
+      "segments": [
+        {
+          "category": "counter",
+          "label_tr": "Kopuk",
+          "text": "Many people buy bottled water. It creates waste. Tap water is safe in some places. People do not trust it."
+        },
+        {
+          "category": "transition",
+          "label_tr": "Bağlı",
+          "text": "Many people buy bottled water, which creates a great deal of waste."
+        },
+        {
+          "category": "transition",
+          "label_tr": "Zıtlık",
+          "text": "Even where tap water is safe, some do not trust it."
+        },
+        {
+          "category": "conclusion",
+          "label_tr": "Sonuç",
+          "text": "Clear public information could therefore reduce this habit."
+        }
+      ]
     },
-    {
-     "category": "transition",
-     "label_tr": "Gönderim",
-     "text": "This daily journey leaves them less time to rest."
-    }
-   ]
+    "models": [
+      {
+        "title_tr": "Model: Tutarlı gelişme paragrafı",
+        "prompt_en": "Why do some students prefer studying in cafés?",
+        "comment_tr": "Bağlaçlar az ve işlevli; zamir ve this + isim zinciri.",
+        "segments": [
+          {
+            "category": "opening",
+            "label_tr": "Topic",
+            "text": "Some students work better in cafés than at home for two reasons.",
+            "note_tr": "Sayı sözü."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Neden 1",
+            "text": "The first is that a public place creates a gentle form of pressure. Surrounded by strangers, a person is less likely to lie down or to spend an hour on videos.",
+            "note_tr": "Bağlaçsız bağlantı."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Neden 2",
+            "text": "This pressure is not the only attraction. For students who share a small room, a café may also be the one place where nobody interrupts them.",
+            "note_tr": "this + isim; also."
+          },
+          {
+            "category": "counter",
+            "label_tr": "Karşıtlık",
+            "text": "Such an arrangement has a cost, however, since buying drinks every day soon adds up.",
+            "note_tr": "however ortada."
+          },
+          {
+            "category": "conclusion",
+            "label_tr": "Sonuç",
+            "text": "It is therefore a useful option rather than a complete solution.",
+            "note_tr": "therefore."
+          }
+        ]
+      },
+      {
+        "title_tr": "Model: Paragraflar arası köprü",
+        "prompt_en": "Join two body paragraphs about public transport.",
+        "comment_tr": "İkinci paragrafın ilk cümlesi öncekine bağlanıyor.",
+        "segments": [
+          {
+            "category": "opening",
+            "label_tr": "Paragraf 1 sonu",
+            "text": "For these reasons, lower fares are likely to attract people who now drive to work.",
+            "note_tr": "Kapanış."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Köprü",
+            "text": "Price, however, is only half of the story. A cheap bus that arrives once an hour will not persuade anyone who has a meeting to attend.",
+            "note_tr": "Köprü: price → frequency."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Gelişme",
+            "text": "Frequency matters as much as cost, whereas comfort, though welcome, seems to be a smaller concern for daily passengers.",
+            "note_tr": "whereas, though."
+          },
+          {
+            "category": "conclusion",
+            "label_tr": "Sonuç",
+            "text": "Consequently, money spent on extra vehicles may do more than money spent on new seats.",
+            "note_tr": "Consequently + may."
+          }
+        ]
+      }
+    ],
+    "mistake": {
+      "wrong": "Despite it was late, we worked.",
+      "correct": "Although it was late, we worked.",
+      "note_tr": "despite + isim."
+    },
+    "mistakes": [
+      {
+        "wrong": "Because of it rained, …",
+        "correct": "Because it rained, …",
+        "note_tr": "because + cümle."
+      },
+      {
+        "wrong": "It is cheap however it is slow.",
+        "correct": "It is cheap; however, it is slow.",
+        "note_tr": "Noktalama."
+      },
+      {
+        "wrong": "In the other hand, …",
+        "correct": "On the other hand, …",
+        "note_tr": "on."
+      },
+      {
+        "wrong": "Due to the roads were icy, …",
+        "correct": "Because the roads were icy, …",
+        "note_tr": "due to + isim."
+      },
+      {
+        "wrong": "Moreover, but it is good.",
+        "correct": "However, it is good.",
+        "note_tr": "Çelişen bağlaçlar."
+      },
+      {
+        "wrong": "Whereas. My brother likes tea.",
+        "correct": "My brother likes tea, whereas I prefer coffee.",
+        "note_tr": "whereas tek başına durmaz."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "choice",
+        "prompt_tr": "\"___ the noise, I slept well.\"",
+        "sentence": null,
+        "options": [
+          "Although",
+          "Despite",
+          "Because"
+        ],
+        "answer": 1,
+        "explain_tr": "despite + isim."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Sonuç bağlacı?",
+        "sentence": null,
+        "options": [
+          "consequently",
+          "whereas",
+          "for instance"
+        ],
+        "answer": 0,
+        "explain_tr": "consequently."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "İddiayı tersine çeviren?",
+        "sentence": null,
+        "options": [
+          "on the contrary",
+          "in addition",
+          "such as"
+        ],
+        "answer": 0,
+        "explain_tr": "on the contrary."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Doğru cümle?",
+        "sentence": null,
+        "options": [
+          "Due to fog, flights stopped.",
+          "Due to it was foggy, flights stopped.",
+          "Due fog, flights stopped."
+        ],
+        "answer": 0,
+        "explain_tr": "due to + isim."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Coherence neyle ilgili?",
+        "sentence": null,
+        "options": [
+          "Fikir düzeni",
+          "Yazım",
+          "Yazı tipi"
+        ],
+        "answer": 0,
+        "explain_tr": "Mantıklı sıra."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Bağlaçsız bağlantı aracı?",
+        "sentence": null,
+        "options": [
+          "this + özet isim",
+          "çok ünlem",
+          "uzun başlık"
+        ],
+        "answer": 0,
+        "explain_tr": "this trend."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Aşırı bağlaç testi?",
+        "sentence": null,
+        "options": [
+          "Silince ilişki kaybolmuyorsa sil",
+          "Her cümleye ekle",
+          "Yalnız moreover kullan"
+        ],
+        "answer": 0,
+        "explain_tr": "İşlev."
+      },
+      {
+        "type": "order",
+        "prompt_tr": "Sırala.",
+        "items": [
+          "As a result, many residents now cycle.",
+          "The city built separate lanes.",
+          "These lanes made riding feel safe.",
+          "This change has also reduced noise."
+        ],
+        "answer": [
+          1,
+          2,
+          0,
+          3
+        ],
+        "explain_tr": "Neden, etki, sonuç, ek."
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "She is outgoing, ___ her brother is shy.",
+        "answers": [
+          "whereas",
+          "while",
+          "but"
+        ],
+        "explain_tr": "Zıtlık."
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "___ the high price, the tickets sold out.",
+        "answers": [
+          "despite"
+        ],
+        "explain_tr": "despite + isim."
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "The match was cancelled due ___ snow.",
+        "answers": [
+          "to"
+        ],
+        "explain_tr": "due to"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "On the other ___, rural life is slower.",
+        "answers": [
+          "hand"
+        ],
+        "explain_tr": "on the other hand"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "Prices doubled; ___, sales fell.",
+        "answers": [
+          "consequently",
+          "therefore"
+        ],
+        "explain_tr": "Sonuç."
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Although ile birleştir.",
+        "sentence": "The exam was hard. Most passed.",
+        "sample_answer": "Although the exam was hard, most students passed.",
+        "explain_tr": "Zıtlık."
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "this + isim kullan.",
+        "sentence": "More people work from home. It is changing city centres.",
+        "sample_answer": "More people work from home. This trend is changing city centres.",
+        "explain_tr": "Özet isim."
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Fazla bağlaçları sil.",
+        "sentence": "Moreover, also, in addition, the park is free.",
+        "sample_answer": "The park is also free.",
+        "explain_tr": "Tek araç."
+      }
+    ]
   },
-  "mistake": {
-   "wrong": "The city is busy, however, it is safe.",
-   "correct": "The city is busy; however, it is safe.",
-   "note_tr": "\"However\" bir bağlaç (and/but) değildir; nokta ya da noktalı virgül ister."
-  },
-  "exercises": [
-   {
-    "type": "choice",
-    "prompt_tr": "Boşluğa hangisi gelir?",
-    "sentence": "The course is short. ___, it is very demanding.",
-    "options": [
-     "Therefore",
-     "However",
-     "For example"
+  "writing_task": {
+    "prompt_en": "Write two linked paragraphs (160–200 words) about one advantage and one problem of living alone. Use a bridging sentence between them.",
+    "instructions_tr": "Bağlaçların altını çiz ve her birini sına.",
+    "min_words": 160,
+    "checklist_tr": [
+      "Sıra thesis ile uyumlu",
+      "Köprü cümlesi var",
+      "En az üç farklı bağlantı aracı",
+      "despite/because of doğru",
+      "Bağlaç yığılması yok",
+      "this + isim kullanıldı"
     ],
-    "answer": 1,
-    "explain_tr": "İkinci cümle beklentinin tersini söylüyor."
-   },
-   {
-    "type": "choice",
-    "prompt_tr": "Neden-sonuç bildiren hangisi?",
-    "sentence": null,
-    "options": [
-     "Consequently",
-     "Similarly",
-     "Admittedly"
-    ],
-    "answer": 0,
-    "explain_tr": "\"Consequently\" sonucu bildirir."
-   },
-   {
-    "type": "fill",
-    "prompt_tr": "Boşluğu doldur.",
-    "sentence": "Many foods contain hidden sugar. ___ instance, some breakfast cereals are very sweet.",
-    "answers": [
-     "For"
-    ],
-    "explain_tr": "\"For instance\" örnek verir."
-   }
-  ]
- },
- "writing_task": null
+    "extra_prompts_en": [
+      "Online and face-to-face courses",
+      "Two effects of social media",
+      "City and village schools",
+      "Cooking at home and eating out"
+    ]
+  }
 }

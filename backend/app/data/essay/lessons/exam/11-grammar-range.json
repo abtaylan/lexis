@@ -1,70 +1,451 @@
 {
- "track": "exam",
- "slug": "grammar-range",
- "title_tr": "Gramer çeşitliliği ve doğruluk",
- "summary_tr": "Grammatical Range: karma cümleler kur, temel hataları avla.",
- "level": "b2",
- "exam_relevance": [
-  "ielts",
-  "toefl",
-  "cambridge"
- ],
- "sort_order": 11,
- "steps": {
-  "rule": {
-   "title_tr": "Çeşitlilik + kontrol",
-   "body_md": "Karışım kullan: basit cümle, **relative clause** (*people who...*), **koşul** (*If cities invested...*), **edilgen** (*can be reduced*).\n\nSon 3 dakikada şunları kontrol et:\n- Özne–fiil uyumu (*the number of cars **is***)\n- Artikeller (*a, an, the*)\n- Tekil/çoğul ve sayılamayanlar (*information, advice*)\n- Zaman tutarlılığı"
-  },
-  "example": {
-   "intro_tr": "Basitten zengine:",
-   "segments": [
-    {
-     "category": "transition",
-     "label_tr": "Basit",
-     "text": "Cities build cycle lanes. More people cycle."
+  "track": "exam",
+  "slug": "grammar-range",
+  "title_tr": "Gramer çeşitliliği ve doğruluk",
+  "summary_tr": "Grammatical Range and Accuracy: ilgi cümlesi, koşul, edilgen, isimleştirme ve sistemli hata avı.",
+  "level": "b2",
+  "exam_relevance": [
+    "ielts",
+    "toefl",
+    "cambridge"
+  ],
+  "sort_order": 11,
+  "steps": {
+    "rule": {
+      "title_tr": "Çeşitlilik + doğruluk",
+      "body_md": "İkisi birlikte puanlanır. Karmaşık ama hatalı cümlelerle dolu yazı da, hatasız ama hep aynı yapıdaki yazı da sınırlı kalır."
     },
-    {
-     "category": "recommend",
-     "label_tr": "Zengin",
-     "text": "If cities built safer cycle lanes, more people would be likely to cycle."
-    }
-   ]
-  },
-  "mistake": {
-   "wrong": "The number of students are increasing.",
-   "correct": "The number of students is increasing.",
-   "note_tr": "Özne \"the number\"dır ve tekildir; \"students\" özne değildir."
-  },
-  "exercises": [
-   {
-    "type": "choice",
-    "prompt_tr": "Doğru olan hangisi?",
-    "sentence": null,
-    "options": [
-     "She gave me many advices.",
-     "She gave me a lot of advice."
+    "sections": [
+      {
+        "title_tr": "İlgi cümleleri",
+        "body_md": "- people **who** work at night\n- a policy **which/that** costs little\n- a town **where** jobs are few\n- , **which** means that… (tüm cümleye gönderme)\n\nTanımlamayan cümlede virgül kullan ve *that* kullanma."
+      },
+      {
+        "title_tr": "Koşul cümleleri",
+        "body_md": "- Genel/olası: *If cities invest, people use buses.* / If they invest, people **will** use…\n- Varsayımsal: If cities **invested**, people **would** drive less.\n- Geçmiş: If they **had acted**, the damage **would have been** smaller.\n- *unless, provided that, as long as*"
+      },
+      {
+        "title_tr": "Edilgen",
+        "body_md": "Yapan önemsiz ya da belli değilse: Waste **is collected** weekly.\n\nModal ile: *can be reduced, should be encouraged*\n\nAşırı kullanma; kimin yapacağı önemliyse etken yaz."
+      },
+      {
+        "title_tr": "İsimleştirme ve participle",
+        "body_md": "- *People moved to cities* → *The movement of people to cities…*\n- **Faced with** high rents, many share flats.\n- …, **leaving** villages empty.\n\nParticiple'ın öznesi ana cümleyle aynı olmalı."
+      },
+      {
+        "title_tr": "Vurgu yapıları",
+        "body_md": "- *What matters most is…*\n- *It is … that…*\n- *Not only … but also…*\n- *The more…, the more…*\n\nEssay'de bir-iki tanesi yeter."
+      },
+      {
+        "title_tr": "Sık hatalar listesi",
+        "body_md": "- özne–fiil uyumu\n- artikeller (*a, an, the*)\n- tekil/çoğul, sayılamayanlar (*information, advice, equipment*)\n- edatlar (*depend on, interested in*)\n- zaman tutarlılığı"
+      },
+      {
+        "title_tr": "Son 3 dakika",
+        "body_md": "1. Her fiilin öznesini bul.\n2. Tekil sayılabilen isimlerin önünde sözcük var mı?\n3. *-s* takılarını tara.\n4. Virgülle birleşmiş cümle var mı?\n\nKendi **en sık üç hatanı** bil ve önce onları ara."
+      }
     ],
-    "answer": 1,
-    "explain_tr": "\"Advice\" sayılamaz."
-   },
-   {
-    "type": "fill",
-    "prompt_tr": "Boşluğu doldur.",
-    "sentence": "People ___ live in cities often walk less.",
-    "answers": [
-     "who",
-     "that"
+    "vocab": [
+      {
+        "term": "relative clause",
+        "meaning_tr": "ilgi cümlesi",
+        "example": "Add a relative clause."
+      },
+      {
+        "term": "conditional",
+        "meaning_tr": "koşul cümlesi",
+        "example": "Use a conditional."
+      },
+      {
+        "term": "passive",
+        "meaning_tr": "edilgen",
+        "example": "The passive is useful here."
+      },
+      {
+        "term": "provided that",
+        "meaning_tr": "-mesi koşuluyla",
+        "example": "Provided that it is safe, try it."
+      },
+      {
+        "term": "unless",
+        "meaning_tr": "-medikçe",
+        "example": "Unless we act, it will grow."
+      },
+      {
+        "term": "invest",
+        "meaning_tr": "yatırım yapmak",
+        "example": "Cities should invest in buses."
+      },
+      {
+        "term": "encourage",
+        "meaning_tr": "teşvik etmek",
+        "example": "Cycling should be encouraged."
+      },
+      {
+        "term": "reduce",
+        "meaning_tr": "azaltmak",
+        "example": "Waste can be reduced."
+      },
+      {
+        "term": "faced with",
+        "meaning_tr": "ile karşı karşıya",
+        "example": "Faced with high costs, they left."
+      },
+      {
+        "term": "not only",
+        "meaning_tr": "yalnız … değil",
+        "example": "Not only is it cheap, but it is clean."
+      },
+      {
+        "term": "equipment",
+        "meaning_tr": "ekipman",
+        "example": "The equipment is old."
+      },
+      {
+        "term": "advice",
+        "meaning_tr": "tavsiye",
+        "example": "She gave useful advice."
+      },
+      {
+        "term": "depend on",
+        "meaning_tr": "-e bağlı olmak",
+        "example": "It depends on funding."
+      },
+      {
+        "term": "interested in",
+        "meaning_tr": "-e ilgi duymak",
+        "example": "He is interested in art."
+      },
+      {
+        "term": "increase",
+        "meaning_tr": "artmak",
+        "example": "Costs increase each year."
+      },
+      {
+        "term": "accurate",
+        "meaning_tr": "doğru",
+        "example": "Keep verbs accurate."
+      }
     ],
-    "explain_tr": "İnsanları niteleyen relative clause \"who/that\" ister."
-   },
-   {
-    "type": "rewrite",
-    "prompt_tr": "İki cümleyi birleştir.",
-    "sentence": "Trees cool the streets. They also clean the air.",
-    "sample_answer": "Trees, which cool the streets, also clean the air.",
-    "explain_tr": "Relative clause tekrarı azaltır."
-   }
-  ]
- },
- "writing_task": null
+    "example": {
+      "intro_tr": "Basitten çeşitliye:",
+      "segments": [
+        {
+          "category": "counter",
+          "label_tr": "Basit",
+          "text": "Rents are high. Students share flats. It is cheaper."
+        },
+        {
+          "category": "transition",
+          "label_tr": "İlgi cümlesi",
+          "text": "Students who cannot pay high rents often share flats,"
+        },
+        {
+          "category": "transition",
+          "label_tr": "Gönderme",
+          "text": "which reduces the cost for each of them."
+        },
+        {
+          "category": "conclusion",
+          "label_tr": "Koşul",
+          "text": "If more dormitories were built, fewer would need to do so."
+        }
+      ]
+    },
+    "models": [
+      {
+        "title_tr": "Model: Yapı çeşitliliği",
+        "prompt_en": "What can be done about food waste?",
+        "comment_tr": "Edilgen, koşul, ilgi cümlesi ve vurgu işlevli.",
+        "segments": [
+          {
+            "category": "opening",
+            "label_tr": "Topic",
+            "text": "A large amount of food that could still be eaten is thrown away every day.",
+            "note_tr": "ilgi + edilgen."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Koşul",
+            "text": "If shops were allowed to sell slightly damaged fruit at a lower price, much of it would reach kitchens instead of bins.",
+            "note_tr": "2. koşul."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Participle",
+            "text": "Faced with a cheaper choice, families who watch their budgets are unlikely to refuse it.",
+            "note_tr": "participle + who."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Vurgu",
+            "text": "What matters is not only the money saved but also the water and labour that went into growing the food.",
+            "note_tr": "What matters…"
+          },
+          {
+            "category": "conclusion",
+            "label_tr": "Sonuç",
+            "text": "Waste can therefore be reduced, provided that the rules make selling easier than discarding.",
+            "note_tr": "modal edilgen."
+          }
+        ]
+      },
+      {
+        "title_tr": "Model: Koşul türleri",
+        "prompt_en": "Discuss a missed opportunity and a solution.",
+        "comment_tr": "Üç koşul türü yerinde.",
+        "segments": [
+          {
+            "category": "opening",
+            "label_tr": "Geçmiş",
+            "text": "If our town had kept its railway station, many young people might not have left.",
+            "note_tr": "3. koşul."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Şimdi",
+            "text": "Today, anyone who wants to work in the city has to own a car, which not every family can afford.",
+            "note_tr": "ilgi cümlesi."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Varsayım",
+            "text": "If a regular bus service were introduced, people could live here and earn there.",
+            "note_tr": "2. koşul."
+          },
+          {
+            "category": "conclusion",
+            "label_tr": "Gelecek",
+            "text": "Unless something of this kind is done, the schools will continue to lose pupils.",
+            "note_tr": "unless."
+          }
+        ]
+      }
+    ],
+    "mistake": {
+      "wrong": "If I will study, I will pass.",
+      "correct": "If I study, I will pass.",
+      "note_tr": "if + geniş zaman."
+    },
+    "mistakes": [
+      {
+        "wrong": "The people which live here",
+        "correct": "The people who live here",
+        "note_tr": "kişi: who."
+      },
+      {
+        "wrong": "My father, that is a chef, …",
+        "correct": "My father, who is a chef, …",
+        "note_tr": "virgüllü yapıda that yok."
+      },
+      {
+        "wrong": "informations, advices",
+        "correct": "information, advice",
+        "note_tr": "sayılamayan."
+      },
+      {
+        "wrong": "It can be reduce.",
+        "correct": "It can be reduced.",
+        "note_tr": "be + V3."
+      },
+      {
+        "wrong": "Walking home, the rain began.",
+        "correct": "While I was walking home, the rain began.",
+        "note_tr": "özne uyumu."
+      },
+      {
+        "wrong": "Not only it is cheap, but…",
+        "correct": "Not only is it cheap, but…",
+        "note_tr": "devrik."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "choice",
+        "prompt_tr": "Doğru koşul?",
+        "sentence": null,
+        "options": [
+          "If they would invest, we will gain.",
+          "If they invested, we would gain.",
+          "If they invest, we would gained."
+        ],
+        "answer": 1,
+        "explain_tr": "2. koşul."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "\"The woman ___ teaches us is kind.\"",
+        "sentence": null,
+        "options": [
+          "which",
+          "who",
+          "where"
+        ],
+        "answer": 1,
+        "explain_tr": "who."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Edilgen doğru olan?",
+        "sentence": null,
+        "options": [
+          "It should be encourage.",
+          "It should be encouraged.",
+          "It should encouraged."
+        ],
+        "answer": 1,
+        "explain_tr": "be + V3."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Sayılamayan?",
+        "sentence": null,
+        "options": [
+          "chair",
+          "advice",
+          "student"
+        ],
+        "answer": 1,
+        "explain_tr": "advice."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Doğru edat?",
+        "sentence": null,
+        "options": [
+          "depend of",
+          "depend on",
+          "depend to"
+        ],
+        "answer": 1,
+        "explain_tr": "on."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "\"unless\" anlamı?",
+        "sentence": null,
+        "options": [
+          "-medikçe",
+          "çünkü",
+          "oysa"
+        ],
+        "answer": 0,
+        "explain_tr": "if not."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Tüm cümleye gönderme yapan?",
+        "sentence": null,
+        "options": [
+          ", that",
+          ", which",
+          ", who"
+        ],
+        "answer": 1,
+        "explain_tr": ", which."
+      },
+      {
+        "type": "order",
+        "prompt_tr": "Sırala.",
+        "items": [
+          "would drive less",
+          "If buses were cheaper,",
+          "many people",
+          "in the mornings."
+        ],
+        "answer": [
+          1,
+          2,
+          0,
+          3
+        ],
+        "explain_tr": "2. koşul."
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "If the city ___ (build) more parks, people would walk more.",
+        "answers": [
+          "built"
+        ],
+        "explain_tr": "2. koşul: geçmiş."
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "Waste can be ___ (reduce).",
+        "answers": [
+          "reduced"
+        ],
+        "explain_tr": "be + V3."
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "A town ___ jobs are few loses its young people.",
+        "answers": [
+          "where"
+        ],
+        "explain_tr": "where"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "Not only is it cheap, ___ it is also clean.",
+        "answers": [
+          "but"
+        ],
+        "explain_tr": "not only… but"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "She is interested ___ design.",
+        "answers": [
+          "in"
+        ],
+        "explain_tr": "interested in"
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "İlgi cümlesiyle birleştir.",
+        "sentence": "Some workers sleep by day. They work at night.",
+        "sample_answer": "Workers who work at night often sleep by day.",
+        "explain_tr": "who."
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Edilgen yap.",
+        "sentence": "The council should repair the roads.",
+        "sample_answer": "The roads should be repaired.",
+        "explain_tr": "modal edilgen."
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Koşula çevir.",
+        "sentence": "There is no library, so students study in cafés.",
+        "sample_answer": "If there were a library, students would not need to study in cafés.",
+        "explain_tr": "2. koşul."
+      }
+    ]
+  },
+  "writing_task": {
+    "prompt_en": "Write a paragraph (120–150 words) about improving your town. Use: one relative clause, one second conditional, one passive and one \"which means\".",
+    "instructions_tr": "Kullandığın yapıların altını çiz.",
+    "min_words": 120,
+    "checklist_tr": [
+      "İlgi cümlesi doğru",
+      "Koşul doğru",
+      "Edilgen doğru",
+      "which göndermesi açık",
+      "Özne–fiil uyumu",
+      "Artikeller kontrol edildi"
+    ],
+    "extra_prompts_en": [
+      "Improving your campus",
+      "Reducing noise at night",
+      "Helping elderly neighbours",
+      "Making a park safer"
+    ]
+  }
 }

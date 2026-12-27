@@ -1,87 +1,446 @@
 {
- "track": "exam",
- "slug": "counter-argument",
- "title_tr": "Karşı görüş ve cevap",
- "summary_tr": "Kabul et, sonra neden yetersiz kaldığını göster.",
- "level": "b2",
- "exam_relevance": [
-  "ielts",
-  "toefl",
-  "cambridge"
- ],
- "sort_order": 7,
- "steps": {
-  "rule": {
-   "title_tr": "Concession + refutation",
-   "body_md": "Karşı görüşü görmezden gelmek yazıyı zayıf gösterir.\n\n1. **Kabul:** *Admittedly, ...* / *It could be argued that ...*\n2. **Dönüş:** *However, ...* / *Nevertheless, ...*\n3. **Cevap:** neden seni ikna etmiyor, bir gerekçe ver.\n\nKarşı görüşü kendi görüşünden **daha uzun** anlatma."
-  },
-  "example": {
-   "intro_tr": "Konu: evden çalışma",
-   "segments": [
-    {
-     "category": "counter",
-     "label_tr": "Kabul",
-     "text": "Admittedly, some employees feel isolated when they work from home."
+  "track": "exam",
+  "slug": "counter-argument",
+  "title_tr": "Karşı görüş ve cevap",
+  "summary_tr": "Karşı görüş ve cevap: itirazı bul, dürüstçe aktar, kabul et ve neden yetersiz kaldığını göster.",
+  "level": "b2",
+  "exam_relevance": [
+    "ielts",
+    "toefl",
+    "cambridge"
+  ],
+  "sort_order": 7,
+  "steps": {
+    "rule": {
+      "title_tr": "Neden karşı görüş yazılır?",
+      "body_md": "Okuyucunun aklındaki itirazı **senden önce** sen söylersen, yazın daha güvenilir olur.\n\nİki parçası vardır:\n- **Concession:** haklı olan yeri kabul etmek\n- **Refutation:** yine de neden senin görüşünün ağır bastığını göstermek"
     },
-    {
-     "category": "counter",
-     "label_tr": "Dönüş",
-     "text": "However, this problem can be reduced considerably."
+    "sections": [
+      {
+        "title_tr": "İtirazı bulmak",
+        "body_md": "Kendine sor:\n- Bana karşı olan biri ne der?\n- **Kim** zarar görür?\n- **Ne kadara** mal olur?\n- Hangi durumda işe yaramaz?\n\nEn **güçlü** itirazı seç. Zayıf itirazı yıkmak (straw man) puan getirmez."
+      },
+      {
+        "title_tr": "İtirazı açmak",
+        "body_md": "- *Some may object that…*\n- *It could be argued that…*\n- *Critics of this idea point out that…*\n- *A reasonable reader might ask…*\n\n*Some people say* yeterlidir, ama **kimin, neden** söylediğini eklemek güçlendirir."
+      },
+      {
+        "title_tr": "Kabul etmek",
+        "body_md": "- *This is a fair point.*\n- *There is some truth in this.*\n- *Admittedly, …*\n- *It is certainly true that…*\n\nKabul **kısa ve dürüst** olmalı; gereğinden uzun kabul kendi tezini zayıflatır."
+      },
+      {
+        "title_tr": "Cevap vermenin dört yolu",
+        "body_md": "1. **Küçült:** itiraz doğru ama etkisi sınırlı\n2. **Çöz:** bir koşul ya da önlemle sorun giderilir\n3. **Tart:** yarar zarardan büyük\n4. **Çürüt:** itirazın dayandığı bilgi ya da varsayım yanlış\n\n*However, … / Nevertheless, … / Yet this overlooks…*"
+      },
+      {
+        "title_tr": "Nereye koyulur?",
+        "body_md": "- Ayrı bir paragraf olarak, sonuçtan önce\n- Ya da her gelişme paragrafının sonunda kısa bir cümle\n\n250 kelimelik sınav essay'inde **3–4 cümle** çoğu zaman yeter."
+      },
+      {
+        "title_tr": "Sık yapılan hatalar",
+        "body_md": "- İtirazı yazıp **cevapsız** bırakmak\n- *but* deyip aynı iddiayı tekrar etmek\n- Karşı tarafa hakaret\n- Kabulden sonra tez değiştirmek\n- *Although … but …*"
+      },
+      {
+        "title_tr": "Paragraf şablonu",
+        "body_md": "1. *Admittedly, some argue that… because…*\n2. *There is some truth in this, especially for…*\n3. *However, …*\n4. *For example, …*\n5. *The problem is therefore… rather than…*"
+      }
+    ],
+    "vocab": [
+      {
+        "term": "counter-argument",
+        "meaning_tr": "karşı argüman",
+        "example": "Add one counter-argument."
+      },
+      {
+        "term": "object",
+        "meaning_tr": "itiraz etmek",
+        "example": "Some may object that it is costly."
+      },
+      {
+        "term": "objection",
+        "meaning_tr": "itiraz",
+        "example": "This objection is serious."
+      },
+      {
+        "term": "admittedly",
+        "meaning_tr": "kabul etmek gerekir ki",
+        "example": "Admittedly, it takes time."
+      },
+      {
+        "term": "nevertheless",
+        "meaning_tr": "yine de",
+        "example": "Nevertheless, it is worth it."
+      },
+      {
+        "term": "concede",
+        "meaning_tr": "kabul etmek",
+        "example": "I concede this point."
+      },
+      {
+        "term": "refute",
+        "meaning_tr": "çürütmek",
+        "example": "The data refute the claim."
+      },
+      {
+        "term": "outweigh",
+        "meaning_tr": "ağır basmak",
+        "example": "The benefits outweigh the costs."
+      },
+      {
+        "term": "critic",
+        "meaning_tr": "eleştiren",
+        "example": "Critics point to the price."
+      },
+      {
+        "term": "drawback",
+        "meaning_tr": "sakınca",
+        "example": "The main drawback is noise."
+      },
+      {
+        "term": "measure",
+        "meaning_tr": "önlem",
+        "example": "A simple measure can help."
+      },
+      {
+        "term": "provided that",
+        "meaning_tr": "-mesi koşuluyla",
+        "example": "It works provided that staff are trained."
+      },
+      {
+        "term": "yet",
+        "meaning_tr": "yine de, ancak",
+        "example": "Yet this is only part of it."
+      },
+      {
+        "term": "serious",
+        "meaning_tr": "ciddi",
+        "example": "It is a serious concern."
+      },
+      {
+        "term": "rather than",
+        "meaning_tr": "-den ziyade",
+        "example": "The fault is in use rather than design."
+      },
+      {
+        "term": "limited",
+        "meaning_tr": "sınırlı",
+        "example": "The risk is limited."
+      }
+    ],
+    "example": {
+      "intro_tr": "Kabul et ve cevapla:",
+      "segments": [
+        {
+          "category": "counter",
+          "label_tr": "İtiraz",
+          "text": "Critics argue that free buses would be too expensive."
+        },
+        {
+          "category": "transition",
+          "label_tr": "Kabul",
+          "text": "The cost would certainly be high."
+        },
+        {
+          "category": "counter",
+          "label_tr": "Cevap",
+          "text": "Yet part of it would return through less traffic and fewer road repairs."
+        },
+        {
+          "category": "conclusion",
+          "label_tr": "Sonuç",
+          "text": "The real question is not whether it costs money but what the city gets for it."
+        }
+      ]
     },
-    {
-     "category": "recommend",
-     "label_tr": "Cevap",
-     "text": "One effective way to do so is to meet in the office once a week."
-    }
-   ]
+    "models": [
+      {
+        "title_tr": "Model paragraf: Çöz",
+        "prompt_en": "Libraries should stay open all night. Address one objection.",
+        "comment_tr": "İtiraz güçlü; cevap somut bir önlem sunuyor.",
+        "segments": [
+          {
+            "category": "counter",
+            "label_tr": "İtiraz",
+            "text": "It could be argued that keeping a library open all night would waste money, since only a handful of students are likely to be there at three in the morning.",
+            "note_tr": "Kim, neden."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Kabul",
+            "text": "This is a fair point. Heating and lighting a large building for ten people is difficult to justify, and staff cannot be expected to work at night without extra pay.",
+            "note_tr": "Dürüst kabul."
+          },
+          {
+            "category": "counter",
+            "label_tr": "Cevap",
+            "text": "However, the choice is not between opening everything and closing everything. A single reading room with card entry and one security guard would serve night-time users at a fraction of the cost.",
+            "note_tr": "Çözüm."
+          },
+          {
+            "category": "conclusion",
+            "label_tr": "Sonuç",
+            "text": "What students need after midnight is not the whole collection but a warm, safe place with a desk.",
+            "note_tr": "Yeniden çerçeve."
+          }
+        ]
+      },
+      {
+        "title_tr": "Model paragraf: Tart",
+        "prompt_en": "Cities should plant more trees. Address one objection.",
+        "comment_tr": "Sakınca kabul edilip yarar ile tartılıyor.",
+        "segments": [
+          {
+            "category": "counter",
+            "label_tr": "İtiraz",
+            "text": "Some residents object that street trees cause trouble. Roots can lift pavements, falling leaves block drains and branches may darken the windows of lower flats.",
+            "note_tr": "Somut sakıncalar."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Kabul",
+            "text": "Anyone who has tripped over a broken paving stone will not dismiss these complaints.",
+            "note_tr": "Saygılı."
+          },
+          {
+            "category": "counter",
+            "label_tr": "Cevap",
+            "text": "Nevertheless, most of them arise from planting the wrong species in the wrong place, and careful selection can prevent a large share of the damage.",
+            "note_tr": "Nedeni gösterir."
+          },
+          {
+            "category": "conclusion",
+            "label_tr": "Tartım",
+            "text": "Shade on a hot August afternoon is worth far more than the effort of clearing leaves in November.",
+            "note_tr": "Yarar ağır basar."
+          }
+        ]
+      }
+    ],
+    "mistake": {
+      "wrong": "Although it is expensive, but it is useful.",
+      "correct": "Although it is expensive, it is useful.",
+      "note_tr": "İkisi birlikte olmaz."
+    },
+    "mistakes": [
+      {
+        "wrong": "Some say it is costly. I disagree.",
+        "correct": "Some say it is costly, but the savings in health care are larger.",
+        "note_tr": "Gerekçesiz cevap yetmez."
+      },
+      {
+        "wrong": "Admittedly. It is slow.",
+        "correct": "Admittedly, it is slow.",
+        "note_tr": "Admittedly + virgül."
+      },
+      {
+        "wrong": "Despite it is risky, …",
+        "correct": "Although it is risky, …",
+        "note_tr": "despite + isim."
+      },
+      {
+        "wrong": "The benefits outweight the costs.",
+        "correct": "The benefits outweigh the costs.",
+        "note_tr": "Yazım."
+      },
+      {
+        "wrong": "Critics object that. It is unfair.",
+        "correct": "Critics object that it is unfair.",
+        "note_tr": "that cümlesi bölünmez."
+      },
+      {
+        "wrong": "However it is not true.",
+        "correct": "However, it is not true.",
+        "note_tr": "Virgül."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "choice",
+        "prompt_tr": "Concession ne demek?",
+        "sentence": null,
+        "options": [
+          "Haklı yeri kabul etmek",
+          "Konuyu değiştirmek",
+          "Özet yapmak"
+        ],
+        "answer": 0,
+        "explain_tr": "Kabul."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "En güçlü yaklaşım?",
+        "sentence": null,
+        "options": [
+          "En zayıf itirazı seçmek",
+          "En güçlü itirazı seçmek",
+          "İtirazı saklamak"
+        ],
+        "answer": 1,
+        "explain_tr": "Güvenilirlik."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Doğru bağlayıcı: \"It is costly. ___, it is necessary.\"",
+        "sentence": null,
+        "options": [
+          "Nevertheless",
+          "Because",
+          "For example"
+        ],
+        "answer": 0,
+        "explain_tr": "Zıtlık."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Doğru cümle?",
+        "sentence": null,
+        "options": [
+          "Despite the cost, it works.",
+          "Despite of the cost, it works.",
+          "Despite it costs, it works."
+        ],
+        "answer": 0,
+        "explain_tr": "despite + isim."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Cevabın \"çöz\" türü?",
+        "sentence": null,
+        "options": [
+          "A simple rule about noise would remove this problem.",
+          "This problem does not interest me.",
+          "The problem exists."
+        ],
+        "answer": 0,
+        "explain_tr": "Önlem."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Kabul cümlesi hangisi?",
+        "sentence": null,
+        "options": [
+          "There is some truth in this.",
+          "This is completely false.",
+          "For instance, buses."
+        ],
+        "answer": 0,
+        "explain_tr": "Kabul."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Cevapsız bırakılan itiraz ne yapar?",
+        "sentence": null,
+        "options": [
+          "Tezi güçlendirir",
+          "Tezi zayıflatır",
+          "Fark etmez"
+        ],
+        "answer": 1,
+        "explain_tr": "Okuyucu ikna olmaz."
+      },
+      {
+        "type": "order",
+        "prompt_tr": "Sırala.",
+        "items": [
+          "However, lockers would solve this.",
+          "Some argue that bikes are easily stolen at school.",
+          "Theft should therefore not stop the plan.",
+          "This does happen."
+        ],
+        "answer": [
+          1,
+          3,
+          0,
+          2
+        ],
+        "explain_tr": "İtiraz, kabul, cevap, sonuç."
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "___, the plan will take years.",
+        "answers": [
+          "admittedly"
+        ],
+        "explain_tr": "Kabul zarfı."
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "The advantages ___ the disadvantages.",
+        "answers": [
+          "outweigh"
+        ],
+        "explain_tr": "outweigh"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "It could be ___ that the rule is unfair.",
+        "answers": [
+          "argued"
+        ],
+        "explain_tr": "It could be argued"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "The idea works ___ that enough people join.",
+        "answers": [
+          "provided"
+        ],
+        "explain_tr": "provided that"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "The fault lies in the use ___ than the tool.",
+        "answers": [
+          "rather"
+        ],
+        "explain_tr": "rather than"
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Cevap ekle.",
+        "sentence": "Some say online lessons are lonely.",
+        "sample_answer": "Some say online lessons are lonely; however, small group discussions can give students regular contact.",
+        "explain_tr": "Çözüm."
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Although ile yeniden yaz.",
+        "sentence": "It is difficult, but it is worth it.",
+        "sample_answer": "Although it is difficult, it is worth it.",
+        "explain_tr": "but kalkar."
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "İtirazı güçlendir.",
+        "sentence": "Some people do not like cycle lanes.",
+        "sample_answer": "Some shop owners fear that cycle lanes will remove the parking spaces their customers use.",
+        "explain_tr": "Kim ve neden."
+      }
+    ]
   },
-  "mistake": {
-   "wrong": "Although it is expensive, but it is useful.",
-   "correct": "Although it is expensive, it is useful.",
-   "note_tr": "Türkçedeki \"her ne kadar... ama\" alışkanlığı: \"although\" ile \"but\" aynı cümlede kullanılmaz."
-  },
-  "exercises": [
-   {
-    "type": "choice",
-    "prompt_tr": "Doğru cümle hangisi?",
-    "sentence": null,
-    "options": [
-     "Despite of the rain, we walked.",
-     "Despite the rain, we walked.",
-     "Despite it rained, we walked."
+  "writing_task": {
+    "prompt_en": "Write a counter-argument paragraph (100–140 words) for this thesis: \"Secondary schools should start one hour later.\"",
+    "instructions_tr": "İtiraz, kabul, cevap, sonuç.",
+    "min_words": 100,
+    "template_slug": "ielts-opinion",
+    "checklist_tr": [
+      "En güçlü itiraz seçildi",
+      "Kimin neden itiraz ettiği belli",
+      "Kısa ve dürüst kabül",
+      "Gerekçeli cevap",
+      "Tez değişmedi",
+      "although…but yok"
     ],
-    "answer": 1,
-    "explain_tr": "\"Despite\" ardından isim ya da -ing alır, \"of\" almaz."
-   },
-   {
-    "type": "label",
-    "prompt_tr": "Bu kalıp hangi türden?",
-    "text": "It could be argued that exams motivate students.",
-    "options": [
-     "opening",
-     "transition",
-     "counter",
-     "recommend",
-     "conclusion"
-    ],
-    "answer": "counter",
-    "explain_tr": "Karşı görüşü tanıtır."
-   },
-   {
-    "type": "fill",
-    "prompt_tr": "Boşluğu doldur.",
-    "sentence": "___, electric cars are expensive. However, they are cheap to run.",
-    "answers": [
-     "Admittedly"
-    ],
-    "explain_tr": "\"Admittedly\" karşı görüşe hak verir."
-   }
-  ]
- },
- "writing_task": {
-  "prompt_en": "Give one argument against free public transport and answer it.",
-  "instructions_tr": "Kabul + dönüş + cevap yapısında 2–3 cümle yaz.",
-  "min_words": 40,
-  "template_slug": "ielts-opinion"
- }
+    "extra_prompts_en": [
+      "Plastic bags should cost more.",
+      "All museums should be free.",
+      "Students should evaluate teachers.",
+      "Phones should be banned in class."
+    ]
+  }
 }
