@@ -1,0 +1,385 @@
+{
+ "groups": [
+  {
+   "key": "r1",
+   "title": "Testo 1 — Lo sport a scuola",
+   "passage": "In Italia le ore di educazione fisica a scuola sono poche rispetto ad altri paesi europei: nella scuola primaria si fanno in media due ore a settimana, e in molti istituti mancano le palestre. Eppure gli esperti sono concordi nel dire che l'attività fisica regolare è fondamentale per la salute dei bambini, perché riduce il rischio di obesità e migliora la concentrazione in classe. Alcuni studi dimostrano che gli alunni che praticano sport hanno anche risultati scolastici migliori.\nPer affrontare il problema, il ministero ha avviato un progetto che prevede l'inserimento di insegnanti specializzati nelle scuole elementari e la costruzione di nuove palestre, finanziata con fondi europei. Non tutti, però, sono convinti: alcuni genitori temono che più sport sottragga tempo allo studio delle altre materie. Gli esperti rispondono che lo sport non è un'attività separata dall'apprendimento, ma un modo diverso di imparare a collaborare, rispettare le regole e gestire le emozioni.",
+   "qs": [
+    {
+     "q": "Di che cosa tratta il testo?",
+     "o": [
+      "Dell'importanza dello sport a scuola",
+      "Della storia dello sport",
+      "Di una gara",
+      "Del calcio"
+     ],
+     "c": "a",
+     "e": "Il testo parla di ore, benefici e progetti per l'educazione fisica.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Quante ore di educazione fisica si fanno nella primaria?",
+     "o": [
+      "Mediamente due ore a settimana",
+      "Cinque ore",
+      "Un'ora al mese",
+      "Nessuna"
+     ],
+     "c": "a",
+     "e": "Il testo le confronta con altri paesi europei.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Che cosa manca in molti istituti?",
+     "o": [
+      "Le palestre",
+      "Gli insegnanti",
+      "I libri",
+      "Le aule"
+     ],
+     "c": "a",
+     "e": "È il problema indicato nel primo paragrafo.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Quali benefici ha l'attività fisica sui bambini?",
+     "o": [
+      "Riduce l'obesità e migliora la concentrazione",
+      "Aumenta il peso",
+      "Riduce la fantasia",
+      "Non ha effetti"
+     ],
+     "c": "a",
+     "e": "Gli esperti sono concordi su questo punto.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Che cosa dimostrano alcuni studi?",
+     "o": [
+      "Chi pratica sport ha risultati scolastici migliori",
+      "Lo sport peggiora lo studio",
+      "Lo sport è inutile",
+      "Lo sport è costoso"
+     ],
+     "c": "a",
+     "e": "Lo studio mette in relazione sport e rendimento.",
+     "t": "inference"
+    },
+    {
+     "q": "Che cosa prevede il progetto del ministero?",
+     "o": [
+      "Insegnanti specializzati e nuove palestre",
+      "Chiusura delle scuole",
+      "Nuovi libri",
+      "Tasse"
+     ],
+     "c": "a",
+     "e": "È finanziato con fondi europei.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Di che cosa si preoccupano alcuni genitori?",
+     "o": [
+      "Che lo sport tolga tempo allo studio",
+      "Che i figli si facciano male",
+      "Che costi troppo",
+      "Che manchino insegnanti"
+     ],
+     "c": "a",
+     "e": "Lo dice il secondo paragrafo.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Che cosa significa «concordi»?",
+     "o": [
+      "D'accordo",
+      "In disaccordo",
+      "Indecisi",
+      "Contrari"
+     ],
+     "c": "a",
+     "e": "Gli esperti condividono la stessa opinione.",
+     "t": "vocab_in_context"
+    },
+    {
+     "q": "Che cosa rispondono gli esperti ai genitori?",
+     "o": [
+      "Lo sport è un modo diverso di imparare",
+      "Lo sport va ridotto",
+      "Lo studio va ridotto",
+      "Lo sport va pagato"
+     ],
+     "c": "a",
+     "e": "Cita collaborazione, regole ed emozioni.",
+     "t": "inference"
+    },
+    {
+     "q": "Qual è l'atteggiamento dell'autore?",
+     "o": [
+      "Favorevole ma informativo",
+      "Contrario",
+      "Indifferente",
+      "Ironico"
+     ],
+     "c": "a",
+     "e": "Presenta anche le obiezioni dei genitori.",
+     "t": "author_purpose"
+    }
+   ]
+  },
+  {
+   "key": "r2",
+   "title": "Testo 2 — Una lettera di reclamo",
+   "passage": "Spett.le direzione,\nsono un cliente del vostro hotel e vi scrivo per segnalare alcuni problemi riscontrati durante il mio soggiorno dal 5 al 8 agosto. All'arrivo, la camera prenotata con vista mare non era disponibile e mi è stata assegnata una stanza sul retro, senza nessuna spiegazione. Inoltre, l'aria condizionata non funzionava e, nonostante tre richieste alla reception, il tecnico è arrivato solo dopo ventiquattro ore.\nRitengo che questi disservizi siano inaccettabili, soprattutto considerando il prezzo pagato. Vi chiedo pertanto un rimborso parziale della somma versata e, in alternativa, un buono per un futuro soggiorno. Resto in attesa di una vostra risposta entro dieci giorni.\nDistinti saluti,\nFranco Bianchi",
+   "qs": [
+    {
+     "q": "Perché scrive Franco Bianchi?",
+     "o": [
+      "Per lamentarsi di alcuni problemi in albergo",
+      "Per prenotare una camera",
+      "Per ringraziare",
+      "Per chiedere informazioni"
+     ],
+     "c": "a",
+     "e": "Lo scopo è segnalare disservizi.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Quando ha soggiornato nell'albergo?",
+     "o": [
+      "Dal 5 all'8 agosto",
+      "Dal 15 al 18 agosto",
+      "Il primo settembre",
+      "A luglio"
+     ],
+     "c": "a",
+     "e": "La data è indicata all'inizio.",
+     "t": "detail"
+    },
+    {
+     "q": "Quale camera aveva prenotato?",
+     "o": [
+      "Una camera con vista mare",
+      "Una suite",
+      "Una camera singola",
+      "Una camera sul retro"
+     ],
+     "c": "a",
+     "e": "Gli è stata data una stanza diversa.",
+     "t": "detail"
+    },
+    {
+     "q": "Che cosa non funzionava?",
+     "o": [
+      "L'aria condizionata",
+      "Il televisore",
+      "La doccia",
+      "La luce"
+     ],
+     "c": "a",
+     "e": "Il tecnico è arrivato solo dopo ventiquattro ore.",
+     "t": "detail"
+    },
+    {
+     "q": "Quante richieste ha fatto alla reception?",
+     "o": [
+      "Tre",
+      "Una",
+      "Dieci",
+      "Cinque"
+     ],
+     "c": "a",
+     "e": "Nonostante ciò, il problema non è stato risolto subito.",
+     "t": "detail"
+    },
+    {
+     "q": "Che cosa chiede il cliente?",
+     "o": [
+      "Un rimborso parziale oppure un buono",
+      "Un nuovo albergo",
+      "Delle scuse pubbliche",
+      "Un viaggio"
+     ],
+     "c": "a",
+     "e": "Il cliente propone due alternative: un rimborso parziale oppure un buono per un futuro soggiorno.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Entro quando si aspetta una risposta?",
+     "o": [
+      "Entro dieci giorni",
+      "Entro due giorni",
+      "Entro un mese",
+      "Entro oggi"
+     ],
+     "c": "a",
+     "e": "Lo dichiara nell'ultima frase.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Che cosa significa «disservizi»?",
+     "o": [
+      "Problemi nel servizio",
+      "Servizi extra",
+      "Premi",
+      "Sconti"
+     ],
+     "c": "a",
+     "e": "Il cliente li elenca nella lettera.",
+     "t": "vocab_in_context"
+    },
+    {
+     "q": "Che cosa pensa il cliente del prezzo?",
+     "o": [
+      "Che fosse troppo alto per il servizio ricevuto",
+      "Che fosse basso",
+      "Che fosse giusto",
+      "Che fosse gratuito"
+     ],
+     "c": "a",
+     "e": "Dice che i disservizi sono inaccettabili considerando il prezzo.",
+     "t": "inference"
+    },
+    {
+     "q": "Qual è il tono della lettera?",
+     "o": [
+      "Formale e deciso",
+      "Ironico",
+      "Amichevole",
+      "Scherzoso"
+     ],
+     "c": "a",
+     "e": "Il registro è formale ma fermo.",
+     "t": "author_purpose"
+    }
+   ]
+  },
+  {
+   "key": "r3",
+   "title": "Testo 3 — L'agricoltura biologica",
+   "passage": "L'agricoltura biologica è in forte crescita in Italia, che è oggi uno dei primi paesi europei per superficie coltivata con questo metodo. I produttori biologici non usano pesticidi chimici di sintesi né fertilizzanti artificiali, ma si affidano al compost, alla rotazione delle colture e alla difesa naturale dalle malattie. Questo permette di proteggere la qualità del terreno e la biodiversità, ma richiede più lavoro e porta generalmente a raccolti meno abbondanti.\nPer i consumatori il vantaggio principale è la fiducia in prodotti coltivati in modo più naturale, anche se i prezzi sono di solito più alti del trenta o quaranta per cento. Alcuni esperti sostengono che non sia dimostrato che gli alimenti biologici siano più salutari di quelli tradizionali; altri sottolineano che il loro impatto sull'ambiente è comunque inferiore. Il dibattito resta aperto, ma i dati mostrano che sempre più persone, soprattutto giovani, scelgono di spendere di più per acquistare cibo di cui conoscono l'origine.",
+   "qs": [
+    {
+     "q": "Di che cosa tratta il testo?",
+     "o": [
+      "Dell'agricoltura biologica e dei suoi effetti",
+      "Della storia dell'agricoltura",
+      "Del commercio internazionale",
+      "Della cucina"
+     ],
+     "c": "a",
+     "e": "Il testo descrive metodi, vantaggi e dubbi.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Che cosa non usano i produttori biologici?",
+     "o": [
+      "Pesticidi chimici e fertilizzanti artificiali",
+      "Il compost",
+      "La rotazione",
+      "L'acqua"
+     ],
+     "c": "a",
+     "e": "Usano metodi naturali al loro posto.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Che cosa permette di proteggere il biologico?",
+     "o": [
+      "La qualità del terreno e la biodiversità",
+      "La velocità",
+      "Il guadagno",
+      "Il clima"
+     ],
+     "c": "a",
+     "e": "Lo dice il primo paragrafo.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Quale svantaggio ha per i produttori?",
+     "o": [
+      "Raccolti meno abbondanti e più lavoro",
+      "Costi bassi",
+      "Minori controlli",
+      "Meno clienti"
+     ],
+     "c": "a",
+     "e": "Il testo lo dice alla fine del primo paragrafo.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Di quanto sono più alti i prezzi?",
+     "o": [
+      "Del trenta o quaranta per cento",
+      "Del dieci per cento",
+      "Del doppio",
+      "Del cinque per cento"
+     ],
+     "c": "a",
+     "e": "È un dato indicato nel secondo paragrafo.",
+     "t": "detail"
+    },
+    {
+     "q": "Che cosa sostengono alcuni esperti sulla salute?",
+     "o": [
+      "Che non sia dimostrato che il biologico faccia meglio",
+      "Che sia dannoso",
+      "Che sia sempre migliore",
+      "Che sia identico"
+     ],
+     "c": "a",
+     "e": "Citano la mancanza di prove.",
+     "t": "inference"
+    },
+    {
+     "q": "Che cosa sottolineano altri esperti?",
+     "o": [
+      "Che l'impatto ambientale è inferiore",
+      "Che costa meno",
+      "Che è più veloce",
+      "Che è più grande"
+     ],
+     "c": "a",
+     "e": "Presentano un argomento a favore del biologico.",
+     "t": "inference"
+    },
+    {
+     "q": "Che cosa significa «di cui conoscono l'origine»?",
+     "o": [
+      "Di cui sanno da dove arriva",
+      "Che hanno prodotto",
+      "Che hanno comprato all'estero",
+      "Che hanno regalato"
+     ],
+     "c": "a",
+     "e": "Si riferisce alla fiducia dei consumatori.",
+     "t": "vocab_in_context"
+    },
+    {
+     "q": "Chi sceglie di più il biologico?",
+     "o": [
+      "Soprattutto i giovani",
+      "Gli anziani",
+      "I bambini",
+      "I turisti"
+     ],
+     "c": "a",
+     "e": "Il testo lo dice nell'ultima frase.",
+     "t": "detail"
+    },
+    {
+     "q": "Qual è l'atteggiamento dell'autore?",
+     "o": [
+      "Neutrale, presenta opinioni diverse",
+      "Favorevole",
+      "Contrario",
+      "Ironico"
+     ],
+     "c": "a",
+     "e": "Riporta pareri opposti senza prendere posizione.",
+     "t": "author_purpose"
+    }
+   ]
+  }
+ ]
+}

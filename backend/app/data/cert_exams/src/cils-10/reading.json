@@ -1,0 +1,385 @@
+{
+ "groups": [
+  {
+   "key": "r1",
+   "title": "Testo 1 — La memoria e lo studio",
+   "passage": "Studiare non significa soltanto leggere molte pagine: per ricordare davvero ciò che si impara servono strategie efficaci. Gli psicologi hanno dimostrato che rileggere continuamente lo stesso testo è uno dei metodi meno efficaci, perché dà l'illusione di sapere senza esercitare la memoria. Molto più utile è provare a ricordare le informazioni senza guardare gli appunti, ad esempio rispondendo a domande o spiegando l'argomento a voce alta come se si dovesse insegnarlo a qualcuno.\nUn'altra tecnica efficace è la ripetizione distribuita nel tempo: invece di studiare tutto la sera prima dell'esame, conviene ripassare gli argomenti a intervalli regolari, per esempio dopo un giorno, una settimana e un mese. Anche il sonno ha un ruolo importante, perché durante la notte il cervello consolida i ricordi. Infine, gli esperti consigliano di alternare le materie e di fare pause brevi ogni quarantacinque minuti circa, per mantenere alta la concentrazione.",
+   "qs": [
+    {
+     "q": "Qual è il tema del testo?",
+     "o": [
+      "Le strategie per studiare e ricordare meglio",
+      "La storia della psicologia",
+      "Il sonno",
+      "Le scuole"
+     ],
+     "c": "a",
+     "e": "Il testo elenca tecniche di studio efficaci.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Perché rileggere continuamente è poco efficace?",
+     "o": [
+      "Dà l'illusione di sapere senza esercitare la memoria",
+      "Costa troppo tempo",
+      "Stanca gli occhi",
+      "Confonde le idee"
+     ],
+     "c": "a",
+     "e": "Lo spiegano gli psicologi.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Che cosa è più utile?",
+     "o": [
+      "Provare a ricordare senza guardare gli appunti",
+      "Sottolineare tutto",
+      "Copiare il testo",
+      "Leggere più velocemente"
+     ],
+     "c": "a",
+     "e": "Il testo suggerisce domande e spiegazioni a voce alta.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Perché spiegare a voce alta è utile?",
+     "o": [
+      "Obbliga a ricordare e a organizzare le informazioni",
+      "Fa fare silenzio",
+      "Riduce le pagine",
+      "Aiuta a dormire"
+     ],
+     "c": "a",
+     "e": "Simula l'insegnamento a qualcuno.",
+     "t": "inference"
+    },
+    {
+     "q": "Che cos'è la ripetizione distribuita?",
+     "o": [
+      "Ripassare a intervalli regolari",
+      "Studiare tutto in una notte",
+      "Studiare con amici",
+      "Studiare con la musica"
+     ],
+     "c": "a",
+     "e": "Il testo propone un giorno, una settimana e un mese.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Quale ruolo ha il sonno?",
+     "o": [
+      "Consolida i ricordi",
+      "Riduce lo stress",
+      "Aumenta la memoria a breve",
+      "Non ha ruolo"
+     ],
+     "c": "a",
+     "e": "Lo dice il testo nel secondo paragrafo.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Ogni quanto conviene fare pause?",
+     "o": [
+      "Circa ogni quarantacinque minuti",
+      "Ogni ora e mezza",
+      "Ogni dieci minuti",
+      "Mai"
+     ],
+     "c": "a",
+     "e": "È un consiglio degli esperti.",
+     "t": "detail"
+    },
+    {
+     "q": "Che cosa significa «consolida»?",
+     "o": [
+      "Rende più stabili",
+      "Cancella",
+      "Disturba",
+      "Cambia"
+     ],
+     "c": "a",
+     "e": "Il cervello rafforza i ricordi durante la notte.",
+     "t": "vocab_in_context"
+    },
+    {
+     "q": "Che cosa suggeriscono gli esperti sulle materie?",
+     "o": [
+      "Di alternarle",
+      "Di studiarne una sola",
+      "Di studiarle in ordine alfabetico",
+      "Di ripeterle"
+     ],
+     "c": "a",
+     "e": "Serve a mantenere alta la concentrazione.",
+     "t": "inference"
+    },
+    {
+     "q": "Qual è lo scopo del testo?",
+     "o": [
+      "Dare consigli basati su ricerche",
+      "Vendere libri",
+      "Raccontare un'esperienza",
+      "Criticare la scuola"
+     ],
+     "c": "a",
+     "e": "Il tono è informativo e pratico.",
+     "t": "author_purpose"
+    }
+   ]
+  },
+  {
+   "key": "r2",
+   "title": "Testo 2 — Una lettera di dimissioni",
+   "passage": "Egregio dottor Bianchi,\ncon la presente Le comunico le mie dimissioni dall'incarico di responsabile dell'ufficio acquisti, che ricopro dal marzo del 2018. La decisione è maturata dopo una lunga riflessione e deriva dalla volontà di intraprendere un nuovo percorso professionale presso un'altra azienda.\nRispetterò il periodo di preavviso di trenta giorni previsto dal contratto e mi renderò disponibile per formare il mio successore e per chiudere le pratiche in corso. Desidero ringraziare Lei e tutti i colleghi per la fiducia e per le esperienze condivise in questi anni, che sono state per me fonte di crescita. Resto a disposizione per ogni chiarimento.\nCon stima,\nAnna Ferrari",
+   "qs": [
+    {
+     "q": "Qual è lo scopo della lettera?",
+     "o": [
+      "Comunicare le dimissioni",
+      "Chiedere un aumento",
+      "Chiedere un trasferimento",
+      "Proporre un progetto"
+     ],
+     "c": "a",
+     "e": "Lo dice nella prima frase.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Quale incarico ricopre Anna Ferrari?",
+     "o": [
+      "Responsabile dell'ufficio acquisti",
+      "Segretaria",
+      "Direttrice",
+      "Contabile"
+     ],
+     "c": "a",
+     "e": "Lo ricopre dal marzo 2018.",
+     "t": "detail"
+    },
+    {
+     "q": "Da quando ricopre l'incarico?",
+     "o": [
+      "Dal marzo del 2018",
+      "Dal 2010",
+      "Dal 2021",
+      "Da un anno"
+     ],
+     "c": "a",
+     "e": "Lo specifica nella prima parte.",
+     "t": "detail"
+    },
+    {
+     "q": "Perché si dimette?",
+     "o": [
+      "Vuole intraprendere un nuovo percorso in un'altra azienda",
+      "È stata licenziata",
+      "Si trasferisce",
+      "È in pensione"
+     ],
+     "c": "a",
+     "e": "La lettera spiega che la decisione deriva dalla volontà di cambiare percorso professionale.",
+     "t": "detail"
+    },
+    {
+     "q": "Quanto dura il preavviso?",
+     "o": [
+      "Trenta giorni",
+      "Quindici giorni",
+      "Sei mesi",
+      "Un anno"
+     ],
+     "c": "a",
+     "e": "È previsto dal contratto.",
+     "t": "detail"
+    },
+    {
+     "q": "Che cosa farà durante il preavviso?",
+     "o": [
+      "Formerà il successore e chiuderà le pratiche",
+      "Andrà in vacanza",
+      "Studierà",
+      "Cercherà un lavoro"
+     ],
+     "c": "a",
+     "e": "Si rende disponibile per aiutare l'azienda.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Chi ringrazia?",
+     "o": [
+      "Il dottor Bianchi e i colleghi",
+      "Il direttore",
+      "I clienti",
+      "La famiglia"
+     ],
+     "c": "a",
+     "e": "Li ringrazia per fiducia ed esperienze condivise.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Che cosa significa «con la presente»?",
+     "o": [
+      "Con questa lettera",
+      "Con una mail",
+      "Con un regalo",
+      "Con il consenso"
+     ],
+     "c": "a",
+     "e": "È una formula tipica della scrittura formale.",
+     "t": "vocab_in_context"
+    },
+    {
+     "q": "Com'è il tono della lettera?",
+     "o": [
+      "Formale e rispettoso",
+      "Arrabbiato",
+      "Ironico",
+      "Scherzoso"
+     ],
+     "c": "a",
+     "e": "Ringrazia e usa formule cortesi.",
+     "t": "inference"
+    },
+    {
+     "q": "Qual è l'atteggiamento verso l'azienda?",
+     "o": [
+      "Riconoscente",
+      "Ostile",
+      "Indifferente",
+      "Deluso"
+     ],
+     "c": "a",
+     "e": "Il testo parla di crescita personale grazie ai colleghi.",
+     "t": "author_purpose"
+    }
+   ]
+  },
+  {
+   "key": "r3",
+   "title": "Testo 3 — Le tradizioni natalizie",
+   "passage": "In Italia il Natale è celebrato con tradizioni che variano da regione a regione. Quasi ovunque si prepara il presepe, la rappresentazione della nascita di Gesù, che a Napoli diventa una vera forma d'arte con statuine artigianali. La notte del 24 dicembre molte famiglie partecipano alla messa di mezzanotte, mentre il pranzo del 25 è un momento importante di riunione: al Nord si preparano i tortellini in brodo, al Sud spesso si mangia il capitone e il pesce.\nNon mancano i dolci: il panettone e il pandoro sono i più diffusi, ma in ogni regione esistono specialità locali, come i struffoli napoletani o il torrone di Cremona. I bambini aspettano il 6 gennaio, quando la Befana porta dolci e carbone dolce a chi si è comportato bene. Negli ultimi anni, a queste tradizioni si sono aggiunte usanze di origine straniera, come l'albero decorato e Babbo Natale, che ormai fanno parte della festa in quasi tutte le case.",
+   "qs": [
+    {
+     "q": "Di che cosa tratta il testo?",
+     "o": [
+      "Delle tradizioni natalizie italiane",
+      "Della storia del cristianesimo",
+      "Dei dolci",
+      "Del turismo"
+     ],
+     "c": "a",
+     "e": "Il testo descrive usanze diverse nelle regioni.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Che cos'è il presepe?",
+     "o": [
+      "La rappresentazione della nascita di Gesù",
+      "Un albero",
+      "Un dolce",
+      "Una canzone"
+     ],
+     "c": "a",
+     "e": "A Napoli è una vera forma d'arte.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Che cosa fanno molte famiglie la notte del 24?",
+     "o": [
+      "Vanno alla messa di mezzanotte",
+      "Cenano fuori",
+      "Viaggiano",
+      "Aprono i regali"
+     ],
+     "c": "a",
+     "e": "Il pranzo del 25 è invece un momento di riunione.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Che cosa si mangia al Nord il 25?",
+     "o": [
+      "I tortellini in brodo",
+      "Il capitone",
+      "Il pesce",
+      "La pizza"
+     ],
+     "c": "a",
+     "e": "Al Sud si mangiano capitone e pesce.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Quali sono i dolci più diffusi?",
+     "o": [
+      "Il panettone e il pandoro",
+      "Gli struffoli",
+      "Il torrone",
+      "La colomba"
+     ],
+     "c": "a",
+     "e": "Esistono poi specialità locali.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Quando arriva la Befana?",
+     "o": [
+      "Il 6 gennaio",
+      "Il 25 dicembre",
+      "Il 31 dicembre",
+      "Il 1 gennaio"
+     ],
+     "c": "a",
+     "e": "Porta dolci e carbone dolce.",
+     "t": "detail"
+    },
+    {
+     "q": "Che cosa significa «specialità locali»?",
+     "o": [
+      "Prodotti tipici di una zona",
+      "Prodotti importati",
+      "Dolci industriali",
+      "Medicine"
+     ],
+     "c": "a",
+     "e": "Sono dolci regionali come gli struffoli.",
+     "t": "vocab_in_context"
+    },
+    {
+     "q": "Che cosa è successo di recente alle tradizioni?",
+     "o": [
+      "Si sono aggiunte usanze di origine straniera",
+      "Sono scomparse",
+      "Sono rimaste uguali",
+      "Sono state vietate"
+     ],
+     "c": "a",
+     "e": "Il testo cita albero e Babbo Natale.",
+     "t": "inference"
+    },
+    {
+     "q": "Perché Babbo Natale fa parte ormai della festa?",
+     "o": [
+      "È presente in quasi tutte le case",
+      "È una tradizione antica",
+      "È obbligatorio",
+      "È locale"
+     ],
+     "c": "a",
+     "e": "Lo dice l'ultima frase del testo.",
+     "t": "inference"
+    },
+    {
+     "q": "Qual è il tono del testo?",
+     "o": [
+      "Informativo e descrittivo",
+      "Polemico",
+      "Ironico",
+      "Critico"
+     ],
+     "c": "a",
+     "e": "Descrive le usanze senza giudicarle.",
+     "t": "author_purpose"
+    }
+   ]
+  }
+ ]
+}

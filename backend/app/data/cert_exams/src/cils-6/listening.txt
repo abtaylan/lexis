@@ -1,0 +1,33 @@
+=== l1 | Prova 1 — Intervista a un pompiere
+Intervistatore: Buongiorno Marco, lei fa il pompiere da quindici anni. Che cosa significa questo lavoro? Marco: Significa essere pronto in qualsiasi momento ad aiutare le persone in situazioni di emergenza: incendi, incidenti, terremoti o inondazioni. Intervistatore: Qual è l'intervento più difficile che ricorda? Marco: Durante l'alluvione di due anni fa abbiamo salvato una famiglia bloccata sul tetto di casa. È stata una notte lunghissima. Intervistatore: Ha mai avuto paura? Marco: Certo, ma durante l'intervento non c'è spazio per la paura: l'addestramento ti aiuta a restare lucido. Intervistatore: Come vi preparate? Marco: Ci alleniamo ogni giorno, sia fisicamente sia con esercitazioni di soccorso. Intervistatore: Che cosa le piace di più del suo lavoro? Marco: La gratitudine delle persone. Una volta un bambino mi ha disegnato un camion dei pompieri per ringraziarmi.
+---
+Q|detail|a|Da quanti anni fa il pompiere Marco?|Da quindici anni|Da cinque anni|Da trenta anni|Da due anni|Lo dice l'intervistatore all'inizio.
+Q|detail|a|In quali emergenze interviene?|Incendi, incidenti, terremoti e inondazioni|Solo incendi|Solo incidenti stradali|Solo alluvioni|Marco elenca diverse situazioni.
+Q|detail|a|Quale intervento ricorda?|Il salvataggio di una famiglia sul tetto durante un'alluvione|Un incendio in una scuola|Un terremoto|Un incidente|Lo racconta come l'esperienza più difficile.
+Q|detail|a|Quando è avvenuta l'alluvione?|Due anni fa|Dieci anni fa|Ieri|L'anno scorso|Marco la ricorda come una notte lunghissima.
+Q|inference|a|Che cosa aiuta Marco durante un intervento?|L'addestramento|La fortuna|L'esperienza televisiva|Il tempo libero|Gli permette di restare lucido.
+Q|detail|a|Come si preparano i pompieri?|Con allenamenti fisici ed esercitazioni di soccorso|Con corsi online|Con viaggi|Con libri|Ci si allena ogni giorno.
+Q|detail|a|Che cosa gli piace di più?|La gratitudine delle persone|Lo stipendio|La divisa|Le ferie|Ricorda un disegno di un bambino.
+Q|inference|a|Che cosa dimostra l'episodio del bambino?|Il valore umano del lavoro|Che il lavoro è facile|Che i bambini sono pericolosi|Che i disegni sono belli|Per Marco la riconoscenza è la cosa più importante.
+=== l2 | Prova 2 — Annuncio di un museo
+Speaker: Gentili visitatori, il Museo della Scienza vi dà il benvenuto. Vi ricordiamo che l'ultimo ingresso è previsto alle diciassette e trenta e che il museo chiude alle diciotto. Il percorso della mostra sul sistema solare si trova al secondo piano e dura circa un'ora; le visite guidate partono ogni mezz'ora dall'ingresso principale. Segnaliamo che oggi alle quindici e trenta si terrà nell'auditorium una conferenza sull'esplorazione di Marte, tenuta dall'astrofisica Laura Conti. Per i bambini sono disponibili laboratori didattici al piano terra, al costo di cinque euro, con prenotazione obbligatoria presso la biglietteria. Ricordiamo che non è consentito introdurre cibo nelle sale e che le fotografie sono permesse solo senza flash. Il bar si trova al primo piano ed è aperto fino alle diciassette.
+---
+Q|detail|a|A che ora è l'ultimo ingresso?|Alle diciassette e trenta|Alle diciotto|Alle sedici|Alle diciannove|Il museo chiude un po' dopo.
+Q|detail|a|Dove si trova la mostra sul sistema solare?|Al secondo piano|Al piano terra|Al primo piano|Nell'auditorium|Il percorso dura circa un'ora.
+Q|detail|a|Ogni quanto partono le visite guidate?|Ogni mezz'ora|Ogni ora|Ogni due ore|Ogni quarto d'ora|Partono dall'ingresso principale.
+Q|detail|a|Di che cosa parla la conferenza?|Dell'esplorazione di Marte|Dei dinosauri|Del mare|Della chimica|La tiene l'astrofisica Laura Conti.
+Q|detail|a|Dove si trovano i laboratori per bambini?|Al piano terra|Al primo piano|Al secondo piano|Nell'auditorium|Costano cinque euro e serve la prenotazione.
+Q|detail|a|Che cosa è vietato?|Introdurre cibo nelle sale|Fotografare con il telefono|Parlare|Portare zaini|Le fotografie sono permesse senza flash.
+Q|detail|a|Fino a che ora è aperto il bar?|Fino alle diciassette|Fino alle diciotto|Fino alle venti|Fino alle quindici|Il bar del museo si trova al primo piano ed è aperto fino alle diciassette.
+Q|detail|a|Dove si prenotano i laboratori?|Alla biglietteria|Al bar|All'auditorium|Sul sito web|È una prenotazione obbligatoria.
+=== l3 | Prova 3 — Una conversazione al telefono
+Paolo: Pronto, buongiorno, sono Paolo Gentili. Vorrei informazioni su un appartamento in affitto che ho visto sul vostro sito. Agente: Certamente. Parla dell'appartamento in via Dante? Paolo: Sì, quello con due camere. Quanto costa? Agente: Seicentocinquanta euro al mese, spese condominiali escluse, che sono circa cinquanta euro. Paolo: Il contratto di quanti anni è? Agente: Quattro più quattro, come previsto dalla legge. Paolo: È ammesso il cane? Agente: Dipende dal proprietario, ma credo di sì se è di piccola taglia. Paolo: Il mio è un labrador, non è piccolo. Agente: In questo caso dovrei chiedere. Se vuole, possiamo fissare una visita giovedì alle diciotto. Paolo: Perfetto. Mi richiami per confermare, per favore, perché devo controllare con mia moglie.
+---
+Q|detail|a|Che cosa cerca Paolo?|Un appartamento in affitto|Una casa da comprare|Un ufficio|Un garage|Ha visto l'annuncio sul sito.
+Q|detail|a|Dove si trova l'appartamento?|In via Dante|In via Roma|In piazza Verdi|In via Garibaldi|Paolo precisa che l'appartamento in via Dante è quello con due camere.
+Q|detail|a|Quanto costa l'affitto?|Seicentocinquanta euro al mese|Cinquecento euro|Mille euro|Cinquanta euro|Le spese condominiali sono escluse.
+Q|detail|a|A quanto ammontano le spese condominiali?|Circa cinquanta euro|Cento euro|Venti euro|Duecento euro|Sono escluse dall'affitto.
+Q|detail|a|Quanto dura il contratto?|Quattro più quattro anni|Un anno|Due anni|Dieci anni|È la durata prevista dalla legge.
+Q|inference|a|Qual è il problema con il cane?|È un labrador e non è di piccola taglia|Non è permesso nessun animale|È troppo vecchio|Fa rumore|L'agente dovrà chiedere al proprietario.
+Q|detail|a|Quando è fissata la visita?|Giovedì alle diciotto|Lunedì|Venerdì mattina|Sabato|L'agente la propone per fissare un incontro.
+Q|inference|a|Perché Paolo chiede di essere richiamato?|Deve controllare con la moglie|Non ha tempo|Non gli interessa|Ha perso il telefono|Lo dice chiaramente nell'ultima battuta.

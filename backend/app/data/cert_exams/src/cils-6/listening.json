@@ -1,0 +1,313 @@
+{
+ "groups": [
+  {
+   "key": "l1",
+   "title": "Prova 1 — Intervista a un pompiere",
+   "passage": "Intervistatore: Buongiorno Marco, lei fa il pompiere da quindici anni. Che cosa significa questo lavoro? Marco: Significa essere pronto in qualsiasi momento ad aiutare le persone in situazioni di emergenza: incendi, incidenti, terremoti o inondazioni. Intervistatore: Qual è l'intervento più difficile che ricorda? Marco: Durante l'alluvione di due anni fa abbiamo salvato una famiglia bloccata sul tetto di casa. È stata una notte lunghissima. Intervistatore: Ha mai avuto paura? Marco: Certo, ma durante l'intervento non c'è spazio per la paura: l'addestramento ti aiuta a restare lucido. Intervistatore: Come vi preparate? Marco: Ci alleniamo ogni giorno, sia fisicamente sia con esercitazioni di soccorso. Intervistatore: Che cosa le piace di più del suo lavoro? Marco: La gratitudine delle persone. Una volta un bambino mi ha disegnato un camion dei pompieri per ringraziarmi.",
+   "qs": [
+    {
+     "q": "Da quanti anni fa il pompiere Marco?",
+     "o": [
+      "Da quindici anni",
+      "Da cinque anni",
+      "Da trenta anni",
+      "Da due anni"
+     ],
+     "c": "a",
+     "e": "Lo dice l'intervistatore all'inizio.",
+     "t": "detail"
+    },
+    {
+     "q": "In quali emergenze interviene?",
+     "o": [
+      "Incendi, incidenti, terremoti e inondazioni",
+      "Solo incendi",
+      "Solo incidenti stradali",
+      "Solo alluvioni"
+     ],
+     "c": "a",
+     "e": "Marco elenca diverse situazioni.",
+     "t": "detail"
+    },
+    {
+     "q": "Quale intervento ricorda?",
+     "o": [
+      "Il salvataggio di una famiglia sul tetto durante un'alluvione",
+      "Un incendio in una scuola",
+      "Un terremoto",
+      "Un incidente"
+     ],
+     "c": "a",
+     "e": "Lo racconta come l'esperienza più difficile.",
+     "t": "detail"
+    },
+    {
+     "q": "Quando è avvenuta l'alluvione?",
+     "o": [
+      "Due anni fa",
+      "Dieci anni fa",
+      "Ieri",
+      "L'anno scorso"
+     ],
+     "c": "a",
+     "e": "Marco la ricorda come una notte lunghissima.",
+     "t": "detail"
+    },
+    {
+     "q": "Che cosa aiuta Marco durante un intervento?",
+     "o": [
+      "L'addestramento",
+      "La fortuna",
+      "L'esperienza televisiva",
+      "Il tempo libero"
+     ],
+     "c": "a",
+     "e": "Gli permette di restare lucido.",
+     "t": "inference"
+    },
+    {
+     "q": "Come si preparano i pompieri?",
+     "o": [
+      "Con allenamenti fisici ed esercitazioni di soccorso",
+      "Con corsi online",
+      "Con viaggi",
+      "Con libri"
+     ],
+     "c": "a",
+     "e": "Ci si allena ogni giorno.",
+     "t": "detail"
+    },
+    {
+     "q": "Che cosa gli piace di più?",
+     "o": [
+      "La gratitudine delle persone",
+      "Lo stipendio",
+      "La divisa",
+      "Le ferie"
+     ],
+     "c": "a",
+     "e": "Ricorda un disegno di un bambino.",
+     "t": "detail"
+    },
+    {
+     "q": "Che cosa dimostra l'episodio del bambino?",
+     "o": [
+      "Il valore umano del lavoro",
+      "Che il lavoro è facile",
+      "Che i bambini sono pericolosi",
+      "Che i disegni sono belli"
+     ],
+     "c": "a",
+     "e": "Per Marco la riconoscenza è la cosa più importante.",
+     "t": "inference"
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "Prova 2 — Annuncio di un museo",
+   "passage": "Speaker: Gentili visitatori, il Museo della Scienza vi dà il benvenuto. Vi ricordiamo che l'ultimo ingresso è previsto alle diciassette e trenta e che il museo chiude alle diciotto. Il percorso della mostra sul sistema solare si trova al secondo piano e dura circa un'ora; le visite guidate partono ogni mezz'ora dall'ingresso principale. Segnaliamo che oggi alle quindici e trenta si terrà nell'auditorium una conferenza sull'esplorazione di Marte, tenuta dall'astrofisica Laura Conti. Per i bambini sono disponibili laboratori didattici al piano terra, al costo di cinque euro, con prenotazione obbligatoria presso la biglietteria. Ricordiamo che non è consentito introdurre cibo nelle sale e che le fotografie sono permesse solo senza flash. Il bar si trova al primo piano ed è aperto fino alle diciassette.",
+   "qs": [
+    {
+     "q": "A che ora è l'ultimo ingresso?",
+     "o": [
+      "Alle diciassette e trenta",
+      "Alle diciotto",
+      "Alle sedici",
+      "Alle diciannove"
+     ],
+     "c": "a",
+     "e": "Il museo chiude un po' dopo.",
+     "t": "detail"
+    },
+    {
+     "q": "Dove si trova la mostra sul sistema solare?",
+     "o": [
+      "Al secondo piano",
+      "Al piano terra",
+      "Al primo piano",
+      "Nell'auditorium"
+     ],
+     "c": "a",
+     "e": "Il percorso dura circa un'ora.",
+     "t": "detail"
+    },
+    {
+     "q": "Ogni quanto partono le visite guidate?",
+     "o": [
+      "Ogni mezz'ora",
+      "Ogni ora",
+      "Ogni due ore",
+      "Ogni quarto d'ora"
+     ],
+     "c": "a",
+     "e": "Partono dall'ingresso principale.",
+     "t": "detail"
+    },
+    {
+     "q": "Di che cosa parla la conferenza?",
+     "o": [
+      "Dell'esplorazione di Marte",
+      "Dei dinosauri",
+      "Del mare",
+      "Della chimica"
+     ],
+     "c": "a",
+     "e": "La tiene l'astrofisica Laura Conti.",
+     "t": "detail"
+    },
+    {
+     "q": "Dove si trovano i laboratori per bambini?",
+     "o": [
+      "Al piano terra",
+      "Al primo piano",
+      "Al secondo piano",
+      "Nell'auditorium"
+     ],
+     "c": "a",
+     "e": "Costano cinque euro e serve la prenotazione.",
+     "t": "detail"
+    },
+    {
+     "q": "Che cosa è vietato?",
+     "o": [
+      "Introdurre cibo nelle sale",
+      "Fotografare con il telefono",
+      "Parlare",
+      "Portare zaini"
+     ],
+     "c": "a",
+     "e": "Le fotografie sono permesse senza flash.",
+     "t": "detail"
+    },
+    {
+     "q": "Fino a che ora è aperto il bar?",
+     "o": [
+      "Fino alle diciassette",
+      "Fino alle diciotto",
+      "Fino alle venti",
+      "Fino alle quindici"
+     ],
+     "c": "a",
+     "e": "Il bar del museo si trova al primo piano ed è aperto fino alle diciassette.",
+     "t": "detail"
+    },
+    {
+     "q": "Dove si prenotano i laboratori?",
+     "o": [
+      "Alla biglietteria",
+      "Al bar",
+      "All'auditorium",
+      "Sul sito web"
+     ],
+     "c": "a",
+     "e": "È una prenotazione obbligatoria.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l3",
+   "title": "Prova 3 — Una conversazione al telefono",
+   "passage": "Paolo: Pronto, buongiorno, sono Paolo Gentili. Vorrei informazioni su un appartamento in affitto che ho visto sul vostro sito. Agente: Certamente. Parla dell'appartamento in via Dante? Paolo: Sì, quello con due camere. Quanto costa? Agente: Seicentocinquanta euro al mese, spese condominiali escluse, che sono circa cinquanta euro. Paolo: Il contratto di quanti anni è? Agente: Quattro più quattro, come previsto dalla legge. Paolo: È ammesso il cane? Agente: Dipende dal proprietario, ma credo di sì se è di piccola taglia. Paolo: Il mio è un labrador, non è piccolo. Agente: In questo caso dovrei chiedere. Se vuole, possiamo fissare una visita giovedì alle diciotto. Paolo: Perfetto. Mi richiami per confermare, per favore, perché devo controllare con mia moglie.",
+   "qs": [
+    {
+     "q": "Che cosa cerca Paolo?",
+     "o": [
+      "Un appartamento in affitto",
+      "Una casa da comprare",
+      "Un ufficio",
+      "Un garage"
+     ],
+     "c": "a",
+     "e": "Ha visto l'annuncio sul sito.",
+     "t": "detail"
+    },
+    {
+     "q": "Dove si trova l'appartamento?",
+     "o": [
+      "In via Dante",
+      "In via Roma",
+      "In piazza Verdi",
+      "In via Garibaldi"
+     ],
+     "c": "a",
+     "e": "Paolo precisa che l'appartamento in via Dante è quello con due camere.",
+     "t": "detail"
+    },
+    {
+     "q": "Quanto costa l'affitto?",
+     "o": [
+      "Seicentocinquanta euro al mese",
+      "Cinquecento euro",
+      "Mille euro",
+      "Cinquanta euro"
+     ],
+     "c": "a",
+     "e": "Le spese condominiali sono escluse.",
+     "t": "detail"
+    },
+    {
+     "q": "A quanto ammontano le spese condominiali?",
+     "o": [
+      "Circa cinquanta euro",
+      "Cento euro",
+      "Venti euro",
+      "Duecento euro"
+     ],
+     "c": "a",
+     "e": "Sono escluse dall'affitto.",
+     "t": "detail"
+    },
+    {
+     "q": "Quanto dura il contratto?",
+     "o": [
+      "Quattro più quattro anni",
+      "Un anno",
+      "Due anni",
+      "Dieci anni"
+     ],
+     "c": "a",
+     "e": "È la durata prevista dalla legge.",
+     "t": "detail"
+    },
+    {
+     "q": "Qual è il problema con il cane?",
+     "o": [
+      "È un labrador e non è di piccola taglia",
+      "Non è permesso nessun animale",
+      "È troppo vecchio",
+      "Fa rumore"
+     ],
+     "c": "a",
+     "e": "L'agente dovrà chiedere al proprietario.",
+     "t": "inference"
+    },
+    {
+     "q": "Quando è fissata la visita?",
+     "o": [
+      "Giovedì alle diciotto",
+      "Lunedì",
+      "Venerdì mattina",
+      "Sabato"
+     ],
+     "c": "a",
+     "e": "L'agente la propone per fissare un incontro.",
+     "t": "detail"
+    },
+    {
+     "q": "Perché Paolo chiede di essere richiamato?",
+     "o": [
+      "Deve controllare con la moglie",
+      "Non ha tempo",
+      "Non gli interessa",
+      "Ha perso il telefono"
+     ],
+     "c": "a",
+     "e": "Lo dice chiaramente nell'ultima battuta.",
+     "t": "inference"
+    }
+   ]
+  }
+ ]
+}

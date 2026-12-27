@@ -1,0 +1,313 @@
+{
+ "groups": [
+  {
+   "key": "l1",
+   "title": "Prova 1 — Intervista a un atleta",
+   "passage": "Intervistatore: Davide, lei ha vinto la medaglia d'argento nei campionati di nuoto. Che cosa ha provato? Davide: Una gioia enorme, ma anche un po' di rammarico, perché per un decimo di secondo avrei potuto vincere l'oro. Intervistatore: Come si allena? Davide: Sei giorni su sette, due volte al giorno. Passo circa quattro ore in piscina e due in palestra. Intervistatore: Come gestisce lo studio? Davide: Frequento l'università a distanza. È difficile, ma lo sport mi ha insegnato la disciplina. Intervistatore: Ha mai pensato di smettere? Davide: Dopo un infortunio alla spalla, due anni fa. Sono stato fermo sei mesi e ho pensato che non sarei più tornato. Intervistatore: Che cosa le ha dato la forza di ricominciare? Davide: La mia famiglia e il mio allenatore. Senza di loro non ce l'avrei fatta.",
+   "qs": [
+    {
+     "q": "Quale medaglia ha vinto Davide?",
+     "o": [
+      "Una medaglia d'argento",
+      "Una medaglia d'oro",
+      "Una di bronzo",
+      "Nessuna"
+     ],
+     "c": "a",
+     "e": "Per un decimo di secondo non ha vinto l'oro.",
+     "t": "detail"
+    },
+    {
+     "q": "Che cosa ha provato?",
+     "o": [
+      "Gioia ma anche rammarico",
+      "Solo gioia",
+      "Solo tristezza",
+      "Indifferenza"
+     ],
+     "c": "a",
+     "e": "Lo dice nella prima risposta.",
+     "t": "inference"
+    },
+    {
+     "q": "Quante volte si allena?",
+     "o": [
+      "Sei giorni su sette, due volte al giorno",
+      "Una volta al giorno",
+      "Tre volte alla settimana",
+      "Ogni giorno"
+     ],
+     "c": "a",
+     "e": "Descrive un allenamento molto intenso.",
+     "t": "detail"
+    },
+    {
+     "q": "Quante ore passa in piscina?",
+     "o": [
+      "Circa quattro ore",
+      "Due ore",
+      "Sei ore",
+      "Un'ora"
+     ],
+     "c": "a",
+     "e": "Passa altre due ore in palestra.",
+     "t": "detail"
+    },
+    {
+     "q": "Come studia Davide?",
+     "o": [
+      "All'università a distanza",
+      "In un liceo",
+      "Con un tutor",
+      "Non studia"
+     ],
+     "c": "a",
+     "e": "Lo sport gli ha insegnato la disciplina.",
+     "t": "detail"
+    },
+    {
+     "q": "Quando ha pensato di smettere?",
+     "o": [
+      "Dopo un infortunio alla spalla",
+      "Dopo una sconfitta",
+      "Dopo un esame",
+      "Dopo un viaggio"
+     ],
+     "c": "a",
+     "e": "Davide racconta che l'infortunio alla spalla è avvenuto due anni fa.",
+     "t": "detail"
+    },
+    {
+     "q": "Quanto è rimasto fermo?",
+     "o": [
+      "Sei mesi",
+      "Un mese",
+      "Due anni",
+      "Una settimana"
+     ],
+     "c": "a",
+     "e": "Pensava di non tornare più.",
+     "t": "detail"
+    },
+    {
+     "q": "Chi lo ha aiutato a ricominciare?",
+     "o": [
+      "La famiglia e l'allenatore",
+      "Gli amici",
+      "I medici",
+      "I tifosi"
+     ],
+     "c": "a",
+     "e": "Davide dice che senza di loro non ce l'avrebbe fatta.",
+     "t": "inference"
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "Prova 2 — Annuncio di una biblioteca",
+   "passage": "Speaker: Gentili utenti, la biblioteca comunale comunica che da lunedì prossimo cambieranno gli orari di apertura. La biblioteca sarà aperta dal lunedì al venerdì dalle nove alle venti e il sabato dalle nove alle tredici; resterà chiusa la domenica. La sala di lettura per ragazzi si trasferirà al primo piano, accanto alla sezione dei fumetti. È inoltre attivo il nuovo servizio di prestito digitale: iscrivendosi gratuitamente sul sito è possibile scaricare fino a cinque e-book al mese. Ricordiamo che il prestito dei libri cartacei dura trenta giorni e può essere rinnovato una sola volta, a patto che nessun altro utente abbia prenotato il testo. Il ritardo nella restituzione comporta una piccola multa di venti centesimi al giorno. Per ogni informazione, rivolgetevi al banco prestiti.",
+   "qs": [
+    {
+     "q": "Da quando cambiano gli orari?",
+     "o": [
+      "Da lunedì prossimo",
+      "Da domani",
+      "Dal mese prossimo",
+      "Da oggi"
+     ],
+     "c": "a",
+     "e": "La biblioteca chiude la domenica.",
+     "t": "detail"
+    },
+    {
+     "q": "Quando è aperta di sabato?",
+     "o": [
+      "Dalle nove alle tredici",
+      "Dalle nove alle venti",
+      "Tutto il giorno",
+      "Non è aperta"
+     ],
+     "c": "a",
+     "e": "Dal lunedì al venerdì ha un orario più lungo.",
+     "t": "detail"
+    },
+    {
+     "q": "Dove si sposta la sala per ragazzi?",
+     "o": [
+      "Al primo piano accanto ai fumetti",
+      "Al piano terra",
+      "Al secondo piano",
+      "Nel giardino"
+     ],
+     "c": "a",
+     "e": "Il trasferimento è una delle novità.",
+     "t": "detail"
+    },
+    {
+     "q": "Quanti e-book si possono scaricare al mese?",
+     "o": [
+      "Fino a cinque",
+      "Fino a dieci",
+      "Fino a due",
+      "Illimitati"
+     ],
+     "c": "a",
+     "e": "L'iscrizione al servizio è gratuita.",
+     "t": "detail"
+    },
+    {
+     "q": "Quanto dura il prestito cartaceo?",
+     "o": [
+      "Trenta giorni",
+      "Quindici giorni",
+      "Un anno",
+      "Una settimana"
+     ],
+     "c": "a",
+     "e": "Può essere rinnovato una sola volta.",
+     "t": "detail"
+    },
+    {
+     "q": "Quando si può rinnovare il prestito?",
+     "o": [
+      "Se nessun altro ha prenotato il libro",
+      "Sempre",
+      "Mai",
+      "Solo di sabato"
+     ],
+     "c": "a",
+     "e": "Il rinnovo è consentito una sola volta.",
+     "t": "detail"
+    },
+    {
+     "q": "Quanto costa un giorno di ritardo?",
+     "o": [
+      "Venti centesimi",
+      "Un euro",
+      "Due euro",
+      "Cinquanta centesimi"
+     ],
+     "c": "a",
+     "e": "Si tratta di una piccola multa.",
+     "t": "detail"
+    },
+    {
+     "q": "Dove si chiedono informazioni?",
+     "o": [
+      "Al banco prestiti",
+      "In segreteria",
+      "Sul sito",
+      "Al bar"
+     ],
+     "c": "a",
+     "e": "Lo speaker lo dice all'ultima frase.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l3",
+   "title": "Prova 3 — Una conversazione tra studenti",
+   "passage": "Marta: Ciao Luca, hai finito la tesi? Luca: Quasi. Mi mancano ancora le conclusioni e la bibliografia. Marta: Quando devi consegnarla? Luca: Entro il venti del mese prossimo, ma il mio relatore vuole leggerla almeno due settimane prima. Marta: Allora devi sbrigarti! Luca: Lo so. Ho passato tutta la settimana in biblioteca. Marta: Di che cosa parla la tua tesi? Luca: Dell'uso dei social network nell'apprendimento delle lingue. Ho anche fatto un questionario con duecento studenti. Marta: Interessante! E poi che cosa farai? Luca: Vorrei cercare lavoro come insegnante, magari all'estero. Marta: Allora in bocca al lupo! Se vuoi ti aiuto a rileggere il testo. Luca: Sei un'amica, grazie mille!",
+   "qs": [
+    {
+     "q": "Che cosa manca a Luca?",
+     "o": [
+      "Le conclusioni e la bibliografia",
+      "L'introduzione",
+      "I dati",
+      "Il titolo"
+     ],
+     "c": "a",
+     "e": "Ha già scritto quasi tutto.",
+     "t": "detail"
+    },
+    {
+     "q": "Quando deve consegnare la tesi?",
+     "o": [
+      "Entro il venti del mese prossimo",
+      "Domani",
+      "Fra un anno",
+      "Oggi"
+     ],
+     "c": "a",
+     "e": "Il relatore vuole leggerla prima.",
+     "t": "detail"
+    },
+    {
+     "q": "Quando vuole leggerla il relatore?",
+     "o": [
+      "Almeno due settimane prima",
+      "Una settimana prima",
+      "Un mese prima",
+      "Il giorno prima"
+     ],
+     "c": "a",
+     "e": "Per questo Luca deve sbrigarsi.",
+     "t": "detail"
+    },
+    {
+     "q": "Dove ha passato la settimana Luca?",
+     "o": [
+      "In biblioteca",
+      "A casa",
+      "All'università a lezione",
+      "In viaggio"
+     ],
+     "c": "a",
+     "e": "Ha lavorato molto sulla tesi.",
+     "t": "detail"
+    },
+    {
+     "q": "Di che cosa parla la tesi?",
+     "o": [
+      "Dell'uso dei social nell'apprendimento delle lingue",
+      "Di storia",
+      "Di letteratura",
+      "Di economia"
+     ],
+     "c": "a",
+     "e": "Ha fatto anche un questionario.",
+     "t": "detail"
+    },
+    {
+     "q": "Quanti studenti hanno risposto al questionario?",
+     "o": [
+      "Duecento",
+      "Venti",
+      "Duemila",
+      "Cento"
+     ],
+     "c": "a",
+     "e": "Il questionario è parte della ricerca.",
+     "t": "detail"
+    },
+    {
+     "q": "Che cosa vorrebbe fare dopo Luca?",
+     "o": [
+      "Cercare lavoro come insegnante, anche all'estero",
+      "Fare un master",
+      "Aprire un'attività",
+      "Viaggiare"
+     ],
+     "c": "a",
+     "e": "Lo dice rispondendo a Marta.",
+     "t": "detail"
+    },
+    {
+     "q": "Che cosa offre Marta?",
+     "o": [
+      "Aiuto a rileggere il testo",
+      "Un lavoro",
+      "Dei libri",
+      "Un questionario"
+     ],
+     "c": "a",
+     "e": "Luca la ringrazia dicendo che è una vera amica.",
+     "t": "inference"
+    }
+   ]
+  }
+ ]
+}

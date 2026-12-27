@@ -1,0 +1,33 @@
+=== l1 | Prova 1 — Intervista a un medico
+Intervistatore: Dottor Ferri, lei lavora in un pronto soccorso. Qual è la situazione più comune? Ferri: Purtroppo molte persone vengono per problemi che non sono urgenti, come un raffreddore o un mal di schiena. Questo rallenta il lavoro per chi ha davvero bisogno di aiuto. Intervistatore: Come funziona il sistema di priorità? Ferri: All'ingresso un infermiere assegna un codice colore: rosso per le emergenze, giallo per i casi urgenti, verde per i casi meno gravi e bianco per i non urgenti. Intervistatore: Quanto si aspetta in media? Ferri: Per i codici bianchi anche più di quattro ore. Intervistatore: Che cosa consiglia ai cittadini? Ferri: Di rivolgersi prima al medico di famiglia o alla guardia medica per problemi non gravi. Intervistatore: Qual è il momento più difficile del suo lavoro? Ferri: Comunicare ai familiari una cattiva notizia. Non ci si abitua mai.
+---
+Q|detail|a|Dove lavora il dottor Ferri?|In un pronto soccorso|In una clinica privata|In una farmacia|In una scuola|L'intervistatore lo dice all'inizio.
+Q|detail|a|Quali problemi ci sono spesso?|Persone con problemi non urgenti|Molti incidenti gravi|Mancanza di medici|Pochi pazienti|Per esempio raffreddore o mal di schiena.
+Q|detail|a|Che cosa rallenta il lavoro?|I casi non urgenti|La burocrazia|La tecnologia|Il personale|Chi ha davvero bisogno deve aspettare di più.
+Q|detail|a|Chi assegna il codice colore?|Un infermiere all'ingresso|Il medico|Il paziente|Il direttore|È un sistema di priorità.
+Q|detail|a|Che codice corrisponde alle emergenze?|Rosso|Giallo|Verde|Bianco|Il giallo è per i casi urgenti.
+Q|detail|a|Quanto si aspetta per un codice bianco?|Anche più di quattro ore|Mezz'ora|Un'ora|Dieci minuti|È un'attesa media indicata dal medico.
+Q|inference|a|Che cosa consiglia ai cittadini?|Rivolgersi prima al medico di famiglia o alla guardia medica|Andare sempre al pronto soccorso|Aspettare|Usare farmaci|Per i problemi non gravi.
+Q|inference|a|Qual è il momento più difficile per lui?|Comunicare cattive notizie ai familiari|Fare le notti|Lavorare nei festivi|Scrivere i referti|Dice che non ci si abitua mai.
+=== l2 | Prova 2 — Annuncio di un negozio
+Speaker: Gentili clienti, il negozio Casa Bella vi ricorda che da oggi fino al trentuno gennaio si svolgono i saldi invernali. Tutti i mobili sono scontati del trenta per cento, mentre per gli elettrodomestici lo sconto arriva al cinquanta per cento. Chi acquista due o più articoli riceve gratuitamente la consegna a domicilio, che di solito costa trenta euro. Nel reparto tessuti potete trovare tende e lenzuola a prezzi speciali, con sconti fino al quaranta per cento. Segnaliamo che gli articoli in saldo non possono essere sostituiti, ma solo riparati in garanzia. I clienti con la carta fedeltà avranno inoltre un ulteriore sconto del cinque per cento. Il negozio è aperto dal lunedì al sabato dalle nove alle venti, e la domenica dalle dieci alle diciotto.
+---
+Q|detail|a|Fino a quando durano i saldi?|Fino al trentuno gennaio|Fino a fine febbraio|Fino a domani|Fino al quindici gennaio|Lo speaker annuncia i saldi invernali, che durano fino alla fine di gennaio.
+Q|detail|a|Quanto sono scontati i mobili?|Del trenta per cento|Del cinquanta per cento|Del dieci per cento|Del quaranta per cento|Gli elettrodomestici hanno sconti maggiori.
+Q|detail|a|Quanto sono scontati gli elettrodomestici?|Fino al cinquanta per cento|Il venti per cento|Il trenta per cento|Il dieci per cento|Per gli elettrodomestici lo sconto è il più alto fra quelli citati dallo speaker.
+Q|detail|a|Quando la consegna è gratuita?|Acquistando due o più articoli|Sempre|Solo la domenica|Con la carta di credito|Di solito costa trenta euro.
+Q|detail|a|Che cosa si trova nel reparto tessuti?|Tende e lenzuola scontate|Mobili|Elettrodomestici|Tappeti|Lo sconto arriva al quaranta per cento.
+Q|detail|a|Che cosa non si può fare con gli articoli in saldo?|Sostituirli|Ripararli|Restituirli per la riparazione|Pagare a rate|Possono essere riparati in garanzia.
+Q|detail|a|Quale vantaggio ha chi ha la carta fedeltà?|Uno sconto aggiuntivo del cinque per cento|Un regalo|La consegna|Una riparazione gratis|Si somma agli altri sconti.
+Q|detail|a|Quando è aperto il negozio la domenica?|Dalle dieci alle diciotto|Dalle nove alle venti|Dalle otto alle dodici|È chiuso|Da lunedì a sabato apre invece alle nove.
+=== l3 | Prova 3 — Una conversazione tra vicini
+Carla: Buongiorno signor Neri, ha saputo che il comune ha deciso di chiudere la piazza al traffico? Neri: Sì, l'ho letto sul giornale. A me non dispiace, ma temo che per i negozi sia un problema. Carla: Io invece sono contenta: la piazza sarà più tranquilla e i bambini potranno giocare. Neri: Hai ragione, ma dove parcheggeranno i clienti? Carla: Costruiranno un parcheggio sotterraneo a duecento metri. Neri: E quando comincerà il progetto? Carla: Dalla primavera, e i lavori dureranno circa un anno. Neri: Un anno! Che rumore ci sarà! Carla: Sì, ma poi avremo una bella piazza pedonale. Ci sarà anche un mercato settimanale il sabato. Neri: Questo mi piace. Spero solo che rispettino i tempi.
+---
+Q|detail|a|Che cosa ha deciso il comune?|Di chiudere la piazza al traffico|Di costruire una scuola|Di aprire un mercato|Di demolire la piazza|Il signor Neri l'ha letto sul giornale.
+Q|detail|a|Che cosa teme il signor Neri?|Che sia un problema per i negozi|Che sia troppo caro|Che sia rumoroso|Che sia pericoloso|Dice che a lui non dispiace la decisione.
+Q|detail|a|Perché Carla è contenta?|La piazza sarà più tranquilla e i bambini potranno giocare|Costa meno|Ci sarà un negozio|Ci sarà un parcheggio|Lo spiega nella sua risposta.
+Q|detail|a|Dove sarà il parcheggio?|A duecento metri, sotto terra|Nella piazza|Vicino alla scuola|In periferia|Servirà ai clienti dei negozi.
+Q|detail|a|Quando cominceranno i lavori?|In primavera|In estate|In autunno|Domani|Carla dice che i lavori dureranno circa un anno e cominceranno in primavera.
+Q|detail|a|Quanto dureranno i lavori?|Circa un anno|Sei mesi|Due settimane|Cinque anni|Neri si preoccupa del rumore.
+Q|detail|a|Che cosa ci sarà il sabato?|Un mercato settimanale|Un concerto|Una festa|Una gara|Neri apprezza questa novità.
+Q|inference|a|Che cosa spera Neri?|Che rispettino i tempi|Che il progetto sia cancellato|Che costi meno|Che ci siano meno negozi|Lo dice nell'ultima battuta.

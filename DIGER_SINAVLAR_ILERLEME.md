@@ -78,3 +78,9 @@ IELTS 1-10 TAMAM (ielts-1..10.json). Siradaki: TOEFL 1.
 - Dosyalar: `backend/app/data/cert_exams/celi-1.json … celi-10.json` (kaynak: `src/celi-N/`), profil `cert_profiles.py` içinde "celi".
 - Yükleme: `foreach ($i in 1..10) { python scripts/cert/upload_cert_mock.py app/data/cert_exams/celi-$i.json --yaz }`
 - Not: metinler yerli uzman gözden geçirmesi önerilir.
+
+## CILS Due (B2) — 10 deneme tamam
+- Format: Okuma 30 (3 metin x 10) + Dinleme 24 (3 x 8, transcript TTS) + Yapılar 20 + Yazma 2 görev = 76 madde.
+- Dosyalar: `backend/app/data/cert_exams/cils-1..10.json`, kaynak `src/cils-N/`.
+- Yükleme (backend klasöründen): `foreach ($i in 1..10) { python scripts/cert/upload_cert_mock.py app/data/cert_exams/cils-$i.json --yaz }`
+- Not: İçerik ana dili İtalyanca olan bir uzman tarafından gözden geçirilmeli.

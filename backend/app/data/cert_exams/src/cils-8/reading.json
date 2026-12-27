@@ -1,0 +1,385 @@
+{
+ "groups": [
+  {
+   "key": "r1",
+   "title": "Testo 1 — Dormire bene",
+   "passage": "Il sonno è fondamentale per la salute, eppure molte persone dormono meno di quanto servirebbe. Gli esperti consigliano agli adulti di dormire tra le sette e le nove ore ogni notte. Dormire poco può causare stanchezza, difficoltà di concentrazione e, a lungo termine, problemi più seri come malattie cardiache e depressione. Durante il sonno, infatti, il cervello elimina le sostanze di scarto e fissa i ricordi della giornata.\nPer migliorare la qualità del sonno è utile seguire alcune regole semplici: andare a letto e svegliarsi sempre alla stessa ora, evitare caffè e bevande energetiche nel pomeriggio e non usare telefono e computer nell'ora che precede il riposo, perché la luce degli schermi disturba la produzione di melatonina, l'ormone che favorisce il sonno. Anche la camera da letto è importante: dovrebbe essere buia, silenziosa e fresca. Chi soffre di insonnia persistente, invece, dovrebbe rivolgersi al medico, perché le cause possono essere diverse.",
+   "qs": [
+    {
+     "q": "Di che cosa tratta il testo?",
+     "o": [
+      "Dell'importanza del sonno e di come migliorarlo",
+      "Delle malattie",
+      "Dello sport",
+      "Della dieta"
+     ],
+     "c": "a",
+     "e": "Il testo spiega effetti e regole per dormire bene.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Quante ore di sonno consigliano gli esperti agli adulti?",
+     "o": [
+      "Tra sette e nove",
+      "Tra tre e cinque",
+      "Dieci o più",
+      "Cinque"
+     ],
+     "c": "a",
+     "e": "È il dato iniziale del testo.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Quali problemi può causare dormire poco?",
+     "o": [
+      "Stanchezza, poca concentrazione e malattie nel lungo termine",
+      "Solo mal di testa",
+      "Solo fame",
+      "Nessun problema"
+     ],
+     "c": "a",
+     "e": "Il testo cita anche depressione e problemi cardiaci.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Che cosa fa il cervello durante il sonno?",
+     "o": [
+      "Elimina sostanze di scarto e fissa i ricordi",
+      "Si ferma",
+      "Cresce",
+      "Brucia energia"
+     ],
+     "c": "a",
+     "e": "Lo dice la frase finale del primo paragrafo.",
+     "t": "inference"
+    },
+    {
+     "q": "Che cosa conviene evitare nel pomeriggio?",
+     "o": [
+      "Caffè e bevande energetiche",
+      "Il tè",
+      "L'acqua",
+      "La frutta"
+     ],
+     "c": "a",
+     "e": "Sono sostanze che disturbano il sonno.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Perché non bisogna usare gli schermi prima di dormire?",
+     "o": [
+      "La luce disturba la produzione di melatonina",
+      "Fanno male agli occhi",
+      "Costano energia",
+      "Fanno rumore"
+     ],
+     "c": "a",
+     "e": "Il testo spiega l'effetto sull'ormone del sonno.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Com'è la camera ideale?",
+     "o": [
+      "Buia, silenziosa e fresca",
+      "Luminosa",
+      "Calda",
+      "Rumorosa"
+     ],
+     "c": "a",
+     "e": "Il testo la descrive nel secondo paragrafo.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Che cosa significa «persistente»?",
+     "o": [
+      "Che continua nel tempo",
+      "Che dura poco",
+      "Che è improvviso",
+      "Che è raro"
+     ],
+     "c": "a",
+     "e": "Si riferisce all'insonnia che non passa.",
+     "t": "vocab_in_context"
+    },
+    {
+     "q": "Che cosa deve fare chi ha insonnia persistente?",
+     "o": [
+      "Rivolgersi al medico",
+      "Bere caffè",
+      "Dormire di giorno",
+      "Cambiare casa"
+     ],
+     "c": "a",
+     "e": "Le cause possono essere diverse.",
+     "t": "inference"
+    },
+    {
+     "q": "Qual è lo scopo del testo?",
+     "o": [
+      "Informare e dare consigli",
+      "Vendere farmaci",
+      "Raccontare un'esperienza",
+      "Criticare i medici"
+     ],
+     "c": "a",
+     "e": "Il tono è informativo e pratico.",
+     "t": "author_purpose"
+    }
+   ]
+  },
+  {
+   "key": "r2",
+   "title": "Testo 2 — Una richiesta di informazioni",
+   "passage": "Gentile direttore,\nmi chiamo Sofia Marini e Le scrivo per avere informazioni sul corso di fotografia digitale che la Vostra scuola organizza in autunno. Sono interessata soprattutto a conoscere la durata del corso, il calendario delle lezioni e il costo dell'iscrizione. Vorrei inoltre sapere se è necessario avere una macchina fotografica professionale o se è sufficiente quella di un telefono cellulare, e se è prevista una verifica finale.\nLavoro di giorno, quindi mi sarebbe utile frequentare lezioni serali o nel fine settimana. Se possibile, gradirei ricevere anche il programma dettagliato del corso. La ringrazio fin d'ora per la cortese attenzione e rimango in attesa di una Sua risposta.\nCordiali saluti,\nSofia Marini",
+   "qs": [
+    {
+     "q": "Perché scrive Sofia Marini?",
+     "o": [
+      "Per chiedere informazioni su un corso di fotografia",
+      "Per iscriversi subito",
+      "Per lamentarsi",
+      "Per proporre un lavoro"
+     ],
+     "c": "a",
+     "e": "La richiesta è nella prima frase.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Quando si svolge il corso?",
+     "o": [
+      "In autunno",
+      "In estate",
+      "In primavera",
+      "In inverno"
+     ],
+     "c": "a",
+     "e": "La scuola lo organizza in questo periodo.",
+     "t": "detail"
+    },
+    {
+     "q": "Che cosa vuole sapere sulla durata?",
+     "o": [
+      "La durata complessiva del corso",
+      "La durata di ogni lezione",
+      "Il numero di docenti",
+      "Il numero di iscritti"
+     ],
+     "c": "a",
+     "e": "Cita durata, calendario e costo.",
+     "t": "detail"
+    },
+    {
+     "q": "Quale dubbio ha sull'attrezzatura?",
+     "o": [
+      "Se serva una macchina professionale o basti il telefono",
+      "Se serva un computer",
+      "Se serva un treppiede",
+      "Se serva un obiettivo"
+     ],
+     "c": "a",
+     "e": "Lo chiede esplicitamente.",
+     "t": "detail"
+    },
+    {
+     "q": "Che cosa chiede sulla fine del corso?",
+     "o": [
+      "Se è prevista una verifica finale",
+      "Se c'è un diploma",
+      "Se c'è una mostra",
+      "Se c'è una gita"
+     ],
+     "c": "a",
+     "e": "Lo scrive nel primo paragrafo.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Perché preferisce lezioni serali o nel fine settimana?",
+     "o": [
+      "Lavora di giorno",
+      "Studia di giorno",
+      "Vive lontano",
+      "Ha dei figli"
+     ],
+     "c": "a",
+     "e": "Lo dice nel secondo paragrafo.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Che cosa gradirebbe ricevere?",
+     "o": [
+      "Il programma dettagliato del corso",
+      "Il calendario degli esami",
+      "Un invito",
+      "Un certificato"
+     ],
+     "c": "a",
+     "e": "Sofia gradirebbe ricevere, se possibile, il programma dettagliato del corso di fotografia.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Che cosa significa «gradirei»?",
+     "o": [
+      "Mi piacerebbe",
+      "Pretendo",
+      "Rifiuto",
+      "Devo"
+     ],
+     "c": "a",
+     "e": "È una forma cortese di richiesta.",
+     "t": "vocab_in_context"
+    },
+    {
+     "q": "Qual è il registro del testo?",
+     "o": [
+      "Formale",
+      "Colloquiale",
+      "Ironico",
+      "Amichevole"
+     ],
+     "c": "a",
+     "e": "Usa il Lei e formule di cortesia.",
+     "t": "inference"
+    },
+    {
+     "q": "Qual è la funzione dell'ultima frase?",
+     "o": [
+      "Ringraziare e attendere risposta",
+      "Rifiutare",
+      "Reclamare",
+      "Annunciare un'iscrizione"
+     ],
+     "c": "a",
+     "e": "È una formula di chiusura.",
+     "t": "author_purpose"
+    }
+   ]
+  },
+  {
+   "key": "r3",
+   "title": "Testo 3 — Il mercato del lavoro giovanile",
+   "passage": "In Italia il tasso di disoccupazione giovanile è tra i più alti d'Europa. Molti ragazzi dopo la laurea faticano a trovare un impiego stabile e spesso accettano contratti a termine o stage poco retribuiti. Le ragioni sono diverse: la crisi economica, la distanza tra la scuola e il mondo del lavoro e una burocrazia che scoraggia le imprese ad assumere.\nAlcuni giovani decidono di partire per l'estero, dove trovano condizioni migliori; altri scelgono di avviare un'attività in proprio, magari nell'ambito digitale. Per favorire l'occupazione, il governo ha introdotto sgravi fiscali per le aziende che assumono under trenta, e le scuole stanno rafforzando i percorsi di alternanza tra studio e lavoro. Gli esperti ritengono però che servano interventi più strutturali, come la formazione continua e un migliore collegamento tra università e imprese.",
+   "qs": [
+    {
+     "q": "Di che cosa tratta il testo?",
+     "o": [
+      "Delle difficoltà dei giovani a trovare lavoro",
+      "Della scuola",
+      "Delle imprese",
+      "Dell'estero"
+     ],
+     "c": "a",
+     "e": "Il testo descrive cause e possibili soluzioni.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Che cosa accettano spesso i giovani laureati?",
+     "o": [
+      "Contratti a termine o stage poco retribuiti",
+      "Lavori stabili",
+      "Posizioni dirigenziali",
+      "Lavori all'estero soltanto"
+     ],
+     "c": "a",
+     "e": "Faticano a trovare un impiego stabile.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Quale ragione è citata?",
+     "o": [
+      "La distanza tra scuola e mondo del lavoro",
+      "La mancanza di università",
+      "L'eccesso di lavoro",
+      "Le troppe imprese"
+     ],
+     "c": "a",
+     "e": "Il testo cita anche la crisi e la burocrazia.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Che cosa fanno alcuni giovani?",
+     "o": [
+      "Partono per l'estero o avviano un'attività",
+      "Restano a casa",
+      "Smettono di studiare",
+      "Cambiano città"
+     ],
+     "c": "a",
+     "e": "Sono due scelte alternative citate.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Che cosa ha introdotto il governo?",
+     "o": [
+      "Sgravi fiscali per chi assume under trenta",
+      "Un nuovo esame",
+      "Un divieto",
+      "Un premio"
+     ],
+     "c": "a",
+     "e": "È un incentivo alle imprese.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Che cosa stanno rafforzando le scuole?",
+     "o": [
+      "I percorsi di alternanza tra studio e lavoro",
+      "I corsi serali",
+      "I viaggi",
+      "Gli esami"
+     ],
+     "c": "a",
+     "e": "Il testo li presenta come misura utile.",
+     "t": "detail"
+    },
+    {
+     "q": "Che cosa ritengono gli esperti?",
+     "o": [
+      "Servono interventi più strutturali",
+      "Basta quanto fatto",
+      "Non serve nulla",
+      "Servono più stage"
+     ],
+     "c": "a",
+     "e": "Chiedono formazione continua e collegamento con le imprese.",
+     "t": "inference"
+    },
+    {
+     "q": "Che cosa significa «sgravi fiscali»?",
+     "o": [
+      "Riduzioni di tasse",
+      "Aumenti di tasse",
+      "Multe",
+      "Premi"
+     ],
+     "c": "a",
+     "e": "Le imprese pagano meno se assumono giovani.",
+     "t": "vocab_in_context"
+    },
+    {
+     "q": "Che cosa significa «in proprio»?",
+     "o": [
+      "Per conto proprio",
+      "Per conto di un'azienda",
+      "All'estero",
+      "In ufficio"
+     ],
+     "c": "a",
+     "e": "Si riferisce a chi avvia un'attività autonoma.",
+     "t": "vocab_in_context"
+    },
+    {
+     "q": "Qual è lo scopo dell'autore?",
+     "o": [
+      "Informare sul problema e sulle risposte",
+      "Criticare i giovani",
+      "Convincere a emigrare",
+      "Raccontare una storia"
+     ],
+     "c": "a",
+     "e": "Presenta dati e soluzioni in modo equilibrato.",
+     "t": "author_purpose"
+    }
+   ]
+  }
+ ]
+}

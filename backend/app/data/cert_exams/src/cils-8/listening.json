@@ -1,0 +1,313 @@
+{
+ "groups": [
+  {
+   "key": "l1",
+   "title": "Prova 1 — Intervista a un'attrice",
+   "passage": "Intervistatore: Buongiorno Giulia, nel suo ultimo film interpreta una scienziata. Come si è preparata? Giulia: Ho passato un mese in un laboratorio di biologia, parlando con le ricercatrici per capire il loro modo di pensare. Intervistatore: Che cosa l'ha colpita di più? Giulia: La pazienza. Un esperimento può richiedere mesi e spesso non funziona, ma loro non si scoraggiano. Intervistatore: Lei ama il teatro o il cinema? Giulia: Sono diversi. Il teatro dà un'emozione immediata perché il pubblico è lì, davanti a te; il cinema invece richiede molta ripetizione, ma permette di curare ogni dettaglio. Intervistatore: Qual è il suo prossimo progetto? Giulia: Una commedia teatrale che debutterà a ottobre a Torino. Intervistatore: Che consiglio darebbe a una giovane attrice? Giulia: Di studiare moltissimo e di non avere fretta di diventare famosa.",
+   "qs": [
+    {
+     "q": "Che cosa interpreta Giulia nel suo ultimo film?",
+     "o": [
+      "Una scienziata",
+      "Una dottoressa",
+      "Una maestra",
+      "Una giornalista"
+     ],
+     "c": "a",
+     "e": "È il tema della prima domanda.",
+     "t": "detail"
+    },
+    {
+     "q": "Come si è preparata?",
+     "o": [
+      "Ha passato un mese in un laboratorio di biologia",
+      "Ha letto libri",
+      "Ha viaggiato",
+      "Ha seguito un corso di recitazione"
+     ],
+     "c": "a",
+     "e": "Ha parlato con le ricercatrici.",
+     "t": "detail"
+    },
+    {
+     "q": "Che cosa l'ha colpita di più?",
+     "o": [
+      "La pazienza dei ricercatori",
+      "La tecnologia",
+      "Il rumore",
+      "Gli stipendi"
+     ],
+     "c": "a",
+     "e": "Gli esperimenti durano mesi e spesso falliscono.",
+     "t": "detail"
+    },
+    {
+     "q": "Perché il teatro dà un'emozione immediata?",
+     "o": [
+      "Il pubblico è presente davanti all'attore",
+      "È più breve",
+      "Costa meno",
+      "Non ha errori"
+     ],
+     "c": "a",
+     "e": "Lo spiega Giulia confrontando teatro e cinema.",
+     "t": "inference"
+    },
+    {
+     "q": "Che cosa permette il cinema?",
+     "o": [
+      "Di curare ogni dettaglio",
+      "Di improvvisare",
+      "Di avere il pubblico",
+      "Di recitare meno"
+     ],
+     "c": "a",
+     "e": "Richiede però molta ripetizione.",
+     "t": "inference"
+    },
+    {
+     "q": "Qual è il prossimo progetto di Giulia?",
+     "o": [
+      "Una commedia teatrale a Torino in ottobre",
+      "Un film",
+      "Una serie",
+      "Un libro"
+     ],
+     "c": "a",
+     "e": "Debutterà tra pochi mesi.",
+     "t": "detail"
+    },
+    {
+     "q": "Che consiglio dà alle giovani attrici?",
+     "o": [
+      "Studiare molto e non avere fretta di diventare famose",
+      "Trasferirsi a Roma",
+      "Scegliere il cinema",
+      "Fare televisione"
+     ],
+     "c": "a",
+     "e": "È l'ultima risposta dell'intervista.",
+     "t": "detail"
+    },
+    {
+     "q": "Qual è l'atteggiamento di Giulia verso il proprio lavoro?",
+     "o": [
+      "Serio e riflessivo",
+      "Superficiale",
+      "Annoiato",
+      "Competitivo"
+     ],
+     "c": "a",
+     "e": "Parla con attenzione della preparazione e dello studio.",
+     "t": "inference"
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "Prova 2 — Comunicazione di un'azienda di trasporti",
+   "passage": "Speaker: Gentili passeggeri, vi informiamo che da lunedì prossimo entrerà in vigore il nuovo orario invernale degli autobus urbani. La linea 5, che collega la stazione con l'università, passerà ogni dieci minuti nelle ore di punta e ogni venti minuti negli altri orari. La linea 9 non sarà più attiva la domenica, ma sarà sostituita da un servizio a chiamata, che si può prenotare tramite l'app almeno un'ora prima. Il prezzo del biglietto resterà invariato, mentre l'abbonamento mensile subirà un aumento di tre euro. Gli studenti under ventitré potranno invece acquistare l'abbonamento annuale con uno sconto del trenta per cento. Gli orari completi sono consultabili sul sito dell'azienda o presso le biglietterie automatiche. Per segnalazioni o reclami è possibile scrivere all'indirizzo indicato sul sito.",
+   "qs": [
+    {
+     "q": "Da quando entra in vigore il nuovo orario?",
+     "o": [
+      "Da lunedì prossimo",
+      "Da domani",
+      "Dal primo gennaio",
+      "Da oggi"
+     ],
+     "c": "a",
+     "e": "È l'orario invernale degli autobus.",
+     "t": "detail"
+    },
+    {
+     "q": "Che cosa collega la linea 5?",
+     "o": [
+      "La stazione con l'università",
+      "Il centro con l'ospedale",
+      "Il porto con la stazione",
+      "La periferia con il centro"
+     ],
+     "c": "a",
+     "e": "È una linea frequente nelle ore di punta.",
+     "t": "detail"
+    },
+    {
+     "q": "Ogni quanto passa la linea 5 nelle ore di punta?",
+     "o": [
+      "Ogni dieci minuti",
+      "Ogni venti minuti",
+      "Ogni ora",
+      "Ogni cinque minuti"
+     ],
+     "c": "a",
+     "e": "Negli altri orari passa meno spesso.",
+     "t": "detail"
+    },
+    {
+     "q": "Che cosa cambia per la linea 9?",
+     "o": [
+      "Non è più attiva la domenica",
+      "Passa più spesso",
+      "Cambia percorso",
+      "Costa di meno"
+     ],
+     "c": "a",
+     "e": "È sostituita da un servizio a chiamata.",
+     "t": "detail"
+    },
+    {
+     "q": "Come si prenota il servizio a chiamata?",
+     "o": [
+      "Tramite l'app almeno un'ora prima",
+      "Per telefono",
+      "In biglietteria",
+      "Sul sito"
+     ],
+     "c": "a",
+     "e": "Lo speaker lo spiega dopo la linea 9.",
+     "t": "detail"
+    },
+    {
+     "q": "Che cosa succede ai prezzi?",
+     "o": [
+      "Il biglietto resta invariato e l'abbonamento mensile aumenta di tre euro",
+      "Tutto aumenta",
+      "Tutto cala",
+      "Il biglietto aumenta"
+     ],
+     "c": "a",
+     "e": "Lo speaker lo comunica dopo i servizi.",
+     "t": "detail"
+    },
+    {
+     "q": "Chi ha uno sconto?",
+     "o": [
+      "Gli studenti under ventitré sull'abbonamento annuale",
+      "Gli anziani",
+      "I bambini",
+      "I lavoratori"
+     ],
+     "c": "a",
+     "e": "Lo sconto è del trenta per cento.",
+     "t": "detail"
+    },
+    {
+     "q": "Dove si trovano gli orari completi?",
+     "o": [
+      "Sul sito e presso le biglietterie automatiche",
+      "Solo sul sito",
+      "Solo in biglietteria",
+      "Sull'app"
+     ],
+     "c": "a",
+     "e": "Lo speaker lo ricorda alla fine.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l3",
+   "title": "Prova 3 — Due colleghi parlano di una trasferta",
+   "passage": "Elena: Ciao Fabio, hai saputo che dovremo andare a Monaco per la fiera? Fabio: Sì, il direttore me lo ha detto stamattina. Quando partiamo? Elena: Il quindici novembre, con il volo delle sei e mezza. Rimaniamo quattro giorni. Fabio: Alle sei e mezza! Dobbiamo alzarci all'alba. Elena: Sì, ma in compenso arriveremo presto e potremo visitare lo stand prima dell'apertura. Fabio: Dove alloggiamo? Elena: In un albergo vicino al centro fieristico, a dieci minuti a piedi. Fabio: Perfetto. Chi porta i campioni dei prodotti? Elena: Li spedisce l'azienda direttamente allo stand. Noi dobbiamo solo portare il catalogo e i biglietti da visita. Fabio: Allora stasera preparo la presentazione. Elena: Ottimo, e poi ci mettiamo d'accordo su chi parla con quali clienti.",
+   "qs": [
+    {
+     "q": "Dove devono andare Elena e Fabio?",
+     "o": [
+      "A Monaco per una fiera",
+      "A Milano",
+      "A Parigi",
+      "A Roma"
+     ],
+     "c": "a",
+     "e": "Il direttore ha dato la notizia a Fabio.",
+     "t": "detail"
+    },
+    {
+     "q": "Quando partono?",
+     "o": [
+      "Il quindici novembre",
+      "Il cinque novembre",
+      "Il primo dicembre",
+      "Il venti novembre"
+     ],
+     "c": "a",
+     "e": "Il volo del quindici novembre è molto presto e Fabio commenta che bisogna alzarsi all'alba.",
+     "t": "detail"
+    },
+    {
+     "q": "A che ora è il volo?",
+     "o": [
+      "Alle sei e mezza",
+      "Alle otto",
+      "Alle cinque",
+      "Alle dieci"
+     ],
+     "c": "a",
+     "e": "Fabio commenta che devono alzarsi all'alba.",
+     "t": "detail"
+    },
+    {
+     "q": "Quanti giorni resteranno?",
+     "o": [
+      "Quattro",
+      "Due",
+      "Sette",
+      "Un giorno"
+     ],
+     "c": "a",
+     "e": "La trasferta è breve ma intensa.",
+     "t": "detail"
+    },
+    {
+     "q": "Dove alloggeranno?",
+     "o": [
+      "In un albergo vicino al centro fieristico",
+      "In una casa",
+      "In un ostello",
+      "In campeggio"
+     ],
+     "c": "a",
+     "e": "Si trova a dieci minuti a piedi.",
+     "t": "detail"
+    },
+    {
+     "q": "Chi porterà i campioni?",
+     "o": [
+      "Li spedisce l'azienda allo stand",
+      "Elena",
+      "Fabio",
+      "Il direttore"
+     ],
+     "c": "a",
+     "e": "Elena e Fabio non devono portarli.",
+     "t": "detail"
+    },
+    {
+     "q": "Che cosa devono portare?",
+     "o": [
+      "Il catalogo e i biglietti da visita",
+      "I prodotti",
+      "I computer",
+      "I regali"
+     ],
+     "c": "a",
+     "e": "Sono gli unici materiali a loro carico.",
+     "t": "detail"
+    },
+    {
+     "q": "Che cosa farà Fabio stasera?",
+     "o": [
+      "Preparerà la presentazione",
+      "Prenoterà l'albergo",
+      "Telefonerà ai clienti",
+      "Comprerà i biglietti"
+     ],
+     "c": "a",
+     "e": "Elena propone poi di accordarsi sui clienti.",
+     "t": "inference"
+    }
+   ]
+  }
+ ]
+}

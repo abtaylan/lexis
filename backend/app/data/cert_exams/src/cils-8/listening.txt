@@ -1,0 +1,33 @@
+=== l1 | Prova 1 — Intervista a un'attrice
+Intervistatore: Buongiorno Giulia, nel suo ultimo film interpreta una scienziata. Come si è preparata? Giulia: Ho passato un mese in un laboratorio di biologia, parlando con le ricercatrici per capire il loro modo di pensare. Intervistatore: Che cosa l'ha colpita di più? Giulia: La pazienza. Un esperimento può richiedere mesi e spesso non funziona, ma loro non si scoraggiano. Intervistatore: Lei ama il teatro o il cinema? Giulia: Sono diversi. Il teatro dà un'emozione immediata perché il pubblico è lì, davanti a te; il cinema invece richiede molta ripetizione, ma permette di curare ogni dettaglio. Intervistatore: Qual è il suo prossimo progetto? Giulia: Una commedia teatrale che debutterà a ottobre a Torino. Intervistatore: Che consiglio darebbe a una giovane attrice? Giulia: Di studiare moltissimo e di non avere fretta di diventare famosa.
+---
+Q|detail|a|Che cosa interpreta Giulia nel suo ultimo film?|Una scienziata|Una dottoressa|Una maestra|Una giornalista|È il tema della prima domanda.
+Q|detail|a|Come si è preparata?|Ha passato un mese in un laboratorio di biologia|Ha letto libri|Ha viaggiato|Ha seguito un corso di recitazione|Ha parlato con le ricercatrici.
+Q|detail|a|Che cosa l'ha colpita di più?|La pazienza dei ricercatori|La tecnologia|Il rumore|Gli stipendi|Gli esperimenti durano mesi e spesso falliscono.
+Q|inference|a|Perché il teatro dà un'emozione immediata?|Il pubblico è presente davanti all'attore|È più breve|Costa meno|Non ha errori|Lo spiega Giulia confrontando teatro e cinema.
+Q|inference|a|Che cosa permette il cinema?|Di curare ogni dettaglio|Di improvvisare|Di avere il pubblico|Di recitare meno|Richiede però molta ripetizione.
+Q|detail|a|Qual è il prossimo progetto di Giulia?|Una commedia teatrale a Torino in ottobre|Un film|Una serie|Un libro|Debutterà tra pochi mesi.
+Q|detail|a|Che consiglio dà alle giovani attrici?|Studiare molto e non avere fretta di diventare famose|Trasferirsi a Roma|Scegliere il cinema|Fare televisione|È l'ultima risposta dell'intervista.
+Q|inference|a|Qual è l'atteggiamento di Giulia verso il proprio lavoro?|Serio e riflessivo|Superficiale|Annoiato|Competitivo|Parla con attenzione della preparazione e dello studio.
+=== l2 | Prova 2 — Comunicazione di un'azienda di trasporti
+Speaker: Gentili passeggeri, vi informiamo che da lunedì prossimo entrerà in vigore il nuovo orario invernale degli autobus urbani. La linea 5, che collega la stazione con l'università, passerà ogni dieci minuti nelle ore di punta e ogni venti minuti negli altri orari. La linea 9 non sarà più attiva la domenica, ma sarà sostituita da un servizio a chiamata, che si può prenotare tramite l'app almeno un'ora prima. Il prezzo del biglietto resterà invariato, mentre l'abbonamento mensile subirà un aumento di tre euro. Gli studenti under ventitré potranno invece acquistare l'abbonamento annuale con uno sconto del trenta per cento. Gli orari completi sono consultabili sul sito dell'azienda o presso le biglietterie automatiche. Per segnalazioni o reclami è possibile scrivere all'indirizzo indicato sul sito.
+---
+Q|detail|a|Da quando entra in vigore il nuovo orario?|Da lunedì prossimo|Da domani|Dal primo gennaio|Da oggi|È l'orario invernale degli autobus.
+Q|detail|a|Che cosa collega la linea 5?|La stazione con l'università|Il centro con l'ospedale|Il porto con la stazione|La periferia con il centro|È una linea frequente nelle ore di punta.
+Q|detail|a|Ogni quanto passa la linea 5 nelle ore di punta?|Ogni dieci minuti|Ogni venti minuti|Ogni ora|Ogni cinque minuti|Negli altri orari passa meno spesso.
+Q|detail|a|Che cosa cambia per la linea 9?|Non è più attiva la domenica|Passa più spesso|Cambia percorso|Costa di meno|È sostituita da un servizio a chiamata.
+Q|detail|a|Come si prenota il servizio a chiamata?|Tramite l'app almeno un'ora prima|Per telefono|In biglietteria|Sul sito|Lo speaker lo spiega dopo la linea 9.
+Q|detail|a|Che cosa succede ai prezzi?|Il biglietto resta invariato e l'abbonamento mensile aumenta di tre euro|Tutto aumenta|Tutto cala|Il biglietto aumenta|Lo speaker lo comunica dopo i servizi.
+Q|detail|a|Chi ha uno sconto?|Gli studenti under ventitré sull'abbonamento annuale|Gli anziani|I bambini|I lavoratori|Lo sconto è del trenta per cento.
+Q|detail|a|Dove si trovano gli orari completi?|Sul sito e presso le biglietterie automatiche|Solo sul sito|Solo in biglietteria|Sull'app|Lo speaker lo ricorda alla fine.
+=== l3 | Prova 3 — Due colleghi parlano di una trasferta
+Elena: Ciao Fabio, hai saputo che dovremo andare a Monaco per la fiera? Fabio: Sì, il direttore me lo ha detto stamattina. Quando partiamo? Elena: Il quindici novembre, con il volo delle sei e mezza. Rimaniamo quattro giorni. Fabio: Alle sei e mezza! Dobbiamo alzarci all'alba. Elena: Sì, ma in compenso arriveremo presto e potremo visitare lo stand prima dell'apertura. Fabio: Dove alloggiamo? Elena: In un albergo vicino al centro fieristico, a dieci minuti a piedi. Fabio: Perfetto. Chi porta i campioni dei prodotti? Elena: Li spedisce l'azienda direttamente allo stand. Noi dobbiamo solo portare il catalogo e i biglietti da visita. Fabio: Allora stasera preparo la presentazione. Elena: Ottimo, e poi ci mettiamo d'accordo su chi parla con quali clienti.
+---
+Q|detail|a|Dove devono andare Elena e Fabio?|A Monaco per una fiera|A Milano|A Parigi|A Roma|Il direttore ha dato la notizia a Fabio.
+Q|detail|a|Quando partono?|Il quindici novembre|Il cinque novembre|Il primo dicembre|Il venti novembre|Il volo del quindici novembre è molto presto e Fabio commenta che bisogna alzarsi all'alba.
+Q|detail|a|A che ora è il volo?|Alle sei e mezza|Alle otto|Alle cinque|Alle dieci|Fabio commenta che devono alzarsi all'alba.
+Q|detail|a|Quanti giorni resteranno?|Quattro|Due|Sette|Un giorno|La trasferta è breve ma intensa.
+Q|detail|a|Dove alloggeranno?|In un albergo vicino al centro fieristico|In una casa|In un ostello|In campeggio|Si trova a dieci minuti a piedi.
+Q|detail|a|Chi porterà i campioni?|Li spedisce l'azienda allo stand|Elena|Fabio|Il direttore|Elena e Fabio non devono portarli.
+Q|detail|a|Che cosa devono portare?|Il catalogo e i biglietti da visita|I prodotti|I computer|I regali|Sono gli unici materiali a loro carico.
+Q|inference|a|Che cosa farà Fabio stasera?|Preparerà la presentazione|Prenoterà l'albergo|Telefonerà ai clienti|Comprerà i biglietti|Elena propone poi di accordarsi sui clienti.

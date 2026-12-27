@@ -1,0 +1,385 @@
+{
+ "groups": [
+  {
+   "key": "r1",
+   "title": "Testo 1 — Le energie rinnovabili",
+   "passage": "Negli ultimi anni la produzione di energia da fonti rinnovabili, come il sole e il vento, è aumentata in tutto il mondo. In Italia i pannelli solari sono sempre più comuni sui tetti delle case e dei capannoni, e nelle regioni del Sud sono nati grandi parchi eolici. Le rinnovabili hanno un vantaggio evidente: non producono gas serra durante il funzionamento e non si esauriscono come il petrolio o il carbone.\nEsistono però alcuni problemi. Il sole non splende di notte e il vento non soffia sempre, quindi occorrono sistemi per accumulare l'energia prodotta nei momenti di maggior produzione. Inoltre, alcuni impianti incontrano l'opposizione delle comunità locali, che temono un impatto negativo sul paesaggio. Per questo gli esperti consigliano di coinvolgere i cittadini nelle decisioni e di sviluppare le cosiddette comunità energetiche, in cui famiglie e imprese producono e condividono l'energia, riducendo le bollette.",
+   "qs": [
+    {
+     "q": "Di che cosa tratta il testo?",
+     "o": [
+      "Delle energie rinnovabili, vantaggi e problemi",
+      "Della storia del petrolio",
+      "Dei prezzi dell'energia",
+      "Dei trasporti"
+     ],
+     "c": "a",
+     "e": "Il testo presenta vantaggi e difficoltà delle fonti pulite.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Quali fonti sono citate?",
+     "o": [
+      "Sole e vento",
+      "Petrolio e carbone",
+      "Gas e nucleare",
+      "Acqua e legna"
+     ],
+     "c": "a",
+     "e": "Sono le rinnovabili principali del testo.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Dove sono nati grandi parchi eolici?",
+     "o": [
+      "Nelle regioni del Sud",
+      "Al Nord",
+      "Nelle città",
+      "In montagna"
+     ],
+     "c": "a",
+     "e": "Il testo li colloca nel Meridione.",
+     "t": "detail"
+    },
+    {
+     "q": "Quale vantaggio hanno le rinnovabili?",
+     "o": [
+      "Non producono gas serra e non si esauriscono",
+      "Costano pochissimo",
+      "Sono molto rumorose",
+      "Non richiedono manutenzione"
+     ],
+     "c": "a",
+     "e": "È il vantaggio indicato nel primo paragrafo.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Perché servono sistemi di accumulo?",
+     "o": [
+      "Sole e vento non sono costanti",
+      "Non servono",
+      "Per risparmiare spazio",
+      "Per ridurre i costi"
+     ],
+     "c": "a",
+     "e": "Il sole non splende di notte e il vento non soffia sempre.",
+     "t": "inference"
+    },
+    {
+     "q": "Perché alcune comunità si oppongono agli impianti?",
+     "o": [
+      "Temono un impatto negativo sul paesaggio",
+      "Costano troppo",
+      "Fanno rumore",
+      "Non producono abbastanza"
+     ],
+     "c": "a",
+     "e": "Lo dice il testo nella parte sui problemi.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Che cosa significa «si esauriscono»?",
+     "o": [
+      "Finiscono",
+      "Aumentano",
+      "Si trasformano",
+      "Si spostano"
+     ],
+     "c": "a",
+     "e": "Il petrolio e il carbone finiranno col tempo.",
+     "t": "vocab_in_context"
+    },
+    {
+     "q": "Che cos'è una comunità energetica?",
+     "o": [
+      "Un gruppo che produce e condivide energia",
+      "Un'azienda",
+      "Un partito",
+      "Una scuola"
+     ],
+     "c": "a",
+     "e": "Così si riducono le bollette.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Che cosa consigliano gli esperti?",
+     "o": [
+      "Coinvolgere i cittadini nelle decisioni",
+      "Vietare gli impianti",
+      "Aumentare i prezzi",
+      "Importare energia"
+     ],
+     "c": "a",
+     "e": "Aiuta a superare le opposizioni.",
+     "t": "inference"
+    },
+    {
+     "q": "Qual è lo scopo del testo?",
+     "o": [
+      "Informare in modo equilibrato",
+      "Convincere a comprare pannelli",
+      "Criticare le rinnovabili",
+      "Raccontare un viaggio"
+     ],
+     "c": "a",
+     "e": "Il testo presenta pro e contro delle energie rinnovabili senza prendere posizione.",
+     "t": "author_purpose"
+    }
+   ]
+  },
+  {
+   "key": "r2",
+   "title": "Testo 2 — Un invito formale",
+   "passage": "Gentile professor Mazzini,\na nome del comitato organizzatore, ho il piacere di invitarLa al convegno «Lingue e culture del Mediterraneo», che si terrà presso l'Università di Bari il 22 e 23 novembre. Il convegno sarà dedicato alle relazioni linguistiche e culturali tra le diverse sponde del Mediterraneo e vedrà la partecipazione di studiosi provenienti da dodici paesi.\nConsiderata la Sua esperienza, sarebbe per noi un onore se potesse tenere un intervento di venti minuti nella sessione del 23 mattina. Le saremmo grati se volesse comunicarci la Sua disponibilità entro il 30 settembre. Le spese di viaggio e di soggiorno saranno interamente a carico dell'università. In attesa di una Sua gentile risposta, Le porgo i migliori saluti.\nProf.ssa Elena Greco",
+   "qs": [
+    {
+     "q": "Qual è lo scopo della lettera?",
+     "o": [
+      "Invitare il professore a un convegno",
+      "Chiedere un libro",
+      "Annunciare una laurea",
+      "Proporre un viaggio"
+     ],
+     "c": "a",
+     "e": "La lettera chiede anche una disponibilità a intervenire.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Dove si terrà il convegno?",
+     "o": [
+      "All'Università di Bari",
+      "A Roma",
+      "A Milano",
+      "A Napoli"
+     ],
+     "c": "a",
+     "e": "Si terrà il 22 e 23 novembre.",
+     "t": "detail"
+    },
+    {
+     "q": "Quale tema avrà il convegno?",
+     "o": [
+      "Le relazioni linguistiche e culturali nel Mediterraneo",
+      "Le scienze naturali",
+      "La storia dell'arte",
+      "L'economia"
+     ],
+     "c": "a",
+     "e": "Il tema è nel titolo e nel primo paragrafo.",
+     "t": "detail"
+    },
+    {
+     "q": "Da quanti paesi arrivano gli studiosi?",
+     "o": [
+      "Da dodici paesi",
+      "Da tre paesi",
+      "Da venti paesi",
+      "Da un paese"
+     ],
+     "c": "a",
+     "e": "Lo dice nel primo paragrafo.",
+     "t": "detail"
+    },
+    {
+     "q": "Quanto dovrebbe durare l'intervento?",
+     "o": [
+      "Venti minuti",
+      "Un'ora",
+      "Dieci minuti",
+      "Mezz'ora"
+     ],
+     "c": "a",
+     "e": "Si terrebbe nella mattina del ventitré.",
+     "t": "detail"
+    },
+    {
+     "q": "Entro quando deve rispondere il professore?",
+     "o": [
+      "Entro il 30 settembre",
+      "Entro il 22 novembre",
+      "Entro il 23 novembre",
+      "Entro il 30 ottobre"
+     ],
+     "c": "a",
+     "e": "La data è indicata nel secondo paragrafo.",
+     "t": "detail"
+    },
+    {
+     "q": "Chi pagherà le spese?",
+     "o": [
+      "L'università",
+      "Il professore",
+      "Il comitato privato",
+      "Gli sponsor"
+     ],
+     "c": "a",
+     "e": "Il testo lo dichiara chiaramente.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Che cosa significa «a carico dell'università»?",
+     "o": [
+      "Pagato dall'università",
+      "Pagato dal professore",
+      "Gratuito per tutti",
+      "Rimborsato"
+     ],
+     "c": "a",
+     "e": "Sono spese che l'università sostiene.",
+     "t": "vocab_in_context"
+    },
+    {
+     "q": "Perché invitano proprio il professor Mazzini?",
+     "o": [
+      "Per la sua esperienza",
+      "Per la sua età",
+      "Per caso",
+      "Per sorteggio"
+     ],
+     "c": "a",
+     "e": "Lo dice la frase «Considerata la Sua esperienza».",
+     "t": "inference"
+    },
+    {
+     "q": "Qual è il registro del testo?",
+     "o": [
+      "Formale e cortese",
+      "Informale",
+      "Ironico",
+      "Scherzoso"
+     ],
+     "c": "a",
+     "e": "Usa il Lei con la maiuscola e formule cortesi.",
+     "t": "author_purpose"
+    }
+   ]
+  },
+  {
+   "key": "r3",
+   "title": "Testo 3 — La crescita del commercio online",
+   "passage": "Negli ultimi dieci anni il commercio online è cresciuto in modo costante. Anche in Italia, dove tradizionalmente si preferiva acquistare nei negozi, un numero crescente di persone compra su Internet abbigliamento, libri, elettronica e perfino prodotti alimentari. Le ragioni sono la comodità, la possibilità di confrontare i prezzi e la consegna a domicilio, che dopo la pandemia è diventata molto più rapida.\nQuesto cambiamento ha però un prezzo. Molti piccoli negozi di quartiere, che non riescono a competere con i grandi siti, sono costretti a chiudere, e questo rende le città meno vive. Per rispondere alla sfida, alcuni commercianti hanno creato una propria piattaforma online o offrono servizi che Internet non può dare, come la consulenza personale e la possibilità di provare i prodotti. Gli esperti sostengono che il futuro sarà una combinazione fra negozio fisico e vendita online.",
+   "qs": [
+    {
+     "q": "Di che cosa tratta il testo?",
+     "o": [
+      "Della crescita del commercio online e dei suoi effetti",
+      "Della storia dei negozi",
+      "Dei prezzi",
+      "Della consegna"
+     ],
+     "c": "a",
+     "e": "Il testo descrive vantaggi e problemi del commercio online.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Che cosa si preferiva tradizionalmente in Italia?",
+     "o": [
+      "Acquistare nei negozi",
+      "Acquistare online",
+      "Acquistare al mercato",
+      "Acquistare all'estero"
+     ],
+     "c": "a",
+     "e": "Oggi sempre più persone comprano su Internet.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Quali prodotti si comprano online?",
+     "o": [
+      "Abbigliamento, libri, elettronica e alimentari",
+      "Solo libri",
+      "Solo elettronica",
+      "Solo vestiti"
+     ],
+     "c": "a",
+     "e": "Il testo elenca diverse categorie.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Quali sono le ragioni del successo?",
+     "o": [
+      "Comodità, confronto dei prezzi e consegna a domicilio",
+      "Prezzi alti",
+      "Qualità",
+      "Pubblicità"
+     ],
+     "c": "a",
+     "e": "Sono i motivi del primo paragrafo.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Che cosa è cambiato dopo la pandemia?",
+     "o": [
+      "La consegna è diventata più rapida",
+      "I prezzi sono saliti",
+      "I negozi sono aumentati",
+      "Gli acquisti sono calati"
+     ],
+     "c": "a",
+     "e": "Lo dice il testo come causa di crescita.",
+     "t": "detail"
+    },
+    {
+     "q": "Quale problema causa il commercio online?",
+     "o": [
+      "La chiusura dei piccoli negozi di quartiere",
+      "L'aumento dei prezzi",
+      "La mancanza di prodotti",
+      "L'inquinamento"
+     ],
+     "c": "a",
+     "e": "Rende le città meno vive.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Che cosa significa «competere»?",
+     "o": [
+      "Gareggiare",
+      "Collaborare",
+      "Chiudere",
+      "Vendere"
+     ],
+     "c": "a",
+     "e": "I piccoli negozi non riescono a farlo con i grandi siti.",
+     "t": "vocab_in_context"
+    },
+    {
+     "q": "Che cosa fanno alcuni commercianti?",
+     "o": [
+      "Creano una piattaforma online e offrono servizi personali",
+      "Chiudono",
+      "Aumentano i prezzi",
+      "Smettono di vendere"
+     ],
+     "c": "a",
+     "e": "Cercano di vendere solo online.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Che cosa può offrire il negozio fisico?",
+     "o": [
+      "La consulenza personale e la prova dei prodotti",
+      "Prezzi più bassi",
+      "Più scelta",
+      "Consegna rapida"
+     ],
+     "c": "a",
+     "e": "Sono servizi che Internet non può dare.",
+     "t": "inference"
+    },
+    {
+     "q": "Qual è l'opinione degli esperti?",
+     "o": [
+      "Il futuro sarà una combinazione fra negozio e online",
+      "Il negozio sparirà",
+      "L'online sparirà",
+      "Le città chiuderanno"
+     ],
+     "c": "a",
+     "e": "La frase finale riporta il parere degli esperti sul futuro del commercio.",
+     "t": "author_purpose"
+    }
+   ]
+  }
+ ]
+}

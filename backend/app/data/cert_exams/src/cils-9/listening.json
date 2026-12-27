@@ -1,0 +1,313 @@
+{
+ "groups": [
+  {
+   "key": "l1",
+   "title": "Prova 1 — Intervista a un medico",
+   "passage": "Intervistatore: Dottor Ferri, lei lavora in un pronto soccorso. Qual è la situazione più comune? Ferri: Purtroppo molte persone vengono per problemi che non sono urgenti, come un raffreddore o un mal di schiena. Questo rallenta il lavoro per chi ha davvero bisogno di aiuto. Intervistatore: Come funziona il sistema di priorità? Ferri: All'ingresso un infermiere assegna un codice colore: rosso per le emergenze, giallo per i casi urgenti, verde per i casi meno gravi e bianco per i non urgenti. Intervistatore: Quanto si aspetta in media? Ferri: Per i codici bianchi anche più di quattro ore. Intervistatore: Che cosa consiglia ai cittadini? Ferri: Di rivolgersi prima al medico di famiglia o alla guardia medica per problemi non gravi. Intervistatore: Qual è il momento più difficile del suo lavoro? Ferri: Comunicare ai familiari una cattiva notizia. Non ci si abitua mai.",
+   "qs": [
+    {
+     "q": "Dove lavora il dottor Ferri?",
+     "o": [
+      "In un pronto soccorso",
+      "In una clinica privata",
+      "In una farmacia",
+      "In una scuola"
+     ],
+     "c": "a",
+     "e": "L'intervistatore lo dice all'inizio.",
+     "t": "detail"
+    },
+    {
+     "q": "Quali problemi ci sono spesso?",
+     "o": [
+      "Persone con problemi non urgenti",
+      "Molti incidenti gravi",
+      "Mancanza di medici",
+      "Pochi pazienti"
+     ],
+     "c": "a",
+     "e": "Per esempio raffreddore o mal di schiena.",
+     "t": "detail"
+    },
+    {
+     "q": "Che cosa rallenta il lavoro?",
+     "o": [
+      "I casi non urgenti",
+      "La burocrazia",
+      "La tecnologia",
+      "Il personale"
+     ],
+     "c": "a",
+     "e": "Chi ha davvero bisogno deve aspettare di più.",
+     "t": "detail"
+    },
+    {
+     "q": "Chi assegna il codice colore?",
+     "o": [
+      "Un infermiere all'ingresso",
+      "Il medico",
+      "Il paziente",
+      "Il direttore"
+     ],
+     "c": "a",
+     "e": "È un sistema di priorità.",
+     "t": "detail"
+    },
+    {
+     "q": "Che codice corrisponde alle emergenze?",
+     "o": [
+      "Rosso",
+      "Giallo",
+      "Verde",
+      "Bianco"
+     ],
+     "c": "a",
+     "e": "Il giallo è per i casi urgenti.",
+     "t": "detail"
+    },
+    {
+     "q": "Quanto si aspetta per un codice bianco?",
+     "o": [
+      "Anche più di quattro ore",
+      "Mezz'ora",
+      "Un'ora",
+      "Dieci minuti"
+     ],
+     "c": "a",
+     "e": "È un'attesa media indicata dal medico.",
+     "t": "detail"
+    },
+    {
+     "q": "Che cosa consiglia ai cittadini?",
+     "o": [
+      "Rivolgersi prima al medico di famiglia o alla guardia medica",
+      "Andare sempre al pronto soccorso",
+      "Aspettare",
+      "Usare farmaci"
+     ],
+     "c": "a",
+     "e": "Per i problemi non gravi.",
+     "t": "inference"
+    },
+    {
+     "q": "Qual è il momento più difficile per lui?",
+     "o": [
+      "Comunicare cattive notizie ai familiari",
+      "Fare le notti",
+      "Lavorare nei festivi",
+      "Scrivere i referti"
+     ],
+     "c": "a",
+     "e": "Dice che non ci si abitua mai.",
+     "t": "inference"
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "Prova 2 — Annuncio di un negozio",
+   "passage": "Speaker: Gentili clienti, il negozio Casa Bella vi ricorda che da oggi fino al trentuno gennaio si svolgono i saldi invernali. Tutti i mobili sono scontati del trenta per cento, mentre per gli elettrodomestici lo sconto arriva al cinquanta per cento. Chi acquista due o più articoli riceve gratuitamente la consegna a domicilio, che di solito costa trenta euro. Nel reparto tessuti potete trovare tende e lenzuola a prezzi speciali, con sconti fino al quaranta per cento. Segnaliamo che gli articoli in saldo non possono essere sostituiti, ma solo riparati in garanzia. I clienti con la carta fedeltà avranno inoltre un ulteriore sconto del cinque per cento. Il negozio è aperto dal lunedì al sabato dalle nove alle venti, e la domenica dalle dieci alle diciotto.",
+   "qs": [
+    {
+     "q": "Fino a quando durano i saldi?",
+     "o": [
+      "Fino al trentuno gennaio",
+      "Fino a fine febbraio",
+      "Fino a domani",
+      "Fino al quindici gennaio"
+     ],
+     "c": "a",
+     "e": "Lo speaker annuncia i saldi invernali, che durano fino alla fine di gennaio.",
+     "t": "detail"
+    },
+    {
+     "q": "Quanto sono scontati i mobili?",
+     "o": [
+      "Del trenta per cento",
+      "Del cinquanta per cento",
+      "Del dieci per cento",
+      "Del quaranta per cento"
+     ],
+     "c": "a",
+     "e": "Gli elettrodomestici hanno sconti maggiori.",
+     "t": "detail"
+    },
+    {
+     "q": "Quanto sono scontati gli elettrodomestici?",
+     "o": [
+      "Fino al cinquanta per cento",
+      "Il venti per cento",
+      "Il trenta per cento",
+      "Il dieci per cento"
+     ],
+     "c": "a",
+     "e": "Per gli elettrodomestici lo sconto è il più alto fra quelli citati dallo speaker.",
+     "t": "detail"
+    },
+    {
+     "q": "Quando la consegna è gratuita?",
+     "o": [
+      "Acquistando due o più articoli",
+      "Sempre",
+      "Solo la domenica",
+      "Con la carta di credito"
+     ],
+     "c": "a",
+     "e": "Di solito costa trenta euro.",
+     "t": "detail"
+    },
+    {
+     "q": "Che cosa si trova nel reparto tessuti?",
+     "o": [
+      "Tende e lenzuola scontate",
+      "Mobili",
+      "Elettrodomestici",
+      "Tappeti"
+     ],
+     "c": "a",
+     "e": "Lo sconto arriva al quaranta per cento.",
+     "t": "detail"
+    },
+    {
+     "q": "Che cosa non si può fare con gli articoli in saldo?",
+     "o": [
+      "Sostituirli",
+      "Ripararli",
+      "Restituirli per la riparazione",
+      "Pagare a rate"
+     ],
+     "c": "a",
+     "e": "Possono essere riparati in garanzia.",
+     "t": "detail"
+    },
+    {
+     "q": "Quale vantaggio ha chi ha la carta fedeltà?",
+     "o": [
+      "Uno sconto aggiuntivo del cinque per cento",
+      "Un regalo",
+      "La consegna",
+      "Una riparazione gratis"
+     ],
+     "c": "a",
+     "e": "Si somma agli altri sconti.",
+     "t": "detail"
+    },
+    {
+     "q": "Quando è aperto il negozio la domenica?",
+     "o": [
+      "Dalle dieci alle diciotto",
+      "Dalle nove alle venti",
+      "Dalle otto alle dodici",
+      "È chiuso"
+     ],
+     "c": "a",
+     "e": "Da lunedì a sabato apre invece alle nove.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l3",
+   "title": "Prova 3 — Una conversazione tra vicini",
+   "passage": "Carla: Buongiorno signor Neri, ha saputo che il comune ha deciso di chiudere la piazza al traffico? Neri: Sì, l'ho letto sul giornale. A me non dispiace, ma temo che per i negozi sia un problema. Carla: Io invece sono contenta: la piazza sarà più tranquilla e i bambini potranno giocare. Neri: Hai ragione, ma dove parcheggeranno i clienti? Carla: Costruiranno un parcheggio sotterraneo a duecento metri. Neri: E quando comincerà il progetto? Carla: Dalla primavera, e i lavori dureranno circa un anno. Neri: Un anno! Che rumore ci sarà! Carla: Sì, ma poi avremo una bella piazza pedonale. Ci sarà anche un mercato settimanale il sabato. Neri: Questo mi piace. Spero solo che rispettino i tempi.",
+   "qs": [
+    {
+     "q": "Che cosa ha deciso il comune?",
+     "o": [
+      "Di chiudere la piazza al traffico",
+      "Di costruire una scuola",
+      "Di aprire un mercato",
+      "Di demolire la piazza"
+     ],
+     "c": "a",
+     "e": "Il signor Neri l'ha letto sul giornale.",
+     "t": "detail"
+    },
+    {
+     "q": "Che cosa teme il signor Neri?",
+     "o": [
+      "Che sia un problema per i negozi",
+      "Che sia troppo caro",
+      "Che sia rumoroso",
+      "Che sia pericoloso"
+     ],
+     "c": "a",
+     "e": "Dice che a lui non dispiace la decisione.",
+     "t": "detail"
+    },
+    {
+     "q": "Perché Carla è contenta?",
+     "o": [
+      "La piazza sarà più tranquilla e i bambini potranno giocare",
+      "Costa meno",
+      "Ci sarà un negozio",
+      "Ci sarà un parcheggio"
+     ],
+     "c": "a",
+     "e": "Lo spiega nella sua risposta.",
+     "t": "detail"
+    },
+    {
+     "q": "Dove sarà il parcheggio?",
+     "o": [
+      "A duecento metri, sotto terra",
+      "Nella piazza",
+      "Vicino alla scuola",
+      "In periferia"
+     ],
+     "c": "a",
+     "e": "Servirà ai clienti dei negozi.",
+     "t": "detail"
+    },
+    {
+     "q": "Quando cominceranno i lavori?",
+     "o": [
+      "In primavera",
+      "In estate",
+      "In autunno",
+      "Domani"
+     ],
+     "c": "a",
+     "e": "Carla dice che i lavori dureranno circa un anno e cominceranno in primavera.",
+     "t": "detail"
+    },
+    {
+     "q": "Quanto dureranno i lavori?",
+     "o": [
+      "Circa un anno",
+      "Sei mesi",
+      "Due settimane",
+      "Cinque anni"
+     ],
+     "c": "a",
+     "e": "Neri si preoccupa del rumore.",
+     "t": "detail"
+    },
+    {
+     "q": "Che cosa ci sarà il sabato?",
+     "o": [
+      "Un mercato settimanale",
+      "Un concerto",
+      "Una festa",
+      "Una gara"
+     ],
+     "c": "a",
+     "e": "Neri apprezza questa novità.",
+     "t": "detail"
+    },
+    {
+     "q": "Che cosa spera Neri?",
+     "o": [
+      "Che rispettino i tempi",
+      "Che il progetto sia cancellato",
+      "Che costi meno",
+      "Che ci siano meno negozi"
+     ],
+     "c": "a",
+     "e": "Lo dice nell'ultima battuta.",
+     "t": "inference"
+    }
+   ]
+  }
+ ]
+}

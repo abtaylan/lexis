@@ -1,0 +1,313 @@
+{
+ "groups": [
+  {
+   "key": "l1",
+   "title": "Prova 1 — Intervista a una traduttrice",
+   "passage": "Intervistatore: Dottoressa Lombardi, lei traduce libri dal francese all'italiano da vent'anni. Che cosa rende difficile il suo lavoro? Lombardi: Non basta conoscere le parole: bisogna capire il tono dell'autore e trovare in italiano espressioni che producano lo stesso effetto. A volte una frase ironica in francese diventa banale se la si traduce alla lettera. Intervistatore: Come lavora su un libro? Lombardi: Leggo prima tutto il testo, poi faccio una prima traduzione e infine la rivedo più volte. Un romanzo di trecento pagine richiede circa sei mesi. Intervistatore: Usa i traduttori automatici? Lombardi: Sì, ma solo per cercare un termine. Per il resto non possono sostituire una persona, perché non capiscono le sfumature. Intervistatore: Che consiglio darebbe ai giovani? Lombardi: Di leggere moltissimo, anche in italiano, perché per tradurre bene bisogna scrivere bene nella propria lingua.",
+   "qs": [
+    {
+     "q": "Da quanto tempo traduce libri la dottoressa?",
+     "o": [
+      "Da vent'anni",
+      "Da cinque anni",
+      "Da dieci anni",
+      "Da trent'anni"
+     ],
+     "c": "a",
+     "e": "Traduce dal francese all'italiano.",
+     "t": "detail"
+    },
+    {
+     "q": "Che cosa rende difficile il lavoro?",
+     "o": [
+      "Capire il tono dell'autore e trovare espressioni equivalenti",
+      "Trovare le parole nel dizionario",
+      "Trovare libri",
+      "Rispettare le scadenze"
+     ],
+     "c": "a",
+     "e": "Non basta conoscere le parole.",
+     "t": "inference"
+    },
+    {
+     "q": "Che cosa accade a una frase ironica tradotta alla lettera?",
+     "o": [
+      "Diventa banale",
+      "Diventa più bella",
+      "Resta uguale",
+      "Diventa più lunga"
+     ],
+     "c": "a",
+     "e": "Perde l'effetto originale.",
+     "t": "detail"
+    },
+    {
+     "q": "Come lavora su un libro?",
+     "o": [
+      "Legge tutto, traduce e poi rivede più volte",
+      "Traduce subito",
+      "Chiede aiuto",
+      "Usa solo il computer"
+     ],
+     "c": "a",
+     "e": "Lo spiega rispondendo sul metodo.",
+     "t": "detail"
+    },
+    {
+     "q": "Quanto tempo richiede un romanzo di trecento pagine?",
+     "o": [
+      "Circa sei mesi",
+      "Una settimana",
+      "Un anno",
+      "Due mesi"
+     ],
+     "c": "a",
+     "e": "È un lavoro lungo e accurato.",
+     "t": "detail"
+    },
+    {
+     "q": "Per che cosa usa i traduttori automatici?",
+     "o": [
+      "Per cercare un termine",
+      "Per tradurre interi libri",
+      "Per rivedere il testo",
+      "Per scrivere"
+     ],
+     "c": "a",
+     "e": "Dice che non sostituiscono una persona.",
+     "t": "detail"
+    },
+    {
+     "q": "Perché i traduttori automatici non bastano?",
+     "o": [
+      "Non capiscono le sfumature",
+      "Sono lenti",
+      "Sono costosi",
+      "Sono difficili"
+     ],
+     "c": "a",
+     "e": "Lo dice esplicitamente la dottoressa.",
+     "t": "inference"
+    },
+    {
+     "q": "Che consiglio dà ai giovani?",
+     "o": [
+      "Leggere moltissimo anche in italiano",
+      "Studiare grammatica",
+      "Viaggiare",
+      "Imparare più lingue"
+     ],
+     "c": "a",
+     "e": "Per tradurre bene bisogna scrivere bene nella propria lingua.",
+     "t": "inference"
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "Prova 2 — Messaggio di una banca",
+   "passage": "Speaker: Gentile cliente, la contattiamo dalla sua banca per informarla di un'importante novità. A partire dal primo del mese prossimo, le operazioni di prelievo da sportelli di altre banche avranno una commissione di due euro, mentre i prelievi dagli sportelli della nostra banca resteranno gratuiti. Inoltre, la carta di debito sarà sostituita con una nuova carta dotata di sistema di pagamento senza contatto: la riceverà per posta entro quindici giorni. Per attivarla bisognerà chiamare il numero verde 800 765432 oppure usare l'app. Le ricordiamo di non comunicare mai a nessuno il codice segreto e di diffidare di messaggi o telefonate che le chiedono dati personali. Per qualsiasi chiarimento potrà recarsi in filiale dal lunedì al venerdì, dalle otto e trenta alle quindici e trenta.",
+   "qs": [
+    {
+     "q": "Che cosa cambierà dal mese prossimo?",
+     "o": [
+      "I prelievi da altre banche avranno una commissione",
+      "Tutti i prelievi saranno gratuiti",
+      "I prelievi saranno vietati",
+      "Le filiali chiuderanno"
+     ],
+     "c": "a",
+     "e": "La commissione è di due euro.",
+     "t": "detail"
+    },
+    {
+     "q": "Quanto costerà un prelievo presso altre banche?",
+     "o": [
+      "Due euro",
+      "Un euro",
+      "Cinque euro",
+      "Dieci euro"
+     ],
+     "c": "a",
+     "e": "Nella propria banca resta gratuito.",
+     "t": "detail"
+    },
+    {
+     "q": "Che cosa riceverà il cliente?",
+     "o": [
+      "Una nuova carta con pagamento senza contatto",
+      "Un assegno",
+      "Un libretto",
+      "Un telefono"
+     ],
+     "c": "a",
+     "e": "La nuova carta arriverà al cliente per posta e permette pagamenti senza contatto.",
+     "t": "detail"
+    },
+    {
+     "q": "Entro quanto tempo arriverà la carta?",
+     "o": [
+      "Entro quindici giorni",
+      "Entro un mese",
+      "Entro due giorni",
+      "Entro sei mesi"
+     ],
+     "c": "a",
+     "e": "La banca lo comunica nel messaggio.",
+     "t": "detail"
+    },
+    {
+     "q": "Come si attiva la carta?",
+     "o": [
+      "Con il numero verde oppure con l'app",
+      "In filiale soltanto",
+      "Per posta",
+      "Online sul sito della posta"
+     ],
+     "c": "a",
+     "e": "Lo speaker indica due modi.",
+     "t": "detail"
+    },
+    {
+     "q": "Che cosa non bisogna mai comunicare?",
+     "o": [
+      "Il codice segreto",
+      "Il nome",
+      "L'indirizzo",
+      "Il numero di telefono"
+     ],
+     "c": "a",
+     "e": "La banca invita anche a diffidare di richieste sospette.",
+     "t": "detail"
+    },
+    {
+     "q": "Quando è aperta la filiale?",
+     "o": [
+      "Dal lunedì al venerdì dalle 8.30 alle 15.30",
+      "Tutti i giorni",
+      "Solo il sabato",
+      "Dalle nove alle diciotto"
+     ],
+     "c": "a",
+     "e": "Il cliente può andarci per chiarimenti.",
+     "t": "detail"
+    },
+    {
+     "q": "Qual è lo scopo del messaggio?",
+     "o": [
+      "Informare il cliente delle novità",
+      "Vendere un prodotto",
+      "Chiedere dati personali",
+      "Sollecitare un pagamento"
+     ],
+     "c": "a",
+     "e": "Il testo comunica cambiamenti e avvisi di sicurezza.",
+     "t": "inference"
+    }
+   ]
+  },
+  {
+   "key": "l3",
+   "title": "Prova 3 — Due amici parlano di sport",
+   "passage": "Roberto: Sai, ho cominciato a fare nuoto due volte a settimana. Paola: Che bello! Come mai? Roberto: Il medico mi ha consigliato di fare un po' di movimento perché ho mal di schiena. Paola: Ti trovi bene? Roberto: Sì, anche se all'inizio mi stancavo subito. Ora riesco a fare venti vasche senza fermarmi. Paola: Dove vai? Roberto: Nella piscina comunale, vicino alla stazione. Costa quaranta euro al mese, ma c'è lo sconto se ti iscrivi con un amico. Paola: Davvero? Mi piacerebbe provare. Roberto: Perché non vieni con me giovedì? C'è una lezione di prova gratuita. Paola: Volentieri, però non so nuotare molto bene. Roberto: Non ti preoccupare, c'è un corso per principianti alle sette di sera.",
+   "qs": [
+    {
+     "q": "Quante volte a settimana nuota Roberto?",
+     "o": [
+      "Due volte",
+      "Una volta",
+      "Tre volte",
+      "Ogni giorno"
+     ],
+     "c": "a",
+     "e": "Roberto ha cominciato da poco a fare nuoto due volte a settimana.",
+     "t": "detail"
+    },
+    {
+     "q": "Perché ha cominciato a nuotare?",
+     "o": [
+      "Il medico gli ha consigliato di fare movimento",
+      "Voleva dimagrire",
+      "Voleva fare nuove amicizie",
+      "Per partecipare a una gara"
+     ],
+     "c": "a",
+     "e": "Il medico gli ha consigliato il nuoto perché Roberto ha mal di schiena.",
+     "t": "detail"
+    },
+    {
+     "q": "Quante vasche riesce a fare ora?",
+     "o": [
+      "Venti",
+      "Dieci",
+      "Cinquanta",
+      "Cento"
+     ],
+     "c": "a",
+     "e": "All'inizio si stancava subito.",
+     "t": "detail"
+    },
+    {
+     "q": "Dove si trova la piscina?",
+     "o": [
+      "Nella piscina comunale vicino alla stazione",
+      "Nel centro sportivo",
+      "In palestra",
+      "In albergo"
+     ],
+     "c": "a",
+     "e": "Roberto la indica a Paola.",
+     "t": "detail"
+    },
+    {
+     "q": "Quanto costa al mese?",
+     "o": [
+      "Quaranta euro",
+      "Venti euro",
+      "Cento euro",
+      "Dieci euro"
+     ],
+     "c": "a",
+     "e": "C'è uno sconto se ci si iscrive con un amico.",
+     "t": "detail"
+    },
+    {
+     "q": "Quando c'è la lezione di prova gratuita?",
+     "o": [
+      "Giovedì",
+      "Lunedì",
+      "Sabato",
+      "Domenica"
+     ],
+     "c": "a",
+     "e": "Roberto invita Paola a una lezione di prova gratuita che si tiene giovedì.",
+     "t": "detail"
+    },
+    {
+     "q": "Qual è la preoccupazione di Paola?",
+     "o": [
+      "Non sa nuotare molto bene",
+      "Non ha tempo",
+      "Non ha soldi",
+      "Non ama lo sport"
+     ],
+     "c": "a",
+     "e": "Roberto la rassicura dicendo che esiste un corso per chi è alle prime armi.",
+     "t": "inference"
+    },
+    {
+     "q": "Che cosa risponde Roberto?",
+     "o": [
+      "C'è un corso per principianti alle sette di sera",
+      "Non c'è corso",
+      "C'è solo il corso avanzato",
+      "Il corso è gratuito"
+     ],
+     "c": "a",
+     "e": "Lo dice nell'ultima battuta.",
+     "t": "detail"
+    }
+   ]
+  }
+ ]
+}

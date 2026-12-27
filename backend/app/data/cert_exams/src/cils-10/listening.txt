@@ -1,0 +1,33 @@
+=== l1 | Prova 1 — Intervista a un atleta
+Intervistatore: Davide, lei ha vinto la medaglia d'argento nei campionati di nuoto. Che cosa ha provato? Davide: Una gioia enorme, ma anche un po' di rammarico, perché per un decimo di secondo avrei potuto vincere l'oro. Intervistatore: Come si allena? Davide: Sei giorni su sette, due volte al giorno. Passo circa quattro ore in piscina e due in palestra. Intervistatore: Come gestisce lo studio? Davide: Frequento l'università a distanza. È difficile, ma lo sport mi ha insegnato la disciplina. Intervistatore: Ha mai pensato di smettere? Davide: Dopo un infortunio alla spalla, due anni fa. Sono stato fermo sei mesi e ho pensato che non sarei più tornato. Intervistatore: Che cosa le ha dato la forza di ricominciare? Davide: La mia famiglia e il mio allenatore. Senza di loro non ce l'avrei fatta.
+---
+Q|detail|a|Quale medaglia ha vinto Davide?|Una medaglia d'argento|Una medaglia d'oro|Una di bronzo|Nessuna|Per un decimo di secondo non ha vinto l'oro.
+Q|inference|a|Che cosa ha provato?|Gioia ma anche rammarico|Solo gioia|Solo tristezza|Indifferenza|Lo dice nella prima risposta.
+Q|detail|a|Quante volte si allena?|Sei giorni su sette, due volte al giorno|Una volta al giorno|Tre volte alla settimana|Ogni giorno|Descrive un allenamento molto intenso.
+Q|detail|a|Quante ore passa in piscina?|Circa quattro ore|Due ore|Sei ore|Un'ora|Passa altre due ore in palestra.
+Q|detail|a|Come studia Davide?|All'università a distanza|In un liceo|Con un tutor|Non studia|Lo sport gli ha insegnato la disciplina.
+Q|detail|a|Quando ha pensato di smettere?|Dopo un infortunio alla spalla|Dopo una sconfitta|Dopo un esame|Dopo un viaggio|Davide racconta che l'infortunio alla spalla è avvenuto due anni fa.
+Q|detail|a|Quanto è rimasto fermo?|Sei mesi|Un mese|Due anni|Una settimana|Pensava di non tornare più.
+Q|inference|a|Chi lo ha aiutato a ricominciare?|La famiglia e l'allenatore|Gli amici|I medici|I tifosi|Davide dice che senza di loro non ce l'avrebbe fatta.
+=== l2 | Prova 2 — Annuncio di una biblioteca
+Speaker: Gentili utenti, la biblioteca comunale comunica che da lunedì prossimo cambieranno gli orari di apertura. La biblioteca sarà aperta dal lunedì al venerdì dalle nove alle venti e il sabato dalle nove alle tredici; resterà chiusa la domenica. La sala di lettura per ragazzi si trasferirà al primo piano, accanto alla sezione dei fumetti. È inoltre attivo il nuovo servizio di prestito digitale: iscrivendosi gratuitamente sul sito è possibile scaricare fino a cinque e-book al mese. Ricordiamo che il prestito dei libri cartacei dura trenta giorni e può essere rinnovato una sola volta, a patto che nessun altro utente abbia prenotato il testo. Il ritardo nella restituzione comporta una piccola multa di venti centesimi al giorno. Per ogni informazione, rivolgetevi al banco prestiti.
+---
+Q|detail|a|Da quando cambiano gli orari?|Da lunedì prossimo|Da domani|Dal mese prossimo|Da oggi|La biblioteca chiude la domenica.
+Q|detail|a|Quando è aperta di sabato?|Dalle nove alle tredici|Dalle nove alle venti|Tutto il giorno|Non è aperta|Dal lunedì al venerdì ha un orario più lungo.
+Q|detail|a|Dove si sposta la sala per ragazzi?|Al primo piano accanto ai fumetti|Al piano terra|Al secondo piano|Nel giardino|Il trasferimento è una delle novità.
+Q|detail|a|Quanti e-book si possono scaricare al mese?|Fino a cinque|Fino a dieci|Fino a due|Illimitati|L'iscrizione al servizio è gratuita.
+Q|detail|a|Quanto dura il prestito cartaceo?|Trenta giorni|Quindici giorni|Un anno|Una settimana|Può essere rinnovato una sola volta.
+Q|detail|a|Quando si può rinnovare il prestito?|Se nessun altro ha prenotato il libro|Sempre|Mai|Solo di sabato|Il rinnovo è consentito una sola volta.
+Q|detail|a|Quanto costa un giorno di ritardo?|Venti centesimi|Un euro|Due euro|Cinquanta centesimi|Si tratta di una piccola multa.
+Q|detail|a|Dove si chiedono informazioni?|Al banco prestiti|In segreteria|Sul sito|Al bar|Lo speaker lo dice all'ultima frase.
+=== l3 | Prova 3 — Una conversazione tra studenti
+Marta: Ciao Luca, hai finito la tesi? Luca: Quasi. Mi mancano ancora le conclusioni e la bibliografia. Marta: Quando devi consegnarla? Luca: Entro il venti del mese prossimo, ma il mio relatore vuole leggerla almeno due settimane prima. Marta: Allora devi sbrigarti! Luca: Lo so. Ho passato tutta la settimana in biblioteca. Marta: Di che cosa parla la tua tesi? Luca: Dell'uso dei social network nell'apprendimento delle lingue. Ho anche fatto un questionario con duecento studenti. Marta: Interessante! E poi che cosa farai? Luca: Vorrei cercare lavoro come insegnante, magari all'estero. Marta: Allora in bocca al lupo! Se vuoi ti aiuto a rileggere il testo. Luca: Sei un'amica, grazie mille!
+---
+Q|detail|a|Che cosa manca a Luca?|Le conclusioni e la bibliografia|L'introduzione|I dati|Il titolo|Ha già scritto quasi tutto.
+Q|detail|a|Quando deve consegnare la tesi?|Entro il venti del mese prossimo|Domani|Fra un anno|Oggi|Il relatore vuole leggerla prima.
+Q|detail|a|Quando vuole leggerla il relatore?|Almeno due settimane prima|Una settimana prima|Un mese prima|Il giorno prima|Per questo Luca deve sbrigarsi.
+Q|detail|a|Dove ha passato la settimana Luca?|In biblioteca|A casa|All'università a lezione|In viaggio|Ha lavorato molto sulla tesi.
+Q|detail|a|Di che cosa parla la tesi?|Dell'uso dei social nell'apprendimento delle lingue|Di storia|Di letteratura|Di economia|Ha fatto anche un questionario.
+Q|detail|a|Quanti studenti hanno risposto al questionario?|Duecento|Venti|Duemila|Cento|Il questionario è parte della ricerca.
+Q|detail|a|Che cosa vorrebbe fare dopo Luca?|Cercare lavoro come insegnante, anche all'estero|Fare un master|Aprire un'attività|Viaggiare|Lo dice rispondendo a Marta.
+Q|inference|a|Che cosa offre Marta?|Aiuto a rileggere il testo|Un lavoro|Dei libri|Un questionario|Luca la ringrazia dicendo che è una vera amica.
