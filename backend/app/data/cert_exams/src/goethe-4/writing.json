@@ -1,0 +1,32 @@
+{
+ "tasks": [
+  {
+   "prompt": "Teil 1 – Forumsbeitrag. In einem Forum diskutieren Nutzer über Tempolimits. Ein Nutzer schreibt: „Auf deutschen Autobahnen sollte endlich ein generelles Tempolimit gelten.“ Schreiben Sie einen Beitrag: Nehmen Sie Stellung, begründen Sie Ihre Meinung mit mindestens zwei Argumenten und nennen Sie ein Beispiel aus Ihrer Erfahrung. Schreiben Sie mindestens 150 Wörter.",
+   "data": null,
+   "min_words": 150,
+   "minutes": 40,
+   "rubric": [
+    "Der Beitrag nimmt klar Stellung zum Tempolimit",
+    "Mindestens zwei Argumente werden begründet",
+    "Ein Beispiel aus eigener Erfahrung wird genannt",
+    "Der Text ist gegliedert und nutzt Konnektoren",
+    "Wortschatz und Grammatik sind für B2 angemessen"
+   ],
+   "model": "Ich bin grundsätzlich für ein generelles Tempolimit auf Autobahnen, auch wenn ich verstehe, dass viele Autofahrer an ihre Freiheit gewöhnt sind. Zunächst würde ein Tempolimit die Sicherheit erhöhen, weil es weniger schwere Unfälle gibt, wenn alle ähnlich schnell fahren. Zudem sinkt der Verbrauch, und das ist gut für Umwelt und Geldbeutel.\nEin weiteres Argument ist der Verkehrsfluss. Wenn manche mit 200 und andere mit 100 Stundenkilometern unterwegs sind, kommt es häufiger zu gefährlichen Situationen und zu Stau. Ich habe das selbst erlebt: Letztes Jahr bin ich nachts auf der A7 gefahren, und ein Wagen kam mit enormer Geschwindigkeit von hinten, sodass ich stark bremsen musste. Seitdem fahre ich auf Autobahnen sehr ungern.\nDagegen wird oft gesagt, dass ein Limit den Spaß am Fahren nimmt. Das kann ich nachvollziehen, aber Sicherheit sollte wichtiger sein als Vergnügen. Deshalb halte ich eine Grenze von etwa 130 Stundenkilometern für sinnvoll. Außerdem zeigen andere Länder, dass es auch so gut funktioniert."
+  },
+  {
+   "prompt": "Teil 2 – Formelle Nachricht. Sie haben im Internet einen Mantel bestellt, aber ein falsches Modell erhalten. Schreiben Sie an den Kundenservice: Beschreiben Sie das Problem, nennen Sie Ihre Bestellnummer 56120, sagen Sie, was Sie wünschen (Umtausch oder Rückerstattung), und bitten Sie um eine schnelle Antwort. Schreiben Sie mindestens 100 Wörter.",
+   "data": null,
+   "min_words": 100,
+   "minutes": 35,
+   "rubric": [
+    "Betreff, formelle Anrede und Grußformel sind vorhanden",
+    "Das Problem wird klar beschrieben, die Bestellnummer wird genannt",
+    "Der Wunsch (Umtausch oder Rückerstattung) wird formuliert",
+    "Die Bitte um schnelle Antwort ist höflich",
+    "Ton und Grammatik sind formell und weitgehend korrekt"
+   ],
+   "model": "Betreff: Falsche Lieferung – Bestellnummer 56120\n\nSehr geehrte Damen und Herren,\n\nam vergangenen Dienstag habe ich ein Paket mit dem bestellten Wintermantel erhalten. Leider habe ich dabei festgestellt, dass es sich nicht um das Modell handelt, das ich bestellt habe. Ich hatte den schwarzen Mantel in Größe M ausgewählt, geliefert wurde jedoch ein grauer Mantel in Größe L. Meine Bestellnummer lautet 56120.\n\nIch möchte Sie bitten, mir das richtige Modell zuzuschicken. Falls dieses nicht mehr verfügbar sein sollte, wünsche ich eine vollständige Rückerstattung des Kaufpreises. Den falschen Mantel schicke ich selbstverständlich zurück, sobald ich Ihre Anweisungen erhalten habe.\n\nDa ich den Mantel dringend brauche, wäre ich Ihnen für eine schnelle Antwort dankbar.\n\nMit freundlichen Grüßen\nAnna Weber"
+  }
+ ]
+}

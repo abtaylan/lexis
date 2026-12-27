@@ -1,0 +1,32 @@
+{
+ "tasks": [
+  {
+   "prompt": "Teil 1 – Forumsbeitrag. In einem Forum geht es um Ernährung. Ein Nutzer schreibt: „Schulen sollten Süßigkeiten und Softdrinks komplett verbieten.“ Schreiben Sie einen Beitrag: Nehmen Sie Stellung, begründen Sie Ihre Meinung mit mindestens zwei Argumenten und nennen Sie ein Beispiel aus Ihrer Erfahrung. Schreiben Sie mindestens 150 Wörter.",
+   "data": null,
+   "min_words": 150,
+   "minutes": 40,
+   "rubric": [
+    "Klare Stellungnahme zur Aussage",
+    "Mindestens zwei nachvollziehbare Argumente",
+    "Ein Beispiel aus der eigenen Erfahrung",
+    "Gliederung und Konnektoren",
+    "Angemessener B2-Wortschatz und weitgehend korrekte Grammatik"
+   ],
+   "model": "Ich halte ein komplettes Verbot für übertrieben, wenn auch gut gemeint. Natürlich ist es richtig, dass Kinder zu viel Zucker essen und dass das ihrer Gesundheit schadet. Trotzdem glaube ich, dass Verbote allein das Problem nicht lösen.\nErstens essen Kinder die Süßigkeiten dann einfach außerhalb der Schule, zum Beispiel auf dem Heimweg. Zweitens lernen sie dadurch nicht, selbst verantwortungsvoll zu entscheiden. Besser wäre es, in der Schule ein gesundes Angebot zu schaffen und im Unterricht über Ernährung zu sprechen. Außerdem könnte man Softdrinks aus den Automaten nehmen und stattdessen Wasser und Obst anbieten.\nEin Beispiel aus meiner eigenen Schulzeit: Bei uns wurde der Kiosk geschlossen, und danach brachten viele Mitschüler Süßigkeiten von zu Hause mit. Das Verbot hat also wenig geändert. Als später eine Ernährungswoche mit Kochkursen stattfand, haben dagegen viele ihr Verhalten tatsächlich verändert.\nDeshalb bin ich für Aufklärung und ein besseres Angebot statt für ein generelles Verbot. Schulen sollten den Kindern zeigen, wie man bewusst auswählt, und Eltern sollten dabei mithelfen, damit gesunde Gewohnheiten auch zu Hause entstehen."
+  },
+  {
+   "prompt": "Teil 2 – Formelle Nachricht. Sie nehmen an einem Sprachkurs teil, können aber im nächsten Monat zwei Wochen lang nicht kommen, weil Sie dienstlich verreisen. Schreiben Sie an die Kursleitung: Erklären Sie den Grund, fragen Sie, ob Sie den Stoff nachholen können, und bitten Sie um Unterlagen. Schreiben Sie mindestens 100 Wörter.",
+   "data": null,
+   "min_words": 100,
+   "minutes": 35,
+   "rubric": [
+    "Betreff, formelle Anrede und Grußformel",
+    "Grund der Abwesenheit wird genannt",
+    "Frage nach Nachholmöglichkeit und Bitte um Unterlagen",
+    "Höflicher, formeller Ton",
+    "Weitgehend korrekte Grammatik"
+   ],
+   "model": "Betreff: Abwesenheit im Deutschkurs B2 – Bitte um Unterlagen\n\nSehr geehrte Frau Schneider,\n\nich besuche seit September Ihren Deutschkurs B2 am Dienstag- und Donnerstagabend. Leider muss ich im nächsten Monat, vom 10. bis zum 24., aus beruflichen Gründen ins Ausland reisen und kann deshalb an den Stunden nicht teilnehmen.\n\nIch möchte den Lernstoff dieser zwei Wochen gern nachholen und wollte fragen, ob es dafür eine Möglichkeit gibt, etwa durch zusätzliche Aufgaben oder eine Einzelstunde nach meiner Rückkehr. Außerdem wäre ich Ihnen sehr dankbar, wenn Sie mir die Arbeitsblätter und Hausaufgaben per E-Mail schicken könnten.\n\nVielen Dank im Voraus für Ihre Unterstützung.\n\nMit freundlichen Grüßen\nCan Öztürk"
+  }
+ ]
+}

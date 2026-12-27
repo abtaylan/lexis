@@ -1,0 +1,399 @@
+{
+ "groups": [
+  {
+   "key": "l1",
+   "title": "Radiobeitrag: Das neue Kinoprogramm",
+   "passage": "Moderator: Im Kino am Markt startet diese Woche ein besonderes Programm. Wir sprechen mit der Leiterin, Frau Wagner.\nFrau Wagner: Ab Donnerstag zeigen wir jeden Abend einen Film aus einem anderen Land, jeweils im Original mit deutschen Untertiteln. Wir wollen damit zeigen, wie vielfältig das Kino weltweit ist.\nModerator: Gibt es Rabatte?\nFrau Wagner: Montags kostet die Karte nur fünf Euro, sonst acht Euro. Studierende zahlen mit Ausweis immer sechs Euro. Außerdem gibt es eine Zehnerkarte für 60 Euro.\nModerator: Was ist sonst neu?\nFrau Wagner: Wir haben die Sitze erneuert und bieten nach Filmen ein Gespräch mit Experten an, jeden Freitag. Im Foyer gibt es jetzt auch ein kleines Café, das ab 17 Uhr öffnet.",
+   "qs": [
+    {
+     "q": "Was bietet das Kino ab Donnerstag?",
+     "o": [
+      "Jeden Abend einen Film aus einem anderen Land",
+      "Nur deutsche Filme",
+      "Filme für Kinder",
+      "Livekonzerte"
+     ],
+     "c": "a",
+     "e": "Jeden Abend läuft ein Film aus einem anderen Land.",
+     "t": "detail"
+    },
+    {
+     "q": "In welcher Sprache werden die Filme gezeigt?",
+     "o": [
+      "Auf Deutsch",
+      "Im Original mit deutschen Untertiteln",
+      "Auf Englisch",
+      "Nur synchronisiert"
+     ],
+     "c": "b",
+     "e": "Die Filme laufen im Original mit deutschen Untertiteln.",
+     "t": "detail"
+    },
+    {
+     "q": "Was kostet die Karte montags?",
+     "o": [
+      "Drei Euro",
+      "Acht Euro",
+      "Fünf Euro",
+      "Zehn Euro"
+     ],
+     "c": "c",
+     "e": "Montags kostet die Karte nur fünf Euro.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Was zahlen Studierende immer?",
+     "o": [
+      "Sechs Euro",
+      "Fünf Euro",
+      "Acht Euro",
+      "Nichts"
+     ],
+     "c": "a",
+     "e": "Studierende zahlen mit Ausweis immer sechs Euro.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Was gibt es jeden Freitag?",
+     "o": [
+      "Ein Konzert",
+      "Eine Party",
+      "Ein Gespräch mit Experten nach dem Film",
+      "Einen Flohmarkt"
+     ],
+     "c": "c",
+     "e": "Jeden Freitag gibt es ein Gespräch mit Experten.",
+     "t": "detail"
+    },
+    {
+     "q": "Ab wann öffnet das Café im Foyer?",
+     "o": [
+      "Ab 12 Uhr",
+      "Ab 17 Uhr",
+      "Ab 20 Uhr",
+      "Ab 9 Uhr"
+     ],
+     "c": "b",
+     "e": "Das Café öffnet ab 17 Uhr.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "Gespräch: Fahrradreparatur",
+   "passage": "Kundin: Guten Morgen, mein Fahrrad macht seit einigen Tagen komische Geräusche beim Bremsen, und der Gang springt manchmal heraus.\nMechaniker: Dann sehe ich mir beides an. Wann brauchen Sie das Rad wieder?\nKundin: Ich fahre damit jeden Tag zur Arbeit, am liebsten schon morgen.\nMechaniker: Das ist knapp. Ich könnte es heute reparieren, wenn Sie es bis 12 Uhr bringen. Sonst wäre es übermorgen fertig.\nKundin: Ich bringe es gleich vorbei. Was wird das ungefähr kosten?\nMechaniker: Für neue Bremsbeläge rechne ich mit 25 Euro, die Schaltung neu einstellen kostet 15 Euro. Dazu kommt eventuell ein neuer Schaltzug für zehn Euro.\nKundin: Das ist in Ordnung. Können Sie mich anrufen, bevor Sie zusätzliche Teile ersetzen?\nMechaniker: Selbstverständlich. Geben Sie mir bitte Ihre Telefonnummer.",
+   "qs": [
+    {
+     "q": "Welche Probleme hat das Fahrrad?",
+     "o": [
+      "Geräusche beim Bremsen und ein herausspringender Gang",
+      "Ein platter Reifen",
+      "Ein kaputtes Licht",
+      "Ein gebrochener Rahmen"
+     ],
+     "c": "a",
+     "e": "Es gibt Geräusche beim Bremsen, und der Gang springt heraus.",
+     "t": "detail"
+    },
+    {
+     "q": "Wofür nutzt die Kundin das Rad?",
+     "o": [
+      "Für Ausflüge",
+      "Für Einkäufe",
+      "Für den täglichen Weg zur Arbeit",
+      "Für Sport"
+     ],
+     "c": "c",
+     "e": "Sie fährt damit jeden Tag zur Arbeit.",
+     "t": "detail"
+    },
+    {
+     "q": "Bis wann muss sie das Rad bringen, damit es heute fertig wird?",
+     "o": [
+      "Bis 9 Uhr",
+      "Bis 12 Uhr",
+      "Bis 15 Uhr",
+      "Bis 18 Uhr"
+     ],
+     "c": "b",
+     "e": "Er repariert es heute, wenn sie es bis 12 Uhr bringt.",
+     "t": "detail"
+    },
+    {
+     "q": "Was kosten neue Bremsbeläge?",
+     "o": [
+      "25 Euro",
+      "15 Euro",
+      "10 Euro",
+      "50 Euro"
+     ],
+     "c": "a",
+     "e": "Für neue Bremsbeläge rechnet er mit 25 Euro.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Was kostet ein neuer Schaltzug eventuell?",
+     "o": [
+      "Fünf Euro",
+      "15 Euro",
+      "Zehn Euro",
+      "20 Euro"
+     ],
+     "c": "c",
+     "e": "Dazu kommt eventuell ein neuer Schaltzug für zehn Euro.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Worum bittet die Kundin?",
+     "o": [
+      "Um einen Rabatt",
+      "Um einen Anruf vor zusätzlichen Ersatzteilen",
+      "Um ein Leihrad",
+      "Um eine Quittung"
+     ],
+     "c": "b",
+     "e": "Sie bittet um einen Anruf, bevor weitere Teile ersetzt werden.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l3",
+   "title": "Vortrag: Stress im Alltag bewältigen",
+   "passage": "Guten Abend, heute geht es um Stress. Kurzfristig ist Stress nicht schlecht: Er macht uns wach und leistungsfähig. Problematisch wird er, wenn er dauerhaft anhält. Dann können Schlafstörungen, Kopfschmerzen und Konzentrationsprobleme auftreten.\nEs gibt verschiedene Strategien. Die erste ist, Prioritäten zu setzen: Schreiben Sie auf, was wirklich wichtig ist, und lassen Sie Unwichtiges weg. Zweitens helfen regelmäßige Pausen, bei denen man bewusst nichts tut. Auch Bewegung baut Stress ab; schon ein Spaziergang von zwanzig Minuten wirkt.\nEine dritte Strategie ist, Nein zu sagen. Viele Menschen übernehmen aus Höflichkeit zu viele Aufgaben. Schließlich sollten Sie über Belastungen sprechen, mit Freunden oder Kollegen. Wenn die Beschwerden trotzdem bleiben, ist ein Gespräch mit dem Arzt sinnvoll.",
+   "qs": [
+    {
+     "q": "Worum geht es im Vortrag?",
+     "o": [
+      "Um Arbeitszeiten",
+      "Um den Umgang mit Stress",
+      "Um Sportarten",
+      "Um Ernährung"
+     ],
+     "c": "b",
+     "e": "Der Vortrag zeigt Strategien zum Umgang mit Stress.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Wann ist Stress problematisch?",
+     "o": [
+      "Wenn er dauerhaft anhält",
+      "Wenn er kurz ist",
+      "Wenn man müde ist",
+      "Wenn man arbeitet"
+     ],
+     "c": "a",
+     "e": "Problematisch ist Stress, wenn er dauerhaft anhält.",
+     "t": "detail"
+    },
+    {
+     "q": "Welche Folgen können auftreten?",
+     "o": [
+      "Gewichtszunahme",
+      "Haarausfall",
+      "Schlafstörungen, Kopfschmerzen und Konzentrationsprobleme",
+      "Hunger"
+     ],
+     "c": "c",
+     "e": "Genannt werden Schlafstörungen, Kopfschmerzen und Konzentrationsprobleme.",
+     "t": "detail"
+    },
+    {
+     "q": "Wie lang soll ein wirksamer Spaziergang sein?",
+     "o": [
+      "Fünf Minuten",
+      "Zwanzig Minuten",
+      "Zwei Stunden",
+      "Eine halbe Stunde"
+     ],
+     "c": "b",
+     "e": "Schon ein Spaziergang von zwanzig Minuten wirkt.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Warum sollte man öfter Nein sagen?",
+     "o": [
+      "Viele übernehmen aus Höflichkeit zu viele Aufgaben.",
+      "Man verdient mehr.",
+      "Man hat mehr Freunde.",
+      "Man schläft mehr."
+     ],
+     "c": "a",
+     "e": "Aus Höflichkeit werden oft zu viele Aufgaben übernommen.",
+     "t": "detail"
+    },
+    {
+     "q": "Was empfiehlt der Sprecher, wenn die Beschwerden bleiben?",
+     "o": [
+      "Mehr zu arbeiten",
+      "Urlaub zu nehmen",
+      "Mit dem Arzt zu sprechen",
+      "Mehr Kaffee zu trinken"
+     ],
+     "c": "c",
+     "e": "Dann ist ein Gespräch mit dem Arzt sinnvoll.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l4",
+   "title": "Interview: Eine Architektin über nachhaltiges Bauen",
+   "passage": "Reporter: Frau Hoffmann, Sie planen Häuser mit Holz statt Beton. Warum?\nFrau Hoffmann: Holz bindet Kohlendioxid, während bei der Herstellung von Zement viel davon freigesetzt wird. Außerdem ist Holz leicht und lässt sich schnell verarbeiten, sodass die Bauzeit kürzer wird.\nReporter: Gibt es Nachteile?\nFrau Hoffmann: Brandschutz ist ein Thema, aber moderne Holzbauten erfüllen strenge Vorschriften. Die Kosten sind etwas höher, zahlen sich aber durch niedrigere Heizkosten aus, weil die Dämmung sehr gut ist.\nReporter: Wie reagieren die Bauherren?\nFrau Hoffmann: Viele sind zunächst skeptisch, vor allem wegen des Brandschutzes. Wenn wir Beispiele zeigen, überzeugt es die meisten.\nReporter: Was wünschen Sie sich?\nFrau Hoffmann: Dass Förderprogramme einfacher werden. Der Papierkram ist für Privatleute oft abschreckend.",
+   "qs": [
+    {
+     "q": "Warum bevorzugt Frau Hoffmann Holz?",
+     "o": [
+      "Es ist billiger.",
+      "Es ist schöner.",
+      "Es bindet Kohlendioxid, und die Bauzeit wird kürzer.",
+      "Es ist älter."
+     ],
+     "c": "c",
+     "e": "Holz bindet Kohlendioxid und verkürzt die Bauzeit.",
+     "t": "detail"
+    },
+    {
+     "q": "Was ist ein möglicher Nachteil?",
+     "o": [
+      "Der Brandschutz",
+      "Der Lärm",
+      "Das Gewicht",
+      "Die Farbe"
+     ],
+     "c": "a",
+     "e": "Brandschutz ist ein Thema, wird aber erfüllt.",
+     "t": "detail"
+    },
+    {
+     "q": "Wie wirken sich die Kosten langfristig aus?",
+     "o": [
+      "Sie steigen weiter.",
+      "Niedrigere Heizkosten gleichen sie aus.",
+      "Sie bleiben gleich.",
+      "Sie sind niedriger von Anfang an."
+     ],
+     "c": "b",
+     "e": "Die höheren Kosten zahlen sich durch niedrigere Heizkosten aus.",
+     "t": "detail"
+    },
+    {
+     "q": "Wie reagieren viele Bauherren zunächst?",
+     "o": [
+      "Begeistert",
+      "Gleichgültig",
+      "Skeptisch wegen des Brandschutzes",
+      "Verärgert"
+     ],
+     "c": "c",
+     "e": "Viele sind zunächst skeptisch, vor allem wegen des Brandschutzes.",
+     "t": "detail"
+    },
+    {
+     "q": "Was überzeugt die meisten?",
+     "o": [
+      "Beispiele fertiger Häuser",
+      "Ein Rabatt",
+      "Ein Vertrag",
+      "Eine Werbung"
+     ],
+     "c": "a",
+     "e": "Wenn sie Beispiele zeigt, überzeugt es die meisten.",
+     "t": "detail"
+    },
+    {
+     "q": "Was wünscht sich die Architektin?",
+     "o": [
+      "Höhere Preise",
+      "Einfachere Förderprogramme",
+      "Mehr Beton",
+      "Weniger Bauherren"
+     ],
+     "c": "b",
+     "e": "Sie wünscht sich, dass Förderprogramme einfacher werden.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l5",
+   "title": "Diskussion: Werbung durch Influencer",
+   "passage": "Moderator: Immer mehr Firmen werben über Influencer in sozialen Netzwerken. Frau Roth, Sie arbeiten im Verbraucherschutz.\nFrau Roth: Das Problem ist, dass Werbung oft nicht klar erkennbar ist. Gerade junge Nutzer glauben, dass sie eine ehrliche Empfehlung sehen. Deshalb fordern wir eine deutliche Kennzeichnung.\nModerator: Herr Peters, Sie sind selbst Influencer.\nHerr Peters: Ich kennzeichne Werbung immer und empfehle nur Produkte, die ich selbst teste. Mein Einkommen hängt vom Vertrauen meiner Follower ab. Pauschale Kritik an der ganzen Branche finde ich unfair.\nFrau Roth: Es gibt eben auch Schwarze Schafe. Außerdem wird Werbung für Kinder oft indirekt gemacht.\nHerr Peters: Da stimme ich zu. Strengere Kontrollen bei Inhalten für Kinder halte ich für richtig.\nModerator: Offenbar sind beide für klare Regeln.",
+   "qs": [
+    {
+     "q": "Was kritisiert Frau Roth?",
+     "o": [
+      "Dass Werbung oft nicht klar erkennbar ist",
+      "Dass Influencer zu viel verdienen",
+      "Dass es zu viele Netzwerke gibt",
+      "Dass Kinder zu viel spielen"
+     ],
+     "c": "a",
+     "e": "Werbung ist oft nicht klar erkennbar.",
+     "t": "detail"
+    },
+    {
+     "q": "Was fordert der Verbraucherschutz?",
+     "o": [
+      "Ein Verbot",
+      "Weniger Werbung",
+      "Eine deutliche Kennzeichnung",
+      "Höhere Preise"
+     ],
+     "c": "c",
+     "e": "Er fordert eine deutliche Kennzeichnung.",
+     "t": "detail"
+    },
+    {
+     "q": "Wie geht Herr Peters mit Werbung um?",
+     "o": [
+      "Er verschweigt sie.",
+      "Er kennzeichnet sie und empfiehlt nur selbst getestete Produkte.",
+      "Er macht nie Werbung.",
+      "Er wirbt nur für Kinder."
+     ],
+     "c": "b",
+     "e": "Er kennzeichnet Werbung immer und testet Produkte selbst.",
+     "t": "detail"
+    },
+    {
+     "q": "Was findet er unfair?",
+     "o": [
+      "Die pauschale Kritik an der ganzen Branche",
+      "Die Kennzeichnung",
+      "Die Preise",
+      "Die Kontrollen"
+     ],
+     "c": "a",
+     "e": "Er findet pauschale Kritik an der Branche unfair.",
+     "t": "detail"
+    },
+    {
+     "q": "Was sagt Frau Roth zu Werbung für Kinder?",
+     "o": [
+      "Sie ist verboten.",
+      "Sie ist harmlos.",
+      "Sie wird oft indirekt gemacht.",
+      "Sie ist selten."
+     ],
+     "c": "c",
+     "e": "Werbung für Kinder wird oft indirekt gemacht.",
+     "t": "detail"
+    },
+    {
+     "q": "Worin sind sich beide einig?",
+     "o": [
+      "Es braucht keine Regeln.",
+      "Strengere Kontrollen bei Inhalten für Kinder sind richtig.",
+      "Influencer sollten verboten werden.",
+      "Werbung ist immer ehrlich."
+     ],
+     "c": "b",
+     "e": "Beide halten strengere Kontrollen für Kinderinhalte für richtig.",
+     "t": "detail"
+    }
+   ]
+  }
+ ]
+}

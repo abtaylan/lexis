@@ -1,0 +1,399 @@
+{
+ "groups": [
+  {
+   "key": "l1",
+   "title": "Radiodurchsage: Verkehrsmeldung und Bahnhofsinformationen",
+   "passage": "Sprecher: Liebe Hörerinnen und Hörer, hier die aktuellen Verkehrsinformationen. Auf der A3 zwischen Köln und Frankfurt kommt es wegen eines Unfalls zu einem Stau von etwa acht Kilometern. Rechnen Sie mit einer Verzögerung von circa 40 Minuten.\nIm Bahnverkehr wird heute Nachmittag zwischen 14 und 18 Uhr gestreikt. Die Deutsche Bahn setzt einen Notfahrplan ein, der etwa ein Drittel der üblichen Verbindungen anbietet. Fahrgäste sollten sich vor der Fahrt unter der Nummer 0800 99 66 55 informieren; Fahrkarten werden bis zum Ende der Woche erstattet oder können für spätere Fahrten genutzt werden.\nAm Flughafen kommt es nach starkem Nebel zu Verspätungen bei Starts und Landungen. Bitte erkundigen Sie sich bei Ihrer Fluggesellschaft. Das Wetter bleibt trüb, am Abend ist mit Regen zu rechnen.",
+   "qs": [
+    {
+     "q": "Wie lang ist der Stau auf der A3?",
+     "o": [
+      "Etwa acht Kilometer",
+      "Etwa zwei Kilometer",
+      "Etwa 18 Kilometer",
+      "Etwa 80 Kilometer"
+     ],
+     "c": "a",
+     "e": "Der Stau ist etwa acht Kilometer lang.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Mit welcher Verzögerung muss man auf der A3 rechnen?",
+     "o": [
+      "Mit 4 Minuten",
+      "Mit 14 Minuten",
+      "Mit 40 Minuten",
+      "Mit 4 Stunden"
+     ],
+     "c": "c",
+     "e": "Man rechnet mit circa 40 Minuten Verzögerung.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Wann wird im Bahnverkehr gestreikt?",
+     "o": [
+      "Von 10 bis 14 Uhr",
+      "Von 14 bis 18 Uhr",
+      "Den ganzen Tag",
+      "Nur abends"
+     ],
+     "c": "b",
+     "e": "Gestreikt wird zwischen 14 und 18 Uhr.",
+     "t": "detail"
+    },
+    {
+     "q": "Wie viele Verbindungen bietet der Notfahrplan an?",
+     "o": [
+      "Etwa ein Drittel",
+      "Etwa die Hälfte",
+      "Etwa zwei Drittel",
+      "Alle"
+     ],
+     "c": "a",
+     "e": "Er bietet etwa ein Drittel der Verbindungen.",
+     "t": "detail"
+    },
+    {
+     "q": "Was gilt für Fahrkarten?",
+     "o": [
+      "Sie verfallen.",
+      "Sie sind teurer.",
+      "Sie werden erstattet oder können später genutzt werden.",
+      "Sie müssen neu gekauft werden."
+     ],
+     "c": "c",
+     "e": "Fahrkarten werden erstattet oder für spätere Fahrten genutzt.",
+     "t": "detail"
+    },
+    {
+     "q": "Warum gibt es Verspätungen am Flughafen?",
+     "o": [
+      "Wegen eines Streiks",
+      "Wegen Nebels",
+      "Wegen Schnees",
+      "Wegen technischer Probleme"
+     ],
+     "c": "b",
+     "e": "Es gibt Verspätungen nach starkem Nebel.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "Telefongespräch: Handwerker für die Küche",
+   "passage": "Kunde: Guten Tag, hier Brandt. Ich möchte meine Küche renovieren lassen. Können Sie vorbeikommen und ein Angebot machen?\nHandwerker: Gern. Worum geht es genau?\nKunde: Die Küche ist etwa zwölf Quadratmeter groß. Ich möchte neue Fliesen an der Wand, einen neuen Boden und ein neues Waschbecken.\nHandwerker: Dann würde ich mir das gern vor Ort ansehen. Ich könnte am Dienstag um 16 Uhr oder am Donnerstag um 9 Uhr kommen.\nKunde: Donnerstag früh passt mir besser, da bin ich ohnehin zu Hause.\nHandwerker: Gut. Wissen Sie schon, wann die Arbeiten beginnen sollen?\nKunde: Idealerweise im Februar, weil ich im März Besuch bekomme.\nHandwerker: Das dürfte machbar sein. Die Arbeiten dauern etwa eine Woche. Bitte räumen Sie vorher die Schränke leer.\nKunde: Selbstverständlich. Wie hoch schätzen Sie die Kosten?\nHandwerker: Das kann ich erst nach der Besichtigung sagen, aber bei dieser Größe liegt man oft bei 4 000 bis 5 000 Euro.",
+   "qs": [
+    {
+     "q": "Was möchte der Kunde renovieren lassen?",
+     "o": [
+      "Seine Küche",
+      "Sein Bad",
+      "Sein Wohnzimmer",
+      "Seinen Keller"
+     ],
+     "c": "a",
+     "e": "Er möchte seine Küche renovieren lassen.",
+     "t": "detail"
+    },
+    {
+     "q": "Wie groß ist die Küche?",
+     "o": [
+      "Etwa zwei Quadratmeter",
+      "Etwa zwölf Quadratmeter",
+      "Etwa 22 Quadratmeter",
+      "Etwa 120 Quadratmeter"
+     ],
+     "c": "b",
+     "e": "Die Küche ist etwa zwölf Quadratmeter groß.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Welchen Termin wählt der Kunde?",
+     "o": [
+      "Dienstag um 16 Uhr",
+      "Mittwoch um 9 Uhr",
+      "Donnerstag um 9 Uhr",
+      "Freitag um 16 Uhr"
+     ],
+     "c": "c",
+     "e": "Er wählt Donnerstag früh.",
+     "t": "detail"
+    },
+    {
+     "q": "Wann sollen die Arbeiten beginnen?",
+     "o": [
+      "Im Februar",
+      "Im Januar",
+      "Im März",
+      "Im April"
+     ],
+     "c": "a",
+     "e": "Der Kunde wünscht sich, dass die Arbeiten im Februar beginnen.",
+     "t": "detail"
+    },
+    {
+     "q": "Wie lange dauern die Arbeiten etwa?",
+     "o": [
+      "Einen Tag",
+      "Eine Woche",
+      "Einen Monat",
+      "Ein Jahr"
+     ],
+     "c": "b",
+     "e": "Die Arbeiten dauern etwa eine Woche.",
+     "t": "detail"
+    },
+    {
+     "q": "Mit welchen Kosten rechnet der Handwerker oft?",
+     "o": [
+      "1 000 bis 2 000 Euro",
+      "2 000 bis 3 000 Euro",
+      "4 000 bis 5 000 Euro",
+      "10 000 Euro"
+     ],
+     "c": "c",
+     "e": "Oft liegt man bei 4 000 bis 5 000 Euro.",
+     "t": "numbers_dates"
+    }
+   ]
+  },
+  {
+   "key": "l3",
+   "title": "Vortrag: Die Geschichte des Kaffees",
+   "passage": "Meine Damen und Herren, Kaffee gehört für viele zum Alltag, doch seine Geschichte ist lang. Der Legende nach entdeckte ein Hirte in Äthiopien, dass seine Ziegen nach dem Fressen bestimmter Beeren ungewöhnlich munter wurden. Von dort gelangte der Kaffee im 15. Jahrhundert nach Arabien und später nach Europa.\nDie ersten Kaffeehäuser in Europa entstanden im 17. Jahrhundert, zunächst in Venedig, später in Wien und Paris. Sie wurden zu Treffpunkten für Künstler, Händler und Gelehrte, in denen über Politik und Wissenschaft diskutiert wurde. Manche Herrscher misstrauten ihnen deshalb und versuchten, sie zu verbieten.\nHeute wird Kaffee in vielen tropischen Ländern angebaut, vor allem in Brasilien. Die Arbeitsbedingungen auf den Plantagen sind oft schwierig, weshalb fair gehandelter Kaffee an Bedeutung gewinnt. Zum Schluss ein Hinweis: Wer Kaffee kauft, kann auf Siegel achten, die faire Preise für die Bauern garantieren.",
+   "qs": [
+    {
+     "q": "Wo soll der Kaffee der Legende nach entdeckt worden sein?",
+     "o": [
+      "In Arabien",
+      "In Äthiopien",
+      "In Brasilien",
+      "In Venedig"
+     ],
+     "c": "b",
+     "e": "Ein Hirte in Äthiopien beobachtete seine Ziegen.",
+     "t": "detail"
+    },
+    {
+     "q": "Wann gelangte der Kaffee nach Arabien?",
+     "o": [
+      "Im 15. Jahrhundert",
+      "Im 5. Jahrhundert",
+      "Im 20. Jahrhundert",
+      "Im 12. Jahrhundert"
+     ],
+     "c": "a",
+     "e": "Im 15. Jahrhundert gelangte er nach Arabien.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Wo entstanden die ersten Kaffeehäuser in Europa?",
+     "o": [
+      "In Berlin",
+      "In Madrid",
+      "Zunächst in Venedig",
+      "In London allein"
+     ],
+     "c": "c",
+     "e": "Zunächst in Venedig, später in Wien und Paris.",
+     "t": "detail"
+    },
+    {
+     "q": "Wozu dienten die Kaffeehäuser?",
+     "o": [
+      "Als Treffpunkte für Künstler, Händler und Gelehrte",
+      "Als Schulen",
+      "Als Läden",
+      "Als Banken"
+     ],
+     "c": "a",
+     "e": "Sie waren Treffpunkte, an denen diskutiert wurde.",
+     "t": "detail"
+    },
+    {
+     "q": "Wo wird Kaffee vor allem angebaut?",
+     "o": [
+      "In Nordeuropa",
+      "In Kanada",
+      "In tropischen Ländern, vor allem Brasilien",
+      "In der Wüste"
+     ],
+     "c": "c",
+     "e": "Er wird in tropischen Ländern, besonders Brasilien, angebaut.",
+     "t": "detail"
+    },
+    {
+     "q": "Welchen Hinweis gibt der Sprecher?",
+     "o": [
+      "Weniger Kaffee zu trinken",
+      "Auf Siegel für fairen Handel zu achten",
+      "Nur Tee zu trinken",
+      "Kaffee selbst anzubauen"
+     ],
+     "c": "b",
+     "e": "Man kann auf Siegel achten, die faire Preise garantieren.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l4",
+   "title": "Interview: Die Gründerin eines Cafés",
+   "passage": "Reporter: Frau Neumann, vor einem Jahr haben Sie ein kleines Café eröffnet. Wie kam es dazu?\nFrau Neumann: Ich habe früher in einer Bank gearbeitet und wollte etwas Eigenes machen. Backen war schon immer mein Hobby, und ich hatte das Gefühl, dass in unserem Viertel ein Treffpunkt fehlt.\nReporter: Wie haben Sie das finanziert?\nFrau Neumann: Mit meinen Ersparnissen und einem Kredit. Außerdem habe ich viel selbst renoviert, um Geld zu sparen.\nReporter: Was war schwierig?\nFrau Neumann: Die Bürokratie. Es gab viele Genehmigungen, und manche haben Monate gedauert. Auch die ersten Monate waren hart, weil wenige Gäste kamen.\nReporter: Und jetzt?\nFrau Neumann: Inzwischen läuft es gut, wir haben vier Angestellte. Besonders freut mich, dass viele Stammgäste kommen. Ich würde es wieder tun, aber ich rate jedem, einen Geschäftsplan zu schreiben und Rücklagen zu haben.",
+   "qs": [
+    {
+     "q": "Was machte Frau Neumann früher?",
+     "o": [
+      "Sie arbeitete bei einer Bank.",
+      "Sie war Lehrerin.",
+      "Sie war Köchin.",
+      "Sie war Ärztin."
+     ],
+     "c": "a",
+     "e": "Sie hat früher in einer Bank gearbeitet.",
+     "t": "detail"
+    },
+    {
+     "q": "Warum eröffnete sie ein Café?",
+     "o": [
+      "Sie erbte ein Haus.",
+      "Sie wollte Geld sparen.",
+      "Sie wollte etwas Eigenes machen, und im Viertel fehlte ein Treffpunkt.",
+      "Ihre Familie bat sie darum."
+     ],
+     "c": "c",
+     "e": "Sie wollte etwas Eigenes und sah einen fehlenden Treffpunkt.",
+     "t": "detail"
+    },
+    {
+     "q": "Wie hat sie das Café finanziert?",
+     "o": [
+      "Mit einem Lottogewinn",
+      "Mit Ersparnissen und einem Kredit",
+      "Mit Spenden",
+      "Mit Hilfe der Stadt"
+     ],
+     "c": "b",
+     "e": "Mit Ersparnissen und einem Kredit.",
+     "t": "detail"
+    },
+    {
+     "q": "Was war besonders schwierig?",
+     "o": [
+      "Die Bürokratie und Genehmigungen",
+      "Die Rezepte",
+      "Die Lieferanten",
+      "Die Miete"
+     ],
+     "c": "a",
+     "e": "Genehmigungen haben Monate gedauert.",
+     "t": "detail"
+    },
+    {
+     "q": "Wie viele Angestellte hat das Café inzwischen?",
+     "o": [
+      "Zwei",
+      "Vier",
+      "Sechs",
+      "Zehn"
+     ],
+     "c": "b",
+     "e": "Sie haben vier Angestellte.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Was rät sie anderen Gründern?",
+     "o": [
+      "Nie Kredite aufzunehmen",
+      "Nur im Sommer zu eröffnen",
+      "Einen Geschäftsplan zu schreiben und Rücklagen zu haben",
+      "Keine Angestellten einzustellen"
+     ],
+     "c": "c",
+     "e": "Sie rät zu Geschäftsplan und Rücklagen.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l5",
+   "title": "Diskussion: Computerspiele für Kinder",
+   "passage": "Moderatorin: Kinder verbringen immer mehr Zeit mit Computerspielen. Frau Hahn, Sie sind Kinderpsychologin.\nFrau Hahn: Spiele sind nicht grundsätzlich schädlich. Sie können Reaktionsfähigkeit und Teamarbeit fördern. Problematisch wird es, wenn Kinder mehrere Stunden täglich spielen und andere Aktivitäten vernachlässigen. Ich empfehle bei Grundschulkindern höchstens eine Stunde am Tag.\nModeratorin: Herr Engel, Sie sind Vater von zwei Jungen.\nHerr Engel: Bei uns gibt es klare Regeln: Gespielt wird nur am Wochenende und nie vor den Hausaufgaben. Ich spiele manchmal mit, so sehe ich, was die Kinder erleben.\nFrau Hahn: Das ist ein gutes Beispiel. Eltern sollten Interesse zeigen und auf die Altersfreigabe achten.\nHerr Engel: Allerdings finde ich, dass Spielefirmen mehr Verantwortung tragen sollten, etwa bei Kaufanreizen in Spielen.\nModeratorin: Eine wichtige Frage, die wir nächste Woche vertiefen.",
+   "qs": [
+    {
+     "q": "Was sagt Frau Hahn über Computerspiele?",
+     "o": [
+      "Sie sind immer schädlich.",
+      "Sie sind nicht grundsätzlich schädlich und können Fähigkeiten fördern.",
+      "Sie sind nützlicher als Schule.",
+      "Sie sollten verboten werden."
+     ],
+     "c": "b",
+     "e": "Sie fördern Reaktionsfähigkeit und Teamarbeit.",
+     "t": "detail"
+    },
+    {
+     "q": "Wie viel Spielzeit empfiehlt sie bei Grundschulkindern?",
+     "o": [
+      "Höchstens eine Stunde am Tag",
+      "Mindestens drei Stunden",
+      "Zwei Stunden pro Woche",
+      "Beliebig viel"
+     ],
+     "c": "a",
+     "e": "Sie empfiehlt höchstens eine Stunde am Tag.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Welche Regel gibt es bei Familie Engel?",
+     "o": [
+      "Täglich eine Stunde",
+      "Nur vor dem Schlafen",
+      "Nur am Wochenende und nie vor den Hausaufgaben",
+      "Nur mit Freunden"
+     ],
+     "c": "c",
+     "e": "Gespielt wird nur am Wochenende, nie vor den Hausaufgaben.",
+     "t": "detail"
+    },
+    {
+     "q": "Warum spielt Herr Engel manchmal mit?",
+     "o": [
+      "Er mag Spiele besonders.",
+      "Er möchte sehen, was die Kinder erleben.",
+      "Er will gewinnen.",
+      "Er muss sie kontrollieren."
+     ],
+     "c": "b",
+     "e": "So sieht er, was die Kinder erleben.",
+     "t": "detail"
+    },
+    {
+     "q": "Was sollten Eltern laut Frau Hahn tun?",
+     "o": [
+      "Interesse zeigen und auf die Altersfreigabe achten",
+      "Spiele verbieten",
+      "Die Kinder allein lassen",
+      "Geld geben"
+     ],
+     "c": "a",
+     "e": "Eltern sollen Interesse zeigen und auf die Altersfreigabe achten.",
+     "t": "detail"
+    },
+    {
+     "q": "Was fordert Herr Engel von Spielefirmen?",
+     "o": [
+      "Niedrigere Preise",
+      "Mehr Werbung",
+      "Mehr Verantwortung bei Kaufanreizen",
+      "Längere Spiele"
+     ],
+     "c": "c",
+     "e": "Er fordert mehr Verantwortung, etwa bei Kaufanreizen.",
+     "t": "detail"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "tasks": [
+  {
+   "prompt": "Teil 1 – Forumsbeitrag. In einem Forum wird über Social Media diskutiert. Ein Nutzer schreibt: „Soziale Netzwerke sollten für Kinder unter 14 Jahren komplett verboten werden. Sie schaden nur.“ Schreiben Sie einen Beitrag für das Forum: Nehmen Sie Stellung zu dieser Aussage, begründen Sie Ihre Meinung mit mindestens zwei Argumenten und nennen Sie ein Beispiel aus Ihrer Erfahrung. Schreiben Sie mindestens 150 Wörter.",
+   "data": null,
+   "min_words": 150,
+   "minutes": 40,
+   "rubric": [
+    "Der Beitrag nimmt klar Stellung zur Aussage",
+    "Mindestens zwei Argumente werden nachvollziehbar begründet",
+    "Ein konkretes Beispiel aus eigener Erfahrung oder aus dem Umfeld wird genannt",
+    "Der Text ist gegliedert und verwendet Konnektoren (zwar … aber, deshalb, dagegen, außerdem)",
+    "Wortschatz und Grammatik sind weitgehend korrekt und für B2 angemessen"
+   ],
+   "model": "Ich halte ein komplettes Verbot für wenig sinnvoll, auch wenn ich die Sorgen dahinter gut verstehen kann. Es stimmt, dass soziale Netzwerke Kinder unter Druck setzen können, zum Beispiel durch Vergleiche mit anderen oder durch Mobbing. Ein Verbot löst diese Probleme aber nicht, weil Kinder Wege finden, es zu umgehen.\nEin erstes Argument ist, dass Verbote den offenen Umgang mit dem Thema verhindern. Wenn Kinder heimlich online sind, sprechen sie bei Schwierigkeiten seltener mit ihren Eltern. Besser wäre es, den Zugang zu begleiten und feste Regeln zu vereinbaren, etwa eine Zeitbegrenzung. Außerdem lernen Kinder dabei, kritisch mit Informationen umzugehen. Ein Beispiel aus meiner Familie: Mein jüngerer Cousin durfte zunächst nur mit seinen Eltern gemeinsam ein Konto nutzen und hat so gelernt, welche Inhalte problematisch sind.\nAndererseits sollten Plattformen stärker in die Pflicht genommen werden, zum Beispiel durch wirksame Altersprüfungen und besseren Schutz vor Beleidigungen. Deshalb bin ich für klare gesetzliche Vorgaben für die Anbieter, aber gegen ein pauschales Verbot für Kinder. Auf diese Weise bleiben die Chancen des Internets erhalten, und die Risiken werden reduziert."
+  },
+  {
+   "prompt": "Teil 2 – Formelle Nachricht. Sie wohnen zur Miete. Seit zwei Wochen ist die Heizung in Ihrer Wohnung defekt, obwohl es draußen sehr kalt ist. Schreiben Sie an die Hausverwaltung. Beschreiben Sie das Problem, sagen Sie, was Sie schon getan haben (Sie haben bereits einmal angerufen), bitten Sie um eine schnelle Reparatur und nennen Sie einen Termin, an dem Sie zu Hause sind. Schreiben Sie mindestens 100 Wörter.",
+   "data": null,
+   "min_words": 100,
+   "minutes": 35,
+   "rubric": [
+    "Betreff, formelle Anrede und Grußformel sind vorhanden",
+    "Das Problem und die bisherige Kontaktaufnahme sind genannt",
+    "Die Bitte um schnelle Reparatur ist klar und höflich formuliert",
+    "Ein konkreter Termin für die Anwesenheit wird genannt",
+    "Ton und Grammatik sind formell und weitgehend korrekt"
+   ],
+   "model": "Betreff: Defekte Heizung – dringende Reparatur erbeten\n\nSehr geehrte Damen und Herren,\n\nseit zwei Wochen funktioniert die Heizung in meiner Wohnung in der Lindenstraße 14 nicht mehr. Bei den aktuellen Temperaturen ist es in den Räumen sehr kalt, und besonders nachts ist das kaum noch zumutbar. Ich habe Sie bereits am vergangenen Montag telefonisch informiert, leider hat sich seitdem niemand bei mir gemeldet.\n\nIch bitte Sie daher, möglichst schnell einen Handwerker zu beauftragen, der die Heizung repariert. Ich bin am kommenden Donnerstag den ganzen Tag zu Hause und kann dem Techniker die Wohnung öffnen. Sollte die Reparatur nicht in den nächsten Tagen erfolgen, müsste ich eine Mietminderung prüfen.\n\nBitte bestätigen Sie mir den Termin kurz per E-Mail.\n\nMit freundlichen Grüßen\nMehmet Kaya"
+  }
+ ]
+}

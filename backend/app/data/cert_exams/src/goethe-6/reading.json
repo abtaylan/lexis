@@ -1,0 +1,399 @@
+{
+ "groups": [
+  {
+   "key": "r1",
+   "title": "Blogbeitrag: Weniger ist mehr – mein Weg zum Minimalismus",
+   "passage": "Vor zwei Jahren stand ich in meiner überfüllten Wohnung und merkte, dass ich kaum noch Platz zum Atmen hatte. Überall lagen Dinge, die ich kaum benutzte: Kleidung, Geschirr, Bücher. Ich beschloss, systematisch auszumisten und behielt nur, was ich wirklich brauchte oder liebte.\nDer Prozess dauerte mehrere Monate. Am schwersten fiel mir der Abschied von Geschenken, weil ich Angst hatte, die Schenkenden zu kränken. Am Ende habe ich vieles verkauft oder gespendet, und das Gefühl danach war überraschend befreiend. Auch finanziell hat sich das Leben verändert: Ich kaufe seltener und überlege länger, bevor ich etwas anschaffe.\nMinimalismus bedeutet für mich nicht, auf alles zu verzichten, sondern bewusster zu leben. Allerdings sollte man sich nicht unter Druck setzen. Wer Freude an seinen Dingen hat, muss nichts weggeben. Wichtig ist nur, dass man die Kontrolle über seinen Besitz behält und nicht umgekehrt.",
+   "qs": [
+    {
+     "q": "Warum begann der Autor mit dem Ausmisten?",
+     "o": [
+      "Seine Wohnung war überfüllt.",
+      "Er zog um.",
+      "Er verlor Geld.",
+      "Er bekam Besuch."
+     ],
+     "c": "a",
+     "e": "Er hatte kaum noch Platz zum Atmen.",
+     "t": "detail"
+    },
+    {
+     "q": "Was fiel ihm am schwersten?",
+     "o": [
+      "Das Verkaufen von Möbeln",
+      "Das Ausräumen der Bücher",
+      "Der Abschied von Geschenken",
+      "Das Aufräumen der Küche"
+     ],
+     "c": "c",
+     "e": "Er hatte Angst, die Schenkenden zu kränken.",
+     "t": "detail"
+    },
+    {
+     "q": "Wie wirkte sich der Prozess auf seine Finanzen aus?",
+     "o": [
+      "Er gab mehr Geld aus.",
+      "Er kauft seltener und überlegt länger.",
+      "Er verlor Geld beim Verkauf.",
+      "Es änderte sich nichts."
+     ],
+     "c": "b",
+     "e": "Er kauft seltener und überlegt länger.",
+     "t": "detail"
+    },
+    {
+     "q": "Was bedeutet Minimalismus für ihn?",
+     "o": [
+      "Bewusster leben",
+      "Auf alles verzichten",
+      "Kleiner wohnen",
+      "Weniger arbeiten"
+     ],
+     "c": "a",
+     "e": "Es geht ihm um bewusstes Leben, nicht um Verzicht.",
+     "t": "detail"
+    },
+    {
+     "q": "Was rät er den Lesern?",
+     "o": [
+      "Alles zu verkaufen",
+      "Nichts zu behalten",
+      "Sich nicht unter Druck zu setzen",
+      "Nur noch zu mieten"
+     ],
+     "c": "c",
+     "e": "Man solle sich nicht unter Druck setzen.",
+     "t": "attitude"
+    },
+    {
+     "q": "Was ist ihm am wichtigsten?",
+     "o": [
+      "Ein leeres Zimmer",
+      "Die Kontrolle über den eigenen Besitz",
+      "Weniger Arbeit",
+      "Mehr Platz für Möbel"
+     ],
+     "c": "b",
+     "e": "Wichtig ist, dass man die Kontrolle über seinen Besitz behält.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "r2",
+   "title": "Zeitungsartikel: Mangel in der Pflege",
+   "passage": "In deutschen Krankenhäusern und Pflegeheimen fehlen Zehntausende Fachkräfte. Besonders betroffen sind ländliche Regionen, in denen viele Stellen monatelang unbesetzt bleiben. Als Gründe nennen Verbände die hohe Arbeitsbelastung, Schichtdienst und eine im Vergleich zur Verantwortung geringe Bezahlung.\nDie Politik hat reagiert und die Ausbildung reformiert: Sie ist inzwischen kostenlos, und Auszubildende erhalten eine Vergütung. Zudem werben Kliniken gezielt im Ausland um Personal. Das bringt jedoch Herausforderungen mit sich, denn die neuen Kollegen müssen Sprache und Abläufe erst lernen, und ihre Abschlüsse werden nicht immer sofort anerkannt.\nFachleute meinen, dass bessere Arbeitsbedingungen langfristig wirksamer sind als Anwerbung. Dazu gehören verlässliche Dienstpläne, mehr Personal pro Station und Aufstiegsmöglichkeiten. Wer sich gut behandelt fühlt, bleibe länger im Beruf, so ein Sprecher des Pflegeverbands.",
+   "qs": [
+    {
+     "q": "Wo ist der Mangel besonders groß?",
+     "o": [
+      "In ländlichen Regionen",
+      "In Großstädten",
+      "In Privatpraxen",
+      "In Universitätskliniken"
+     ],
+     "c": "a",
+     "e": "Besonders betroffen sind ländliche Regionen.",
+     "t": "detail"
+    },
+    {
+     "q": "Welche Gründe nennen die Verbände?",
+     "o": [
+      "Zu viele Bewerber",
+      "Zu kurze Ausbildung",
+      "Hohe Belastung, Schichtdienst und geringe Bezahlung",
+      "Zu wenige Krankenhäuser"
+     ],
+     "c": "c",
+     "e": "Genannt werden Belastung, Schichtdienst und geringe Bezahlung.",
+     "t": "detail"
+    },
+    {
+     "q": "Was wurde an der Ausbildung verändert?",
+     "o": [
+      "Sie dauert länger.",
+      "Sie ist kostenlos, und es gibt eine Vergütung.",
+      "Sie wurde abgeschafft.",
+      "Sie wird nur noch im Ausland angeboten."
+     ],
+     "c": "b",
+     "e": "Die Ausbildung ist kostenlos, und es gibt eine Vergütung.",
+     "t": "detail"
+    },
+    {
+     "q": "Welche Herausforderung bringt die Anwerbung aus dem Ausland?",
+     "o": [
+      "Sprache, Abläufe und Anerkennung der Abschlüsse",
+      "Zu hohe Gehälter",
+      "Zu viele Bewerber",
+      "Fehlende Unterkünfte"
+     ],
+     "c": "a",
+     "e": "Die Kollegen müssen Sprache und Abläufe lernen, Abschlüsse werden nicht immer anerkannt.",
+     "t": "detail"
+    },
+    {
+     "q": "Was halten Fachleute für langfristig wirksamer?",
+     "o": [
+      "Mehr Werbung",
+      "Höhere Preise",
+      "Bessere Arbeitsbedingungen",
+      "Kürzere Ausbildung"
+     ],
+     "c": "c",
+     "e": "Bessere Arbeitsbedingungen gelten als wirksamer als Anwerbung.",
+     "t": "detail"
+    },
+    {
+     "q": "Was gehört zu besseren Arbeitsbedingungen?",
+     "o": [
+      "Mehr Nachtdienste",
+      "Verlässliche Dienstpläne und mehr Personal pro Station",
+      "Weniger Ausbildung",
+      "Kürzere Pausen"
+     ],
+     "c": "b",
+     "e": "Genannt werden verlässliche Dienstpläne, mehr Personal und Aufstiegsmöglichkeiten.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "r3",
+   "title": "Leserkommentare: Einkaufen im Laden oder online?",
+   "passage": "Jana: Ich bestelle fast alles im Internet. Das spart mir Zeit, und die Preise kann ich bequem vergleichen. Für mich ist der Laden nur noch für Lebensmittel interessant.\nKemal: Ich kaufe Kleidung grundsätzlich im Geschäft. Ich muss die Sachen anprobieren, sonst muss ich ständig zurückschicken, und das nervt.\nLisa: Mir ist wichtig, dass die Geschäfte in der Innenstadt überleben. Wenn alle nur noch online einkaufen, sterben die Stadtzentren aus. Deshalb kaufe ich bewusst vor Ort.\nMarco: Ich finde, die Verpackungen beim Onlinehandel sind ein riesiges Umweltproblem. Man sollte Rücksendungen teurer machen.",
+   "qs": [
+    {
+     "q": "Wer schätzt die Zeitersparnis und den Preisvergleich?",
+     "o": [
+      "Jana",
+      "Kemal",
+      "Lisa",
+      "Marco"
+     ],
+     "c": "a",
+     "e": "Jana nennt Zeit sparen und Preise vergleichen.",
+     "t": "matching_info"
+    },
+    {
+     "q": "Wer probiert Kleidung grundsätzlich an?",
+     "o": [
+      "Jana",
+      "Kemal",
+      "Lisa",
+      "Marco"
+     ],
+     "c": "b",
+     "e": "Kemal kauft Kleidung im Geschäft, um sie anzuprobieren.",
+     "t": "matching_info"
+    },
+    {
+     "q": "Wer will die Innenstadt unterstützen?",
+     "o": [
+      "Jana",
+      "Kemal",
+      "Lisa",
+      "Marco"
+     ],
+     "c": "c",
+     "e": "Lisa kauft bewusst vor Ort, damit die Geschäfte überleben.",
+     "t": "matching_info"
+    },
+    {
+     "q": "Wer sorgt sich wegen der Verpackungen?",
+     "o": [
+      "Jana",
+      "Kemal",
+      "Lisa",
+      "Marco"
+     ],
+     "c": "d",
+     "e": "Marco nennt die Verpackungen ein Umweltproblem.",
+     "t": "matching_info"
+    },
+    {
+     "q": "Wer möchte Rücksendungen verteuern?",
+     "o": [
+      "Jana",
+      "Kemal",
+      "Lisa",
+      "Marco"
+     ],
+     "c": "d",
+     "e": "Marco fordert teurere Rücksendungen.",
+     "t": "matching_info"
+    },
+    {
+     "q": "Wen nervt es, Ware zurückzuschicken?",
+     "o": [
+      "Jana",
+      "Kemal",
+      "Lisa",
+      "Marco"
+     ],
+     "c": "b",
+     "e": "Kemal nervt das ständige Zurückschicken.",
+     "t": "matching_info"
+    }
+   ]
+  },
+  {
+   "key": "r4",
+   "title": "Informationsblatt: Anmeldung zu Kursen der Volkshochschule",
+   "passage": "Die Volkshochschule bietet jedes Semester mehr als 400 Kurse an, von Sprachen über Kochen bis zu Computerkursen. Die Anmeldung ist online, per Post oder persönlich im Servicebüro möglich. Das Servicebüro ist Montag bis Donnerstag von 9 bis 16 Uhr und freitags von 9 bis 12 Uhr geöffnet.\nDie Kursgebühren richten sich nach der Dauer. Für Teilnehmer mit geringem Einkommen gibt es eine Ermäßigung von 50 Prozent, wenn ein entsprechender Nachweis vorgelegt wird. Eine Abmeldung ist bis eine Woche vor Kursbeginn kostenlos. Danach wird die volle Gebühr fällig, es sei denn, ein Ersatzteilnehmer wird gefunden. Kurse mit weniger als acht Anmeldungen können abgesagt werden; in diesem Fall wird die Gebühr erstattet. Nach erfolgreichem Abschluss erhalten die Teilnehmer auf Wunsch eine Bescheinigung.",
+   "qs": [
+    {
+     "q": "Wie viele Kurse gibt es pro Semester?",
+     "o": [
+      "Mehr als 40",
+      "Mehr als 400",
+      "Mehr als 4 000",
+      "Mehr als 14"
+     ],
+     "c": "b",
+     "e": "Es gibt mehr als 400 Kurse.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Wie kann man sich anmelden?",
+     "o": [
+      "Online, per Post oder persönlich",
+      "Nur online",
+      "Nur persönlich",
+      "Nur telefonisch"
+     ],
+     "c": "a",
+     "e": "Die Anmeldung ist online, per Post oder persönlich möglich.",
+     "t": "detail"
+    },
+    {
+     "q": "Wann ist das Servicebüro freitags geöffnet?",
+     "o": [
+      "Von 9 bis 16 Uhr",
+      "Gar nicht",
+      "Von 9 bis 12 Uhr",
+      "Von 12 bis 16 Uhr"
+     ],
+     "c": "c",
+     "e": "Freitags ist es von 9 bis 12 Uhr geöffnet.",
+     "t": "detail"
+    },
+    {
+     "q": "Wer erhält eine Ermäßigung?",
+     "o": [
+      "Alle Studierenden",
+      "Teilnehmer mit geringem Einkommen und Nachweis",
+      "Alle über 60",
+      "Neukunden"
+     ],
+     "c": "b",
+     "e": "Eine Ermäßigung gibt es mit Nachweis bei geringem Einkommen.",
+     "t": "detail"
+    },
+    {
+     "q": "Bis wann ist die Abmeldung kostenlos?",
+     "o": [
+      "Bis einen Tag vorher",
+      "Bis zum Kursbeginn",
+      "Bis eine Woche vor Kursbeginn",
+      "Bis einen Monat vorher"
+     ],
+     "c": "c",
+     "e": "Sie ist bis eine Woche vor Beginn kostenlos.",
+     "t": "detail"
+    },
+    {
+     "q": "Was passiert bei weniger als acht Anmeldungen?",
+     "o": [
+      "Der Kurs kann abgesagt werden, die Gebühr wird erstattet.",
+      "Der Kurs findet immer statt.",
+      "Die Gebühr steigt.",
+      "Der Kurs wird verschoben."
+     ],
+     "c": "a",
+     "e": "Der Kurs kann abgesagt werden, und die Gebühr wird erstattet.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "r5",
+   "title": "Fachtext: Gletscher im Klimawandel",
+   "passage": "Gletscher entstehen, wenn über viele Jahre mehr Schnee fällt, als im Sommer schmilzt. Der Schnee verdichtet sich zu Eis, das langsam talwärts fließt. Weltweit speichern Gletscher große Mengen Süßwasser, und viele Flüsse werden zumindest zeitweise von Schmelzwasser gespeist.\nSeit mehreren Jahrzehnten ziehen sich fast alle Gletscher zurück. Messungen in den Alpen zeigen, dass sie in den vergangenen 150 Jahren etwa die Hälfte ihres Volumens verloren haben. Die Hauptursache ist die steigende Temperatur. Besonders kritisch ist, dass dunkle Flächen auf dem Eis, etwa Staub, mehr Sonnenlicht aufnehmen und das Schmelzen beschleunigen.\nDie Folgen sind vielfältig: Der Meeresspiegel steigt, in manchen Regionen drohen Wasserknappheit im Sommer und häufigere Erdrutsche, weil der Boden instabil wird. Forscher betonen, dass sich der Rückgang nur verlangsamen lässt, wenn der Ausstoß von Treibhausgasen deutlich sinkt. Einzelne Gletscher werden jedoch auch bei Erfolg verschwinden.",
+   "qs": [
+    {
+     "q": "Wie entstehen Gletscher?",
+     "o": [
+      "Aus Regenwasser",
+      "Aus verdichtetem Schnee über viele Jahre",
+      "Aus Flüssen",
+      "Aus Quellen"
+     ],
+     "c": "b",
+     "e": "Mehr Schnee als schmilzt, der sich zu Eis verdichtet.",
+     "t": "detail"
+    },
+    {
+     "q": "Wie viel Volumen haben die Alpengletscher in 150 Jahren etwa verloren?",
+     "o": [
+      "Etwa die Hälfte",
+      "Etwa ein Zehntel",
+      "Etwa alles",
+      "Etwa ein Viertel"
+     ],
+     "c": "a",
+     "e": "Sie haben etwa die Hälfte ihres Volumens verloren.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Was beschleunigt das Schmelzen zusätzlich?",
+     "o": [
+      "Regen",
+      "Wind",
+      "Dunkle Flächen wie Staub, die mehr Sonnenlicht aufnehmen",
+      "Schneefall"
+     ],
+     "c": "c",
+     "e": "Dunkle Flächen nehmen mehr Sonnenlicht auf.",
+     "t": "detail"
+    },
+    {
+     "q": "Welche Folge nennt der Text?",
+     "o": [
+      "Steigender Meeresspiegel und Wasserknappheit",
+      "Mehr Schnee im Sommer",
+      "Kältere Winter",
+      "Mehr Fische"
+     ],
+     "c": "a",
+     "e": "Der Meeresspiegel steigt, es droht Wasserknappheit.",
+     "t": "detail"
+    },
+    {
+     "q": "Was braucht es, um den Rückgang zu verlangsamen?",
+     "o": [
+      "Mehr Skigebiete",
+      "Deutlich weniger Treibhausgase",
+      "Künstlichen Schnee",
+      "Höhere Berge"
+     ],
+     "c": "b",
+     "e": "Der Ausstoß von Treibhausgasen muss deutlich sinken.",
+     "t": "detail"
+    },
+    {
+     "q": "Wie beurteilt der Text die Zukunft aller Gletscher?",
+     "o": [
+      "Alle werden bleiben.",
+      "Alle verschwinden sofort.",
+      "Einzelne werden auch bei Erfolg verschwinden.",
+      "Sie wachsen wieder."
+     ],
+     "c": "c",
+     "e": "Einzelne Gletscher werden auch bei Erfolg verschwinden.",
+     "t": "attitude"
+    }
+   ]
+  }
+ ]
+}

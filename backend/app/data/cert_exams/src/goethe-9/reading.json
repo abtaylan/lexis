@@ -1,0 +1,399 @@
+{
+ "groups": [
+  {
+   "key": "r1",
+   "title": "Blogbeitrag: Ein Freiwilligenjahr in Ghana",
+   "passage": "Nach dem Abitur wollte ich nicht sofort studieren, sondern etwas Sinnvolles tun. Deshalb habe ich ein Freiwilligenjahr in Ghana gemacht, wo ich an einer Grundschule Englisch und Sport unterrichtet habe. Am Anfang war ich unsicher, ob ich mit den Kindern zurechtkommen würde, denn es gab bis zu fünfzig Kinder in einer Klasse.\nDie Arbeit war anstrengender, als ich dachte, weil es kaum Material gab und ich viel improvisieren musste. Gleichzeitig habe ich enorm viel gelernt, zum Beispiel Geduld und Flexibilität. Besonders berührt hat mich die Gastfreundschaft der Familie, bei der ich wohnte.\nNatürlich hatte ich auch Heimweh, und die Hitze machte mir anfangs zu schaffen. Trotzdem möchte ich die Erfahrung nicht missen. Sie hat meine Sicht auf viele Dinge verändert, auch auf meinen eigenen Lebensstil. Wer so ein Jahr plant, sollte sich vorher gut über die Organisation informieren und realistische Erwartungen haben.",
+   "qs": [
+    {
+     "q": "Warum entschied sich die Autorin für ein Freiwilligenjahr?",
+     "o": [
+      "Sie wollte nach dem Abitur etwas Sinnvolles tun.",
+      "Sie hatte keinen Studienplatz.",
+      "Sie suchte Arbeit.",
+      "Sie wollte Geld verdienen."
+     ],
+     "c": "a",
+     "e": "Sie wollte nicht sofort studieren, sondern etwas Sinnvolles tun.",
+     "t": "detail"
+    },
+    {
+     "q": "Was unterrichtete sie?",
+     "o": [
+      "Mathematik und Kunst",
+      "Deutsch und Musik",
+      "Englisch und Sport",
+      "Biologie"
+     ],
+     "c": "c",
+     "e": "Sie unterrichtete Englisch und Sport.",
+     "t": "detail"
+    },
+    {
+     "q": "Wie groß waren die Klassen höchstens?",
+     "o": [
+      "Bis zu zwanzig Kinder",
+      "Bis zu fünfzig Kinder",
+      "Bis zu hundert Kinder",
+      "Bis zu zehn Kinder"
+     ],
+     "c": "b",
+     "e": "Es gab bis zu fünfzig Kinder in einer Klasse.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Was machte die Arbeit schwierig?",
+     "o": [
+      "Es gab kaum Material, und sie musste improvisieren.",
+      "Die Kinder waren unfreundlich.",
+      "Sie sprach die Sprache nicht.",
+      "Es gab zu viel Material."
+     ],
+     "c": "a",
+     "e": "Es gab kaum Material, sie musste viel improvisieren.",
+     "t": "detail"
+    },
+    {
+     "q": "Was beeindruckte sie besonders?",
+     "o": [
+      "Das Essen",
+      "Das Wetter",
+      "Die Gastfreundschaft der Gastfamilie",
+      "Die Schule"
+     ],
+     "c": "c",
+     "e": "Die Gastfreundschaft der Familie hat sie berührt.",
+     "t": "detail"
+    },
+    {
+     "q": "Was rät sie zukünftigen Freiwilligen?",
+     "o": [
+      "Nicht zu gehen",
+      "Sich gut zu informieren und realistische Erwartungen zu haben",
+      "Nur kurz zu bleiben",
+      "Viel Geld mitzunehmen"
+     ],
+     "c": "b",
+     "e": "Man soll sich informieren und realistische Erwartungen haben.",
+     "t": "attitude"
+    }
+   ]
+  },
+  {
+   "key": "r2",
+   "title": "Zeitungsartikel: Fahrradstädte im Vergleich",
+   "passage": "Kopenhagen und Amsterdam gelten als Vorbilder für den Radverkehr: In beiden Städten wird mehr als ein Drittel aller Wege mit dem Fahrrad zurückgelegt. Dort gibt es breite, vom Autoverkehr getrennte Radwege, eigene Ampeln und sichere Abstellanlagen. Auch viele deutsche Städte wollen aufholen, liegen aber noch deutlich zurück.\nEine neue Untersuchung zeigt, dass es nicht nur auf die Infrastruktur ankommt. Entscheidend sei auch das Gefühl von Sicherheit: Wer sich auf dem Rad geschützt fühlt, steigt eher um. Zudem spielen kurze Wege eine Rolle, denn in kompakten Städten fährt man häufiger Rad als in weitläufigen.\nKritiker befürchten, dass neue Radwege zulasten von Parkplätzen gehen, was Einzelhändler beunruhigt. Studien aus mehreren Städten deuten allerdings darauf hin, dass Radfahrer häufiger und regelmäßiger einkaufen als Autofahrer, sodass der Umsatz nicht sinkt. Die Forscher empfehlen, Maßnahmen schrittweise einzuführen und die Anwohner einzubeziehen.",
+   "qs": [
+    {
+     "q": "Warum gelten Kopenhagen und Amsterdam als Vorbilder?",
+     "o": [
+      "Weil sie viele Parkplätze haben",
+      "Weil dort mehr als ein Drittel der Wege mit dem Rad gefahren wird",
+      "Weil sie klein sind",
+      "Weil Autos verboten sind"
+     ],
+     "c": "b",
+     "e": "In beiden Städten wird mehr als ein Drittel der Wege mit dem Rad zurückgelegt.",
+     "t": "detail"
+    },
+    {
+     "q": "Was gehört zur Infrastruktur dort?",
+     "o": [
+      "Getrennte Radwege, eigene Ampeln und sichere Abstellanlagen",
+      "Nur Fahrradverleihe",
+      "Seilbahnen",
+      "Mautstraßen"
+     ],
+     "c": "a",
+     "e": "Es gibt getrennte Radwege, Ampeln und Abstellanlagen.",
+     "t": "detail"
+    },
+    {
+     "q": "Was ist laut Untersuchung außerdem entscheidend?",
+     "o": [
+      "Das Wetter",
+      "Der Preis der Räder",
+      "Das Gefühl von Sicherheit",
+      "Die Anzahl der Autos"
+     ],
+     "c": "c",
+     "e": "Entscheidend ist auch das Gefühl von Sicherheit.",
+     "t": "detail"
+    },
+    {
+     "q": "Welche Sorge haben Einzelhändler?",
+     "o": [
+      "Dass Radwege Parkplätze verdrängen",
+      "Dass es zu viele Radfahrer gibt",
+      "Dass Räder gestohlen werden",
+      "Dass Straßen gesperrt werden"
+     ],
+     "c": "a",
+     "e": "Sie befürchten, dass Radwege zulasten von Parkplätzen gehen.",
+     "t": "detail"
+    },
+    {
+     "q": "Was zeigen Studien zum Einkaufsverhalten?",
+     "o": [
+      "Radfahrer kaufen seltener ein.",
+      "Radfahrer kaufen häufiger und regelmäßiger ein.",
+      "Autofahrer kaufen mehr ein.",
+      "Es gibt keinen Unterschied."
+     ],
+     "c": "b",
+     "e": "Radfahrer kaufen häufiger und regelmäßiger ein als Autofahrer.",
+     "t": "detail"
+    },
+    {
+     "q": "Was empfehlen die Forscher?",
+     "o": [
+      "Alle Maßnahmen sofort umzusetzen",
+      "Autos zu verbieten",
+      "Schrittweise vorzugehen und Anwohner einzubeziehen",
+      "Radwege abzuschaffen"
+     ],
+     "c": "c",
+     "e": "Sie empfehlen schrittweise Maßnahmen und die Einbeziehung der Anwohner.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "r3",
+   "title": "Leserkommentare: Studiengebühren",
+   "passage": "Clara: Ich bin gegen Studiengebühren, weil sie Kinder aus ärmeren Familien abschrecken. Bildung sollte für alle zugänglich sein, unabhängig vom Einkommen der Eltern.\nDominik: Ich finde, ein moderater Beitrag wäre fair, solange er nachträglich bezahlt wird, wenn man später verdient. Wer von einem Studium profitiert, kann sich beteiligen.\nEva: Mir ist wichtig, dass das Geld direkt an die Hochschulen geht und die Lehre verbessert. Sonst bringen Gebühren nichts, und die Studierenden ärgern sich.\nFlorian: Ich habe in Skandinavien studiert, wo es keine Gebühren gab, und das System funktionierte hervorragend. Der Staat zahlt, und alle profitieren später durch Steuern.",
+   "qs": [
+    {
+     "q": "Wer sorgt sich um Kinder aus ärmeren Familien?",
+     "o": [
+      "Clara",
+      "Dominik",
+      "Eva",
+      "Florian"
+     ],
+     "c": "a",
+     "e": "Clara sagt, Gebühren schrecken Kinder aus ärmeren Familien ab.",
+     "t": "matching_info"
+    },
+    {
+     "q": "Wer ist für nachträgliche Zahlung?",
+     "o": [
+      "Clara",
+      "Dominik",
+      "Eva",
+      "Florian"
+     ],
+     "c": "b",
+     "e": "Dominik hält einen nachträglichen Beitrag für fair.",
+     "t": "matching_info"
+    },
+    {
+     "q": "Wer fordert, dass das Geld die Lehre verbessert?",
+     "o": [
+      "Clara",
+      "Dominik",
+      "Eva",
+      "Florian"
+     ],
+     "c": "c",
+     "e": "Eva will, dass das Geld die Lehre verbessert.",
+     "t": "matching_info"
+    },
+    {
+     "q": "Wer erwähnt Erfahrungen im Ausland?",
+     "o": [
+      "Clara",
+      "Dominik",
+      "Eva",
+      "Florian"
+     ],
+     "c": "d",
+     "e": "Florian hat in Skandinavien studiert.",
+     "t": "matching_info"
+    },
+    {
+     "q": "Wer sagt, Bildung solle unabhängig vom Einkommen zugänglich sein?",
+     "o": [
+      "Clara",
+      "Dominik",
+      "Eva",
+      "Florian"
+     ],
+     "c": "a",
+     "e": "Clara fordert Bildung unabhängig vom Einkommen der Eltern.",
+     "t": "matching_info"
+    },
+    {
+     "q": "Wer argumentiert mit Steuern?",
+     "o": [
+      "Clara",
+      "Dominik",
+      "Eva",
+      "Florian"
+     ],
+     "c": "d",
+     "e": "Florian sagt, alle profitieren später durch Steuern.",
+     "t": "matching_info"
+    }
+   ]
+  },
+  {
+   "key": "r4",
+   "title": "Informationen des Bürgerbüros: Personalausweis beantragen",
+   "passage": "Einen neuen Personalausweis beantragen Sie persönlich im Bürgerbüro. Bitte vereinbaren Sie vorher online einen Termin, da ohne Termin lange Wartezeiten entstehen können. Mitzubringen sind ein biometrisches Passfoto, der alte Ausweis und, bei Verlust, eine Verlustanzeige der Polizei.\nDie Gebühr beträgt 37 Euro für Personen ab 24 Jahren und 22,80 Euro für jüngere Antragsteller. Der Ausweis ist für zehn bzw. sechs Jahre gültig. Die Bearbeitung dauert in der Regel drei bis vier Wochen; wenn Sie den Ausweis schneller benötigen, ist gegen einen Aufpreis von 32 Euro ein Express-Verfahren möglich. Sie erhalten eine Benachrichtigung, sobald der Ausweis abholbereit ist. Er muss persönlich oder mit einer Vollmacht abgeholt werden. Bitte kontrollieren Sie bei der Abholung die Angaben sofort.",
+   "qs": [
+    {
+     "q": "Wie beantragt man den Ausweis?",
+     "o": [
+      "Persönlich im Bürgerbüro nach Terminvereinbarung",
+      "Nur per Post",
+      "Nur online",
+      "Bei der Polizei"
+     ],
+     "c": "a",
+     "e": "Man beantragt ihn persönlich im Bürgerbüro und vereinbart vorher einen Termin.",
+     "t": "detail"
+    },
+    {
+     "q": "Was braucht man bei Verlust zusätzlich?",
+     "o": [
+      "Eine Geburtsurkunde",
+      "Einen Meldenachweis",
+      "Eine Verlustanzeige der Polizei",
+      "Ein Gutachten"
+     ],
+     "c": "c",
+     "e": "Bei Verlust ist eine Verlustanzeige der Polizei nötig.",
+     "t": "detail"
+    },
+    {
+     "q": "Was kostet der Ausweis ab 24 Jahren?",
+     "o": [
+      "22,80 Euro",
+      "37 Euro",
+      "32 Euro",
+      "59 Euro"
+     ],
+     "c": "b",
+     "e": "Ab 24 Jahren beträgt die Gebühr 37 Euro.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Wie lange dauert die Bearbeitung in der Regel?",
+     "o": [
+      "Einen Tag",
+      "Eine Woche",
+      "Drei bis vier Wochen",
+      "Drei Monate"
+     ],
+     "c": "c",
+     "e": "Die Bearbeitung dauert in der Regel drei bis vier Wochen.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Was kostet das Express-Verfahren zusätzlich?",
+     "o": [
+      "32 Euro",
+      "10 Euro",
+      "37 Euro",
+      "22,80 Euro"
+     ],
+     "c": "a",
+     "e": "Der Aufpreis beträgt 32 Euro.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Wie wird der Ausweis abgeholt?",
+     "o": [
+      "Er wird per Post geschickt.",
+      "Persönlich oder mit Vollmacht",
+      "Nur mit der Polizei",
+      "Gar nicht"
+     ],
+     "c": "b",
+     "e": "Er muss persönlich oder mit Vollmacht abgeholt werden.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "r5",
+   "title": "Fachtext: Korallenriffe in Gefahr",
+   "passage": "Korallenriffe bedecken weniger als ein Prozent des Meeresbodens, beherbergen aber etwa ein Viertel aller Meeresarten. Sie schützen Küsten vor Wellen und sind für Millionen Menschen eine Nahrungsquelle. Korallen leben in Gemeinschaft mit winzigen Algen, die ihnen Nährstoffe liefern und die farbenfrohe Erscheinung verleihen.\nSteigen die Wassertemperaturen, stoßen die Korallen die Algen ab und bleichen aus. Gelingt es ihnen nicht, die Algen zurückzuholen, sterben sie. Neben der Erwärmung belasten Überfischung, Verschmutzung und die Versauerung der Meere die Riffe.\nForscher arbeiten an Gegenmaßnahmen: Sie züchten hitzeresistente Korallen und siedeln sie in geschädigten Gebieten an. Das kann lokal helfen, ersetzt aber nicht den Klimaschutz. Experten betonen, dass die Riffe langfristig nur zu retten sind, wenn die Treibhausgasemissionen sinken. Auch der Tourismus kann beitragen, indem man riffschonende Sonnencreme nutzt und keine Korallen berührt.",
+   "qs": [
+    {
+     "q": "Wie viele Meeresarten leben etwa in Korallenriffen?",
+     "o": [
+      "Etwa ein Viertel",
+      "Etwa ein Prozent",
+      "Etwa die Hälfte",
+      "Etwa ein Zehntel"
+     ],
+     "c": "a",
+     "e": "Riffe beherbergen etwa ein Viertel aller Meeresarten.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Wofür sind Riffe außerdem wichtig?",
+     "o": [
+      "Sie liefern Öl.",
+      "Sie erzeugen Strom.",
+      "Sie schützen Küsten vor Wellen und sind Nahrungsquelle.",
+      "Sie sind Baumaterial."
+     ],
+     "c": "c",
+     "e": "Sie schützen Küsten und sind für Millionen Menschen Nahrungsquelle.",
+     "t": "detail"
+    },
+    {
+     "q": "Was passiert bei steigenden Wassertemperaturen?",
+     "o": [
+      "Die Korallen wachsen schneller.",
+      "Die Korallen stoßen die Algen ab und bleichen aus.",
+      "Die Korallen werden dunkler.",
+      "Nichts"
+     ],
+     "c": "b",
+     "e": "Sie stoßen die Algen ab und bleichen aus.",
+     "t": "detail"
+    },
+    {
+     "q": "Welche weiteren Belastungen nennt der Text?",
+     "o": [
+      "Überfischung, Verschmutzung und Versauerung der Meere",
+      "Nur Tourismus",
+      "Stürme",
+      "Kälte"
+     ],
+     "c": "a",
+     "e": "Genannt werden Überfischung, Verschmutzung und Versauerung.",
+     "t": "detail"
+    },
+    {
+     "q": "Was tun Forscher?",
+     "o": [
+      "Sie bauen künstliche Riffe aus Beton.",
+      "Sie verbieten Tauchen.",
+      "Sie züchten hitzeresistente Korallen und siedeln sie an.",
+      "Sie fangen Fische."
+     ],
+     "c": "c",
+     "e": "Sie züchten hitzeresistente Korallen und siedeln sie an.",
+     "t": "detail"
+    },
+    {
+     "q": "Was betonen Experten?",
+     "o": [
+      "Zucht allein reicht.",
+      "Langfristig müssen die Treibhausgasemissionen sinken.",
+      "Der Tourismus ist schuld.",
+      "Riffe erholen sich allein."
+     ],
+     "c": "b",
+     "e": "Riffe sind langfristig nur zu retten, wenn die Emissionen sinken.",
+     "t": "attitude"
+    }
+   ]
+  }
+ ]
+}

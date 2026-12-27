@@ -1,0 +1,399 @@
+{
+ "groups": [
+  {
+   "key": "l1",
+   "title": "Radiobeitrag: Das Sommertheater im Stadtpark",
+   "passage": "Moderatorin: Im Stadtpark beginnt nächste Woche das Sommertheater. Wir sprechen mit dem Regisseur, Herrn Mertens.\nHerr Mertens: Wir führen eine moderne Version von Shakespeares Sommernachtstraum auf, und zwar unter freiem Himmel. Die Vorstellungen beginnen jeweils um 20 Uhr und dauern etwa zwei Stunden.\nModeratorin: Was kosten die Karten?\nHerr Mertens: Normal 18 Euro, ermäßigt zwölf Euro, Kinder bis zehn Jahre zahlen nichts. Bei schlechtem Wetter findet die Aufführung in der Stadthalle statt. Das entscheiden wir immer ab 17 Uhr und informieren auf unserer Internetseite.\nModeratorin: Was ist das Besondere?\nHerr Mertens: Alle Darsteller sind Laien aus der Region. Seit Monaten proben sie jedes Wochenende. Wir spielen von Donnerstag bis Sonntag, vier Wochen lang.",
+   "qs": [
+    {
+     "q": "Was wird aufgeführt?",
+     "o": [
+      "Eine moderne Version des Sommernachtstraums",
+      "Ein Märchen",
+      "Eine Oper",
+      "Ein Musical"
+     ],
+     "c": "a",
+     "e": "Aufgeführt wird eine moderne Version von Shakespeares Sommernachtstraum.",
+     "t": "detail"
+    },
+    {
+     "q": "Wann beginnen die Vorstellungen?",
+     "o": [
+      "Um 18 Uhr",
+      "Um 20 Uhr",
+      "Um 22 Uhr",
+      "Um 17 Uhr"
+     ],
+     "c": "b",
+     "e": "Die Vorstellungen beginnen um 20 Uhr.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Was kostet eine ermäßigte Karte?",
+     "o": [
+      "Sechs Euro",
+      "18 Euro",
+      "Zwölf Euro",
+      "Nichts"
+     ],
+     "c": "c",
+     "e": "Ermäßigt kostet die Karte zwölf Euro.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Wo findet die Aufführung bei schlechtem Wetter statt?",
+     "o": [
+      "Im Stadtpark unter Zelten",
+      "In der Stadthalle",
+      "Im Kino",
+      "Gar nicht"
+     ],
+     "c": "b",
+     "e": "Bei schlechtem Wetter findet sie in der Stadthalle statt.",
+     "t": "detail"
+    },
+    {
+     "q": "Wer spielt mit?",
+     "o": [
+      "Laien aus der Region",
+      "Berühmte Schauspieler",
+      "Schüler",
+      "Studenten aus dem Ausland"
+     ],
+     "c": "a",
+     "e": "Alle Darsteller sind Laien aus der Region.",
+     "t": "detail"
+    },
+    {
+     "q": "An welchen Tagen wird gespielt?",
+     "o": [
+      "Montag bis Mittwoch",
+      "Nur am Wochenende",
+      "Donnerstag bis Sonntag",
+      "Täglich"
+     ],
+     "c": "c",
+     "e": "Gespielt wird von Donnerstag bis Sonntag.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "Gespräch bei der Bank",
+   "passage": "Kundin: Guten Tag, ich möchte ein Konto eröffnen. Ich bin neu in der Stadt.\nBerater: Gern. Haben Sie Ihren Ausweis und eine Meldebescheinigung dabei?\nKundin: Den Ausweis ja, die Meldebescheinigung habe ich leider noch nicht, weil mein Termin im Bürgerbüro erst nächste Woche ist.\nBerater: Das ist kein Problem. Wir können das Konto vorbereiten, und Sie reichen die Bescheinigung nach. Die Kontoführung kostet vier Euro im Monat, für Studierende ist sie kostenlos.\nKundin: Ich bin Studentin und habe meine Immatrikulationsbescheinigung dabei.\nBerater: Dann ist das Konto für Sie gratis. Die Karte erhalten Sie in etwa fünf Werktagen per Post. Möchten Sie auch Online-Banking nutzen?\nKundin: Ja, bitte. Und gibt es einen Dispo?\nBerater: Bis zu 500 Euro, aber erst nach drei Monaten. Das Konto ist ab dem Tag der Eröffnung nutzbar.",
+   "qs": [
+    {
+     "q": "Was fehlt der Kundin?",
+     "o": [
+      "Der Ausweis",
+      "Das Geld",
+      "Die Meldebescheinigung",
+      "Die Karte"
+     ],
+     "c": "c",
+     "e": "Die Meldebescheinigung hat sie noch nicht.",
+     "t": "detail"
+    },
+    {
+     "q": "Was kostet die Kontoführung normalerweise?",
+     "o": [
+      "Vier Euro im Monat",
+      "Zehn Euro im Monat",
+      "Nichts",
+      "40 Euro im Jahr"
+     ],
+     "c": "a",
+     "e": "Die Kontoführung kostet vier Euro im Monat.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Warum ist das Konto für die Kundin gratis?",
+     "o": [
+      "Sie ist Neukundin.",
+      "Sie ist Studentin.",
+      "Sie hat eine Aktion genutzt.",
+      "Sie ist Rentnerin."
+     ],
+     "c": "b",
+     "e": "Für Studierende ist es kostenlos, und sie hat die Bescheinigung dabei.",
+     "t": "detail"
+    },
+    {
+     "q": "Wie lange dauert es, bis die Karte kommt?",
+     "o": [
+      "Einen Tag",
+      "Zwei Tage",
+      "Etwa fünf Werktage",
+      "Einen Monat"
+     ],
+     "c": "c",
+     "e": "Die Karte kommt in etwa fünf Werktagen.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Wie hoch ist der Dispo?",
+     "o": [
+      "200 Euro",
+      "Bis zu 500 Euro",
+      "1 000 Euro",
+      "Gar keiner"
+     ],
+     "c": "b",
+     "e": "Der Dispo beträgt bis zu 500 Euro, aber erst nach drei Monaten.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Wann ist das Konto nutzbar?",
+     "o": [
+      "Ab dem Tag der Eröffnung",
+      "Nach einer Woche",
+      "Nach drei Monaten",
+      "Erst mit der Karte"
+     ],
+     "c": "a",
+     "e": "Das Konto ist ab dem Tag der Eröffnung nutzbar.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l3",
+   "title": "Vortrag: Recycling im Alltag",
+   "passage": "Willkommen zu unserem Vortrag über Recycling. In Deutschland wird Müll bereits gut getrennt: Papier, Glas, Kunststoff und Bioabfall haben eigene Tonnen. Dennoch landet zu viel in der falschen Tonne. Ein häufiger Fehler ist, Joghurtbecher mit Resten in die gelbe Tonne zu werfen. Verschmutzte Verpackungen können den Recyclingprozess stören.\nWichtig ist auch, Müll gar nicht erst entstehen zu lassen. Das beginnt beim Einkauf: Wer unverpackte Lebensmittel kauft oder Mehrwegtaschen benutzt, spart viel Plastik. Reparieren statt Wegwerfen gewinnt ebenfalls an Bedeutung; in Repair-Cafés helfen Freiwillige bei kaputten Geräten.\nZum Schluss ein Hinweis auf Batterien: Sie gehören nicht in den Hausmüll, sondern in Sammelboxen im Supermarkt, weil sie wertvolle Rohstoffe enthalten. Das Recycling von Metallen spart im Vergleich zur Neugewinnung deutlich Energie.",
+   "qs": [
+    {
+     "q": "Worum geht es im Vortrag?",
+     "o": [
+      "Um die Müllabfuhr",
+      "Um richtiges Recycling und Müllvermeidung",
+      "Um Mülldeponien",
+      "Um Verpackungsdesign"
+     ],
+     "c": "b",
+     "e": "Der Vortrag behandelt richtiges Recycling und Müllvermeidung.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Was ist ein häufiger Fehler beim Trennen?",
+     "o": [
+      "Verschmutzte Verpackungen in der gelben Tonne",
+      "Glas in der Papiertonne",
+      "Papier im Bioabfall",
+      "Batterien im Glas"
+     ],
+     "c": "a",
+     "e": "Joghurtbecher mit Resten gehören nicht in die gelbe Tonne.",
+     "t": "detail"
+    },
+    {
+     "q": "Wie spart man Plastik beim Einkaufen?",
+     "o": [
+      "Mit Plastiktüten",
+      "Mit Fertiggerichten",
+      "Mit unverpackten Lebensmitteln und Mehrwegtaschen",
+      "Mit Dosen"
+     ],
+     "c": "c",
+     "e": "Man kauft unverpackte Lebensmittel und nutzt Mehrwegtaschen.",
+     "t": "detail"
+    },
+    {
+     "q": "Was passiert in Repair-Cafés?",
+     "o": [
+      "Man kauft neue Geräte.",
+      "Freiwillige helfen bei kaputten Geräten.",
+      "Man trinkt Kaffee.",
+      "Man tauscht Kleidung."
+     ],
+     "c": "b",
+     "e": "In Repair-Cafés helfen Freiwillige bei kaputten Geräten.",
+     "t": "detail"
+    },
+    {
+     "q": "Wohin gehören Batterien?",
+     "o": [
+      "In Sammelboxen im Supermarkt",
+      "In den Hausmüll",
+      "In die gelbe Tonne",
+      "In die Biotonne"
+     ],
+     "c": "a",
+     "e": "Batterien gehören in Sammelboxen.",
+     "t": "detail"
+    },
+    {
+     "q": "Warum ist Metallrecycling sinnvoll?",
+     "o": [
+      "Es ist billiger als Plastik.",
+      "Es ist leichter.",
+      "Es spart im Vergleich zur Neugewinnung viel Energie.",
+      "Es macht keinen Lärm."
+     ],
+     "c": "c",
+     "e": "Es spart deutlich Energie gegenüber der Neugewinnung.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l4",
+   "title": "Interview: Ein Tischler über sein Handwerk",
+   "passage": "Reporter: Herr Schulz, Sie führen eine Tischlerei in dritter Generation. Was reizt Sie an dem Beruf?\nHerr Schulz: Dass am Ende ein sichtbares Ergebnis steht. Wenn ein Kunde sein neues Möbelstück bekommt und sich freut, ist das ein tolles Gefühl.\nReporter: Hat das Handwerk Nachwuchsprobleme?\nHerr Schulz: Ja, es gibt viel zu wenige Bewerber. Viele junge Leute denken, Handwerk sei schlecht bezahlt und anstrengend. Dabei verdient man mit Meistertitel gut, und die Arbeit ist abwechslungsreich.\nReporter: Wie hat sich die Arbeit verändert?\nHerr Schulz: Wir arbeiten heute mit computergesteuerten Maschinen, die Zeichnungen direkt umsetzen. Das Entwerfen am Rechner ist selbstverständlich geworden. Trotzdem bleibt vieles Handarbeit.\nReporter: Was raten Sie jungen Leuten?\nHerr Schulz: Ein Praktikum zu machen. Wer einmal selbst etwas gebaut hat, versteht, warum der Beruf Spaß macht.",
+   "qs": [
+    {
+     "q": "Was reizt Herrn Schulz an seinem Beruf?",
+     "o": [
+      "Das hohe Gehalt",
+      "Das sichtbare Ergebnis seiner Arbeit",
+      "Die kurzen Arbeitszeiten",
+      "Das Reisen"
+     ],
+     "c": "b",
+     "e": "Ihn reizt das sichtbare Ergebnis.",
+     "t": "detail"
+    },
+    {
+     "q": "Welches Problem hat das Handwerk?",
+     "o": [
+      "Zu wenige Bewerber",
+      "Zu viele Meister",
+      "Zu viele Kunden",
+      "Zu wenige Maschinen"
+     ],
+     "c": "a",
+     "e": "Es gibt viel zu wenige Bewerber.",
+     "t": "detail"
+    },
+    {
+     "q": "Welches Vorurteil nennt er?",
+     "o": [
+      "Handwerk sei langweilig und gefährlich.",
+      "Handwerk sei nur für Männer.",
+      "Handwerk sei schlecht bezahlt und anstrengend.",
+      "Handwerk sei zu technisch."
+     ],
+     "c": "c",
+     "e": "Viele denken, Handwerk sei schlecht bezahlt und anstrengend.",
+     "t": "detail"
+    },
+    {
+     "q": "Wie verdient man laut ihm gut?",
+     "o": [
+      "Mit einem Studium",
+      "Mit dem Meistertitel",
+      "Mit Nebenjobs",
+      "Mit Schichtarbeit"
+     ],
+     "c": "b",
+     "e": "Mit Meistertitel verdient man gut.",
+     "t": "detail"
+    },
+    {
+     "q": "Was hat sich in der Arbeit verändert?",
+     "o": [
+      "Computergesteuerte Maschinen und Entwurf am Rechner",
+      "Es gibt weniger Aufträge.",
+      "Alles wird verkauft.",
+      "Es gibt keine Handarbeit mehr."
+     ],
+     "c": "a",
+     "e": "Es gibt computergesteuerte Maschinen und Entwurf am Rechner.",
+     "t": "detail"
+    },
+    {
+     "q": "Was rät Herr Schulz jungen Leuten?",
+     "o": [
+      "Zu studieren",
+      "Zu reisen",
+      "Ein Praktikum zu machen",
+      "Zu warten"
+     ],
+     "c": "c",
+     "e": "Er rät zu einem Praktikum.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l5",
+   "title": "Diskussion: Schuluniformen",
+   "passage": "Moderator: Sollen Schüler eine Uniform tragen? Frau Brandt, Sie sind Schulleiterin.\nFrau Brandt: Wir haben vor zwei Jahren einheitliche T-Shirts mit Schullogo eingeführt, und die Erfahrungen sind gut. Der Druck, markenabhängig angezogen zu sein, ist deutlich gesunken, und das Zusammengehörigkeitsgefühl ist gewachsen.\nModerator: Herr Kurz, Sie sind Elternvertreter.\nHerr Kurz: Ich sehe es kritisch. Die Anschaffung kostet Geld, und Kinder wachsen schnell. Außerdem wollen Jugendliche ihren Stil zeigen. Ich fände eine Pflicht übertrieben.\nFrau Brandt: Deshalb haben wir ein Tauschsystem für gebrauchte Shirts eingerichtet, und die Teilnahme ist freiwillig geregelt.\nHerr Kurz: Dann kann ich mir das eher vorstellen. Wichtig ist, dass die Schüler mitentscheiden dürfen.\nModerator: Offenbar ist der Weg zur Lösung die Beteiligung aller.",
+   "qs": [
+    {
+     "q": "Was hat Frau Brandts Schule eingeführt?",
+     "o": [
+      "Einheitliche T-Shirts mit Schullogo",
+      "Eine vollständige Uniform",
+      "Eine Kleiderordnung",
+      "Ein Uniformverbot"
+     ],
+     "c": "a",
+     "e": "Die Schule führte einheitliche T-Shirts mit Logo ein.",
+     "t": "detail"
+    },
+    {
+     "q": "Welche Wirkung nennt sie?",
+     "o": [
+      "Mehr Hausaufgaben",
+      "Weniger Schüler",
+      "Weniger Markendruck und mehr Zusammengehörigkeitsgefühl",
+      "Bessere Noten"
+     ],
+     "c": "c",
+     "e": "Der Markendruck sank, das Zusammengehörigkeitsgefühl wuchs.",
+     "t": "detail"
+    },
+    {
+     "q": "Was kritisiert Herr Kurz?",
+     "o": [
+      "Die Farbe",
+      "Die Kosten und den fehlenden Spielraum für den eigenen Stil",
+      "Die Qualität",
+      "Die Größe"
+     ],
+     "c": "b",
+     "e": "Er nennt Kosten und den Wunsch nach eigenem Stil.",
+     "t": "detail"
+    },
+    {
+     "q": "Wie reagiert die Schule auf das Kostenproblem?",
+     "o": [
+      "Mit einem Tauschsystem für gebrauchte Shirts",
+      "Mit höheren Gebühren",
+      "Mit Spenden",
+      "Mit Verbot"
+     ],
+     "c": "a",
+     "e": "Es gibt ein Tauschsystem für gebrauchte Shirts.",
+     "t": "detail"
+    },
+    {
+     "q": "Was ist Herrn Kurz wichtig?",
+     "o": [
+      "Dass Eltern zahlen",
+      "Dass es teuer wird",
+      "Dass die Schüler mitentscheiden dürfen",
+      "Dass alles verboten wird"
+     ],
+     "c": "c",
+     "e": "Wichtig ist, dass die Schüler mitentscheiden dürfen.",
+     "t": "detail"
+    },
+    {
+     "q": "Was schließt der Moderator?",
+     "o": [
+      "Die Uniform ist Pflicht.",
+      "Der Weg zur Lösung ist die Beteiligung aller.",
+      "Die Debatte ist beendet.",
+      "Nur Eltern entscheiden."
+     ],
+     "c": "b",
+     "e": "Der Moderator sagt, die Lösung liege in der Beteiligung aller.",
+     "t": "detail"
+    }
+   ]
+  }
+ ]
+}

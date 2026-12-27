@@ -1,0 +1,399 @@
+{
+ "groups": [
+  {
+   "key": "l1",
+   "title": "Wetterbericht",
+   "passage": "Sprecherin: Und nun das Wetter für das Wochenende. Am Freitag bleibt es im Norden meist trocken, im Süden ziehen von Westen her dichte Wolken auf, am Nachmittag sind dort Gewitter möglich. Die Temperaturen liegen zwischen 18 Grad an der Küste und 26 Grad am Oberrhein.\nAm Samstag beruhigt sich das Wetter im Süden, im Norden regnet es dagegen zeitweise, dazu weht ein kräftiger Wind mit Böen bis 60 Stundenkilometer. Es kühlt auf 15 bis 21 Grad ab.\nDer Sonntag wird deutschlandweit der beste Tag: Meist scheint die Sonne, nur vereinzelt gibt es Schleierwolken. Bei 20 bis 24 Grad ist es ideal für Ausflüge. Zu Beginn der nächsten Woche bleibt es freundlich, erst ab Mittwoch ist wieder mit Regen zu rechnen.",
+   "qs": [
+    {
+     "q": "Wo sind am Freitag Gewitter möglich?",
+     "o": [
+      "Im Süden",
+      "Im Norden",
+      "Im Osten",
+      "Überall"
+     ],
+     "c": "a",
+     "e": "Im Süden sind am Nachmittag Gewitter möglich.",
+     "t": "detail"
+    },
+    {
+     "q": "Wie warm wird es am Freitag am Oberrhein?",
+     "o": [
+      "18 Grad",
+      "15 Grad",
+      "26 Grad",
+      "21 Grad"
+     ],
+     "c": "c",
+     "e": "Am Oberrhein sind es bis 26 Grad.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Wie ist das Wetter am Samstag im Norden?",
+     "o": [
+      "Sonnig",
+      "Zeitweise Regen und Wind",
+      "Gewittrig",
+      "Neblig"
+     ],
+     "c": "b",
+     "e": "Im Norden regnet es zeitweise, dazu weht ein kräftiger Wind.",
+     "t": "detail"
+    },
+    {
+     "q": "Wie stark sind die Windböen am Samstag?",
+     "o": [
+      "Bis 60 Stundenkilometer",
+      "Bis 6 Stundenkilometer",
+      "Bis 160 Stundenkilometer",
+      "Bis 16 Stundenkilometer"
+     ],
+     "c": "a",
+     "e": "Die Böen erreichen bis 60 Stundenkilometer.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Welcher Tag wird der beste?",
+     "o": [
+      "Freitag",
+      "Samstag",
+      "Sonntag",
+      "Montag"
+     ],
+     "c": "c",
+     "e": "Der Sonntag wird deutschlandweit der beste Tag.",
+     "t": "detail"
+    },
+    {
+     "q": "Wann ist wieder mit Regen zu rechnen?",
+     "o": [
+      "Ab Montag",
+      "Ab Mittwoch",
+      "Ab Freitag",
+      "Ab Sonntag"
+     ],
+     "c": "b",
+     "e": "Erst ab Mittwoch ist wieder mit Regen zu rechnen.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "Telefongespräch: Terminvereinbarung in der Arztpraxis",
+   "passage": "Praxis: Praxis Dr. Meier, guten Tag.\nPatient: Guten Tag, hier Albrecht. Ich hätte gern einen Termin wegen anhaltender Rückenschmerzen.\nPraxis: Haben Sie schon einmal bei uns einen Termin gehabt?\nPatient: Nein, ich bin neu hier. Ich bin vor kurzem in die Stadt gezogen.\nPraxis: Dann brauchen wir Ihre Versichertenkarte. Wann hätten Sie Zeit? Der nächste freie Termin wäre am Mittwoch um 10:30 Uhr oder am Freitag um 15 Uhr.\nPatient: Mittwoch passt. Muss ich etwas mitbringen?\nPraxis: Bitte bringen Sie die Versichertenkarte, eine Liste Ihrer Medikamente und, wenn vorhanden, frühere Befunde mit. Kommen Sie bitte zehn Minuten früher, damit wir die Daten aufnehmen können.\nPatient: Gut. Und wenn ich verhindert bin?\nPraxis: Dann sagen Sie bitte mindestens 24 Stunden vorher ab.",
+   "qs": [
+    {
+     "q": "Weshalb möchte der Patient einen Termin?",
+     "o": [
+      "Wegen Kopfschmerzen",
+      "Wegen Rückenschmerzen",
+      "Wegen einer Impfung",
+      "Wegen eines Attests"
+     ],
+     "c": "b",
+     "e": "Er hat anhaltende Rückenschmerzen.",
+     "t": "detail"
+    },
+    {
+     "q": "Warum ist er Neupatient?",
+     "o": [
+      "Er hat den Arzt gewechselt.",
+      "Er war lange nicht da.",
+      "Er ist vor kurzem in die Stadt gezogen.",
+      "Er ist neu versichert."
+     ],
+     "c": "c",
+     "e": "Er ist vor kurzem in die Stadt gezogen.",
+     "t": "detail"
+    },
+    {
+     "q": "Für wann wird der Termin vereinbart?",
+     "o": [
+      "Mittwoch um 10:30 Uhr",
+      "Freitag um 15 Uhr",
+      "Mittwoch um 15 Uhr",
+      "Freitag um 10:30 Uhr"
+     ],
+     "c": "a",
+     "e": "Er wählt den Termin am Mittwoch um 10:30 Uhr.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Was soll er mitbringen?",
+     "o": [
+      "Nur Geld",
+      "Röntgenbilder",
+      "Versichertenkarte, Medikamentenliste und frühere Befunde",
+      "Einen Ausweis allein"
+     ],
+     "c": "c",
+     "e": "Genannt werden Karte, Medikamentenliste und Befunde.",
+     "t": "detail"
+    },
+    {
+     "q": "Wie viel Zeit vorher soll er kommen?",
+     "o": [
+      "Fünf Minuten",
+      "Zehn Minuten",
+      "Eine Stunde",
+      "Zwei Stunden"
+     ],
+     "c": "b",
+     "e": "Er soll zehn Minuten früher kommen.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Wann muss er den Termin spätestens absagen?",
+     "o": [
+      "24 Stunden vorher",
+      "Eine Woche vorher",
+      "Eine Stunde vorher",
+      "Gar nicht"
+     ],
+     "c": "a",
+     "e": "Er soll mindestens 24 Stunden vorher absagen.",
+     "t": "numbers_dates"
+    }
+   ]
+  },
+  {
+   "key": "l3",
+   "title": "Vortrag: Zeitmanagement im Studium",
+   "passage": "Herzlich willkommen zu unserem Workshop über Zeitmanagement. Viele Studierende haben das Gefühl, nie genug Zeit zu haben. Dabei liegt das Problem oft nicht in der Menge der Aufgaben, sondern in der Planung. Der erste Schritt ist, eine Wochenübersicht zu erstellen, in der Vorlesungen, Lernzeiten und Freizeit eingetragen sind.\nDanach sollten Sie Aufgaben nach Wichtigkeit und Dringlichkeit ordnen. Was wichtig und dringend ist, erledigen Sie sofort, was wichtig, aber nicht dringend ist, planen Sie fest ein. Beliebt ist auch die Pomodoro-Technik: 25 Minuten konzentriert arbeiten, dann fünf Minuten Pause.\nVermeiden Sie Multitasking, denn ständiges Wechseln zwischen Aufgaben kostet Zeit. Schalten Sie beim Lernen Benachrichtigungen aus. Und planen Sie Puffer ein: Rechnen Sie bei jeder Aufgabe mit etwas mehr Zeit, als Sie denken. Schließlich ist Erholung kein Luxus, sondern Teil guten Lernens.",
+   "qs": [
+    {
+     "q": "Worum geht es im Workshop?",
+     "o": [
+      "Um Prüfungsangst",
+      "Um Studienfinanzierung",
+      "Um Zeitmanagement im Studium",
+      "Um Wohnungssuche"
+     ],
+     "c": "c",
+     "e": "Es geht um Zeitmanagement im Studium.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Was ist der erste Schritt?",
+     "o": [
+      "Eine Wochenübersicht erstellen",
+      "Alle Aufgaben streichen",
+      "Mehr schlafen",
+      "Einen Tutor suchen"
+     ],
+     "c": "a",
+     "e": "Der erste Schritt ist eine Wochenübersicht.",
+     "t": "detail"
+    },
+    {
+     "q": "Wie behandelt man Wichtiges und Dringendes?",
+     "o": [
+      "Man verschiebt es.",
+      "Man erledigt es sofort.",
+      "Man delegiert es.",
+      "Man ignoriert es."
+     ],
+     "c": "b",
+     "e": "Was wichtig und dringend ist, erledigt man sofort.",
+     "t": "detail"
+    },
+    {
+     "q": "Wie lange arbeitet man bei der Pomodoro-Technik konzentriert?",
+     "o": [
+      "10 Minuten",
+      "60 Minuten",
+      "25 Minuten",
+      "5 Minuten"
+     ],
+     "c": "c",
+     "e": "Man arbeitet 25 Minuten konzentriert.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Warum soll man Multitasking vermeiden?",
+     "o": [
+      "Das ständige Wechseln kostet Zeit.",
+      "Es ist gefährlich.",
+      "Es ist verboten.",
+      "Es macht müde."
+     ],
+     "c": "a",
+     "e": "Ständiges Wechseln zwischen Aufgaben kostet Zeit.",
+     "t": "detail"
+    },
+    {
+     "q": "Wie bewertet der Sprecher Erholung?",
+     "o": [
+      "Als Luxus",
+      "Als Teil guten Lernens",
+      "Als Zeitverschwendung",
+      "Als unnötig"
+     ],
+     "c": "b",
+     "e": "Erholung sei Teil guten Lernens.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l4",
+   "title": "Interview: Eine Journalistin über Fake News",
+   "passage": "Reporter: Frau Albers, Sie arbeiten als Faktenprüferin. Wie gehen Sie vor?\nFrau Albers: Zuerst suche ich nach der ursprünglichen Quelle einer Meldung. Oft stammen Bilder aus einem ganz anderen Zusammenhang. Dann vergleiche ich mit anderen seriösen Medien und prüfe, ob Experten zitiert werden.\nReporter: Woran erkennt man Falschmeldungen?\nFrau Albers: Typisch sind starke Emotionen, Übertreibungen und fehlende Quellenangaben. Wenn eine Nachricht Wut oder Angst auslösen soll, ist Vorsicht geboten.\nReporter: Was kann jeder tun?\nFrau Albers: Nicht sofort teilen, sondern erst prüfen. Eine kurze Suche im Internet, ob andere Medien dasselbe berichten, reicht oft schon aus.\nReporter: Sind soziale Netzwerke das Hauptproblem?\nFrau Albers: Sie beschleunigen die Verbreitung, aber Falschmeldungen gab es schon immer. Neu ist die Geschwindigkeit.",
+   "qs": [
+    {
+     "q": "Was macht Frau Albers zuerst bei der Prüfung?",
+     "o": [
+      "Sie sucht die ursprüngliche Quelle.",
+      "Sie ruft Experten an.",
+      "Sie veröffentlicht die Meldung.",
+      "Sie löscht sie."
+     ],
+     "c": "a",
+     "e": "Zuerst sucht sie nach der ursprünglichen Quelle.",
+     "t": "detail"
+    },
+    {
+     "q": "Was ist ein typisches Merkmal von Falschmeldungen?",
+     "o": [
+      "Lange Texte",
+      "Viele Zahlen",
+      "Starke Emotionen, Übertreibungen und fehlende Quellen",
+      "Wissenschaftliche Sprache"
+     ],
+     "c": "c",
+     "e": "Typisch sind starke Emotionen und fehlende Quellenangaben.",
+     "t": "detail"
+    },
+    {
+     "q": "Was sollte jeder tun?",
+     "o": [
+      "Alles sofort teilen",
+      "Erst prüfen, dann teilen",
+      "Nichts lesen",
+      "Alles löschen"
+     ],
+     "c": "b",
+     "e": "Man soll nicht sofort teilen, sondern erst prüfen.",
+     "t": "detail"
+    },
+    {
+     "q": "Wie kann man schnell prüfen?",
+     "o": [
+      "Durch eine Suche, ob andere Medien dasselbe berichten",
+      "Durch Fragen im Freundeskreis",
+      "Durch Warten",
+      "Durch Anrufe"
+     ],
+     "c": "a",
+     "e": "Eine kurze Suche reicht oft schon aus.",
+     "t": "detail"
+    },
+    {
+     "q": "Wie bewertet sie soziale Netzwerke?",
+     "o": [
+      "Sie sind die einzige Ursache.",
+      "Sie sind harmlos.",
+      "Sie beschleunigen die Verbreitung, Falschmeldungen gab es aber schon immer.",
+      "Sie sind verboten."
+     ],
+     "c": "c",
+     "e": "Sie beschleunigen die Verbreitung von Falschmeldungen.",
+     "t": "detail"
+    },
+    {
+     "q": "Was ist laut Frau Albers neu?",
+     "o": [
+      "Die Falschmeldungen",
+      "Die Geschwindigkeit der Verbreitung",
+      "Die Medien",
+      "Die Bilder"
+     ],
+     "c": "b",
+     "e": "Neu ist die Geschwindigkeit.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l5",
+   "title": "Diskussion: Ausbau des Flughafens",
+   "passage": "Moderator: Der Flughafen der Region soll eine dritte Start- und Landebahn bekommen. Herr Lenz, Sie sind Wirtschaftsvertreter.\nHerr Lenz: Der Ausbau sichert Arbeitsplätze und stärkt die Region. Rund 5 000 neue Stellen könnten entstehen, und viele Unternehmen sind auf gute Verbindungen angewiesen.\nModerator: Frau Dietz, Sie vertreten eine Bürgerinitiative.\nFrau Dietz: Wir befürchten mehr Fluglärm und eine höhere Belastung der Luft. Viele Anwohner leiden schon jetzt unter nächtlichem Lärm. Außerdem passt der Ausbau nicht zu den Klimazielen.\nHerr Lenz: Moderne Flugzeuge sind leiser und sparsamer als früher. Wir werden zudem Nachtflüge einschränken.\nFrau Dietz: Das müsste verbindlich festgeschrieben werden, nicht nur versprochen.\nModerator: Die Entscheidung fällt im Herbst im Stadtrat. Bis dahin gibt es noch öffentliche Anhörungen.",
+   "qs": [
+    {
+     "q": "Was soll am Flughafen gebaut werden?",
+     "o": [
+      "Eine dritte Start- und Landebahn",
+      "Ein neues Terminal",
+      "Ein Bahnhof",
+      "Ein Parkhaus"
+     ],
+     "c": "a",
+     "e": "Der Flughafen soll eine dritte Bahn erhalten.",
+     "t": "detail"
+    },
+    {
+     "q": "Wie viele Stellen könnten laut Herrn Lenz entstehen?",
+     "o": [
+      "500",
+      "5 000",
+      "50 000",
+      "15 000"
+     ],
+     "c": "b",
+     "e": "Rund 5 000 neue Stellen könnten entstehen.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Wovor haben die Anwohner Angst?",
+     "o": [
+      "Vor höheren Preisen",
+      "Vor Verspätungen",
+      "Vor mehr Fluglärm und Luftbelastung",
+      "Vor Staus"
+     ],
+     "c": "c",
+     "e": "Sie befürchten mehr Fluglärm und höhere Luftbelastung.",
+     "t": "detail"
+    },
+    {
+     "q": "Was verspricht Herr Lenz?",
+     "o": [
+      "Nachtflüge einzuschränken",
+      "Mehr Nachtflüge",
+      "Kostenlose Tickets",
+      "Einen Park"
+     ],
+     "c": "a",
+     "e": "Er verspricht, Nachtflüge einzuschränken.",
+     "t": "detail"
+    },
+    {
+     "q": "Was fordert Frau Dietz?",
+     "o": [
+      "Dass das Versprechen verbindlich festgeschrieben wird",
+      "Einen Baustopp sofort",
+      "Mehr Flüge",
+      "Weniger Anhörungen"
+     ],
+     "c": "b",
+     "e": "Das müsste verbindlich festgeschrieben werden.",
+     "t": "detail"
+    },
+    {
+     "q": "Wann fällt die Entscheidung?",
+     "o": [
+      "Im Frühjahr",
+      "Im Sommer",
+      "Im Herbst im Stadtrat",
+      "Nächste Woche"
+     ],
+     "c": "c",
+     "e": "Die Entscheidung fällt im Herbst im Stadtrat.",
+     "t": "detail"
+    }
+   ]
+  }
+ ]
+}

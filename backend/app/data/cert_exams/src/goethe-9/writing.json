@@ -1,0 +1,32 @@
+{
+ "tasks": [
+  {
+   "prompt": "Teil 1 – Forumsbeitrag. In einem Forum geht es um das Reisen. Ein Nutzer schreibt: „Urlaub im eigenen Land ist besser als Fernreisen, schon wegen der Umwelt.“ Schreiben Sie einen Beitrag: Nehmen Sie Stellung, begründen Sie Ihre Meinung mit mindestens zwei Argumenten und nennen Sie ein Beispiel. Schreiben Sie mindestens 150 Wörter.",
+   "data": null,
+   "min_words": 150,
+   "minutes": 40,
+   "rubric": [
+    "Klare Stellungnahme zur Aussage",
+    "Mindestens zwei nachvollziehbare Argumente",
+    "Ein Beispiel aus Erfahrung oder Umfeld",
+    "Gliederung und Konnektoren",
+    "Angemessener B2-Wortschatz und weitgehend korrekte Grammatik"
+   ],
+   "model": "Ich stimme der Aussage zum Teil zu, halte sie aber für zu pauschal. Dass Flüge die Umwelt stark belasten, ist unbestritten. Wer häufig fliegt, verursacht viel Kohlendioxid, und deshalb ist Urlaub im eigenen Land oft die klimafreundlichere Wahl.\nAndererseits bringen Fernreisen auch Vorteile. Man lernt andere Kulturen kennen, und für Menschen mit Familie im Ausland sind sie oft die einzige Möglichkeit, Verwandte zu sehen. Zudem kann Tourismus in ärmeren Ländern wichtige Einnahmen schaffen. Wichtig ist daher, bewusst zu reisen, etwa seltener, dafür länger, und nach Möglichkeit mit dem Zug.\nEin Beispiel aus meinem Umfeld: Meine Freunde fliegen nur noch alle zwei Jahre und bleiben dann drei Wochen. In den anderen Jahren machen sie Urlaub an der Ostsee oder in den Bergen. So verbinden sie beides, und sie haben trotzdem viel Erholung.\nDeshalb bin ich der Meinung, dass man weder Fernreisen verbieten noch Inlandsurlaub zur Pflicht machen sollte. Entscheidend ist, dass jeder die Folgen seiner Reisen kennt und verantwortungsvoll entscheidet."
+  },
+  {
+   "prompt": "Teil 2 – Formelle Nachricht. Sie haben ein Fitnessstudio-Abonnement, möchten es aber wegen eines Umzugs kündigen. Schreiben Sie an das Studio: Nennen Sie Ihre Mitgliedsnummer 90417, erklären Sie den Grund, bitten Sie um eine Bestätigung und fragen Sie nach der Kündigungsfrist. Schreiben Sie mindestens 100 Wörter.",
+   "data": null,
+   "min_words": 100,
+   "minutes": 35,
+   "rubric": [
+    "Betreff, formelle Anrede und Grußformel",
+    "Mitgliedsnummer und Grund der Kündigung",
+    "Bitte um Bestätigung und Frage nach der Frist",
+    "Höflicher, formeller Ton",
+    "Weitgehend korrekte Grammatik"
+   ],
+   "model": "Betreff: Kündigung der Mitgliedschaft – Mitgliedsnummer 90417\n\nSehr geehrte Damen und Herren,\n\nhiermit kündige ich meine Mitgliedschaft in Ihrem Fitnessstudio zum nächstmöglichen Zeitpunkt. Meine Mitgliedsnummer lautet 90417. Der Grund für die Kündigung ist, dass ich Ende des Monats aus beruflichen Gründen in eine andere Stadt umziehe und das Studio dann nicht mehr nutzen kann.\n\nIch bitte Sie, mir den Eingang dieser Kündigung schriftlich zu bestätigen und mir mitzuteilen, zu welchem Datum der Vertrag endet. Außerdem würde ich gern wissen, welche Kündigungsfrist in meinem Vertrag gilt und ob wegen des Umzugs eine Sonderkündigung möglich ist.\n\nVielen Dank für Ihre Unterstützung. Ich war mit Ihrem Angebot sehr zufrieden.\n\nMit freundlichen Grüßen\nKatharina Moll"
+  }
+ ]
+}

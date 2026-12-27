@@ -1,0 +1,399 @@
+{
+ "groups": [
+  {
+   "key": "l1",
+   "title": "Radiobeitrag: Die Gartenmesse",
+   "passage": "Moderator: Am Wochenende findet die jährliche Gartenmesse statt. Wir fragen den Veranstalter, Herrn Ludwig.\nHerr Ludwig: Mehr als 200 Aussteller zeigen Pflanzen, Gartenmöbel und Werkzeuge. Neu ist ein Bereich für Balkongärten, denn immer mehr Menschen in der Stadt möchten Gemüse auf kleinem Raum anbauen.\nModerator: Gibt es auch ein Programm?\nHerr Ludwig: Ja, jeden Tag halten Experten kurze Vorträge, zum Beispiel über Bienenfreundliche Pflanzen und über Kompost. Außerdem gibt es einen Pflanzentauschmarkt, bei dem man eigene Ableger mitbringen kann.\nModerator: Wann ist die Messe geöffnet?\nHerr Ludwig: Samstag und Sonntag von neun bis 18 Uhr. Eine Tageskarte kostet neun Euro, Kinder unter 14 sind frei. Parkplätze sind knapp, deshalb empfehlen wir die Anreise mit der Straßenbahn Linie 5.",
+   "qs": [
+    {
+     "q": "Wie viele Aussteller gibt es?",
+     "o": [
+      "Mehr als 200",
+      "Mehr als 20",
+      "Mehr als 2 000",
+      "Mehr als 50"
+     ],
+     "c": "a",
+     "e": "Mehr als 200 Aussteller sind dabei.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Was ist neu auf der Messe?",
+     "o": [
+      "Ein Tierpark",
+      "Ein Kinderkino",
+      "Ein Bereich für Balkongärten",
+      "Ein Flohmarkt"
+     ],
+     "c": "c",
+     "e": "Neu ist ein Bereich für Balkongärten.",
+     "t": "detail"
+    },
+    {
+     "q": "Was kann man beim Pflanzentauschmarkt tun?",
+     "o": [
+      "Pflanzen kaufen",
+      "Eigene Ableger mitbringen und tauschen",
+      "Werkzeug mieten",
+      "Gärtner anstellen"
+     ],
+     "c": "b",
+     "e": "Man kann eigene Ableger mitbringen.",
+     "t": "detail"
+    },
+    {
+     "q": "Wie lange ist die Messe geöffnet?",
+     "o": [
+      "Von 8 bis 16 Uhr",
+      "Von 9 bis 18 Uhr",
+      "Von 10 bis 20 Uhr",
+      "Von 7 bis 12 Uhr"
+     ],
+     "c": "b",
+     "e": "Sie ist von neun bis 18 Uhr geöffnet.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Was kostet die Tageskarte?",
+     "o": [
+      "Fünf Euro",
+      "Zwölf Euro",
+      "Neun Euro",
+      "Nichts"
+     ],
+     "c": "c",
+     "e": "Eine Tageskarte kostet neun Euro.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Wie soll man anreisen?",
+     "o": [
+      "Mit der Straßenbahn Linie 5",
+      "Mit dem Auto",
+      "Mit dem Fahrrad",
+      "Mit dem Zug"
+     ],
+     "c": "a",
+     "e": "Wegen knapper Parkplätze wird die Straßenbahn Linie 5 empfohlen.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "Gespräch bei der Autovermietung",
+   "passage": "Kunde: Guten Tag, ich möchte für das Wochenende ein Auto mieten, von Freitagabend bis Montagfrüh.\nMitarbeiterin: Gern. Wie viele Personen fahren mit, und wie viel Gepäck haben Sie?\nKunde: Wir sind vier Erwachsene, und wir haben zwei große Koffer.\nMitarbeiterin: Dann empfehle ich einen Kombi. Er kostet 55 Euro pro Tag, die Versicherung ist enthalten. Im Preis sind 200 Kilometer pro Tag inklusive, jeder weitere Kilometer kostet 20 Cent.\nKunde: Wir fahren etwa 600 Kilometer insgesamt. Reicht das?\nMitarbeiterin: Bei drei Tagen sind das 600 Kilometer inklusive, das passt genau. Das Auto muss mit vollem Tank zurückgegeben werden, sonst wird die Tankfüllung berechnet.\nKunde: Brauche ich eine Kaution?\nMitarbeiterin: Ja, 300 Euro auf der Kreditkarte, sie wird nach der Rückgabe freigegeben. Bitte bringen Sie Führerschein und Ausweis mit.",
+   "qs": [
+    {
+     "q": "Wie lange möchte der Kunde das Auto mieten?",
+     "o": [
+      "Von Freitagabend bis Montagfrüh",
+      "Eine Woche",
+      "Einen Tag",
+      "Einen Monat"
+     ],
+     "c": "a",
+     "e": "Er möchte es von Freitagabend bis Montagfrüh mieten.",
+     "t": "detail"
+    },
+    {
+     "q": "Welches Auto wird empfohlen?",
+     "o": [
+      "Ein Kleinwagen",
+      "Ein Sportwagen",
+      "Ein Kombi",
+      "Ein Transporter"
+     ],
+     "c": "c",
+     "e": "Wegen der Personen und des Gepäcks wird ein Kombi empfohlen.",
+     "t": "detail"
+    },
+    {
+     "q": "Was kostet das Auto pro Tag?",
+     "o": [
+      "35 Euro",
+      "55 Euro",
+      "75 Euro",
+      "200 Euro"
+     ],
+     "c": "b",
+     "e": "Der Kombi kostet 55 Euro pro Tag.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Wie viele Kilometer sind pro Tag inklusive?",
+     "o": [
+      "200",
+      "100",
+      "600",
+      "20"
+     ],
+     "c": "a",
+     "e": "200 Kilometer pro Tag sind inklusive.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Was gilt bei der Rückgabe?",
+     "o": [
+      "Das Auto muss gewaschen sein.",
+      "Das Auto muss mit vollem Tank zurückgegeben werden.",
+      "Das Auto muss leer sein.",
+      "Das Auto kann überall abgestellt werden."
+     ],
+     "c": "b",
+     "e": "Sonst wird die Tankfüllung berechnet.",
+     "t": "detail"
+    },
+    {
+     "q": "Wie hoch ist die Kaution?",
+     "o": [
+      "50 Euro",
+      "150 Euro",
+      "300 Euro",
+      "1 000 Euro"
+     ],
+     "c": "c",
+     "e": "Die Kaution beträgt 300 Euro auf der Kreditkarte.",
+     "t": "numbers_dates"
+    }
+   ]
+  },
+  {
+   "key": "l3",
+   "title": "Vortrag: Die Wirkung von Farben",
+   "passage": "Guten Tag, heute geht es um die Wirkung von Farben auf Menschen. Farben beeinflussen unsere Stimmung, oft ohne dass wir es merken. Blau wirkt beruhigend und wird deshalb häufig in Schlafzimmern und Büros eingesetzt. Rot dagegen erhöht die Aufmerksamkeit und kann sogar den Puls beschleunigen; Warnschilder sind oft rot.\nGelb gilt als fröhlich, kann aber in großen Mengen unruhig machen. Grün wird mit Natur und Erholung verbunden, weshalb viele Krankenhäuser grüne Wände haben. Dabei ist die Wirkung nicht überall gleich: In Europa steht Weiß für Reinheit, in manchen asiatischen Ländern dagegen für Trauer.\nFür die Praxis bedeutet das: Wer einen Raum gestaltet, sollte überlegen, was dort geschehen soll. Zum Lernen eignen sich ruhige Töne, für ein Fitnessstudio eher kräftige Farben. Wichtig ist, dass es persönliche Vorlieben gibt, die stärker sein können als jede allgemeine Regel.",
+   "qs": [
+    {
+     "q": "Worum geht es im Vortrag?",
+     "o": [
+      "Um Malerei",
+      "Um Mode",
+      "Um die Wirkung von Farben auf Menschen",
+      "Um Wohnungsmieten"
+     ],
+     "c": "c",
+     "e": "Es geht um die Wirkung von Farben auf Menschen.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Wie wirkt Blau?",
+     "o": [
+      "Beruhigend",
+      "Aufregend",
+      "Fröhlich",
+      "Warnend"
+     ],
+     "c": "a",
+     "e": "Der Sprecher sagt, Blau wirke beruhigend.",
+     "t": "detail"
+    },
+    {
+     "q": "Was bewirkt Rot?",
+     "o": [
+      "Es macht müde.",
+      "Es erhöht die Aufmerksamkeit.",
+      "Es beruhigt.",
+      "Es macht fröhlich."
+     ],
+     "c": "b",
+     "e": "Rot erhöht die Aufmerksamkeit und kann den Puls beschleunigen.",
+     "t": "detail"
+    },
+    {
+     "q": "Warum haben viele Krankenhäuser grüne Wände?",
+     "o": [
+      "Weil Grün billig ist.",
+      "Weil Grün Aufmerksamkeit erhöht.",
+      "Weil Grün mit Natur und Erholung verbunden wird.",
+      "Weil es Vorschrift ist."
+     ],
+     "c": "c",
+     "e": "Grün wird mit Natur und Erholung verbunden.",
+     "t": "detail"
+    },
+    {
+     "q": "Was zeigt das Beispiel Weiß?",
+     "o": [
+      "Die Wirkung ist kulturell unterschiedlich.",
+      "Weiß ist überall gleich.",
+      "Weiß ist unbeliebt.",
+      "Weiß ist selten."
+     ],
+     "c": "a",
+     "e": "In Europa Reinheit, in manchen asiatischen Ländern Trauer.",
+     "t": "detail"
+    },
+    {
+     "q": "Was ist laut Sprecher wichtig?",
+     "o": [
+      "Immer Blau zu wählen",
+      "Dass persönliche Vorlieben stärker sein können als allgemeine Regeln",
+      "Nur helle Farben zu wählen",
+      "Farben zu vermeiden"
+     ],
+     "c": "b",
+     "e": "Persönliche Vorlieben können stärker sein als allgemeine Regeln.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l4",
+   "title": "Interview: Eine Stadtführerin über ihren Beruf",
+   "passage": "Reporter: Frau Vogel, Sie führen seit zehn Jahren Touristen durch Ihre Stadt. Wie sind Sie dazu gekommen?\nFrau Vogel: Ich habe Geschichte studiert und wollte mein Wissen weitergeben. Anfangs habe ich nebenbei geführt, inzwischen ist es mein Hauptberuf.\nReporter: Wie sieht ein normaler Tag aus?\nFrau Vogel: Meist gebe ich zwei Führungen, die jeweils zwei Stunden dauern. Dazwischen bereite ich neue Themen vor, denn die Gäste wünschen sich immer häufiger besondere Touren, etwa zu Kriminalfällen oder zu Street Art.\nReporter: Gibt es schwierige Situationen?\nFrau Vogel: Manchmal sind Gäste ungeduldig oder stellen Fragen, die ich nicht beantworten kann. Dann sage ich ehrlich, dass ich nachschaue, und schicke die Antwort später per E-Mail.\nReporter: Was gefällt Ihnen am meisten?\nFrau Vogel: Wenn Einheimische an meiner Tour teilnehmen und sagen, dass sie ihre eigene Stadt jetzt mit anderen Augen sehen.",
+   "qs": [
+    {
+     "q": "Wie lange führt Frau Vogel schon durch die Stadt?",
+     "o": [
+      "Seit zwei Jahren",
+      "Seit zehn Jahren",
+      "Seit zwanzig Jahren",
+      "Seit einem Jahr"
+     ],
+     "c": "b",
+     "e": "Sie führt seit zehn Jahren.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Warum wurde sie Stadtführerin?",
+     "o": [
+      "Sie wollte ihr Geschichtswissen weitergeben.",
+      "Sie hatte keine Arbeit.",
+      "Sie liebt das Reisen.",
+      "Sie erbte ein Geschäft."
+     ],
+     "c": "a",
+     "e": "Sie hat Geschichte studiert und wollte ihr Wissen weitergeben.",
+     "t": "detail"
+    },
+    {
+     "q": "Wie lange dauert eine Führung?",
+     "o": [
+      "Eine Stunde",
+      "Dreißig Minuten",
+      "Zwei Stunden",
+      "Vier Stunden"
+     ],
+     "c": "c",
+     "e": "Eine Führung dauert zwei Stunden.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Welche Touren sind gefragt?",
+     "o": [
+      "Nur klassische Touren",
+      "Besondere Touren, etwa zu Kriminalfällen oder Street Art",
+      "Nur Nachttouren",
+      "Nur Kinderführungen"
+     ],
+     "c": "b",
+     "e": "Gefragt sind besondere Touren wie Kriminalfälle oder Street Art.",
+     "t": "detail"
+    },
+    {
+     "q": "Wie reagiert sie auf Fragen, die sie nicht beantworten kann?",
+     "o": [
+      "Sie schaut nach und schickt die Antwort per E-Mail.",
+      "Sie ignoriert sie.",
+      "Sie erfindet Antworten.",
+      "Sie verweist auf Bücher."
+     ],
+     "c": "a",
+     "e": "Sie sagt ehrlich, dass sie nachschaut.",
+     "t": "detail"
+    },
+    {
+     "q": "Was gefällt ihr am meisten?",
+     "o": [
+      "Das Gehalt",
+      "Das Reisen",
+      "Wenn Einheimische ihre Stadt mit anderen Augen sehen",
+      "Die Fotos"
+     ],
+     "c": "c",
+     "e": "Sie freut sich, wenn Einheimische ihre Stadt neu sehen.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l5",
+   "title": "Diskussion: Studium oder Ausbildung?",
+   "passage": "Moderatorin: Soll man nach dem Abitur studieren oder eine Ausbildung machen? Frau Seidel, Sie sind Berufsberaterin.\nFrau Seidel: Beides hat Vorteile. Wer eine Ausbildung macht, verdient früh Geld und sammelt Praxiserfahrung. Ein Studium ist theoretischer, eröffnet aber oft mehr Aufstiegschancen und höhere Gehälter im Durchschnitt.\nModeratorin: Herr Vogt, Sie haben eine Ausbildung gemacht und leiten heute einen Betrieb.\nHerr Vogt: Ich habe mit 16 begonnen und nie bereut. Heute suchen viele Betriebe dringend Fachkräfte, und gute Handwerker verdienen sehr gut. Außerdem gibt es Möglichkeiten der Weiterbildung bis zum Meister.\nFrau Seidel: Richtig, und auch ein duales Studium verbindet beides. Wichtig ist, dass die Entscheidung zu den eigenen Interessen passt und nicht nur zum Prestige.\nHerr Vogt: Dem stimme ich zu. Viele junge Leute studieren, weil es erwartet wird, und brechen dann ab.",
+   "qs": [
+    {
+     "q": "Was ist ein Vorteil der Ausbildung?",
+     "o": [
+      "Mehr Theorie",
+      "Man verdient früh Geld und sammelt Praxiserfahrung.",
+      "Weniger Arbeit",
+      "Längere Ferien"
+     ],
+     "c": "b",
+     "e": "Wer eine Ausbildung macht, verdient früh Geld und sammelt Praxis.",
+     "t": "detail"
+    },
+    {
+     "q": "Was spricht laut Frau Seidel für ein Studium?",
+     "o": [
+      "Es ist kürzer.",
+      "Es ist leichter.",
+      "Es eröffnet oft mehr Aufstiegschancen und höhere Gehälter im Durchschnitt.",
+      "Es ist billiger."
+     ],
+     "c": "c",
+     "e": "Ein Studium bietet oft mehr Aufstiegschancen und höhere Durchschnittsgehälter.",
+     "t": "detail"
+    },
+    {
+     "q": "Wie alt war Herr Vogt, als er seine Ausbildung begann?",
+     "o": [
+      "16 Jahre",
+      "18 Jahre",
+      "20 Jahre",
+      "14 Jahre"
+     ],
+     "c": "a",
+     "e": "Herr Vogt sagt, er habe mit 16 begonnen.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Was sagt Herr Vogt über die Lage der Betriebe?",
+     "o": [
+      "Es gibt zu viele Bewerber.",
+      "Viele Betriebe suchen dringend Fachkräfte.",
+      "Betriebe schließen.",
+      "Handwerk ist schlecht bezahlt."
+     ],
+     "c": "b",
+     "e": "Heute suchen viele Betriebe dringend Fachkräfte.",
+     "t": "detail"
+    },
+    {
+     "q": "Was verbindet ein duales Studium?",
+     "o": [
+      "Zwei Studienfächer",
+      "Zwei Sprachen",
+      "Studium und Ausbildung",
+      "Arbeit und Urlaub"
+     ],
+     "c": "c",
+     "e": "Ein duales Studium verbindet beides.",
+     "t": "detail"
+    },
+    {
+     "q": "Was ist laut beiden bei der Entscheidung wichtig?",
+     "o": [
+      "Dass sie zu den eigenen Interessen passt",
+      "Dass sie zum Prestige passt",
+      "Dass sie billig ist",
+      "Dass Eltern zustimmen"
+     ],
+     "c": "a",
+     "e": "Die Entscheidung soll zu den eigenen Interessen passen.",
+     "t": "detail"
+    }
+   ]
+  }
+ ]
+}

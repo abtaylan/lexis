@@ -1,0 +1,70 @@
+=== l1 | Wetterbericht
+Sprecherin: Und nun das Wetter für das Wochenende. Am Freitag bleibt es im Norden meist trocken, im Süden ziehen von Westen her dichte Wolken auf, am Nachmittag sind dort Gewitter möglich. Die Temperaturen liegen zwischen 18 Grad an der Küste und 26 Grad am Oberrhein.
+Am Samstag beruhigt sich das Wetter im Süden, im Norden regnet es dagegen zeitweise, dazu weht ein kräftiger Wind mit Böen bis 60 Stundenkilometer. Es kühlt auf 15 bis 21 Grad ab.
+Der Sonntag wird deutschlandweit der beste Tag: Meist scheint die Sonne, nur vereinzelt gibt es Schleierwolken. Bei 20 bis 24 Grad ist es ideal für Ausflüge. Zu Beginn der nächsten Woche bleibt es freundlich, erst ab Mittwoch ist wieder mit Regen zu rechnen.
+---
+Q|detail|a|Wo sind am Freitag Gewitter möglich?|Im Süden|Im Norden|Im Osten|Überall|Im Süden sind am Nachmittag Gewitter möglich.
+Q|numbers_dates|c|Wie warm wird es am Freitag am Oberrhein?|18 Grad|15 Grad|26 Grad|21 Grad|Am Oberrhein sind es bis 26 Grad.
+Q|detail|b|Wie ist das Wetter am Samstag im Norden?|Sonnig|Zeitweise Regen und Wind|Gewittrig|Neblig|Im Norden regnet es zeitweise, dazu weht ein kräftiger Wind.
+Q|numbers_dates|a|Wie stark sind die Windböen am Samstag?|Bis 60 Stundenkilometer|Bis 6 Stundenkilometer|Bis 160 Stundenkilometer|Bis 16 Stundenkilometer|Die Böen erreichen bis 60 Stundenkilometer.
+Q|detail|c|Welcher Tag wird der beste?|Freitag|Samstag|Sonntag|Montag|Der Sonntag wird deutschlandweit der beste Tag.
+Q|detail|b|Wann ist wieder mit Regen zu rechnen?|Ab Montag|Ab Mittwoch|Ab Freitag|Ab Sonntag|Erst ab Mittwoch ist wieder mit Regen zu rechnen.
+=== l2 | Telefongespräch: Terminvereinbarung in der Arztpraxis
+Praxis: Praxis Dr. Meier, guten Tag.
+Patient: Guten Tag, hier Albrecht. Ich hätte gern einen Termin wegen anhaltender Rückenschmerzen.
+Praxis: Haben Sie schon einmal bei uns einen Termin gehabt?
+Patient: Nein, ich bin neu hier. Ich bin vor kurzem in die Stadt gezogen.
+Praxis: Dann brauchen wir Ihre Versichertenkarte. Wann hätten Sie Zeit? Der nächste freie Termin wäre am Mittwoch um 10:30 Uhr oder am Freitag um 15 Uhr.
+Patient: Mittwoch passt. Muss ich etwas mitbringen?
+Praxis: Bitte bringen Sie die Versichertenkarte, eine Liste Ihrer Medikamente und, wenn vorhanden, frühere Befunde mit. Kommen Sie bitte zehn Minuten früher, damit wir die Daten aufnehmen können.
+Patient: Gut. Und wenn ich verhindert bin?
+Praxis: Dann sagen Sie bitte mindestens 24 Stunden vorher ab.
+---
+Q|detail|b|Weshalb möchte der Patient einen Termin?|Wegen Kopfschmerzen|Wegen Rückenschmerzen|Wegen einer Impfung|Wegen eines Attests|Er hat anhaltende Rückenschmerzen.
+Q|detail|c|Warum ist er Neupatient?|Er hat den Arzt gewechselt.|Er war lange nicht da.|Er ist vor kurzem in die Stadt gezogen.|Er ist neu versichert.|Er ist vor kurzem in die Stadt gezogen.
+Q|numbers_dates|a|Für wann wird der Termin vereinbart?|Mittwoch um 10:30 Uhr|Freitag um 15 Uhr|Mittwoch um 15 Uhr|Freitag um 10:30 Uhr|Er wählt den Termin am Mittwoch um 10:30 Uhr.
+Q|detail|c|Was soll er mitbringen?|Nur Geld|Röntgenbilder|Versichertenkarte, Medikamentenliste und frühere Befunde|Einen Ausweis allein|Genannt werden Karte, Medikamentenliste und Befunde.
+Q|numbers_dates|b|Wie viel Zeit vorher soll er kommen?|Fünf Minuten|Zehn Minuten|Eine Stunde|Zwei Stunden|Er soll zehn Minuten früher kommen.
+Q|numbers_dates|a|Wann muss er den Termin spätestens absagen?|24 Stunden vorher|Eine Woche vorher|Eine Stunde vorher|Gar nicht|Er soll mindestens 24 Stunden vorher absagen.
+=== l3 | Vortrag: Zeitmanagement im Studium
+Herzlich willkommen zu unserem Workshop über Zeitmanagement. Viele Studierende haben das Gefühl, nie genug Zeit zu haben. Dabei liegt das Problem oft nicht in der Menge der Aufgaben, sondern in der Planung. Der erste Schritt ist, eine Wochenübersicht zu erstellen, in der Vorlesungen, Lernzeiten und Freizeit eingetragen sind.
+Danach sollten Sie Aufgaben nach Wichtigkeit und Dringlichkeit ordnen. Was wichtig und dringend ist, erledigen Sie sofort, was wichtig, aber nicht dringend ist, planen Sie fest ein. Beliebt ist auch die Pomodoro-Technik: 25 Minuten konzentriert arbeiten, dann fünf Minuten Pause.
+Vermeiden Sie Multitasking, denn ständiges Wechseln zwischen Aufgaben kostet Zeit. Schalten Sie beim Lernen Benachrichtigungen aus. Und planen Sie Puffer ein: Rechnen Sie bei jeder Aufgabe mit etwas mehr Zeit, als Sie denken. Schließlich ist Erholung kein Luxus, sondern Teil guten Lernens.
+---
+Q|main_idea|c|Worum geht es im Workshop?|Um Prüfungsangst|Um Studienfinanzierung|Um Zeitmanagement im Studium|Um Wohnungssuche|Es geht um Zeitmanagement im Studium.
+Q|detail|a|Was ist der erste Schritt?|Eine Wochenübersicht erstellen|Alle Aufgaben streichen|Mehr schlafen|Einen Tutor suchen|Der erste Schritt ist eine Wochenübersicht.
+Q|detail|b|Wie behandelt man Wichtiges und Dringendes?|Man verschiebt es.|Man erledigt es sofort.|Man delegiert es.|Man ignoriert es.|Was wichtig und dringend ist, erledigt man sofort.
+Q|numbers_dates|c|Wie lange arbeitet man bei der Pomodoro-Technik konzentriert?|10 Minuten|60 Minuten|25 Minuten|5 Minuten|Man arbeitet 25 Minuten konzentriert.
+Q|detail|a|Warum soll man Multitasking vermeiden?|Das ständige Wechseln kostet Zeit.|Es ist gefährlich.|Es ist verboten.|Es macht müde.|Ständiges Wechseln zwischen Aufgaben kostet Zeit.
+Q|detail|b|Wie bewertet der Sprecher Erholung?|Als Luxus|Als Teil guten Lernens|Als Zeitverschwendung|Als unnötig|Erholung sei Teil guten Lernens.
+=== l4 | Interview: Eine Journalistin über Fake News
+Reporter: Frau Albers, Sie arbeiten als Faktenprüferin. Wie gehen Sie vor?
+Frau Albers: Zuerst suche ich nach der ursprünglichen Quelle einer Meldung. Oft stammen Bilder aus einem ganz anderen Zusammenhang. Dann vergleiche ich mit anderen seriösen Medien und prüfe, ob Experten zitiert werden.
+Reporter: Woran erkennt man Falschmeldungen?
+Frau Albers: Typisch sind starke Emotionen, Übertreibungen und fehlende Quellenangaben. Wenn eine Nachricht Wut oder Angst auslösen soll, ist Vorsicht geboten.
+Reporter: Was kann jeder tun?
+Frau Albers: Nicht sofort teilen, sondern erst prüfen. Eine kurze Suche im Internet, ob andere Medien dasselbe berichten, reicht oft schon aus.
+Reporter: Sind soziale Netzwerke das Hauptproblem?
+Frau Albers: Sie beschleunigen die Verbreitung, aber Falschmeldungen gab es schon immer. Neu ist die Geschwindigkeit.
+---
+Q|detail|a|Was macht Frau Albers zuerst bei der Prüfung?|Sie sucht die ursprüngliche Quelle.|Sie ruft Experten an.|Sie veröffentlicht die Meldung.|Sie löscht sie.|Zuerst sucht sie nach der ursprünglichen Quelle.
+Q|detail|c|Was ist ein typisches Merkmal von Falschmeldungen?|Lange Texte|Viele Zahlen|Starke Emotionen, Übertreibungen und fehlende Quellen|Wissenschaftliche Sprache|Typisch sind starke Emotionen und fehlende Quellenangaben.
+Q|detail|b|Was sollte jeder tun?|Alles sofort teilen|Erst prüfen, dann teilen|Nichts lesen|Alles löschen|Man soll nicht sofort teilen, sondern erst prüfen.
+Q|detail|a|Wie kann man schnell prüfen?|Durch eine Suche, ob andere Medien dasselbe berichten|Durch Fragen im Freundeskreis|Durch Warten|Durch Anrufe|Eine kurze Suche reicht oft schon aus.
+Q|detail|c|Wie bewertet sie soziale Netzwerke?|Sie sind die einzige Ursache.|Sie sind harmlos.|Sie beschleunigen die Verbreitung, Falschmeldungen gab es aber schon immer.|Sie sind verboten.|Sie beschleunigen die Verbreitung von Falschmeldungen.
+Q|detail|b|Was ist laut Frau Albers neu?|Die Falschmeldungen|Die Geschwindigkeit der Verbreitung|Die Medien|Die Bilder|Neu ist die Geschwindigkeit.
+=== l5 | Diskussion: Ausbau des Flughafens
+Moderator: Der Flughafen der Region soll eine dritte Start- und Landebahn bekommen. Herr Lenz, Sie sind Wirtschaftsvertreter.
+Herr Lenz: Der Ausbau sichert Arbeitsplätze und stärkt die Region. Rund 5 000 neue Stellen könnten entstehen, und viele Unternehmen sind auf gute Verbindungen angewiesen.
+Moderator: Frau Dietz, Sie vertreten eine Bürgerinitiative.
+Frau Dietz: Wir befürchten mehr Fluglärm und eine höhere Belastung der Luft. Viele Anwohner leiden schon jetzt unter nächtlichem Lärm. Außerdem passt der Ausbau nicht zu den Klimazielen.
+Herr Lenz: Moderne Flugzeuge sind leiser und sparsamer als früher. Wir werden zudem Nachtflüge einschränken.
+Frau Dietz: Das müsste verbindlich festgeschrieben werden, nicht nur versprochen.
+Moderator: Die Entscheidung fällt im Herbst im Stadtrat. Bis dahin gibt es noch öffentliche Anhörungen.
+---
+Q|detail|a|Was soll am Flughafen gebaut werden?|Eine dritte Start- und Landebahn|Ein neues Terminal|Ein Bahnhof|Ein Parkhaus|Der Flughafen soll eine dritte Bahn erhalten.
+Q|numbers_dates|b|Wie viele Stellen könnten laut Herrn Lenz entstehen?|500|5 000|50 000|15 000|Rund 5 000 neue Stellen könnten entstehen.
+Q|detail|c|Wovor haben die Anwohner Angst?|Vor höheren Preisen|Vor Verspätungen|Vor mehr Fluglärm und Luftbelastung|Vor Staus|Sie befürchten mehr Fluglärm und höhere Luftbelastung.
+Q|detail|a|Was verspricht Herr Lenz?|Nachtflüge einzuschränken|Mehr Nachtflüge|Kostenlose Tickets|Einen Park|Er verspricht, Nachtflüge einzuschränken.
+Q|detail|b|Was fordert Frau Dietz?|Dass das Versprechen verbindlich festgeschrieben wird|Einen Baustopp sofort|Mehr Flüge|Weniger Anhörungen|Das müsste verbindlich festgeschrieben werden.
+Q|detail|c|Wann fällt die Entscheidung?|Im Frühjahr|Im Sommer|Im Herbst im Stadtrat|Nächste Woche|Die Entscheidung fällt im Herbst im Stadtrat.

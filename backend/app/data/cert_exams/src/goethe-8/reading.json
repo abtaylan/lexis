@@ -1,0 +1,399 @@
+{
+ "groups": [
+  {
+   "key": "r1",
+   "title": "Blogbeitrag: Mit dem Zug quer durch Europa",
+   "passage": "Im vergangenen Sommer bin ich einen Monat lang mit dem Interrail-Pass durch Europa gereist. Ich wollte bewusst nicht fliegen, weil ich Wert darauf lege, möglichst umweltfreundlich zu reisen. Außerdem finde ich, dass man auf einer Zugfahrt das Land viel besser erlebt, als wenn man in wenigen Stunden irgendwo landet.\nNatürlich lief nicht alles glatt. Zweimal hatte mein Zug Verspätung, und ich verpasste den Anschluss. Einmal musste ich in Mailand übernachten, was ich nicht geplant hatte. Dafür lernte ich dort Reisende aus aller Welt kennen, mit denen ich noch heute Kontakt habe.\nFinanziell war die Reise günstiger, als ich dachte, weil ich in Hostels übernachtete und oft selbst kochte. Mein Tipp: Wichtige Verbindungen sollte man reservieren, besonders im Sommer, sonst sind die Züge voll. Insgesamt würde ich jederzeit wieder so reisen.",
+   "qs": [
+    {
+     "q": "Warum wollte die Autorin nicht fliegen?",
+     "o": [
+      "Sie legt Wert auf umweltfreundliches Reisen.",
+      "Sie hat Angst vor dem Fliegen.",
+      "Flüge waren zu teuer.",
+      "Sie hatte keinen Pass."
+     ],
+     "c": "a",
+     "e": "Sie legt Wert auf möglichst umweltfreundliches Reisen.",
+     "t": "detail"
+    },
+    {
+     "q": "Was sagt sie über Zugreisen?",
+     "o": [
+      "Sie sind schneller als Flüge.",
+      "Sie sind bequemer.",
+      "Man erlebt das Land besser.",
+      "Sie sind immer pünktlich."
+     ],
+     "c": "c",
+     "e": "Man erlebt das Land viel besser als beim Fliegen.",
+     "t": "detail"
+    },
+    {
+     "q": "Was ging einmal schief?",
+     "o": [
+      "Ihr Gepäck ging verloren.",
+      "Sie verpasste den Anschluss und musste in Mailand übernachten.",
+      "Der Pass war ungültig.",
+      "Sie wurde krank."
+     ],
+     "c": "b",
+     "e": "Sie verpasste den Anschluss und übernachtete ungeplant in Mailand.",
+     "t": "detail"
+    },
+    {
+     "q": "Was war positiv an der Panne?",
+     "o": [
+      "Sie lernte Reisende aus aller Welt kennen.",
+      "Sie sparte Geld.",
+      "Sie sah ein Konzert.",
+      "Sie fand Arbeit."
+     ],
+     "c": "a",
+     "e": "Sie lernte Reisende kennen, mit denen sie noch Kontakt hat.",
+     "t": "detail"
+    },
+    {
+     "q": "Wie hielt sie die Kosten niedrig?",
+     "o": [
+      "Mit Freunden",
+      "Mit Gutscheinen",
+      "Mit Hostels und eigenem Kochen",
+      "Mit Trampen"
+     ],
+     "c": "c",
+     "e": "Sie übernachtete in Hostels und kochte oft selbst.",
+     "t": "detail"
+    },
+    {
+     "q": "Welchen Tipp gibt sie?",
+     "o": [
+      "Nur nachts zu reisen",
+      "Wichtige Verbindungen zu reservieren",
+      "Nur ein Land zu besuchen",
+      "Kein Gepäck mitzunehmen"
+     ],
+     "c": "b",
+     "e": "Man sollte wichtige Verbindungen reservieren.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "r2",
+   "title": "Zeitungsartikel: Mehrwegbecher statt Einwegbecher",
+   "passage": "In Deutschland werden jedes Jahr rund drei Milliarden Einwegbecher für Heißgetränke verbraucht. Die meisten landen nach wenigen Minuten im Müll. Um diese Abfallmenge zu verringern, müssen Cafés und Restaurants seit Kurzem auch Mehrwegbecher anbieten.\nDie Verbraucher reagieren unterschiedlich. Manche schätzen die Möglichkeit, gegen Pfand einen wiederverwendbaren Becher zu bekommen, und geben ihn nach dem Trinken zurück. Andere stören sich an dem Aufwand: Man müsse den Becher mitschleppen oder an bestimmten Stellen abgeben.\nUmweltverbände begrüßen die Regelung, bemängeln aber, dass sie nur für Becher gilt und nicht für andere Verpackungen. Außerdem sei ein Mehrwegbecher nur dann ökologisch sinnvoll, wenn er mehrere Dutzend Male benutzt werde. Händler berichten, dass ihr eigener Aufwand wegen des Spülens steigt, doch viele sehen darin auch ein Imageplus.",
+   "qs": [
+    {
+     "q": "Wie viele Einwegbecher werden jährlich verbraucht?",
+     "o": [
+      "Rund 30 Millionen",
+      "Rund drei Milliarden",
+      "Rund 300 000",
+      "Rund 100 Millionen"
+     ],
+     "c": "b",
+     "e": "Es sind rund drei Milliarden Einwegbecher.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Was müssen Cafés seit Kurzem tun?",
+     "o": [
+      "Auch Mehrwegbecher anbieten",
+      "Keine Getränke verkaufen",
+      "Becher kostenlos abgeben",
+      "Einwegbecher verbieten"
+     ],
+     "c": "a",
+     "e": "Sie müssen auch Mehrwegbecher anbieten.",
+     "t": "detail"
+    },
+    {
+     "q": "Was kritisieren manche Verbraucher?",
+     "o": [
+      "Den Preis des Kaffees",
+      "Die Größe der Becher",
+      "Den Aufwand beim Mitnehmen und Zurückgeben",
+      "Den Geschmack"
+     ],
+     "c": "c",
+     "e": "Sie stören sich am Aufwand des Mitschleppens und Zurückgebens.",
+     "t": "detail"
+    },
+    {
+     "q": "Was bemängeln die Umweltverbände?",
+     "o": [
+      "Dass die Regel nur für Becher gilt",
+      "Dass es zu viele Becher gibt",
+      "Dass Pfand zu hoch ist",
+      "Dass Cafés schließen"
+     ],
+     "c": "b",
+     "e": "Sie bemängeln, dass die Regel nur Becher betrifft.",
+     "t": "detail"
+    },
+    {
+     "q": "Wann ist ein Mehrwegbecher ökologisch sinnvoll?",
+     "o": [
+      "Wenn er mehrere Dutzend Male benutzt wird",
+      "Wenn er neu ist",
+      "Wenn er bunt ist",
+      "Wenn er billig ist"
+     ],
+     "c": "a",
+     "e": "Er ist sinnvoll, wenn er mehrere Dutzend Male benutzt wird.",
+     "t": "detail"
+    },
+    {
+     "q": "Wie sehen viele Händler die Regelung?",
+     "o": [
+      "Nur als Last",
+      "Als Strafe",
+      "Auch als Imageplus",
+      "Als unnötig"
+     ],
+     "c": "c",
+     "e": "Viele sehen darin auch ein Imageplus.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "r3",
+   "title": "Leserkommentare: Smart Home – Komfort oder Risiko?",
+   "passage": "Wiebke: Ich habe mir ein smartes Heizungssystem eingebaut und spare dadurch merklich Energie. Die Heizung schaltet sich automatisch ab, wenn niemand zu Hause ist. Ich möchte es nicht mehr missen.\nXaver: Ich traue den Geräten nicht. Wenn alles mit dem Internet verbunden ist, können Hacker leicht eindringen. Für mich ist Sicherheit wichtiger als Komfort.\nYvonne: Vor allem für ältere Menschen ist Smart Home eine Hilfe, etwa wenn das Licht automatisch angeht oder ein Sensor bei einem Sturz Alarm schlägt. Das gibt Angehörigen Sicherheit.\nZeno: Die Anschaffung ist mir zu teuer, und ich finde, dass die Technik oft zu kompliziert ist. Ein normaler Lichtschalter funktioniert seit Jahrzehnten problemlos.",
+   "qs": [
+    {
+     "q": "Wer spart Energie durch smarte Geräte?",
+     "o": [
+      "Wiebke",
+      "Xaver",
+      "Yvonne",
+      "Zeno"
+     ],
+     "c": "a",
+     "e": "Wiebke spart durch das smarte Heizungssystem Energie.",
+     "t": "matching_info"
+    },
+    {
+     "q": "Wer fürchtet Hackerangriffe?",
+     "o": [
+      "Wiebke",
+      "Xaver",
+      "Yvonne",
+      "Zeno"
+     ],
+     "c": "b",
+     "e": "Xaver hat Angst vor Hackern.",
+     "t": "matching_info"
+    },
+    {
+     "q": "Wer nennt den Nutzen für ältere Menschen?",
+     "o": [
+      "Wiebke",
+      "Xaver",
+      "Yvonne",
+      "Zeno"
+     ],
+     "c": "c",
+     "e": "Yvonne sieht Smart Home als Hilfe für ältere Menschen.",
+     "t": "matching_info"
+    },
+    {
+     "q": "Wem ist die Anschaffung zu teuer?",
+     "o": [
+      "Wiebke",
+      "Xaver",
+      "Yvonne",
+      "Zeno"
+     ],
+     "c": "d",
+     "e": "Zeno findet die Anschaffung zu teuer.",
+     "t": "matching_info"
+    },
+    {
+     "q": "Wer findet die Technik zu kompliziert?",
+     "o": [
+      "Wiebke",
+      "Xaver",
+      "Yvonne",
+      "Zeno"
+     ],
+     "c": "d",
+     "e": "Zeno hält die Technik oft für zu kompliziert.",
+     "t": "matching_info"
+    },
+    {
+     "q": "Wem ist Sicherheit wichtiger als Komfort?",
+     "o": [
+      "Wiebke",
+      "Xaver",
+      "Yvonne",
+      "Zeno"
+     ],
+     "c": "b",
+     "e": "Xaver sagt, Sicherheit sei wichtiger als Komfort.",
+     "t": "matching_info"
+    }
+   ]
+  },
+  {
+   "key": "r4",
+   "title": "Informationen zur Sperrmüllabfuhr",
+   "passage": "Die Stadtreinigung holt Sperrmüll nach Anmeldung kostenlos ab. Pro Haushalt sind zwei Abholungen im Jahr möglich, jeweils bis zu drei Kubikmeter. Die Anmeldung erfolgt telefonisch unter der Nummer 0800 777 888 oder online. Der Termin wird in der Regel innerhalb von zwei Wochen vergeben.\nZum Sperrmüll zählen Möbel, Matratzen und Teppiche. Nicht dazu gehören Elektrogeräte, Bauschutt, Autoreifen und Sondermüll; diese müssen separat entsorgt werden. Der Sperrmüll muss am Abholtag bis sieben Uhr morgens gut sichtbar vor dem Haus bereitstehen, ohne Gehweg oder Straße zu blockieren. Wer mehr als die erlaubte Menge anmeldet, zahlt für jeden weiteren Kubikmeter zehn Euro. Gut erhaltene Möbel können kostenlos vom Sozialkaufhaus abgeholt werden.",
+   "qs": [
+    {
+     "q": "Wie viele Abholungen sind pro Haushalt im Jahr möglich?",
+     "o": [
+      "Eine",
+      "Vier",
+      "Zwei",
+      "Unbegrenzt"
+     ],
+     "c": "c",
+     "e": "Pro Haushalt sind zwei Abholungen im Jahr möglich.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Wie viel Sperrmüll darf jeweils abgeholt werden?",
+     "o": [
+      "Bis zu drei Kubikmeter",
+      "Bis zu einem Kubikmeter",
+      "Bis zu zehn Kubikmeter",
+      "Unbegrenzt viel"
+     ],
+     "c": "a",
+     "e": "Es sind jeweils bis zu drei Kubikmeter.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Was zählt nicht zum Sperrmüll?",
+     "o": [
+      "Möbel",
+      "Elektrogeräte und Bauschutt",
+      "Matratzen",
+      "Teppiche"
+     ],
+     "c": "b",
+     "e": "Elektrogeräte, Bauschutt, Reifen und Sondermüll gehören nicht dazu.",
+     "t": "detail"
+    },
+    {
+     "q": "Bis wann muss der Sperrmüll am Abholtag bereitstehen?",
+     "o": [
+      "Bis 12 Uhr",
+      "Bis 18 Uhr",
+      "Bis sieben Uhr morgens",
+      "Bis Mitternacht"
+     ],
+     "c": "c",
+     "e": "Er muss bis sieben Uhr morgens bereitstehen.",
+     "t": "detail"
+    },
+    {
+     "q": "Was kostet jeder zusätzliche Kubikmeter?",
+     "o": [
+      "Fünf Euro",
+      "Zehn Euro",
+      "20 Euro",
+      "Nichts"
+     ],
+     "c": "b",
+     "e": "Jeder weitere Kubikmeter kostet zehn Euro.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Was geschieht mit gut erhaltenen Möbeln?",
+     "o": [
+      "Sie können kostenlos vom Sozialkaufhaus abgeholt werden.",
+      "Sie werden verbrannt.",
+      "Sie werden verkauft.",
+      "Sie bleiben liegen."
+     ],
+     "c": "a",
+     "e": "Gut erhaltene Möbel holt das Sozialkaufhaus kostenlos ab.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "r5",
+   "title": "Fachtext: Wie Kinder Sprachen lernen",
+   "passage": "Kinder erwerben ihre Muttersprache scheinbar mühelos. Schon im ersten Lebensjahr unterscheiden sie die Laute ihrer Umgebung, mit etwa einem Jahr sprechen sie die ersten Wörter, und mit drei Jahren bilden die meisten ganze Sätze. Forscher gehen davon aus, dass dafür sowohl angeborene Fähigkeiten als auch das sprachliche Umfeld eine Rolle spielen.\nWichtig ist vor allem die Interaktion: Kinder lernen besser, wenn Erwachsene mit ihnen sprechen, als wenn sie nur Sprache aus dem Fernseher hören. Mehrsprachig aufwachsende Kinder beginnen manchmal etwas später zu sprechen, holen den Rückstand aber in der Regel schnell auf und haben später Vorteile bei der Konzentration.\nFür Zweitsprachen gilt: Je früher, desto leichter fällt vor allem die Aussprache. Das heißt jedoch nicht, dass Erwachsene keine Fremdsprache mehr lernen könnten; sie nutzen andere Strategien und können Regeln bewusst anwenden. Entscheidend ist in jedem Alter die Motivation.",
+   "qs": [
+    {
+     "q": "Worum geht es im Text?",
+     "o": [
+      "Um den Spracherwerb bei Kindern und Erwachsenen",
+      "Um Schulpolitik",
+      "Um Übersetzungen",
+      "Um Kinderbücher"
+     ],
+     "c": "a",
+     "e": "Der Text beschreibt den Spracherwerb bei Kindern und Erwachsenen.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Wann sprechen Kinder etwa die ersten Wörter?",
+     "o": [
+      "Mit sechs Monaten",
+      "Mit drei Jahren",
+      "Mit etwa einem Jahr",
+      "Mit fünf Jahren"
+     ],
+     "c": "c",
+     "e": "Mit etwa einem Jahr sprechen sie die ersten Wörter.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Was ist für das Lernen besonders wichtig?",
+     "o": [
+      "Der Fernseher",
+      "Die Interaktion mit Erwachsenen",
+      "Die Schule",
+      "Das Alter allein"
+     ],
+     "c": "b",
+     "e": "Kinder lernen besser im Gespräch mit Erwachsenen.",
+     "t": "detail"
+    },
+    {
+     "q": "Was gilt für mehrsprachige Kinder?",
+     "o": [
+      "Sie beginnen manchmal später, holen aber meist schnell auf.",
+      "Sie lernen nie gut.",
+      "Sie sprechen früher.",
+      "Sie sind benachteiligt."
+     ],
+     "c": "a",
+     "e": "Sie holen den Rückstand in der Regel schnell auf.",
+     "t": "detail"
+    },
+    {
+     "q": "Was fällt bei früherem Lernen leichter?",
+     "o": [
+      "Die Grammatik",
+      "Der Wortschatz",
+      "Die Aussprache",
+      "Das Schreiben"
+     ],
+     "c": "c",
+     "e": "Je früher, desto leichter fällt vor allem die Aussprache.",
+     "t": "detail"
+    },
+    {
+     "q": "Was ist in jedem Alter entscheidend?",
+     "o": [
+      "Das Talent",
+      "Die Motivation",
+      "Das Geld",
+      "Die Schule"
+     ],
+     "c": "b",
+     "e": "Entscheidend ist in jedem Alter die Motivation.",
+     "t": "attitude"
+    }
+   ]
+  }
+ ]
+}

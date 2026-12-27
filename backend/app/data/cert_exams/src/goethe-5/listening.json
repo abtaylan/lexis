@@ -1,0 +1,399 @@
+{
+ "groups": [
+  {
+   "key": "l1",
+   "title": "Radiobeitrag: Neue Ausstellung im Stadtmuseum",
+   "passage": "Moderatorin: Im Stadtmuseum eröffnet morgen eine Ausstellung über das Leben im 19. Jahrhundert. Wir sprechen mit dem Kurator, Herrn Albrecht.\nHerr Albrecht: Die Ausstellung zeigt den Alltag einfacher Familien: Kleidung, Werkzeuge, Spielzeug und Fotografien. Besonders stolz sind wir auf einen nachgebauten Klassenraum, in dem Besucher selbst mit Schiefertafel schreiben können.\nModeratorin: Für wen ist die Ausstellung gedacht?\nHerr Albrecht: Für alle Altersgruppen. Für Schulklassen bieten wir Führungen an, die 45 Minuten dauern und kostenlos sind. Erwachsene zahlen sechs Euro, Kinder bis zwölf Jahre haben freien Eintritt.\nModeratorin: Wie lange läuft die Ausstellung?\nHerr Albrecht: Bis Ende Oktober. An jedem ersten Sonntag im Monat ist der Eintritt für alle frei. Das Museum ist dienstags bis sonntags von zehn bis siebzehn Uhr geöffnet.",
+   "qs": [
+    {
+     "q": "Worum geht es in der Ausstellung?",
+     "o": [
+      "Um den Alltag im 19. Jahrhundert",
+      "Um moderne Kunst",
+      "Um Raumfahrt",
+      "Um Mode heute"
+     ],
+     "c": "a",
+     "e": "Es geht um das Leben einfacher Familien im 19. Jahrhundert.",
+     "t": "detail"
+    },
+    {
+     "q": "Was können Besucher im Klassenraum tun?",
+     "o": [
+      "Zeichnen",
+      "Lesen",
+      "Mit Schiefertafel schreiben",
+      "Singen"
+     ],
+     "c": "c",
+     "e": "Sie können mit Schiefertafel schreiben.",
+     "t": "detail"
+    },
+    {
+     "q": "Wie lange dauert eine Führung für Schulklassen?",
+     "o": [
+      "30 Minuten",
+      "45 Minuten",
+      "60 Minuten",
+      "90 Minuten"
+     ],
+     "c": "b",
+     "e": "Die Führungen dauern 45 Minuten.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Was zahlen Erwachsene?",
+     "o": [
+      "Sechs Euro",
+      "Zwei Euro",
+      "Zwölf Euro",
+      "Nichts"
+     ],
+     "c": "a",
+     "e": "Erwachsene zahlen sechs Euro.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Wann ist der Eintritt für alle frei?",
+     "o": [
+      "Jeden Samstag",
+      "Jeden Dienstag",
+      "An jedem ersten Sonntag im Monat",
+      "Jeden Freitag"
+     ],
+     "c": "c",
+     "e": "An jedem ersten Sonntag im Monat ist der Eintritt frei.",
+     "t": "detail"
+    },
+    {
+     "q": "Bis wann läuft die Ausstellung?",
+     "o": [
+      "Bis Ende September",
+      "Bis Ende Oktober",
+      "Bis Ende November",
+      "Bis Ende Dezember"
+     ],
+     "c": "b",
+     "e": "Sie läuft bis Ende Oktober.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "Gespräch im Reisebüro",
+   "passage": "Kundin: Guten Tag, ich möchte im Sommer mit meiner Familie nach Griechenland fliegen. Wir sind zu viert.\nMitarbeiter: Gern. Haben Sie schon einen Zeitraum im Kopf?\nKundin: Ideal wären die ersten beiden Augustwochen, also vom 1. bis zum 14. August.\nMitarbeiter: In dieser Zeit sind die Preise recht hoch. Wenn Sie eine Woche später reisen, wird es etwa 400 Euro günstiger. Was für eine Unterkunft hätten Sie gern?\nKundin: Ein Appartement mit Küche und möglichst nah am Strand. Halbpension brauchen wir nicht.\nMitarbeiter: Dann hätte ich ein Angebot auf Kreta: Das Appartement liegt 100 Meter vom Strand entfernt, mit Pool und Parkplatz. Der Preis für vier Personen liegt bei 3 200 Euro, Flüge inklusive.\nKundin: Das klingt gut. Ist eine Reiserücktrittsversicherung dabei?\nMitarbeiter: Nein, die kostet 120 Euro extra. Ich empfehle sie bei Familienreisen.\nKundin: Ich überlege es mir und rufe Sie morgen an.",
+   "qs": [
+    {
+     "q": "Wohin möchte die Kundin reisen?",
+     "o": [
+      "Nach Griechenland",
+      "Nach Spanien",
+      "Nach Italien",
+      "Nach Portugal"
+     ],
+     "c": "a",
+     "e": "Sie möchte nach Griechenland.",
+     "t": "detail"
+    },
+    {
+     "q": "Wie groß ist die Reisegruppe?",
+     "o": [
+      "Zwei Personen",
+      "Drei Personen",
+      "Vier Personen",
+      "Sechs Personen"
+     ],
+     "c": "c",
+     "e": "Die Kundin sagt, sie seien zu viert.",
+     "t": "detail"
+    },
+    {
+     "q": "Wie viel günstiger wäre eine Reise eine Woche später?",
+     "o": [
+      "Etwa 40 Euro",
+      "Etwa 400 Euro",
+      "Etwa 4 000 Euro",
+      "Etwa 100 Euro"
+     ],
+     "c": "b",
+     "e": "Eine Woche später wäre es etwa 400 Euro günstiger.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Welche Unterkunft wünscht sich die Kundin?",
+     "o": [
+      "Ein Appartement mit Küche nahe am Strand",
+      "Ein Luxushotel",
+      "Ein Zeltplatz",
+      "Eine Pension mit Vollverpflegung"
+     ],
+     "c": "a",
+     "e": "Sie möchte ein Appartement mit Küche, möglichst nah am Strand.",
+     "t": "detail"
+    },
+    {
+     "q": "Wie hoch ist der Preis des Angebots?",
+     "o": [
+      "2 300 Euro",
+      "3 000 Euro",
+      "3 200 Euro",
+      "4 120 Euro"
+     ],
+     "c": "c",
+     "e": "Der Preis liegt bei 3 200 Euro.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Was gilt für die Reiserücktrittsversicherung?",
+     "o": [
+      "Sie ist inklusive.",
+      "Sie kostet 120 Euro extra.",
+      "Sie ist Pflicht.",
+      "Sie gibt es nicht."
+     ],
+     "c": "b",
+     "e": "Sie kostet 120 Euro extra.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l3",
+   "title": "Vortrag: Wie das Gedächtnis funktioniert",
+   "passage": "Guten Tag, heute geht es um die Frage, wie wir uns Dinge merken. Das Gedächtnis besteht aus mehreren Teilen. Im Ultrakurzzeitgedächtnis bleiben Eindrücke nur wenige Sekunden. Wenn wir ihnen Aufmerksamkeit schenken, gelangen sie ins Arbeitsgedächtnis, das nur etwa sieben Informationen gleichzeitig halten kann. Erst durch Wiederholung und Verknüpfung werden Inhalte im Langzeitgedächtnis gespeichert.\nFür das Lernen bedeutet das: Wer etwas nur einmal liest, vergisst es meist schnell. Besser ist es, den Stoff in Abständen zu wiederholen, zum Beispiel nach einem Tag, einer Woche und einem Monat. Auch Schlaf spielt eine Rolle, denn nachts festigt das Gehirn das Gelernte.\nEine weitere Methode ist es, neue Informationen mit bekannten Bildern oder Geschichten zu verbinden. Viele Gedächtniskünstler nutzen das. Zuletzt noch ein Tipp: Erklären Sie den Stoff anderen Menschen. Wer etwas erklären kann, hat es meist wirklich verstanden.",
+   "qs": [
+    {
+     "q": "Worum geht es im Vortrag?",
+     "o": [
+      "Um Schlafstörungen",
+      "Um Prüfungsangst",
+      "Um das Funktionieren des Gedächtnisses und Lerntipps",
+      "Um Gehirnoperationen"
+     ],
+     "c": "c",
+     "e": "Der Vortrag erklärt das Gedächtnis und gibt Tipps zum Lernen.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Wie viele Informationen kann das Arbeitsgedächtnis etwa halten?",
+     "o": [
+      "Etwa sieben",
+      "Etwa zwei",
+      "Etwa siebzig",
+      "Etwa zwanzig"
+     ],
+     "c": "a",
+     "e": "Das Arbeitsgedächtnis hält etwa sieben Informationen.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Wie gelangen Inhalte ins Langzeitgedächtnis?",
+     "o": [
+      "Durch Schlaf allein",
+      "Durch Wiederholung und Verknüpfung",
+      "Durch Zufall",
+      "Durch Lärm"
+     ],
+     "c": "b",
+     "e": "Erst durch Wiederholung und Verknüpfung.",
+     "t": "detail"
+    },
+    {
+     "q": "Was empfiehlt der Sprecher zum Lernen?",
+     "o": [
+      "Den Stoff in Abständen wiederholen",
+      "Alles in einer Nacht lernen",
+      "Nur lesen",
+      "Nie wiederholen"
+     ],
+     "c": "a",
+     "e": "Wiederholung nach einem Tag, einer Woche und einem Monat.",
+     "t": "detail"
+    },
+    {
+     "q": "Welche Rolle spielt der Schlaf?",
+     "o": [
+      "Keine",
+      "Er stört das Lernen.",
+      "Nachts festigt das Gehirn das Gelernte.",
+      "Er ersetzt das Lernen."
+     ],
+     "c": "c",
+     "e": "Nachts festigt das Gehirn das Gelernte.",
+     "t": "detail"
+    },
+    {
+     "q": "Was rät der Sprecher zuletzt?",
+     "o": [
+      "Mehr Kaffee trinken",
+      "Den Stoff anderen erklären",
+      "Allein lernen",
+      "Weniger wiederholen"
+     ],
+     "c": "b",
+     "e": "Wer etwas erklären kann, hat es meist verstanden.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l4",
+   "title": "Interview: Ein Feuerwehrmann über seinen Beruf",
+   "passage": "Reporter: Herr Kaiser, Sie sind seit zwölf Jahren bei der Feuerwehr. Wie sieht ein typischer Tag aus?\nHerr Kaiser: Typisch ist kaum etwas. Wir haben 24-Stunden-Schichten, in denen wir Geräte warten, trainieren und natürlich zu Einsätzen ausrücken. Die meisten Einsätze sind übrigens keine Brände, sondern Unfälle oder technische Hilfeleistungen.\nReporter: Was ist am schwierigsten?\nHerr Kaiser: Wenn Kinder betroffen sind. Man lernt, professionell zu bleiben, aber solche Bilder nimmt man mit nach Hause. Deshalb sprechen wir im Team viel über das Erlebte, und es gibt psychologische Betreuung.\nReporter: Was gefällt Ihnen an dem Beruf?\nHerr Kaiser: Der Zusammenhalt. Man verlässt sich im Einsatz blind aufeinander. Und natürlich das Gefühl, Menschen in einer Notlage helfen zu können.\nReporter: Haben Sie einen Rat für junge Leute?\nHerr Kaiser: Wer sich bewerben möchte, sollte körperlich fit sein und einen Handwerksberuf gelernt haben. Das ist Voraussetzung für die Ausbildung.",
+   "qs": [
+    {
+     "q": "Wie lange ist Herr Kaiser schon bei der Feuerwehr?",
+     "o": [
+      "Zwei Jahre",
+      "Zwölf Jahre",
+      "Zwanzig Jahre",
+      "Zweiundzwanzig Jahre"
+     ],
+     "c": "b",
+     "e": "Er ist seit zwölf Jahren dabei.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Wie lange dauert eine Schicht?",
+     "o": [
+      "24 Stunden",
+      "8 Stunden",
+      "12 Stunden",
+      "48 Stunden"
+     ],
+     "c": "a",
+     "e": "Sie haben 24-Stunden-Schichten.",
+     "t": "detail"
+    },
+    {
+     "q": "Was sind die meisten Einsätze?",
+     "o": [
+      "Brände",
+      "Rettungen aus Bergen",
+      "Unfälle und technische Hilfeleistungen",
+      "Tierrettungen"
+     ],
+     "c": "c",
+     "e": "Die meisten Einsätze sind Unfälle oder technische Hilfe.",
+     "t": "detail"
+    },
+    {
+     "q": "Was fällt ihm besonders schwer?",
+     "o": [
+      "Die Nachtarbeit",
+      "Einsätze, bei denen Kinder betroffen sind",
+      "Das Training",
+      "Die Wartung"
+     ],
+     "c": "b",
+     "e": "Am schwierigsten ist es, wenn Kinder betroffen sind.",
+     "t": "detail"
+    },
+    {
+     "q": "Was gefällt ihm am Beruf?",
+     "o": [
+      "Der Zusammenhalt und die Möglichkeit zu helfen",
+      "Das Gehalt",
+      "Die kurzen Arbeitszeiten",
+      "Die Freizeit"
+     ],
+     "c": "a",
+     "e": "Er schätzt Zusammenhalt und das Helfen.",
+     "t": "detail"
+    },
+    {
+     "q": "Was ist Voraussetzung für die Ausbildung?",
+     "o": [
+      "Ein Studium",
+      "Ein Führerschein Klasse C",
+      "Körperliche Fitness und ein erlernter Handwerksberuf",
+      "Erfahrung im Ausland"
+     ],
+     "c": "c",
+     "e": "Man sollte fit sein und einen Handwerksberuf gelernt haben.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l5",
+   "title": "Diskussion: Ganztagsschule – ja oder nein?",
+   "passage": "Moderator: Immer mehr Schulen bieten Ganztagsunterricht an. Frau Lindner, Sie sind Elternvertreterin.\nFrau Lindner: Für berufstätige Eltern ist das eine große Hilfe. Die Kinder werden bis nachmittags betreut, essen warm und machen unter Aufsicht ihre Hausaufgaben. Außerdem gibt es Sport- und Musikangebote.\nModerator: Herr Voss, Sie unterrichten an einem Gymnasium.\nHerr Voss: Ich sehe das differenzierter. Viele Kinder sind am Nachmittag erschöpft, und für Freundschaften und Hobbys außerhalb der Schule bleibt weniger Zeit. Zudem fehlen oft Räume und Personal, um wirklich gute Angebote zu machen.\nFrau Lindner: Das stimmt, deshalb sollte man die Qualität verbessern und nicht alles abschaffen.\nHerr Voss: Ich wäre dafür, das Modell freiwillig zu lassen. Familien sollen wählen können.\nModerator: Beide sind sich also einig, dass die Qualität entscheidend ist.",
+   "qs": [
+    {
+     "q": "Wen entlastet der Ganztagsunterricht laut Frau Lindner?",
+     "o": [
+      "Berufstätige Eltern",
+      "Lehrer",
+      "Großeltern",
+      "Schulleiter"
+     ],
+     "c": "a",
+     "e": "Er ist eine große Hilfe für berufstätige Eltern.",
+     "t": "detail"
+    },
+    {
+     "q": "Was gehört zum Angebot?",
+     "o": [
+      "Nur Unterricht",
+      "Betreuung, warmes Essen, Hausaufgabenhilfe, Sport und Musik",
+      "Nur Sport",
+      "Nur Nachhilfe"
+     ],
+     "c": "b",
+     "e": "Genannt werden Betreuung, Essen, Hausaufgaben, Sport und Musik.",
+     "t": "detail"
+    },
+    {
+     "q": "Welches Problem sieht Herr Voss?",
+     "o": [
+      "Zu viele Hausaufgaben",
+      "Zu wenige Schüler",
+      "Die Kinder sind nachmittags erschöpft und haben weniger Zeit für Freunde und Hobbys",
+      "Zu große Klassen"
+     ],
+     "c": "c",
+     "e": "Er nennt Erschöpfung und weniger Zeit für Freundschaften und Hobbys.",
+     "t": "detail"
+    },
+    {
+     "q": "Was fehlt oft laut Herrn Voss?",
+     "o": [
+      "Räume und Personal",
+      "Schulbücher",
+      "Computer",
+      "Lehrpläne"
+     ],
+     "c": "a",
+     "e": "Oft fehlen Räume und Personal.",
+     "t": "detail"
+    },
+    {
+     "q": "Was möchte Herr Voss?",
+     "o": [
+      "Ein Verbot",
+      "Dass das Modell freiwillig bleibt",
+      "Mehr Ganztagsschulen",
+      "Längere Ferien"
+     ],
+     "c": "b",
+     "e": "Er wäre dafür, es freiwillig zu lassen.",
+     "t": "detail"
+    },
+    {
+     "q": "Worin sind sich beide einig?",
+     "o": [
+      "Das Modell sollte abgeschafft werden.",
+      "Es gibt keine Probleme.",
+      "Die Qualität ist entscheidend.",
+      "Die Kosten sind zu hoch."
+     ],
+     "c": "c",
+     "e": "Der Moderator stellt fest, dass beide die Qualität für entscheidend halten.",
+     "t": "detail"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "tasks": [
+  {
+   "prompt": "Teil 1 – Forumsbeitrag. In einem Forum diskutieren Nutzer über Freizeit. Ein Nutzer schreibt: „Computer- und Smartphone-Nutzung sollte in der Freizeit streng begrenzt werden.“ Schreiben Sie einen Beitrag: Nehmen Sie Stellung, begründen Sie Ihre Meinung mit mindestens zwei Argumenten und nennen Sie ein Beispiel. Schreiben Sie mindestens 150 Wörter.",
+   "data": null,
+   "min_words": 150,
+   "minutes": 40,
+   "rubric": [
+    "Klare Stellungnahme zur Aussage",
+    "Mindestens zwei nachvollziehbare Argumente",
+    "Ein Beispiel aus der Erfahrung",
+    "Gliederung und Konnektoren",
+    "Angemessener B2-Wortschatz und weitgehend korrekte Grammatik"
+   ],
+   "model": "Ich stimme der Aussage nur teilweise zu. Es ist unbestritten, dass zu viel Bildschirmzeit müde macht und andere Aktivitäten verdrängt. Trotzdem halte ich eine strenge Begrenzung für den falschen Weg, vor allem bei Erwachsenen.\nZunächst nutzen viele Menschen ihr Smartphone nicht nur zur Unterhaltung, sondern auch zum Lernen, für Kontakte mit Freunden im Ausland oder für ihre Hobbys. Wer das pauschal begrenzt, schränkt diese Möglichkeiten ein. Außerdem ist es sinnvoller, Selbstkontrolle zu lernen, als sich auf Verbote zu verlassen.\nEin Beispiel: Ich habe vor einem Jahr bemerkt, dass ich abends stundenlang durch soziale Netzwerke scrolle. Statt das Handy zu verbieten, habe ich eine Zeitbegrenzung in der App eingestellt und gehe nun öfter spazieren. Das funktioniert viel besser, weil es meine eigene Entscheidung ist.\nDeshalb bin ich der Meinung, dass man Menschen zu einem bewussten Umgang erziehen sollte, anstatt strenge Grenzen vorzuschreiben. Bei Kindern können Eltern natürlich Regeln festlegen, und auch Schulen sollten den sicheren Umgang mit digitalen Medien vermitteln. Wichtig ist am Ende, dass jeder Mensch merkt, wann ihm die Zeit am Bildschirm nicht mehr guttut."
+  },
+  {
+   "prompt": "Teil 2 – Formelle Nachricht. Sie sind Mieter. Ihr Nachbar über Ihnen macht regelmäßig bis spät in die Nacht Lärm. Schreiben Sie an die Hausverwaltung: Beschreiben Sie das Problem, sagen Sie, dass Sie bereits mit dem Nachbarn gesprochen haben, und bitten Sie um Hilfe. Schreiben Sie mindestens 100 Wörter.",
+   "data": null,
+   "min_words": 100,
+   "minutes": 35,
+   "rubric": [
+    "Betreff, formelle Anrede und Grußformel",
+    "Problem und bisherige Schritte werden genannt",
+    "Bitte um Hilfe wird höflich formuliert",
+    "Höflicher, formeller Ton",
+    "Weitgehend korrekte Grammatik"
+   ],
+   "model": "Betreff: Wiederholte Ruhestörung durch den Nachbarn im 3. Stock\n\nSehr geehrte Damen und Herren,\n\nich wohne seit zwei Jahren in der Wohnung im 2. Stock und wende mich heute mit einem Anliegen an Sie. Seit etwa einem Monat kommt es fast jeden Abend bis nach Mitternacht zu lautem Lärm aus der Wohnung über mir, zum Beispiel durch laute Musik und Schritte. Dadurch kann ich kaum noch schlafen und bin tagsüber sehr erschöpft.\n\nIch habe den Nachbarn bereits zweimal freundlich angesprochen. Er hat sich zwar entschuldigt, aber die Situation hat sich nicht geändert.\n\nIch bitte Sie daher, mit dem Nachbarn zu sprechen und auf die Einhaltung der Ruhezeiten hinzuweisen. Vielen Dank für Ihre Unterstützung.\n\nMit freundlichen Grüßen\nStefan Lehmann"
+  }
+ ]
+}

@@ -1,0 +1,399 @@
+{
+ "groups": [
+  {
+   "key": "r1",
+   "title": "Blogbeitrag: Mein Studienjahr in Spanien",
+   "passage": "Letztes Jahr habe ich im Rahmen eines Austauschprogramms zwei Semester in Valencia studiert. Vor der Abreise hatte ich Angst, dass mein Spanisch nicht ausreicht. Tatsächlich verstand ich in den ersten Wochen kaum etwas, weil die Professoren schnell sprachen und viele Ausdrücke verwendeten, die ich nicht kannte.\nGeholfen hat mir eine Wohngemeinschaft mit drei Spaniern. Beim gemeinsamen Kochen und Fernsehen lernte ich die Alltagssprache viel schneller als im Kurs. Auch an der Uni gab es ein Programm, bei dem man einen Tandempartner bekam.\nNeben dem Studium blieb Zeit für Ausflüge. Besonders beeindruckt hat mich das Fest Las Fallas im März, bei dem riesige Figuren aus Pappe verbrannt werden. Finanziell war das Jahr dank eines Stipendiums kein Problem. Ich kann jedem empfehlen, so eine Gelegenheit zu nutzen, auch wenn man am Anfang Zweifel hat.",
+   "qs": [
+    {
+     "q": "Was befürchtete die Autorin vor der Abreise?",
+     "o": [
+      "Dass sie kein Zimmer findet",
+      "Dass das Studium zu schwer ist",
+      "Dass ihr Spanisch nicht ausreicht",
+      "Dass sie Heimweh hat"
+     ],
+     "c": "c",
+     "e": "Sie hatte Angst, dass ihr Spanisch nicht ausreicht.",
+     "t": "detail"
+    },
+    {
+     "q": "Warum verstand sie anfangs wenig?",
+     "o": [
+      "Die Professoren sprachen schnell und benutzten unbekannte Ausdrücke.",
+      "Die Kurse waren zu leise.",
+      "Es gab keine Bücher.",
+      "Sie kam zu spät."
+     ],
+     "c": "a",
+     "e": "Die Professoren sprachen schnell mit unbekannten Ausdrücken.",
+     "t": "detail"
+    },
+    {
+     "q": "Was half ihr beim Sprachenlernen am meisten?",
+     "o": [
+      "Ein Wörterbuch",
+      "Die Wohngemeinschaft mit Spaniern",
+      "Ein Online-Kurs",
+      "Ein Hörbuch"
+     ],
+     "c": "b",
+     "e": "Sie lernte beim gemeinsamen Kochen und Fernsehen die Alltagssprache.",
+     "t": "detail"
+    },
+    {
+     "q": "Was bot die Universität an?",
+     "o": [
+      "Ein Stipendium",
+      "Ein Zimmer",
+      "Ein Tandemprogramm",
+      "Eine Reise"
+     ],
+     "c": "c",
+     "e": "Es gab ein Programm mit Tandempartner.",
+     "t": "detail"
+    },
+    {
+     "q": "Was beeindruckte die Autorin besonders?",
+     "o": [
+      "Das Fest Las Fallas im März",
+      "Ein Konzert",
+      "Eine Wanderung",
+      "Ein Museum"
+     ],
+     "c": "a",
+     "e": "Besonders beeindruckt hat sie das Fest Las Fallas.",
+     "t": "detail"
+    },
+    {
+     "q": "Wie bewertet sie das Studienjahr insgesamt?",
+     "o": [
+      "Als zu teuer",
+      "Als empfehlenswert trotz anfänglicher Zweifel",
+      "Als überflüssig",
+      "Als anstrengend ohne Nutzen"
+     ],
+     "c": "b",
+     "e": "Sie empfiehlt, die Gelegenheit zu nutzen, auch wenn man zweifelt.",
+     "t": "attitude"
+    }
+   ]
+  },
+  {
+   "key": "r2",
+   "title": "Zeitungsartikel: Papier oder Bildschirm?",
+   "passage": "Immer mehr Menschen lesen Bücher auf Tablets oder E-Readern. Doch eine aktuelle Studie zeigt, dass das gedruckte Buch weiterhin beliebt ist: Rund 60 Prozent der Befragten bevorzugen Papier, vor allem bei längeren Texten.\nAls Gründe nennen sie das Gefühl beim Umblättern und die bessere Konzentration. Forscher bestätigen teilweise, dass man auf Papier Informationen etwas besser behält, vermutlich weil man sich leichter räumlich orientieren kann. Der Unterschied ist jedoch gering.\nE-Books haben dagegen praktische Vorteile: Man kann Hunderte Bücher in einem Gerät mitnehmen, die Schriftgröße anpassen und in dunklen Räumen lesen. Gerade auf Reisen schätzen das viele. Buchhändler berichten, dass sich beide Formen eher ergänzen, als dass sie einander verdrängen. Viele Kunden kaufen beides, je nach Situation.",
+   "qs": [
+    {
+     "q": "Wie viele Befragte bevorzugen laut Studie Papier?",
+     "o": [
+      "Rund 60 Prozent",
+      "Rund 30 Prozent",
+      "Rund 90 Prozent",
+      "Rund 15 Prozent"
+     ],
+     "c": "a",
+     "e": "Rund 60 Prozent bevorzugen Papier.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Was nennen Leser als Grund für Papier?",
+     "o": [
+      "Niedrigere Preise",
+      "Besseres Licht",
+      "Das Gefühl beim Umblättern und bessere Konzentration",
+      "Mehr Auswahl"
+     ],
+     "c": "c",
+     "e": "Sie nennen das Gefühl beim Umblättern und bessere Konzentration.",
+     "t": "detail"
+    },
+    {
+     "q": "Was sagen Forscher zum Behalten von Informationen?",
+     "o": [
+      "Papier ist deutlich schlechter.",
+      "Auf Papier behält man etwas besser, der Unterschied ist gering.",
+      "Bildschirme sind besser.",
+      "Es gibt keinen Unterschied."
+     ],
+     "c": "b",
+     "e": "Man behält auf Papier etwas besser, aber der Unterschied ist gering.",
+     "t": "detail"
+    },
+    {
+     "q": "Welchen Vorteil haben E-Books?",
+     "o": [
+      "Man kann viele Bücher mitnehmen und die Schrift anpassen.",
+      "Sie riechen gut.",
+      "Sie sind immer kostenlos.",
+      "Sie halten länger."
+     ],
+     "c": "a",
+     "e": "Hunderte Bücher in einem Gerät, anpassbare Schriftgröße.",
+     "t": "detail"
+    },
+    {
+     "q": "Wann schätzen viele E-Books besonders?",
+     "o": [
+      "Im Büro",
+      "Im Unterricht",
+      "Auf Reisen",
+      "Beim Sport"
+     ],
+     "c": "c",
+     "e": "Gerade auf Reisen schätzen das viele.",
+     "t": "detail"
+    },
+    {
+     "q": "Wie sehen Buchhändler die Entwicklung?",
+     "o": [
+      "Papier verschwindet bald.",
+      "Beide Formen ergänzen sich.",
+      "E-Books sind wertlos.",
+      "Der Buchhandel stirbt."
+     ],
+     "c": "b",
+     "e": "Beide Formen ergänzen sich eher, als dass sie einander verdrängen.",
+     "t": "attitude"
+    }
+   ]
+  },
+  {
+   "key": "r3",
+   "title": "Leserkommentare: Haustiere in Mietwohnungen",
+   "passage": "Nadine: Ich finde, Vermieter sollten Haustiere nicht pauschal verbieten. Mein Hund hat noch nie Probleme gemacht, und für mich ist er ein Familienmitglied.\nOliver: Ich wohne unter einer Familie mit Hund, und das Bellen stört mich oft. Für mich ist die Ruhe im Haus wichtiger.\nPetra: Eine Lösung wäre eine Einzelfallprüfung. Kleine Tiere wie Katzen oder Hamster stören kaum und sollten erlaubt sein, bei großen Hunden kann man den Vermieter erst fragen.\nRalf: Ich bin allergisch gegen Tierhaare. Wenn in meinem Haus viele Tiere leben, fühle ich mich gesundheitlich eingeschränkt.",
+   "qs": [
+    {
+     "q": "Wer sieht sein Tier als Familienmitglied?",
+     "o": [
+      "Nadine",
+      "Oliver",
+      "Petra",
+      "Ralf"
+     ],
+     "c": "a",
+     "e": "Nadine nennt ihren Hund ein Familienmitglied.",
+     "t": "matching_info"
+    },
+    {
+     "q": "Wer wird durch Bellen gestört?",
+     "o": [
+      "Nadine",
+      "Oliver",
+      "Petra",
+      "Ralf"
+     ],
+     "c": "b",
+     "e": "Oliver stört das Bellen des Hundes über ihm.",
+     "t": "matching_info"
+    },
+    {
+     "q": "Wer schlägt eine Prüfung im Einzelfall vor?",
+     "o": [
+      "Nadine",
+      "Oliver",
+      "Petra",
+      "Ralf"
+     ],
+     "c": "c",
+     "e": "Petra schlägt eine Einzelfallprüfung vor.",
+     "t": "matching_info"
+    },
+    {
+     "q": "Wer nennt gesundheitliche Gründe?",
+     "o": [
+      "Nadine",
+      "Oliver",
+      "Petra",
+      "Ralf"
+     ],
+     "c": "d",
+     "e": "Ralf ist allergisch gegen Tierhaare.",
+     "t": "matching_info"
+    },
+    {
+     "q": "Wer hält kleine Tiere für unproblematisch?",
+     "o": [
+      "Nadine",
+      "Oliver",
+      "Petra",
+      "Ralf"
+     ],
+     "c": "c",
+     "e": "Petra sagt, kleine Tiere stören kaum.",
+     "t": "matching_info"
+    },
+    {
+     "q": "Wem ist Ruhe im Haus wichtiger als ein Haustier?",
+     "o": [
+      "Nadine",
+      "Oliver",
+      "Petra",
+      "Ralf"
+     ],
+     "c": "b",
+     "e": "Oliver sagt, die Ruhe im Haus sei ihm wichtiger.",
+     "t": "matching_info"
+    }
+   ]
+  },
+  {
+   "key": "r4",
+   "title": "Informationsblatt: Anwohnerparkausweis",
+   "passage": "Anwohner bestimmter Wohngebiete können einen Parkausweis beantragen, der das Parken in der Nähe der Wohnung erleichtert. Der Antrag kann persönlich im Bürgerbüro oder online gestellt werden. Erforderlich sind der Fahrzeugschein, ein Personalausweis mit aktueller Adresse und, bei Firmenwagen, eine Bestätigung des Arbeitgebers.\nDer Ausweis kostet 30 Euro pro Jahr und ist ein Jahr gültig. Pro Haushalt werden höchstens zwei Ausweise ausgestellt. Der Ausweis berechtigt nicht zum Parken auf Behindertenparkplätzen oder in Halteverbotszonen. Bei einem Umzug muss der Ausweis innerhalb von 14 Tagen zurückgegeben werden. Wer sein Fahrzeug wechselt, kann den Ausweis gegen eine Gebühr von zehn Euro umschreiben lassen. Die Bearbeitung dauert in der Regel eine Woche.",
+   "qs": [
+    {
+     "q": "Wie kann der Antrag gestellt werden?",
+     "o": [
+      "Nur per Post",
+      "Persönlich im Bürgerbüro oder online",
+      "Nur telefonisch",
+      "Nur online"
+     ],
+     "c": "b",
+     "e": "Er kann persönlich im Bürgerbüro oder online gestellt werden.",
+     "t": "detail"
+    },
+    {
+     "q": "Was ist bei einem Firmenwagen zusätzlich nötig?",
+     "o": [
+      "Eine Bestätigung des Arbeitgebers",
+      "Ein Gutachten",
+      "Ein Foto",
+      "Eine Versicherung"
+     ],
+     "c": "a",
+     "e": "Bei Firmenwagen braucht man eine Bestätigung des Arbeitgebers.",
+     "t": "detail"
+    },
+    {
+     "q": "Was kostet der Ausweis pro Jahr?",
+     "o": [
+      "10 Euro",
+      "20 Euro",
+      "30 Euro",
+      "50 Euro"
+     ],
+     "c": "c",
+     "e": "Der Ausweis kostet 30 Euro pro Jahr.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Wie viele Ausweise gibt es pro Haushalt höchstens?",
+     "o": [
+      "Einen",
+      "Zwei",
+      "Drei",
+      "Vier"
+     ],
+     "c": "b",
+     "e": "Pro Haushalt höchstens zwei Ausweise.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Wo darf man mit dem Ausweis nicht parken?",
+     "o": [
+      "Auf Behindertenparkplätzen und in Halteverbotszonen",
+      "In Wohngebieten",
+      "Vor der Wohnung",
+      "Auf Seitenstraßen"
+     ],
+     "c": "a",
+     "e": "Er berechtigt nicht zum Parken dort.",
+     "t": "detail"
+    },
+    {
+     "q": "Was gilt bei einem Fahrzeugwechsel?",
+     "o": [
+      "Man braucht einen neuen Antrag.",
+      "Der Ausweis verfällt.",
+      "Man kann ihn gegen zehn Euro umschreiben lassen.",
+      "Er bleibt kostenlos gültig."
+     ],
+     "c": "c",
+     "e": "Umschreiben kostet zehn Euro.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "r5",
+   "title": "Fachtext: Wie Zugvögel ihren Weg finden",
+   "passage": "Jedes Jahr legen Millionen Zugvögel Tausende Kilometer zurück, um im Süden zu überwintern. Wie sie dabei ihr Ziel finden, beschäftigt Forscher seit Langem. Heute weiß man, dass die Tiere mehrere Orientierungshilfen kombinieren.\nEine wichtige Rolle spielt das Magnetfeld der Erde. Offenbar besitzen Vögel eine Art inneren Kompass, der ihnen die Himmelsrichtung anzeigt. Zusätzlich orientieren sie sich am Stand der Sonne und nachts an den Sternen. Auch markante Landschaftsformen wie Küsten und Flüsse dienen als Hilfe, vor allem bei Wiederholungsflügen.\nJunge Vögel, die erstmals ziehen, folgen oft erfahrenen Artgenossen, bei manchen Arten ist die Route jedoch angeboren. Der Klimawandel verändert den Zug: Einige Arten brechen früher auf oder bleiben ganz in Europa. Ob sie sich schnell genug anpassen können, ist offen.",
+   "qs": [
+    {
+     "q": "Worum geht es im Text?",
+     "o": [
+      "Um Vogelarten in Europa",
+      "Um die Orientierung von Zugvögeln",
+      "Um Tierschutz",
+      "Um das Wetter"
+     ],
+     "c": "b",
+     "e": "Der Text erklärt, wie Zugvögel ihren Weg finden.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Was dient als innerer Kompass?",
+     "o": [
+      "Das Magnetfeld der Erde",
+      "Der Wind",
+      "Die Temperatur",
+      "Der Geruch"
+     ],
+     "c": "a",
+     "e": "Das Magnetfeld der Erde spielt eine wichtige Rolle.",
+     "t": "detail"
+    },
+    {
+     "q": "Woran orientieren sich Vögel nachts?",
+     "o": [
+      "An Küsten",
+      "Am Mond allein",
+      "An den Sternen",
+      "An Straßen"
+     ],
+     "c": "c",
+     "e": "Nachts orientieren sie sich an den Sternen.",
+     "t": "detail"
+    },
+    {
+     "q": "Wem folgen junge Vögel oft?",
+     "o": [
+      "Dem Wind",
+      "Erfahrenen Artgenossen",
+      "Menschen",
+      "Schiffen"
+     ],
+     "c": "b",
+     "e": "Junge Vögel folgen oft erfahrenen Artgenossen.",
+     "t": "detail"
+    },
+    {
+     "q": "Was bewirkt der Klimawandel?",
+     "o": [
+      "Einige Arten brechen früher auf oder bleiben in Europa.",
+      "Alle Arten ziehen weiter.",
+      "Die Vögel verlieren ihre Orientierung.",
+      "Die Routen werden länger."
+     ],
+     "c": "a",
+     "e": "Einige brechen früher auf oder bleiben ganz in Europa.",
+     "t": "detail"
+    },
+    {
+     "q": "Wie bewertet der Text die Anpassungsfähigkeit der Vögel?",
+     "o": [
+      "Sie ist bewiesen.",
+      "Sie ist unmöglich.",
+      "Sie ist noch offen.",
+      "Sie ist unwichtig."
+     ],
+     "c": "c",
+     "e": "Ob sie sich schnell genug anpassen können, ist offen.",
+     "t": "attitude"
+    }
+   ]
+  }
+ ]
+}

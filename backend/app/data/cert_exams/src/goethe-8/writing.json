@@ -1,0 +1,32 @@
+{
+ "tasks": [
+  {
+   "prompt": "Teil 1 – Forumsbeitrag. In einem Forum geht es um Schuluniformen. Ein Nutzer schreibt: „An allen Schulen sollte es Schuluniformen geben. Das verhindert Mobbing und Gruppenzwang.“ Schreiben Sie einen Beitrag: Nehmen Sie Stellung, begründen Sie Ihre Meinung mit mindestens zwei Argumenten und nennen Sie ein Beispiel. Schreiben Sie mindestens 150 Wörter.",
+   "data": null,
+   "min_words": 150,
+   "minutes": 40,
+   "rubric": [
+    "Klare Stellungnahme zur Aussage",
+    "Mindestens zwei nachvollziehbare Argumente",
+    "Ein Beispiel aus Erfahrung oder Umfeld",
+    "Gliederung und Konnektoren",
+    "Angemessener B2-Wortschatz und weitgehend korrekte Grammatik"
+   ],
+   "model": "Ich bin skeptisch, ob Schuluniformen wirklich die Lösung sind, auch wenn die Idee auf den ersten Blick einleuchtet. Es stimmt, dass einheitliche Kleidung Unterschiede verdecken kann und dass sich dadurch niemand für seine Kleidung schämen muss. Dennoch glaube ich, dass Mobbing damit nicht verschwindet.\nMobbing hat meistens andere Ursachen, zum Beispiel Eifersucht oder Ausgrenzung, und findet heute oft im Internet statt, wo Uniformen keine Rolle spielen. Außerdem möchten Jugendliche ihre Persönlichkeit ausdrücken, und Kleidung ist dafür ein wichtiges Mittel. Eine Pflicht kann zu Frust führen und die Schulgemeinschaft eher belasten.\nEin Beispiel aus meiner Schulzeit: Ich besuchte ein Jahr lang eine Schule mit Uniform. Trotzdem gab es Streit um Schuhe, Taschen und Handys, also suchte man sich andere Unterschiede. Das Problem hat sich nur verlagert.\nBesser fände ich es, wenn Schulen klare Regeln gegen Mobbing aufstellen, Schulsozialarbeiter einsetzen und Projekte zum respektvollen Miteinander anbieten. Das wirkt nachhaltiger als eine einheitliche Kleiderordnung, die nur die Oberfläche betrifft."
+  },
+  {
+   "prompt": "Teil 2 – Formelle Nachricht. Sie möchten ein Konto bei einer neuen Bank eröffnen, haben aber Fragen zu den Kosten und zu den benötigten Unterlagen. Schreiben Sie an die Bank: Stellen Sie sich kurz vor, stellen Sie drei Fragen und bitten Sie um Rückmeldung. Schreiben Sie mindestens 100 Wörter.",
+   "data": null,
+   "min_words": 100,
+   "minutes": 35,
+   "rubric": [
+    "Betreff, formelle Anrede und Grußformel",
+    "Kurze Vorstellung und Anlass",
+    "Drei klare Fragen",
+    "Bitte um Rückmeldung, höflicher Ton",
+    "Weitgehend korrekte Grammatik"
+   ],
+   "model": "Betreff: Anfrage zur Eröffnung eines Girokontos\n\nSehr geehrte Damen und Herren,\n\nmein Name ist Daniel Fischer, ich arbeite als Ingenieur und bin vor Kurzem nach Leipzig gezogen. Ich möchte bei Ihnen ein Girokonto eröffnen und hätte dazu einige Fragen.\n\nErstens würde ich gern wissen, welche monatlichen Kosten für die Kontoführung anfallen. Zweitens interessiert mich, welche Unterlagen ich für die Eröffnung mitbringen muss, zum Beispiel einen Meldenachweis oder einen Arbeitsvertrag. Drittens möchte ich fragen, ob die Eröffnung auch online möglich ist oder ob ich persönlich in einer Filiale erscheinen muss.\n\nIch wäre Ihnen dankbar, wenn Sie mir diese Informationen in den nächsten Tagen per E-Mail zukommen lassen könnten.\n\nMit freundlichen Grüßen\nDaniel Fischer"
+  }
+ ]
+}

@@ -1,0 +1,399 @@
+{
+ "groups": [
+  {
+   "key": "r1",
+   "title": "Blogbeitrag: Vom Stadtleben aufs Dorf",
+   "passage": "Vor drei Jahren sind meine Frau und ich aus Hamburg in ein Dorf in Niedersachsen gezogen. In der Stadt hatten wir ständig das Gefühl, getrieben zu sein: lange Arbeitswege, teure Mieten, wenig Platz. Auf dem Land haben wir ein kleines Haus mit Garten gefunden, das weniger kostet als unsere frühere Dreizimmerwohnung.\nDie ersten Monate waren allerdings nicht einfach. Ohne Auto kommt man kaum irgendwohin, denn der Bus fährt nur dreimal am Tag. Außerdem kannte uns niemand. Das änderte sich, als wir dem Gartenverein beitraten und beim Sommerfest mithalfen. Plötzlich wurden wir eingeladen, und die Nachbarn halfen uns beim Renovieren.\nHeute möchte ich nicht mehr tauschen. Mir fehlen höchstens die vielen Kulturangebote, aber dafür fahren wir einmal im Monat in die Stadt. Wer aufs Land ziehen will, sollte sich vorher überlegen, ob er bereit ist, aktiv auf die Nachbarn zuzugehen.",
+   "qs": [
+    {
+     "q": "Warum sind die Autoren aufs Land gezogen?",
+     "o": [
+      "Wegen eines neuen Arbeitsplatzes",
+      "Weil sie in der Stadt unter Druck standen und sich die Miete sparen wollten",
+      "Weil sie ein Haus geerbt haben",
+      "Weil sie ruhige Nachbarn suchten"
+     ],
+     "c": "b",
+     "e": "Sie nennen lange Wege, hohe Mieten und wenig Platz.",
+     "t": "detail"
+    },
+    {
+     "q": "Was war zunächst schwierig?",
+     "o": [
+      "Das fehlende Auto und die wenigen Busverbindungen",
+      "Der Garten",
+      "Die hohen Preise",
+      "Der Lärm"
+     ],
+     "c": "a",
+     "e": "Der Bus fährt nur dreimal am Tag, ohne Auto kommt man kaum irgendwohin.",
+     "t": "detail"
+    },
+    {
+     "q": "Wie fanden sie Kontakt zu den Nachbarn?",
+     "o": [
+      "Über das Internet",
+      "Durch eine Anzeige",
+      "Durch den Gartenverein und das Sommerfest",
+      "Durch einen Sprachkurs"
+     ],
+     "c": "c",
+     "e": "Sie traten dem Gartenverein bei und halfen beim Sommerfest.",
+     "t": "detail"
+    },
+    {
+     "q": "Was vermisst der Autor manchmal?",
+     "o": [
+      "Seine Arbeit",
+      "Das Kulturangebot",
+      "Die Nachbarn",
+      "Den Garten"
+     ],
+     "c": "b",
+     "e": "Ihm fehlen höchstens die vielen Kulturangebote.",
+     "t": "detail"
+    },
+    {
+     "q": "Was löst er das Problem?",
+     "o": [
+      "Er fährt einmal im Monat in die Stadt.",
+      "Er zieht zurück.",
+      "Er organisiert Veranstaltungen.",
+      "Er kauft ein Zweitauto."
+     ],
+     "c": "a",
+     "e": "Sie fahren einmal im Monat in die Stadt.",
+     "t": "detail"
+    },
+    {
+     "q": "Welchen Rat gibt er?",
+     "o": [
+      "Man soll lieber in der Stadt bleiben.",
+      "Man soll ein Auto kaufen.",
+      "Man soll bereit sein, auf Nachbarn zuzugehen.",
+      "Man soll nur im Sommer umziehen."
+     ],
+     "c": "c",
+     "e": "Er rät, vorher zu überlegen, ob man aktiv auf die Nachbarn zugehen will.",
+     "t": "attitude"
+    }
+   ]
+  },
+  {
+   "key": "r2",
+   "title": "Zeitungsartikel: Elektroautos auf dem Vormarsch",
+   "passage": "Die Zahl der zugelassenen Elektroautos in Deutschland hat im vergangenen Jahr deutlich zugenommen. Mittlerweile ist fast jedes sechste neu zugelassene Fahrzeug ein reines Elektroauto. Grund dafür sind sinkende Preise, eine größere Auswahl an Modellen und staatliche Förderungen.\nDennoch gibt es Hindernisse. Viele Interessenten bemängeln, dass es zu wenige Ladestationen gibt, vor allem in ländlichen Regionen. Zudem sind die Anschaffungskosten im Vergleich zu Verbrennern noch immer hoch, auch wenn die Betriebskosten niedriger sind. Fachleute weisen darauf hin, dass sich die Investition meist erst nach einigen Jahren lohnt.\nAuch die Umweltbilanz wird diskutiert. Zwar entstehen beim Fahren keine Abgase, doch die Herstellung der Batterien verbraucht viel Energie. Experten betonen, dass die Bilanz umso besser ausfällt, je mehr Strom aus erneuerbaren Quellen stammt. Die Bundesregierung will deshalb gleichzeitig den Ausbau von Wind- und Solaranlagen vorantreiben.",
+   "qs": [
+    {
+     "q": "Welchen Anteil haben Elektroautos an den Neuzulassungen?",
+     "o": [
+      "Fast jedes zweite Fahrzeug",
+      "Fast jedes sechste Fahrzeug",
+      "Fast jedes zehnte Fahrzeug",
+      "Fast jedes zwanzigste Fahrzeug"
+     ],
+     "c": "b",
+     "e": "Fast jedes sechste neu zugelassene Fahrzeug ist ein Elektroauto.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Was begünstigt den Anstieg?",
+     "o": [
+      "Sinkende Preise, mehr Modelle und staatliche Förderungen",
+      "Höhere Benzinpreise allein",
+      "Strengere Geschwindigkeitsgrenzen",
+      "Neue Autobahnen"
+     ],
+     "c": "a",
+     "e": "Genannt werden sinkende Preise, größere Auswahl und Förderungen.",
+     "t": "detail"
+    },
+    {
+     "q": "Was kritisieren viele Interessenten?",
+     "o": [
+      "Die Reichweite im Sommer",
+      "Die Farben der Modelle",
+      "Zu wenige Ladestationen, vor allem auf dem Land",
+      "Die Lautstärke"
+     ],
+     "c": "c",
+     "e": "Sie bemängeln zu wenige Ladestationen in ländlichen Regionen.",
+     "t": "detail"
+    },
+    {
+     "q": "Was sagen Fachleute zu den Kosten?",
+     "o": [
+      "Die Betriebskosten sind höher.",
+      "Die Investition lohnt sich meist erst nach einigen Jahren.",
+      "Elektroautos sind immer günstiger.",
+      "Die Kosten spielen keine Rolle."
+     ],
+     "c": "b",
+     "e": "Die Anschaffung ist hoch, die Betriebskosten sind niedriger, es lohnt sich nach einigen Jahren.",
+     "t": "detail"
+    },
+    {
+     "q": "Wovon hängt die Umweltbilanz ab?",
+     "o": [
+      "Vom Anteil erneuerbarer Energien am Strom",
+      "Von der Farbe des Autos",
+      "Von der Fahrstrecke allein",
+      "Von der Reifengröße"
+     ],
+     "c": "a",
+     "e": "Die Bilanz ist besser, je mehr Strom aus erneuerbaren Quellen kommt.",
+     "t": "detail"
+    },
+    {
+     "q": "Was plant die Bundesregierung zusätzlich?",
+     "o": [
+      "Ein Verbot von Verbrennern ab sofort",
+      "Mehr Tankstellen",
+      "Den Ausbau von Wind- und Solaranlagen",
+      "Günstigere Parkplätze"
+     ],
+     "c": "c",
+     "e": "Sie will den Ausbau von Wind- und Solaranlagen vorantreiben.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "r3",
+   "title": "Leserkommentare: Ehrenamt neben dem Beruf?",
+   "passage": "Katrin: Ich engagiere mich seit Jahren in einem Tierheim. Das gibt mir einen Ausgleich zum Büroalltag, und ich lerne ständig neue Leute kennen. Zeitlich ist es gut machbar, wenn man sich die Stunden einteilt.\nBernd: Ehrenamt ist schön, aber ich habe nach einer Vollzeitstelle schlicht keine Kraft mehr. Am Wochenende möchte ich mich erholen und Zeit mit meiner Familie verbringen.\nSelma: Für mich war das Ehrenamt ein Türöffner. Durch meine Arbeit im Sportverein habe ich Erfahrungen gesammelt, die ich in Bewerbungen nennen konnte. Das hat mir bei der Jobsuche geholfen.\nDieter: Ich finde, der Staat sollte mehr Geld für soziale Aufgaben bereitstellen. Es kann nicht sein, dass wichtige Dienste nur von Freiwilligen geleistet werden.",
+   "qs": [
+    {
+     "q": "Wer sieht im Ehrenamt einen Ausgleich zum Büroalltag?",
+     "o": [
+      "Katrin",
+      "Bernd",
+      "Selma",
+      "Dieter"
+     ],
+     "c": "a",
+     "e": "Katrin nennt das Tierheim als Ausgleich zum Büroalltag.",
+     "t": "matching_info"
+    },
+    {
+     "q": "Wer hat nach der Arbeit keine Energie mehr dafür?",
+     "o": [
+      "Katrin",
+      "Bernd",
+      "Selma",
+      "Dieter"
+     ],
+     "c": "b",
+     "e": "Bernd hat nach einer Vollzeitstelle keine Kraft mehr.",
+     "t": "matching_info"
+    },
+    {
+     "q": "Wem hat das Ehrenamt bei der Jobsuche genützt?",
+     "o": [
+      "Katrin",
+      "Bernd",
+      "Selma",
+      "Dieter"
+     ],
+     "c": "c",
+     "e": "Selma konnte die Erfahrungen in Bewerbungen nennen.",
+     "t": "matching_info"
+    },
+    {
+     "q": "Wer fordert mehr staatliche Mittel für soziale Aufgaben?",
+     "o": [
+      "Katrin",
+      "Bernd",
+      "Selma",
+      "Dieter"
+     ],
+     "c": "d",
+     "e": "Dieter meint, der Staat solle mehr Geld bereitstellen.",
+     "t": "matching_info"
+    },
+    {
+     "q": "Wer möchte das Wochenende mit der Familie verbringen?",
+     "o": [
+      "Katrin",
+      "Bernd",
+      "Selma",
+      "Dieter"
+     ],
+     "c": "b",
+     "e": "Bernd will am Wochenende Zeit mit seiner Familie verbringen.",
+     "t": "matching_info"
+    },
+    {
+     "q": "Wer sagt, dass sich die Zeit gut einteilen lässt?",
+     "o": [
+      "Katrin",
+      "Bernd",
+      "Selma",
+      "Dieter"
+     ],
+     "c": "a",
+     "e": "Katrin sagt, zeitlich sei es gut machbar, wenn man sich die Stunden einteilt.",
+     "t": "matching_info"
+    }
+   ]
+  },
+  {
+   "key": "r4",
+   "title": "Nutzungsbedingungen: Leihfahrräder der Stadt",
+   "passage": "Die Stadt bietet in der Innenstadt Leihfahrräder an. Die Anmeldung erfolgt über die App; dabei ist ein gültiger Ausweis erforderlich. Die ersten 30 Minuten jeder Fahrt sind kostenlos, danach kostet jede weitere halbe Stunde einen Euro. Der Tageshöchstpreis liegt bei zehn Euro.\nDie Räder dürfen nur an den gekennzeichneten Stationen zurückgegeben werden. Wird ein Rad außerhalb einer Station abgestellt, fällt eine Gebühr von fünf Euro an. Minderjährige unter 16 Jahren dürfen die Räder nur in Begleitung eines Erwachsenen nutzen. Bei Defekten ist die Fahrt sofort zu beenden und der Mangel über die App zu melden. Für Schäden, die durch unsachgemäße Nutzung entstehen, haftet der Nutzer. Zwischen 23 und 5 Uhr ist die Ausleihe wegen Wartungsarbeiten nicht möglich.",
+   "qs": [
+    {
+     "q": "Was braucht man für die Anmeldung?",
+     "o": [
+      "Einen gültigen Ausweis",
+      "Einen Führerschein",
+      "Eine Kreditkarte vor Ort",
+      "Eine Bescheinigung der Stadt"
+     ],
+     "c": "a",
+     "e": "Die Anmeldung erfordert einen gültigen Ausweis.",
+     "t": "detail"
+    },
+    {
+     "q": "Wie lange ist jede Fahrt kostenlos?",
+     "o": [
+      "10 Minuten",
+      "60 Minuten",
+      "30 Minuten",
+      "24 Stunden"
+     ],
+     "c": "c",
+     "e": "Die ersten 30 Minuten sind kostenlos.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Was passiert, wenn man das Rad außerhalb einer Station abstellt?",
+     "o": [
+      "Nichts",
+      "Es fällt eine Gebühr von fünf Euro an.",
+      "Das Konto wird gesperrt.",
+      "Man muss das Rad kaufen."
+     ],
+     "c": "b",
+     "e": "Dann fällt eine Gebühr von fünf Euro an.",
+     "t": "detail"
+    },
+    {
+     "q": "Was gilt für Jugendliche unter 16?",
+     "o": [
+      "Sie dürfen allein fahren.",
+      "Sie dürfen nur tagsüber fahren.",
+      "Sie dürfen nur mit Erwachsenen fahren.",
+      "Sie zahlen weniger."
+     ],
+     "c": "c",
+     "e": "Minderjährige unter 16 nur in Begleitung eines Erwachsenen.",
+     "t": "detail"
+    },
+    {
+     "q": "Was soll man bei einem Defekt tun?",
+     "o": [
+      "Die Fahrt beenden und den Mangel über die App melden",
+      "Weiterfahren",
+      "Das Rad reparieren",
+      "Die Polizei rufen"
+     ],
+     "c": "a",
+     "e": "Bei Defekten ist die Fahrt sofort zu beenden und der Mangel zu melden.",
+     "t": "detail"
+    },
+    {
+     "q": "Wann ist keine Ausleihe möglich?",
+     "o": [
+      "Zwischen 5 und 8 Uhr",
+      "Zwischen 23 und 5 Uhr",
+      "Am Wochenende",
+      "Bei Regen"
+     ],
+     "c": "b",
+     "e": "Zwischen 23 und 5 Uhr wegen Wartungsarbeiten.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "r5",
+   "title": "Fachtext: Warum Schlaf so wichtig ist",
+   "passage": "Schlaf ist keine verlorene Zeit, sondern eine aktive Phase, in der der Körper wichtige Aufgaben erledigt. Während des Tiefschlafs werden Zellen repariert und das Immunsystem gestärkt. In der sogenannten REM-Phase verarbeitet das Gehirn Erlebnisse des Tages und festigt Gelerntes. Wer dauerhaft zu wenig schläft, hat daher häufiger Konzentrationsprobleme und ein erhöhtes Risiko für Erkrankungen.\nWie viel Schlaf ein Mensch braucht, ist individuell verschieden. Für Erwachsene gelten sieben bis neun Stunden als Richtwert. Entscheidend ist nicht nur die Dauer, sondern auch die Regelmäßigkeit: Wer jeden Tag zur ähnlichen Zeit ins Bett geht, schläft meist besser.\nSchlafforscher empfehlen, abends auf Bildschirme zu verzichten, weil das blaue Licht die Ausschüttung des Schlafhormons Melatonin hemmt. Auch Koffein am späten Nachmittag kann den Schlaf stören. Ob ein Mittagsschlaf sinnvoll ist, hängt vom Typ ab; kurze Nickerchen von etwa 20 Minuten gelten jedoch als erholsam.",
+   "qs": [
+    {
+     "q": "Worum geht es im Text?",
+     "o": [
+      "Um Schlafmittel",
+      "Um Träume",
+      "Um die Bedeutung des Schlafs und gute Schlafgewohnheiten",
+      "Um Arbeitszeiten"
+     ],
+     "c": "c",
+     "e": "Der Text erklärt die Funktionen des Schlafs und gibt Tipps.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Was passiert im Tiefschlaf?",
+     "o": [
+      "Zellen werden repariert und das Immunsystem gestärkt.",
+      "Das Gehirn verarbeitet Erlebnisse.",
+      "Man träumt am meisten.",
+      "Der Körper ruht völlig."
+     ],
+     "c": "a",
+     "e": "Im Tiefschlaf werden Zellen repariert, das Immunsystem wird gestärkt.",
+     "t": "detail"
+    },
+    {
+     "q": "Welche Aufgabe hat die REM-Phase?",
+     "o": [
+      "Sie stärkt die Muskeln.",
+      "Das Gehirn verarbeitet Erlebnisse und festigt Gelerntes.",
+      "Sie senkt den Blutdruck.",
+      "Sie ersetzt den Tiefschlaf."
+     ],
+     "c": "b",
+     "e": "In der REM-Phase werden Erlebnisse verarbeitet und Gelerntes gefestigt.",
+     "t": "detail"
+    },
+    {
+     "q": "Wie viel Schlaf gilt für Erwachsene als Richtwert?",
+     "o": [
+      "Sieben bis neun Stunden",
+      "Vier bis fünf Stunden",
+      "Zehn bis zwölf Stunden",
+      "Mindestens elf Stunden"
+     ],
+     "c": "a",
+     "e": "Für Erwachsene gelten sieben bis neun Stunden als Richtwert.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Warum raten Forscher von Bildschirmen am Abend ab?",
+     "o": [
+      "Sie verbrauchen Strom.",
+      "Sie machen müde.",
+      "Das blaue Licht hemmt die Ausschüttung von Melatonin.",
+      "Sie sind teuer."
+     ],
+     "c": "c",
+     "e": "Das blaue Licht hemmt das Schlafhormon Melatonin.",
+     "t": "detail"
+    },
+    {
+     "q": "Was gilt für den Mittagsschlaf?",
+     "o": [
+      "Er ist immer schädlich.",
+      "Kurze Nickerchen von etwa 20 Minuten gelten als erholsam.",
+      "Er sollte zwei Stunden dauern.",
+      "Er ersetzt den Nachtschlaf."
+     ],
+     "c": "b",
+     "e": "Kurze Nickerchen von etwa 20 Minuten gelten als erholsam.",
+     "t": "detail"
+    }
+   ]
+  }
+ ]
+}

@@ -36,3 +36,9 @@ IELTS 1-10 TAMAM (ielts-1..10.json). Siradaki: TOEFL 1.
 - Goethe B2: resmi süreler doğrulandı (Lesen 65 dk, Hören ~40 dk, Schreiben 75 dk; Sprechen yok). Madde sayıları Lexis uyarlaması (30/30/2).
 - Goethe Mock 1 ve 2 yazıldı ve doğrulandı (62 madde). Yükleme: python scripts/cert/upload_cert_mock.py app/data/cert_exams/goethe-1.json --yaz
 - Kalan: Goethe 3–10, TestDaF, DELE, SIELE, DELF, TCF, CELI, CILS, JLPT, HSK, TOPIK, NT2, CAPLE, CELPE-Bras, TORFL, Arapça. Almanca/İspanyolca vb. metinler için ana dil konuşuru kontrolü önerilir.
+
+
+## Goethe B2 tamamlandı (27 Aralık 2026)
+- Goethe Mock 1–10 hazır (her biri 62 madde: Okuma 30, Dinleme 30, Yazma 2). Mock 1–2 DB'de, 3–10 yüklenmeyi bekliyor.
+- Kullanıcı kararı: her sınav 10'lu deneme olarak üretilecek.
+- Sıradaki: TestDaF, DELE, SIELE, DELF, TCF, CELI, CILS, JLPT, HSK, TOPIK, NT2, CAPLE, CELPE-Bras, TORFL, Arapça (her biri için önce resmî format doğrulaması + profil, sonra 10 mock).

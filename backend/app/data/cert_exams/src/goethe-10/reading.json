@@ -1,0 +1,399 @@
+{
+ "groups": [
+  {
+   "key": "r1",
+   "title": "Blogbeitrag: Ein Hund aus dem Tierheim",
+   "passage": "Seit einem halben Jahr lebt Luna bei uns, eine Mischlingshündin aus dem Tierheim. Wir hatten lange überlegt, ob wir uns einen Hund leisten können, nicht nur finanziell, sondern auch zeitlich. Am Ende gaben die Kinder den Ausschlag, die sich seit Jahren einen Hund wünschten.\nDie ersten Wochen waren nicht leicht. Luna hatte Angst vor Männern und bellte fremde Menschen an. Wir besuchten eine Hundeschule, in der wir lernten, geduldig mit ihr zu üben. Inzwischen ist sie viel ruhiger und hat sich gut eingelebt.\nBesonders schön ist, dass wir mehr spazieren gehen und auch die Nachbarn besser kennenlernen. Allerdings bedeutet ein Hund auch Verantwortung: Er braucht täglich Bewegung, und Urlaube müssen anders geplant werden. Wer sich für ein Tier aus dem Tierheim entscheidet, sollte sich bewusst sein, dass es eine Vorgeschichte hat. Aber die Dankbarkeit, die man zurückbekommt, ist enorm.",
+   "qs": [
+    {
+     "q": "Was gab den Ausschlag für den Hund?",
+     "o": [
+      "Die Nachbarn",
+      "Der Wunsch der Kinder",
+      "Ein Geschenk",
+      "Die Gesundheit"
+     ],
+     "c": "b",
+     "e": "Die Kinder wünschten sich seit Jahren einen Hund.",
+     "t": "detail"
+    },
+    {
+     "q": "Welches Problem hatte Luna anfangs?",
+     "o": [
+      "Sie hatte Angst vor Männern und bellte Fremde an.",
+      "Sie war krank.",
+      "Sie fraß nicht.",
+      "Sie lief weg."
+     ],
+     "c": "a",
+     "e": "Luna hatte Angst vor Männern und bellte fremde Menschen an.",
+     "t": "detail"
+    },
+    {
+     "q": "Was half der Familie?",
+     "o": [
+      "Ein Buch",
+      "Ein Tierarzt",
+      "Eine Hundeschule",
+      "Ein Zaun"
+     ],
+     "c": "c",
+     "e": "Sie besuchten eine Hundeschule und übten geduldig.",
+     "t": "detail"
+    },
+    {
+     "q": "Was hat sich im Alltag positiv verändert?",
+     "o": [
+      "Die Familie verdient mehr.",
+      "Sie gehen mehr spazieren und lernen Nachbarn kennen.",
+      "Sie reisen mehr.",
+      "Sie schlafen länger."
+     ],
+     "c": "b",
+     "e": "Sie gehen mehr spazieren und lernen die Nachbarn besser kennen.",
+     "t": "detail"
+    },
+    {
+     "q": "Was bedeutet ein Hund laut Text auch?",
+     "o": [
+      "Verantwortung, tägliche Bewegung und anders geplante Urlaube",
+      "Weniger Arbeit",
+      "Mehr Freizeit",
+      "Höheres Einkommen"
+     ],
+     "c": "a",
+     "e": "Ein Hund bedeutet Verantwortung, Bewegung und geänderte Urlaubsplanung.",
+     "t": "detail"
+    },
+    {
+     "q": "Wie fällt das Fazit der Autorin aus?",
+     "o": [
+      "Sie bereut die Entscheidung.",
+      "Sie rät vom Tierheim ab.",
+      "Sie ist trotz der Mühe dankbar und zufrieden.",
+      "Sie will einen zweiten Hund."
+     ],
+     "c": "c",
+     "e": "Die Dankbarkeit, die man zurückbekommt, sei enorm.",
+     "t": "attitude"
+    }
+   ]
+  },
+  {
+   "key": "r2",
+   "title": "Zeitungsartikel: 3D-Druck im Alltag",
+   "passage": "Der 3D-Druck, der früher vor allem in der Industrie verwendet wurde, hält zunehmend Einzug in Haushalte und Schulen. Mit Geräten, die schon für wenige hundert Euro zu haben sind, lassen sich Ersatzteile, Spielzeug oder kleine Werkzeuge herstellen. Vor allem für Bastler ist das ein Gewinn.\nIn der Medizin ermöglicht die Technik individuell angepasste Prothesen und Zahnersatz, die schneller und günstiger gefertigt werden. Auch Architekten nutzen sie, um Modelle zu bauen, und einige Firmen drucken sogar ganze Häuser aus Beton.\nSkeptiker weisen auf Risiken hin: Aus dem Internet lassen sich auch Pläne für gefährliche Gegenstände herunterladen, und der Plastikverbrauch kann steigen, wenn viele Menschen zum Spaß drucken. Hersteller betonen, dass es Materialien aus recyceltem Kunststoff gibt. Experten erwarten, dass der 3D-Druck die Produktion vor allem lokaler und flexibler macht, ohne die klassische Fertigung zu ersetzen.",
+   "qs": [
+    {
+     "q": "Wo wurde der 3D-Druck früher vor allem eingesetzt?",
+     "o": [
+      "In der Industrie",
+      "In Schulen",
+      "In Haushalten",
+      "In der Landwirtschaft"
+     ],
+     "c": "a",
+     "e": "Früher wurde er vor allem in der Industrie verwendet.",
+     "t": "detail"
+    },
+    {
+     "q": "Was kann man mit Heimgeräten herstellen?",
+     "o": [
+      "Autos",
+      "Lebensmittel",
+      "Ersatzteile, Spielzeug oder kleine Werkzeuge",
+      "Kleidung"
+     ],
+     "c": "c",
+     "e": "Man kann Ersatzteile, Spielzeug und Werkzeuge herstellen.",
+     "t": "detail"
+    },
+    {
+     "q": "Welchen Nutzen hat die Technik in der Medizin?",
+     "o": [
+      "Sie ersetzt Ärzte.",
+      "Individuell angepasste Prothesen und Zahnersatz",
+      "Sie heilt Krankheiten.",
+      "Sie macht Medikamente."
+     ],
+     "c": "b",
+     "e": "Individuell angepasste Prothesen und Zahnersatz werden schneller gefertigt.",
+     "t": "detail"
+    },
+    {
+     "q": "Was bauen manche Firmen mit der Technik?",
+     "o": [
+      "Ganze Häuser aus Beton",
+      "Autos",
+      "Schiffe",
+      "Flugzeuge"
+     ],
+     "c": "a",
+     "e": "Einige Firmen drucken ganze Häuser aus Beton.",
+     "t": "detail"
+    },
+    {
+     "q": "Welche Risiken nennen Skeptiker?",
+     "o": [
+      "Hohe Preise",
+      "Lärm",
+      "Gefährliche Pläne und steigender Plastikverbrauch",
+      "Strahlung"
+     ],
+     "c": "c",
+     "e": "Sie nennen gefährliche Pläne und höheren Plastikverbrauch.",
+     "t": "detail"
+    },
+    {
+     "q": "Was erwarten Experten?",
+     "o": [
+      "Die klassische Fertigung verschwindet.",
+      "Die Produktion wird lokaler und flexibler.",
+      "Der 3D-Druck verschwindet.",
+      "Alles wird teurer."
+     ],
+     "c": "b",
+     "e": "Die Produktion wird lokaler und flexibler, ohne die klassische zu ersetzen.",
+     "t": "attitude"
+    }
+   ]
+  },
+  {
+   "key": "r3",
+   "title": "Leserkommentare: Sonntagsöffnung im Einzelhandel",
+   "passage": "Greta: Ich wäre für eine Öffnung der Geschäfte an Sonntagen. Als Berufstätige habe ich unter der Woche kaum Zeit, in Ruhe einzukaufen.\nHeiko: Ich arbeite im Verkauf und bin dagegen. Der Sonntag sollte ein freier Tag für alle bleiben, damit man Zeit mit der Familie verbringen kann.\nInes: Ich finde, die Läden sollten selbst entscheiden dürfen. Viele kleine Geschäfte könnten durch zusätzliche Kunden profitieren, andere bleiben eben zu.\nJonas: Mich überzeugt das nicht. Wenn die Läden sonntags öffnen, geben die Kunden nicht mehr Geld aus, sondern verteilen es nur anders. Am Ende steigen nur die Personalkosten.",
+   "qs": [
+    {
+     "q": "Wer hat unter der Woche kaum Zeit zum Einkaufen?",
+     "o": [
+      "Greta",
+      "Heiko",
+      "Ines",
+      "Jonas"
+     ],
+     "c": "a",
+     "e": "Greta hat als Berufstätige kaum Zeit unter der Woche.",
+     "t": "matching_info"
+    },
+    {
+     "q": "Wer arbeitet im Verkauf?",
+     "o": [
+      "Greta",
+      "Heiko",
+      "Ines",
+      "Jonas"
+     ],
+     "c": "b",
+     "e": "Heiko arbeitet im Verkauf.",
+     "t": "matching_info"
+    },
+    {
+     "q": "Wer will, dass Läden selbst entscheiden?",
+     "o": [
+      "Greta",
+      "Heiko",
+      "Ines",
+      "Jonas"
+     ],
+     "c": "c",
+     "e": "Ines meint, die Läden sollten selbst entscheiden dürfen.",
+     "t": "matching_info"
+    },
+    {
+     "q": "Wer befürchtet höhere Personalkosten?",
+     "o": [
+      "Greta",
+      "Heiko",
+      "Ines",
+      "Jonas"
+     ],
+     "c": "d",
+     "e": "Jonas sagt, am Ende steigen nur die Personalkosten.",
+     "t": "matching_info"
+    },
+    {
+     "q": "Wem ist der Sonntag als Familientag wichtig?",
+     "o": [
+      "Greta",
+      "Heiko",
+      "Ines",
+      "Jonas"
+     ],
+     "c": "b",
+     "e": "Heiko will den Sonntag als freien Tag für die Familie behalten.",
+     "t": "matching_info"
+    },
+    {
+     "q": "Wer sieht Chancen für kleine Geschäfte?",
+     "o": [
+      "Greta",
+      "Heiko",
+      "Ines",
+      "Jonas"
+     ],
+     "c": "c",
+     "e": "Ines nennt Vorteile für viele kleine Geschäfte.",
+     "t": "matching_info"
+    }
+   ]
+  },
+  {
+   "key": "r4",
+   "title": "Hotelinformation: Check-in und Hausregeln",
+   "passage": "Herzlich willkommen im Hotel Seeblick. Der Check-in ist ab 15 Uhr möglich, der Check-out bis spätestens 11 Uhr. Wenn Sie früher anreisen, können Sie Ihr Gepäck kostenlos an der Rezeption abgeben. Die Rezeption ist rund um die Uhr besetzt.\nDas Frühstück wird von 7 bis 10:30 Uhr im Restaurant serviert und kostet 14 Euro pro Person, sofern es nicht gebucht wurde. Das Rauchen ist in allen Zimmern verboten; bei Verstößen wird eine Reinigungsgebühr von 150 Euro berechnet. Haustiere sind nach Anmeldung gegen eine Gebühr von zehn Euro pro Nacht erlaubt. Der Parkplatz hinter dem Haus ist für Gäste kostenlos, die Tiefgarage kostet acht Euro am Tag. Das WLAN ist kostenlos. Bei Beschädigungen am Inventar haftet der Gast. Wertsachen können im Zimmersafe verwahrt werden.",
+   "qs": [
+    {
+     "q": "Ab wann ist der Check-in möglich?",
+     "o": [
+      "Ab 11 Uhr",
+      "Ab 12 Uhr",
+      "Ab 15 Uhr",
+      "Ab 18 Uhr"
+     ],
+     "c": "c",
+     "e": "Der Check-in ist ab 15 Uhr möglich.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Was kann man bei früher Anreise tun?",
+     "o": [
+      "Das Gepäck kostenlos abgeben",
+      "Sofort ins Zimmer",
+      "Frühstück bestellen",
+      "Zimmer tauschen"
+     ],
+     "c": "a",
+     "e": "Man kann das Gepäck kostenlos an der Rezeption abgeben.",
+     "t": "detail"
+    },
+    {
+     "q": "Was kostet das Frühstück, wenn es nicht gebucht wurde?",
+     "o": [
+      "10 Euro",
+      "14 Euro",
+      "8 Euro",
+      "Nichts"
+     ],
+     "c": "b",
+     "e": "Es kostet 14 Euro pro Person.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Wie hoch ist die Reinigungsgebühr bei Rauchen im Zimmer?",
+     "o": [
+      "150 Euro",
+      "15 Euro",
+      "50 Euro",
+      "10 Euro"
+     ],
+     "c": "a",
+     "e": "Bei Verstößen wird eine Gebühr von 150 Euro berechnet.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Was gilt für Haustiere?",
+     "o": [
+      "Sie sind verboten.",
+      "Sie sind kostenlos erlaubt.",
+      "Sie sind nach Anmeldung gegen zehn Euro pro Nacht erlaubt.",
+      "Sie dürfen nur in den Garten."
+     ],
+     "c": "c",
+     "e": "Haustiere kosten zehn Euro pro Nacht nach Anmeldung.",
+     "t": "detail"
+    },
+    {
+     "q": "Was kostet der Parkplatz hinter dem Haus für Gäste?",
+     "o": [
+      "Acht Euro am Tag",
+      "Nichts",
+      "Zehn Euro am Tag",
+      "14 Euro am Tag"
+     ],
+     "c": "b",
+     "e": "Der Parkplatz hinter dem Haus ist kostenlos.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "r5",
+   "title": "Fachtext: Wie wir Zeit wahrnehmen",
+   "passage": "Dass Zeit manchmal schneller und manchmal langsamer zu vergehen scheint, kennt jeder. Psychologen erklären das mit der Aufmerksamkeit: Wer sich langweilt und ständig auf die Uhr schaut, empfindet Minuten als lang. Wer dagegen völlig in eine Tätigkeit versunken ist, verliert das Zeitgefühl.\nAuch das Alter spielt eine Rolle. Viele ältere Menschen berichten, dass die Jahre immer schneller vergehen. Eine Erklärung lautet, dass neue Erfahrungen im Gedächtnis mehr Spuren hinterlassen. Kinder erleben ständig Neues, im Erwachsenenalter wiederholt sich vieles, sodass die Zeit im Rückblick kürzer erscheint.\nForscher haben außerdem festgestellt, dass starke Emotionen die Wahrnehmung verändern. In Gefahrensituationen schätzen Menschen die Dauer häufig länger ein, vermutlich weil das Gehirn mehr Details aufnimmt. Wer sein Zeitempfinden dehnen möchte, kann deshalb bewusst neue Dinge ausprobieren, zum Beispiel auf Reisen oder bei einem neuen Hobby.",
+   "qs": [
+    {
+     "q": "Worum geht es im Text?",
+     "o": [
+      "Um die Wahrnehmung von Zeit",
+      "Um Uhren",
+      "Um Gedächtnistraining",
+      "Um Reisen"
+     ],
+     "c": "a",
+     "e": "Der Text erklärt, wie wir Zeit wahrnehmen.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Wann erscheint Zeit lang?",
+     "o": [
+      "Wenn man beschäftigt ist",
+      "Wenn man sich langweilt und auf die Uhr schaut",
+      "Wenn man schläft",
+      "Wenn man isst"
+     ],
+     "c": "b",
+     "e": "Wer sich langweilt und auf die Uhr schaut, empfindet Minuten als lang.",
+     "t": "detail"
+    },
+    {
+     "q": "Wie erklärt man, dass Jahre im Alter schneller vergehen?",
+     "o": [
+      "Man schläft mehr.",
+      "Man arbeitet mehr.",
+      "Es gibt weniger neue Erfahrungen, die Spuren hinterlassen.",
+      "Die Uhren laufen schneller."
+     ],
+     "c": "c",
+     "e": "Neue Erfahrungen hinterlassen mehr Spuren, im Alter wiederholt sich vieles.",
+     "t": "detail"
+    },
+    {
+     "q": "Was geschieht in Gefahrensituationen?",
+     "o": [
+      "Die Dauer wird oft länger eingeschätzt.",
+      "Die Zeit steht still.",
+      "Man schläft ein.",
+      "Man vergisst alles."
+     ],
+     "c": "a",
+     "e": "In Gefahr schätzen Menschen die Dauer häufig länger ein.",
+     "t": "detail"
+    },
+    {
+     "q": "Warum ist das so, vermutlich?",
+     "o": [
+      "Das Herz schlägt langsamer.",
+      "Das Gehirn nimmt mehr Details auf.",
+      "Man atmet schneller.",
+      "Man sieht schlechter."
+     ],
+     "c": "b",
+     "e": "Vermutlich nimmt das Gehirn mehr Details auf.",
+     "t": "detail"
+    },
+    {
+     "q": "Was empfiehlt der Text, um das Zeitempfinden zu dehnen?",
+     "o": [
+      "Mehr zu schlafen",
+      "Weniger zu arbeiten",
+      "Bewusst neue Dinge auszuprobieren",
+      "Mehr Uhren aufzuhängen"
+     ],
+     "c": "c",
+     "e": "Man soll bewusst neue Dinge ausprobieren, etwa auf Reisen.",
+     "t": "attitude"
+    }
+   ]
+  }
+ ]
+}

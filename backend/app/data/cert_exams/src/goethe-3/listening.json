@@ -1,0 +1,399 @@
+{
+ "groups": [
+  {
+   "key": "l1",
+   "title": "Radiobeitrag: Neue Bibliothek im Stadtteil",
+   "passage": "Moderatorin: Im Stadtteil Neuenfeld wurde am Wochenende eine neue Bibliothek eröffnet. Wir haben mit der Leiterin, Frau Hartmann, gesprochen.\nFrau Hartmann: Wir sind sehr froh, dass es endlich geklappt hat. Die Bibliothek bietet rund 20 000 Bücher, außerdem Zeitschriften, Spiele und einen Bereich mit Computerarbeitsplätzen. Besonders wichtig war uns ein Raum für Kinder, in dem es donnerstags eine Vorlesestunde gibt.\nModeratorin: Was kostet die Mitgliedschaft?\nFrau Hartmann: Für Erwachsene zwölf Euro im Jahr, Kinder und Studierende zahlen nichts. Wer keinen Ausweis hat, kann die Räume trotzdem nutzen, aber nichts ausleihen.\nModeratorin: Wie sind die Öffnungszeiten?\nFrau Hartmann: Dienstag bis Freitag von zehn bis neunzehn Uhr und samstags von zehn bis vierzehn Uhr. Montags und sonntags bleibt die Bibliothek geschlossen. Während der Prüfungszeit überlegen wir, abends länger zu öffnen.\nModeratorin: Gibt es besondere Angebote?\nFrau Hartmann: Ja, jeden ersten Mittwoch im Monat bieten wir einen Sprachtreff an, bei dem Menschen Deutsch üben können. Außerdem planen wir im Frühjahr eine Lesung mit einer bekannten Autorin.",
+   "qs": [
+    {
+     "q": "Wie viele Bücher hat die Bibliothek ungefähr?",
+     "o": [
+      "20 000",
+      "2 000",
+      "200 000",
+      "12 000"
+     ],
+     "c": "a",
+     "e": "Frau Hartmann nennt rund 20 000 Bücher.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Wann findet die Vorlesestunde für Kinder statt?",
+     "o": [
+      "Montags",
+      "Donnerstags",
+      "Samstags",
+      "Mittwochs"
+     ],
+     "c": "b",
+     "e": "Im Kinderraum gibt es donnerstags eine Vorlesestunde.",
+     "t": "detail"
+    },
+    {
+     "q": "Wer zahlt keine Mitgliedsgebühr?",
+     "o": [
+      "Alle Erwachsenen",
+      "Rentner",
+      "Kinder und Studierende",
+      "Nur Mitarbeiter"
+     ],
+     "c": "c",
+     "e": "Kinder und Studierende zahlen nichts.",
+     "t": "detail"
+    },
+    {
+     "q": "An welchen Tagen ist die Bibliothek geschlossen?",
+     "o": [
+      "Montag und Sonntag",
+      "Samstag und Sonntag",
+      "Nur Sonntag",
+      "Dienstag und Mittwoch"
+     ],
+     "c": "a",
+     "e": "Montags und sonntags bleibt die Bibliothek geschlossen.",
+     "t": "detail"
+    },
+    {
+     "q": "Was gilt für Personen ohne Ausweis?",
+     "o": [
+      "Sie dürfen nicht eintreten.",
+      "Sie dürfen die Räume nutzen, aber nichts ausleihen.",
+      "Sie dürfen ausleihen, aber nur zwei Bücher.",
+      "Sie zahlen eine Gebühr."
+     ],
+     "c": "b",
+     "e": "Ohne Ausweis kann man die Räume nutzen, aber nichts ausleihen.",
+     "t": "detail"
+    },
+    {
+     "q": "Was findet jeden ersten Mittwoch im Monat statt?",
+     "o": [
+      "Eine Lesung",
+      "Eine Vorlesestunde",
+      "Ein Sprachtreff",
+      "Ein Computerkurs"
+     ],
+     "c": "c",
+     "e": "Jeden ersten Mittwoch gibt es einen Sprachtreff zum Deutschüben.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "Gespräch: Urlaubsplanung im Büro",
+   "passage": "Julia: Hast du schon überlegt, wann du Urlaub nehmen willst?\nTobias: Ich dachte an die zweite Augustwoche, aber ich glaube, da bist du auch weg, oder?\nJulia: Genau, ich bin vom fünften bis zum sechzehnten August in Spanien. Wir sollten uns abstimmen, damit immer jemand im Büro ist.\nTobias: Dann nehme ich lieber die letzten beiden Augustwochen. Im Moment sind die Flüge günstiger, und ich habe eine Wanderreise in den Alpen im Auge.\nJulia: Klingt toll. Hast du den Urlaub schon bei Frau Winter beantragt?\nTobias: Noch nicht. Das Formular habe ich zwar ausgefüllt, aber ich warte noch auf die Bestätigung meiner Reisepartnerin.\nJulia: Beeil dich lieber. Frau Winter hat gesagt, dass Anträge für den Sommer bis Ende Mai eingereicht werden müssen. Danach entscheidet sie nach Eingang.\nTobias: Danke für den Hinweis. Ich frage meine Partnerin gleich heute Abend und gebe den Antrag morgen ab.",
+   "qs": [
+    {
+     "q": "Wann ist Julia im Urlaub?",
+     "o": [
+      "Vom 5. bis 16. August",
+      "Die letzten zwei Augustwochen",
+      "Im Juli",
+      "Im September"
+     ],
+     "c": "a",
+     "e": "Julia ist vom fünften bis zum sechzehnten August in Spanien.",
+     "t": "detail"
+    },
+    {
+     "q": "Warum wählt Tobias andere Termine?",
+     "o": [
+      "Er möchte im Juli reisen.",
+      "Damit immer jemand im Büro ist und die Flüge günstiger sind",
+      "Er hat eine Hochzeit.",
+      "Seine Familie hat Ferien."
+     ],
+     "c": "b",
+     "e": "Sie wollen sich abstimmen, und Tobias nennt günstigere Flüge.",
+     "t": "detail"
+    },
+    {
+     "q": "Was plant Tobias?",
+     "o": [
+      "Eine Strandreise",
+      "Einen Sprachkurs",
+      "Eine Wanderreise in den Alpen",
+      "Einen Besuch bei Freunden"
+     ],
+     "c": "c",
+     "e": "Er hat eine Wanderreise in den Alpen im Auge.",
+     "t": "detail"
+    },
+    {
+     "q": "Was fehlt noch zum Antrag?",
+     "o": [
+      "Die Bestätigung seiner Reisepartnerin",
+      "Die Unterschrift von Julia",
+      "Ein Reisepass",
+      "Das Formular"
+     ],
+     "c": "a",
+     "e": "Das Formular ist ausgefüllt, er wartet auf die Bestätigung seiner Reisepartnerin.",
+     "t": "detail"
+    },
+    {
+     "q": "Bis wann müssen Sommer-Anträge eingereicht werden?",
+     "o": [
+      "Bis Ende April",
+      "Bis Ende Mai",
+      "Bis Ende Juni",
+      "Bis zum 5. August"
+     ],
+     "c": "b",
+     "e": "Frau Winter sagt, bis Ende Mai.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Was will Tobias tun?",
+     "o": [
+      "Den Antrag zurückziehen",
+      "Den Urlaub verschieben",
+      "Heute Abend seine Partnerin fragen und morgen den Antrag abgeben",
+      "Julia vertreten"
+     ],
+     "c": "c",
+     "e": "Er will heute Abend seine Partnerin fragen und morgen den Antrag abgeben.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l3",
+   "title": "Vortrag: Mikroplastik im Alltag",
+   "passage": "Meine Damen und Herren, ich begrüße Sie zu unserem Vortrag über Mikroplastik. Als Mikroplastik bezeichnet man Kunststoffteilchen, die kleiner als fünf Millimeter sind. Man unterscheidet zwei Arten: Primäres Mikroplastik wird gezielt hergestellt, zum Beispiel für Kosmetika, sekundäres entsteht, wenn größere Plastikteile durch Sonne, Wind und Wasser zerfallen.\nBesonders groß ist die Belastung in Gewässern. Fische und Muscheln nehmen die Teilchen mit der Nahrung auf, und so gelangen sie in die Nahrungskette. Auch in Trinkwasser und in der Luft wurden Spuren nachgewiesen. Ob und wie stark das Mikroplastik der menschlichen Gesundheit schadet, ist bisher nicht abschließend erforscht.\nJeder Einzelne kann etwas tun. Zum Beispiel sollte man Kleidung aus Kunststofffasern seltener waschen, da dabei viele Fasern ins Abwasser gelangen. Auch der Verzicht auf Kosmetik mit Plastikteilchen hilft. Wichtiger sind aber politische Maßnahmen, etwa Verbote für bestimmte Produkte und bessere Kläranlagen. Wir haben dazu im Foyer Informationsmaterial ausgelegt.",
+   "qs": [
+    {
+     "q": "Worum geht es in dem Vortrag?",
+     "o": [
+      "Um Entstehung, Verbreitung und Vermeidung von Mikroplastik",
+      "Um die Herstellung von Plastik",
+      "Um Recycling von Glas",
+      "Um Fischfang"
+     ],
+     "c": "a",
+     "e": "Der Vortrag erklärt, was Mikroplastik ist, wo es vorkommt und wie man es verringern kann.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Wie entsteht sekundäres Mikroplastik?",
+     "o": [
+      "Es wird gezielt hergestellt.",
+      "Größere Plastikteile zerfallen durch Sonne, Wind und Wasser.",
+      "Es kommt aus Kosmetik.",
+      "Es entsteht in Kläranlagen."
+     ],
+     "c": "b",
+     "e": "Sekundäres Mikroplastik entsteht durch den Zerfall größerer Plastikteile.",
+     "t": "detail"
+    },
+    {
+     "q": "Wie gelangt Mikroplastik in die Nahrungskette?",
+     "o": [
+      "Durch Pflanzen",
+      "Durch Regen",
+      "Fische und Muscheln nehmen es auf",
+      "Durch Dünger"
+     ],
+     "c": "c",
+     "e": "Fische und Muscheln nehmen die Teilchen mit der Nahrung auf.",
+     "t": "detail"
+    },
+    {
+     "q": "Was sagt der Sprecher zur Wirkung auf die Gesundheit?",
+     "o": [
+      "Sie ist noch nicht abschließend erforscht.",
+      "Sie ist eindeutig gefährlich.",
+      "Sie ist völlig harmlos.",
+      "Sie wurde nie untersucht."
+     ],
+     "c": "a",
+     "e": "Er sagt, ob und wie stark es schadet, sei bisher nicht abschließend erforscht.",
+     "t": "inference"
+    },
+    {
+     "q": "Was kann jeder Einzelne tun?",
+     "o": [
+      "Mehr Fisch essen",
+      "Plastikfaser-Kleidung seltener waschen",
+      "Nur noch Wasser aus Flaschen trinken",
+      "Mehr Autos nutzen"
+     ],
+     "c": "b",
+     "e": "Genannt wird, Kleidung aus Kunststofffasern seltener zu waschen.",
+     "t": "detail"
+    },
+    {
+     "q": "Was hält der Sprecher für wichtiger als individuelles Handeln?",
+     "o": [
+      "Weniger Reisen",
+      "Mehr Aufklärung im Internet",
+      "Politische Maßnahmen",
+      "Mehr Verpackung"
+     ],
+     "c": "c",
+     "e": "Wichtiger seien politische Maßnahmen wie Verbote und bessere Kläranlagen.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l4",
+   "title": "Interview: Eine Landwirtin über Direktvermarktung",
+   "passage": "Reporter: Frau Lang, Sie verkaufen Ihr Gemüse inzwischen direkt an Kunden. Wie kam es dazu?\nFrau Lang: Die Preise im Großhandel waren so niedrig, dass sich die Arbeit kaum noch gelohnt hat. Vor drei Jahren haben wir einen Hofladen eröffnet und ein Abo-Modell gestartet: Kunden bekommen jede Woche eine Kiste mit saisonalem Gemüse.\nReporter: Wie viele Kunden haben Sie?\nFrau Lang: Mittlerweile rund 180 Haushalte. Dadurch haben wir ein festes Einkommen und planen sicherer.\nReporter: Was ist daran anstrengend?\nFrau Lang: Der Aufwand ist größer. Wir packen die Kisten selbst, fahren zu Abholstationen und müssen ständig mit Kunden kommunizieren. Dafür haben wir zwei Mitarbeiter eingestellt.\nReporter: Und was gefällt den Kunden?\nFrau Lang: Sie schätzen, dass sie wissen, woher das Gemüse kommt. Manche kommen sogar bei der Ernte vorbei und helfen mit. Das schafft eine Verbindung zum Hof, die es im Supermarkt nicht gibt.\nReporter: Würden Sie anderen Landwirten dazu raten?\nFrau Lang: Ja, aber man sollte nicht unterschätzen, wie viel Organisation nötig ist. Wer gut plant und Kontakt mag, kann damit gut leben.",
+   "qs": [
+    {
+     "q": "Warum hat Familie Lang mit der Direktvermarktung begonnen?",
+     "o": [
+      "Die Großhandelspreise waren zu niedrig.",
+      "Sie wollte mehr reisen.",
+      "Sie hat den Hof verkauft.",
+      "Es gab zu wenig Gemüse."
+     ],
+     "c": "a",
+     "e": "Die Preise im Großhandel waren so niedrig, dass sich die Arbeit kaum lohnte.",
+     "t": "detail"
+    },
+    {
+     "q": "Wie viele Haushalte beliefert sie ungefähr?",
+     "o": [
+      "80",
+      "180",
+      "1 800",
+      "18"
+     ],
+     "c": "b",
+     "e": "Es sind rund 180 Haushalte.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Welchen Vorteil nennt sie für den Betrieb?",
+     "o": [
+      "Weniger Arbeit",
+      "Keine Mitarbeiter",
+      "Ein festes Einkommen und sichere Planung",
+      "Mehr Maschinen"
+     ],
+     "c": "c",
+     "e": "Sie hat ein festes Einkommen und kann sicherer planen.",
+     "t": "detail"
+    },
+    {
+     "q": "Was ist anstrengend an dem Modell?",
+     "o": [
+      "Der größere Aufwand und die Kommunikation mit Kunden",
+      "Der Verkauf im Großhandel",
+      "Das Wetter",
+      "Die Ernte allein"
+     ],
+     "c": "a",
+     "e": "Der Aufwand ist größer: Kisten packen, fahren, ständig mit Kunden kommunizieren.",
+     "t": "detail"
+    },
+    {
+     "q": "Was schätzen die Kunden besonders?",
+     "o": [
+      "Den niedrigen Preis",
+      "Dass sie wissen, woher das Gemüse stammt",
+      "Die große Auswahl an Obst",
+      "Die Lieferung nach Hause"
+     ],
+     "c": "b",
+     "e": "Kunden schätzen, dass sie die Herkunft des Gemüses kennen.",
+     "t": "detail"
+    },
+    {
+     "q": "Wie rät Frau Lang anderen Landwirten?",
+     "o": [
+      "Sie rät dringend ab.",
+      "Sie rät, nur große Höfe umzustellen.",
+      "Sie rät dazu, betont aber den Organisationsaufwand.",
+      "Sie rät, nur online zu verkaufen."
+     ],
+     "c": "c",
+     "e": "Sie rät dazu, sagt aber, man solle den Organisationsaufwand nicht unterschätzen.",
+     "t": "attitude"
+    }
+   ]
+  },
+  {
+   "key": "l5",
+   "title": "Diskussion: Eine Nachtbusverbindung für die Stadt",
+   "passage": "Moderator: Wir sprechen über einen Vorschlag der Stadt: In Wochenendnächten soll ein Nachtbus fahren. Frau Koch, Sie vertreten die Stadtverwaltung.\nFrau Koch: Wir möchten damit vor allem junge Menschen unterstützen, die nachts sicher nach Hause kommen sollen. Geplant sind drei Linien, die zwischen ein und vier Uhr morgens im Stundentakt fahren. Die Kosten liegen bei etwa 300 000 Euro pro Jahr.\nModerator: Herr Baumann, Sie vertreten die Anwohner der Innenstadt.\nHerr Baumann: Ich verstehe das Anliegen, aber viele Anwohner fürchten Lärm. Wenn nachts Busse durch enge Straßen fahren, werden Familien mit Kindern gestört. Außerdem frage ich mich, ob sich die Kosten lohnen.\nFrau Koch: Wir wollen deshalb vor allem leise Elektrobusse einsetzen und die Haltestellen am Rand der Wohngebiete platzieren. Außerdem sinkt nach den Erfahrungen anderer Städte die Zahl der Unfälle durch Alkohol am Steuer.\nHerr Baumann: Das ist ein gutes Argument. Dann sollte man aber die Anwohner früh einbeziehen und eine Testphase vereinbaren.\nFrau Koch: Ja, wir planen ein Probejahr und danach eine Befragung.",
+   "qs": [
+    {
+     "q": "Was soll an Wochenenden eingeführt werden?",
+     "o": [
+      "Ein Nachtbus",
+      "Ein Taxiservice",
+      "Eine Straßenbahn",
+      "Ein Radverleih"
+     ],
+     "c": "a",
+     "e": "Der Vorschlag der Stadt ist ein Nachtbus in Wochenendnächten.",
+     "t": "detail"
+    },
+    {
+     "q": "Wie hoch sind die geplanten Kosten pro Jahr?",
+     "o": [
+      "30 000 Euro",
+      "3 000 000 Euro",
+      "300 000 Euro",
+      "3 000 Euro"
+     ],
+     "c": "c",
+     "e": "Die Kosten liegen bei etwa 300 000 Euro pro Jahr.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Wovor haben die Anwohner Angst?",
+     "o": [
+      "Vor höheren Fahrpreisen",
+      "Vor Lärm in der Nacht",
+      "Vor zu wenig Haltestellen",
+      "Vor Staus"
+     ],
+     "c": "b",
+     "e": "Herr Baumann sagt, viele fürchten Lärm.",
+     "t": "detail"
+    },
+    {
+     "q": "Wie will die Stadt das Lärmproblem lösen?",
+     "o": [
+      "Mit leisen Elektrobussen und Haltestellen am Rand der Wohngebiete",
+      "Mit Lärmschutzwänden",
+      "Mit Fahrverboten",
+      "Mit weniger Fahrten"
+     ],
+     "c": "a",
+     "e": "Frau Koch nennt leise Elektrobusse und Haltestellen am Rand der Wohngebiete.",
+     "t": "detail"
+    },
+    {
+     "q": "Welches Argument bringt Frau Koch noch vor?",
+     "o": [
+      "Weniger Verkehr tagsüber",
+      "Mehr Touristen",
+      "Weniger Unfälle durch Alkohol am Steuer",
+      "Niedrigere Kosten"
+     ],
+     "c": "c",
+     "e": "Nach Erfahrungen anderer Städte sinkt die Zahl der Alkoholunfälle.",
+     "t": "detail"
+    },
+    {
+     "q": "Was vereinbaren die beiden am Ende?",
+     "o": [
+      "Den Nachtbus sofort einzuführen",
+      "Ein Probejahr mit anschließender Befragung",
+      "Den Plan aufzugeben",
+      "Mehr Linien zu planen"
+     ],
+     "c": "b",
+     "e": "Frau Koch sagt, es gebe ein Probejahr und danach eine Befragung.",
+     "t": "detail"
+    }
+   ]
+  }
+ ]
+}

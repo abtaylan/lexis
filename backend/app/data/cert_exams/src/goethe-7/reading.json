@@ -1,0 +1,399 @@
+{
+ "groups": [
+  {
+   "key": "r1",
+   "title": "Blogbeitrag: Mein erster Halbmarathon",
+   "passage": "Vor einem Jahr hätte ich mir nicht vorstellen können, einmal einen Halbmarathon zu laufen. Ich war unsportlich, arbeitete viel im Sitzen und schaffte kaum drei Kilometer. Den Anstoß gab eine Kollegin, die mich zu einem Lauftreff mitnahm.\nDer Trainingsplan umfasste vier Monate mit drei Läufen pro Woche. Am Anfang musste ich oft Gehpausen einlegen, aber nach einigen Wochen wurde es leichter. Schwierig war vor allem die Motivation an regnerischen Tagen. Dass die Gruppe auf mich wartete, hat mir geholfen, nicht aufzugeben.\nAm Wettkampftag war ich sehr nervös. Die letzten fünf Kilometer waren hart, aber die Zuschauer am Rand haben mich getragen. Ich habe es in zwei Stunden und zwanzig Minuten geschafft. Wichtiger als die Zeit war für mich das Erlebnis, ein Ziel erreicht zu haben. Ich überlege jetzt, mich für einen ganzen Marathon anzumelden.",
+   "qs": [
+    {
+     "q": "Wie war die sportliche Ausgangslage der Autorin?",
+     "o": [
+      "Sie war unsportlich und schaffte kaum drei Kilometer.",
+      "Sie war Leistungssportlerin.",
+      "Sie lief täglich.",
+      "Sie spielte Fußball."
+     ],
+     "c": "a",
+     "e": "Sie war unsportlich und schaffte kaum drei Kilometer.",
+     "t": "detail"
+    },
+    {
+     "q": "Wer gab den Anstoß zum Laufen?",
+     "o": [
+      "Ihr Arzt",
+      "Ihr Mann",
+      "Eine Kollegin",
+      "Ein Trainer"
+     ],
+     "c": "c",
+     "e": "Eine Kollegin nahm sie zu einem Lauftreff mit.",
+     "t": "detail"
+    },
+    {
+     "q": "Wie lange dauerte der Trainingsplan?",
+     "o": [
+      "Zwei Monate",
+      "Vier Monate",
+      "Sechs Monate",
+      "Ein Jahr"
+     ],
+     "c": "b",
+     "e": "Der Plan umfasste vier Monate mit drei Läufen pro Woche.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Was half ihr, nicht aufzugeben?",
+     "o": [
+      "Dass die Gruppe auf sie wartete",
+      "Eine Belohnung",
+      "Das gute Wetter",
+      "Ihr Hund"
+     ],
+     "c": "a",
+     "e": "Die Gruppe wartete auf sie, das half ihr.",
+     "t": "detail"
+    },
+    {
+     "q": "Was war ihr am Ende am wichtigsten?",
+     "o": [
+      "Die Zeit",
+      "Der Preis",
+      "Das Erlebnis, ein Ziel erreicht zu haben",
+      "Die Medaille"
+     ],
+     "c": "c",
+     "e": "Wichtiger als die Zeit war das Erlebnis, ein Ziel erreicht zu haben.",
+     "t": "detail"
+    },
+    {
+     "q": "Was plant sie für die Zukunft?",
+     "o": [
+      "Mit dem Laufen aufzuhören",
+      "Eventuell einen ganzen Marathon zu laufen",
+      "Nur noch zu wandern",
+      "Einen Verein zu gründen"
+     ],
+     "c": "b",
+     "e": "Sie überlegt, sich für einen ganzen Marathon anzumelden.",
+     "t": "attitude"
+    }
+   ]
+  },
+  {
+   "key": "r2",
+   "title": "Zeitungsartikel: Wohnungsnot unter Studierenden",
+   "passage": "Zum Semesterbeginn suchen in vielen Universitätsstädten Tausende Studierende vergeblich nach einem Zimmer. Die durchschnittliche Miete für ein WG-Zimmer liegt in Großstädten inzwischen bei mehr als 500 Euro, während das staatliche Studienförderungsgeld für Wohnkosten nur einen Teil davon deckt.\nEinige Studierende weichen auf Notunterkünfte aus oder pendeln täglich mehrere Stunden aus dem Umland. Andere wohnen länger bei den Eltern, als sie möchten. Die Studierendenwerke betreiben zwar Wohnheime, doch die Plätze reichen bei Weitem nicht aus.\nKommunen und Hochschulen reagieren unterschiedlich: Manche bauen neue Wohnheime, andere vermitteln private Zimmer gegen Hilfe im Haushalt, etwa „Wohnen für Hilfe“. Fachleute fordern jedoch ein deutlich größeres staatliches Bauprogramm. Ohne bezahlbaren Wohnraum, so warnen sie, werde die Wahl des Studienorts zunehmend vom Geldbeutel der Eltern abhängen.",
+   "qs": [
+    {
+     "q": "Wie hoch ist die Miete für ein WG-Zimmer in Großstädten durchschnittlich?",
+     "o": [
+      "Mehr als 500 Euro",
+      "Etwa 200 Euro",
+      "Etwa 350 Euro",
+      "Mehr als 900 Euro"
+     ],
+     "c": "a",
+     "e": "Die Miete liegt bei mehr als 500 Euro.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Wie viel der Wohnkosten deckt die staatliche Förderung?",
+     "o": [
+      "Alles",
+      "Nur einen Teil",
+      "Gar nichts",
+      "Doppelt so viel"
+     ],
+     "c": "b",
+     "e": "Die Förderung deckt nur einen Teil der Kosten.",
+     "t": "detail"
+    },
+    {
+     "q": "Was tun manche Studierende wegen Zimmermangels?",
+     "o": [
+      "Sie brechen das Studium ab.",
+      "Sie ziehen ins Ausland.",
+      "Sie pendeln stundenlang aus dem Umland.",
+      "Sie kaufen Wohnungen."
+     ],
+     "c": "c",
+     "e": "Manche pendeln täglich mehrere Stunden aus dem Umland.",
+     "t": "detail"
+    },
+    {
+     "q": "Was ist das Problem der Wohnheime?",
+     "o": [
+      "Es gibt viel zu wenige Plätze.",
+      "Sie sind zu teuer.",
+      "Sie sind zu laut.",
+      "Sie sind zu weit entfernt."
+     ],
+     "c": "a",
+     "e": "Die Plätze reichen bei Weitem nicht aus.",
+     "t": "detail"
+    },
+    {
+     "q": "Was bedeutet „Wohnen für Hilfe“?",
+     "o": [
+      "Ein Zimmer gegen Geld",
+      "Ein Zimmer gegen Hilfe im Haushalt",
+      "Ein Zimmer im Wohnheim",
+      "Eine Zeitarbeit"
+     ],
+     "c": "b",
+     "e": "Private Zimmer werden gegen Hilfe im Haushalt vermittelt.",
+     "t": "detail"
+    },
+    {
+     "q": "Was warnen Fachleute?",
+     "o": [
+      "Die Studienplätze sind zu viele.",
+      "Die Mieten werden sinken.",
+      "Die Wahl des Studienorts hängt vom Geldbeutel der Eltern ab.",
+      "Es gibt zu viele Wohnheime."
+     ],
+     "c": "c",
+     "e": "Ohne bezahlbaren Wohnraum hänge die Wahl vom Geldbeutel der Eltern ab.",
+     "t": "attitude"
+    }
+   ]
+  },
+  {
+   "key": "r3",
+   "title": "Leserkommentare: Rauchverbot in Parks?",
+   "passage": "Sandra: Ich bin dafür, Rauchen in öffentlichen Parks zu verbieten. Als Mutter möchte ich nicht, dass meine Kinder beim Spielen den Rauch einatmen.\nThomas: Ein Verbot geht mir zu weit. Im Freien verteilt sich der Rauch schnell, und Rauchern bleiben ohnehin immer weniger Orte. Man könnte Raucherbereiche ausweisen.\nUlrike: Mich stört vor allem der Müll. Zigarettenstummel liegen überall im Gras und gefährden Tiere. Ein Verbot wäre nur sinnvoll, wenn es auch kontrolliert wird.\nViktor: Ich finde, die Stadt sollte stattdessen mehr Aschenbecher aufstellen und Raucher informieren. Verbote führen meistens nur zu Ärger.",
+   "qs": [
+    {
+     "q": "Wer sorgt sich wegen der Kinder?",
+     "o": [
+      "Sandra",
+      "Thomas",
+      "Ulrike",
+      "Viktor"
+     ],
+     "c": "a",
+     "e": "Sandra will nicht, dass ihre Kinder Rauch einatmen.",
+     "t": "matching_info"
+    },
+    {
+     "q": "Wer schlägt Raucherbereiche vor?",
+     "o": [
+      "Sandra",
+      "Thomas",
+      "Ulrike",
+      "Viktor"
+     ],
+     "c": "b",
+     "e": "Thomas schlägt Raucherbereiche vor.",
+     "t": "matching_info"
+    },
+    {
+     "q": "Wer kritisiert den Müll im Park?",
+     "o": [
+      "Sandra",
+      "Thomas",
+      "Ulrike",
+      "Viktor"
+     ],
+     "c": "c",
+     "e": "Ulrike stört vor allem der Müll durch Zigarettenstummel.",
+     "t": "matching_info"
+    },
+    {
+     "q": "Wer möchte mehr Aschenbecher und Information?",
+     "o": [
+      "Sandra",
+      "Thomas",
+      "Ulrike",
+      "Viktor"
+     ],
+     "c": "d",
+     "e": "Viktor will mehr Aschenbecher und Information statt Verbote.",
+     "t": "matching_info"
+    },
+    {
+     "q": "Wer hält Kontrollen für notwendig?",
+     "o": [
+      "Sandra",
+      "Thomas",
+      "Ulrike",
+      "Viktor"
+     ],
+     "c": "c",
+     "e": "Ulrike meint, ein Verbot sei nur mit Kontrolle sinnvoll.",
+     "t": "matching_info"
+    },
+    {
+     "q": "Wer ist ausdrücklich für ein Verbot?",
+     "o": [
+      "Sandra",
+      "Thomas",
+      "Ulrike",
+      "Viktor"
+     ],
+     "c": "a",
+     "e": "Sandra ist dafür, das Rauchen in Parks zu verbieten.",
+     "t": "matching_info"
+    }
+   ]
+  },
+  {
+   "key": "r4",
+   "title": "Hausordnung eines Mehrfamilienhauses",
+   "passage": "Zur Sicherung eines guten Zusammenlebens bitten wir alle Bewohner, die folgenden Regeln zu beachten. Die Ruhezeiten gelten werktags von 13 bis 15 Uhr und von 22 bis 6 Uhr sowie ganztägig an Sonn- und Feiertagen. In dieser Zeit sind laute Tätigkeiten wie Bohren oder Staubsaugen zu unterlassen.\nDer Hausflur und das Treppenhaus müssen freigehalten werden; Fahrräder und Kinderwagen dürfen nur im Fahrradkeller abgestellt werden. Die Mülltonnen befinden sich im Hof, Glas darf nur werktags zwischen 8 und 20 Uhr eingeworfen werden. Die Waschküche kann nach Voranmeldung auf der Liste im Keller genutzt werden; jede Wohnung hat zwei feste Waschtage pro Woche. Pakete für abwesende Nachbarn dürfen angenommen, müssen aber innerhalb von 24 Stunden übergeben werden. Bei Schäden im Haus ist unverzüglich die Hausverwaltung zu informieren.",
+   "qs": [
+    {
+     "q": "Wann gelten die Ruhezeiten werktags?",
+     "o": [
+      "Von 13 bis 15 Uhr und von 22 bis 6 Uhr",
+      "Nur nachts",
+      "Von 8 bis 12 Uhr",
+      "Den ganzen Tag"
+     ],
+     "c": "a",
+     "e": "Werktags gelten 13 bis 15 Uhr und 22 bis 6 Uhr.",
+     "t": "detail"
+    },
+    {
+     "q": "Wo dürfen Fahrräder abgestellt werden?",
+     "o": [
+      "Im Treppenhaus",
+      "Im Fahrradkeller",
+      "Im Hof",
+      "Im Flur"
+     ],
+     "c": "b",
+     "e": "Fahrräder und Kinderwagen dürfen nur im Fahrradkeller stehen.",
+     "t": "detail"
+    },
+    {
+     "q": "Wann darf Glas eingeworfen werden?",
+     "o": [
+      "Immer",
+      "Nur sonntags",
+      "Werktags zwischen 8 und 20 Uhr",
+      "Nur nachts"
+     ],
+     "c": "c",
+     "e": "Glas darf werktags von 8 bis 20 Uhr eingeworfen werden.",
+     "t": "detail"
+    },
+    {
+     "q": "Wie viele Waschtage hat jede Wohnung pro Woche?",
+     "o": [
+      "Zwei",
+      "Einen",
+      "Drei",
+      "Sieben"
+     ],
+     "c": "a",
+     "e": "Jede Wohnung hat zwei feste Waschtage pro Woche.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Was gilt für Pakete abwesender Nachbarn?",
+     "o": [
+      "Sie dürfen nicht angenommen werden.",
+      "Sie müssen innerhalb von 24 Stunden übergeben werden.",
+      "Sie bleiben im Hausflur.",
+      "Sie werden zurückgeschickt."
+     ],
+     "c": "b",
+     "e": "Die Pakete müssen innerhalb von 24 Stunden übergeben werden.",
+     "t": "detail"
+    },
+    {
+     "q": "Wen soll man bei Schäden informieren?",
+     "o": [
+      "Die Nachbarn",
+      "Die Polizei",
+      "Die Hausverwaltung",
+      "Den Hausmeister allein"
+     ],
+     "c": "c",
+     "e": "Bei Schäden ist unverzüglich die Hausverwaltung zu informieren.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "r5",
+   "title": "Fachtext: Künstliche Intelligenz in der Medizin",
+   "passage": "Künstliche Intelligenz wird in der Medizin immer häufiger eingesetzt. Besonders weit verbreitet ist sie in der Bildanalyse: Programme erkennen auf Röntgenbildern oder Hautfotos auffällige Stellen oft schneller als menschliche Ärzte. Sie können dadurch helfen, Krankheiten früher zu entdecken und Behandlungen zu beschleunigen.\nAllerdings gibt es auch Grenzen. Die Systeme lernen aus großen Datenmengen und arbeiten nur so gut wie diese Daten. Sind bestimmte Patientengruppen in den Daten unterrepräsentiert, kann die Treffsicherheit für sie geringer sein. Außerdem bleibt die Verantwortung für Diagnose und Therapie beim Arzt, der die Empfehlung der Software prüfen muss.\nKritiker warnen zudem vor Datenschutzproblemen, da Gesundheitsdaten besonders sensibel sind. Befürworter betonen dagegen, dass KI die Ärzte nicht ersetzen, sondern entlasten soll, damit mehr Zeit für das Gespräch mit Patienten bleibt. Wie sich das Verhältnis langfristig entwickelt, wird derzeit intensiv diskutiert.",
+   "qs": [
+    {
+     "q": "Worum geht es im Text?",
+     "o": [
+      "Um Chancen und Grenzen von KI in der Medizin",
+      "Um die Geschichte der Medizin",
+      "Um Operationen",
+      "Um Medikamente"
+     ],
+     "c": "a",
+     "e": "Der Text zeigt Chancen und Grenzen von KI in der Medizin.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Wo wird KI besonders häufig eingesetzt?",
+     "o": [
+      "In der Pflege",
+      "In der Bildanalyse",
+      "In der Küche",
+      "Im Rettungsdienst"
+     ],
+     "c": "b",
+     "e": "Besonders weit verbreitet ist KI in der Bildanalyse.",
+     "t": "detail"
+    },
+    {
+     "q": "Wovon hängt die Qualität der Systeme ab?",
+     "o": [
+      "Von der Größe des Bildschirms",
+      "Vom Alter der Ärzte",
+      "Von den Daten, aus denen sie lernen",
+      "Vom Preis"
+     ],
+     "c": "c",
+     "e": "Sie arbeiten nur so gut wie die Daten, aus denen sie lernen.",
+     "t": "detail"
+    },
+    {
+     "q": "Wer trägt die Verantwortung für die Diagnose?",
+     "o": [
+      "Der Arzt",
+      "Die Software",
+      "Der Patient",
+      "Die Krankenkasse"
+     ],
+     "c": "a",
+     "e": "Die Verantwortung bleibt beim Arzt.",
+     "t": "detail"
+    },
+    {
+     "q": "Welche Sorge äußern Kritiker?",
+     "o": [
+      "Zu hohe Kosten",
+      "Datenschutzprobleme bei sensiblen Gesundheitsdaten",
+      "Zu wenig Software",
+      "Zu viele Ärzte"
+     ],
+     "c": "b",
+     "e": "Kritiker warnen vor Datenschutzproblemen.",
+     "t": "detail"
+    },
+    {
+     "q": "Was betonen die Befürworter?",
+     "o": [
+      "KI soll Ärzte ersetzen.",
+      "KI ist fehlerfrei.",
+      "KI soll Ärzte entlasten, damit mehr Zeit für Patienten bleibt.",
+      "KI soll Kosten senken."
+     ],
+     "c": "c",
+     "e": "KI soll entlasten, damit mehr Zeit für das Gespräch bleibt.",
+     "t": "attitude"
+    }
+   ]
+  }
+ ]
+}

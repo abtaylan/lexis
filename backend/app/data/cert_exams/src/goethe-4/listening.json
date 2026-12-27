@@ -1,0 +1,399 @@
+{
+ "groups": [
+  {
+   "key": "l1",
+   "title": "Radiobeitrag: Das Stadtfest am Wochenende",
+   "passage": "Moderator: Am Wochenende findet in unserer Stadt das jährliche Stadtfest statt. Wir sprechen mit der Organisatorin, Frau Jäger.\nFrau Jäger: Das Fest beginnt am Freitag um 17 Uhr auf dem Marktplatz und dauert bis Sonntagabend. Wir erwarten etwa 30 000 Besucher. Es gibt drei Bühnen mit Live-Musik, und am Samstag gibt es ein Feuerwerk um 22 Uhr.\nModerator: Was ist neu in diesem Jahr?\nFrau Jäger: Wir haben einen Bereich nur für Familien eingerichtet, mit Kinderschminken und einer Hüpfburg. Außerdem gibt es erstmals Essen von regionalen Händlern, die ihre Produkte direkt verkaufen.\nModerator: Wie kommt man am besten hin?\nFrau Jäger: Wir bitten alle, mit Bus oder Bahn anzureisen, denn rund um den Marktplatz sind viele Straßen gesperrt. Es gibt allerdings einen Parkplatz am Stadion mit Shuttlebus.\nModerator: Kostet der Eintritt etwas?\nFrau Jäger: Nein, der Eintritt ist frei. Nur für das Konzert am Samstagabend braucht man eine Karte, sie kostet 15 Euro.",
+   "qs": [
+    {
+     "q": "Wann beginnt das Stadtfest?",
+     "o": [
+      "Am Donnerstag",
+      "Am Freitag um 17 Uhr",
+      "Am Samstag",
+      "Am Sonntag"
+     ],
+     "c": "b",
+     "e": "Das Fest beginnt am Freitag um 17 Uhr.",
+     "t": "detail"
+    },
+    {
+     "q": "Wie viele Besucher werden erwartet?",
+     "o": [
+      "Etwa 30 000",
+      "Etwa 3 000",
+      "Etwa 300 000",
+      "Etwa 13 000"
+     ],
+     "c": "a",
+     "e": "Frau Jäger erwartet etwa 30 000 Besucher.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Wann ist das Feuerwerk?",
+     "o": [
+      "Freitag um 22 Uhr",
+      "Sonntag um 20 Uhr",
+      "Samstag um 22 Uhr",
+      "Samstag um 17 Uhr"
+     ],
+     "c": "c",
+     "e": "Das Feuerwerk ist am Samstag um 22 Uhr.",
+     "t": "detail"
+    },
+    {
+     "q": "Was ist in diesem Jahr neu?",
+     "o": [
+      "Ein Familienbereich und Essen regionaler Händler",
+      "Eine vierte Bühne",
+      "Ein Freizeitpark",
+      "Ein Flohmarkt"
+     ],
+     "c": "a",
+     "e": "Neu sind ein Familienbereich und regionale Händler.",
+     "t": "detail"
+    },
+    {
+     "q": "Was wird für die Anreise empfohlen?",
+     "o": [
+      "Mit dem Auto",
+      "Mit Bus oder Bahn",
+      "Mit dem Fahrrad",
+      "Zu Fuß"
+     ],
+     "c": "b",
+     "e": "Alle sollen mit Bus oder Bahn anreisen.",
+     "t": "detail"
+    },
+    {
+     "q": "Was kostet die Karte für das Konzert?",
+     "o": [
+      "Nichts",
+      "5 Euro",
+      "15 Euro",
+      "50 Euro"
+     ],
+     "c": "c",
+     "e": "Das Konzert am Samstagabend kostet 15 Euro.",
+     "t": "numbers_dates"
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "Gespräch: Wohnungsbesichtigung",
+   "passage": "Frau Demir: Guten Tag, ich bin wegen der Wohnung in der Gartenstraße hier.\nVermieter: Willkommen. Die Wohnung hat drei Zimmer, rund 75 Quadratmeter und liegt im zweiten Stock. Einen Aufzug gibt es leider nicht.\nFrau Demir: Das ist kein Problem. Was kostet sie denn im Monat?\nVermieter: Die Kaltmiete beträgt 780 Euro, dazu kommen etwa 160 Euro Nebenkosten. Die Heizung ist im Preis enthalten.\nFrau Demir: Und wie hoch ist die Kaution?\nVermieter: Drei Monatsmieten, also 2 340 Euro. Sie dürfen diese in drei Raten zahlen.\nFrau Demir: Sind Haustiere erlaubt? Ich habe eine kleine Katze.\nVermieter: Eine Katze ist in Ordnung, aber ich brauche vorher Ihre schriftliche Anfrage. Die Wohnung ist ab dem ersten März frei.\nFrau Demir: Das passt gut. Ich melde mich bis Ende der Woche.",
+   "qs": [
+    {
+     "q": "In welchem Stock liegt die Wohnung?",
+     "o": [
+      "Im zweiten Stock",
+      "Im Erdgeschoss",
+      "Im vierten Stock",
+      "Im Keller"
+     ],
+     "c": "a",
+     "e": "Die Wohnung liegt im zweiten Stock.",
+     "t": "detail"
+    },
+    {
+     "q": "Wie hoch ist die Kaltmiete?",
+     "o": [
+      "680 Euro",
+      "780 Euro",
+      "870 Euro",
+      "1 780 Euro"
+     ],
+     "c": "b",
+     "e": "Die Kaltmiete beträgt 780 Euro.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Was ist im Preis enthalten?",
+     "o": [
+      "Der Strom",
+      "Das Internet",
+      "Die Heizung",
+      "Der Parkplatz"
+     ],
+     "c": "c",
+     "e": "Die Heizung ist im Preis enthalten.",
+     "t": "detail"
+    },
+    {
+     "q": "Wie darf Frau Demir die Kaution zahlen?",
+     "o": [
+      "In einer Summe",
+      "In drei Raten",
+      "Gar nicht",
+      "In zehn Raten"
+     ],
+     "c": "b",
+     "e": "Sie darf in drei Raten zahlen.",
+     "t": "detail"
+    },
+    {
+     "q": "Was muss sie vor dem Einzug mit der Katze tun?",
+     "o": [
+      "Eine schriftliche Anfrage stellen",
+      "Eine Gebühr zahlen",
+      "Die Katze impfen lassen",
+      "Nichts"
+     ],
+     "c": "a",
+     "e": "Der Vermieter braucht vorher ihre schriftliche Anfrage.",
+     "t": "detail"
+    },
+    {
+     "q": "Ab wann ist die Wohnung frei?",
+     "o": [
+      "Ab dem 1. Januar",
+      "Ab dem 1. Februar",
+      "Ab dem 1. März",
+      "Ab dem 1. April"
+     ],
+     "c": "c",
+     "e": "Die Wohnung ist ab dem ersten März frei.",
+     "t": "numbers_dates"
+    }
+   ]
+  },
+  {
+   "key": "l3",
+   "title": "Vortrag: Gesunde Ernährung im Alltag",
+   "passage": "Guten Abend, ich möchte Ihnen heute einige einfache Regeln für eine gesunde Ernährung vorstellen. Die wichtigste lautet: abwechslungsreich essen. Kein einzelnes Lebensmittel enthält alle Nährstoffe, die der Körper braucht. Empfohlen werden täglich fünf Portionen Obst und Gemüse, am besten in verschiedenen Farben.\nEin häufiger Fehler ist, das Frühstück ausfallen zu lassen. Zwar zeigen Studien, dass dies nicht für jeden schädlich ist, doch viele Menschen essen dann später mehr Süßes. Wer morgens keinen Hunger hat, kann auch mit einem kleinen Snack beginnen.\nAchten Sie außerdem auf versteckten Zucker. Er steckt nicht nur in Getränken, sondern auch in Fertigsoßen und Joghurts. Ein Blick auf die Zutatenliste lohnt sich also. Zum Schluss: Gesund essen bedeutet nicht Verzicht. Erlaubt ist auch mal ein Stück Kuchen, entscheidend ist die Gesamtbilanz über die Woche.",
+   "qs": [
+    {
+     "q": "Worum geht es im Vortrag?",
+     "o": [
+      "Um einfache Regeln für eine gesunde Ernährung",
+      "Um Diäten zum Abnehmen",
+      "Um Kochrezepte",
+      "Um Sportprogramme"
+     ],
+     "c": "a",
+     "e": "Der Sprecher stellt einfache Regeln für gesunde Ernährung vor.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Was ist laut Sprecher die wichtigste Regel?",
+     "o": [
+      "Wenig essen",
+      "Nur Obst essen",
+      "Abwechslungsreich essen",
+      "Nur zu Hause essen"
+     ],
+     "c": "c",
+     "e": "Die wichtigste Regel lautet, abwechslungsreich zu essen.",
+     "t": "detail"
+    },
+    {
+     "q": "Wie viele Portionen Obst und Gemüse werden täglich empfohlen?",
+     "o": [
+      "Drei",
+      "Fünf",
+      "Sieben",
+      "Zehn"
+     ],
+     "c": "b",
+     "e": "Empfohlen werden fünf Portionen täglich.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Warum kann ein ausgefallenes Frühstück problematisch sein?",
+     "o": [
+      "Viele essen später mehr Süßes.",
+      "Man wird krank.",
+      "Man nimmt zu schnell ab.",
+      "Man schläft schlechter."
+     ],
+     "c": "a",
+     "e": "Viele essen dann später mehr Süßes.",
+     "t": "detail"
+    },
+    {
+     "q": "Wo steckt versteckter Zucker?",
+     "o": [
+      "Nur in Süßigkeiten",
+      "In Fertigsoßen und Joghurts",
+      "Nur in Getränken",
+      "In Gemüse"
+     ],
+     "c": "b",
+     "e": "Er steckt in Getränken, Fertigsoßen und Joghurts.",
+     "t": "detail"
+    },
+    {
+     "q": "Was sagt der Sprecher zu Kuchen?",
+     "o": [
+      "Er ist verboten.",
+      "Er ist nur sonntags erlaubt.",
+      "Ein Stück ab und zu ist in Ordnung.",
+      "Er sollte ersetzt werden."
+     ],
+     "c": "c",
+     "e": "Auch mal ein Stück Kuchen ist erlaubt, die Gesamtbilanz zählt.",
+     "t": "attitude"
+    }
+   ]
+  },
+  {
+   "key": "l4",
+   "title": "Interview: Eine Lehrerin über digitale Medien im Unterricht",
+   "passage": "Reporter: Frau Roth, Sie unterrichten an einer Realschule. Wie setzen Sie digitale Medien ein?\nFrau Roth: Jeder Schüler hat bei uns ein Tablet. Wir nutzen es für Recherchen, für Übungen und für Präsentationen. Das spart viel Papier, und die Schüler arbeiten selbstständiger.\nReporter: Gibt es auch Nachteile?\nFrau Roth: Ja, die Ablenkung. Manche Schüler spielen heimlich Spiele oder schauen in soziale Netzwerke. Deshalb haben wir Regeln: Während des Unterrichts wird nur mit den Anwendungen gearbeitet, die ich freigebe.\nReporter: Was sagen die Eltern?\nFrau Roth: Die meisten sind begeistert, einige sorgen sich um die Bildschirmzeit. Das nehmen wir ernst und planen bewusst Stunden ohne Geräte ein.\nReporter: Würden Sie sich mehr Unterstützung wünschen?\nFrau Roth: Auf jeden Fall Fortbildungen für Lehrkräfte. Die Technik ist da, aber nicht alle Kollegen fühlen sich sicher im Umgang damit.",
+   "qs": [
+    {
+     "q": "Was bekommt jeder Schüler an der Schule?",
+     "o": [
+      "Ein Tablet",
+      "Einen Laptop",
+      "Ein Smartphone",
+      "Ein Buch"
+     ],
+     "c": "a",
+     "e": "Jeder Schüler hat ein Tablet.",
+     "t": "detail"
+    },
+    {
+     "q": "Welchen Vorteil nennt Frau Roth?",
+     "o": [
+      "Es ist billiger als Bücher.",
+      "Es spart Papier und fördert selbstständiges Arbeiten.",
+      "Es macht die Prüfungen leichter.",
+      "Es ersetzt die Lehrer."
+     ],
+     "c": "b",
+     "e": "Das spart viel Papier, und die Schüler arbeiten selbstständiger.",
+     "t": "detail"
+    },
+    {
+     "q": "Was ist ein Problem im Unterricht?",
+     "o": [
+      "Die Kosten",
+      "Die Technik fällt aus.",
+      "Die Ablenkung durch Spiele und soziale Netzwerke",
+      "Die Lautstärke"
+     ],
+     "c": "c",
+     "e": "Manche spielen heimlich oder schauen in soziale Netzwerke.",
+     "t": "detail"
+    },
+    {
+     "q": "Welche Regel gibt es?",
+     "o": [
+      "Es wird nur mit freigegebenen Anwendungen gearbeitet.",
+      "Tablets bleiben zu Hause.",
+      "Es darf nur in den Pausen gespielt werden.",
+      "Es gibt keine Regeln."
+     ],
+     "c": "a",
+     "e": "Es wird nur mit den von der Lehrerin freigegebenen Anwendungen gearbeitet.",
+     "t": "detail"
+    },
+    {
+     "q": "Wie reagieren die Eltern?",
+     "o": [
+      "Alle sind dagegen.",
+      "Sie sind gleichgültig.",
+      "Die meisten sind begeistert, einige sorgen sich um die Bildschirmzeit.",
+      "Sie fordern mehr Tablets."
+     ],
+     "c": "c",
+     "e": "Die meisten sind begeistert, einige sorgen sich um die Bildschirmzeit.",
+     "t": "detail"
+    },
+    {
+     "q": "Was wünscht sich Frau Roth?",
+     "o": [
+      "Mehr Geld",
+      "Fortbildungen für Lehrkräfte",
+      "Kleinere Klassen",
+      "Längere Ferien"
+     ],
+     "c": "b",
+     "e": "Sie wünscht sich Fortbildungen für Lehrkräfte.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l5",
+   "title": "Diskussion: Tempo 30 in der Innenstadt",
+   "passage": "Moderatorin: Die Stadt plant, in der gesamten Innenstadt Tempo 30 einzuführen. Herr Weiß, Sie sind Verkehrsplaner.\nHerr Weiß: Ziel ist mehr Sicherheit, vor allem rund um Schulen. Außerdem sinkt der Lärm, und die Luft wird sauberer. Die Fahrzeit verlängert sich nur um wenige Minuten.\nModeratorin: Frau Berger, Sie führen ein Lieferunternehmen.\nFrau Berger: Für uns bedeutet Tempo 30 längere Touren und höhere Kosten. Wir müssten vielleicht mehr Fahrer einstellen. Ich bin nicht grundsätzlich dagegen, aber man sollte Ausnahmen für Lieferfahrzeuge prüfen.\nHerr Weiß: Ausnahmen sehe ich kritisch, weil sie die Wirkung schwächen. Besser wäre es, Lieferzonen einzurichten, in denen man kurz halten darf.\nFrau Berger: Das wäre eine Hilfe, wenn die Zonen wirklich nah an den Geschäften liegen.\nModeratorin: Die Stadt wird die Regelung zunächst ein Jahr lang testen und dann bewerten.",
+   "qs": [
+    {
+     "q": "Was plant die Stadt?",
+     "o": [
+      "Tempo 30 in der gesamten Innenstadt",
+      "Ein Fahrverbot",
+      "Mehr Parkplätze",
+      "Eine Maut"
+     ],
+     "c": "a",
+     "e": "Die Stadt plant Tempo 30 in der Innenstadt.",
+     "t": "detail"
+    },
+    {
+     "q": "Welches Ziel nennt Herr Weiß besonders?",
+     "o": [
+      "Schnelleren Verkehr",
+      "Weniger Busse",
+      "Mehr Sicherheit rund um Schulen",
+      "Mehr Parkplätze"
+     ],
+     "c": "c",
+     "e": "Er nennt mehr Sicherheit, vor allem rund um Schulen.",
+     "t": "detail"
+    },
+    {
+     "q": "Welche Folge befürchtet Frau Berger?",
+     "o": [
+      "Weniger Kunden",
+      "Längere Touren und höhere Kosten",
+      "Mehr Unfälle",
+      "Strengere Kontrollen"
+     ],
+     "c": "b",
+     "e": "Für ihr Unternehmen bedeutet es längere Touren und höhere Kosten.",
+     "t": "detail"
+    },
+    {
+     "q": "Was schlägt Herr Weiß statt Ausnahmen vor?",
+     "o": [
+      "Lieferzonen mit kurzem Halten",
+      "Nachtlieferungen",
+      "Elektrofahrzeuge",
+      "Höhere Strafen"
+     ],
+     "c": "a",
+     "e": "Er schlägt Lieferzonen vor, in denen man kurz halten darf.",
+     "t": "detail"
+    },
+    {
+     "q": "Unter welcher Bedingung findet Frau Berger das hilfreich?",
+     "o": [
+      "Wenn es kostenlos ist",
+      "Wenn es nur nachts gilt",
+      "Wenn die Zonen nah an den Geschäften liegen",
+      "Wenn es weniger Zonen gibt"
+     ],
+     "c": "c",
+     "e": "Sie sagt, es helfe, wenn die Zonen nah an den Geschäften liegen.",
+     "t": "detail"
+    },
+    {
+     "q": "Wie geht es weiter?",
+     "o": [
+      "Die Regel gilt sofort dauerhaft.",
+      "Die Stadt testet sie ein Jahr und bewertet sie dann.",
+      "Die Stadt verzichtet auf die Regel.",
+      "Es gibt eine Abstimmung morgen."
+     ],
+     "c": "b",
+     "e": "Die Regelung wird zunächst ein Jahr getestet.",
+     "t": "detail"
+    }
+   ]
+  }
+ ]
+}

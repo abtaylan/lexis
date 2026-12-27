@@ -1,0 +1,375 @@
+{
+ "groups": [
+  {
+   "key": "r1",
+   "title": "Leseverstehen 1: Informationen aus dem Hochschulalltag",
+   "passage": "Text A – Universitätsbibliothek: Während der Prüfungsphase im Februar ist die Bibliothek montags bis freitags von 7:30 bis 24 Uhr und am Wochenende von 9 bis 22 Uhr geöffnet. Arbeitsplätze können bis zu 48 Stunden im Voraus über die Bibliotheks-App reserviert werden. Gruppenarbeitsräume sind nur für Gruppen ab drei Personen buchbar. Fernleihen werden in dieser Zeit nicht bearbeitet.\nText B – Stipendienprogramm: Das Förderwerk vergibt jedes Jahr 50 Stipendien an ausländische Studierende, die sich im Masterstudium befinden. Gefördert werden hervorragende Leistungen und gesellschaftliches Engagement. Die Bewerbung erfolgt ausschließlich online bis zum 15. April. Erforderlich sind ein Lebenslauf, ein Motivationsschreiben und ein Gutachten einer Hochschullehrerin oder eines Hochschullehrers. Das Stipendium beträgt monatlich 934 Euro und wird zwölf Monate lang gezahlt.\nText C – Studierendenwohnheim: Für das Wintersemester sind im Wohnheim am Campus noch einzelne Zimmer frei. Die Miete beträgt inklusive Nebenkosten 320 Euro. Die Bewerbung ist nur über die Warteliste des Studierendenwerks möglich; Bewerbungen direkt beim Wohnheim werden nicht berücksichtigt. Bei Zusage muss innerhalb von drei Tagen eine Kaution überwiesen werden. Haustiere sind nicht erlaubt.\nText D – Zentrale Studienberatung: Die Studienberatung bietet in den ersten beiden Semesterwochen offene Sprechstunden ohne Termin an. Danach ist eine Anmeldung nötig. Beraten wird unter anderem zu Fachwechsel, Studienabbruch, Auslandssemester und Nachteilsausgleich bei Behinderung. Für Fragen zur Anerkennung ausländischer Abschlüsse ist die Beratungsstelle nicht zuständig; dafür wenden Sie sich an das Akademische Auslandsamt.",
+   "qs": [
+    {
+     "q": "Ein Student möchte nachts für eine Prüfung in der Bibliothek lernen und braucht einen sicheren Platz. Welcher Text passt?",
+     "o": [
+      "Text A",
+      "Text B",
+      "Text C",
+      "Text D"
+     ],
+     "c": "a",
+     "e": "Nur Text A nennt Öffnungszeiten bis 24 Uhr und Platzreservierung.",
+     "t": "matching_info"
+    },
+    {
+     "q": "Eine Masterstudentin aus dem Ausland sucht finanzielle Unterstützung für ein Jahr. Welcher Text passt?",
+     "o": [
+      "Text A",
+      "Text B",
+      "Text C",
+      "Text D"
+     ],
+     "c": "b",
+     "e": "Text B beschreibt ein Stipendium für ausländische Masterstudierende über zwölf Monate.",
+     "t": "matching_info"
+    },
+    {
+     "q": "Ein Erstsemester möchte günstig auf dem Campus wohnen. Welcher Text passt?",
+     "o": [
+      "Text A",
+      "Text B",
+      "Text C",
+      "Text D"
+     ],
+     "c": "c",
+     "e": "Text C nennt freie Wohnheimzimmer am Campus für 320 Euro.",
+     "t": "matching_info"
+    },
+    {
+     "q": "Eine Studentin überlegt, das Fach zu wechseln. Welcher Text passt?",
+     "o": [
+      "Text A",
+      "Text B",
+      "Text C",
+      "Text D"
+     ],
+     "c": "d",
+     "e": "Text D nennt Beratung zu Fachwechsel und Studienabbruch.",
+     "t": "matching_info"
+    },
+    {
+     "q": "Jemand besitzt eine Katze und sucht ein Zimmer. Was spricht gegen diese Möglichkeit?",
+     "o": [
+      "Text A",
+      "Text B",
+      "Text C",
+      "Text D"
+     ],
+     "c": "c",
+     "e": "Nach Text C sind Haustiere im Wohnheim nicht erlaubt.",
+     "t": "matching_info"
+    },
+    {
+     "q": "Wer braucht ein Gutachten einer Professorin für die Bewerbung?",
+     "o": [
+      "Text A",
+      "Text B",
+      "Text C",
+      "Text D"
+     ],
+     "c": "b",
+     "e": "Text B verlangt ein Gutachten einer Hochschullehrerin.",
+     "t": "matching_info"
+    },
+    {
+     "q": "In welchem Text wird gesagt, dass Fernleihen zeitweise nicht möglich sind?",
+     "o": [
+      "Text A",
+      "Text B",
+      "Text C",
+      "Text D"
+     ],
+     "c": "a",
+     "e": "Text A erwähnt, dass Fernleihen in der Prüfungszeit nicht bearbeitet werden.",
+     "t": "matching_info"
+    },
+    {
+     "q": "Ein Student möchte seinen ausländischen Abschluss anerkennen lassen. Welcher Text weist darauf hin, dass er woanders suchen muss?",
+     "o": [
+      "Text A",
+      "Text B",
+      "Text C",
+      "Text D"
+     ],
+     "c": "d",
+     "e": "Text D sagt, für Anerkennung sei das Akademische Auslandsamt zuständig.",
+     "t": "matching_info"
+    },
+    {
+     "q": "Wer muss nach einer Zusage schnell Geld überweisen?",
+     "o": [
+      "Text A",
+      "Text B",
+      "Text C",
+      "Text D"
+     ],
+     "c": "c",
+     "e": "Nach Text C muss innerhalb von drei Tagen die Kaution überwiesen werden.",
+     "t": "matching_info"
+    },
+    {
+     "q": "Bis wann muss man sich nach einem der Texte spätestens bewerben?",
+     "o": [
+      "Text A",
+      "Text B",
+      "Text C",
+      "Text D"
+     ],
+     "c": "b",
+     "e": "Text B nennt als Bewerbungsfrist den 15. April.",
+     "t": "matching_info"
+    }
+   ]
+  },
+  {
+   "key": "r2",
+   "title": "Leseverstehen 2: Städte und Artenvielfalt",
+   "passage": "Lange Zeit galten Städte als lebensfeindliche Räume, in denen kaum Tiere und Pflanzen vorkommen. Neuere Untersuchungen zeigen jedoch ein differenzierteres Bild. In vielen europäischen Großstädten wurden mehr Vogelarten gezählt als in den umliegenden intensiv bewirtschafteten Agrarlandschaften. Parks, Friedhöfe, Brachflächen und Gärten bieten ein Mosaik unterschiedlicher Lebensräume, das manchen Arten bessere Bedingungen bietet als monotone Felder.\nAllerdings profitieren nicht alle Arten gleichermaßen. Sogenannte Kulturfolger wie Amseln, Füchse oder Tauben passen sich gut an menschliche Umgebungen an. Spezialisierte Arten, die auf ungestörte Flächen oder bestimmte Nahrungspflanzen angewiesen sind, verschwinden dagegen häufig. Die Gesamtzahl der Arten kann daher steigen, während die Vielfalt der seltenen Arten abnimmt.\nBiologen betonen, dass die Gestaltung städtischer Flächen entscheidend ist. Häufig gemähte Rasenflächen und stark versiegelte Plätze bieten kaum Nahrung für Insekten. Wird dagegen auf Teilen der Flächen seltener gemäht und werden heimische Pflanzen gesetzt, steigt die Zahl der Insekten innerhalb weniger Jahre deutlich. Dies wirkt sich positiv auf Vögel und Fledermäuse aus, die sich von Insekten ernähren.\nEin weiteres Thema ist die Lichtverschmutzung. Künstliches Licht in der Nacht irritiert Zugvögel und beeinträchtigt nachtaktive Insekten. Einige Städte haben deshalb die Straßenbeleuchtung angepasst und nutzen warmweißes Licht, das weniger Insekten anzieht. Untersuchungen dazu stehen allerdings noch am Anfang, weshalb sich die langfristigen Effekte schwer beurteilen lassen.\nSchließlich spielt auch die Akzeptanz der Bevölkerung eine Rolle. Viele Menschen empfinden ungemähte Wiesen zunächst als ungepflegt. Projekte, die mit Informationstafeln arbeiten und Anwohner einbeziehen, stoßen jedoch auf wachsende Zustimmung. Forschende empfehlen daher, ökologische Maßnahmen immer mit Öffentlichkeitsarbeit zu verbinden.",
+   "qs": [
+    {
+     "q": "In manchen europäischen Städten leben mehr Vogelarten als in den umliegenden Agrarlandschaften.",
+     "o": [
+      "Richtig",
+      "Falsch",
+      "Der Text sagt dazu nichts."
+     ],
+     "c": "a",
+     "e": "Der Text nennt Zählungen, nach denen in vielen Großstädten mehr Vogelarten leben als auf intensiv genutzten Feldern.",
+     "t": "tfng"
+    },
+    {
+     "q": "Alle Tierarten kommen mit dem Leben in der Stadt gleich gut zurecht.",
+     "o": [
+      "Richtig",
+      "Falsch",
+      "Der Text sagt dazu nichts."
+     ],
+     "c": "b",
+     "e": "Der Text sagt, dass nicht alle Arten gleichermaßen profitieren und spezialisierte Arten verschwinden.",
+     "t": "tfng"
+    },
+    {
+     "q": "Die Gesamtartenzahl kann steigen, obwohl seltene Arten verschwinden.",
+     "o": [
+      "Richtig",
+      "Falsch",
+      "Der Text sagt dazu nichts."
+     ],
+     "c": "a",
+     "e": "Der Text beschreibt genau diese Entwicklung: mehr Arten insgesamt, weniger seltene Arten.",
+     "t": "tfng"
+    },
+    {
+     "q": "In Städten ist die Zahl der Füchse in den letzten zehn Jahren gestiegen.",
+     "o": [
+      "Richtig",
+      "Falsch",
+      "Der Text sagt dazu nichts."
+     ],
+     "c": "c",
+     "e": "Der Text nennt Füchse nur als Beispiel für Kulturfolger, aber keine Entwicklung der Zahl.",
+     "t": "tfng"
+    },
+    {
+     "q": "Selten gemähte Flächen bieten Insekten weniger Nahrung als häufig gemähte.",
+     "o": [
+      "Richtig",
+      "Falsch",
+      "Der Text sagt dazu nichts."
+     ],
+     "c": "b",
+     "e": "Nach dem Text steigt die Zahl der Insekten, wenn seltener gemäht wird.",
+     "t": "tfng"
+    },
+    {
+     "q": "Insektenfressende Vögel und Fledermäuse können von insektenfreundlichen Flächen profitieren.",
+     "o": [
+      "Richtig",
+      "Falsch",
+      "Der Text sagt dazu nichts."
+     ],
+     "c": "a",
+     "e": "Mehr Insekten wirken sich positiv auf Vögel und Fledermäuse aus.",
+     "t": "tfng"
+    },
+    {
+     "q": "Warmweißes Licht hat die Zahl der Zugvögel in Städten verdoppelt.",
+     "o": [
+      "Richtig",
+      "Falsch",
+      "Der Text sagt dazu nichts."
+     ],
+     "c": "c",
+     "e": "Über Zugvogelzahlen durch warmweißes Licht steht nichts im Text.",
+     "t": "tfng"
+    },
+    {
+     "q": "Die Auswirkungen der angepassten Straßenbeleuchtung sind bereits langfristig belegt.",
+     "o": [
+      "Richtig",
+      "Falsch",
+      "Der Text sagt dazu nichts."
+     ],
+     "c": "b",
+     "e": "Die Untersuchungen stehen laut Text noch am Anfang.",
+     "t": "tfng"
+    },
+    {
+     "q": "Viele Menschen halten ungemähte Wiesen zunächst für ungepflegt.",
+     "o": [
+      "Richtig",
+      "Falsch",
+      "Der Text sagt dazu nichts."
+     ],
+     "c": "a",
+     "e": "Der Text sagt, viele empfinden sie zunächst als ungepflegt.",
+     "t": "tfng"
+    },
+    {
+     "q": "Forschende raten davon ab, die Bevölkerung über ökologische Maßnahmen zu informieren.",
+     "o": [
+      "Richtig",
+      "Falsch",
+      "Der Text sagt dazu nichts."
+     ],
+     "c": "b",
+     "e": "Im Gegenteil, sie empfehlen, Maßnahmen mit Öffentlichkeitsarbeit zu verbinden.",
+     "t": "tfng"
+    }
+   ]
+  },
+  {
+   "key": "r3",
+   "title": "Leseverstehen 3: Die Zukunft der Vorlesung",
+   "passage": "Seit Jahrhunderten gilt die Vorlesung als Herzstück der Universität: Eine Professorin oder ein Professor trägt vor, die Studierenden schreiben mit. Doch dieses Modell steht zunehmend in der Kritik. Lernforscher verweisen darauf, dass die Aufmerksamkeit von Zuhörern nach etwa zwanzig Minuten deutlich sinkt und passives Zuhören nur begrenzt zum Verstehen beiträgt.\nViele Hochschulen experimentieren deshalb mit neuen Formaten. Im sogenannten Flipped Classroom schauen sich die Studierenden Vorlesungsaufzeichnungen zu Hause an, während die Präsenzzeit für Diskussionen und Übungen genutzt wird. Erste Auswertungen zeigen, dass die Prüfungsergebnisse in solchen Kursen oft besser ausfallen, vor allem bei leistungsschwächeren Studierenden. Allerdings erfordert das Modell mehr Selbstdisziplin und einen höheren Vorbereitungsaufwand der Lehrenden.\nKritiker warnen, dass die klassische Vorlesung nicht vorschnell abgeschafft werden sollte. In einer gut gemachten Vorlesung könne man erleben, wie ein Experte Probleme denkt und Argumente aufbaut, was ein Video nur eingeschränkt vermittle. Zudem seien Aufzeichnungen kein Ersatz für den Austausch mit Kommilitonen vor Ort, der gerade zu Studienbeginn wichtig sei.\nEine Befragung unter 3 000 Studierenden ergab ein gemischtes Bild. Rund 60 Prozent schätzen die Möglichkeit, Aufzeichnungen zeitunabhängig anzusehen, doch etwa ein Drittel gab zu, die Videos häufig aufzuschieben und erst kurz vor der Prüfung anzuschauen. Hochschuldidaktiker folgern, dass digitale Angebote nur dann wirken, wenn sie durch klare Aufgaben und regelmäßige Rückmeldungen begleitet werden.\nDie Debatte zeigt, dass es nicht um ein Entweder-oder gehen sollte. Die meisten Fachleute plädieren für eine Mischung: kurze Vorträge, die Grundlagen vermitteln, kombiniert mit aktiven Phasen, in denen die Studierenden Aufgaben lösen. Welche Mischung funktioniert, hängt vom Fach, der Gruppengröße und den Lernzielen ab.",
+   "qs": [
+    {
+     "q": "Woran zweifeln Lernforscher bei der klassischen Vorlesung?",
+     "o": [
+      "Daran, dass Professoren genug wissen",
+      "Daran, dass passives Zuhören nach etwa zwanzig Minuten noch viel bewirkt",
+      "Daran, dass Studierende mitschreiben",
+      "Daran, dass Vorlesungen zu kurz sind"
+     ],
+     "c": "b",
+     "e": "Die Aufmerksamkeit sinkt nach etwa zwanzig Minuten, passives Zuhören trägt begrenzt zum Verstehen bei.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Was geschieht im Flipped Classroom in der Präsenzzeit?",
+     "o": [
+      "Diskussionen und Übungen",
+      "Nur Prüfungen",
+      "Vorträge der Professoren",
+      "Gruppenreisen"
+     ],
+     "c": "a",
+     "e": "Die Präsenzzeit wird für Diskussionen und Übungen genutzt.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Wovon profitieren laut ersten Auswertungen vor allem leistungsschwächere Studierende?",
+     "o": [
+      "Von längeren Prüfungen",
+      "Von mehr Hausarbeiten",
+      "Von besseren Prüfungsergebnissen im Flipped Classroom",
+      "Von kleineren Gruppen"
+     ],
+     "c": "c",
+     "e": "Die Prüfungsergebnisse fallen besonders bei Schwächeren oft besser aus.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Was ist eine Voraussetzung des Flipped Classroom?",
+     "o": [
+      "Mehr Räume",
+      "Mehr Selbstdisziplin und höherer Vorbereitungsaufwand",
+      "Weniger Studierende",
+      "Bessere Internetverbindung"
+     ],
+     "c": "b",
+     "e": "Das Modell verlangt mehr Selbstdisziplin und Vorbereitungsaufwand der Lehrenden.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Was bemängeln Kritiker an Videoaufzeichnungen?",
+     "o": [
+      "Sie vermitteln das Denken eines Experten nur eingeschränkt und ersetzen keinen Austausch vor Ort.",
+      "Sie sind zu teuer.",
+      "Sie sind zu lang.",
+      "Sie enthalten Fehler."
+     ],
+     "c": "a",
+     "e": "Kritiker sagen, ein Video vermittle das Denken des Experten nur eingeschränkt und ersetze den Austausch nicht.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Wie viele Studierende schätzen laut Befragung zeitunabhängige Aufzeichnungen?",
+     "o": [
+      "Etwa ein Drittel",
+      "Etwa 30 Prozent",
+      "Rund 60 Prozent",
+      "Fast alle"
+     ],
+     "c": "c",
+     "e": "Rund 60 Prozent schätzen die zeitunabhängige Nutzung.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Welches Problem zeigt die Befragung?",
+     "o": [
+      "Videos sind zu leise",
+      "Etwa ein Drittel schiebt die Videos auf und schaut sie kurz vor der Prüfung",
+      "Studierende lehnen alles ab",
+      "Die Videos sind zu kurz"
+     ],
+     "c": "b",
+     "e": "Etwa ein Drittel verschiebt das Anschauen bis kurz vor die Prüfung.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Wann wirken digitale Angebote laut Hochschuldidaktikern?",
+     "o": [
+      "Wenn sie von klaren Aufgaben und Rückmeldungen begleitet werden",
+      "Wenn sie kostenlos sind",
+      "Wenn sie kurz sind",
+      "Wenn sie anonym sind"
+     ],
+     "c": "a",
+     "e": "Digitale Angebote wirken nur mit klaren Aufgaben und regelmäßigen Rückmeldungen.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Wofür plädieren die meisten Fachleute?",
+     "o": [
+      "Für die Abschaffung der Vorlesung",
+      "Für reine Videokurse",
+      "Für eine Mischung aus kurzen Vorträgen und aktiven Phasen",
+      "Für längere Vorlesungen"
+     ],
+     "c": "c",
+     "e": "Sie plädieren für eine Mischung aus Vortrag und aktiver Phase.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Welche Hauptaussage hat der Text?",
+     "o": [
+      "Die Vorlesung ist unersetzlich.",
+      "Neue Lehrformate werden diskutiert, und eine Mischung gilt als sinnvoll.",
+      "Videos sind besser als Präsenz.",
+      "Studierende wollen keine Veränderungen."
+     ],
+     "c": "b",
+     "e": "Der Text zeigt die Debatte um neue Formate und plädiert für eine Mischung.",
+     "t": "main_idea"
+    }
+   ]
+  }
+ ]
+}

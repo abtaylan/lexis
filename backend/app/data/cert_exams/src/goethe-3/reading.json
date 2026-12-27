@@ -1,0 +1,399 @@
+{
+ "groups": [
+  {
+   "key": "r1",
+   "title": "Blogbeitrag: Homeoffice im Alltag",
+   "passage": "Seit zwei Jahren arbeite ich überwiegend von zu Hause aus, und anfangs fand ich das großartig: kein Pendeln, keine Großraumbüro-Geräusche, morgens ein entspanntes Frühstück. Nach einigen Monaten merkte ich jedoch, dass die Grenze zwischen Arbeit und Freizeit verschwamm. Ich beantwortete abends noch E-Mails und hatte das Gefühl, nie richtig Feierabend zu haben.\nGeholfen hat mir eine feste Routine. Ich beginne jeden Tag um halb neun, mache mittags einen Spaziergang und schalte um 17 Uhr den Laptop konsequent aus. Außerdem habe ich mir in der Wohnung eine kleine Arbeitsecke eingerichtet, die ich nach Feierabend nicht mehr betrete.\nWas mir trotzdem fehlt, ist der spontane Austausch mit Kollegen. Ein kurzes Gespräch an der Kaffeemaschine ersetzt keine Videokonferenz. Deshalb gehe ich zweimal pro Woche in ein Gemeinschaftsbüro, wo ich andere Leute treffe. Insgesamt würde ich das Modell nicht mehr aufgeben, aber ich empfehle jedem, bewusst Regeln zu setzen.",
+   "qs": [
+    {
+     "q": "Was hat der Autor zunächst am Homeoffice geschätzt?",
+     "o": [
+      "Den Wegfall des Pendelns und die ruhige Umgebung",
+      "Die höheren Gehälter",
+      "Den engen Kontakt zu Kollegen",
+      "Die flexiblen Urlaubszeiten"
+     ],
+     "c": "a",
+     "e": "Er nennt kein Pendeln, keine Büro-Geräusche und ein entspanntes Frühstück.",
+     "t": "detail"
+    },
+    {
+     "q": "Welches Problem trat nach einigen Monaten auf?",
+     "o": [
+      "Er hatte zu wenig Arbeit.",
+      "Arbeit und Freizeit vermischten sich.",
+      "Die Technik funktionierte nicht.",
+      "Er fühlte sich krank."
+     ],
+     "c": "b",
+     "e": "Er merkte, dass die Grenze zwischen Arbeit und Freizeit verschwamm.",
+     "t": "detail"
+    },
+    {
+     "q": "Was gehört zu seiner Routine?",
+     "o": [
+      "Er arbeitet bis spät abends.",
+      "Er isst immer im Büro.",
+      "Er beginnt um halb neun und schaltet um 17 Uhr den Laptop aus.",
+      "Er arbeitet nur am Vormittag."
+     ],
+     "c": "c",
+     "e": "Seine feste Routine: Beginn um halb neun, Spaziergang mittags, Laptop um 17 Uhr aus.",
+     "t": "detail"
+    },
+    {
+     "q": "Was vermisst er im Homeoffice?",
+     "o": [
+      "Den spontanen Austausch mit Kollegen",
+      "Seine Familie",
+      "Die Ruhe",
+      "Die Technik im Büro"
+     ],
+     "c": "a",
+     "e": "Ihm fehlt das kurze Gespräch an der Kaffeemaschine.",
+     "t": "detail"
+    },
+    {
+     "q": "Wie löst er dieses Problem teilweise?",
+     "o": [
+      "Er telefoniert täglich mit Kollegen.",
+      "Er geht zweimal pro Woche in ein Gemeinschaftsbüro.",
+      "Er wechselt den Arbeitgeber.",
+      "Er arbeitet im Café."
+     ],
+     "c": "b",
+     "e": "Er geht zweimal pro Woche in ein Gemeinschaftsbüro.",
+     "t": "detail"
+    },
+    {
+     "q": "Wie fällt sein Fazit aus?",
+     "o": [
+      "Er will sofort zurück ins Büro.",
+      "Er lehnt Homeoffice ab.",
+      "Er würde das Modell behalten und empfiehlt klare Regeln.",
+      "Er ist unentschlossen."
+     ],
+     "c": "c",
+     "e": "Er würde es nicht aufgeben, empfiehlt aber, bewusst Regeln zu setzen.",
+     "t": "attitude"
+    }
+   ]
+  },
+  {
+   "key": "r2",
+   "title": "Zeitungsartikel: Immer mehr Menschen lernen Sprachen per App",
+   "passage": "Sprachlern-Apps erfreuen sich weltweit wachsender Beliebtheit. Allein in Deutschland nutzen nach einer aktuellen Erhebung rund zehn Millionen Menschen regelmäßig ein solches Angebot. Besonders beliebt sind Englisch, Spanisch und Französisch, doch auch Sprachen wie Japanisch oder Türkisch gewinnen an Bedeutung.\nDie Vorteile liegen auf der Hand: Man kann jederzeit und überall üben, oft schon mit wenigen Minuten pro Tag. Spielerische Elemente wie Punkte und Serien motivieren viele Nutzer. Linguisten weisen jedoch darauf hin, dass Apps vor allem beim Wortschatz helfen, während freies Sprechen und Schreiben zu kurz kommen können. „Wer wirklich kommunizieren will, braucht Gesprächspartner“, sagt eine Sprachwissenschaftlerin der Universität Leipzig.\nDeshalb kombinieren immer mehr Lernende die App mit anderen Angeboten, etwa einem Tandempartner oder einem Kurs. Einige Apps haben darauf reagiert und bieten inzwischen Videogespräche mit Muttersprachlern an. Ob diese Entwicklung den Erfolg langfristig verbessert, muss sich noch zeigen. Studien dazu gibt es bisher nur wenige.",
+   "qs": [
+    {
+     "q": "Wie viele Menschen in Deutschland nutzen laut Erhebung regelmäßig Sprachapps?",
+     "o": [
+      "Rund zehn Millionen",
+      "Rund eine Million",
+      "Rund 100 000",
+      "Rund 50 Millionen"
+     ],
+     "c": "a",
+     "e": "Im Text steht, dass rund zehn Millionen Menschen regelmäßig ein solches Angebot nutzen.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Was gilt als Vorteil der Apps?",
+     "o": [
+      "Sie ersetzen jeden Sprachkurs.",
+      "Man kann jederzeit und überall üben.",
+      "Sie sind immer kostenlos.",
+      "Sie vermitteln perfekte Aussprache."
+     ],
+     "c": "b",
+     "e": "Genannt wird das Üben jederzeit und überall, oft nur wenige Minuten am Tag.",
+     "t": "detail"
+    },
+    {
+     "q": "Wobei helfen Apps laut Linguisten vor allem?",
+     "o": [
+      "Beim freien Sprechen",
+      "Beim Schreiben von Aufsätzen",
+      "Beim Wortschatz",
+      "Bei der Grammatik allein"
+     ],
+     "c": "c",
+     "e": "Linguisten sagen, Apps helfen vor allem beim Wortschatz.",
+     "t": "detail"
+    },
+    {
+     "q": "Was sagt die Sprachwissenschaftlerin?",
+     "o": [
+      "Wer kommunizieren will, braucht Gesprächspartner.",
+      "Apps sind nutzlos.",
+      "Kurse sind überflüssig.",
+      "Nur Kinder lernen mit Apps."
+     ],
+     "c": "a",
+     "e": "Sie sagt, wer wirklich kommunizieren wolle, brauche Gesprächspartner.",
+     "t": "detail"
+    },
+    {
+     "q": "Wie reagieren einige Apps auf die Kritik?",
+     "o": [
+      "Sie senken die Preise.",
+      "Sie bieten Videogespräche mit Muttersprachlern an.",
+      "Sie streichen Wortschatzübungen.",
+      "Sie verbieten Tandems."
+     ],
+     "c": "b",
+     "e": "Einige Apps bieten inzwischen Videogespräche mit Muttersprachlern an.",
+     "t": "detail"
+    },
+    {
+     "q": "Wie bewertet der Text die langfristige Wirkung dieser Entwicklung?",
+     "o": [
+      "Sie ist bewiesen.",
+      "Sie ist eindeutig negativ.",
+      "Sie ist noch offen, weil es wenige Studien gibt.",
+      "Sie ist unwichtig."
+     ],
+     "c": "c",
+     "e": "Es müsse sich noch zeigen, und bisher gebe es nur wenige Studien.",
+     "t": "attitude"
+    }
+   ]
+  },
+  {
+   "key": "r3",
+   "title": "Leserkommentare: Mehr Grünflächen in der Innenstadt?",
+   "passage": "Paula: Ich wünsche mir mehr Bäume und Parks im Zentrum. An heißen Sommertagen ist es in den Straßen kaum auszuhalten, und Grünflächen kühlen die Luft spürbar ab.\nRobert: Das klingt schön, aber die Stadt hat kaum Platz. Wenn man Grünflächen schafft, fehlen Wohnungen, und die Mieten steigen noch weiter. Ich würde zuerst bezahlbaren Wohnraum bauen.\nSophie: Man muss nicht immer neue Flächen schaffen. Begrünte Dächer und Fassaden gibt es schon in vielen Städten und nehmen keinen zusätzlichen Platz weg. Das wäre ein guter Kompromiss.\nTim: Ich bin gegen zusätzliche Ausgaben. Die Stadt ist verschuldet, und die Pflege von Parks kostet jedes Jahr viel Geld. Das Geld sollte lieber in Schulen fließen.",
+   "qs": [
+    {
+     "q": "Wer erwähnt die Hitze im Sommer als Argument?",
+     "o": [
+      "Paula",
+      "Robert",
+      "Sophie",
+      "Tim"
+     ],
+     "c": "a",
+     "e": "Paula sagt, an heißen Tagen sei es in den Straßen kaum auszuhalten.",
+     "t": "matching_info"
+    },
+    {
+     "q": "Wer stellt den Wohnungsbau an die erste Stelle?",
+     "o": [
+      "Paula",
+      "Robert",
+      "Sophie",
+      "Tim"
+     ],
+     "c": "b",
+     "e": "Robert würde zuerst bezahlbaren Wohnraum bauen.",
+     "t": "matching_info"
+    },
+    {
+     "q": "Wer schlägt begrünte Dächer und Fassaden vor?",
+     "o": [
+      "Paula",
+      "Robert",
+      "Sophie",
+      "Tim"
+     ],
+     "c": "c",
+     "e": "Sophie nennt begrünte Dächer und Fassaden als Kompromiss.",
+     "t": "matching_info"
+    },
+    {
+     "q": "Wer lehnt zusätzliche Kosten wegen der Verschuldung ab?",
+     "o": [
+      "Paula",
+      "Robert",
+      "Sophie",
+      "Tim"
+     ],
+     "c": "d",
+     "e": "Tim verweist auf die Verschuldung und die jährlichen Pflegekosten.",
+     "t": "matching_info"
+    },
+    {
+     "q": "Wer möchte das Geld lieber für Schulen ausgeben?",
+     "o": [
+      "Paula",
+      "Robert",
+      "Sophie",
+      "Tim"
+     ],
+     "c": "d",
+     "e": "Tim sagt, das Geld solle lieber in Schulen fließen.",
+     "t": "matching_info"
+    },
+    {
+     "q": "Wer befürchtet steigende Mieten?",
+     "o": [
+      "Paula",
+      "Robert",
+      "Sophie",
+      "Tim"
+     ],
+     "c": "b",
+     "e": "Robert fürchtet, dass ohne Wohnungen die Mieten weiter steigen.",
+     "t": "matching_info"
+    }
+   ]
+  },
+  {
+   "key": "r4",
+   "title": "Informationsblatt: Umgang mit Elektroschrott",
+   "passage": "Alte Elektrogeräte gehören nicht in den Hausmüll. Sie enthalten wertvolle Rohstoffe wie Kupfer und Gold, aber auch Schadstoffe, die Umwelt und Gesundheit gefährden können. Deshalb sind Händler und Gemeinden verpflichtet, Altgeräte zurückzunehmen.\nWo kann ich Geräte abgeben? Kostenlos bei den Wertstoffhöfen der Stadt, die Montag bis Samstag von 8 bis 17 Uhr geöffnet sind. Geschäfte mit einer Verkaufsfläche über 400 Quadratmetern müssen kleine Geräte (bis 25 Zentimeter Kantenlänge) auch ohne Neukauf zurücknehmen. Beim Kauf eines neuen Geräts können Sie das alte Gerät gleichen Typs direkt im Geschäft abgeben.\nWas muss ich beachten? Entfernen Sie vor der Abgabe persönliche Daten von Computern und Handys. Batterien und Akkus müssen, wenn sie sich leicht herausnehmen lassen, getrennt entsorgt werden. Große Geräte wie Kühlschränke werden gegen Anmeldung unter der Telefonnummer 0800 123 456 auch zu Hause abgeholt; für diesen Service fällt eine Gebühr von 15 Euro an.",
+   "qs": [
+    {
+     "q": "Warum gehört Elektroschrott nicht in den Hausmüll?",
+     "o": [
+      "Er enthält Rohstoffe und Schadstoffe.",
+      "Er ist zu schwer.",
+      "Er riecht unangenehm.",
+      "Er brennt leicht."
+     ],
+     "c": "a",
+     "e": "Er enthält wertvolle Rohstoffe, aber auch Schadstoffe.",
+     "t": "detail"
+    },
+    {
+     "q": "Wann sind die Wertstoffhöfe geöffnet?",
+     "o": [
+      "Nur am Wochenende",
+      "Täglich rund um die Uhr",
+      "Montag bis Samstag von 8 bis 17 Uhr",
+      "Nur abends"
+     ],
+     "c": "c",
+     "e": "Die Wertstoffhöfe sind Montag bis Samstag von 8 bis 17 Uhr offen.",
+     "t": "detail"
+    },
+    {
+     "q": "Was gilt für große Geschäfte?",
+     "o": [
+      "Sie müssen gar nichts zurücknehmen.",
+      "Sie müssen kleine Geräte auch ohne Neukauf zurücknehmen.",
+      "Sie nehmen nur Kühlschränke zurück.",
+      "Sie verlangen immer eine Gebühr."
+     ],
+     "c": "b",
+     "e": "Geschäfte über 400 Quadratmetern müssen kleine Geräte auch ohne Neukauf zurücknehmen.",
+     "t": "detail"
+    },
+    {
+     "q": "Was soll man vor der Abgabe von Handys tun?",
+     "o": [
+      "Persönliche Daten entfernen",
+      "Die Geräte waschen",
+      "Die Batterie einbauen",
+      "Das Gerät neu starten"
+     ],
+     "c": "a",
+     "e": "Vor der Abgabe sollen persönliche Daten entfernt werden.",
+     "t": "detail"
+    },
+    {
+     "q": "Was kostet die Abholung eines Kühlschranks zu Hause?",
+     "o": [
+      "Nichts",
+      "5 Euro",
+      "15 Euro",
+      "50 Euro"
+     ],
+     "c": "c",
+     "e": "Für den Abholservice fällt eine Gebühr von 15 Euro an.",
+     "t": "detail"
+    },
+    {
+     "q": "Wie müssen leicht herausnehmbare Batterien behandelt werden?",
+     "o": [
+      "Sie bleiben im Gerät.",
+      "Sie werden getrennt entsorgt.",
+      "Sie werden verbrannt.",
+      "Sie kommen in den Hausmüll."
+     ],
+     "c": "b",
+     "e": "Batterien und Akkus sollen getrennt entsorgt werden, wenn sie leicht herausnehmbar sind.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "r5",
+   "title": "Fachtext: Die Rolle von Pilzen im Wald",
+   "passage": "Wer an einen Wald denkt, hat meist Bäume vor Augen. Dabei spielt ein Lebewesen eine mindestens ebenso wichtige Rolle, das man kaum sieht: der Pilz. Unter dem Waldboden erstreckt sich ein feines Geflecht aus Pilzfäden, das sogenannte Myzel. Viele Bäume gehen mit diesem Geflecht eine Partnerschaft ein. Der Pilz erhält vom Baum Zucker, den dieser durch Photosynthese herstellt, und liefert dafür Wasser und Mineralstoffe aus dem Boden.\nForschende vermuten, dass über das Pilznetz sogar Signale zwischen Bäumen ausgetauscht werden. So könnten Bäume Nachbarn vor Schädlingen warnen oder kranke Bäume mit Nährstoffen versorgen. Dieser Befund wird allerdings kontrovers diskutiert; manche Fachleute halten die Interpretation für übertrieben.\nUnbestritten ist, dass Pilze Totholz zersetzen und so Nährstoffe in den Kreislauf zurückführen. Ohne sie würde sich organisches Material auf dem Waldboden stapeln. Für den Waldschutz bedeutet das, dass nicht nur Bäume, sondern auch der Boden geschützt werden muss, zum Beispiel durch den Verzicht auf schwere Maschinen.",
+   "qs": [
+    {
+     "q": "Worum geht es in dem Text hauptsächlich?",
+     "o": [
+      "Um essbare Pilze",
+      "Um die Bedeutung der Pilze für den Wald",
+      "Um die Holzindustrie",
+      "Um den Klimawandel"
+     ],
+     "c": "b",
+     "e": "Der Text beschreibt die Partnerschaft von Pilzen und Bäumen und die Rolle bei der Zersetzung.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Was bekommt der Pilz vom Baum?",
+     "o": [
+      "Zucker",
+      "Wasser",
+      "Mineralstoffe",
+      "Sauerstoff"
+     ],
+     "c": "a",
+     "e": "Der Pilz erhält Zucker, den der Baum durch Photosynthese herstellt.",
+     "t": "detail"
+    },
+    {
+     "q": "Was liefert der Pilz dem Baum?",
+     "o": [
+      "Licht",
+      "Zucker",
+      "Wasser und Mineralstoffe",
+      "Samen"
+     ],
+     "c": "c",
+     "e": "Der Pilz liefert Wasser und Mineralstoffe aus dem Boden.",
+     "t": "detail"
+    },
+    {
+     "q": "Wie wird die Vermutung zur Signalübertragung bewertet?",
+     "o": [
+      "Als bewiesen",
+      "Als umstritten",
+      "Als völlig falsch",
+      "Als unwichtig"
+     ],
+     "c": "b",
+     "e": "Der Befund wird kontrovers diskutiert; manche halten ihn für übertrieben.",
+     "t": "attitude"
+    },
+    {
+     "q": "Welche Aufgabe haben Pilze laut Text unbestritten?",
+     "o": [
+      "Sie zersetzen Totholz und führen Nährstoffe zurück.",
+      "Sie schützen vor Wind.",
+      "Sie erzeugen Sauerstoff.",
+      "Sie vermehren Bäume."
+     ],
+     "c": "a",
+     "e": "Unbestritten ist, dass Pilze Totholz zersetzen und Nährstoffe in den Kreislauf zurückführen.",
+     "t": "detail"
+    },
+    {
+     "q": "Was bedeutet das für den Waldschutz?",
+     "o": [
+      "Man soll mehr Bäume fällen.",
+      "Man soll nur Bäume schützen.",
+      "Auch der Boden muss geschützt werden.",
+      "Man soll Pilze sammeln."
+     ],
+     "c": "c",
+     "e": "Der Boden soll geschützt werden, etwa durch Verzicht auf schwere Maschinen.",
+     "t": "detail"
+    }
+   ]
+  }
+ ]
+}
