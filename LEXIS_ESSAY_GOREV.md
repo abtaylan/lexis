@@ -123,11 +123,11 @@ Landing: landing/src/lib/i18n.tsx (12 dil, aynı anahtar seti), web-craft kurall
 |---|---|
 | Tasarım (Seçenek D, mobil D1-D4 + web D5) | TAMAM |
 | 1 Şema/backend | TAMAM (27 Ara): migration 173 canlıda, `essay.py`, `essay_seed.py`, sahte DB testi geçti; commit 16a116e7 push edildi |
-| 2 İçerik (kalıplar, taslaklar, Yol 1-4) | TAMAM (27 Ara): 173 kalıp, 21 şablon (hepsinde model metin), 46 ders (Yol 1: 16, Yol 2: 10, Yol 3: 13, Yol 4: 7), +23 kalıp (173), +2 şablon (21); argümana cevap verme hamleleri özgün metinle eklendi. Yazma ekranı düzeltmeleri (kalıp kartı ezilmesi, kontrol mesajları, kelime sayısı, boş "..." uyarısı, "Şablonlar" adı). Push bekliyor |
+| 2 İçerik (kalıplar, taslaklar, Yol 1-4) | TAMAM (28 Ara): 61 ders (sınav 31, akademik 13, iş 10, günlük 7), 318 kalıp, 26 şablon; her derste yazma görevi uzunluğunda en az bir model metin |
 | 3 Mobil | KOD TAMAM (27 Ara): 6 ekran `essay-*`, `api/essay.ts`, `lib/essayCheck.ts`, `lib/essayTypes.ts`, `i18n/essayStrings.ts` (13 dil), pano + Sınav Hazırlık girişi, Geri çubuğu. Kontrol motoru test edildi; cihazda denenmedi; commit 7ccf9918 ile depoda |
 | 4 Web | KOD TAMAM (27 Ara): `/essay`, `/essay/[slug]`, `/essay/sablonlar`, `/essay/yaz` (3 sütun), `/essay/kaliplar`, `/essay/taslaklar`; sol menü + Sınav Hazırlık kartı; Geri kuralları. tsc ve eslint temiz; tarayıcıda denenmedi; commit 8f31b61c push edildi |
-| 5 Landing | KOD TAMAM (27 Ara): `EssayWorkshop` bölümü (13 dil), SSS 7. soru, IELTS/TOEFL essay anahtar kelimeleri, FAQPage JSON-LD; tsc ve eslint temiz. Sosyal medya fikri: "1 dakikada renkli paragraf" serisi (giriş-örnek-sonuç kalıpları renk renk) |
-| 6 Doğrulama + push | Başlamadı |
+| 5 Landing | KOD TAMAM (27 Ara): `EssayWorkshop` bölümü (13 dil), SSS 7. soru, IELTS/TOEFL essay anahtar kelimeleri, FAQPage JSON-LD; tsc ve eslint temiz. Sosyal medya fikri: "1 dakikada renkli paragraf" serisi (giriş-örnek-sonuç kalıpları renk renk). 28 Ara: bölüm 13 dilde güncel sayılarla yenilendi, "yakında" notu kaldırıldı (push bekliyor) |
+| 6 Doğrulama + push | KISMEN (28 Ara): 13 dil metin anahtarları tam; web tsc temiz (eslint 1 uyarı); mobil essay tsc hataları yalnız eski `.expo/types` yüzünden; İngilizce metinlere harper.js denetimi (gerçek hata bulunmadı); mobilde 40px sekme 44px yapıldı. Kalan: web ve telefonda gözle kontrol. CI "Backend Tests/Lint" essay dışı dosyalardan kırmızı |
 
 ## 13. Yeni chat başlangıç promptu
 "Lexis Yazma Atölyesi (Essay Dersleri) görevine başlıyoruz. Repo kökündeki LEXIS_ESSAY_GOREV.md dosyasının tamamını oku. Tasarım Seçenek D kararlaştırıldı (tuval: https://claude.ai/artifact/57fHNgj6UKGtFDtCbGDshm, D1-D5). Faz 1'den (şema + backend) başla, ardından Faz 2'de önce Sınav Essay yolu ve kalıp kütüphanesini doldur. Adım adım, onay beklemeden ilerle, her faz sonunda durum tablosunu güncelle. Mobil ve web birlikte, Geri standardı ve 13 dil kuralına dikkat."
@@ -156,4 +156,4 @@ Ana sayfa 5 aşamalı numaralı yola çevrildi (web + mobil): Paragraf (6) → E
 - 4 adım kaldırıldı. Ders = İçindekiler + bölümler (konu, kelime, örnek, model, sık hata, alıştırma x8, yazı görevi). Kod: `lessonUnits` (essayPath.ts), ilerleme sınırı 1-60 (migration 177, canlıya uygulandı).
 - Tam kapsamlı ders ölçüsü: en az 8 konu bölümü, 14 kelime, 16 alıştırma, 6 sık hata, model metin, kontrol listesi, 4 ek konu.
 - Tam kapsamlı (61/61): sınav 31, akademik 13, iş 10, günlük 7 ders (7-10 bölüm, 16 kalıp/kelime, 6-8 hata, 16 alıştırma, model metinler). Kalıp kütüphanesi 318 (yeni dosya phrases_plus.json); 26 taslağın bölüm ipuçları ayrıntılandırıldı. Çoktan seçmeli şıklar karıştırıldı.
-- Kalan: tarayıcı ve telefonda yeni ders düzeninin gözle kontrolü; içeriğin ikinci bir okumayla dil denetimi.
+- Kalan: tarayıcıda alıştırma/yazma ekranları ve telefonda (TestFlight / Play dahili test) gözle kontrol.

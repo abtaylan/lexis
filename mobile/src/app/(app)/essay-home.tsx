@@ -95,7 +95,7 @@ export default function EssayHomeScreen() {
               const on = trackSel === tr.slug;
               return (
                 <Pressable key={tr.id} accessibilityRole="button" accessibilityState={{ selected: on }} onPress={() => setTrack(tr.slug)}
-                  style={{ borderRadius: 999, paddingHorizontal: spacing.lg, minHeight: 40, justifyContent: 'center', backgroundColor: on ? '#378ADD' : c.border }}>
+                  style={{ borderRadius: 999, paddingHorizontal: spacing.lg, minHeight: 44, justifyContent: 'center', backgroundColor: on ? '#378ADD' : c.border }}>
                   <Text style={{ fontSize: 13, fontWeight: '700', color: on ? '#FFFFFF' : c.text }}>{tr.slug === 'exam' ? p.path : tr.name_tr}</Text>
                 </Pressable>
               );
