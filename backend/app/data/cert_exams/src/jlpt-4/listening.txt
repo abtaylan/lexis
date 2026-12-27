@@ -1,0 +1,45 @@
+=== l1 | 課題理解（会話）旅行の相談
+女：来月の連休、どこかに行かない？
+男：いいね。どこがいい？
+女：京都はどう？紅葉がきれいな時期だし。
+男：京都は人が多いんじゃない？連休だと、ホテルも高いし、予約も取りにくいよ。
+女：そうか。じゃあ、少し離れた、奈良はどう？
+男：奈良か。鹿がいる公園は、人気があるけど、京都ほど混まないかもしれないね。
+女：うん。それに、奈良なら、電車で京都から四十分くらいだから、時間があれば京都にも行けるよ。
+男：なるほど。じゃあ、宿は奈良で探そう。
+女：うん。私は、鹿に会いたい。あなたは、何かしたいことある？
+男：僕は、古いお寺を見たいな。
+女：それなら、大きな仏像で有名なお寺に行きましょう。
+男：いいね。じゃあ、宿は、僕が探しておくよ。電車のチケットは、お願いしてもいい？
+女：分かった。私が予約しておくね。
+---
+Q|conversation|a|二人は、何について相談しているか。|連休の旅行先|引っ越し先|仕事の予定|食事の場所|İki kişi bayram tatili için seyahat yeri konuşuyor.
+Q|detail|a|女性が、最初に提案した場所はどこか。|京都|奈良|大阪|東京|Kadın ilk olarak Kyoto'yu öneriyor.
+Q|detail|a|男性が京都に反対する理由は何か。|人が多く、ホテルが高くて予約も取りにくいから|遠いから|紅葉がないから|行ったことがあるから|Erkek, Kyoto'nun kalabalık, otellerin pahalı ve rezervasyonun zor olduğunu söylüyor.
+Q|detail|a|次に候補になった場所はどこか。|奈良|神戸|名古屋|広島|Kadın Kyoto yerine biraz uzak olan Nara şehrini ikinci seçenek olarak öneriyor.
+Q|detail|a|奈良のよい点として、挙げられたことは何か。|京都ほど混まないかもしれず、京都から電車で四十分で行ける|海が近い|ホテルが安い|温泉がある|Nara daha az kalabalık olabilir ve Kyoto'dan trenle 40 dakikadır.
+Q|detail|a|女性が奈良でしたいことは何か。|鹿に会うこと|温泉に入ること|買い物をすること|山に登ること|Kadın geyiklerle buluşmak istiyor.
+Q|detail|a|男性が奈良でしたいことは何か。|古いお寺を見ること|お菓子を食べること|美術館に行くこと|海で泳ぐこと|Erkek eski tapınakları görmek istiyor.
+Q|detail|a|宿と電車のチケットは、だれが準備することになったか。|男性が宿を、女性が電車のチケットを準備する|男性が両方準備する|女性が両方準備する|旅行会社に頼む|Erkek konaklamayı, kadın tren biletini ayarlayacak.
+=== l2 | 概要理解（講義）ミツバチの減少
+ミツバチは、花の蜜を集めるだけでなく、花粉を運ぶことで、植物の実りを助けています。私たちが食べる野菜や果物の約三割は、ミツバチなどの昆虫の働きによって実ると言われています。ところが、近年、世界各地で、ミツバチの数が減っています。原因として、まず、農薬の影響が考えられています。また、花が咲く場所が、開発によって減っていることも、大きな原因です。さらに、気候の変化によって、花が咲く時期が変わり、ミツバチの活動時期と合わなくなっているという指摘もあります。ミツバチが減ると、農作物の収穫量が減り、食べ物の値段が上がるおそれがあります。私たちにできることとして、ベランダで花を育てたり、農薬の少ない野菜を選んだりすることが挙げられます。小さな行動でも、続けることが大切です。
+---
+Q|academic_talk|a|この話の主な話題は何か。|ミツバチの数が減っている問題|ハチミツの作り方|昆虫の種類|農薬の作り方|Konuşma, arı sayısının azalması sorunuyla ilgili.
+Q|detail|a|ミツバチは、植物のために、どんな働きをしているか。|花粉を運んで、実りを助ける|水を運ぶ|土を作る|花を食べる|Arılar polen taşıyarak bitkilerin meyve vermesine yardım eder.
+Q|detail|a|野菜や果物のうち、約三割は、何によって実ると言われているか。|ミツバチなどの昆虫の働き|雨|肥料|機械|Sebze ve meyvelerin yaklaşık yüzde otuzu arı gibi böceklerin çalışmasıyla olgunlaşır.
+Q|detail|a|ミツバチが減っている原因として、最初に挙げられたものは何か。|農薬の影響|病気|寒さ|えさの値段|Birinci neden olarak tarım ilaçlarının etkisi gösterilir.
+Q|detail|a|開発によって、何が起こっているか。|花が咲く場所が減っている|川の水が増えている|気温が下がっている|鳥が増えている|Gelişmeler nedeniyle çiçek açan alanlar azalıyor.
+Q|detail|a|気候の変化は、ミツバチにどんな影響を与えているか。|花が咲く時期と、活動時期が合わなくなっている|活動時期が長くなっている|巣が大きくなっている|花が増えている|Çiçeklenme zamanı ile arıların aktif dönemi uyuşmuyor.
+Q|detail|a|ミツバチが減ると、どんなおそれがあるか。|収穫量が減り、食べ物の値段が上がる|ハチミツが安くなる|農薬が増える|虫が増える|Hasat miktarı azalır ve yiyecek fiyatları yükselebilir.
+Q|detail|a|私たちにできることとして、挙げられたものはどれか。|ベランダで花を育て、農薬の少ない野菜を選ぶ|ハチを飼う|農薬を使う|花を取る|Balkonda çiçek yetiştirmek ve az ilaçlı sebze seçmek önerilir.
+=== l3 | ポイント理解（駅のアナウンス）
+お客様にお知らせいたします。ただいま、強い風の影響で、中央線の上りの電車に遅れが出ております。現在、約二十分の遅れで運転しております。また、下りの電車は、通常どおり運転しております。なお、午後七時以降は、風が強くなる見込みのため、運転本数を減らして運転する予定です。お急ぎのお客様は、地下鉄をご利用ください。地下鉄は、通常どおり運転しております。改札口では、遅延証明書をお配りしております。会社や学校に提出される方は、お持ちください。ご迷惑をおかけして、申し訳ございません。
+---
+Q|announcement|a|電車に遅れが出ている原因は何か。|強い風|大雨|事故|工事|Gecikme nedeni şiddetli rüzgârdır.
+Q|detail|a|遅れが出ているのは、どの電車か。|中央線の上り|中央線の下り|地下鉄|すべての電車|Gecikme Chūō hattının yukarı yön trenlerinde var.
+Q|detail|a|遅れは、どのくらいか。|約二十分|約五分|約一時間|約三時間|Gecikme yaklaşık yirmi dakika.
+Q|detail|a|下りの電車は、どうなっているか。|通常どおり運転している|止まっている|遅れている|本数が減っている|Aşağı yön trenleri normal şekilde çalışıyor.
+Q|detail|a|午後七時以降は、どうなる予定か。|運転本数を減らして運転する|電車が止まる|通常どおり運転する|地下鉄が止まる|19:00'dan sonra rüzgâr artacağı için sefer sayısı azaltılacak.
+Q|detail|a|急いでいる客には、何をすすめているか。|地下鉄を使うこと|タクシーに乗ること|歩くこと|駅で待つこと|Acelesi olan yolculara metro kullanmaları öneriliyor.
+Q|detail|a|改札口で配られているものは何か。|遅延証明書|地図|切符|傘|Gişede gecikme belgesi dağıtılıyor.
+Q|detail|a|遅延証明書は、どんな人が必要か。|会社や学校に提出する人|地下鉄に乗る人|切符を買う人|電車を降りる人|Gecikme belgesi, işyerine veya okula sunacak kişiler için gereklidir.

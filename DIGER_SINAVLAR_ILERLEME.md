@@ -84,3 +84,9 @@ IELTS 1-10 TAMAM (ielts-1..10.json). Siradaki: TOEFL 1.
 - Dosyalar: `backend/app/data/cert_exams/cils-1..10.json`, kaynak `src/cils-N/`.
 - Yükleme (backend klasöründen): `foreach ($i in 1..10) { python scripts/cert/upload_cert_mock.py app/data/cert_exams/cils-$i.json --yaz }`
 - Not: İçerik ana dili İtalyanca olan bir uzman tarafından gözden geçirilmeli.
+
+## JLPT N2 — 10 deneme tamam
+- Format: Dil Bilgisi ve Okuma 50 (kanji okunuşu, yazım, bağlam, eş anlam, dilbilgisi, keigo, metin içi boşluk, 3 okuma) + Dinleme 24 (3 x 8, transcript TTS ja-JP) = 74 madde; yazma/konuşma bölümü yok.
+- Dosyalar: `backend/app/data/cert_exams/jlpt-1..10.json`, kaynak `src/jlpt-N/`, profil `cert_profiles.py` içinde "jlpt".
+- Yükleme (backend klasöründen): `foreach ($i in 1..10) { python scripts/cert/upload_cert_mock.py app/data/cert_exams/jlpt-$i.json --yaz }`
+- Not: İçerik ana dili Japonca olan bir uzman tarafından gözden geçirilmeli.

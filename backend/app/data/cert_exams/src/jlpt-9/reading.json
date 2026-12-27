@@ -1,0 +1,674 @@
+{
+ "groups": [
+  {
+   "key": "v1",
+   "title": "問題1 漢字の読み",
+   "passage": "「　」の言葉の読み方として最もよいものを選びなさい。（Kanji okunuşu）",
+   "qs": [
+    {
+     "q": "会議の「議題」を確認する。",
+     "o": [
+      "ぎだい",
+      "ぎたい",
+      "げだい",
+      "ぎだ"
+     ],
+     "c": "a",
+     "e": "議題は「ぎだい」と読み、gündem maddesi anlamına gelir.",
+     "t": "vocab_in_context"
+    },
+    {
+     "q": "この店は、「評判」がいい。",
+     "o": [
+      "ひょうばん",
+      "ひょうはん",
+      "ひょばん",
+      "ひょうぱん"
+     ],
+     "c": "a",
+     "e": "評判は「ひょうばん」と読み、şöhret, itibar anlamına gelir.",
+     "t": "vocab_in_context"
+    },
+    {
+     "q": "彼は、小さな「会社」を経営している。",
+     "o": [
+      "かいしゃ",
+      "かいじゃ",
+      "がいしゃ",
+      "かいしゅ"
+     ],
+     "c": "a",
+     "e": "会社は「かいしゃ」と読み、şirket anlamına gelir.",
+     "t": "vocab_in_context"
+    },
+    {
+     "q": "旅行の「日程」を決める。",
+     "o": [
+      "にってい",
+      "にちてい",
+      "じってい",
+      "にっせい"
+     ],
+     "c": "a",
+     "e": "日程は「にってい」と読み、program, takvim anlamına gelir.",
+     "t": "vocab_in_context"
+    },
+    {
+     "q": "新しい技術を「導入」する。",
+     "o": [
+      "どうにゅう",
+      "とうにゅう",
+      "どうにゅ",
+      "どうりゅう"
+     ],
+     "c": "a",
+     "e": "導入は「どうにゅう」と読み、uygulamaya almak, kullanıma sokmak anlamına gelir.",
+     "t": "vocab_in_context"
+    }
+   ]
+  },
+  {
+   "key": "v2",
+   "title": "問題2 表記",
+   "passage": "＿＿の言葉を漢字で書くとき、最もよいものを選びなさい。（Yazım）",
+   "qs": [
+    {
+     "q": "新しいきかいを買った。",
+     "o": [
+      "機械",
+      "機会",
+      "器械",
+      "気械"
+     ],
+     "c": "a",
+     "e": "「機械」makine demektir; doğru yazım budur.",
+     "t": "vocab_in_context"
+    },
+    {
+     "q": "友達のそうだんに乗る。",
+     "o": [
+      "相談",
+      "想談",
+      "相淡",
+      "送談"
+     ],
+     "c": "a",
+     "e": "「相談」danışmak, fikir alışverişi demektir; doğru yazım budur.",
+     "t": "vocab_in_context"
+    },
+    {
+     "q": "この町は、かんきょうがよい。",
+     "o": [
+      "環境",
+      "環鏡",
+      "還境",
+      "観境"
+     ],
+     "c": "a",
+     "e": "「環境」çevre demektir; doğru yazım budur.",
+     "t": "vocab_in_context"
+    },
+    {
+     "q": "新しいじっけんを始める。",
+     "o": [
+      "実験",
+      "実検",
+      "実険",
+      "実権"
+     ],
+     "c": "a",
+     "e": "「実験」deney demektir; doğru yazım budur.",
+     "t": "vocab_in_context"
+    },
+    {
+     "q": "会社の利益をぞうかさせる。",
+     "o": [
+      "増加",
+      "増化",
+      "増価",
+      "蔵加"
+     ],
+     "c": "a",
+     "e": "「増加」artış, artırmak demektir; doğru yazım budur.",
+     "t": "vocab_in_context"
+    }
+   ]
+  },
+  {
+   "key": "v3",
+   "title": "問題3 文脈規定",
+   "passage": "（　）に入れるのに最もよいものを選びなさい。（Bağlama uygun sözcük）",
+   "qs": [
+    {
+     "q": "彼は、将来の（　）について、真剣に考えている。",
+     "o": [
+      "進路",
+      "通路",
+      "経路",
+      "道路"
+     ],
+     "c": "a",
+     "e": "「進路を考える」gelecekteki yolu (kariyer) düşünmek demektir; kalıp budur.",
+     "t": "vocab_in_context"
+    },
+    {
+     "q": "彼女は、新しい仕事に、すぐに（　）した。",
+     "o": [
+      "慣れ",
+      "飽き",
+      "疲れ",
+      "迷い"
+     ],
+     "c": "a",
+     "e": "「仕事に慣れる」işe alışmak demektir; kalıp budur.",
+     "t": "vocab_in_context"
+    },
+    {
+     "q": "部屋の（　）を測って、家具を買った。",
+     "o": [
+      "寸法",
+      "数量",
+      "重量",
+      "分量"
+     ],
+     "c": "a",
+     "e": "「寸法を測る」ölçü almak demektir; kalıp budur.",
+     "t": "vocab_in_context"
+    },
+    {
+     "q": "彼の話は、あまりに（　）で、だれも信じなかった。",
+     "o": [
+      "大げさ",
+      "丁寧",
+      "確実",
+      "冷静"
+     ],
+     "c": "a",
+     "e": "「大げさ」abartılı demektir; kimsenin inanmaması anlama uygundur.",
+     "t": "vocab_in_context"
+    },
+    {
+     "q": "雨が降ってきたので、急いで（　）に入った。",
+     "o": [
+      "軒下",
+      "地下",
+      "床下",
+      "屋根上"
+     ],
+     "c": "a",
+     "e": "「軒下」saçak altı demektir; yağmurdan korunmak için sığınılan yerdir.",
+     "t": "vocab_in_context"
+    }
+   ]
+  },
+  {
+   "key": "v4",
+   "title": "問題4 言い換え類義",
+   "passage": "＿＿の言葉に意味が最も近いものを選びなさい。（Eş anlamlı ifade）",
+   "qs": [
+    {
+     "q": "彼は「ただちに」会場に向かった。",
+     "o": [
+      "すぐに",
+      "ゆっくり",
+      "あとで",
+      "ときどき"
+     ],
+     "c": "a",
+     "e": "「直ちに」derhal demektir; 「すぐに」ile eş anlamlıdır.",
+     "t": "vocab_in_context"
+    },
+    {
+     "q": "彼女は「ひそかに」計画を進めた。",
+     "o": [
+      "こっそりと",
+      "大きく",
+      "いっしょに",
+      "ゆっくり"
+     ],
+     "c": "a",
+     "e": "「ひそかに」gizlice demektir; 「こっそりと」ile yakındır.",
+     "t": "vocab_in_context"
+    },
+    {
+     "q": "この店は「さまざま」な商品がある。",
+     "o": [
+      "いろいろな",
+      "高い",
+      "小さい",
+      "珍しい"
+     ],
+     "c": "a",
+     "e": "「さまざま」çeşitli demektir; 「いろいろな」ile eş anlamlıdır.",
+     "t": "vocab_in_context"
+    },
+    {
+     "q": "彼は、「あっさり」断った。",
+     "o": [
+      "簡単に",
+      "丁寧に",
+      "ゆっくり",
+      "怒って"
+     ],
+     "c": "a",
+     "e": "「あっさり」kolayca, kısaca demektir; 「簡単に」ile yakındır.",
+     "t": "vocab_in_context"
+    },
+    {
+     "q": "彼女は「あらかじめ」準備をしていた。",
+     "o": [
+      "前もって",
+      "急いで",
+      "慎重に",
+      "少しだけ"
+     ],
+     "c": "a",
+     "e": "「あらかじめ」önceden demektir; 「前もって」ile eş anlamlıdır.",
+     "t": "vocab_in_context"
+    }
+   ]
+  },
+  {
+   "key": "g1",
+   "title": "問題5 文法形式の判断",
+   "passage": "（　）に入れるのに最もよいものを選びなさい。（Dilbilgisi kalıbı）",
+   "qs": [
+    {
+     "q": "彼は、日本に住んで十年（　）、まだ敬語が苦手だ。",
+     "o": [
+      "になるのに",
+      "だからこそ",
+      "というより",
+      "ともなると"
+     ],
+     "c": "a",
+     "e": "「〜のに」…olduğu halde; on yıldır yaşamasına rağmen anlamında kullanılır.",
+     "t": "complete_words"
+    },
+    {
+     "q": "病気で、仕事を休まざるを（　）。",
+     "o": [
+      "えない",
+      "ない",
+      "えた",
+      "する"
+     ],
+     "c": "a",
+     "e": "「〜ざるをえない」…mak zorunda kalmak anlamını verir.",
+     "t": "complete_words"
+    },
+    {
+     "q": "この問題は、子ども（　）解けるほど簡単だ。",
+     "o": [
+      "でも",
+      "さえ",
+      "には",
+      "のみ"
+     ],
+     "c": "a",
+     "e": "「〜でも解ける」çocuk bile çözebilir anlamını verir.",
+     "t": "complete_words"
+    },
+    {
+     "q": "彼の成功は、努力の（　）だ。",
+     "o": [
+      "たまもの",
+      "おかげで",
+      "ために",
+      "せいで"
+     ],
+     "c": "a",
+     "e": "「〜のたまもの」…in meyvesi, ürünü anlamını verir; olumlu sonuç bildirir.",
+     "t": "complete_words"
+    },
+    {
+     "q": "彼女は、日本語（　）、英語も流暢に話す。",
+     "o": [
+      "のみならず",
+      "によると",
+      "ばかりか",
+      "に対して"
+     ],
+     "c": "a",
+     "e": "「〜のみならず」…nın yanı sıra, yalnızca değil anlamını verir.",
+     "t": "complete_words"
+    }
+   ]
+  },
+  {
+   "key": "g2",
+   "title": "問題6 敬語",
+   "passage": "（　）に入れるのに最もよいものを選びなさい。（Keigo）",
+   "qs": [
+    {
+     "q": "どうぞ、こちらでお待ち（　）。",
+     "o": [
+      "ください",
+      "いたします",
+      "します",
+      "です"
+     ],
+     "c": "a",
+     "e": "「お待ちください」lütfen bekleyin anlamında saygılı rica ifadesidir.",
+     "t": "complete_words"
+    },
+    {
+     "q": "私が、お荷物を（　）。",
+     "o": [
+      "お持ちします",
+      "お持ちになります",
+      "持ってくださいます",
+      "お持ちです"
+     ],
+     "c": "a",
+     "e": "Kendi eylemimiz için alçakgönüllü「お持ちします」kullanılır.",
+     "t": "complete_words"
+    },
+    {
+     "q": "田中様は、もうお帰りに（　）。",
+     "o": [
+      "なりました",
+      "いたしました",
+      "いただきました",
+      "なさいます"
+     ],
+     "c": "a",
+     "e": "「お帰りになる」saygı kalıbıdır; geçmiş biçimi「なりました」.",
+     "t": "complete_words"
+    },
+    {
+     "q": "お電話をいただき、ありがとうございます。担当の者と（　）。",
+     "o": [
+      "代わります",
+      "お代わりになります",
+      "ご代わりします",
+      "お代わりです"
+     ],
+     "c": "a",
+     "e": "「代わります」değiştireceğim demektir; nezaketli iş dili kullanımıdır.",
+     "t": "complete_words"
+    },
+    {
+     "q": "先生の書かれた本を、読ませて（　）。",
+     "o": [
+      "いただきました",
+      "くださいました",
+      "さしあげました",
+      "いらっしゃいました"
+     ],
+     "c": "a",
+     "e": "「〜ていただく」kendi lehimize yapılan nezaket eylemini bildirir.",
+     "t": "complete_words"
+    }
+   ]
+  },
+  {
+   "key": "g3",
+   "title": "問題7 文章の文法",
+   "passage": "次の文章を読んで、（1）から（5）に入れるのに最もよいものを選びなさい。（Metin içi boşluklar）\n最近、「シェアハウス」に住む若者が増えている。シェアハウスとは、一つの家を、何人かで借りて、台所や風呂などを共同で使う住まいのことだ。（1）、一人で部屋を借りるより、家賃が安くなるという利点がある。（2）、住人同士で交流できるので、さびしくないという声も多い。（3）、生活の時間帯が合わなかったり、掃除の分担でもめたりすることもある。（4）、入居する前に、ルールをよく確認しておくことが重要だ。シェアハウスは、人との付き合いが（5）人にとっては、楽しい住まいになるだろう。",
+   "qs": [
+    {
+     "q": "（1）に入る言葉はどれか。",
+     "o": [
+      "まず",
+      "ところで",
+      "しかし",
+      "なぜなら"
+     ],
+     "c": "a",
+     "e": "İlk avantajı sıralamak için「まず」kullanılır.",
+     "t": "complete_words"
+    },
+    {
+     "q": "（2）に入る言葉はどれか。",
+     "o": [
+      "また",
+      "ところが",
+      "だから",
+      "ただし"
+     ],
+     "c": "a",
+     "e": "Ek bir avantaj söyleniyor; ekleme bildiren「また」kullanılır.",
+     "t": "complete_words"
+    },
+    {
+     "q": "（3）に入る言葉はどれか。",
+     "o": [
+      "一方",
+      "それで",
+      "そのうえ",
+      "つまり"
+     ],
+     "c": "a",
+     "e": "Olumlu yanlardan sonra olumsuzlar sıralanıyor; karşıtlık için「一方」kullanılır.",
+     "t": "complete_words"
+    },
+    {
+     "q": "（4）に入る言葉はどれか。",
+     "o": [
+      "そのため",
+      "ところが",
+      "または",
+      "たとえば"
+     ],
+     "c": "a",
+     "e": "Sorunlara karşı çözüm olarak sonuç bildiren「そのため」uygundur.",
+     "t": "complete_words"
+    },
+    {
+     "q": "（5）に入る言葉はどれか。",
+     "o": [
+      "好きな",
+      "好きで",
+      "好きだ",
+      "好きに"
+     ],
+     "c": "a",
+     "e": "Ismin önünde 好きな kullanılır: 好きな人; “sevenler için” anlamı oluşur.",
+     "t": "complete_words"
+    }
+   ]
+  },
+  {
+   "key": "r1",
+   "title": "問題8 内容理解（ポスター）",
+   "passage": "次の文章を読んで、質問に答えなさい。\nフリーマーケットのお知らせ\n市民センターでは、毎月第二日曜日に、フリーマーケットを開催しています。参加を希望する方は、開催日の二週間前までに、受付に申し込んでください。出店料は、一区画五百円です。販売できるのは、家庭で不要になった物に限ります。食べ物や、新品の商品は、販売できません。当日は、午前八時から準備ができ、販売は、午前十時から午後三時までです。駐車場は、数が限られていますので、できるだけ公共の交通機関をご利用ください。",
+   "qs": [
+    {
+     "q": "フリーマーケットは、いつ開催されるか。",
+     "o": [
+      "毎月第二日曜日",
+      "毎週日曜日",
+      "毎月最終土曜日",
+      "年に一回"
+     ],
+     "c": "a",
+     "e": "Bit pazarı her ayın ikinci pazar günü düzenleniyor.",
+     "t": "detail"
+    },
+    {
+     "q": "参加を希望する人は、いつまでに申し込むか。",
+     "o": [
+      "開催日の二週間前まで",
+      "前日まで",
+      "開催日の当日",
+      "一か月前まで"
+     ],
+     "c": "a",
+     "e": "Katılmak isteyenler etkinlikten iki hafta öncesine kadar başvurmalı.",
+     "t": "detail"
+    },
+    {
+     "q": "出店料は、いくらか。",
+     "o": [
+      "一区画五百円",
+      "無料",
+      "一日千円",
+      "一区画二千円"
+     ],
+     "c": "a",
+     "e": "Stant ücreti bir bölüm için 500 yen.",
+     "t": "detail"
+    },
+    {
+     "q": "販売できないものは、どれか。",
+     "o": [
+      "食べ物や新品の商品",
+      "古い服",
+      "読み終わった本",
+      "家庭用の食器"
+     ],
+     "c": "a",
+     "e": "Yiyecek ve yeni ürünler satılamaz.",
+     "t": "detail"
+    },
+    {
+     "q": "来場する人は、どうするようにお願いされているか。",
+     "o": [
+      "できるだけ公共の交通機関を利用する",
+      "車で来る",
+      "自転車を使わない",
+      "早く来る"
+     ],
+     "c": "a",
+     "e": "Park yeri sınırlı olduğu için mümkün olduğunca toplu taşıma kullanılması isteniyor.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "r2",
+   "title": "問題9 内容理解（中文）",
+   "passage": "次の文章を読んで、質問に答えなさい。\n手紙やはがきを書く人が減っている。今は、メールやSNSで、すぐに気持ちを伝えられるからだ。しかし、手書きの文字には、パソコンの文字にはない温かさがある。字が上手でなくても、書いた人の気持ちが伝わってくると感じる人は多い。ある会社では、新入社員に、お客様への感謝を、手書きのカードで伝えるように指導している。すると、お客様から、「うれしかった」という返事が、たくさん届いたそうだ。便利さだけでなく、相手を思う気持ちを形にすることが、人と人とのつながりを深めるのではないだろうか。",
+   "qs": [
+    {
+     "q": "手紙やはがきを書く人が減っている理由は、何か。",
+     "o": [
+      "メールやSNSですぐ気持ちを伝えられるから",
+      "紙が高くなったから",
+      "字が下手になったから",
+      "郵便が遅くなったから"
+     ],
+     "c": "a",
+     "e": "Mektup yazanlar azalmış, çünkü e-posta ve sosyal medya ile hemen iletişim kurulabiliyor.",
+     "t": "detail"
+    },
+    {
+     "q": "筆者は、手書きの文字について、どう考えているか。",
+     "o": [
+      "パソコンの文字にはない温かさがある",
+      "読みにくい",
+      "時間がかかるだけだ",
+      "もう必要ない"
+     ],
+     "c": "a",
+     "e": "Yazar el yazısında bilgisayar yazısında olmayan bir sıcaklık olduğunu düşünüyor.",
+     "t": "detail"
+    },
+    {
+     "q": "ある会社では、新入社員に、何をさせているか。",
+     "o": [
+      "お客様への感謝を手書きのカードで伝える",
+      "電話で営業する",
+      "メールを送る",
+      "手紙を書く練習をする"
+     ],
+     "c": "a",
+     "e": "Şirket yeni çalışanlara müşterilere el yazılı kartla teşekkür ettiriyor.",
+     "t": "detail"
+    },
+    {
+     "q": "その結果、どうなったか。",
+     "o": [
+      "お客様から「うれしかった」という返事がたくさん届いた",
+      "お客様が減った",
+      "売上が下がった",
+      "何も変わらなかった"
+     ],
+     "c": "a",
+     "e": "Müşterilerden \"çok sevindim\" diyen birçok cevap geldi.",
+     "t": "detail"
+    },
+    {
+     "q": "筆者が最も言いたいことは何か。",
+     "o": [
+      "相手を思う気持ちを形にすることが人のつながりを深める",
+      "メールは使うべきでない",
+      "字が上手になることが大切だ",
+      "会社は手紙を書くべきだ"
+     ],
+     "c": "a",
+     "e": "Yazar, karşıdakini düşünme duygusunu somutlaştırmanın bağları güçlendirdiğini savunuyor.",
+     "t": "main_idea"
+    }
+   ]
+  },
+  {
+   "key": "r3",
+   "title": "問題10 内容理解（クレームへの返事）",
+   "passage": "次のメールを読んで、質問に答えなさい。\n件名：商品の不具合につきまして\n鈴木様\nこのたびは、ご購入いただいた商品に不具合があり、ご迷惑をおかけしましたことを、心よりお詫び申し上げます。ご連絡いただいた内容を確認しましたところ、製造の過程に、問題があったことが分かりました。お手数ですが、商品を、同封の着払いの伝票で、弊社までお送りください。商品が届き次第、新しい商品を、すぐにお送りいたします。また、お詫びの印として、次回のお買い物で使える割引券をお送りいたします。今後、このようなことがないよう、品質の管理を徹底してまいります。",
+   "qs": [
+    {
+     "q": "このメールの目的は何か。",
+     "o": [
+      "商品の不具合についてお詫びし、対応を伝えること",
+      "新商品を宣伝すること",
+      "代金を請求すること",
+      "注文を確認すること"
+     ],
+     "c": "a",
+     "e": "E-posta, ürün arızası için özür dileyip çözümü bildirmek amacıyla yazılmıştır.",
+     "t": "main_idea"
+    },
+    {
+     "q": "不具合の原因は、何だったか。",
+     "o": [
+      "製造の過程に問題があったこと",
+      "配送の事故",
+      "使い方の間違い",
+      "お客様の不注意"
+     ],
+     "c": "a",
+     "e": "Arızanın nedeni üretim sürecindeki sorun olarak belirtiliyor.",
+     "t": "detail"
+    },
+    {
+     "q": "お客様は、まず何をすればよいか。",
+     "o": [
+      "同封の伝票で商品を会社に送る",
+      "店に電話をする",
+      "商品を捨てる",
+      "新しい商品を買う"
+     ],
+     "c": "a",
+     "e": "Müşteri önce ürünü ekli kargo formuyla şirkete göndermeli.",
+     "t": "detail"
+    },
+    {
+     "q": "新しい商品は、いつ送られるか。",
+     "o": [
+      "商品が届き次第すぐに",
+      "来月",
+      "今日中",
+      "一週間後"
+     ],
+     "c": "a",
+     "e": "Ürün şirkete ulaşır ulaşmaz yenisi gönderilecek.",
+     "t": "detail"
+    },
+    {
+     "q": "お詫びの印として、何が送られるか。",
+     "o": [
+      "次回のお買い物で使える割引券",
+      "現金",
+      "新しい商品を二つ",
+      "食べ物"
+     ],
+     "c": "a",
+     "e": "Özür olarak bir sonraki alışverişte kullanılacak indirim kuponu gönderilecek.",
+     "t": "detail"
+    }
+   ]
+  }
+ ]
+}

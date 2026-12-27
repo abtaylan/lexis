@@ -1,0 +1,86 @@
+=== v1 | 問題1 漢字の読み
+「　」の言葉の読み方として最もよいものを選びなさい。（Kanji okunuşu）
+---
+Q|vocab_in_context|a|新しい「制度」が来月から始まる。|せいど|せいどう|せいと|しょうど|制度は「せいど」と読み、sistem, kurum anlamına gelir.
+Q|vocab_in_context|a|この地域は「農業」が盛んだ。|のうぎょう|のうごう|のぎょう|のうぎょ|農業は「のうぎょう」と読み、tarım demektir.
+Q|vocab_in_context|a|手紙を「郵便」で送った。|ゆうびん|ゆびん|ゆうべん|ゆうひん|郵便は「ゆうびん」と読み、posta anlamına gelir.
+Q|vocab_in_context|a|彼は「約束」を守る人だ。|やくそく|やくぞく|よくそく|やくしょく|約束は「やくそく」と読み、söz vermek, randevu demektir.
+Q|vocab_in_context|a|駅の「付近」に新しい店ができた。|ふきん|ふぎん|ふっきん|つきん|付近は「ふきん」と読み、civar, yakın çevre anlamına gelir.
+=== v2 | 問題2 表記
+＿＿の言葉を漢字で書くとき、最もよいものを選びなさい。（Yazım）
+---
+Q|vocab_in_context|a|友人にそうだんした。|相談|想談|相段|想段|「相談」danışmak, fikir almak demektir; doğru yazım budur.
+Q|vocab_in_context|a|この道はこうつうが激しい。|交通|交道|校通|効通|「交通」trafik ve ulaşım demektir; doğru yazım budur.
+Q|vocab_in_context|a|病院でけんさを受けた。|検査|険査|検差|倹査|「検査」muayene, test anlamına gelir; öbür yazımlar yanlıştır.
+Q|vocab_in_context|a|先生に意見をもとめる。|求める|永める|氷める|球める|「求める」istemek, talep etmek demektir; doğru yazım「求める」.
+Q|vocab_in_context|a|荷物をおくる。|送る|迭る|逆る|返る|「送る」göndermek demektir; yük için doğru fiil budur.
+=== v3 | 問題3 文脈規定
+（　）に入れるのに最もよいものを選びなさい。（Bağlama uygun sözcük）
+---
+Q|vocab_in_context|a|会議の（　）を部長に報告した。|内容|内臓|内緒|内科|「会議の内容」toplantının içeriği demektir; diğer sözcükler anlama uymaz.
+Q|vocab_in_context|a|私は彼の意見に（　）できない。|賛成|参加|参考|賛美|「意見に賛成する」bir görüşe katılmak demektir; kalıp budur.
+Q|vocab_in_context|a|今月は予算が（　）している。|不足|不安|不明|不便|「予算が不足する」bütçe yetmemek demektir; anlam uygundur.
+Q|vocab_in_context|a|山田さんは会社の（　）として活躍している。|リーダー|ルール|レベル|ミス|「リーダー」lider demektir; şirkette aktif rol için en uygun sözcük budur.
+Q|vocab_in_context|a|彼はとても（　）うれしそうに笑った。|とても|めったに|けっして|まるで|「とてもうれしそう」çok mutlu görünüyor demektir; diğer zarflar uymaz.
+=== v4 | 問題4 言い換え類義
+＿＿の言葉に意味が最も近いものを選びなさい。（Eş anlamlı ifade）
+---
+Q|vocab_in_context|a|問題を「じっくり」考える。|時間をかけて|すぐに|軽く|一人で|「じっくり」acele etmeden uzun uzun demektir; en yakını「時間をかけて」.
+Q|vocab_in_context|a|「ひとまず」休もう。|とりあえず|しっかり|ずっと|二度と|「ひとまず」şimdilik demektir; 「とりあえず」ile eş anlamlıdır.
+Q|vocab_in_context|a|「そろそろ」帰ります。|もうすぐ|いつも|決して|まれに|「そろそろ」yakında, artık demektir; 「もうすぐ」ile yakın anlamlıdır.
+Q|vocab_in_context|a|「ふと」昔のことを思い出した。|突然|ゆっくり|はっきり|何度も|「ふと」birdenbire, aniden demektir; en yakını「突然」.
+Q|vocab_in_context|a|彼は「いきなり」怒り出した。|突然|少しずつ|ずっと|時々|「いきなり」apansız, birdenbire demektir; 「突然」ile aynı anlamdadır.
+=== g1 | 問題5 文法形式の判断
+（　）に入れるのに最もよいものを選びなさい。（Dilbilgisi kalıbı）
+---
+Q|complete_words|a|彼は日本に来て三年になる（　）、まだ敬語が苦手だ。|のに|ので|ほど|まで|「のに」beklentinin tersi bir durumu bildirir; üç yıl olmasına rağmen anlamı verir.
+Q|complete_words|a|結果は、練習量（　）決まる。|によって|にとって|について|に対して|「〜によって」…e göre, …ile belirlenir anlamını verir.
+Q|complete_words|a|暗くなる（　）、家に帰ろう。|うちに|たびに|ついでに|あげく|「〜うちに」…meden önce, …iken anlamını taşır.
+Q|complete_words|a|この仕事は、経験（　）、やる気が大切だ。|よりも|にとって|にしては|をもとに|「AよりもB」A'dan çok B önemlidir anlamını verir.
+Q|complete_words|a|彼女ほど親切な人は（　）。|いない|いるに違いない|いるべきだ|いるはずだ|「〜ほど…ない」kalıbı olumsuzla biter; onun kadar nazik biri yok anlamı çıkar.
+=== g2 | 問題6 敬語
+（　）に入れるのに最もよいものを選びなさい。（Keigo）
+---
+Q|complete_words|a|失礼ですが、お名前は何と（　）か。|おっしゃいます|申します|申し上げます|いただきます|Karşımızdakinin söylemesi için saygı fiili「おっしゃる」kullanılır.
+Q|complete_words|a|はじめまして。私は山田と（　）。|申します|おっしゃいます|いらっしゃいます|くださいます|Kendimizi tanıtırken alçakgönüllü「申します」kullanılır.
+Q|complete_words|a|先生がこの本を私に（　）。|くださいました|さしあげました|いただきました|お持ちしました|Üstün birinin bize vermesi「くださる」fiiliyle anlatılır.
+Q|complete_words|a|資料は、後ほどお送り（　）。|いたします|になります|されます|くださいます|Kendi eylemimiz için alçakgönüllü「お〜いたします」kalıbı kullanılır.
+Q|complete_words|a|こちらで少々お待ち（　）。|ください|です|して|になる|「お待ちください」lütfen bekleyin anlamında kalıplaşmış bir saygı ifadesidir.
+=== g3 | 問題7 文章の文法
+次の文章を読んで、（1）から（5）に入れるのに最もよいものを選びなさい。（Metin içi boşluklar）
+日本では、近年、一人で食事をする人が増えている。（1）、家族と一緒に食べる時間がなかなか取れない人も多い。ある調査によると、夕食を一人で食べる人の割合は、十年前（2）約一・五倍になった。一人で食べることは、気楽で自由だという意見がある（3）、さびしいと感じる人もいる。そこで、最近は、知らない人同士が一緒に食事を楽しむ「みんなの食堂」が各地に作られている。そこでは、年齢（4）、だれでも気軽に参加できる。食事をしながら会話をすることで、新しい友人ができたという人も少なくない。こうした場所が、これからもっと増えて（5）ものだ。
+---
+Q|complete_words|a|（1）に入る言葉はどれか。|実際|しかし|ところで|それとも|Önceki cümleyi destekleyen bir durum anlatılıyor; bu yüzden「実際」uygundur.
+Q|complete_words|a|（2）に入る言葉はどれか。|に比べて|について|によって|に対して|「十年前に比べて約一・五倍」karşılaştırma bildiren「に比べて」ile kurulur.
+Q|complete_words|a|（3）に入る言葉はどれか。|一方|ために|ように|から|Bir yanda rahatlık, diğer yanda yalnızlık hissi; karşıtlık için「一方」kullanılır.
+Q|complete_words|a|（4）に入る言葉はどれか。|を問わず|にとって|によると|のおかげで|「年齢を問わず」yaşa bakılmaksızın anlamına gelir.
+Q|complete_words|a|（5）に入る言葉はどれか。|ほしい|いく|くる|みる|「増えてほしいものだ」çoğalmasını dilerim anlamını verir.
+=== r1 | 問題8 内容理解（短文）
+次の文章を読んで、質問に答えなさい。
+国際交流フェスティバルのお知らせ
+今年も、国際交流フェスティバルを開催します。日時は、5月10日（日）午前10時から午後4時までです。会場は、市民会館の一階ホールです。当日は、世界各国の料理が楽しめる屋台や、民族衣装の体験コーナーがあります。入場は無料ですが、料理を食べるには、会場で販売しているチケット（1枚200円）が必要です。駐車場はありませんので、車で来ないでください。雨が降った場合も、開催します。
+---
+Q|detail|a|フェスティバルは、いつ行われるか。|5月10日の午前10時から午後4時まで|5月10日の午後4時から|5月11日の午前10時から|5月10日の午前9時から|Duyuruya göre festival 10 Mayıs'ta saat 10:00–16:00 arasındadır.
+Q|detail|a|入場について、正しいものはどれか。|無料である|200円かかる|予約が必要である|学生だけ無料である|Giriş ücretsizdir; bilet sadece yemek yemek için gereklidir.
+Q|detail|a|料理を食べるには、どうしなければならないか。|会場でチケットを買う|入口でお金を払う|事前に申し込む|何もしなくてよい|Yemek yemek için yerinde satılan bilet (200 yen) alınmalıdır.
+Q|detail|a|車で行くことについて、何と言っているか。|駐車場がないので、車で来ないでほしい|駐車場が無料である|車で来てもよい|車で来ると割引がある|Otopark olmadığı için arabayla gelinmemesi isteniyor.
+Q|detail|a|雨が降った場合は、どうなるか。|開催される|中止になる|延期になる|会場が変わる|「雨が降った場合も、開催します」yani yağmurda da yapılır.
+=== r2 | 問題9 内容理解（中文）
+次の文章を読んで、質問に答えなさい。
+日本の多くの会社では、新しく入った社員に、先輩が仕事を教える制度がある。教える先輩は「メンター」と呼ばれ、仕事の方法だけでなく、会社での悩みの相談にも乗る。この制度を導入した会社では、新入社員が会社をやめる割合が低くなったという。新入社員にとっては、気軽に質問できる相手がいることが安心につながるのだろう。一方、教える側にも、自分の仕事を見直すきっかけになるという利点がある。ただし、メンターの負担が大きくなりすぎないように、会社が時間や仕事の量を調整することが必要だと筆者は考えている。
+---
+Q|detail|a|「メンター」とは、どんな人か。|新入社員に仕事を教え、悩みの相談にも乗る先輩|新入社員を採用する人|会社の社長|新入社員の友人|Metne göre mentor, yeni çalışana işi öğreten ve dertlerine kulak veren kıdemli kişidir.
+Q|detail|a|この制度を導入した会社では、どうなったか。|新入社員がやめる割合が低くなった|会社の利益が二倍になった|社員の数が減った|先輩がやめる割合が高くなった|Uygulayan şirketlerde yeni çalışanların ayrılma oranı düşmüş.
+Q|detail|a|新入社員にとっての利点は何か。|気軽に質問できて安心できる|給料が上がる|仕事が少なくなる|休みが増える|Rahatça soru sorabilecek biri olması güven duygusuna yol açıyor.
+Q|detail|a|教える側にとっての利点は何か。|自分の仕事を見直すきっかけになる|給料が上がる|仕事が楽になる|新しい仕事が見つかる|Öğreten taraf için kendi işini gözden geçirme fırsatı olması bir avantajdır.
+Q|inference|a|筆者は、会社に何が必要だと考えているか。|メンターの時間や仕事の量を調整すること|制度をやめること|新入社員を増やすこと|メンターに高い給料を払うこと|Yazar, mentorun yükünün aşırı artmaması için şirketin düzenleme yapması gerektiğini söylüyor.
+=== r3 | 問題10 内容理解（お詫びの手紙）
+次の手紙を読んで、質問に答えなさい。
+お客様へ
+このたびは、ご注文の商品の到着が遅れておりますこと、深くお詫び申し上げます。ご注文いただいた「木製デスク」は、工場の機械の故障により、予定していた12月5日の出荷ができなくなりました。現在、12月12日の出荷を目指して、作業を進めております。到着は、出荷から3日後の12月15日ごろになる見込みです。ご希望の場合は、ご注文のキャンセルも承ります。その際は、お手数ですが、同封の用紙にご記入のうえ、ご返送ください。キャンセルの場合の返金は、用紙を受け取ってから5日以内に行います。
+---
+Q|main_idea|a|この手紙の主な目的は何か。|商品の到着の遅れをわびて、状況を知らせること|新しい商品を宣伝すること|注文をお願いすること|返金をお願いすること|Mektubun amacı, ürünün gecikmesi için özür dilemek ve durumu bildirmektir.
+Q|detail|a|商品の出荷が遅れた原因は何か。|工場の機械が故障したから|注文が多かったから|天気が悪かったから|運送会社が休みだったから|Gecikmenin nedeni fabrikadaki makinenin bozulmasıdır.
+Q|detail|a|新しい出荷予定日は、いつか。|12月12日|12月5日|12月15日|12月20日|Yeni sevkiyat hedefi 12 Aralık olarak belirtiliyor.
+Q|detail|a|商品が届くのは、いつごろの見込みか。|12月15日ごろ|12月12日ごろ|12月5日ごろ|12月8日ごろ|Sevkiyattan 3 gün sonra, yani 15 Aralık civarında ulaşması bekleniyor.
+Q|detail|a|キャンセルしたい場合、どうすればよいか。|同封の用紙に記入して返送する|電話で連絡する|店に来る|何もしなくてよい|İptal için ekteki formu doldurup geri göndermek gerekiyor.

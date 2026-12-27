@@ -1,0 +1,87 @@
+=== v1 | 問題1 漢字の読み
+「　」の言葉の読み方として最もよいものを選びなさい。（Kanji okunuşu）
+---
+Q|vocab_in_context|a|彼は、会社の「経営」に関わっている。|けいえい|けええい|きょうえい|けいめい|経営は「けいえい」と読み、işletme, yönetim anlamına gelir.
+Q|vocab_in_context|a|「責任」を持って、仕事をする。|せきにん|せっにん|ぜきにん|せきじん|責任は「せきにん」と読み、sorumluluk anlamına gelir.
+Q|vocab_in_context|a|試合の「結果」を発表した。|けっか|けつか|げっか|けっが|結果は「けっか」と読み、sonuç anlamına gelir.
+Q|vocab_in_context|a|新しい「規則」を作った。|きそく|きぞく|ぎそく|きそう|規則は「きそく」と読み、kural, yönetmelik anlamına gelir.
+Q|vocab_in_context|a|彼は、国の「代表」に選ばれた。|だいひょう|たいひょう|だいびょう|だいひょ|代表は「だいひょう」と読み、temsilci anlamına gelir.
+=== v2 | 問題2 表記
+＿＿の言葉を漢字で書くとき、最もよいものを選びなさい。（Yazım）
+---
+Q|vocab_in_context|a|大きなかいぎが開かれた。|会議|会義|開議|会技|「会議」toplantı demektir; doğru yazım budur.
+Q|vocab_in_context|a|彼はいつもれいぎ正しい。|礼儀|礼義|礼議|札儀|「礼儀」görgü kuralları, nezaket demektir; doğru yazım budur.
+Q|vocab_in_context|a|この地方は、ゆうめいな温泉がある。|有名|友名|有命|右名|「有名」ünlü demektir; doğru yazım budur.
+Q|vocab_in_context|a|試験のこうかくを祈る。|合格|号格|合各|行格|「合格」sınavı geçmek demektir; doğru yazım budur.
+Q|vocab_in_context|a|あたたかいお茶を飲む。|温かい|暖かい|熱かい|湿かい|「温かい」(sıcak içecek/yemek) için 温かい kullanılır; 暖かい hava için kullanılır.
+=== v3 | 問題3 文脈規定
+（　）に入れるのに最もよいものを選びなさい。（Bağlama uygun sözcük）
+---
+Q|vocab_in_context|a|彼は、毎日、日記を（　）している。|つけ|ひき|おさえ|しまい|「日記をつける」günlük tutmak demektir; kalıp budur.
+Q|vocab_in_context|a|新しい服が、彼女によく（　）。|似合う|間に合う|当たる|合わせる|「服が似合う」elbise yakışmak demektir; kalıp budur.
+Q|vocab_in_context|a|ミスが多いので、全員で確認を（　）することにした。|徹底|撤退|貫通|透明|「確認を徹底する」kontrolü titizlikle uygulamak demektir; kalıp budur.
+Q|vocab_in_context|a|彼は、経済の（　）について、研究している。|仕組み|仕上がり|仕掛け|仕立て|「経済の仕組み」ekonomi mekanizması demektir; kalıp budur.
+Q|vocab_in_context|a|彼は、（　）を大切にして、毎日を過ごしている。|健康|警察|郵便|看病|「健康を大切にする」sağlığa özen göstermek demektir; kalıp budur.
+=== v4 | 問題4 言い換え類義
+＿＿の言葉に意味が最も近いものを選びなさい。（Eş anlamlı ifade）
+---
+Q|vocab_in_context|a|彼は「ほぼ」完成したと言った。|だいたい|まったく|少しだけ|たまに|「ほぼ」hemen hemen demektir; 「だいたい」ile eş anlamlıdır.
+Q|vocab_in_context|a|その話を聞いて「びっくり」した。|おどろいた|うれしかった|悲しかった|疲れた|「びっくりする」şaşırmak demektir; 「おどろく」ile eş anlamlıdır.
+Q|vocab_in_context|a|彼女は「いつのまにか」眠っていた。|知らないうちに|ゆっくりと|すぐに|ときどき|「いつのまにか」fark etmeden demektir; 「知らないうちに」ile eş anlamlıdır.
+Q|vocab_in_context|a|部屋が「ごちゃごちゃ」している。|散らかっている|広い|静かだ|明るい|「ごちゃごちゃ」karmakarışık demektir; 「散らかっている」ile yakındır.
+Q|vocab_in_context|a|彼は「そっと」ドアを閉めた。|静かに|強く|急いで|何度も|「そっと」usulca, yavaşça demektir; 「静かに」ile yakındır.
+=== g1 | 問題5 文法形式の判断
+（　）に入れるのに最もよいものを選びなさい。（Dilbilgisi kalıbı）
+---
+Q|complete_words|a|彼は、有名な歌手（　）、とても謙虚な人だ。|でありながら|であるうえ|であるために|であるように|「〜でありながら」…olduğu halde, karşıt durum bildirir.
+Q|complete_words|a|この薬は、飲み（　）、眠くなる。|すぎると|すぎても|すぎないで|すぎるが|「〜すぎると、…」fazla içerse uykuya neden olur anlamını verir.
+Q|complete_words|a|彼女に会う（　）、いつも笑顔で挨拶してくれる。|たびに|うちに|ままに|ばかりに|「〜たびに」her …dığında anlamını verir.
+Q|complete_words|a|この問題は、私一人（　）解決できるものではない。|では|にして|のみに|として|「〜では…ない」tek başıma çözemem anlamını verir.
+Q|complete_words|a|子どもの成長は、親にとって、何（　）うれしいことだ。|よりも|よりか|ほどの|さえも|「何よりも」her şeyden çok anlamını verir.
+=== g2 | 問題6 敬語
+（　）に入れるのに最もよいものを選びなさい。（Keigo）
+---
+Q|complete_words|a|本日は、お忙しい中、お越し（　）、ありがとうございます。|いただき|になり|なさり|いたし|「お越しいただき」geldiğiniz için teşekkürler anlamında kalıplaşmış nazik ifadedir.
+Q|complete_words|a|先生は、いつも、学生に、優しく（　）。|してくださる|してあげる|してもらう|させていただく|Öğretmenin bize yaptığı şey için「してくださる」saygı ifadesi kullanılır.
+Q|complete_words|a|私が、駅まで、お送り（　）。|いたします|なさいます|くださいます|になります|Kendi eylemimiz için alçakgönüllü「お送りいたします」kullanılır.
+Q|complete_words|a|ご不明な点は、お気軽に（　）ください。|お問い合わせ|お問い合わせし|ご問い合わせて|問い合わされて|「お問い合わせください」sorunuz varsa iletişime geçin anlamındadır.
+Q|complete_words|a|社長は、今、会議室に（　）。|いらっしゃいます|おります|まいります|いたします|Sosyal üst biri için「いらっしゃる」saygı fiili kullanılır.
+=== g3 | 問題7 文章の文法
+次の文章を読んで、（1）から（5）に入れるのに最もよいものを選びなさい。（Metin içi boşluklar）
+最近、「ふるさと納税」という制度が注目されている。これは、自分が選んだ地域に寄付をすると、その地域の特産品がお礼としてもらえ、さらに、税金の一部が（1）制度である。（2）、寄付をした人は、地域の名物を楽しめるうえに、税金の負担も軽くなる。地域にとっても、寄付によって、お金が集まり、産業を応援してもらえるという利点がある。（3）、人気のある品物に寄付が集中し、都市部の自治体の税収が減ってしまうという問題も指摘されている。（4）、寄付を決める前に、制度の仕組みを、正しく理解しておくことが大切だ。ふるさと納税は、寄付した人と、地域の人が、（5）関係を作る、きっかけになるかもしれない。
+---
+Q|complete_words|a|（1）に入る言葉はどれか。|戻ってくる|戻ってきた|戻ってこない|戻らせる|「戻ってくる制度である」のように、現在形で制度を説明するため、戻ってくる.
+Q|complete_words|a|（2）に入る言葉はどれか。|つまり|ところが|なぜなら|ただし|Önceki cümleyi özetleyen「つまり」kullanılır.
+Q|complete_words|a|（3）に入る言葉はどれか。|一方|そのため|たとえば|つまり|Olumlu yanların ardından olumsuz sorunlar sıralanıyor; karşıtlık için「一方」kullanılır.
+Q|complete_words|a|（4）に入る言葉はどれか。|したがって|ところが|または|それでも|Sorunlar nedeniyle bir sonuç/öneri bildirilir; sonuç için「したがって」kullanılır.
+Q|complete_words|a|（5）に入る言葉はどれか。|長く続く|長く続き|長く続いた|長く続けて|İsme bağlanan yan cümlede sözlük biçimi kullanılır: 長く続く関係.
+=== r1 | 問題8 内容理解（利用規則）
+次の文章を読んで、質問に答えなさい。
+コインランドリー　ご利用方法
+洗濯機は、一回三百円、乾燥機は、十分で百円です。洗濯機をご利用の際は、洗剤を入れる必要はありません。自動で洗剤が入ります。ただし、柔軟剤は、別に販売機で購入してください。洗濯が終わったら、洗濯物をすぐに取り出してください。取り出さないと、他のお客様が使えなくなります。靴や、ペットのトイレシーツなどは、洗うことができません。営業時間は、午前六時から午後十一時までです。お困りのことがあれば、壁の電話番号にご連絡ください。
+---
+Q|detail|a|洗濯機の料金は、いくらか。|一回三百円|十分で百円|一回五百円|一回百円|Çamaşır makinesi tek yıkama 300 yen.
+Q|detail|a|洗剤は、どうすればよいか。|入れなくてよい|自分で持ってくる|販売機で買う|店員に頼む|Deterjan otomatik olarak eklendiği için eklenmesine gerek yok.
+Q|detail|a|柔軟剤は、どうすればよいか。|販売機で別に購入する|入れなくてよい|自動で入る|店員に頼む|Yumuşatıcı satış makinesinden ayrıca satın alınmalı.
+Q|detail|a|洗濯が終わったら、どうするように言っているか。|すぐに洗濯物を取り出す|しばらく置く|店員に知らせる|何もしなくてよい|Yıkama bitince çamaşırlar hemen çıkarılmalı; diğer müşteriler kullanamaz.
+Q|detail|a|洗えないものは、どれか。|靴やペットのトイレシーツ|タオル|シャツ|ジーンズ|Ayakkabı ve evcil hayvan tuvalet örtüleri yıkanamaz.
+=== r2 | 問題9 内容理解（中文）
+次の文章を読んで、質問に答えなさい。
+最近、「ミニマリスト」という言葉をよく聞く。ミニマリストとは、必要最小限の物だけで生活する人のことだ。物が少ないと、掃除が楽になり、探し物をする時間も減る。また、物を買うお金が節約できるという利点もある。しかし、すべての人がミニマリストになる必要はないだろう。思い出の品や、趣味の道具は、持っていることで心が豊かになることもあるからだ。大切なのは、物の数ではなく、自分にとって何が必要かを考え、納得して持つことではないだろうか。
+---
+Q|detail|a|ミニマリストとは、どんな人か。|必要最小限の物だけで生活する人|たくさん物を集める人|物を売って暮らす人|物を作る人|Minimalist, yalnızca asgari gerekli eşyalarla yaşayan kişidir.
+Q|detail|a|物が少ないことの利点として、挙げられているものはどれか。|掃除が楽になる|部屋が暗くなる|友達が増える|病気になりにくい|Eşya azlığı temizliği kolaylaştırır; aranan şeylerin süresi de azalır.
+Q|detail|a|もう一つの利点として、挙げられているのは何か。|物を買うお金が節約できる|家が広くなる|収入が増える|時間が増える|Başka bir avantaj olarak eşya alma parasından tasarruf edilmesi söyleniyor.
+Q|detail|a|筆者は、思い出の品や趣味の道具について、どう考えているか。|持っていることで心が豊かになることもある|すぐに捨てるべきだ|必要ない|人に譲るべきだ|Yazar anı eşyalarının ve hobi malzemelerinin ruhu zenginleştirebileceğini düşünüyor.
+Q|main_idea|a|筆者が最も言いたいことは何か。|物の数ではなく、自分に必要なものを納得して持つことが大切だ|物はできるだけ少ないほうがよい|物はたくさんあるほうがよい|ミニマリストになるべきだ|Yazar, önemli olanın eşya sayısı değil, kendine gerekli olanı ikna olarak bulundurmak olduğunu söylüyor.
+=== r3 | 問題10 内容理解（会議の案内メール）
+次のメールを読んで、質問に答えなさい。
+件名：来週の会議の件
+社員の皆様
+来週の月曜日に予定していた全体会議ですが、会議室の工事のため、場所と時間を変更いたします。新しい場所は、三階の大会議室です。時間は、午後二時から三時半までに変更になりました。なお、会議では、新年度の計画について、各部署から、五分ずつ発表をしていただきます。発表の資料は、前日の金曜日の夕方までに、総務課へメールで送ってください。資料を印刷する必要はありません。変更により、ご迷惑をおかけしますが、よろしくお願いいたします。　総務課　佐藤
+---
+Q|main_idea|a|このメールは、何のために書かれたか。|会議の場所と時間の変更を知らせるため|会議を中止するため|新しい社員を紹介するため|工事の説明をするため|E-posta, toplantının yer ve saat değişikliğini duyurmak amacıyla yazılmıştır.
+Q|detail|a|会議の場所は、どこに変更されたか。|三階の大会議室|一階の会議室|二階の事務所|四階の食堂|Toplantı yeri üçüncü kattaki büyük toplantı salonuna taşındı.
+Q|detail|a|会議の時間は、いつからいつまでか。|午後二時から三時半まで|午前十時から正午まで|午後一時から二時まで|午後三時から五時まで|Yeni saat 14:00–15:30 olarak değişti.
+Q|detail|a|各部署は、会議で何をするか。|新年度の計画について五分ずつ発表する|資料を印刷して配る|工事の確認をする|意見を言わない|Her bölüm yeni yıl planları hakkında beşer dakika sunum yapacak.
+Q|detail|a|発表の資料は、どうすればよいか。|金曜日の夕方までにメールで総務課へ送る|会議の日に持ってくる|印刷して提出する|送らなくてよい|Sunum belgeleri cuma akşamına kadar e-postayla Genel İşler'e gönderilmeli.

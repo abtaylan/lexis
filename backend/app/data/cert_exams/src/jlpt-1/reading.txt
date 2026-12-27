@@ -1,0 +1,88 @@
+=== v1 | 問題1 漢字の読み
+「　」の言葉の読み方として最もよいものを、a・b・c・d から一つ選びなさい。（Kanji okunuşu）
+---
+Q|vocab_in_context|a|会議で「提案」された計画に、全員が賛成した。|ていあん|ていあい|てえあん|ちあん|提案は「ていあん」と読み、「öneri, teklif」anlamına gelir.
+Q|vocab_in_context|a|山田さんは「環境」問題に詳しい。|かんきょう|かんけい|がんきょう|かんぎょう|環境は「かんきょう」と読みます、çevre demektir.
+Q|vocab_in_context|a|この商品は「需要」が高い。|じゅよう|じゅうよう|しゅよう|じゅよ|需要は「じゅよう」と読み、talep anlamına gelir.
+Q|vocab_in_context|a|彼の「態度」はとても真面目だ。|たいど|たいと|だいど|たいどう|態度は「たいど」と読みます、tavır, davranış demektir.
+Q|vocab_in_context|a|雨で試合が「延期」された。|えんき|えんぎ|えんぎょう|ていき|延期は「えんき」と読み、ertelenmek anlamına gelir.
+=== v2 | 問題2 表記
+＿＿の言葉を漢字で書くとき、最もよいものを選びなさい。（Yazım）
+---
+Q|vocab_in_context|a|新しい工場をけんせつする。|建設|健設|建説|見設|「建設」は inşa etmek anlamına gelir; diğer yazımlar geçerli bir sözcük değildir.
+Q|vocab_in_context|a|医者にしんさつしてもらった。|診察|診祭|珍察|診擦|「診察」doktor muayenesi demektir; öbür seçenekler yanlış yazımdır.
+Q|vocab_in_context|a|彼はぎじゅつ者として働いている。|技術|技述|枝術|技衛|「技術」teknoloji ve beceri demektir; doğru yazım budur.
+Q|vocab_in_context|a|夏休みに祖母のいえをほうもんする予定だ。|訪問|訪門|方問|放問|「訪問」ziyaret etmek anlamına gelir; diğerleri yanlış yazımdır.
+Q|vocab_in_context|a|部屋のおんどが高すぎる。|温度|温渡|音度|恩度|「温度」sıcaklık demektir; sözcük bu yazımla kullanılır.
+=== v3 | 問題3 文脈規定
+（　）に入れるのに最もよいものを選びなさい。（Bağlama uygun sözcük）
+---
+Q|vocab_in_context|a|彼は忙しくて、ゆっくり食事をする（　）もない。|余裕|余分|余計|余地|「余裕もない」vakit/fırsat yok demektir; diğerleri anlama uymaz.
+Q|vocab_in_context|a|この問題は私一人では（　）できない。|解決|解散|解約|解禁|「問題を解決する」kalıbı kullanılır; sorunu çözmek anlamına gelir.
+Q|vocab_in_context|a|環境を守るため、ごみを（　）しよう。|分別|分析|分解|分割|「ごみを分別する」çöpü ayırmak demektir; kalıp bu şekilde kullanılır.
+Q|vocab_in_context|a|彼の説明は（　）で、よくわからなかった。|あいまい|ほがらか|なめらか|こまやか|「あいまい」belirsiz demektir; açıklama anlaşılmadıysa bu uyar.
+Q|vocab_in_context|a|新しい店が駅前に（　）した。|オープン|キャンセル|リサイクル|アップ|「店がオープンする」mağaza açılır demektir; diğerleri uymaz.
+=== v4 | 問題4 言い換え類義
+＿＿の言葉に意味が最も近いものを選びなさい。（Eş anlamlı ifade）
+---
+Q|vocab_in_context|a|彼女はいつも「ていねい」に話す。|礼儀正しく|ゆっくりと|大きな声で|早口で|「ていねい」saygılı ve özenli demektir; en yakını「礼儀正しく」.
+Q|vocab_in_context|a|「ただちに」報告してください。|すぐに|あとで|ゆっくり|たまに|「ただちに」hemen demektir; 「すぐに」ile aynı anlamdadır.
+Q|vocab_in_context|a|「まもなく」電車が到着します。|もうすぐ|ずっと|たまに|さっき|「まもなく」birazdan demektir; en yakını「もうすぐ」.
+Q|vocab_in_context|a|「あやうく」事故になるところだった。|もう少しで|運よく|必ず|まるで|「あやうく」neredeyse demektir; 「もう少しで」ile yakın anlamlıdır.
+Q|vocab_in_context|a|昨日の仕事で「かなり」疲れた。|ずいぶん|まったく|ほとんど|すこし|「かなり」epeyce demektir; 「ずいぶん」ile yakın anlamlıdır.
+=== g1 | 問題5 文法形式の判断
+（　）に入れるのに最もよいものを選びなさい。（Dilbilgisi kalıbı）
+---
+Q|complete_words|a|彼は病気（　）、会社に来た。|なのに|なので|ために|だから|「なのに」zıtlık bildirir; hasta olduğu halde işe geldi anlamı uyar.
+Q|complete_words|a|雨が降った（　）、試合は中止になった。|ために|ように|ながら|ところに|「ために」neden bildirir; yağmur yüzünden maç iptal oldu.
+Q|complete_words|a|彼女は歌手（　）、ダンサーとしても活躍している。|だけでなく|ことなく|ながらも|にしては|「〜だけでなく」sadece … değil, aynı zamanda anlamı verir.
+Q|complete_words|a|彼は一度も休む（　）、働き続けた。|ことなく|ことに|ところに|ほどに|「〜ことなく」…meden, …meksizin anlamına gelir.
+Q|complete_words|a|病気のため、旅行を諦め（　）。|ざるを得ない|かねない|に違いない|にすぎない|「〜ざるを得ない」yapmaktan başka çare yok anlamına gelir.
+=== g2 | 問題6 敬語
+（　）に入れるのに最もよいものを選びなさい。（Keigo）
+---
+Q|complete_words|a|社長は明日、会議に（　）。|いらっしゃいます|まいります|おります|うかがいます|Başkasının hareketi için saygı ifadesi「いらっしゃる」kullanılır.
+Q|complete_words|a|私が資料を（　）ます。|お持ちし|お持ちになり|お持ちされ|お持ちくだし|Kendi eylemimiz için alçakgönüllü「お〜する」kalıbı: お持ちします.
+Q|complete_words|a|先生、先日はお世話に（　）。|なりました|されました|いたしました|くださいました|「お世話になりました」sabit bir kalıptır; teşekkür anlamı taşır.
+Q|complete_words|a|先生の本を（　）。|拝見しました|なさいました|されました|くださいました|「拝見する」「見る」sözcüğünün alçakgönüllü biçimidir.
+Q|complete_words|a|よろしければ、こちらを（　）ください。|ご覧|お見え|拝見|お目|「ご覧ください」lütfen bakın anlamında saygılı bir istektir.
+=== g3 | 問題7 文章の文法
+次の文章を読んで、（1）から（5）に入れるのに最もよいものを選びなさい。（Metin içi boşluklar）
+最近、電車の中で本を読む人が減ったと言われる。実際、電車に乗ると、紙の本を読んでいる人はあまり見かけない。（1）、スマートフォンで電子書籍を読んでいる人は少なくない。電子書籍は、持ち運びが楽で、暗い場所でも読める。（2）、読みたい本をすぐに買えるという利点もある。（3）、紙の本のほうが目が疲れにくいと考える人もいる。いずれにしても、本を読むという習慣がなくなったわけではないのだ。大切なのは、本の形（4）、読む時間を作ることではないだろうか。そうすれば、忙しい毎日の中でも、新しい知識を得る（5）ができるはずだ。
+---
+Q|complete_words|a|（1）に入る言葉はどれか。|しかし|だから|つまり|それとも|Önceki cümleyle zıtlık var: kâğıt kitap az, ama e-kitap okuyanlar çok; bu yüzden「しかし」.
+Q|complete_words|a|（2）に入る言葉はどれか。|そのうえ|ところが|したがって|または|Avantajlar ekleniyor; ekleme bildiren「そのうえ」uygundur.
+Q|complete_words|a|（3）に入る言葉はどれか。|一方|そのため|たとえば|つまり|E-kitabın avantajına karşı görüş sunuluyor; karşıtlık için「一方」kullanılır.
+Q|complete_words|a|（4）に入る言葉はどれか。|ではなく|だけで|によって|とともに|「本の形ではなく、読む時間」: kitabın biçimi değil, okuma zamanı vurgulanır.
+Q|complete_words|a|（5）に入る言葉はどれか。|こと|もの|ため|よう|「知識を得ることができる」fiili isimleştiren「こと」ile kurulur.
+=== r1 | 問題8 内容理解（短文）
+次の文章を読んで、質問に答えなさい。
+お知らせ　図書館の利用について
+来月1日から、市立図書館の開館時間が変わります。これまでは午前9時から午後8時まででしたが、午前10時から午後9時までになります。ただし、土曜日と日曜日は、今までどおり午前9時から午後6時までです。また、本の貸し出し期間も、2週間から3週間に延びます。借りられる本の数は、5冊までで変わりません。返却は、図書館が閉まっている時間でも、入口にある返却ボックスにお願いします。
+---
+Q|detail|a|来月から、平日の開館時間はどうなるか。|午前10時から午後9時まで|午前9時から午後8時まで|午前10時から午後6時まで|午前9時から午後9時まで|Metne göre hafta içi saatler 10:00–21:00 olacaktır.
+Q|detail|a|土曜日と日曜日の開館時間は、どうなるか。|今までと変わらない|1時間短くなる|閉館になる|午後9時まで開く|「今までどおり」yani hafta sonu saatleri değişmiyor.
+Q|detail|a|本の貸し出し期間は、どうなるか。|3週間になる|2週間のままである|1か月になる|1週間になる|Ödünç süresi 2 haftadan 3 haftaya uzuyor.
+Q|detail|a|一度に借りられる本の数は、どうなるか。|5冊のまま変わらない|3冊に減る|10冊に増える|1冊だけになる|Metinde「5冊までで変わりません」deniyor.
+Q|detail|a|図書館が閉まっているとき、本を返したい人はどうすればいいか。|入口の返却ボックスに入れる|次の日まで持っている|電話で連絡する|友達に頼む|Kütüphane kapalıyken kitaplar girişteki iade kutusuna bırakılır.
+=== r2 | 問題9 内容理解（中文）
+次の文章を読んで、質問に答えなさい。
+多くの人は、休日に家でゆっくり休めば疲れが取れると考えている。しかし、最近の研究によると、一日中寝て過ごすよりも、軽い運動をしたり、友人と会ったりするほうが、疲れを取る効果が高いそうだ。体を動かすと血の巡りがよくなり、気分も明るくなるからである。もちろん、睡眠不足のときはしっかり眠ることが必要だ。だが、睡眠が足りているのに疲れが取れないと感じる人は、休日の過ごし方を見直してみるとよいだろう。
+---
+Q|main_idea|a|筆者が最も言いたいことは何か。|休日は軽く体を動かすのも効果的だ|休日は一日中寝るのがいちばんよい|運動は疲れの原因になる|友人とは会わないほうがよい|Yazar, hafif hareket ve arkadaşla görüşmenin yorgunluğu atmada etkili olduğunu savunuyor.
+Q|detail|a|最近の研究によると、疲れを取る効果が高いのはどれか。|軽い運動をしたり友人と会ったりすること|一日中家で寝ること|一人で静かに過ごすこと|仕事を続けること|Araştırmaya göre hafif egzersiz veya arkadaşla buluşma daha etkilidir.
+Q|detail|a|体を動かすと、どうなるのか。|血の巡りがよくなり、気分が明るくなる|眠くなる|食欲がなくなる|頭が痛くなる|Metin: hareket kan dolaşımını iyileştirir ve ruh halini aydınlatır.
+Q|detail|a|睡眠不足のときは、どうするべきだと言っているか。|しっかり眠る|運動をする|友人に会う|仕事をする|Uyku eksikliğinde iyice uyumak gerektiği açıkça belirtiliyor.
+Q|inference|a|筆者は、疲れが取れないと感じる人に何をすすめているか。|休日の過ごし方を見直すこと|もっと長く寝ること|運動をやめること|休日に働くこと|Son cümle: tatil günlerini geçirme biçimini gözden geçirmek önerilir.
+=== r3 | 問題10 内容理解（ビジネスメール）
+次のメールを読んで、質問に答えなさい。
+件名：来週の打ち合わせについて
+田中様
+いつもお世話になっております。株式会社サクラの山本です。
+来週火曜日の打ち合わせの件ですが、当日、社内で別の会議が入ってしまい、予定していた午後2時には伺えなくなりました。大変申し訳ございません。つきましては、同じ日の午後4時以降、または水曜日の午前中であれば伺うことができます。ご都合のよい時間をお知らせいただけますでしょうか。資料は前日までにメールでお送りいたします。お忙しいところ恐れ入りますが、よろしくお願いいたします。
+---
+Q|main_idea|a|山本さんは、何のためにこのメールを書いたか。|打ち合わせの時間の変更をお願いするため|打ち合わせを断るため|資料を催促するため|会議に誘うため|Mail, toplantı saatinin değiştirilmesini rica etmek için yazılmıştır.
+Q|detail|a|山本さんが午後2時に行けなくなった理由は何か。|社内で別の会議が入ったから|体調が悪いから|資料ができていないから|電車が遅れているから|Metin: şirket içinde başka bir toplantı çıktığı için gidemiyor.
+Q|detail|a|山本さんが行くことができるのは、いつか。|火曜日の午後4時以降か水曜日の午前中|火曜日の午前中|水曜日の午後|木曜日の午前中|Teklif edilen zamanlar salı 16:00 sonrası veya çarşamba sabahı.
+Q|detail|a|資料は、いつ送られるか。|前日までにメールで送られる|当日に手渡しされる|来週の水曜日に送られる|すでに送られている|Metinde belgelerin bir gün öncesine kadar e-postayla gönderileceği yazıyor.
+Q|detail|a|山本さんは、田中さんに何をしてほしいと思っているか。|都合のよい時間を知らせてほしい|資料を作ってほしい|会議に出てほしい|水曜日に来てほしい|Yamamoto, Tanaka'dan uygun saati bildirmesini rica ediyor.

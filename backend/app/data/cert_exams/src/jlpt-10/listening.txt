@@ -1,0 +1,45 @@
+=== l1 | 課題理解（会話）就職の相談
+学生：先生、就職活動について、相談したいんですが、今、お時間よろしいでしょうか。
+先生：ええ、どうぞ。どんなことかな。
+学生：実は、面接が、とても苦手で、いつも緊張してしまうんです。
+先生：なるほど。どんなところが、難しいと感じる？
+学生：質問に答えようとすると、頭が真っ白になってしまって、うまく話せないんです。
+先生：それは、準備不足が原因かもしれないね。よく聞かれる質問に、あらかじめ答えを考えておくといいよ。たとえば、「志望動機」や「自分の長所と短所」なんかは、必ず聞かれるから。
+学生：はい、それは、もう考えてあります。
+先生：それなら、次は、声に出して、練習してみよう。友達に、面接官の役をやってもらうといいね。
+学生：友達とは、少し恥ずかしいです。
+先生：じゃあ、就職支援センターで、模擬面接をやってもらうのはどうかな。専門の人が、アドバイスをしてくれるよ。
+学生：それは、いいですね。予約が必要ですか。
+先生：うん、三日前までに、受付で、予約をしておいてね。
+学生：分かりました。さっそく、予約をします。ありがとうございました。
+---
+Q|conversation|a|学生は、何について相談しているか。|面接が苦手なこと|仕事が見つからないこと|成績が悪いこと|友達との関係|Öğrenci, mülakattan korkması konusunda danışıyor.
+Q|detail|a|学生は、面接のとき、どうなってしまうか。|頭が真っ白になって、うまく話せない|声が大きくなりすぎる|眠くなる|緊張しない|Öğrencinin aklı boşalıyor ve iyi konuşamıyor.
+Q|detail|a|先生は、緊張の原因について、どう考えているか。|準備不足かもしれない|体が弱いからだ|性格だからだ|病気だからだ|Öğretmen sebebin hazırlık eksikliği olabileceğini düşünüyor.
+Q|detail|a|先生が、必ず聞かれると言った質問は、どれか。|志望動機と長所・短所|給料と休み|家族の仕事|趣味と特技|Öğretmen, başvuru nedeni ile güçlü/zayıf yönlerin kesinlikle sorulacağını söylüyor.
+Q|detail|a|学生は、友達に練習してもらうことについて、どう言ったか。|少し恥ずかしい|ぜひお願いしたい|時間がない|もう頼んである|Öğrenci arkadaşıyla deneme yapmayı biraz utanç verici buluyor.
+Q|detail|a|先生は、次に、何をすすめたか。|就職支援センターで模擬面接を受ける|本を読む|友達に頼む|面接を諦める|Öğretmen kariyer destek merkezinde deneme mülakatı yapmayı öneriyor.
+Q|detail|a|模擬面接を受けるには、どうすればよいか。|三日前までに受付で予約する|当日に行く|先生に頼む|電話で申し込む|Deneme mülakatı için üç gün öncesine kadar gişede randevu alınmalı.
+Q|detail|a|学生は、これから何をするか。|さっそく予約をする|友達に頼む|面接を受ける|先生に電話する|Öğrenci hemen randevu alacağını söylüyor.
+=== l2 | 概要理解（講義）日本の食文化
+日本の食文化の特徴の一つに、「だし」があります。だしとは、昆布や、かつおぶしなどから取る、うまみのある汁のことです。このだしは、味噌汁や、煮物など、さまざまな料理に使われています。だしを使うことで、塩分や油を、あまり使わなくても、おいしく感じられるため、健康的な食事につながると言われています。二〇一三年には、「和食」が、ユネスコの無形文化遺産に登録され、世界の人々からも、注目を集めるようになりました。しかし、最近は、忙しい家庭が増え、だしを一から取る人は、減ってきています。そのため、簡単に使える、顆粒や、パック状のだしが、人気を集めています。伝統的な味を守りながら、現代の生活に合わせる工夫が、求められています。
+---
+Q|academic_talk|a|この話の主な話題は何か。|日本の食文化の特徴である「だし」|魚の捕り方|外国の料理|食事のマナー|Konuşma, Japon mutfağının özelliği olan "dashi" üzerine.
+Q|detail|a|だしとは、何か。|昆布やかつおぶしから取るうまみのある汁|魚を焼いた料理|米を炊いた水|野菜のジュース|Dashi, kombu ve katsuobushi'den elde edilen lezzetli bir sudur.
+Q|detail|a|だしは、どんな料理に使われているか。|味噌汁や煮物など|デザート|パン|ジュース|Dashi, miso çorbası ve haşlama yemekler gibi birçok yemekte kullanılır.
+Q|detail|a|だしを使うと、どんな利点があるか。|塩分や油を減らしてもおいしく感じられる|食べ物が長持ちする|料理が早くできる|値段が安くなる|Dashi sayesinde tuz ve yağ az kullanılsa da yemek lezzetli gelir.
+Q|detail|a|二〇一三年に、何が起きたか。|和食がユネスコの無形文化遺産に登録された|だしが禁止された|新しい料理が生まれた|寿司が有名になった|2013'te Washoku UNESCO somut olmayan kültürel miras listesine alındı.
+Q|detail|a|最近の家庭の様子について、何と言っているか。|だしを一から取る人が減っている|だしを使う人が増えている|料理をしない人が増えている|外食が減っている|Meşgul ailelerin artması nedeniyle dashi'yi sıfırdan hazırlayanlar azalıyor.
+Q|detail|a|簡単に使えるものとして、何が人気を集めているか。|顆粒やパック状のだし|冷凍食品|外国の調味料|缶詰|Granül ve poşet dashi'ler popülerlik kazanıyor.
+Q|main_idea|a|この話は、最後に、何が求められていると言っているか。|伝統的な味を守りながら現代の生活に合わせる工夫|新しい料理の開発|外国の食文化の導入|だしをやめること|Geleneksel tadı korurken modern yaşama uyum sağlayacak yöntemler arayışı vurgulanıyor.
+=== l3 | ポイント理解（スポーツクラブの案内）
+さくらスポーツクラブの、ご案内をいたします。当クラブは、毎日、午前七時から午後十時まで、ご利用いただけます。ただし、毎週水曜日は、設備の点検のため、午後三時で閉館いたします。プールは、地下一階にあり、水泳帽をかぶる必要があります。水泳帽は、受付で、二百円で販売しております。ジムのマシンを初めて使う方は、スタッフによる、無料の説明会に、ご参加ください。説明会は、毎日、午前十時と午後三時に行っております。会員の方は、同じ日であれば、何度でも出入りできます。ロッカーは、無料ですが、貴重品は、受付でお預かりしますので、お申し出ください。
+---
+Q|announcement|a|クラブは、通常、何時から何時まで利用できるか。|午前七時から午後十時まで|午前九時から午後五時まで|午前六時から午後八時まで|午前十時から午後十時まで|Kulüp normalde 07:00–22:00 arası kullanılabilir.
+Q|detail|a|水曜日は、どうなるか。|設備点検のため午後三時で閉館する|休みになる|いつもどおりである|朝だけ開館する|Çarşambaları tesis bakımı nedeniyle kulüp 15:00'te kapanır.
+Q|detail|a|プールは、どこにあるか。|地下一階|一階|二階|屋上|Havuz bodrum birinci kattadır.
+Q|detail|a|プールを使うとき、必要なものは何か。|水泳帽|ゴーグル|タオルだけ|会員カードだけ|Havuz kullanımı için bone gereklidir.
+Q|detail|a|水泳帽は、いくらで買えるか。|二百円|無料|五百円|千円|Bone gişede 200 yene satılıyor.
+Q|detail|a|ジムのマシンを初めて使う人は、どうするとよいか。|無料の説明会に参加する|何もしなくてよい|お金を払って習う|友達に聞く|İlk kez makine kullananlar ücretsiz tanıtım toplantısına katılabilir.
+Q|detail|a|説明会は、何時に行われるか。|午前十時と午後三時|午前九時と午後五時|午後七時のみ|午前七時のみ|Tanıtım toplantısı günde iki kez, 10:00 ve 15:00'te yapılıyor.
+Q|detail|a|貴重品は、どうすればよいか。|受付で預かってもらう|ロッカーに入れる|持ち歩く|家に置いてくる|Değerli eşyalar gişede emanete bırakılabilir.

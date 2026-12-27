@@ -1,0 +1,86 @@
+=== v1 | 問題1 漢字の読み
+「　」の言葉の読み方として最もよいものを選びなさい。（Kanji okunuşu）
+---
+Q|vocab_in_context|a|警察は、確かな「証拠」を見つけた。|しょうこ|しょうご|じょうこ|しょっこ|証拠は「しょうこ」と読み、kanıt, delil anlamına gelir.
+Q|vocab_in_context|a|二つの問題は、深い「関係」がある。|かんけい|かんけ|がんけい|かんげい|関係は「かんけい」と読み、ilişki, bağlantı anlamına gelir.
+Q|vocab_in_context|a|彼は教師の「資格」を持っている。|しかく|しがく|じかく|しかい|資格は「しかく」と読み、yeterlilik, nitelik, sertifika anlamına gelir.
+Q|vocab_in_context|a|「現在」の状況を説明してください。|げんざい|けんざい|げんさい|げんだい|現在は「げんざい」と読み、şimdiki zaman, şu an anlamına gelir.
+Q|vocab_in_context|a|旅行の「準備」はもう終わった。|じゅんび|じゅんぴ|しゅんび|じゅうび|準備は「じゅんび」と読み、hazırlık anlamına gelir.
+=== v2 | 問題2 表記
+＿＿の言葉を漢字で書くとき、最もよいものを選びなさい。（Yazım）
+---
+Q|vocab_in_context|a|新しいせいひんを発表する。|製品|制品|整品|成品|「製品」ürün demektir; doğru yazım budur.
+Q|vocab_in_context|a|試合のしょうはいは明日決まる。|勝敗|勝負|昇敗|勝肺|「勝敗」kazanma ve kaybetme demektir; しょうはい okunuşu bu yazıma aittir.
+Q|vocab_in_context|a|彼はしゅみで絵を描いている。|趣味|趣未|取味|趣妹|「趣味」hobi demektir; doğru yazım budur.
+Q|vocab_in_context|a|昼の駅はこんざつしている。|混雑|混維|滑雑|混離|「混雑」kalabalık, izdiham demektir; doğru yazım budur.
+Q|vocab_in_context|a|先生にしつもんした。|質問|質門|資問|質聞|「質問」soru sormak demektir; doğru yazım budur.
+=== v3 | 問題3 文脈規定
+（　）に入れるのに最もよいものを選びなさい。（Bağlama uygun sözcük）
+---
+Q|vocab_in_context|a|彼は仕事を一人で（　）、毎日残業している。|抱え込んで|受け取って|持ち上げて|取り出して|「仕事を抱え込む」işi tek başına üstlenmek demektir; deyim budur.
+Q|vocab_in_context|a|山田さんは、会議の（　）をとるのが上手だ。|メモ|メール|メニュー|メーター|「メモをとる」not almak demektir; kalıp budur.
+Q|vocab_in_context|a|十年ぶりに、昔の友人と（　）した。|再会|再開|再生|再現|「再会」uzun süre sonra yeniden buluşmak demektir; anlama uygundur.
+Q|vocab_in_context|a|質問の意味が分からなかったので、もう一度（　）してもらった。|説明|説得|説教|説話|「説明」açıklamak demektir; anlama en uygun sözcük budur.
+Q|vocab_in_context|a|彼は、周りの意見に（　）されず、自分の道を進んだ。|左右|上下|前後|内外|「左右される」etkilenmek, yönlendirilmek demektir; kalıp budur.
+=== v4 | 問題4 言い換え類義
+＿＿の言葉に意味が最も近いものを選びなさい。（Eş anlamlı ifade）
+---
+Q|vocab_in_context|a|今日は昨日より「いっそう」寒くなった。|さらに|ゆっくり|すぐに|たまに|「いっそう」daha da demektir; 「さらに」ile yakın anlamlıdır.
+Q|vocab_in_context|a|彼は「たまたま」その場にいた。|偶然|必ず|わざと|少しだけ|「たまたま」tesadüfen demektir; 「偶然」ile eş anlamlıdır.
+Q|vocab_in_context|a|店の前に人が「ずらっと」並んでいる。|長い列になって|ばらばらに|一人だけで|静かに|「ずらっと」uzun bir sıra halinde demektir; en yakını「長い列になって」.
+Q|vocab_in_context|a|駅で「しばらく」待った。|少しの間|一瞬だけ|永遠に|一度だけ|「しばらく」bir süre demektir; 「少しの間」ile yakın anlamlıdır.
+Q|vocab_in_context|a|「いちおう」確認しておきます。|念のため|完全に|全部|簡単に|「一応」en azından, ihtiyaten demektir; 「念のため」ile yakındır.
+=== g1 | 問題5 文法形式の判断
+（　）に入れるのに最もよいものを選びなさい。（Dilbilgisi kalıbı）
+---
+Q|complete_words|a|彼女は、フランス語（　）、英語も話せる。|はもちろん|はともかく|にかぎって|ならでは|「〜はもちろん」…ın yanı sıra, elbette anlamını verir.
+Q|complete_words|a|彼は、約束をした（　）、すぐに忘れてしまった。|くせに|ばかりに|せいか|わりに|「〜くせに」…ya rağmen, eleştirel bir tonla kullanılır.
+Q|complete_words|a|雨が降ろう（　）、私は出かけます。|が|を|に|で|「〜ようが」…olsa da, ne olursa olsun anlamını verir.
+Q|complete_words|a|今回の失敗は、準備不足（　）ものだ。|による|について|にとって|に対する|「〜によるものだ」…den kaynaklanır anlamını verir.
+Q|complete_words|a|彼女は、あまりの美しさに、見とれ（　）。|てしまった|ておいた|てみた|てあげた|「〜てしまった」istemeden olup bitmiş durumu bildirir; büyülenip bakakaldı.
+=== g2 | 問題6 敬語
+（　）に入れるのに最もよいものを選びなさい。（Keigo）
+---
+Q|complete_words|a|部長は、まだ会社に（　）か。|いらっしゃいます|おります|まいります|申します|Başkasının varlığını sorarken saygı fiili「いらっしゃる」kullanılır.
+Q|complete_words|a|ご注文は、以上で（　）か。|よろしいでしょう|おいでです|召し上がります|申し上げます|「以上でよろしいでしょうか」hizmet sektöründe kullanılan kalıplaşmış nazik ifadedir.
+Q|complete_words|a|先生、この本を貸して（　）ませんか。|いただけ|くださら|さしあげ|おり|「〜ていただけませんか」nazikçe rica etmek için kullanılan kalıptır.
+Q|complete_words|a|お客様、どうぞ、こちらにお座り（　）。|ください|いたします|ございます|なさいます|「お座りください」lütfen oturun anlamında kalıplaşmış bir saygı ifadesidir.
+Q|complete_words|a|先生は、毎朝、新聞を（　）。|お読みになります|拝読します|読んでおります|お読みします|Öğretmenin eylemi için saygı kalıbı「お〜になる」kullanılır.
+=== g3 | 問題7 文章の文法
+次の文章を読んで、（1）から（5）に入れるのに最もよいものを選びなさい。（Metin içi boşluklar）
+日本では、人が住まなくなった「空き家」が増え続けている。（1）、その数は全国で八百万戸を超えている。空き家が増える理由の一つは、親から家を受け継いだ人が、すでに別の場所に家を持っている（2）、住む必要がないことである。（3）、古い家は、取り壊すのにお金がかかるため、そのまま放置されることも多い。放置された空き家は、景観を悪くするだけでなく、災害のときに危険にもなる。（4）、最近は、空き家を店や宿に作り変えて活用する動きが広がっている。（5）、地域に人が集まり、町が元気になる例も出てきた。
+---
+Q|complete_words|a|（1）に入る言葉はどれか。|実際|しかし|または|ところで|Önceki cümleyi destekleyen sayısal bir gerçek veriliyor; bu yüzden「実際」uygundur.
+Q|complete_words|a|（2）に入る言葉はどれか。|ため|ように|ながら|ばかり|「〜ため、…」neden bildirir; başka bir evi olduğu için oturmaya gerek yok.
+Q|complete_words|a|（3）に入る言葉はどれか。|また|ところが|つまり|それでは|Ek bir neden sayılıyor; ekleme bildiren「また」kullanılır.
+Q|complete_words|a|（4）に入る言葉はどれか。|そこで|ところで|たとえば|なぜなら|Soruna karşı çözüm adımı başlıyor; 「そこで」bu yüzden anlamını verir.
+Q|complete_words|a|（5）に入る言葉はどれか。|その結果|たとえば|ところが|つまり|Etkinliklerin sonucunu bildirmek için「その結果」kullanılır.
+=== r1 | 問題8 内容理解（利用案内）
+次の文章を読んで、質問に答えなさい。
+宅配ボックスご利用のご案内
+マンションの一階に、宅配ボックスを設置しました。荷物が届いたとき、留守でも、宅配業者が、ボックスに荷物を入れてくれます。ボックスに荷物が入ると、登録されたメールアドレスに、お知らせが届きます。荷物を取り出すときは、メールに書かれた暗証番号を入力してください。荷物は、届いてから三日以内に取り出してください。三日を過ぎると、荷物は業者に返却されます。冷蔵や冷凍が必要な荷物は、入れられません。
+---
+Q|detail|a|宅配ボックスの利点は、何か。|留守でも荷物を受け取れること|荷物が早く届くこと|送料が安くなること|荷物が冷えること|Kargo kutusu sayesinde evde olunmasa da paket teslim alınabilir.
+Q|detail|a|荷物がボックスに入ると、どうなるか。|登録されたメールアドレスにお知らせが届く|電話がかかってくる|ベルが鳴る|管理人が届けてくれる|Paket kutuya konunca kayıtlı e-posta adresine bildirim gelir.
+Q|detail|a|荷物を取り出すには、どうすればよいか。|メールに書かれた暗証番号を入力する|管理人に鍵を借りる|カードを使う|名前を言う|Paketi almak için e-postada yazan şifre girilir.
+Q|detail|a|荷物を三日以内に取り出さなかったら、どうなるか。|業者に返却される|管理人が預かる|別の部屋に移される|捨てられる|Üç gün geçerse paket firmaya iade edilir.
+Q|detail|a|宅配ボックスに入れられないものは、どれか。|冷蔵や冷凍が必要な荷物|大きい荷物|重い荷物|書類|Soğutma veya dondurma gerektiren paketler kutuya konamaz.
+=== r2 | 問題9 内容理解（中文）
+次の文章を読んで、質問に答えなさい。
+早起きは健康によいと、よく言われる。確かに、朝の光を浴びると、体内時計が整い、夜ぐっすり眠れるようになる。また、朝の静かな時間は、仕事や勉強に集中しやすいという利点もある。しかし、ある研究によれば、早起きが体に合わない人もいるという。人には、生まれつき、朝型の人と夜型の人がいて、夜型の人が無理に早起きをすると、かえって、疲れがたまりやすいそうだ。大切なのは、時間の早い遅いより、毎日同じ時間に寝起きして、十分な睡眠を取ることだと、この研究は述べている。
+---
+Q|detail|a|朝の光を浴びると、どうなるか。|体内時計が整い、夜ぐっすり眠れる|すぐに眠くなる|目が悪くなる|食欲がなくなる|Sabah ışığı vücut saatini düzenler ve geceleri derin uyku sağlar.
+Q|detail|a|朝の静かな時間の利点は、何か。|仕事や勉強に集中しやすいこと|音楽が聞けること|友達と会えること|電車が空いていること|Sabahın sessiz saatlerinde iş ve ders için konsantrasyon kolaylaşır.
+Q|detail|a|ある研究によれば、早起きについて、何が分かったか。|早起きが体に合わない人もいる|早起きはだれにでもよい|早起きは危険だ|早起きは意味がない|Araştırmaya göre erken kalkmak herkesin vücuduna uymayabilir.
+Q|detail|a|夜型の人が無理に早起きをすると、どうなるか。|疲れがたまりやすい|元気になる|成績が上がる|仕事が早くなる|Gece tipi kişi zorla erken kalkarsa yorgunluk birikir.
+Q|main_idea|a|この研究が、大切だと述べていることは何か。|毎日同じ時間に寝起きして、十分な睡眠を取ること|できるだけ早く起きること|昼間に長く寝ること|夜に仕事をすること|Önemli olan her gün aynı saatte yatıp kalkmak ve yeterince uyumaktır.
+=== r3 | 問題10 内容理解（お知らせ）
+次の文章を読んで、質問に答えなさい。
+町内会からのお知らせ
+今年の夏祭りは、八月十日（土）に、中央公園で開催します。午後四時から、ステージでの歌や踊りが始まり、六時から、盆踊りが行われます。屋台のお店は、町内の方が運営しますので、お手伝いしてくださる方を募集しています。参加を希望される方は、七月末までに、町内会の事務所に連絡してください。当日は、駐車場がありませんので、自転車か徒歩でお越しください。なお、雨の場合は、翌日の日曜日に延期します。
+---
+Q|detail|a|夏祭りは、いつ、どこで行われるか。|八月十日（土）に、中央公園で|八月十日（日）に、町内会の事務所で|七月末に、中央公園で|八月十一日（土）に、学校で|Yaz festivali 10 Ağustos Cumartesi, Merkez Parkı'nda yapılacak.
+Q|detail|a|盆踊りは、何時から始まるか。|午後六時|午後四時|午後八時|午前十時|Bon dansı saat 18:00'da başlar; sahne gösterileri 16:00'da başlar.
+Q|detail|a|町内会が募集しているのは、どんな人か。|屋台の手伝いをしてくれる人|歌や踊りをする人|駐車場の係の人|ゴミを拾う人|Duyuru, tezgâhlarda yardım edecek gönüllüleri arıyor.
+Q|detail|a|参加を希望する人は、どうすればよいか。|七月末までに町内会の事務所に連絡する|当日、公園に来る|学校に申し込む|メールを送る|Katılmak isteyenler Temmuz sonuna kadar mahalle derneği ofisiyle iletişime geçmeli.
+Q|detail|a|雨が降った場合は、どうなるか。|翌日の日曜日に延期される|中止になる|同じ日に行われる|別の公園で行われる|Yağmur yağarsa festival ertesi gün pazara ertelenir.

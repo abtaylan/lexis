@@ -1,0 +1,44 @@
+=== l1 | 課題理解（会話）引っ越しの手伝い
+友人A：来週の土曜日、引っ越しだよね。手伝いに行くよ。
+友人B：ありがとう。助かるよ。でも、何を準備しておけばいいかな。
+友人A：まず、荷物を箱に詰めておいたほうがいいよ。本や食器は、小さい箱に入れてね。大きい箱だと、重くて運べなくなるから。
+友人B：なるほど。服は、どうすればいい？
+友人A：服は、大きい袋に入れればいいよ。ハンガーにかかったままの服は、そのまま袋に入れると、シワになりにくいよ。
+友人B：分かった。電気やガスは、どうすればいい？
+友人A：それは、引っ越しの一週間前までに、会社に連絡しておく必要があるよ。
+友人B：え、もう一週間前になっちゃってる。今日電話するよ。
+友人A：それがいいね。あと、近所の人にも、あいさつしておくと、いいよ。
+友人B：うん、新しい家のほうにも、お菓子を持っていって、あいさつしようと思う。
+友人A：いいね。じゃあ、当日は、朝九時に行くよ。
+友人B：ありがとう。お願いします。
+---
+Q|conversation|a|二人は、何について話しているか。|引っ越しの準備|旅行の計画|仕事の相談|買い物の相談|İki kişi taşınma hazırlığı hakkında konuşuyor.
+Q|detail|a|引っ越しは、いつか。|来週の土曜日|今週の日曜日|来月の初め|明日|Taşınma gelecek hafta cumartesi.
+Q|detail|a|本や食器は、どんな箱に入れるよう言われたか。|小さい箱|大きい箱|袋|紙袋|Kitap ve tabaklar küçük kutulara konmalı; büyük kutu ağır olur.
+Q|detail|a|ハンガーにかかった服は、どうするとよいか。|そのまま大きい袋に入れる|畳んで箱に入れる|別の部屋に置く|捨てる|Askıdaki giysiler olduğu gibi büyük torbaya konabilir; kırışması azalır.
+Q|detail|a|電気やガスについて、何をしなければならないか。|会社に連絡する|自分で止める|何もしなくてよい|新しい家で払う|Elektrik ve gaz için şirkete haber verilmesi gerekir.
+Q|detail|a|電気やガスの連絡は、いつまでにする必要があるか。|引っ越しの一週間前まで|引っ越しの前日まで|引っ越しの後|引っ越しの一か月前まで|Şirkete taşınmadan bir hafta önceye kadar bildirilmesi gerekir.
+Q|detail|a|友人Bは、近所の人に対して、何をするつもりか。|お菓子を持ってあいさつする|手紙を送る|電話をかける|何もしない|B, yeni evin komşularına tatlı götürüp selamlaşmayı düşünüyor.
+Q|detail|a|友人Aは、当日、何時に来ると言ったか。|朝九時|午前十一時|午後一時|夕方|A, o gün sabah dokuzda geleceğini söylüyor.
+=== l2 | 概要理解（講義）睡眠と記憶
+睡眠は、ただ体を休めるだけでなく、記憶にも大きな役割を果たしています。人は、起きているとき、さまざまなことを経験し、情報を頭に入れます。しかし、その情報は、すぐに長い間の記憶になるわけではありません。眠っている間に、脳は、その日に覚えた情報を整理し、必要なものを長期の記憶として保存します。そのため、試験の前に、徹夜をして勉強するより、十分に眠ったほうが、よく覚えていられると言われています。実際に、ある実験では、同じ内容を学んだ二つのグループのうち、学んだ後によく眠ったグループのほうが、翌日のテストの成績がよかったそうです。ですから、新しいことを覚えたいときは、睡眠時間を削らないことが大切です。
+---
+Q|academic_talk|a|この話の主な話題は何か。|睡眠と記憶の関係|睡眠の取り方|夢の意味|病気の予防|Konuşma, uyku ile hafıza arasındaki ilişkiyle ilgili.
+Q|detail|a|睡眠は、体を休める以外に、何に役立つか。|記憶|運動|食事|会話|Uyku, bedeni dinlendirmenin yanı sıra hafızaya da katkı sağlar.
+Q|detail|a|起きているとき、人は何をするか。|さまざまな経験をして情報を頭に入れる|情報を整理する|記憶を捨てる|夢を見る|Uyanıkken insan çeşitli deneyimler yaşar ve bilgi alır.
+Q|detail|a|眠っている間に、脳は何をするか。|その日に覚えた情報を整理し、必要なものを保存する|すべての情報を消す|新しいことを学ぶ|体を動かす|Uykuda beyin gün içinde öğrenilenleri düzenler ve gerekeni uzun süreli hafızaya kaydeder.
+Q|detail|a|試験の前には、どうしたほうがよいと言われているか。|十分に眠る|徹夜で勉強する|何も食べない|早く起きる|Sınavdan önce yeterince uyumak, sabaha kadar çalışmaktan daha iyidir.
+Q|detail|a|実験では、二つのグループは、どんな違いがあったか。|学んだ後によく眠ったグループのほうが成績がよかった|眠らなかったグループのほうが成績がよかった|差はなかった|眠ったグループは問題を解かなかった|Öğrendikten sonra iyi uyuyan grup ertesi gün daha başarılıydı.
+Q|detail|a|新しいことを覚えたいときは、何が大切か。|睡眠時間を削らないこと|昼間に長く寝ること|薬を飲むこと|運動すること|Yeni bir şey öğrenmek isteyenler uyku süresinden kısmamalı.
+Q|main_idea|a|この話の結論は、どれか。|よく眠ると記憶が定着しやすい|眠らずに勉強すべきだ|睡眠は記憶と関係がない|短い睡眠が最もよい|Sonuç olarak, iyi uyumak bilginin kalıcı hâle gelmesini kolaylaştırır.
+=== l3 | ポイント理解（図書館の放送）
+ご来館の皆様にお知らせいたします。本日は、午後五時で閉館いたします。通常は午後八時まででございますが、館内の設備点検のため、早く閉館いたします。貸し出しの受付は、午後四時半までです。お借りになる本がある方は、お早めに、一階のカウンターまでお越しください。また、二階の学習室は、午後四時で、ご利用を終了いたします。パソコンコーナーも、同じく四時までです。返却につきましては、閉館後も、入り口の横にある返却ポストをご利用いただけます。なお、明日は、通常どおり、午前九時から開館いたします。ご理解とご協力をお願いいたします。
+---
+Q|announcement|a|図書館は、本日、何時に閉まるか。|午後五時|午後八時|午後四時|午後六時|Kütüphane bugün saat 17:00'de kapanacak.
+Q|detail|a|通常は、何時まで開いているか。|午後八時|午後五時|午後六時|午後九時|Normalde kütüphane akşam 20:00'ye kadar açıktır.
+Q|detail|a|早く閉館する理由は、何か。|館内の設備点検のため|休日のため|職員の研修のため|工事のため|Tesis bakımı nedeniyle kütüphane erken kapanıyor.
+Q|detail|a|貸し出しの受付は、何時までか。|午後四時半|午後五時|午後四時|午後三時|Ödünç verme işlemleri 16:30'a kadar.
+Q|detail|a|貸し出しの手続きは、どこでするか。|一階のカウンター|二階の学習室|入り口の横|パソコンコーナー|Ödünç işlemleri birinci kattaki gişede yapılır.
+Q|detail|a|二階の学習室は、何時まで使えるか。|午後四時|午後五時|午後八時|午後三時|2. kattaki çalışma odası 16:00'ya kadar kullanılabilir.
+Q|detail|a|閉館後、本を返すには、どうすればよいか。|入り口の横の返却ポストを使う|カウンターに渡す|翌日まで待つ|電話をする|Kapanıştan sonra kitaplar girişin yanındaki iade kutusuna bırakılabilir.
+Q|detail|a|明日の開館は、何時からか。|午前九時|午前十時|午後一時|午前八時|Yarın kütüphane normal şekilde sabah 09:00'da açılacak.

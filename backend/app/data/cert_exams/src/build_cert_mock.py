@@ -30,8 +30,9 @@ NEED = {
     "tcf": {"reading": 29, "listening": 29, "structure": 18, "writing": 3},
     "celi": {"reading": 30, "listening": 20, "writing": 2},
     "cils": {"reading": 30, "listening": 24, "structure": 20, "writing": 2},
+    "jlpt": {"reading": 50, "listening": 24, "writing": 0},
 }
-LANG = {"ielts": "en", "toefl": "en", "goethe": "de", "testdaf": "de", "dele": "es", "siele": "es", "delf": "fr", "tcf": "fr", "celi": "it", "cils": "it"}
+LANG = {"ielts": "en", "toefl": "en", "goethe": "de", "testdaf": "de", "dele": "es", "siele": "es", "delf": "fr", "tcf": "fr", "celi": "it", "cils": "it", "jlpt": "ja"}
 
 
 SKIP_SHUFFLE = {"tfng", "ynng", "matching_info", "numbers_dates"}
@@ -92,7 +93,7 @@ def build(exam: str, no: int) -> Path:
                 })
         if n_sec != NEED[exam][sec]:
             errs.append(f"{sec}: {n_sec} soru var, {NEED[exam][sec]} olmali")
-    w = json.loads((d / "writing.json").read_text(encoding="utf-8"))
+    w = json.loads((d / "writing.json").read_text(encoding="utf-8")) if NEED[exam]["writing"] else {"tasks": []}
     if len(w["tasks"]) != NEED[exam]["writing"]:
         errs.append("writing gorev sayisi hatali")
     for t in w["tasks"]:

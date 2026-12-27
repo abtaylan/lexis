@@ -1,0 +1,45 @@
+=== l1 | 課題理解（会話）市役所の手続き
+市民：すみません、引っ越してきたので、住所変更の手続きをしたいんですが。
+職員：はい。前に住んでいた市で、転出届は出されましたか。
+市民：はい、これが転出証明書です。
+職員：ありがとうございます。それでは、こちらの用紙に、新しい住所と、家族全員のお名前を書いてください。
+市民：家族は、私と、妻と、子ども二人です。
+職員：お子さんは、小学生ですか。
+市民：はい、上の子が小学三年生で、下の子は、来年入学します。
+職員：それなら、学校の手続きも必要ですね。四番の窓口で、転入学の書類を受け取ってください。下のお子さんは、入学案内が、郵送で届くと思います。
+市民：分かりました。あと、国民健康保険の手続きも、必要ですよね。
+職員：はい。保険証を、持ってきていただけましたか。
+市民：すみません、家に忘れてきてしまいました。
+職員：そうですか。保険証は、後日でも手続きできますが、必ず、十四日以内にお願いします。
+市民：分かりました。ありがとうございました。
+---
+Q|conversation|a|市民は、何のために市役所に来たか。|引っ越しの住所変更の手続きをするため|結婚の届を出すため|保険に入るため|子どもを入学させるため|Vatandaş, taşınma sonrası adres değişikliği işlemi için gelmiş.
+Q|detail|a|市民が、最初に職員に渡した書類は、何か。|転出証明書|保険証|学生証|パスポート|Vatandaş önce taşınma belgesini (転出証明書) teslim ediyor.
+Q|detail|a|用紙には、何を書くよう言われたか。|新しい住所と家族全員の名前|前の住所と仕事|電話番号と年齢|子どもの学校名|Forma yeni adres ve tüm aile üyelerinin isimleri yazılacak.
+Q|detail|a|市民の家族は、何人か。|四人|三人|五人|六人|Vatandaş, eşi ve iki çocuğuyla birlikte dört kişi.
+Q|detail|a|上の子について、職員は何と言ったか。|四番の窓口で転入学の書類を受け取る|入学案内が郵送で届く|保険証を出す|何もしなくてよい|Büyük çocuk için 4 numaralı gişeden nakil belgeleri alınmalıdır.
+Q|detail|a|下の子については、どうなるか。|入学案内が郵送で届く|窓口で書類を受け取る|来週学校に行く|手続きは必要ない|Küçük çocuk için kayıt bilgisi posta ile gelecek.
+Q|detail|a|市民は、保険証をどうしたか。|家に忘れてきた|なくした|持ってきた|友達に貸した|Vatandaş sağlık kartını evde unutmuş.
+Q|detail|a|保険の手続きは、いつまでにすればよいか。|十四日以内|三日以内|一か月以内|一年以内|Sağlık sigortası işlemi sonradan yapılabilir ama 14 gün içinde yapılmalıdır.
+=== l2 | 概要理解（講義）地震への備え
+日本は、地震の多い国です。いつ大きな地震が起きても、あわてないように、日ごろから備えておくことが大切です。まず、家の中の安全を確認しましょう。背の高い家具は、固定して、倒れないようにします。寝室には、できるだけ、倒れやすいものを置かないようにしましょう。次に、非常用の持ち出し袋を用意します。中には、水、食料、懐中電灯、ラジオなどを入れておきます。水と食料は、一人、最低三日分が目安とされています。また、家族と、避難する場所や、連絡の方法を、話し合っておくことも重要です。地震のときは、電話がつながりにくくなるため、災害用の伝言サービスを使う方法もあります。年に一度は、点検して、古くなった食べ物は、入れ替えるようにしてください。
+---
+Q|academic_talk|a|この話の主な話題は何か。|地震への日ごろの備え|地震が起きる理由|地震の歴史|建物の作り方|Konuşma, depreme karşı günlük hazırlıklarla ilgili.
+Q|detail|a|家の中の安全のために、まず何をするとよいか。|背の高い家具を固定する|窓を開ける|家具を増やす|壁を新しくする|Uzun mobilyaları sabitlemek devrilmeyi önler.
+Q|detail|a|寝室には、どんなことをすすめているか。|倒れやすいものを置かない|大きな家具を置く|窓を大きくする|ベッドを二つ置く|Yatak odasında devrilmeye müsait eşyaları bulundurmamak öneriliyor.
+Q|detail|a|持ち出し袋に入れるものとして、挙げられたものはどれか。|水、食料、懐中電灯、ラジオ|服、本、おもちゃ|お金、地図、傘|靴、帽子、手袋|Acil çantaya su, yiyecek, el feneri ve radyo konuyor.
+Q|detail|a|水と食料は、どのくらいの量が目安か。|一人、最低三日分|一人、一日分|家族全体で一週間分|一人、一か月分|Su ve yiyecek için kişi başı en az üç günlük miktar hedef alınıyor.
+Q|detail|a|家族で話し合っておくべきことは、何か。|避難する場所と連絡の方法|引っ越し先|仕事の予定|食事の内容|Aile olarak tahliye yeri ve iletişim yöntemi konuşulmalı.
+Q|detail|a|地震のとき、電話がつながりにくくなるため、何を使うとよいか。|災害用の伝言サービス|手紙|ラジオ|テレビ|Depremde telefon bağlantısı zorlaşabileceği için afet mesaj hizmeti kullanılır.
+Q|detail|a|年に一度は、何をするようにすすめているか。|点検して、古い食べ物を入れ替える|引っ越しをする|家具を買い替える|避難訓練に出る|Yılda bir kez kontrol edilip eskimiş yiyeceklerin yenilenmesi öneriliyor.
+=== l3 | ポイント理解（車内アナウンス）新幹線
+本日も、新幹線をご利用いただき、ありがとうございます。この列車は、東京発、新大阪行きの「のぞみ号」です。停車駅は、品川、新横浜、名古屋、京都です。終点の新大阪には、午後二時四十五分に到着する予定です。一号車から十号車は、自由席、十一号車から十六号車は、指定席です。グリーン車は、十五号車と十六号車です。車内での通話は、デッキでお願いいたします。また、食べ物や飲み物は、座席でお召し上がりいただけます。車内販売は、行っておりませんので、あらかじめご了承ください。次は、品川に停まります。
+---
+Q|announcement|a|この列車は、どこからどこまで行くか。|東京から新大阪まで|新大阪から東京まで|東京から京都まで|名古屋から新大阪まで|Tren Tokyo'dan Shin-Osaka'ya gidiyor.
+Q|detail|a|停車駅として、挙げられたのはどれか。|品川、新横浜、名古屋、京都|品川、新横浜、静岡、京都|新横浜、名古屋、大阪|品川、名古屋、神戸|Duraklar Shinagawa, Shin-Yokohama, Nagoya ve Kyoto'dur.
+Q|detail|a|新大阪には、何時に着く予定か。|午後二時四十五分|午前十時三十分|午後四時|午後一時|Varış zamanı öğleden sonra 14:45 olarak duyuruluyor.
+Q|detail|a|自由席は、何号車か。|一号車から十号車|十一号車から十六号車|十五号車と十六号車|すべての車両|Serbest koltuklar 1. ile 10. vagon arasında.
+Q|detail|a|グリーン車は、何号車か。|十五号車と十六号車|一号車と二号車|十号車と十一号車|八号車だけ|Yeşil vagonlar 15. ve 16. vagonlardır.
+Q|detail|a|車内で電話をするときは、どうするよう言っているか。|デッキで話す|座席で小さい声で話す|してはいけない|窓のそばで話す|Telefon görüşmeleri koridor/güverte bölümünde yapılmalıdır.
+Q|detail|a|食べ物や飲み物については、何と言っているか。|座席で飲食できる|デッキだけで飲食できる|食事は禁止されている|車内販売で買える|Yiyecek ve içecekler koltukta tüketilebilir.
+Q|detail|a|車内販売について、何と言っているか。|行っていない|毎日行っている|午後だけ行っている|グリーン車だけで行っている|Trende yiyecek satışı yapılmadığı önceden bildiriliyor.

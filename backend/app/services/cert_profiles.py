@@ -96,20 +96,11 @@ PROFILES: dict[str, dict] = {
             {"key": "writing", "label": "Yapılar ve Yazma (Analisi delle strutture + Produzione scritta)", "minutes": 120, "count": 22, "writing_tasks": 2},
         ],
     },
+    "jlpt": {
+        "name": "JLPT N2", "lang": "ja",
+        "sections": [
+            {"key": "reading", "label": "Dil Bilgisi ve Okuma (言語知識・読解)", "minutes": 105, "count": 50, "group_sizes": [5, 5, 5, 5, 5, 5, 5, 5, 5, 5]},
+            {"key": "listening", "label": "Dinleme (聴解)", "minutes": 50, "count": 24, "group_sizes": [8, 8, 8], "tts": True},
+        ],
+    },
 }
-
-
-def profile(exam: str) -> dict:
-    return PROFILES[exam]
-
-
-def total_items(exam: str) -> int:
-    return sum(s["count"] for s in PROFILES[exam]["sections"])
-
-
-def scored_items(exam: str) -> int:
-    return sum(s["count"] - s.get("writing_tasks", 0) for s in PROFILES[exam]["sections"])
-
-
-def total_minutes(exam: str) -> int:
-    return sum(s["minutes"] for s in PROFILES[exam]["sections"])

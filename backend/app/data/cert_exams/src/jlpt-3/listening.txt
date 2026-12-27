@@ -1,0 +1,46 @@
+=== l1 | 課題理解（会話）電気店
+客：すみません、掃除機を探しているんですが。
+店員：はい。どのようなものをお探しですか。
+客：今使っているのは、コードがあって、使いにくいんです。
+店員：それでしたら、コードのない、充電式のものはいかがでしょうか。部屋の中を、自由に動けますよ。
+客：でも、充電式は、すぐに電池がなくなるんじゃないですか。
+店員：こちらの商品は、一回の充電で、約四十分使えます。お部屋が二つか三つなら、十分だと思います。
+客：うちは、四部屋あって、ペットも飼っているんです。
+店員：そうですか。それなら、こちらの大きいタイプがおすすめです。電池が交換できて、予備を一つ買えば、八十分使えます。
+客：値段は？
+店員：本体が三万円、予備の電池が八千円です。
+客：ちょっと高いですね。
+店員：今週は、本体が一割引きになっています。
+客：それなら、本体と予備の電池を、両方お願いします。
+店員：ありがとうございます。
+---
+Q|conversation|a|客は、何を探しているか。|掃除機|洗濯機|電子レンジ|冷蔵庫|Müşteri bir elektrikli süpürge arıyor.
+Q|detail|a|客が、今使っているものについて困っていることは何か。|コードがあって使いにくいこと|音が大きいこと|すぐに壊れること|重すぎること|Mevcut süpürgenin kablolu ve kullanması zor olması bir sorun.
+Q|detail|a|店員が最初にすすめたのは、どんなものか。|コードのない充電式のもの|安い中古のもの|ペット用の小さいもの|コードが長いもの|Satıcı önce kablosuz, şarjlı model öneriyor.
+Q|detail|a|客は、充電式について何を心配しているか。|すぐに電池がなくなること|値段が高いこと|音が大きいこと|使い方が難しいこと|Müşteri, şarjlı modelin pilinin çabuk bitmesinden endişe ediyor.
+Q|detail|a|客の家は、どんな家か。|四部屋あり、ペットを飼っている|二部屋で、ペットはいない|三部屋で、庭がある|五部屋で、子どもがいる|Müşterinin evi dört odalı ve evcil hayvanı var.
+Q|detail|a|店員がすすめた大きいタイプの特徴は何か。|電池が交換でき、予備を買えば八十分使える|コードがとても長い|一回の充電で二時間使える|ペットの毛を自動で捨てる|Pili değiştirilebilir; yedek pille toplam 80 dakika çalışır.
+Q|detail|a|本体と予備の電池の値段は、それぞれいくらか。|本体が三万円、予備の電池が八千円|本体が八千円、予備の電池が三万円|本体も予備の電池も三万円|本体が二万円、予備の電池が一万円|Cihaz 30.000 yen, yedek pil 8.000 yen olarak söyleniyor.
+Q|inference|a|客は、最後に何を買うことにしたか。|本体と予備の電池の両方|本体だけ|予備の電池だけ|何も買わない|Müşteri, bu hafta cihazda %10 indirim olduğu için ikisini birden almaya karar verdi.
+=== l2 | 概要理解（講義）渋滞
+道路の渋滞は、どうして起こるのでしょうか。多くの人は、事故や工事が原因だと考えますが、実は、特別な原因がなくても、渋滞は起こります。高速道路で、前の車がほんの少しブレーキをかけると、後ろの車は、それより少し強くブレーキをかけます。それが次々と後ろに伝わり、やがて、最後尾の車は完全に止まってしまいます。これが、渋滞の始まりです。では、どうすれば渋滞を減らせるでしょうか。一つの方法は、前の車との間に十分な距離を取ることです。距離があれば、前の車が減速しても、急にブレーキを踏む必要がありません。また、上り坂では、気づかないうちに速度が落ちやすいので、速度を一定に保つことを意識するとよいでしょう。一人ひとりの運転が、渋滞を左右するのです。
+---
+Q|academic_talk|a|この話の主な話題は何か。|渋滞が起こる原因と、減らし方|事故の防ぎ方|高速道路の作り方|車の選び方|Konuşma, trafik sıkışıklığının nedeni ve azaltma yollarıyla ilgili.
+Q|detail|a|多くの人は、渋滞の原因を何だと考えているか。|事故や工事|天気の悪さ|車の数の多さ|運転手の年齢|Çoğu kişi sıkışıklığı kaza ve yol çalışmasına bağlar.
+Q|detail|a|実際は、渋滞はどんなときにも起こると言っているか。|特別な原因がなくても起こる|事故があったときだけ起こる|雨の日だけ起こる|夜だけ起こる|Konuşmacı özel bir neden olmasa da sıkışıklık oluşabileceğini söylüyor.
+Q|detail|a|渋滞は、どのように始まるのか。|前の車のブレーキが後ろに強く伝わり、最後尾が止まる|車の数が急に増える|信号が長く赤くなる|道が急に狭くなる|Küçük bir frenleme arkaya doğru güçlenerek yayılır, son araç tamamen durur.
+Q|detail|a|渋滞を減らす方法として、まず挙げられたものは何か。|前の車との距離を十分に取る|スピードを上げる|車線をよく変える|ブレーキを強く踏む|İlk yöntem, öndeki araçla yeterli mesafeyi korumaktır.
+Q|detail|a|距離を取ると、どんな利点があるか。|急にブレーキを踏まなくてよい|早く目的地に着く|ガソリンが無料になる|道が広くなる|Mesafe varsa öndeki yavaşlasa da ani fren yapılmaz.
+Q|detail|a|上り坂では、何に気をつけるとよいか。|速度を一定に保つこと|スピードを落とすこと|窓を開けること|車間を詰めること|Yokuş yukarıda hız fark edilmeden düşebildiği için sabit hız önerilir.
+Q|main_idea|a|話し手が最後に言いたいことは何か。|一人ひとりの運転が渋滞を左右する|渋滞は避けられない|道路を増やすべきだ|高速道路を使うべきではない|Konuşmacı, her sürücünün tarzının sıkışıklığı etkilediğini vurguluyor.
+=== l3 | ポイント理解（校内放送）図書室
+全校生徒のみなさんにお知らせします。来週の月曜日から、図書室の利用時間が変わります。これまでは、放課後の五時まででしたが、来週からは、六時まで利用できます。ただし、金曜日だけは、今までどおり五時で閉まります。また、本の貸し出しについてですが、一度に借りられる本の数が、三冊から五冊に増えます。借りた本は、二週間以内に返してください。返却が遅れると、次の貸し出しができなくなりますので、気をつけてください。さらに、今月の二十日から、新しい本が約百冊、図書室に入ります。リクエストが多かった小説やマンガもあります。ぜひ、利用してください。
+---
+Q|announcement|a|このお知らせは、何について変わると言っているか。|図書室の利用時間と貸し出し|学校の授業時間|試験の日程|部活動の時間|Anons kütüphanenin kullanım saatleri ve ödünç verme kuralları değişiyor diyor.
+Q|detail|a|来週から、図書室は何時まで利用できるか。|六時まで|五時まで|七時まで|四時まで|Gelecek haftadan itibaren kütüphane 18:00'e kadar açık.
+Q|detail|a|金曜日の利用時間は、どうなるか。|今までどおり五時まで|六時まで|七時まで|閉まっている|Cuma günü yine eskisi gibi 17:00'de kapanıyor.
+Q|detail|a|一度に借りられる本の数は、どうなるか。|三冊から五冊に増える|五冊から三冊に減る|変わらない|十冊になる|Ödünç alınabilecek kitap sayısı 3'ten 5'e çıkıyor.
+Q|detail|a|借りた本は、いつまでに返すか。|二週間以内|一週間以内|一か月以内|三日以内|Ödünç alınan kitaplar iki hafta içinde iade edilmelidir.
+Q|detail|a|返却が遅れると、どうなるか。|次の貸し出しができなくなる|お金を払う|図書室に入れなくなる|本を買わなければならない|Gecikme olursa bir sonraki ödünç alma yapılamıyor.
+Q|detail|a|新しい本は、いつから入るか。|今月の二十日から|来週の月曜日から|来月の一日から|明日から|Yeni kitaplar bu ayın 20'sinden itibaren geliyor.
+Q|detail|a|新しい本には、何が含まれているか。|リクエストが多かった小説やマンガ|辞書と教科書|雑誌と新聞|外国語の絵本だけ|Yeni kitaplar arasında talep gören romanlar ve mangalar var.

@@ -1,0 +1,44 @@
+=== l1 | 課題理解（会話）プレゼンの準備
+後輩：先輩、来週のプレゼンの資料なんですが、見ていただけませんか。
+先輩：いいよ。ちょっと見せて。…うん、内容はよくまとまってるね。
+後輩：ありがとうございます。
+先輩：ただ、スライドが、文字ばかりで、少し見にくいかな。
+後輩：そうですか。情報をたくさん入れたほうがいいと思ったんですが。
+先輩：発表のときは、聞く人が、スライドを読む時間がないから、一枚に入れる情報は、少なくしたほうがいいよ。大事な言葉だけを残して、あとは、口で説明するんだ。
+後輩：なるほど。じゃあ、図やグラフを使ったほうがいいですか。
+先輩：そうだね。数字の説明は、グラフにすると、分かりやすいよ。
+後輩：分かりました。直してみます。あと、発表時間は十分なんですが、どのくらいの長さで練習すればいいでしょうか。
+先輩：本番は、緊張して、早口になりやすいから、練習は、九分で終わるように、調整しておくといいよ。
+後輩：はい、ありがとうございます。明日、もう一度、見ていただけますか。
+先輩：いいよ。午後なら、時間が取れるから、二時に来て。
+---
+Q|conversation|a|後輩は、先輩に何を頼んだか。|プレゼンの資料を見てもらうこと|会議に出てもらうこと|資料を作ってもらうこと|発表を代わってもらうこと|Çalışan, sunum belgesine bakmasını istedi.
+Q|detail|a|先輩は、資料の内容について、どう言ったか。|よくまとまっている|まとまっていない|短すぎる|長すぎる|Kıdemli, içeriğin iyi toparlanmış olduğunu söylüyor.
+Q|detail|a|先輩は、スライドの問題点として、何を挙げたか。|文字ばかりで見にくいこと|図が多すぎること|色が暗いこと|枚数が少ないこと|Slaytlar yazıyla dolu olduğu için okunması zor.
+Q|detail|a|先輩は、一枚のスライドに入れる情報について、どうするとよいと言ったか。|少なくして、大事な言葉だけを残す|もっと増やす|細かく書く|全部口で説明する|Her slayda az bilgi konulmalı; geri kalan sözlü anlatılmalı.
+Q|detail|a|数字の説明については、どうするとよいと言ったか。|グラフにする|文章にする|表を二つ作る|口頭だけで説明する|Sayısal bilgileri grafikle sunmak daha anlaşılır olur.
+Q|detail|a|発表時間は、何分か。|十分|九分|十五分|五分|Çalışan, sunum süresinin on dakika olduğunu ve bunun için prova yapmak istediğini söylüyor.
+Q|detail|a|先輩は、練習について、どうするとよいと言ったか。|九分で終わるように調整する|十五分で練習する|ゆっくり読む練習をする|練習しない|Sahnede heyecandan hızlı konuşulur; bu yüzden prova 9 dakikada bitecek şekilde ayarlanmalı.
+Q|detail|a|後輩は、明日、何時に先輩のところへ行くことになったか。|午後二時|午前十時|午後五時|午前九時|Kıdemli öğleden sonra müsait olduğunu söyleyip saat ikide gelmesini istiyor.
+=== l2 | 概要理解（講義）介護とロボット
+最近、介護の現場で、ロボットが使われ始めています。たとえば、体の不自由な人が、ベッドから車いすに移るのを助けるロボットがあります。これまでは、介護する人が、人の体を持ち上げていたため、腰を痛める人が少なくありませんでした。ロボットを使うことで、介護する人の負担が、大きく減りました。また、話し相手になる、小さなロボットも人気です。お年寄りは、ロボットに話しかけることで、さびしさが和らぐと言われています。ただし、ロボットは、人の気持ちを細かく読み取ることは、まだ苦手です。そのため、ロボットが人の代わりになるのではなく、人を助ける道具として使うことが大切だと考えられています。今後、技術がさらに進めば、使い方も広がるでしょう。
+---
+Q|academic_talk|a|この話の主な話題は何か。|介護の現場で使われ始めたロボット|ロボットの作り方|ロボットの歴史|お年寄りの病気|Konuşma, bakım alanında kullanılmaya başlanan robotlarla ilgili.
+Q|detail|a|一つ目の例として、挙げられたロボットは何か。|ベッドから車いすに移るのを助けるロボット|料理を作るロボット|掃除をするロボット|荷物を運ぶロボット|İlk örnek, yataktan tekerlekli sandalyeye geçişe yardım eden robottur.
+Q|detail|a|これまで、介護する人は、どんな問題を抱えていたか。|人を持ち上げるため、腰を痛める人が多かった|給料が低かった|夜に働かなければならなかった|資格を取るのが難しかった|Eskiden insanları kaldırmak zorunda oldukları için bel ağrısı sorunu çok yaşanıyordu.
+Q|detail|a|ロボットを使うことで、どうなったか。|介護する人の負担が大きく減った|介護する人が増えた|費用が高くなった|時間が長くなった|Robot kullanımıyla bakım verenlerin yükü büyük ölçüde azaldı.
+Q|detail|a|二つ目の例として、挙げられたロボットは何か。|話し相手になる小さなロボット|薬を運ぶロボット|運転するロボット|歩くロボット|İkinci örnek, sohbet arkadaşı olan küçük robottur.
+Q|detail|a|お年寄りは、そのロボットで、どうなると言われているか。|さびしさが和らぐ|病気が治る|記憶がよくなる|歩けるようになる|Yaşlıların robotla konuşarak yalnızlıklarının hafiflediği söylenir.
+Q|detail|a|ロボットが、まだ苦手なことは何か。|人の気持ちを細かく読み取ること|重いものを持つこと|早く動くこと|計算すること|Robotlar insan duygularını ince ayrıntılarıyla okumakta hâlâ zayıf.
+Q|main_idea|a|ロボットの使い方について、どう考えられているか。|人を助ける道具として使うことが大切だ|人の代わりに使うべきだ|使わないほうがよい|子どもにだけ使うべきだ|Robotların insanın yerini almak yerine yardımcı araç olarak kullanılması öneriliyor.
+=== l3 | ポイント理解（ホテルの案内）
+本日は、ホテルさくらにご宿泊いただき、ありがとうございます。お部屋のご案内をいたします。チェックインのお時間は、午後三時から、チェックアウトは、午前十一時までです。朝食は、一階のレストランで、午前六時半から九時半までご用意しております。大浴場は、最上階にあり、午後四時から、深夜一時まで、また、朝は、五時から九時までご利用いただけます。お部屋の冷蔵庫の飲み物は、有料です。無料のお水は、一階のロビーに、ご用意しております。インターネットは、お部屋で、無料でお使いいただけます。パスワードは、お部屋の机の上のカードに書いてあります。何かございましたら、フロントまで、内線の一番にお電話ください。
+---
+Q|announcement|a|チェックアウトは、何時までか。|午前十一時|午後三時|午前九時半|午後一時|Check-out saati sabah 11:00'e kadardır.
+Q|detail|a|朝食は、どこで食べられるか。|一階のレストラン|最上階のレストラン|お部屋|ロビー|Kahvaltı birinci kattaki restoranda servis edilir.
+Q|detail|a|朝食の時間は、何時から何時までか。|午前六時半から九時半まで|午前五時から九時まで|午前七時から十一時まで|午前九時から十一時まで|Kahvaltı 06:30–09:30 arasında verilir.
+Q|detail|a|大浴場は、どこにあるか。|最上階|一階|地下|二階|Büyük banyo en üst kattadır.
+Q|detail|a|大浴場の夜の利用時間は、何時から何時までか。|午後四時から深夜一時まで|午後九時から午前五時まで|午後三時から午後八時まで|午後一時から十時まで|Akşam kullanım saati 16:00'dan gece 01:00'e kadardır.
+Q|detail|a|部屋の冷蔵庫の飲み物は、どうか。|有料である|無料である|飲んではいけない|入っていない|Odadaki buzdolabındaki içecekler ücretlidir.
+Q|detail|a|インターネットのパスワードは、どこに書いてあるか。|部屋の机の上のカード|フロント|ロビーの掲示板|冷蔵庫の中|Şifre odadaki masanın üzerindeki kartta yazılıdır.
+Q|detail|a|何か困ったときは、どうすればよいか。|内線の一番でフロントに電話する|ロビーに来る|メールを送る|隣の部屋に行く|Sorun olunca dahili 1 numaradan resepsiyonu aramak gerekir.

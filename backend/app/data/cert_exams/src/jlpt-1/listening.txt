@@ -1,0 +1,43 @@
+=== l1 | 課題理解（会話）大学の事務室
+学生：すみません、卒業証明書をもらいたいんですが。
+職員：はい。証明書は、あちらの機械で発行できますよ。学生証は持っていますか。
+学生：いえ、実は学生証を家に忘れてしまって。
+職員：それなら、窓口で申し込む必要があります。身分を確認できるものがあれば、運転免許証でも大丈夫です。
+学生：免許証は持っています。費用はいくらですか。
+職員：一枚300円です。急ぎでなければ、明日の午後に取りに来てください。急ぎの場合は、500円で今日の4時までにお渡しできます。
+学生：今日必要なんです。就職先に提出しなければならなくて。
+職員：では、急ぎで申し込みましょう。この用紙に名前と学籍番号を書いてください。
+学生：学籍番号は覚えていません。
+職員：それなら、生年月日でも調べられますよ。
+学生：ありがとうございます。助かります。
+---
+Q|conversation|a|学生は、何をしに事務室へ来たか。|卒業証明書をもらいに|学生証を作りに|就職先を探しに|免許証を見せに|Öğrenci mezuniyet belgesi almak için geldi.
+Q|detail|a|学生は、なぜ機械を使えないか。|学生証を持っていないから|お金がないから|機械が壊れているから|時間がないから|Öğrenci kimliğini evde unuttuğu için makineyi kullanamıyor.
+Q|detail|a|身分確認に使えるものとして、何が挙げられたか。|運転免許証|パスポートだけ|保険証だけ|卒業証書|Görevli, kimlik doğrulama için ehliyetin de yeterli olduğunu söylüyor.
+Q|detail|a|急ぎでない場合、証明書の費用はいくらか。|300円|500円|1000円|無料|Acil olmayan durumda belge ücreti tek nüsha için 300 yen.
+Q|detail|a|急ぎで申し込むと、どうなるか。|500円で、今日の4時までにもらえる|300円で、明日もらえる|無料で、今日もらえる|500円で、来週もらえる|Acil başvuruda 500 yen ödenir ve belge bugün saat 4'e kadar verilir.
+Q|detail|a|学生が、今日証明書を必要としている理由は何か。|就職先に提出しなければならないから|旅行に行くから|引っ越しをするから|大学を変えるから|Öğrenci belgeyi işe gireceği yere sunmak zorunda olduğu için bugün istiyor.
+Q|detail|a|学生は、学籍番号を覚えていない場合、どうなるか。|生年月日で調べてもらえる|申し込みができない|明日もう一度来る|別の用紙を使う|Öğrenci numarası hatırlanmıyorsa doğum tarihiyle araştırılabilir.
+Q|inference|a|学生は、このあとまず何をするか。|用紙に名前などを書く|機械を使う|お金を銀行に払う|家に学生証を取りに帰る|Görevli, formu doldurmasını istedi; öğrenci önce formu yazacak.
+=== l2 | 概要理解（講義）朝ごはん
+みなさん、こんにちは。今日は「朝ごはんの大切さ」についてお話しします。朝ごはんを食べない人は、日本ではおよそ二割いると言われています。特に二十代の男性に多く、理由は「時間がない」「食欲がない」というものが中心です。しかし、朝ごはんを食べないと、脳に十分なエネルギーが届かず、午前中の集中力が下がることが分かっています。ある大学の調査では、朝ごはんを毎日食べる学生のほうが、そうでない学生より、試験の成績が平均で十点ほど高かったそうです。では、時間がない人はどうすればいいでしょうか。難しく考える必要はありません。バナナやヨーグルト、おにぎり一つでも十分です。大切なのは、毎日続けることです。まずは、一週間、試してみてください。
+---
+Q|academic_talk|a|この話の主な話題は何か。|朝ごはんの大切さ|昼ごはんの作り方|ダイエットの方法|睡眠の取り方|Konuşmanın ana konusu「朝ごはんの大切さ」yani kahvaltının önemidir.
+Q|detail|a|日本で朝ごはんを食べない人は、どれくらいいると言われているか。|およそ二割|およそ五割|およそ一割|ほとんどいない|Konuşmacı, kahvaltı etmeyenlerin yaklaşık yüzde yirmi olduğunu söylüyor.
+Q|detail|a|朝ごはんを食べない人が特に多いのは、どんな人か。|二十代の男性|十代の女性|六十代の男性|三十代の女性|En çok yirmili yaşlardaki erkeklerde görülüyor.
+Q|detail|a|朝ごはんを食べない理由として、挙げられたものはどれか。|時間がない、食欲がない|お金がない、時間がある|体が弱い、好きではない|料理が苦手、店が遠い|Sebepler olarak「時間がない」ve「食欲がない」sayılmıştır.
+Q|detail|a|朝ごはんを食べないと、どうなると言っているか。|午前中の集中力が下がる|すぐに太る|夜眠れなくなる|昼食がおいしくなる|Kahvaltı edilmezse beyne yeterli enerji gitmez, sabah konsantrasyonu düşer.
+Q|detail|a|大学の調査で、何が分かったか。|毎日食べる学生のほうが、成績が約十点高かった|食べない学生のほうが、成績が高かった|成績に違いはなかった|食べる学生のほうが、成績が低かった|Her gün kahvaltı eden öğrencilerin notu ortalama yaklaşık 10 puan yüksek çıkmış.
+Q|detail|a|時間がない人に、どんなものをすすめているか。|バナナ、ヨーグルト、おにぎりなど簡単なもの|ごちそうを作ること|昼にたくさん食べること|何も食べないこと|Zamanı olmayanlara muz, yoğurt, onigiri gibi basit şeyler öneriliyor.
+Q|main_idea|a|話し手が最後に言いたいことは何か。|まず一週間、朝ごはんを続けてみること|朝ごはんは必要ないこと|二割の人に会うこと|毎日違うものを食べること|Konuşmacı, önce bir hafta denemeyi ve düzenli sürdürmeyi tavsiye ediyor.
+=== l3 | ポイント理解（案内）観光バス
+みなさま、本日は富士山五合目観光バスをご利用いただき、ありがとうございます。これから、本日の予定をご案内いたします。バスは、午前九時に新宿駅を出発し、約二時間後の十一時ごろ、五合目に到着の予定です。五合目では、一時間三十分の自由時間がございます。昼食は、十二時三十分から、五合目のレストランでおとりいただきます。お食事のあと、午後二時にバスの前にお集まりください。その後、河口湖に移動し、湖のそばで三十分ほど散歩をいたします。新宿駅への到着は、午後六時の予定です。なお、五合目は、気温が低く、真夏でも十度ほどになることがあります。上着をお持ちでない方は、バスの中でお声がけください。貸し出しの上着もございます。
+---
+Q|announcement|a|バスは、何時に新宿駅を出発するか。|午前九時|午前十一時|午後二時|午後六時|Otobüs sabah 9'da Şinjuku İstasyonu'ndan hareket ediyor.
+Q|detail|a|バスは、何時ごろ五合目に着く予定か。|十一時ごろ|九時ごろ|十二時三十分ごろ|二時ごろ|Yaklaşık iki saat sonra, yani 11 civarında 5. istasyona varılıyor.
+Q|detail|a|五合目での自由時間は、どのくらいか。|一時間三十分|三十分|二時間|四時間|Serbest zaman bir buçuk saat olarak açıklanıyor.
+Q|detail|a|昼食は、いつ、どこでとるか。|十二時三十分から五合目のレストラン|十一時から河口湖|午後二時からバスの中|午後六時から新宿|Öğle yemeği 12:30'da, 5. istasyondaki restoranda yenecek.
+Q|detail|a|午後二時に、何をしなければならないか。|バスの前に集まる|昼食を食べる|河口湖に着く|上着を借りる|Saat 14:00'te otobüsün önünde toplanılması isteniyor.
+Q|detail|a|河口湖では、何をするか。|湖のそばを三十分ほど散歩する|船に乗る|買い物をする|昼食を食べる|Kawaguchi Gölü'nde göl kenarında yaklaşık 30 dakika yürüyüş yapılacak.
+Q|detail|a|新宿駅に着く予定の時刻は、いつか。|午後六時|午後四時|午後八時|午前十一時|Şinjuku'ya varış saati akşam 6 olarak bildirilmiştir.
+Q|detail|a|上着を持っていない人は、どうすればいいか。|バスの中で声をかける|五合目で買う|何もしなくてよい|家に取りに帰る|Ceketi olmayanlar otobüsün içinde söylerse ödünç ceket verilecek.

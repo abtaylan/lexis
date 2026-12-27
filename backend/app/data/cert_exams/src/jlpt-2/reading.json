@@ -1,0 +1,674 @@
+{
+ "groups": [
+  {
+   "key": "v1",
+   "title": "問題1 漢字の読み",
+   "passage": "「　」の言葉の読み方として最もよいものを選びなさい。（Kanji okunuşu）",
+   "qs": [
+    {
+     "q": "新しい「制度」が来月から始まる。",
+     "o": [
+      "せいど",
+      "せいどう",
+      "せいと",
+      "しょうど"
+     ],
+     "c": "a",
+     "e": "制度は「せいど」と読み、sistem, kurum anlamına gelir.",
+     "t": "vocab_in_context"
+    },
+    {
+     "q": "この地域は「農業」が盛んだ。",
+     "o": [
+      "のうぎょう",
+      "のうごう",
+      "のぎょう",
+      "のうぎょ"
+     ],
+     "c": "a",
+     "e": "農業は「のうぎょう」と読み、tarım demektir.",
+     "t": "vocab_in_context"
+    },
+    {
+     "q": "手紙を「郵便」で送った。",
+     "o": [
+      "ゆうびん",
+      "ゆびん",
+      "ゆうべん",
+      "ゆうひん"
+     ],
+     "c": "a",
+     "e": "郵便は「ゆうびん」と読み、posta anlamına gelir.",
+     "t": "vocab_in_context"
+    },
+    {
+     "q": "彼は「約束」を守る人だ。",
+     "o": [
+      "やくそく",
+      "やくぞく",
+      "よくそく",
+      "やくしょく"
+     ],
+     "c": "a",
+     "e": "約束は「やくそく」と読み、söz vermek, randevu demektir.",
+     "t": "vocab_in_context"
+    },
+    {
+     "q": "駅の「付近」に新しい店ができた。",
+     "o": [
+      "ふきん",
+      "ふぎん",
+      "ふっきん",
+      "つきん"
+     ],
+     "c": "a",
+     "e": "付近は「ふきん」と読み、civar, yakın çevre anlamına gelir.",
+     "t": "vocab_in_context"
+    }
+   ]
+  },
+  {
+   "key": "v2",
+   "title": "問題2 表記",
+   "passage": "＿＿の言葉を漢字で書くとき、最もよいものを選びなさい。（Yazım）",
+   "qs": [
+    {
+     "q": "友人にそうだんした。",
+     "o": [
+      "相談",
+      "想談",
+      "相段",
+      "想段"
+     ],
+     "c": "a",
+     "e": "「相談」danışmak, fikir almak demektir; doğru yazım budur.",
+     "t": "vocab_in_context"
+    },
+    {
+     "q": "この道はこうつうが激しい。",
+     "o": [
+      "交通",
+      "交道",
+      "校通",
+      "効通"
+     ],
+     "c": "a",
+     "e": "「交通」trafik ve ulaşım demektir; doğru yazım budur.",
+     "t": "vocab_in_context"
+    },
+    {
+     "q": "病院でけんさを受けた。",
+     "o": [
+      "検査",
+      "険査",
+      "検差",
+      "倹査"
+     ],
+     "c": "a",
+     "e": "「検査」muayene, test anlamına gelir; öbür yazımlar yanlıştır.",
+     "t": "vocab_in_context"
+    },
+    {
+     "q": "先生に意見をもとめる。",
+     "o": [
+      "求める",
+      "永める",
+      "氷める",
+      "球める"
+     ],
+     "c": "a",
+     "e": "「求める」istemek, talep etmek demektir; doğru yazım「求める」.",
+     "t": "vocab_in_context"
+    },
+    {
+     "q": "荷物をおくる。",
+     "o": [
+      "送る",
+      "迭る",
+      "逆る",
+      "返る"
+     ],
+     "c": "a",
+     "e": "「送る」göndermek demektir; yük için doğru fiil budur.",
+     "t": "vocab_in_context"
+    }
+   ]
+  },
+  {
+   "key": "v3",
+   "title": "問題3 文脈規定",
+   "passage": "（　）に入れるのに最もよいものを選びなさい。（Bağlama uygun sözcük）",
+   "qs": [
+    {
+     "q": "会議の（　）を部長に報告した。",
+     "o": [
+      "内容",
+      "内臓",
+      "内緒",
+      "内科"
+     ],
+     "c": "a",
+     "e": "「会議の内容」toplantının içeriği demektir; diğer sözcükler anlama uymaz.",
+     "t": "vocab_in_context"
+    },
+    {
+     "q": "私は彼の意見に（　）できない。",
+     "o": [
+      "賛成",
+      "参加",
+      "参考",
+      "賛美"
+     ],
+     "c": "a",
+     "e": "「意見に賛成する」bir görüşe katılmak demektir; kalıp budur.",
+     "t": "vocab_in_context"
+    },
+    {
+     "q": "今月は予算が（　）している。",
+     "o": [
+      "不足",
+      "不安",
+      "不明",
+      "不便"
+     ],
+     "c": "a",
+     "e": "「予算が不足する」bütçe yetmemek demektir; anlam uygundur.",
+     "t": "vocab_in_context"
+    },
+    {
+     "q": "山田さんは会社の（　）として活躍している。",
+     "o": [
+      "リーダー",
+      "ルール",
+      "レベル",
+      "ミス"
+     ],
+     "c": "a",
+     "e": "「リーダー」lider demektir; şirkette aktif rol için en uygun sözcük budur.",
+     "t": "vocab_in_context"
+    },
+    {
+     "q": "彼はとても（　）うれしそうに笑った。",
+     "o": [
+      "とても",
+      "めったに",
+      "けっして",
+      "まるで"
+     ],
+     "c": "a",
+     "e": "「とてもうれしそう」çok mutlu görünüyor demektir; diğer zarflar uymaz.",
+     "t": "vocab_in_context"
+    }
+   ]
+  },
+  {
+   "key": "v4",
+   "title": "問題4 言い換え類義",
+   "passage": "＿＿の言葉に意味が最も近いものを選びなさい。（Eş anlamlı ifade）",
+   "qs": [
+    {
+     "q": "問題を「じっくり」考える。",
+     "o": [
+      "時間をかけて",
+      "すぐに",
+      "軽く",
+      "一人で"
+     ],
+     "c": "a",
+     "e": "「じっくり」acele etmeden uzun uzun demektir; en yakını「時間をかけて」.",
+     "t": "vocab_in_context"
+    },
+    {
+     "q": "「ひとまず」休もう。",
+     "o": [
+      "とりあえず",
+      "しっかり",
+      "ずっと",
+      "二度と"
+     ],
+     "c": "a",
+     "e": "「ひとまず」şimdilik demektir; 「とりあえず」ile eş anlamlıdır.",
+     "t": "vocab_in_context"
+    },
+    {
+     "q": "「そろそろ」帰ります。",
+     "o": [
+      "もうすぐ",
+      "いつも",
+      "決して",
+      "まれに"
+     ],
+     "c": "a",
+     "e": "「そろそろ」yakında, artık demektir; 「もうすぐ」ile yakın anlamlıdır.",
+     "t": "vocab_in_context"
+    },
+    {
+     "q": "「ふと」昔のことを思い出した。",
+     "o": [
+      "突然",
+      "ゆっくり",
+      "はっきり",
+      "何度も"
+     ],
+     "c": "a",
+     "e": "「ふと」birdenbire, aniden demektir; en yakını「突然」.",
+     "t": "vocab_in_context"
+    },
+    {
+     "q": "彼は「いきなり」怒り出した。",
+     "o": [
+      "突然",
+      "少しずつ",
+      "ずっと",
+      "時々"
+     ],
+     "c": "a",
+     "e": "「いきなり」apansız, birdenbire demektir; 「突然」ile aynı anlamdadır.",
+     "t": "vocab_in_context"
+    }
+   ]
+  },
+  {
+   "key": "g1",
+   "title": "問題5 文法形式の判断",
+   "passage": "（　）に入れるのに最もよいものを選びなさい。（Dilbilgisi kalıbı）",
+   "qs": [
+    {
+     "q": "彼は日本に来て三年になる（　）、まだ敬語が苦手だ。",
+     "o": [
+      "のに",
+      "ので",
+      "ほど",
+      "まで"
+     ],
+     "c": "a",
+     "e": "「のに」beklentinin tersi bir durumu bildirir; üç yıl olmasına rağmen anlamı verir.",
+     "t": "complete_words"
+    },
+    {
+     "q": "結果は、練習量（　）決まる。",
+     "o": [
+      "によって",
+      "にとって",
+      "について",
+      "に対して"
+     ],
+     "c": "a",
+     "e": "「〜によって」…e göre, …ile belirlenir anlamını verir.",
+     "t": "complete_words"
+    },
+    {
+     "q": "暗くなる（　）、家に帰ろう。",
+     "o": [
+      "うちに",
+      "たびに",
+      "ついでに",
+      "あげく"
+     ],
+     "c": "a",
+     "e": "「〜うちに」…meden önce, …iken anlamını taşır.",
+     "t": "complete_words"
+    },
+    {
+     "q": "この仕事は、経験（　）、やる気が大切だ。",
+     "o": [
+      "よりも",
+      "にとって",
+      "にしては",
+      "をもとに"
+     ],
+     "c": "a",
+     "e": "「AよりもB」A'dan çok B önemlidir anlamını verir.",
+     "t": "complete_words"
+    },
+    {
+     "q": "彼女ほど親切な人は（　）。",
+     "o": [
+      "いない",
+      "いるに違いない",
+      "いるべきだ",
+      "いるはずだ"
+     ],
+     "c": "a",
+     "e": "「〜ほど…ない」kalıbı olumsuzla biter; onun kadar nazik biri yok anlamı çıkar.",
+     "t": "complete_words"
+    }
+   ]
+  },
+  {
+   "key": "g2",
+   "title": "問題6 敬語",
+   "passage": "（　）に入れるのに最もよいものを選びなさい。（Keigo）",
+   "qs": [
+    {
+     "q": "失礼ですが、お名前は何と（　）か。",
+     "o": [
+      "おっしゃいます",
+      "申します",
+      "申し上げます",
+      "いただきます"
+     ],
+     "c": "a",
+     "e": "Karşımızdakinin söylemesi için saygı fiili「おっしゃる」kullanılır.",
+     "t": "complete_words"
+    },
+    {
+     "q": "はじめまして。私は山田と（　）。",
+     "o": [
+      "申します",
+      "おっしゃいます",
+      "いらっしゃいます",
+      "くださいます"
+     ],
+     "c": "a",
+     "e": "Kendimizi tanıtırken alçakgönüllü「申します」kullanılır.",
+     "t": "complete_words"
+    },
+    {
+     "q": "先生がこの本を私に（　）。",
+     "o": [
+      "くださいました",
+      "さしあげました",
+      "いただきました",
+      "お持ちしました"
+     ],
+     "c": "a",
+     "e": "Üstün birinin bize vermesi「くださる」fiiliyle anlatılır.",
+     "t": "complete_words"
+    },
+    {
+     "q": "資料は、後ほどお送り（　）。",
+     "o": [
+      "いたします",
+      "になります",
+      "されます",
+      "くださいます"
+     ],
+     "c": "a",
+     "e": "Kendi eylemimiz için alçakgönüllü「お〜いたします」kalıbı kullanılır.",
+     "t": "complete_words"
+    },
+    {
+     "q": "こちらで少々お待ち（　）。",
+     "o": [
+      "ください",
+      "です",
+      "して",
+      "になる"
+     ],
+     "c": "a",
+     "e": "「お待ちください」lütfen bekleyin anlamında kalıplaşmış bir saygı ifadesidir.",
+     "t": "complete_words"
+    }
+   ]
+  },
+  {
+   "key": "g3",
+   "title": "問題7 文章の文法",
+   "passage": "次の文章を読んで、（1）から（5）に入れるのに最もよいものを選びなさい。（Metin içi boşluklar）\n日本では、近年、一人で食事をする人が増えている。（1）、家族と一緒に食べる時間がなかなか取れない人も多い。ある調査によると、夕食を一人で食べる人の割合は、十年前（2）約一・五倍になった。一人で食べることは、気楽で自由だという意見がある（3）、さびしいと感じる人もいる。そこで、最近は、知らない人同士が一緒に食事を楽しむ「みんなの食堂」が各地に作られている。そこでは、年齢（4）、だれでも気軽に参加できる。食事をしながら会話をすることで、新しい友人ができたという人も少なくない。こうした場所が、これからもっと増えて（5）ものだ。",
+   "qs": [
+    {
+     "q": "（1）に入る言葉はどれか。",
+     "o": [
+      "実際",
+      "しかし",
+      "ところで",
+      "それとも"
+     ],
+     "c": "a",
+     "e": "Önceki cümleyi destekleyen bir durum anlatılıyor; bu yüzden「実際」uygundur.",
+     "t": "complete_words"
+    },
+    {
+     "q": "（2）に入る言葉はどれか。",
+     "o": [
+      "に比べて",
+      "について",
+      "によって",
+      "に対して"
+     ],
+     "c": "a",
+     "e": "「十年前に比べて約一・五倍」karşılaştırma bildiren「に比べて」ile kurulur.",
+     "t": "complete_words"
+    },
+    {
+     "q": "（3）に入る言葉はどれか。",
+     "o": [
+      "一方",
+      "ために",
+      "ように",
+      "から"
+     ],
+     "c": "a",
+     "e": "Bir yanda rahatlık, diğer yanda yalnızlık hissi; karşıtlık için「一方」kullanılır.",
+     "t": "complete_words"
+    },
+    {
+     "q": "（4）に入る言葉はどれか。",
+     "o": [
+      "を問わず",
+      "にとって",
+      "によると",
+      "のおかげで"
+     ],
+     "c": "a",
+     "e": "「年齢を問わず」yaşa bakılmaksızın anlamına gelir.",
+     "t": "complete_words"
+    },
+    {
+     "q": "（5）に入る言葉はどれか。",
+     "o": [
+      "ほしい",
+      "いく",
+      "くる",
+      "みる"
+     ],
+     "c": "a",
+     "e": "「増えてほしいものだ」çoğalmasını dilerim anlamını verir.",
+     "t": "complete_words"
+    }
+   ]
+  },
+  {
+   "key": "r1",
+   "title": "問題8 内容理解（短文）",
+   "passage": "次の文章を読んで、質問に答えなさい。\n国際交流フェスティバルのお知らせ\n今年も、国際交流フェスティバルを開催します。日時は、5月10日（日）午前10時から午後4時までです。会場は、市民会館の一階ホールです。当日は、世界各国の料理が楽しめる屋台や、民族衣装の体験コーナーがあります。入場は無料ですが、料理を食べるには、会場で販売しているチケット（1枚200円）が必要です。駐車場はありませんので、車で来ないでください。雨が降った場合も、開催します。",
+   "qs": [
+    {
+     "q": "フェスティバルは、いつ行われるか。",
+     "o": [
+      "5月10日の午前10時から午後4時まで",
+      "5月10日の午後4時から",
+      "5月11日の午前10時から",
+      "5月10日の午前9時から"
+     ],
+     "c": "a",
+     "e": "Duyuruya göre festival 10 Mayıs'ta saat 10:00–16:00 arasındadır.",
+     "t": "detail"
+    },
+    {
+     "q": "入場について、正しいものはどれか。",
+     "o": [
+      "無料である",
+      "200円かかる",
+      "予約が必要である",
+      "学生だけ無料である"
+     ],
+     "c": "a",
+     "e": "Giriş ücretsizdir; bilet sadece yemek yemek için gereklidir.",
+     "t": "detail"
+    },
+    {
+     "q": "料理を食べるには、どうしなければならないか。",
+     "o": [
+      "会場でチケットを買う",
+      "入口でお金を払う",
+      "事前に申し込む",
+      "何もしなくてよい"
+     ],
+     "c": "a",
+     "e": "Yemek yemek için yerinde satılan bilet (200 yen) alınmalıdır.",
+     "t": "detail"
+    },
+    {
+     "q": "車で行くことについて、何と言っているか。",
+     "o": [
+      "駐車場がないので、車で来ないでほしい",
+      "駐車場が無料である",
+      "車で来てもよい",
+      "車で来ると割引がある"
+     ],
+     "c": "a",
+     "e": "Otopark olmadığı için arabayla gelinmemesi isteniyor.",
+     "t": "detail"
+    },
+    {
+     "q": "雨が降った場合は、どうなるか。",
+     "o": [
+      "開催される",
+      "中止になる",
+      "延期になる",
+      "会場が変わる"
+     ],
+     "c": "a",
+     "e": "「雨が降った場合も、開催します」yani yağmurda da yapılır.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "r2",
+   "title": "問題9 内容理解（中文）",
+   "passage": "次の文章を読んで、質問に答えなさい。\n日本の多くの会社では、新しく入った社員に、先輩が仕事を教える制度がある。教える先輩は「メンター」と呼ばれ、仕事の方法だけでなく、会社での悩みの相談にも乗る。この制度を導入した会社では、新入社員が会社をやめる割合が低くなったという。新入社員にとっては、気軽に質問できる相手がいることが安心につながるのだろう。一方、教える側にも、自分の仕事を見直すきっかけになるという利点がある。ただし、メンターの負担が大きくなりすぎないように、会社が時間や仕事の量を調整することが必要だと筆者は考えている。",
+   "qs": [
+    {
+     "q": "「メンター」とは、どんな人か。",
+     "o": [
+      "新入社員に仕事を教え、悩みの相談にも乗る先輩",
+      "新入社員を採用する人",
+      "会社の社長",
+      "新入社員の友人"
+     ],
+     "c": "a",
+     "e": "Metne göre mentor, yeni çalışana işi öğreten ve dertlerine kulak veren kıdemli kişidir.",
+     "t": "detail"
+    },
+    {
+     "q": "この制度を導入した会社では、どうなったか。",
+     "o": [
+      "新入社員がやめる割合が低くなった",
+      "会社の利益が二倍になった",
+      "社員の数が減った",
+      "先輩がやめる割合が高くなった"
+     ],
+     "c": "a",
+     "e": "Uygulayan şirketlerde yeni çalışanların ayrılma oranı düşmüş.",
+     "t": "detail"
+    },
+    {
+     "q": "新入社員にとっての利点は何か。",
+     "o": [
+      "気軽に質問できて安心できる",
+      "給料が上がる",
+      "仕事が少なくなる",
+      "休みが増える"
+     ],
+     "c": "a",
+     "e": "Rahatça soru sorabilecek biri olması güven duygusuna yol açıyor.",
+     "t": "detail"
+    },
+    {
+     "q": "教える側にとっての利点は何か。",
+     "o": [
+      "自分の仕事を見直すきっかけになる",
+      "給料が上がる",
+      "仕事が楽になる",
+      "新しい仕事が見つかる"
+     ],
+     "c": "a",
+     "e": "Öğreten taraf için kendi işini gözden geçirme fırsatı olması bir avantajdır.",
+     "t": "detail"
+    },
+    {
+     "q": "筆者は、会社に何が必要だと考えているか。",
+     "o": [
+      "メンターの時間や仕事の量を調整すること",
+      "制度をやめること",
+      "新入社員を増やすこと",
+      "メンターに高い給料を払うこと"
+     ],
+     "c": "a",
+     "e": "Yazar, mentorun yükünün aşırı artmaması için şirketin düzenleme yapması gerektiğini söylüyor.",
+     "t": "inference"
+    }
+   ]
+  },
+  {
+   "key": "r3",
+   "title": "問題10 内容理解（お詫びの手紙）",
+   "passage": "次の手紙を読んで、質問に答えなさい。\nお客様へ\nこのたびは、ご注文の商品の到着が遅れておりますこと、深くお詫び申し上げます。ご注文いただいた「木製デスク」は、工場の機械の故障により、予定していた12月5日の出荷ができなくなりました。現在、12月12日の出荷を目指して、作業を進めております。到着は、出荷から3日後の12月15日ごろになる見込みです。ご希望の場合は、ご注文のキャンセルも承ります。その際は、お手数ですが、同封の用紙にご記入のうえ、ご返送ください。キャンセルの場合の返金は、用紙を受け取ってから5日以内に行います。",
+   "qs": [
+    {
+     "q": "この手紙の主な目的は何か。",
+     "o": [
+      "商品の到着の遅れをわびて、状況を知らせること",
+      "新しい商品を宣伝すること",
+      "注文をお願いすること",
+      "返金をお願いすること"
+     ],
+     "c": "a",
+     "e": "Mektubun amacı, ürünün gecikmesi için özür dilemek ve durumu bildirmektir.",
+     "t": "main_idea"
+    },
+    {
+     "q": "商品の出荷が遅れた原因は何か。",
+     "o": [
+      "工場の機械が故障したから",
+      "注文が多かったから",
+      "天気が悪かったから",
+      "運送会社が休みだったから"
+     ],
+     "c": "a",
+     "e": "Gecikmenin nedeni fabrikadaki makinenin bozulmasıdır.",
+     "t": "detail"
+    },
+    {
+     "q": "新しい出荷予定日は、いつか。",
+     "o": [
+      "12月12日",
+      "12月5日",
+      "12月15日",
+      "12月20日"
+     ],
+     "c": "a",
+     "e": "Yeni sevkiyat hedefi 12 Aralık olarak belirtiliyor.",
+     "t": "detail"
+    },
+    {
+     "q": "商品が届くのは、いつごろの見込みか。",
+     "o": [
+      "12月15日ごろ",
+      "12月12日ごろ",
+      "12月5日ごろ",
+      "12月8日ごろ"
+     ],
+     "c": "a",
+     "e": "Sevkiyattan 3 gün sonra, yani 15 Aralık civarında ulaşması bekleniyor.",
+     "t": "detail"
+    },
+    {
+     "q": "キャンセルしたい場合、どうすればよいか。",
+     "o": [
+      "同封の用紙に記入して返送する",
+      "電話で連絡する",
+      "店に来る",
+      "何もしなくてよい"
+     ],
+     "c": "a",
+     "e": "İptal için ekteki formu doldurup geri göndermek gerekiyor.",
+     "t": "detail"
+    }
+   ]
+  }
+ ]
+}

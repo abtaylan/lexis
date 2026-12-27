@@ -1,0 +1,674 @@
+{
+ "groups": [
+  {
+   "key": "v1",
+   "title": "問題1 漢字の読み",
+   "passage": "「　」の言葉の読み方として最もよいものを選びなさい。（Kanji okunuşu）",
+   "qs": [
+    {
+     "q": "警察は、確かな「証拠」を見つけた。",
+     "o": [
+      "しょうこ",
+      "しょうご",
+      "じょうこ",
+      "しょっこ"
+     ],
+     "c": "a",
+     "e": "証拠は「しょうこ」と読み、kanıt, delil anlamına gelir.",
+     "t": "vocab_in_context"
+    },
+    {
+     "q": "二つの問題は、深い「関係」がある。",
+     "o": [
+      "かんけい",
+      "かんけ",
+      "がんけい",
+      "かんげい"
+     ],
+     "c": "a",
+     "e": "関係は「かんけい」と読み、ilişki, bağlantı anlamına gelir.",
+     "t": "vocab_in_context"
+    },
+    {
+     "q": "彼は教師の「資格」を持っている。",
+     "o": [
+      "しかく",
+      "しがく",
+      "じかく",
+      "しかい"
+     ],
+     "c": "a",
+     "e": "資格は「しかく」と読み、yeterlilik, nitelik, sertifika anlamına gelir.",
+     "t": "vocab_in_context"
+    },
+    {
+     "q": "「現在」の状況を説明してください。",
+     "o": [
+      "げんざい",
+      "けんざい",
+      "げんさい",
+      "げんだい"
+     ],
+     "c": "a",
+     "e": "現在は「げんざい」と読み、şimdiki zaman, şu an anlamına gelir.",
+     "t": "vocab_in_context"
+    },
+    {
+     "q": "旅行の「準備」はもう終わった。",
+     "o": [
+      "じゅんび",
+      "じゅんぴ",
+      "しゅんび",
+      "じゅうび"
+     ],
+     "c": "a",
+     "e": "準備は「じゅんび」と読み、hazırlık anlamına gelir.",
+     "t": "vocab_in_context"
+    }
+   ]
+  },
+  {
+   "key": "v2",
+   "title": "問題2 表記",
+   "passage": "＿＿の言葉を漢字で書くとき、最もよいものを選びなさい。（Yazım）",
+   "qs": [
+    {
+     "q": "新しいせいひんを発表する。",
+     "o": [
+      "製品",
+      "制品",
+      "整品",
+      "成品"
+     ],
+     "c": "a",
+     "e": "「製品」ürün demektir; doğru yazım budur.",
+     "t": "vocab_in_context"
+    },
+    {
+     "q": "試合のしょうはいは明日決まる。",
+     "o": [
+      "勝敗",
+      "勝負",
+      "昇敗",
+      "勝肺"
+     ],
+     "c": "a",
+     "e": "「勝敗」kazanma ve kaybetme demektir; しょうはい okunuşu bu yazıma aittir.",
+     "t": "vocab_in_context"
+    },
+    {
+     "q": "彼はしゅみで絵を描いている。",
+     "o": [
+      "趣味",
+      "趣未",
+      "取味",
+      "趣妹"
+     ],
+     "c": "a",
+     "e": "「趣味」hobi demektir; doğru yazım budur.",
+     "t": "vocab_in_context"
+    },
+    {
+     "q": "昼の駅はこんざつしている。",
+     "o": [
+      "混雑",
+      "混維",
+      "滑雑",
+      "混離"
+     ],
+     "c": "a",
+     "e": "「混雑」kalabalık, izdiham demektir; doğru yazım budur.",
+     "t": "vocab_in_context"
+    },
+    {
+     "q": "先生にしつもんした。",
+     "o": [
+      "質問",
+      "質門",
+      "資問",
+      "質聞"
+     ],
+     "c": "a",
+     "e": "「質問」soru sormak demektir; doğru yazım budur.",
+     "t": "vocab_in_context"
+    }
+   ]
+  },
+  {
+   "key": "v3",
+   "title": "問題3 文脈規定",
+   "passage": "（　）に入れるのに最もよいものを選びなさい。（Bağlama uygun sözcük）",
+   "qs": [
+    {
+     "q": "彼は仕事を一人で（　）、毎日残業している。",
+     "o": [
+      "抱え込んで",
+      "受け取って",
+      "持ち上げて",
+      "取り出して"
+     ],
+     "c": "a",
+     "e": "「仕事を抱え込む」işi tek başına üstlenmek demektir; deyim budur.",
+     "t": "vocab_in_context"
+    },
+    {
+     "q": "山田さんは、会議の（　）をとるのが上手だ。",
+     "o": [
+      "メモ",
+      "メール",
+      "メニュー",
+      "メーター"
+     ],
+     "c": "a",
+     "e": "「メモをとる」not almak demektir; kalıp budur.",
+     "t": "vocab_in_context"
+    },
+    {
+     "q": "十年ぶりに、昔の友人と（　）した。",
+     "o": [
+      "再会",
+      "再開",
+      "再生",
+      "再現"
+     ],
+     "c": "a",
+     "e": "「再会」uzun süre sonra yeniden buluşmak demektir; anlama uygundur.",
+     "t": "vocab_in_context"
+    },
+    {
+     "q": "質問の意味が分からなかったので、もう一度（　）してもらった。",
+     "o": [
+      "説明",
+      "説得",
+      "説教",
+      "説話"
+     ],
+     "c": "a",
+     "e": "「説明」açıklamak demektir; anlama en uygun sözcük budur.",
+     "t": "vocab_in_context"
+    },
+    {
+     "q": "彼は、周りの意見に（　）されず、自分の道を進んだ。",
+     "o": [
+      "左右",
+      "上下",
+      "前後",
+      "内外"
+     ],
+     "c": "a",
+     "e": "「左右される」etkilenmek, yönlendirilmek demektir; kalıp budur.",
+     "t": "vocab_in_context"
+    }
+   ]
+  },
+  {
+   "key": "v4",
+   "title": "問題4 言い換え類義",
+   "passage": "＿＿の言葉に意味が最も近いものを選びなさい。（Eş anlamlı ifade）",
+   "qs": [
+    {
+     "q": "今日は昨日より「いっそう」寒くなった。",
+     "o": [
+      "さらに",
+      "ゆっくり",
+      "すぐに",
+      "たまに"
+     ],
+     "c": "a",
+     "e": "「いっそう」daha da demektir; 「さらに」ile yakın anlamlıdır.",
+     "t": "vocab_in_context"
+    },
+    {
+     "q": "彼は「たまたま」その場にいた。",
+     "o": [
+      "偶然",
+      "必ず",
+      "わざと",
+      "少しだけ"
+     ],
+     "c": "a",
+     "e": "「たまたま」tesadüfen demektir; 「偶然」ile eş anlamlıdır.",
+     "t": "vocab_in_context"
+    },
+    {
+     "q": "店の前に人が「ずらっと」並んでいる。",
+     "o": [
+      "長い列になって",
+      "ばらばらに",
+      "一人だけで",
+      "静かに"
+     ],
+     "c": "a",
+     "e": "「ずらっと」uzun bir sıra halinde demektir; en yakını「長い列になって」.",
+     "t": "vocab_in_context"
+    },
+    {
+     "q": "駅で「しばらく」待った。",
+     "o": [
+      "少しの間",
+      "一瞬だけ",
+      "永遠に",
+      "一度だけ"
+     ],
+     "c": "a",
+     "e": "「しばらく」bir süre demektir; 「少しの間」ile yakın anlamlıdır.",
+     "t": "vocab_in_context"
+    },
+    {
+     "q": "「いちおう」確認しておきます。",
+     "o": [
+      "念のため",
+      "完全に",
+      "全部",
+      "簡単に"
+     ],
+     "c": "a",
+     "e": "「一応」en azından, ihtiyaten demektir; 「念のため」ile yakındır.",
+     "t": "vocab_in_context"
+    }
+   ]
+  },
+  {
+   "key": "g1",
+   "title": "問題5 文法形式の判断",
+   "passage": "（　）に入れるのに最もよいものを選びなさい。（Dilbilgisi kalıbı）",
+   "qs": [
+    {
+     "q": "彼女は、フランス語（　）、英語も話せる。",
+     "o": [
+      "はもちろん",
+      "はともかく",
+      "にかぎって",
+      "ならでは"
+     ],
+     "c": "a",
+     "e": "「〜はもちろん」…ın yanı sıra, elbette anlamını verir.",
+     "t": "complete_words"
+    },
+    {
+     "q": "彼は、約束をした（　）、すぐに忘れてしまった。",
+     "o": [
+      "くせに",
+      "ばかりに",
+      "せいか",
+      "わりに"
+     ],
+     "c": "a",
+     "e": "「〜くせに」…ya rağmen, eleştirel bir tonla kullanılır.",
+     "t": "complete_words"
+    },
+    {
+     "q": "雨が降ろう（　）、私は出かけます。",
+     "o": [
+      "が",
+      "を",
+      "に",
+      "で"
+     ],
+     "c": "a",
+     "e": "「〜ようが」…olsa da, ne olursa olsun anlamını verir.",
+     "t": "complete_words"
+    },
+    {
+     "q": "今回の失敗は、準備不足（　）ものだ。",
+     "o": [
+      "による",
+      "について",
+      "にとって",
+      "に対する"
+     ],
+     "c": "a",
+     "e": "「〜によるものだ」…den kaynaklanır anlamını verir.",
+     "t": "complete_words"
+    },
+    {
+     "q": "彼女は、あまりの美しさに、見とれ（　）。",
+     "o": [
+      "てしまった",
+      "ておいた",
+      "てみた",
+      "てあげた"
+     ],
+     "c": "a",
+     "e": "「〜てしまった」istemeden olup bitmiş durumu bildirir; büyülenip bakakaldı.",
+     "t": "complete_words"
+    }
+   ]
+  },
+  {
+   "key": "g2",
+   "title": "問題6 敬語",
+   "passage": "（　）に入れるのに最もよいものを選びなさい。（Keigo）",
+   "qs": [
+    {
+     "q": "部長は、まだ会社に（　）か。",
+     "o": [
+      "いらっしゃいます",
+      "おります",
+      "まいります",
+      "申します"
+     ],
+     "c": "a",
+     "e": "Başkasının varlığını sorarken saygı fiili「いらっしゃる」kullanılır.",
+     "t": "complete_words"
+    },
+    {
+     "q": "ご注文は、以上で（　）か。",
+     "o": [
+      "よろしいでしょう",
+      "おいでです",
+      "召し上がります",
+      "申し上げます"
+     ],
+     "c": "a",
+     "e": "「以上でよろしいでしょうか」hizmet sektöründe kullanılan kalıplaşmış nazik ifadedir.",
+     "t": "complete_words"
+    },
+    {
+     "q": "先生、この本を貸して（　）ませんか。",
+     "o": [
+      "いただけ",
+      "くださら",
+      "さしあげ",
+      "おり"
+     ],
+     "c": "a",
+     "e": "「〜ていただけませんか」nazikçe rica etmek için kullanılan kalıptır.",
+     "t": "complete_words"
+    },
+    {
+     "q": "お客様、どうぞ、こちらにお座り（　）。",
+     "o": [
+      "ください",
+      "いたします",
+      "ございます",
+      "なさいます"
+     ],
+     "c": "a",
+     "e": "「お座りください」lütfen oturun anlamında kalıplaşmış bir saygı ifadesidir.",
+     "t": "complete_words"
+    },
+    {
+     "q": "先生は、毎朝、新聞を（　）。",
+     "o": [
+      "お読みになります",
+      "拝読します",
+      "読んでおります",
+      "お読みします"
+     ],
+     "c": "a",
+     "e": "Öğretmenin eylemi için saygı kalıbı「お〜になる」kullanılır.",
+     "t": "complete_words"
+    }
+   ]
+  },
+  {
+   "key": "g3",
+   "title": "問題7 文章の文法",
+   "passage": "次の文章を読んで、（1）から（5）に入れるのに最もよいものを選びなさい。（Metin içi boşluklar）\n日本では、人が住まなくなった「空き家」が増え続けている。（1）、その数は全国で八百万戸を超えている。空き家が増える理由の一つは、親から家を受け継いだ人が、すでに別の場所に家を持っている（2）、住む必要がないことである。（3）、古い家は、取り壊すのにお金がかかるため、そのまま放置されることも多い。放置された空き家は、景観を悪くするだけでなく、災害のときに危険にもなる。（4）、最近は、空き家を店や宿に作り変えて活用する動きが広がっている。（5）、地域に人が集まり、町が元気になる例も出てきた。",
+   "qs": [
+    {
+     "q": "（1）に入る言葉はどれか。",
+     "o": [
+      "実際",
+      "しかし",
+      "または",
+      "ところで"
+     ],
+     "c": "a",
+     "e": "Önceki cümleyi destekleyen sayısal bir gerçek veriliyor; bu yüzden「実際」uygundur.",
+     "t": "complete_words"
+    },
+    {
+     "q": "（2）に入る言葉はどれか。",
+     "o": [
+      "ため",
+      "ように",
+      "ながら",
+      "ばかり"
+     ],
+     "c": "a",
+     "e": "「〜ため、…」neden bildirir; başka bir evi olduğu için oturmaya gerek yok.",
+     "t": "complete_words"
+    },
+    {
+     "q": "（3）に入る言葉はどれか。",
+     "o": [
+      "また",
+      "ところが",
+      "つまり",
+      "それでは"
+     ],
+     "c": "a",
+     "e": "Ek bir neden sayılıyor; ekleme bildiren「また」kullanılır.",
+     "t": "complete_words"
+    },
+    {
+     "q": "（4）に入る言葉はどれか。",
+     "o": [
+      "そこで",
+      "ところで",
+      "たとえば",
+      "なぜなら"
+     ],
+     "c": "a",
+     "e": "Soruna karşı çözüm adımı başlıyor; 「そこで」bu yüzden anlamını verir.",
+     "t": "complete_words"
+    },
+    {
+     "q": "（5）に入る言葉はどれか。",
+     "o": [
+      "その結果",
+      "たとえば",
+      "ところが",
+      "つまり"
+     ],
+     "c": "a",
+     "e": "Etkinliklerin sonucunu bildirmek için「その結果」kullanılır.",
+     "t": "complete_words"
+    }
+   ]
+  },
+  {
+   "key": "r1",
+   "title": "問題8 内容理解（利用案内）",
+   "passage": "次の文章を読んで、質問に答えなさい。\n宅配ボックスご利用のご案内\nマンションの一階に、宅配ボックスを設置しました。荷物が届いたとき、留守でも、宅配業者が、ボックスに荷物を入れてくれます。ボックスに荷物が入ると、登録されたメールアドレスに、お知らせが届きます。荷物を取り出すときは、メールに書かれた暗証番号を入力してください。荷物は、届いてから三日以内に取り出してください。三日を過ぎると、荷物は業者に返却されます。冷蔵や冷凍が必要な荷物は、入れられません。",
+   "qs": [
+    {
+     "q": "宅配ボックスの利点は、何か。",
+     "o": [
+      "留守でも荷物を受け取れること",
+      "荷物が早く届くこと",
+      "送料が安くなること",
+      "荷物が冷えること"
+     ],
+     "c": "a",
+     "e": "Kargo kutusu sayesinde evde olunmasa da paket teslim alınabilir.",
+     "t": "detail"
+    },
+    {
+     "q": "荷物がボックスに入ると、どうなるか。",
+     "o": [
+      "登録されたメールアドレスにお知らせが届く",
+      "電話がかかってくる",
+      "ベルが鳴る",
+      "管理人が届けてくれる"
+     ],
+     "c": "a",
+     "e": "Paket kutuya konunca kayıtlı e-posta adresine bildirim gelir.",
+     "t": "detail"
+    },
+    {
+     "q": "荷物を取り出すには、どうすればよいか。",
+     "o": [
+      "メールに書かれた暗証番号を入力する",
+      "管理人に鍵を借りる",
+      "カードを使う",
+      "名前を言う"
+     ],
+     "c": "a",
+     "e": "Paketi almak için e-postada yazan şifre girilir.",
+     "t": "detail"
+    },
+    {
+     "q": "荷物を三日以内に取り出さなかったら、どうなるか。",
+     "o": [
+      "業者に返却される",
+      "管理人が預かる",
+      "別の部屋に移される",
+      "捨てられる"
+     ],
+     "c": "a",
+     "e": "Üç gün geçerse paket firmaya iade edilir.",
+     "t": "detail"
+    },
+    {
+     "q": "宅配ボックスに入れられないものは、どれか。",
+     "o": [
+      "冷蔵や冷凍が必要な荷物",
+      "大きい荷物",
+      "重い荷物",
+      "書類"
+     ],
+     "c": "a",
+     "e": "Soğutma veya dondurma gerektiren paketler kutuya konamaz.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "r2",
+   "title": "問題9 内容理解（中文）",
+   "passage": "次の文章を読んで、質問に答えなさい。\n早起きは健康によいと、よく言われる。確かに、朝の光を浴びると、体内時計が整い、夜ぐっすり眠れるようになる。また、朝の静かな時間は、仕事や勉強に集中しやすいという利点もある。しかし、ある研究によれば、早起きが体に合わない人もいるという。人には、生まれつき、朝型の人と夜型の人がいて、夜型の人が無理に早起きをすると、かえって、疲れがたまりやすいそうだ。大切なのは、時間の早い遅いより、毎日同じ時間に寝起きして、十分な睡眠を取ることだと、この研究は述べている。",
+   "qs": [
+    {
+     "q": "朝の光を浴びると、どうなるか。",
+     "o": [
+      "体内時計が整い、夜ぐっすり眠れる",
+      "すぐに眠くなる",
+      "目が悪くなる",
+      "食欲がなくなる"
+     ],
+     "c": "a",
+     "e": "Sabah ışığı vücut saatini düzenler ve geceleri derin uyku sağlar.",
+     "t": "detail"
+    },
+    {
+     "q": "朝の静かな時間の利点は、何か。",
+     "o": [
+      "仕事や勉強に集中しやすいこと",
+      "音楽が聞けること",
+      "友達と会えること",
+      "電車が空いていること"
+     ],
+     "c": "a",
+     "e": "Sabahın sessiz saatlerinde iş ve ders için konsantrasyon kolaylaşır.",
+     "t": "detail"
+    },
+    {
+     "q": "ある研究によれば、早起きについて、何が分かったか。",
+     "o": [
+      "早起きが体に合わない人もいる",
+      "早起きはだれにでもよい",
+      "早起きは危険だ",
+      "早起きは意味がない"
+     ],
+     "c": "a",
+     "e": "Araştırmaya göre erken kalkmak herkesin vücuduna uymayabilir.",
+     "t": "detail"
+    },
+    {
+     "q": "夜型の人が無理に早起きをすると、どうなるか。",
+     "o": [
+      "疲れがたまりやすい",
+      "元気になる",
+      "成績が上がる",
+      "仕事が早くなる"
+     ],
+     "c": "a",
+     "e": "Gece tipi kişi zorla erken kalkarsa yorgunluk birikir.",
+     "t": "detail"
+    },
+    {
+     "q": "この研究が、大切だと述べていることは何か。",
+     "o": [
+      "毎日同じ時間に寝起きして、十分な睡眠を取ること",
+      "できるだけ早く起きること",
+      "昼間に長く寝ること",
+      "夜に仕事をすること"
+     ],
+     "c": "a",
+     "e": "Önemli olan her gün aynı saatte yatıp kalkmak ve yeterince uyumaktır.",
+     "t": "main_idea"
+    }
+   ]
+  },
+  {
+   "key": "r3",
+   "title": "問題10 内容理解（お知らせ）",
+   "passage": "次の文章を読んで、質問に答えなさい。\n町内会からのお知らせ\n今年の夏祭りは、八月十日（土）に、中央公園で開催します。午後四時から、ステージでの歌や踊りが始まり、六時から、盆踊りが行われます。屋台のお店は、町内の方が運営しますので、お手伝いしてくださる方を募集しています。参加を希望される方は、七月末までに、町内会の事務所に連絡してください。当日は、駐車場がありませんので、自転車か徒歩でお越しください。なお、雨の場合は、翌日の日曜日に延期します。",
+   "qs": [
+    {
+     "q": "夏祭りは、いつ、どこで行われるか。",
+     "o": [
+      "八月十日（土）に、中央公園で",
+      "八月十日（日）に、町内会の事務所で",
+      "七月末に、中央公園で",
+      "八月十一日（土）に、学校で"
+     ],
+     "c": "a",
+     "e": "Yaz festivali 10 Ağustos Cumartesi, Merkez Parkı'nda yapılacak.",
+     "t": "detail"
+    },
+    {
+     "q": "盆踊りは、何時から始まるか。",
+     "o": [
+      "午後六時",
+      "午後四時",
+      "午後八時",
+      "午前十時"
+     ],
+     "c": "a",
+     "e": "Bon dansı saat 18:00'da başlar; sahne gösterileri 16:00'da başlar.",
+     "t": "detail"
+    },
+    {
+     "q": "町内会が募集しているのは、どんな人か。",
+     "o": [
+      "屋台の手伝いをしてくれる人",
+      "歌や踊りをする人",
+      "駐車場の係の人",
+      "ゴミを拾う人"
+     ],
+     "c": "a",
+     "e": "Duyuru, tezgâhlarda yardım edecek gönüllüleri arıyor.",
+     "t": "detail"
+    },
+    {
+     "q": "参加を希望する人は、どうすればよいか。",
+     "o": [
+      "七月末までに町内会の事務所に連絡する",
+      "当日、公園に来る",
+      "学校に申し込む",
+      "メールを送る"
+     ],
+     "c": "a",
+     "e": "Katılmak isteyenler Temmuz sonuna kadar mahalle derneği ofisiyle iletişime geçmeli.",
+     "t": "detail"
+    },
+    {
+     "q": "雨が降った場合は、どうなるか。",
+     "o": [
+      "翌日の日曜日に延期される",
+      "中止になる",
+      "同じ日に行われる",
+      "別の公園で行われる"
+     ],
+     "c": "a",
+     "e": "Yağmur yağarsa festival ertesi gün pazara ertelenir.",
+     "t": "detail"
+    }
+   ]
+  }
+ ]
+}
