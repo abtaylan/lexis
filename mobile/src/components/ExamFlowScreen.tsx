@@ -266,7 +266,7 @@ export default function ExamFlowScreen({ variant }: { variant: 'resources' | 'ex
     return (
       <ScreenContainer>
       <ScreenNavBar />
-        <Text style={[styles.title, { color: c.text }]}>{variant === 'exams' ? (OTHER_EXAMS[locale] ?? OTHER_EXAMS.en) : et.pageTitle}</Text>
+        {variant !== 'exams' && <Text style={[styles.title, { color: c.text }]}>{et.pageTitle}</Text>}
         {variant === 'exams' && (() => {
           const items = catalog?.exams ?? [];
           const hues = ['#378ADD', '#7B5CFA', '#10B981', '#F59E0B', '#EF4444', '#06B6D4', '#EC4899', '#84CC16'];
@@ -276,15 +276,19 @@ export default function ExamFlowScreen({ variant }: { variant: 'resources' | 'ex
           let n = 0;
           return (
             <>
-              <Text style={[styles.subtitle, { color: c.textSecondary }]}>{locale === 'tr' ? 'YDS ve YÖKDİL dışında sistemde tanımlı tüm uluslararası sınavlar.' : 'All international exams in the system besides YDS and YÖKDİL.'}</Text>
-              <View style={{ flexDirection: 'row', gap: 8, marginTop: spacing.md }}>
-                {([[items.length, locale === 'tr' ? 'Sınav' : 'Exams', '#378ADD', '#EAF2FD'], [langs.length, locale === 'tr' ? 'Dil' : 'Languages', '#7B5CFA', '#F1ECFE'], [items.filter((i) => i.playable).length, locale === 'tr' ? 'Şu an açık' : 'Open now', '#10B981', '#E7F8F1']] as [number, string, string, string][]).map(([v, l, col, bg]) => (
-                  <View key={l} style={{ flex: 1, borderRadius: 16, padding: 10, alignItems: 'center', backgroundColor: bg }}>
-                    <Text style={{ color: col, fontSize: 22, fontWeight: '900' }}>{v}</Text><Text style={{ color: '#4B5563', fontSize: 11, fontWeight: '700' }}>{l}</Text>
-                  </View>
-                ))}
+              <View style={{ borderRadius: 24, padding: 18, backgroundColor: '#16214d' }}>
+                <Text style={{ color: 'rgba(255,255,255,0.5)', fontSize: 10, fontWeight: '800', letterSpacing: 1 }}>{locale === 'tr' ? 'ULUSLARARASI SERTİFİKA SINAVLARI' : 'INTERNATIONAL CERTIFICATE EXAMS'}</Text>
+                <Text style={{ color: '#fff', fontSize: 22, fontWeight: '900', marginTop: 4 }}>{OTHER_EXAMS[locale] ?? OTHER_EXAMS.en}</Text>
+                <Text style={{ color: 'rgba(255,255,255,0.7)', fontSize: 13, marginTop: 6 }}>{locale === 'tr' ? 'YDS ve YÖKDİL dışında sistemde tanımlı tüm uluslararası sınavlar. IELTS ve TOEFL için gerçek sınav düzeninde tam deneme ve ayrıntılı sonuç analizi vardır.' : 'All international exams besides YDS and YÖKDİL. IELTS and TOEFL have full mock exams in the real exam format with a detailed result analysis.'}</Text>
+                <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 8, marginTop: 14, justifyContent: 'space-between' }}>
+                  {([[String(items.length), locale === 'tr' ? 'Sınav' : 'Exams'], [String(langs.length), locale === 'tr' ? 'Dil' : 'Languages'], [String(items.filter((i) => i.playable).length), locale === 'tr' ? 'Şu an açık' : 'Open now'], [total.toLocaleString(), locale === 'tr' ? 'Soru' : 'Questions']] as [string, string][]).map(([v, l]) => (
+                    <View key={l} style={{ width: '48%', backgroundColor: 'rgba(255,255,255,0.1)', borderRadius: 12, paddingVertical: 8, alignItems: 'center' }}>
+                      <Text style={{ color: '#fff', fontSize: 18, fontWeight: '900' }}>{v}</Text>
+                      <Text style={{ color: 'rgba(255,255,255,0.6)', fontSize: 10 }}>{l.toUpperCase()}</Text>
+                    </View>
+                  ))}
+                </View>
               </View>
-              <Text style={{ color: c.textMuted, fontSize: 11, marginTop: 6 }}>{total.toLocaleString()} {locale === 'tr' ? 'soru havuzda' : 'questions in the pool'}</Text>
               {langs.map((lang) => (
                 <View key={lang} style={{ marginTop: spacing.lg }}>
                   <Text style={{ color: c.textMuted, fontSize: 12, fontWeight: '800', marginBottom: 8 }}>
@@ -313,10 +317,16 @@ export default function ExamFlowScreen({ variant }: { variant: 'resources' | 'ex
                           </Card>
                         </Pressable>
                         {(type === 'ielts' || type === 'toefl') && (
-                          <Pressable onPress={() => router.push({ pathname: '/(app)/cert-mock', params: { exam: type } } as never)}
-                            style={{ paddingVertical: 10, borderRadius: 12, alignItems: 'center', backgroundColor: c.primary }}>
-                            <Text style={{ color: '#fff', fontWeight: '800', fontSize: 13 }}>{locale === 'tr' ? 'Tam deneme sınavı (Okuma · Dinleme · Yazma)' : 'Full mock exam (Reading · Listening · Writing)'}</Text>
-                          </Pressable>
+                          <View style={{ flexDirection: 'row', gap: 8 }}>
+                            <Pressable onPress={() => { setExamType(type); setStage('select-mode'); }}
+                              style={{ flex: 1, paddingVertical: 10, borderRadius: 12, alignItems: 'center', backgroundColor: c.border }}>
+                              <Text style={{ color: c.primary, fontWeight: '800', fontSize: 13 }}>{locale === 'tr' ? 'Pratik testi' : 'Practice test'}</Text>
+                            </Pressable>
+                            <Pressable onPress={() => router.push({ pathname: '/(app)/cert-mock', params: { exam: type } } as never)}
+                              style={{ flex: 1.4, paddingVertical: 10, borderRadius: 12, alignItems: 'center', backgroundColor: c.primary }}>
+                              <Text style={{ color: '#fff', fontWeight: '800', fontSize: 13 }}>{locale === 'tr' ? 'Tam deneme' : 'Full mock'}</Text>
+                            </Pressable>
+                          </View>
                         )}
                         </View>
                       );

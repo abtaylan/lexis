@@ -561,12 +561,14 @@ export default function ExamFlow({ variant }: { variant: 'resources' | 'exams' }
   if (stage === 'select-type') {
     return (
       <div className={`p-6 mx-auto ${variant === 'exams' ? 'max-w-4xl' : 'max-w-xl'}`}>
+        {variant !== 'exams' && (
         <div className="flex items-center gap-2 mb-1">
           <div className="w-8 h-8 rounded-xl bg-[#FAEEDA] flex items-center justify-center">
             <GraduationCap className="w-4 h-4" style={{ color: '#854F0B' }} />
           </div>
-          <h1 className="text-lg font-bold text-gray-900 dark:text-slate-100">{variant === 'exams' ? otherExamsLabel(locale) : et.pageTitle}</h1>
+          <h1 className="text-lg font-bold text-gray-900 dark:text-slate-100">{et.pageTitle}</h1>
         </div>
+        )}
         {variant === 'exams' && (() => {
           const items = catalog?.exams ?? [];
           const tr = locale === 'tr';
@@ -589,13 +591,16 @@ export default function ExamFlow({ variant }: { variant: 'resources' | 'exams' }
           let n = 0;
           return (
             <>
-              <p className="mt-2 text-sm text-gray-500 dark:text-slate-400">{tr ? 'YDS ve YÖKDİL dışında sistemde tanımlı tüm uluslararası sınavlar.' : 'All international exams in the system besides YDS and YÖKDİL.'}</p>
-              <div className="mt-4 grid grid-cols-3 gap-3">
-                {[[items.length, tr ? 'Sınav' : 'Exams', '#378ADD', '#EAF2FD'], [langs.length, tr ? 'Dil' : 'Languages', '#7B5CFA', '#F1ECFE'], [`${open}`, tr ? 'Şu an açık' : 'Open now', '#10B981', '#E7F8F1']].map(([v, l, col, bg]) => (
-                  <div key={String(l)} className="rounded-2xl p-3 text-center" style={{ background: bg as string }}><p className="text-2xl font-extrabold" style={{ color: col as string }}>{v}</p><p className="text-xs font-semibold text-gray-600">{l}</p></div>
-                ))}
+              <div className="overflow-hidden rounded-3xl bg-gradient-to-br from-[#0B1330] via-[#16214d] to-[#2a2370] p-6 text-white shadow-lg">
+                <p className="text-xs font-semibold uppercase tracking-widest text-white/50">{tr ? 'Uluslararası sertifika sınavları' : 'International certificate exams'}</p>
+                <h1 className="mt-1 text-2xl font-extrabold sm:text-3xl">{otherExamsLabel(locale)}</h1>
+                <p className="mt-2 max-w-2xl text-sm text-white/70">{tr ? 'YDS ve YÖKDİL dışında sistemde tanımlı tüm uluslararası sınavlar. IELTS ve TOEFL için gerçek sınav düzeninde tam deneme (Okuma · Dinleme · Yazma) ve ayrıntılı sonuç analizi vardır.' : 'All international exams in the system besides YDS and YÖKDİL. IELTS and TOEFL have full mock exams in the real exam format (Reading · Listening · Writing) with a detailed result analysis.'}</p>
+                <div className="mt-5 grid grid-cols-2 gap-2 sm:grid-cols-4">
+                  {[[String(items.length), tr ? 'Sınav' : 'Exams'], [String(langs.length), tr ? 'Dil' : 'Languages'], [String(open), tr ? 'Şu an açık' : 'Open now'], [total.toLocaleString(), tr ? 'Soru' : 'Questions']].map(([v, l]) => (
+                    <div key={l} className="rounded-xl bg-white/10 px-3 py-2.5 text-center"><p className="text-xl font-extrabold">{v}</p><p className="text-[10px] uppercase tracking-wide text-white/60">{l}</p></div>
+                  ))}
+                </div>
               </div>
-              <p className="mt-2 text-xs text-gray-400">{total.toLocaleString()} {tr ? 'soru havuzda' : 'questions in the pool'}</p>
               {langs.map((lang) => (
                 <section key={lang} className="mt-6">
                   <h2 className="mb-2 flex items-center gap-2 text-xs font-bold uppercase tracking-wide text-gray-500">
@@ -634,9 +639,14 @@ export default function ExamFlow({ variant }: { variant: 'resources' | 'exams' }
                           </span>
                         </button>
                         {(type === 'ielts' || type === 'toefl') && (
-                          <button onClick={() => router.push(`/cert-mock/${type}`)} className="rounded-xl bg-gradient-to-r from-[#4C6FFF] to-[#7B5CFA] py-2.5 text-xs font-bold text-white">
-                            {tr ? 'Tam deneme sınavı (Okuma · Dinleme · Yazma)' : 'Full mock exam (Reading · Listening · Writing)'}
-                          </button>
+                          <div className="flex gap-2">
+                            <button onClick={() => { setExamType(type); setStage('select-mode'); }} className="flex-1 rounded-xl bg-blue-50 py-2.5 text-xs font-bold text-[#378ADD] transition-colors hover:bg-blue-100 dark:bg-blue-500/10">
+                              {tr ? 'Pratik testi' : 'Practice test'}
+                            </button>
+                            <button onClick={() => router.push(`/cert-mock/${type}`)} className="flex-[1.4] rounded-xl bg-gradient-to-r from-[#4C6FFF] to-[#7B5CFA] py-2.5 text-xs font-bold text-white">
+                              {tr ? 'Tam deneme (Okuma · Dinleme · Yazma)' : 'Full mock (Reading · Listening · Writing)'}
+                            </button>
+                          </div>
                         )}
                         </div>
                       );

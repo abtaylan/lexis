@@ -20,7 +20,7 @@ type SecKey = 'reading' | 'listening' | 'writing';
 const S = {
   tr: {
     sub: 'Gerçek sınav düzeninde: bölümler sırayla açılır, her bölümün süresi ayrıdır, geri dönüş yoktur. Konuşma bölümü yoktur.',
-    mock: 'Deneme', best: 'En iyi', preparing: 'Hazırlanıyor', newL: 'Yeni', start: 'Başla', min: 'dk', items: 'madde',
+    kicker: 'Uluslararası sertifika sınavı · Tam deneme', readyL: 'Hazır deneme', startedL: 'Başladığın', dist: 'Sınav bölümleri', mock: 'Deneme', best: 'En iyi', preparing: 'Hazırlanıyor', newL: 'Yeni', start: 'Başla', min: 'dk', items: 'madde',
     premium: 'Bu deneme premium üyelere açıktır.', goPremium: 'Premium\'a geç', none: 'Henüz hazır deneme yok; hazırlandıkça burada görünecek.',
     err: 'Bir sorun oluştu, tekrar dene.', left: 'Bölüm süresi', sec: 'Bölüm', nextSec: 'Sonraki bölüme geç', finish: 'Sınavı bitir',
     confirmNext: 'Sonraki bölüme geçince bu bölüme geri dönemezsin. Devam edilsin mi?', confirmFinish: 'Sınavı bitirmek istiyor musun?',
@@ -37,7 +37,7 @@ const S = {
   },
   en: {
     sub: 'Real exam order: sections open one by one, each has its own timer, and you cannot go back. There is no speaking section.',
-    mock: 'Mock', best: 'Best', preparing: 'Being prepared', newL: 'New', start: 'Start', min: 'min', items: 'items',
+    kicker: 'International certificate exam · Full mock', readyL: 'Ready mocks', startedL: 'Started', dist: 'Exam sections', mock: 'Mock', best: 'Best', preparing: 'Being prepared', newL: 'New', start: 'Start', min: 'min', items: 'items',
     premium: 'This mock is for premium members.', goPremium: 'Go premium', none: 'No mock is ready yet; they will appear here as they are prepared.',
     err: 'Something went wrong, try again.', left: 'Section time', sec: 'Section', nextSec: 'Go to next section', finish: 'Finish exam',
     confirmNext: 'You cannot return to this section after moving on. Continue?', confirmFinish: 'Finish the exam?',
@@ -54,6 +54,7 @@ const S = {
   },
 };
 
+const HUES = ['#378ADD', '#7B5CFA', '#10B981', '#F59E0B', '#EF4444', '#06B6D4', '#EC4899', '#84CC16', '#0EA5E9', '#A855F7'];
 const LETTER: Record<string, string> = { a: 'A', b: 'B', c: 'C', d: 'D', e: 'E' };
 const fmt = (sec: number) => `${Math.floor(Math.max(0, sec) / 60)}:${String(Math.max(0, sec) % 60).padStart(2, '0')}`;
 const nowMs = () => Date.now();
@@ -348,7 +349,8 @@ function CertInner() {
   return (
     <div className="mx-auto max-w-4xl p-4 sm:p-6">
       <div className="overflow-hidden rounded-3xl bg-gradient-to-br from-[#0B1330] via-[#16214d] to-[#2a2370] p-6 text-white shadow-lg">
-        <h1 className="text-2xl font-extrabold sm:text-3xl">{info?.name ?? exam.toUpperCase()}</h1>
+        <p className="text-xs font-semibold uppercase tracking-widest text-white/50">{t.kicker}</p>
+        <h1 className="mt-1 text-2xl font-extrabold sm:text-3xl">{info?.name ?? exam.toUpperCase()}</h1>
         <p className="mt-2 max-w-2xl text-sm text-white/70">{t.sub}</p>
         {info && (
           <div className="mt-5 grid grid-cols-2 gap-2 sm:grid-cols-4">
@@ -360,24 +362,51 @@ function CertInner() {
       </div>
       {err && <p className="mt-3 rounded-xl bg-red-50 p-3 text-sm text-red-700 dark:bg-red-500/10">{err} {err === t.premium && <button className="font-bold underline" onClick={() => router.push('/premium')}>{t.goPremium}</button>}</p>}
       {info && info.ready_count === 0 && <p className="mt-4 rounded-xl bg-amber-50 p-3 text-sm text-amber-800 dark:bg-amber-500/10 dark:text-amber-300">{t.none}</p>}
+      {info && (
+        <div className="mt-4 grid grid-cols-3 gap-3">
+          {[[`${info.ready_count}/${info.mocks.length}`, t.readyL, '#378ADD', '#EAF2FD'], [String(info.mocks.filter((m) => m.best != null).length), t.startedL, '#7B5CFA', '#F1ECFE'], [info.mocks.some((m) => m.best != null) ? String(Math.max(...info.mocks.map((m) => m.best ?? 0))) : '—', t.best, '#10B981', '#E7F8F1']].map(([v, l, col, bg]) => (
+            <div key={l} className="rounded-2xl p-3 text-center" style={{ background: bg }}><p className="text-2xl font-extrabold" style={{ color: col }}>{v}</p><p className="text-xs font-semibold text-gray-600">{l}</p></div>
+          ))}
+        </div>
+      )}
       <div className="mt-5 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-        {info?.mocks.map((m) => (
-          <div key={m.mock_no} className={`rounded-2xl border border-gray-100 bg-white p-4 shadow-sm dark:border-slate-800 dark:bg-slate-900 ${m.ready ? '' : 'opacity-55'}`}>
-            <div className="flex items-start justify-between">
-              <span className="flex h-12 w-12 items-center justify-center rounded-2xl text-xl font-extrabold text-white" style={{ background: m.ready ? '#378ADD' : '#9CA3AF' }}>{m.mock_no}</span>
-              {!m.ready ? <span className="rounded-full bg-gray-100 px-2 py-0.5 text-[10px] font-bold text-gray-500 dark:bg-slate-800">{t.preparing}</span>
-                : m.best != null ? <span className="rounded-full bg-emerald-50 px-2 py-0.5 text-[10px] font-bold text-emerald-700 dark:bg-emerald-500/10">{t.best}: {m.best}</span>
-                : <span className="rounded-full bg-blue-50 px-2 py-0.5 text-[10px] font-bold text-[#378ADD] dark:bg-blue-500/10">{t.newL}</span>}
+        {info?.mocks.map((m) => {
+          const hue = HUES[(m.mock_no - 1) % HUES.length];
+          return (
+            <div key={m.mock_no} className={`group relative overflow-hidden rounded-2xl border border-gray-100 bg-white p-4 shadow-sm transition-all dark:border-slate-800 dark:bg-slate-900 ${m.ready ? 'hover:-translate-y-0.5 hover:shadow-md' : 'opacity-55'}`}>
+              <span className="absolute inset-x-0 top-0 h-1" style={{ background: m.ready ? `linear-gradient(90deg, ${hue}, ${hue}66)` : '#D1D5DB' }} />
+              <div className="flex items-start justify-between">
+                <span className="flex h-12 w-12 items-center justify-center rounded-2xl text-xl font-extrabold text-white shadow-sm" style={{ background: m.ready ? `linear-gradient(135deg, ${hue}, ${hue}BB)` : '#9CA3AF' }}>{m.mock_no}</span>
+                {!m.ready ? <span className="rounded-full bg-gray-100 px-2 py-0.5 text-[10px] font-bold text-gray-500 dark:bg-slate-800">{t.preparing}</span>
+                  : m.best != null ? <span className="rounded-full bg-emerald-50 px-2 py-0.5 text-[10px] font-bold text-emerald-700 dark:bg-emerald-500/10">{t.best}: {m.best}</span>
+                  : <span className="rounded-full bg-blue-50 px-2 py-0.5 text-[10px] font-bold text-[#378ADD] dark:bg-blue-500/10">{t.newL}</span>}
+              </div>
+              <p className="mt-3 font-bold">{t.mock} {m.mock_no}</p>
+              <p className="text-xs text-gray-400">{info.total_items} {t.items} · {info.total_minutes} {t.min}</p>
+              <button disabled={!m.ready || busy} onClick={() => startMock(m.mock_no)}
+                className="mt-3 flex w-full items-center justify-center gap-1 rounded-xl bg-gradient-to-r from-[#4C6FFF] to-[#7B5CFA] py-2.5 text-xs font-bold text-white disabled:cursor-not-allowed disabled:opacity-60">
+                {m.locked && <Lock className="h-3 w-3" />}{t.start}
+              </button>
             </div>
-            <p className="mt-3 font-bold">{t.mock} {m.mock_no}</p>
-            <p className="text-xs text-gray-400">{info.total_items} {t.items} · {info.total_minutes} {t.min}</p>
-            <button disabled={!m.ready || busy} onClick={() => startMock(m.mock_no)}
-              className="mt-3 flex w-full items-center justify-center gap-1 rounded-xl bg-gradient-to-r from-[#4C6FFF] to-[#7B5CFA] py-2.5 text-xs font-bold text-white disabled:cursor-not-allowed disabled:opacity-60">
-              {m.locked && <Lock className="h-3 w-3" />}{t.start}
-            </button>
-          </div>
-        ))}
+          );
+        })}
       </div>
+      {info && (
+        <div className="mt-6 rounded-2xl border border-gray-100 bg-white p-5 shadow-sm dark:border-slate-800 dark:bg-slate-900">
+          <p className="text-sm font-bold">{t.dist}</p>
+          <div className="mt-3 flex h-3 overflow-hidden rounded-full">
+            {info.sections.map((s, i) => <span key={s.key} style={{ width: `${(s.count / Math.max(1, info.total_items)) * 100}%`, background: HUES[i % HUES.length] }} />)}
+          </div>
+          <ul className="mt-3 space-y-1.5">
+            {info.sections.map((s, i) => (
+              <li key={s.key} className="flex items-center justify-between text-xs text-gray-600 dark:text-slate-300">
+                <span className="flex items-center gap-2"><span className="h-2.5 w-2.5 rounded-full" style={{ background: HUES[i % HUES.length] }} />{t.cats[s.key]}</span>
+                <span className="text-gray-400">{s.count} {t.items} · {s.minutes} {t.min}</span>
+              </li>
+            ))}
+          </ul>
+        </div>
+      )}
     </div>
   );
 }

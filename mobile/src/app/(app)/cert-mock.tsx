@@ -25,7 +25,7 @@ type SecKey = 'reading' | 'listening' | 'writing';
 const S = {
   tr: {
     sub: 'Gerçek sınav düzeninde: bölümler sırayla açılır, her bölümün süresi ayrıdır, geri dönüş yoktur. Konuşma bölümü yoktur.',
-    mock: 'Deneme', best: 'En iyi', preparing: 'Hazırlanıyor', newL: 'Yeni', start: 'Başla', min: 'dk', items: 'madde',
+    kicker: 'Uluslararası sertifika sınavı · Tam deneme', readyL: 'Hazır deneme', startedL: 'Başladığın', dist: 'Sınav bölümleri', mock: 'Deneme', best: 'En iyi', preparing: 'Hazırlanıyor', newL: 'Yeni', start: 'Başla', min: 'dk', items: 'madde',
     premium: 'Bu deneme premium üyelere açıktır.', none: 'Henüz hazır deneme yok; hazırlandıkça burada görünecek.',
     err: 'Bir sorun oluştu, tekrar dene.', left: 'Bölüm süresi', sec: 'Bölüm', nextSec: 'Sonraki bölüme geç', finish: 'Sınavı bitir',
     confirmNext: 'Sonraki bölüme geçince bu bölüme geri dönemezsin. Devam edilsin mi?', confirmFinish: 'Sınavı bitirmek istiyor musun?',
@@ -41,7 +41,7 @@ const S = {
   },
   en: {
     sub: 'Real exam order: sections open one by one, each has its own timer, and you cannot go back. There is no speaking section.',
-    mock: 'Mock', best: 'Best', preparing: 'Being prepared', newL: 'New', start: 'Start', min: 'min', items: 'items',
+    kicker: 'International certificate exam · Full mock', readyL: 'Ready mocks', startedL: 'Started', dist: 'Exam sections', mock: 'Mock', best: 'Best', preparing: 'Being prepared', newL: 'New', start: 'Start', min: 'min', items: 'items',
     premium: 'This mock is for premium members.', none: 'No mock is ready yet; they will appear here as they are prepared.',
     err: 'Something went wrong, try again.', left: 'Section time', sec: 'Section', nextSec: 'Go to next section', finish: 'Finish exam',
     confirmNext: 'You cannot return to this section after moving on. Continue?', confirmFinish: 'Finish the exam?',
@@ -376,36 +376,52 @@ function CertScreenInner() {
   }
 
   // ── Liste ──
+  const hues = ['#378ADD', '#7B5CFA', '#10B981', '#F59E0B', '#EF4444', '#06B6D4', '#EC4899', '#84CC16', '#0EA5E9', '#A855F7'];
+  const mocks = info?.mocks ?? [];
+  const startedN = mocks.filter((m) => m.best != null).length;
+  const bestAll = startedN ? Math.max(...mocks.map((m) => m.best ?? 0)) : null;
+  const total = Math.max(1, info?.total_items ?? 1);
   return (
     <ScreenContainer>
       <ScreenNavBar />
       <View style={{ borderRadius: 24, padding: 18, backgroundColor: '#16214d' }}>
-        <Text style={{ color: '#fff', fontSize: 22, fontWeight: '900' }}>{info?.name ?? exam.toUpperCase()}</Text>
+        <Text style={{ color: 'rgba(255,255,255,0.5)', fontSize: 10, fontWeight: '800', letterSpacing: 1 }}>{t.kicker.toUpperCase()}</Text>
+        <Text style={{ color: '#fff', fontSize: 22, fontWeight: '900', marginTop: 4 }}>{info?.name ?? exam.toUpperCase()}</Text>
         <Text style={{ color: 'rgba(255,255,255,0.7)', fontSize: 13, marginTop: 6 }}>{t.sub}</Text>
         {info ? (
           <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 8, marginTop: 14, justifyContent: 'space-between' }}>
             {info.sections.map((s) => (
               <View key={s.key} style={{ width: '48%', backgroundColor: 'rgba(255,255,255,0.1)', borderRadius: 12, paddingVertical: 8, alignItems: 'center' }}>
-                <Text style={{ color: '#fff', fontSize: 16, fontWeight: '900' }}>{s.minutes} {t.min}</Text>
+                <Text style={{ color: '#fff', fontSize: 18, fontWeight: '900' }}>{s.minutes} {t.min}</Text>
                 <Text style={{ color: 'rgba(255,255,255,0.6)', fontSize: 10 }}>{(t.cats[s.key] ?? s.key).toUpperCase()} · {s.count} {t.items.toUpperCase()}</Text>
               </View>
             ))}
           </View>
         ) : null}
       </View>
+      {info ? (
+        <View style={{ flexDirection: 'row', gap: 8, marginTop: spacing.md }}>
+          {[[`${info.ready_count}/${mocks.length}`, t.readyL], [String(startedN), t.startedL], [bestAll != null ? String(bestAll) : '-', t.best]].map(([v, l]) => (
+            <Card key={l} style={{ flex: 1, alignItems: 'center' }}>
+              <Text style={{ color: c.text, fontSize: 18, fontWeight: '900' }}>{v}</Text>
+              <Text style={{ color: c.textMuted, fontSize: 10 }}>{l}</Text>
+            </Card>
+          ))}
+        </View>
+      ) : null}
       {err ? <Text style={{ color: c.danger, marginTop: 8 }}>{err}{err === t.premium ? '  ' : ''}</Text> : null}
       {err === t.premium ? <View style={{ marginTop: 8 }}><Button title="Premium" onPress={() => router.push('/(app)/premium' as never)} /></View> : null}
       {info && info.ready_count === 0 ? <Text style={{ color: c.warning, marginTop: 12 }}>{t.none}</Text> : null}
       <View style={{ marginTop: spacing.md, gap: 10 }}>
-        {info?.mocks.map((m) => (
+        {mocks.map((m) => (
           <Card key={m.mock_no} style={{ opacity: m.ready ? 1 : 0.55 }}>
             <View style={{ flexDirection: 'row', alignItems: 'center', gap: 12 }}>
-              <View style={{ width: 46, height: 46, borderRadius: 14, alignItems: 'center', justifyContent: 'center', backgroundColor: m.ready ? '#378ADD' : '#9CA3AF' }}>
+              <View style={{ width: 46, height: 46, borderRadius: 14, alignItems: 'center', justifyContent: 'center', backgroundColor: m.ready ? hues[(m.mock_no - 1) % hues.length] : '#9CA3AF' }}>
                 <Text style={{ color: '#fff', fontSize: 18, fontWeight: '900' }}>{m.mock_no}</Text>
               </View>
               <View style={{ flex: 1 }}>
                 <Text style={{ color: c.text, fontWeight: '800' }}>{t.mock} {m.mock_no}</Text>
-                <Text style={{ color: c.textMuted, fontSize: 11 }}>{info.total_items} {t.items} · {info.total_minutes} {t.min}</Text>
+                <Text style={{ color: c.textMuted, fontSize: 11 }}>{info?.total_items} {t.items} · {info?.total_minutes} {t.min}</Text>
               </View>
               <Text style={{ color: m.ready ? (m.best != null ? c.success : c.primary) : c.textMuted, fontSize: 11, fontWeight: '800' }}>
                 {!m.ready ? t.preparing : m.best != null ? `${t.best}: ${m.best}` : t.newL}
@@ -415,6 +431,20 @@ function CertScreenInner() {
           </Card>
         ))}
       </View>
+      {info ? (
+        <Card style={{ marginTop: spacing.lg }}>
+          <Text style={{ color: c.text, fontWeight: '800' }}>{t.dist}</Text>
+          <View style={{ flexDirection: 'row', height: 10, borderRadius: 5, overflow: 'hidden', marginTop: 10 }}>
+            {info.sections.map((s, i) => <View key={s.key} style={{ width: `${(100 * s.count) / total}%`, backgroundColor: hues[i % hues.length] }} />)}
+          </View>
+          {info.sections.map((s, i) => (
+            <View key={s.key} style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', marginTop: 6 }}>
+              <View style={{ flexDirection: 'row', alignItems: 'center', gap: 8 }}><View style={{ width: 9, height: 9, borderRadius: 5, backgroundColor: hues[i % hues.length] }} /><Text style={{ color: c.text, fontSize: 12 }}>{t.cats[s.key] ?? s.key}</Text></View>
+              <Text style={{ color: c.text, fontWeight: '800', fontSize: 12 }}>{s.count} · {s.minutes} {t.min}</Text>
+            </View>
+          ))}
+        </Card>
+      ) : null}
     </ScreenContainer>
   );
 }
