@@ -31,8 +31,18 @@ NEED = {
     "celi": {"reading": 30, "listening": 20, "writing": 2},
     "cils": {"reading": 30, "listening": 24, "structure": 20, "writing": 2},
     "jlpt": {"reading": 50, "listening": 24, "writing": 0},
+    "hsk": {"reading": 45, "listening": 45, "structure": 8, "writing": 2},
+    "topik": {"reading": 50, "listening": 50, "writing": 4},
 }
-LANG = {"ielts": "en", "toefl": "en", "goethe": "de", "testdaf": "de", "dele": "es", "siele": "es", "delf": "fr", "tcf": "fr", "celi": "it", "cils": "it", "jlpt": "ja"}
+LANG = {"ielts": "en", "toefl": "en", "goethe": "de", "testdaf": "de", "dele": "es", "siele": "es", "delf": "fr", "tcf": "fr", "celi": "it", "cils": "it", "jlpt": "ja", "hsk": "zh", "topik": "ko"}
+
+
+import re
+
+
+def wcount(x):
+    cjk = re.compile(r"[\u3040-\u30ff\u3400-\u9fff\uac00-\ud7af]")
+    return len(cjk.findall(x)) + len(cjk.sub(" ", x).split())
 
 
 SKIP_SHUFFLE = {"tfng", "ynng", "matching_info", "numbers_dates"}
@@ -84,7 +94,7 @@ def build(exam: str, no: int) -> Path:
                     errs.append(f"{sec} #{pos}: dogru cevap gecersiz")
                 if len(set(o)) != len(o):
                     errs.append(f"{sec} #{pos}: tekrar eden secenek")
-                if not q.get("e") or len(q["e"]) < 25:
+                if not q.get("e") or len(q["e"]) < (10 if re.search(r"[\u3040-\u30ff\u3400-\u9fff\uac00-\ud7af]", q["e"]) else 25):
                     errs.append(f"{sec} #{pos}: aciklama eksik")
                 rows.append({
                     "position": pos, "category": sec, "group": g["key"], "group_title": g.get("title"), "passage": g["passage"],
@@ -98,7 +108,7 @@ def build(exam: str, no: int) -> Path:
         errs.append("writing gorev sayisi hatali")
     for t in w["tasks"]:
         pos += 1
-        if len(t["rubric"]) < 4 or len(t["model"].split()) < t["min_words"]:
+        if len(t["rubric"]) < 4 or wcount(t["model"]) < t["min_words"]:
             errs.append(f"writing #{pos}: kriter ya da model cevap yetersiz")
         rows.append({
             "position": pos, "category": "writing", "group": f"w{pos}", "group_title": None, "passage": t.get("data"),

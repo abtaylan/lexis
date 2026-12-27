@@ -19,7 +19,7 @@ type Stage = 'list' | 'playing' | 'result';
 type SecKey = 'reading' | 'listening' | 'writing';
 
 // Tam denemesi olan sınavlar ve dilleri (sesli okuma dili için)
-const CERT_LANG: Record<string, string> = { ielts: 'en', toefl: 'en', goethe: 'de', testdaf: 'de', dele: 'es', siele: 'es', delf: 'fr', tcf: 'fr', celi: 'it', cils: 'it', jlpt: 'ja' };
+const CERT_LANG: Record<string, string> = { ielts: 'en', toefl: 'en', goethe: 'de', testdaf: 'de', dele: 'es', siele: 'es', delf: 'fr', tcf: 'fr', celi: 'it', cils: 'it', jlpt: 'ja', hsk: 'zh' };
 
 const S = {
   tr: {
@@ -299,7 +299,7 @@ function CertInner() {
                   {(() => {
                     const o = q.options as { min_words?: number; minutes?: number };
                     const txt = answers[q.id] ?? '';
-                    const wc = txt.trim() ? txt.trim().split(/\s+/).length : 0;
+                    const wc = (txt.match(/[\u3040-\u30ff\u3400-\u9fff\uac00-\ud7af]/g) || []).length + (txt.replace(/[\u3040-\u30ff\u3400-\u9fff\uac00-\ud7af]/g, ' ').trim() ? txt.replace(/[\u3040-\u30ff\u3400-\u9fff\uac00-\ud7af]/g, ' ').trim().split(/\s+/).length : 0);
                     return (
                       <>
                         <textarea dir="auto" value={txt} disabled={writingLocked} onChange={(e) => setAns(q.id, e.target.value)} placeholder={t.writeHere} rows={14}

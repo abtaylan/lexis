@@ -103,4 +103,20 @@ PROFILES: dict[str, dict] = {
             {"key": "listening", "label": "Dinleme (聴解)", "minutes": 50, "count": 24, "group_sizes": [8, 8, 8], "tts": True},
         ],
     },
+    "hsk": {
+        "name": "HSK 5", "lang": "zh",
+        "sections": [
+            {"key": "reading", "label": "Okuma (阅读)", "minutes": 45, "count": 45, "group_sizes": [5] * 9},
+            {"key": "listening", "label": "Dinleme (听力)", "minutes": 35, "count": 45, "group_sizes": [5] * 9, "tts": True},
+            {"key": "writing", "label": "Yapılar ve Yazma (连词成句 + 写作)", "minutes": 40, "count": 10, "writing_tasks": 2},
+        ],
+    },
+    "topik": {
+        "name": "TOPIK II", "lang": "ko",
+        "sections": [
+            {"key": "reading", "label": "Okuma (읽기)", "minutes": 70, "count": 50, "group_sizes": [5] * 10},
+            {"key": "listening", "label": "Dinleme (듣기)", "minutes": 60, "count": 50, "group_sizes": [5] * 10, "tts": True},
+            {"key": "writing", "label": "Yazma (쓰기)", "minutes": 50, "count": 4, "writing_tasks": 4},
+        ],
+    },
 }

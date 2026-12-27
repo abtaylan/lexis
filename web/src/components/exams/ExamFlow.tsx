@@ -622,7 +622,7 @@ export default function ExamFlow({ variant }: { variant: 'resources' | 'exams' }
                   const type = info.exam_type;
                   const label = examDisplayName(type);
                   const hue = hues[n++ % hues.length];
-                  const hasMock = ['ielts', 'toefl', 'goethe', 'testdaf', 'dele', 'siele', 'delf', 'tcf', 'celi', 'cils', 'jlpt'].includes(type);
+                  const hasMock = ['ielts', 'toefl', 'goethe', 'testdaf', 'dele', 'siele', 'delf', 'tcf', 'celi', 'cils', 'jlpt', 'hsk'].includes(type);
                   return (
                     <div key={type} className={`group relative overflow-hidden rounded-2xl border border-gray-100 bg-white p-4 shadow-sm transition-all dark:border-slate-800 dark:bg-slate-900 ${info.playable ? 'hover:-translate-y-0.5 hover:shadow-md' : 'opacity-60'}`}>
                       <span className="absolute inset-x-0 top-0 h-1" style={{ background: info.playable ? `linear-gradient(90deg, ${hue}, ${hue}66)` : '#D1D5DB' }} />

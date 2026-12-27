@@ -24,7 +24,7 @@ type Stage = 'list' | 'playing' | 'result';
 type SecKey = 'reading' | 'listening' | 'writing';
 
 // Tam denemesi olan sınavlar ve dilleri (sesli okuma dili için)
-const CERT_LANG: Record<string, string> = { ielts: 'en', toefl: 'en', goethe: 'de', testdaf: 'de', dele: 'es', siele: 'es', delf: 'fr', tcf: 'fr', celi: 'it', cils: 'it', jlpt: 'ja' };
+const CERT_LANG: Record<string, string> = { ielts: 'en', toefl: 'en', goethe: 'de', testdaf: 'de', dele: 'es', siele: 'es', delf: 'fr', tcf: 'fr', celi: 'it', cils: 'it', jlpt: 'ja', hsk: 'zh' };
 
 const S = {
   tr: {
@@ -267,7 +267,7 @@ function CertScreenInner() {
                 {(() => {
                   const mw = (o as { min_words?: number }).min_words;
                   const txt = answers[q.id] ?? '';
-                  const wc = txt.trim() ? txt.trim().split(/\s+/).length : 0;
+                  const wc = (txt.match(/[\u3040-\u30ff\u3400-\u9fff\uac00-\ud7af]/g) || []).length + (txt.replace(/[\u3040-\u30ff\u3400-\u9fff\uac00-\ud7af]/g, ' ').trim() ? txt.replace(/[\u3040-\u30ff\u3400-\u9fff\uac00-\ud7af]/g, ' ').trim().split(/\s+/).length : 0);
                   return (
                     <>
                       <TextInput multiline editable={!locked} value={txt} onChangeText={(v) => setAns(q.id, v)} placeholder={t.writeHere} placeholderTextColor={c.textMuted}

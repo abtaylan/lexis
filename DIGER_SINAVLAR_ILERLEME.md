@@ -90,3 +90,10 @@ IELTS 1-10 TAMAM (ielts-1..10.json). Siradaki: TOEFL 1.
 - Dosyalar: `backend/app/data/cert_exams/jlpt-1..10.json`, kaynak `src/jlpt-N/`, profil `cert_profiles.py` içinde "jlpt".
 - Yükleme (backend klasöründen): `foreach ($i in 1..10) { python scripts/cert/upload_cert_mock.py app/data/cert_exams/jlpt-$i.json --yaz }`
 - Not: İçerik ana dili Japonca olan bir uzman tarafından gözden geçirilmeli.
+
+## HSK 5 (汉语水平考试五级) — 10 deneme TAMAM (28 Aralık 2026)
+- Format: Dinleme 45 (20 kısa diyalog + 25 uzun diyalog/konuşma/röportaj) / Okuma 45 (15 boşluk doldurma + 10 metinle uyumlu cümle + 20 anlama) / Cümle sıralama 8 / Yazma 2 (80 karakter) = 100 madde.
+- Dosyalar: backend/app/data/cert_exams/hsk-1..10.json (kaynak: src/hsk-N/*.txt). Deneme 1 ücretsiz, 2–10 premium.
+- Çince yazma sözcük sayacı karakter bazlı (web, mobil, backend, builder).
+- Yükleme: backend klasöründen `foreach ($i in 1..10) { python scripts/cert/upload_cert_mock.py app/data/cert_exams/hsk-$i.json --yaz }`
+- NOT: Çince içerik anadil uzmanı kontrolü gerektirir (özellikle cümle sıralama maddeleri).

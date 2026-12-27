@@ -5,6 +5,8 @@ Cevaplar yalnızca sunucuda; yazma bölümü puana girmez (kendini değerlendirm
 """
 from __future__ import annotations
 
+import re
+
 from datetime import UTC, datetime, timedelta
 
 from fastapi import APIRouter, Depends, HTTPException
@@ -14,6 +16,15 @@ from app.core.auth import _is_premium, get_current_user
 from app.core.database import supabase_admin
 from app.services.cert_profiles import FREE_MOCKS, MOCKS_PER_EXAM, PROFILES, scored_items, total_items, total_minutes
 from app.services.exam_analysis import analyze
+
+
+_CJK_RE = re.compile(r"[\u3040-\u30ff\u3400-\u9fff\uac00-\ud7af]")
+
+
+def _count_words(text: str) -> int:
+    """Bosluklu dillerde kelime, Cince/Japoncada karakter sayar."""
+    return len(_CJK_RE.findall(text)) + len(_CJK_RE.sub(" ", text).split())
+
 
 router = APIRouter()
 GRACE_SEC = 90
@@ -196,7 +207,7 @@ def result(session_id: str, current_user=Depends(get_current_user)):
             opts = q["options"] if isinstance(q["options"], dict) else {}
             writing.append({
                 "id": qid, "position": i + 1, "prompt": q["question_text"], "data": q.get("passage"), "text": text,
-                "word_count": len(text.split()), "min_words": opts.get("min_words"), "minutes": opts.get("minutes"),
+                "word_count": _count_words(text), "min_words": opts.get("min_words"), "minutes": opts.get("minutes"),
                 "rubric": opts.get("rubric") or [], "model_answer": q.get("explanation"),
             })
             continue
