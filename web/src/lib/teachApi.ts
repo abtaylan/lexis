@@ -1,0 +1,47 @@
+// lib/teachApi.ts — Lexis Teach (27 Aralık 2026). Backend: backend/app/api/routes/teach.py (/teach).
+import { api } from './api';
+
+export type TeachType = 'word_set' | 'exam_set' | 'game' | 'lesson' | 'essay' | 'book';
+export type TeachStatus = 'pending' | 'completed' | string;
+export interface TeachOrg { id: string; name: string; role: string; active: boolean }
+export interface TeachMe { organizations: TeachOrg[]; is_student: boolean }
+export interface TeachClass { id: string; org_id: string; name: string; target_language: string; level: string | null; exam_type: string | null; archived: boolean; student_count?: number; teacher_username?: string | null }
+export interface TeachStudent { user_id: string; joined_at: string; username: string | null; total_xp: number; last_seen_at: string | null }
+export interface TeachInvite { code: string; path: string; expires_at: string | null; max_uses: number | null; uses: number }
+export interface TeachClassDetail extends TeachClass { students: TeachStudent[]; invite: TeachInvite | null }
+export interface TeachAssignment { id: string; class_id: string; type: TeachType; title: string; instructions: string | null; due_at: string | null; targeted: boolean; created_at: string }
+export interface TeachAssignmentRow extends TeachAssignment { class_name: string; target_count: number; completed_count: number }
+export interface TeachResultRow { user_id: string; username: string | null; status: TeachStatus; score: number | null; correct: number | null; total: number | null; duration_sec: number | null; attempts: number; finished_at: string | null; late: boolean }
+export interface TeachMyAssignment extends TeachAssignment { class_name?: string; status: TeachStatus; score: number | null; attempts: number; finished_at: string | null; late: boolean }
+export interface TeachWordItem { term: string; meaning: string; example?: string | null }
+export interface TeachPayload { items?: TeachWordItem[]; name?: string; path?: string }
+export interface TeachJoinPreview { class_name: string; org_name: string | null; teacher_username: string | null; target_language: string; already_joined: boolean }
+export interface TeachMyClass { id: string; name: string; org_name: string | null; teacher_username: string | null; target_language: string; level: string | null; exam_type: string | null }
+
+export const teachApi = {
+  me: async () => (await api.get<TeachMe>('/teach/me')).data,
+  classes: async () => (await api.get<{ items: TeachClass[] }>('/teach/classes')).data.items,
+  getClass: async (id: string) => (await api.get<TeachClassDetail>(`/teach/classes/${id}`)).data,
+  createClass: async (b: { org_id: string; name: string; target_language: string; level: string | null; exam_type: string | null }) => (await api.post<TeachClass>('/teach/classes', b)).data,
+  updateClass: async (id: string, b: { name?: string; archived?: boolean }) => (await api.patch<TeachClass>(`/teach/classes/${id}`, b)).data,
+  createInvite: async (id: string) => (await api.post<TeachInvite>(`/teach/classes/${id}/invite`, { expires_in_days: 30 })).data,
+  removeStudent: async (classId: string, userId: string) => { await api.delete(`/teach/classes/${classId}/students/${userId}`); },
+  assignments: async (classId?: string) => (await api.get<{ items: TeachAssignmentRow[] }>('/teach/assignments', { params: classId ? { class_id: classId } : {} })).data.items,
+  createAssignment: async (b: { class_id: string; type: TeachType; title: string; instructions: string | null; payload: Record<string, unknown>; due_at: string | null; user_ids: string[] | null }) => (await api.post<TeachAssignment>('/teach/assignments', b)).data,
+  results: async (id: string) => (await api.get<{ assignment: TeachAssignment; items: TeachResultRow[] }>(`/teach/assignments/${id}/results`)).data,
+  removeAssignment: async (id: string) => { await api.delete(`/teach/assignments/${id}`); },
+  joinPreview: async (code: string) => (await api.get<TeachJoinPreview>(`/teach/join/${encodeURIComponent(code)}`)).data,
+  join: async (code: string) => (await api.post<{ class_id: string }>('/teach/join', { code, accept_share: true })).data,
+  myClasses: async () => (await api.get<{ items: TeachMyClass[] }>('/teach/my/classes')).data.items,
+  leaveClass: async (id: string) => { await api.delete(`/teach/my/classes/${id}`); },
+  myAssignments: async () => (await api.get<{ items: TeachMyAssignment[] }>('/teach/my/assignments')).data.items,
+  myAssignment: async (id: string) => (await api.get<TeachMyAssignment & { payload: TeachPayload }>(`/teach/my/assignments/${id}`)).data,
+  submit: async (id: string, b: { correct: number; total: number; duration_sec: number }) => (await api.post<TeachMyAssignment>(`/teach/my/assignments/${id}/submit`, b)).data,
+};
+
+/** Girişten sonra: öğretmen rolündeki kullanıcı Lexis Teach'e, diğerleri verilen sayfaya gider. */
+export async function teacherHome(fallback: string): Promise<string> {
+  if (fallback !== '/dashboard') return fallback;
+  const me = await teachApi.me().catch(() => null);
+  return me?.organizations.some((o) => o.active && o.role === 'teacher') ? '/teach' : fallback;
+}
