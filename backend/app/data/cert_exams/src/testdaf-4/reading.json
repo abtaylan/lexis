@@ -1,0 +1,375 @@
+{
+ "groups": [
+  {
+   "key": "r1",
+   "title": "Leseverstehen 1: Informationen aus dem Hochschulalltag",
+   "passage": "Text A – Bibliothek: Die Universitätsbibliothek verlängert in der Prüfungsphase ihre Öffnungszeiten bis 24 Uhr, auch an Sonntagen. Arbeitsplätze können online für maximal vier Stunden reserviert werden; wer nach 30 Minuten nicht erscheint, verliert die Reservierung. In den Gruppenräumen ist Essen verboten, in der Cafeteria im Erdgeschoss dagegen erlaubt. Bücher können dreimal um jeweils vier Wochen verlängert werden.\nText B – Studienkredit: Die Hochschule vermittelt zinsgünstige Studienkredite für Studierende, die sich in der Abschlussphase befinden. Der Kredit beträgt bis zu 650 Euro monatlich und muss erst zwei Jahre nach Studienende zurückgezahlt werden. Voraussetzung ist, dass Studierende nicht älter als 35 Jahre sind. Eine Beratung ist unbedingt vor der Antragstellung vorgeschrieben.\nText C – Wohnheim: Das Studierendenwerk hat im kommenden Wintersemester 300 neue Wohnheimplätze zu vergeben. Die Miete inklusive Internet und Nebenkosten beträgt 320 Euro. Bewerbungen sind nur online möglich; Studierende mit Kind oder Behinderung werden bevorzugt. Wer keinen Platz erhält, kann sich auf die Warteliste setzen lassen und wird bei freien Zimmern benachrichtigt.\nText D – Schreibzentrum: Das Schreibzentrum unterstützt Studierende bei wissenschaftlichen Arbeiten. In Einzelberatungen wird an Gliederung, Argumentation und Stil gearbeitet; Korrektur fertiger Texte wird nicht angeboten. Termine werden jeweils für 45 Minuten vergeben. Die Beratung ist kostenlos und findet auf Deutsch und Englisch statt. Für Gruppen werden zusätzlich Workshops angeboten.",
+   "qs": [
+    {
+     "q": "Wer sucht eine bezahlbare Unterkunft inklusive Internet?",
+     "o": [
+      "Text A",
+      "Text B",
+      "Text C",
+      "Text D"
+     ],
+     "c": "c",
+     "e": "Text C nennt Wohnheimplätze mit Internet und Nebenkosten.",
+     "t": "matching_info"
+    },
+    {
+     "q": "Wer braucht in der Abschlussphase finanzielle Unterstützung?",
+     "o": [
+      "Text A",
+      "Text B",
+      "Text C",
+      "Text D"
+     ],
+     "c": "b",
+     "e": "Text B beschreibt den Studienkredit für die Abschlussphase.",
+     "t": "matching_info"
+    },
+    {
+     "q": "Wer möchte Hilfe bei der Gliederung der Masterarbeit?",
+     "o": [
+      "Text A",
+      "Text B",
+      "Text C",
+      "Text D"
+     ],
+     "c": "d",
+     "e": "Text D unterstützt bei Gliederung und Argumentation.",
+     "t": "matching_info"
+    },
+    {
+     "q": "Wer lernt am Sonntagabend für die Prüfung?",
+     "o": [
+      "Text A",
+      "Text B",
+      "Text C",
+      "Text D"
+     ],
+     "c": "a",
+     "e": "Text A nennt Öffnung bis 24 Uhr auch sonntags.",
+     "t": "matching_info"
+    },
+    {
+     "q": "Wer möchte seinen fertigen Text korrigieren lassen?",
+     "o": [
+      "Text A",
+      "Text B",
+      "Text C",
+      "Text D"
+     ],
+     "c": "d",
+     "e": "Text D bietet keine Korrektur fertiger Texte an, das wird dort geklärt.",
+     "t": "matching_info"
+    },
+    {
+     "q": "Wer hat keinen Platz bekommen und möchte trotzdem informiert werden?",
+     "o": [
+      "Text A",
+      "Text B",
+      "Text C",
+      "Text D"
+     ],
+     "c": "c",
+     "e": "Text C erwähnt eine Warteliste mit Benachrichtigung.",
+     "t": "matching_info"
+    },
+    {
+     "q": "Wer muss vor dem Antrag unbedingt eine Beratung besuchen?",
+     "o": [
+      "Text A",
+      "Text B",
+      "Text C",
+      "Text D"
+     ],
+     "c": "b",
+     "e": "Text B schreibt eine Beratung vor der Antragstellung vor.",
+     "t": "matching_info"
+    },
+    {
+     "q": "Wer verliert eine Reservierung, wenn er zu spät kommt?",
+     "o": [
+      "Text A",
+      "Text B",
+      "Text C",
+      "Text D"
+     ],
+     "c": "a",
+     "e": "Nach Text A verfällt die Reservierung nach 30 Minuten.",
+     "t": "matching_info"
+    },
+    {
+     "q": "Wer wird bei der Vergabe bevorzugt behandelt?",
+     "o": [
+      "Text A",
+      "Text B",
+      "Text C",
+      "Text D"
+     ],
+     "c": "c",
+     "e": "Nach Text C werden Studierende mit Kind oder Behinderung bevorzugt.",
+     "t": "matching_info"
+    },
+    {
+     "q": "Wo wird die Beratung in zwei Sprachen angeboten?",
+     "o": [
+      "Text A",
+      "Text B",
+      "Text C",
+      "Text D"
+     ],
+     "c": "d",
+     "e": "Text D bietet Beratung auf Deutsch und Englisch an.",
+     "t": "matching_info"
+    }
+   ]
+  },
+  {
+   "key": "r2",
+   "title": "Leseverstehen 2: Die Vier-Tage-Woche",
+   "passage": "Die Idee einer Vier-Tage-Woche bei vollem Lohn wird in vielen Ländern erprobt. In Großbritannien nahmen über 60 Unternehmen an einem Pilotprojekt teil, bei dem die Beschäftigten ihre Arbeitszeit ohne Gehaltskürzung auf vier Tage reduzierten. Nach sechs Monaten zeigte die Mehrheit der Betriebe, dass die Produktivität gleich geblieben oder gestiegen war.\nBefürworter führen an, dass kürzere Arbeitszeiten die Erholung verbessern. Beschäftigte meldeten weniger Erschöpfung, weniger Krankheitstage und eine höhere Zufriedenheit. Zudem wurde beobachtet, dass Besprechungen kürzer und Abläufe effizienter organisiert wurden, weil die Zeit knapper war. Für Unternehmen kann das Modell auch ein Vorteil im Wettbewerb um Fachkräfte sein.\nKritiker weisen darauf hin, dass sich nicht alle Branchen gleich eignen. In der Pflege, im Handel oder in der Gastronomie ist die Anwesenheit von Personal nötig; eine Verkürzung würde dort entweder zusätzliche Stellen oder höhere Belastung an den verbleibenden Tagen bedeuten. Zudem teilnahmen an den Pilotprojekten vor allem Betriebe aus Büro- und Wissensberufen, sodass die Ergebnisse nur begrenzt übertragbar seien.\nEinige Ökonomen halten es deshalb für sinnvoller, flexible Modelle zu fördern, bei denen Beschäftigte Arbeitszeit und -ort stärker selbst bestimmen. Wieder andere sehen in der Debatte vor allem eine Verteilungsfrage: Wenn Produktivitätsgewinne in Freizeit statt in Löhne fließen, müsse dies gesellschaftlich ausgehandelt werden.",
+   "qs": [
+    {
+     "q": "In Großbritannien nahmen mehr als 60 Unternehmen an einem Pilotprojekt teil.",
+     "o": [
+      "Richtig",
+      "Falsch",
+      "Der Text sagt dazu nichts."
+     ],
+     "c": "a",
+     "e": "Der Text nennt über 60 teilnehmende Unternehmen.",
+     "t": "detail"
+    },
+    {
+     "q": "Die Beschäftigten bekamen im Pilotprojekt weniger Lohn.",
+     "o": [
+      "Richtig",
+      "Falsch",
+      "Der Text sagt dazu nichts."
+     ],
+     "c": "b",
+     "e": "Die Arbeitszeit wurde ohne Gehaltskürzung reduziert.",
+     "t": "detail"
+    },
+    {
+     "q": "In den meisten Betrieben blieb die Produktivität gleich oder stieg.",
+     "o": [
+      "Richtig",
+      "Falsch",
+      "Der Text sagt dazu nichts."
+     ],
+     "c": "a",
+     "e": "Die Mehrheit der Betriebe meldete gleiche oder höhere Produktivität.",
+     "t": "detail"
+    },
+    {
+     "q": "Beschäftigte meldeten weniger Erschöpfung und weniger Krankheitstage.",
+     "o": [
+      "Richtig",
+      "Falsch",
+      "Der Text sagt dazu nichts."
+     ],
+     "c": "a",
+     "e": "Der Text nennt weniger Erschöpfung und weniger Krankheitstage.",
+     "t": "detail"
+    },
+    {
+     "q": "In allen teilnehmenden Betrieben wurden Gehälter später erhöht.",
+     "o": [
+      "Richtig",
+      "Falsch",
+      "Der Text sagt dazu nichts."
+     ],
+     "c": "c",
+     "e": "Spätere Gehaltserhöhungen werden im Text nicht erwähnt.",
+     "t": "detail"
+    },
+    {
+     "q": "Die Vier-Tage-Woche kann im Wettbewerb um Fachkräfte ein Vorteil sein.",
+     "o": [
+      "Richtig",
+      "Falsch",
+      "Der Text sagt dazu nichts."
+     ],
+     "c": "a",
+     "e": "Der Text sagt, das Modell könne im Wettbewerb um Fachkräfte helfen.",
+     "t": "detail"
+    },
+    {
+     "q": "Alle Branchen eignen sich laut Kritikern gleich gut.",
+     "o": [
+      "Richtig",
+      "Falsch",
+      "Der Text sagt dazu nichts."
+     ],
+     "c": "b",
+     "e": "Kritiker sagen, nicht alle Branchen eigneten sich gleich.",
+     "t": "detail"
+    },
+    {
+     "q": "Die Pilotprojekte betrafen vor allem Büro- und Wissensberufe.",
+     "o": [
+      "Richtig",
+      "Falsch",
+      "Der Text sagt dazu nichts."
+     ],
+     "c": "a",
+     "e": "Daher seien die Ergebnisse nur begrenzt übertragbar.",
+     "t": "detail"
+    },
+    {
+     "q": "In Deutschland wird die Vier-Tage-Woche bereits gesetzlich vorgeschrieben.",
+     "o": [
+      "Richtig",
+      "Falsch",
+      "Der Text sagt dazu nichts."
+     ],
+     "c": "c",
+     "e": "Eine gesetzliche Regelung in Deutschland wird nicht erwähnt.",
+     "t": "detail"
+    },
+    {
+     "q": "Manche Ökonomen halten flexible Arbeitsmodelle für sinnvoller.",
+     "o": [
+      "Richtig",
+      "Falsch",
+      "Der Text sagt dazu nichts."
+     ],
+     "c": "a",
+     "e": "Einige Ökonomen wollen flexible Modelle fördern.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "r3",
+   "title": "Leseverstehen 3: Bienen und Pestizide",
+   "passage": "Honigbienen sind für die Bestäubung von Nutzpflanzen unverzichtbar: Etwa ein Drittel der Nahrungsmittel, die wir essen, hängt von der Bestäubung durch Insekten ab. Doch seit Jahren melden Imker hohe Winterverluste, die in manchen Regionen mehr als 30 Prozent der Völker betreffen. Ein Hauptverdacht richtet sich auf Pflanzenschutzmittel, insbesondere auf eine Gruppe von Nervengiften, die Neonikotinoide genannt werden.\nDiese Stoffe wirken in kleinen Mengen nicht tödlich, schädigen aber die Orientierung der Bienen. Experimente zeigten, dass behandelte Tiere seltener zum Stock zurückfinden und weniger Nahrung sammeln. Die Europäische Union hat deshalb mehrere dieser Wirkstoffe im Freiland verboten. Landwirte kritisierten das Verbot, da sie Ernteverluste durch Schädlinge befürchteten.\nDie Forschung betont allerdings, dass Pestizide nur ein Faktor unter mehreren sind. Die Varroamilbe, ein Parasit, der Bienen schwächt und Viren überträgt, gilt als eine der größten Bedrohungen. Hinzu kommen der Verlust von Blühflächen durch intensive Landwirtschaft und der Klimawandel, der die Blütezeiten verschiebt, sodass Nahrung zu falschen Zeiten fehlt. Wildbienen sind zudem besonders gefährdet, weil sie anders als Honigbienen nicht von Imkern betreut werden.\nAls Lösungen werden vielfältige Maßnahmen diskutiert: Blühstreifen am Feldrand, weniger Spritzmittel, Förderprogramme für ökologischen Landbau und eine bessere Zulassungsprüfung, die auch Wirkungen auf Wildbienen berücksichtigt. Auch Privatpersonen können beitragen, etwa durch insektenfreundliche Gärten und Balkone.",
+   "qs": [
+    {
+     "q": "Wovon hängt etwa ein Drittel unserer Nahrungsmittel ab?",
+     "o": [
+      "Vom Honig",
+      "Von der Bestäubung durch Insekten",
+      "Vom Regen",
+      "Von Pestiziden"
+     ],
+     "c": "b",
+     "e": "Etwa ein Drittel hängt von der Bestäubung durch Insekten ab.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Was melden Imker seit Jahren?",
+     "o": [
+      "Hohe Winterverluste, regional über 30 Prozent",
+      "Mehr Honig",
+      "Weniger Parasiten",
+      "Sinkende Preise"
+     ],
+     "c": "a",
+     "e": "Imker melden hohe Winterverluste, die regional über 30 Prozent liegen.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Wie wirken Neonikotinoide in kleinen Mengen?",
+     "o": [
+      "Sie töten sofort.",
+      "Sie nützen den Bienen.",
+      "Sie schädigen die Orientierung der Bienen.",
+      "Sie haben keine Wirkung."
+     ],
+     "c": "c",
+     "e": "Sie sind nicht tödlich, schädigen aber die Orientierung.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Was zeigten Experimente mit behandelten Bienen?",
+     "o": [
+      "Sie sammelten mehr Nahrung.",
+      "Sie fanden seltener zum Stock zurück und sammelten weniger.",
+      "Sie lebten länger.",
+      "Sie bauten größere Stöcke."
+     ],
+     "c": "b",
+     "e": "Behandelte Tiere fanden seltener zurück und sammelten weniger.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Wie reagierte die EU auf die Befunde?",
+     "o": [
+      "Sie verbot mehrere Wirkstoffe im Freiland.",
+      "Sie förderte Pestizide.",
+      "Sie unternahm nichts.",
+      "Sie verbot Honig."
+     ],
+     "c": "a",
+     "e": "Die EU verbot mehrere Wirkstoffe im Freiland.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Warum kritisierten Landwirte das Verbot?",
+     "o": [
+      "Wegen höherer Honigpreise",
+      "Wegen Bienenmangel",
+      "Wegen befürchteter Ernteverluste durch Schädlinge",
+      "Wegen zu viel Regen"
+     ],
+     "c": "c",
+     "e": "Sie befürchteten Ernteverluste durch Schädlinge.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Was gilt als eine der größten Bedrohungen für Bienen?",
+     "o": [
+      "Der Mond",
+      "Die Varroamilbe",
+      "Der Wind",
+      "Das Licht"
+     ],
+     "c": "b",
+     "e": "Die Varroamilbe schwächt Bienen und überträgt Viren.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Warum sind Wildbienen besonders gefährdet?",
+     "o": [
+      "Sie werden nicht von Imkern betreut.",
+      "Sie sind zu groß.",
+      "Sie leben im Winter nicht.",
+      "Sie fliegen zu weit."
+     ],
+     "c": "a",
+     "e": "Anders als Honigbienen werden sie nicht von Imkern betreut.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Welche Lösung wird genannt?",
+     "o": [
+      "Mehr Spritzmittel",
+      "Weniger Blumen",
+      "Blühstreifen am Feldrand",
+      "Mehr Monokulturen"
+     ],
+     "c": "c",
+     "e": "Blühstreifen am Feldrand werden als Lösung genannt.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Welche Hauptaussage hat der Text?",
+     "o": [
+      "Pestizide sind die einzige Ursache.",
+      "Das Bienensterben hat mehrere Ursachen, und es gibt verschiedene Lösungsansätze.",
+      "Bienen sind nicht gefährdet.",
+      "Imker sind schuld."
+     ],
+     "c": "b",
+     "e": "Der Text nennt mehrere Ursachen und Lösungen.",
+     "t": "main_idea"
+    }
+   ]
+  }
+ ]
+}

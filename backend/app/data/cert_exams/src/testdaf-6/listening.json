@@ -1,0 +1,385 @@
+{
+ "groups": [
+  {
+   "key": "l1",
+   "title": "Hörverstehen 1: Gespräch über ein Referat",
+   "passage": "Studentin: Herr Professor Meyer, haben Sie kurz Zeit? Es geht um mein Referat im Seminar.\nProfessor: Natürlich. Worum geht es in Ihrem Thema?\nStudentin: Um die Rolle von Sprache bei Integration. Ich habe viele Quellen gefunden, bin aber unsicher, wie ich die Gliederung aufbauen soll.\nProfessor: Dann würde ich mit einer klaren Fragestellung beginnen. Was wollen Sie am Ende beantworten?\nStudentin: Ob Sprachkurse die Integration von Zuwanderern verbessern.\nProfessor: Gut. Gliedern Sie in drei Teile: Erst ein Überblick über Forschungsstand, dann Ihre Analyse von zwei oder drei Studien, zum Schluss Ihr Fazit. Das Referat soll 20 Minuten dauern, danach folgt die Diskussion.\nStudentin: Darf ich eine Präsentation verwenden?\nProfessor: Ja, aber höchstens zehn Folien, und bitte nicht zu viel Text. Schicken Sie mir die Folien spätestens zwei Tage vorher per E-Mail.\nStudentin: Und die schriftliche Ausarbeitung?\nProfessor: Die ist bis zum Ende des Semesters abzugeben, also zum 31. März. Sie soll etwa zehn Seiten umfassen.\nStudentin: Danke. Dann beginne ich noch heute mit der Fragestellung.",
+   "qs": [
+    {
+     "q": "Worüber spricht die Studentin mit dem Professor?",
+     "o": [
+      "Über ihr Referat",
+      "Über eine Klausur",
+      "Über ein Praktikum",
+      "Über ihre Note"
+     ],
+     "c": "a",
+     "e": "Es geht um ihr Referat im Seminar.",
+     "t": "detail"
+    },
+    {
+     "q": "Was ist ihr Thema?",
+     "o": [
+      "Die Rolle von Musik",
+      "Die Rolle von Sprache bei Integration",
+      "Wirtschaftswachstum",
+      "Ernährung"
+     ],
+     "c": "b",
+     "e": "Das Thema ist die Rolle von Sprache bei Integration.",
+     "t": "detail"
+    },
+    {
+     "q": "Wobei ist sie unsicher?",
+     "o": [
+      "Bei der Quellensuche",
+      "Bei der Terminwahl",
+      "Beim Aufbau der Gliederung",
+      "Bei der Literatur"
+     ],
+     "c": "c",
+     "e": "Sie ist unsicher, wie sie die Gliederung aufbauen soll.",
+     "t": "detail"
+    },
+    {
+     "q": "Womit soll sie laut Professor beginnen?",
+     "o": [
+      "Mit einer klaren Fragestellung",
+      "Mit dem Fazit",
+      "Mit der Präsentation",
+      "Mit der Literatur"
+     ],
+     "c": "a",
+     "e": "Er rät, mit einer klaren Fragestellung zu beginnen.",
+     "t": "detail"
+    },
+    {
+     "q": "Welche Frage will die Studentin beantworten?",
+     "o": [
+      "Ob Zuwanderer arbeiten",
+      "Ob Sprachkurse die Integration verbessern",
+      "Ob Prüfungen schwer sind",
+      "Ob Medien wichtig sind"
+     ],
+     "c": "b",
+     "e": "Sie will klären, ob Sprachkurse die Integration verbessern.",
+     "t": "detail"
+    },
+    {
+     "q": "Wie viele Teile soll das Referat haben?",
+     "o": [
+      "Einen",
+      "Zwei",
+      "Drei",
+      "Fünf"
+     ],
+     "c": "c",
+     "e": "Der Professor empfiehlt drei Teile.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Wie lange soll das Referat dauern?",
+     "o": [
+      "20 Minuten",
+      "10 Minuten",
+      "45 Minuten",
+      "90 Minuten"
+     ],
+     "c": "a",
+     "e": "Das Referat soll 20 Minuten dauern.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Wie viele Folien sind höchstens erlaubt?",
+     "o": [
+      "Fünf",
+      "Zehn",
+      "Zwanzig",
+      "Beliebig viele"
+     ],
+     "c": "b",
+     "e": "Er erlaubt höchstens zehn Folien.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Wann muss sie die Folien schicken?",
+     "o": [
+      "Spätestens zwei Tage vorher",
+      "Eine Woche vorher",
+      "Am gleichen Tag",
+      "Nach dem Referat"
+     ],
+     "c": "a",
+     "e": "Die Folien sind spätestens zwei Tage vorher zu senden.",
+     "t": "detail"
+    },
+    {
+     "q": "Bis wann ist die schriftliche Ausarbeitung abzugeben?",
+     "o": [
+      "Bis 31. Januar",
+      "Bis 15. Februar",
+      "Bis 31. März",
+      "Bis 30. Juni"
+     ],
+     "c": "c",
+     "e": "Sie ist bis zum 31. März abzugeben.",
+     "t": "numbers_dates"
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "Hörverstehen 2: Interview über Radfahren in der Stadt",
+   "passage": "Moderator: Frau Dr. Keller, Sie beraten Städte beim Thema Radverkehr. Warum sollten mehr Menschen Rad fahren?\nDr. Keller: Aus mehreren Gründen. Das Rad ist platzsparend, leise und emissionsfrei. Auf Strecken bis fünf Kilometer ist es in der Stadt oft schneller als das Auto. Außerdem fördert es die Gesundheit.\nModerator: Was hindert viele am Umsteigen?\nDr. Keller: Vor allem das Gefühl mangelnder Sicherheit. In Umfragen nennen rund 60 Prozent der Nichtradler Angst vor Unfällen als wichtigsten Grund. Auch fehlende Abstellanlagen und Diebstahl spielen eine Rolle.\nModerator: Was bringt Abhilfe?\nDr. Keller: Breite, baulich getrennte Radwege, sichere Kreuzungen und ein zusammenhängendes Netz. Kopenhagen zeigt, dass es funktioniert: Dort kommt etwa die Hälfte der Berufspendler mit dem Rad. In vielen deutschen Städten sind es unter 15 Prozent.\nModerator: Wird das nicht teuer?\nDr. Keller: Radwege kosten deutlich weniger als Straßen für Autos. Zudem sparen Städte langfristig Gesundheitskosten. Der Platz wird allerdings umverteilt, was Konflikte mit Autofahrern auslösen kann, besonders bei Parkplätzen.\nModerator: Und E-Bikes?\nDr. Keller: Sie vergrößern den Radius und ziehen auch ältere Menschen und Pendler mit längeren Wegen an. Das ist ein wichtiger Wachstumsmarkt.",
+   "qs": [
+    {
+     "q": "Welche Vorteile des Fahrrads nennt Frau Keller?",
+     "o": [
+      "Platzsparend, leise, emissionsfrei und gesund",
+      "Schnell auf Autobahnen",
+      "Teuer und bequem",
+      "Wetterunabhängig"
+     ],
+     "c": "a",
+     "e": "Sie nennt platzsparend, leise, emissionsfrei und gesundheitsfördernd.",
+     "t": "detail"
+    },
+    {
+     "q": "Bis zu welcher Strecke ist das Rad in der Stadt oft schneller als das Auto?",
+     "o": [
+      "Bis zwei Kilometer",
+      "Bis fünf Kilometer",
+      "Bis 20 Kilometer",
+      "Bis 50 Kilometer"
+     ],
+     "c": "b",
+     "e": "Auf Strecken bis fünf Kilometer ist das Rad oft schneller.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Was hindert viele am Umsteigen?",
+     "o": [
+      "Zu hohe Preise",
+      "Zu wenig Zeit",
+      "Das Gefühl mangelnder Sicherheit",
+      "Zu wenig Fahrräder"
+     ],
+     "c": "c",
+     "e": "Vor allem fühlen sich viele unsicher.",
+     "t": "detail"
+    },
+    {
+     "q": "Wie viele Nichtradler nennen Angst vor Unfällen?",
+     "o": [
+      "Rund 60 Prozent",
+      "Rund 10 Prozent",
+      "Rund 90 Prozent",
+      "Rund 30 Prozent"
+     ],
+     "c": "a",
+     "e": "Etwa 60 Prozent nennen Unfallangst als wichtigsten Grund.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Welche weiteren Hindernisse werden genannt?",
+     "o": [
+      "Zu viele Radwege",
+      "Fehlende Abstellanlagen und Diebstahl",
+      "Zu wenig Wind",
+      "Zu hohe Berge"
+     ],
+     "c": "b",
+     "e": "Fehlende Abstellanlagen und Diebstahl spielen eine Rolle.",
+     "t": "detail"
+    },
+    {
+     "q": "Was hilft laut Frau Keller?",
+     "o": [
+      "Mehr Parkplätze",
+      "Weniger Radwege",
+      "Breite, getrennte Radwege und sichere Kreuzungen",
+      "Mehr Ampeln"
+     ],
+     "c": "c",
+     "e": "Sie nennt getrennte Radwege, sichere Kreuzungen und ein Netz.",
+     "t": "detail"
+    },
+    {
+     "q": "Wie viele Berufspendler fahren in Kopenhagen mit dem Rad?",
+     "o": [
+      "Etwa die Hälfte",
+      "Etwa 5 Prozent",
+      "Etwa 90 Prozent",
+      "Etwa 15 Prozent"
+     ],
+     "c": "a",
+     "e": "In Kopenhagen ist es etwa die Hälfte.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Wie bewertet sie die Kosten von Radwegen?",
+     "o": [
+      "Sie sind teurer als Straßen.",
+      "Sie kosten deutlich weniger als Autostraßen.",
+      "Sie sind gleich teuer.",
+      "Sie sind nicht zu bezahlen."
+     ],
+     "c": "b",
+     "e": "Radwege kosten deutlich weniger als Straßen für Autos.",
+     "t": "detail"
+    },
+    {
+     "q": "Welcher Konflikt kann entstehen?",
+     "o": [
+      "Mit Fußgängern",
+      "Mit Radfahrern",
+      "Mit Autofahrern, besonders bei Parkplätzen",
+      "Mit Touristen"
+     ],
+     "c": "c",
+     "e": "Die Umverteilung des Platzes löst Konflikte mit Autofahrern aus.",
+     "t": "detail"
+    },
+    {
+     "q": "Welche Wirkung haben E-Bikes?",
+     "o": [
+      "Sie vergrößern den Radius und ziehen auch Ältere an.",
+      "Sie machen Radwege überflüssig.",
+      "Sie sind verboten.",
+      "Sie sind langsamer."
+     ],
+     "c": "a",
+     "e": "E-Bikes vergrößern den Radius und gewinnen ältere Nutzer.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l3",
+   "title": "Hörverstehen 3: Vortrag über die Entstehung der Alpen",
+   "passage": "Meine Damen und Herren, die Alpen sind das höchste Gebirge Europas und erstrecken sich über rund 1 200 Kilometer durch acht Länder. Ihr höchster Gipfel ist der Mont Blanc mit etwa 4 800 Metern. Entstanden sind die Alpen durch die Kollision zweier Erdplatten: Die afrikanische Platte schob sich nach Norden und drückte gegen die eurasische. Dieser Prozess begann vor etwa 100 Millionen Jahren und dauert bis heute an.\nZwischen den Platten lag ein Meer, die Tethys. Seine Ablagerungen wurden bei der Kollision zusammengeschoben, gefaltet und angehoben. Deshalb findet man auf hohen Gipfeln Gesteine mit Meeresfossilien. Auch die Form vieler Täler geht auf spätere Prozesse zurück: Während der Eiszeiten bedeckten gewaltige Gletscher die Alpen und formten U-förmige Täler und Seen wie den Bodensee.\nHeute heben sich die Alpen noch immer um etwa ein bis zwei Millimeter pro Jahr. Gleichzeitig tragen Erosion und Verwitterung Gestein ab. Der Klimawandel verändert das Gebirge spürbar: Die Gletscher haben in den letzten 150 Jahren etwa die Hälfte ihres Volumens verloren, und auftauender Permafrost erhöht die Gefahr von Felsstürzen.\nFür Menschen sind die Alpen Lebensraum, Wasserspeicher und Tourismusziel. Etwa 14 Millionen Menschen leben im Alpenraum, und jährlich kommen mehr als 100 Millionen Besucher. Das stellt Verkehr und Natur vor Belastungen. Die Alpenkonvention versucht, wirtschaftliche Nutzung und Schutz in Einklang zu bringen.",
+   "qs": [
+    {
+     "q": "Wie lang sind die Alpen etwa?",
+     "o": [
+      "Rund 120 Kilometer",
+      "Rund 1 200 Kilometer",
+      "Rund 12 000 Kilometer",
+      "Rund 12 Kilometer"
+     ],
+     "c": "b",
+     "e": "Die Alpen erstrecken sich über rund 1 200 Kilometer.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Welcher Berg ist der höchste Gipfel?",
+     "o": [
+      "Das Matterhorn",
+      "Die Zugspitze",
+      "Der Mont Blanc",
+      "Der Großglockner"
+     ],
+     "c": "c",
+     "e": "Der Mont Blanc ist der höchste Gipfel.",
+     "t": "detail"
+    },
+    {
+     "q": "Wie sind die Alpen entstanden?",
+     "o": [
+      "Durch die Kollision zweier Erdplatten",
+      "Durch Vulkane",
+      "Durch Meteoriten",
+      "Durch Erdbeben allein"
+     ],
+     "c": "a",
+     "e": "Die afrikanische Platte drückte gegen die eurasische.",
+     "t": "detail"
+    },
+    {
+     "q": "Wann begann dieser Prozess?",
+     "o": [
+      "Vor etwa 10 000 Jahren",
+      "Vor etwa 100 Millionen Jahren",
+      "Vor etwa 100 Jahren",
+      "Vor etwa 1 Million Jahren"
+     ],
+     "c": "b",
+     "e": "Der Prozess begann vor etwa 100 Millionen Jahren.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Warum findet man auf Gipfeln Meeresfossilien?",
+     "o": [
+      "Weil Vögel sie trugen",
+      "Weil es dort regnet",
+      "Weil Ablagerungen eines Meeres angehoben wurden",
+      "Weil Menschen sie brachten"
+     ],
+     "c": "c",
+     "e": "Ablagerungen der Tethys wurden zusammengeschoben und angehoben.",
+     "t": "detail"
+    },
+    {
+     "q": "Was formte U-förmige Täler?",
+     "o": [
+      "Gletscher der Eiszeiten",
+      "Flüsse",
+      "Wind",
+      "Erdbeben"
+     ],
+     "c": "a",
+     "e": "Gewaltige Gletscher formten die Täler.",
+     "t": "detail"
+    },
+    {
+     "q": "Wie stark heben sich die Alpen noch heute?",
+     "o": [
+      "Um etwa einen Meter pro Jahr",
+      "Um ein bis zwei Millimeter pro Jahr",
+      "Gar nicht",
+      "Um zehn Zentimeter pro Jahr"
+     ],
+     "c": "b",
+     "e": "Sie heben sich um ein bis zwei Millimeter jährlich.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Wie viel ihres Volumens haben die Gletscher in 150 Jahren verloren?",
+     "o": [
+      "Ein Zehntel",
+      "Ein Viertel",
+      "Etwa die Hälfte",
+      "Alles"
+     ],
+     "c": "c",
+     "e": "Sie verloren etwa die Hälfte ihres Volumens.",
+     "t": "detail"
+    },
+    {
+     "q": "Wodurch steigt die Gefahr von Felsstürzen?",
+     "o": [
+      "Durch auftauenden Permafrost",
+      "Durch Schnee",
+      "Durch Wind",
+      "Durch Touristen"
+     ],
+     "c": "a",
+     "e": "Auftauender Permafrost erhöht die Gefahr.",
+     "t": "detail"
+    },
+    {
+     "q": "Was versucht die Alpenkonvention?",
+     "o": [
+      "Den Tourismus zu verbieten",
+      "Wirtschaftliche Nutzung und Schutz in Einklang zu bringen",
+      "Neue Straßen zu bauen",
+      "Gletscher zu vergrößern"
+     ],
+     "c": "b",
+     "e": "Sie versucht, Nutzung und Schutz in Einklang zu bringen.",
+     "t": "detail"
+    }
+   ]
+  }
+ ]
+}

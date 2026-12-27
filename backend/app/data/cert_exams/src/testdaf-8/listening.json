@@ -1,0 +1,385 @@
+{
+ "groups": [
+  {
+   "key": "l1",
+   "title": "Hörverstehen 1: Gespräch in der Sprechstunde",
+   "passage": "Student: Guten Tag, Frau Professor Schäfer. Ich möchte mit Ihnen über meine Klausur sprechen.\nProfessorin: Gern. Was genau möchten Sie klären?\nStudent: Ich habe nur 4,0 bekommen, obwohl ich glaube, dass ich die Aufgaben verstanden hatte. Könnte ich Einsicht in die Klausur nehmen?\nProfessorin: Das ist Ihr Recht. Die Einsicht findet am kommenden Mittwoch von 10 bis 12 Uhr in Raum 214 statt. Bringen Sie bitte Ihren Studierendenausweis mit. Kopien dürfen Sie nicht anfertigen, aber Notizen machen.\nStudent: Und wenn ich mit der Bewertung nicht einverstanden bin?\nProfessorin: Dann können Sie innerhalb von vier Wochen nach Bekanntgabe schriftlich Widerspruch beim Prüfungsamt einlegen. Begründen Sie bitte konkret, welche Aufgaben anders bewertet werden sollten.\nStudent: Kann ich die Prüfung wiederholen?\nProfessorin: Ja, im nächsten Semester. Sie haben insgesamt drei Versuche. Es lohnt sich aber, Ihre Fehler vorher zu analysieren. Ich biete jeden Dienstag ein Tutorium zur Klausurvorbereitung an.\nStudent: Das nehme ich gerne wahr. Vielen Dank.",
+   "qs": [
+    {
+     "q": "Worüber möchte der Student sprechen?",
+     "o": [
+      "Über seine Klausur",
+      "Über ein Referat",
+      "Über ein Praktikum",
+      "Über einen Kurs"
+     ],
+     "c": "a",
+     "e": "Er möchte über seine Klausur sprechen.",
+     "t": "detail"
+    },
+    {
+     "q": "Welche Note hat er bekommen?",
+     "o": [
+      "Eine 1,0",
+      "Eine 4,0",
+      "Eine 2,0",
+      "Eine 5,0"
+     ],
+     "c": "b",
+     "e": "Er hat eine 4,0 bekommen.",
+     "t": "detail"
+    },
+    {
+     "q": "Was möchte er einsehen?",
+     "o": [
+      "Das Zeugnis",
+      "Den Stundenplan",
+      "Die Klausur",
+      "Das Lehrbuch"
+     ],
+     "c": "c",
+     "e": "Er bittet um Einsicht in die Klausur.",
+     "t": "detail"
+    },
+    {
+     "q": "Wann findet die Einsicht statt?",
+     "o": [
+      "Mittwoch von 10 bis 12 Uhr",
+      "Montag von 8 bis 10 Uhr",
+      "Freitag von 14 bis 16 Uhr",
+      "Dienstag ganztags"
+     ],
+     "c": "a",
+     "e": "Die Einsicht ist am Mittwoch von 10 bis 12 Uhr.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Was soll er zur Einsicht mitbringen?",
+     "o": [
+      "Das Lehrbuch",
+      "Seinen Studierendenausweis",
+      "Einen Laptop",
+      "Eine Kopie"
+     ],
+     "c": "b",
+     "e": "Er soll den Studierendenausweis mitbringen.",
+     "t": "detail"
+    },
+    {
+     "q": "Was ist bei der Einsicht erlaubt?",
+     "o": [
+      "Fotos machen",
+      "Kopien anfertigen",
+      "Notizen machen",
+      "Die Klausur mitnehmen"
+     ],
+     "c": "c",
+     "e": "Kopien sind verboten, Notizen aber erlaubt.",
+     "t": "detail"
+    },
+    {
+     "q": "Innerhalb welcher Frist kann Widerspruch eingelegt werden?",
+     "o": [
+      "Zwei Wochen",
+      "Vier Wochen",
+      "Sechs Monate",
+      "Ein Jahr"
+     ],
+     "c": "b",
+     "e": "Der Widerspruch ist innerhalb von vier Wochen möglich.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Bei wem legt man Widerspruch ein?",
+     "o": [
+      "Beim Prüfungsamt",
+      "Beim Hausmeister",
+      "Beim Dekan persönlich",
+      "Beim Studierendenwerk"
+     ],
+     "c": "a",
+     "e": "Der Widerspruch geht an das Prüfungsamt.",
+     "t": "detail"
+    },
+    {
+     "q": "Wie viele Prüfungsversuche gibt es insgesamt?",
+     "o": [
+      "Einen",
+      "Zwei",
+      "Drei",
+      "Fünf"
+     ],
+     "c": "c",
+     "e": "Es gibt insgesamt drei Versuche.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Was bietet die Professorin jeden Dienstag an?",
+     "o": [
+      "Ein Tutorium zur Klausurvorbereitung",
+      "Eine Vorlesung",
+      "Eine Sprechstunde",
+      "Eine Exkursion"
+     ],
+     "c": "a",
+     "e": "Jeden Dienstag gibt es ein Tutorium.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "Hörverstehen 2: Interview über Ernährung",
+   "passage": "Moderator: Frau Dr. Winter, Sie sind Ernährungswissenschaftlerin. Gibt es die eine gesunde Ernährung für alle?\nDr. Winter: Nein, individuelle Unterschiede spielen eine Rolle. Es gibt aber robuste Grundregeln: viel Gemüse, Obst und Vollkorn, wenig stark verarbeitete Lebensmittel, Zucker und rotes Fleisch.\nModerator: Was halten Sie von Diäten?\nDr. Winter: Kurzfristige Diäten führen oft zum Jo-Jo-Effekt. Etwa 80 Prozent der Menschen nehmen innerhalb von fünf Jahren wieder zu. Besser ist eine dauerhafte Umstellung ohne Verbote.\nModerator: Wie sieht es mit Nahrungsergänzungsmitteln aus?\nDr. Winter: Bei ausgewogener Ernährung sind sie meist überflüssig. Ausnahmen sind etwa Vitamin B12 bei veganer Ernährung oder Folsäure in der Schwangerschaft. Wer unsicher ist, sollte Blutwerte prüfen lassen.\nModerator: Ist Frühstück die wichtigste Mahlzeit?\nDr. Winter: Das ist ein Mythos. Entscheidend ist die Gesamtmenge über den Tag. Manche fühlen sich ohne Frühstück gut, andere nicht.\nModerator: Und Zucker?\nDr. Winter: Die WHO empfiehlt, freien Zucker auf maximal zehn Prozent der Energiezufuhr zu begrenzen, besser auf fünf Prozent. Das sind etwa 25 Gramm am Tag. Eine Dose Limonade enthält oft schon die Hälfte davon oder mehr.",
+   "qs": [
+    {
+     "q": "Gibt es eine gesunde Ernährung für alle?",
+     "o": [
+      "Ja, genau eine",
+      "Nein, individuelle Unterschiede spielen eine Rolle",
+      "Ja, nur Rohkost",
+      "Nein, Ernährung ist egal"
+     ],
+     "c": "b",
+     "e": "Sie sagt, individuelle Unterschiede spielen eine Rolle.",
+     "t": "detail"
+    },
+    {
+     "q": "Welche Grundregel nennt sie?",
+     "o": [
+      "Viel Gemüse, Obst und Vollkorn",
+      "Viel Zucker",
+      "Viel Fleisch",
+      "Kein Gemüse"
+     ],
+     "c": "a",
+     "e": "Sie nennt viel Gemüse, Obst und Vollkorn.",
+     "t": "detail"
+    },
+    {
+     "q": "Was folgt oft auf kurzfristige Diäten?",
+     "o": [
+      "Dauerhafter Erfolg",
+      "Mehr Energie",
+      "Der Jo-Jo-Effekt",
+      "Besserer Schlaf"
+     ],
+     "c": "c",
+     "e": "Kurzfristige Diäten führen oft zum Jo-Jo-Effekt.",
+     "t": "detail"
+    },
+    {
+     "q": "Wie viele Menschen nehmen innerhalb von fünf Jahren wieder zu?",
+     "o": [
+      "Etwa 8 Prozent",
+      "Etwa 80 Prozent",
+      "Etwa 40 Prozent",
+      "Etwa 100 Prozent"
+     ],
+     "c": "b",
+     "e": "Etwa 80 Prozent nehmen wieder zu.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Was empfiehlt sie stattdessen?",
+     "o": [
+      "Eine dauerhafte Umstellung ohne Verbote",
+      "Noch strengere Diäten",
+      "Kein Essen",
+      "Nur Säfte"
+     ],
+     "c": "a",
+     "e": "Sie empfiehlt eine dauerhafte Umstellung ohne Verbote.",
+     "t": "detail"
+    },
+    {
+     "q": "Wann sind Nahrungsergänzungsmittel meist überflüssig?",
+     "o": [
+      "Bei Sport",
+      "Bei ausgewogener Ernährung",
+      "Im Alter",
+      "Im Winter"
+     ],
+     "c": "b",
+     "e": "Bei ausgewogener Ernährung sind sie meist überflüssig.",
+     "t": "detail"
+    },
+    {
+     "q": "Welche Ausnahme nennt sie?",
+     "o": [
+      "Vitamin C im Sommer",
+      "Eisen für alle",
+      "Vitamin B12 bei veganer Ernährung",
+      "Zink für Kinder"
+     ],
+     "c": "c",
+     "e": "Sie nennt Vitamin B12 bei veganer Ernährung.",
+     "t": "detail"
+    },
+    {
+     "q": "Was nennt sie über das Frühstück?",
+     "o": [
+      "Es sei als wichtigste Mahlzeit ein Mythos.",
+      "Es sei unverzichtbar.",
+      "Es sei schädlich.",
+      "Es sei nur für Kinder."
+     ],
+     "c": "a",
+     "e": "Entscheidend sei die Gesamtmenge über den Tag.",
+     "t": "detail"
+    },
+    {
+     "q": "Wie viel freier Zucker pro Tag entspricht fünf Prozent der Energie etwa?",
+     "o": [
+      "10 Gramm",
+      "25 Gramm",
+      "100 Gramm",
+      "250 Gramm"
+     ],
+     "c": "b",
+     "e": "Das sind etwa 25 Gramm am Tag.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Was enthält eine Dose Limonade oft?",
+     "o": [
+      "Keinen Zucker",
+      "Nur Süßstoff",
+      "Die Hälfte der empfohlenen Menge oder mehr",
+      "Fünf Gramm"
+     ],
+     "c": "c",
+     "e": "Eine Dose enthält oft die Hälfte davon oder mehr.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l3",
+   "title": "Hörverstehen 3: Vortrag über den Rhein",
+   "passage": "Meine Damen und Herren, der Rhein ist mit rund 1 230 Kilometern einer der längsten Flüsse Europas. Er entspringt in den Schweizer Alpen, durchfließt oder begrenzt sechs Länder und mündet in den Niederlanden in die Nordsee. In Deutschland ist er die wichtigste Wasserstraße; über ihn werden jährlich mehr als 200 Millionen Tonnen Güter transportiert.\nHistorisch bildete der Rhein lange die Grenze des Römischen Reichs. Entlang des Flusses entstanden Städte wie Köln, Mainz und Straßburg. Im Mittelalter prägten Burgen und Zollstationen das Mittelrheintal, das heute zum UNESCO-Welterbe gehört. Die Romantik des 19. Jahrhunderts machte den Rhein zu einem Symbol, etwa durch die Sage der Loreley.\nIm 19. und 20. Jahrhundert wurde der Fluss stark begradigt, um Schifffahrt und Landgewinnung zu erleichtern. Das hatte Folgen: Hochwasser laufen schneller ab und verschärfen sich flussabwärts. Nach einem Chemieunfall bei Basel im Jahr 1986 starben Hunderttausende Fische; dieses Ereignis führte zu einem Umdenken. Heute haben Anrainerstaaten gemeinsam ein Aktionsprogramm beschlossen, und der Lachs ist in Teile des Flusses zurückgekehrt.\nAktuelle Herausforderungen sind der Klimawandel und niedrige Pegelstände. Bei Trockenheit können Schiffe nur mit Teilladung fahren, was Transportkosten erhöht und die Industrie belastet. Zugleich werden Renaturierungsprojekte vorangetrieben, die dem Fluss mehr Raum geben, etwa durch Überflutungsflächen.",
+   "qs": [
+    {
+     "q": "Wie lang ist der Rhein etwa?",
+     "o": [
+      "1 230 Kilometer",
+      "123 Kilometer",
+      "12 300 Kilometer",
+      "630 Kilometer"
+     ],
+     "c": "a",
+     "e": "Der Rhein ist rund 1 230 Kilometer lang.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Wo entspringt der Rhein?",
+     "o": [
+      "In den Pyrenäen",
+      "In den Schweizer Alpen",
+      "In den Niederlanden",
+      "In der Eifel"
+     ],
+     "c": "b",
+     "e": "Er entspringt in den Schweizer Alpen.",
+     "t": "detail"
+    },
+    {
+     "q": "Wohin mündet er?",
+     "o": [
+      "In das Schwarze Meer",
+      "In die Ostsee",
+      "In die Nordsee",
+      "In den Atlantik bei Lissabon"
+     ],
+     "c": "c",
+     "e": "Er mündet in den Niederlanden in die Nordsee.",
+     "t": "detail"
+    },
+    {
+     "q": "Wie viele Tonnen Güter werden jährlich transportiert?",
+     "o": [
+      "Mehr als 200 Millionen",
+      "Etwa 2 Millionen",
+      "Etwa 20 000",
+      "Genau eine Million"
+     ],
+     "c": "a",
+     "e": "Es sind mehr als 200 Millionen Tonnen.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Was bildete der Rhein historisch lange?",
+     "o": [
+      "Eine Handelsstraße ohne Grenze",
+      "Die Grenze des Römischen Reichs",
+      "Eine Insel",
+      "Ein Meer"
+     ],
+     "c": "b",
+     "e": "Er bildete lange die Grenze des Römischen Reichs.",
+     "t": "detail"
+    },
+    {
+     "q": "Was gehört heute zum UNESCO-Welterbe?",
+     "o": [
+      "Die Nordsee",
+      "Der Bodensee",
+      "Das Mittelrheintal",
+      "Die Alpen"
+     ],
+     "c": "c",
+     "e": "Das Mittelrheintal gehört zum Welterbe.",
+     "t": "detail"
+    },
+    {
+     "q": "Warum wurde der Fluss begradigt?",
+     "o": [
+      "Um Schifffahrt und Landgewinnung zu erleichtern",
+      "Um Fische zu schützen",
+      "Um Hochwasser zu fördern",
+      "Um Touristen anzulocken"
+     ],
+     "c": "a",
+     "e": "Das erleichterte Schifffahrt und Landgewinnung.",
+     "t": "detail"
+    },
+    {
+     "q": "Welche Folge hatte die Begradigung?",
+     "o": [
+      "Hochwasser laufen langsamer ab.",
+      "Hochwasser laufen schneller ab und verschärfen sich flussabwärts.",
+      "Es gab weniger Wasser.",
+      "Es gab mehr Fische."
+     ],
+     "c": "b",
+     "e": "Hochwasser laufen schneller ab.",
+     "t": "detail"
+    },
+    {
+     "q": "Wann war der Chemieunfall bei Basel?",
+     "o": [
+      "1886",
+      "1936",
+      "1986",
+      "2016"
+     ],
+     "c": "c",
+     "e": "Der Unfall war im Jahr 1986.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Was verursacht bei Trockenheit Probleme?",
+     "o": [
+      "Niedrige Pegelstände, sodass Schiffe nur mit Teilladung fahren können",
+      "Zu viel Wasser",
+      "Zu viele Fische",
+      "Zu viele Touristen"
+     ],
+     "c": "a",
+     "e": "Niedrige Pegel erhöhen die Transportkosten.",
+     "t": "detail"
+    }
+   ]
+  }
+ ]
+}

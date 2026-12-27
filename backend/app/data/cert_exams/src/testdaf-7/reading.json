@@ -1,0 +1,375 @@
+{
+ "groups": [
+  {
+   "key": "r1",
+   "title": "Leseverstehen 1: Informationen aus dem Hochschulalltag",
+   "passage": "Text A – Campusgarten: Im Campusgarten bauen Studierende gemeinsam Gemüse und Kräuter an. Jeder kann ohne Anmeldung mitmachen; gearbeitet wird samstags von 10 bis 14 Uhr. Die Ernte wird unter den Teilnehmenden aufgeteilt, ein Teil geht an die Mensa. Gartengeräte sind vorhanden, Arbeitskleidung muss selbst mitgebracht werden. Im Winter ruht der Betrieb.\nText B – Studentenjob-Vermittlung: Die Jobvermittlung der Hochschule bietet Stellen für Nachhilfe, Büroarbeit und Hilfstätigkeiten in Laboren. Die Stundenlöhne liegen zwischen 11 und 14 Euro. Die Stellen sind auf maximal 20 Wochenstunden begrenzt, damit das Studium nicht leidet. Für ausländische Studierende gelten besondere Regeln; sie sollten sich vorab beraten lassen. Bewerbungen laufen über ein Online-Portal.\nText C – Orchester: Das Universitätsorchester sucht neue Mitglieder, besonders Streicher und Bläser. Proben finden dienstags von 19 bis 21 Uhr statt, zweimal im Jahr gibt es ein Konzert. Die Teilnahme ist kostenlos, ein kurzes Vorspielen am Semesteranfang ist Pflicht. Mitglieder erhalten Leistungspunkte im Bereich Schlüsselqualifikationen.\nText D – Gleichstellungsbüro: Das Gleichstellungsbüro berät bei Diskriminierung und Benachteiligung, zum Beispiel wegen Geschlecht, Herkunft oder Behinderung. Gespräche sind vertraulich und auf Wunsch anonym. Zudem organisiert das Büro Mentoring-Programme für Frauen in technischen Fächern. Die Sprechzeiten sind donnerstags von 10 bis 12 Uhr oder nach Vereinbarung.",
+   "qs": [
+    {
+     "q": "Wer möchte kostenloses Gemüse und Gartenarbeit verbinden?",
+     "o": [
+      "Text A",
+      "Text B",
+      "Text C",
+      "Text D"
+     ],
+     "c": "a",
+     "e": "Text A beschreibt den gemeinsamen Anbau und die Aufteilung der Ernte.",
+     "t": "matching_info"
+    },
+    {
+     "q": "Wer sucht eine Stelle als Nachhilfelehrer?",
+     "o": [
+      "Text A",
+      "Text B",
+      "Text C",
+      "Text D"
+     ],
+     "c": "b",
+     "e": "Text B nennt Nachhilfe als Stellenart.",
+     "t": "matching_info"
+    },
+    {
+     "q": "Wer spielt Geige und möchte in einer Gruppe musizieren?",
+     "o": [
+      "Text A",
+      "Text B",
+      "Text C",
+      "Text D"
+     ],
+     "c": "c",
+     "e": "Text C sucht Streicher für das Orchester.",
+     "t": "matching_info"
+    },
+    {
+     "q": "Wer fühlt sich wegen seiner Herkunft benachteiligt?",
+     "o": [
+      "Text A",
+      "Text B",
+      "Text C",
+      "Text D"
+     ],
+     "c": "d",
+     "e": "Text D berät bei Diskriminierung wegen der Herkunft.",
+     "t": "matching_info"
+    },
+    {
+     "q": "Wer möchte für sein Hobby Leistungspunkte bekommen?",
+     "o": [
+      "Text A",
+      "Text B",
+      "Text C",
+      "Text D"
+     ],
+     "c": "c",
+     "e": "Text C nennt Leistungspunkte für Mitglieder.",
+     "t": "matching_info"
+    },
+    {
+     "q": "Wer muss wegen besonderer Regeln vorab beraten werden?",
+     "o": [
+      "Text A",
+      "Text B",
+      "Text C",
+      "Text D"
+     ],
+     "c": "b",
+     "e": "Text B nennt besondere Regeln für ausländische Studierende.",
+     "t": "matching_info"
+    },
+    {
+     "q": "Wer braucht eigene Arbeitskleidung?",
+     "o": [
+      "Text A",
+      "Text B",
+      "Text C",
+      "Text D"
+     ],
+     "c": "a",
+     "e": "Text A sagt, Arbeitskleidung müsse selbst mitgebracht werden.",
+     "t": "matching_info"
+    },
+    {
+     "q": "Wer möchte anonym ein Gespräch führen?",
+     "o": [
+      "Text A",
+      "Text B",
+      "Text C",
+      "Text D"
+     ],
+     "c": "d",
+     "e": "Text D sagt, Gespräche seien auf Wunsch anonym.",
+     "t": "matching_info"
+    },
+    {
+     "q": "Wer muss am Semesteranfang vorspielen?",
+     "o": [
+      "Text A",
+      "Text B",
+      "Text C",
+      "Text D"
+     ],
+     "c": "c",
+     "e": "Text C verlangt ein kurzes Vorspielen.",
+     "t": "matching_info"
+    },
+    {
+     "q": "Welcher Text nennt eine Höchstgrenze für Wochenstunden?",
+     "o": [
+      "Text A",
+      "Text B",
+      "Text C",
+      "Text D"
+     ],
+     "c": "b",
+     "e": "Text B begrenzt die Stellen auf 20 Wochenstunden.",
+     "t": "matching_info"
+    }
+   ]
+  },
+  {
+   "key": "r2",
+   "title": "Leseverstehen 2: Die Macht der Gewohnheit",
+   "passage": "Ein großer Teil unseres Alltagshandelns läuft automatisch ab. Schätzungen zufolge sind etwa 40 Prozent der täglichen Handlungen Gewohnheiten, die ohne bewusste Entscheidung ausgeführt werden. Gewohnheiten entstehen, wenn eine Handlung in einer stabilen Umgebung wiederholt wird und zu einer Belohnung führt. Mit der Zeit koppelt sich die Handlung an einen Auslöser, etwa den Anblick der Kaffeemaschine am Morgen.\nWie lange es dauert, eine neue Gewohnheit zu verankern, ist umstritten. Eine bekannte Studie ermittelte einen Durchschnitt von 66 Tagen, wobei die Spanne von 18 bis 254 Tagen reichte. Die oft zitierte Zahl von 21 Tagen lässt sich dagegen wissenschaftlich nicht belegen. Entscheidend ist weniger die Dauer als die Regelmäßigkeit: Ein einzelnes Aussetzen schadet nicht wesentlich.\nAus der Forschung lassen sich einige Strategien ableiten. Erstens sollte man klein anfangen, denn kleine Schritte erhöhen die Chance, dranzubleiben. Zweitens helfen konkrete Wenn-dann-Pläne, zum Beispiel: Wenn ich nach Hause komme, ziehe ich sofort die Sportschuhe an. Drittens kann die Umgebung gezielt gestaltet werden, etwa indem Süßigkeiten außer Sichtweite liegen.\nAlte Gewohnheiten werden selten vollständig gelöscht, sondern eher überlagert. Wer sie ablegen will, sollte deshalb eine Ersatzhandlung wählen, die dasselbe Bedürfnis erfüllt, anstatt nur Willenskraft einzusetzen. Willenskraft gilt nämlich als begrenzt und nutzt sich bei Stress und Müdigkeit schneller ab.",
+   "qs": [
+    {
+     "q": "Etwa 40 Prozent der täglichen Handlungen sind Gewohnheiten.",
+     "o": [
+      "Richtig",
+      "Falsch",
+      "Der Text sagt dazu nichts."
+     ],
+     "c": "a",
+     "e": "Der Text nennt etwa 40 Prozent.",
+     "t": "detail"
+    },
+    {
+     "q": "Gewohnheiten entstehen durch Wiederholung in stabiler Umgebung mit Belohnung.",
+     "o": [
+      "Richtig",
+      "Falsch",
+      "Der Text sagt dazu nichts."
+     ],
+     "c": "a",
+     "e": "Das nennt der Text als Voraussetzung.",
+     "t": "detail"
+    },
+    {
+     "q": "Eine bekannte Studie ermittelte immer genau 21 Tage.",
+     "o": [
+      "Richtig",
+      "Falsch",
+      "Der Text sagt dazu nichts."
+     ],
+     "c": "b",
+     "e": "Die Studie nannte durchschnittlich 66 Tage, 21 Tage lassen sich nicht belegen.",
+     "t": "detail"
+    },
+    {
+     "q": "Die Spanne in der Studie reichte von 18 bis 254 Tagen.",
+     "o": [
+      "Richtig",
+      "Falsch",
+      "Der Text sagt dazu nichts."
+     ],
+     "c": "a",
+     "e": "Diese Spanne nennt der Text ausdrücklich.",
+     "t": "detail"
+    },
+    {
+     "q": "Ein einzelnes Aussetzen schadet nicht wesentlich.",
+     "o": [
+      "Richtig",
+      "Falsch",
+      "Der Text sagt dazu nichts."
+     ],
+     "c": "a",
+     "e": "Regelmäßigkeit ist wichtiger als Perfektion.",
+     "t": "detail"
+    },
+    {
+     "q": "Kleine Schritte erhöhen die Chance, dranzubleiben.",
+     "o": [
+      "Richtig",
+      "Falsch",
+      "Der Text sagt dazu nichts."
+     ],
+     "c": "a",
+     "e": "Das wird als erste Strategie genannt.",
+     "t": "detail"
+    },
+    {
+     "q": "Wenn-dann-Pläne funktionieren nur bei Sportgewohnheiten.",
+     "o": [
+      "Richtig",
+      "Falsch",
+      "Der Text sagt dazu nichts."
+     ],
+     "c": "c",
+     "e": "Eine Beschränkung auf Sport wird nicht genannt, das Beispiel ist nur eines.",
+     "t": "detail"
+    },
+    {
+     "q": "Alte Gewohnheiten werden meist vollständig gelöscht.",
+     "o": [
+      "Richtig",
+      "Falsch",
+      "Der Text sagt dazu nichts."
+     ],
+     "c": "b",
+     "e": "Sie werden eher überlagert als gelöscht.",
+     "t": "detail"
+    },
+    {
+     "q": "Eine Ersatzhandlung kann dasselbe Bedürfnis erfüllen.",
+     "o": [
+      "Richtig",
+      "Falsch",
+      "Der Text sagt dazu nichts."
+     ],
+     "c": "a",
+     "e": "Der Text empfiehlt solche Ersatzhandlungen.",
+     "t": "detail"
+    },
+    {
+     "q": "Willenskraft nutzt sich bei Stress und Müdigkeit schneller ab.",
+     "o": [
+      "Richtig",
+      "Falsch",
+      "Der Text sagt dazu nichts."
+     ],
+     "c": "a",
+     "e": "Das sagt der Text im letzten Absatz.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "r3",
+   "title": "Leseverstehen 3: Das Ende des Bargelds?",
+   "passage": "In Schweden bezahlen nur noch wenige Menschen mit Scheinen und Münzen; in manchen Geschäften wird Bargeld gar nicht mehr angenommen. Auch in Deutschland nimmt die Kartenzahlung zu, doch Bargeld hat hier weiterhin einen hohen Stellenwert. Nach Erhebungen der Bundesbank werden etwa 50 Prozent der Zahlungen im Handel noch bar beglichen, bei kleinen Beträgen sogar mehr.\nBefürworter der bargeldlosen Zahlung argumentieren mit Bequemlichkeit und Hygiene sowie mit geringeren Kosten für Handel und Banken. Zudem erschwere sie Schwarzarbeit und Geldwäsche, weil Transaktionen nachvollziehbar seien. Gegner halten dagegen, dass damit auch die Privatsphäre schwinde: Jede Zahlung hinterlasse Spuren, die gespeichert und ausgewertet werden könnten.\nHinzu kommt die Frage der Teilhabe. Ältere Menschen, Obdachlose oder Menschen ohne Bankkonto sind auf Bargeld angewiesen. Auch bei Stromausfällen oder Cyberangriffen auf Zahlungssysteme könnten Kartenzahlungen ausfallen; deshalb sehen Krisenschützer Bargeld als wichtige Reserve. Schweden hat auf solche Bedenken reagiert und verpflichtet große Banken inzwischen, Bargeldservices anzubieten.\nDie Europäische Zentralbank plant zusätzlich einen digitalen Euro, der als staatlich gedecktes Zahlungsmittel das Bargeld ergänzen soll. Befürworter erhoffen sich dadurch Unabhängigkeit von amerikanischen Zahlungsdienstleistern, Kritiker befürchten mehr staatliche Kontrolle. Eine vollständige Abschaffung des Bargelds wird in Europa derzeit von kaum einer Seite gefordert.",
+   "qs": [
+    {
+     "q": "Wie ist die Lage in Schweden?",
+     "o": [
+      "Nur wenige zahlen noch bar, manche Geschäfte nehmen kein Bargeld mehr.",
+      "Alle zahlen bar.",
+      "Bargeld ist Pflicht.",
+      "Karten sind verboten."
+     ],
+     "c": "a",
+     "e": "In Schweden wird Bargeld teilweise gar nicht mehr angenommen.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Wie viele Zahlungen werden in Deutschland nach der Bundesbank noch bar beglichen?",
+     "o": [
+      "Etwa 5 Prozent",
+      "Etwa 50 Prozent",
+      "Etwa 95 Prozent",
+      "Gar keine"
+     ],
+     "c": "b",
+     "e": "Etwa 50 Prozent der Zahlungen im Handel sind bar.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Welche Vorteile nennen Befürworter bargeldloser Zahlung?",
+     "o": [
+      "Mehr Anonymität",
+      "Höhere Kosten",
+      "Bequemlichkeit, Hygiene und geringere Kosten",
+      "Mehr Bargeld"
+     ],
+     "c": "c",
+     "e": "Sie nennen Bequemlichkeit, Hygiene und geringere Kosten.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Wie argumentieren sie gegen Schwarzarbeit?",
+     "o": [
+      "Sie bezahlen niemanden.",
+      "Transaktionen sind nachvollziehbar.",
+      "Es gibt mehr Kontrollen von Bargeld.",
+      "Sie verbieten Arbeit."
+     ],
+     "c": "b",
+     "e": "Transaktionen seien nachvollziehbar und erschweren Schwarzarbeit.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Was befürchten Gegner?",
+     "o": [
+      "Den Verlust der Privatsphäre",
+      "Zu hohe Preise",
+      "Zu viele Münzen",
+      "Zu kleine Geldbörsen"
+     ],
+     "c": "a",
+     "e": "Jede Zahlung hinterlasse Spuren.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Wer ist besonders auf Bargeld angewiesen?",
+     "o": [
+      "Nur Touristen",
+      "Nur Unternehmen",
+      "Ältere Menschen, Obdachlose und Menschen ohne Bankkonto",
+      "Nur Banken"
+     ],
+     "c": "c",
+     "e": "Der Text nennt diese Gruppen.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Warum sehen Krisenschützer Bargeld als Reserve?",
+     "o": [
+      "Es ist schöner.",
+      "Kartenzahlungen könnten bei Stromausfall oder Cyberangriff ausfallen.",
+      "Es ist billiger.",
+      "Es ist leichter."
+     ],
+     "c": "b",
+     "e": "Bei Ausfällen von Zahlungssystemen bleibt Bargeld nutzbar.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Wie reagierte Schweden?",
+     "o": [
+      "Große Banken müssen Bargeldservices anbieten.",
+      "Es schaffte Bargeld ab.",
+      "Es verbot Karten.",
+      "Es tat nichts."
+     ],
+     "c": "a",
+     "e": "Banken wurden verpflichtet, Bargeldservices anzubieten.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Was ist der digitale Euro?",
+     "o": [
+      "Eine Kreditkarte",
+      "Ein neuer Euro-Schein",
+      "Ein staatlich gedecktes digitales Zahlungsmittel als Ergänzung zum Bargeld",
+      "Eine Bank"
+     ],
+     "c": "c",
+     "e": "Er soll das Bargeld ergänzen.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Welche Aussage fasst den Text am besten zusammen?",
+     "o": [
+      "Bargeld ist bereits abgeschafft.",
+      "Der Rückgang des Bargelds wird kontrovers diskutiert, eine völlige Abschaffung ist aber kaum gewollt.",
+      "Karten sind unsicher.",
+      "Der digitale Euro ist verboten."
+     ],
+     "c": "b",
+     "e": "Der Text zeigt Vor- und Nachteile und dass kaum jemand die Abschaffung fordert.",
+     "t": "main_idea"
+    }
+   ]
+  }
+ ]
+}

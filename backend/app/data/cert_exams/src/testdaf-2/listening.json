@@ -1,0 +1,385 @@
+{
+ "groups": [
+  {
+   "key": "l1",
+   "title": "Hörverstehen 1: Beratungsgespräch zum Fachwechsel",
+   "passage": "Beraterin: Guten Tag, Frau Kaya, nehmen Sie Platz. Sie möchten über einen Fachwechsel sprechen?\nFrau Kaya: Ja. Ich studiere im dritten Semester Chemie, aber ich merke, dass mich die Laborarbeit nicht interessiert. Ich überlege, zur Lehramtsstudium mit den Fächern Biologie und Geschichte zu wechseln.\nBeraterin: Das ist durchaus üblich. Welche Leistungen haben Sie schon erbracht?\nFrau Kaya: Ich habe 60 Leistungspunkte, darunter Biologie-Grundlagen und Statistik.\nBeraterin: Dann könnten Biologie und Statistik angerechnet werden. Dazu müssen Sie einen Antrag beim Prüfungsamt stellen und die Modulbeschreibungen beifügen. Die Bearbeitung dauert etwa vier Wochen.\nFrau Kaya: Und die Fristen für die Einschreibung?\nBeraterin: Für das Lehramtsstudium ist die Bewerbung bis zum 15. Juli möglich. Bei einem Wechsel im laufenden Studium verlieren Sie unter Umständen Fördergelder. Sie sollten deshalb mit dem Studierendenwerk sprechen, ob BAföG weiter gezahlt wird.\nFrau Kaya: Ich beziehe BAföG. Ab dem vierten Fachsemester wird es schwieriger, hörte ich.\nBeraterin: Richtig. Beim Wechsel nach dem dritten Semester müssen Sie einen wichtigen Grund nachweisen, zum Beispiel fehlende Eignung oder eine Neigungsänderung. Ich stelle Ihnen eine Bescheinigung über das Beratungsgespräch aus.\nFrau Kaya: Das wäre sehr hilfreich. Gibt es Praktika im Lehramtsstudium?\nBeraterin: Ja, ein Orientierungspraktikum von vier Wochen, das Sie in den Semesterferien absolvieren können.",
+   "qs": [
+    {
+     "q": "Warum möchte Frau Kaya das Fach wechseln?",
+     "o": [
+      "Sie hat schlechte Noten.",
+      "Die Laborarbeit interessiert sie nicht.",
+      "Sie zieht um.",
+      "Sie hat Geldprobleme."
+     ],
+     "c": "b",
+     "e": "Sie sagt, die Laborarbeit interessiere sie nicht.",
+     "t": "detail"
+    },
+    {
+     "q": "Wohin möchte sie wechseln?",
+     "o": [
+      "Zum Lehramtsstudium mit Biologie und Geschichte",
+      "Zu Medizin",
+      "Zu Physik",
+      "Zu Jura"
+     ],
+     "c": "a",
+     "e": "Sie möchte Lehramt mit Biologie und Geschichte studieren.",
+     "t": "detail"
+    },
+    {
+     "q": "Wie viele Leistungspunkte hat sie schon?",
+     "o": [
+      "20",
+      "40",
+      "60",
+      "120"
+     ],
+     "c": "c",
+     "e": "Sie hat 60 Leistungspunkte erbracht.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Welche Leistungen können eventuell angerechnet werden?",
+     "o": [
+      "Biologie-Grundlagen und Statistik",
+      "Nur Chemie",
+      "Nur Geschichte",
+      "Gar keine"
+     ],
+     "c": "a",
+     "e": "Biologie und Statistik könnten angerechnet werden.",
+     "t": "detail"
+    },
+    {
+     "q": "Wo muss sie den Antrag auf Anrechnung stellen?",
+     "o": [
+      "Beim Studierendenwerk",
+      "Beim Prüfungsamt",
+      "Beim Auslandsamt",
+      "Beim Dekan"
+     ],
+     "c": "b",
+     "e": "Der Antrag ist beim Prüfungsamt zu stellen.",
+     "t": "detail"
+    },
+    {
+     "q": "Wie lange dauert die Bearbeitung etwa?",
+     "o": [
+      "Eine Woche",
+      "Zwei Wochen",
+      "Vier Wochen",
+      "Drei Monate"
+     ],
+     "c": "c",
+     "e": "Die Bearbeitung dauert etwa vier Wochen.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Bis wann ist die Bewerbung für das Lehramtsstudium möglich?",
+     "o": [
+      "Bis zum 15. Juli",
+      "Bis zum 15. September",
+      "Bis zum 1. Juni",
+      "Bis zum 31. Dezember"
+     ],
+     "c": "a",
+     "e": "Die Bewerbung ist bis zum 15. Juli möglich.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Was sollte Frau Kaya wegen des BAföG tun?",
+     "o": [
+      "Den Antrag zurückziehen",
+      "Mit dem Studierendenwerk sprechen",
+      "Nichts",
+      "Einen Kredit aufnehmen"
+     ],
+     "c": "b",
+     "e": "Sie soll beim Studierendenwerk klären, ob BAföG weitergezahlt wird.",
+     "t": "detail"
+    },
+    {
+     "q": "Was braucht man beim Wechsel nach dem dritten Semester?",
+     "o": [
+      "Nur einen Antrag",
+      "Eine Bürgschaft",
+      "Einen wichtigen Grund",
+      "Ein Empfehlungsschreiben"
+     ],
+     "c": "c",
+     "e": "Man muss einen wichtigen Grund nachweisen.",
+     "t": "detail"
+    },
+    {
+     "q": "Wie lange dauert das Orientierungspraktikum?",
+     "o": [
+      "Vier Wochen",
+      "Zwei Wochen",
+      "Ein Semester",
+      "Ein Jahr"
+     ],
+     "c": "a",
+     "e": "Das Orientierungspraktikum dauert vier Wochen.",
+     "t": "numbers_dates"
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "Hörverstehen 2: Interview über Wasserknappheit",
+   "passage": "Moderator: Frau Dr. Lehmann, Sie forschen zur Wasserknappheit. Ist das nur ein Problem ferner Länder?\nDr. Lehmann: Nein, auch in Europa spüren wir die Folgen. Nach drei Dürresommern sind in einigen Regionen die Grundwasserspiegel deutlich gesunken, in Spanien und Südfrankreich teilweise um mehrere Meter.\nModerator: Wer verbraucht das meiste Wasser?\nDr. Lehmann: Weltweit ist es die Landwirtschaft mit rund 70 Prozent. Die Industrie folgt mit etwa 20 Prozent, die Haushalte verbrauchen nur zehn Prozent. Deshalb helfen Appelle, kürzer zu duschen, nur begrenzt.\nModerator: Was wäre wirksamer?\nDr. Lehmann: Effizientere Bewässerung, etwa Tröpfchenbewässerung, kann den Verbrauch um bis zu die Hälfte senken. Außerdem sollten wasserintensive Pflanzen nicht in trockenen Regionen angebaut werden. Auch Abwasser lässt sich aufbereiten und wiederverwenden, wie es Israel schon im großen Stil macht.\nModerator: Gibt es auch Konflikte?\nDr. Lehmann: Ja, besonders an grenzüberschreitenden Flüssen. Wenn ein Land staut, bekommt das Nachbarland weniger Wasser. Verträge und Zusammenarbeit sind deshalb wichtig.\nModerator: Was kann der Einzelne tun?\nDr. Lehmann: Beim Einkauf auf den versteckten Wasserverbrauch achten. Für ein Kilogramm Rindfleisch werden mehr als 15 000 Liter Wasser benötigt, für ein Kilogramm Getreide deutlich weniger. Das nennt man den Wasserfußabdruck.",
+   "qs": [
+    {
+     "q": "Wo sind die Folgen der Wasserknappheit schon spürbar?",
+     "o": [
+      "Auch in Europa",
+      "Nur in Afrika",
+      "Nur in Asien",
+      "Nirgends"
+     ],
+     "c": "a",
+     "e": "Nach den Dürresommern sinkt das Grundwasser auch in Europa.",
+     "t": "detail"
+    },
+    {
+     "q": "Wie hoch ist der Anteil der Landwirtschaft am weltweiten Verbrauch?",
+     "o": [
+      "Rund 10 Prozent",
+      "Rund 70 Prozent",
+      "Rund 20 Prozent",
+      "Rund 50 Prozent"
+     ],
+     "c": "b",
+     "e": "Die Landwirtschaft verbraucht rund 70 Prozent.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Wie viel verbrauchen die Haushalte?",
+     "o": [
+      "Rund 70 Prozent",
+      "Rund 20 Prozent",
+      "Nur etwa zehn Prozent",
+      "Rund 40 Prozent"
+     ],
+     "c": "c",
+     "e": "Die Haushalte verbrauchen nur etwa zehn Prozent.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Warum helfen Appelle zum Duschen nur begrenzt?",
+     "o": [
+      "Der Haushaltsverbrauch ist ein kleiner Anteil.",
+      "Duschen ist verboten.",
+      "Wasser ist unbegrenzt.",
+      "Haushalte verbrauchen am meisten."
+     ],
+     "c": "a",
+     "e": "Weil Haushalte nur einen kleinen Anteil verbrauchen.",
+     "t": "detail"
+    },
+    {
+     "q": "Was kann die Tröpfchenbewässerung bewirken?",
+     "o": [
+      "Den Verbrauch verdoppeln",
+      "Den Verbrauch um bis zu die Hälfte senken",
+      "Nichts",
+      "Pflanzen vergrößern"
+     ],
+     "c": "b",
+     "e": "Sie kann den Verbrauch um bis zu die Hälfte senken.",
+     "t": "detail"
+    },
+    {
+     "q": "Welches Land nutzt aufbereitetes Abwasser im großen Stil?",
+     "o": [
+      "Spanien",
+      "Frankreich",
+      "Israel",
+      "Deutschland"
+     ],
+     "c": "c",
+     "e": "Israel macht es schon im großen Stil.",
+     "t": "detail"
+    },
+    {
+     "q": "Wo entstehen laut Frau Lehmann Konflikte?",
+     "o": [
+      "An grenzüberschreitenden Flüssen",
+      "In Städten",
+      "Auf Meeren",
+      "In Wüsten"
+     ],
+     "c": "a",
+     "e": "Konflikte entstehen besonders an grenzüberschreitenden Flüssen.",
+     "t": "detail"
+    },
+    {
+     "q": "Wie viel Wasser braucht ein Kilogramm Rindfleisch?",
+     "o": [
+      "Etwa 150 Liter",
+      "Mehr als 15 000 Liter",
+      "Etwa 1 500 Liter",
+      "Etwa 500 Liter"
+     ],
+     "c": "b",
+     "e": "Für ein Kilo Rindfleisch werden mehr als 15 000 Liter benötigt.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Wie nennt man den versteckten Wasserverbrauch?",
+     "o": [
+      "Wasserbilanz",
+      "Wasserkreislauf",
+      "Wasserfußabdruck",
+      "Wasserpreis"
+     ],
+     "c": "c",
+     "e": "Das nennt man den Wasserfußabdruck.",
+     "t": "detail"
+    },
+    {
+     "q": "Was rät sie beim Einkauf?",
+     "o": [
+      "Auf den versteckten Wasserverbrauch zu achten",
+      "Nur Fleisch zu kaufen",
+      "Weniger zu kaufen",
+      "Nur Flaschenwasser zu kaufen"
+     ],
+     "c": "a",
+     "e": "Man soll auf den versteckten Wasserverbrauch der Produkte achten.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l3",
+   "title": "Hörverstehen 3: Vortrag über die Geschichte des Buchdrucks",
+   "passage": "Meine Damen und Herren, im Jahr 1450 wurde in Mainz ein Verfahren entwickelt, das die Welt verändern sollte: der Buchdruck mit beweglichen Metalllettern. Johannes Gutenberg gilt als Erfinder, obwohl der Druck mit Holztafeln in Asien schon Jahrhunderte früher bekannt war. Gutenbergs entscheidende Neuerung war die Kombination aus einer Legierung für haltbare Lettern, einer Presse nach dem Vorbild der Weinpresse und einer öligen Druckerfarbe.\nVor dem Buchdruck wurden Bücher von Hand abgeschrieben, meist in Klöstern. Ein einziges Exemplar konnte Monate dauern und war so teuer, dass nur Kirchen, Fürsten und reiche Bürger sich Bücher leisten konnten. Mit der neuen Technik sank der Preis um ein Vielfaches. Schon um 1500 gab es in über 250 europäischen Städten Druckereien, und es waren etwa zwanzig Millionen Bücher im Umlauf.\nDie Folgen waren erheblich. Wissen verbreitete sich schneller, Gelehrte konnten ihre Ergebnisse vergleichen, und die Lesefähigkeit der Bevölkerung nahm langsam zu. Die Reformation Martin Luthers wäre ohne Flugschriften, die in großer Zahl gedruckt wurden, kaum denkbar gewesen. Gleichzeitig versuchten Obrigkeiten, durch Zensur Kontrolle zu behalten.\nAuch die Sprache veränderte sich. Weil Drucker möglichst viele Leser erreichen wollten, setzten sie auf überregional verständliche Schreibweisen, was die Entwicklung einer gemeinsamen Schriftsprache förderte. Kritiker sahen dagegen die Gefahr, dass Falschinformationen schneller zirkulierten, ein Problem, das uns heute durchaus bekannt vorkommt.",
+   "qs": [
+    {
+     "q": "Wann wurde der Buchdruck mit beweglichen Lettern in Mainz entwickelt?",
+     "o": [
+      "Um 1350",
+      "Um 1550",
+      "Um 1450",
+      "Um 1650"
+     ],
+     "c": "c",
+     "e": "Das Verfahren wurde im Jahr 1450 in Mainz entwickelt.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Was war schon früher in Asien bekannt?",
+     "o": [
+      "Der Druck mit Holztafeln",
+      "Der Buchdruck mit Lettern",
+      "Die Presse",
+      "Der Computer"
+     ],
+     "c": "a",
+     "e": "Der Druck mit Holztafeln war in Asien schon Jahrhunderte früher bekannt.",
+     "t": "detail"
+    },
+    {
+     "q": "Was gehörte zu Gutenbergs Neuerung?",
+     "o": [
+      "Eine Papiermaschine",
+      "Haltbare Lettern, eine Presse und ölige Farbe",
+      "Eine Schreibmaschine",
+      "Ein Kopierer"
+     ],
+     "c": "b",
+     "e": "Er kombinierte haltbare Lettern, eine Presse nach Vorbild der Weinpresse und ölige Farbe.",
+     "t": "detail"
+    },
+    {
+     "q": "Wo wurden Bücher vor dem Buchdruck meist abgeschrieben?",
+     "o": [
+      "In Schulen",
+      "In Städten",
+      "In Klöstern",
+      "In Märkten"
+     ],
+     "c": "c",
+     "e": "Bücher wurden meist in Klöstern abgeschrieben.",
+     "t": "detail"
+    },
+    {
+     "q": "Wer konnte sich damals Bücher leisten?",
+     "o": [
+      "Kirchen, Fürsten und reiche Bürger",
+      "Alle Menschen",
+      "Nur Studenten",
+      "Nur Bauern"
+     ],
+     "c": "a",
+     "e": "Nur Kirchen, Fürsten und reiche Bürger konnten sich Bücher leisten.",
+     "t": "detail"
+    },
+    {
+     "q": "Wie viele Städte hatten um 1500 Druckereien?",
+     "o": [
+      "Über 25",
+      "Über 250",
+      "Über 2 500",
+      "Über 50"
+     ],
+     "c": "b",
+     "e": "Es gab in über 250 europäischen Städten Druckereien.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Welche Rolle spielten Flugschriften?",
+     "o": [
+      "Sie spielten keine Rolle.",
+      "Sie waren verboten.",
+      "Ohne sie wäre die Reformation kaum denkbar gewesen.",
+      "Sie waren teuer."
+     ],
+     "c": "c",
+     "e": "Die Reformation wäre ohne Flugschriften kaum denkbar gewesen.",
+     "t": "detail"
+    },
+    {
+     "q": "Was versuchten die Obrigkeiten?",
+     "o": [
+      "Durch Zensur Kontrolle zu behalten",
+      "Den Druck zu fördern",
+      "Bücher zu verschenken",
+      "Schulen zu bauen"
+     ],
+     "c": "a",
+     "e": "Sie versuchten, durch Zensur Kontrolle zu behalten.",
+     "t": "detail"
+    },
+    {
+     "q": "Wie wirkte der Buchdruck auf die Sprache?",
+     "o": [
+      "Er führte zum Verschwinden von Dialekten.",
+      "Er förderte eine gemeinsame Schriftsprache.",
+      "Er hatte keinen Einfluss.",
+      "Er führte zu Latein."
+     ],
+     "c": "b",
+     "e": "Überregional verständliche Schreibweisen förderten eine gemeinsame Schriftsprache.",
+     "t": "detail"
+    },
+    {
+     "q": "Welche Gefahr sahen Kritiker?",
+     "o": [
+      "Zu hohe Preise",
+      "Zu wenig Papier",
+      "Dass Falschinformationen schneller zirkulierten",
+      "Zu viele Drucker"
+     ],
+     "c": "c",
+     "e": "Falschinformationen konnten sich schneller verbreiten.",
+     "t": "detail"
+    }
+   ]
+  }
+ ]
+}

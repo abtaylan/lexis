@@ -19,7 +19,7 @@ type Stage = 'list' | 'playing' | 'result';
 type SecKey = 'reading' | 'listening' | 'writing';
 
 // Tam denemesi olan sınavlar ve dilleri (sesli okuma dili için)
-const CERT_LANG: Record<string, string> = { ielts: 'en', toefl: 'en', goethe: 'de' };
+const CERT_LANG: Record<string, string> = { ielts: 'en', toefl: 'en', goethe: 'de', testdaf: 'de' };
 
 const S = {
   tr: {

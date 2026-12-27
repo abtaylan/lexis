@@ -1,0 +1,375 @@
+{
+ "groups": [
+  {
+   "key": "r1",
+   "title": "Leseverstehen 1: Informationen aus dem Hochschulalltag",
+   "passage": "Text A – Sprachenzentrum: Im kommenden Semester bietet das Sprachenzentrum Kurse in zwölf Sprachen an. Die Anmeldung erfolgt online in der ersten Vorlesungswoche; die Plätze werden nach Eingang der Anmeldung vergeben. Teilnehmende zahlen pro Kurs 45 Euro, Studierende mit Nachweis über geringes Einkommen sind befreit. Wer bereits Vorkenntnisse hat, muss zuvor einen Einstufungstest ablegen, der montags und mittwochs angeboten wird.\nText B – Semesterticket: Mit dem Semesterbeitrag erwerben Studierende automatisch ein Ticket für den Nahverkehr im gesamten Verkehrsverbund. Das Ticket gilt montags bis freitags rund um die Uhr, am Wochenende und an Feiertagen dürfen zusätzlich eine Person und ein Fahrrad mitgenommen werden. Bei Verlust der Chipkarte kann gegen eine Gebühr von zehn Euro ein Ersatz beantragt werden. Fahrten in die Nachbarregion sind nicht inbegriffen.\nText C – Praktikumsbörse: Die Praktikumsbörse der Hochschule vermittelt freiwillige und verpflichtende Praktika bei über 300 Unternehmen. Die Stellen können nach Fachrichtung, Dauer und Ort gefiltert werden. Für die Anerkennung eines Pflichtpraktikums muss vor Beginn ein Vertrag vom Praktikumsamt genehmigt werden; eine nachträgliche Anerkennung ist nicht möglich. Ein Teil der Praktika wird mit einem Mindestlohn vergütet.\nText D – BAföG-Beratung: Das Studierendenwerk berät zur staatlichen Studienfinanzierung. Anträge sollten möglichst früh gestellt werden, da die Bearbeitung mehrere Wochen dauert und die Förderung nur rückwirkend bis zum Antragsmonat gezahlt wird. Zur Beratung sind Personalausweis, Mietvertrag und Einkommensnachweise der Eltern mitzubringen. Beratungstermine sind nur nach Voranmeldung möglich.",
+   "qs": [
+    {
+     "q": "Eine Studentin spricht schon etwas Spanisch und möchte einen passenden Kurs finden. Welcher Text passt?",
+     "o": [
+      "Text A",
+      "Text B",
+      "Text C",
+      "Text D"
+     ],
+     "c": "a",
+     "e": "Text A nennt einen Einstufungstest für Vorkenntnisse.",
+     "t": "matching_info"
+    },
+    {
+     "q": "Ein Student möchte am Wochenende mit seinem Fahrrad einen Ausflug machen. Welcher Text passt?",
+     "o": [
+      "Text A",
+      "Text B",
+      "Text C",
+      "Text D"
+     ],
+     "c": "b",
+     "e": "Text B erlaubt am Wochenende die Mitnahme eines Fahrrads.",
+     "t": "matching_info"
+    },
+    {
+     "q": "Wer sucht eine Stelle, die zum Studienfach passt und gefiltert werden kann?",
+     "o": [
+      "Text A",
+      "Text B",
+      "Text C",
+      "Text D"
+     ],
+     "c": "c",
+     "e": "Text C beschreibt die Filterfunktion der Praktikumsbörse.",
+     "t": "matching_info"
+    },
+    {
+     "q": "Wer möchte staatliche Studienfinanzierung beantragen?",
+     "o": [
+      "Text A",
+      "Text B",
+      "Text C",
+      "Text D"
+     ],
+     "c": "d",
+     "e": "Text D berät zur staatlichen Studienfinanzierung.",
+     "t": "matching_info"
+    },
+    {
+     "q": "Wer muss einen Vertrag genehmigen lassen, bevor er beginnt?",
+     "o": [
+      "Text A",
+      "Text B",
+      "Text C",
+      "Text D"
+     ],
+     "c": "c",
+     "e": "Nach Text C muss ein Vertrag vor Beginn vom Praktikumsamt genehmigt werden.",
+     "t": "matching_info"
+    },
+    {
+     "q": "Wer hat seine Chipkarte verloren?",
+     "o": [
+      "Text A",
+      "Text B",
+      "Text C",
+      "Text D"
+     ],
+     "c": "b",
+     "e": "Text B erklärt den Ersatz der Chipkarte gegen zehn Euro.",
+     "t": "matching_info"
+    },
+    {
+     "q": "Wer sollte sich möglichst früh melden, weil die Zahlung nicht rückwirkend erfolgt?",
+     "o": [
+      "Text A",
+      "Text B",
+      "Text C",
+      "Text D"
+     ],
+     "c": "d",
+     "e": "Text D sagt, die Förderung werde nur rückwirkend bis zum Antragsmonat gezahlt.",
+     "t": "matching_info"
+    },
+    {
+     "q": "Wer hat wenig Geld und möchte trotzdem einen Kurs besuchen?",
+     "o": [
+      "Text A",
+      "Text B",
+      "Text C",
+      "Text D"
+     ],
+     "c": "a",
+     "e": "Nach Text A sind Studierende mit geringem Einkommen von der Gebühr befreit.",
+     "t": "matching_info"
+    },
+    {
+     "q": "Wo braucht man vor der Beratung einen Termin?",
+     "o": [
+      "Text A",
+      "Text B",
+      "Text C",
+      "Text D"
+     ],
+     "c": "d",
+     "e": "Nach Text D ist ein Beratungstermin nur nach Voranmeldung möglich.",
+     "t": "matching_info"
+    },
+    {
+     "q": "Welcher Text weist auf eine Einschränkung beim Fahren in die Nachbarregion hin?",
+     "o": [
+      "Text A",
+      "Text B",
+      "Text C",
+      "Text D"
+     ],
+     "c": "b",
+     "e": "Text B sagt, Fahrten in die Nachbarregion seien nicht inbegriffen.",
+     "t": "matching_info"
+    }
+   ]
+  },
+  {
+   "key": "r2",
+   "title": "Leseverstehen 2: Der Bestätigungsfehler",
+   "passage": "In der Psychologie bezeichnet der Bestätigungsfehler die Neigung, Informationen so zu suchen, zu interpretieren und zu erinnern, dass sie die eigenen Überzeugungen stützen. Der Effekt wurde in den 1960er-Jahren durch Experimente des britischen Psychologen Peter Wason bekannt, in denen Versuchspersonen Regeln überprüfen sollten. Statt nach Beispielen zu suchen, die ihre Vermutung widerlegen könnten, wählten sie überwiegend solche, die sie bestätigten.\nIm Alltag zeigt sich der Effekt vielfältig. Wer etwa von der Wirksamkeit eines Naturheilmittels überzeugt ist, nimmt Erfolgsgeschichten besonders aufmerksam wahr und tut Gegenbeispiele als Ausnahmen ab. Auch bei der Nachrichtennutzung verstärkt er sich: Menschen lesen bevorzugt Quellen, die ihre politische Haltung teilen. Digitale Plattformen können diese Neigung verstärken, indem sie Inhalte empfehlen, die bisherigen Interessen entsprechen.\nDer Bestätigungsfehler ist kein Zeichen mangelnder Intelligenz. Studien deuten sogar darauf hin, dass besonders gebildete Personen gute Argumente für ihre bestehende Meinung finden und sich dadurch noch sicherer fühlen. Ursachen werden unter anderem in der Entlastung des Denkens gesehen: Das Gehirn spart Energie, wenn es nicht ständig alles infrage stellt. Außerdem schützt das Festhalten an Überzeugungen das Selbstbild.\nGegenmaßnahmen sind begrenzt wirksam. Reines Wissen über den Effekt reicht nicht aus. Hilfreicher sind Methoden, die gezielt das Gegenteil erzwingen, etwa die Aufgabe, mindestens drei Argumente gegen die eigene Position zu formulieren. In der Wissenschaft sollen Verfahren wie die Begutachtung durch unabhängige Fachleute und die Veröffentlichung negativer Ergebnisse dem Effekt entgegenwirken, auch wenn dies nicht immer gelingt.",
+   "qs": [
+    {
+     "q": "Der Bestätigungsfehler ist eine Neigung, Informationen im Sinne der eigenen Überzeugung zu verarbeiten.",
+     "o": [
+      "Richtig",
+      "Falsch",
+      "Der Text sagt dazu nichts."
+     ],
+     "c": "a",
+     "e": "Der Text definiert den Effekt als Neigung, Informationen passend zu den eigenen Überzeugungen zu suchen und zu deuten.",
+     "t": "detail"
+    },
+    {
+     "q": "Wason stellte den Effekt in den 1980er-Jahren erstmals vor.",
+     "o": [
+      "Richtig",
+      "Falsch",
+      "Der Text sagt dazu nichts."
+     ],
+     "c": "b",
+     "e": "Der Effekt wurde in den 1960er-Jahren durch Wasons Experimente bekannt.",
+     "t": "detail"
+    },
+    {
+     "q": "In Wasons Experimenten wählten die meisten Versuchspersonen bestätigende Beispiele.",
+     "o": [
+      "Richtig",
+      "Falsch",
+      "Der Text sagt dazu nichts."
+     ],
+     "c": "a",
+     "e": "Sie wählten überwiegend Beispiele, die ihre Vermutung bestätigten.",
+     "t": "detail"
+    },
+    {
+     "q": "Der Effekt tritt bei Männern häufiger auf als bei Frauen.",
+     "o": [
+      "Richtig",
+      "Falsch",
+      "Der Text sagt dazu nichts."
+     ],
+     "c": "c",
+     "e": "Ein Geschlechtervergleich wird im Text nicht erwähnt.",
+     "t": "detail"
+    },
+    {
+     "q": "Digitale Plattformen können den Effekt verstärken.",
+     "o": [
+      "Richtig",
+      "Falsch",
+      "Der Text sagt dazu nichts."
+     ],
+     "c": "a",
+     "e": "Plattformen empfehlen Inhalte, die bisherigen Interessen entsprechen, und verstärken die Neigung.",
+     "t": "detail"
+    },
+    {
+     "q": "Der Effekt weist auf mangelnde Intelligenz hin.",
+     "o": [
+      "Richtig",
+      "Falsch",
+      "Der Text sagt dazu nichts."
+     ],
+     "c": "b",
+     "e": "Der Text sagt ausdrücklich, er sei kein Zeichen mangelnder Intelligenz.",
+     "t": "detail"
+    },
+    {
+     "q": "Gebildete Personen können durch gute Argumente sicherer in ihrer Meinung werden.",
+     "o": [
+      "Richtig",
+      "Falsch",
+      "Der Text sagt dazu nichts."
+     ],
+     "c": "a",
+     "e": "Studien deuten darauf hin, dass sie gute Argumente finden und sich sicherer fühlen.",
+     "t": "detail"
+    },
+    {
+     "q": "Der Effekt ist bei Kindern unter zehn Jahren besonders stark.",
+     "o": [
+      "Richtig",
+      "Falsch",
+      "Der Text sagt dazu nichts."
+     ],
+     "c": "c",
+     "e": "Über Kinder macht der Text keine Aussage.",
+     "t": "detail"
+    },
+    {
+     "q": "Wissen über den Bestätigungsfehler allein schützt zuverlässig vor ihm.",
+     "o": [
+      "Richtig",
+      "Falsch",
+      "Der Text sagt dazu nichts."
+     ],
+     "c": "b",
+     "e": "Der Text sagt, reines Wissen über den Effekt reiche nicht aus.",
+     "t": "detail"
+    },
+    {
+     "q": "Das Formulieren von Gegenargumenten kann dem Effekt entgegenwirken.",
+     "o": [
+      "Richtig",
+      "Falsch",
+      "Der Text sagt dazu nichts."
+     ],
+     "c": "a",
+     "e": "Als hilfreich nennt der Text die Aufgabe, drei Argumente gegen die eigene Position zu formulieren.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "r3",
+   "title": "Leseverstehen 3: Wie Algorithmen den Musikgeschmack formen",
+   "passage": "Streamingdienste haben die Art verändert, wie wir Musik entdecken. Statt im Radio oder im Plattenladen auf neue Titel zu stoßen, folgen viele Hörerinnen und Hörer den Empfehlungen von Algorithmen, die aus dem bisherigen Hörverhalten ableiten, was als Nächstes gefallen könnte. Die Dienste werben mit Personalisierung und einem scheinbar unendlichen Angebot.\nKritiker beobachten allerdings eine Verengung. Wer einmal viele ruhige Gitarrenstücke gehört hat, bekommt vor allem Ähnliches vorgeschlagen, sodass der musikalische Horizont kaum noch wächst. Eine Untersuchung unter Nutzern zeigte, dass die Vielfalt der gehörten Genres bei Personen, die überwiegend Empfehlungslisten nutzen, geringer ausfiel als bei denen, die selbst suchten. Allerdings war der Unterschied moderat.\nAuch Musikschaffende spüren die Folgen. Weil Titel, die in den ersten dreißig Sekunden übersprungen werden, schlechter bewertet werden, kürzen viele Künstler Einleitungen und beginnen mit dem Refrain. Songs werden insgesamt kürzer, und Alben verlieren an Bedeutung, da einzelne Titel für Listen optimiert werden. Manche Musiker beklagen, dass sie sich dem Mechanismus anpassen müssen, um überhaupt gehört zu werden.\nDie Anbieter verweisen darauf, dass ihre Systeme auch Neues vorschlagen und lokale Szenen sichtbar machen. Tatsächlich haben einige Künstler über Playlists internationale Bekanntheit erlangt. Entscheidend sei, dass Nutzerinnen und Nutzer die Empfehlungen als Einladung verstehen und bewusst auch selbst nach Unbekanntem suchen. Fachleute fordern zudem mehr Transparenz darüber, nach welchen Kriterien Titel vorgeschlagen werden.",
+   "qs": [
+    {
+     "q": "Wie entdecken viele Menschen heute neue Musik?",
+     "o": [
+      "Im Plattenladen",
+      "Durch Empfehlungen von Algorithmen",
+      "Im Konzert",
+      "Durch Freunde"
+     ],
+     "c": "b",
+     "e": "Viele folgen den Empfehlungen der Algorithmen der Streamingdienste.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Was kritisieren manche Beobachter an den Empfehlungen?",
+     "o": [
+      "Sie führen zu einer Verengung des Musikgeschmacks.",
+      "Sie sind zu teuer.",
+      "Sie sind zu zufällig.",
+      "Sie sind zu laut."
+     ],
+     "c": "a",
+     "e": "Kritiker sehen eine Verengung, weil immer Ähnliches vorgeschlagen wird.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Was zeigte die Untersuchung unter Nutzern?",
+     "o": [
+      "Es gab keinen Unterschied.",
+      "Selbstsuchende hörten weniger Genres.",
+      "Nutzer von Empfehlungslisten hörten weniger Genres, der Unterschied war moderat.",
+      "Alle hörten mehr Genres."
+     ],
+     "c": "c",
+     "e": "Bei Empfehlungsnutzern war die Vielfalt geringer, aber der Unterschied moderat.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Warum kürzen viele Künstler Einleitungen?",
+     "o": [
+      "Weil Hörer das wünschen",
+      "Weil früh übersprungene Titel schlechter bewertet werden",
+      "Weil Radios es verlangen",
+      "Weil Alben länger werden"
+     ],
+     "c": "b",
+     "e": "Titel, die in den ersten dreißig Sekunden übersprungen werden, werden schlechter bewertet.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Was ist die Folge für Alben?",
+     "o": [
+      "Sie verlieren an Bedeutung.",
+      "Sie werden länger.",
+      "Sie werden beliebter.",
+      "Sie werden verboten."
+     ],
+     "c": "a",
+     "e": "Weil einzelne Titel für Listen optimiert werden, verlieren Alben an Bedeutung.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Was beklagen manche Musiker?",
+     "o": [
+      "Zu niedrige Preise",
+      "Zu wenige Konzerte",
+      "Dass sie sich dem Mechanismus anpassen müssen",
+      "Zu viele Hörer"
+     ],
+     "c": "c",
+     "e": "Sie müssen sich anpassen, um überhaupt gehört zu werden.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Welches Argument bringen die Anbieter vor?",
+     "o": [
+      "Die Systeme sind perfekt.",
+      "Die Systeme schlagen auch Neues vor und machen lokale Szenen sichtbar.",
+      "Hörer wollen keine Vielfalt.",
+      "Die Systeme sind kostenlos."
+     ],
+     "c": "b",
+     "e": "Anbieter verweisen darauf, dass auch Neues vorgeschlagen und lokale Szenen sichtbar werden.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Was sollen Nutzer laut Text tun?",
+     "o": [
+      "Empfehlungen als Einladung verstehen und selbst nach Unbekanntem suchen",
+      "Alle Empfehlungen ablehnen",
+      "Nur Radio hören",
+      "Mehr bezahlen"
+     ],
+     "c": "a",
+     "e": "Sie sollen Empfehlungen als Einladung sehen und selbst suchen.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Was fordern Fachleute?",
+     "o": [
+      "Ein Verbot der Algorithmen",
+      "Mehr Werbung",
+      "Mehr Transparenz über die Kriterien der Vorschläge",
+      "Weniger Künstler"
+     ],
+     "c": "c",
+     "e": "Sie fordern mehr Transparenz über die Kriterien.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Welche Hauptaussage hat der Text?",
+     "o": [
+      "Algorithmen sind eindeutig schädlich.",
+      "Empfehlungsalgorithmen verändern Hörverhalten und Musikproduktion, bringen aber auch Chancen.",
+      "Streaming ist am Ende.",
+      "Radio ist besser."
+     ],
+     "c": "b",
+     "e": "Der Text beleuchtet Wirkungen der Algorithmen auf Hörer und Künstler sowie Chancen.",
+     "t": "main_idea"
+    }
+   ]
+  }
+ ]
+}

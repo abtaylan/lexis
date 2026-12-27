@@ -1,0 +1,375 @@
+{
+ "groups": [
+  {
+   "key": "r1",
+   "title": "Leseverstehen 1: Informationen aus dem Hochschulalltag",
+   "passage": "Text A – Orientierungsstudium: Wer sich bei der Fächerwahl unsicher ist, kann ein einjähriges Orientierungsstudium absolvieren. Dabei besuchen Studierende Einführungsveranstaltungen aus mehreren Fächern und werden individuell begleitet. Leistungen werden später für das gewählte Fach angerechnet. Das Programm ist zulassungsfrei, die Anmeldung erfolgt bis zum 15. September.\nText B – Kinderbetreuung: Die Hochschul-Kita nimmt Kinder von Studierenden und Beschäftigten ab einem Jahr auf. Die Plätze sind begrenzt; Anmeldungen sollten mindestens ein halbes Jahr vorher erfolgen. Die Öffnungszeiten richten sich nach dem Vorlesungsbetrieb. Studierende zahlen einen reduzierten Beitrag von 90 Euro pro Monat. Eine Notfallbetreuung für einzelne Stunden ist nach Absprache möglich.\nText C – Bibliothekseinführung: Neue Studierende können an einer 45-minütigen Einführung in die Bibliotheksnutzung teilnehmen. Dort wird gezeigt, wie man Bücher findet, Datenbanken nutzt und Literatur verwaltet. Die Termine finden in der ersten Semesterwoche täglich um 12 Uhr statt. Eine Anmeldung ist nicht nötig; die Gruppen sind auf 25 Personen begrenzt.\nText D – Studienabschluss-Feier: Die feierliche Zeugnisübergabe findet zweimal jährlich statt, im Juni und im Dezember. Absolventen dürfen bis zu vier Gäste mitbringen. Die Anmeldung läuft über das Prüfungsamt und ist verbindlich. Talar und Doktorhut können gegen eine Gebühr von 20 Euro geliehen werden. Die Feier wird im Internet übertragen.",
+   "qs": [
+    {
+     "q": "Wer weiß noch nicht, welches Fach er studieren soll?",
+     "o": [
+      "Text A",
+      "Text B",
+      "Text C",
+      "Text D"
+     ],
+     "c": "a",
+     "e": "Text A bietet ein Orientierungsstudium für Unentschlossene.",
+     "t": "matching_info"
+    },
+    {
+     "q": "Wer hat ein zweijähriges Kind und sucht Betreuung?",
+     "o": [
+      "Text A",
+      "Text B",
+      "Text C",
+      "Text D"
+     ],
+     "c": "b",
+     "e": "Text B nimmt Kinder ab einem Jahr auf.",
+     "t": "matching_info"
+    },
+    {
+     "q": "Wer möchte lernen, wie man Datenbanken benutzt?",
+     "o": [
+      "Text A",
+      "Text B",
+      "Text C",
+      "Text D"
+     ],
+     "c": "c",
+     "e": "Text C zeigt die Nutzung von Datenbanken.",
+     "t": "matching_info"
+    },
+    {
+     "q": "Wer möchte mit seiner Familie den Abschluss feiern?",
+     "o": [
+      "Text A",
+      "Text B",
+      "Text C",
+      "Text D"
+     ],
+     "c": "d",
+     "e": "Text D erlaubt bis zu vier Gäste bei der Feier.",
+     "t": "matching_info"
+    },
+    {
+     "q": "Wer braucht für einen kurzen Termin einmalig Betreuung?",
+     "o": [
+      "Text A",
+      "Text B",
+      "Text C",
+      "Text D"
+     ],
+     "c": "b",
+     "e": "Text B nennt eine Notfallbetreuung für einzelne Stunden.",
+     "t": "matching_info"
+    },
+    {
+     "q": "Wer kommt ohne Anmeldung zum Termin?",
+     "o": [
+      "Text A",
+      "Text B",
+      "Text C",
+      "Text D"
+     ],
+     "c": "c",
+     "e": "Text C verlangt keine Anmeldung.",
+     "t": "matching_info"
+    },
+    {
+     "q": "Wer kann später erbrachte Leistungen anrechnen lassen?",
+     "o": [
+      "Text A",
+      "Text B",
+      "Text C",
+      "Text D"
+     ],
+     "c": "a",
+     "e": "Text A nennt die spätere Anrechnung der Leistungen.",
+     "t": "matching_info"
+    },
+    {
+     "q": "Wer möchte eine Robe leihen?",
+     "o": [
+      "Text A",
+      "Text B",
+      "Text C",
+      "Text D"
+     ],
+     "c": "d",
+     "e": "Text D nennt Talar und Doktorhut gegen Gebühr.",
+     "t": "matching_info"
+    },
+    {
+     "q": "Wer muss sich sehr früh anmelden, weil die Plätze begrenzt sind?",
+     "o": [
+      "Text A",
+      "Text B",
+      "Text C",
+      "Text D"
+     ],
+     "c": "b",
+     "e": "Text B empfiehlt eine Anmeldung mindestens ein halbes Jahr vorher.",
+     "t": "matching_info"
+    },
+    {
+     "q": "Wer kann die Feier von zu Hause aus ansehen?",
+     "o": [
+      "Text A",
+      "Text B",
+      "Text C",
+      "Text D"
+     ],
+     "c": "d",
+     "e": "Text D sagt, die Feier werde im Internet übertragen.",
+     "t": "matching_info"
+    }
+   ]
+  },
+  {
+   "key": "r2",
+   "title": "Leseverstehen 2: Warum schlafen wir?",
+   "passage": "Schlaf nimmt etwa ein Drittel unseres Lebens ein, und dennoch ist seine Funktion bis heute nicht vollständig geklärt. Klar ist, dass er lebenswichtig ist: Tiere, denen man den Schlaf entzieht, sterben nach einigen Wochen, und beim Menschen führt anhaltender Schlafmangel zu Konzentrationsstörungen, Gereiztheit und erhöhter Anfälligkeit für Krankheiten.\nMehrere Theorien erklären, wozu Schlaf dient. Nach der Erholungstheorie werden im Schlaf Energiespeicher aufgefüllt und Zellen repariert. Die Gedächtnistheorie geht davon aus, dass das Gehirn nachts Erlebtes sortiert und wichtige Informationen festigt. Neuere Befunde zeigen zudem, dass im Schlaf Stoffwechselabfälle aus dem Gehirn abtransportiert werden, darunter Eiweiße, die mit Alzheimer in Verbindung gebracht werden.\nDer Schlaf verläuft in Zyklen von etwa 90 Minuten, die zwischen Leichtschlaf, Tiefschlaf und REM-Schlaf wechseln. Der Tiefschlaf ist besonders wichtig für die körperliche Erholung, während der REM-Schlaf, in dem wir intensiv träumen, für die Verarbeitung von Gefühlen bedeutsam ist.\nWie viel Schlaf nötig ist, ist individuell verschieden. Erwachsene benötigen im Durchschnitt sieben bis neun Stunden, Jugendliche etwas mehr. Entscheidend ist nicht nur die Dauer, sondern auch die Regelmäßigkeit. Fachleute raten zu festen Schlafenszeiten, einem kühlen, dunklen Schlafzimmer und dazu, abends Bildschirme zu meiden, da das Licht die Ausschüttung des Schlafhormons Melatonin hemmen kann.",
+   "qs": [
+    {
+     "q": "Schlaf nimmt etwa ein Drittel des Lebens ein.",
+     "o": [
+      "Richtig",
+      "Falsch",
+      "Der Text sagt dazu nichts."
+     ],
+     "c": "a",
+     "e": "Der Text nennt ein Drittel des Lebens.",
+     "t": "detail"
+    },
+    {
+     "q": "Die Funktion des Schlafs ist vollständig geklärt.",
+     "o": [
+      "Richtig",
+      "Falsch",
+      "Der Text sagt dazu nichts."
+     ],
+     "c": "b",
+     "e": "Die Funktion ist bis heute nicht vollständig geklärt.",
+     "t": "detail"
+    },
+    {
+     "q": "Anhaltender Schlafmangel macht anfälliger für Krankheiten.",
+     "o": [
+      "Richtig",
+      "Falsch",
+      "Der Text sagt dazu nichts."
+     ],
+     "c": "a",
+     "e": "Das nennt der Text als Folge von Schlafmangel.",
+     "t": "detail"
+    },
+    {
+     "q": "Nach der Gedächtnistheorie sortiert das Gehirn nachts Erlebtes.",
+     "o": [
+      "Richtig",
+      "Falsch",
+      "Der Text sagt dazu nichts."
+     ],
+     "c": "a",
+     "e": "Wichtige Informationen werden dabei gefestigt.",
+     "t": "detail"
+    },
+    {
+     "q": "Im Schlaf werden Stoffwechselabfälle aus dem Gehirn abtransportiert.",
+     "o": [
+      "Richtig",
+      "Falsch",
+      "Der Text sagt dazu nichts."
+     ],
+     "c": "a",
+     "e": "Das nennt der Text als neuere Befunde.",
+     "t": "detail"
+    },
+    {
+     "q": "Ein Schlafzyklus dauert etwa 30 Minuten.",
+     "o": [
+      "Richtig",
+      "Falsch",
+      "Der Text sagt dazu nichts."
+     ],
+     "c": "b",
+     "e": "Ein Zyklus dauert etwa 90 Minuten.",
+     "t": "detail"
+    },
+    {
+     "q": "Der Tiefschlaf ist besonders wichtig für die körperliche Erholung.",
+     "o": [
+      "Richtig",
+      "Falsch",
+      "Der Text sagt dazu nichts."
+     ],
+     "c": "a",
+     "e": "Das sagt der Text ausdrücklich.",
+     "t": "detail"
+    },
+    {
+     "q": "Der REM-Schlaf ist wichtig für die Verarbeitung von Gefühlen.",
+     "o": [
+      "Richtig",
+      "Falsch",
+      "Der Text sagt dazu nichts."
+     ],
+     "c": "a",
+     "e": "Der Text verbindet REM-Schlaf mit Gefühlsverarbeitung.",
+     "t": "detail"
+    },
+    {
+     "q": "Menschen, die gut schlafen, leben länger als andere.",
+     "o": [
+      "Richtig",
+      "Falsch",
+      "Der Text sagt dazu nichts."
+     ],
+     "c": "c",
+     "e": "Die Lebenserwartung wird im Text nicht erwähnt.",
+     "t": "detail"
+    },
+    {
+     "q": "Bildschirmlicht kann die Ausschüttung von Melatonin hemmen.",
+     "o": [
+      "Richtig",
+      "Falsch",
+      "Der Text sagt dazu nichts."
+     ],
+     "c": "a",
+     "e": "Deshalb raten Fachleute, abends Bildschirme zu meiden.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "r3",
+   "title": "Leseverstehen 3: Tourismus und Overtourism",
+   "passage": "Der weltweite Tourismus ist in den letzten Jahrzehnten stark gewachsen. Vor der Pandemie lag die Zahl der internationalen Ankünfte bei rund 1,5 Milliarden pro Jahr. Für viele Regionen ist der Tourismus ein wichtiger Wirtschaftsfaktor, der Arbeitsplätze schafft und Einnahmen bringt. Zugleich klagen Einwohner beliebter Reiseziele wie Venedig, Barcelona oder Amsterdam über Überfüllung, steigende Mieten und Lärm.\nDieses Phänomen wird als Overtourism bezeichnet. Ursachen sind unter anderem billige Flüge, Kreuzfahrten, die tausende Passagiere gleichzeitig an Land bringen, und Vermietungsplattformen, durch die Wohnungen dem regulären Mietmarkt entzogen werden. Auch soziale Medien tragen dazu bei, dass bestimmte Orte plötzlich Massen anziehen.\nStädte reagieren mit unterschiedlichen Maßnahmen. Venedig erhebt für Tagesgäste zeitweise eine Eintrittsgebühr, Amsterdam beschränkt Kreuzfahrtschiffe, und Barcelona verbietet neue Ferienwohnungen. Kritiker bemängeln, dass solche Maßnahmen oft nur Symptome bekämpfen und Touristenströme lediglich verlagern. Zudem seien sie sozial problematisch, wenn Reisen dadurch zum Privileg der Wohlhabenden werde.\nFachleute empfehlen, den Tourismus breiter zu verteilen: auf mehr Regionen und über das ganze Jahr. Reisende können beitragen, indem sie in der Nebensaison reisen, lokale Anbieter nutzen und weniger bekannte Ziele wählen. Eine nachhaltige Entwicklung gelingt nach Ansicht vieler Experten nur, wenn die Bevölkerung vor Ort mitentscheiden kann und vom Tourismus tatsächlich profitiert.",
+   "qs": [
+    {
+     "q": "Wie hoch war die Zahl der internationalen Ankünfte vor der Pandemie?",
+     "o": [
+      "Etwa 150 Millionen",
+      "Rund 1,5 Milliarden",
+      "Rund 15 Milliarden",
+      "Etwa 15 Millionen"
+     ],
+     "c": "b",
+     "e": "Es waren rund 1,5 Milliarden Ankünfte pro Jahr.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Welche Vorteile hat Tourismus für viele Regionen?",
+     "o": [
+      "Er schafft Arbeitsplätze und bringt Einnahmen.",
+      "Er senkt die Preise.",
+      "Er verringert den Verkehr.",
+      "Er schützt die Natur."
+     ],
+     "c": "a",
+     "e": "Tourismus ist ein wichtiger Wirtschaftsfaktor.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Worüber klagen Einwohner beliebter Reiseziele?",
+     "o": [
+      "Über zu wenige Gäste",
+      "Über sinkende Mieten",
+      "Über Überfüllung, steigende Mieten und Lärm",
+      "Über zu viele Parkplätze"
+     ],
+     "c": "c",
+     "e": "Das nennt der Text als Klagen.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Was versteht man unter Overtourism?",
+     "o": [
+      "Zu wenig Tourismus",
+      "Eine Überlastung von Reisezielen durch zu viele Touristen",
+      "Billige Hotels",
+      "Reisen im Winter"
+     ],
+     "c": "b",
+     "e": "Overtourism bezeichnet Überfüllung beliebter Ziele.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Wie tragen Vermietungsplattformen zum Problem bei?",
+     "o": [
+      "Wohnungen werden dem regulären Mietmarkt entzogen.",
+      "Sie senken die Mieten.",
+      "Sie schaffen Wohnraum.",
+      "Sie bauen Hotels."
+     ],
+     "c": "a",
+     "e": "Sie entziehen dem Mietmarkt Wohnungen.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Welche Maßnahme ergreift Barcelona?",
+     "o": [
+      "Es erhebt Eintritt.",
+      "Es beschränkt Kreuzfahrten.",
+      "Es verbietet neue Ferienwohnungen.",
+      "Es verbietet Touristen."
+     ],
+     "c": "c",
+     "e": "Barcelona verbietet neue Ferienwohnungen.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Was kritisieren Kritiker an den Maßnahmen?",
+     "o": [
+      "Sie sind zu mild.",
+      "Sie bekämpfen oft nur Symptome und verlagern Ströme.",
+      "Sie sind zu teuer.",
+      "Sie sind unnötig."
+     ],
+     "c": "b",
+     "e": "Sie bekämpfen nur Symptome und verlagern Touristenströme.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Welches soziale Problem wird genannt?",
+     "o": [
+      "Reisen könnte zum Privileg der Wohlhabenden werden.",
+      "Reisen wird kostenlos.",
+      "Alle reisen weniger.",
+      "Hotels schließen."
+     ],
+     "c": "a",
+     "e": "Der Text nennt die Gefahr eines Privilegs der Wohlhabenden.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Was empfehlen Fachleute?",
+     "o": [
+      "Weniger Regionen zu bewerben",
+      "Nur Hochsaison",
+      "Tourismus über mehr Regionen und das ganze Jahr zu verteilen",
+      "Alle Flüge zu stoppen"
+     ],
+     "c": "c",
+     "e": "Sie empfehlen eine breitere Verteilung.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Wie ist die Haltung des Textes zum Tourismus?",
+     "o": [
+      "Rein ablehnend",
+      "Differenziert, mit Chancen und Problemen",
+      "Rein begeistert",
+      "Gleichgültig"
+     ],
+     "c": "b",
+     "e": "Der Text nennt Vorteile ebenso wie Probleme.",
+     "t": "attitude"
+    }
+   ]
+  }
+ ]
+}

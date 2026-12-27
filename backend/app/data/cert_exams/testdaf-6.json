@@ -1,0 +1,1731 @@
+{
+ "exam_type": "testdaf",
+ "lang": "de",
+ "field": null,
+ "mock_no": 6,
+ "source": "Lexis ozgun icerik",
+ "questions": [
+  {
+   "position": 1,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "Leseverstehen 1: Informationen aus dem Hochschulalltag",
+   "passage": "Text A – Careers Service: Der Careers Service berät zu Bewerbung und Berufseinstieg. Angeboten werden Lebenslauf-Checks, Bewerbungstrainings mit Videoanalyse und eine jährliche Firmenkontaktmesse im Mai. Die Beratung ist für Studierende und Absolventen bis zwei Jahre nach dem Abschluss kostenlos. Termine müssen mindestens drei Tage im Voraus gebucht werden.\nText B – Psychologische Beratung: Die Beratungsstelle hilft bei Prüfungsangst, Stress und Motivationsproblemen. Die Gespräche sind vertraulich und kostenlos. In der Regel sind bis zu fünf Termine möglich; bei Bedarf wird an externe Therapeuten weitervermittelt. Kurzfristige Termine gibt es in einer offenen Sprechstunde mittwochs von 14 bis 16 Uhr ohne Anmeldung.\nText C – Rechenzentrum: Das Rechenzentrum stellt allen Studierenden einen Zugang zu WLAN, E-Mail und Lernplattform zur Verfügung. Das Passwort muss alle zwölf Monate geändert werden. Software wie Textverarbeitung und Statistikprogramme kann zu Sonderpreisen erworben werden. Bei technischen Problemen hilft der Support persönlich im Gebäude 4 oder per Telefon.\nText D – Studienberatung: Die allgemeine Studienberatung unterstützt bei Fragen zu Studienwahl, Fachwechsel und Studienabbruch. Sie informiert über Alternativen wie duale Ausbildung oder Quereinstieg. Die Beratung findet persönlich, telefonisch und per Videochat statt. Ein ausführliches Erstgespräch dauert etwa 60 Minuten.",
+   "question_text": "Wer möchte seinen Lebenslauf prüfen lassen?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Text A"
+    },
+    {
+     "id": "b",
+     "text": "Text B"
+    },
+    {
+     "id": "c",
+     "text": "Text C"
+    },
+    {
+     "id": "d",
+     "text": "Text D"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Text A bietet Lebenslauf-Checks an.",
+   "topic_tag": "matching_info"
+  },
+  {
+   "position": 2,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "Leseverstehen 1: Informationen aus dem Hochschulalltag",
+   "passage": "Text A – Careers Service: Der Careers Service berät zu Bewerbung und Berufseinstieg. Angeboten werden Lebenslauf-Checks, Bewerbungstrainings mit Videoanalyse und eine jährliche Firmenkontaktmesse im Mai. Die Beratung ist für Studierende und Absolventen bis zwei Jahre nach dem Abschluss kostenlos. Termine müssen mindestens drei Tage im Voraus gebucht werden.\nText B – Psychologische Beratung: Die Beratungsstelle hilft bei Prüfungsangst, Stress und Motivationsproblemen. Die Gespräche sind vertraulich und kostenlos. In der Regel sind bis zu fünf Termine möglich; bei Bedarf wird an externe Therapeuten weitervermittelt. Kurzfristige Termine gibt es in einer offenen Sprechstunde mittwochs von 14 bis 16 Uhr ohne Anmeldung.\nText C – Rechenzentrum: Das Rechenzentrum stellt allen Studierenden einen Zugang zu WLAN, E-Mail und Lernplattform zur Verfügung. Das Passwort muss alle zwölf Monate geändert werden. Software wie Textverarbeitung und Statistikprogramme kann zu Sonderpreisen erworben werden. Bei technischen Problemen hilft der Support persönlich im Gebäude 4 oder per Telefon.\nText D – Studienberatung: Die allgemeine Studienberatung unterstützt bei Fragen zu Studienwahl, Fachwechsel und Studienabbruch. Sie informiert über Alternativen wie duale Ausbildung oder Quereinstieg. Die Beratung findet persönlich, telefonisch und per Videochat statt. Ein ausführliches Erstgespräch dauert etwa 60 Minuten.",
+   "question_text": "Wer leidet unter Prüfungsangst?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Text A"
+    },
+    {
+     "id": "b",
+     "text": "Text B"
+    },
+    {
+     "id": "c",
+     "text": "Text C"
+    },
+    {
+     "id": "d",
+     "text": "Text D"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Text B hilft bei Prüfungsangst und Stress.",
+   "topic_tag": "matching_info"
+  },
+  {
+   "position": 3,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "Leseverstehen 1: Informationen aus dem Hochschulalltag",
+   "passage": "Text A – Careers Service: Der Careers Service berät zu Bewerbung und Berufseinstieg. Angeboten werden Lebenslauf-Checks, Bewerbungstrainings mit Videoanalyse und eine jährliche Firmenkontaktmesse im Mai. Die Beratung ist für Studierende und Absolventen bis zwei Jahre nach dem Abschluss kostenlos. Termine müssen mindestens drei Tage im Voraus gebucht werden.\nText B – Psychologische Beratung: Die Beratungsstelle hilft bei Prüfungsangst, Stress und Motivationsproblemen. Die Gespräche sind vertraulich und kostenlos. In der Regel sind bis zu fünf Termine möglich; bei Bedarf wird an externe Therapeuten weitervermittelt. Kurzfristige Termine gibt es in einer offenen Sprechstunde mittwochs von 14 bis 16 Uhr ohne Anmeldung.\nText C – Rechenzentrum: Das Rechenzentrum stellt allen Studierenden einen Zugang zu WLAN, E-Mail und Lernplattform zur Verfügung. Das Passwort muss alle zwölf Monate geändert werden. Software wie Textverarbeitung und Statistikprogramme kann zu Sonderpreisen erworben werden. Bei technischen Problemen hilft der Support persönlich im Gebäude 4 oder per Telefon.\nText D – Studienberatung: Die allgemeine Studienberatung unterstützt bei Fragen zu Studienwahl, Fachwechsel und Studienabbruch. Sie informiert über Alternativen wie duale Ausbildung oder Quereinstieg. Die Beratung findet persönlich, telefonisch und per Videochat statt. Ein ausführliches Erstgespräch dauert etwa 60 Minuten.",
+   "question_text": "Wer hat ein Problem mit der Lernplattform?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Text A"
+    },
+    {
+     "id": "b",
+     "text": "Text B"
+    },
+    {
+     "id": "c",
+     "text": "Text C"
+    },
+    {
+     "id": "d",
+     "text": "Text D"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Text C nennt Support für technische Probleme mit Zugängen.",
+   "topic_tag": "matching_info"
+  },
+  {
+   "position": 4,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "Leseverstehen 1: Informationen aus dem Hochschulalltag",
+   "passage": "Text A – Careers Service: Der Careers Service berät zu Bewerbung und Berufseinstieg. Angeboten werden Lebenslauf-Checks, Bewerbungstrainings mit Videoanalyse und eine jährliche Firmenkontaktmesse im Mai. Die Beratung ist für Studierende und Absolventen bis zwei Jahre nach dem Abschluss kostenlos. Termine müssen mindestens drei Tage im Voraus gebucht werden.\nText B – Psychologische Beratung: Die Beratungsstelle hilft bei Prüfungsangst, Stress und Motivationsproblemen. Die Gespräche sind vertraulich und kostenlos. In der Regel sind bis zu fünf Termine möglich; bei Bedarf wird an externe Therapeuten weitervermittelt. Kurzfristige Termine gibt es in einer offenen Sprechstunde mittwochs von 14 bis 16 Uhr ohne Anmeldung.\nText C – Rechenzentrum: Das Rechenzentrum stellt allen Studierenden einen Zugang zu WLAN, E-Mail und Lernplattform zur Verfügung. Das Passwort muss alle zwölf Monate geändert werden. Software wie Textverarbeitung und Statistikprogramme kann zu Sonderpreisen erworben werden. Bei technischen Problemen hilft der Support persönlich im Gebäude 4 oder per Telefon.\nText D – Studienberatung: Die allgemeine Studienberatung unterstützt bei Fragen zu Studienwahl, Fachwechsel und Studienabbruch. Sie informiert über Alternativen wie duale Ausbildung oder Quereinstieg. Die Beratung findet persönlich, telefonisch und per Videochat statt. Ein ausführliches Erstgespräch dauert etwa 60 Minuten.",
+   "question_text": "Wer überlegt, das Studium abzubrechen?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Text A"
+    },
+    {
+     "id": "b",
+     "text": "Text B"
+    },
+    {
+     "id": "c",
+     "text": "Text C"
+    },
+    {
+     "id": "d",
+     "text": "Text D"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Text D berät bei Fachwechsel und Studienabbruch.",
+   "topic_tag": "matching_info"
+  },
+  {
+   "position": 5,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "Leseverstehen 1: Informationen aus dem Hochschulalltag",
+   "passage": "Text A – Careers Service: Der Careers Service berät zu Bewerbung und Berufseinstieg. Angeboten werden Lebenslauf-Checks, Bewerbungstrainings mit Videoanalyse und eine jährliche Firmenkontaktmesse im Mai. Die Beratung ist für Studierende und Absolventen bis zwei Jahre nach dem Abschluss kostenlos. Termine müssen mindestens drei Tage im Voraus gebucht werden.\nText B – Psychologische Beratung: Die Beratungsstelle hilft bei Prüfungsangst, Stress und Motivationsproblemen. Die Gespräche sind vertraulich und kostenlos. In der Regel sind bis zu fünf Termine möglich; bei Bedarf wird an externe Therapeuten weitervermittelt. Kurzfristige Termine gibt es in einer offenen Sprechstunde mittwochs von 14 bis 16 Uhr ohne Anmeldung.\nText C – Rechenzentrum: Das Rechenzentrum stellt allen Studierenden einen Zugang zu WLAN, E-Mail und Lernplattform zur Verfügung. Das Passwort muss alle zwölf Monate geändert werden. Software wie Textverarbeitung und Statistikprogramme kann zu Sonderpreisen erworben werden. Bei technischen Problemen hilft der Support persönlich im Gebäude 4 oder per Telefon.\nText D – Studienberatung: Die allgemeine Studienberatung unterstützt bei Fragen zu Studienwahl, Fachwechsel und Studienabbruch. Sie informiert über Alternativen wie duale Ausbildung oder Quereinstieg. Die Beratung findet persönlich, telefonisch und per Videochat statt. Ein ausführliches Erstgespräch dauert etwa 60 Minuten.",
+   "question_text": "Wer braucht kurzfristig ohne Anmeldung ein Gespräch?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Text A"
+    },
+    {
+     "id": "b",
+     "text": "Text B"
+    },
+    {
+     "id": "c",
+     "text": "Text C"
+    },
+    {
+     "id": "d",
+     "text": "Text D"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Text B nennt eine offene Sprechstunde ohne Anmeldung.",
+   "topic_tag": "matching_info"
+  },
+  {
+   "position": 6,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "Leseverstehen 1: Informationen aus dem Hochschulalltag",
+   "passage": "Text A – Careers Service: Der Careers Service berät zu Bewerbung und Berufseinstieg. Angeboten werden Lebenslauf-Checks, Bewerbungstrainings mit Videoanalyse und eine jährliche Firmenkontaktmesse im Mai. Die Beratung ist für Studierende und Absolventen bis zwei Jahre nach dem Abschluss kostenlos. Termine müssen mindestens drei Tage im Voraus gebucht werden.\nText B – Psychologische Beratung: Die Beratungsstelle hilft bei Prüfungsangst, Stress und Motivationsproblemen. Die Gespräche sind vertraulich und kostenlos. In der Regel sind bis zu fünf Termine möglich; bei Bedarf wird an externe Therapeuten weitervermittelt. Kurzfristige Termine gibt es in einer offenen Sprechstunde mittwochs von 14 bis 16 Uhr ohne Anmeldung.\nText C – Rechenzentrum: Das Rechenzentrum stellt allen Studierenden einen Zugang zu WLAN, E-Mail und Lernplattform zur Verfügung. Das Passwort muss alle zwölf Monate geändert werden. Software wie Textverarbeitung und Statistikprogramme kann zu Sonderpreisen erworben werden. Bei technischen Problemen hilft der Support persönlich im Gebäude 4 oder per Telefon.\nText D – Studienberatung: Die allgemeine Studienberatung unterstützt bei Fragen zu Studienwahl, Fachwechsel und Studienabbruch. Sie informiert über Alternativen wie duale Ausbildung oder Quereinstieg. Die Beratung findet persönlich, telefonisch und per Videochat statt. Ein ausführliches Erstgespräch dauert etwa 60 Minuten.",
+   "question_text": "Wer sucht Kontakt zu Firmen für den Berufseinstieg?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Text A"
+    },
+    {
+     "id": "b",
+     "text": "Text B"
+    },
+    {
+     "id": "c",
+     "text": "Text C"
+    },
+    {
+     "id": "d",
+     "text": "Text D"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Text A nennt eine Firmenkontaktmesse.",
+   "topic_tag": "matching_info"
+  },
+  {
+   "position": 7,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "Leseverstehen 1: Informationen aus dem Hochschulalltag",
+   "passage": "Text A – Careers Service: Der Careers Service berät zu Bewerbung und Berufseinstieg. Angeboten werden Lebenslauf-Checks, Bewerbungstrainings mit Videoanalyse und eine jährliche Firmenkontaktmesse im Mai. Die Beratung ist für Studierende und Absolventen bis zwei Jahre nach dem Abschluss kostenlos. Termine müssen mindestens drei Tage im Voraus gebucht werden.\nText B – Psychologische Beratung: Die Beratungsstelle hilft bei Prüfungsangst, Stress und Motivationsproblemen. Die Gespräche sind vertraulich und kostenlos. In der Regel sind bis zu fünf Termine möglich; bei Bedarf wird an externe Therapeuten weitervermittelt. Kurzfristige Termine gibt es in einer offenen Sprechstunde mittwochs von 14 bis 16 Uhr ohne Anmeldung.\nText C – Rechenzentrum: Das Rechenzentrum stellt allen Studierenden einen Zugang zu WLAN, E-Mail und Lernplattform zur Verfügung. Das Passwort muss alle zwölf Monate geändert werden. Software wie Textverarbeitung und Statistikprogramme kann zu Sonderpreisen erworben werden. Bei technischen Problemen hilft der Support persönlich im Gebäude 4 oder per Telefon.\nText D – Studienberatung: Die allgemeine Studienberatung unterstützt bei Fragen zu Studienwahl, Fachwechsel und Studienabbruch. Sie informiert über Alternativen wie duale Ausbildung oder Quereinstieg. Die Beratung findet persönlich, telefonisch und per Videochat statt. Ein ausführliches Erstgespräch dauert etwa 60 Minuten.",
+   "question_text": "Wer möchte günstig Statistiksoftware kaufen?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Text A"
+    },
+    {
+     "id": "b",
+     "text": "Text B"
+    },
+    {
+     "id": "c",
+     "text": "Text C"
+    },
+    {
+     "id": "d",
+     "text": "Text D"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Text C erwähnt Software zu Sonderpreisen.",
+   "topic_tag": "matching_info"
+  },
+  {
+   "position": 8,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "Leseverstehen 1: Informationen aus dem Hochschulalltag",
+   "passage": "Text A – Careers Service: Der Careers Service berät zu Bewerbung und Berufseinstieg. Angeboten werden Lebenslauf-Checks, Bewerbungstrainings mit Videoanalyse und eine jährliche Firmenkontaktmesse im Mai. Die Beratung ist für Studierende und Absolventen bis zwei Jahre nach dem Abschluss kostenlos. Termine müssen mindestens drei Tage im Voraus gebucht werden.\nText B – Psychologische Beratung: Die Beratungsstelle hilft bei Prüfungsangst, Stress und Motivationsproblemen. Die Gespräche sind vertraulich und kostenlos. In der Regel sind bis zu fünf Termine möglich; bei Bedarf wird an externe Therapeuten weitervermittelt. Kurzfristige Termine gibt es in einer offenen Sprechstunde mittwochs von 14 bis 16 Uhr ohne Anmeldung.\nText C – Rechenzentrum: Das Rechenzentrum stellt allen Studierenden einen Zugang zu WLAN, E-Mail und Lernplattform zur Verfügung. Das Passwort muss alle zwölf Monate geändert werden. Software wie Textverarbeitung und Statistikprogramme kann zu Sonderpreisen erworben werden. Bei technischen Problemen hilft der Support persönlich im Gebäude 4 oder per Telefon.\nText D – Studienberatung: Die allgemeine Studienberatung unterstützt bei Fragen zu Studienwahl, Fachwechsel und Studienabbruch. Sie informiert über Alternativen wie duale Ausbildung oder Quereinstieg. Die Beratung findet persönlich, telefonisch und per Videochat statt. Ein ausführliches Erstgespräch dauert etwa 60 Minuten.",
+   "question_text": "Wer möchte sich über eine duale Ausbildung informieren?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Text A"
+    },
+    {
+     "id": "b",
+     "text": "Text B"
+    },
+    {
+     "id": "c",
+     "text": "Text C"
+    },
+    {
+     "id": "d",
+     "text": "Text D"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Text D informiert über Alternativen wie duale Ausbildung.",
+   "topic_tag": "matching_info"
+  },
+  {
+   "position": 9,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "Leseverstehen 1: Informationen aus dem Hochschulalltag",
+   "passage": "Text A – Careers Service: Der Careers Service berät zu Bewerbung und Berufseinstieg. Angeboten werden Lebenslauf-Checks, Bewerbungstrainings mit Videoanalyse und eine jährliche Firmenkontaktmesse im Mai. Die Beratung ist für Studierende und Absolventen bis zwei Jahre nach dem Abschluss kostenlos. Termine müssen mindestens drei Tage im Voraus gebucht werden.\nText B – Psychologische Beratung: Die Beratungsstelle hilft bei Prüfungsangst, Stress und Motivationsproblemen. Die Gespräche sind vertraulich und kostenlos. In der Regel sind bis zu fünf Termine möglich; bei Bedarf wird an externe Therapeuten weitervermittelt. Kurzfristige Termine gibt es in einer offenen Sprechstunde mittwochs von 14 bis 16 Uhr ohne Anmeldung.\nText C – Rechenzentrum: Das Rechenzentrum stellt allen Studierenden einen Zugang zu WLAN, E-Mail und Lernplattform zur Verfügung. Das Passwort muss alle zwölf Monate geändert werden. Software wie Textverarbeitung und Statistikprogramme kann zu Sonderpreisen erworben werden. Bei technischen Problemen hilft der Support persönlich im Gebäude 4 oder per Telefon.\nText D – Studienberatung: Die allgemeine Studienberatung unterstützt bei Fragen zu Studienwahl, Fachwechsel und Studienabbruch. Sie informiert über Alternativen wie duale Ausbildung oder Quereinstieg. Die Beratung findet persönlich, telefonisch und per Videochat statt. Ein ausführliches Erstgespräch dauert etwa 60 Minuten.",
+   "question_text": "Wer kann nach dem Abschluss noch kostenlos beraten werden?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Text A"
+    },
+    {
+     "id": "b",
+     "text": "Text B"
+    },
+    {
+     "id": "c",
+     "text": "Text C"
+    },
+    {
+     "id": "d",
+     "text": "Text D"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Text A gilt bis zwei Jahre nach dem Abschluss.",
+   "topic_tag": "matching_info"
+  },
+  {
+   "position": 10,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "Leseverstehen 1: Informationen aus dem Hochschulalltag",
+   "passage": "Text A – Careers Service: Der Careers Service berät zu Bewerbung und Berufseinstieg. Angeboten werden Lebenslauf-Checks, Bewerbungstrainings mit Videoanalyse und eine jährliche Firmenkontaktmesse im Mai. Die Beratung ist für Studierende und Absolventen bis zwei Jahre nach dem Abschluss kostenlos. Termine müssen mindestens drei Tage im Voraus gebucht werden.\nText B – Psychologische Beratung: Die Beratungsstelle hilft bei Prüfungsangst, Stress und Motivationsproblemen. Die Gespräche sind vertraulich und kostenlos. In der Regel sind bis zu fünf Termine möglich; bei Bedarf wird an externe Therapeuten weitervermittelt. Kurzfristige Termine gibt es in einer offenen Sprechstunde mittwochs von 14 bis 16 Uhr ohne Anmeldung.\nText C – Rechenzentrum: Das Rechenzentrum stellt allen Studierenden einen Zugang zu WLAN, E-Mail und Lernplattform zur Verfügung. Das Passwort muss alle zwölf Monate geändert werden. Software wie Textverarbeitung und Statistikprogramme kann zu Sonderpreisen erworben werden. Bei technischen Problemen hilft der Support persönlich im Gebäude 4 oder per Telefon.\nText D – Studienberatung: Die allgemeine Studienberatung unterstützt bei Fragen zu Studienwahl, Fachwechsel und Studienabbruch. Sie informiert über Alternativen wie duale Ausbildung oder Quereinstieg. Die Beratung findet persönlich, telefonisch und per Videochat statt. Ein ausführliches Erstgespräch dauert etwa 60 Minuten.",
+   "question_text": "Wo werden Ratsuchende bei Bedarf an externe Fachleute vermittelt?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Text A"
+    },
+    {
+     "id": "b",
+     "text": "Text B"
+    },
+    {
+     "id": "c",
+     "text": "Text C"
+    },
+    {
+     "id": "d",
+     "text": "Text D"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Text B nennt Weitervermittlung an externe Therapeuten.",
+   "topic_tag": "matching_info"
+  },
+  {
+   "position": 11,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "Leseverstehen 2: Die Entstehung der Sprache",
+   "passage": "Wann und wie der Mensch zu sprechen begann, gehört zu den ältesten Fragen der Wissenschaft. Da gesprochene Sprache keine Spuren hinterlässt, sind Forscher auf indirekte Hinweise angewiesen. Dazu zählen die Anatomie von Kehlkopf und Zungenbein, Werkzeugfunde, die auf Zusammenarbeit schließen lassen, sowie genetische Untersuchungen.\nEine verbreitete Annahme lautet, dass Sprache vor mindestens 100 000 Jahren entstand, weil sich Gesellschaften um diese Zeit stärker organisierten und Symbole verwendeten. Andere Forscher halten es für wahrscheinlich, dass bereits Vorfahren des modernen Menschen, etwa die Neandertaler, über eine einfachere Form verfügten. Der Nachweis eines Gens, das für Sprachentwicklung wichtig ist, auch im Erbgut der Neandertaler, stützt diese Sicht.\nStreit besteht auch darüber, wie sich Sprache entwickelte. Nach der Gestentheorie entstand sie aus Gebärden, die allmählich durch Laute ergänzt wurden. Eine andere Theorie sieht den Ursprung in Rufen, die etwa Gefahren signalisierten. Wieder andere betonen die Rolle von Gesang und Rhythmus beim Zusammenhalt der Gruppe. Keine dieser Theorien konnte bisher eindeutig belegt werden.\nEinigkeit herrscht darüber, dass Sprache ein enormer evolutionärer Vorteil war. Sie ermöglicht es, Wissen weiterzugeben, Pläne abzustimmen und über Vergangenes und Zukünftiges zu sprechen. Dadurch konnten Gruppen kooperieren und komplexere Gesellschaften bilden, als es ohne Sprache möglich gewesen wäre.",
+   "question_text": "Gesprochene Sprache hinterlässt keine direkten Spuren.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Richtig"
+    },
+    {
+     "id": "b",
+     "text": "Falsch"
+    },
+    {
+     "id": "c",
+     "text": "Der Text sagt dazu nichts."
+    }
+   ],
+   "correct": "a",
+   "explanation": "Deshalb sind Forscher auf indirekte Hinweise angewiesen.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 12,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "Leseverstehen 2: Die Entstehung der Sprache",
+   "passage": "Wann und wie der Mensch zu sprechen begann, gehört zu den ältesten Fragen der Wissenschaft. Da gesprochene Sprache keine Spuren hinterlässt, sind Forscher auf indirekte Hinweise angewiesen. Dazu zählen die Anatomie von Kehlkopf und Zungenbein, Werkzeugfunde, die auf Zusammenarbeit schließen lassen, sowie genetische Untersuchungen.\nEine verbreitete Annahme lautet, dass Sprache vor mindestens 100 000 Jahren entstand, weil sich Gesellschaften um diese Zeit stärker organisierten und Symbole verwendeten. Andere Forscher halten es für wahrscheinlich, dass bereits Vorfahren des modernen Menschen, etwa die Neandertaler, über eine einfachere Form verfügten. Der Nachweis eines Gens, das für Sprachentwicklung wichtig ist, auch im Erbgut der Neandertaler, stützt diese Sicht.\nStreit besteht auch darüber, wie sich Sprache entwickelte. Nach der Gestentheorie entstand sie aus Gebärden, die allmählich durch Laute ergänzt wurden. Eine andere Theorie sieht den Ursprung in Rufen, die etwa Gefahren signalisierten. Wieder andere betonen die Rolle von Gesang und Rhythmus beim Zusammenhalt der Gruppe. Keine dieser Theorien konnte bisher eindeutig belegt werden.\nEinigkeit herrscht darüber, dass Sprache ein enormer evolutionärer Vorteil war. Sie ermöglicht es, Wissen weiterzugeben, Pläne abzustimmen und über Vergangenes und Zukünftiges zu sprechen. Dadurch konnten Gruppen kooperieren und komplexere Gesellschaften bilden, als es ohne Sprache möglich gewesen wäre.",
+   "question_text": "Genetische Untersuchungen spielen bei der Erforschung keine Rolle.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Richtig"
+    },
+    {
+     "id": "b",
+     "text": "Falsch"
+    },
+    {
+     "id": "c",
+     "text": "Der Text sagt dazu nichts."
+    }
+   ],
+   "correct": "b",
+   "explanation": "Genetische Untersuchungen werden als Hinweise genannt.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 13,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "Leseverstehen 2: Die Entstehung der Sprache",
+   "passage": "Wann und wie der Mensch zu sprechen begann, gehört zu den ältesten Fragen der Wissenschaft. Da gesprochene Sprache keine Spuren hinterlässt, sind Forscher auf indirekte Hinweise angewiesen. Dazu zählen die Anatomie von Kehlkopf und Zungenbein, Werkzeugfunde, die auf Zusammenarbeit schließen lassen, sowie genetische Untersuchungen.\nEine verbreitete Annahme lautet, dass Sprache vor mindestens 100 000 Jahren entstand, weil sich Gesellschaften um diese Zeit stärker organisierten und Symbole verwendeten. Andere Forscher halten es für wahrscheinlich, dass bereits Vorfahren des modernen Menschen, etwa die Neandertaler, über eine einfachere Form verfügten. Der Nachweis eines Gens, das für Sprachentwicklung wichtig ist, auch im Erbgut der Neandertaler, stützt diese Sicht.\nStreit besteht auch darüber, wie sich Sprache entwickelte. Nach der Gestentheorie entstand sie aus Gebärden, die allmählich durch Laute ergänzt wurden. Eine andere Theorie sieht den Ursprung in Rufen, die etwa Gefahren signalisierten. Wieder andere betonen die Rolle von Gesang und Rhythmus beim Zusammenhalt der Gruppe. Keine dieser Theorien konnte bisher eindeutig belegt werden.\nEinigkeit herrscht darüber, dass Sprache ein enormer evolutionärer Vorteil war. Sie ermöglicht es, Wissen weiterzugeben, Pläne abzustimmen und über Vergangenes und Zukünftiges zu sprechen. Dadurch konnten Gruppen kooperieren und komplexere Gesellschaften bilden, als es ohne Sprache möglich gewesen wäre.",
+   "question_text": "Manche Forscher nehmen an, Sprache sei vor mindestens 100 000 Jahren entstanden.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Richtig"
+    },
+    {
+     "id": "b",
+     "text": "Falsch"
+    },
+    {
+     "id": "c",
+     "text": "Der Text sagt dazu nichts."
+    }
+   ],
+   "correct": "a",
+   "explanation": "Eine verbreitete Annahme lautet, Sprache sei mindestens 100 000 Jahre alt.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 14,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "Leseverstehen 2: Die Entstehung der Sprache",
+   "passage": "Wann und wie der Mensch zu sprechen begann, gehört zu den ältesten Fragen der Wissenschaft. Da gesprochene Sprache keine Spuren hinterlässt, sind Forscher auf indirekte Hinweise angewiesen. Dazu zählen die Anatomie von Kehlkopf und Zungenbein, Werkzeugfunde, die auf Zusammenarbeit schließen lassen, sowie genetische Untersuchungen.\nEine verbreitete Annahme lautet, dass Sprache vor mindestens 100 000 Jahren entstand, weil sich Gesellschaften um diese Zeit stärker organisierten und Symbole verwendeten. Andere Forscher halten es für wahrscheinlich, dass bereits Vorfahren des modernen Menschen, etwa die Neandertaler, über eine einfachere Form verfügten. Der Nachweis eines Gens, das für Sprachentwicklung wichtig ist, auch im Erbgut der Neandertaler, stützt diese Sicht.\nStreit besteht auch darüber, wie sich Sprache entwickelte. Nach der Gestentheorie entstand sie aus Gebärden, die allmählich durch Laute ergänzt wurden. Eine andere Theorie sieht den Ursprung in Rufen, die etwa Gefahren signalisierten. Wieder andere betonen die Rolle von Gesang und Rhythmus beim Zusammenhalt der Gruppe. Keine dieser Theorien konnte bisher eindeutig belegt werden.\nEinigkeit herrscht darüber, dass Sprache ein enormer evolutionärer Vorteil war. Sie ermöglicht es, Wissen weiterzugeben, Pläne abzustimmen und über Vergangenes und Zukünftiges zu sprechen. Dadurch konnten Gruppen kooperieren und komplexere Gesellschaften bilden, als es ohne Sprache möglich gewesen wäre.",
+   "question_text": "Auch Neandertaler könnten eine einfachere Form von Sprache besessen haben.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Richtig"
+    },
+    {
+     "id": "b",
+     "text": "Falsch"
+    },
+    {
+     "id": "c",
+     "text": "Der Text sagt dazu nichts."
+    }
+   ],
+   "correct": "a",
+   "explanation": "Andere Forscher halten das für wahrscheinlich.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 15,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "Leseverstehen 2: Die Entstehung der Sprache",
+   "passage": "Wann und wie der Mensch zu sprechen begann, gehört zu den ältesten Fragen der Wissenschaft. Da gesprochene Sprache keine Spuren hinterlässt, sind Forscher auf indirekte Hinweise angewiesen. Dazu zählen die Anatomie von Kehlkopf und Zungenbein, Werkzeugfunde, die auf Zusammenarbeit schließen lassen, sowie genetische Untersuchungen.\nEine verbreitete Annahme lautet, dass Sprache vor mindestens 100 000 Jahren entstand, weil sich Gesellschaften um diese Zeit stärker organisierten und Symbole verwendeten. Andere Forscher halten es für wahrscheinlich, dass bereits Vorfahren des modernen Menschen, etwa die Neandertaler, über eine einfachere Form verfügten. Der Nachweis eines Gens, das für Sprachentwicklung wichtig ist, auch im Erbgut der Neandertaler, stützt diese Sicht.\nStreit besteht auch darüber, wie sich Sprache entwickelte. Nach der Gestentheorie entstand sie aus Gebärden, die allmählich durch Laute ergänzt wurden. Eine andere Theorie sieht den Ursprung in Rufen, die etwa Gefahren signalisierten. Wieder andere betonen die Rolle von Gesang und Rhythmus beim Zusammenhalt der Gruppe. Keine dieser Theorien konnte bisher eindeutig belegt werden.\nEinigkeit herrscht darüber, dass Sprache ein enormer evolutionärer Vorteil war. Sie ermöglicht es, Wissen weiterzugeben, Pläne abzustimmen und über Vergangenes und Zukünftiges zu sprechen. Dadurch konnten Gruppen kooperieren und komplexere Gesellschaften bilden, als es ohne Sprache möglich gewesen wäre.",
+   "question_text": "Die Neandertaler verschwanden wegen eines Klimawandels.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Richtig"
+    },
+    {
+     "id": "b",
+     "text": "Falsch"
+    },
+    {
+     "id": "c",
+     "text": "Der Text sagt dazu nichts."
+    }
+   ],
+   "correct": "c",
+   "explanation": "Die Ursache des Verschwindens wird im Text nicht erwähnt.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 16,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "Leseverstehen 2: Die Entstehung der Sprache",
+   "passage": "Wann und wie der Mensch zu sprechen begann, gehört zu den ältesten Fragen der Wissenschaft. Da gesprochene Sprache keine Spuren hinterlässt, sind Forscher auf indirekte Hinweise angewiesen. Dazu zählen die Anatomie von Kehlkopf und Zungenbein, Werkzeugfunde, die auf Zusammenarbeit schließen lassen, sowie genetische Untersuchungen.\nEine verbreitete Annahme lautet, dass Sprache vor mindestens 100 000 Jahren entstand, weil sich Gesellschaften um diese Zeit stärker organisierten und Symbole verwendeten. Andere Forscher halten es für wahrscheinlich, dass bereits Vorfahren des modernen Menschen, etwa die Neandertaler, über eine einfachere Form verfügten. Der Nachweis eines Gens, das für Sprachentwicklung wichtig ist, auch im Erbgut der Neandertaler, stützt diese Sicht.\nStreit besteht auch darüber, wie sich Sprache entwickelte. Nach der Gestentheorie entstand sie aus Gebärden, die allmählich durch Laute ergänzt wurden. Eine andere Theorie sieht den Ursprung in Rufen, die etwa Gefahren signalisierten. Wieder andere betonen die Rolle von Gesang und Rhythmus beim Zusammenhalt der Gruppe. Keine dieser Theorien konnte bisher eindeutig belegt werden.\nEinigkeit herrscht darüber, dass Sprache ein enormer evolutionärer Vorteil war. Sie ermöglicht es, Wissen weiterzugeben, Pläne abzustimmen und über Vergangenes und Zukünftiges zu sprechen. Dadurch konnten Gruppen kooperieren und komplexere Gesellschaften bilden, als es ohne Sprache möglich gewesen wäre.",
+   "question_text": "Nach der Gestentheorie entstand Sprache aus Gebärden.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Richtig"
+    },
+    {
+     "id": "b",
+     "text": "Falsch"
+    },
+    {
+     "id": "c",
+     "text": "Der Text sagt dazu nichts."
+    }
+   ],
+   "correct": "a",
+   "explanation": "Gebärden wurden demnach durch Laute ergänzt.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 17,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "Leseverstehen 2: Die Entstehung der Sprache",
+   "passage": "Wann und wie der Mensch zu sprechen begann, gehört zu den ältesten Fragen der Wissenschaft. Da gesprochene Sprache keine Spuren hinterlässt, sind Forscher auf indirekte Hinweise angewiesen. Dazu zählen die Anatomie von Kehlkopf und Zungenbein, Werkzeugfunde, die auf Zusammenarbeit schließen lassen, sowie genetische Untersuchungen.\nEine verbreitete Annahme lautet, dass Sprache vor mindestens 100 000 Jahren entstand, weil sich Gesellschaften um diese Zeit stärker organisierten und Symbole verwendeten. Andere Forscher halten es für wahrscheinlich, dass bereits Vorfahren des modernen Menschen, etwa die Neandertaler, über eine einfachere Form verfügten. Der Nachweis eines Gens, das für Sprachentwicklung wichtig ist, auch im Erbgut der Neandertaler, stützt diese Sicht.\nStreit besteht auch darüber, wie sich Sprache entwickelte. Nach der Gestentheorie entstand sie aus Gebärden, die allmählich durch Laute ergänzt wurden. Eine andere Theorie sieht den Ursprung in Rufen, die etwa Gefahren signalisierten. Wieder andere betonen die Rolle von Gesang und Rhythmus beim Zusammenhalt der Gruppe. Keine dieser Theorien konnte bisher eindeutig belegt werden.\nEinigkeit herrscht darüber, dass Sprache ein enormer evolutionärer Vorteil war. Sie ermöglicht es, Wissen weiterzugeben, Pläne abzustimmen und über Vergangenes und Zukünftiges zu sprechen. Dadurch konnten Gruppen kooperieren und komplexere Gesellschaften bilden, als es ohne Sprache möglich gewesen wäre.",
+   "question_text": "Alle Theorien über die Sprachentstehung gelten als eindeutig bewiesen.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Richtig"
+    },
+    {
+     "id": "b",
+     "text": "Falsch"
+    },
+    {
+     "id": "c",
+     "text": "Der Text sagt dazu nichts."
+    }
+   ],
+   "correct": "b",
+   "explanation": "Keine der Theorien konnte bisher eindeutig belegt werden.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 18,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "Leseverstehen 2: Die Entstehung der Sprache",
+   "passage": "Wann und wie der Mensch zu sprechen begann, gehört zu den ältesten Fragen der Wissenschaft. Da gesprochene Sprache keine Spuren hinterlässt, sind Forscher auf indirekte Hinweise angewiesen. Dazu zählen die Anatomie von Kehlkopf und Zungenbein, Werkzeugfunde, die auf Zusammenarbeit schließen lassen, sowie genetische Untersuchungen.\nEine verbreitete Annahme lautet, dass Sprache vor mindestens 100 000 Jahren entstand, weil sich Gesellschaften um diese Zeit stärker organisierten und Symbole verwendeten. Andere Forscher halten es für wahrscheinlich, dass bereits Vorfahren des modernen Menschen, etwa die Neandertaler, über eine einfachere Form verfügten. Der Nachweis eines Gens, das für Sprachentwicklung wichtig ist, auch im Erbgut der Neandertaler, stützt diese Sicht.\nStreit besteht auch darüber, wie sich Sprache entwickelte. Nach der Gestentheorie entstand sie aus Gebärden, die allmählich durch Laute ergänzt wurden. Eine andere Theorie sieht den Ursprung in Rufen, die etwa Gefahren signalisierten. Wieder andere betonen die Rolle von Gesang und Rhythmus beim Zusammenhalt der Gruppe. Keine dieser Theorien konnte bisher eindeutig belegt werden.\nEinigkeit herrscht darüber, dass Sprache ein enormer evolutionärer Vorteil war. Sie ermöglicht es, Wissen weiterzugeben, Pläne abzustimmen und über Vergangenes und Zukünftiges zu sprechen. Dadurch konnten Gruppen kooperieren und komplexere Gesellschaften bilden, als es ohne Sprache möglich gewesen wäre.",
+   "question_text": "Gesang und Rhythmus könnten den Zusammenhalt von Gruppen gestärkt haben.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Richtig"
+    },
+    {
+     "id": "b",
+     "text": "Falsch"
+    },
+    {
+     "id": "c",
+     "text": "Der Text sagt dazu nichts."
+    }
+   ],
+   "correct": "a",
+   "explanation": "Einige betonen die Rolle von Gesang und Rhythmus.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 19,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "Leseverstehen 2: Die Entstehung der Sprache",
+   "passage": "Wann und wie der Mensch zu sprechen begann, gehört zu den ältesten Fragen der Wissenschaft. Da gesprochene Sprache keine Spuren hinterlässt, sind Forscher auf indirekte Hinweise angewiesen. Dazu zählen die Anatomie von Kehlkopf und Zungenbein, Werkzeugfunde, die auf Zusammenarbeit schließen lassen, sowie genetische Untersuchungen.\nEine verbreitete Annahme lautet, dass Sprache vor mindestens 100 000 Jahren entstand, weil sich Gesellschaften um diese Zeit stärker organisierten und Symbole verwendeten. Andere Forscher halten es für wahrscheinlich, dass bereits Vorfahren des modernen Menschen, etwa die Neandertaler, über eine einfachere Form verfügten. Der Nachweis eines Gens, das für Sprachentwicklung wichtig ist, auch im Erbgut der Neandertaler, stützt diese Sicht.\nStreit besteht auch darüber, wie sich Sprache entwickelte. Nach der Gestentheorie entstand sie aus Gebärden, die allmählich durch Laute ergänzt wurden. Eine andere Theorie sieht den Ursprung in Rufen, die etwa Gefahren signalisierten. Wieder andere betonen die Rolle von Gesang und Rhythmus beim Zusammenhalt der Gruppe. Keine dieser Theorien konnte bisher eindeutig belegt werden.\nEinigkeit herrscht darüber, dass Sprache ein enormer evolutionärer Vorteil war. Sie ermöglicht es, Wissen weiterzugeben, Pläne abzustimmen und über Vergangenes und Zukünftiges zu sprechen. Dadurch konnten Gruppen kooperieren und komplexere Gesellschaften bilden, als es ohne Sprache möglich gewesen wäre.",
+   "question_text": "Sprache ermöglichte es, über Vergangenes und Zukünftiges zu sprechen.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Richtig"
+    },
+    {
+     "id": "b",
+     "text": "Falsch"
+    },
+    {
+     "id": "c",
+     "text": "Der Text sagt dazu nichts."
+    }
+   ],
+   "correct": "a",
+   "explanation": "Das wird als Vorteil der Sprache genannt.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 20,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "Leseverstehen 2: Die Entstehung der Sprache",
+   "passage": "Wann und wie der Mensch zu sprechen begann, gehört zu den ältesten Fragen der Wissenschaft. Da gesprochene Sprache keine Spuren hinterlässt, sind Forscher auf indirekte Hinweise angewiesen. Dazu zählen die Anatomie von Kehlkopf und Zungenbein, Werkzeugfunde, die auf Zusammenarbeit schließen lassen, sowie genetische Untersuchungen.\nEine verbreitete Annahme lautet, dass Sprache vor mindestens 100 000 Jahren entstand, weil sich Gesellschaften um diese Zeit stärker organisierten und Symbole verwendeten. Andere Forscher halten es für wahrscheinlich, dass bereits Vorfahren des modernen Menschen, etwa die Neandertaler, über eine einfachere Form verfügten. Der Nachweis eines Gens, das für Sprachentwicklung wichtig ist, auch im Erbgut der Neandertaler, stützt diese Sicht.\nStreit besteht auch darüber, wie sich Sprache entwickelte. Nach der Gestentheorie entstand sie aus Gebärden, die allmählich durch Laute ergänzt wurden. Eine andere Theorie sieht den Ursprung in Rufen, die etwa Gefahren signalisierten. Wieder andere betonen die Rolle von Gesang und Rhythmus beim Zusammenhalt der Gruppe. Keine dieser Theorien konnte bisher eindeutig belegt werden.\nEinigkeit herrscht darüber, dass Sprache ein enormer evolutionärer Vorteil war. Sie ermöglicht es, Wissen weiterzugeben, Pläne abzustimmen und über Vergangenes und Zukünftiges zu sprechen. Dadurch konnten Gruppen kooperieren und komplexere Gesellschaften bilden, als es ohne Sprache möglich gewesen wäre.",
+   "question_text": "Ohne Sprache hätten sich komplexere Gesellschaften leichter gebildet.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Richtig"
+    },
+    {
+     "id": "b",
+     "text": "Falsch"
+    },
+    {
+     "id": "c",
+     "text": "Der Text sagt dazu nichts."
+    }
+   ],
+   "correct": "b",
+   "explanation": "Mit Sprache waren komplexere Gesellschaften möglich als ohne.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 21,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "Leseverstehen 3: Künstliche Intelligenz in der Medizin",
+   "passage": "Künstliche Intelligenz (KI) hält zunehmend Einzug in die medizinische Diagnostik. Besonders weit fortgeschritten sind Systeme zur Auswertung von Bildern, etwa von Röntgenaufnahmen oder Hautveränderungen. In mehreren Studien erkannten Algorithmen bestimmte Tumoren ebenso zuverlässig wie erfahrene Fachärzte; in anderen Fällen übersahen sie Befunde, die Menschen sofort auffielen.\nBefürworter versprechen sich von KI vor allem Entlastung: Ärztinnen und Ärzte könnten von Routineaufgaben befreit werden und mehr Zeit für Gespräche mit Patienten haben. Zudem könnte KI in Regionen mit Ärztemangel eine Erstbeurteilung ermöglichen. Kritiker verweisen darauf, dass die Systeme nur so gut sind wie die Daten, mit denen sie trainiert wurden. Wenn bestimmte Gruppen darin unterrepräsentiert sind, etwa Menschen mit dunkler Haut bei Hautkrebs-Programmen, sinkt die Treffsicherheit für diese Gruppen.\nEin weiteres Problem ist die Nachvollziehbarkeit. Viele Modelle liefern ein Ergebnis, ohne dass erklärbar ist, wie es zustande kam. Für Mediziner, die Verantwortung tragen, ist das schwierig. Auch die Haftung ist ungeklärt: Wer trägt die Verantwortung, wenn eine Fehldiagnose auf einen Algorithmus zurückgeht?\nFachgesellschaften plädieren daher dafür, KI als Assistenz und nicht als Ersatz zu verstehen. Die endgültige Entscheidung soll bei Menschen liegen. Außerdem fordern sie klare Zulassungsverfahren, regelmäßige Überprüfung der Systeme und Transparenz gegenüber Patienten, wenn KI eingesetzt wird.",
+   "question_text": "Wo ist KI in der Medizin besonders weit fortgeschritten?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Bei der Auswertung von Bildern"
+    },
+    {
+     "id": "b",
+     "text": "Bei Operationen"
+    },
+    {
+     "id": "c",
+     "text": "Bei der Pflege"
+    },
+    {
+     "id": "d",
+     "text": "Bei Medikamenten"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Besonders weit sind Systeme zur Bildauswertung.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 22,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "Leseverstehen 3: Künstliche Intelligenz in der Medizin",
+   "passage": "Künstliche Intelligenz (KI) hält zunehmend Einzug in die medizinische Diagnostik. Besonders weit fortgeschritten sind Systeme zur Auswertung von Bildern, etwa von Röntgenaufnahmen oder Hautveränderungen. In mehreren Studien erkannten Algorithmen bestimmte Tumoren ebenso zuverlässig wie erfahrene Fachärzte; in anderen Fällen übersahen sie Befunde, die Menschen sofort auffielen.\nBefürworter versprechen sich von KI vor allem Entlastung: Ärztinnen und Ärzte könnten von Routineaufgaben befreit werden und mehr Zeit für Gespräche mit Patienten haben. Zudem könnte KI in Regionen mit Ärztemangel eine Erstbeurteilung ermöglichen. Kritiker verweisen darauf, dass die Systeme nur so gut sind wie die Daten, mit denen sie trainiert wurden. Wenn bestimmte Gruppen darin unterrepräsentiert sind, etwa Menschen mit dunkler Haut bei Hautkrebs-Programmen, sinkt die Treffsicherheit für diese Gruppen.\nEin weiteres Problem ist die Nachvollziehbarkeit. Viele Modelle liefern ein Ergebnis, ohne dass erklärbar ist, wie es zustande kam. Für Mediziner, die Verantwortung tragen, ist das schwierig. Auch die Haftung ist ungeklärt: Wer trägt die Verantwortung, wenn eine Fehldiagnose auf einen Algorithmus zurückgeht?\nFachgesellschaften plädieren daher dafür, KI als Assistenz und nicht als Ersatz zu verstehen. Die endgültige Entscheidung soll bei Menschen liegen. Außerdem fordern sie klare Zulassungsverfahren, regelmäßige Überprüfung der Systeme und Transparenz gegenüber Patienten, wenn KI eingesetzt wird.",
+   "question_text": "Was zeigten mehrere Studien?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Algorithmen waren immer besser."
+    },
+    {
+     "id": "b",
+     "text": "Algorithmen erkannten manche Tumoren so zuverlässig wie erfahrene Fachärzte."
+    },
+    {
+     "id": "c",
+     "text": "Algorithmen waren immer schlechter."
+    },
+    {
+     "id": "d",
+     "text": "Algorithmen sind zu teuer."
+    }
+   ],
+   "correct": "b",
+   "explanation": "In mehreren Studien erkannten Algorithmen bestimmte Tumoren ebenso zuverlässig.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 23,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "Leseverstehen 3: Künstliche Intelligenz in der Medizin",
+   "passage": "Künstliche Intelligenz (KI) hält zunehmend Einzug in die medizinische Diagnostik. Besonders weit fortgeschritten sind Systeme zur Auswertung von Bildern, etwa von Röntgenaufnahmen oder Hautveränderungen. In mehreren Studien erkannten Algorithmen bestimmte Tumoren ebenso zuverlässig wie erfahrene Fachärzte; in anderen Fällen übersahen sie Befunde, die Menschen sofort auffielen.\nBefürworter versprechen sich von KI vor allem Entlastung: Ärztinnen und Ärzte könnten von Routineaufgaben befreit werden und mehr Zeit für Gespräche mit Patienten haben. Zudem könnte KI in Regionen mit Ärztemangel eine Erstbeurteilung ermöglichen. Kritiker verweisen darauf, dass die Systeme nur so gut sind wie die Daten, mit denen sie trainiert wurden. Wenn bestimmte Gruppen darin unterrepräsentiert sind, etwa Menschen mit dunkler Haut bei Hautkrebs-Programmen, sinkt die Treffsicherheit für diese Gruppen.\nEin weiteres Problem ist die Nachvollziehbarkeit. Viele Modelle liefern ein Ergebnis, ohne dass erklärbar ist, wie es zustande kam. Für Mediziner, die Verantwortung tragen, ist das schwierig. Auch die Haftung ist ungeklärt: Wer trägt die Verantwortung, wenn eine Fehldiagnose auf einen Algorithmus zurückgeht?\nFachgesellschaften plädieren daher dafür, KI als Assistenz und nicht als Ersatz zu verstehen. Die endgültige Entscheidung soll bei Menschen liegen. Außerdem fordern sie klare Zulassungsverfahren, regelmäßige Überprüfung der Systeme und Transparenz gegenüber Patienten, wenn KI eingesetzt wird.",
+   "question_text": "Was versprechen sich Befürworter?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Mehr Kosten"
+    },
+    {
+     "id": "b",
+     "text": "Weniger Patienten"
+    },
+    {
+     "id": "c",
+     "text": "Entlastung von Routineaufgaben und mehr Zeit für Gespräche"
+    },
+    {
+     "id": "d",
+     "text": "Mehr Papierkram"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Sie erhoffen Entlastung und mehr Zeit für Patienten.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 24,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "Leseverstehen 3: Künstliche Intelligenz in der Medizin",
+   "passage": "Künstliche Intelligenz (KI) hält zunehmend Einzug in die medizinische Diagnostik. Besonders weit fortgeschritten sind Systeme zur Auswertung von Bildern, etwa von Röntgenaufnahmen oder Hautveränderungen. In mehreren Studien erkannten Algorithmen bestimmte Tumoren ebenso zuverlässig wie erfahrene Fachärzte; in anderen Fällen übersahen sie Befunde, die Menschen sofort auffielen.\nBefürworter versprechen sich von KI vor allem Entlastung: Ärztinnen und Ärzte könnten von Routineaufgaben befreit werden und mehr Zeit für Gespräche mit Patienten haben. Zudem könnte KI in Regionen mit Ärztemangel eine Erstbeurteilung ermöglichen. Kritiker verweisen darauf, dass die Systeme nur so gut sind wie die Daten, mit denen sie trainiert wurden. Wenn bestimmte Gruppen darin unterrepräsentiert sind, etwa Menschen mit dunkler Haut bei Hautkrebs-Programmen, sinkt die Treffsicherheit für diese Gruppen.\nEin weiteres Problem ist die Nachvollziehbarkeit. Viele Modelle liefern ein Ergebnis, ohne dass erklärbar ist, wie es zustande kam. Für Mediziner, die Verantwortung tragen, ist das schwierig. Auch die Haftung ist ungeklärt: Wer trägt die Verantwortung, wenn eine Fehldiagnose auf einen Algorithmus zurückgeht?\nFachgesellschaften plädieren daher dafür, KI als Assistenz und nicht als Ersatz zu verstehen. Die endgültige Entscheidung soll bei Menschen liegen. Außerdem fordern sie klare Zulassungsverfahren, regelmäßige Überprüfung der Systeme und Transparenz gegenüber Patienten, wenn KI eingesetzt wird.",
+   "question_text": "Wo könnte KI bei Ärztemangel helfen?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Bei der Impfung"
+    },
+    {
+     "id": "b",
+     "text": "Bei der Ausbildung"
+    },
+    {
+     "id": "c",
+     "text": "Bei der Operation"
+    },
+    {
+     "id": "d",
+     "text": "Bei einer Erstbeurteilung"
+    }
+   ],
+   "correct": "d",
+   "explanation": "KI könnte in Regionen mit Ärztemangel eine Erstbeurteilung ermöglichen.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 25,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "Leseverstehen 3: Künstliche Intelligenz in der Medizin",
+   "passage": "Künstliche Intelligenz (KI) hält zunehmend Einzug in die medizinische Diagnostik. Besonders weit fortgeschritten sind Systeme zur Auswertung von Bildern, etwa von Röntgenaufnahmen oder Hautveränderungen. In mehreren Studien erkannten Algorithmen bestimmte Tumoren ebenso zuverlässig wie erfahrene Fachärzte; in anderen Fällen übersahen sie Befunde, die Menschen sofort auffielen.\nBefürworter versprechen sich von KI vor allem Entlastung: Ärztinnen und Ärzte könnten von Routineaufgaben befreit werden und mehr Zeit für Gespräche mit Patienten haben. Zudem könnte KI in Regionen mit Ärztemangel eine Erstbeurteilung ermöglichen. Kritiker verweisen darauf, dass die Systeme nur so gut sind wie die Daten, mit denen sie trainiert wurden. Wenn bestimmte Gruppen darin unterrepräsentiert sind, etwa Menschen mit dunkler Haut bei Hautkrebs-Programmen, sinkt die Treffsicherheit für diese Gruppen.\nEin weiteres Problem ist die Nachvollziehbarkeit. Viele Modelle liefern ein Ergebnis, ohne dass erklärbar ist, wie es zustande kam. Für Mediziner, die Verantwortung tragen, ist das schwierig. Auch die Haftung ist ungeklärt: Wer trägt die Verantwortung, wenn eine Fehldiagnose auf einen Algorithmus zurückgeht?\nFachgesellschaften plädieren daher dafür, KI als Assistenz und nicht als Ersatz zu verstehen. Die endgültige Entscheidung soll bei Menschen liegen. Außerdem fordern sie klare Zulassungsverfahren, regelmäßige Überprüfung der Systeme und Transparenz gegenüber Patienten, wenn KI eingesetzt wird.",
+   "question_text": "Wovon hängt die Qualität der Systeme ab?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Von den Trainingsdaten"
+    },
+    {
+     "id": "b",
+     "text": "Vom Preis"
+    },
+    {
+     "id": "c",
+     "text": "Von der Farbe der Geräte"
+    },
+    {
+     "id": "d",
+     "text": "Vom Wetter"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Die Systeme sind nur so gut wie ihre Daten.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 26,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "Leseverstehen 3: Künstliche Intelligenz in der Medizin",
+   "passage": "Künstliche Intelligenz (KI) hält zunehmend Einzug in die medizinische Diagnostik. Besonders weit fortgeschritten sind Systeme zur Auswertung von Bildern, etwa von Röntgenaufnahmen oder Hautveränderungen. In mehreren Studien erkannten Algorithmen bestimmte Tumoren ebenso zuverlässig wie erfahrene Fachärzte; in anderen Fällen übersahen sie Befunde, die Menschen sofort auffielen.\nBefürworter versprechen sich von KI vor allem Entlastung: Ärztinnen und Ärzte könnten von Routineaufgaben befreit werden und mehr Zeit für Gespräche mit Patienten haben. Zudem könnte KI in Regionen mit Ärztemangel eine Erstbeurteilung ermöglichen. Kritiker verweisen darauf, dass die Systeme nur so gut sind wie die Daten, mit denen sie trainiert wurden. Wenn bestimmte Gruppen darin unterrepräsentiert sind, etwa Menschen mit dunkler Haut bei Hautkrebs-Programmen, sinkt die Treffsicherheit für diese Gruppen.\nEin weiteres Problem ist die Nachvollziehbarkeit. Viele Modelle liefern ein Ergebnis, ohne dass erklärbar ist, wie es zustande kam. Für Mediziner, die Verantwortung tragen, ist das schwierig. Auch die Haftung ist ungeklärt: Wer trägt die Verantwortung, wenn eine Fehldiagnose auf einen Algorithmus zurückgeht?\nFachgesellschaften plädieren daher dafür, KI als Assistenz und nicht als Ersatz zu verstehen. Die endgültige Entscheidung soll bei Menschen liegen. Außerdem fordern sie klare Zulassungsverfahren, regelmäßige Überprüfung der Systeme und Transparenz gegenüber Patienten, wenn KI eingesetzt wird.",
+   "question_text": "Welches Beispiel für Verzerrung nennt der Text?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Zu wenig Daten über Kinder"
+    },
+    {
+     "id": "b",
+     "text": "Unterrepräsentation dunkler Haut bei Hautkrebs-Programmen"
+    },
+    {
+     "id": "c",
+     "text": "Zu wenig Daten über Senioren"
+    },
+    {
+     "id": "d",
+     "text": "Zu viele Daten über Männer"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Der Text nennt Menschen mit dunkler Haut bei Hautkrebs-Programmen.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 27,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "Leseverstehen 3: Künstliche Intelligenz in der Medizin",
+   "passage": "Künstliche Intelligenz (KI) hält zunehmend Einzug in die medizinische Diagnostik. Besonders weit fortgeschritten sind Systeme zur Auswertung von Bildern, etwa von Röntgenaufnahmen oder Hautveränderungen. In mehreren Studien erkannten Algorithmen bestimmte Tumoren ebenso zuverlässig wie erfahrene Fachärzte; in anderen Fällen übersahen sie Befunde, die Menschen sofort auffielen.\nBefürworter versprechen sich von KI vor allem Entlastung: Ärztinnen und Ärzte könnten von Routineaufgaben befreit werden und mehr Zeit für Gespräche mit Patienten haben. Zudem könnte KI in Regionen mit Ärztemangel eine Erstbeurteilung ermöglichen. Kritiker verweisen darauf, dass die Systeme nur so gut sind wie die Daten, mit denen sie trainiert wurden. Wenn bestimmte Gruppen darin unterrepräsentiert sind, etwa Menschen mit dunkler Haut bei Hautkrebs-Programmen, sinkt die Treffsicherheit für diese Gruppen.\nEin weiteres Problem ist die Nachvollziehbarkeit. Viele Modelle liefern ein Ergebnis, ohne dass erklärbar ist, wie es zustande kam. Für Mediziner, die Verantwortung tragen, ist das schwierig. Auch die Haftung ist ungeklärt: Wer trägt die Verantwortung, wenn eine Fehldiagnose auf einen Algorithmus zurückgeht?\nFachgesellschaften plädieren daher dafür, KI als Assistenz und nicht als Ersatz zu verstehen. Die endgültige Entscheidung soll bei Menschen liegen. Außerdem fordern sie klare Zulassungsverfahren, regelmäßige Überprüfung der Systeme und Transparenz gegenüber Patienten, wenn KI eingesetzt wird.",
+   "question_text": "Was ist ein weiteres Problem?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Zu schnelle Ergebnisse"
+    },
+    {
+     "id": "b",
+     "text": "Zu niedrige Kosten"
+    },
+    {
+     "id": "c",
+     "text": "Die fehlende Nachvollziehbarkeit der Ergebnisse"
+    },
+    {
+     "id": "d",
+     "text": "Zu viele Ärzte"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Viele Modelle liefern Ergebnisse ohne erklärbaren Weg.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 28,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "Leseverstehen 3: Künstliche Intelligenz in der Medizin",
+   "passage": "Künstliche Intelligenz (KI) hält zunehmend Einzug in die medizinische Diagnostik. Besonders weit fortgeschritten sind Systeme zur Auswertung von Bildern, etwa von Röntgenaufnahmen oder Hautveränderungen. In mehreren Studien erkannten Algorithmen bestimmte Tumoren ebenso zuverlässig wie erfahrene Fachärzte; in anderen Fällen übersahen sie Befunde, die Menschen sofort auffielen.\nBefürworter versprechen sich von KI vor allem Entlastung: Ärztinnen und Ärzte könnten von Routineaufgaben befreit werden und mehr Zeit für Gespräche mit Patienten haben. Zudem könnte KI in Regionen mit Ärztemangel eine Erstbeurteilung ermöglichen. Kritiker verweisen darauf, dass die Systeme nur so gut sind wie die Daten, mit denen sie trainiert wurden. Wenn bestimmte Gruppen darin unterrepräsentiert sind, etwa Menschen mit dunkler Haut bei Hautkrebs-Programmen, sinkt die Treffsicherheit für diese Gruppen.\nEin weiteres Problem ist die Nachvollziehbarkeit. Viele Modelle liefern ein Ergebnis, ohne dass erklärbar ist, wie es zustande kam. Für Mediziner, die Verantwortung tragen, ist das schwierig. Auch die Haftung ist ungeklärt: Wer trägt die Verantwortung, wenn eine Fehldiagnose auf einen Algorithmus zurückgeht?\nFachgesellschaften plädieren daher dafür, KI als Assistenz und nicht als Ersatz zu verstehen. Die endgültige Entscheidung soll bei Menschen liegen. Außerdem fordern sie klare Zulassungsverfahren, regelmäßige Überprüfung der Systeme und Transparenz gegenüber Patienten, wenn KI eingesetzt wird.",
+   "question_text": "Was ist laut Text ungeklärt?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Die Software"
+    },
+    {
+     "id": "b",
+     "text": "Der Preis"
+    },
+    {
+     "id": "c",
+     "text": "Die Farbe"
+    },
+    {
+     "id": "d",
+     "text": "Die Haftung bei Fehldiagnosen"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Die Haftungsfrage ist ungeklärt.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 29,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "Leseverstehen 3: Künstliche Intelligenz in der Medizin",
+   "passage": "Künstliche Intelligenz (KI) hält zunehmend Einzug in die medizinische Diagnostik. Besonders weit fortgeschritten sind Systeme zur Auswertung von Bildern, etwa von Röntgenaufnahmen oder Hautveränderungen. In mehreren Studien erkannten Algorithmen bestimmte Tumoren ebenso zuverlässig wie erfahrene Fachärzte; in anderen Fällen übersahen sie Befunde, die Menschen sofort auffielen.\nBefürworter versprechen sich von KI vor allem Entlastung: Ärztinnen und Ärzte könnten von Routineaufgaben befreit werden und mehr Zeit für Gespräche mit Patienten haben. Zudem könnte KI in Regionen mit Ärztemangel eine Erstbeurteilung ermöglichen. Kritiker verweisen darauf, dass die Systeme nur so gut sind wie die Daten, mit denen sie trainiert wurden. Wenn bestimmte Gruppen darin unterrepräsentiert sind, etwa Menschen mit dunkler Haut bei Hautkrebs-Programmen, sinkt die Treffsicherheit für diese Gruppen.\nEin weiteres Problem ist die Nachvollziehbarkeit. Viele Modelle liefern ein Ergebnis, ohne dass erklärbar ist, wie es zustande kam. Für Mediziner, die Verantwortung tragen, ist das schwierig. Auch die Haftung ist ungeklärt: Wer trägt die Verantwortung, wenn eine Fehldiagnose auf einen Algorithmus zurückgeht?\nFachgesellschaften plädieren daher dafür, KI als Assistenz und nicht als Ersatz zu verstehen. Die endgültige Entscheidung soll bei Menschen liegen. Außerdem fordern sie klare Zulassungsverfahren, regelmäßige Überprüfung der Systeme und Transparenz gegenüber Patienten, wenn KI eingesetzt wird.",
+   "question_text": "Wie sollte KI laut Fachgesellschaften verstanden werden?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Als Assistenz, die Entscheidung bleibt bei Menschen"
+    },
+    {
+     "id": "b",
+     "text": "Als Spielzeug"
+    },
+    {
+     "id": "c",
+     "text": "Als Ersatz für Ärzte"
+    },
+    {
+     "id": "d",
+     "text": "Als Pflicht für alle"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Sie plädieren für KI als Assistenz, nicht als Ersatz.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 30,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "Leseverstehen 3: Künstliche Intelligenz in der Medizin",
+   "passage": "Künstliche Intelligenz (KI) hält zunehmend Einzug in die medizinische Diagnostik. Besonders weit fortgeschritten sind Systeme zur Auswertung von Bildern, etwa von Röntgenaufnahmen oder Hautveränderungen. In mehreren Studien erkannten Algorithmen bestimmte Tumoren ebenso zuverlässig wie erfahrene Fachärzte; in anderen Fällen übersahen sie Befunde, die Menschen sofort auffielen.\nBefürworter versprechen sich von KI vor allem Entlastung: Ärztinnen und Ärzte könnten von Routineaufgaben befreit werden und mehr Zeit für Gespräche mit Patienten haben. Zudem könnte KI in Regionen mit Ärztemangel eine Erstbeurteilung ermöglichen. Kritiker verweisen darauf, dass die Systeme nur so gut sind wie die Daten, mit denen sie trainiert wurden. Wenn bestimmte Gruppen darin unterrepräsentiert sind, etwa Menschen mit dunkler Haut bei Hautkrebs-Programmen, sinkt die Treffsicherheit für diese Gruppen.\nEin weiteres Problem ist die Nachvollziehbarkeit. Viele Modelle liefern ein Ergebnis, ohne dass erklärbar ist, wie es zustande kam. Für Mediziner, die Verantwortung tragen, ist das schwierig. Auch die Haftung ist ungeklärt: Wer trägt die Verantwortung, wenn eine Fehldiagnose auf einen Algorithmus zurückgeht?\nFachgesellschaften plädieren daher dafür, KI als Assistenz und nicht als Ersatz zu verstehen. Die endgültige Entscheidung soll bei Menschen liegen. Außerdem fordern sie klare Zulassungsverfahren, regelmäßige Überprüfung der Systeme und Transparenz gegenüber Patienten, wenn KI eingesetzt wird.",
+   "question_text": "Welche Haltung nimmt der Text gegenüber KI in der Medizin ein?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Vollständig ablehnend"
+    },
+    {
+     "id": "b",
+     "text": "Abwägend, mit Chancen und Risiken"
+    },
+    {
+     "id": "c",
+     "text": "Begeistert und unkritisch"
+    },
+    {
+     "id": "d",
+     "text": "Gleichgültig"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Der Text stellt Chancen und Risiken ausgewogen dar.",
+   "topic_tag": "attitude"
+  },
+  {
+   "position": 31,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "Hörverstehen 1: Gespräch über ein Referat",
+   "passage": "Studentin: Herr Professor Meyer, haben Sie kurz Zeit? Es geht um mein Referat im Seminar.\nProfessor: Natürlich. Worum geht es in Ihrem Thema?\nStudentin: Um die Rolle von Sprache bei Integration. Ich habe viele Quellen gefunden, bin aber unsicher, wie ich die Gliederung aufbauen soll.\nProfessor: Dann würde ich mit einer klaren Fragestellung beginnen. Was wollen Sie am Ende beantworten?\nStudentin: Ob Sprachkurse die Integration von Zuwanderern verbessern.\nProfessor: Gut. Gliedern Sie in drei Teile: Erst ein Überblick über Forschungsstand, dann Ihre Analyse von zwei oder drei Studien, zum Schluss Ihr Fazit. Das Referat soll 20 Minuten dauern, danach folgt die Diskussion.\nStudentin: Darf ich eine Präsentation verwenden?\nProfessor: Ja, aber höchstens zehn Folien, und bitte nicht zu viel Text. Schicken Sie mir die Folien spätestens zwei Tage vorher per E-Mail.\nStudentin: Und die schriftliche Ausarbeitung?\nProfessor: Die ist bis zum Ende des Semesters abzugeben, also zum 31. März. Sie soll etwa zehn Seiten umfassen.\nStudentin: Danke. Dann beginne ich noch heute mit der Fragestellung.",
+   "question_text": "Worüber spricht die Studentin mit dem Professor?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Über ihr Referat"
+    },
+    {
+     "id": "b",
+     "text": "Über eine Klausur"
+    },
+    {
+     "id": "c",
+     "text": "Über ein Praktikum"
+    },
+    {
+     "id": "d",
+     "text": "Über ihre Note"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Es geht um ihr Referat im Seminar.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 32,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "Hörverstehen 1: Gespräch über ein Referat",
+   "passage": "Studentin: Herr Professor Meyer, haben Sie kurz Zeit? Es geht um mein Referat im Seminar.\nProfessor: Natürlich. Worum geht es in Ihrem Thema?\nStudentin: Um die Rolle von Sprache bei Integration. Ich habe viele Quellen gefunden, bin aber unsicher, wie ich die Gliederung aufbauen soll.\nProfessor: Dann würde ich mit einer klaren Fragestellung beginnen. Was wollen Sie am Ende beantworten?\nStudentin: Ob Sprachkurse die Integration von Zuwanderern verbessern.\nProfessor: Gut. Gliedern Sie in drei Teile: Erst ein Überblick über Forschungsstand, dann Ihre Analyse von zwei oder drei Studien, zum Schluss Ihr Fazit. Das Referat soll 20 Minuten dauern, danach folgt die Diskussion.\nStudentin: Darf ich eine Präsentation verwenden?\nProfessor: Ja, aber höchstens zehn Folien, und bitte nicht zu viel Text. Schicken Sie mir die Folien spätestens zwei Tage vorher per E-Mail.\nStudentin: Und die schriftliche Ausarbeitung?\nProfessor: Die ist bis zum Ende des Semesters abzugeben, also zum 31. März. Sie soll etwa zehn Seiten umfassen.\nStudentin: Danke. Dann beginne ich noch heute mit der Fragestellung.",
+   "question_text": "Was ist ihr Thema?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Die Rolle von Musik"
+    },
+    {
+     "id": "b",
+     "text": "Die Rolle von Sprache bei Integration"
+    },
+    {
+     "id": "c",
+     "text": "Wirtschaftswachstum"
+    },
+    {
+     "id": "d",
+     "text": "Ernährung"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Das Thema ist die Rolle von Sprache bei Integration.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 33,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "Hörverstehen 1: Gespräch über ein Referat",
+   "passage": "Studentin: Herr Professor Meyer, haben Sie kurz Zeit? Es geht um mein Referat im Seminar.\nProfessor: Natürlich. Worum geht es in Ihrem Thema?\nStudentin: Um die Rolle von Sprache bei Integration. Ich habe viele Quellen gefunden, bin aber unsicher, wie ich die Gliederung aufbauen soll.\nProfessor: Dann würde ich mit einer klaren Fragestellung beginnen. Was wollen Sie am Ende beantworten?\nStudentin: Ob Sprachkurse die Integration von Zuwanderern verbessern.\nProfessor: Gut. Gliedern Sie in drei Teile: Erst ein Überblick über Forschungsstand, dann Ihre Analyse von zwei oder drei Studien, zum Schluss Ihr Fazit. Das Referat soll 20 Minuten dauern, danach folgt die Diskussion.\nStudentin: Darf ich eine Präsentation verwenden?\nProfessor: Ja, aber höchstens zehn Folien, und bitte nicht zu viel Text. Schicken Sie mir die Folien spätestens zwei Tage vorher per E-Mail.\nStudentin: Und die schriftliche Ausarbeitung?\nProfessor: Die ist bis zum Ende des Semesters abzugeben, also zum 31. März. Sie soll etwa zehn Seiten umfassen.\nStudentin: Danke. Dann beginne ich noch heute mit der Fragestellung.",
+   "question_text": "Wobei ist sie unsicher?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Bei der Quellensuche"
+    },
+    {
+     "id": "b",
+     "text": "Bei der Terminwahl"
+    },
+    {
+     "id": "c",
+     "text": "Beim Aufbau der Gliederung"
+    },
+    {
+     "id": "d",
+     "text": "Bei der Literatur"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Sie ist unsicher, wie sie die Gliederung aufbauen soll.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 34,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "Hörverstehen 1: Gespräch über ein Referat",
+   "passage": "Studentin: Herr Professor Meyer, haben Sie kurz Zeit? Es geht um mein Referat im Seminar.\nProfessor: Natürlich. Worum geht es in Ihrem Thema?\nStudentin: Um die Rolle von Sprache bei Integration. Ich habe viele Quellen gefunden, bin aber unsicher, wie ich die Gliederung aufbauen soll.\nProfessor: Dann würde ich mit einer klaren Fragestellung beginnen. Was wollen Sie am Ende beantworten?\nStudentin: Ob Sprachkurse die Integration von Zuwanderern verbessern.\nProfessor: Gut. Gliedern Sie in drei Teile: Erst ein Überblick über Forschungsstand, dann Ihre Analyse von zwei oder drei Studien, zum Schluss Ihr Fazit. Das Referat soll 20 Minuten dauern, danach folgt die Diskussion.\nStudentin: Darf ich eine Präsentation verwenden?\nProfessor: Ja, aber höchstens zehn Folien, und bitte nicht zu viel Text. Schicken Sie mir die Folien spätestens zwei Tage vorher per E-Mail.\nStudentin: Und die schriftliche Ausarbeitung?\nProfessor: Die ist bis zum Ende des Semesters abzugeben, also zum 31. März. Sie soll etwa zehn Seiten umfassen.\nStudentin: Danke. Dann beginne ich noch heute mit der Fragestellung.",
+   "question_text": "Womit soll sie laut Professor beginnen?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Mit der Literatur"
+    },
+    {
+     "id": "b",
+     "text": "Mit dem Fazit"
+    },
+    {
+     "id": "c",
+     "text": "Mit der Präsentation"
+    },
+    {
+     "id": "d",
+     "text": "Mit einer klaren Fragestellung"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Er rät, mit einer klaren Fragestellung zu beginnen.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 35,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "Hörverstehen 1: Gespräch über ein Referat",
+   "passage": "Studentin: Herr Professor Meyer, haben Sie kurz Zeit? Es geht um mein Referat im Seminar.\nProfessor: Natürlich. Worum geht es in Ihrem Thema?\nStudentin: Um die Rolle von Sprache bei Integration. Ich habe viele Quellen gefunden, bin aber unsicher, wie ich die Gliederung aufbauen soll.\nProfessor: Dann würde ich mit einer klaren Fragestellung beginnen. Was wollen Sie am Ende beantworten?\nStudentin: Ob Sprachkurse die Integration von Zuwanderern verbessern.\nProfessor: Gut. Gliedern Sie in drei Teile: Erst ein Überblick über Forschungsstand, dann Ihre Analyse von zwei oder drei Studien, zum Schluss Ihr Fazit. Das Referat soll 20 Minuten dauern, danach folgt die Diskussion.\nStudentin: Darf ich eine Präsentation verwenden?\nProfessor: Ja, aber höchstens zehn Folien, und bitte nicht zu viel Text. Schicken Sie mir die Folien spätestens zwei Tage vorher per E-Mail.\nStudentin: Und die schriftliche Ausarbeitung?\nProfessor: Die ist bis zum Ende des Semesters abzugeben, also zum 31. März. Sie soll etwa zehn Seiten umfassen.\nStudentin: Danke. Dann beginne ich noch heute mit der Fragestellung.",
+   "question_text": "Welche Frage will die Studentin beantworten?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Ob Sprachkurse die Integration verbessern"
+    },
+    {
+     "id": "b",
+     "text": "Ob Zuwanderer arbeiten"
+    },
+    {
+     "id": "c",
+     "text": "Ob Prüfungen schwer sind"
+    },
+    {
+     "id": "d",
+     "text": "Ob Medien wichtig sind"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Sie will klären, ob Sprachkurse die Integration verbessern.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 36,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "Hörverstehen 1: Gespräch über ein Referat",
+   "passage": "Studentin: Herr Professor Meyer, haben Sie kurz Zeit? Es geht um mein Referat im Seminar.\nProfessor: Natürlich. Worum geht es in Ihrem Thema?\nStudentin: Um die Rolle von Sprache bei Integration. Ich habe viele Quellen gefunden, bin aber unsicher, wie ich die Gliederung aufbauen soll.\nProfessor: Dann würde ich mit einer klaren Fragestellung beginnen. Was wollen Sie am Ende beantworten?\nStudentin: Ob Sprachkurse die Integration von Zuwanderern verbessern.\nProfessor: Gut. Gliedern Sie in drei Teile: Erst ein Überblick über Forschungsstand, dann Ihre Analyse von zwei oder drei Studien, zum Schluss Ihr Fazit. Das Referat soll 20 Minuten dauern, danach folgt die Diskussion.\nStudentin: Darf ich eine Präsentation verwenden?\nProfessor: Ja, aber höchstens zehn Folien, und bitte nicht zu viel Text. Schicken Sie mir die Folien spätestens zwei Tage vorher per E-Mail.\nStudentin: Und die schriftliche Ausarbeitung?\nProfessor: Die ist bis zum Ende des Semesters abzugeben, also zum 31. März. Sie soll etwa zehn Seiten umfassen.\nStudentin: Danke. Dann beginne ich noch heute mit der Fragestellung.",
+   "question_text": "Wie viele Teile soll das Referat haben?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Einen"
+    },
+    {
+     "id": "b",
+     "text": "Zwei"
+    },
+    {
+     "id": "c",
+     "text": "Drei"
+    },
+    {
+     "id": "d",
+     "text": "Fünf"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Der Professor empfiehlt drei Teile.",
+   "topic_tag": "numbers_dates"
+  },
+  {
+   "position": 37,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "Hörverstehen 1: Gespräch über ein Referat",
+   "passage": "Studentin: Herr Professor Meyer, haben Sie kurz Zeit? Es geht um mein Referat im Seminar.\nProfessor: Natürlich. Worum geht es in Ihrem Thema?\nStudentin: Um die Rolle von Sprache bei Integration. Ich habe viele Quellen gefunden, bin aber unsicher, wie ich die Gliederung aufbauen soll.\nProfessor: Dann würde ich mit einer klaren Fragestellung beginnen. Was wollen Sie am Ende beantworten?\nStudentin: Ob Sprachkurse die Integration von Zuwanderern verbessern.\nProfessor: Gut. Gliedern Sie in drei Teile: Erst ein Überblick über Forschungsstand, dann Ihre Analyse von zwei oder drei Studien, zum Schluss Ihr Fazit. Das Referat soll 20 Minuten dauern, danach folgt die Diskussion.\nStudentin: Darf ich eine Präsentation verwenden?\nProfessor: Ja, aber höchstens zehn Folien, und bitte nicht zu viel Text. Schicken Sie mir die Folien spätestens zwei Tage vorher per E-Mail.\nStudentin: Und die schriftliche Ausarbeitung?\nProfessor: Die ist bis zum Ende des Semesters abzugeben, also zum 31. März. Sie soll etwa zehn Seiten umfassen.\nStudentin: Danke. Dann beginne ich noch heute mit der Fragestellung.",
+   "question_text": "Wie lange soll das Referat dauern?",
+   "options": [
+    {
+     "id": "a",
+     "text": "20 Minuten"
+    },
+    {
+     "id": "b",
+     "text": "10 Minuten"
+    },
+    {
+     "id": "c",
+     "text": "45 Minuten"
+    },
+    {
+     "id": "d",
+     "text": "90 Minuten"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Das Referat soll 20 Minuten dauern.",
+   "topic_tag": "numbers_dates"
+  },
+  {
+   "position": 38,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "Hörverstehen 1: Gespräch über ein Referat",
+   "passage": "Studentin: Herr Professor Meyer, haben Sie kurz Zeit? Es geht um mein Referat im Seminar.\nProfessor: Natürlich. Worum geht es in Ihrem Thema?\nStudentin: Um die Rolle von Sprache bei Integration. Ich habe viele Quellen gefunden, bin aber unsicher, wie ich die Gliederung aufbauen soll.\nProfessor: Dann würde ich mit einer klaren Fragestellung beginnen. Was wollen Sie am Ende beantworten?\nStudentin: Ob Sprachkurse die Integration von Zuwanderern verbessern.\nProfessor: Gut. Gliedern Sie in drei Teile: Erst ein Überblick über Forschungsstand, dann Ihre Analyse von zwei oder drei Studien, zum Schluss Ihr Fazit. Das Referat soll 20 Minuten dauern, danach folgt die Diskussion.\nStudentin: Darf ich eine Präsentation verwenden?\nProfessor: Ja, aber höchstens zehn Folien, und bitte nicht zu viel Text. Schicken Sie mir die Folien spätestens zwei Tage vorher per E-Mail.\nStudentin: Und die schriftliche Ausarbeitung?\nProfessor: Die ist bis zum Ende des Semesters abzugeben, also zum 31. März. Sie soll etwa zehn Seiten umfassen.\nStudentin: Danke. Dann beginne ich noch heute mit der Fragestellung.",
+   "question_text": "Wie viele Folien sind höchstens erlaubt?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Fünf"
+    },
+    {
+     "id": "b",
+     "text": "Zehn"
+    },
+    {
+     "id": "c",
+     "text": "Zwanzig"
+    },
+    {
+     "id": "d",
+     "text": "Beliebig viele"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Er erlaubt höchstens zehn Folien.",
+   "topic_tag": "numbers_dates"
+  },
+  {
+   "position": 39,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "Hörverstehen 1: Gespräch über ein Referat",
+   "passage": "Studentin: Herr Professor Meyer, haben Sie kurz Zeit? Es geht um mein Referat im Seminar.\nProfessor: Natürlich. Worum geht es in Ihrem Thema?\nStudentin: Um die Rolle von Sprache bei Integration. Ich habe viele Quellen gefunden, bin aber unsicher, wie ich die Gliederung aufbauen soll.\nProfessor: Dann würde ich mit einer klaren Fragestellung beginnen. Was wollen Sie am Ende beantworten?\nStudentin: Ob Sprachkurse die Integration von Zuwanderern verbessern.\nProfessor: Gut. Gliedern Sie in drei Teile: Erst ein Überblick über Forschungsstand, dann Ihre Analyse von zwei oder drei Studien, zum Schluss Ihr Fazit. Das Referat soll 20 Minuten dauern, danach folgt die Diskussion.\nStudentin: Darf ich eine Präsentation verwenden?\nProfessor: Ja, aber höchstens zehn Folien, und bitte nicht zu viel Text. Schicken Sie mir die Folien spätestens zwei Tage vorher per E-Mail.\nStudentin: Und die schriftliche Ausarbeitung?\nProfessor: Die ist bis zum Ende des Semesters abzugeben, also zum 31. März. Sie soll etwa zehn Seiten umfassen.\nStudentin: Danke. Dann beginne ich noch heute mit der Fragestellung.",
+   "question_text": "Wann muss sie die Folien schicken?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Eine Woche vorher"
+    },
+    {
+     "id": "b",
+     "text": "Spätestens zwei Tage vorher"
+    },
+    {
+     "id": "c",
+     "text": "Am gleichen Tag"
+    },
+    {
+     "id": "d",
+     "text": "Nach dem Referat"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Die Folien sind spätestens zwei Tage vorher zu senden.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 40,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "Hörverstehen 1: Gespräch über ein Referat",
+   "passage": "Studentin: Herr Professor Meyer, haben Sie kurz Zeit? Es geht um mein Referat im Seminar.\nProfessor: Natürlich. Worum geht es in Ihrem Thema?\nStudentin: Um die Rolle von Sprache bei Integration. Ich habe viele Quellen gefunden, bin aber unsicher, wie ich die Gliederung aufbauen soll.\nProfessor: Dann würde ich mit einer klaren Fragestellung beginnen. Was wollen Sie am Ende beantworten?\nStudentin: Ob Sprachkurse die Integration von Zuwanderern verbessern.\nProfessor: Gut. Gliedern Sie in drei Teile: Erst ein Überblick über Forschungsstand, dann Ihre Analyse von zwei oder drei Studien, zum Schluss Ihr Fazit. Das Referat soll 20 Minuten dauern, danach folgt die Diskussion.\nStudentin: Darf ich eine Präsentation verwenden?\nProfessor: Ja, aber höchstens zehn Folien, und bitte nicht zu viel Text. Schicken Sie mir die Folien spätestens zwei Tage vorher per E-Mail.\nStudentin: Und die schriftliche Ausarbeitung?\nProfessor: Die ist bis zum Ende des Semesters abzugeben, also zum 31. März. Sie soll etwa zehn Seiten umfassen.\nStudentin: Danke. Dann beginne ich noch heute mit der Fragestellung.",
+   "question_text": "Bis wann ist die schriftliche Ausarbeitung abzugeben?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Bis 31. Januar"
+    },
+    {
+     "id": "b",
+     "text": "Bis 15. Februar"
+    },
+    {
+     "id": "c",
+     "text": "Bis 31. März"
+    },
+    {
+     "id": "d",
+     "text": "Bis 30. Juni"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Sie ist bis zum 31. März abzugeben.",
+   "topic_tag": "numbers_dates"
+  },
+  {
+   "position": 41,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "Hörverstehen 2: Interview über Radfahren in der Stadt",
+   "passage": "Moderator: Frau Dr. Keller, Sie beraten Städte beim Thema Radverkehr. Warum sollten mehr Menschen Rad fahren?\nDr. Keller: Aus mehreren Gründen. Das Rad ist platzsparend, leise und emissionsfrei. Auf Strecken bis fünf Kilometer ist es in der Stadt oft schneller als das Auto. Außerdem fördert es die Gesundheit.\nModerator: Was hindert viele am Umsteigen?\nDr. Keller: Vor allem das Gefühl mangelnder Sicherheit. In Umfragen nennen rund 60 Prozent der Nichtradler Angst vor Unfällen als wichtigsten Grund. Auch fehlende Abstellanlagen und Diebstahl spielen eine Rolle.\nModerator: Was bringt Abhilfe?\nDr. Keller: Breite, baulich getrennte Radwege, sichere Kreuzungen und ein zusammenhängendes Netz. Kopenhagen zeigt, dass es funktioniert: Dort kommt etwa die Hälfte der Berufspendler mit dem Rad. In vielen deutschen Städten sind es unter 15 Prozent.\nModerator: Wird das nicht teuer?\nDr. Keller: Radwege kosten deutlich weniger als Straßen für Autos. Zudem sparen Städte langfristig Gesundheitskosten. Der Platz wird allerdings umverteilt, was Konflikte mit Autofahrern auslösen kann, besonders bei Parkplätzen.\nModerator: Und E-Bikes?\nDr. Keller: Sie vergrößern den Radius und ziehen auch ältere Menschen und Pendler mit längeren Wegen an. Das ist ein wichtiger Wachstumsmarkt.",
+   "question_text": "Welche Vorteile des Fahrrads nennt Frau Keller?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Teuer und bequem"
+    },
+    {
+     "id": "b",
+     "text": "Schnell auf Autobahnen"
+    },
+    {
+     "id": "c",
+     "text": "Platzsparend, leise, emissionsfrei und gesund"
+    },
+    {
+     "id": "d",
+     "text": "Wetterunabhängig"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Sie nennt platzsparend, leise, emissionsfrei und gesundheitsfördernd.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 42,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "Hörverstehen 2: Interview über Radfahren in der Stadt",
+   "passage": "Moderator: Frau Dr. Keller, Sie beraten Städte beim Thema Radverkehr. Warum sollten mehr Menschen Rad fahren?\nDr. Keller: Aus mehreren Gründen. Das Rad ist platzsparend, leise und emissionsfrei. Auf Strecken bis fünf Kilometer ist es in der Stadt oft schneller als das Auto. Außerdem fördert es die Gesundheit.\nModerator: Was hindert viele am Umsteigen?\nDr. Keller: Vor allem das Gefühl mangelnder Sicherheit. In Umfragen nennen rund 60 Prozent der Nichtradler Angst vor Unfällen als wichtigsten Grund. Auch fehlende Abstellanlagen und Diebstahl spielen eine Rolle.\nModerator: Was bringt Abhilfe?\nDr. Keller: Breite, baulich getrennte Radwege, sichere Kreuzungen und ein zusammenhängendes Netz. Kopenhagen zeigt, dass es funktioniert: Dort kommt etwa die Hälfte der Berufspendler mit dem Rad. In vielen deutschen Städten sind es unter 15 Prozent.\nModerator: Wird das nicht teuer?\nDr. Keller: Radwege kosten deutlich weniger als Straßen für Autos. Zudem sparen Städte langfristig Gesundheitskosten. Der Platz wird allerdings umverteilt, was Konflikte mit Autofahrern auslösen kann, besonders bei Parkplätzen.\nModerator: Und E-Bikes?\nDr. Keller: Sie vergrößern den Radius und ziehen auch ältere Menschen und Pendler mit längeren Wegen an. Das ist ein wichtiger Wachstumsmarkt.",
+   "question_text": "Bis zu welcher Strecke ist das Rad in der Stadt oft schneller als das Auto?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Bis zwei Kilometer"
+    },
+    {
+     "id": "b",
+     "text": "Bis fünf Kilometer"
+    },
+    {
+     "id": "c",
+     "text": "Bis 20 Kilometer"
+    },
+    {
+     "id": "d",
+     "text": "Bis 50 Kilometer"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Auf Strecken bis fünf Kilometer ist das Rad oft schneller.",
+   "topic_tag": "numbers_dates"
+  },
+  {
+   "position": 43,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "Hörverstehen 2: Interview über Radfahren in der Stadt",
+   "passage": "Moderator: Frau Dr. Keller, Sie beraten Städte beim Thema Radverkehr. Warum sollten mehr Menschen Rad fahren?\nDr. Keller: Aus mehreren Gründen. Das Rad ist platzsparend, leise und emissionsfrei. Auf Strecken bis fünf Kilometer ist es in der Stadt oft schneller als das Auto. Außerdem fördert es die Gesundheit.\nModerator: Was hindert viele am Umsteigen?\nDr. Keller: Vor allem das Gefühl mangelnder Sicherheit. In Umfragen nennen rund 60 Prozent der Nichtradler Angst vor Unfällen als wichtigsten Grund. Auch fehlende Abstellanlagen und Diebstahl spielen eine Rolle.\nModerator: Was bringt Abhilfe?\nDr. Keller: Breite, baulich getrennte Radwege, sichere Kreuzungen und ein zusammenhängendes Netz. Kopenhagen zeigt, dass es funktioniert: Dort kommt etwa die Hälfte der Berufspendler mit dem Rad. In vielen deutschen Städten sind es unter 15 Prozent.\nModerator: Wird das nicht teuer?\nDr. Keller: Radwege kosten deutlich weniger als Straßen für Autos. Zudem sparen Städte langfristig Gesundheitskosten. Der Platz wird allerdings umverteilt, was Konflikte mit Autofahrern auslösen kann, besonders bei Parkplätzen.\nModerator: Und E-Bikes?\nDr. Keller: Sie vergrößern den Radius und ziehen auch ältere Menschen und Pendler mit längeren Wegen an. Das ist ein wichtiger Wachstumsmarkt.",
+   "question_text": "Was hindert viele am Umsteigen?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Zu hohe Preise"
+    },
+    {
+     "id": "b",
+     "text": "Zu wenig Zeit"
+    },
+    {
+     "id": "c",
+     "text": "Zu wenig Fahrräder"
+    },
+    {
+     "id": "d",
+     "text": "Das Gefühl mangelnder Sicherheit"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Vor allem fühlen sich viele unsicher.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 44,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "Hörverstehen 2: Interview über Radfahren in der Stadt",
+   "passage": "Moderator: Frau Dr. Keller, Sie beraten Städte beim Thema Radverkehr. Warum sollten mehr Menschen Rad fahren?\nDr. Keller: Aus mehreren Gründen. Das Rad ist platzsparend, leise und emissionsfrei. Auf Strecken bis fünf Kilometer ist es in der Stadt oft schneller als das Auto. Außerdem fördert es die Gesundheit.\nModerator: Was hindert viele am Umsteigen?\nDr. Keller: Vor allem das Gefühl mangelnder Sicherheit. In Umfragen nennen rund 60 Prozent der Nichtradler Angst vor Unfällen als wichtigsten Grund. Auch fehlende Abstellanlagen und Diebstahl spielen eine Rolle.\nModerator: Was bringt Abhilfe?\nDr. Keller: Breite, baulich getrennte Radwege, sichere Kreuzungen und ein zusammenhängendes Netz. Kopenhagen zeigt, dass es funktioniert: Dort kommt etwa die Hälfte der Berufspendler mit dem Rad. In vielen deutschen Städten sind es unter 15 Prozent.\nModerator: Wird das nicht teuer?\nDr. Keller: Radwege kosten deutlich weniger als Straßen für Autos. Zudem sparen Städte langfristig Gesundheitskosten. Der Platz wird allerdings umverteilt, was Konflikte mit Autofahrern auslösen kann, besonders bei Parkplätzen.\nModerator: Und E-Bikes?\nDr. Keller: Sie vergrößern den Radius und ziehen auch ältere Menschen und Pendler mit längeren Wegen an. Das ist ein wichtiger Wachstumsmarkt.",
+   "question_text": "Wie viele Nichtradler nennen Angst vor Unfällen?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Rund 60 Prozent"
+    },
+    {
+     "id": "b",
+     "text": "Rund 10 Prozent"
+    },
+    {
+     "id": "c",
+     "text": "Rund 90 Prozent"
+    },
+    {
+     "id": "d",
+     "text": "Rund 30 Prozent"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Etwa 60 Prozent nennen Unfallangst als wichtigsten Grund.",
+   "topic_tag": "numbers_dates"
+  },
+  {
+   "position": 45,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "Hörverstehen 2: Interview über Radfahren in der Stadt",
+   "passage": "Moderator: Frau Dr. Keller, Sie beraten Städte beim Thema Radverkehr. Warum sollten mehr Menschen Rad fahren?\nDr. Keller: Aus mehreren Gründen. Das Rad ist platzsparend, leise und emissionsfrei. Auf Strecken bis fünf Kilometer ist es in der Stadt oft schneller als das Auto. Außerdem fördert es die Gesundheit.\nModerator: Was hindert viele am Umsteigen?\nDr. Keller: Vor allem das Gefühl mangelnder Sicherheit. In Umfragen nennen rund 60 Prozent der Nichtradler Angst vor Unfällen als wichtigsten Grund. Auch fehlende Abstellanlagen und Diebstahl spielen eine Rolle.\nModerator: Was bringt Abhilfe?\nDr. Keller: Breite, baulich getrennte Radwege, sichere Kreuzungen und ein zusammenhängendes Netz. Kopenhagen zeigt, dass es funktioniert: Dort kommt etwa die Hälfte der Berufspendler mit dem Rad. In vielen deutschen Städten sind es unter 15 Prozent.\nModerator: Wird das nicht teuer?\nDr. Keller: Radwege kosten deutlich weniger als Straßen für Autos. Zudem sparen Städte langfristig Gesundheitskosten. Der Platz wird allerdings umverteilt, was Konflikte mit Autofahrern auslösen kann, besonders bei Parkplätzen.\nModerator: Und E-Bikes?\nDr. Keller: Sie vergrößern den Radius und ziehen auch ältere Menschen und Pendler mit längeren Wegen an. Das ist ein wichtiger Wachstumsmarkt.",
+   "question_text": "Welche weiteren Hindernisse werden genannt?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Fehlende Abstellanlagen und Diebstahl"
+    },
+    {
+     "id": "b",
+     "text": "Zu viele Radwege"
+    },
+    {
+     "id": "c",
+     "text": "Zu wenig Wind"
+    },
+    {
+     "id": "d",
+     "text": "Zu hohe Berge"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Fehlende Abstellanlagen und Diebstahl spielen eine Rolle.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 46,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "Hörverstehen 2: Interview über Radfahren in der Stadt",
+   "passage": "Moderator: Frau Dr. Keller, Sie beraten Städte beim Thema Radverkehr. Warum sollten mehr Menschen Rad fahren?\nDr. Keller: Aus mehreren Gründen. Das Rad ist platzsparend, leise und emissionsfrei. Auf Strecken bis fünf Kilometer ist es in der Stadt oft schneller als das Auto. Außerdem fördert es die Gesundheit.\nModerator: Was hindert viele am Umsteigen?\nDr. Keller: Vor allem das Gefühl mangelnder Sicherheit. In Umfragen nennen rund 60 Prozent der Nichtradler Angst vor Unfällen als wichtigsten Grund. Auch fehlende Abstellanlagen und Diebstahl spielen eine Rolle.\nModerator: Was bringt Abhilfe?\nDr. Keller: Breite, baulich getrennte Radwege, sichere Kreuzungen und ein zusammenhängendes Netz. Kopenhagen zeigt, dass es funktioniert: Dort kommt etwa die Hälfte der Berufspendler mit dem Rad. In vielen deutschen Städten sind es unter 15 Prozent.\nModerator: Wird das nicht teuer?\nDr. Keller: Radwege kosten deutlich weniger als Straßen für Autos. Zudem sparen Städte langfristig Gesundheitskosten. Der Platz wird allerdings umverteilt, was Konflikte mit Autofahrern auslösen kann, besonders bei Parkplätzen.\nModerator: Und E-Bikes?\nDr. Keller: Sie vergrößern den Radius und ziehen auch ältere Menschen und Pendler mit längeren Wegen an. Das ist ein wichtiger Wachstumsmarkt.",
+   "question_text": "Was hilft laut Frau Keller?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Mehr Parkplätze"
+    },
+    {
+     "id": "b",
+     "text": "Breite, getrennte Radwege und sichere Kreuzungen"
+    },
+    {
+     "id": "c",
+     "text": "Weniger Radwege"
+    },
+    {
+     "id": "d",
+     "text": "Mehr Ampeln"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Sie nennt getrennte Radwege, sichere Kreuzungen und ein Netz.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 47,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "Hörverstehen 2: Interview über Radfahren in der Stadt",
+   "passage": "Moderator: Frau Dr. Keller, Sie beraten Städte beim Thema Radverkehr. Warum sollten mehr Menschen Rad fahren?\nDr. Keller: Aus mehreren Gründen. Das Rad ist platzsparend, leise und emissionsfrei. Auf Strecken bis fünf Kilometer ist es in der Stadt oft schneller als das Auto. Außerdem fördert es die Gesundheit.\nModerator: Was hindert viele am Umsteigen?\nDr. Keller: Vor allem das Gefühl mangelnder Sicherheit. In Umfragen nennen rund 60 Prozent der Nichtradler Angst vor Unfällen als wichtigsten Grund. Auch fehlende Abstellanlagen und Diebstahl spielen eine Rolle.\nModerator: Was bringt Abhilfe?\nDr. Keller: Breite, baulich getrennte Radwege, sichere Kreuzungen und ein zusammenhängendes Netz. Kopenhagen zeigt, dass es funktioniert: Dort kommt etwa die Hälfte der Berufspendler mit dem Rad. In vielen deutschen Städten sind es unter 15 Prozent.\nModerator: Wird das nicht teuer?\nDr. Keller: Radwege kosten deutlich weniger als Straßen für Autos. Zudem sparen Städte langfristig Gesundheitskosten. Der Platz wird allerdings umverteilt, was Konflikte mit Autofahrern auslösen kann, besonders bei Parkplätzen.\nModerator: Und E-Bikes?\nDr. Keller: Sie vergrößern den Radius und ziehen auch ältere Menschen und Pendler mit längeren Wegen an. Das ist ein wichtiger Wachstumsmarkt.",
+   "question_text": "Wie viele Berufspendler fahren in Kopenhagen mit dem Rad?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Etwa die Hälfte"
+    },
+    {
+     "id": "b",
+     "text": "Etwa 5 Prozent"
+    },
+    {
+     "id": "c",
+     "text": "Etwa 90 Prozent"
+    },
+    {
+     "id": "d",
+     "text": "Etwa 15 Prozent"
+    }
+   ],
+   "correct": "a",
+   "explanation": "In Kopenhagen ist es etwa die Hälfte.",
+   "topic_tag": "numbers_dates"
+  },
+  {
+   "position": 48,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "Hörverstehen 2: Interview über Radfahren in der Stadt",
+   "passage": "Moderator: Frau Dr. Keller, Sie beraten Städte beim Thema Radverkehr. Warum sollten mehr Menschen Rad fahren?\nDr. Keller: Aus mehreren Gründen. Das Rad ist platzsparend, leise und emissionsfrei. Auf Strecken bis fünf Kilometer ist es in der Stadt oft schneller als das Auto. Außerdem fördert es die Gesundheit.\nModerator: Was hindert viele am Umsteigen?\nDr. Keller: Vor allem das Gefühl mangelnder Sicherheit. In Umfragen nennen rund 60 Prozent der Nichtradler Angst vor Unfällen als wichtigsten Grund. Auch fehlende Abstellanlagen und Diebstahl spielen eine Rolle.\nModerator: Was bringt Abhilfe?\nDr. Keller: Breite, baulich getrennte Radwege, sichere Kreuzungen und ein zusammenhängendes Netz. Kopenhagen zeigt, dass es funktioniert: Dort kommt etwa die Hälfte der Berufspendler mit dem Rad. In vielen deutschen Städten sind es unter 15 Prozent.\nModerator: Wird das nicht teuer?\nDr. Keller: Radwege kosten deutlich weniger als Straßen für Autos. Zudem sparen Städte langfristig Gesundheitskosten. Der Platz wird allerdings umverteilt, was Konflikte mit Autofahrern auslösen kann, besonders bei Parkplätzen.\nModerator: Und E-Bikes?\nDr. Keller: Sie vergrößern den Radius und ziehen auch ältere Menschen und Pendler mit längeren Wegen an. Das ist ein wichtiger Wachstumsmarkt.",
+   "question_text": "Wie bewertet sie die Kosten von Radwegen?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Sie sind teurer als Straßen."
+    },
+    {
+     "id": "b",
+     "text": "Sie sind gleich teuer."
+    },
+    {
+     "id": "c",
+     "text": "Sie kosten deutlich weniger als Autostraßen."
+    },
+    {
+     "id": "d",
+     "text": "Sie sind nicht zu bezahlen."
+    }
+   ],
+   "correct": "c",
+   "explanation": "Radwege kosten deutlich weniger als Straßen für Autos.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 49,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "Hörverstehen 2: Interview über Radfahren in der Stadt",
+   "passage": "Moderator: Frau Dr. Keller, Sie beraten Städte beim Thema Radverkehr. Warum sollten mehr Menschen Rad fahren?\nDr. Keller: Aus mehreren Gründen. Das Rad ist platzsparend, leise und emissionsfrei. Auf Strecken bis fünf Kilometer ist es in der Stadt oft schneller als das Auto. Außerdem fördert es die Gesundheit.\nModerator: Was hindert viele am Umsteigen?\nDr. Keller: Vor allem das Gefühl mangelnder Sicherheit. In Umfragen nennen rund 60 Prozent der Nichtradler Angst vor Unfällen als wichtigsten Grund. Auch fehlende Abstellanlagen und Diebstahl spielen eine Rolle.\nModerator: Was bringt Abhilfe?\nDr. Keller: Breite, baulich getrennte Radwege, sichere Kreuzungen und ein zusammenhängendes Netz. Kopenhagen zeigt, dass es funktioniert: Dort kommt etwa die Hälfte der Berufspendler mit dem Rad. In vielen deutschen Städten sind es unter 15 Prozent.\nModerator: Wird das nicht teuer?\nDr. Keller: Radwege kosten deutlich weniger als Straßen für Autos. Zudem sparen Städte langfristig Gesundheitskosten. Der Platz wird allerdings umverteilt, was Konflikte mit Autofahrern auslösen kann, besonders bei Parkplätzen.\nModerator: Und E-Bikes?\nDr. Keller: Sie vergrößern den Radius und ziehen auch ältere Menschen und Pendler mit längeren Wegen an. Das ist ein wichtiger Wachstumsmarkt.",
+   "question_text": "Welcher Konflikt kann entstehen?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Mit Fußgängern"
+    },
+    {
+     "id": "b",
+     "text": "Mit Radfahrern"
+    },
+    {
+     "id": "c",
+     "text": "Mit Touristen"
+    },
+    {
+     "id": "d",
+     "text": "Mit Autofahrern, besonders bei Parkplätzen"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Die Umverteilung des Platzes löst Konflikte mit Autofahrern aus.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 50,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "Hörverstehen 2: Interview über Radfahren in der Stadt",
+   "passage": "Moderator: Frau Dr. Keller, Sie beraten Städte beim Thema Radverkehr. Warum sollten mehr Menschen Rad fahren?\nDr. Keller: Aus mehreren Gründen. Das Rad ist platzsparend, leise und emissionsfrei. Auf Strecken bis fünf Kilometer ist es in der Stadt oft schneller als das Auto. Außerdem fördert es die Gesundheit.\nModerator: Was hindert viele am Umsteigen?\nDr. Keller: Vor allem das Gefühl mangelnder Sicherheit. In Umfragen nennen rund 60 Prozent der Nichtradler Angst vor Unfällen als wichtigsten Grund. Auch fehlende Abstellanlagen und Diebstahl spielen eine Rolle.\nModerator: Was bringt Abhilfe?\nDr. Keller: Breite, baulich getrennte Radwege, sichere Kreuzungen und ein zusammenhängendes Netz. Kopenhagen zeigt, dass es funktioniert: Dort kommt etwa die Hälfte der Berufspendler mit dem Rad. In vielen deutschen Städten sind es unter 15 Prozent.\nModerator: Wird das nicht teuer?\nDr. Keller: Radwege kosten deutlich weniger als Straßen für Autos. Zudem sparen Städte langfristig Gesundheitskosten. Der Platz wird allerdings umverteilt, was Konflikte mit Autofahrern auslösen kann, besonders bei Parkplätzen.\nModerator: Und E-Bikes?\nDr. Keller: Sie vergrößern den Radius und ziehen auch ältere Menschen und Pendler mit längeren Wegen an. Das ist ein wichtiger Wachstumsmarkt.",
+   "question_text": "Welche Wirkung haben E-Bikes?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Sie vergrößern den Radius und ziehen auch Ältere an."
+    },
+    {
+     "id": "b",
+     "text": "Sie machen Radwege überflüssig."
+    },
+    {
+     "id": "c",
+     "text": "Sie sind verboten."
+    },
+    {
+     "id": "d",
+     "text": "Sie sind langsamer."
+    }
+   ],
+   "correct": "a",
+   "explanation": "E-Bikes vergrößern den Radius und gewinnen ältere Nutzer.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 51,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "Hörverstehen 3: Vortrag über die Entstehung der Alpen",
+   "passage": "Meine Damen und Herren, die Alpen sind das höchste Gebirge Europas und erstrecken sich über rund 1 200 Kilometer durch acht Länder. Ihr höchster Gipfel ist der Mont Blanc mit etwa 4 800 Metern. Entstanden sind die Alpen durch die Kollision zweier Erdplatten: Die afrikanische Platte schob sich nach Norden und drückte gegen die eurasische. Dieser Prozess begann vor etwa 100 Millionen Jahren und dauert bis heute an.\nZwischen den Platten lag ein Meer, die Tethys. Seine Ablagerungen wurden bei der Kollision zusammengeschoben, gefaltet und angehoben. Deshalb findet man auf hohen Gipfeln Gesteine mit Meeresfossilien. Auch die Form vieler Täler geht auf spätere Prozesse zurück: Während der Eiszeiten bedeckten gewaltige Gletscher die Alpen und formten U-förmige Täler und Seen wie den Bodensee.\nHeute heben sich die Alpen noch immer um etwa ein bis zwei Millimeter pro Jahr. Gleichzeitig tragen Erosion und Verwitterung Gestein ab. Der Klimawandel verändert das Gebirge spürbar: Die Gletscher haben in den letzten 150 Jahren etwa die Hälfte ihres Volumens verloren, und auftauender Permafrost erhöht die Gefahr von Felsstürzen.\nFür Menschen sind die Alpen Lebensraum, Wasserspeicher und Tourismusziel. Etwa 14 Millionen Menschen leben im Alpenraum, und jährlich kommen mehr als 100 Millionen Besucher. Das stellt Verkehr und Natur vor Belastungen. Die Alpenkonvention versucht, wirtschaftliche Nutzung und Schutz in Einklang zu bringen.",
+   "question_text": "Wie lang sind die Alpen etwa?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Rund 120 Kilometer"
+    },
+    {
+     "id": "b",
+     "text": "Rund 1 200 Kilometer"
+    },
+    {
+     "id": "c",
+     "text": "Rund 12 000 Kilometer"
+    },
+    {
+     "id": "d",
+     "text": "Rund 12 Kilometer"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Die Alpen erstrecken sich über rund 1 200 Kilometer.",
+   "topic_tag": "numbers_dates"
+  },
+  {
+   "position": 52,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "Hörverstehen 3: Vortrag über die Entstehung der Alpen",
+   "passage": "Meine Damen und Herren, die Alpen sind das höchste Gebirge Europas und erstrecken sich über rund 1 200 Kilometer durch acht Länder. Ihr höchster Gipfel ist der Mont Blanc mit etwa 4 800 Metern. Entstanden sind die Alpen durch die Kollision zweier Erdplatten: Die afrikanische Platte schob sich nach Norden und drückte gegen die eurasische. Dieser Prozess begann vor etwa 100 Millionen Jahren und dauert bis heute an.\nZwischen den Platten lag ein Meer, die Tethys. Seine Ablagerungen wurden bei der Kollision zusammengeschoben, gefaltet und angehoben. Deshalb findet man auf hohen Gipfeln Gesteine mit Meeresfossilien. Auch die Form vieler Täler geht auf spätere Prozesse zurück: Während der Eiszeiten bedeckten gewaltige Gletscher die Alpen und formten U-förmige Täler und Seen wie den Bodensee.\nHeute heben sich die Alpen noch immer um etwa ein bis zwei Millimeter pro Jahr. Gleichzeitig tragen Erosion und Verwitterung Gestein ab. Der Klimawandel verändert das Gebirge spürbar: Die Gletscher haben in den letzten 150 Jahren etwa die Hälfte ihres Volumens verloren, und auftauender Permafrost erhöht die Gefahr von Felsstürzen.\nFür Menschen sind die Alpen Lebensraum, Wasserspeicher und Tourismusziel. Etwa 14 Millionen Menschen leben im Alpenraum, und jährlich kommen mehr als 100 Millionen Besucher. Das stellt Verkehr und Natur vor Belastungen. Die Alpenkonvention versucht, wirtschaftliche Nutzung und Schutz in Einklang zu bringen.",
+   "question_text": "Welcher Berg ist der höchste Gipfel?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Das Matterhorn"
+    },
+    {
+     "id": "b",
+     "text": "Der Mont Blanc"
+    },
+    {
+     "id": "c",
+     "text": "Die Zugspitze"
+    },
+    {
+     "id": "d",
+     "text": "Der Großglockner"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Der Mont Blanc ist der höchste Gipfel.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 53,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "Hörverstehen 3: Vortrag über die Entstehung der Alpen",
+   "passage": "Meine Damen und Herren, die Alpen sind das höchste Gebirge Europas und erstrecken sich über rund 1 200 Kilometer durch acht Länder. Ihr höchster Gipfel ist der Mont Blanc mit etwa 4 800 Metern. Entstanden sind die Alpen durch die Kollision zweier Erdplatten: Die afrikanische Platte schob sich nach Norden und drückte gegen die eurasische. Dieser Prozess begann vor etwa 100 Millionen Jahren und dauert bis heute an.\nZwischen den Platten lag ein Meer, die Tethys. Seine Ablagerungen wurden bei der Kollision zusammengeschoben, gefaltet und angehoben. Deshalb findet man auf hohen Gipfeln Gesteine mit Meeresfossilien. Auch die Form vieler Täler geht auf spätere Prozesse zurück: Während der Eiszeiten bedeckten gewaltige Gletscher die Alpen und formten U-förmige Täler und Seen wie den Bodensee.\nHeute heben sich die Alpen noch immer um etwa ein bis zwei Millimeter pro Jahr. Gleichzeitig tragen Erosion und Verwitterung Gestein ab. Der Klimawandel verändert das Gebirge spürbar: Die Gletscher haben in den letzten 150 Jahren etwa die Hälfte ihres Volumens verloren, und auftauender Permafrost erhöht die Gefahr von Felsstürzen.\nFür Menschen sind die Alpen Lebensraum, Wasserspeicher und Tourismusziel. Etwa 14 Millionen Menschen leben im Alpenraum, und jährlich kommen mehr als 100 Millionen Besucher. Das stellt Verkehr und Natur vor Belastungen. Die Alpenkonvention versucht, wirtschaftliche Nutzung und Schutz in Einklang zu bringen.",
+   "question_text": "Wie sind die Alpen entstanden?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Durch Meteoriten"
+    },
+    {
+     "id": "b",
+     "text": "Durch Vulkane"
+    },
+    {
+     "id": "c",
+     "text": "Durch die Kollision zweier Erdplatten"
+    },
+    {
+     "id": "d",
+     "text": "Durch Erdbeben allein"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Die afrikanische Platte drückte gegen die eurasische.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 54,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "Hörverstehen 3: Vortrag über die Entstehung der Alpen",
+   "passage": "Meine Damen und Herren, die Alpen sind das höchste Gebirge Europas und erstrecken sich über rund 1 200 Kilometer durch acht Länder. Ihr höchster Gipfel ist der Mont Blanc mit etwa 4 800 Metern. Entstanden sind die Alpen durch die Kollision zweier Erdplatten: Die afrikanische Platte schob sich nach Norden und drückte gegen die eurasische. Dieser Prozess begann vor etwa 100 Millionen Jahren und dauert bis heute an.\nZwischen den Platten lag ein Meer, die Tethys. Seine Ablagerungen wurden bei der Kollision zusammengeschoben, gefaltet und angehoben. Deshalb findet man auf hohen Gipfeln Gesteine mit Meeresfossilien. Auch die Form vieler Täler geht auf spätere Prozesse zurück: Während der Eiszeiten bedeckten gewaltige Gletscher die Alpen und formten U-förmige Täler und Seen wie den Bodensee.\nHeute heben sich die Alpen noch immer um etwa ein bis zwei Millimeter pro Jahr. Gleichzeitig tragen Erosion und Verwitterung Gestein ab. Der Klimawandel verändert das Gebirge spürbar: Die Gletscher haben in den letzten 150 Jahren etwa die Hälfte ihres Volumens verloren, und auftauender Permafrost erhöht die Gefahr von Felsstürzen.\nFür Menschen sind die Alpen Lebensraum, Wasserspeicher und Tourismusziel. Etwa 14 Millionen Menschen leben im Alpenraum, und jährlich kommen mehr als 100 Millionen Besucher. Das stellt Verkehr und Natur vor Belastungen. Die Alpenkonvention versucht, wirtschaftliche Nutzung und Schutz in Einklang zu bringen.",
+   "question_text": "Wann begann dieser Prozess?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Vor etwa 10 000 Jahren"
+    },
+    {
+     "id": "b",
+     "text": "Vor etwa 100 Millionen Jahren"
+    },
+    {
+     "id": "c",
+     "text": "Vor etwa 100 Jahren"
+    },
+    {
+     "id": "d",
+     "text": "Vor etwa 1 Million Jahren"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Der Prozess begann vor etwa 100 Millionen Jahren.",
+   "topic_tag": "numbers_dates"
+  },
+  {
+   "position": 55,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "Hörverstehen 3: Vortrag über die Entstehung der Alpen",
+   "passage": "Meine Damen und Herren, die Alpen sind das höchste Gebirge Europas und erstrecken sich über rund 1 200 Kilometer durch acht Länder. Ihr höchster Gipfel ist der Mont Blanc mit etwa 4 800 Metern. Entstanden sind die Alpen durch die Kollision zweier Erdplatten: Die afrikanische Platte schob sich nach Norden und drückte gegen die eurasische. Dieser Prozess begann vor etwa 100 Millionen Jahren und dauert bis heute an.\nZwischen den Platten lag ein Meer, die Tethys. Seine Ablagerungen wurden bei der Kollision zusammengeschoben, gefaltet und angehoben. Deshalb findet man auf hohen Gipfeln Gesteine mit Meeresfossilien. Auch die Form vieler Täler geht auf spätere Prozesse zurück: Während der Eiszeiten bedeckten gewaltige Gletscher die Alpen und formten U-förmige Täler und Seen wie den Bodensee.\nHeute heben sich die Alpen noch immer um etwa ein bis zwei Millimeter pro Jahr. Gleichzeitig tragen Erosion und Verwitterung Gestein ab. Der Klimawandel verändert das Gebirge spürbar: Die Gletscher haben in den letzten 150 Jahren etwa die Hälfte ihres Volumens verloren, und auftauender Permafrost erhöht die Gefahr von Felsstürzen.\nFür Menschen sind die Alpen Lebensraum, Wasserspeicher und Tourismusziel. Etwa 14 Millionen Menschen leben im Alpenraum, und jährlich kommen mehr als 100 Millionen Besucher. Das stellt Verkehr und Natur vor Belastungen. Die Alpenkonvention versucht, wirtschaftliche Nutzung und Schutz in Einklang zu bringen.",
+   "question_text": "Warum findet man auf Gipfeln Meeresfossilien?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Weil Vögel sie trugen"
+    },
+    {
+     "id": "b",
+     "text": "Weil es dort regnet"
+    },
+    {
+     "id": "c",
+     "text": "Weil Menschen sie brachten"
+    },
+    {
+     "id": "d",
+     "text": "Weil Ablagerungen eines Meeres angehoben wurden"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Ablagerungen der Tethys wurden zusammengeschoben und angehoben.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 56,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "Hörverstehen 3: Vortrag über die Entstehung der Alpen",
+   "passage": "Meine Damen und Herren, die Alpen sind das höchste Gebirge Europas und erstrecken sich über rund 1 200 Kilometer durch acht Länder. Ihr höchster Gipfel ist der Mont Blanc mit etwa 4 800 Metern. Entstanden sind die Alpen durch die Kollision zweier Erdplatten: Die afrikanische Platte schob sich nach Norden und drückte gegen die eurasische. Dieser Prozess begann vor etwa 100 Millionen Jahren und dauert bis heute an.\nZwischen den Platten lag ein Meer, die Tethys. Seine Ablagerungen wurden bei der Kollision zusammengeschoben, gefaltet und angehoben. Deshalb findet man auf hohen Gipfeln Gesteine mit Meeresfossilien. Auch die Form vieler Täler geht auf spätere Prozesse zurück: Während der Eiszeiten bedeckten gewaltige Gletscher die Alpen und formten U-förmige Täler und Seen wie den Bodensee.\nHeute heben sich die Alpen noch immer um etwa ein bis zwei Millimeter pro Jahr. Gleichzeitig tragen Erosion und Verwitterung Gestein ab. Der Klimawandel verändert das Gebirge spürbar: Die Gletscher haben in den letzten 150 Jahren etwa die Hälfte ihres Volumens verloren, und auftauender Permafrost erhöht die Gefahr von Felsstürzen.\nFür Menschen sind die Alpen Lebensraum, Wasserspeicher und Tourismusziel. Etwa 14 Millionen Menschen leben im Alpenraum, und jährlich kommen mehr als 100 Millionen Besucher. Das stellt Verkehr und Natur vor Belastungen. Die Alpenkonvention versucht, wirtschaftliche Nutzung und Schutz in Einklang zu bringen.",
+   "question_text": "Was formte U-förmige Täler?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Gletscher der Eiszeiten"
+    },
+    {
+     "id": "b",
+     "text": "Flüsse"
+    },
+    {
+     "id": "c",
+     "text": "Wind"
+    },
+    {
+     "id": "d",
+     "text": "Erdbeben"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Gewaltige Gletscher formten die Täler.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 57,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "Hörverstehen 3: Vortrag über die Entstehung der Alpen",
+   "passage": "Meine Damen und Herren, die Alpen sind das höchste Gebirge Europas und erstrecken sich über rund 1 200 Kilometer durch acht Länder. Ihr höchster Gipfel ist der Mont Blanc mit etwa 4 800 Metern. Entstanden sind die Alpen durch die Kollision zweier Erdplatten: Die afrikanische Platte schob sich nach Norden und drückte gegen die eurasische. Dieser Prozess begann vor etwa 100 Millionen Jahren und dauert bis heute an.\nZwischen den Platten lag ein Meer, die Tethys. Seine Ablagerungen wurden bei der Kollision zusammengeschoben, gefaltet und angehoben. Deshalb findet man auf hohen Gipfeln Gesteine mit Meeresfossilien. Auch die Form vieler Täler geht auf spätere Prozesse zurück: Während der Eiszeiten bedeckten gewaltige Gletscher die Alpen und formten U-förmige Täler und Seen wie den Bodensee.\nHeute heben sich die Alpen noch immer um etwa ein bis zwei Millimeter pro Jahr. Gleichzeitig tragen Erosion und Verwitterung Gestein ab. Der Klimawandel verändert das Gebirge spürbar: Die Gletscher haben in den letzten 150 Jahren etwa die Hälfte ihres Volumens verloren, und auftauender Permafrost erhöht die Gefahr von Felsstürzen.\nFür Menschen sind die Alpen Lebensraum, Wasserspeicher und Tourismusziel. Etwa 14 Millionen Menschen leben im Alpenraum, und jährlich kommen mehr als 100 Millionen Besucher. Das stellt Verkehr und Natur vor Belastungen. Die Alpenkonvention versucht, wirtschaftliche Nutzung und Schutz in Einklang zu bringen.",
+   "question_text": "Wie stark heben sich die Alpen noch heute?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Um etwa einen Meter pro Jahr"
+    },
+    {
+     "id": "b",
+     "text": "Um ein bis zwei Millimeter pro Jahr"
+    },
+    {
+     "id": "c",
+     "text": "Gar nicht"
+    },
+    {
+     "id": "d",
+     "text": "Um zehn Zentimeter pro Jahr"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Sie heben sich um ein bis zwei Millimeter jährlich.",
+   "topic_tag": "numbers_dates"
+  },
+  {
+   "position": 58,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "Hörverstehen 3: Vortrag über die Entstehung der Alpen",
+   "passage": "Meine Damen und Herren, die Alpen sind das höchste Gebirge Europas und erstrecken sich über rund 1 200 Kilometer durch acht Länder. Ihr höchster Gipfel ist der Mont Blanc mit etwa 4 800 Metern. Entstanden sind die Alpen durch die Kollision zweier Erdplatten: Die afrikanische Platte schob sich nach Norden und drückte gegen die eurasische. Dieser Prozess begann vor etwa 100 Millionen Jahren und dauert bis heute an.\nZwischen den Platten lag ein Meer, die Tethys. Seine Ablagerungen wurden bei der Kollision zusammengeschoben, gefaltet und angehoben. Deshalb findet man auf hohen Gipfeln Gesteine mit Meeresfossilien. Auch die Form vieler Täler geht auf spätere Prozesse zurück: Während der Eiszeiten bedeckten gewaltige Gletscher die Alpen und formten U-förmige Täler und Seen wie den Bodensee.\nHeute heben sich die Alpen noch immer um etwa ein bis zwei Millimeter pro Jahr. Gleichzeitig tragen Erosion und Verwitterung Gestein ab. Der Klimawandel verändert das Gebirge spürbar: Die Gletscher haben in den letzten 150 Jahren etwa die Hälfte ihres Volumens verloren, und auftauender Permafrost erhöht die Gefahr von Felsstürzen.\nFür Menschen sind die Alpen Lebensraum, Wasserspeicher und Tourismusziel. Etwa 14 Millionen Menschen leben im Alpenraum, und jährlich kommen mehr als 100 Millionen Besucher. Das stellt Verkehr und Natur vor Belastungen. Die Alpenkonvention versucht, wirtschaftliche Nutzung und Schutz in Einklang zu bringen.",
+   "question_text": "Wie viel ihres Volumens haben die Gletscher in 150 Jahren verloren?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Ein Zehntel"
+    },
+    {
+     "id": "b",
+     "text": "Etwa die Hälfte"
+    },
+    {
+     "id": "c",
+     "text": "Ein Viertel"
+    },
+    {
+     "id": "d",
+     "text": "Alles"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Sie verloren etwa die Hälfte ihres Volumens.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 59,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "Hörverstehen 3: Vortrag über die Entstehung der Alpen",
+   "passage": "Meine Damen und Herren, die Alpen sind das höchste Gebirge Europas und erstrecken sich über rund 1 200 Kilometer durch acht Länder. Ihr höchster Gipfel ist der Mont Blanc mit etwa 4 800 Metern. Entstanden sind die Alpen durch die Kollision zweier Erdplatten: Die afrikanische Platte schob sich nach Norden und drückte gegen die eurasische. Dieser Prozess begann vor etwa 100 Millionen Jahren und dauert bis heute an.\nZwischen den Platten lag ein Meer, die Tethys. Seine Ablagerungen wurden bei der Kollision zusammengeschoben, gefaltet und angehoben. Deshalb findet man auf hohen Gipfeln Gesteine mit Meeresfossilien. Auch die Form vieler Täler geht auf spätere Prozesse zurück: Während der Eiszeiten bedeckten gewaltige Gletscher die Alpen und formten U-förmige Täler und Seen wie den Bodensee.\nHeute heben sich die Alpen noch immer um etwa ein bis zwei Millimeter pro Jahr. Gleichzeitig tragen Erosion und Verwitterung Gestein ab. Der Klimawandel verändert das Gebirge spürbar: Die Gletscher haben in den letzten 150 Jahren etwa die Hälfte ihres Volumens verloren, und auftauender Permafrost erhöht die Gefahr von Felsstürzen.\nFür Menschen sind die Alpen Lebensraum, Wasserspeicher und Tourismusziel. Etwa 14 Millionen Menschen leben im Alpenraum, und jährlich kommen mehr als 100 Millionen Besucher. Das stellt Verkehr und Natur vor Belastungen. Die Alpenkonvention versucht, wirtschaftliche Nutzung und Schutz in Einklang zu bringen.",
+   "question_text": "Wodurch steigt die Gefahr von Felsstürzen?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Durch Wind"
+    },
+    {
+     "id": "b",
+     "text": "Durch Schnee"
+    },
+    {
+     "id": "c",
+     "text": "Durch auftauenden Permafrost"
+    },
+    {
+     "id": "d",
+     "text": "Durch Touristen"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Auftauender Permafrost erhöht die Gefahr.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 60,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "Hörverstehen 3: Vortrag über die Entstehung der Alpen",
+   "passage": "Meine Damen und Herren, die Alpen sind das höchste Gebirge Europas und erstrecken sich über rund 1 200 Kilometer durch acht Länder. Ihr höchster Gipfel ist der Mont Blanc mit etwa 4 800 Metern. Entstanden sind die Alpen durch die Kollision zweier Erdplatten: Die afrikanische Platte schob sich nach Norden und drückte gegen die eurasische. Dieser Prozess begann vor etwa 100 Millionen Jahren und dauert bis heute an.\nZwischen den Platten lag ein Meer, die Tethys. Seine Ablagerungen wurden bei der Kollision zusammengeschoben, gefaltet und angehoben. Deshalb findet man auf hohen Gipfeln Gesteine mit Meeresfossilien. Auch die Form vieler Täler geht auf spätere Prozesse zurück: Während der Eiszeiten bedeckten gewaltige Gletscher die Alpen und formten U-förmige Täler und Seen wie den Bodensee.\nHeute heben sich die Alpen noch immer um etwa ein bis zwei Millimeter pro Jahr. Gleichzeitig tragen Erosion und Verwitterung Gestein ab. Der Klimawandel verändert das Gebirge spürbar: Die Gletscher haben in den letzten 150 Jahren etwa die Hälfte ihres Volumens verloren, und auftauender Permafrost erhöht die Gefahr von Felsstürzen.\nFür Menschen sind die Alpen Lebensraum, Wasserspeicher und Tourismusziel. Etwa 14 Millionen Menschen leben im Alpenraum, und jährlich kommen mehr als 100 Millionen Besucher. Das stellt Verkehr und Natur vor Belastungen. Die Alpenkonvention versucht, wirtschaftliche Nutzung und Schutz in Einklang zu bringen.",
+   "question_text": "Was versucht die Alpenkonvention?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Den Tourismus zu verbieten"
+    },
+    {
+     "id": "b",
+     "text": "Gletscher zu vergrößern"
+    },
+    {
+     "id": "c",
+     "text": "Neue Straßen zu bauen"
+    },
+    {
+     "id": "d",
+     "text": "Wirtschaftliche Nutzung und Schutz in Einklang zu bringen"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Sie versucht, Nutzung und Schutz in Einklang zu bringen.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 61,
+   "category": "writing",
+   "group": "w61",
+   "group_title": null,
+   "passage": null,
+   "question_text": "Schriftlicher Ausdruck – Thema: „Studium und Nebenjob“. Die Grafik zeigt die Ergebnisse einer Befragung unter 4 000 Studierenden. 68 Prozent jobben neben dem Studium (2010: 61 Prozent). Von ihnen arbeiten 35 Prozent bis zu 8 Stunden pro Woche, 41 Prozent 9 bis 15 Stunden und 24 Prozent mehr als 15 Stunden. Gründe für den Job: Lebensunterhalt 74 Prozent, Berufserfahrung 38 Prozent, Taschengeld 33 Prozent. 47 Prozent der Jobbenden geben an, dass das Studium darunter leidet. Schreiben Sie einen Text, in dem Sie (1) die Grafik beschreiben, (2) Ursachen und Folgen erörtern, (3) Ihre eigene Meinung begründen. Schreiben Sie mindestens 200 Wörter.",
+   "options": {
+    "min_words": 200,
+    "minutes": 60,
+    "rubric": [
+     "Die Grafik wird mit konkreten Zahlen sachlich beschrieben",
+     "Ursachen und Folgen werden erörtert und abgewogen",
+     "Eine eigene Meinung wird klar und begründet formuliert",
+     "Der Text hat Einleitung, Hauptteil und Schluss und nutzt Konnektoren",
+     "Wortschatz und Grammatik sind für B2/C1 angemessen"
+    ]
+   },
+   "correct": "w",
+   "explanation": "Die Grafik stellt die Ergebnisse einer Befragung unter 4 000 Studierenden zum Thema Nebenjob dar. Demnach jobben 68 Prozent neben dem Studium, 2010 waren es noch 61 Prozent. Von den Jobbenden arbeiten 35 Prozent bis zu acht Stunden pro Woche, 41 Prozent neun bis fünfzehn Stunden und 24 Prozent sogar mehr als fünfzehn Stunden. Hauptgrund ist mit 74 Prozent der Lebensunterhalt, gefolgt von Berufserfahrung (38 Prozent) und Taschengeld (33 Prozent). Bemerkenswert ist, dass 47 Prozent angeben, ihr Studium leide darunter.\nDie Ursachen liegen meiner Ansicht nach vor allem in den gestiegenen Lebenshaltungskosten, insbesondere bei den Mieten. Wer keine ausreichende Unterstützung von der Familie oder vom Staat erhält, ist auf Einkünfte angewiesen. Die Folgen können ernst sein: Wer viele Stunden arbeitet, hat weniger Zeit zum Lernen, braucht oft länger bis zum Abschluss und riskiert Erschöpfung.\nAndererseits kann ein Nebenjob, der zum Studienfach passt, durchaus wertvolle Erfahrungen vermitteln und den Berufseinstieg erleichtern. Deshalb halte ich nicht den Nebenjob an sich für das Problem, sondern den Umfang.\nUm die Situation zu verbessern, sollten Stipendien und die staatliche Ausbildungsförderung ausgebaut werden, damit niemand mehr als zehn Stunden pro Woche arbeiten muss. Außerdem könnten Hochschulen mehr Stellen für studentische Hilfskräfte schaffen, die sich flexibel mit dem Studium vereinbaren lassen. Zusammenfassend lässt sich sagen, dass ein maßvoller Nebenjob nützlich sein kann, während eine dauerhafte Überlastung langfristig dem Studienerfolg schadet.",
+   "topic_tag": "writing_task"
+  }
+ ]
+}

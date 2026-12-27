@@ -39,20 +39,20 @@ PROFILES: dict[str, dict] = {
             {"key": "writing", "label": "Yazma (Schreiben)", "minutes": 75, "count": 2, "writing_tasks": 2},
         ],
     },
+    "dele": {
+        "name": "DELE B2", "lang": "es",
+        "sections": [
+            {"key": "reading", "label": "Okuma (Comprensión de lectura)", "minutes": 70, "count": 36, "group_sizes": [9, 9, 9, 9]},
+            {"key": "listening", "label": "Dinleme (Comprensión auditiva)", "minutes": 40, "count": 30, "group_sizes": [6, 6, 6, 6, 6], "tts": True},
+            {"key": "writing", "label": "Yazma (Expresión e interacción escritas)", "minutes": 80, "count": 2, "writing_tasks": 2},
+        ],
+    },
+    "testdaf": {
+        "name": "TestDaF", "lang": "de",
+        "sections": [
+            {"key": "reading", "label": "Okuma (Leseverstehen)", "minutes": 60, "count": 30, "group_sizes": [10, 10, 10]},
+            {"key": "listening", "label": "Dinleme (Hörverstehen)", "minutes": 40, "count": 30, "group_sizes": [10, 10, 10], "tts": True},
+            {"key": "writing", "label": "Yazma (Schriftlicher Ausdruck)", "minutes": 60, "count": 1, "writing_tasks": 1},
+        ],
+    },
 }
-
-
-def profile(exam: str) -> dict:
-    return PROFILES[exam]
-
-
-def total_items(exam: str) -> int:
-    return sum(s["count"] for s in PROFILES[exam]["sections"])
-
-
-def scored_items(exam: str) -> int:
-    return sum(s["count"] - s.get("writing_tasks", 0) for s in PROFILES[exam]["sections"])
-
-
-def total_minutes(exam: str) -> int:
-    return sum(s["minutes"] for s in PROFILES[exam]["sections"])

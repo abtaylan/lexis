@@ -86,7 +86,7 @@
       "Am 12. März"
      ],
      "c": "a",
-     "e": "Abgabe ist am 15. März.",
+     "e": "Die Hausarbeit muss laut Lena bis zum 15. März abgegeben werden.",
      "t": "numbers_dates"
     },
     {
@@ -132,6 +132,18 @@
    "title": "Hörverstehen 2: Interview über das Lernen im Schlaf",
    "passage": "Moderatorin: Heute spreche ich mit Professor Dr. Brandt, Neurowissenschaftler an der Universität Freiburg. Herr Brandt, stimmt es, dass man im Schlaf lernen kann?\nProf. Brandt: Nicht im Sinne von Vokabeln aus dem Kopfhörer, wie es oft in der Werbung versprochen wird. Aber Schlaf ist für das Lernen enorm wichtig, weil das Gehirn in dieser Zeit Gelerntes festigt.\nModeratorin: Wie funktioniert das genau?\nProf. Brandt: Während des Tiefschlafs werden Erinnerungen vom Hippocampus, einer Art Zwischenspeicher, in die Großhirnrinde übertragen, wo sie langfristig gespeichert werden. Das geschieht vor allem in der ersten Nachthälfte.\nModeratorin: Und die Traumphase?\nProf. Brandt: Die REM-Phase scheint vor allem für emotionale Erinnerungen und kreatives Problemlösen wichtig zu sein. In Experimenten fanden Probanden nach einer Nacht mit REM-Schlaf häufiger ungewöhnliche Lösungen für Aufgaben.\nModeratorin: Was bedeutet das für Studierende vor Prüfungen?\nProf. Brandt: Eine durchlernte Nacht ist kontraproduktiv. Studien zeigen, dass Studierende nach einer Nacht mit weniger als fünf Stunden Schlaf deutlich schlechter abschneiden, obwohl sie länger gelernt haben. Besser ist es, abends zu lernen und danach ausreichend zu schlafen.\nModeratorin: Gibt es Methoden, den Schlaf zu verbessern?\nProf. Brandt: Regelmäßige Zeiten, ein kühler dunkler Raum und der Verzicht auf Bildschirme vor dem Einschlafen. Von Schlafmitteln ohne ärztlichen Rat rate ich ab.",
    "qs": [
+    {
+     "q": "Welchen Beruf hat Prof. Brandt?",
+     "o": [
+      "Mediziner an einer Klinik",
+      "Neurowissenschaftler an der Universität Freiburg",
+      "Psychologe an einer Schule",
+      "Journalist"
+     ],
+     "c": "b",
+     "e": "Er stellt sich als Neurowissenschaftler an der Universität Freiburg vor.",
+     "t": "detail"
+    },
     {
      "q": "Was sagt Prof. Brandt zum Lernen von Vokabeln im Schlaf?",
      "o": [

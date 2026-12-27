@@ -1,0 +1,375 @@
+{
+ "groups": [
+  {
+   "key": "r1",
+   "title": "Leseverstehen 1: Informationen aus dem Hochschulalltag",
+   "passage": "Text A – Studienstart für Internationale: Das Akademische Auslandsamt veranstaltet zu Semesterbeginn eine Orientierungswoche für internationale Studierende. Auf dem Programm stehen Campusführungen, Hilfe bei Behördengängen und ein Kennenlernabend mit deutschen Buddys. Die Teilnahme ist kostenlos, die Anmeldung läuft bis zwei Wochen vor Beginn. Eine Teilnahmebescheinigung wird ausgestellt.\nText B – Studentische Rechtsberatung: Jurastudierende höherer Semester beraten unter Aufsicht von Rechtsanwälten zu Mietrecht, Arbeitsverträgen und Verbraucherfragen. Die Beratung ist kostenlos und dauert etwa 30 Minuten. Nicht beraten wird zu Straf- und Familienrecht. Termine werden nur per E-Mail vergeben; mit Wartezeiten von bis zu zwei Wochen ist zu rechnen.\nText C – Mensa-App: Mit der neuen Mensa-App sehen Studierende den Speiseplan, Nährwerte und Allergene. Zusätzlich kann man bewerten, wie das Essen geschmeckt hat. Bezahlt wird weiterhin mit der Hochschulkarte. Vorbestellungen sind nicht möglich, die App zeigt aber die aktuelle Auslastung der Mensa an, sodass lange Schlangen vermieden werden können.\nText D – Lernräume: In den Lernräumen der Fakultät können Gruppen Tische für zwei Stunden reservieren. Die Reservierung erfolgt über den Aushang an der Tür, nicht online. Es gilt absolutes Rauchverbot, Getränke sind erlaubt, Essen nicht. Nach 22 Uhr schließt das Gebäude; wer später arbeiten möchte, muss in die Bibliothek wechseln.",
+   "qs": [
+    {
+     "q": "Wer ist neu in Deutschland und braucht Unterstützung bei Behördengängen?",
+     "o": [
+      "Text A",
+      "Text B",
+      "Text C",
+      "Text D"
+     ],
+     "c": "a",
+     "e": "Text A bietet Hilfe bei Behördengängen für internationale Studierende.",
+     "t": "matching_info"
+    },
+    {
+     "q": "Wer hat Streit mit dem Vermieter?",
+     "o": [
+      "Text A",
+      "Text B",
+      "Text C",
+      "Text D"
+     ],
+     "c": "b",
+     "e": "Text B berät unter anderem zu Mietrecht.",
+     "t": "matching_info"
+    },
+    {
+     "q": "Wer möchte wissen, welche Allergene im Essen sind?",
+     "o": [
+      "Text A",
+      "Text B",
+      "Text C",
+      "Text D"
+     ],
+     "c": "c",
+     "e": "Text C zeigt in der App Nährwerte und Allergene.",
+     "t": "matching_info"
+    },
+    {
+     "q": "Wer plant mit einer Lerngruppe ein Treffen?",
+     "o": [
+      "Text A",
+      "Text B",
+      "Text C",
+      "Text D"
+     ],
+     "c": "d",
+     "e": "Text D erlaubt Gruppen die Reservierung von Tischen.",
+     "t": "matching_info"
+    },
+    {
+     "q": "Wer braucht Rat zu einem Strafverfahren?",
+     "o": [
+      "Text A",
+      "Text B",
+      "Text C",
+      "Text D"
+     ],
+     "c": "b",
+     "e": "Text B berät ausdrücklich nicht zu Strafrecht, dort ist er also falsch.",
+     "t": "matching_info"
+    },
+    {
+     "q": "Wer möchte lange Schlangen vermeiden?",
+     "o": [
+      "Text A",
+      "Text B",
+      "Text C",
+      "Text D"
+     ],
+     "c": "c",
+     "e": "Text C zeigt die aktuelle Auslastung an.",
+     "t": "matching_info"
+    },
+    {
+     "q": "Wer erhält nach der Teilnahme eine Bescheinigung?",
+     "o": [
+      "Text A",
+      "Text B",
+      "Text C",
+      "Text D"
+     ],
+     "c": "a",
+     "e": "Text A stellt eine Teilnahmebescheinigung aus.",
+     "t": "matching_info"
+    },
+    {
+     "q": "Wer muss abends nach 22 Uhr einen anderen Ort suchen?",
+     "o": [
+      "Text A",
+      "Text B",
+      "Text C",
+      "Text D"
+     ],
+     "c": "d",
+     "e": "Text D sagt, das Gebäude schließe um 22 Uhr.",
+     "t": "matching_info"
+    },
+    {
+     "q": "Wer muss lange auf einen Termin warten?",
+     "o": [
+      "Text A",
+      "Text B",
+      "Text C",
+      "Text D"
+     ],
+     "c": "b",
+     "e": "Text B nennt Wartezeiten von bis zu zwei Wochen.",
+     "t": "matching_info"
+    },
+    {
+     "q": "Wer kann das Essen online bewerten?",
+     "o": [
+      "Text A",
+      "Text B",
+      "Text C",
+      "Text D"
+     ],
+     "c": "c",
+     "e": "Text C erlaubt die Bewertung des Essens in der App.",
+     "t": "matching_info"
+    }
+   ]
+  },
+  {
+   "key": "r2",
+   "title": "Leseverstehen 2: Der Placeboeffekt",
+   "passage": "Als Placebo bezeichnet man ein Scheinmedikament ohne Wirkstoff, etwa eine Zuckertablette. Dennoch berichten viele Patienten, dass es ihnen nach der Einnahme besser geht. Dieser Placeboeffekt gehört zu den am besten untersuchten Phänomenen der Medizin und spielt bei klinischen Studien eine zentrale Rolle: Neue Medikamente müssen sich gegenüber einem Placebo als überlegen erweisen.\nDie Wirkung beruht nicht auf Einbildung im Sinne von Täuschung, sondern lässt sich im Gehirn messen. Erwartung und Vertrauen lösen die Ausschüttung körpereigener Botenstoffe aus, die Schmerzen lindern können. Besonders stark ist der Effekt bei subjektiven Beschwerden wie Schmerzen, Übelkeit oder Schlafstörungen, während objektive Messwerte wie Tumorgröße kaum beeinflusst werden.\nInteressanterweise hängt die Wirkung von Äußerlichkeiten ab: Große Tabletten wirken besser als kleine, Spritzen besser als Tabletten, und teure Präparate werden als wirksamer erlebt als billige. Auch das Auftreten des Arztes beeinflusst das Ergebnis. Zuwendung und Gespräche verstärken den Effekt.\nEs gibt Studien, in denen Patienten offen darüber informiert wurden, dass sie ein Placebo erhielten, und denen es trotzdem besser ging. Ethisch ist der Einsatz von Placebos jedoch heikel, wenn Patienten darüber getäuscht werden. Fachleute fordern deshalb, die Mechanismen besser zu verstehen, um die positiven Effekte von Erwartung und Zuwendung ohne Täuschung für die Behandlung zu nutzen.",
+   "qs": [
+    {
+     "q": "Ein Placebo enthält keinen Wirkstoff.",
+     "o": [
+      "Richtig",
+      "Falsch",
+      "Der Text sagt dazu nichts."
+     ],
+     "c": "a",
+     "e": "Ein Placebo wird als Scheinmedikament ohne Wirkstoff definiert.",
+     "t": "detail"
+    },
+    {
+     "q": "Neue Medikamente müssen sich gegenüber einem Placebo als überlegen erweisen.",
+     "o": [
+      "Richtig",
+      "Falsch",
+      "Der Text sagt dazu nichts."
+     ],
+     "c": "a",
+     "e": "Das nennt der Text als zentrale Rolle in Studien.",
+     "t": "detail"
+    },
+    {
+     "q": "Die Placebowirkung ist reine Täuschung und im Gehirn nicht messbar.",
+     "o": [
+      "Richtig",
+      "Falsch",
+      "Der Text sagt dazu nichts."
+     ],
+     "c": "b",
+     "e": "Die Wirkung lässt sich laut Text im Gehirn messen.",
+     "t": "detail"
+    },
+    {
+     "q": "Erwartung kann die Ausschüttung körpereigener Botenstoffe auslösen.",
+     "o": [
+      "Richtig",
+      "Falsch",
+      "Der Text sagt dazu nichts."
+     ],
+     "c": "a",
+     "e": "Diese Botenstoffe können Schmerzen lindern.",
+     "t": "detail"
+    },
+    {
+     "q": "Die Tumorgröße wird durch Placebos stark verändert.",
+     "o": [
+      "Richtig",
+      "Falsch",
+      "Der Text sagt dazu nichts."
+     ],
+     "c": "b",
+     "e": "Objektive Werte wie Tumorgröße werden kaum beeinflusst.",
+     "t": "detail"
+    },
+    {
+     "q": "Große Tabletten wirken besser als kleine.",
+     "o": [
+      "Richtig",
+      "Falsch",
+      "Der Text sagt dazu nichts."
+     ],
+     "c": "a",
+     "e": "Der Text nennt dies als Beispiel für Äußerlichkeiten.",
+     "t": "detail"
+    },
+    {
+     "q": "Teure Präparate werden als wirksamer erlebt als billige.",
+     "o": [
+      "Richtig",
+      "Falsch",
+      "Der Text sagt dazu nichts."
+     ],
+     "c": "a",
+     "e": "Das nennt der Text ausdrücklich.",
+     "t": "detail"
+    },
+    {
+     "q": "Placebos wirken bei Kindern stärker als bei Erwachsenen.",
+     "o": [
+      "Richtig",
+      "Falsch",
+      "Der Text sagt dazu nichts."
+     ],
+     "c": "c",
+     "e": "Ein Altersvergleich kommt im Text nicht vor.",
+     "t": "detail"
+    },
+    {
+     "q": "In manchen Studien wirkten Placebos auch bei offener Information.",
+     "o": [
+      "Richtig",
+      "Falsch",
+      "Der Text sagt dazu nichts."
+     ],
+     "c": "a",
+     "e": "Patienten ging es trotz Information besser.",
+     "t": "detail"
+    },
+    {
+     "q": "Der Einsatz von Placebos mit Täuschung gilt ethisch als unproblematisch.",
+     "o": [
+      "Richtig",
+      "Falsch",
+      "Der Text sagt dazu nichts."
+     ],
+     "c": "b",
+     "e": "Der Text nennt die Täuschung ethisch heikel.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "r3",
+   "title": "Leseverstehen 3: Die Zukunft des Autos",
+   "passage": "Die Automobilindustrie steht vor dem größten Umbruch ihrer Geschichte. Elektroantriebe, Vernetzung und autonomes Fahren verändern, was ein Auto ist und wie es genutzt wird. In Norwegen sind bereits mehr als 80 Prozent der neu zugelassenen Pkw elektrisch, in Deutschland liegt der Anteil bei etwa einem Fünftel.\nBefürworter der Elektromobilität verweisen auf den Klimaschutz: Im Betrieb entstehen keine Abgase, und bei einem Strommix mit hohem Anteil erneuerbarer Energien sinken die Gesamtemissionen deutlich. Kritiker weisen darauf hin, dass die Herstellung der Batterien viel Energie und Rohstoffe wie Lithium und Kobalt benötigt, deren Abbau Umweltprobleme verursacht. Über die gesamte Lebensdauer schneiden E-Autos dennoch in der Regel besser ab, wobei der Vorteil von der Fahrleistung abhängt.\nEin weiteres Thema ist die Ladeinfrastruktur. Wer kein eigenes Garagenstellplatz hat, ist auf öffentliche Ladepunkte angewiesen, die vielerorts noch fehlen oder blockiert sind. Hinzu kommen die Anschaffungskosten, die trotz Förderung höher sind als bei Verbrennern, wenn auch die Betriebskosten geringer ausfallen.\nBeim autonomen Fahren zeigen sich Hoffnungen und Zweifel. Hersteller versprechen mehr Sicherheit, weil die meisten Unfälle auf menschliches Versagen zurückgehen. Gleichzeitig sind rechtliche und ethische Fragen offen, etwa wer bei einem Unfall haftet. Verkehrsforscher meinen, dass nicht der Antrieb allein, sondern die Frage entscheidend sei, ob weniger Autos besser genutzt werden, zum Beispiel durch Teilen.",
+   "qs": [
+    {
+     "q": "Was verändert sich in der Autoindustrie?",
+     "o": [
+      "Nur das Design",
+      "Antrieb, Vernetzung und Fahrerassistenz bis zum autonomen Fahren",
+      "Nur der Preis",
+      "Nichts"
+     ],
+     "c": "b",
+     "e": "Elektroantriebe, Vernetzung und autonomes Fahren verändern das Auto.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Wie hoch ist der E-Auto-Anteil bei Neuzulassungen in Norwegen?",
+     "o": [
+      "Mehr als 80 Prozent",
+      "Etwa 20 Prozent",
+      "Etwa 5 Prozent",
+      "Genau 50 Prozent"
+     ],
+     "c": "a",
+     "e": "In Norwegen sind mehr als 80 Prozent der Neuzulassungen elektrisch.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Welches Argument bringen Befürworter?",
+     "o": [
+      "Die Anschaffung ist billig.",
+      "Es gibt genug Ladepunkte.",
+      "Im Betrieb entstehen keine Abgase und die Gesamtemissionen sinken bei erneuerbarem Strom.",
+      "Batterien sind umweltfreundlich."
+     ],
+     "c": "c",
+     "e": "Das ist das Klimaargument der Befürworter.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Was kritisieren Kritiker an Batterien?",
+     "o": [
+      "Zu geringe Reichweite",
+      "Hoher Energie- und Rohstoffbedarf bei der Herstellung",
+      "Zu viel Gewicht",
+      "Zu viele Farben"
+     ],
+     "c": "b",
+     "e": "Herstellung braucht viel Energie und Rohstoffe wie Lithium und Kobalt.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Wie schneiden E-Autos über die gesamte Lebensdauer meist ab?",
+     "o": [
+      "Besser, abhängig von der Fahrleistung",
+      "Immer schlechter",
+      "Gleich",
+      "Gar nicht vergleichbar"
+     ],
+     "c": "a",
+     "e": "Sie schneiden in der Regel besser ab, abhängig von der Fahrleistung.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Welche Schwierigkeit haben Menschen ohne Garage?",
+     "o": [
+      "Sie dürfen kein E-Auto kaufen.",
+      "Sie zahlen mehr Steuern.",
+      "Sie sind auf oft fehlende oder blockierte öffentliche Ladepunkte angewiesen.",
+      "Sie brauchen kein Auto."
+     ],
+     "c": "c",
+     "e": "Öffentliche Ladepunkte fehlen vielerorts oder sind blockiert.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Wie sind die Kosten von E-Autos laut Text?",
+     "o": [
+      "Anschaffung und Betrieb sind günstiger.",
+      "Anschaffung höher, Betrieb geringer",
+      "Anschaffung geringer, Betrieb höher",
+      "Alles gleich"
+     ],
+     "c": "b",
+     "e": "Die Anschaffungskosten sind höher, die Betriebskosten geringer.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Warum versprechen Hersteller mehr Sicherheit durch autonomes Fahren?",
+     "o": [
+      "Weil die meisten Unfälle auf menschliches Versagen zurückgehen",
+      "Weil Autos kleiner werden",
+      "Weil es weniger Straßen gibt",
+      "Weil Fahrer müde sind"
+     ],
+     "c": "a",
+     "e": "Der Text nennt menschliches Versagen als Hauptursache.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Welche Meinung vertreten Verkehrsforscher?",
+     "o": [
+      "Der Antrieb ist allein entscheidend.",
+      "Autonome Autos lösen alle Probleme.",
+      "Entscheidend ist, ob weniger Autos besser genutzt werden.",
+      "Es sollte mehr Autos geben."
+     ],
+     "c": "c",
+     "e": "Sie betonen die bessere Nutzung durch Teilen.",
+     "t": "opinion"
+    },
+    {
+     "q": "Welche Hauptaussage hat der Text?",
+     "o": [
+      "Elektroautos sind unproblematisch.",
+      "Die Zukunft des Autos bringt Chancen und offene Fragen bei Umwelt, Kosten, Infrastruktur und Nutzung.",
+      "Autonomes Fahren ist verboten.",
+      "Verbrenner sind besser."
+     ],
+     "c": "b",
+     "e": "Der Text wägt Vorteile und Probleme der neuen Technologien ab.",
+     "t": "main_idea"
+    }
+   ]
+  }
+ ]
+}

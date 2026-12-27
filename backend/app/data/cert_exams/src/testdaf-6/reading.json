@@ -1,0 +1,375 @@
+{
+ "groups": [
+  {
+   "key": "r1",
+   "title": "Leseverstehen 1: Informationen aus dem Hochschulalltag",
+   "passage": "Text A – Careers Service: Der Careers Service berät zu Bewerbung und Berufseinstieg. Angeboten werden Lebenslauf-Checks, Bewerbungstrainings mit Videoanalyse und eine jährliche Firmenkontaktmesse im Mai. Die Beratung ist für Studierende und Absolventen bis zwei Jahre nach dem Abschluss kostenlos. Termine müssen mindestens drei Tage im Voraus gebucht werden.\nText B – Psychologische Beratung: Die Beratungsstelle hilft bei Prüfungsangst, Stress und Motivationsproblemen. Die Gespräche sind vertraulich und kostenlos. In der Regel sind bis zu fünf Termine möglich; bei Bedarf wird an externe Therapeuten weitervermittelt. Kurzfristige Termine gibt es in einer offenen Sprechstunde mittwochs von 14 bis 16 Uhr ohne Anmeldung.\nText C – Rechenzentrum: Das Rechenzentrum stellt allen Studierenden einen Zugang zu WLAN, E-Mail und Lernplattform zur Verfügung. Das Passwort muss alle zwölf Monate geändert werden. Software wie Textverarbeitung und Statistikprogramme kann zu Sonderpreisen erworben werden. Bei technischen Problemen hilft der Support persönlich im Gebäude 4 oder per Telefon.\nText D – Studienberatung: Die allgemeine Studienberatung unterstützt bei Fragen zu Studienwahl, Fachwechsel und Studienabbruch. Sie informiert über Alternativen wie duale Ausbildung oder Quereinstieg. Die Beratung findet persönlich, telefonisch und per Videochat statt. Ein ausführliches Erstgespräch dauert etwa 60 Minuten.",
+   "qs": [
+    {
+     "q": "Wer möchte seinen Lebenslauf prüfen lassen?",
+     "o": [
+      "Text A",
+      "Text B",
+      "Text C",
+      "Text D"
+     ],
+     "c": "a",
+     "e": "Text A bietet Lebenslauf-Checks an.",
+     "t": "matching_info"
+    },
+    {
+     "q": "Wer leidet unter Prüfungsangst?",
+     "o": [
+      "Text A",
+      "Text B",
+      "Text C",
+      "Text D"
+     ],
+     "c": "b",
+     "e": "Text B hilft bei Prüfungsangst und Stress.",
+     "t": "matching_info"
+    },
+    {
+     "q": "Wer hat ein Problem mit der Lernplattform?",
+     "o": [
+      "Text A",
+      "Text B",
+      "Text C",
+      "Text D"
+     ],
+     "c": "c",
+     "e": "Text C nennt Support für technische Probleme mit Zugängen.",
+     "t": "matching_info"
+    },
+    {
+     "q": "Wer überlegt, das Studium abzubrechen?",
+     "o": [
+      "Text A",
+      "Text B",
+      "Text C",
+      "Text D"
+     ],
+     "c": "d",
+     "e": "Text D berät bei Fachwechsel und Studienabbruch.",
+     "t": "matching_info"
+    },
+    {
+     "q": "Wer braucht kurzfristig ohne Anmeldung ein Gespräch?",
+     "o": [
+      "Text A",
+      "Text B",
+      "Text C",
+      "Text D"
+     ],
+     "c": "b",
+     "e": "Text B nennt eine offene Sprechstunde ohne Anmeldung.",
+     "t": "matching_info"
+    },
+    {
+     "q": "Wer sucht Kontakt zu Firmen für den Berufseinstieg?",
+     "o": [
+      "Text A",
+      "Text B",
+      "Text C",
+      "Text D"
+     ],
+     "c": "a",
+     "e": "Text A nennt eine Firmenkontaktmesse.",
+     "t": "matching_info"
+    },
+    {
+     "q": "Wer möchte günstig Statistiksoftware kaufen?",
+     "o": [
+      "Text A",
+      "Text B",
+      "Text C",
+      "Text D"
+     ],
+     "c": "c",
+     "e": "Text C erwähnt Software zu Sonderpreisen.",
+     "t": "matching_info"
+    },
+    {
+     "q": "Wer möchte sich über eine duale Ausbildung informieren?",
+     "o": [
+      "Text A",
+      "Text B",
+      "Text C",
+      "Text D"
+     ],
+     "c": "d",
+     "e": "Text D informiert über Alternativen wie duale Ausbildung.",
+     "t": "matching_info"
+    },
+    {
+     "q": "Wer kann nach dem Abschluss noch kostenlos beraten werden?",
+     "o": [
+      "Text A",
+      "Text B",
+      "Text C",
+      "Text D"
+     ],
+     "c": "a",
+     "e": "Text A gilt bis zwei Jahre nach dem Abschluss.",
+     "t": "matching_info"
+    },
+    {
+     "q": "Wo werden Ratsuchende bei Bedarf an externe Fachleute vermittelt?",
+     "o": [
+      "Text A",
+      "Text B",
+      "Text C",
+      "Text D"
+     ],
+     "c": "b",
+     "e": "Text B nennt Weitervermittlung an externe Therapeuten.",
+     "t": "matching_info"
+    }
+   ]
+  },
+  {
+   "key": "r2",
+   "title": "Leseverstehen 2: Die Entstehung der Sprache",
+   "passage": "Wann und wie der Mensch zu sprechen begann, gehört zu den ältesten Fragen der Wissenschaft. Da gesprochene Sprache keine Spuren hinterlässt, sind Forscher auf indirekte Hinweise angewiesen. Dazu zählen die Anatomie von Kehlkopf und Zungenbein, Werkzeugfunde, die auf Zusammenarbeit schließen lassen, sowie genetische Untersuchungen.\nEine verbreitete Annahme lautet, dass Sprache vor mindestens 100 000 Jahren entstand, weil sich Gesellschaften um diese Zeit stärker organisierten und Symbole verwendeten. Andere Forscher halten es für wahrscheinlich, dass bereits Vorfahren des modernen Menschen, etwa die Neandertaler, über eine einfachere Form verfügten. Der Nachweis eines Gens, das für Sprachentwicklung wichtig ist, auch im Erbgut der Neandertaler, stützt diese Sicht.\nStreit besteht auch darüber, wie sich Sprache entwickelte. Nach der Gestentheorie entstand sie aus Gebärden, die allmählich durch Laute ergänzt wurden. Eine andere Theorie sieht den Ursprung in Rufen, die etwa Gefahren signalisierten. Wieder andere betonen die Rolle von Gesang und Rhythmus beim Zusammenhalt der Gruppe. Keine dieser Theorien konnte bisher eindeutig belegt werden.\nEinigkeit herrscht darüber, dass Sprache ein enormer evolutionärer Vorteil war. Sie ermöglicht es, Wissen weiterzugeben, Pläne abzustimmen und über Vergangenes und Zukünftiges zu sprechen. Dadurch konnten Gruppen kooperieren und komplexere Gesellschaften bilden, als es ohne Sprache möglich gewesen wäre.",
+   "qs": [
+    {
+     "q": "Gesprochene Sprache hinterlässt keine direkten Spuren.",
+     "o": [
+      "Richtig",
+      "Falsch",
+      "Der Text sagt dazu nichts."
+     ],
+     "c": "a",
+     "e": "Deshalb sind Forscher auf indirekte Hinweise angewiesen.",
+     "t": "detail"
+    },
+    {
+     "q": "Genetische Untersuchungen spielen bei der Erforschung keine Rolle.",
+     "o": [
+      "Richtig",
+      "Falsch",
+      "Der Text sagt dazu nichts."
+     ],
+     "c": "b",
+     "e": "Genetische Untersuchungen werden als Hinweise genannt.",
+     "t": "detail"
+    },
+    {
+     "q": "Manche Forscher nehmen an, Sprache sei vor mindestens 100 000 Jahren entstanden.",
+     "o": [
+      "Richtig",
+      "Falsch",
+      "Der Text sagt dazu nichts."
+     ],
+     "c": "a",
+     "e": "Eine verbreitete Annahme lautet, Sprache sei mindestens 100 000 Jahre alt.",
+     "t": "detail"
+    },
+    {
+     "q": "Auch Neandertaler könnten eine einfachere Form von Sprache besessen haben.",
+     "o": [
+      "Richtig",
+      "Falsch",
+      "Der Text sagt dazu nichts."
+     ],
+     "c": "a",
+     "e": "Andere Forscher halten das für wahrscheinlich.",
+     "t": "detail"
+    },
+    {
+     "q": "Die Neandertaler verschwanden wegen eines Klimawandels.",
+     "o": [
+      "Richtig",
+      "Falsch",
+      "Der Text sagt dazu nichts."
+     ],
+     "c": "c",
+     "e": "Die Ursache des Verschwindens wird im Text nicht erwähnt.",
+     "t": "detail"
+    },
+    {
+     "q": "Nach der Gestentheorie entstand Sprache aus Gebärden.",
+     "o": [
+      "Richtig",
+      "Falsch",
+      "Der Text sagt dazu nichts."
+     ],
+     "c": "a",
+     "e": "Gebärden wurden demnach durch Laute ergänzt.",
+     "t": "detail"
+    },
+    {
+     "q": "Alle Theorien über die Sprachentstehung gelten als eindeutig bewiesen.",
+     "o": [
+      "Richtig",
+      "Falsch",
+      "Der Text sagt dazu nichts."
+     ],
+     "c": "b",
+     "e": "Keine der Theorien konnte bisher eindeutig belegt werden.",
+     "t": "detail"
+    },
+    {
+     "q": "Gesang und Rhythmus könnten den Zusammenhalt von Gruppen gestärkt haben.",
+     "o": [
+      "Richtig",
+      "Falsch",
+      "Der Text sagt dazu nichts."
+     ],
+     "c": "a",
+     "e": "Einige betonen die Rolle von Gesang und Rhythmus.",
+     "t": "detail"
+    },
+    {
+     "q": "Sprache ermöglichte es, über Vergangenes und Zukünftiges zu sprechen.",
+     "o": [
+      "Richtig",
+      "Falsch",
+      "Der Text sagt dazu nichts."
+     ],
+     "c": "a",
+     "e": "Das wird als Vorteil der Sprache genannt.",
+     "t": "detail"
+    },
+    {
+     "q": "Ohne Sprache hätten sich komplexere Gesellschaften leichter gebildet.",
+     "o": [
+      "Richtig",
+      "Falsch",
+      "Der Text sagt dazu nichts."
+     ],
+     "c": "b",
+     "e": "Mit Sprache waren komplexere Gesellschaften möglich als ohne.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "r3",
+   "title": "Leseverstehen 3: Künstliche Intelligenz in der Medizin",
+   "passage": "Künstliche Intelligenz (KI) hält zunehmend Einzug in die medizinische Diagnostik. Besonders weit fortgeschritten sind Systeme zur Auswertung von Bildern, etwa von Röntgenaufnahmen oder Hautveränderungen. In mehreren Studien erkannten Algorithmen bestimmte Tumoren ebenso zuverlässig wie erfahrene Fachärzte; in anderen Fällen übersahen sie Befunde, die Menschen sofort auffielen.\nBefürworter versprechen sich von KI vor allem Entlastung: Ärztinnen und Ärzte könnten von Routineaufgaben befreit werden und mehr Zeit für Gespräche mit Patienten haben. Zudem könnte KI in Regionen mit Ärztemangel eine Erstbeurteilung ermöglichen. Kritiker verweisen darauf, dass die Systeme nur so gut sind wie die Daten, mit denen sie trainiert wurden. Wenn bestimmte Gruppen darin unterrepräsentiert sind, etwa Menschen mit dunkler Haut bei Hautkrebs-Programmen, sinkt die Treffsicherheit für diese Gruppen.\nEin weiteres Problem ist die Nachvollziehbarkeit. Viele Modelle liefern ein Ergebnis, ohne dass erklärbar ist, wie es zustande kam. Für Mediziner, die Verantwortung tragen, ist das schwierig. Auch die Haftung ist ungeklärt: Wer trägt die Verantwortung, wenn eine Fehldiagnose auf einen Algorithmus zurückgeht?\nFachgesellschaften plädieren daher dafür, KI als Assistenz und nicht als Ersatz zu verstehen. Die endgültige Entscheidung soll bei Menschen liegen. Außerdem fordern sie klare Zulassungsverfahren, regelmäßige Überprüfung der Systeme und Transparenz gegenüber Patienten, wenn KI eingesetzt wird.",
+   "qs": [
+    {
+     "q": "Wo ist KI in der Medizin besonders weit fortgeschritten?",
+     "o": [
+      "Bei Operationen",
+      "Bei der Auswertung von Bildern",
+      "Bei der Pflege",
+      "Bei Medikamenten"
+     ],
+     "c": "b",
+     "e": "Besonders weit sind Systeme zur Bildauswertung.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Was zeigten mehrere Studien?",
+     "o": [
+      "Algorithmen erkannten manche Tumoren so zuverlässig wie erfahrene Fachärzte.",
+      "Algorithmen waren immer besser.",
+      "Algorithmen waren immer schlechter.",
+      "Algorithmen sind zu teuer."
+     ],
+     "c": "a",
+     "e": "In mehreren Studien erkannten Algorithmen bestimmte Tumoren ebenso zuverlässig.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Was versprechen sich Befürworter?",
+     "o": [
+      "Mehr Kosten",
+      "Weniger Patienten",
+      "Entlastung von Routineaufgaben und mehr Zeit für Gespräche",
+      "Mehr Papierkram"
+     ],
+     "c": "c",
+     "e": "Sie erhoffen Entlastung und mehr Zeit für Patienten.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Wo könnte KI bei Ärztemangel helfen?",
+     "o": [
+      "Bei der Impfung",
+      "Bei einer Erstbeurteilung",
+      "Bei der Operation",
+      "Bei der Ausbildung"
+     ],
+     "c": "b",
+     "e": "KI könnte in Regionen mit Ärztemangel eine Erstbeurteilung ermöglichen.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Wovon hängt die Qualität der Systeme ab?",
+     "o": [
+      "Von den Trainingsdaten",
+      "Vom Preis",
+      "Von der Farbe der Geräte",
+      "Vom Wetter"
+     ],
+     "c": "a",
+     "e": "Die Systeme sind nur so gut wie ihre Daten.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Welches Beispiel für Verzerrung nennt der Text?",
+     "o": [
+      "Zu wenig Daten über Kinder",
+      "Zu wenig Daten über Senioren",
+      "Unterrepräsentation dunkler Haut bei Hautkrebs-Programmen",
+      "Zu viele Daten über Männer"
+     ],
+     "c": "c",
+     "e": "Der Text nennt Menschen mit dunkler Haut bei Hautkrebs-Programmen.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Was ist ein weiteres Problem?",
+     "o": [
+      "Zu schnelle Ergebnisse",
+      "Die fehlende Nachvollziehbarkeit der Ergebnisse",
+      "Zu niedrige Kosten",
+      "Zu viele Ärzte"
+     ],
+     "c": "b",
+     "e": "Viele Modelle liefern Ergebnisse ohne erklärbaren Weg.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Was ist laut Text ungeklärt?",
+     "o": [
+      "Die Haftung bei Fehldiagnosen",
+      "Der Preis",
+      "Die Farbe",
+      "Die Software"
+     ],
+     "c": "a",
+     "e": "Die Haftungsfrage ist ungeklärt.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Wie sollte KI laut Fachgesellschaften verstanden werden?",
+     "o": [
+      "Als Ersatz für Ärzte",
+      "Als Spielzeug",
+      "Als Assistenz, die Entscheidung bleibt bei Menschen",
+      "Als Pflicht für alle"
+     ],
+     "c": "c",
+     "e": "Sie plädieren für KI als Assistenz, nicht als Ersatz.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Welche Haltung nimmt der Text gegenüber KI in der Medizin ein?",
+     "o": [
+      "Vollständig ablehnend",
+      "Abwägend, mit Chancen und Risiken",
+      "Begeistert und unkritisch",
+      "Gleichgültig"
+     ],
+     "c": "b",
+     "e": "Der Text stellt Chancen und Risiken ausgewogen dar.",
+     "t": "attitude"
+    }
+   ]
+  }
+ ]
+}

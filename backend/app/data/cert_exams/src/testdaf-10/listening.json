@@ -1,0 +1,385 @@
+{
+ "groups": [
+  {
+   "key": "l1",
+   "title": "Hörverstehen 1: Gespräch über ein Praktikum im Ausland",
+   "passage": "Studentin: Guten Tag, ich interessiere mich für ein Praktikum in Spanien. Können Sie mir helfen?\nBeraterin: Gern. Wie lange soll das Praktikum dauern?\nStudentin: Etwa drei Monate, im nächsten Sommer. Ich studiere Tourismusmanagement.\nBeraterin: Dann bieten sich Hotels, Reiseveranstalter oder Tourismusbüros an. Über unser Praktikumsportal können Sie gezielt nach Ländern filtern. Alternativ gibt es das Erasmus-Praktikumsprogramm, das monatlich etwa 540 Euro bezuschusst.\nStudentin: Muss das Praktikum bezahlt sein?\nBeraterin: Nein, aber im Ausland ist es üblich, dass es zumindest eine kleine Vergütung gibt. Spanien erlaubt unbezahlte Praktika nur in Verbindung mit einer Hochschule.\nStudentin: Brauche ich Spanischkenntnisse?\nBeraterin: Mindestens auf dem Niveau B1. Viele Arbeitgeber erwarten das. Wenn Sie vorher einen Sprachkurs besuchen möchten, bieten wir kostenlose Kurse im Sprachenzentrum an.\nStudentin: Und wie sieht die Bewerbung aus?\nBeraterin: Lebenslauf und Anschreiben auf Spanisch, möglichst sechs Monate vor Beginn. Wir prüfen Ihre Unterlagen gern vorher.\nStudentin: Super. Und gibt es eine Versicherung?\nBeraterin: Das Auslandsamt vermittelt eine günstige Gruppenversicherung für Auslandspraktika.",
+   "qs": [
+    {
+     "q": "Wohin möchte die Studentin?",
+     "o": [
+      "Nach Spanien",
+      "Nach Italien",
+      "Nach Frankreich",
+      "Nach Portugal"
+     ],
+     "c": "a",
+     "e": "Sie interessiert sich für ein Praktikum in Spanien.",
+     "t": "detail"
+    },
+    {
+     "q": "Wie lange soll das Praktikum dauern?",
+     "o": [
+      "Einen Monat",
+      "Drei Monate",
+      "Ein Jahr",
+      "Zwei Wochen"
+     ],
+     "c": "b",
+     "e": "Das Praktikum soll etwa drei Monate dauern.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Was studiert sie?",
+     "o": [
+      "Medizin",
+      "Jura",
+      "Tourismusmanagement",
+      "Informatik"
+     ],
+     "c": "c",
+     "e": "Sie studiert Tourismusmanagement.",
+     "t": "detail"
+    },
+    {
+     "q": "Welche Möglichkeit nennt die Beraterin zum Suchen?",
+     "o": [
+      "Das Praktikumsportal mit Filter nach Ländern",
+      "Zeitungsanzeigen",
+      "Das Radio",
+      "Eine Messe"
+     ],
+     "c": "a",
+     "e": "Über das Portal kann man nach Ländern filtern.",
+     "t": "detail"
+    },
+    {
+     "q": "Wie viel bezuschusst das Erasmus-Programm etwa monatlich?",
+     "o": [
+      "Etwa 54 Euro",
+      "Etwa 540 Euro",
+      "Etwa 5 400 Euro",
+      "Etwa 40 Euro"
+     ],
+     "c": "b",
+     "e": "Das Programm bezuschusst etwa 540 Euro monatlich.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Muss das Praktikum bezahlt sein?",
+     "o": [
+      "Ja, immer",
+      "Ja, nach Gesetz",
+      "Nein, aber eine kleine Vergütung ist üblich",
+      "Nein, es ist nie bezahlt"
+     ],
+     "c": "c",
+     "e": "Eine kleine Vergütung ist üblich, aber nicht Pflicht.",
+     "t": "detail"
+    },
+    {
+     "q": "Welches Sprachniveau wird erwartet?",
+     "o": [
+      "Mindestens B1",
+      "Mindestens A1",
+      "Mindestens C2",
+      "Keines"
+     ],
+     "c": "a",
+     "e": "Viele Arbeitgeber erwarten mindestens B1.",
+     "t": "detail"
+    },
+    {
+     "q": "Was bietet das Sprachenzentrum?",
+     "o": [
+      "Bezahlte Kurse",
+      "Kostenlose Kurse",
+      "Keine Kurse",
+      "Nur Prüfungen"
+     ],
+     "c": "b",
+     "e": "Das Sprachenzentrum bietet kostenlose Kurse an.",
+     "t": "detail"
+    },
+    {
+     "q": "Wann soll man sich möglichst bewerben?",
+     "o": [
+      "Einen Monat vorher",
+      "Eine Woche vorher",
+      "Sechs Monate vorher",
+      "Ein Jahr vorher"
+     ],
+     "c": "c",
+     "e": "Man soll sich möglichst sechs Monate vorher bewerben.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Was vermittelt das Auslandsamt noch?",
+     "o": [
+      "Eine günstige Gruppenversicherung",
+      "Eine Wohnung",
+      "Ein Auto",
+      "Ein Visum"
+     ],
+     "c": "a",
+     "e": "Es vermittelt eine günstige Gruppenversicherung.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "Hörverstehen 2: Interview über Fake News",
+   "passage": "Moderator: Frau Prof. Lorenz, Sie forschen zu Desinformation. Was sind Fake News?\nProf. Lorenz: Wir sprechen lieber von Desinformation, also bewusst falschen Informationen, und Fehlinformation, die unabsichtlich verbreitet wird. Der Begriff Fake News wird oft auch politisch missbraucht, um unliebsame Berichte zu diskreditieren.\nModerator: Wie verbreiten sich falsche Nachrichten?\nProf. Lorenz: Studien zeigen, dass sie sich in sozialen Netzwerken schneller verbreiten als wahre, weil sie oft emotionaler und überraschender sind. Dabei sind es weniger Bots, sondern vor allem Menschen, die sie teilen.\nModerator: Wer ist besonders anfällig?\nProf. Lorenz: Das hängt weniger vom Alter als von der Haltung ab. Menschen glauben Informationen leichter, die zu ihren Überzeugungen passen. Wer sehr viel Vertrauen in Medien verloren hat, ist ebenfalls empfänglicher.\nModerator: Was kann man dagegen tun?\nProf. Lorenz: Mehrere Dinge. Erstens: Vor dem Teilen die Quelle prüfen und nach anderen Berichten suchen. Zweitens: Auf Gefühle achten, denn starke Empörung ist ein Warnsignal. Drittens: Bei Bildern eine umgekehrte Bildersuche nutzen. Außerdem helfen Faktencheck-Portale.\nModerator: Und die Plattformen?\nProf. Lorenz: Sie tragen Verantwortung. Kennzeichnungen und Löschungen helfen, aber sie reichen nicht aus. Langfristig ist Medienbildung in Schulen und für Erwachsene wichtig, damit Menschen selbst kritisch urteilen können.",
+   "qs": [
+    {
+     "q": "Welche Begriffe bevorzugt Frau Lorenz?",
+     "o": [
+      "Nur Fake News",
+      "Desinformation und Fehlinformation",
+      "Nur Lügen",
+      "Gerüchte"
+     ],
+     "c": "b",
+     "e": "Sie bevorzugt Desinformation und Fehlinformation.",
+     "t": "detail"
+    },
+    {
+     "q": "Was unterscheidet Desinformation von Fehlinformation?",
+     "o": [
+      "Desinformation ist bewusst falsch, Fehlinformation unabsichtlich.",
+      "Beide sind gleich.",
+      "Desinformation ist wahr.",
+      "Fehlinformation ist bewusst falsch."
+     ],
+     "c": "a",
+     "e": "Desinformation ist bewusst falsch, Fehlinformation wird unabsichtlich verbreitet.",
+     "t": "detail"
+    },
+    {
+     "q": "Wie wird der Begriff Fake News oft missbraucht?",
+     "o": [
+      "Um Berichte zu loben",
+      "Um Forschung zu fördern",
+      "Um unliebsame Berichte zu diskreditieren",
+      "Um Zeitungen zu verkaufen"
+     ],
+     "c": "c",
+     "e": "Er dient politisch dazu, Berichte zu diskreditieren.",
+     "t": "detail"
+    },
+    {
+     "q": "Wie verbreiten sich falsche Nachrichten laut Studien?",
+     "o": [
+      "Langsamer als wahre",
+      "Schneller als wahre",
+      "Gleich schnell",
+      "Nur über Zeitungen"
+     ],
+     "c": "b",
+     "e": "Sie verbreiten sich schneller als wahre.",
+     "t": "detail"
+    },
+    {
+     "q": "Warum ist das so?",
+     "o": [
+      "Sie sind oft emotionaler und überraschender.",
+      "Sie sind länger.",
+      "Sie sind kostenlos.",
+      "Sie sind seriöser."
+     ],
+     "c": "a",
+     "e": "Falsche Nachrichten sind oft emotionaler und überraschender.",
+     "t": "detail"
+    },
+    {
+     "q": "Wer verbreitet sie vor allem?",
+     "o": [
+      "Bots",
+      "Journalisten",
+      "Menschen, die sie teilen",
+      "Politiker allein"
+     ],
+     "c": "c",
+     "e": "Es sind weniger Bots als Menschen, die teilen.",
+     "t": "detail"
+    },
+    {
+     "q": "Wovon hängt die Anfälligkeit weniger ab?",
+     "o": [
+      "Von der Haltung",
+      "Vom Alter",
+      "Vom Vertrauen",
+      "Von den Überzeugungen"
+     ],
+     "c": "b",
+     "e": "Die Anfälligkeit hängt weniger vom Alter als von der Haltung ab.",
+     "t": "detail"
+    },
+    {
+     "q": "Was ist ein Warnsignal?",
+     "o": [
+      "Starke Empörung",
+      "Ein langer Text",
+      "Ein Bild",
+      "Ein Datum"
+     ],
+     "c": "a",
+     "e": "Starke Empörung ist ein Warnsignal.",
+     "t": "detail"
+    },
+    {
+     "q": "Was hilft bei Bildern?",
+     "o": [
+      "Ein Filter",
+      "Ein Foto",
+      "Eine umgekehrte Bildersuche",
+      "Eine Lupe"
+     ],
+     "c": "c",
+     "e": "Bei Bildern hilft die umgekehrte Bildersuche.",
+     "t": "detail"
+    },
+    {
+     "q": "Was ist langfristig wichtig?",
+     "o": [
+      "Strengere Strafen allein",
+      "Medienbildung in Schulen und für Erwachsene",
+      "Weniger Internet",
+      "Weniger Zeitungen"
+     ],
+     "c": "b",
+     "e": "Langfristig ist Medienbildung entscheidend.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l3",
+   "title": "Hörverstehen 3: Vortrag über Zeitwahrnehmung",
+   "passage": "Meine Damen und Herren, haben Sie sich schon einmal gewundert, warum die Zeit im Urlaub zu rasen scheint, in einem langweiligen Seminar aber kriecht? Die subjektive Zeitwahrnehmung unterscheidet sich oft deutlich von der Uhrzeit. Psychologen erklären das unter anderem mit der Aufmerksamkeit: Wer sich auf die Zeit konzentriert, nimmt sie länger wahr; wer in eine Aufgabe vertieft ist, verliert das Zeitgefühl.\nAuch das Gedächtnis spielt eine Rolle. Rückblickend erscheinen Zeiträume länger, in denen viele neue Eindrücke gespeichert wurden. Deshalb kommt uns ein Urlaub im Nachhinein lang vor, auch wenn er während des Erlebens schnell verging. Ein Alltag voller Routine dagegen hinterlässt wenige Erinnerungen und schrumpft im Rückblick.\nMit dem Alter scheint die Zeit schneller zu vergehen. Eine Erklärung lautet, dass ein Jahr für ein Kind einen großen Teil des bisherigen Lebens ausmacht, für einen Fünfzigjährigen nur einen kleinen. Eine andere verweist darauf, dass im Alter weniger neue Erfahrungen gemacht werden. Studien deuten zudem an, dass die innere Uhr, die über Botenstoffe im Gehirn gesteuert wird, mit dem Alter langsamer tickt.\nWie lässt sich die Zeit bewusster erleben? Neues auszuprobieren, zu reisen oder ungewohnte Wege zu gehen, schafft Erinnerungen. Auch Achtsamkeit hilft, den Moment intensiver wahrzunehmen. Wer dagegen ständig zwischen Aufgaben und Bildschirmen wechselt, hat am Abend oft das Gefühl, nichts erlebt zu haben, obwohl der Tag voll war.",
+   "qs": [
+    {
+     "q": "Wie erscheint die Zeit im Urlaub oft?",
+     "o": [
+      "Als würde sie rasen",
+      "Als würde sie kriechen",
+      "Als wäre sie gleich",
+      "Als wäre sie stehen geblieben"
+     ],
+     "c": "a",
+     "e": "Im Urlaub scheint die Zeit zu rasen.",
+     "t": "detail"
+    },
+    {
+     "q": "Wie nimmt man Zeit wahr, wenn man sich darauf konzentriert?",
+     "o": [
+      "Kürzer",
+      "Länger",
+      "Gar nicht",
+      "Gleich"
+     ],
+     "c": "b",
+     "e": "Wer sich auf die Zeit konzentriert, nimmt sie länger wahr.",
+     "t": "detail"
+    },
+    {
+     "q": "Was passiert bei Vertiefung in eine Aufgabe?",
+     "o": [
+      "Man wird müde.",
+      "Man schläft ein.",
+      "Man verliert das Zeitgefühl.",
+      "Man hört Musik."
+     ],
+     "c": "c",
+     "e": "Man verliert das Zeitgefühl.",
+     "t": "detail"
+    },
+    {
+     "q": "Wann erscheinen Zeiträume rückblickend länger?",
+     "o": [
+      "Wenn viele neue Eindrücke gespeichert wurden",
+      "Wenn man schläft",
+      "Wenn man arbeitet",
+      "Wenn man isst"
+     ],
+     "c": "a",
+     "e": "Viele neue Eindrücke lassen einen Zeitraum länger erscheinen.",
+     "t": "detail"
+    },
+    {
+     "q": "Was gilt für einen Alltag voller Routine?",
+     "o": [
+      "Er erscheint im Rückblick lang.",
+      "Er hinterlässt wenige Erinnerungen und schrumpft im Rückblick.",
+      "Er ist unvergesslich.",
+      "Er ist kurz im Erleben, lang im Rückblick."
+     ],
+     "c": "b",
+     "e": "Routine hinterlässt wenige Erinnerungen.",
+     "t": "detail"
+    },
+    {
+     "q": "Welche Erklärung gibt es für das schnellere Vergehen der Zeit im Alter?",
+     "o": [
+      "Das Alter spielt keine Rolle.",
+      "Man schläft mehr.",
+      "Ein Jahr macht einen kleineren Teil des bisherigen Lebens aus.",
+      "Man hat mehr Zeit."
+     ],
+     "c": "c",
+     "e": "Für Ältere ist ein Jahr ein kleiner Teil ihres Lebens.",
+     "t": "detail"
+    },
+    {
+     "q": "Welche zweite Erklärung wird genannt?",
+     "o": [
+      "Im Alter werden weniger neue Erfahrungen gemacht.",
+      "Man arbeitet mehr.",
+      "Man reist mehr.",
+      "Man lernt mehr."
+     ],
+     "c": "a",
+     "e": "Es gibt weniger neue Erfahrungen.",
+     "t": "detail"
+    },
+    {
+     "q": "Was deuten Studien zur inneren Uhr an?",
+     "o": [
+      "Sie tickt schneller.",
+      "Sie tickt mit dem Alter langsamer.",
+      "Sie bleibt gleich.",
+      "Sie fällt aus."
+     ],
+     "c": "b",
+     "e": "Die innere Uhr tickt mit dem Alter langsamer.",
+     "t": "detail"
+    },
+    {
+     "q": "Was kann helfen, Zeit bewusster zu erleben?",
+     "o": [
+      "Mehr Routine",
+      "Mehr Bildschirmzeit",
+      "Neues auszuprobieren, zu reisen oder achtsam zu sein",
+      "Weniger zu schlafen"
+     ],
+     "c": "c",
+     "e": "Neue Erfahrungen und Achtsamkeit helfen.",
+     "t": "detail"
+    },
+    {
+     "q": "Was passiert bei ständigem Wechsel zwischen Aufgaben und Bildschirmen?",
+     "o": [
+      "Man hat abends oft das Gefühl, nichts erlebt zu haben.",
+      "Man hat mehr Erinnerungen.",
+      "Der Tag erscheint lang.",
+      "Man ist entspannt."
+     ],
+     "c": "a",
+     "e": "Man hat das Gefühl, nichts erlebt zu haben.",
+     "t": "detail"
+    }
+   ]
+  }
+ ]
+}

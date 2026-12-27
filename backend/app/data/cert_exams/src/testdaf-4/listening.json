@@ -1,0 +1,385 @@
+{
+ "groups": [
+  {
+   "key": "l1",
+   "title": "Hörverstehen 1: Gespräch in der Wohnheimverwaltung",
+   "passage": "Verwalter: Guten Tag, Herr Okafor, Sie wollten wegen Ihres Zimmers sprechen?\nHerr Okafor: Ja. Seit zwei Wochen funktioniert die Heizung nicht richtig, und nachts ist es im Zimmer nur 15 Grad kalt.\nVerwalter: Das tut mir leid. Haben Sie den Schaden schon gemeldet?\nHerr Okafor: Ich habe eine E-Mail an den Hausmeister geschrieben, aber keine Antwort erhalten.\nVerwalter: Dann nehme ich die Meldung jetzt auf. Der Techniker kann voraussichtlich am Donnerstag zwischen 8 und 12 Uhr kommen. Sind Sie dann da?\nHerr Okafor: Donnerstag habe ich eine Vorlesung. Geht Freitag?\nVerwalter: Freitag ist leider schon ausgebucht. Sie können mir einen Schlüssel dalassen, dann kommt der Techniker auch ohne Sie hinein.\nHerr Okafor: Das ist in Ordnung. Und kann ich bis dahin einen elektrischen Heizlüfter benutzen?\nVerwalter: Leider nicht, die Geräte sind aus Brandschutzgründen verboten. Ich kann Ihnen aber eine zusätzliche Decke aus dem Lager geben.\nHerr Okafor: Gut, danke. Und wegen der Kälte, bekomme ich da eine Mietminderung?\nVerwalter: Das prüft die Verwaltung. Schreiben Sie bitte auf, an welchen Tagen und wie kalt es war.",
+   "qs": [
+    {
+     "q": "Worüber beschwert sich Herr Okafor?",
+     "o": [
+      "Über Lärm",
+      "Über eine defekte Heizung",
+      "Über die Miete",
+      "Über den Hausmeister"
+     ],
+     "c": "b",
+     "e": "Die Heizung funktioniert seit zwei Wochen nicht richtig.",
+     "t": "detail"
+    },
+    {
+     "q": "Wie kalt wird es nachts im Zimmer?",
+     "o": [
+      "5 Grad",
+      "10 Grad",
+      "15 Grad",
+      "20 Grad"
+     ],
+     "c": "c",
+     "e": "Nachts sind es nur 15 Grad.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Was hat er schon getan?",
+     "o": [
+      "Eine E-Mail an den Hausmeister geschrieben",
+      "Den Techniker angerufen",
+      "Das Zimmer gewechselt",
+      "Die Miete gekürzt"
+     ],
+     "c": "a",
+     "e": "Er hat dem Hausmeister eine E-Mail geschrieben.",
+     "t": "detail"
+    },
+    {
+     "q": "Wann kann der Techniker voraussichtlich kommen?",
+     "o": [
+      "Montag",
+      "Donnerstag vormittags",
+      "Freitag",
+      "Samstag"
+     ],
+     "c": "b",
+     "e": "Der Techniker kann Donnerstag zwischen 8 und 12 Uhr kommen.",
+     "t": "detail"
+    },
+    {
+     "q": "Warum passt der Termin Herrn Okafor nicht?",
+     "o": [
+      "Er ist verreist.",
+      "Er arbeitet.",
+      "Er hat eine Vorlesung.",
+      "Er schläft dann."
+     ],
+     "c": "c",
+     "e": "Donnerstag hat er eine Vorlesung.",
+     "t": "detail"
+    },
+    {
+     "q": "Warum geht Freitag nicht?",
+     "o": [
+      "Der Termin ist ausgebucht.",
+      "Der Techniker ist krank.",
+      "Es ist ein Feiertag.",
+      "Das Wohnheim ist zu."
+     ],
+     "c": "a",
+     "e": "Freitag ist schon ausgebucht.",
+     "t": "detail"
+    },
+    {
+     "q": "Was schlägt der Verwalter vor?",
+     "o": [
+      "Einen Hotelaufenthalt",
+      "Einen Schlüssel dazulassen",
+      "Den Techniker abzusagen",
+      "Selbst zu reparieren"
+     ],
+     "c": "b",
+     "e": "Der Techniker kann mit hinterlegtem Schlüssel hinein.",
+     "t": "detail"
+    },
+    {
+     "q": "Warum sind Heizlüfter verboten?",
+     "o": [
+      "Wegen hoher Stromkosten",
+      "Wegen Lärms",
+      "Aus Brandschutzgründen",
+      "Wegen Platzmangels"
+     ],
+     "c": "c",
+     "e": "Sie sind aus Brandschutzgründen verboten.",
+     "t": "detail"
+    },
+    {
+     "q": "Was erhält Herr Okafor zusätzlich?",
+     "o": [
+      "Eine Decke",
+      "Einen Heizlüfter",
+      "Ein neues Zimmer",
+      "Geld"
+     ],
+     "c": "a",
+     "e": "Er bekommt eine zusätzliche Decke.",
+     "t": "detail"
+    },
+    {
+     "q": "Was soll er für die mögliche Mietminderung aufschreiben?",
+     "o": [
+      "Seine Wünsche",
+      "An welchen Tagen und wie kalt es war",
+      "Die Kosten für Strom",
+      "Den Namen des Technikers"
+     ],
+     "c": "b",
+     "e": "Er soll Tage und Temperaturen notieren.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "Hörverstehen 2: Interview über Lärm und Gesundheit",
+   "passage": "Moderator: Herr Prof. Weiß, Sie erforschen die Wirkung von Lärm auf den Menschen. Ab wann wird Lärm gefährlich?\nProf. Weiß: Schon ab etwa 85 Dezibel kann dauerhaftes Hören das Gehör schädigen, das entspricht dichtem Straßenverkehr. Für das Herz-Kreislauf-System sind aber auch niedrigere Pegel relevant, wenn sie über Jahre auftreten.\nModerator: Das heißt, auch ein ständiges Rauschen kann schaden?\nProf. Weiß: Ja. Studien zeigen, dass Menschen, die nachts regelmäßig Fluglärm ausgesetzt sind, ein höheres Risiko für Bluthochdruck haben. Der Schlaf wird oft unbemerkt gestört, selbst wenn man nicht aufwacht.\nModerator: Wie wirkt sich Lärm auf Kinder aus?\nProf. Weiß: Kinder, die an lauten Schulen lernen, schneiden in Lesetests schlechter ab. Sie können sich schlechter konzentrieren, weil das Gehirn ständig Störgeräusche ausfiltern muss.\nModerator: Was kann man tun?\nProf. Weiß: Auf städtischer Ebene helfen Tempolimits, lärmarmer Asphalt und Schallschutzfenster. Der Einzelne kann Schlafräume nach hinten verlegen und lärmintensive Geräte wie Rasenmäher nur zu üblichen Zeiten nutzen.\nModerator: Und Kopfhörer?\nProf. Weiß: Da gilt die Faustregel: höchstens 60 Minuten bei 60 Prozent der Maximallautstärke. Geräuschunterdrückende Kopfhörer können helfen, weil man in lauter Umgebung die Musik nicht so laut stellen muss.",
+   "qs": [
+    {
+     "q": "Ab etwa wie vielen Dezibel kann dauerhaftes Hören das Gehör schädigen?",
+     "o": [
+      "Ab 55",
+      "Ab 85",
+      "Ab 120",
+      "Ab 30"
+     ],
+     "c": "b",
+     "e": "Ab etwa 85 Dezibel kann Dauerlärm das Gehör schädigen.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Womit vergleicht er 85 Dezibel?",
+     "o": [
+      "Mit dichtem Straßenverkehr",
+      "Mit einem Flüstern",
+      "Mit einem Flugzeug",
+      "Mit Regen"
+     ],
+     "c": "a",
+     "e": "85 Dezibel entsprechen dichtem Straßenverkehr.",
+     "t": "detail"
+    },
+    {
+     "q": "Für was sind auch niedrigere Pegel relevant?",
+     "o": [
+      "Für die Sehkraft",
+      "Für die Haut",
+      "Für das Herz-Kreislauf-System",
+      "Für die Knochen"
+     ],
+     "c": "c",
+     "e": "Über Jahre können auch niedrigere Pegel das Herz-Kreislauf-System belasten.",
+     "t": "detail"
+    },
+    {
+     "q": "Welches Risiko besteht bei nächtlichem Fluglärm?",
+     "o": [
+      "Höheres Risiko für Bluthochdruck",
+      "Höheres Risiko für Allergien",
+      "Geringeres Risiko für Stress",
+      "Kein Risiko"
+     ],
+     "c": "b",
+     "e": "Nächtlicher Fluglärm erhöht das Risiko für Bluthochdruck.",
+     "t": "detail"
+    },
+    {
+     "q": "Was passiert mit dem Schlaf?",
+     "o": [
+      "Er wird oft unbemerkt gestört.",
+      "Er wird besser.",
+      "Er wird kürzer, aber tiefer.",
+      "Er verändert sich nicht."
+     ],
+     "c": "a",
+     "e": "Der Schlaf wird oft unbemerkt gestört, auch ohne Aufwachen.",
+     "t": "detail"
+    },
+    {
+     "q": "Wie schneiden Kinder an lauten Schulen ab?",
+     "o": [
+      "Besser in Mathematik",
+      "Gleich",
+      "Schlechter in Lesetests",
+      "Besser in Sport"
+     ],
+     "c": "c",
+     "e": "Sie schneiden in Lesetests schlechter ab.",
+     "t": "detail"
+    },
+    {
+     "q": "Warum können sie sich schlechter konzentrieren?",
+     "o": [
+      "Weil sie müde sind",
+      "Weil das Gehirn Störgeräusche ausfiltern muss",
+      "Weil sie hungrig sind",
+      "Weil sie zu viel lesen"
+     ],
+     "c": "b",
+     "e": "Das Gehirn muss ständig Störgeräusche ausfiltern.",
+     "t": "detail"
+    },
+    {
+     "q": "Welche Maßnahme nennt er auf städtischer Ebene?",
+     "o": [
+      "Tempolimits, lärmarmer Asphalt und Schallschutzfenster",
+      "Mehr Straßen",
+      "Höhere Gebäude",
+      "Mehr Flugzeuge"
+     ],
+     "c": "a",
+     "e": "Genannt werden Tempolimits, lärmarmer Asphalt und Schallschutzfenster.",
+     "t": "detail"
+    },
+    {
+     "q": "Wie lautet die Faustregel für Kopfhörer?",
+     "o": [
+      "Höchstens 10 Minuten bei voller Lautstärke",
+      "Beliebig lang bei 80 Prozent",
+      "Höchstens 60 Minuten bei 60 Prozent der Maximallautstärke",
+      "Nur nachts"
+     ],
+     "c": "c",
+     "e": "Die Faustregel lautet 60 Minuten bei 60 Prozent.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Warum können geräuschunterdrückende Kopfhörer helfen?",
+     "o": [
+      "Sie sind billiger.",
+      "Man muss die Musik nicht so laut stellen.",
+      "Sie sehen besser aus.",
+      "Sie halten länger."
+     ],
+     "c": "b",
+     "e": "In lauter Umgebung braucht man weniger Lautstärke.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l3",
+   "title": "Hörverstehen 3: Vortrag über die Geschichte des Papiers",
+   "passage": "Meine Damen und Herren, heute möchte ich Ihnen die Geschichte eines Materials erzählen, das wir täglich benutzen und kaum beachten: das Papier. Nach chinesischer Überlieferung erfand der Hofbeamte Cai Lun im Jahr 105 ein Verfahren, Fasern aus Rinde, Hanf und alten Lumpen zu einem Brei zu verarbeiten, der zu dünnen Blättern getrocknet wurde. Archäologische Funde deuten allerdings darauf hin, dass es schon früher Papier gab.\nÜber die Seidenstraße gelangte die Technik im achten Jahrhundert in die arabische Welt. Nach einer Schlacht bei Samarkand sollen chinesische Papiermacher in Gefangenschaft geraten sein und ihr Wissen weitergegeben haben. Bald entstanden Papiermühlen in Bagdad, Damaskus und Kairo. Papier war billiger als Pergament und trug zur Blüte von Wissenschaft und Literatur bei.\nNach Europa kam das Papier über Spanien und Italien. Die erste deutsche Papiermühle wurde 1390 in Nürnberg gegründet. Zusammen mit dem Buchdruck führte es zu einer enormen Verbreitung von Schriften. Als der Bedarf wuchs, wurden Lumpen knapp; im 19. Jahrhundert ersetzte man sie durch Holzschliff, was Papier billig machte, aber saure Stoffe enthielt, die dazu führten, dass viele Bücher aus dieser Zeit heute zerfallen.\nHeute werden weltweit jährlich mehr als 400 Millionen Tonnen Papier hergestellt. Obwohl digitale Medien Zeitungen und Briefe ersetzen, steigt der Verbrauch an Verpackungspapier durch den Onlinehandel. In Deutschland bestehen rund drei Viertel des Papiers aus Altpapier, ein Spitzenwert im internationalen Vergleich.",
+   "qs": [
+    {
+     "q": "In welchem Jahr soll Cai Lun das Papier erfunden haben?",
+     "o": [
+      "105",
+      "805",
+      "1390",
+      "1850"
+     ],
+     "c": "a",
+     "e": "Nach der Überlieferung erfand er es im Jahr 105.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Woraus bestand der Brei?",
+     "o": [
+      "Aus Holz und Wasser",
+      "Aus Rinde, Hanf und alten Lumpen",
+      "Aus Seide",
+      "Aus Pergament"
+     ],
+     "c": "b",
+     "e": "Verwendet wurden Fasern aus Rinde, Hanf und Lumpen.",
+     "t": "detail"
+    },
+    {
+     "q": "Was deuten archäologische Funde an?",
+     "o": [
+      "Papier wurde erst später erfunden.",
+      "Papier kam aus Europa.",
+      "Es gab schon früher Papier.",
+      "Papier war immer teuer."
+     ],
+     "c": "c",
+     "e": "Funde deuten auf noch früheres Papier hin.",
+     "t": "detail"
+    },
+    {
+     "q": "Wann gelangte die Technik in die arabische Welt?",
+     "o": [
+      "Im fünften Jahrhundert",
+      "Im achten Jahrhundert",
+      "Im zwölften Jahrhundert",
+      "Im 19. Jahrhundert"
+     ],
+     "c": "b",
+     "e": "Sie gelangte im achten Jahrhundert dorthin.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Wie kam das Wissen laut Überlieferung zu den Arabern?",
+     "o": [
+      "Durch gefangene chinesische Papiermacher nach einer Schlacht",
+      "Durch Händler aus Spanien",
+      "Durch Bücher",
+      "Durch Missionare"
+     ],
+     "c": "a",
+     "e": "Nach einer Schlacht bei Samarkand sollen Papiermacher ihr Wissen weitergegeben haben.",
+     "t": "detail"
+    },
+    {
+     "q": "Warum trug Papier zur Blüte von Wissenschaft bei?",
+     "o": [
+      "Es war haltbarer.",
+      "Es war schwerer.",
+      "Es war billiger als Pergament.",
+      "Es war teurer."
+     ],
+     "c": "c",
+     "e": "Papier war billiger als Pergament.",
+     "t": "detail"
+    },
+    {
+     "q": "Wann wurde die erste deutsche Papiermühle gegründet?",
+     "o": [
+      "1390",
+      "1105",
+      "1650",
+      "1900"
+     ],
+     "c": "a",
+     "e": "Die erste deutsche Mühle wurde 1390 in Nürnberg gegründet.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Was ersetzte im 19. Jahrhundert die Lumpen?",
+     "o": [
+      "Metall",
+      "Holzschliff",
+      "Stoff",
+      "Kunststoff"
+     ],
+     "c": "b",
+     "e": "Man ersetzte Lumpen durch Holzschliff.",
+     "t": "detail"
+    },
+    {
+     "q": "Warum zerfallen viele Bücher aus dieser Zeit?",
+     "o": [
+      "Wegen Wasser",
+      "Wegen Insekten",
+      "Wegen saurer Stoffe im Papier",
+      "Wegen Licht"
+     ],
+     "c": "c",
+     "e": "Das Papier enthielt saure Stoffe.",
+     "t": "detail"
+    },
+    {
+     "q": "Was steigt trotz digitaler Medien?",
+     "o": [
+      "Der Verbrauch an Verpackungspapier",
+      "Der Verbrauch an Briefen",
+      "Der Verbrauch an Zeitungen",
+      "Der Verbrauch an Pergament"
+     ],
+     "c": "a",
+     "e": "Durch den Onlinehandel steigt der Verbrauch von Verpackungspapier.",
+     "t": "detail"
+    }
+   ]
+  }
+ ]
+}

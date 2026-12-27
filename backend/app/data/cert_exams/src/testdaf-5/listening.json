@@ -1,0 +1,385 @@
+{
+ "groups": [
+  {
+   "key": "l1",
+   "title": "Hörverstehen 1: Gespräch über ein Auslandssemester",
+   "passage": "Studentin: Guten Tag, ich möchte mich über ein Auslandssemester in Schweden informieren.\nBeraterin: Gern. In welchem Fach studieren Sie?\nStudentin: Wirtschaftswissenschaften, im vierten Semester.\nBeraterin: Dann ist ein Aufenthalt im fünften oder sechsten Semester ideal. Wir haben Partnerschaften mit drei schwedischen Universitäten. Besonders beliebt ist Lund, dort sind Kurse auf Englisch möglich.\nStudentin: Brauche ich Schwedischkenntnisse?\nBeraterin: Nein, aber ein Englischzertifikat auf B2-Niveau ist nötig. Das können Sie bei uns im Sprachenzentrum ablegen.\nStudentin: Und wie sieht es mit der Finanzierung aus?\nBeraterin: Es gibt Mobilitätsstipendien von etwa 450 Euro pro Monat. Wer Auslands-BAföG bekommt, kann es zusätzlich nutzen. Das Leben in Schweden ist teurer, vor allem die Wohnung.\nStudentin: Hilft die Universität bei der Wohnungssuche?\nBeraterin: Ja, Austauschstudierende haben meist Anspruch auf einen Platz im Studentenwohnheim, müssen sich aber früh bewerben. Die Frist für das Wintersemester ist der 15. Januar.\nStudentin: Werden die Leistungen anerkannt?\nBeraterin: Wenn Sie vorher ein Learning Agreement mit Ihrem Fachbereich abschließen, ja.",
+   "qs": [
+    {
+     "q": "Wohin möchte die Studentin?",
+     "o": [
+      "Nach Schweden",
+      "Nach Norwegen",
+      "Nach Finnland",
+      "Nach Dänemark"
+     ],
+     "c": "a",
+     "e": "Sie möchte ein Auslandssemester in Schweden machen.",
+     "t": "detail"
+    },
+    {
+     "q": "Welches Fach studiert sie?",
+     "o": [
+      "Medizin",
+      "Wirtschaftswissenschaften",
+      "Jura",
+      "Physik"
+     ],
+     "c": "b",
+     "e": "Sie studiert Wirtschaftswissenschaften.",
+     "t": "detail"
+    },
+    {
+     "q": "Wann ist der Aufenthalt laut Beraterin ideal?",
+     "o": [
+      "Im ersten Semester",
+      "Im zweiten Semester",
+      "Im fünften oder sechsten Semester",
+      "Nach dem Abschluss"
+     ],
+     "c": "c",
+     "e": "Ideal sind das fünfte oder sechste Semester.",
+     "t": "detail"
+    },
+    {
+     "q": "Mit wie vielen schwedischen Universitäten gibt es Partnerschaften?",
+     "o": [
+      "Mit einer",
+      "Mit drei",
+      "Mit zehn",
+      "Mit 30"
+     ],
+     "c": "b",
+     "e": "Es gibt Partnerschaften mit drei Universitäten.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "In welcher Sprache sind die Kurse in Lund möglich?",
+     "o": [
+      "Auf Englisch",
+      "Auf Schwedisch",
+      "Auf Deutsch",
+      "Auf Französisch"
+     ],
+     "c": "a",
+     "e": "Dort sind Kurse auf Englisch möglich.",
+     "t": "detail"
+    },
+    {
+     "q": "Was ist als Sprachnachweis nötig?",
+     "o": [
+      "Schwedisch auf A1",
+      "Kein Nachweis",
+      "Ein Englischzertifikat auf B2-Niveau",
+      "Ein Deutschzertifikat"
+     ],
+     "c": "c",
+     "e": "Ein Englischzertifikat auf B2 ist nötig.",
+     "t": "detail"
+    },
+    {
+     "q": "Wie hoch ist das Mobilitätsstipendium etwa?",
+     "o": [
+      "450 Euro pro Monat",
+      "150 Euro pro Monat",
+      "1 000 Euro pro Monat",
+      "450 Euro pro Jahr"
+     ],
+     "c": "a",
+     "e": "Das Stipendium beträgt etwa 450 Euro monatlich.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Was ist in Schweden besonders teuer?",
+     "o": [
+      "Essen",
+      "Die Wohnung",
+      "Der Nahverkehr",
+      "Bücher"
+     ],
+     "c": "b",
+     "e": "Vor allem die Wohnung ist teurer.",
+     "t": "detail"
+    },
+    {
+     "q": "Bis wann muss man sich für das Wintersemester bewerben?",
+     "o": [
+      "Bis 15. Dezember",
+      "Bis 15. Februar",
+      "Bis 15. Januar",
+      "Bis 1. Mai"
+     ],
+     "c": "c",
+     "e": "Die Frist ist der 15. Januar.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Wann werden Leistungen anerkannt?",
+     "o": [
+      "Wenn vorher ein Learning Agreement abgeschlossen wurde",
+      "Immer automatisch",
+      "Nie",
+      "Nur bei Bestnoten"
+     ],
+     "c": "a",
+     "e": "Voraussetzung ist ein Learning Agreement mit dem Fachbereich.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "Hörverstehen 2: Interview über Social Media und Jugendliche",
+   "passage": "Moderatorin: Frau Dr. Brandt, Sie untersuchen die Mediennutzung von Jugendlichen. Wie viel Zeit verbringen sie täglich in sozialen Netzwerken?\nDr. Brandt: Im Durchschnitt etwa drei Stunden, wobei es große Unterschiede gibt. Ein Teil nutzt die Plattformen nur wenig, andere mehr als sechs Stunden täglich.\nModeratorin: Sind soziale Medien grundsätzlich schädlich?\nDr. Brandt: Das lässt sich so pauschal nicht sagen. Entscheidend ist die Art der Nutzung. Wer aktiv kommuniziert und Freundschaften pflegt, profitiert eher, wer vor allem passiv scrollt und sich vergleicht, fühlt sich häufiger schlecht.\nModeratorin: Gibt es Altersunterschiede?\nDr. Brandt: Ja, Mädchen zwischen 11 und 13 Jahren scheinen besonders empfindlich auf Vergleiche zu reagieren, bei Jungen ist es später im Jugendalter stärker ausgeprägt.\nModeratorin: Was raten Sie Eltern?\nDr. Brandt: Nicht verbieten, sondern begleiten. Eltern sollten Interesse zeigen, gemeinsame Regeln vereinbaren, zum Beispiel handyfreie Zeiten beim Essen und nachts, und selbst Vorbild sein.\nModeratorin: Und die Schulen?\nDr. Brandt: Sie sollten Medienkompetenz vermitteln: wie Algorithmen funktionieren, wie man Quellen prüft und was Datenschutz bedeutet. Einige Länder haben Smartphones im Unterricht verboten. Die Befunde dazu sind bisher gemischt; Verbote allein ersetzen keine Bildung.",
+   "qs": [
+    {
+     "q": "Wie viel Zeit verbringen Jugendliche im Durchschnitt täglich in sozialen Netzwerken?",
+     "o": [
+      "Etwa eine Stunde",
+      "Etwa drei Stunden",
+      "Etwa sechs Stunden",
+      "Etwa zehn Stunden"
+     ],
+     "c": "b",
+     "e": "Im Durchschnitt sind es etwa drei Stunden.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Wie unterscheidet sich die Nutzung?",
+     "o": [
+      "Es gibt große Unterschiede.",
+      "Alle nutzen gleich viel.",
+      "Niemand nutzt sie.",
+      "Nur Jungen nutzen sie."
+     ],
+     "c": "a",
+     "e": "Es gibt große Unterschiede, einige nutzen mehr als sechs Stunden.",
+     "t": "detail"
+    },
+    {
+     "q": "Wovon hängt es ab, ob soziale Medien schaden?",
+     "o": [
+      "Vom Alter der Eltern",
+      "Vom Handymodell",
+      "Von der Art der Nutzung",
+      "Von der Tageszeit"
+     ],
+     "c": "c",
+     "e": "Entscheidend ist die Art der Nutzung.",
+     "t": "detail"
+    },
+    {
+     "q": "Wer profitiert eher?",
+     "o": [
+      "Wer passiv scrollt",
+      "Wer aktiv kommuniziert und Freundschaften pflegt",
+      "Wer sich vergleicht",
+      "Wer nur Videos schaut"
+     ],
+     "c": "b",
+     "e": "Aktive Kommunikation und Freundschaftspflege wirken eher positiv.",
+     "t": "detail"
+    },
+    {
+     "q": "Wer reagiert früher besonders empfindlich auf Vergleiche?",
+     "o": [
+      "Mädchen zwischen 11 und 13",
+      "Jungen von 6 bis 8",
+      "Erwachsene",
+      "Senioren"
+     ],
+     "c": "a",
+     "e": "Mädchen zwischen 11 und 13 scheinen besonders empfindlich zu sein.",
+     "t": "detail"
+    },
+    {
+     "q": "Was raten Sie Eltern?",
+     "o": [
+      "Soziale Medien zu verbieten",
+      "Nichts zu tun",
+      "Nicht zu verbieten, sondern zu begleiten",
+      "Handys zu kontrollieren"
+     ],
+     "c": "c",
+     "e": "Sie rät, nicht zu verbieten, sondern zu begleiten.",
+     "t": "detail"
+    },
+    {
+     "q": "Welche Regel nennt sie als Beispiel?",
+     "o": [
+      "Handys immer an",
+      "Handyfreie Zeiten beim Essen und nachts",
+      "Nur ein Handy pro Familie",
+      "Kein Internet"
+     ],
+     "c": "b",
+     "e": "Genannt sind handyfreie Zeiten beim Essen und nachts.",
+     "t": "detail"
+    },
+    {
+     "q": "Was sollten Schulen vermitteln?",
+     "o": [
+      "Medienkompetenz",
+      "Nur Mathematik",
+      "Nur Sport",
+      "Programmieren"
+     ],
+     "c": "a",
+     "e": "Schulen sollen Medienkompetenz vermitteln.",
+     "t": "detail"
+    },
+    {
+     "q": "Was gehört zur Medienkompetenz laut Dr. Brandt?",
+     "o": [
+      "Das Verbot von Handys",
+      "Spiele spielen",
+      "Wie Algorithmen funktionieren und wie man Quellen prüft",
+      "Fotos bearbeiten"
+     ],
+     "c": "c",
+     "e": "Genannt werden Algorithmen, Quellenprüfung und Datenschutz.",
+     "t": "detail"
+    },
+    {
+     "q": "Wie bewertet sie Smartphone-Verbote in Schulen?",
+     "o": [
+      "Als völlig wirkungslos",
+      "Befunde sind gemischt, Verbote ersetzen keine Bildung",
+      "Als beste Lösung",
+      "Als gefährlich"
+     ],
+     "c": "b",
+     "e": "Die Befunde sind gemischt, Verbote allein reichen nicht.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l3",
+   "title": "Hörverstehen 3: Vortrag über Kaffee",
+   "passage": "Meine Damen und Herren, Kaffee ist nach Wasser eines der meistgetrunkenen Getränke der Welt. Der Legende nach entdeckte ein äthiopischer Ziegenhirte, dass seine Tiere nach dem Fressen der roten Kaffeekirschen besonders lebhaft wurden. Historisch belegt ist der Kaffeeanbau seit dem 15. Jahrhundert im Jemen. Von dort gelangten die Bohnen über den Hafen von Mokka in das Osmanische Reich und später nach Europa.\nIn Europa entstanden im 17. Jahrhundert die ersten Kaffeehäuser, in Wien und Venedig ebenso wie in London. Sie wurden zu Orten des Austauschs, in denen Zeitungen gelesen und politische Fragen diskutiert wurden. Manche Herrscher sahen darin eine Gefahr und versuchten, die Häuser zu verbieten.\nHeute wird Kaffee in rund 70 Ländern angebaut, vor allem im sogenannten Kaffeegürtel zwischen den Wendekreisen. Größter Produzent ist Brasilien, gefolgt von Vietnam. Der Anbau ist jedoch klimaempfindlich. Studien erwarten, dass bis 2050 die für Arabica-Bohnen geeigneten Anbauflächen um etwa die Hälfte schrumpfen könnten.\nAuch die soziale Situation der Kleinbauern ist problematisch. Sie erhalten oft nur einen kleinen Teil des Verkaufspreises. Siegel für fairen Handel garantieren Mindestpreise, erreichen aber nur einen kleinen Anteil der Produktion. In Deutschland trinken Erwachsene im Durchschnitt etwa 160 Liter Kaffee pro Jahr, mehr als Wasser aus der Flasche oder Bier.",
+   "qs": [
+    {
+     "q": "Was behauptet die Legende über die Entdeckung des Kaffees?",
+     "o": [
+      "Ein äthiopischer Ziegenhirte beobachtete lebhafte Ziegen",
+      "Ein Mönch in Italien",
+      "Ein Händler in Wien",
+      "Ein Koch in London"
+     ],
+     "c": "a",
+     "e": "Ein Hirte sah, dass Ziegen nach dem Fressen der Kirschen lebhaft wurden.",
+     "t": "detail"
+    },
+    {
+     "q": "Seit wann ist der Kaffeeanbau im Jemen historisch belegt?",
+     "o": [
+      "Seit dem 5. Jahrhundert",
+      "Seit dem 15. Jahrhundert",
+      "Seit dem 19. Jahrhundert",
+      "Seit 1950"
+     ],
+     "c": "b",
+     "e": "Er ist seit dem 15. Jahrhundert belegt.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Über welchen Hafen gelangten die Bohnen weiter?",
+     "o": [
+      "Über Hamburg",
+      "Über Genua",
+      "Über Mokka",
+      "Über Lissabon"
+     ],
+     "c": "c",
+     "e": "Die Bohnen gelangten über den Hafen von Mokka weiter.",
+     "t": "detail"
+    },
+    {
+     "q": "Wann entstanden die ersten Kaffeehäuser in Europa?",
+     "o": [
+      "Im 17. Jahrhundert",
+      "Im 12. Jahrhundert",
+      "Im 20. Jahrhundert",
+      "Im 10. Jahrhundert"
+     ],
+     "c": "a",
+     "e": "Die ersten Kaffeehäuser entstanden im 17. Jahrhundert.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Welche Funktion hatten die Kaffeehäuser?",
+     "o": [
+      "Sie waren nur Restaurants.",
+      "Sie waren Orte des Austauschs, wo Zeitungen gelesen und diskutiert wurde.",
+      "Sie waren Schulen.",
+      "Sie waren Märkte."
+     ],
+     "c": "b",
+     "e": "Sie dienten dem Austausch und der Diskussion.",
+     "t": "detail"
+    },
+    {
+     "q": "Wie reagierten manche Herrscher?",
+     "o": [
+      "Sie förderten die Häuser.",
+      "Sie ignorierten sie.",
+      "Sie versuchten, sie zu verbieten.",
+      "Sie eröffneten selbst welche."
+     ],
+     "c": "c",
+     "e": "Manche sahen eine Gefahr und wollten sie verbieten.",
+     "t": "detail"
+    },
+    {
+     "q": "In wie vielen Ländern wird Kaffee heute etwa angebaut?",
+     "o": [
+      "In rund 70",
+      "In rund 7",
+      "In rund 200",
+      "In rund 20"
+     ],
+     "c": "a",
+     "e": "Kaffee wird in rund 70 Ländern angebaut.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Welches Land ist der größte Produzent?",
+     "o": [
+      "Vietnam",
+      "Brasilien",
+      "Kolumbien",
+      "Äthiopien"
+     ],
+     "c": "b",
+     "e": "Größter Produzent ist Brasilien.",
+     "t": "detail"
+    },
+    {
+     "q": "Was erwarten Studien bis 2050 für Arabica-Anbauflächen?",
+     "o": [
+      "Sie wachsen.",
+      "Sie bleiben gleich.",
+      "Sie könnten um etwa die Hälfte schrumpfen.",
+      "Sie verdoppeln sich."
+     ],
+     "c": "c",
+     "e": "Die geeigneten Flächen könnten um etwa die Hälfte schrumpfen.",
+     "t": "detail"
+    },
+    {
+     "q": "Was bewirken Siegel für fairen Handel?",
+     "o": [
+      "Sie garantieren Mindestpreise, erreichen aber nur einen kleinen Teil der Produktion.",
+      "Sie ersetzen alle Preise.",
+      "Sie verbieten Kaffee.",
+      "Sie erhöhen den Konsum."
+     ],
+     "c": "a",
+     "e": "Sie garantieren Mindestpreise für einen kleinen Anteil.",
+     "t": "detail"
+    }
+   ]
+  }
+ ]
+}

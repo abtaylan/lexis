@@ -1,0 +1,385 @@
+{
+ "groups": [
+  {
+   "key": "l1",
+   "title": "Hörverstehen 1: Gespräch über eine Wohnungsbesichtigung",
+   "passage": "Mieterin: Guten Tag, ich bin Frau Petrova. Ich habe mich auf Ihre Anzeige für die Zweizimmerwohnung gemeldet.\nVermieter: Ja, kommen Sie herein. Die Wohnung hat 52 Quadratmeter und liegt im dritten Stock. Leider gibt es keinen Aufzug.\nMieterin: Wie hoch ist die Miete?\nVermieter: Die Kaltmiete beträgt 680 Euro, dazu kommen etwa 160 Euro Nebenkosten für Heizung und Wasser. Strom und Internet schließen Sie selbst ab.\nMieterin: Wie hoch ist die Kaution?\nVermieter: Drei Monatskaltmieten, also 2 040 Euro. Die dürfen Sie auch in drei Raten bezahlen.\nMieterin: Sind Haustiere erlaubt?\nVermieter: Kleine Tiere wie Katzen ja, Hunde nur nach Absprache. Haben Sie eine Katze?\nMieterin: Nein, aber ich überlege, mir eine anzuschaffen.\nVermieter: Dann ist das kein Problem. Noch etwas: Die Küche ist nicht eingebaut; Sie müssten eine eigene mitbringen. Der Vormieter möchte seine aber verkaufen.\nMieterin: Das hört sich gut an. Wann könnte ich einziehen?\nVermieter: Ab dem ersten des nächsten Monats. Wenn Sie interessiert sind, schicken Sie mir bitte bis Freitag Ihre Unterlagen: Gehaltsnachweis und Schufa-Auskunft.",
+   "qs": [
+    {
+     "q": "Wie groß ist die Wohnung?",
+     "o": [
+      "52 Quadratmeter",
+      "25 Quadratmeter",
+      "82 Quadratmeter",
+      "120 Quadratmeter"
+     ],
+     "c": "a",
+     "e": "Die Wohnung hat 52 Quadratmeter.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Was ist ein Nachteil der Wohnung?",
+     "o": [
+      "Sie ist zu klein.",
+      "Es gibt keinen Aufzug.",
+      "Sie ist zu laut.",
+      "Sie hat keine Heizung."
+     ],
+     "c": "b",
+     "e": "Im dritten Stock gibt es keinen Aufzug.",
+     "t": "detail"
+    },
+    {
+     "q": "Wie hoch ist die Kaltmiete?",
+     "o": [
+      "580 Euro",
+      "780 Euro",
+      "680 Euro",
+      "880 Euro"
+     ],
+     "c": "c",
+     "e": "Die Kaltmiete beträgt 680 Euro.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Was ist in den Nebenkosten enthalten?",
+     "o": [
+      "Heizung und Wasser",
+      "Strom und Internet",
+      "Nur Strom",
+      "Gar nichts"
+     ],
+     "c": "a",
+     "e": "Die Nebenkosten decken Heizung und Wasser.",
+     "t": "detail"
+    },
+    {
+     "q": "Wie hoch ist die Kaution?",
+     "o": [
+      "680 Euro",
+      "2 040 Euro",
+      "1 360 Euro",
+      "160 Euro"
+     ],
+     "c": "b",
+     "e": "Drei Monatskaltmieten ergeben 2 040 Euro.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Wie darf die Kaution gezahlt werden?",
+     "o": [
+      "Gar nicht in Raten",
+      "In zwei Raten",
+      "In drei Raten",
+      "Nach einem Jahr"
+     ],
+     "c": "c",
+     "e": "Sie darf in drei Raten bezahlt werden.",
+     "t": "detail"
+    },
+    {
+     "q": "Was gilt für Haustiere?",
+     "o": [
+      "Kleine Tiere ja, Hunde nach Absprache",
+      "Alle Tiere verboten",
+      "Alle Tiere erlaubt",
+      "Nur Hunde erlaubt"
+     ],
+     "c": "a",
+     "e": "Kleine Tiere sind erlaubt, Hunde nur nach Absprache.",
+     "t": "detail"
+    },
+    {
+     "q": "Wie ist die Küche?",
+     "o": [
+      "Komplett eingebaut",
+      "Nicht eingebaut, der Vormieter will seine verkaufen",
+      "Neu und kostenlos",
+      "Nur ein Herd"
+     ],
+     "c": "b",
+     "e": "Die Küche ist nicht eingebaut, der Vormieter möchte seine verkaufen.",
+     "t": "detail"
+    },
+    {
+     "q": "Wann könnte sie einziehen?",
+     "o": [
+      "Sofort",
+      "Nach drei Monaten",
+      "Ab dem ersten des nächsten Monats",
+      "Im nächsten Jahr"
+     ],
+     "c": "c",
+     "e": "Ein Einzug ist zum ersten des nächsten Monats möglich.",
+     "t": "detail"
+    },
+    {
+     "q": "Was soll sie bis Freitag schicken?",
+     "o": [
+      "Gehaltsnachweis und Schufa-Auskunft",
+      "Ihren Pass",
+      "Das Kündigungsschreiben",
+      "Zeugnisse"
+     ],
+     "c": "a",
+     "e": "Genannt werden Gehaltsnachweis und Schufa-Auskunft.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "Hörverstehen 2: Interview über Meditation",
+   "passage": "Moderatorin: Herr Dr. Hofmann, Sie erforschen Achtsamkeitsmeditation. Was versteht man darunter?\nDr. Hofmann: Man richtet die Aufmerksamkeit bewusst auf den gegenwärtigen Moment, zum Beispiel auf den Atem, ohne Gedanken zu bewerten. Es geht nicht darum, an nichts zu denken.\nModeratorin: Was zeigen Studien?\nDr. Hofmann: Achtwöchige Kurse verringern bei vielen Teilnehmenden Stress und Angst und verbessern das Wohlbefinden. Auch bei chronischen Schmerzen können sie helfen, obwohl der Schmerz selbst nicht verschwindet; man geht anders damit um.\nModeratorin: Gibt es Nachteile?\nDr. Hofmann: Für die meisten Menschen ist es unbedenklich. Bei schweren psychischen Erkrankungen kann Meditation jedoch unangenehme Erfahrungen auslösen, deshalb sollte man dann vorher mit Fachleuten sprechen.\nModeratorin: Wie lange muss man üben?\nDr. Hofmann: Schon zehn Minuten täglich können Effekte zeigen. Regelmäßigkeit ist wichtiger als Dauer.\nModeratorin: Ist die Wirkung wissenschaftlich gesichert?\nDr. Hofmann: Teilweise. Viele Studien sind klein oder haben keine gute Vergleichsgruppe. Es gibt allerdings auch große, gut kontrollierte Studien, die moderate Effekte bestätigen. Meditation ist also kein Wundermittel, aber eine sinnvolle Ergänzung.",
+   "qs": [
+    {
+     "q": "Was versteht man unter Achtsamkeitsmeditation?",
+     "o": [
+      "Die Aufmerksamkeit bewusst auf den gegenwärtigen Moment richten",
+      "An nichts denken",
+      "Einschlafen",
+      "Nur laut singen"
+     ],
+     "c": "a",
+     "e": "Man richtet die Aufmerksamkeit bewusst auf den Moment.",
+     "t": "detail"
+    },
+    {
+     "q": "Worum geht es nicht?",
+     "o": [
+      "Um den Atem",
+      "Darum, an nichts zu denken",
+      "Um den Moment",
+      "Um Bewusstsein"
+     ],
+     "c": "b",
+     "e": "Es geht nicht darum, an nichts zu denken.",
+     "t": "detail"
+    },
+    {
+     "q": "Wie lange dauern die Kurse, die Studien untersuchten?",
+     "o": [
+      "Zwei Tage",
+      "Zwei Wochen",
+      "Acht Wochen",
+      "Acht Monate"
+     ],
+     "c": "c",
+     "e": "Es sind achtwöchige Kurse.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Was bewirken solche Kurse bei vielen Teilnehmenden?",
+     "o": [
+      "Weniger Stress und Angst, besseres Wohlbefinden",
+      "Mehr Stress",
+      "Mehr Schlaf",
+      "Mehr Hunger"
+     ],
+     "c": "a",
+     "e": "Stress und Angst nehmen ab.",
+     "t": "detail"
+    },
+    {
+     "q": "Was gilt bei chronischen Schmerzen?",
+     "o": [
+      "Der Schmerz verschwindet immer.",
+      "Man geht anders mit dem Schmerz um.",
+      "Die Schmerzen werden stärker.",
+      "Es gibt keine Wirkung."
+     ],
+     "c": "b",
+     "e": "Der Schmerz bleibt, aber man geht anders damit um.",
+     "t": "detail"
+    },
+    {
+     "q": "Wann kann Meditation unangenehme Erfahrungen auslösen?",
+     "o": [
+      "Bei Kindern",
+      "Bei Sportlern",
+      "Bei schweren psychischen Erkrankungen",
+      "Bei Gesunden"
+     ],
+     "c": "c",
+     "e": "Dann sollte man vorher mit Fachleuten sprechen.",
+     "t": "detail"
+    },
+    {
+     "q": "Wie viel Übung kann schon Effekte zeigen?",
+     "o": [
+      "Zehn Minuten täglich",
+      "Zwei Stunden täglich",
+      "Eine Stunde wöchentlich",
+      "Ein Tag im Jahr"
+     ],
+     "c": "a",
+     "e": "Schon zehn Minuten täglich können wirken.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Was ist wichtiger?",
+     "o": [
+      "Die Dauer",
+      "Die Regelmäßigkeit",
+      "Das Alter",
+      "Der Ort"
+     ],
+     "c": "b",
+     "e": "Regelmäßigkeit ist wichtiger als Dauer.",
+     "t": "detail"
+    },
+    {
+     "q": "Warum ist die Wirkung nur teilweise gesichert?",
+     "o": [
+      "Weil es keine Studien gibt",
+      "Weil Meditation schädlich ist",
+      "Weil viele Studien klein sind oder keine gute Vergleichsgruppe haben",
+      "Weil alle Studien gleich sind"
+     ],
+     "c": "c",
+     "e": "Viele Studien sind klein oder ohne gute Vergleichsgruppe.",
+     "t": "detail"
+    },
+    {
+     "q": "Wie bewertet er Meditation insgesamt?",
+     "o": [
+      "Als sinnvolle Ergänzung, kein Wundermittel",
+      "Als Heilmittel für alles",
+      "Als nutzlos",
+      "Als gefährlich"
+     ],
+     "c": "a",
+     "e": "Er nennt sie kein Wundermittel, aber eine sinnvolle Ergänzung.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l3",
+   "title": "Hörverstehen 3: Vortrag über die Geschichte der Eisenbahn",
+   "passage": "Meine Damen und Herren, die Eisenbahn gehört zu den wichtigsten Erfindungen der Industrialisierung. Die erste öffentliche Dampfeisenbahn für Personenverkehr fuhr 1825 in England zwischen Stockton und Darlington. In Deutschland eröffnete 1835 die Strecke zwischen Nürnberg und Fürth, die nur rund sechs Kilometer lang war. Die Lokomotive hieß Adler und stammte aus England.\nIn den folgenden Jahrzehnten wuchs das Netz rasch. Um 1870 gab es in Deutschland bereits mehr als 20 000 Kilometer Schienen. Die Bahn verband Rohstoffe, Fabriken und Märkte und ermöglichte den Aufstieg ganzer Industrieregionen wie des Ruhrgebiets. Sie veränderte auch das Zeitgefühl: Weil jede Stadt ihre eigene Ortszeit hatte, führte man einheitliche Bahnzeiten und später Zeitzonen ein.\nZunächst war Reisen ein Privileg der Wohlhabenden, doch mit der Einführung der dritten und vierten Wagenklasse wurde es für breite Schichten möglich. Dies förderte Pendlerverkehr und Tourismus; es entstanden Vorstädte, in denen Arbeiter wohnten und mit dem Zug in die Stadt fuhren.\nIm 20. Jahrhundert verlor die Bahn durch Auto und Flugzeug an Bedeutung. Heute erlebt sie im Zeichen des Klimaschutzes eine Renaissance. Hochgeschwindigkeitszüge erreichen über 300 Kilometer pro Stunde, und Nachtzüge werden wieder eingesetzt. Allerdings leidet das Netz in manchen Ländern unter Verspätungen und veralteter Infrastruktur, sodass hohe Investitionen nötig sind.",
+   "qs": [
+    {
+     "q": "Wann fuhr die erste öffentliche Dampfeisenbahn für Personenverkehr in England?",
+     "o": [
+      "1725",
+      "1825",
+      "1925",
+      "1795"
+     ],
+     "c": "b",
+     "e": "Die erste öffentliche Dampfeisenbahn fuhr im Jahr 1825 in England.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Wann eröffnete die Strecke Nürnberg–Fürth?",
+     "o": [
+      "1835",
+      "1735",
+      "1895",
+      "1950"
+     ],
+     "c": "a",
+     "e": "Die deutsche Strecke eröffnete 1835.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Wie lang war die erste deutsche Strecke etwa?",
+     "o": [
+      "Rund 60 Kilometer",
+      "Rund 600 Kilometer",
+      "Rund sechs Kilometer",
+      "Rund 100 Meter"
+     ],
+     "c": "c",
+     "e": "Die Strecke war rund sechs Kilometer lang.",
+     "t": "detail"
+    },
+    {
+     "q": "Woher stammte die Lokomotive Adler?",
+     "o": [
+      "Aus Frankreich",
+      "Aus England",
+      "Aus Italien",
+      "Aus Österreich"
+     ],
+     "c": "b",
+     "e": "Die Lokomotive Adler stammte aus England.",
+     "t": "detail"
+    },
+    {
+     "q": "Wie viele Kilometer Schienen gab es um 1870 in Deutschland?",
+     "o": [
+      "Mehr als 20 000",
+      "Etwa 200",
+      "Etwa 2 000",
+      "Genau 5 000"
+     ],
+     "c": "a",
+     "e": "Um 1870 waren es mehr als 20 000 Kilometer.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Was ermöglichte die Bahn?",
+     "o": [
+      "Das Ende der Industrie",
+      "Weniger Handel",
+      "Den Aufstieg ganzer Industrieregionen wie des Ruhrgebiets",
+      "Mehr Fußwege"
+     ],
+     "c": "c",
+     "e": "Sie verband Rohstoffe, Fabriken und Märkte.",
+     "t": "detail"
+    },
+    {
+     "q": "Was führte man wegen der Bahn ein?",
+     "o": [
+      "Neue Währungen",
+      "Einheitliche Bahnzeiten und später Zeitzonen",
+      "Neue Sprachen",
+      "Neue Feiertage"
+     ],
+     "c": "b",
+     "e": "Man vereinheitlichte die Zeit.",
+     "t": "detail"
+    },
+    {
+     "q": "Wodurch wurde Reisen für breite Schichten möglich?",
+     "o": [
+      "Durch die dritte und vierte Wagenklasse",
+      "Durch Autos",
+      "Durch Flugzeuge",
+      "Durch Schiffe"
+     ],
+     "c": "a",
+     "e": "Günstigere Klassen machten Reisen breiter zugänglich.",
+     "t": "detail"
+    },
+    {
+     "q": "Wie schnell sind Hochgeschwindigkeitszüge heute?",
+     "o": [
+      "Über 30 km/h",
+      "Über 100 km/h",
+      "Über 300 km/h",
+      "Über 3 000 km/h"
+     ],
+     "c": "c",
+     "e": "Sie erreichen über 300 Kilometer pro Stunde.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Was belastet das Netz in manchen Ländern?",
+     "o": [
+      "Zu viele Strecken",
+      "Verspätungen und veraltete Infrastruktur",
+      "Zu wenig Nachfrage",
+      "Zu viele Nachtzüge"
+     ],
+     "c": "b",
+     "e": "Das Netz leidet unter Verspätungen und veralteter Infrastruktur.",
+     "t": "detail"
+    }
+   ]
+  }
+ ]
+}

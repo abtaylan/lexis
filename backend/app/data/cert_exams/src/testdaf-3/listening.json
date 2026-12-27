@@ -1,0 +1,385 @@
+{
+ "groups": [
+  {
+   "key": "l1",
+   "title": "Hörverstehen 1: Gespräch im Prüfungsamt",
+   "passage": "Mitarbeiter: Guten Tag, was kann ich für Sie tun?\nStudent: Guten Tag, ich möchte mich für die Bachelorarbeit anmelden. Ich habe gehört, dass ich dafür ein Formular brauche.\nMitarbeiter: Genau. Das Formular finden Sie auf unserer Internetseite. Es muss vom Betreuer und vom Zweitgutachter unterschrieben werden. Haben Sie schon einen Betreuer?\nStudent: Ja, Professor Lindner hat zugesagt. Einen Zweitgutachter suche ich noch.\nMitarbeiter: Den können Sie auch erst nach der Anmeldung benennen, aber spätestens vier Wochen danach. Wichtig ist, dass Sie mindestens 140 Leistungspunkte nachweisen können.\nStudent: Ich habe 146. Wie lange habe ich dann für die Arbeit?\nMitarbeiter: Die Bearbeitungszeit beträgt zwölf Wochen. Eine Verlängerung um zwei Wochen ist nur aus triftigen Gründen möglich, zum Beispiel bei Krankheit mit ärztlichem Attest.\nStudent: Und wie wird die Arbeit abgegeben?\nMitarbeiter: In gedruckter Form in zweifacher Ausführung und zusätzlich als PDF. Die Abgabe ist nur vormittags möglich, montags bis donnerstags zwischen 9 und 12 Uhr.\nStudent: Gut. Kann ich das Thema später noch ändern?\nMitarbeiter: Nur innerhalb der ersten zwei Wochen und nur einmal.",
+   "qs": [
+    {
+     "q": "Was möchte der Student anmelden?",
+     "o": [
+      "Seine Bachelorarbeit",
+      "Eine Klausur",
+      "Ein Praktikum",
+      "Ein Auslandssemester"
+     ],
+     "c": "a",
+     "e": "Er möchte sich für die Bachelorarbeit anmelden.",
+     "t": "detail"
+    },
+    {
+     "q": "Wer muss das Formular unterschreiben?",
+     "o": [
+      "Nur der Student",
+      "Betreuer und Zweitgutachter",
+      "Das Prüfungsamt",
+      "Der Dekan"
+     ],
+     "c": "b",
+     "e": "Betreuer und Zweitgutachter müssen unterschreiben.",
+     "t": "detail"
+    },
+    {
+     "q": "Was gilt für den Zweitgutachter?",
+     "o": [
+      "Er wird vom Amt bestimmt.",
+      "Er ist nicht nötig.",
+      "Er kann auch nach der Anmeldung benannt werden, spätestens vier Wochen danach.",
+      "Er muss sofort feststehen."
+     ],
+     "c": "c",
+     "e": "Er kann binnen vier Wochen nach der Anmeldung benannt werden.",
+     "t": "detail"
+    },
+    {
+     "q": "Wie viele Leistungspunkte braucht man mindestens?",
+     "o": [
+      "140",
+      "120",
+      "146",
+      "160"
+     ],
+     "c": "a",
+     "e": "Mindestens 140 Leistungspunkte sind nötig.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Wie lange ist die Bearbeitungszeit?",
+     "o": [
+      "Acht Wochen",
+      "Zwölf Wochen",
+      "Sechs Monate",
+      "Vier Wochen"
+     ],
+     "c": "b",
+     "e": "Die Bearbeitungszeit beträgt zwölf Wochen.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Wann ist eine Verlängerung möglich?",
+     "o": [
+      "Nur aus triftigen Gründen wie Krankheit mit Attest",
+      "Immer auf Wunsch",
+      "Nie",
+      "Gegen Gebühr"
+     ],
+     "c": "a",
+     "e": "Eine Verlängerung ist nur aus triftigen Gründen möglich.",
+     "t": "detail"
+    },
+    {
+     "q": "Um wie viele Wochen kann verlängert werden?",
+     "o": [
+      "Eine",
+      "Vier",
+      "Zwei",
+      "Zwölf"
+     ],
+     "c": "c",
+     "e": "Eine Verlängerung um zwei Wochen ist möglich.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "In welcher Form wird die Arbeit abgegeben?",
+     "o": [
+      "Nur digital",
+      "Gedruckt in zweifacher Ausführung und als PDF",
+      "Nur gedruckt einfach",
+      "Per Post"
+     ],
+     "c": "b",
+     "e": "Die Arbeit wird zweifach gedruckt und zusätzlich als PDF abgegeben.",
+     "t": "detail"
+    },
+    {
+     "q": "Wann kann man die Arbeit abgeben?",
+     "o": [
+      "Täglich",
+      "Nachmittags",
+      "Montags bis donnerstags von 9 bis 12 Uhr",
+      "Freitags"
+     ],
+     "c": "c",
+     "e": "Die Abgabe ist montags bis donnerstags von 9 bis 12 Uhr möglich.",
+     "t": "detail"
+    },
+    {
+     "q": "Wie lange kann das Thema geändert werden?",
+     "o": [
+      "Innerhalb der ersten zwei Wochen, nur einmal",
+      "Jederzeit",
+      "Gar nicht",
+      "Nur nach vier Wochen"
+     ],
+     "c": "a",
+     "e": "Das Thema darf nur in den ersten zwei Wochen und nur einmal geändert werden.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "Hörverstehen 2: Interview über Prokrastination",
+   "passage": "Moderatorin: Herr Dr. Albrecht, Sie sind Psychologe und forschen zu Prokrastination, also dem Aufschieben. Warum schieben wir Aufgaben auf?\nDr. Albrecht: Viele denken, es sei Faulheit oder schlechtes Zeitmanagement. Tatsächlich geht es meist um Emotionen. Wir vermeiden unangenehme Gefühle wie Angst vor dem Scheitern oder Langeweile und gönnen uns kurzfristig Erleichterung, indem wir etwas Angenehmeres tun.\nModeratorin: Wie verbreitet ist das?\nDr. Albrecht: Sehr. Etwa 80 bis 95 Prozent der Studierenden schieben gelegentlich Aufgaben auf, und rund jeder Vierte tut es chronisch. Bei Erwachsenen im Beruf sind es etwa 20 Prozent.\nModeratorin: Gibt es Folgen?\nDr. Albrecht: Ja, neben schlechteren Noten steigen Stress und Schlafprobleme. Langfristig kann es zu Selbstzweifeln führen, weil man sich ständig Vorwürfe macht.\nModeratorin: Was hilft?\nDr. Albrecht: Zunächst, die Aufgabe in kleine Schritte zu zerlegen. Statt Hausarbeit schreiben lautet die Aufgabe: zehn Minuten Literatur suchen. Zweitens helfen feste Zeiten und ein störungsfreier Arbeitsplatz. Drittens sollte man sich selbst verzeihen. Studien zeigen, dass Selbstvorwürfe das Aufschieben verstärken, während Selbstmitgefühl es verringert.\nModeratorin: Und Apps oder Blockierprogramme?\nDr. Albrecht: Sie können kurzfristig helfen, ersetzen aber nicht die Auseinandersetzung mit den Ursachen.",
+   "qs": [
+    {
+     "q": "Worum geht es nach Dr. Albrecht beim Aufschieben meist?",
+     "o": [
+      "Um Faulheit",
+      "Um unangenehme Gefühle",
+      "Um schlechtes Wetter",
+      "Um Geldmangel"
+     ],
+     "c": "b",
+     "e": "Es geht meist um Emotionen wie Angst vor dem Scheitern oder Langeweile.",
+     "t": "detail"
+    },
+    {
+     "q": "Was bewirkt das Aufschieben kurzfristig?",
+     "o": [
+      "Erleichterung",
+      "Stress",
+      "Mehr Arbeit",
+      "Schlechte Noten"
+     ],
+     "c": "a",
+     "e": "Kurzfristig verschafft es Erleichterung.",
+     "t": "detail"
+    },
+    {
+     "q": "Wie viele Studierende schieben gelegentlich Aufgaben auf?",
+     "o": [
+      "Etwa 20 Prozent",
+      "Etwa 50 Prozent",
+      "80 bis 95 Prozent",
+      "Etwa 5 Prozent"
+     ],
+     "c": "c",
+     "e": "Etwa 80 bis 95 Prozent der Studierenden schieben gelegentlich auf.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Wie viele Studierende tun es chronisch?",
+     "o": [
+      "Jeder Zweite",
+      "Rund jeder Vierte",
+      "Jeder Zehnte",
+      "Fast alle"
+     ],
+     "c": "b",
+     "e": "Rund jeder Vierte tut es chronisch.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Welche Folgen werden genannt?",
+     "o": [
+      "Schlechtere Noten, Stress und Schlafprobleme",
+      "Bessere Noten",
+      "Mehr Freizeit",
+      "Höheres Gehalt"
+     ],
+     "c": "a",
+     "e": "Genannt werden Noten, Stress und Schlafprobleme.",
+     "t": "detail"
+    },
+    {
+     "q": "Was ist der erste Rat?",
+     "o": [
+      "Die Aufgabe zu vergessen",
+      "Mehr zu schlafen",
+      "Die Aufgabe in kleine Schritte zu zerlegen",
+      "Mehr Kaffee zu trinken"
+     ],
+     "c": "c",
+     "e": "Er rät, die Aufgabe in kleine Schritte zu zerlegen.",
+     "t": "detail"
+    },
+    {
+     "q": "Was ist ein Beispiel für einen kleinen Schritt?",
+     "o": [
+      "Das Studium wechseln",
+      "Zehn Minuten Literatur suchen",
+      "Die Hausarbeit abgeben",
+      "Einen Tag Pause machen"
+     ],
+     "c": "b",
+     "e": "Als kleiner Schritt wird zehn Minuten Literatursuche genannt.",
+     "t": "detail"
+    },
+    {
+     "q": "Was verstärkt das Aufschieben laut Studien?",
+     "o": [
+      "Selbstvorwürfe",
+      "Selbstmitgefühl",
+      "Feste Zeiten",
+      "Ruhe"
+     ],
+     "c": "a",
+     "e": "Selbstvorwürfe verstärken es, Selbstmitgefühl verringert es.",
+     "t": "detail"
+    },
+    {
+     "q": "Wie bewertet er Apps und Blockierprogramme?",
+     "o": [
+      "Als überflüssig",
+      "Als gefährlich",
+      "Als kurzfristig hilfreich, aber kein Ersatz für die Auseinandersetzung mit Ursachen",
+      "Als beste Lösung"
+     ],
+     "c": "c",
+     "e": "Sie können kurzfristig helfen, ersetzen aber nicht die Ursachenarbeit.",
+     "t": "detail"
+    },
+    {
+     "q": "Was gilt für Erwachsene im Beruf?",
+     "o": [
+      "Sie schieben nie auf.",
+      "Etwa 20 Prozent schieben chronisch auf.",
+      "Alle schieben auf.",
+      "Sie schieben selten auf."
+     ],
+     "c": "b",
+     "e": "Bei Erwachsenen im Beruf sind es etwa 20 Prozent.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l3",
+   "title": "Hörverstehen 3: Vortrag über Kreislaufwirtschaft",
+   "passage": "Sehr geehrte Damen und Herren, die meisten Volkswirtschaften funktionieren bisher nach einem linearen Prinzip: Rohstoffe werden entnommen, Produkte hergestellt, genutzt und anschließend entsorgt. Dieses Modell stößt an Grenzen, weil Rohstoffe endlich sind und Abfälle Umwelt und Gesundheit belasten. Die Kreislaufwirtschaft setzt dem ein anderes Konzept entgegen: Produkte und Materialien sollen möglichst lange im Umlauf bleiben.\nDazu gibt es mehrere Strategien. Erstens das Design: Produkte werden so gebaut, dass sie sich reparieren, aufrüsten und leicht in ihre Bestandteile zerlegen lassen. Zweitens Nutzungsmodelle wie Teilen und Mieten. Wer eine Bohrmaschine nur dreimal im Jahr braucht, muss sie nicht besitzen. Drittens das Recycling, bei dem Materialien zurückgewonnen werden, am besten mit gleicher Qualität.\nDie Europäische Union hat sich zum Ziel gesetzt, den Anteil recycelter Rohstoffe bis 2030 deutlich zu erhöhen. Derzeit liegt er in der EU bei etwa zwölf Prozent. Einige Länder sind weiter: Die Niederlande wollen bis 2050 vollständig kreislauffähig wirtschaften.\nHerausforderungen gibt es reichlich. Viele Produkte bestehen aus Verbundmaterialien, die sich kaum trennen lassen. Außerdem sind Rohstoffe aus Primärquellen oft billiger als recycelte, weil die Umweltkosten nicht im Preis enthalten sind. Ökonomen fordern daher, diese Kosten über Abgaben sichtbar zu machen.\nZum Schluss möchte ich betonen: Kreislaufwirtschaft ist nicht nur ein Umweltthema. Sie kann neue Arbeitsplätze schaffen, etwa in Reparatur und Wiederaufbereitung, und Unternehmen unabhängiger von schwankenden Rohstoffpreisen machen.",
+   "qs": [
+    {
+     "q": "Was kennzeichnet das lineare Wirtschaftsmodell?",
+     "o": [
+      "Rohstoffe werden mehrfach genutzt.",
+      "Rohstoffe werden entnommen, Produkte genutzt und entsorgt.",
+      "Produkte werden gemietet.",
+      "Produkte werden repariert."
+     ],
+     "c": "b",
+     "e": "Rohstoffe werden entnommen, genutzt und entsorgt.",
+     "t": "detail"
+    },
+    {
+     "q": "Was will die Kreislaufwirtschaft?",
+     "o": [
+      "Produkte und Materialien möglichst lange im Umlauf halten",
+      "Mehr Produkte verkaufen",
+      "Rohstoffe verbrauchen",
+      "Weniger forschen"
+     ],
+     "c": "a",
+     "e": "Produkte und Materialien sollen möglichst lange im Umlauf bleiben.",
+     "t": "detail"
+    },
+    {
+     "q": "Was gehört zur Strategie Design?",
+     "o": [
+      "Billige Materialien",
+      "Mehr Verpackung",
+      "Reparierbare, aufrüstbare und leicht zerlegbare Produkte",
+      "Kürzere Lebensdauer"
+     ],
+     "c": "c",
+     "e": "Produkte sollen sich reparieren, aufrüsten und zerlegen lassen.",
+     "t": "detail"
+    },
+    {
+     "q": "Was ist ein Beispiel für Nutzungsmodelle?",
+     "o": [
+      "Kaufen",
+      "Teilen und Mieten, etwa einer Bohrmaschine",
+      "Wegwerfen",
+      "Verbrennen"
+     ],
+     "c": "b",
+     "e": "Genannt werden Teilen und Mieten.",
+     "t": "detail"
+    },
+    {
+     "q": "Wie hoch ist der Anteil recycelter Rohstoffe derzeit in der EU?",
+     "o": [
+      "Etwa zwölf Prozent",
+      "Etwa 50 Prozent",
+      "Etwa zwei Prozent",
+      "Etwa 90 Prozent"
+     ],
+     "c": "a",
+     "e": "Derzeit liegt er bei etwa zwölf Prozent.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Bis wann wollen die Niederlande vollständig kreislauffähig wirtschaften?",
+     "o": [
+      "Bis 2030",
+      "Bis 2040",
+      "Bis 2050",
+      "Bis 2100"
+     ],
+     "c": "c",
+     "e": "Die Niederlande streben das bis 2050 an.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Warum sind recycelte Rohstoffe oft teurer?",
+     "o": [
+      "Sie sind seltener.",
+      "Primärrohstoffe sind billiger, weil Umweltkosten nicht im Preis stecken.",
+      "Sie sind schlechter.",
+      "Sie sind verboten."
+     ],
+     "c": "b",
+     "e": "Umweltkosten sind bei Primärrohstoffen nicht im Preis enthalten.",
+     "t": "detail"
+    },
+    {
+     "q": "Was fordern Ökonomen?",
+     "o": [
+      "Umweltkosten über Abgaben sichtbar zu machen",
+      "Weniger Recycling",
+      "Mehr Abfall",
+      "Niedrigere Preise"
+     ],
+     "c": "a",
+     "e": "Sie fordern Abgaben, die Umweltkosten sichtbar machen.",
+     "t": "detail"
+    },
+    {
+     "q": "Welche Herausforderung besteht bei Verbundmaterialien?",
+     "o": [
+      "Sie sind zu schwer.",
+      "Sie sind zu teuer.",
+      "Sie lassen sich kaum trennen.",
+      "Sie sind giftig."
+     ],
+     "c": "c",
+     "e": "Verbundmaterialien lassen sich kaum trennen.",
+     "t": "detail"
+    },
+    {
+     "q": "Welchen Vorteil nennt der Sprecher zum Schluss?",
+     "o": [
+      "Weniger Wettbewerb",
+      "Neue Arbeitsplätze und weniger Abhängigkeit von Rohstoffpreisen",
+      "Höhere Steuern",
+      "Mehr Abfall"
+     ],
+     "c": "b",
+     "e": "Neue Arbeitsplätze und Unabhängigkeit von schwankenden Rohstoffpreisen.",
+     "t": "detail"
+    }
+   ]
+  }
+ ]
+}

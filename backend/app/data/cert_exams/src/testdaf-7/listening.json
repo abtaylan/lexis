@@ -1,0 +1,385 @@
+{
+ "groups": [
+  {
+   "key": "l1",
+   "title": "Hörverstehen 1: Gespräch über einen Nebenjob",
+   "passage": "Studentin: Guten Tag, ich habe Ihre Anzeige für eine Aushilfe in der Buchhandlung gesehen.\nInhaber: Ja, schön. Haben Sie schon Erfahrung im Verkauf?\nStudentin: Ich habe zwei Sommer lang in einem Café gearbeitet, aber nicht im Buchhandel. Dafür lese ich sehr viel.\nInhaber: Das ist ein guter Anfang. Die Stelle ist auf zwölf Stunden pro Woche begrenzt, vor allem am Wochenende und an zwei Nachmittagen. Wir zahlen 12,50 Euro pro Stunde.\nStudentin: Das passt gut zu meinem Stundenplan. Samstag habe ich nie Veranstaltungen.\nInhaber: Sehr gut. Zu den Aufgaben gehören Kundenberatung, Kasse und das Einräumen neuer Bücher. In der Weihnachtszeit gibt es zusätzlich Geschenkverpackung und mehr Stunden.\nStudentin: Wie lange dauert die Einarbeitung?\nInhaber: Etwa zwei Wochen. Sie arbeiten zunächst mit einer erfahrenen Kollegin zusammen.\nStudentin: Wann könnte ich anfangen?\nInhaber: Zum Ersten des nächsten Monats, wenn Sie vorher einen Probearbeitstag absolvieren. Bringen Sie bitte Ihre Steuernummer und Ihre Immatrikulationsbescheinigung mit.\nStudentin: Ich komme am Dienstag vorbei, wenn das passt.",
+   "qs": [
+    {
+     "q": "Wofür interessiert sich die Studentin?",
+     "o": [
+      "Für eine Aushilfsstelle in einer Buchhandlung",
+      "Für ein Praktikum",
+      "Für einen Kurs",
+      "Für eine Wohnung"
+     ],
+     "c": "a",
+     "e": "Sie hat die Anzeige für eine Aushilfe in der Buchhandlung gesehen.",
+     "t": "detail"
+    },
+    {
+     "q": "Welche Erfahrung hat sie?",
+     "o": [
+      "Im Buchhandel",
+      "Im Café",
+      "Im Büro",
+      "Keine"
+     ],
+     "c": "b",
+     "e": "Sie hat zwei Sommer in einem Café gearbeitet.",
+     "t": "detail"
+    },
+    {
+     "q": "Wie viele Stunden pro Woche arbeitet man?",
+     "o": [
+      "Vier",
+      "Acht",
+      "Zwölf",
+      "Vierzig"
+     ],
+     "c": "c",
+     "e": "Die Stelle ist auf zwölf Stunden begrenzt.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Wie hoch ist der Stundenlohn?",
+     "o": [
+      "12,50 Euro",
+      "8,50 Euro",
+      "15 Euro",
+      "20 Euro"
+     ],
+     "c": "a",
+     "e": "Der Lohn beträgt 12,50 Euro pro Stunde.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Wann wird gearbeitet?",
+     "o": [
+      "Nur abends",
+      "Am Wochenende und an zwei Nachmittagen",
+      "Nur montags",
+      "Täglich"
+     ],
+     "c": "b",
+     "e": "Gearbeitet wird am Wochenende und an zwei Nachmittagen.",
+     "t": "detail"
+    },
+    {
+     "q": "Welche Aufgaben gehören dazu?",
+     "o": [
+      "Buchhaltung und Lieferung",
+      "Nur Lagerarbeit",
+      "Kundenberatung, Kasse und Einräumen neuer Bücher",
+      "Nur Reinigung"
+     ],
+     "c": "c",
+     "e": "Das sind die genannten Aufgaben.",
+     "t": "detail"
+    },
+    {
+     "q": "Was kommt in der Weihnachtszeit dazu?",
+     "o": [
+      "Geschenkverpackung und mehr Stunden",
+      "Weniger Arbeit",
+      "Ein freier Monat",
+      "Ein Bonus in bar"
+     ],
+     "c": "a",
+     "e": "Es gibt Geschenkverpackung und mehr Stunden.",
+     "t": "detail"
+    },
+    {
+     "q": "Wie lange dauert die Einarbeitung?",
+     "o": [
+      "Einen Tag",
+      "Etwa zwei Wochen",
+      "Zwei Monate",
+      "Ein Jahr"
+     ],
+     "c": "b",
+     "e": "Die Einarbeitung dauert etwa zwei Wochen.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Was muss sie vor dem Start tun?",
+     "o": [
+      "Einen Test schreiben",
+      "Eine Gebühr zahlen",
+      "Einen Probearbeitstag absolvieren",
+      "Ein Zeugnis vorlegen"
+     ],
+     "c": "c",
+     "e": "Voraussetzung ist ein Probearbeitstag.",
+     "t": "detail"
+    },
+    {
+     "q": "Was soll sie mitbringen?",
+     "o": [
+      "Steuernummer und Immatrikulationsbescheinigung",
+      "Lebenslauf und Zeugnisse",
+      "Ihren Pass",
+      "Ein Foto"
+     ],
+     "c": "a",
+     "e": "Genannt werden Steuernummer und Immatrikulationsbescheinigung.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "Hörverstehen 2: Interview über Mehrsprachigkeit bei Kindern",
+   "passage": "Moderatorin: Herr Prof. Demir, Sie erforschen den Spracherwerb bei Kindern. Schadet es Kindern, wenn sie mit zwei Sprachen aufwachsen?\nProf. Demir: Nein, das ist ein hartnäckiger Mythos. Mehrsprachige Kinder lernen beide Sprachen im üblichen Zeitrahmen, auch wenn ihr Wortschatz in jeder Einzelsprache manchmal etwas kleiner ist als bei einsprachigen Gleichaltrigen. Zusammengerechnet ist er meist größer.\nModeratorin: Gibt es Vorteile?\nProf. Demir: Studien deuten darauf hin, dass Mehrsprachige beim Wechseln zwischen Aufgaben und beim Ausblenden von Störreizen etwas besser abschneiden. Allerdings sind die Befunde nicht ganz einheitlich. Sicher ist, dass Mehrsprachigkeit später das Lernen weiterer Sprachen erleichtert.\nModeratorin: Was ist wichtig für Eltern?\nProf. Demir: Konsequenz und Qualität. Häufig bewährt sich das Prinzip, dass jeder Elternteil überwiegend seine Sprache spricht. Wichtig ist, dass die Kinder die Sprache in vielen Situationen hören: beim Vorlesen, Singen und im Kontakt mit Verwandten.\nModeratorin: Und wenn ein Kind Sprachen mischt?\nProf. Demir: Das ist völlig normal und kein Zeichen von Verwirrung. Mehrsprachige Sprecher nutzen alle Ressourcen, die sie haben. Auch Erwachsene tun das.\nModeratorin: Welche Rolle spielt die Kita?\nProf. Demir: Eine große. Wenn Kinder dort die Umgebungssprache lernen, sollten Erzieherinnen die Herkunftssprachen wertschätzen, statt sie zu ignorieren. Das stärkt auch das Selbstbewusstsein der Kinder.",
+   "qs": [
+    {
+     "q": "Was ist laut Prof. Demir ein Mythos?",
+     "o": [
+      "Dass Kinder spät sprechen lernen",
+      "Dass Zweisprachigkeit Kindern schadet",
+      "Dass Eltern Sprachen mischen",
+      "Dass Kitas wichtig sind"
+     ],
+     "c": "b",
+     "e": "Er nennt den Schaden durch zwei Sprachen einen Mythos.",
+     "t": "detail"
+    },
+    {
+     "q": "Wie ist der Wortschatz mehrsprachiger Kinder?",
+     "o": [
+      "In jeder Einzelsprache manchmal kleiner, zusammen meist größer",
+      "Immer kleiner",
+      "Immer größer",
+      "Gleich groß"
+     ],
+     "c": "a",
+     "e": "Einzelsprachlich manchmal kleiner, zusammengerechnet meist größer.",
+     "t": "detail"
+    },
+    {
+     "q": "Worin schneiden Mehrsprachige laut Studien etwas besser ab?",
+     "o": [
+      "Beim Rechnen",
+      "Beim Singen",
+      "Beim Wechseln zwischen Aufgaben und Ausblenden von Störreizen",
+      "Beim Laufen"
+     ],
+     "c": "c",
+     "e": "Das nennt er als mögliche Vorteile.",
+     "t": "detail"
+    },
+    {
+     "q": "Wie bewertet er diese Befunde?",
+     "o": [
+      "Als völlig eindeutig",
+      "Als nicht ganz einheitlich",
+      "Als falsch",
+      "Als irrelevant"
+     ],
+     "c": "b",
+     "e": "Die Befunde seien nicht ganz einheitlich.",
+     "t": "detail"
+    },
+    {
+     "q": "Was ist sicher?",
+     "o": [
+      "Mehrsprachigkeit erleichtert später das Lernen weiterer Sprachen.",
+      "Mehrsprachige sind klüger.",
+      "Mehrsprachige sprechen später.",
+      "Mehrsprachigkeit ist nutzlos."
+     ],
+     "c": "a",
+     "e": "Der Sprecher hält es für sicher, dass Mehrsprachigkeit später das Lernen weiterer Sprachen erleichtert.",
+     "t": "detail"
+    },
+    {
+     "q": "Was ist für Eltern wichtig?",
+     "o": [
+      "Strikte Verbote",
+      "Möglichst wenig zu sprechen",
+      "Konsequenz und Qualität",
+      "Teure Kurse"
+     ],
+     "c": "c",
+     "e": "Er nennt Konsequenz und Qualität.",
+     "t": "detail"
+    },
+    {
+     "q": "Welches Prinzip bewährt sich oft?",
+     "o": [
+      "Beide Eltern sprechen nur die Umgebungssprache",
+      "Jeder Elternteil spricht überwiegend seine Sprache",
+      "Die Kinder wählen frei",
+      "Es wird nur geschwiegen"
+     ],
+     "c": "b",
+     "e": "Jeder Elternteil spricht überwiegend seine Sprache.",
+     "t": "detail"
+    },
+    {
+     "q": "Wie bewertet er das Mischen von Sprachen?",
+     "o": [
+      "Als normal und kein Zeichen von Verwirrung",
+      "Als gefährlich",
+      "Als Fehler",
+      "Als selten"
+     ],
+     "c": "a",
+     "e": "Er nennt es völlig normal.",
+     "t": "detail"
+    },
+    {
+     "q": "Was sollten Erzieherinnen tun?",
+     "o": [
+      "Herkunftssprachen verbieten",
+      "Herkunftssprachen ignorieren",
+      "Herkunftssprachen wertschätzen",
+      "Nur Deutsch sprechen"
+     ],
+     "c": "c",
+     "e": "Sie sollen die Herkunftssprachen wertschätzen.",
+     "t": "detail"
+    },
+    {
+     "q": "Was stärkt die Wertschätzung bei Kindern?",
+     "o": [
+      "Ihre Körpergröße",
+      "Ihr Selbstbewusstsein",
+      "Ihr Gewicht",
+      "Ihre Hausaufgaben"
+     ],
+     "c": "b",
+     "e": "Das stärke auch das Selbstbewusstsein.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l3",
+   "title": "Hörverstehen 3: Vortrag über Vulkane",
+   "passage": "Meine Damen und Herren, es gibt weltweit etwa 1 500 aktive Vulkane, rund 50 brechen in einem durchschnittlichen Jahr aus. Die meisten liegen am sogenannten Pazifischen Feuerring, wo Erdplatten aufeinandertreffen und eine Platte unter die andere geschoben wird. Dabei schmilzt Gestein, das als Magma aufsteigt. Andere Vulkane, wie auf Island, liegen an Stellen, wo Platten auseinanderdriften.\nVulkanausbrüche können sehr unterschiedlich verlaufen. Ist das Magma dünnflüssig, fließt es relativ ruhig als Lava aus, wie auf Hawaii. Ist es dagegen zähflüssig und gasreich, kann es zu gewaltigen Explosionen kommen. Der Ausbruch des Tambora 1815 in Indonesien gilt als der stärkste der letzten Jahrhunderte; er schleuderte so viel Asche in die Atmosphäre, dass das Jahr 1816 in Europa als Jahr ohne Sommer bekannt wurde, mit Ernteausfällen und Hungersnöten.\nDie Vorhersage von Ausbrüchen ist schwierig, aber nicht unmöglich. Wissenschaftler messen kleine Erdbeben, die Aufwölbung des Bodens und die Zusammensetzung austretender Gase. Mit solchen Daten gelang es mehrfach, Menschen rechtzeitig zu evakuieren. Dennoch bleibt der genaue Zeitpunkt oft unsicher.\nVulkane haben auch positive Seiten. Vulkanische Böden sind sehr fruchtbar, deshalb leben an ihren Hängen Millionen Menschen. Geothermische Energie wird zur Stromerzeugung genutzt, auf Island deckt sie einen großen Teil des Bedarfs. Allerdings sind auch Gefahren durch Aschewolken für den Flugverkehr zu bedenken, wie der Ausbruch des Eyjafjallajökull 2010 zeigte, der den Luftraum in Europa tagelang lahmlegte.",
+   "qs": [
+    {
+     "q": "Wie viele aktive Vulkane gibt es weltweit etwa?",
+     "o": [
+      "1 500",
+      "150",
+      "15 000",
+      "50"
+     ],
+     "c": "a",
+     "e": "Es gibt etwa 1 500 aktive Vulkane.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Wo liegen die meisten Vulkane?",
+     "o": [
+      "In der Antarktis",
+      "Am Pazifischen Feuerring",
+      "In der Sahara",
+      "In den Alpen"
+     ],
+     "c": "b",
+     "e": "Die meisten liegen am Pazifischen Feuerring.",
+     "t": "detail"
+    },
+    {
+     "q": "Was geschieht dort?",
+     "o": [
+      "Erdplatten driften nur auseinander.",
+      "Meteoriten schlagen ein.",
+      "Eine Platte wird unter eine andere geschoben und Gestein schmilzt.",
+      "Das Meer verdunstet."
+     ],
+     "c": "c",
+     "e": "Das beschreibt der Sprecher.",
+     "t": "detail"
+    },
+    {
+     "q": "Wie verläuft ein Ausbruch bei dünnflüssigem Magma?",
+     "o": [
+      "Relativ ruhig als Lavastrom",
+      "Als gewaltige Explosion",
+      "Gar nicht",
+      "Mit Asche"
+     ],
+     "c": "a",
+     "e": "Dünnflüssiges Magma fließt ruhig als Lava aus.",
+     "t": "detail"
+    },
+    {
+     "q": "Wann kommt es zu Explosionen?",
+     "o": [
+      "Bei kaltem Wetter",
+      "Bei zähflüssigem, gasreichem Magma",
+      "Bei viel Regen",
+      "Bei Erdbeben allein"
+     ],
+     "c": "b",
+     "e": "Zähflüssiges, gasreiches Magma kann explodieren.",
+     "t": "detail"
+    },
+    {
+     "q": "Wann brach der Tambora aus?",
+     "o": [
+      "1215",
+      "1715",
+      "1815",
+      "1915"
+     ],
+     "c": "c",
+     "e": "Der Tambora-Ausbruch war 1815.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Wofür war das Jahr 1816 bekannt?",
+     "o": [
+      "Als Jahr ohne Sommer in Europa",
+      "Als Jahr der Rekordernten",
+      "Als heißestes Jahr",
+      "Als Jahr der Erfindung"
+     ],
+     "c": "a",
+     "e": "1816 wurde als Jahr ohne Sommer bekannt.",
+     "t": "detail"
+    },
+    {
+     "q": "Was messen Wissenschaftler zur Vorhersage?",
+     "o": [
+      "Die Windrichtung",
+      "Die Temperatur der Luft",
+      "Kleine Erdbeben, Bodenaufwölbung und Gase",
+      "Die Tiefe des Meeres"
+     ],
+     "c": "c",
+     "e": "Der Sprecher nennt kleine Erdbeben, die Aufwölbung des Bodens und die Gaszusammensetzung.",
+     "t": "detail"
+    },
+    {
+     "q": "Warum leben Millionen Menschen an Vulkanhängen?",
+     "o": [
+      "Wegen der Aussicht",
+      "Wegen der fruchtbaren Böden",
+      "Wegen niedriger Preise",
+      "Wegen des Klimas"
+     ],
+     "c": "b",
+     "e": "Vulkanische Böden sind sehr fruchtbar.",
+     "t": "detail"
+    },
+    {
+     "q": "Was zeigte der Eyjafjallajökull 2010?",
+     "o": [
+      "Aschewolken können den Flugverkehr tagelang lahmlegen.",
+      "Vulkane sind ungefährlich.",
+      "Island ist unbewohnbar.",
+      "Lava fließt schnell."
+     ],
+     "c": "a",
+     "e": "Der Luftraum in Europa war tagelang lahmgelegt.",
+     "t": "detail"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+=== l1 | Hörverstehen 1: Gespräch in der Wohnheimverwaltung
+Verwalter: Guten Tag, Herr Okafor, Sie wollten wegen Ihres Zimmers sprechen?
+Herr Okafor: Ja. Seit zwei Wochen funktioniert die Heizung nicht richtig, und nachts ist es im Zimmer nur 15 Grad kalt.
+Verwalter: Das tut mir leid. Haben Sie den Schaden schon gemeldet?
+Herr Okafor: Ich habe eine E-Mail an den Hausmeister geschrieben, aber keine Antwort erhalten.
+Verwalter: Dann nehme ich die Meldung jetzt auf. Der Techniker kann voraussichtlich am Donnerstag zwischen 8 und 12 Uhr kommen. Sind Sie dann da?
+Herr Okafor: Donnerstag habe ich eine Vorlesung. Geht Freitag?
+Verwalter: Freitag ist leider schon ausgebucht. Sie können mir einen Schlüssel dalassen, dann kommt der Techniker auch ohne Sie hinein.
+Herr Okafor: Das ist in Ordnung. Und kann ich bis dahin einen elektrischen Heizlüfter benutzen?
+Verwalter: Leider nicht, die Geräte sind aus Brandschutzgründen verboten. Ich kann Ihnen aber eine zusätzliche Decke aus dem Lager geben.
+Herr Okafor: Gut, danke. Und wegen der Kälte, bekomme ich da eine Mietminderung?
+Verwalter: Das prüft die Verwaltung. Schreiben Sie bitte auf, an welchen Tagen und wie kalt es war.
+---
+Q|detail|b|Worüber beschwert sich Herr Okafor?|Über Lärm|Über eine defekte Heizung|Über die Miete|Über den Hausmeister|Die Heizung funktioniert seit zwei Wochen nicht richtig.
+Q|numbers_dates|c|Wie kalt wird es nachts im Zimmer?|5 Grad|10 Grad|15 Grad|20 Grad|Nachts sind es nur 15 Grad.
+Q|detail|a|Was hat er schon getan?|Eine E-Mail an den Hausmeister geschrieben|Den Techniker angerufen|Das Zimmer gewechselt|Die Miete gekürzt|Er hat dem Hausmeister eine E-Mail geschrieben.
+Q|detail|b|Wann kann der Techniker voraussichtlich kommen?|Montag|Donnerstag vormittags|Freitag|Samstag|Der Techniker kann Donnerstag zwischen 8 und 12 Uhr kommen.
+Q|detail|c|Warum passt der Termin Herrn Okafor nicht?|Er ist verreist.|Er arbeitet.|Er hat eine Vorlesung.|Er schläft dann.|Donnerstag hat er eine Vorlesung.
+Q|detail|a|Warum geht Freitag nicht?|Der Termin ist ausgebucht.|Der Techniker ist krank.|Es ist ein Feiertag.|Das Wohnheim ist zu.|Freitag ist schon ausgebucht.
+Q|detail|b|Was schlägt der Verwalter vor?|Einen Hotelaufenthalt|Einen Schlüssel dazulassen|Den Techniker abzusagen|Selbst zu reparieren|Der Techniker kann mit hinterlegtem Schlüssel hinein.
+Q|detail|c|Warum sind Heizlüfter verboten?|Wegen hoher Stromkosten|Wegen Lärms|Aus Brandschutzgründen|Wegen Platzmangels|Sie sind aus Brandschutzgründen verboten.
+Q|detail|a|Was erhält Herr Okafor zusätzlich?|Eine Decke|Einen Heizlüfter|Ein neues Zimmer|Geld|Er bekommt eine zusätzliche Decke.
+Q|detail|b|Was soll er für die mögliche Mietminderung aufschreiben?|Seine Wünsche|An welchen Tagen und wie kalt es war|Die Kosten für Strom|Den Namen des Technikers|Er soll Tage und Temperaturen notieren.
+=== l2 | Hörverstehen 2: Interview über Lärm und Gesundheit
+Moderator: Herr Prof. Weiß, Sie erforschen die Wirkung von Lärm auf den Menschen. Ab wann wird Lärm gefährlich?
+Prof. Weiß: Schon ab etwa 85 Dezibel kann dauerhaftes Hören das Gehör schädigen, das entspricht dichtem Straßenverkehr. Für das Herz-Kreislauf-System sind aber auch niedrigere Pegel relevant, wenn sie über Jahre auftreten.
+Moderator: Das heißt, auch ein ständiges Rauschen kann schaden?
+Prof. Weiß: Ja. Studien zeigen, dass Menschen, die nachts regelmäßig Fluglärm ausgesetzt sind, ein höheres Risiko für Bluthochdruck haben. Der Schlaf wird oft unbemerkt gestört, selbst wenn man nicht aufwacht.
+Moderator: Wie wirkt sich Lärm auf Kinder aus?
+Prof. Weiß: Kinder, die an lauten Schulen lernen, schneiden in Lesetests schlechter ab. Sie können sich schlechter konzentrieren, weil das Gehirn ständig Störgeräusche ausfiltern muss.
+Moderator: Was kann man tun?
+Prof. Weiß: Auf städtischer Ebene helfen Tempolimits, lärmarmer Asphalt und Schallschutzfenster. Der Einzelne kann Schlafräume nach hinten verlegen und lärmintensive Geräte wie Rasenmäher nur zu üblichen Zeiten nutzen.
+Moderator: Und Kopfhörer?
+Prof. Weiß: Da gilt die Faustregel: höchstens 60 Minuten bei 60 Prozent der Maximallautstärke. Geräuschunterdrückende Kopfhörer können helfen, weil man in lauter Umgebung die Musik nicht so laut stellen muss.
+---
+Q|numbers_dates|b|Ab etwa wie vielen Dezibel kann dauerhaftes Hören das Gehör schädigen?|Ab 55|Ab 85|Ab 120|Ab 30|Ab etwa 85 Dezibel kann Dauerlärm das Gehör schädigen.
+Q|detail|a|Womit vergleicht er 85 Dezibel?|Mit dichtem Straßenverkehr|Mit einem Flüstern|Mit einem Flugzeug|Mit Regen|85 Dezibel entsprechen dichtem Straßenverkehr.
+Q|detail|c|Für was sind auch niedrigere Pegel relevant?|Für die Sehkraft|Für die Haut|Für das Herz-Kreislauf-System|Für die Knochen|Über Jahre können auch niedrigere Pegel das Herz-Kreislauf-System belasten.
+Q|detail|b|Welches Risiko besteht bei nächtlichem Fluglärm?|Höheres Risiko für Bluthochdruck|Höheres Risiko für Allergien|Geringeres Risiko für Stress|Kein Risiko|Nächtlicher Fluglärm erhöht das Risiko für Bluthochdruck.
+Q|detail|a|Was passiert mit dem Schlaf?|Er wird oft unbemerkt gestört.|Er wird besser.|Er wird kürzer, aber tiefer.|Er verändert sich nicht.|Der Schlaf wird oft unbemerkt gestört, auch ohne Aufwachen.
+Q|detail|c|Wie schneiden Kinder an lauten Schulen ab?|Besser in Mathematik|Gleich|Schlechter in Lesetests|Besser in Sport|Sie schneiden in Lesetests schlechter ab.
+Q|detail|b|Warum können sie sich schlechter konzentrieren?|Weil sie müde sind|Weil das Gehirn Störgeräusche ausfiltern muss|Weil sie hungrig sind|Weil sie zu viel lesen|Das Gehirn muss ständig Störgeräusche ausfiltern.
+Q|detail|a|Welche Maßnahme nennt er auf städtischer Ebene?|Tempolimits, lärmarmer Asphalt und Schallschutzfenster|Mehr Straßen|Höhere Gebäude|Mehr Flugzeuge|Genannt werden Tempolimits, lärmarmer Asphalt und Schallschutzfenster.
+Q|numbers_dates|c|Wie lautet die Faustregel für Kopfhörer?|Höchstens 10 Minuten bei voller Lautstärke|Beliebig lang bei 80 Prozent|Höchstens 60 Minuten bei 60 Prozent der Maximallautstärke|Nur nachts|Die Faustregel lautet 60 Minuten bei 60 Prozent.
+Q|detail|b|Warum können geräuschunterdrückende Kopfhörer helfen?|Sie sind billiger.|Man muss die Musik nicht so laut stellen.|Sie sehen besser aus.|Sie halten länger.|In lauter Umgebung braucht man weniger Lautstärke.
+=== l3 | Hörverstehen 3: Vortrag über die Geschichte des Papiers
+Meine Damen und Herren, heute möchte ich Ihnen die Geschichte eines Materials erzählen, das wir täglich benutzen und kaum beachten: das Papier. Nach chinesischer Überlieferung erfand der Hofbeamte Cai Lun im Jahr 105 ein Verfahren, Fasern aus Rinde, Hanf und alten Lumpen zu einem Brei zu verarbeiten, der zu dünnen Blättern getrocknet wurde. Archäologische Funde deuten allerdings darauf hin, dass es schon früher Papier gab.
+Über die Seidenstraße gelangte die Technik im achten Jahrhundert in die arabische Welt. Nach einer Schlacht bei Samarkand sollen chinesische Papiermacher in Gefangenschaft geraten sein und ihr Wissen weitergegeben haben. Bald entstanden Papiermühlen in Bagdad, Damaskus und Kairo. Papier war billiger als Pergament und trug zur Blüte von Wissenschaft und Literatur bei.
+Nach Europa kam das Papier über Spanien und Italien. Die erste deutsche Papiermühle wurde 1390 in Nürnberg gegründet. Zusammen mit dem Buchdruck führte es zu einer enormen Verbreitung von Schriften. Als der Bedarf wuchs, wurden Lumpen knapp; im 19. Jahrhundert ersetzte man sie durch Holzschliff, was Papier billig machte, aber saure Stoffe enthielt, die dazu führten, dass viele Bücher aus dieser Zeit heute zerfallen.
+Heute werden weltweit jährlich mehr als 400 Millionen Tonnen Papier hergestellt. Obwohl digitale Medien Zeitungen und Briefe ersetzen, steigt der Verbrauch an Verpackungspapier durch den Onlinehandel. In Deutschland bestehen rund drei Viertel des Papiers aus Altpapier, ein Spitzenwert im internationalen Vergleich.
+---
+Q|numbers_dates|a|In welchem Jahr soll Cai Lun das Papier erfunden haben?|105|805|1390|1850|Nach der Überlieferung erfand er es im Jahr 105.
+Q|detail|b|Woraus bestand der Brei?|Aus Holz und Wasser|Aus Rinde, Hanf und alten Lumpen|Aus Seide|Aus Pergament|Verwendet wurden Fasern aus Rinde, Hanf und Lumpen.
+Q|detail|c|Was deuten archäologische Funde an?|Papier wurde erst später erfunden.|Papier kam aus Europa.|Es gab schon früher Papier.|Papier war immer teuer.|Funde deuten auf noch früheres Papier hin.
+Q|numbers_dates|b|Wann gelangte die Technik in die arabische Welt?|Im fünften Jahrhundert|Im achten Jahrhundert|Im zwölften Jahrhundert|Im 19. Jahrhundert|Sie gelangte im achten Jahrhundert dorthin.
+Q|detail|a|Wie kam das Wissen laut Überlieferung zu den Arabern?|Durch gefangene chinesische Papiermacher nach einer Schlacht|Durch Händler aus Spanien|Durch Bücher|Durch Missionare|Nach einer Schlacht bei Samarkand sollen Papiermacher ihr Wissen weitergegeben haben.
+Q|detail|c|Warum trug Papier zur Blüte von Wissenschaft bei?|Es war haltbarer.|Es war schwerer.|Es war billiger als Pergament.|Es war teurer.|Papier war billiger als Pergament.
+Q|numbers_dates|a|Wann wurde die erste deutsche Papiermühle gegründet?|1390|1105|1650|1900|Die erste deutsche Mühle wurde 1390 in Nürnberg gegründet.
+Q|detail|b|Was ersetzte im 19. Jahrhundert die Lumpen?|Metall|Holzschliff|Stoff|Kunststoff|Man ersetzte Lumpen durch Holzschliff.
+Q|detail|c|Warum zerfallen viele Bücher aus dieser Zeit?|Wegen Wasser|Wegen Insekten|Wegen saurer Stoffe im Papier|Wegen Licht|Das Papier enthielt saure Stoffe.
+Q|detail|a|Was steigt trotz digitaler Medien?|Der Verbrauch an Verpackungspapier|Der Verbrauch an Briefen|Der Verbrauch an Zeitungen|Der Verbrauch an Pergament|Durch den Onlinehandel steigt der Verbrauch von Verpackungspapier.

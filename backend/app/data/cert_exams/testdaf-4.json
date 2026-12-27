@@ -1,0 +1,1731 @@
+{
+ "exam_type": "testdaf",
+ "lang": "de",
+ "field": null,
+ "mock_no": 4,
+ "source": "Lexis ozgun icerik",
+ "questions": [
+  {
+   "position": 1,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "Leseverstehen 1: Informationen aus dem Hochschulalltag",
+   "passage": "Text A – Bibliothek: Die Universitätsbibliothek verlängert in der Prüfungsphase ihre Öffnungszeiten bis 24 Uhr, auch an Sonntagen. Arbeitsplätze können online für maximal vier Stunden reserviert werden; wer nach 30 Minuten nicht erscheint, verliert die Reservierung. In den Gruppenräumen ist Essen verboten, in der Cafeteria im Erdgeschoss dagegen erlaubt. Bücher können dreimal um jeweils vier Wochen verlängert werden.\nText B – Studienkredit: Die Hochschule vermittelt zinsgünstige Studienkredite für Studierende, die sich in der Abschlussphase befinden. Der Kredit beträgt bis zu 650 Euro monatlich und muss erst zwei Jahre nach Studienende zurückgezahlt werden. Voraussetzung ist, dass Studierende nicht älter als 35 Jahre sind. Eine Beratung ist unbedingt vor der Antragstellung vorgeschrieben.\nText C – Wohnheim: Das Studierendenwerk hat im kommenden Wintersemester 300 neue Wohnheimplätze zu vergeben. Die Miete inklusive Internet und Nebenkosten beträgt 320 Euro. Bewerbungen sind nur online möglich; Studierende mit Kind oder Behinderung werden bevorzugt. Wer keinen Platz erhält, kann sich auf die Warteliste setzen lassen und wird bei freien Zimmern benachrichtigt.\nText D – Schreibzentrum: Das Schreibzentrum unterstützt Studierende bei wissenschaftlichen Arbeiten. In Einzelberatungen wird an Gliederung, Argumentation und Stil gearbeitet; Korrektur fertiger Texte wird nicht angeboten. Termine werden jeweils für 45 Minuten vergeben. Die Beratung ist kostenlos und findet auf Deutsch und Englisch statt. Für Gruppen werden zusätzlich Workshops angeboten.",
+   "question_text": "Wer sucht eine bezahlbare Unterkunft inklusive Internet?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Text A"
+    },
+    {
+     "id": "b",
+     "text": "Text B"
+    },
+    {
+     "id": "c",
+     "text": "Text C"
+    },
+    {
+     "id": "d",
+     "text": "Text D"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Text C nennt Wohnheimplätze mit Internet und Nebenkosten.",
+   "topic_tag": "matching_info"
+  },
+  {
+   "position": 2,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "Leseverstehen 1: Informationen aus dem Hochschulalltag",
+   "passage": "Text A – Bibliothek: Die Universitätsbibliothek verlängert in der Prüfungsphase ihre Öffnungszeiten bis 24 Uhr, auch an Sonntagen. Arbeitsplätze können online für maximal vier Stunden reserviert werden; wer nach 30 Minuten nicht erscheint, verliert die Reservierung. In den Gruppenräumen ist Essen verboten, in der Cafeteria im Erdgeschoss dagegen erlaubt. Bücher können dreimal um jeweils vier Wochen verlängert werden.\nText B – Studienkredit: Die Hochschule vermittelt zinsgünstige Studienkredite für Studierende, die sich in der Abschlussphase befinden. Der Kredit beträgt bis zu 650 Euro monatlich und muss erst zwei Jahre nach Studienende zurückgezahlt werden. Voraussetzung ist, dass Studierende nicht älter als 35 Jahre sind. Eine Beratung ist unbedingt vor der Antragstellung vorgeschrieben.\nText C – Wohnheim: Das Studierendenwerk hat im kommenden Wintersemester 300 neue Wohnheimplätze zu vergeben. Die Miete inklusive Internet und Nebenkosten beträgt 320 Euro. Bewerbungen sind nur online möglich; Studierende mit Kind oder Behinderung werden bevorzugt. Wer keinen Platz erhält, kann sich auf die Warteliste setzen lassen und wird bei freien Zimmern benachrichtigt.\nText D – Schreibzentrum: Das Schreibzentrum unterstützt Studierende bei wissenschaftlichen Arbeiten. In Einzelberatungen wird an Gliederung, Argumentation und Stil gearbeitet; Korrektur fertiger Texte wird nicht angeboten. Termine werden jeweils für 45 Minuten vergeben. Die Beratung ist kostenlos und findet auf Deutsch und Englisch statt. Für Gruppen werden zusätzlich Workshops angeboten.",
+   "question_text": "Wer braucht in der Abschlussphase finanzielle Unterstützung?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Text A"
+    },
+    {
+     "id": "b",
+     "text": "Text B"
+    },
+    {
+     "id": "c",
+     "text": "Text C"
+    },
+    {
+     "id": "d",
+     "text": "Text D"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Text B beschreibt den Studienkredit für die Abschlussphase.",
+   "topic_tag": "matching_info"
+  },
+  {
+   "position": 3,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "Leseverstehen 1: Informationen aus dem Hochschulalltag",
+   "passage": "Text A – Bibliothek: Die Universitätsbibliothek verlängert in der Prüfungsphase ihre Öffnungszeiten bis 24 Uhr, auch an Sonntagen. Arbeitsplätze können online für maximal vier Stunden reserviert werden; wer nach 30 Minuten nicht erscheint, verliert die Reservierung. In den Gruppenräumen ist Essen verboten, in der Cafeteria im Erdgeschoss dagegen erlaubt. Bücher können dreimal um jeweils vier Wochen verlängert werden.\nText B – Studienkredit: Die Hochschule vermittelt zinsgünstige Studienkredite für Studierende, die sich in der Abschlussphase befinden. Der Kredit beträgt bis zu 650 Euro monatlich und muss erst zwei Jahre nach Studienende zurückgezahlt werden. Voraussetzung ist, dass Studierende nicht älter als 35 Jahre sind. Eine Beratung ist unbedingt vor der Antragstellung vorgeschrieben.\nText C – Wohnheim: Das Studierendenwerk hat im kommenden Wintersemester 300 neue Wohnheimplätze zu vergeben. Die Miete inklusive Internet und Nebenkosten beträgt 320 Euro. Bewerbungen sind nur online möglich; Studierende mit Kind oder Behinderung werden bevorzugt. Wer keinen Platz erhält, kann sich auf die Warteliste setzen lassen und wird bei freien Zimmern benachrichtigt.\nText D – Schreibzentrum: Das Schreibzentrum unterstützt Studierende bei wissenschaftlichen Arbeiten. In Einzelberatungen wird an Gliederung, Argumentation und Stil gearbeitet; Korrektur fertiger Texte wird nicht angeboten. Termine werden jeweils für 45 Minuten vergeben. Die Beratung ist kostenlos und findet auf Deutsch und Englisch statt. Für Gruppen werden zusätzlich Workshops angeboten.",
+   "question_text": "Wer möchte Hilfe bei der Gliederung der Masterarbeit?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Text A"
+    },
+    {
+     "id": "b",
+     "text": "Text B"
+    },
+    {
+     "id": "c",
+     "text": "Text C"
+    },
+    {
+     "id": "d",
+     "text": "Text D"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Text D unterstützt bei Gliederung und Argumentation.",
+   "topic_tag": "matching_info"
+  },
+  {
+   "position": 4,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "Leseverstehen 1: Informationen aus dem Hochschulalltag",
+   "passage": "Text A – Bibliothek: Die Universitätsbibliothek verlängert in der Prüfungsphase ihre Öffnungszeiten bis 24 Uhr, auch an Sonntagen. Arbeitsplätze können online für maximal vier Stunden reserviert werden; wer nach 30 Minuten nicht erscheint, verliert die Reservierung. In den Gruppenräumen ist Essen verboten, in der Cafeteria im Erdgeschoss dagegen erlaubt. Bücher können dreimal um jeweils vier Wochen verlängert werden.\nText B – Studienkredit: Die Hochschule vermittelt zinsgünstige Studienkredite für Studierende, die sich in der Abschlussphase befinden. Der Kredit beträgt bis zu 650 Euro monatlich und muss erst zwei Jahre nach Studienende zurückgezahlt werden. Voraussetzung ist, dass Studierende nicht älter als 35 Jahre sind. Eine Beratung ist unbedingt vor der Antragstellung vorgeschrieben.\nText C – Wohnheim: Das Studierendenwerk hat im kommenden Wintersemester 300 neue Wohnheimplätze zu vergeben. Die Miete inklusive Internet und Nebenkosten beträgt 320 Euro. Bewerbungen sind nur online möglich; Studierende mit Kind oder Behinderung werden bevorzugt. Wer keinen Platz erhält, kann sich auf die Warteliste setzen lassen und wird bei freien Zimmern benachrichtigt.\nText D – Schreibzentrum: Das Schreibzentrum unterstützt Studierende bei wissenschaftlichen Arbeiten. In Einzelberatungen wird an Gliederung, Argumentation und Stil gearbeitet; Korrektur fertiger Texte wird nicht angeboten. Termine werden jeweils für 45 Minuten vergeben. Die Beratung ist kostenlos und findet auf Deutsch und Englisch statt. Für Gruppen werden zusätzlich Workshops angeboten.",
+   "question_text": "Wer lernt am Sonntagabend für die Prüfung?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Text A"
+    },
+    {
+     "id": "b",
+     "text": "Text B"
+    },
+    {
+     "id": "c",
+     "text": "Text C"
+    },
+    {
+     "id": "d",
+     "text": "Text D"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Text A nennt Öffnung bis 24 Uhr auch sonntags.",
+   "topic_tag": "matching_info"
+  },
+  {
+   "position": 5,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "Leseverstehen 1: Informationen aus dem Hochschulalltag",
+   "passage": "Text A – Bibliothek: Die Universitätsbibliothek verlängert in der Prüfungsphase ihre Öffnungszeiten bis 24 Uhr, auch an Sonntagen. Arbeitsplätze können online für maximal vier Stunden reserviert werden; wer nach 30 Minuten nicht erscheint, verliert die Reservierung. In den Gruppenräumen ist Essen verboten, in der Cafeteria im Erdgeschoss dagegen erlaubt. Bücher können dreimal um jeweils vier Wochen verlängert werden.\nText B – Studienkredit: Die Hochschule vermittelt zinsgünstige Studienkredite für Studierende, die sich in der Abschlussphase befinden. Der Kredit beträgt bis zu 650 Euro monatlich und muss erst zwei Jahre nach Studienende zurückgezahlt werden. Voraussetzung ist, dass Studierende nicht älter als 35 Jahre sind. Eine Beratung ist unbedingt vor der Antragstellung vorgeschrieben.\nText C – Wohnheim: Das Studierendenwerk hat im kommenden Wintersemester 300 neue Wohnheimplätze zu vergeben. Die Miete inklusive Internet und Nebenkosten beträgt 320 Euro. Bewerbungen sind nur online möglich; Studierende mit Kind oder Behinderung werden bevorzugt. Wer keinen Platz erhält, kann sich auf die Warteliste setzen lassen und wird bei freien Zimmern benachrichtigt.\nText D – Schreibzentrum: Das Schreibzentrum unterstützt Studierende bei wissenschaftlichen Arbeiten. In Einzelberatungen wird an Gliederung, Argumentation und Stil gearbeitet; Korrektur fertiger Texte wird nicht angeboten. Termine werden jeweils für 45 Minuten vergeben. Die Beratung ist kostenlos und findet auf Deutsch und Englisch statt. Für Gruppen werden zusätzlich Workshops angeboten.",
+   "question_text": "Wer möchte seinen fertigen Text korrigieren lassen?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Text A"
+    },
+    {
+     "id": "b",
+     "text": "Text B"
+    },
+    {
+     "id": "c",
+     "text": "Text C"
+    },
+    {
+     "id": "d",
+     "text": "Text D"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Text D bietet keine Korrektur fertiger Texte an, das wird dort geklärt.",
+   "topic_tag": "matching_info"
+  },
+  {
+   "position": 6,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "Leseverstehen 1: Informationen aus dem Hochschulalltag",
+   "passage": "Text A – Bibliothek: Die Universitätsbibliothek verlängert in der Prüfungsphase ihre Öffnungszeiten bis 24 Uhr, auch an Sonntagen. Arbeitsplätze können online für maximal vier Stunden reserviert werden; wer nach 30 Minuten nicht erscheint, verliert die Reservierung. In den Gruppenräumen ist Essen verboten, in der Cafeteria im Erdgeschoss dagegen erlaubt. Bücher können dreimal um jeweils vier Wochen verlängert werden.\nText B – Studienkredit: Die Hochschule vermittelt zinsgünstige Studienkredite für Studierende, die sich in der Abschlussphase befinden. Der Kredit beträgt bis zu 650 Euro monatlich und muss erst zwei Jahre nach Studienende zurückgezahlt werden. Voraussetzung ist, dass Studierende nicht älter als 35 Jahre sind. Eine Beratung ist unbedingt vor der Antragstellung vorgeschrieben.\nText C – Wohnheim: Das Studierendenwerk hat im kommenden Wintersemester 300 neue Wohnheimplätze zu vergeben. Die Miete inklusive Internet und Nebenkosten beträgt 320 Euro. Bewerbungen sind nur online möglich; Studierende mit Kind oder Behinderung werden bevorzugt. Wer keinen Platz erhält, kann sich auf die Warteliste setzen lassen und wird bei freien Zimmern benachrichtigt.\nText D – Schreibzentrum: Das Schreibzentrum unterstützt Studierende bei wissenschaftlichen Arbeiten. In Einzelberatungen wird an Gliederung, Argumentation und Stil gearbeitet; Korrektur fertiger Texte wird nicht angeboten. Termine werden jeweils für 45 Minuten vergeben. Die Beratung ist kostenlos und findet auf Deutsch und Englisch statt. Für Gruppen werden zusätzlich Workshops angeboten.",
+   "question_text": "Wer hat keinen Platz bekommen und möchte trotzdem informiert werden?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Text A"
+    },
+    {
+     "id": "b",
+     "text": "Text B"
+    },
+    {
+     "id": "c",
+     "text": "Text C"
+    },
+    {
+     "id": "d",
+     "text": "Text D"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Text C erwähnt eine Warteliste mit Benachrichtigung.",
+   "topic_tag": "matching_info"
+  },
+  {
+   "position": 7,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "Leseverstehen 1: Informationen aus dem Hochschulalltag",
+   "passage": "Text A – Bibliothek: Die Universitätsbibliothek verlängert in der Prüfungsphase ihre Öffnungszeiten bis 24 Uhr, auch an Sonntagen. Arbeitsplätze können online für maximal vier Stunden reserviert werden; wer nach 30 Minuten nicht erscheint, verliert die Reservierung. In den Gruppenräumen ist Essen verboten, in der Cafeteria im Erdgeschoss dagegen erlaubt. Bücher können dreimal um jeweils vier Wochen verlängert werden.\nText B – Studienkredit: Die Hochschule vermittelt zinsgünstige Studienkredite für Studierende, die sich in der Abschlussphase befinden. Der Kredit beträgt bis zu 650 Euro monatlich und muss erst zwei Jahre nach Studienende zurückgezahlt werden. Voraussetzung ist, dass Studierende nicht älter als 35 Jahre sind. Eine Beratung ist unbedingt vor der Antragstellung vorgeschrieben.\nText C – Wohnheim: Das Studierendenwerk hat im kommenden Wintersemester 300 neue Wohnheimplätze zu vergeben. Die Miete inklusive Internet und Nebenkosten beträgt 320 Euro. Bewerbungen sind nur online möglich; Studierende mit Kind oder Behinderung werden bevorzugt. Wer keinen Platz erhält, kann sich auf die Warteliste setzen lassen und wird bei freien Zimmern benachrichtigt.\nText D – Schreibzentrum: Das Schreibzentrum unterstützt Studierende bei wissenschaftlichen Arbeiten. In Einzelberatungen wird an Gliederung, Argumentation und Stil gearbeitet; Korrektur fertiger Texte wird nicht angeboten. Termine werden jeweils für 45 Minuten vergeben. Die Beratung ist kostenlos und findet auf Deutsch und Englisch statt. Für Gruppen werden zusätzlich Workshops angeboten.",
+   "question_text": "Wer muss vor dem Antrag unbedingt eine Beratung besuchen?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Text A"
+    },
+    {
+     "id": "b",
+     "text": "Text B"
+    },
+    {
+     "id": "c",
+     "text": "Text C"
+    },
+    {
+     "id": "d",
+     "text": "Text D"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Text B schreibt eine Beratung vor der Antragstellung vor.",
+   "topic_tag": "matching_info"
+  },
+  {
+   "position": 8,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "Leseverstehen 1: Informationen aus dem Hochschulalltag",
+   "passage": "Text A – Bibliothek: Die Universitätsbibliothek verlängert in der Prüfungsphase ihre Öffnungszeiten bis 24 Uhr, auch an Sonntagen. Arbeitsplätze können online für maximal vier Stunden reserviert werden; wer nach 30 Minuten nicht erscheint, verliert die Reservierung. In den Gruppenräumen ist Essen verboten, in der Cafeteria im Erdgeschoss dagegen erlaubt. Bücher können dreimal um jeweils vier Wochen verlängert werden.\nText B – Studienkredit: Die Hochschule vermittelt zinsgünstige Studienkredite für Studierende, die sich in der Abschlussphase befinden. Der Kredit beträgt bis zu 650 Euro monatlich und muss erst zwei Jahre nach Studienende zurückgezahlt werden. Voraussetzung ist, dass Studierende nicht älter als 35 Jahre sind. Eine Beratung ist unbedingt vor der Antragstellung vorgeschrieben.\nText C – Wohnheim: Das Studierendenwerk hat im kommenden Wintersemester 300 neue Wohnheimplätze zu vergeben. Die Miete inklusive Internet und Nebenkosten beträgt 320 Euro. Bewerbungen sind nur online möglich; Studierende mit Kind oder Behinderung werden bevorzugt. Wer keinen Platz erhält, kann sich auf die Warteliste setzen lassen und wird bei freien Zimmern benachrichtigt.\nText D – Schreibzentrum: Das Schreibzentrum unterstützt Studierende bei wissenschaftlichen Arbeiten. In Einzelberatungen wird an Gliederung, Argumentation und Stil gearbeitet; Korrektur fertiger Texte wird nicht angeboten. Termine werden jeweils für 45 Minuten vergeben. Die Beratung ist kostenlos und findet auf Deutsch und Englisch statt. Für Gruppen werden zusätzlich Workshops angeboten.",
+   "question_text": "Wer verliert eine Reservierung, wenn er zu spät kommt?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Text A"
+    },
+    {
+     "id": "b",
+     "text": "Text B"
+    },
+    {
+     "id": "c",
+     "text": "Text C"
+    },
+    {
+     "id": "d",
+     "text": "Text D"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Nach Text A verfällt die Reservierung nach 30 Minuten.",
+   "topic_tag": "matching_info"
+  },
+  {
+   "position": 9,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "Leseverstehen 1: Informationen aus dem Hochschulalltag",
+   "passage": "Text A – Bibliothek: Die Universitätsbibliothek verlängert in der Prüfungsphase ihre Öffnungszeiten bis 24 Uhr, auch an Sonntagen. Arbeitsplätze können online für maximal vier Stunden reserviert werden; wer nach 30 Minuten nicht erscheint, verliert die Reservierung. In den Gruppenräumen ist Essen verboten, in der Cafeteria im Erdgeschoss dagegen erlaubt. Bücher können dreimal um jeweils vier Wochen verlängert werden.\nText B – Studienkredit: Die Hochschule vermittelt zinsgünstige Studienkredite für Studierende, die sich in der Abschlussphase befinden. Der Kredit beträgt bis zu 650 Euro monatlich und muss erst zwei Jahre nach Studienende zurückgezahlt werden. Voraussetzung ist, dass Studierende nicht älter als 35 Jahre sind. Eine Beratung ist unbedingt vor der Antragstellung vorgeschrieben.\nText C – Wohnheim: Das Studierendenwerk hat im kommenden Wintersemester 300 neue Wohnheimplätze zu vergeben. Die Miete inklusive Internet und Nebenkosten beträgt 320 Euro. Bewerbungen sind nur online möglich; Studierende mit Kind oder Behinderung werden bevorzugt. Wer keinen Platz erhält, kann sich auf die Warteliste setzen lassen und wird bei freien Zimmern benachrichtigt.\nText D – Schreibzentrum: Das Schreibzentrum unterstützt Studierende bei wissenschaftlichen Arbeiten. In Einzelberatungen wird an Gliederung, Argumentation und Stil gearbeitet; Korrektur fertiger Texte wird nicht angeboten. Termine werden jeweils für 45 Minuten vergeben. Die Beratung ist kostenlos und findet auf Deutsch und Englisch statt. Für Gruppen werden zusätzlich Workshops angeboten.",
+   "question_text": "Wer wird bei der Vergabe bevorzugt behandelt?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Text A"
+    },
+    {
+     "id": "b",
+     "text": "Text B"
+    },
+    {
+     "id": "c",
+     "text": "Text C"
+    },
+    {
+     "id": "d",
+     "text": "Text D"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Nach Text C werden Studierende mit Kind oder Behinderung bevorzugt.",
+   "topic_tag": "matching_info"
+  },
+  {
+   "position": 10,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "Leseverstehen 1: Informationen aus dem Hochschulalltag",
+   "passage": "Text A – Bibliothek: Die Universitätsbibliothek verlängert in der Prüfungsphase ihre Öffnungszeiten bis 24 Uhr, auch an Sonntagen. Arbeitsplätze können online für maximal vier Stunden reserviert werden; wer nach 30 Minuten nicht erscheint, verliert die Reservierung. In den Gruppenräumen ist Essen verboten, in der Cafeteria im Erdgeschoss dagegen erlaubt. Bücher können dreimal um jeweils vier Wochen verlängert werden.\nText B – Studienkredit: Die Hochschule vermittelt zinsgünstige Studienkredite für Studierende, die sich in der Abschlussphase befinden. Der Kredit beträgt bis zu 650 Euro monatlich und muss erst zwei Jahre nach Studienende zurückgezahlt werden. Voraussetzung ist, dass Studierende nicht älter als 35 Jahre sind. Eine Beratung ist unbedingt vor der Antragstellung vorgeschrieben.\nText C – Wohnheim: Das Studierendenwerk hat im kommenden Wintersemester 300 neue Wohnheimplätze zu vergeben. Die Miete inklusive Internet und Nebenkosten beträgt 320 Euro. Bewerbungen sind nur online möglich; Studierende mit Kind oder Behinderung werden bevorzugt. Wer keinen Platz erhält, kann sich auf die Warteliste setzen lassen und wird bei freien Zimmern benachrichtigt.\nText D – Schreibzentrum: Das Schreibzentrum unterstützt Studierende bei wissenschaftlichen Arbeiten. In Einzelberatungen wird an Gliederung, Argumentation und Stil gearbeitet; Korrektur fertiger Texte wird nicht angeboten. Termine werden jeweils für 45 Minuten vergeben. Die Beratung ist kostenlos und findet auf Deutsch und Englisch statt. Für Gruppen werden zusätzlich Workshops angeboten.",
+   "question_text": "Wo wird die Beratung in zwei Sprachen angeboten?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Text A"
+    },
+    {
+     "id": "b",
+     "text": "Text B"
+    },
+    {
+     "id": "c",
+     "text": "Text C"
+    },
+    {
+     "id": "d",
+     "text": "Text D"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Text D bietet Beratung auf Deutsch und Englisch an.",
+   "topic_tag": "matching_info"
+  },
+  {
+   "position": 11,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "Leseverstehen 2: Die Vier-Tage-Woche",
+   "passage": "Die Idee einer Vier-Tage-Woche bei vollem Lohn wird in vielen Ländern erprobt. In Großbritannien nahmen über 60 Unternehmen an einem Pilotprojekt teil, bei dem die Beschäftigten ihre Arbeitszeit ohne Gehaltskürzung auf vier Tage reduzierten. Nach sechs Monaten zeigte die Mehrheit der Betriebe, dass die Produktivität gleich geblieben oder gestiegen war.\nBefürworter führen an, dass kürzere Arbeitszeiten die Erholung verbessern. Beschäftigte meldeten weniger Erschöpfung, weniger Krankheitstage und eine höhere Zufriedenheit. Zudem wurde beobachtet, dass Besprechungen kürzer und Abläufe effizienter organisiert wurden, weil die Zeit knapper war. Für Unternehmen kann das Modell auch ein Vorteil im Wettbewerb um Fachkräfte sein.\nKritiker weisen darauf hin, dass sich nicht alle Branchen gleich eignen. In der Pflege, im Handel oder in der Gastronomie ist die Anwesenheit von Personal nötig; eine Verkürzung würde dort entweder zusätzliche Stellen oder höhere Belastung an den verbleibenden Tagen bedeuten. Zudem teilnahmen an den Pilotprojekten vor allem Betriebe aus Büro- und Wissensberufen, sodass die Ergebnisse nur begrenzt übertragbar seien.\nEinige Ökonomen halten es deshalb für sinnvoller, flexible Modelle zu fördern, bei denen Beschäftigte Arbeitszeit und -ort stärker selbst bestimmen. Wieder andere sehen in der Debatte vor allem eine Verteilungsfrage: Wenn Produktivitätsgewinne in Freizeit statt in Löhne fließen, müsse dies gesellschaftlich ausgehandelt werden.",
+   "question_text": "In Großbritannien nahmen mehr als 60 Unternehmen an einem Pilotprojekt teil.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Richtig"
+    },
+    {
+     "id": "b",
+     "text": "Falsch"
+    },
+    {
+     "id": "c",
+     "text": "Der Text sagt dazu nichts."
+    }
+   ],
+   "correct": "a",
+   "explanation": "Der Text nennt über 60 teilnehmende Unternehmen.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 12,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "Leseverstehen 2: Die Vier-Tage-Woche",
+   "passage": "Die Idee einer Vier-Tage-Woche bei vollem Lohn wird in vielen Ländern erprobt. In Großbritannien nahmen über 60 Unternehmen an einem Pilotprojekt teil, bei dem die Beschäftigten ihre Arbeitszeit ohne Gehaltskürzung auf vier Tage reduzierten. Nach sechs Monaten zeigte die Mehrheit der Betriebe, dass die Produktivität gleich geblieben oder gestiegen war.\nBefürworter führen an, dass kürzere Arbeitszeiten die Erholung verbessern. Beschäftigte meldeten weniger Erschöpfung, weniger Krankheitstage und eine höhere Zufriedenheit. Zudem wurde beobachtet, dass Besprechungen kürzer und Abläufe effizienter organisiert wurden, weil die Zeit knapper war. Für Unternehmen kann das Modell auch ein Vorteil im Wettbewerb um Fachkräfte sein.\nKritiker weisen darauf hin, dass sich nicht alle Branchen gleich eignen. In der Pflege, im Handel oder in der Gastronomie ist die Anwesenheit von Personal nötig; eine Verkürzung würde dort entweder zusätzliche Stellen oder höhere Belastung an den verbleibenden Tagen bedeuten. Zudem teilnahmen an den Pilotprojekten vor allem Betriebe aus Büro- und Wissensberufen, sodass die Ergebnisse nur begrenzt übertragbar seien.\nEinige Ökonomen halten es deshalb für sinnvoller, flexible Modelle zu fördern, bei denen Beschäftigte Arbeitszeit und -ort stärker selbst bestimmen. Wieder andere sehen in der Debatte vor allem eine Verteilungsfrage: Wenn Produktivitätsgewinne in Freizeit statt in Löhne fließen, müsse dies gesellschaftlich ausgehandelt werden.",
+   "question_text": "Die Beschäftigten bekamen im Pilotprojekt weniger Lohn.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Richtig"
+    },
+    {
+     "id": "b",
+     "text": "Falsch"
+    },
+    {
+     "id": "c",
+     "text": "Der Text sagt dazu nichts."
+    }
+   ],
+   "correct": "b",
+   "explanation": "Die Arbeitszeit wurde ohne Gehaltskürzung reduziert.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 13,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "Leseverstehen 2: Die Vier-Tage-Woche",
+   "passage": "Die Idee einer Vier-Tage-Woche bei vollem Lohn wird in vielen Ländern erprobt. In Großbritannien nahmen über 60 Unternehmen an einem Pilotprojekt teil, bei dem die Beschäftigten ihre Arbeitszeit ohne Gehaltskürzung auf vier Tage reduzierten. Nach sechs Monaten zeigte die Mehrheit der Betriebe, dass die Produktivität gleich geblieben oder gestiegen war.\nBefürworter führen an, dass kürzere Arbeitszeiten die Erholung verbessern. Beschäftigte meldeten weniger Erschöpfung, weniger Krankheitstage und eine höhere Zufriedenheit. Zudem wurde beobachtet, dass Besprechungen kürzer und Abläufe effizienter organisiert wurden, weil die Zeit knapper war. Für Unternehmen kann das Modell auch ein Vorteil im Wettbewerb um Fachkräfte sein.\nKritiker weisen darauf hin, dass sich nicht alle Branchen gleich eignen. In der Pflege, im Handel oder in der Gastronomie ist die Anwesenheit von Personal nötig; eine Verkürzung würde dort entweder zusätzliche Stellen oder höhere Belastung an den verbleibenden Tagen bedeuten. Zudem teilnahmen an den Pilotprojekten vor allem Betriebe aus Büro- und Wissensberufen, sodass die Ergebnisse nur begrenzt übertragbar seien.\nEinige Ökonomen halten es deshalb für sinnvoller, flexible Modelle zu fördern, bei denen Beschäftigte Arbeitszeit und -ort stärker selbst bestimmen. Wieder andere sehen in der Debatte vor allem eine Verteilungsfrage: Wenn Produktivitätsgewinne in Freizeit statt in Löhne fließen, müsse dies gesellschaftlich ausgehandelt werden.",
+   "question_text": "In den meisten Betrieben blieb die Produktivität gleich oder stieg.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Richtig"
+    },
+    {
+     "id": "b",
+     "text": "Falsch"
+    },
+    {
+     "id": "c",
+     "text": "Der Text sagt dazu nichts."
+    }
+   ],
+   "correct": "a",
+   "explanation": "Die Mehrheit der Betriebe meldete gleiche oder höhere Produktivität.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 14,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "Leseverstehen 2: Die Vier-Tage-Woche",
+   "passage": "Die Idee einer Vier-Tage-Woche bei vollem Lohn wird in vielen Ländern erprobt. In Großbritannien nahmen über 60 Unternehmen an einem Pilotprojekt teil, bei dem die Beschäftigten ihre Arbeitszeit ohne Gehaltskürzung auf vier Tage reduzierten. Nach sechs Monaten zeigte die Mehrheit der Betriebe, dass die Produktivität gleich geblieben oder gestiegen war.\nBefürworter führen an, dass kürzere Arbeitszeiten die Erholung verbessern. Beschäftigte meldeten weniger Erschöpfung, weniger Krankheitstage und eine höhere Zufriedenheit. Zudem wurde beobachtet, dass Besprechungen kürzer und Abläufe effizienter organisiert wurden, weil die Zeit knapper war. Für Unternehmen kann das Modell auch ein Vorteil im Wettbewerb um Fachkräfte sein.\nKritiker weisen darauf hin, dass sich nicht alle Branchen gleich eignen. In der Pflege, im Handel oder in der Gastronomie ist die Anwesenheit von Personal nötig; eine Verkürzung würde dort entweder zusätzliche Stellen oder höhere Belastung an den verbleibenden Tagen bedeuten. Zudem teilnahmen an den Pilotprojekten vor allem Betriebe aus Büro- und Wissensberufen, sodass die Ergebnisse nur begrenzt übertragbar seien.\nEinige Ökonomen halten es deshalb für sinnvoller, flexible Modelle zu fördern, bei denen Beschäftigte Arbeitszeit und -ort stärker selbst bestimmen. Wieder andere sehen in der Debatte vor allem eine Verteilungsfrage: Wenn Produktivitätsgewinne in Freizeit statt in Löhne fließen, müsse dies gesellschaftlich ausgehandelt werden.",
+   "question_text": "Beschäftigte meldeten weniger Erschöpfung und weniger Krankheitstage.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Richtig"
+    },
+    {
+     "id": "b",
+     "text": "Falsch"
+    },
+    {
+     "id": "c",
+     "text": "Der Text sagt dazu nichts."
+    }
+   ],
+   "correct": "a",
+   "explanation": "Der Text nennt weniger Erschöpfung und weniger Krankheitstage.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 15,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "Leseverstehen 2: Die Vier-Tage-Woche",
+   "passage": "Die Idee einer Vier-Tage-Woche bei vollem Lohn wird in vielen Ländern erprobt. In Großbritannien nahmen über 60 Unternehmen an einem Pilotprojekt teil, bei dem die Beschäftigten ihre Arbeitszeit ohne Gehaltskürzung auf vier Tage reduzierten. Nach sechs Monaten zeigte die Mehrheit der Betriebe, dass die Produktivität gleich geblieben oder gestiegen war.\nBefürworter führen an, dass kürzere Arbeitszeiten die Erholung verbessern. Beschäftigte meldeten weniger Erschöpfung, weniger Krankheitstage und eine höhere Zufriedenheit. Zudem wurde beobachtet, dass Besprechungen kürzer und Abläufe effizienter organisiert wurden, weil die Zeit knapper war. Für Unternehmen kann das Modell auch ein Vorteil im Wettbewerb um Fachkräfte sein.\nKritiker weisen darauf hin, dass sich nicht alle Branchen gleich eignen. In der Pflege, im Handel oder in der Gastronomie ist die Anwesenheit von Personal nötig; eine Verkürzung würde dort entweder zusätzliche Stellen oder höhere Belastung an den verbleibenden Tagen bedeuten. Zudem teilnahmen an den Pilotprojekten vor allem Betriebe aus Büro- und Wissensberufen, sodass die Ergebnisse nur begrenzt übertragbar seien.\nEinige Ökonomen halten es deshalb für sinnvoller, flexible Modelle zu fördern, bei denen Beschäftigte Arbeitszeit und -ort stärker selbst bestimmen. Wieder andere sehen in der Debatte vor allem eine Verteilungsfrage: Wenn Produktivitätsgewinne in Freizeit statt in Löhne fließen, müsse dies gesellschaftlich ausgehandelt werden.",
+   "question_text": "In allen teilnehmenden Betrieben wurden Gehälter später erhöht.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Richtig"
+    },
+    {
+     "id": "b",
+     "text": "Falsch"
+    },
+    {
+     "id": "c",
+     "text": "Der Text sagt dazu nichts."
+    }
+   ],
+   "correct": "c",
+   "explanation": "Spätere Gehaltserhöhungen werden im Text nicht erwähnt.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 16,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "Leseverstehen 2: Die Vier-Tage-Woche",
+   "passage": "Die Idee einer Vier-Tage-Woche bei vollem Lohn wird in vielen Ländern erprobt. In Großbritannien nahmen über 60 Unternehmen an einem Pilotprojekt teil, bei dem die Beschäftigten ihre Arbeitszeit ohne Gehaltskürzung auf vier Tage reduzierten. Nach sechs Monaten zeigte die Mehrheit der Betriebe, dass die Produktivität gleich geblieben oder gestiegen war.\nBefürworter führen an, dass kürzere Arbeitszeiten die Erholung verbessern. Beschäftigte meldeten weniger Erschöpfung, weniger Krankheitstage und eine höhere Zufriedenheit. Zudem wurde beobachtet, dass Besprechungen kürzer und Abläufe effizienter organisiert wurden, weil die Zeit knapper war. Für Unternehmen kann das Modell auch ein Vorteil im Wettbewerb um Fachkräfte sein.\nKritiker weisen darauf hin, dass sich nicht alle Branchen gleich eignen. In der Pflege, im Handel oder in der Gastronomie ist die Anwesenheit von Personal nötig; eine Verkürzung würde dort entweder zusätzliche Stellen oder höhere Belastung an den verbleibenden Tagen bedeuten. Zudem teilnahmen an den Pilotprojekten vor allem Betriebe aus Büro- und Wissensberufen, sodass die Ergebnisse nur begrenzt übertragbar seien.\nEinige Ökonomen halten es deshalb für sinnvoller, flexible Modelle zu fördern, bei denen Beschäftigte Arbeitszeit und -ort stärker selbst bestimmen. Wieder andere sehen in der Debatte vor allem eine Verteilungsfrage: Wenn Produktivitätsgewinne in Freizeit statt in Löhne fließen, müsse dies gesellschaftlich ausgehandelt werden.",
+   "question_text": "Die Vier-Tage-Woche kann im Wettbewerb um Fachkräfte ein Vorteil sein.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Richtig"
+    },
+    {
+     "id": "b",
+     "text": "Falsch"
+    },
+    {
+     "id": "c",
+     "text": "Der Text sagt dazu nichts."
+    }
+   ],
+   "correct": "a",
+   "explanation": "Der Text sagt, das Modell könne im Wettbewerb um Fachkräfte helfen.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 17,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "Leseverstehen 2: Die Vier-Tage-Woche",
+   "passage": "Die Idee einer Vier-Tage-Woche bei vollem Lohn wird in vielen Ländern erprobt. In Großbritannien nahmen über 60 Unternehmen an einem Pilotprojekt teil, bei dem die Beschäftigten ihre Arbeitszeit ohne Gehaltskürzung auf vier Tage reduzierten. Nach sechs Monaten zeigte die Mehrheit der Betriebe, dass die Produktivität gleich geblieben oder gestiegen war.\nBefürworter führen an, dass kürzere Arbeitszeiten die Erholung verbessern. Beschäftigte meldeten weniger Erschöpfung, weniger Krankheitstage und eine höhere Zufriedenheit. Zudem wurde beobachtet, dass Besprechungen kürzer und Abläufe effizienter organisiert wurden, weil die Zeit knapper war. Für Unternehmen kann das Modell auch ein Vorteil im Wettbewerb um Fachkräfte sein.\nKritiker weisen darauf hin, dass sich nicht alle Branchen gleich eignen. In der Pflege, im Handel oder in der Gastronomie ist die Anwesenheit von Personal nötig; eine Verkürzung würde dort entweder zusätzliche Stellen oder höhere Belastung an den verbleibenden Tagen bedeuten. Zudem teilnahmen an den Pilotprojekten vor allem Betriebe aus Büro- und Wissensberufen, sodass die Ergebnisse nur begrenzt übertragbar seien.\nEinige Ökonomen halten es deshalb für sinnvoller, flexible Modelle zu fördern, bei denen Beschäftigte Arbeitszeit und -ort stärker selbst bestimmen. Wieder andere sehen in der Debatte vor allem eine Verteilungsfrage: Wenn Produktivitätsgewinne in Freizeit statt in Löhne fließen, müsse dies gesellschaftlich ausgehandelt werden.",
+   "question_text": "Alle Branchen eignen sich laut Kritikern gleich gut.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Richtig"
+    },
+    {
+     "id": "b",
+     "text": "Falsch"
+    },
+    {
+     "id": "c",
+     "text": "Der Text sagt dazu nichts."
+    }
+   ],
+   "correct": "b",
+   "explanation": "Kritiker sagen, nicht alle Branchen eigneten sich gleich.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 18,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "Leseverstehen 2: Die Vier-Tage-Woche",
+   "passage": "Die Idee einer Vier-Tage-Woche bei vollem Lohn wird in vielen Ländern erprobt. In Großbritannien nahmen über 60 Unternehmen an einem Pilotprojekt teil, bei dem die Beschäftigten ihre Arbeitszeit ohne Gehaltskürzung auf vier Tage reduzierten. Nach sechs Monaten zeigte die Mehrheit der Betriebe, dass die Produktivität gleich geblieben oder gestiegen war.\nBefürworter führen an, dass kürzere Arbeitszeiten die Erholung verbessern. Beschäftigte meldeten weniger Erschöpfung, weniger Krankheitstage und eine höhere Zufriedenheit. Zudem wurde beobachtet, dass Besprechungen kürzer und Abläufe effizienter organisiert wurden, weil die Zeit knapper war. Für Unternehmen kann das Modell auch ein Vorteil im Wettbewerb um Fachkräfte sein.\nKritiker weisen darauf hin, dass sich nicht alle Branchen gleich eignen. In der Pflege, im Handel oder in der Gastronomie ist die Anwesenheit von Personal nötig; eine Verkürzung würde dort entweder zusätzliche Stellen oder höhere Belastung an den verbleibenden Tagen bedeuten. Zudem teilnahmen an den Pilotprojekten vor allem Betriebe aus Büro- und Wissensberufen, sodass die Ergebnisse nur begrenzt übertragbar seien.\nEinige Ökonomen halten es deshalb für sinnvoller, flexible Modelle zu fördern, bei denen Beschäftigte Arbeitszeit und -ort stärker selbst bestimmen. Wieder andere sehen in der Debatte vor allem eine Verteilungsfrage: Wenn Produktivitätsgewinne in Freizeit statt in Löhne fließen, müsse dies gesellschaftlich ausgehandelt werden.",
+   "question_text": "Die Pilotprojekte betrafen vor allem Büro- und Wissensberufe.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Richtig"
+    },
+    {
+     "id": "b",
+     "text": "Falsch"
+    },
+    {
+     "id": "c",
+     "text": "Der Text sagt dazu nichts."
+    }
+   ],
+   "correct": "a",
+   "explanation": "Daher seien die Ergebnisse nur begrenzt übertragbar.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 19,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "Leseverstehen 2: Die Vier-Tage-Woche",
+   "passage": "Die Idee einer Vier-Tage-Woche bei vollem Lohn wird in vielen Ländern erprobt. In Großbritannien nahmen über 60 Unternehmen an einem Pilotprojekt teil, bei dem die Beschäftigten ihre Arbeitszeit ohne Gehaltskürzung auf vier Tage reduzierten. Nach sechs Monaten zeigte die Mehrheit der Betriebe, dass die Produktivität gleich geblieben oder gestiegen war.\nBefürworter führen an, dass kürzere Arbeitszeiten die Erholung verbessern. Beschäftigte meldeten weniger Erschöpfung, weniger Krankheitstage und eine höhere Zufriedenheit. Zudem wurde beobachtet, dass Besprechungen kürzer und Abläufe effizienter organisiert wurden, weil die Zeit knapper war. Für Unternehmen kann das Modell auch ein Vorteil im Wettbewerb um Fachkräfte sein.\nKritiker weisen darauf hin, dass sich nicht alle Branchen gleich eignen. In der Pflege, im Handel oder in der Gastronomie ist die Anwesenheit von Personal nötig; eine Verkürzung würde dort entweder zusätzliche Stellen oder höhere Belastung an den verbleibenden Tagen bedeuten. Zudem teilnahmen an den Pilotprojekten vor allem Betriebe aus Büro- und Wissensberufen, sodass die Ergebnisse nur begrenzt übertragbar seien.\nEinige Ökonomen halten es deshalb für sinnvoller, flexible Modelle zu fördern, bei denen Beschäftigte Arbeitszeit und -ort stärker selbst bestimmen. Wieder andere sehen in der Debatte vor allem eine Verteilungsfrage: Wenn Produktivitätsgewinne in Freizeit statt in Löhne fließen, müsse dies gesellschaftlich ausgehandelt werden.",
+   "question_text": "In Deutschland wird die Vier-Tage-Woche bereits gesetzlich vorgeschrieben.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Richtig"
+    },
+    {
+     "id": "b",
+     "text": "Falsch"
+    },
+    {
+     "id": "c",
+     "text": "Der Text sagt dazu nichts."
+    }
+   ],
+   "correct": "c",
+   "explanation": "Eine gesetzliche Regelung in Deutschland wird nicht erwähnt.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 20,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "Leseverstehen 2: Die Vier-Tage-Woche",
+   "passage": "Die Idee einer Vier-Tage-Woche bei vollem Lohn wird in vielen Ländern erprobt. In Großbritannien nahmen über 60 Unternehmen an einem Pilotprojekt teil, bei dem die Beschäftigten ihre Arbeitszeit ohne Gehaltskürzung auf vier Tage reduzierten. Nach sechs Monaten zeigte die Mehrheit der Betriebe, dass die Produktivität gleich geblieben oder gestiegen war.\nBefürworter führen an, dass kürzere Arbeitszeiten die Erholung verbessern. Beschäftigte meldeten weniger Erschöpfung, weniger Krankheitstage und eine höhere Zufriedenheit. Zudem wurde beobachtet, dass Besprechungen kürzer und Abläufe effizienter organisiert wurden, weil die Zeit knapper war. Für Unternehmen kann das Modell auch ein Vorteil im Wettbewerb um Fachkräfte sein.\nKritiker weisen darauf hin, dass sich nicht alle Branchen gleich eignen. In der Pflege, im Handel oder in der Gastronomie ist die Anwesenheit von Personal nötig; eine Verkürzung würde dort entweder zusätzliche Stellen oder höhere Belastung an den verbleibenden Tagen bedeuten. Zudem teilnahmen an den Pilotprojekten vor allem Betriebe aus Büro- und Wissensberufen, sodass die Ergebnisse nur begrenzt übertragbar seien.\nEinige Ökonomen halten es deshalb für sinnvoller, flexible Modelle zu fördern, bei denen Beschäftigte Arbeitszeit und -ort stärker selbst bestimmen. Wieder andere sehen in der Debatte vor allem eine Verteilungsfrage: Wenn Produktivitätsgewinne in Freizeit statt in Löhne fließen, müsse dies gesellschaftlich ausgehandelt werden.",
+   "question_text": "Manche Ökonomen halten flexible Arbeitsmodelle für sinnvoller.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Richtig"
+    },
+    {
+     "id": "b",
+     "text": "Falsch"
+    },
+    {
+     "id": "c",
+     "text": "Der Text sagt dazu nichts."
+    }
+   ],
+   "correct": "a",
+   "explanation": "Einige Ökonomen wollen flexible Modelle fördern.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 21,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "Leseverstehen 3: Bienen und Pestizide",
+   "passage": "Honigbienen sind für die Bestäubung von Nutzpflanzen unverzichtbar: Etwa ein Drittel der Nahrungsmittel, die wir essen, hängt von der Bestäubung durch Insekten ab. Doch seit Jahren melden Imker hohe Winterverluste, die in manchen Regionen mehr als 30 Prozent der Völker betreffen. Ein Hauptverdacht richtet sich auf Pflanzenschutzmittel, insbesondere auf eine Gruppe von Nervengiften, die Neonikotinoide genannt werden.\nDiese Stoffe wirken in kleinen Mengen nicht tödlich, schädigen aber die Orientierung der Bienen. Experimente zeigten, dass behandelte Tiere seltener zum Stock zurückfinden und weniger Nahrung sammeln. Die Europäische Union hat deshalb mehrere dieser Wirkstoffe im Freiland verboten. Landwirte kritisierten das Verbot, da sie Ernteverluste durch Schädlinge befürchteten.\nDie Forschung betont allerdings, dass Pestizide nur ein Faktor unter mehreren sind. Die Varroamilbe, ein Parasit, der Bienen schwächt und Viren überträgt, gilt als eine der größten Bedrohungen. Hinzu kommen der Verlust von Blühflächen durch intensive Landwirtschaft und der Klimawandel, der die Blütezeiten verschiebt, sodass Nahrung zu falschen Zeiten fehlt. Wildbienen sind zudem besonders gefährdet, weil sie anders als Honigbienen nicht von Imkern betreut werden.\nAls Lösungen werden vielfältige Maßnahmen diskutiert: Blühstreifen am Feldrand, weniger Spritzmittel, Förderprogramme für ökologischen Landbau und eine bessere Zulassungsprüfung, die auch Wirkungen auf Wildbienen berücksichtigt. Auch Privatpersonen können beitragen, etwa durch insektenfreundliche Gärten und Balkone.",
+   "question_text": "Wovon hängt etwa ein Drittel unserer Nahrungsmittel ab?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Von der Bestäubung durch Insekten"
+    },
+    {
+     "id": "b",
+     "text": "Vom Honig"
+    },
+    {
+     "id": "c",
+     "text": "Vom Regen"
+    },
+    {
+     "id": "d",
+     "text": "Von Pestiziden"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Etwa ein Drittel hängt von der Bestäubung durch Insekten ab.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 22,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "Leseverstehen 3: Bienen und Pestizide",
+   "passage": "Honigbienen sind für die Bestäubung von Nutzpflanzen unverzichtbar: Etwa ein Drittel der Nahrungsmittel, die wir essen, hängt von der Bestäubung durch Insekten ab. Doch seit Jahren melden Imker hohe Winterverluste, die in manchen Regionen mehr als 30 Prozent der Völker betreffen. Ein Hauptverdacht richtet sich auf Pflanzenschutzmittel, insbesondere auf eine Gruppe von Nervengiften, die Neonikotinoide genannt werden.\nDiese Stoffe wirken in kleinen Mengen nicht tödlich, schädigen aber die Orientierung der Bienen. Experimente zeigten, dass behandelte Tiere seltener zum Stock zurückfinden und weniger Nahrung sammeln. Die Europäische Union hat deshalb mehrere dieser Wirkstoffe im Freiland verboten. Landwirte kritisierten das Verbot, da sie Ernteverluste durch Schädlinge befürchteten.\nDie Forschung betont allerdings, dass Pestizide nur ein Faktor unter mehreren sind. Die Varroamilbe, ein Parasit, der Bienen schwächt und Viren überträgt, gilt als eine der größten Bedrohungen. Hinzu kommen der Verlust von Blühflächen durch intensive Landwirtschaft und der Klimawandel, der die Blütezeiten verschiebt, sodass Nahrung zu falschen Zeiten fehlt. Wildbienen sind zudem besonders gefährdet, weil sie anders als Honigbienen nicht von Imkern betreut werden.\nAls Lösungen werden vielfältige Maßnahmen diskutiert: Blühstreifen am Feldrand, weniger Spritzmittel, Förderprogramme für ökologischen Landbau und eine bessere Zulassungsprüfung, die auch Wirkungen auf Wildbienen berücksichtigt. Auch Privatpersonen können beitragen, etwa durch insektenfreundliche Gärten und Balkone.",
+   "question_text": "Was melden Imker seit Jahren?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Mehr Honig"
+    },
+    {
+     "id": "b",
+     "text": "Hohe Winterverluste, regional über 30 Prozent"
+    },
+    {
+     "id": "c",
+     "text": "Weniger Parasiten"
+    },
+    {
+     "id": "d",
+     "text": "Sinkende Preise"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Imker melden hohe Winterverluste, die regional über 30 Prozent liegen.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 23,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "Leseverstehen 3: Bienen und Pestizide",
+   "passage": "Honigbienen sind für die Bestäubung von Nutzpflanzen unverzichtbar: Etwa ein Drittel der Nahrungsmittel, die wir essen, hängt von der Bestäubung durch Insekten ab. Doch seit Jahren melden Imker hohe Winterverluste, die in manchen Regionen mehr als 30 Prozent der Völker betreffen. Ein Hauptverdacht richtet sich auf Pflanzenschutzmittel, insbesondere auf eine Gruppe von Nervengiften, die Neonikotinoide genannt werden.\nDiese Stoffe wirken in kleinen Mengen nicht tödlich, schädigen aber die Orientierung der Bienen. Experimente zeigten, dass behandelte Tiere seltener zum Stock zurückfinden und weniger Nahrung sammeln. Die Europäische Union hat deshalb mehrere dieser Wirkstoffe im Freiland verboten. Landwirte kritisierten das Verbot, da sie Ernteverluste durch Schädlinge befürchteten.\nDie Forschung betont allerdings, dass Pestizide nur ein Faktor unter mehreren sind. Die Varroamilbe, ein Parasit, der Bienen schwächt und Viren überträgt, gilt als eine der größten Bedrohungen. Hinzu kommen der Verlust von Blühflächen durch intensive Landwirtschaft und der Klimawandel, der die Blütezeiten verschiebt, sodass Nahrung zu falschen Zeiten fehlt. Wildbienen sind zudem besonders gefährdet, weil sie anders als Honigbienen nicht von Imkern betreut werden.\nAls Lösungen werden vielfältige Maßnahmen diskutiert: Blühstreifen am Feldrand, weniger Spritzmittel, Förderprogramme für ökologischen Landbau und eine bessere Zulassungsprüfung, die auch Wirkungen auf Wildbienen berücksichtigt. Auch Privatpersonen können beitragen, etwa durch insektenfreundliche Gärten und Balkone.",
+   "question_text": "Wie wirken Neonikotinoide in kleinen Mengen?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Sie töten sofort."
+    },
+    {
+     "id": "b",
+     "text": "Sie nützen den Bienen."
+    },
+    {
+     "id": "c",
+     "text": "Sie schädigen die Orientierung der Bienen."
+    },
+    {
+     "id": "d",
+     "text": "Sie haben keine Wirkung."
+    }
+   ],
+   "correct": "c",
+   "explanation": "Sie sind nicht tödlich, schädigen aber die Orientierung.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 24,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "Leseverstehen 3: Bienen und Pestizide",
+   "passage": "Honigbienen sind für die Bestäubung von Nutzpflanzen unverzichtbar: Etwa ein Drittel der Nahrungsmittel, die wir essen, hängt von der Bestäubung durch Insekten ab. Doch seit Jahren melden Imker hohe Winterverluste, die in manchen Regionen mehr als 30 Prozent der Völker betreffen. Ein Hauptverdacht richtet sich auf Pflanzenschutzmittel, insbesondere auf eine Gruppe von Nervengiften, die Neonikotinoide genannt werden.\nDiese Stoffe wirken in kleinen Mengen nicht tödlich, schädigen aber die Orientierung der Bienen. Experimente zeigten, dass behandelte Tiere seltener zum Stock zurückfinden und weniger Nahrung sammeln. Die Europäische Union hat deshalb mehrere dieser Wirkstoffe im Freiland verboten. Landwirte kritisierten das Verbot, da sie Ernteverluste durch Schädlinge befürchteten.\nDie Forschung betont allerdings, dass Pestizide nur ein Faktor unter mehreren sind. Die Varroamilbe, ein Parasit, der Bienen schwächt und Viren überträgt, gilt als eine der größten Bedrohungen. Hinzu kommen der Verlust von Blühflächen durch intensive Landwirtschaft und der Klimawandel, der die Blütezeiten verschiebt, sodass Nahrung zu falschen Zeiten fehlt. Wildbienen sind zudem besonders gefährdet, weil sie anders als Honigbienen nicht von Imkern betreut werden.\nAls Lösungen werden vielfältige Maßnahmen diskutiert: Blühstreifen am Feldrand, weniger Spritzmittel, Förderprogramme für ökologischen Landbau und eine bessere Zulassungsprüfung, die auch Wirkungen auf Wildbienen berücksichtigt. Auch Privatpersonen können beitragen, etwa durch insektenfreundliche Gärten und Balkone.",
+   "question_text": "Was zeigten Experimente mit behandelten Bienen?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Sie sammelten mehr Nahrung."
+    },
+    {
+     "id": "b",
+     "text": "Sie bauten größere Stöcke."
+    },
+    {
+     "id": "c",
+     "text": "Sie lebten länger."
+    },
+    {
+     "id": "d",
+     "text": "Sie fanden seltener zum Stock zurück und sammelten weniger."
+    }
+   ],
+   "correct": "d",
+   "explanation": "Behandelte Tiere fanden seltener zurück und sammelten weniger.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 25,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "Leseverstehen 3: Bienen und Pestizide",
+   "passage": "Honigbienen sind für die Bestäubung von Nutzpflanzen unverzichtbar: Etwa ein Drittel der Nahrungsmittel, die wir essen, hängt von der Bestäubung durch Insekten ab. Doch seit Jahren melden Imker hohe Winterverluste, die in manchen Regionen mehr als 30 Prozent der Völker betreffen. Ein Hauptverdacht richtet sich auf Pflanzenschutzmittel, insbesondere auf eine Gruppe von Nervengiften, die Neonikotinoide genannt werden.\nDiese Stoffe wirken in kleinen Mengen nicht tödlich, schädigen aber die Orientierung der Bienen. Experimente zeigten, dass behandelte Tiere seltener zum Stock zurückfinden und weniger Nahrung sammeln. Die Europäische Union hat deshalb mehrere dieser Wirkstoffe im Freiland verboten. Landwirte kritisierten das Verbot, da sie Ernteverluste durch Schädlinge befürchteten.\nDie Forschung betont allerdings, dass Pestizide nur ein Faktor unter mehreren sind. Die Varroamilbe, ein Parasit, der Bienen schwächt und Viren überträgt, gilt als eine der größten Bedrohungen. Hinzu kommen der Verlust von Blühflächen durch intensive Landwirtschaft und der Klimawandel, der die Blütezeiten verschiebt, sodass Nahrung zu falschen Zeiten fehlt. Wildbienen sind zudem besonders gefährdet, weil sie anders als Honigbienen nicht von Imkern betreut werden.\nAls Lösungen werden vielfältige Maßnahmen diskutiert: Blühstreifen am Feldrand, weniger Spritzmittel, Förderprogramme für ökologischen Landbau und eine bessere Zulassungsprüfung, die auch Wirkungen auf Wildbienen berücksichtigt. Auch Privatpersonen können beitragen, etwa durch insektenfreundliche Gärten und Balkone.",
+   "question_text": "Wie reagierte die EU auf die Befunde?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Sie verbot mehrere Wirkstoffe im Freiland."
+    },
+    {
+     "id": "b",
+     "text": "Sie förderte Pestizide."
+    },
+    {
+     "id": "c",
+     "text": "Sie unternahm nichts."
+    },
+    {
+     "id": "d",
+     "text": "Sie verbot Honig."
+    }
+   ],
+   "correct": "a",
+   "explanation": "Die EU verbot mehrere Wirkstoffe im Freiland.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 26,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "Leseverstehen 3: Bienen und Pestizide",
+   "passage": "Honigbienen sind für die Bestäubung von Nutzpflanzen unverzichtbar: Etwa ein Drittel der Nahrungsmittel, die wir essen, hängt von der Bestäubung durch Insekten ab. Doch seit Jahren melden Imker hohe Winterverluste, die in manchen Regionen mehr als 30 Prozent der Völker betreffen. Ein Hauptverdacht richtet sich auf Pflanzenschutzmittel, insbesondere auf eine Gruppe von Nervengiften, die Neonikotinoide genannt werden.\nDiese Stoffe wirken in kleinen Mengen nicht tödlich, schädigen aber die Orientierung der Bienen. Experimente zeigten, dass behandelte Tiere seltener zum Stock zurückfinden und weniger Nahrung sammeln. Die Europäische Union hat deshalb mehrere dieser Wirkstoffe im Freiland verboten. Landwirte kritisierten das Verbot, da sie Ernteverluste durch Schädlinge befürchteten.\nDie Forschung betont allerdings, dass Pestizide nur ein Faktor unter mehreren sind. Die Varroamilbe, ein Parasit, der Bienen schwächt und Viren überträgt, gilt als eine der größten Bedrohungen. Hinzu kommen der Verlust von Blühflächen durch intensive Landwirtschaft und der Klimawandel, der die Blütezeiten verschiebt, sodass Nahrung zu falschen Zeiten fehlt. Wildbienen sind zudem besonders gefährdet, weil sie anders als Honigbienen nicht von Imkern betreut werden.\nAls Lösungen werden vielfältige Maßnahmen diskutiert: Blühstreifen am Feldrand, weniger Spritzmittel, Förderprogramme für ökologischen Landbau und eine bessere Zulassungsprüfung, die auch Wirkungen auf Wildbienen berücksichtigt. Auch Privatpersonen können beitragen, etwa durch insektenfreundliche Gärten und Balkone.",
+   "question_text": "Warum kritisierten Landwirte das Verbot?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Wegen höherer Honigpreise"
+    },
+    {
+     "id": "b",
+     "text": "Wegen befürchteter Ernteverluste durch Schädlinge"
+    },
+    {
+     "id": "c",
+     "text": "Wegen Bienenmangel"
+    },
+    {
+     "id": "d",
+     "text": "Wegen zu viel Regen"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Sie befürchteten Ernteverluste durch Schädlinge.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 27,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "Leseverstehen 3: Bienen und Pestizide",
+   "passage": "Honigbienen sind für die Bestäubung von Nutzpflanzen unverzichtbar: Etwa ein Drittel der Nahrungsmittel, die wir essen, hängt von der Bestäubung durch Insekten ab. Doch seit Jahren melden Imker hohe Winterverluste, die in manchen Regionen mehr als 30 Prozent der Völker betreffen. Ein Hauptverdacht richtet sich auf Pflanzenschutzmittel, insbesondere auf eine Gruppe von Nervengiften, die Neonikotinoide genannt werden.\nDiese Stoffe wirken in kleinen Mengen nicht tödlich, schädigen aber die Orientierung der Bienen. Experimente zeigten, dass behandelte Tiere seltener zum Stock zurückfinden und weniger Nahrung sammeln. Die Europäische Union hat deshalb mehrere dieser Wirkstoffe im Freiland verboten. Landwirte kritisierten das Verbot, da sie Ernteverluste durch Schädlinge befürchteten.\nDie Forschung betont allerdings, dass Pestizide nur ein Faktor unter mehreren sind. Die Varroamilbe, ein Parasit, der Bienen schwächt und Viren überträgt, gilt als eine der größten Bedrohungen. Hinzu kommen der Verlust von Blühflächen durch intensive Landwirtschaft und der Klimawandel, der die Blütezeiten verschiebt, sodass Nahrung zu falschen Zeiten fehlt. Wildbienen sind zudem besonders gefährdet, weil sie anders als Honigbienen nicht von Imkern betreut werden.\nAls Lösungen werden vielfältige Maßnahmen diskutiert: Blühstreifen am Feldrand, weniger Spritzmittel, Förderprogramme für ökologischen Landbau und eine bessere Zulassungsprüfung, die auch Wirkungen auf Wildbienen berücksichtigt. Auch Privatpersonen können beitragen, etwa durch insektenfreundliche Gärten und Balkone.",
+   "question_text": "Was gilt als eine der größten Bedrohungen für Bienen?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Der Mond"
+    },
+    {
+     "id": "b",
+     "text": "Der Wind"
+    },
+    {
+     "id": "c",
+     "text": "Die Varroamilbe"
+    },
+    {
+     "id": "d",
+     "text": "Das Licht"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Die Varroamilbe schwächt Bienen und überträgt Viren.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 28,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "Leseverstehen 3: Bienen und Pestizide",
+   "passage": "Honigbienen sind für die Bestäubung von Nutzpflanzen unverzichtbar: Etwa ein Drittel der Nahrungsmittel, die wir essen, hängt von der Bestäubung durch Insekten ab. Doch seit Jahren melden Imker hohe Winterverluste, die in manchen Regionen mehr als 30 Prozent der Völker betreffen. Ein Hauptverdacht richtet sich auf Pflanzenschutzmittel, insbesondere auf eine Gruppe von Nervengiften, die Neonikotinoide genannt werden.\nDiese Stoffe wirken in kleinen Mengen nicht tödlich, schädigen aber die Orientierung der Bienen. Experimente zeigten, dass behandelte Tiere seltener zum Stock zurückfinden und weniger Nahrung sammeln. Die Europäische Union hat deshalb mehrere dieser Wirkstoffe im Freiland verboten. Landwirte kritisierten das Verbot, da sie Ernteverluste durch Schädlinge befürchteten.\nDie Forschung betont allerdings, dass Pestizide nur ein Faktor unter mehreren sind. Die Varroamilbe, ein Parasit, der Bienen schwächt und Viren überträgt, gilt als eine der größten Bedrohungen. Hinzu kommen der Verlust von Blühflächen durch intensive Landwirtschaft und der Klimawandel, der die Blütezeiten verschiebt, sodass Nahrung zu falschen Zeiten fehlt. Wildbienen sind zudem besonders gefährdet, weil sie anders als Honigbienen nicht von Imkern betreut werden.\nAls Lösungen werden vielfältige Maßnahmen diskutiert: Blühstreifen am Feldrand, weniger Spritzmittel, Förderprogramme für ökologischen Landbau und eine bessere Zulassungsprüfung, die auch Wirkungen auf Wildbienen berücksichtigt. Auch Privatpersonen können beitragen, etwa durch insektenfreundliche Gärten und Balkone.",
+   "question_text": "Warum sind Wildbienen besonders gefährdet?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Sie fliegen zu weit."
+    },
+    {
+     "id": "b",
+     "text": "Sie sind zu groß."
+    },
+    {
+     "id": "c",
+     "text": "Sie leben im Winter nicht."
+    },
+    {
+     "id": "d",
+     "text": "Sie werden nicht von Imkern betreut."
+    }
+   ],
+   "correct": "d",
+   "explanation": "Anders als Honigbienen werden sie nicht von Imkern betreut.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 29,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "Leseverstehen 3: Bienen und Pestizide",
+   "passage": "Honigbienen sind für die Bestäubung von Nutzpflanzen unverzichtbar: Etwa ein Drittel der Nahrungsmittel, die wir essen, hängt von der Bestäubung durch Insekten ab. Doch seit Jahren melden Imker hohe Winterverluste, die in manchen Regionen mehr als 30 Prozent der Völker betreffen. Ein Hauptverdacht richtet sich auf Pflanzenschutzmittel, insbesondere auf eine Gruppe von Nervengiften, die Neonikotinoide genannt werden.\nDiese Stoffe wirken in kleinen Mengen nicht tödlich, schädigen aber die Orientierung der Bienen. Experimente zeigten, dass behandelte Tiere seltener zum Stock zurückfinden und weniger Nahrung sammeln. Die Europäische Union hat deshalb mehrere dieser Wirkstoffe im Freiland verboten. Landwirte kritisierten das Verbot, da sie Ernteverluste durch Schädlinge befürchteten.\nDie Forschung betont allerdings, dass Pestizide nur ein Faktor unter mehreren sind. Die Varroamilbe, ein Parasit, der Bienen schwächt und Viren überträgt, gilt als eine der größten Bedrohungen. Hinzu kommen der Verlust von Blühflächen durch intensive Landwirtschaft und der Klimawandel, der die Blütezeiten verschiebt, sodass Nahrung zu falschen Zeiten fehlt. Wildbienen sind zudem besonders gefährdet, weil sie anders als Honigbienen nicht von Imkern betreut werden.\nAls Lösungen werden vielfältige Maßnahmen diskutiert: Blühstreifen am Feldrand, weniger Spritzmittel, Förderprogramme für ökologischen Landbau und eine bessere Zulassungsprüfung, die auch Wirkungen auf Wildbienen berücksichtigt. Auch Privatpersonen können beitragen, etwa durch insektenfreundliche Gärten und Balkone.",
+   "question_text": "Welche Lösung wird genannt?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Blühstreifen am Feldrand"
+    },
+    {
+     "id": "b",
+     "text": "Weniger Blumen"
+    },
+    {
+     "id": "c",
+     "text": "Mehr Spritzmittel"
+    },
+    {
+     "id": "d",
+     "text": "Mehr Monokulturen"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Blühstreifen am Feldrand werden als Lösung genannt.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 30,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "Leseverstehen 3: Bienen und Pestizide",
+   "passage": "Honigbienen sind für die Bestäubung von Nutzpflanzen unverzichtbar: Etwa ein Drittel der Nahrungsmittel, die wir essen, hängt von der Bestäubung durch Insekten ab. Doch seit Jahren melden Imker hohe Winterverluste, die in manchen Regionen mehr als 30 Prozent der Völker betreffen. Ein Hauptverdacht richtet sich auf Pflanzenschutzmittel, insbesondere auf eine Gruppe von Nervengiften, die Neonikotinoide genannt werden.\nDiese Stoffe wirken in kleinen Mengen nicht tödlich, schädigen aber die Orientierung der Bienen. Experimente zeigten, dass behandelte Tiere seltener zum Stock zurückfinden und weniger Nahrung sammeln. Die Europäische Union hat deshalb mehrere dieser Wirkstoffe im Freiland verboten. Landwirte kritisierten das Verbot, da sie Ernteverluste durch Schädlinge befürchteten.\nDie Forschung betont allerdings, dass Pestizide nur ein Faktor unter mehreren sind. Die Varroamilbe, ein Parasit, der Bienen schwächt und Viren überträgt, gilt als eine der größten Bedrohungen. Hinzu kommen der Verlust von Blühflächen durch intensive Landwirtschaft und der Klimawandel, der die Blütezeiten verschiebt, sodass Nahrung zu falschen Zeiten fehlt. Wildbienen sind zudem besonders gefährdet, weil sie anders als Honigbienen nicht von Imkern betreut werden.\nAls Lösungen werden vielfältige Maßnahmen diskutiert: Blühstreifen am Feldrand, weniger Spritzmittel, Förderprogramme für ökologischen Landbau und eine bessere Zulassungsprüfung, die auch Wirkungen auf Wildbienen berücksichtigt. Auch Privatpersonen können beitragen, etwa durch insektenfreundliche Gärten und Balkone.",
+   "question_text": "Welche Hauptaussage hat der Text?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Pestizide sind die einzige Ursache."
+    },
+    {
+     "id": "b",
+     "text": "Das Bienensterben hat mehrere Ursachen, und es gibt verschiedene Lösungsansätze."
+    },
+    {
+     "id": "c",
+     "text": "Bienen sind nicht gefährdet."
+    },
+    {
+     "id": "d",
+     "text": "Imker sind schuld."
+    }
+   ],
+   "correct": "b",
+   "explanation": "Der Text nennt mehrere Ursachen und Lösungen.",
+   "topic_tag": "main_idea"
+  },
+  {
+   "position": 31,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "Hörverstehen 1: Gespräch in der Wohnheimverwaltung",
+   "passage": "Verwalter: Guten Tag, Herr Okafor, Sie wollten wegen Ihres Zimmers sprechen?\nHerr Okafor: Ja. Seit zwei Wochen funktioniert die Heizung nicht richtig, und nachts ist es im Zimmer nur 15 Grad kalt.\nVerwalter: Das tut mir leid. Haben Sie den Schaden schon gemeldet?\nHerr Okafor: Ich habe eine E-Mail an den Hausmeister geschrieben, aber keine Antwort erhalten.\nVerwalter: Dann nehme ich die Meldung jetzt auf. Der Techniker kann voraussichtlich am Donnerstag zwischen 8 und 12 Uhr kommen. Sind Sie dann da?\nHerr Okafor: Donnerstag habe ich eine Vorlesung. Geht Freitag?\nVerwalter: Freitag ist leider schon ausgebucht. Sie können mir einen Schlüssel dalassen, dann kommt der Techniker auch ohne Sie hinein.\nHerr Okafor: Das ist in Ordnung. Und kann ich bis dahin einen elektrischen Heizlüfter benutzen?\nVerwalter: Leider nicht, die Geräte sind aus Brandschutzgründen verboten. Ich kann Ihnen aber eine zusätzliche Decke aus dem Lager geben.\nHerr Okafor: Gut, danke. Und wegen der Kälte, bekomme ich da eine Mietminderung?\nVerwalter: Das prüft die Verwaltung. Schreiben Sie bitte auf, an welchen Tagen und wie kalt es war.",
+   "question_text": "Worüber beschwert sich Herr Okafor?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Über eine defekte Heizung"
+    },
+    {
+     "id": "b",
+     "text": "Über Lärm"
+    },
+    {
+     "id": "c",
+     "text": "Über die Miete"
+    },
+    {
+     "id": "d",
+     "text": "Über den Hausmeister"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Die Heizung funktioniert seit zwei Wochen nicht richtig.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 32,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "Hörverstehen 1: Gespräch in der Wohnheimverwaltung",
+   "passage": "Verwalter: Guten Tag, Herr Okafor, Sie wollten wegen Ihres Zimmers sprechen?\nHerr Okafor: Ja. Seit zwei Wochen funktioniert die Heizung nicht richtig, und nachts ist es im Zimmer nur 15 Grad kalt.\nVerwalter: Das tut mir leid. Haben Sie den Schaden schon gemeldet?\nHerr Okafor: Ich habe eine E-Mail an den Hausmeister geschrieben, aber keine Antwort erhalten.\nVerwalter: Dann nehme ich die Meldung jetzt auf. Der Techniker kann voraussichtlich am Donnerstag zwischen 8 und 12 Uhr kommen. Sind Sie dann da?\nHerr Okafor: Donnerstag habe ich eine Vorlesung. Geht Freitag?\nVerwalter: Freitag ist leider schon ausgebucht. Sie können mir einen Schlüssel dalassen, dann kommt der Techniker auch ohne Sie hinein.\nHerr Okafor: Das ist in Ordnung. Und kann ich bis dahin einen elektrischen Heizlüfter benutzen?\nVerwalter: Leider nicht, die Geräte sind aus Brandschutzgründen verboten. Ich kann Ihnen aber eine zusätzliche Decke aus dem Lager geben.\nHerr Okafor: Gut, danke. Und wegen der Kälte, bekomme ich da eine Mietminderung?\nVerwalter: Das prüft die Verwaltung. Schreiben Sie bitte auf, an welchen Tagen und wie kalt es war.",
+   "question_text": "Wie kalt wird es nachts im Zimmer?",
+   "options": [
+    {
+     "id": "a",
+     "text": "5 Grad"
+    },
+    {
+     "id": "b",
+     "text": "10 Grad"
+    },
+    {
+     "id": "c",
+     "text": "15 Grad"
+    },
+    {
+     "id": "d",
+     "text": "20 Grad"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Nachts sind es nur 15 Grad.",
+   "topic_tag": "numbers_dates"
+  },
+  {
+   "position": 33,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "Hörverstehen 1: Gespräch in der Wohnheimverwaltung",
+   "passage": "Verwalter: Guten Tag, Herr Okafor, Sie wollten wegen Ihres Zimmers sprechen?\nHerr Okafor: Ja. Seit zwei Wochen funktioniert die Heizung nicht richtig, und nachts ist es im Zimmer nur 15 Grad kalt.\nVerwalter: Das tut mir leid. Haben Sie den Schaden schon gemeldet?\nHerr Okafor: Ich habe eine E-Mail an den Hausmeister geschrieben, aber keine Antwort erhalten.\nVerwalter: Dann nehme ich die Meldung jetzt auf. Der Techniker kann voraussichtlich am Donnerstag zwischen 8 und 12 Uhr kommen. Sind Sie dann da?\nHerr Okafor: Donnerstag habe ich eine Vorlesung. Geht Freitag?\nVerwalter: Freitag ist leider schon ausgebucht. Sie können mir einen Schlüssel dalassen, dann kommt der Techniker auch ohne Sie hinein.\nHerr Okafor: Das ist in Ordnung. Und kann ich bis dahin einen elektrischen Heizlüfter benutzen?\nVerwalter: Leider nicht, die Geräte sind aus Brandschutzgründen verboten. Ich kann Ihnen aber eine zusätzliche Decke aus dem Lager geben.\nHerr Okafor: Gut, danke. Und wegen der Kälte, bekomme ich da eine Mietminderung?\nVerwalter: Das prüft die Verwaltung. Schreiben Sie bitte auf, an welchen Tagen und wie kalt es war.",
+   "question_text": "Was hat er schon getan?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Den Techniker angerufen"
+    },
+    {
+     "id": "b",
+     "text": "Eine E-Mail an den Hausmeister geschrieben"
+    },
+    {
+     "id": "c",
+     "text": "Das Zimmer gewechselt"
+    },
+    {
+     "id": "d",
+     "text": "Die Miete gekürzt"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Er hat dem Hausmeister eine E-Mail geschrieben.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 34,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "Hörverstehen 1: Gespräch in der Wohnheimverwaltung",
+   "passage": "Verwalter: Guten Tag, Herr Okafor, Sie wollten wegen Ihres Zimmers sprechen?\nHerr Okafor: Ja. Seit zwei Wochen funktioniert die Heizung nicht richtig, und nachts ist es im Zimmer nur 15 Grad kalt.\nVerwalter: Das tut mir leid. Haben Sie den Schaden schon gemeldet?\nHerr Okafor: Ich habe eine E-Mail an den Hausmeister geschrieben, aber keine Antwort erhalten.\nVerwalter: Dann nehme ich die Meldung jetzt auf. Der Techniker kann voraussichtlich am Donnerstag zwischen 8 und 12 Uhr kommen. Sind Sie dann da?\nHerr Okafor: Donnerstag habe ich eine Vorlesung. Geht Freitag?\nVerwalter: Freitag ist leider schon ausgebucht. Sie können mir einen Schlüssel dalassen, dann kommt der Techniker auch ohne Sie hinein.\nHerr Okafor: Das ist in Ordnung. Und kann ich bis dahin einen elektrischen Heizlüfter benutzen?\nVerwalter: Leider nicht, die Geräte sind aus Brandschutzgründen verboten. Ich kann Ihnen aber eine zusätzliche Decke aus dem Lager geben.\nHerr Okafor: Gut, danke. Und wegen der Kälte, bekomme ich da eine Mietminderung?\nVerwalter: Das prüft die Verwaltung. Schreiben Sie bitte auf, an welchen Tagen und wie kalt es war.",
+   "question_text": "Wann kann der Techniker voraussichtlich kommen?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Montag"
+    },
+    {
+     "id": "b",
+     "text": "Freitag"
+    },
+    {
+     "id": "c",
+     "text": "Donnerstag vormittags"
+    },
+    {
+     "id": "d",
+     "text": "Samstag"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Der Techniker kann Donnerstag zwischen 8 und 12 Uhr kommen.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 35,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "Hörverstehen 1: Gespräch in der Wohnheimverwaltung",
+   "passage": "Verwalter: Guten Tag, Herr Okafor, Sie wollten wegen Ihres Zimmers sprechen?\nHerr Okafor: Ja. Seit zwei Wochen funktioniert die Heizung nicht richtig, und nachts ist es im Zimmer nur 15 Grad kalt.\nVerwalter: Das tut mir leid. Haben Sie den Schaden schon gemeldet?\nHerr Okafor: Ich habe eine E-Mail an den Hausmeister geschrieben, aber keine Antwort erhalten.\nVerwalter: Dann nehme ich die Meldung jetzt auf. Der Techniker kann voraussichtlich am Donnerstag zwischen 8 und 12 Uhr kommen. Sind Sie dann da?\nHerr Okafor: Donnerstag habe ich eine Vorlesung. Geht Freitag?\nVerwalter: Freitag ist leider schon ausgebucht. Sie können mir einen Schlüssel dalassen, dann kommt der Techniker auch ohne Sie hinein.\nHerr Okafor: Das ist in Ordnung. Und kann ich bis dahin einen elektrischen Heizlüfter benutzen?\nVerwalter: Leider nicht, die Geräte sind aus Brandschutzgründen verboten. Ich kann Ihnen aber eine zusätzliche Decke aus dem Lager geben.\nHerr Okafor: Gut, danke. Und wegen der Kälte, bekomme ich da eine Mietminderung?\nVerwalter: Das prüft die Verwaltung. Schreiben Sie bitte auf, an welchen Tagen und wie kalt es war.",
+   "question_text": "Warum passt der Termin Herrn Okafor nicht?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Er ist verreist."
+    },
+    {
+     "id": "b",
+     "text": "Er arbeitet."
+    },
+    {
+     "id": "c",
+     "text": "Er schläft dann."
+    },
+    {
+     "id": "d",
+     "text": "Er hat eine Vorlesung."
+    }
+   ],
+   "correct": "d",
+   "explanation": "Donnerstag hat er eine Vorlesung.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 36,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "Hörverstehen 1: Gespräch in der Wohnheimverwaltung",
+   "passage": "Verwalter: Guten Tag, Herr Okafor, Sie wollten wegen Ihres Zimmers sprechen?\nHerr Okafor: Ja. Seit zwei Wochen funktioniert die Heizung nicht richtig, und nachts ist es im Zimmer nur 15 Grad kalt.\nVerwalter: Das tut mir leid. Haben Sie den Schaden schon gemeldet?\nHerr Okafor: Ich habe eine E-Mail an den Hausmeister geschrieben, aber keine Antwort erhalten.\nVerwalter: Dann nehme ich die Meldung jetzt auf. Der Techniker kann voraussichtlich am Donnerstag zwischen 8 und 12 Uhr kommen. Sind Sie dann da?\nHerr Okafor: Donnerstag habe ich eine Vorlesung. Geht Freitag?\nVerwalter: Freitag ist leider schon ausgebucht. Sie können mir einen Schlüssel dalassen, dann kommt der Techniker auch ohne Sie hinein.\nHerr Okafor: Das ist in Ordnung. Und kann ich bis dahin einen elektrischen Heizlüfter benutzen?\nVerwalter: Leider nicht, die Geräte sind aus Brandschutzgründen verboten. Ich kann Ihnen aber eine zusätzliche Decke aus dem Lager geben.\nHerr Okafor: Gut, danke. Und wegen der Kälte, bekomme ich da eine Mietminderung?\nVerwalter: Das prüft die Verwaltung. Schreiben Sie bitte auf, an welchen Tagen und wie kalt es war.",
+   "question_text": "Warum geht Freitag nicht?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Der Termin ist ausgebucht."
+    },
+    {
+     "id": "b",
+     "text": "Der Techniker ist krank."
+    },
+    {
+     "id": "c",
+     "text": "Es ist ein Feiertag."
+    },
+    {
+     "id": "d",
+     "text": "Das Wohnheim ist zu."
+    }
+   ],
+   "correct": "a",
+   "explanation": "Freitag ist schon ausgebucht.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 37,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "Hörverstehen 1: Gespräch in der Wohnheimverwaltung",
+   "passage": "Verwalter: Guten Tag, Herr Okafor, Sie wollten wegen Ihres Zimmers sprechen?\nHerr Okafor: Ja. Seit zwei Wochen funktioniert die Heizung nicht richtig, und nachts ist es im Zimmer nur 15 Grad kalt.\nVerwalter: Das tut mir leid. Haben Sie den Schaden schon gemeldet?\nHerr Okafor: Ich habe eine E-Mail an den Hausmeister geschrieben, aber keine Antwort erhalten.\nVerwalter: Dann nehme ich die Meldung jetzt auf. Der Techniker kann voraussichtlich am Donnerstag zwischen 8 und 12 Uhr kommen. Sind Sie dann da?\nHerr Okafor: Donnerstag habe ich eine Vorlesung. Geht Freitag?\nVerwalter: Freitag ist leider schon ausgebucht. Sie können mir einen Schlüssel dalassen, dann kommt der Techniker auch ohne Sie hinein.\nHerr Okafor: Das ist in Ordnung. Und kann ich bis dahin einen elektrischen Heizlüfter benutzen?\nVerwalter: Leider nicht, die Geräte sind aus Brandschutzgründen verboten. Ich kann Ihnen aber eine zusätzliche Decke aus dem Lager geben.\nHerr Okafor: Gut, danke. Und wegen der Kälte, bekomme ich da eine Mietminderung?\nVerwalter: Das prüft die Verwaltung. Schreiben Sie bitte auf, an welchen Tagen und wie kalt es war.",
+   "question_text": "Was schlägt der Verwalter vor?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Einen Hotelaufenthalt"
+    },
+    {
+     "id": "b",
+     "text": "Einen Schlüssel dazulassen"
+    },
+    {
+     "id": "c",
+     "text": "Den Techniker abzusagen"
+    },
+    {
+     "id": "d",
+     "text": "Selbst zu reparieren"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Der Techniker kann mit hinterlegtem Schlüssel hinein.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 38,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "Hörverstehen 1: Gespräch in der Wohnheimverwaltung",
+   "passage": "Verwalter: Guten Tag, Herr Okafor, Sie wollten wegen Ihres Zimmers sprechen?\nHerr Okafor: Ja. Seit zwei Wochen funktioniert die Heizung nicht richtig, und nachts ist es im Zimmer nur 15 Grad kalt.\nVerwalter: Das tut mir leid. Haben Sie den Schaden schon gemeldet?\nHerr Okafor: Ich habe eine E-Mail an den Hausmeister geschrieben, aber keine Antwort erhalten.\nVerwalter: Dann nehme ich die Meldung jetzt auf. Der Techniker kann voraussichtlich am Donnerstag zwischen 8 und 12 Uhr kommen. Sind Sie dann da?\nHerr Okafor: Donnerstag habe ich eine Vorlesung. Geht Freitag?\nVerwalter: Freitag ist leider schon ausgebucht. Sie können mir einen Schlüssel dalassen, dann kommt der Techniker auch ohne Sie hinein.\nHerr Okafor: Das ist in Ordnung. Und kann ich bis dahin einen elektrischen Heizlüfter benutzen?\nVerwalter: Leider nicht, die Geräte sind aus Brandschutzgründen verboten. Ich kann Ihnen aber eine zusätzliche Decke aus dem Lager geben.\nHerr Okafor: Gut, danke. Und wegen der Kälte, bekomme ich da eine Mietminderung?\nVerwalter: Das prüft die Verwaltung. Schreiben Sie bitte auf, an welchen Tagen und wie kalt es war.",
+   "question_text": "Warum sind Heizlüfter verboten?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Wegen hoher Stromkosten"
+    },
+    {
+     "id": "b",
+     "text": "Wegen Lärms"
+    },
+    {
+     "id": "c",
+     "text": "Aus Brandschutzgründen"
+    },
+    {
+     "id": "d",
+     "text": "Wegen Platzmangels"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Sie sind aus Brandschutzgründen verboten.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 39,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "Hörverstehen 1: Gespräch in der Wohnheimverwaltung",
+   "passage": "Verwalter: Guten Tag, Herr Okafor, Sie wollten wegen Ihres Zimmers sprechen?\nHerr Okafor: Ja. Seit zwei Wochen funktioniert die Heizung nicht richtig, und nachts ist es im Zimmer nur 15 Grad kalt.\nVerwalter: Das tut mir leid. Haben Sie den Schaden schon gemeldet?\nHerr Okafor: Ich habe eine E-Mail an den Hausmeister geschrieben, aber keine Antwort erhalten.\nVerwalter: Dann nehme ich die Meldung jetzt auf. Der Techniker kann voraussichtlich am Donnerstag zwischen 8 und 12 Uhr kommen. Sind Sie dann da?\nHerr Okafor: Donnerstag habe ich eine Vorlesung. Geht Freitag?\nVerwalter: Freitag ist leider schon ausgebucht. Sie können mir einen Schlüssel dalassen, dann kommt der Techniker auch ohne Sie hinein.\nHerr Okafor: Das ist in Ordnung. Und kann ich bis dahin einen elektrischen Heizlüfter benutzen?\nVerwalter: Leider nicht, die Geräte sind aus Brandschutzgründen verboten. Ich kann Ihnen aber eine zusätzliche Decke aus dem Lager geben.\nHerr Okafor: Gut, danke. Und wegen der Kälte, bekomme ich da eine Mietminderung?\nVerwalter: Das prüft die Verwaltung. Schreiben Sie bitte auf, an welchen Tagen und wie kalt es war.",
+   "question_text": "Was erhält Herr Okafor zusätzlich?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Geld"
+    },
+    {
+     "id": "b",
+     "text": "Einen Heizlüfter"
+    },
+    {
+     "id": "c",
+     "text": "Ein neues Zimmer"
+    },
+    {
+     "id": "d",
+     "text": "Eine Decke"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Er bekommt eine zusätzliche Decke.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 40,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "Hörverstehen 1: Gespräch in der Wohnheimverwaltung",
+   "passage": "Verwalter: Guten Tag, Herr Okafor, Sie wollten wegen Ihres Zimmers sprechen?\nHerr Okafor: Ja. Seit zwei Wochen funktioniert die Heizung nicht richtig, und nachts ist es im Zimmer nur 15 Grad kalt.\nVerwalter: Das tut mir leid. Haben Sie den Schaden schon gemeldet?\nHerr Okafor: Ich habe eine E-Mail an den Hausmeister geschrieben, aber keine Antwort erhalten.\nVerwalter: Dann nehme ich die Meldung jetzt auf. Der Techniker kann voraussichtlich am Donnerstag zwischen 8 und 12 Uhr kommen. Sind Sie dann da?\nHerr Okafor: Donnerstag habe ich eine Vorlesung. Geht Freitag?\nVerwalter: Freitag ist leider schon ausgebucht. Sie können mir einen Schlüssel dalassen, dann kommt der Techniker auch ohne Sie hinein.\nHerr Okafor: Das ist in Ordnung. Und kann ich bis dahin einen elektrischen Heizlüfter benutzen?\nVerwalter: Leider nicht, die Geräte sind aus Brandschutzgründen verboten. Ich kann Ihnen aber eine zusätzliche Decke aus dem Lager geben.\nHerr Okafor: Gut, danke. Und wegen der Kälte, bekomme ich da eine Mietminderung?\nVerwalter: Das prüft die Verwaltung. Schreiben Sie bitte auf, an welchen Tagen und wie kalt es war.",
+   "question_text": "Was soll er für die mögliche Mietminderung aufschreiben?",
+   "options": [
+    {
+     "id": "a",
+     "text": "An welchen Tagen und wie kalt es war"
+    },
+    {
+     "id": "b",
+     "text": "Seine Wünsche"
+    },
+    {
+     "id": "c",
+     "text": "Die Kosten für Strom"
+    },
+    {
+     "id": "d",
+     "text": "Den Namen des Technikers"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Er soll Tage und Temperaturen notieren.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 41,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "Hörverstehen 2: Interview über Lärm und Gesundheit",
+   "passage": "Moderator: Herr Prof. Weiß, Sie erforschen die Wirkung von Lärm auf den Menschen. Ab wann wird Lärm gefährlich?\nProf. Weiß: Schon ab etwa 85 Dezibel kann dauerhaftes Hören das Gehör schädigen, das entspricht dichtem Straßenverkehr. Für das Herz-Kreislauf-System sind aber auch niedrigere Pegel relevant, wenn sie über Jahre auftreten.\nModerator: Das heißt, auch ein ständiges Rauschen kann schaden?\nProf. Weiß: Ja. Studien zeigen, dass Menschen, die nachts regelmäßig Fluglärm ausgesetzt sind, ein höheres Risiko für Bluthochdruck haben. Der Schlaf wird oft unbemerkt gestört, selbst wenn man nicht aufwacht.\nModerator: Wie wirkt sich Lärm auf Kinder aus?\nProf. Weiß: Kinder, die an lauten Schulen lernen, schneiden in Lesetests schlechter ab. Sie können sich schlechter konzentrieren, weil das Gehirn ständig Störgeräusche ausfiltern muss.\nModerator: Was kann man tun?\nProf. Weiß: Auf städtischer Ebene helfen Tempolimits, lärmarmer Asphalt und Schallschutzfenster. Der Einzelne kann Schlafräume nach hinten verlegen und lärmintensive Geräte wie Rasenmäher nur zu üblichen Zeiten nutzen.\nModerator: Und Kopfhörer?\nProf. Weiß: Da gilt die Faustregel: höchstens 60 Minuten bei 60 Prozent der Maximallautstärke. Geräuschunterdrückende Kopfhörer können helfen, weil man in lauter Umgebung die Musik nicht so laut stellen muss.",
+   "question_text": "Ab etwa wie vielen Dezibel kann dauerhaftes Hören das Gehör schädigen?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Ab 55"
+    },
+    {
+     "id": "b",
+     "text": "Ab 85"
+    },
+    {
+     "id": "c",
+     "text": "Ab 120"
+    },
+    {
+     "id": "d",
+     "text": "Ab 30"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Ab etwa 85 Dezibel kann Dauerlärm das Gehör schädigen.",
+   "topic_tag": "numbers_dates"
+  },
+  {
+   "position": 42,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "Hörverstehen 2: Interview über Lärm und Gesundheit",
+   "passage": "Moderator: Herr Prof. Weiß, Sie erforschen die Wirkung von Lärm auf den Menschen. Ab wann wird Lärm gefährlich?\nProf. Weiß: Schon ab etwa 85 Dezibel kann dauerhaftes Hören das Gehör schädigen, das entspricht dichtem Straßenverkehr. Für das Herz-Kreislauf-System sind aber auch niedrigere Pegel relevant, wenn sie über Jahre auftreten.\nModerator: Das heißt, auch ein ständiges Rauschen kann schaden?\nProf. Weiß: Ja. Studien zeigen, dass Menschen, die nachts regelmäßig Fluglärm ausgesetzt sind, ein höheres Risiko für Bluthochdruck haben. Der Schlaf wird oft unbemerkt gestört, selbst wenn man nicht aufwacht.\nModerator: Wie wirkt sich Lärm auf Kinder aus?\nProf. Weiß: Kinder, die an lauten Schulen lernen, schneiden in Lesetests schlechter ab. Sie können sich schlechter konzentrieren, weil das Gehirn ständig Störgeräusche ausfiltern muss.\nModerator: Was kann man tun?\nProf. Weiß: Auf städtischer Ebene helfen Tempolimits, lärmarmer Asphalt und Schallschutzfenster. Der Einzelne kann Schlafräume nach hinten verlegen und lärmintensive Geräte wie Rasenmäher nur zu üblichen Zeiten nutzen.\nModerator: Und Kopfhörer?\nProf. Weiß: Da gilt die Faustregel: höchstens 60 Minuten bei 60 Prozent der Maximallautstärke. Geräuschunterdrückende Kopfhörer können helfen, weil man in lauter Umgebung die Musik nicht so laut stellen muss.",
+   "question_text": "Womit vergleicht er 85 Dezibel?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Mit einem Flüstern"
+    },
+    {
+     "id": "b",
+     "text": "Mit dichtem Straßenverkehr"
+    },
+    {
+     "id": "c",
+     "text": "Mit einem Flugzeug"
+    },
+    {
+     "id": "d",
+     "text": "Mit Regen"
+    }
+   ],
+   "correct": "b",
+   "explanation": "85 Dezibel entsprechen dichtem Straßenverkehr.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 43,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "Hörverstehen 2: Interview über Lärm und Gesundheit",
+   "passage": "Moderator: Herr Prof. Weiß, Sie erforschen die Wirkung von Lärm auf den Menschen. Ab wann wird Lärm gefährlich?\nProf. Weiß: Schon ab etwa 85 Dezibel kann dauerhaftes Hören das Gehör schädigen, das entspricht dichtem Straßenverkehr. Für das Herz-Kreislauf-System sind aber auch niedrigere Pegel relevant, wenn sie über Jahre auftreten.\nModerator: Das heißt, auch ein ständiges Rauschen kann schaden?\nProf. Weiß: Ja. Studien zeigen, dass Menschen, die nachts regelmäßig Fluglärm ausgesetzt sind, ein höheres Risiko für Bluthochdruck haben. Der Schlaf wird oft unbemerkt gestört, selbst wenn man nicht aufwacht.\nModerator: Wie wirkt sich Lärm auf Kinder aus?\nProf. Weiß: Kinder, die an lauten Schulen lernen, schneiden in Lesetests schlechter ab. Sie können sich schlechter konzentrieren, weil das Gehirn ständig Störgeräusche ausfiltern muss.\nModerator: Was kann man tun?\nProf. Weiß: Auf städtischer Ebene helfen Tempolimits, lärmarmer Asphalt und Schallschutzfenster. Der Einzelne kann Schlafräume nach hinten verlegen und lärmintensive Geräte wie Rasenmäher nur zu üblichen Zeiten nutzen.\nModerator: Und Kopfhörer?\nProf. Weiß: Da gilt die Faustregel: höchstens 60 Minuten bei 60 Prozent der Maximallautstärke. Geräuschunterdrückende Kopfhörer können helfen, weil man in lauter Umgebung die Musik nicht so laut stellen muss.",
+   "question_text": "Für was sind auch niedrigere Pegel relevant?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Für die Sehkraft"
+    },
+    {
+     "id": "b",
+     "text": "Für die Haut"
+    },
+    {
+     "id": "c",
+     "text": "Für das Herz-Kreislauf-System"
+    },
+    {
+     "id": "d",
+     "text": "Für die Knochen"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Über Jahre können auch niedrigere Pegel das Herz-Kreislauf-System belasten.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 44,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "Hörverstehen 2: Interview über Lärm und Gesundheit",
+   "passage": "Moderator: Herr Prof. Weiß, Sie erforschen die Wirkung von Lärm auf den Menschen. Ab wann wird Lärm gefährlich?\nProf. Weiß: Schon ab etwa 85 Dezibel kann dauerhaftes Hören das Gehör schädigen, das entspricht dichtem Straßenverkehr. Für das Herz-Kreislauf-System sind aber auch niedrigere Pegel relevant, wenn sie über Jahre auftreten.\nModerator: Das heißt, auch ein ständiges Rauschen kann schaden?\nProf. Weiß: Ja. Studien zeigen, dass Menschen, die nachts regelmäßig Fluglärm ausgesetzt sind, ein höheres Risiko für Bluthochdruck haben. Der Schlaf wird oft unbemerkt gestört, selbst wenn man nicht aufwacht.\nModerator: Wie wirkt sich Lärm auf Kinder aus?\nProf. Weiß: Kinder, die an lauten Schulen lernen, schneiden in Lesetests schlechter ab. Sie können sich schlechter konzentrieren, weil das Gehirn ständig Störgeräusche ausfiltern muss.\nModerator: Was kann man tun?\nProf. Weiß: Auf städtischer Ebene helfen Tempolimits, lärmarmer Asphalt und Schallschutzfenster. Der Einzelne kann Schlafräume nach hinten verlegen und lärmintensive Geräte wie Rasenmäher nur zu üblichen Zeiten nutzen.\nModerator: Und Kopfhörer?\nProf. Weiß: Da gilt die Faustregel: höchstens 60 Minuten bei 60 Prozent der Maximallautstärke. Geräuschunterdrückende Kopfhörer können helfen, weil man in lauter Umgebung die Musik nicht so laut stellen muss.",
+   "question_text": "Welches Risiko besteht bei nächtlichem Fluglärm?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Höheres Risiko für Bluthochdruck"
+    },
+    {
+     "id": "b",
+     "text": "Kein Risiko"
+    },
+    {
+     "id": "c",
+     "text": "Geringeres Risiko für Stress"
+    },
+    {
+     "id": "d",
+     "text": "Höheres Risiko für Allergien"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Nächtlicher Fluglärm erhöht das Risiko für Bluthochdruck.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 45,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "Hörverstehen 2: Interview über Lärm und Gesundheit",
+   "passage": "Moderator: Herr Prof. Weiß, Sie erforschen die Wirkung von Lärm auf den Menschen. Ab wann wird Lärm gefährlich?\nProf. Weiß: Schon ab etwa 85 Dezibel kann dauerhaftes Hören das Gehör schädigen, das entspricht dichtem Straßenverkehr. Für das Herz-Kreislauf-System sind aber auch niedrigere Pegel relevant, wenn sie über Jahre auftreten.\nModerator: Das heißt, auch ein ständiges Rauschen kann schaden?\nProf. Weiß: Ja. Studien zeigen, dass Menschen, die nachts regelmäßig Fluglärm ausgesetzt sind, ein höheres Risiko für Bluthochdruck haben. Der Schlaf wird oft unbemerkt gestört, selbst wenn man nicht aufwacht.\nModerator: Wie wirkt sich Lärm auf Kinder aus?\nProf. Weiß: Kinder, die an lauten Schulen lernen, schneiden in Lesetests schlechter ab. Sie können sich schlechter konzentrieren, weil das Gehirn ständig Störgeräusche ausfiltern muss.\nModerator: Was kann man tun?\nProf. Weiß: Auf städtischer Ebene helfen Tempolimits, lärmarmer Asphalt und Schallschutzfenster. Der Einzelne kann Schlafräume nach hinten verlegen und lärmintensive Geräte wie Rasenmäher nur zu üblichen Zeiten nutzen.\nModerator: Und Kopfhörer?\nProf. Weiß: Da gilt die Faustregel: höchstens 60 Minuten bei 60 Prozent der Maximallautstärke. Geräuschunterdrückende Kopfhörer können helfen, weil man in lauter Umgebung die Musik nicht so laut stellen muss.",
+   "question_text": "Was passiert mit dem Schlaf?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Er wird oft unbemerkt gestört."
+    },
+    {
+     "id": "b",
+     "text": "Er wird besser."
+    },
+    {
+     "id": "c",
+     "text": "Er wird kürzer, aber tiefer."
+    },
+    {
+     "id": "d",
+     "text": "Er verändert sich nicht."
+    }
+   ],
+   "correct": "a",
+   "explanation": "Der Schlaf wird oft unbemerkt gestört, auch ohne Aufwachen.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 46,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "Hörverstehen 2: Interview über Lärm und Gesundheit",
+   "passage": "Moderator: Herr Prof. Weiß, Sie erforschen die Wirkung von Lärm auf den Menschen. Ab wann wird Lärm gefährlich?\nProf. Weiß: Schon ab etwa 85 Dezibel kann dauerhaftes Hören das Gehör schädigen, das entspricht dichtem Straßenverkehr. Für das Herz-Kreislauf-System sind aber auch niedrigere Pegel relevant, wenn sie über Jahre auftreten.\nModerator: Das heißt, auch ein ständiges Rauschen kann schaden?\nProf. Weiß: Ja. Studien zeigen, dass Menschen, die nachts regelmäßig Fluglärm ausgesetzt sind, ein höheres Risiko für Bluthochdruck haben. Der Schlaf wird oft unbemerkt gestört, selbst wenn man nicht aufwacht.\nModerator: Wie wirkt sich Lärm auf Kinder aus?\nProf. Weiß: Kinder, die an lauten Schulen lernen, schneiden in Lesetests schlechter ab. Sie können sich schlechter konzentrieren, weil das Gehirn ständig Störgeräusche ausfiltern muss.\nModerator: Was kann man tun?\nProf. Weiß: Auf städtischer Ebene helfen Tempolimits, lärmarmer Asphalt und Schallschutzfenster. Der Einzelne kann Schlafräume nach hinten verlegen und lärmintensive Geräte wie Rasenmäher nur zu üblichen Zeiten nutzen.\nModerator: Und Kopfhörer?\nProf. Weiß: Da gilt die Faustregel: höchstens 60 Minuten bei 60 Prozent der Maximallautstärke. Geräuschunterdrückende Kopfhörer können helfen, weil man in lauter Umgebung die Musik nicht so laut stellen muss.",
+   "question_text": "Wie schneiden Kinder an lauten Schulen ab?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Besser in Mathematik"
+    },
+    {
+     "id": "b",
+     "text": "Schlechter in Lesetests"
+    },
+    {
+     "id": "c",
+     "text": "Gleich"
+    },
+    {
+     "id": "d",
+     "text": "Besser in Sport"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Sie schneiden in Lesetests schlechter ab.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 47,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "Hörverstehen 2: Interview über Lärm und Gesundheit",
+   "passage": "Moderator: Herr Prof. Weiß, Sie erforschen die Wirkung von Lärm auf den Menschen. Ab wann wird Lärm gefährlich?\nProf. Weiß: Schon ab etwa 85 Dezibel kann dauerhaftes Hören das Gehör schädigen, das entspricht dichtem Straßenverkehr. Für das Herz-Kreislauf-System sind aber auch niedrigere Pegel relevant, wenn sie über Jahre auftreten.\nModerator: Das heißt, auch ein ständiges Rauschen kann schaden?\nProf. Weiß: Ja. Studien zeigen, dass Menschen, die nachts regelmäßig Fluglärm ausgesetzt sind, ein höheres Risiko für Bluthochdruck haben. Der Schlaf wird oft unbemerkt gestört, selbst wenn man nicht aufwacht.\nModerator: Wie wirkt sich Lärm auf Kinder aus?\nProf. Weiß: Kinder, die an lauten Schulen lernen, schneiden in Lesetests schlechter ab. Sie können sich schlechter konzentrieren, weil das Gehirn ständig Störgeräusche ausfiltern muss.\nModerator: Was kann man tun?\nProf. Weiß: Auf städtischer Ebene helfen Tempolimits, lärmarmer Asphalt und Schallschutzfenster. Der Einzelne kann Schlafräume nach hinten verlegen und lärmintensive Geräte wie Rasenmäher nur zu üblichen Zeiten nutzen.\nModerator: Und Kopfhörer?\nProf. Weiß: Da gilt die Faustregel: höchstens 60 Minuten bei 60 Prozent der Maximallautstärke. Geräuschunterdrückende Kopfhörer können helfen, weil man in lauter Umgebung die Musik nicht so laut stellen muss.",
+   "question_text": "Warum können sie sich schlechter konzentrieren?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Weil sie müde sind"
+    },
+    {
+     "id": "b",
+     "text": "Weil sie hungrig sind"
+    },
+    {
+     "id": "c",
+     "text": "Weil das Gehirn Störgeräusche ausfiltern muss"
+    },
+    {
+     "id": "d",
+     "text": "Weil sie zu viel lesen"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Das Gehirn muss ständig Störgeräusche ausfiltern.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 48,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "Hörverstehen 2: Interview über Lärm und Gesundheit",
+   "passage": "Moderator: Herr Prof. Weiß, Sie erforschen die Wirkung von Lärm auf den Menschen. Ab wann wird Lärm gefährlich?\nProf. Weiß: Schon ab etwa 85 Dezibel kann dauerhaftes Hören das Gehör schädigen, das entspricht dichtem Straßenverkehr. Für das Herz-Kreislauf-System sind aber auch niedrigere Pegel relevant, wenn sie über Jahre auftreten.\nModerator: Das heißt, auch ein ständiges Rauschen kann schaden?\nProf. Weiß: Ja. Studien zeigen, dass Menschen, die nachts regelmäßig Fluglärm ausgesetzt sind, ein höheres Risiko für Bluthochdruck haben. Der Schlaf wird oft unbemerkt gestört, selbst wenn man nicht aufwacht.\nModerator: Wie wirkt sich Lärm auf Kinder aus?\nProf. Weiß: Kinder, die an lauten Schulen lernen, schneiden in Lesetests schlechter ab. Sie können sich schlechter konzentrieren, weil das Gehirn ständig Störgeräusche ausfiltern muss.\nModerator: Was kann man tun?\nProf. Weiß: Auf städtischer Ebene helfen Tempolimits, lärmarmer Asphalt und Schallschutzfenster. Der Einzelne kann Schlafräume nach hinten verlegen und lärmintensive Geräte wie Rasenmäher nur zu üblichen Zeiten nutzen.\nModerator: Und Kopfhörer?\nProf. Weiß: Da gilt die Faustregel: höchstens 60 Minuten bei 60 Prozent der Maximallautstärke. Geräuschunterdrückende Kopfhörer können helfen, weil man in lauter Umgebung die Musik nicht so laut stellen muss.",
+   "question_text": "Welche Maßnahme nennt er auf städtischer Ebene?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Mehr Flugzeuge"
+    },
+    {
+     "id": "b",
+     "text": "Mehr Straßen"
+    },
+    {
+     "id": "c",
+     "text": "Höhere Gebäude"
+    },
+    {
+     "id": "d",
+     "text": "Tempolimits, lärmarmer Asphalt und Schallschutzfenster"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Genannt werden Tempolimits, lärmarmer Asphalt und Schallschutzfenster.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 49,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "Hörverstehen 2: Interview über Lärm und Gesundheit",
+   "passage": "Moderator: Herr Prof. Weiß, Sie erforschen die Wirkung von Lärm auf den Menschen. Ab wann wird Lärm gefährlich?\nProf. Weiß: Schon ab etwa 85 Dezibel kann dauerhaftes Hören das Gehör schädigen, das entspricht dichtem Straßenverkehr. Für das Herz-Kreislauf-System sind aber auch niedrigere Pegel relevant, wenn sie über Jahre auftreten.\nModerator: Das heißt, auch ein ständiges Rauschen kann schaden?\nProf. Weiß: Ja. Studien zeigen, dass Menschen, die nachts regelmäßig Fluglärm ausgesetzt sind, ein höheres Risiko für Bluthochdruck haben. Der Schlaf wird oft unbemerkt gestört, selbst wenn man nicht aufwacht.\nModerator: Wie wirkt sich Lärm auf Kinder aus?\nProf. Weiß: Kinder, die an lauten Schulen lernen, schneiden in Lesetests schlechter ab. Sie können sich schlechter konzentrieren, weil das Gehirn ständig Störgeräusche ausfiltern muss.\nModerator: Was kann man tun?\nProf. Weiß: Auf städtischer Ebene helfen Tempolimits, lärmarmer Asphalt und Schallschutzfenster. Der Einzelne kann Schlafräume nach hinten verlegen und lärmintensive Geräte wie Rasenmäher nur zu üblichen Zeiten nutzen.\nModerator: Und Kopfhörer?\nProf. Weiß: Da gilt die Faustregel: höchstens 60 Minuten bei 60 Prozent der Maximallautstärke. Geräuschunterdrückende Kopfhörer können helfen, weil man in lauter Umgebung die Musik nicht so laut stellen muss.",
+   "question_text": "Wie lautet die Faustregel für Kopfhörer?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Höchstens 10 Minuten bei voller Lautstärke"
+    },
+    {
+     "id": "b",
+     "text": "Beliebig lang bei 80 Prozent"
+    },
+    {
+     "id": "c",
+     "text": "Höchstens 60 Minuten bei 60 Prozent der Maximallautstärke"
+    },
+    {
+     "id": "d",
+     "text": "Nur nachts"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Die Faustregel lautet 60 Minuten bei 60 Prozent.",
+   "topic_tag": "numbers_dates"
+  },
+  {
+   "position": 50,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "Hörverstehen 2: Interview über Lärm und Gesundheit",
+   "passage": "Moderator: Herr Prof. Weiß, Sie erforschen die Wirkung von Lärm auf den Menschen. Ab wann wird Lärm gefährlich?\nProf. Weiß: Schon ab etwa 85 Dezibel kann dauerhaftes Hören das Gehör schädigen, das entspricht dichtem Straßenverkehr. Für das Herz-Kreislauf-System sind aber auch niedrigere Pegel relevant, wenn sie über Jahre auftreten.\nModerator: Das heißt, auch ein ständiges Rauschen kann schaden?\nProf. Weiß: Ja. Studien zeigen, dass Menschen, die nachts regelmäßig Fluglärm ausgesetzt sind, ein höheres Risiko für Bluthochdruck haben. Der Schlaf wird oft unbemerkt gestört, selbst wenn man nicht aufwacht.\nModerator: Wie wirkt sich Lärm auf Kinder aus?\nProf. Weiß: Kinder, die an lauten Schulen lernen, schneiden in Lesetests schlechter ab. Sie können sich schlechter konzentrieren, weil das Gehirn ständig Störgeräusche ausfiltern muss.\nModerator: Was kann man tun?\nProf. Weiß: Auf städtischer Ebene helfen Tempolimits, lärmarmer Asphalt und Schallschutzfenster. Der Einzelne kann Schlafräume nach hinten verlegen und lärmintensive Geräte wie Rasenmäher nur zu üblichen Zeiten nutzen.\nModerator: Und Kopfhörer?\nProf. Weiß: Da gilt die Faustregel: höchstens 60 Minuten bei 60 Prozent der Maximallautstärke. Geräuschunterdrückende Kopfhörer können helfen, weil man in lauter Umgebung die Musik nicht so laut stellen muss.",
+   "question_text": "Warum können geräuschunterdrückende Kopfhörer helfen?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Man muss die Musik nicht so laut stellen."
+    },
+    {
+     "id": "b",
+     "text": "Sie sind billiger."
+    },
+    {
+     "id": "c",
+     "text": "Sie sehen besser aus."
+    },
+    {
+     "id": "d",
+     "text": "Sie halten länger."
+    }
+   ],
+   "correct": "a",
+   "explanation": "In lauter Umgebung braucht man weniger Lautstärke.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 51,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "Hörverstehen 3: Vortrag über die Geschichte des Papiers",
+   "passage": "Meine Damen und Herren, heute möchte ich Ihnen die Geschichte eines Materials erzählen, das wir täglich benutzen und kaum beachten: das Papier. Nach chinesischer Überlieferung erfand der Hofbeamte Cai Lun im Jahr 105 ein Verfahren, Fasern aus Rinde, Hanf und alten Lumpen zu einem Brei zu verarbeiten, der zu dünnen Blättern getrocknet wurde. Archäologische Funde deuten allerdings darauf hin, dass es schon früher Papier gab.\nÜber die Seidenstraße gelangte die Technik im achten Jahrhundert in die arabische Welt. Nach einer Schlacht bei Samarkand sollen chinesische Papiermacher in Gefangenschaft geraten sein und ihr Wissen weitergegeben haben. Bald entstanden Papiermühlen in Bagdad, Damaskus und Kairo. Papier war billiger als Pergament und trug zur Blüte von Wissenschaft und Literatur bei.\nNach Europa kam das Papier über Spanien und Italien. Die erste deutsche Papiermühle wurde 1390 in Nürnberg gegründet. Zusammen mit dem Buchdruck führte es zu einer enormen Verbreitung von Schriften. Als der Bedarf wuchs, wurden Lumpen knapp; im 19. Jahrhundert ersetzte man sie durch Holzschliff, was Papier billig machte, aber saure Stoffe enthielt, die dazu führten, dass viele Bücher aus dieser Zeit heute zerfallen.\nHeute werden weltweit jährlich mehr als 400 Millionen Tonnen Papier hergestellt. Obwohl digitale Medien Zeitungen und Briefe ersetzen, steigt der Verbrauch an Verpackungspapier durch den Onlinehandel. In Deutschland bestehen rund drei Viertel des Papiers aus Altpapier, ein Spitzenwert im internationalen Vergleich.",
+   "question_text": "In welchem Jahr soll Cai Lun das Papier erfunden haben?",
+   "options": [
+    {
+     "id": "a",
+     "text": "105"
+    },
+    {
+     "id": "b",
+     "text": "805"
+    },
+    {
+     "id": "c",
+     "text": "1390"
+    },
+    {
+     "id": "d",
+     "text": "1850"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Nach der Überlieferung erfand er es im Jahr 105.",
+   "topic_tag": "numbers_dates"
+  },
+  {
+   "position": 52,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "Hörverstehen 3: Vortrag über die Geschichte des Papiers",
+   "passage": "Meine Damen und Herren, heute möchte ich Ihnen die Geschichte eines Materials erzählen, das wir täglich benutzen und kaum beachten: das Papier. Nach chinesischer Überlieferung erfand der Hofbeamte Cai Lun im Jahr 105 ein Verfahren, Fasern aus Rinde, Hanf und alten Lumpen zu einem Brei zu verarbeiten, der zu dünnen Blättern getrocknet wurde. Archäologische Funde deuten allerdings darauf hin, dass es schon früher Papier gab.\nÜber die Seidenstraße gelangte die Technik im achten Jahrhundert in die arabische Welt. Nach einer Schlacht bei Samarkand sollen chinesische Papiermacher in Gefangenschaft geraten sein und ihr Wissen weitergegeben haben. Bald entstanden Papiermühlen in Bagdad, Damaskus und Kairo. Papier war billiger als Pergament und trug zur Blüte von Wissenschaft und Literatur bei.\nNach Europa kam das Papier über Spanien und Italien. Die erste deutsche Papiermühle wurde 1390 in Nürnberg gegründet. Zusammen mit dem Buchdruck führte es zu einer enormen Verbreitung von Schriften. Als der Bedarf wuchs, wurden Lumpen knapp; im 19. Jahrhundert ersetzte man sie durch Holzschliff, was Papier billig machte, aber saure Stoffe enthielt, die dazu führten, dass viele Bücher aus dieser Zeit heute zerfallen.\nHeute werden weltweit jährlich mehr als 400 Millionen Tonnen Papier hergestellt. Obwohl digitale Medien Zeitungen und Briefe ersetzen, steigt der Verbrauch an Verpackungspapier durch den Onlinehandel. In Deutschland bestehen rund drei Viertel des Papiers aus Altpapier, ein Spitzenwert im internationalen Vergleich.",
+   "question_text": "Woraus bestand der Brei?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Aus Holz und Wasser"
+    },
+    {
+     "id": "b",
+     "text": "Aus Rinde, Hanf und alten Lumpen"
+    },
+    {
+     "id": "c",
+     "text": "Aus Seide"
+    },
+    {
+     "id": "d",
+     "text": "Aus Pergament"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Verwendet wurden Fasern aus Rinde, Hanf und Lumpen.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 53,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "Hörverstehen 3: Vortrag über die Geschichte des Papiers",
+   "passage": "Meine Damen und Herren, heute möchte ich Ihnen die Geschichte eines Materials erzählen, das wir täglich benutzen und kaum beachten: das Papier. Nach chinesischer Überlieferung erfand der Hofbeamte Cai Lun im Jahr 105 ein Verfahren, Fasern aus Rinde, Hanf und alten Lumpen zu einem Brei zu verarbeiten, der zu dünnen Blättern getrocknet wurde. Archäologische Funde deuten allerdings darauf hin, dass es schon früher Papier gab.\nÜber die Seidenstraße gelangte die Technik im achten Jahrhundert in die arabische Welt. Nach einer Schlacht bei Samarkand sollen chinesische Papiermacher in Gefangenschaft geraten sein und ihr Wissen weitergegeben haben. Bald entstanden Papiermühlen in Bagdad, Damaskus und Kairo. Papier war billiger als Pergament und trug zur Blüte von Wissenschaft und Literatur bei.\nNach Europa kam das Papier über Spanien und Italien. Die erste deutsche Papiermühle wurde 1390 in Nürnberg gegründet. Zusammen mit dem Buchdruck führte es zu einer enormen Verbreitung von Schriften. Als der Bedarf wuchs, wurden Lumpen knapp; im 19. Jahrhundert ersetzte man sie durch Holzschliff, was Papier billig machte, aber saure Stoffe enthielt, die dazu führten, dass viele Bücher aus dieser Zeit heute zerfallen.\nHeute werden weltweit jährlich mehr als 400 Millionen Tonnen Papier hergestellt. Obwohl digitale Medien Zeitungen und Briefe ersetzen, steigt der Verbrauch an Verpackungspapier durch den Onlinehandel. In Deutschland bestehen rund drei Viertel des Papiers aus Altpapier, ein Spitzenwert im internationalen Vergleich.",
+   "question_text": "Was deuten archäologische Funde an?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Papier wurde erst später erfunden."
+    },
+    {
+     "id": "b",
+     "text": "Papier kam aus Europa."
+    },
+    {
+     "id": "c",
+     "text": "Es gab schon früher Papier."
+    },
+    {
+     "id": "d",
+     "text": "Papier war immer teuer."
+    }
+   ],
+   "correct": "c",
+   "explanation": "Funde deuten auf noch früheres Papier hin.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 54,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "Hörverstehen 3: Vortrag über die Geschichte des Papiers",
+   "passage": "Meine Damen und Herren, heute möchte ich Ihnen die Geschichte eines Materials erzählen, das wir täglich benutzen und kaum beachten: das Papier. Nach chinesischer Überlieferung erfand der Hofbeamte Cai Lun im Jahr 105 ein Verfahren, Fasern aus Rinde, Hanf und alten Lumpen zu einem Brei zu verarbeiten, der zu dünnen Blättern getrocknet wurde. Archäologische Funde deuten allerdings darauf hin, dass es schon früher Papier gab.\nÜber die Seidenstraße gelangte die Technik im achten Jahrhundert in die arabische Welt. Nach einer Schlacht bei Samarkand sollen chinesische Papiermacher in Gefangenschaft geraten sein und ihr Wissen weitergegeben haben. Bald entstanden Papiermühlen in Bagdad, Damaskus und Kairo. Papier war billiger als Pergament und trug zur Blüte von Wissenschaft und Literatur bei.\nNach Europa kam das Papier über Spanien und Italien. Die erste deutsche Papiermühle wurde 1390 in Nürnberg gegründet. Zusammen mit dem Buchdruck führte es zu einer enormen Verbreitung von Schriften. Als der Bedarf wuchs, wurden Lumpen knapp; im 19. Jahrhundert ersetzte man sie durch Holzschliff, was Papier billig machte, aber saure Stoffe enthielt, die dazu führten, dass viele Bücher aus dieser Zeit heute zerfallen.\nHeute werden weltweit jährlich mehr als 400 Millionen Tonnen Papier hergestellt. Obwohl digitale Medien Zeitungen und Briefe ersetzen, steigt der Verbrauch an Verpackungspapier durch den Onlinehandel. In Deutschland bestehen rund drei Viertel des Papiers aus Altpapier, ein Spitzenwert im internationalen Vergleich.",
+   "question_text": "Wann gelangte die Technik in die arabische Welt?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Im fünften Jahrhundert"
+    },
+    {
+     "id": "b",
+     "text": "Im achten Jahrhundert"
+    },
+    {
+     "id": "c",
+     "text": "Im zwölften Jahrhundert"
+    },
+    {
+     "id": "d",
+     "text": "Im 19. Jahrhundert"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Sie gelangte im achten Jahrhundert dorthin.",
+   "topic_tag": "numbers_dates"
+  },
+  {
+   "position": 55,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "Hörverstehen 3: Vortrag über die Geschichte des Papiers",
+   "passage": "Meine Damen und Herren, heute möchte ich Ihnen die Geschichte eines Materials erzählen, das wir täglich benutzen und kaum beachten: das Papier. Nach chinesischer Überlieferung erfand der Hofbeamte Cai Lun im Jahr 105 ein Verfahren, Fasern aus Rinde, Hanf und alten Lumpen zu einem Brei zu verarbeiten, der zu dünnen Blättern getrocknet wurde. Archäologische Funde deuten allerdings darauf hin, dass es schon früher Papier gab.\nÜber die Seidenstraße gelangte die Technik im achten Jahrhundert in die arabische Welt. Nach einer Schlacht bei Samarkand sollen chinesische Papiermacher in Gefangenschaft geraten sein und ihr Wissen weitergegeben haben. Bald entstanden Papiermühlen in Bagdad, Damaskus und Kairo. Papier war billiger als Pergament und trug zur Blüte von Wissenschaft und Literatur bei.\nNach Europa kam das Papier über Spanien und Italien. Die erste deutsche Papiermühle wurde 1390 in Nürnberg gegründet. Zusammen mit dem Buchdruck führte es zu einer enormen Verbreitung von Schriften. Als der Bedarf wuchs, wurden Lumpen knapp; im 19. Jahrhundert ersetzte man sie durch Holzschliff, was Papier billig machte, aber saure Stoffe enthielt, die dazu führten, dass viele Bücher aus dieser Zeit heute zerfallen.\nHeute werden weltweit jährlich mehr als 400 Millionen Tonnen Papier hergestellt. Obwohl digitale Medien Zeitungen und Briefe ersetzen, steigt der Verbrauch an Verpackungspapier durch den Onlinehandel. In Deutschland bestehen rund drei Viertel des Papiers aus Altpapier, ein Spitzenwert im internationalen Vergleich.",
+   "question_text": "Wie kam das Wissen laut Überlieferung zu den Arabern?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Durch Missionare"
+    },
+    {
+     "id": "b",
+     "text": "Durch Händler aus Spanien"
+    },
+    {
+     "id": "c",
+     "text": "Durch Bücher"
+    },
+    {
+     "id": "d",
+     "text": "Durch gefangene chinesische Papiermacher nach einer Schlacht"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Nach einer Schlacht bei Samarkand sollen Papiermacher ihr Wissen weitergegeben haben.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 56,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "Hörverstehen 3: Vortrag über die Geschichte des Papiers",
+   "passage": "Meine Damen und Herren, heute möchte ich Ihnen die Geschichte eines Materials erzählen, das wir täglich benutzen und kaum beachten: das Papier. Nach chinesischer Überlieferung erfand der Hofbeamte Cai Lun im Jahr 105 ein Verfahren, Fasern aus Rinde, Hanf und alten Lumpen zu einem Brei zu verarbeiten, der zu dünnen Blättern getrocknet wurde. Archäologische Funde deuten allerdings darauf hin, dass es schon früher Papier gab.\nÜber die Seidenstraße gelangte die Technik im achten Jahrhundert in die arabische Welt. Nach einer Schlacht bei Samarkand sollen chinesische Papiermacher in Gefangenschaft geraten sein und ihr Wissen weitergegeben haben. Bald entstanden Papiermühlen in Bagdad, Damaskus und Kairo. Papier war billiger als Pergament und trug zur Blüte von Wissenschaft und Literatur bei.\nNach Europa kam das Papier über Spanien und Italien. Die erste deutsche Papiermühle wurde 1390 in Nürnberg gegründet. Zusammen mit dem Buchdruck führte es zu einer enormen Verbreitung von Schriften. Als der Bedarf wuchs, wurden Lumpen knapp; im 19. Jahrhundert ersetzte man sie durch Holzschliff, was Papier billig machte, aber saure Stoffe enthielt, die dazu führten, dass viele Bücher aus dieser Zeit heute zerfallen.\nHeute werden weltweit jährlich mehr als 400 Millionen Tonnen Papier hergestellt. Obwohl digitale Medien Zeitungen und Briefe ersetzen, steigt der Verbrauch an Verpackungspapier durch den Onlinehandel. In Deutschland bestehen rund drei Viertel des Papiers aus Altpapier, ein Spitzenwert im internationalen Vergleich.",
+   "question_text": "Warum trug Papier zur Blüte von Wissenschaft bei?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Es war billiger als Pergament."
+    },
+    {
+     "id": "b",
+     "text": "Es war schwerer."
+    },
+    {
+     "id": "c",
+     "text": "Es war haltbarer."
+    },
+    {
+     "id": "d",
+     "text": "Es war teurer."
+    }
+   ],
+   "correct": "a",
+   "explanation": "Papier war billiger als Pergament.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 57,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "Hörverstehen 3: Vortrag über die Geschichte des Papiers",
+   "passage": "Meine Damen und Herren, heute möchte ich Ihnen die Geschichte eines Materials erzählen, das wir täglich benutzen und kaum beachten: das Papier. Nach chinesischer Überlieferung erfand der Hofbeamte Cai Lun im Jahr 105 ein Verfahren, Fasern aus Rinde, Hanf und alten Lumpen zu einem Brei zu verarbeiten, der zu dünnen Blättern getrocknet wurde. Archäologische Funde deuten allerdings darauf hin, dass es schon früher Papier gab.\nÜber die Seidenstraße gelangte die Technik im achten Jahrhundert in die arabische Welt. Nach einer Schlacht bei Samarkand sollen chinesische Papiermacher in Gefangenschaft geraten sein und ihr Wissen weitergegeben haben. Bald entstanden Papiermühlen in Bagdad, Damaskus und Kairo. Papier war billiger als Pergament und trug zur Blüte von Wissenschaft und Literatur bei.\nNach Europa kam das Papier über Spanien und Italien. Die erste deutsche Papiermühle wurde 1390 in Nürnberg gegründet. Zusammen mit dem Buchdruck führte es zu einer enormen Verbreitung von Schriften. Als der Bedarf wuchs, wurden Lumpen knapp; im 19. Jahrhundert ersetzte man sie durch Holzschliff, was Papier billig machte, aber saure Stoffe enthielt, die dazu führten, dass viele Bücher aus dieser Zeit heute zerfallen.\nHeute werden weltweit jährlich mehr als 400 Millionen Tonnen Papier hergestellt. Obwohl digitale Medien Zeitungen und Briefe ersetzen, steigt der Verbrauch an Verpackungspapier durch den Onlinehandel. In Deutschland bestehen rund drei Viertel des Papiers aus Altpapier, ein Spitzenwert im internationalen Vergleich.",
+   "question_text": "Wann wurde die erste deutsche Papiermühle gegründet?",
+   "options": [
+    {
+     "id": "a",
+     "text": "1390"
+    },
+    {
+     "id": "b",
+     "text": "1105"
+    },
+    {
+     "id": "c",
+     "text": "1650"
+    },
+    {
+     "id": "d",
+     "text": "1900"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Die erste deutsche Mühle wurde 1390 in Nürnberg gegründet.",
+   "topic_tag": "numbers_dates"
+  },
+  {
+   "position": 58,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "Hörverstehen 3: Vortrag über die Geschichte des Papiers",
+   "passage": "Meine Damen und Herren, heute möchte ich Ihnen die Geschichte eines Materials erzählen, das wir täglich benutzen und kaum beachten: das Papier. Nach chinesischer Überlieferung erfand der Hofbeamte Cai Lun im Jahr 105 ein Verfahren, Fasern aus Rinde, Hanf und alten Lumpen zu einem Brei zu verarbeiten, der zu dünnen Blättern getrocknet wurde. Archäologische Funde deuten allerdings darauf hin, dass es schon früher Papier gab.\nÜber die Seidenstraße gelangte die Technik im achten Jahrhundert in die arabische Welt. Nach einer Schlacht bei Samarkand sollen chinesische Papiermacher in Gefangenschaft geraten sein und ihr Wissen weitergegeben haben. Bald entstanden Papiermühlen in Bagdad, Damaskus und Kairo. Papier war billiger als Pergament und trug zur Blüte von Wissenschaft und Literatur bei.\nNach Europa kam das Papier über Spanien und Italien. Die erste deutsche Papiermühle wurde 1390 in Nürnberg gegründet. Zusammen mit dem Buchdruck führte es zu einer enormen Verbreitung von Schriften. Als der Bedarf wuchs, wurden Lumpen knapp; im 19. Jahrhundert ersetzte man sie durch Holzschliff, was Papier billig machte, aber saure Stoffe enthielt, die dazu führten, dass viele Bücher aus dieser Zeit heute zerfallen.\nHeute werden weltweit jährlich mehr als 400 Millionen Tonnen Papier hergestellt. Obwohl digitale Medien Zeitungen und Briefe ersetzen, steigt der Verbrauch an Verpackungspapier durch den Onlinehandel. In Deutschland bestehen rund drei Viertel des Papiers aus Altpapier, ein Spitzenwert im internationalen Vergleich.",
+   "question_text": "Was ersetzte im 19. Jahrhundert die Lumpen?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Metall"
+    },
+    {
+     "id": "b",
+     "text": "Holzschliff"
+    },
+    {
+     "id": "c",
+     "text": "Stoff"
+    },
+    {
+     "id": "d",
+     "text": "Kunststoff"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Man ersetzte Lumpen durch Holzschliff.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 59,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "Hörverstehen 3: Vortrag über die Geschichte des Papiers",
+   "passage": "Meine Damen und Herren, heute möchte ich Ihnen die Geschichte eines Materials erzählen, das wir täglich benutzen und kaum beachten: das Papier. Nach chinesischer Überlieferung erfand der Hofbeamte Cai Lun im Jahr 105 ein Verfahren, Fasern aus Rinde, Hanf und alten Lumpen zu einem Brei zu verarbeiten, der zu dünnen Blättern getrocknet wurde. Archäologische Funde deuten allerdings darauf hin, dass es schon früher Papier gab.\nÜber die Seidenstraße gelangte die Technik im achten Jahrhundert in die arabische Welt. Nach einer Schlacht bei Samarkand sollen chinesische Papiermacher in Gefangenschaft geraten sein und ihr Wissen weitergegeben haben. Bald entstanden Papiermühlen in Bagdad, Damaskus und Kairo. Papier war billiger als Pergament und trug zur Blüte von Wissenschaft und Literatur bei.\nNach Europa kam das Papier über Spanien und Italien. Die erste deutsche Papiermühle wurde 1390 in Nürnberg gegründet. Zusammen mit dem Buchdruck führte es zu einer enormen Verbreitung von Schriften. Als der Bedarf wuchs, wurden Lumpen knapp; im 19. Jahrhundert ersetzte man sie durch Holzschliff, was Papier billig machte, aber saure Stoffe enthielt, die dazu führten, dass viele Bücher aus dieser Zeit heute zerfallen.\nHeute werden weltweit jährlich mehr als 400 Millionen Tonnen Papier hergestellt. Obwohl digitale Medien Zeitungen und Briefe ersetzen, steigt der Verbrauch an Verpackungspapier durch den Onlinehandel. In Deutschland bestehen rund drei Viertel des Papiers aus Altpapier, ein Spitzenwert im internationalen Vergleich.",
+   "question_text": "Warum zerfallen viele Bücher aus dieser Zeit?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Wegen Wasser"
+    },
+    {
+     "id": "b",
+     "text": "Wegen Insekten"
+    },
+    {
+     "id": "c",
+     "text": "Wegen saurer Stoffe im Papier"
+    },
+    {
+     "id": "d",
+     "text": "Wegen Licht"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Das Papier enthielt saure Stoffe.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 60,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "Hörverstehen 3: Vortrag über die Geschichte des Papiers",
+   "passage": "Meine Damen und Herren, heute möchte ich Ihnen die Geschichte eines Materials erzählen, das wir täglich benutzen und kaum beachten: das Papier. Nach chinesischer Überlieferung erfand der Hofbeamte Cai Lun im Jahr 105 ein Verfahren, Fasern aus Rinde, Hanf und alten Lumpen zu einem Brei zu verarbeiten, der zu dünnen Blättern getrocknet wurde. Archäologische Funde deuten allerdings darauf hin, dass es schon früher Papier gab.\nÜber die Seidenstraße gelangte die Technik im achten Jahrhundert in die arabische Welt. Nach einer Schlacht bei Samarkand sollen chinesische Papiermacher in Gefangenschaft geraten sein und ihr Wissen weitergegeben haben. Bald entstanden Papiermühlen in Bagdad, Damaskus und Kairo. Papier war billiger als Pergament und trug zur Blüte von Wissenschaft und Literatur bei.\nNach Europa kam das Papier über Spanien und Italien. Die erste deutsche Papiermühle wurde 1390 in Nürnberg gegründet. Zusammen mit dem Buchdruck führte es zu einer enormen Verbreitung von Schriften. Als der Bedarf wuchs, wurden Lumpen knapp; im 19. Jahrhundert ersetzte man sie durch Holzschliff, was Papier billig machte, aber saure Stoffe enthielt, die dazu führten, dass viele Bücher aus dieser Zeit heute zerfallen.\nHeute werden weltweit jährlich mehr als 400 Millionen Tonnen Papier hergestellt. Obwohl digitale Medien Zeitungen und Briefe ersetzen, steigt der Verbrauch an Verpackungspapier durch den Onlinehandel. In Deutschland bestehen rund drei Viertel des Papiers aus Altpapier, ein Spitzenwert im internationalen Vergleich.",
+   "question_text": "Was steigt trotz digitaler Medien?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Der Verbrauch an Pergament"
+    },
+    {
+     "id": "b",
+     "text": "Der Verbrauch an Briefen"
+    },
+    {
+     "id": "c",
+     "text": "Der Verbrauch an Zeitungen"
+    },
+    {
+     "id": "d",
+     "text": "Der Verbrauch an Verpackungspapier"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Durch den Onlinehandel steigt der Verbrauch von Verpackungspapier.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 61,
+   "category": "writing",
+   "group": "w61",
+   "group_title": null,
+   "passage": null,
+   "question_text": "Schriftlicher Ausdruck – Thema: „Homeoffice nach der Pandemie“. Die Grafik zeigt die Ergebnisse einer Umfrage unter 3 000 Beschäftigten. 2019 arbeiteten 6 Prozent überwiegend von zu Hause, 2021 waren es 38 Prozent, 2024 noch 24 Prozent. Als Vorteile nennen die Befragten: Wegfall des Arbeitswegs 82 Prozent, flexible Zeiteinteilung 67 Prozent, bessere Konzentration 41 Prozent. Als Nachteile: fehlender Kontakt zu Kollegen 58 Prozent, Schwierigkeiten bei der Trennung von Arbeit und Privatleben 49 Prozent, schlechtere Ausstattung 22 Prozent. Schreiben Sie einen Text, in dem Sie (1) die Grafik beschreiben, (2) Vor- und Nachteile erörtern, (3) Ihre eigene Meinung begründen. Schreiben Sie mindestens 200 Wörter.",
+   "options": {
+    "min_words": 200,
+    "minutes": 60,
+    "rubric": [
+     "Die Grafik wird mit konkreten Zahlen sachlich beschrieben",
+     "Vor- und Nachteile werden erörtert und abgewogen",
+     "Eine eigene Meinung wird klar und begründet formuliert",
+     "Der Text hat Einleitung, Hauptteil und Schluss und nutzt Konnektoren",
+     "Wortschatz und Grammatik sind für B2/C1 angemessen"
+    ]
+   },
+   "correct": "w",
+   "explanation": "Die Grafik zeigt die Entwicklung der Heimarbeit anhand einer Umfrage unter 3 000 Beschäftigten. Während 2019 nur 6 Prozent überwiegend von zu Hause arbeiteten, stieg der Anteil bis 2021 auf 38 Prozent. Bis 2024 ist er wieder auf 24 Prozent gesunken, liegt damit aber immer noch deutlich über dem Wert vor der Pandemie.\nAls wichtigsten Vorteil nennen 82 Prozent den Wegfall des Arbeitswegs, gefolgt von flexibler Zeiteinteilung (67 Prozent) und besserer Konzentration (41 Prozent). Dem stehen Nachteile gegenüber: 58 Prozent vermissen den Kontakt zu Kollegen, 49 Prozent haben Probleme, Arbeit und Privatleben zu trennen, und 22 Prozent beklagen eine schlechtere Ausstattung.\nMeiner Meinung nach ist ein Mischmodell am sinnvollsten. Einerseits spart Homeoffice Zeit und Geld und erleichtert die Vereinbarkeit von Beruf und Familie. Andererseits leidet der Austausch im Team, der für Kreativität und Zusammenhalt wichtig ist. Besonders neue Mitarbeitende brauchen persönliche Kontakte, um sich einzuarbeiten.\nAußerdem sollten Arbeitgeber die Ausstattung zu Hause unterstützen und klare Regeln zur Erreichbarkeit festlegen, damit die Grenze zwischen Arbeit und Freizeit nicht verschwimmt. Wenn beides gelingt, kann Homeoffice dauerhaft eine Bereicherung sein. Zusammenfassend lässt sich sagen, dass nicht der Ort, sondern die Organisation darüber entscheidet, ob Heimarbeit erfolgreich ist, und dass Beschäftigte und Betriebe gemeinsam Lösungen finden sollten, die zu den jeweiligen Aufgaben passen.",
+   "topic_tag": "writing_task"
+  }
+ ]
+}

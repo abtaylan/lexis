@@ -42,3 +42,8 @@ IELTS 1-10 TAMAM (ielts-1..10.json). Siradaki: TOEFL 1.
 - Goethe Mock 1–10 hazır (her biri 62 madde: Okuma 30, Dinleme 30, Yazma 2). Mock 1–2 DB'de, 3–10 yüklenmeyi bekliyor.
 - Kullanıcı kararı: her sınav 10'lu deneme olarak üretilecek.
 - Sıradaki: TestDaF, DELE, SIELE, DELF, TCF, CELI, CILS, JLPT, HSK, TOPIK, NT2, CAPLE, CELPE-Bras, TORFL, Arapça (her biri için önce resmî format doğrulaması + profil, sonra 10 mock).
+
+## TestDaF tamamlandı (27 Aralık 2026)
+- TestDaF Mock 1–10 hazır (okuma 30, dinleme 30, yazma 1 görev; her biri 61 madde). Profil `cert_profiles.py`, build ayarları `build_cert_mock.py`, ön yüz bağlantıları (web/mobil CERT_LANG, ExamFlow hasMock) eklendi.
+- Yükleme bekliyor: `testdaf-1.json … testdaf-10.json`.
+- Kalan sınavlar (her biri 10 deneme): DELE, SIELE, DELF, TCF, CELI, CILS, JLPT, HSK, TOPIK, NT2, CAPLE, CELPE-Bras, TORFL, Arapça.

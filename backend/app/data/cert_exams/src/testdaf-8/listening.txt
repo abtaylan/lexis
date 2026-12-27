@@ -1,0 +1,59 @@
+=== l1 | Hörverstehen 1: Gespräch in der Sprechstunde
+Student: Guten Tag, Frau Professor Schäfer. Ich möchte mit Ihnen über meine Klausur sprechen.
+Professorin: Gern. Was genau möchten Sie klären?
+Student: Ich habe nur 4,0 bekommen, obwohl ich glaube, dass ich die Aufgaben verstanden hatte. Könnte ich Einsicht in die Klausur nehmen?
+Professorin: Das ist Ihr Recht. Die Einsicht findet am kommenden Mittwoch von 10 bis 12 Uhr in Raum 214 statt. Bringen Sie bitte Ihren Studierendenausweis mit. Kopien dürfen Sie nicht anfertigen, aber Notizen machen.
+Student: Und wenn ich mit der Bewertung nicht einverstanden bin?
+Professorin: Dann können Sie innerhalb von vier Wochen nach Bekanntgabe schriftlich Widerspruch beim Prüfungsamt einlegen. Begründen Sie bitte konkret, welche Aufgaben anders bewertet werden sollten.
+Student: Kann ich die Prüfung wiederholen?
+Professorin: Ja, im nächsten Semester. Sie haben insgesamt drei Versuche. Es lohnt sich aber, Ihre Fehler vorher zu analysieren. Ich biete jeden Dienstag ein Tutorium zur Klausurvorbereitung an.
+Student: Das nehme ich gerne wahr. Vielen Dank.
+---
+Q|detail|a|Worüber möchte der Student sprechen?|Über seine Klausur|Über ein Referat|Über ein Praktikum|Über einen Kurs|Er möchte über seine Klausur sprechen.
+Q|detail|b|Welche Note hat er bekommen?|Eine 1,0|Eine 4,0|Eine 2,0|Eine 5,0|Er hat eine 4,0 bekommen.
+Q|detail|c|Was möchte er einsehen?|Das Zeugnis|Den Stundenplan|Die Klausur|Das Lehrbuch|Er bittet um Einsicht in die Klausur.
+Q|numbers_dates|a|Wann findet die Einsicht statt?|Mittwoch von 10 bis 12 Uhr|Montag von 8 bis 10 Uhr|Freitag von 14 bis 16 Uhr|Dienstag ganztags|Die Einsicht ist am Mittwoch von 10 bis 12 Uhr.
+Q|detail|b|Was soll er zur Einsicht mitbringen?|Das Lehrbuch|Seinen Studierendenausweis|Einen Laptop|Eine Kopie|Er soll den Studierendenausweis mitbringen.
+Q|detail|c|Was ist bei der Einsicht erlaubt?|Fotos machen|Kopien anfertigen|Notizen machen|Die Klausur mitnehmen|Kopien sind verboten, Notizen aber erlaubt.
+Q|numbers_dates|b|Innerhalb welcher Frist kann Widerspruch eingelegt werden?|Zwei Wochen|Vier Wochen|Sechs Monate|Ein Jahr|Der Widerspruch ist innerhalb von vier Wochen möglich.
+Q|detail|a|Bei wem legt man Widerspruch ein?|Beim Prüfungsamt|Beim Hausmeister|Beim Dekan persönlich|Beim Studierendenwerk|Der Widerspruch geht an das Prüfungsamt.
+Q|numbers_dates|c|Wie viele Prüfungsversuche gibt es insgesamt?|Einen|Zwei|Drei|Fünf|Es gibt insgesamt drei Versuche.
+Q|detail|a|Was bietet die Professorin jeden Dienstag an?|Ein Tutorium zur Klausurvorbereitung|Eine Vorlesung|Eine Sprechstunde|Eine Exkursion|Jeden Dienstag gibt es ein Tutorium.
+=== l2 | Hörverstehen 2: Interview über Ernährung
+Moderator: Frau Dr. Winter, Sie sind Ernährungswissenschaftlerin. Gibt es die eine gesunde Ernährung für alle?
+Dr. Winter: Nein, individuelle Unterschiede spielen eine Rolle. Es gibt aber robuste Grundregeln: viel Gemüse, Obst und Vollkorn, wenig stark verarbeitete Lebensmittel, Zucker und rotes Fleisch.
+Moderator: Was halten Sie von Diäten?
+Dr. Winter: Kurzfristige Diäten führen oft zum Jo-Jo-Effekt. Etwa 80 Prozent der Menschen nehmen innerhalb von fünf Jahren wieder zu. Besser ist eine dauerhafte Umstellung ohne Verbote.
+Moderator: Wie sieht es mit Nahrungsergänzungsmitteln aus?
+Dr. Winter: Bei ausgewogener Ernährung sind sie meist überflüssig. Ausnahmen sind etwa Vitamin B12 bei veganer Ernährung oder Folsäure in der Schwangerschaft. Wer unsicher ist, sollte Blutwerte prüfen lassen.
+Moderator: Ist Frühstück die wichtigste Mahlzeit?
+Dr. Winter: Das ist ein Mythos. Entscheidend ist die Gesamtmenge über den Tag. Manche fühlen sich ohne Frühstück gut, andere nicht.
+Moderator: Und Zucker?
+Dr. Winter: Die WHO empfiehlt, freien Zucker auf maximal zehn Prozent der Energiezufuhr zu begrenzen, besser auf fünf Prozent. Das sind etwa 25 Gramm am Tag. Eine Dose Limonade enthält oft schon die Hälfte davon oder mehr.
+---
+Q|detail|b|Gibt es eine gesunde Ernährung für alle?|Ja, genau eine|Nein, individuelle Unterschiede spielen eine Rolle|Ja, nur Rohkost|Nein, Ernährung ist egal|Sie sagt, individuelle Unterschiede spielen eine Rolle.
+Q|detail|a|Welche Grundregel nennt sie?|Viel Gemüse, Obst und Vollkorn|Viel Zucker|Viel Fleisch|Kein Gemüse|Sie nennt viel Gemüse, Obst und Vollkorn.
+Q|detail|c|Was folgt oft auf kurzfristige Diäten?|Dauerhafter Erfolg|Mehr Energie|Der Jo-Jo-Effekt|Besserer Schlaf|Kurzfristige Diäten führen oft zum Jo-Jo-Effekt.
+Q|numbers_dates|b|Wie viele Menschen nehmen innerhalb von fünf Jahren wieder zu?|Etwa 8 Prozent|Etwa 80 Prozent|Etwa 40 Prozent|Etwa 100 Prozent|Etwa 80 Prozent nehmen wieder zu.
+Q|detail|a|Was empfiehlt sie stattdessen?|Eine dauerhafte Umstellung ohne Verbote|Noch strengere Diäten|Kein Essen|Nur Säfte|Sie empfiehlt eine dauerhafte Umstellung ohne Verbote.
+Q|detail|b|Wann sind Nahrungsergänzungsmittel meist überflüssig?|Bei Sport|Bei ausgewogener Ernährung|Im Alter|Im Winter|Bei ausgewogener Ernährung sind sie meist überflüssig.
+Q|detail|c|Welche Ausnahme nennt sie?|Vitamin C im Sommer|Eisen für alle|Vitamin B12 bei veganer Ernährung|Zink für Kinder|Sie nennt Vitamin B12 bei veganer Ernährung.
+Q|detail|a|Was nennt sie über das Frühstück?|Es sei als wichtigste Mahlzeit ein Mythos.|Es sei unverzichtbar.|Es sei schädlich.|Es sei nur für Kinder.|Entscheidend sei die Gesamtmenge über den Tag.
+Q|numbers_dates|b|Wie viel freier Zucker pro Tag entspricht fünf Prozent der Energie etwa?|10 Gramm|25 Gramm|100 Gramm|250 Gramm|Das sind etwa 25 Gramm am Tag.
+Q|detail|c|Was enthält eine Dose Limonade oft?|Keinen Zucker|Nur Süßstoff|Die Hälfte der empfohlenen Menge oder mehr|Fünf Gramm|Eine Dose enthält oft die Hälfte davon oder mehr.
+=== l3 | Hörverstehen 3: Vortrag über den Rhein
+Meine Damen und Herren, der Rhein ist mit rund 1 230 Kilometern einer der längsten Flüsse Europas. Er entspringt in den Schweizer Alpen, durchfließt oder begrenzt sechs Länder und mündet in den Niederlanden in die Nordsee. In Deutschland ist er die wichtigste Wasserstraße; über ihn werden jährlich mehr als 200 Millionen Tonnen Güter transportiert.
+Historisch bildete der Rhein lange die Grenze des Römischen Reichs. Entlang des Flusses entstanden Städte wie Köln, Mainz und Straßburg. Im Mittelalter prägten Burgen und Zollstationen das Mittelrheintal, das heute zum UNESCO-Welterbe gehört. Die Romantik des 19. Jahrhunderts machte den Rhein zu einem Symbol, etwa durch die Sage der Loreley.
+Im 19. und 20. Jahrhundert wurde der Fluss stark begradigt, um Schifffahrt und Landgewinnung zu erleichtern. Das hatte Folgen: Hochwasser laufen schneller ab und verschärfen sich flussabwärts. Nach einem Chemieunfall bei Basel im Jahr 1986 starben Hunderttausende Fische; dieses Ereignis führte zu einem Umdenken. Heute haben Anrainerstaaten gemeinsam ein Aktionsprogramm beschlossen, und der Lachs ist in Teile des Flusses zurückgekehrt.
+Aktuelle Herausforderungen sind der Klimawandel und niedrige Pegelstände. Bei Trockenheit können Schiffe nur mit Teilladung fahren, was Transportkosten erhöht und die Industrie belastet. Zugleich werden Renaturierungsprojekte vorangetrieben, die dem Fluss mehr Raum geben, etwa durch Überflutungsflächen.
+---
+Q|numbers_dates|a|Wie lang ist der Rhein etwa?|1 230 Kilometer|123 Kilometer|12 300 Kilometer|630 Kilometer|Der Rhein ist rund 1 230 Kilometer lang.
+Q|detail|b|Wo entspringt der Rhein?|In den Pyrenäen|In den Schweizer Alpen|In den Niederlanden|In der Eifel|Er entspringt in den Schweizer Alpen.
+Q|detail|c|Wohin mündet er?|In das Schwarze Meer|In die Ostsee|In die Nordsee|In den Atlantik bei Lissabon|Er mündet in den Niederlanden in die Nordsee.
+Q|numbers_dates|a|Wie viele Tonnen Güter werden jährlich transportiert?|Mehr als 200 Millionen|Etwa 2 Millionen|Etwa 20 000|Genau eine Million|Es sind mehr als 200 Millionen Tonnen.
+Q|detail|b|Was bildete der Rhein historisch lange?|Eine Handelsstraße ohne Grenze|Die Grenze des Römischen Reichs|Eine Insel|Ein Meer|Er bildete lange die Grenze des Römischen Reichs.
+Q|detail|c|Was gehört heute zum UNESCO-Welterbe?|Die Nordsee|Der Bodensee|Das Mittelrheintal|Die Alpen|Das Mittelrheintal gehört zum Welterbe.
+Q|detail|a|Warum wurde der Fluss begradigt?|Um Schifffahrt und Landgewinnung zu erleichtern|Um Fische zu schützen|Um Hochwasser zu fördern|Um Touristen anzulocken|Das erleichterte Schifffahrt und Landgewinnung.
+Q|detail|b|Welche Folge hatte die Begradigung?|Hochwasser laufen langsamer ab.|Hochwasser laufen schneller ab und verschärfen sich flussabwärts.|Es gab weniger Wasser.|Es gab mehr Fische.|Hochwasser laufen schneller ab.
+Q|numbers_dates|c|Wann war der Chemieunfall bei Basel?|1886|1936|1986|2016|Der Unfall war im Jahr 1986.
+Q|detail|a|Was verursacht bei Trockenheit Probleme?|Niedrige Pegelstände, sodass Schiffe nur mit Teilladung fahren können|Zu viel Wasser|Zu viele Fische|Zu viele Touristen|Niedrige Pegel erhöhen die Transportkosten.
