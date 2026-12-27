@@ -1,0 +1,38 @@
+"""Diğer Sınavlar (uluslararası sertifika sınavları) için hazır deneme profilleri (27 Aralık 2026).
+
+Her profil: bölümler (sıra, süre, soru sayısı) ve deneme sayısı. Yalnızca resmi kılavuzdan doğrulanmış
+sınavlar buraya eklenir; doğrulanmayanlar eklenmez (arayüzde "yakında" görünür).
+Konuşma bölümü yok. Dinleme için ses dosyası yok: metin cihazın sesli okumasıyla (web/mobil TTS) okunur.
+Yazma bölümü yapay zekâ ile puanlanmaz; model cevap ve kriter listesiyle kendini değerlendirme yapılır.
+"""
+from __future__ import annotations
+
+MOCKS_PER_EXAM = 10
+FREE_MOCKS = {1}  # herkese açık deneme numaraları; diğerleri premium
+
+PROFILES: dict[str, dict] = {
+    "ielts": {
+        "name": "IELTS Academic", "lang": "en",
+        "sections": [
+            {"key": "reading", "label": "Okuma (Reading)", "minutes": 60, "count": 40, "group_sizes": [13, 13, 14]},
+            {"key": "listening", "label": "Dinleme (Listening)", "minutes": 30, "count": 40, "group_sizes": [10, 10, 10, 10], "tts": True},
+            {"key": "writing", "label": "Yazma (Writing)", "minutes": 60, "count": 2, "writing": True},
+        ],
+    },
+}
+
+
+def profile(exam: str) -> dict:
+    return PROFILES[exam]
+
+
+def total_items(exam: str) -> int:
+    return sum(s["count"] for s in PROFILES[exam]["sections"])
+
+
+def scored_items(exam: str) -> int:
+    return sum(s["count"] for s in PROFILES[exam]["sections"] if not s.get("writing"))
+
+
+def total_minutes(exam: str) -> int:
+    return sum(s["minutes"] for s in PROFILES[exam]["sections"])
