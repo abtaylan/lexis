@@ -1,0 +1,34 @@
+{
+ "tasks": [
+  {
+   "prompt": "WRITING TASK 1\nThe table shows the average number of hours per week that people in three age groups spent on four leisure activities in 2022.\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+   "data": "Hours per week spent on leisure activities, 2022\n\nActivity | Age 16-24 | Age 25-54 | Age 55 and over\nWatching television | 9 | 14 | 24\nUsing social media | 15 | 8 | 3\nSport and exercise | 6 | 4 | 3\nReading | 2 | 3 | 7",
+   "min_words": 150,
+   "minutes": 20,
+   "rubric": [
+    "Task Achievement: you wrote an overview stating that television and reading rise with age while social media and sport fall",
+    "Task Achievement: you used accurate figures, for example 24 hours of television for the oldest group",
+    "Task Achievement: you compared the age groups for each activity",
+    "Coherence and Cohesion: your paragraphs are logical, with a clear introduction, overview and details",
+    "Lexical Resource: you used varied vocabulary for comparison, such as whereas, far more than, twice as much",
+    "Grammatical Range: you wrote at least 150 words and used comparatives and past tenses correctly"
+   ],
+   "model": "The table shows how many hours per week people in three age groups spent on four leisure activities in 2022. Overall, older people spent far more time watching television and reading, whereas younger people devoted more time to social media and sport.\n\nWatching television was the most popular activity for the two older groups. People aged 55 and over watched 24 hours a week, which was almost three times as much as the youngest group, who watched only 9 hours. The middle group came in between, with 14 hours. Reading followed a similar pattern, rising from 2 hours for the 16 to 24 group to 3 hours for those aged 25 to 54, and to 7 hours for the oldest group.\n\nIn contrast, social media was by far the main activity for young people, who spent 15 hours on it, compared with 8 hours for the 25 to 54 age group and just 3 hours for those aged 55 and over. Sport and exercise were less common overall, but they also declined with age, from 6 hours for the youngest to 4 hours and then 3 hours for the older groups."
+  },
+  {
+   "prompt": "WRITING TASK 2\nSome people think that children should begin formal education at a very early age. Others believe that they should not start school until they are older.\nDiscuss both views and give your own opinion.\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\nWrite at least 250 words.",
+   "data": null,
+   "min_words": 250,
+   "minutes": 40,
+   "rubric": [
+    "Task Response: you discussed both views and gave a clear opinion throughout the essay",
+    "Task Response: you supported each main idea with explanation or an example",
+    "Coherence and Cohesion: your paragraphs are logically ordered with clear topic sentences",
+    "Lexical Resource: you used precise vocabulary such as formal education, early years, social skills, play-based learning, burnout",
+    "Grammatical Range and Accuracy: you used a range of complex sentences and kept errors to a minimum",
+    "Length: you wrote at least 250 words"
+   ],
+   "model": "At what age should a child start school? In some countries, children begin formal lessons at four or even three, while in others, such as Finland, they start at seven. Supporters of early schooling believe that it gives children an advantage, whereas critics say that young children need time to play. I believe that starting later is better, provided that young children have good early care.\n\nThose who favour an early start make two main points. First, young children learn quickly, and early exposure to letters and numbers might give them a head start. Second, early schooling is useful for working parents, because it offers safe and affordable childcare. These points have some force, particularly for children from poor homes, who may benefit from a stimulating environment.\n\nHowever, the evidence that early formal lessons produce long-term gains is weak. Research in several countries has shown that children who begin reading instruction at seven catch up with those who began at five within a few years, and often show a better attitude to learning. Young children also learn best through play, which develops language, creativity and social skills far more naturally than sitting at a desk. Pressure at an early age can cause anxiety and a loss of interest, which may lead to burnout in later years.\n\nFor this reason, I think that governments should provide high-quality, play-based nurseries for children until about the age of six, and then introduce formal lessons. This approach meets the needs of working parents, while allowing children to enjoy a relaxed childhood.\n\nIn conclusion, although early education may provide some short-term benefits, children generally gain more from starting formal lessons later, after a period of play-based learning."
+  }
+ ]
+}

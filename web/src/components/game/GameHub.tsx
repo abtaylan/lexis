@@ -1,4 +1,6 @@
 /* eslint-disable @next/next/no-img-element */
+import { ChevronLeft, ChevronRight } from 'lucide-react';
+import { useCallback, useEffect, useRef, useState, type ReactNode } from 'react';
 import { dailyIndex, gameHubT } from '@/lib/gameHubStrings';
 
 const LOGOS: Record<string, string> = {
@@ -29,6 +31,76 @@ const LOGOS: Record<string, string> = {
   clip: 'muzikle-ogren',
 };
 const src = (key: string) => `/game-logos/${LOGOS[key]}.jpg`;
+
+const ARROWS: Record<string, [string, string]> = {
+  tr: ['Önceki', 'Sonraki'],
+  en: ['Previous', 'Next'],
+  ar: ['السابق', 'التالي'],
+  ru: ['Назад', 'Вперёд'],
+  de: ['Zurück', 'Weiter'],
+  fr: ['Précédent', 'Suivant'],
+  es: ['Anterior', 'Siguiente'],
+  it: ['Precedente', 'Successivo'],
+  ja: ['前へ', '次へ'],
+  pt: ['Anterior', 'Próximo'],
+  nl: ['Vorige', 'Volgende'],
+  ko: ['이전', '다음'],
+  zh: ['上一个', '下一个'],
+};
+
+/** Yatay oyun sırası: farede kaydırma ve kaydırma çubuğu yok, oklarla ilerlenir (dokunmatikte parmakla da kayar). */
+function ArrowRow({ locale, children }: { locale: string; children: ReactNode }) {
+  const ref = useRef<HTMLDivElement>(null);
+  const [edge, setEdge] = useState({ start: true, end: true });
+  const [prev, next] = ARROWS[locale] ?? ARROWS.en;
+
+  const update = useCallback(() => {
+    const el = ref.current;
+    if (!el) return;
+    const pos = Math.abs(el.scrollLeft); // RTL'de scrollLeft negatiftir
+    setEdge({ start: pos <= 1, end: pos + el.clientWidth >= el.scrollWidth - 1 });
+  }, []);
+
+  useEffect(() => {
+    const el = ref.current;
+    if (!el) return;
+    const observer = new ResizeObserver(update);
+    observer.observe(el);
+    return () => observer.disconnect();
+  }, [update, children]);
+
+  const move = (step: 1 | -1) => {
+    const el = ref.current;
+    if (!el) return;
+    const dir = getComputedStyle(el).direction === 'rtl' ? -1 : 1;
+    el.scrollBy({ left: step * dir * el.clientWidth * 0.8, behavior: 'smooth' });
+  };
+
+  const arrow =
+    'absolute top-[4.5rem] md:top-20 z-10 flex h-11 w-11 -translate-y-1/2 items-center justify-center rounded-full bg-white text-gray-900 shadow-lg ring-1 ring-black/5 hover:bg-indigo-50 dark:bg-slate-800 dark:text-white dark:hover:bg-slate-700';
+
+  return (
+    <div className="relative">
+      <div
+        ref={ref}
+        onScroll={update}
+        className="flex snap-x gap-3 overflow-x-auto pb-2 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden [@media(pointer:fine)]:overflow-x-hidden"
+      >
+        {children}
+      </div>
+      {!edge.start && (
+        <button type="button" aria-label={prev} onClick={() => move(-1)} className={`${arrow} start-1`}>
+          <ChevronLeft className="h-6 w-6 rtl:rotate-180" />
+        </button>
+      )}
+      {!edge.end && (
+        <button type="button" aria-label={next} onClick={() => move(1)} className={`${arrow} end-1`}>
+          <ChevronRight className="h-6 w-6 rtl:rotate-180" />
+        </button>
+      )}
+    </div>
+  );
+}
 
 export type HubCard = { key: string; title: string; desc?: string; onClick: () => void };
 export type HubSection = { key: string; title: string; cards: HubCard[] };
@@ -94,7 +166,7 @@ export function GameHub({
               </button>
             )}
           </div>
-          <div className="flex snap-x gap-3 overflow-x-auto pb-2">{sec.cards.map((c) => tile(c, 'w-36 md:w-40 shrink-0 snap-start'))}</div>
+          <ArrowRow locale={locale}>{sec.cards.map((c) => tile(c, 'w-36 md:w-40 shrink-0 snap-start'))}</ArrowRow>
         </section>
       ))}
     </div>

@@ -1,4 +1,5 @@
 'use client';
+/* eslint-disable @next/next/no-img-element */
 
 // Games.tsx — 37 oyun modu (son 21'i 26 Aralık 2026, metinleri lib/newGames.ts) (13 Aralık 2026 yeniden tasarım): solda seçilebilir oyun düğmeleri, sağda seçili oyunun
 // büyük paneli. Panel 3,5 sn'de bir kendiliğinden sıradaki oyuna geçer; fare üstündeyken ya da kullanıcı seçince durur.
@@ -33,6 +34,23 @@ const GAMES: { icon: LucideIcon; fg: string; nameKey: TranslationKey; descKey: T
   { icon: Fish, fg: '#22D3EE', nameKey: 'game16Name', descKey: 'game16Desc' },
 ];
 
+// public/game-logos: GAMES sırasıyla; yeni oyunlarda logosu olanlar. Logosu henüz olmayan oyun simgeyle gösterilir.
+const LOGOS = [
+  'coktan-secmeli', 'adam-asmaca', 'yazma', 'dinleme', 'sprint', 'eslestirme', 'cumle-kurma', 'bosluk-doldurma',
+  'dogru-yanlis', 'kelime-zinciri', 'lingo', 'cengel-bulmaca', 'haydi-konusalim', 'muzikle-ogren', 'harf-cemberi', 'olta-duellosu',
+];
+const NEW_LOGOS: Partial<Record<NewGameId, string>> = {
+  match: 'eslestirme-cilginligi',
+  arena: 'kelime-arenasi',
+  bluff: 'kandir-beni',
+  babel: 'babil-duellosu',
+  phone: 'bozuk-telefon',
+  teamlive: 'takim-canli',
+  lava: 'lav-kacisi',
+  escape: 'kacis-odasi',
+  gold: 'altin-avi',
+};
+
 const NEW: Record<NewGameId, { icon: LucideIcon; fg: string }> = {
   match: { icon: Shuffle, fg: '#5FD08B' },
   arena: { icon: Swords, fg: '#F27B7B' },
@@ -61,8 +79,8 @@ export function Games() {
   const { t, locale } = useLocale();
   const listRef = useRef<HTMLUListElement>(null);
   const games = [
-    ...GAMES.map((x) => ({ id: x.nameKey as string, icon: x.icon, fg: x.fg, name: t(x.nameKey), desc: t(x.descKey) })),
-    ...(Object.keys(NEW) as NewGameId[]).map((id) => ({ id: id as string, ...NEW[id], name: NEW_GAMES[locale][id][0], desc: NEW_GAMES[locale][id][1] })),
+    ...GAMES.map((x, k) => ({ logo: LOGOS[k] as string | undefined, id: x.nameKey as string, icon: x.icon, fg: x.fg, name: t(x.nameKey), desc: t(x.descKey) })),
+    ...(Object.keys(NEW) as NewGameId[]).map((id) => ({ id: id as string, logo: NEW_LOGOS[id], ...NEW[id], name: NEW_GAMES[locale][id][0], desc: NEW_GAMES[locale][id][1] })),
   ];
   const count = games.length;
   const [i, setI] = useState(0);
@@ -115,9 +133,13 @@ export function Games() {
                   onPointerEnter={() => setI(k)}
                   className={`flex w-full items-center gap-3 rounded-2xl border p-3 text-start transition ${on ? 'border-white/30 bg-white/10' : 'border-white/10 bg-white/[0.03] hover:bg-white/[0.07]'}`}
                 >
-                  <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl" style={{ background: `${x.fg}26`, color: x.fg }}>
-                    <XIcon className="h-5 w-5" />
-                  </span>
+                  {x.logo ? (
+                    <img src={`/game-logos/${x.logo}.jpg`} alt="" width={44} height={44} loading="lazy" className="h-11 w-11 shrink-0 rounded-xl object-cover" />
+                  ) : (
+                    <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl" style={{ background: `${x.fg}26`, color: x.fg }}>
+                      <XIcon className="h-5 w-5" />
+                    </span>
+                  )}
                   <span className="text-sm font-semibold leading-tight text-gray-900">{x.name}</span>
                 </button>
               </li>
@@ -133,9 +155,13 @@ export function Games() {
         >
           <div aria-hidden className="pointer-events-none absolute -right-16 -top-16 h-64 w-64 rounded-full opacity-30 blur-3xl" style={{ background: g.fg }} />
           <Icon aria-hidden className="absolute -bottom-8 -right-6 h-56 w-56 opacity-[0.07]" style={{ color: g.fg }} strokeWidth={1.2} />
-          <span className="relative flex h-16 w-16 items-center justify-center rounded-2xl" style={{ background: `${g.fg}2e`, color: g.fg }}>
-            <Icon className="h-8 w-8" />
-          </span>
+          {g.logo ? (
+            <img src={`/game-logos/${g.logo}.jpg`} alt="" width={176} height={176} className="relative h-36 w-36 rounded-3xl object-cover shadow-lg sm:h-44 sm:w-44" />
+          ) : (
+            <span className="relative flex h-16 w-16 items-center justify-center rounded-2xl" style={{ background: `${g.fg}2e`, color: g.fg }}>
+              <Icon className="h-8 w-8" />
+            </span>
+          )}
           <div className="relative">
             <h3 className="display text-2xl font-bold text-gray-900 sm:text-3xl">{g.name}</h3>
             <p className="mt-3 max-w-md text-base leading-relaxed text-gray-500">{g.desc}</p>

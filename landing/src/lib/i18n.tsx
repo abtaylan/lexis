@@ -194,6 +194,7 @@ export const dictionaries = {
     faqQ4: 'Verilerim güvende mi?', faqA4: 'Hesap verilerin ve öğrenme geçmişin sana özeldir; başka kullanıcılar yalnızca sen paylaşmayı tercih ettiğin (profil, istatistik özeti gibi) bilgileri görebilir.',
     faqQ5: 'Mobil uygulama var mı?', faqA5: "Evet! Lexis mobil uygulaması App Store ve Google Play’de yayında; aynı hesabınla giriş yapıp kaldığın yerden devam edebilirsin. İstersen web sürümünü telefon tarayıcından da kullanabilirsin.",
     faqQ6: 'Nasıl iletişime geçebilirim?', faqA6: 'Aşağıdaki e-posta adresinden veya sosyal medya hesaplarımızdan bize ulaşabilirsin.',
+    faqQ7: "Essay yazmayı da öğretiyor mu?", faqA7: "Evet. Yazma Atölyesi’nde IELTS, TOEFL gibi sınavlar için adım adım essay dersleri, hazır şablonlar ve kalıp kütüphanesi var. Dersler şimdilik Türkçe anlatımlı ve İngilizce yazma içindir.",
 
     ctaTitle: 'Bugün öğrenmeye başla',
     ctaSubtitle: 'Kaydolman bir dakikadan az sürer, hesabın tamamen ücretsizdir.',
@@ -312,6 +313,7 @@ export const dictionaries = {
     faqQ4: 'Is my data safe?', faqA4: 'Your account data and learning history are private to you; other users can only see information you choose to share, such as your profile or stats summary.',
     faqQ5: 'Is there a mobile app?', faqA5: "Yes! The Lexis mobile app is available on the App Store and Google Play — sign in with the same account and pick up where you left off. You can also use the web version from your phone’s browser.",
     faqQ6: 'How can I get in touch?', faqA6: 'You can reach us by email or through our social media accounts below.',
+    faqQ7: "Does it teach essay writing?", faqA7: "Yes. The Writing Workshop offers step-by-step essay lessons for exams such as IELTS and TOEFL, ready templates and a phrase library. Lessons are currently available to Turkish speakers learning English.",
 
     ctaTitle: 'Start learning today',
     ctaSubtitle: 'Signing up takes less than a minute, and your account is completely free.',
@@ -430,6 +432,7 @@ export const dictionaries = {
     faqQ4: 'Sind meine Daten sicher?', faqA4: 'Deine Kontodaten und dein Lernverlauf sind privat; andere Nutzer sehen nur Informationen, die du bewusst teilst, etwa dein Profil oder deine Statistikübersicht.',
     faqQ5: 'Gibt es eine mobile App?', faqA5: "Ja! Die Lexis-App ist im App Store und bei Google Play erhältlich — melde dich mit demselben Konto an und mache dort weiter, wo du aufgehört hast. Die Web-Version kannst du außerdem im Browser deines Telefons nutzen.",
     faqQ6: 'Wie kann ich Kontakt aufnehmen?', faqA6: 'Du erreichst uns per E-Mail oder über unsere unten aufgeführten Social-Media-Konten.',
+    faqQ7: "Kann man auch Essays schreiben lernen?", faqA7: "Ja. Die Schreibwerkstatt bietet Schritt-für-Schritt-Lektionen für Prüfungen wie IELTS und TOEFL, Vorlagen und eine Phrasensammlung. Die Lektionen gibt es derzeit für Türkischsprachige, die Englisch lernen.",
 
     ctaTitle: 'Beginne noch heute zu lernen',
     ctaSubtitle: 'Die Anmeldung dauert weniger als eine Minute und dein Konto ist völlig kostenlos.',
@@ -548,6 +551,7 @@ export const dictionaries = {
     faqQ4: 'Mes données sont-elles en sécurité ?', faqA4: 'Vos données de compte et votre historique d’apprentissage vous sont propres ; les autres utilisateurs ne voient que les informations que vous choisissez de partager, comme votre profil ou votre résumé de statistiques.',
     faqQ5: 'Existe-t-il une application mobile ?', faqA5: "Oui ! L’application mobile Lexis est disponible sur l’App Store et Google Play — connecte-toi avec le même compte et reprends là où tu t’étais arrêté. Tu peux aussi utiliser la version web depuis le navigateur de ton téléphone.",
     faqQ6: 'Comment puis-je vous contacter ?', faqA6: 'Vous pouvez nous joindre par e-mail ou via nos comptes de réseaux sociaux ci-dessous.',
+    faqQ7: "Est-ce qu’on apprend aussi à rédiger des essays ?", faqA7: "Oui. L’atelier d’écriture propose des leçons pas à pas pour des examens comme l’IELTS et le TOEFL, des modèles et une bibliothèque d’expressions. Elles sont pour l’instant réservées aux turcophones qui apprennent l’anglais.",
 
     ctaTitle: 'Commencez à apprendre dès aujourd’hui',
     ctaSubtitle: 'L’inscription prend moins d’une minute et votre compte est entièrement gratuit.',
@@ -666,6 +670,7 @@ export const dictionaries = {
     faqQ4: '¿Mis datos están seguros?', faqA4: 'Los datos de tu cuenta y tu historial de aprendizaje son privados; otros usuarios solo ven la información que decidas compartir, como tu perfil o tu resumen de estadísticas.',
     faqQ5: '¿Hay una aplicación móvil?', faqA5: "¡Sí! La aplicación móvil de Lexis está disponible en App Store y Google Play: inicia sesión con la misma cuenta y continúa donde lo dejaste. También puedes usar la versión web desde el navegador de tu teléfono.",
     faqQ6: '¿Cómo puedo contactaros?', faqA6: 'Puedes escribirnos por correo electrónico o a través de nuestras redes sociales que aparecen abajo.',
+    faqQ7: "¿También enseña a escribir essays?", faqA7: "Sí. El taller de escritura ofrece lecciones paso a paso para exámenes como IELTS y TOEFL, plantillas y una biblioteca de expresiones. Por ahora están disponibles para hablantes de turco que aprenden inglés.",
 
     ctaTitle: 'Empieza a aprender hoy',
     ctaSubtitle: 'Registrarte lleva menos de un minuto y tu cuenta es completamente gratuita.',
@@ -784,6 +789,7 @@ export const dictionaries = {
     faqQ4: 'I miei dati sono al sicuro?', faqA4: 'I dati del tuo account e la tua cronologia di apprendimento sono privati; gli altri utenti vedono solo le informazioni che scegli di condividere, come il tuo profilo o il riepilogo statistiche.',
     faqQ5: 'Esiste un’app mobile?', faqA5: "Sì! L’app mobile di Lexis è disponibile su App Store e Google Play: accedi con lo stesso account e riprendi da dove avevi lasciato. Puoi usare anche la versione web dal browser del tuo telefono.",
     faqQ6: 'Come posso contattarvi?', faqA6: 'Puoi scriverci via email o tramite i nostri account social qui sotto.',
+    faqQ7: "Insegna anche a scrivere essay?", faqA7: "Sì. Il laboratorio di scrittura offre lezioni passo dopo passo per esami come IELTS e TOEFL, modelli e una raccolta di espressioni. Per ora sono disponibili a chi parla turco e studia inglese.",
 
     ctaTitle: 'Inizia a imparare oggi',
     ctaSubtitle: 'La registrazione richiede meno di un minuto e il tuo account è completamente gratuito.',
@@ -902,6 +908,7 @@ export const dictionaries = {
     faqQ4: 'В безопасности ли мои данные?', faqA4: 'Данные вашего аккаунта и история обучения принадлежат только вам; другие пользователи видят лишь ту информацию, которой вы решили поделиться, например профиль или сводку статистики.',
     faqQ5: 'Есть ли мобильное приложение?', faqA5: "Да! Мобильное приложение Lexis доступно в App Store и Google Play — войди в тот же аккаунт и продолжай с того места, где остановился. Веб-версией можно также пользоваться в браузере телефона.",
     faqQ6: 'Как с вами связаться?', faqA6: 'Вы можете написать нам на электронную почту или связаться через наши социальные сети ниже.',
+    faqQ7: "Можно ли научиться писать эссе?", faqA7: "Да. В мастерской письма есть пошаговые уроки для экзаменов вроде IELTS и TOEFL, шаблоны и библиотека выражений. Пока уроки доступны носителям турецкого, изучающим английский.",
 
     ctaTitle: 'Начните учиться уже сегодня',
     ctaSubtitle: 'Регистрация занимает меньше минуты, а ваш аккаунт полностью бесплатный.',
@@ -1020,6 +1027,7 @@ export const dictionaries = {
     faqQ4: 'هل بياناتي آمنة؟', faqA4: 'بيانات حسابك وسجل تعلّمك خاصة بك؛ ولا يرى المستخدمون الآخرون سوى المعلومات التي تختار مشاركتها، مثل ملفك الشخصي أو ملخّص إحصائياتك.',
     faqQ5: 'هل يوجد تطبيق للهاتف المحمول؟', faqA5: "نعم! تطبيق Lexis للهاتف المحمول متاح على App Store وGoogle Play — سجّل الدخول بالحساب نفسه وأكمل من حيث توقفت. ويمكنك أيضًا استخدام نسخة الويب من متصفح هاتفك.",
     faqQ6: 'كيف يمكنني التواصل معكم؟', faqA6: 'يمكنك التواصل معنا عبر البريد الإلكتروني أو عبر حساباتنا على وسائل التواصل الاجتماعي أدناه.',
+    faqQ7: "هل يعلّم كتابة المقالات أيضاً؟", faqA7: "نعم. توفّر ورشة الكتابة دروساً متدرجة لامتحانات مثل IELTS وTOEFL، وقوالب جاهزة ومكتبة عبارات. الدروس متاحة حالياً للناطقين بالتركية الذين يتعلمون الإنجليزية.",
 
     ctaTitle: 'ابدأ التعلّم اليوم',
     ctaSubtitle: 'التسجيل يستغرق أقل من دقيقة، وحسابك مجاني بالكامل.',
@@ -1138,6 +1146,7 @@ export const dictionaries = {
     faqQ4: 'データは安全ですか?', faqA4: 'アカウントデータと学習履歴は本人専用です。他のユーザーは、あなたが共有を選択した情報(プロフィールや統計サマリーなど)のみ閲覧できます。',
     faqQ5: 'モバイルアプリはありますか?', faqA5: "はい！LexisのモバイルアプリはApp StoreとGoogle Playで配信中です。同じアカウントでログインすれば、続きから学習できます。スマートフォンのブラウザからウェブ版を利用することもできます。",
     faqQ6: 'どのように連絡すればいいですか?', faqA6: '下記のメールアドレス、またはソーシャルメディアアカウントからご連絡いただけます。',
+    faqQ7: "エッセイの書き方も学べますか？", faqA7: "はい。ライティング工房では、IELTSやTOEFLなどの試験向けの段階的なレッスン、テンプレート、表現集を用意しています。現在は英語を学ぶトルコ語話者向けです。",
 
     ctaTitle: '今日から学習を始めよう',
     ctaSubtitle: '登録は1分もかからず、アカウントは完全無料です。',
@@ -1256,6 +1265,7 @@ export const dictionaries = {
     faqQ4: 'Os meus dados estão seguros?', faqA4: 'Os dados da tua conta e o teu histórico de aprendizagem são privados; outros utilizadores só veem a informação que escolheres partilhar, como o teu perfil ou o resumo de estatísticas.',
     faqQ5: 'Existe uma aplicação móvel?', faqA5: "Sim! A aplicação móvel do Lexis está disponível na App Store e no Google Play — inicia sessão com a mesma conta e continua de onde ficaste. Também podes usar a versão web a partir do navegador do teu telemóvel.",
     faqQ6: 'Como posso entrar em contacto?', faqA6: 'Podes contactar-nos pelo email ou através das nossas redes sociais abaixo.',
+    faqQ7: "Também ensina a escrever essays?", faqA7: "Sim. A oficina de escrita tem lições passo a passo para exames como o IELTS e o TOEFL, modelos e uma biblioteca de expressões. Para já, estão disponíveis para falantes de turco que aprendem inglês.",
 
     ctaTitle: 'Começa a aprender hoje',
     ctaSubtitle: 'O registo demora menos de um minuto e a tua conta é totalmente gratuita.',
@@ -1374,6 +1384,7 @@ export const dictionaries = {
     faqQ4: '我的数据安全吗？', faqA4: '你的账号数据和学习记录仅对你自己可见；其他用户只能看到你选择分享的信息，例如你的个人资料或统计摘要。',
     faqQ5: '有手机应用吗？', faqA5: "有！Lexis 手机应用已在 App Store 和 Google Play 上架，用同一个账号登录即可从上次的进度继续学习。你也可以在手机浏览器中使用网页版。",
     faqQ6: '如何联系你们？', faqA6: '你可以通过邮箱或下方的社交媒体账号联系我们。',
+    faqQ7: "也可以学写作文吗？", faqA7: "可以。写作工坊提供面向 IELTS、TOEFL 等考试的分步课程、模板和句型库。课程目前面向学习英语的土耳其语用户开放。",
 
     ctaTitle: '今天就开始学习',
     ctaSubtitle: '注册不到一分钟，账号完全免费。',
@@ -1492,6 +1503,7 @@ export const dictionaries = {
     faqQ4: '내 데이터는 안전한가요?', faqA4: '계정 데이터와 학습 기록은 비공개이며, 다른 사용자는 회원님이 공유하기로 선택한 정보(예: 프로필이나 통계 요약)만 볼 수 있습니다.',
     faqQ5: '모바일 앱이 있나요?', faqA5: "네! Lexis 모바일 앱은 App Store와 Google Play에서 이용하실 수 있습니다. 같은 계정으로 로그인하면 이어서 학습할 수 있고, 휴대폰 브라우저에서 웹 버전도 사용하실 수 있습니다.",
     faqQ6: '어떻게 문의할 수 있나요?', faqA6: '이메일 또는 아래 소셜 미디어 계정을 통해 문의하실 수 있습니다.',
+    faqQ7: "에세이 쓰기도 배울 수 있나요?", faqA7: "네. 글쓰기 공방에는 IELTS, TOEFL 같은 시험을 위한 단계별 레슨, 템플릿, 표현 모음이 있습니다. 현재는 영어를 배우는 튀르키예어 사용자에게 제공됩니다.",
 
     ctaTitle: '오늘 학습을 시작하세요',
     ctaSubtitle: '가입은 1분도 걸리지 않으며, 계정은 완전 무료입니다.',
@@ -1610,6 +1622,7 @@ export const dictionaries = {
     faqQ4: 'Zijn mijn gegevens veilig?', faqA4: 'Je accountgegevens en leergeschiedenis zijn privé; andere gebruikers zien alleen informatie die je zelf deelt, zoals je profiel of statistiekenoverzicht.',
     faqQ5: 'Is er een mobiele app?', faqA5: "Ja! De Lexis-app is beschikbaar in de App Store en Google Play — log in met hetzelfde account en ga verder waar je gebleven was. Je kunt ook de webversie gebruiken in de browser van je telefoon.",
     faqQ6: 'Hoe kan ik contact opnemen?', faqA6: 'Je kunt ons bereiken via e-mail of via onze sociale media hieronder.',
+    faqQ7: "Leer je er ook essays schrijven?", faqA7: "Ja. Het Schrijfatelier biedt stap-voor-staplessen voor examens zoals IELTS en TOEFL, sjablonen en een zinnenbibliotheek. De lessen zijn nu beschikbaar voor Turkstaligen die Engels leren.",
 
     ctaTitle: 'Begin vandaag met leren',
     ctaSubtitle: 'Aanmelden duurt minder dan een minuut en je account is helemaal gratis.',

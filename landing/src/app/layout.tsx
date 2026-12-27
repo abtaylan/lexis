@@ -27,6 +27,10 @@ export const metadata: Metadata = {
     'ingilizce kelime öğren',
     'kelime kartları',
     'flashcard',
+    'ielts essay yazma',
+    'toefl essay yazma',
+    'ielts essay writing',
+    'toefl essay writing',
   ],
   applicationName: 'Lexis',
   authors: [{ name: 'Lexis' }],
@@ -183,6 +187,14 @@ const faqJsonLd = {
       acceptedAnswer: {
         '@type': 'Answer',
         text: 'Aşağıdaki e-posta adresinden veya sosyal medya hesaplarımızdan bize ulaşabilirsin.',
+      },
+    },
+    {
+      '@type': 'Question',
+      name: "Essay yazmayı da öğretiyor mu?",
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: "Evet. Yazma Atölyesi’nde IELTS, TOEFL gibi sınavlar için adım adım essay dersleri, hazır şablonlar ve kalıp kütüphanesi var. Dersler şimdilik Türkçe anlatımlı ve İngilizce yazma içindir.",
       },
     },
   ],

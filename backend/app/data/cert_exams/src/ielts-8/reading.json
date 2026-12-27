@@ -1,0 +1,490 @@
+{
+ "groups": [
+  {
+   "key": "r1",
+   "title": "Passage 1: How Do Birds Find Their Way?",
+   "passage": "A  Every autumn, billions of birds leave their breeding grounds and fly thousands of kilometres to warmer regions, and every spring most return to the same area, sometimes to the same tree. The Arctic tern makes the longest journey of all, flying from the Arctic to the Antarctic and back again, a round trip of around seventy thousand kilometres. How such small animals navigate across oceans and continents has puzzled scientists for centuries.\n\nB  Experiments have shown that birds use several different cues, and that they combine them. During the day, many species use the position of the sun, adjusting for the time of day with an internal clock. At night, they use the stars. In a famous experiment, researchers placed young birds in a planetarium and showed that they oriented themselves by the rotation of the sky around a fixed point, not by individual stars.\n\nC  Birds also appear to sense the Earth's magnetic field. When captive birds are kept in a room where the magnetic field is artificially changed, they turn in the direction they would expect from the new field. Scientists believe that a protein in the bird's eye may react to magnetic fields, allowing the bird, in effect, to see the field as a pattern superimposed on its normal vision, though the exact mechanism has not yet been confirmed.\n\nD  Smell and sound may play a role as well. Some seabirds seem to follow odours over the ocean, and homing pigeons whose sense of smell was blocked had more difficulty finding their way home. Others may listen for the low-frequency sounds produced by waves hitting distant coasts, which can travel enormous distances.\n\nE  Not all knowledge is inherited. Young birds migrating for the first time often follow a genetic program that tells them which direction to fly and for how long, but experienced birds correct their course using landmarks such as coastlines and rivers. Studies of cuckoos, which never meet their parents, show that young birds can reach the winter home of their species without guidance, which suggests that at least some of the route is inborn.\n\nF  Understanding migration has practical importance. Wind farms, tall buildings and bright city lights can confuse migrating birds, and many are killed every year. Knowing which cues they rely on helps planners to reduce the danger, for example by switching off lights during peak migration nights.",
+   "qs": [
+    {
+     "q": "The Arctic tern's journey is the longest of any migrating bird.",
+     "o": [
+      "True",
+      "False",
+      "Not Given"
+     ],
+     "c": "a",
+     "e": "Paragraph A says the Arctic tern makes the longest journey of all. True.",
+     "t": "tfng"
+    },
+    {
+     "q": "Birds use only one cue to find their way.",
+     "o": [
+      "True",
+      "False",
+      "Not Given"
+     ],
+     "c": "b",
+     "e": "Paragraph B says they use several cues and combine them. False.",
+     "t": "tfng"
+    },
+    {
+     "q": "Young birds in a planetarium used the rotation of the sky to orient themselves.",
+     "o": [
+      "True",
+      "False",
+      "Not Given"
+     ],
+     "c": "a",
+     "e": "Paragraph B describes this experiment. True.",
+     "t": "tfng"
+    },
+    {
+     "q": "Birds that migrate at night fly faster than those that migrate by day.",
+     "o": [
+      "True",
+      "False",
+      "Not Given"
+     ],
+     "c": "c",
+     "e": "The speed of flight is not discussed. Not Given.",
+     "t": "tfng"
+    },
+    {
+     "q": "The mechanism by which birds sense magnetic fields has been confirmed.",
+     "o": [
+      "True",
+      "False",
+      "Not Given"
+     ],
+     "c": "b",
+     "e": "Paragraph C says the exact mechanism has not yet been confirmed. False.",
+     "t": "tfng"
+    },
+    {
+     "q": "Pigeons with a blocked sense of smell found it harder to get home.",
+     "o": [
+      "True",
+      "False",
+      "Not Given"
+     ],
+     "c": "a",
+     "e": "Paragraph D says such pigeons had more difficulty. True.",
+     "t": "tfng"
+    },
+    {
+     "q": "How do many birds use the sun?",
+     "o": [
+      "They adjust for the time of day with an internal clock.",
+      "They follow its heat.",
+      "They fly directly towards it.",
+      "They avoid its light."
+     ],
+     "c": "a",
+     "e": "Paragraph B says they adjust for the time of day with an internal clock.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "What do the experiments with changed magnetic fields suggest?",
+     "o": [
+      "Birds cannot see at night.",
+      "Birds ignore the stars.",
+      "Birds can detect magnetic fields.",
+      "Birds are blind to colour."
+     ],
+     "c": "c",
+     "e": "Birds turned as if following the new field, so they sense the field.",
+     "t": "inference"
+    },
+    {
+     "q": "What does paragraph E say about experienced birds?",
+     "o": [
+      "They no longer migrate.",
+      "They use landmarks to correct their course.",
+      "They fly alone.",
+      "They rely on smell only."
+     ],
+     "c": "b",
+     "e": "Experienced birds correct their course using coastlines and rivers.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Why does the writer mention cuckoos?",
+     "o": [
+      "They migrate in large flocks.",
+      "They have the best memory.",
+      "They are the smallest birds.",
+      "They show that part of the route is inborn."
+     ],
+     "c": "d",
+     "e": "Cuckoos find their winter home without guidance, suggesting inborn knowledge.",
+     "t": "inference"
+    },
+    {
+     "q": "According to paragraph F, how can lights be managed?",
+     "o": [
+      "by switching them off during peak migration nights",
+      "by making them brighter",
+      "by painting buildings",
+      "by moving birds"
+     ],
+     "c": "a",
+     "e": "Paragraph F suggests switching off lights during peak migration nights.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "The word 'superimposed' in paragraph C is closest in meaning to",
+     "o": [
+      "removed",
+      "hidden",
+      "placed on top of",
+      "reversed"
+     ],
+     "c": "c",
+     "e": "A pattern superimposed on vision is laid over it.",
+     "t": "vocab_in_context"
+    },
+    {
+     "q": "Which statement best summarises the passage?",
+     "o": [
+      "Bird migration is fully understood.",
+      "Birds use several cues to navigate, and research has practical value.",
+      "Only the Arctic tern migrates.",
+      "Migration is caused by lights."
+     ],
+     "c": "b",
+     "e": "The passage covers cues, inherited knowledge and practical importance.",
+     "t": "main_idea"
+    }
+   ]
+  },
+  {
+   "key": "r2",
+   "title": "Passage 2: The Strength of Roman Concrete",
+   "passage": "A  Many Roman buildings have lasted nearly two thousand years. The Pantheon in Rome, completed in the second century, still has the largest unreinforced concrete dome in the world. By contrast, modern concrete structures, which contain steel bars, often need major repairs after fifty to a hundred years. This difference has led scientists to investigate what made Roman concrete so durable.\n\nB  Roman builders mixed lime, volcanic ash and chunks of rock. The ash, found near the Bay of Naples, reacted slowly with the lime and seawater, and produced crystals that strengthened the material over time. Roman harbour structures built in the sea have, as a result, become stronger rather than weaker as the centuries have passed.\n\nC  In recent research, a team of scientists examined samples from an ancient wall and noticed small white lumps of lime that were thought to be the result of poor mixing. They found instead that the lumps were deliberate. When cracks appeared and water entered, the lime dissolved and then hardened again, filling the cracks. Roman concrete could, in effect, heal itself.\n\nD  The discovery has interested modern engineers. Concrete production is responsible for about eight per cent of global carbon dioxide emissions, since the cement it contains is made by heating limestone to very high temperatures. A material that lasts for centuries would reduce the need for replacements and therefore cut emissions.\n\nE  Nevertheless, experts say that Roman concrete cannot simply be copied. It hardens slowly, which is unacceptable on modern building sites, and it lacks the tensile strength to support modern buildings without steel. Researchers are therefore trying to develop mixtures that combine the self-healing quality with the strength and speed of modern materials.\n\nF  Some companies have already begun trials. One firm has added tiny capsules of healing agent to concrete, and these release their contents when a crack appears. Others are experimenting with bacteria that produce limestone. Whether these methods will last as long as the Roman original will not be known for many generations.",
+   "qs": [
+    {
+     "q": "The writer believes that the Pantheon's dome is a remarkable achievement.",
+     "o": [
+      "Yes",
+      "No",
+      "Not Given"
+     ],
+     "c": "a",
+     "e": "Paragraph A says it is still the largest unreinforced concrete dome in the world. Yes.",
+     "t": "ynng"
+    },
+    {
+     "q": "The writer claims that modern concrete lasts longer than Roman concrete.",
+     "o": [
+      "Yes",
+      "No",
+      "Not Given"
+     ],
+     "c": "c",
+     "e": "Paragraph A says modern concrete often needs repair after fifty to a hundred years while Roman buildings have lasted nearly two thousand years. No.",
+     "t": "ynng"
+    },
+    {
+     "q": "The writer suggests that the white lumps of lime were previously misunderstood.",
+     "o": [
+      "Yes",
+      "No",
+      "Not Given"
+     ],
+     "c": "a",
+     "e": "Paragraph C says they were thought to be poor mixing but were deliberate. Yes.",
+     "t": "ynng"
+    },
+    {
+     "q": "The writer thinks that Roman builders knew that their concrete would heal itself.",
+     "o": [
+      "Yes",
+      "No",
+      "Not Given"
+     ],
+     "c": "c",
+     "e": "The passage says the lumps were deliberate but does not say the builders understood self-healing. Not Given.",
+     "t": "ynng"
+    },
+    {
+     "q": "The writer expects it to be a long time before we know whether new methods succeed.",
+     "o": [
+      "Yes",
+      "No",
+      "Not Given"
+     ],
+     "c": "a",
+     "e": "Paragraph F says this will not be known for many generations. Yes.",
+     "t": "ynng"
+    },
+    {
+     "q": "Which paragraph mentions how the ash reacted with seawater?",
+     "o": [
+      "paragraph A",
+      "paragraph D",
+      "paragraph B",
+      "paragraph F"
+     ],
+     "c": "c",
+     "e": "Paragraph B says the ash reacted slowly with lime and seawater.",
+     "t": "matching_info"
+    },
+    {
+     "q": "Which paragraph explains the environmental cost of making concrete?",
+     "o": [
+      "paragraph D",
+      "paragraph B",
+      "paragraph C",
+      "paragraph E"
+     ],
+     "c": "a",
+     "e": "Paragraph D says concrete production produces about eight per cent of carbon dioxide emissions.",
+     "t": "matching_info"
+    },
+    {
+     "q": "Which paragraph describes ways of adding healing to modern concrete?",
+     "o": [
+      "paragraph A",
+      "paragraph B",
+      "paragraph E",
+      "paragraph F"
+     ],
+     "c": "d",
+     "e": "Paragraph F describes capsules and bacteria.",
+     "t": "matching_info"
+    },
+    {
+     "q": "Which paragraph gives reasons why Roman methods cannot be copied exactly?",
+     "o": [
+      "paragraph D",
+      "paragraph E",
+      "paragraph A",
+      "paragraph C"
+     ],
+     "c": "b",
+     "e": "Paragraph E explains that Roman concrete hardens slowly and lacks tensile strength.",
+     "t": "matching_info"
+    },
+    {
+     "q": "Modern concrete structures often need repairs after",
+     "o": [
+      "fifty to a hundred years",
+      "ten years",
+      "two hundred years",
+      "a thousand years"
+     ],
+     "c": "a",
+     "e": "Paragraph A says repairs are often needed after fifty to a hundred years.",
+     "t": "sentence_completion"
+    },
+    {
+     "q": "The volcanic ash used by the Romans came from near",
+     "o": [
+      "Rome",
+      "Athens",
+      "Venice",
+      "the Bay of Naples"
+     ],
+     "c": "d",
+     "e": "Paragraph B says the ash was found near the Bay of Naples.",
+     "t": "sentence_completion"
+    },
+    {
+     "q": "The white lumps of lime fill cracks because they",
+     "o": [
+      "burn",
+      "melt",
+      "dissolve and harden again",
+      "expand"
+     ],
+     "c": "c",
+     "e": "Paragraph C says the lime dissolved and then hardened again.",
+     "t": "sentence_completion"
+    },
+    {
+     "q": "Roman concrete is unsuitable for modern buildings without steel because it lacks",
+     "o": [
+      "colour",
+      "tensile strength",
+      "weight",
+      "volume"
+     ],
+     "c": "b",
+     "e": "Paragraph E says it lacks the tensile strength to support modern buildings.",
+     "t": "sentence_completion"
+    }
+   ]
+  },
+  {
+   "key": "r3",
+   "title": "Passage 3: The Hidden Cost of Fast Fashion",
+   "passage": "A  A generation ago, clothes were bought a few times a year and worn until they wore out. Today, the fashion industry produces new collections every few weeks, and prices are so low that many people treat clothing as disposable. The average consumer now buys around sixty per cent more garments than fifteen years ago, but keeps each item for half as long.\n\nB  The environmental cost is large. Producing a single cotton shirt can require about two thousand seven hundred litres of water, roughly what one person drinks in two and a half years. Dyeing and finishing release chemicals into rivers, particularly in countries with weak regulations. The industry is also responsible for a significant share of global carbon emissions, because of the energy used in manufacturing and transport.\n\nC  Synthetic fabrics create a different problem. Polyester and nylon, which are made from oil, release thousands of tiny plastic fibres every time they are washed. These pass through water treatment plants and end up in the sea, where they are eaten by marine animals and enter the food chain.\n\nD  There are social costs too. Many garments are made in factories in which workers earn very low wages and work long hours. The collapse of a clothing factory building in Bangladesh in 2013, which killed more than a thousand workers, brought international attention to unsafe conditions, and led some brands to sign safety agreements.\n\nE  Waste is the final problem. In many countries, most unwanted clothing goes to landfill or is burned, because garments made of mixed fibres are very difficult to recycle. Charity shops cannot sell everything they receive, and much of the surplus is shipped abroad, where it can damage local clothing industries.\n\nF  Some people are trying to change habits. Second-hand shopping and clothing rental have grown rapidly, and some brands now offer repair services or use recycled materials. Campaigners argue, however, that individual choices are not enough, and that governments should require companies to pay for the waste they create and to make clothes that last longer.",
+   "qs": [
+    {
+     "q": "Choose the best heading for paragraph A.",
+     "o": [
+      "The disappearance of cotton",
+      "The skills of older tailors",
+      "A rise in the price of clothes",
+      "A culture of buying more and keeping less"
+     ],
+     "c": "d",
+     "e": "Paragraph A describes cheap, frequent purchases and shorter wear.",
+     "t": "matching_headings"
+    },
+    {
+     "q": "Choose the best heading for paragraph B.",
+     "o": [
+      "Water use and pollution in making clothes",
+      "The history of dyeing",
+      "A shortage of drinking water",
+      "Rules for exporting cotton"
+     ],
+     "c": "a",
+     "e": "Paragraph B explains the water and chemical costs of production.",
+     "t": "matching_headings"
+    },
+    {
+     "q": "Choose the best heading for paragraph C.",
+     "o": [
+      "Why polyester is cheap",
+      "The oil industry",
+      "Plastic fibres from washing synthetic clothes",
+      "Fish farming"
+     ],
+     "c": "c",
+     "e": "Paragraph C explains how synthetic fibres reach the sea.",
+     "t": "matching_headings"
+    },
+    {
+     "q": "Choose the best heading for paragraph D.",
+     "o": [
+      "Fashion shows in Asia",
+      "Human cost in the clothing industry",
+      "The success of safety agreements",
+      "The price of wages"
+     ],
+     "c": "b",
+     "e": "Paragraph D focuses on workers' conditions.",
+     "t": "matching_headings"
+    },
+    {
+     "q": "Choose the best heading for paragraph E.",
+     "o": [
+      "Rising profits for charities",
+      "New recycling technology",
+      "Clothes made of wool",
+      "What happens to unwanted clothes"
+     ],
+     "c": "d",
+     "e": "Paragraph E describes landfill, burning and exports of unwanted clothing.",
+     "t": "matching_headings"
+    },
+    {
+     "q": "People today keep each garment for a shorter time than before.",
+     "o": [
+      "True",
+      "False",
+      "Not Given"
+     ],
+     "c": "a",
+     "e": "Paragraph A says consumers keep each item for half as long. True.",
+     "t": "tfng"
+    },
+    {
+     "q": "A cotton shirt needs about 270 litres of water to produce.",
+     "o": [
+      "True",
+      "False",
+      "Not Given"
+     ],
+     "c": "b",
+     "e": "Paragraph B gives about two thousand seven hundred litres. False.",
+     "t": "tfng"
+    },
+    {
+     "q": "Most synthetic clothes are made in China.",
+     "o": [
+      "True",
+      "False",
+      "Not Given"
+     ],
+     "c": "c",
+     "e": "The country of manufacture is not mentioned. Not Given.",
+     "t": "tfng"
+    },
+    {
+     "q": "The 2013 factory collapse led some brands to sign safety agreements.",
+     "o": [
+      "True",
+      "False",
+      "Not Given"
+     ],
+     "c": "a",
+     "e": "Paragraph D says some brands signed safety agreements. True.",
+     "t": "tfng"
+    },
+    {
+     "q": "Why is mixed-fibre clothing a problem for recycling?",
+     "o": [
+      "It is too expensive.",
+      "It is very difficult to recycle.",
+      "It is too heavy.",
+      "It burns easily."
+     ],
+     "c": "b",
+     "e": "Paragraph E says mixed fibres are very difficult to recycle.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "What effect can exported surplus clothes have?",
+     "o": [
+      "They can damage local clothing industries.",
+      "They reduce prices.",
+      "They create jobs.",
+      "They improve quality."
+     ],
+     "c": "a",
+     "e": "Paragraph E says they can damage local clothing industries.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "What do campaigners say in paragraph F?",
+     "o": [
+      "Second-hand shops should close.",
+      "Rental is harmful.",
+      "Individual choices are not enough.",
+      "Brands are already doing enough."
+     ],
+     "c": "c",
+     "e": "Campaigners argue that individual choices are not enough.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "What does the writer suggest about clothing rental and repair?",
+     "o": [
+      "They are rare.",
+      "They are expensive.",
+      "They harm brands.",
+      "They are growing but not a full solution."
+     ],
+     "c": "d",
+     "e": "Paragraph F says they have grown rapidly but campaigners say more is needed.",
+     "t": "inference"
+    },
+    {
+     "q": "What is the writer's main purpose?",
+     "o": [
+      "to promote a brand",
+      "to describe the problems caused by fast fashion",
+      "to teach sewing",
+      "to criticise charities"
+     ],
+     "c": "b",
+     "e": "The passage describes environmental, social and waste problems.",
+     "t": "author_purpose"
+    }
+   ]
+  }
+ ]
+}

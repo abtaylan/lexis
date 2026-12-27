@@ -53,7 +53,10 @@ export function GameHub({
 
   const tile = (card: HubCard, grid: boolean) => (
     <Pressable key={card.key} onPress={card.onPress} accessibilityRole="button" accessibilityLabel={card.title} style={grid ? styles.gridTile : styles.shelfTile}>
-      <Image source={LOGOS[card.key]} style={[styles.cover, { backgroundColor: c.border }]} />
+      {/* Boyutu kutu belirler: require ile gelen görsel kendi piksel yüksekliğini (aspectRatio'yu ezip) dayatır. */}
+      <View style={[styles.cover, { backgroundColor: c.border }]}>
+        <Image source={LOGOS[card.key]} style={styles.coverImage} resizeMode="cover" />
+      </View>
       <Text style={[styles.tileTitle, { color: c.text }]} numberOfLines={2}>
         {card.title}
       </Text>
@@ -128,9 +131,10 @@ const styles = StyleSheet.create({
   allLink: { fontSize: 13, fontWeight: '700' },
   shelf: { marginHorizontal: -spacing.lg },
   shelfContent: { paddingHorizontal: spacing.lg, gap: spacing.md },
-  shelfTile: { width: 140 },
+  shelfTile: { width: 118 },
   grid: { flexDirection: 'row', flexWrap: 'wrap', justifyContent: 'space-between' },
   gridTile: { width: '48%', marginBottom: spacing.md },
-  cover: { width: '100%', aspectRatio: 1, borderRadius: radius.lg },
+  cover: { width: '100%', aspectRatio: 1, borderRadius: radius.lg, overflow: 'hidden' },
+  coverImage: { width: '100%', height: '100%' },
   tileTitle: { fontSize: 13, fontWeight: '700', marginTop: 6 },
 });

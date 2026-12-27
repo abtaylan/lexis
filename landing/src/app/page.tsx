@@ -6,6 +6,7 @@ import { Games } from '@/components/Games';
 import { WordLab } from '@/components/WordLab';
 import { LexoLexa } from '@/components/LexoLexa';
 import { ExamPrep } from '@/components/ExamPrep';
+import { EssayWorkshop } from '@/components/EssayWorkshop';
 import { MoreFeatures } from '@/components/MoreFeatures';
 import { MoreApp } from '@/components/MoreApp';
 import { Showcase } from '@/components/Showcase';
@@ -38,6 +39,7 @@ export default function HomePage() {
         <WordLab />
         <LexoLexa />
         <ExamPrep />
+        <EssayWorkshop />
         <MoreFeatures />
         <MoreApp />
         <Showcase />
