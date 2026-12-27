@@ -128,7 +128,7 @@ Tasarım: önce renkli seçenek tuvali (kullanıcı seçer), sonra uygulama. Web
 | Faz | İş | Durum |
 |---|---|---|
 | 0 | Kod keşfi: organizations route/web, route kaydı prefix'i, ls migrations | Tamam (27 Aralık) |
-| 1 | Şema (175) + RLS + roller | Kod tamam, yerel Postgres 16'da 174 ile birlikte test edildi; canlıya UYGULANMADI |
+| 1 | Şema (175) + RLS + roller | Kod tamam, canlıya uygulandı (27 Aralık). Not: 174 (ÖSYM takvimi) canlıda henüz yok |
 | 2 | Backend `teach.py` (sınıf, davet, katılma, ödev, sonuç) | Kod tamam, testler geçti; deploy edilmedi |
 | 3 | Tasarım tuvali (renkli seçenekler, web + mobil) → kullanıcı seçer | Bekliyor |
 | 4 | Web öğretmen ekranları + öğrenci Ödevlerim/Katıl | Bekliyor |
