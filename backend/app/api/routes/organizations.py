@@ -132,6 +132,8 @@ async def create_organization(
             "member_limit": org_in.member_limit,
             "expires_at": org_in.expires_at.isoformat() if org_in.expires_at else None,
             "notes": org_in.notes,
+            # Yalnız açıkken gönderilir: migration 175'ten önce de kurum açılabilsin.
+            **({"teach_enabled": True} if org_in.teach_enabled else {}),
         })
         .execute()
     )
@@ -152,6 +154,7 @@ async def create_organization(
         member_limit=org.get("member_limit"),
         expires_at=org.get("expires_at"),
         is_expired=_is_expired(org.get("expires_at")),
+        teach_enabled=bool(org.get("teach_enabled")),
     )
 
 
@@ -223,6 +226,7 @@ async def list_all_organizations_admin(current_user=Depends(get_current_admin)):
             expires_at=o.get("expires_at"),
             is_expired=_is_expired(o.get("expires_at")),
             notes=o.get("notes"),
+            teach_enabled=bool(o.get("teach_enabled")),
         )
         for o in org_rows
     ]
@@ -240,6 +244,8 @@ async def update_organization_admin(
     current_user=Depends(get_current_admin_full),
 ):
     updates = body.model_dump(exclude_unset=True)
+    if updates.get("teach_enabled") is None:
+        updates.pop("teach_enabled", None)
     if "expires_at" in updates and updates["expires_at"] is not None:
         updates["expires_at"] = updates["expires_at"].isoformat()
     if updates:
@@ -299,6 +305,7 @@ async def update_organization_admin(
         expires_at=org.get("expires_at"),
         is_expired=_is_expired(org.get("expires_at")),
         notes=org.get("notes"),
+        teach_enabled=bool(org.get("teach_enabled")),
     )
 
 
@@ -333,6 +340,7 @@ async def list_my_organizations(current_user=Depends(get_current_user)):
             member_limit=o.get("member_limit"),
             expires_at=o.get("expires_at"),
             is_expired=_is_expired(o.get("expires_at")),
+            teach_enabled=bool(o.get("teach_enabled")),
         )
         for o in org_rows
     ]
@@ -343,8 +351,14 @@ async def list_my_organizations(current_user=Depends(get_current_user)):
 async def list_organization_members(org_id: str, current_user=Depends(get_current_user)):
     """Kurum-içi liderlik tablosu da bu uçtan türetilir — üyeler
     total_xp'ye göre azalan sıralı döner (frontend istersen sıralamayı
-    değiştirebilir, ham veri her hâlükârda geliyor)."""
-    _get_membership_or_403(org_id, current_user.id)
+    değiştirebilir, ham veri her hâlükârda geliyor).
+
+    E-posta yalnız owner/admin'e döner. Teach kurumlarında düz üye (öğrenci)
+    yalnız kendi satırını görür."""
+    my_role = _get_membership_or_403(org_id, current_user.id)["role"]
+    can_manage = my_role in MANAGE_ROLES
+    org_rows = supabase_admin.table("organizations").select("*").eq("id", org_id).execute().data or []
+    only_self = my_role == "member" and bool(org_rows and org_rows[0].get("teach_enabled"))
 
     member_rows = (
         supabase_admin.table("organization_members")
@@ -353,6 +367,8 @@ async def list_organization_members(org_id: str, current_user=Depends(get_curren
         .execute()
         .data
     ) or []
+    if only_self:
+        member_rows = [m for m in member_rows if m["user_id"] == current_user.id]
     user_ids = [m["user_id"] for m in member_rows]
 
     profiles_by_id: dict[str, dict] = {}
@@ -367,13 +383,14 @@ async def list_organization_members(org_id: str, current_user=Depends(get_curren
         profiles_by_id = {p["id"]: p for p in profile_rows}
 
     email_by_id: dict[str, str] = {}
-    try:
-        users = list_all_auth_users()
-        for u in users:
-            if u.id in profiles_by_id:
-                email_by_id[u.id] = u.email
-    except Exception as e:
-        print(f"ORGANIZATIONS member email warning: {e}")
+    if can_manage:
+        try:
+            users = list_all_auth_users()
+            for u in users:
+                if u.id in profiles_by_id:
+                    email_by_id[u.id] = u.email
+        except Exception as e:
+            print(f"ORGANIZATIONS member email warning: {e}")
 
     items = sorted(
         (
@@ -401,15 +418,15 @@ async def invite_member(
     current_user=Depends(get_current_user),
 ):
     _require_manage_role(org_id, current_user.id)
-    if invite_in.role not in ("admin", "member"):
-        raise HTTPException(status_code=400, detail="Geçersiz rol (admin veya member olmalı).")
+    if invite_in.role not in ("admin", "teacher", "member"):
+        raise HTTPException(status_code=400, detail="Geçersiz rol (admin, teacher veya member olmalı).")
 
     # Öncelik #9 (B2B Satış Paketi) — süresi dolmuş ya da üye limiti
     # dolu bir kuruma yeni üye eklenemez. Mevcut üyelerin erişimi
     # BİLİNÇLİ OLARAK kesilmiyor, sadece büyüme durduruluyor.
     org_row = (
         supabase_admin.table("organizations")
-        .select("member_limit, expires_at")
+        .select("*")
         .eq("id", org_id)
         .single()
         .execute()
@@ -421,7 +438,8 @@ async def invite_member(
             detail="Bu kurumun aboneliği sona erdi, yeni üye eklenemez. Yenilemek için Lexis ekibiyle iletişime geçin.",
         )
     member_limit = org_row.get("member_limit")
-    if member_limit is not None:
+    # Teach anlaşmalı kurumda öğretmen/öğrenci sayısı sınırsız.
+    if member_limit is not None and not org_row.get("teach_enabled"):
         current_count = (
             supabase_admin.table("organization_members")
             .select("user_id", count="exact")

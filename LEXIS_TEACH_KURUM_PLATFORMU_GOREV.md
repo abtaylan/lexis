@@ -128,8 +128,8 @@ Tasarım: önce renkli seçenek tuvali (kullanıcı seçer), sonra uygulama. Web
 | Faz | İş | Durum |
 |---|---|---|
 | 0 | Kod keşfi: organizations route/web, route kaydı prefix'i, ls migrations | Tamam (27 Aralık) |
-| 1 | Şema (175+) + RLS + roller | Bekliyor |
-| 2 | Backend `teach.py` (sınıf, davet, katılma, ödev, sonuç) | Bekliyor |
+| 1 | Şema (175) + RLS + roller | Kod tamam, yerel Postgres 16'da 174 ile birlikte test edildi; canlıya UYGULANMADI |
+| 2 | Backend `teach.py` (sınıf, davet, katılma, ödev, sonuç) | Kod tamam, testler geçti; deploy edilmedi |
 | 3 | Tasarım tuvali (renkli seçenekler, web + mobil) → kullanıcı seçer | Bekliyor |
 | 4 | Web öğretmen ekranları + öğrenci Ödevlerim/Katıl | Bekliyor |
 | 5 | Mobil öğrenci tarafı + sade öğretmen ekranları (Geri standardı, 13 dil) | Bekliyor |
@@ -150,7 +150,23 @@ Not: Mobil değişiklik JS ise OTA yeterli; native modül gerekirse build gereki
 - Mobilde organizations ekranı yok; Teach mobil tarafı sıfırdan.
 - Çalışma ağacında commit edilmemiş Essay değişiklikleri var; Teach commit'inde yalnız Teach dosyaları eklenecek.
 
-## 9. Açık sorular (ilk chatte kullanıcıya tek seferde sor)
+## Kararlar (27 Aralık 2026, açık soruların cevapları)
+1. Owner/admin tüm sınıfları, teacher yalnız kendi sınıfını görür.
+2. Öğrenci mevcut Lexis hesabı + davet koduyla katılır.
+3. Fiyat her kurumla ayrı belirlenir (elle anlaşma).
+4. Sınav tarihleri: tüm sınavlar (Faz 6).
+5. Adres: `app.lexiswords.com/teach`.
+6. Teach anlaşmasından sonra öğretmenler sınırsız sınıf ve öğrenci ekler (`organizations.teach_enabled`; admin açar).
+
+## Faz 1-2 notları
+- `exam_calendar` tablosu ve ÖSYM tarihleri ayrı işte eklendi (`174_exam_calendar_plans.sql`, `routes/exam_calendar.py`). Faz 6 bunun üstüne kurulur; diğer sınavlar (IELTS, TOEFL...) henüz yok.
+- Plandan farklar: `teach_class_members.role` yok (sınıf öğretmeni = `teach_classes.owner_id`); tüm sınıf ödevi `targeted=false`; `teach_study_plans` Faz 6'da.
+- Katılırken `accept_share` onayı zorunlu (öğretmen kullanıcı adını ve ödev sonuçlarını görür). Kurum raporu rızası ayrı ve isteğe bağlı kaldı.
+- Faz 4'te: admin kurum sayfasına "Teach açık" kutusu; davet formuna `teacher` rolü ve 13 dilde rol etiketi.
+- `app.lexiswords.com` bağlanırken: Vercel domain, backend `ALLOWED_ORIGINS` (VPS env), Supabase Auth redirect URL'leri.
+- Sıra: önce 174 ve 175 canlıya, sonra backend deploy.
+
+## 9. Açık sorular (cevaplandı)
 1. Rol sınırı: öğretmen sınıfı yalnız kendi mi görsün, kurum yöneticisi hepsini mi? (öneri: owner/admin hepsini, teacher kendi sınıfını)
 2. Öğrenci hesabı: sınıfa katılmak için mevcut Lexis hesabı şart mı, yoksa öğretmenin oluşturduğu kullanıcı adı/şifre var mı? (öneri: önce mevcut hesap + kod; çocuklar için ebeveyn onayı ayrı)
 3. Teach ücretli mi? Premium genişleme planıyla (bronz/gümüş/altın, kurum anlaşmaları) ilişkisi nasıl?

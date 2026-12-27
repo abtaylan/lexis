@@ -1,0 +1,623 @@
+"""
+backend/app/api/routes/teach.py
+
+Lexis Teach — kurum/öğretmen platformu (bkz. LEXIS_TEACH_KURUM_PLATFORMU_GOREV.md,
+tablolar: supabase/migrations/175_teach.sql).
+
+Yetki: Teach anlaşması olan kurumda (organizations.teach_enabled) owner/admin tüm
+sınıfları, teacher yalnız kendi sınıflarını yönetir; öğrenci = 'member'. Anlaşma
+süresi dolunca okuma sürer, yeni sınıf/kod/ödev/katılım durur. Hiçbir uç e-posta
+döndürmez.
+
+  GET    /me                                   öğretmen olduğum kurumlar + öğrencilik
+  POST   /classes, GET /classes
+  GET    /classes/{id}, PATCH /classes/{id}
+  POST   /classes/{id}/invite                  yeni davet kodu (eskisi kapanır)
+  DELETE /classes/{id}/students/{uid}
+  GET    /join/{code}                          katılmadan önce önizleme
+  POST   /join                                 {code, accept_share}
+  POST   /assignments, GET /assignments?class_id=
+  GET    /assignments/{id}/results, DELETE /assignments/{id}
+  GET    /my/classes, DELETE /my/classes/{id}
+  GET    /my/assignments, GET /my/assignments/{id}
+  POST   /my/assignments/{id}/submit
+"""
+
+import json
+import secrets
+from datetime import UTC, datetime, timedelta
+from uuid import UUID
+
+from fastapi import APIRouter, Depends, HTTPException
+
+from app.core.auth import get_current_user
+from app.core.database import supabase_admin
+from app.schemas.teach import (
+    AssignmentCreate,
+    ClassCreate,
+    ClassUpdate,
+    InviteCreate,
+    JoinRequest,
+    SubmissionCreate,
+)
+
+router = APIRouter()
+
+STAFF_ROLES = {"owner", "admin", "teacher"}
+MANAGE_ALL_ROLES = {"owner", "admin"}
+CODE_ALPHABET = "ABCDEFGHJKLMNPQRSTUVWXYZ23456789"  # karışan karakterler (0/O, 1/I) yok
+CODE_LENGTH = 8
+MAX_PAYLOAD_BYTES = 20_000
+MAX_SET_ITEMS = 500
+
+# teach_join_class() SQL fonksiyonunun hata adları -> (HTTP kodu, mesaj)
+JOIN_ERRORS = {
+    "TEACH_CODE_INVALID": (404, "Davet kodu geçersiz."),
+    "TEACH_CODE_EXPIRED": (410, "Davet kodunun süresi dolmuş."),
+    "TEACH_CODE_FULL": (409, "Davet kodunun kullanım sınırı dolmuş."),
+    "TEACH_OWN_CLASS": (400, "Kendi sınıfına öğrenci olarak katılamazsın."),
+    "TEACH_NOT_ACTIVE": (403, "Bu kurumun Teach aboneliği etkin değil."),
+}
+
+
+# ---------- yardımcılar ----------
+def _all(build) -> list[dict]:
+    """Supabase 1000 satır sınırı için sayfalayarak okur. build() -> sorgu."""
+    out: list[dict] = []
+    lo = 0
+    while True:
+        rows = build().range(lo, lo + 999).execute().data or []
+        out.extend(rows)
+        if len(rows) < 1000:
+            return out
+        lo += 1000
+
+
+def _in(table: str, columns: str, key: str, ids: list[str]) -> list[dict]:
+    """in_() sorgusu — URL uzamasın diye 100'lük parçalar; boş listede sorgu yok."""
+    out: list[dict] = []
+    for i in range(0, len(ids), 100):
+        chunk = ids[i:i + 100]
+        out.extend(_all(lambda: supabase_admin.table(table).select(columns).in_(key, chunk)))
+    return out
+
+
+def _one(table: str, key: str, value: str) -> dict | None:
+    rows = supabase_admin.table(table).select("*").eq(key, value).execute().data
+    return rows[0] if rows else None
+
+
+def _usernames(user_ids: list[str]) -> dict[str, str | None]:
+    return {p["id"]: p.get("username") for p in _in("profiles", "id,username", "id", user_ids)}
+
+
+def _is_active(org: dict) -> bool:
+    if not org.get("teach_enabled"):
+        return False
+    expires = org.get("expires_at")
+    return not expires or datetime.fromisoformat(str(expires)) >= datetime.now(UTC)
+
+
+def _require_active(org_id: str) -> None:
+    org = _one("organizations", "id", org_id)
+    if not org or not _is_active(org):
+        raise HTTPException(status_code=403, detail="Bu kurumun Teach aboneliği etkin değil.")
+
+
+def _staff_memberships(user_id: str) -> dict[str, str]:
+    rows = (
+        supabase_admin.table("organization_members")
+        .select("org_id,role")
+        .eq("user_id", user_id)
+        .execute()
+        .data
+    ) or []
+    return {r["org_id"]: r["role"] for r in rows if r["role"] in STAFF_ROLES}
+
+
+def _can_manage(cls: dict, user_id: str, memberships: dict[str, str]) -> bool:
+    role = memberships.get(cls["org_id"])
+    return role in MANAGE_ALL_ROLES or (role == "teacher" and cls.get("owner_id") == user_id)
+
+
+def _managed_class(class_id: str, user_id: str) -> dict:
+    cls = _one("teach_classes", "id", class_id)
+    if not cls or not _can_manage(cls, user_id, _staff_memberships(user_id)):
+        raise HTTPException(status_code=404, detail="Sınıf bulunamadı.")
+    return cls
+
+
+def _managed_classes(user_id: str, include_archived: bool = False) -> list[dict]:
+    memberships = _staff_memberships(user_id)
+    rows = _in("teach_classes", "*", "org_id", list(memberships))
+    return sorted(
+        (c for c in rows if _can_manage(c, user_id, memberships) and (include_archived or not c["archived"])),
+        key=lambda c: c["created_at"],
+        reverse=True,
+    )
+
+
+def _student_ids(class_id: str) -> list[str]:
+    rows = _all(lambda: supabase_admin.table("teach_class_members").select("user_id").eq("class_id", class_id))
+    return [r["user_id"] for r in rows]
+
+
+def _check_lang(code: str) -> None:
+    if not supabase_admin.table("languages").select("code").eq("code", code).execute().data:
+        raise HTTPException(status_code=400, detail="Geçersiz dil kodu.")
+
+
+def _new_code() -> str:
+    for _ in range(10):
+        code = "".join(secrets.choice(CODE_ALPHABET) for _ in range(CODE_LENGTH))
+        if not _one("teach_invites", "code", code):
+            return code
+    raise HTTPException(status_code=500, detail="Kod üretilemedi.")
+
+
+def _invite_view(invite: dict) -> dict:
+    return {
+        "code": invite["code"],
+        "path": f"/join/{invite['code']}",
+        "expires_at": invite.get("expires_at"),
+        "max_uses": invite.get("max_uses"),
+        "uses": invite.get("uses", 0),
+    }
+
+
+def _active_invite(class_id: str) -> dict | None:
+    rows = (
+        supabase_admin.table("teach_invites")
+        .select("*")
+        .eq("class_id", class_id)
+        .eq("active", True)
+        .execute()
+        .data
+    ) or []
+    return _invite_view(rows[0]) if rows else None
+
+
+def _assignment_summary(a: dict) -> dict:
+    return {k: a.get(k) for k in ("id", "class_id", "type", "title", "instructions", "due_at", "targeted", "created_at")}
+
+
+def _target_ids(assignment: dict, student_ids: list[str]) -> list[str]:
+    """Ödevin geçerli olduğu öğrenciler (sınıftan ayrılanlar sayılmaz)."""
+    if not assignment["targeted"]:
+        return student_ids
+    rows = _all(
+        lambda: supabase_admin.table("teach_assignment_targets")
+        .select("user_id")
+        .eq("assignment_id", assignment["id"])
+    )
+    chosen = {r["user_id"] for r in rows}
+    return [s for s in student_ids if s in chosen]
+
+
+def _is_late(due_at: str | None, finished_at: str | None) -> bool:
+    if not due_at:
+        return False
+    finished = datetime.fromisoformat(finished_at) if finished_at else datetime.now(UTC)
+    return finished > datetime.fromisoformat(due_at)
+
+
+# ---------- genel ----------
+@router.get("/me")
+async def teach_me(current_user=Depends(get_current_user)):
+    memberships = _staff_memberships(current_user.id)
+    orgs = _in("organizations", "*", "id", list(memberships))
+    enrolled = (
+        supabase_admin.table("teach_class_members")
+        .select("class_id")
+        .eq("user_id", current_user.id)
+        .limit(1)
+        .execute()
+        .data
+    )
+    return {
+        "organizations": [
+            {"id": o["id"], "name": o["name"], "role": memberships[o["id"]], "active": _is_active(o)}
+            for o in orgs
+            if o.get("teach_enabled")
+        ],
+        "is_student": bool(enrolled),
+    }
+
+
+# ---------- sınıflar ----------
+@router.post("/classes", status_code=201)
+async def create_class(body: ClassCreate, current_user=Depends(get_current_user)):
+    org_id = str(body.org_id)
+    if org_id not in _staff_memberships(current_user.id):
+        raise HTTPException(status_code=403, detail="Bu kurumda sınıf açma yetkin yok.")
+    _require_active(org_id)
+    _check_lang(body.target_language)
+    return supabase_admin.table("teach_classes").insert({
+        "org_id": org_id,
+        "owner_id": current_user.id,
+        "name": body.name.strip(),
+        "target_language": body.target_language,
+        "level": body.level,
+        "exam_type": body.exam_type,
+    }).execute().data[0]
+
+
+@router.get("/classes")
+async def list_classes(include_archived: bool = False, current_user=Depends(get_current_user)):
+    classes = _managed_classes(current_user.id, include_archived)
+    members = _in("teach_class_members", "class_id,user_id", "class_id", [c["id"] for c in classes])
+    counts: dict[str, int] = {}
+    for m in members:
+        counts[m["class_id"]] = counts.get(m["class_id"], 0) + 1
+    teachers = _usernames(list({c["owner_id"] for c in classes if c.get("owner_id")}))
+    return {
+        "items": [
+            {**c, "student_count": counts.get(c["id"], 0), "teacher_username": teachers.get(c.get("owner_id"))}
+            for c in classes
+        ]
+    }
+
+
+@router.get("/classes/{class_id}")
+async def get_class(class_id: UUID, current_user=Depends(get_current_user)):
+    cls = _managed_class(str(class_id), current_user.id)
+    members = _all(
+        lambda: supabase_admin.table("teach_class_members").select("user_id,joined_at").eq("class_id", cls["id"])
+    )
+    profiles = {
+        p["id"]: p
+        for p in _in("profiles", "id,username,total_xp,last_seen_at", "id", [m["user_id"] for m in members])
+    }
+    students = [
+        {
+            "user_id": m["user_id"],
+            "joined_at": m["joined_at"],
+            "username": profiles.get(m["user_id"], {}).get("username"),
+            "total_xp": profiles.get(m["user_id"], {}).get("total_xp", 0),
+            "last_seen_at": profiles.get(m["user_id"], {}).get("last_seen_at"),
+        }
+        for m in members
+    ]
+    students.sort(key=lambda s: (s["username"] or "").lower())
+    return {**cls, "students": students, "invite": _active_invite(cls["id"])}
+
+
+@router.patch("/classes/{class_id}")
+async def update_class(class_id: UUID, body: ClassUpdate, current_user=Depends(get_current_user)):
+    cls = _managed_class(str(class_id), current_user.id)
+    updates = body.model_dump(exclude_unset=True)
+    for key in ("name", "target_language", "archived"):  # NOT NULL kolonlar
+        if updates.get(key) is None:
+            updates.pop(key, None)
+    if "name" in updates:
+        updates["name"] = updates["name"].strip()
+    if "target_language" in updates:
+        _check_lang(updates["target_language"])
+    if not updates:
+        return cls
+    return supabase_admin.table("teach_classes").update(updates).eq("id", cls["id"]).execute().data[0]
+
+
+@router.post("/classes/{class_id}/invite", status_code=201)
+async def create_invite(class_id: UUID, body: InviteCreate, current_user=Depends(get_current_user)):
+    cls = _managed_class(str(class_id), current_user.id)
+    _require_active(cls["org_id"])
+    if cls["archived"]:
+        raise HTTPException(status_code=400, detail="Arşivlenmiş sınıfa davet kodu üretilemez.")
+    expires = (
+        (datetime.now(UTC) + timedelta(days=body.expires_in_days)).isoformat()
+        if body.expires_in_days else None
+    )
+    code = _new_code()
+    supabase_admin.table("teach_invites").update({"active": False}).eq("class_id", cls["id"]).execute()
+    invite = supabase_admin.table("teach_invites").insert(
+        {"class_id": cls["id"], "code": code, "expires_at": expires, "max_uses": body.max_uses}
+    ).execute().data[0]
+    return _invite_view(invite)
+
+
+@router.delete("/classes/{class_id}/students/{user_id}", status_code=204)
+async def remove_student(class_id: UUID, user_id: UUID, current_user=Depends(get_current_user)):
+    cls = _managed_class(str(class_id), current_user.id)
+    supabase_admin.rpc("teach_leave_class", {"p_class": cls["id"], "p_user": str(user_id)}).execute()
+
+
+# ---------- katılma ----------
+@router.get("/join/{code}")
+async def join_preview(code: str, current_user=Depends(get_current_user)):
+    invite = _one("teach_invites", "code", code.strip().upper())
+    cls = _one("teach_classes", "id", invite["class_id"]) if invite and invite["active"] else None
+    if not cls or cls["archived"]:
+        raise HTTPException(status_code=404, detail="Davet kodu geçersiz.")
+    org = _one("organizations", "id", cls["org_id"]) or {}
+    teacher = _usernames([cls["owner_id"]]) if cls.get("owner_id") else {}
+    return {
+        "class_name": cls["name"],
+        "org_name": org.get("name"),
+        "teacher_username": teacher.get(cls.get("owner_id")),
+        "target_language": cls["target_language"],
+        "already_joined": current_user.id in _student_ids(cls["id"]),
+    }
+
+
+@router.post("/join")
+async def join_class(body: JoinRequest, current_user=Depends(get_current_user)):
+    if not body.accept_share:
+        raise HTTPException(
+            status_code=400,
+            detail="Katılmak için öğretmeninin kullanıcı adını ve ödev sonuçlarını görmesini onaylamalısın.",
+        )
+    try:
+        class_id = supabase_admin.rpc(
+            "teach_join_class", {"p_code": body.code, "p_user": current_user.id}
+        ).execute().data
+    except Exception as e:
+        for name, (status_code, message) in JOIN_ERRORS.items():
+            if name in str(e):
+                raise HTTPException(status_code=status_code, detail=message) from e
+        raise
+    return {"class_id": class_id}
+
+
+# ---------- ödevler (öğretmen) ----------
+@router.post("/assignments", status_code=201)
+async def create_assignment(body: AssignmentCreate, current_user=Depends(get_current_user)):
+    cls = _managed_class(str(body.class_id), current_user.id)
+    _require_active(cls["org_id"])
+    if cls["archived"]:
+        raise HTTPException(status_code=400, detail="Arşivlenmiş sınıfa ödev verilemez.")
+
+    payload = body.payload
+    if len(json.dumps(payload, ensure_ascii=False).encode()) > MAX_PAYLOAD_BYTES:
+        raise HTTPException(status_code=400, detail="Ödev içeriği çok büyük.")
+
+    if body.type == "word_set":
+        # Öğrenci öğretmenin setini okuyamaz; kartlar ödeve kopyalanır.
+        set_id = str(payload.get("set_id") or "")
+        own = (
+            supabase_admin.table("word_sets")
+            .select("id,name,source_lang,target_lang")
+            .eq("user_id", current_user.id)
+            .execute()
+            .data
+        ) or []
+        word_set = next((s for s in own if s["id"] == set_id), None)
+        if not word_set:
+            raise HTTPException(status_code=404, detail="Kelime seti bulunamadı.")
+        items = (
+            supabase_admin.table("word_set_items")
+            .select("term,meaning,example,word_type")
+            .eq("set_id", set_id)
+            .order("position")
+            .limit(MAX_SET_ITEMS)
+            .execute()
+            .data
+        ) or []
+        if not items:
+            raise HTTPException(status_code=400, detail="Boş kelime seti ödev verilemez.")
+        payload = {
+            "set_id": set_id,
+            "name": word_set["name"],
+            "source_lang": word_set["source_lang"],
+            "target_lang": word_set["target_lang"],
+            "items": items,
+        }
+
+    targets: list[str] = []
+    if body.user_ids is not None:
+        targets = list(dict.fromkeys(str(u) for u in body.user_ids))
+        if not targets or set(targets) - set(_student_ids(cls["id"])):
+            raise HTTPException(status_code=400, detail="Seçilen öğrenciler bu sınıfta değil.")
+
+    assignment = supabase_admin.table("teach_assignments").insert({
+        "class_id": cls["id"],
+        "created_by": current_user.id,
+        "type": body.type,
+        "title": body.title.strip(),
+        "instructions": body.instructions,
+        "payload": payload,
+        "due_at": body.due_at.isoformat() if body.due_at else None,
+        "targeted": body.user_ids is not None,
+    }).execute().data[0]
+    if targets:
+        supabase_admin.table("teach_assignment_targets").insert(
+            [{"assignment_id": assignment["id"], "user_id": u} for u in targets]
+        ).execute()
+    return _assignment_summary(assignment)
+
+
+@router.get("/assignments")
+async def list_assignments(class_id: UUID | None = None, current_user=Depends(get_current_user)):
+    classes = (
+        [_managed_class(str(class_id), current_user.id)]
+        if class_id else _managed_classes(current_user.id)
+    )
+    names = {c["id"]: c["name"] for c in classes}
+    rows = _in("teach_assignments", "*", "class_id", list(names))
+    students = {cid: _student_ids(cid) for cid in {a["class_id"] for a in rows}}
+    done = _in("teach_submissions", "assignment_id,user_id,status", "assignment_id", [a["id"] for a in rows])
+    items = []
+    for a in sorted(rows, key=lambda r: r["created_at"], reverse=True):
+        targets = set(_target_ids(a, students[a["class_id"]]))
+        completed = sum(
+            1 for s in done
+            if s["assignment_id"] == a["id"] and s["status"] == "completed" and s["user_id"] in targets
+        )
+        items.append({
+            **_assignment_summary(a),
+            "class_name": names[a["class_id"]],
+            "target_count": len(targets),
+            "completed_count": completed,
+        })
+    return {"items": items}
+
+
+def _managed_assignment(assignment_id: str, user_id: str) -> dict:
+    assignment = _one("teach_assignments", "id", assignment_id)
+    if not assignment:
+        raise HTTPException(status_code=404, detail="Ödev bulunamadı.")
+    _managed_class(assignment["class_id"], user_id)
+    return assignment
+
+
+@router.get("/assignments/{assignment_id}/results")
+async def assignment_results(assignment_id: UUID, current_user=Depends(get_current_user)):
+    assignment = _managed_assignment(str(assignment_id), current_user.id)
+    targets = _target_ids(assignment, _student_ids(assignment["class_id"]))
+    names = _usernames(targets)
+    subs = {
+        s["user_id"]: s
+        for s in _all(
+            lambda: supabase_admin.table("teach_submissions").select("*").eq("assignment_id", assignment["id"])
+        )
+    }
+    items = []
+    for uid in targets:
+        s = subs.get(uid) or {}
+        items.append({
+            "user_id": uid,
+            "username": names.get(uid),
+            "status": s.get("status", "pending"),
+            "score": s.get("score"),
+            "correct": s.get("correct"),
+            "total": s.get("total"),
+            "duration_sec": s.get("duration_sec"),
+            "attempts": s.get("attempts", 0),
+            "finished_at": s.get("finished_at"),
+            "late": _is_late(assignment.get("due_at"), s.get("finished_at")),
+        })
+    items.sort(key=lambda r: (r["username"] or "").lower())
+    return {"assignment": _assignment_summary(assignment), "items": items}
+
+
+@router.delete("/assignments/{assignment_id}", status_code=204)
+async def delete_assignment(assignment_id: UUID, current_user=Depends(get_current_user)):
+    assignment = _managed_assignment(str(assignment_id), current_user.id)
+    supabase_admin.table("teach_assignments").delete().eq("id", assignment["id"]).execute()
+
+
+# ---------- öğrenci ----------
+def _my_class_ids(user_id: str) -> list[str]:
+    rows = _all(lambda: supabase_admin.table("teach_class_members").select("class_id").eq("user_id", user_id))
+    return [r["class_id"] for r in rows]
+
+
+@router.get("/my/classes")
+async def my_classes(current_user=Depends(get_current_user)):
+    classes = _in("teach_classes", "*", "id", _my_class_ids(current_user.id))
+    orgs = {o["id"]: o["name"] for o in _in("organizations", "id,name", "id", list({c["org_id"] for c in classes}))}
+    teachers = _usernames(list({c["owner_id"] for c in classes if c.get("owner_id")}))
+    return {
+        "items": [
+            {
+                "id": c["id"],
+                "name": c["name"],
+                "org_name": orgs.get(c["org_id"]),
+                "teacher_username": teachers.get(c.get("owner_id")),
+                "target_language": c["target_language"],
+                "level": c["level"],
+                "exam_type": c["exam_type"],
+            }
+            for c in classes
+            if not c["archived"]
+        ]
+    }
+
+
+@router.delete("/my/classes/{class_id}", status_code=204)
+async def leave_class(class_id: UUID, current_user=Depends(get_current_user)):
+    if str(class_id) not in _my_class_ids(current_user.id):
+        raise HTTPException(status_code=404, detail="Sınıf bulunamadı.")
+    supabase_admin.rpc("teach_leave_class", {"p_class": str(class_id), "p_user": current_user.id}).execute()
+
+
+def _is_mine(assignment: dict, user_id: str) -> bool:
+    return bool(_target_ids(assignment, [user_id]))
+
+
+def _my_assignment(assignment_id: str, user_id: str) -> dict:
+    assignment = _one("teach_assignments", "id", assignment_id)
+    if not assignment or assignment["class_id"] not in _my_class_ids(user_id) or not _is_mine(assignment, user_id):
+        raise HTTPException(status_code=404, detail="Ödev bulunamadı.")
+    return assignment
+
+
+def _my_submission(assignment_id: str, user_id: str) -> dict | None:
+    rows = (
+        supabase_admin.table("teach_submissions")
+        .select("*")
+        .eq("assignment_id", assignment_id)
+        .eq("user_id", user_id)
+        .execute()
+        .data
+    )
+    return rows[0] if rows else None
+
+
+def _my_view(assignment: dict, submission: dict | None) -> dict:
+    s = submission or {}
+    return {
+        **_assignment_summary(assignment),
+        "status": s.get("status", "pending"),
+        "score": s.get("score"),
+        "attempts": s.get("attempts", 0),
+        "finished_at": s.get("finished_at"),
+        "late": _is_late(assignment.get("due_at"), s.get("finished_at")),
+    }
+
+
+@router.get("/my/assignments")
+async def my_assignments(current_user=Depends(get_current_user)):
+    classes = {
+        c["id"]: c["name"]
+        for c in _in("teach_classes", "id,name,archived", "id", _my_class_ids(current_user.id))
+        if not c["archived"]
+    }
+    rows = _in("teach_assignments", "*", "class_id", list(classes))
+    subs = {
+        s["assignment_id"]: s
+        for s in _all(lambda: supabase_admin.table("teach_submissions").select("*").eq("user_id", current_user.id))
+    }
+    items = [
+        {**_my_view(a, subs.get(a["id"])), "class_name": classes[a["class_id"]]}
+        for a in sorted(rows, key=lambda r: r["created_at"], reverse=True)
+        if _is_mine(a, current_user.id)
+    ]
+    return {"items": items}
+
+
+@router.get("/my/assignments/{assignment_id}")
+async def my_assignment_detail(assignment_id: UUID, current_user=Depends(get_current_user)):
+    assignment = _my_assignment(str(assignment_id), current_user.id)
+    view = _my_view(assignment, _my_submission(assignment["id"], current_user.id))
+    return {**view, "payload": assignment["payload"]}
+
+
+@router.post("/my/assignments/{assignment_id}/submit")
+async def submit_assignment(assignment_id: UUID, body: SubmissionCreate, current_user=Depends(get_current_user)):
+    assignment = _my_assignment(str(assignment_id), current_user.id)
+    if body.correct > body.total:
+        raise HTTPException(status_code=400, detail="Doğru sayısı toplamdan büyük olamaz.")
+    if len(json.dumps(body.detail, ensure_ascii=False).encode()) > MAX_PAYLOAD_BYTES:
+        raise HTTPException(status_code=400, detail="Sonuç ayrıntısı çok büyük.")
+    score = round(body.correct * 100 / body.total) if body.total else None
+
+    previous = _my_submission(assignment["id"], current_user.id)
+    # Tekrar denemede en iyi sonuç (ve onun bitiş zamanı) korunur.
+    if previous and previous.get("score") is not None and (score is None or score <= previous["score"]):
+        row = {**previous, "attempts": previous["attempts"] + 1}
+    else:
+        row = {
+            "assignment_id": assignment["id"],
+            "user_id": current_user.id,
+            "status": "completed",
+            "score": score,
+            "correct": body.correct,
+            "total": body.total,
+            "duration_sec": body.duration_sec,
+            "attempts": (previous["attempts"] if previous else 0) + 1,
+            "detail": body.detail,
+            "finished_at": datetime.now(UTC).isoformat(),
+        }
+    supabase_admin.table("teach_submissions").upsert(row, on_conflict="assignment_id,user_id").execute()
+    return _my_view(assignment, row)

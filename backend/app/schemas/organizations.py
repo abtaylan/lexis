@@ -34,6 +34,8 @@ class OrganizationCreate(BaseModel):
     member_limit: int | None = Field(default=None, gt=0)
     expires_at: datetime | None = None
     notes: str | None = Field(default=None, max_length=2000)
+    # Lexis Teach anlaşması (migration 175)
+    teach_enabled: bool = False
 
 
 class OrganizationAdminUpdate(BaseModel):
@@ -45,6 +47,7 @@ class OrganizationAdminUpdate(BaseModel):
     member_limit: int | None = Field(default=None, gt=0)
     expires_at: datetime | None = None
     notes: str | None = Field(default=None, max_length=2000)
+    teach_enabled: bool | None = None
 
 
 class OrganizationItem(BaseModel):
@@ -60,6 +63,7 @@ class OrganizationItem(BaseModel):
     member_limit: int | None = None
     expires_at: datetime | None = None
     is_expired: bool = False
+    teach_enabled: bool = False
 
 
 class OrganizationListResponse(BaseModel):
@@ -114,6 +118,7 @@ class AdminOrganizationItem(BaseModel):
     expires_at: datetime | None = None
     is_expired: bool = False
     notes: str | None = None
+    teach_enabled: bool = False
 
 
 class AdminOrganizationListResponse(BaseModel):
