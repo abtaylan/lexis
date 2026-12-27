@@ -79,7 +79,7 @@ const RULES: Rule[] = [
   [/^\/teach\/classes\/[^/]+\/?$/, '/teach/classes'],
   [/^\/teach\/assignments\/[^/]+\/?$/, '/teach/assignments'],
   [/^\/teach\/soon\/[^/]+\/?$/, '/teach'],
-  [/^\/teach\/(classes|assignments)\/?$/, '/teach'],
+  [/^\/teach\/[^/]+\/?$/, '/teach'],
   [/^\/homework\/[^/]+\/?$/, '/homework'],
   [/^\/join\/[^/]+\/?$/, '/homework'],
 
@@ -118,5 +118,6 @@ export function getParentRoute(pathname: string | null | undefined): string {
 /** Ana Menü butonunun hedefi. */
 export function getHomeRoute(pathname: string | null | undefined): string {
   const p = pathname || '';
+  if (p === '/teach' || p.startsWith('/teach/')) return '/teach';
   return p.startsWith('/admin') ? '/admin/overview' : '/dashboard';
 }

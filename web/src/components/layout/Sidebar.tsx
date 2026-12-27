@@ -9,14 +9,11 @@ import {
   CalendarDays, ShieldCheck, LogOut, User, BarChart3, Crown,
   Menu, X, Users, GraduationCap, ClipboardCheck, ClipboardList,
   Radio, FileText, Swords, Trophy, Map, Award, FileBarChart2,
-  Building2, MessagesSquare, Route, NotebookPen, ScanText, ChevronDown, Printer, Clapperboard, BookMarked, Sparkles, Newspaper, Share2, Timer, UserRound, Wrench, PenLine,
+  MessagesSquare, Route, NotebookPen, ScanText, ChevronDown, Printer, Clapperboard, BookMarked, Sparkles, Newspaper, Share2, Timer, UserRound, Wrench, PenLine,
 } from 'lucide-react';
 import { FOCUS_STRINGS } from '@/lib/focusStrings';
 import { CHARACTER_STRINGS } from '@/lib/characterStrings';
 import { useAuth } from '@/store/auth';
-import { organizationsApi } from '@/lib/api';
-import { teachApi } from '@/lib/teachApi';
-import { teachT } from '@/lib/teachStrings';
 import { useLocale, type Locale } from '@/lib/i18n';
 import { examSoon } from '@/lib/examSoon';
 import { WORD_CARDS_NAV_LABEL } from '@/lib/wordCardsLocale';
@@ -162,14 +159,6 @@ const REPORT_LABEL: Record<Locale, string> = {
 // [orgId]/page.tsx). Aynı yerel çeviri deseni. Bu, kurum raporu/onay
 // sayfalarının artık gerçek bir giriş noktası — onlar bu sayfadan link
 // alıyor (bkz. [orgId]/page.tsx).
-const ORGANIZATIONS_LABEL: Record<Locale, string> = {
-  tr: 'Kurumlarım', en: 'My Organizations',
-  ko: '내 조직',
-  zh: '我的组织',
-  nl: "Mijn organisaties", ar: 'مؤسساتي', ru: 'Мои организации', de: 'Meine Organisationen',
-  fr: 'Mes organisations', es: 'Mis organizaciones', it: 'Le mie organizzazioni', ja: '所属組織', pt: 'Minhas Organizações',
-};
-
 // V2 Yol Haritası §1.1 (9 Eylül 2026) — Sınav Hazırlık Alanı navigasyon
 // etiketi. Bu alan sadece native_lang=tr + learning_lang=en kullanıcılarına
 // gösteriliyor (bkz. exam-prep/page.tsx), o yüzden sadece tr/en dolduruldu —
@@ -333,7 +322,7 @@ const NAV_GROUP_HREFS: Record<string, string[]> = {
   social: ['/hub/social', '/duels', '/bluff', '/arena', '/babel', '/phone', '/gold', '/team-live', '/lava', '/escape', '/league', '/quests', '/friends'],
   lexo: ['/hub/lexo', '/lexo-lexa', '/digital-book', '/lexo-games', '/stickers'],
   progress: ['/hub/progress', '/report', '/stats', '/rewards'],
-  account: ['/hub/account', '/profile', '/social', '/organizations', '/teach', '/homework', '/join'],
+  account: ['/hub/account', '/profile', '/social'],
 };
 
 function findGroupForPath(path: string): string | null {
@@ -352,27 +341,6 @@ function findGroupForPath(path: string): string | null {
 export function useNavGroups() {
   const { t, locale, uiLocale } = useLocale();
   const soonTag = locale === 'tr' || locale === 'en' ? '' : ` · ${examSoon(locale).soon}`;
-  // "Kurumlarım" artık self-serve değil (13 Eylül 2026, B2B satış
-  // paketi kapsamı netleşirken kapatıldı) — kurum oluşturma admin-only'e
-  // taşındı (bkz. backend routes/organizations.py POST /organizations),
-  // bu yüzden link artık SADECE kullanıcı zaten bir kurumun üyesiyse
-  // gösteriliyor — aksi halde tıklanamaz bir menu maddesi olarak kalırdı.
-  const [hasOrganizations, setHasOrganizations] = useState(false);
-  // Lexis Teach: öğretmene "Lexis Teach" bağlantısı.
-  const [teach, setTeach] = useState({ teacher: false });
-
-  useEffect(() => {
-    teachApi.me()
-      .then((me) => setTeach({ teacher: me.organizations.some((o) => ['owner', 'admin', 'teacher'].includes(o.role)) }))
-      .catch(() => setTeach({ teacher: false }));
-  }, []);
-
-  useEffect(() => {
-    organizationsApi.list()
-      .then((orgs) => setHasOrganizations(orgs.length > 0))
-      .catch(() => setHasOrganizations(false));
-  }, []);
-
   const navGroups = [
     {
       id: 'learn',
@@ -485,11 +453,6 @@ export function useNavGroups() {
       items: [
         { href: '/profile', label: t('profile'), icon: User },
         { href: '/social', label: socialT(locale).title, icon: Share2 },
-        ...(teach.teacher ? [{ href: '/teach', label: 'Lexis Teach', icon: GraduationCap }] : []),
-        // Herkese açık: kodu olan yeni öğrenci buradan sınıfa katılır.
-        { href: '/homework', label: teachT(locale).homework, icon: ClipboardList },
-        // Sadece zaten bir kurumun üyesi olan kullanıcıya görünür (yukarıdaki effect).
-        ...(hasOrganizations ? [{ href: '/organizations', label: ORGANIZATIONS_LABEL[locale], icon: Building2 }] : []),
       ],
     },
   ];

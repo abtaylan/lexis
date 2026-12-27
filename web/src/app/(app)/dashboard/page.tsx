@@ -22,6 +22,7 @@ import { Mascot } from '@/components/Mascot';
 import { cartoonT } from '@/lib/cartoonApi';
 import { OnboardingTour } from '@/components/layout/OnboardingTour';
 import { KidModeEntryCard } from '@/components/kids/KidModeEntryCard';
+import { HomeworkCard } from '@/components/teach/HomeworkCard';
 import type { Stats, Word, DailyProgress, Language, UserLanguage, ConversationItem, StudyProgram } from '@/types';
 
 // Kullanici geri bildirimi (10 Eylul 2026 -- "bir dashboard'a bu saate
@@ -475,6 +476,8 @@ export default function DashboardPage() {
 
   return (
     <div className="p-6 space-y-4 max-w-5xl">
+
+      <HomeworkCard />
 
       {showPlacementAlert && (
         <div className="fixed inset-0 bg-black/40 backdrop-blur-sm flex items-center justify-center z-50 p-4">

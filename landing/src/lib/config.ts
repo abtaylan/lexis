@@ -15,7 +15,7 @@ export const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || 'https://www.lexiswo
 export const LOGIN_URL = `${APP_URL}/login`;
 export const REGISTER_URL = `${APP_URL}/register`;
 // Lexis Teach: öğretmen girişi özel alan adından (27 Aralık 2026).
-export const TEACHER_LOGIN_URL = 'https://app.lexiswords.com/login';
+export const TEACHER_LOGIN_URL = 'https://app.lexiswords.com/teach/login';
 
 // Mobil uygulama mağaza adresleri (web/ tarafındaki premium sayfasıyla aynı; uygulama
 // App Store ve Google Play'de yayında — 2 Aralık 2026'da landing'deki "geliştirme

@@ -130,7 +130,9 @@ export default function AuthLayout({ children }: { children: React.ReactNode }) 
 
   useEffect(() => {
     if (!isLoading && isAuthenticated) {
-      router.replace('/dashboard');
+      // `next` varsa (ör. Teach girişinden OTP'ye gelindiyse) oraya dönülür.
+      const next = new URLSearchParams(window.location.search).get('next');
+      router.replace(next && next.startsWith('/') && !next.startsWith('//') ? next : '/dashboard');
     }
   }, [isAuthenticated, isLoading, router]);
 

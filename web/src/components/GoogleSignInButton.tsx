@@ -48,6 +48,8 @@ declare global {
 interface GoogleSignInButtonProps {
   locale: Locale;
   onError: () => void;
+  /** Verilirse giriş sonrası buraya gidilir (Teach girişi). */
+  next?: string;
 }
 
 // Google'ın resmi çok renkli "G" logosu (marka kılavuzunda sign-in butonları
@@ -63,7 +65,7 @@ function GoogleLogo() {
   );
 }
 
-export function GoogleSignInButton({ locale, onError }: GoogleSignInButtonProps) {
+export function GoogleSignInButton({ locale, onError, next }: GoogleSignInButtonProps) {
   const router = useRouter();
   const { login: loginToStore } = useAuth();
   const containerRef = useRef<HTMLDivElement>(null);
@@ -91,7 +93,7 @@ export function GoogleSignInButton({ locale, onError }: GoogleSignInButtonProps)
         try {
           const res = await authApi.googleSignIn({ id_token: response.credential });
           const user = await completeSocialSignIn(res, loginToStore);
-          router.push(await teacherHome(socialSignInRedirectPath(user)));
+          router.push(next ?? await teacherHome(socialSignInRedirectPath(user)));
         } catch {
           onError();
         }
@@ -108,7 +110,7 @@ export function GoogleSignInButton({ locale, onError }: GoogleSignInButtonProps)
       logo_alignment: 'left',
       width,
     });
-  }, [ready, onError, router, loginToStore]);
+  }, [ready, onError, router, loginToStore, next]);
 
   return (
     <>

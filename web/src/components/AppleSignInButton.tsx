@@ -32,9 +32,11 @@ declare global {
 interface AppleSignInButtonProps {
   label: string;
   onError: () => void;
+  /** Verilirse giriş sonrası buraya gidilir (Teach girişi). */
+  next?: string;
 }
 
-export function AppleSignInButton({ label, onError }: AppleSignInButtonProps) {
+export function AppleSignInButton({ label, onError, next }: AppleSignInButtonProps) {
   const router = useRouter();
   const { login: loginToStore } = useAuth();
   const [ready, setReady] = useState(false);
@@ -76,7 +78,7 @@ export function AppleSignInButton({ label, onError }: AppleSignInButtonProps) {
       try {
         const res = await authApi.appleSignIn({ id_token: idToken, full_name: fullName || undefined });
         const user = await completeSocialSignIn(res, loginToStore);
-        router.push(await teacherHome(socialSignInRedirectPath(user)));
+        router.push(next ?? await teacherHome(socialSignInRedirectPath(user)));
       } catch {
         onError();
       } finally {
@@ -96,7 +98,7 @@ export function AppleSignInButton({ label, onError }: AppleSignInButtonProps) {
       document.removeEventListener('AppleIDSignInOnSuccess', handleSuccess);
       document.removeEventListener('AppleIDSignInOnFailure', handleFailure);
     };
-  }, [onError, router, loginToStore]);
+  }, [onError, router, loginToStore, next]);
 
   return (
     <>
