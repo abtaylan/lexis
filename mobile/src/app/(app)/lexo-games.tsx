@@ -2,7 +2,7 @@
 // Kompakt kart ızgarası, bölümlere ayrılmış (kelime / hız / cümle-hikâye).
 // Oyun listesi `GAMES` (@/api/lexoGames) içinden gelir.
 import React from 'react';
-import { Pressable, Text, View } from 'react-native';
+import { Image, Pressable, Text, View, type ImageSourcePropType } from 'react-native';
 import { useRouter } from 'expo-router';
 import { useQuery } from '@tanstack/react-query';
 import { useLocale } from '@/i18n';
@@ -16,6 +16,21 @@ import { GAMES, gamesT, lexoGamesApi, type GameSection } from '@/api/lexoGames';
 import { gameSourceT } from '@/i18n/gameSourceStrings';
 import { SourcePicker } from '@/components/lexo/SourcePicker';
 import { useGameSource } from '@/store/gameSource';
+
+const LOGOS: Record<string, ImageSourcePropType> = {
+  meteor: require('../../assets/images/game-logos/kelime-meteoru.jpg'),
+  sort: require('../../assets/images/game-logos/sepet-atolyesi.jpg'),
+  lang: require('../../assets/images/game-logos/hangi-dil.jpg'),
+  tabu: require('../../assets/images/game-logos/anlat-bakalim.jpg'),
+  groups: require('../../assets/images/game-logos/dort-grup.jpg'),
+  loan: require('../../assets/images/game-logos/odunc-kelime.jpg'),
+  wheel: require('../../assets/images/game-logos/cark-bulmaca.jpg'),
+  summit: require('../../assets/images/game-logos/zirve-yarisi.jpg'),
+  shop: require('../../assets/images/game-logos/lexo-dukkani.jpg'),
+  cards: require('../../assets/images/game-logos/kart-savasi.jpg'),
+  script: require('../../assets/images/game-logos/yazi-atolyesi.jpg'),
+  defense: require('../../assets/images/game-logos/kule-savunma.jpg'),
+};
 
 const SECTIONS: { id: GameSection; key: string; icon: string }[] = [
   { id: 'words', key: 'secWords', icon: '🔤' },
@@ -65,7 +80,11 @@ export default function LexoGamesHub() {
                 style={{ width: '48.5%', backgroundColor: x.from, borderRadius: radius.lg, padding: spacing.md, opacity: x.soon || x.off ? 0.55 : 1 }}>
                 <View style={{ flexDirection: 'row', justifyContent: 'space-between', alignItems: 'flex-start' }}>
                   <LexoLexaMascot who={x.who} pose={x.pose} size={40} />
-                  <Text style={{ fontSize: 22 }}>{x.emoji}</Text>
+                  {LOGOS[x.id] ? (
+                    <Image source={LOGOS[x.id]} style={{ width: 64, height: 64, borderRadius: radius.md }} resizeMode="cover" />
+                  ) : (
+                    <Text style={{ fontSize: 22 }}>{x.emoji}</Text>
+                  )}
                 </View>
                 <Text style={{ color: '#FFFFFF', fontSize: 14, fontWeight: '800', marginTop: 6 }}>{g[x.name]}</Text>
                 <Text numberOfLines={2} style={{ color: 'rgba(255,255,255,0.85)', fontSize: 11, marginTop: 2, minHeight: 28 }}>{g[x.desc]}</Text>

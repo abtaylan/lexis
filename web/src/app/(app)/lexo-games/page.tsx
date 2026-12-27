@@ -13,6 +13,21 @@ import { gameSourceT } from '@/lib/gameSourceStrings';
 import { SourcePicker } from '@/components/lexo/SourcePicker';
 import { useGameSource } from '@/store/gameSource';
 
+const LOGOS: Record<string, string> = {
+  meteor: 'kelime-meteoru',
+  sort: 'sepet-atolyesi',
+  lang: 'hangi-dil',
+  tabu: 'anlat-bakalim',
+  groups: 'dort-grup',
+  loan: 'odunc-kelime',
+  wheel: 'cark-bulmaca',
+  summit: 'zirve-yarisi',
+  shop: 'lexo-dukkani',
+  cards: 'kart-savasi',
+  script: 'yazi-atolyesi',
+  defense: 'kule-savunma',
+};
+
 const SECTIONS: { id: GameSection; key: string; icon: string }[] = [
   { id: 'words', key: 'secWords', icon: '🔤' },
   { id: 'speed', key: 'secSpeed', icon: '⚡' },
@@ -65,7 +80,12 @@ export default function LexoGamesHub() {
                   <>
                     <div className="flex items-start justify-between">
                       <Mascot who={x.who} pose={x.pose} size={44} />
-                      <span className="text-2xl leading-none">{x.emoji}</span>
+                      {LOGOS[x.id] ? (
+                        // eslint-disable-next-line @next/next/no-img-element
+                        <img src={`/game-logos/${LOGOS[x.id]}.jpg`} alt="" width={64} height={64} loading="lazy" className="h-16 w-16 rounded-xl object-cover ring-2 ring-white/40" />
+                      ) : (
+                        <span className="text-2xl leading-none">{x.emoji}</span>
+                      )}
                     </div>
                     <p className="mt-2 text-sm font-extrabold leading-tight">{g[x.name]}</p>
                     <p className="mt-0.5 text-[11px] leading-snug text-white/85 line-clamp-2">{g[x.desc]}</p>

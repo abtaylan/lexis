@@ -34,7 +34,7 @@ const GAMES: { icon: LucideIcon; fg: string; nameKey: TranslationKey; descKey: T
   { icon: Fish, fg: '#22D3EE', nameKey: 'game16Name', descKey: 'game16Desc' },
 ];
 
-// public/game-logos: GAMES sırasıyla; yeni oyunlarda logosu olanlar. Logosu henüz olmayan oyun simgeyle gösterilir.
+// public/game-logos: GAMES sırasıyla ve yeni oyunlar. Logosu olmayan oyun eklenirse simgeyle gösterilir.
 const LOGOS = [
   'coktan-secmeli', 'adam-asmaca', 'yazma', 'dinleme', 'sprint', 'eslestirme', 'cumle-kurma', 'bosluk-doldurma',
   'dogru-yanlis', 'kelime-zinciri', 'lingo', 'cengel-bulmaca', 'haydi-konusalim', 'muzikle-ogren', 'harf-cemberi', 'olta-duellosu',
@@ -49,6 +49,18 @@ const NEW_LOGOS: Partial<Record<NewGameId, string>> = {
   lava: 'lav-kacisi',
   escape: 'kacis-odasi',
   gold: 'altin-avi',
+  meteor: 'kelime-meteoru',
+  sort: 'sepet-atolyesi',
+  lang: 'hangi-dil',
+  tabu: 'anlat-bakalim',
+  groups: 'dort-grup',
+  loan: 'odunc-kelime',
+  wheel: 'cark-bulmaca',
+  summit: 'zirve-yarisi',
+  shop: 'lexo-dukkani',
+  cards: 'kart-savasi',
+  script: 'yazi-atolyesi',
+  defense: 'kule-savunma',
 };
 
 const NEW: Record<NewGameId, { icon: LucideIcon; fg: string }> = {
