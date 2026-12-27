@@ -15,7 +15,7 @@ Tarihler ÖSYM 2027 sınav takviminden gelir (bkz. migration 174); kaynak linki 
 satırda tutulur. Plan satırları istemcide start_date..exam_date arasına açılır.
 """
 
-from datetime import date, datetime, timezone
+from datetime import UTC, date, datetime
 
 from fastapi import APIRouter, Depends, HTTPException
 from pydantic import BaseModel, field_validator
@@ -72,7 +72,7 @@ class PlanCreate(BaseModel):
 
 @router.get("")
 async def list_calendar(current_user=Depends(get_current_user)):
-    now = datetime.now(timezone.utc).isoformat()
+    now = datetime.now(UTC).isoformat()
     result = (
         supabase_admin.table("exam_calendar")
         .select("*")
@@ -118,9 +118,9 @@ async def create_plan(data: PlanCreate, current_user=Depends(get_current_user)):
             "code": (data.custom_exam_code or "").strip()[:40] or None,
             "exam_at": f"{data.custom_exam_date.isoformat()}T09:00:00+03:00",
         }
-    exam_at = datetime.fromisoformat(exam["exam_at"].replace("Z", "+00:00"))
+    exam_at = datetime.fromisoformat(exam["exam_at"])
     # ÖSYM saatleri Europe/Istanbul (UTC+3); takvim gününü bulmak için +3 saat kaydır
-    exam_local = datetime.fromtimestamp(exam_at.timestamp() + 3 * 3600, tz=timezone.utc).date()
+    exam_local = datetime.fromtimestamp(exam_at.timestamp() + 3 * 3600, tz=UTC).date()
     if data.start_date > exam_local:
         raise HTTPException(status_code=400, detail="Başlangıç tarihi sınav gününden sonra olamaz.")
 

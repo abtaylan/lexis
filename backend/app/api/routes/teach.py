@@ -92,7 +92,7 @@ def _in(table: str, columns: str, key: str, ids: list[str]) -> list[dict]:
     out: list[dict] = []
     for i in range(0, len(ids), 100):
         chunk = ids[i:i + 100]
-        out.extend(_all(lambda: supabase_admin.table(table).select(columns).in_(key, chunk)))
+        out.extend(_all(lambda c=chunk: supabase_admin.table(table).select(columns).in_(key, c)))
     return out
 
 
@@ -729,7 +729,7 @@ async def save_study_plan(class_id: UUID, body: StudyPlanSave, current_user=Depe
         if not name or not body.exam_date:
             raise HTTPException(status_code=400, detail="Sınav adı ve tarihi gerekli.")
         exam_at = f"{body.exam_date.isoformat()}T09:00:00+03:00"
-    exam_day = datetime.fromisoformat(exam_at.replace("Z", "+00:00")).astimezone(timezone(timedelta(hours=3))).date()
+    exam_day = datetime.fromisoformat(exam_at).astimezone(timezone(timedelta(hours=3))).date()
     if body.start_date > exam_day:
         raise HTTPException(status_code=400, detail="Başlangıç tarihi sınav gününden sonra olamaz.")
     row = supabase_admin.table("teach_study_plans").upsert({

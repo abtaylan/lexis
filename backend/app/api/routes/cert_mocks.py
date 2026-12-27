@@ -6,7 +6,6 @@ Cevaplar yalnızca sunucuda; yazma bölümü puana girmez (kendini değerlendirm
 from __future__ import annotations
 
 import re
-
 from datetime import UTC, datetime, timedelta
 
 from fastapi import APIRouter, Depends, HTTPException
@@ -16,7 +15,6 @@ from app.core.auth import _is_premium, get_current_user
 from app.core.database import supabase_admin
 from app.services.cert_profiles import FREE_MOCKS, MOCKS_PER_EXAM, PROFILES
 from app.services.exam_analysis import analyze
-
 
 _CJK_RE = re.compile(r"[\u3040-\u30ff\u3400-\u9fff\uac00-\ud7af]")
 
