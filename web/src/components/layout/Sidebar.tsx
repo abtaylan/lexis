@@ -358,13 +358,13 @@ export function useNavGroups() {
   // bu yüzden link artık SADECE kullanıcı zaten bir kurumun üyesiyse
   // gösteriliyor — aksi halde tıklanamaz bir menu maddesi olarak kalırdı.
   const [hasOrganizations, setHasOrganizations] = useState(false);
-  // Lexis Teach: öğretmene "Lexis Teach", sınıfa katılmış öğrenciye "Ödevlerim".
-  const [teach, setTeach] = useState({ teacher: false, student: false });
+  // Lexis Teach: öğretmene "Lexis Teach" bağlantısı.
+  const [teach, setTeach] = useState({ teacher: false });
 
   useEffect(() => {
     teachApi.me()
-      .then((me) => setTeach({ teacher: me.organizations.some((o) => ['owner', 'admin', 'teacher'].includes(o.role)), student: me.is_student }))
-      .catch(() => setTeach({ teacher: false, student: false }));
+      .then((me) => setTeach({ teacher: me.organizations.some((o) => ['owner', 'admin', 'teacher'].includes(o.role)) }))
+      .catch(() => setTeach({ teacher: false }));
   }, []);
 
   useEffect(() => {
@@ -486,7 +486,8 @@ export function useNavGroups() {
         { href: '/profile', label: t('profile'), icon: User },
         { href: '/social', label: socialT(locale).title, icon: Share2 },
         ...(teach.teacher ? [{ href: '/teach', label: 'Lexis Teach', icon: GraduationCap }] : []),
-        ...(teach.student ? [{ href: '/homework', label: teachT(locale).homework, icon: ClipboardList }] : []),
+        // Herkese açık: kodu olan yeni öğrenci buradan sınıfa katılır.
+        { href: '/homework', label: teachT(locale).homework, icon: ClipboardList },
         // Sadece zaten bir kurumun üyesi olan kullanıcıya görünür (yukarıdaki effect).
         ...(hasOrganizations ? [{ href: '/organizations', label: ORGANIZATIONS_LABEL[locale], icon: Building2 }] : []),
       ],

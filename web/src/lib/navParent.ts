@@ -75,6 +75,14 @@ const RULES: Rule[] = [
   [/^\/digital-book\/([^/]+)\/[^/]+\/?$/, (m) => `/digital-book/${m[1]}`],
   [/^\/digital-book\/[^/]+\/?$/, '/digital-book'],
 
+  // Lexis Teach (27 Aralık 2026)
+  [/^\/teach\/classes\/[^/]+\/?$/, '/teach/classes'],
+  [/^\/teach\/assignments\/[^/]+\/?$/, '/teach/assignments'],
+  [/^\/teach\/soon\/[^/]+\/?$/, '/teach'],
+  [/^\/teach\/(classes|assignments)\/?$/, '/teach'],
+  [/^\/homework\/[^/]+\/?$/, '/homework'],
+  [/^\/join\/[^/]+\/?$/, '/homework'],
+
   // Kurumlar
   [/^\/organizations\/([^/]+)\/[^/]+\/?$/, (m) => `/organizations/${m[1]}`],
   [/^\/organizations\/[^/]+\/?$/, '/organizations'],

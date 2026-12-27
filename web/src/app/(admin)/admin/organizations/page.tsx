@@ -61,6 +61,7 @@ interface PackageFormValue {
   memberLimit: string; // input value olarak string, boşsa sınırsız
   expiresAt: string; // <input type="date"> value'su, boşsa süresiz
   notes: string;
+  teachEnabled: boolean;
 }
 
 function PackageFields({ value, onChange }: {
@@ -90,6 +91,10 @@ function PackageFields({ value, onChange }: {
             className="w-full border border-gray-200 dark:border-slate-700 rounded-xl px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-[#534AB7] focus:border-transparent transition" />
         </div>
       </div>
+      <label className="flex items-center gap-2 text-sm text-gray-700 dark:text-slate-300">
+        <input type="checkbox" checked={value.teachEnabled} onChange={(e) => onChange({ ...value, teachEnabled: e.target.checked })} />
+        Teach açık (öğretmenler sınırsız sınıf ve öğrenci ekler)
+      </label>
       <p className="text-xs text-gray-400 dark:text-slate-500 -mt-1">Boş bırakılırsa sınırsız üye / süresiz abonelik olur.</p>
       <div>
         <label className="block text-xs font-medium text-gray-600 dark:text-slate-400 mb-1">Not (sadece sen görürsün)</label>
@@ -107,7 +112,7 @@ function CreateOrgModal({ onSave, onClose }: {
 }) {
   const [name, setName] = useState('');
   const [ownerEmail, setOwnerEmail] = useState('');
-  const [pkg, setPkg] = useState<PackageFormValue>({ plan: 'Temel', memberLimit: '', expiresAt: '', notes: '' });
+  const [pkg, setPkg] = useState<PackageFormValue>({ plan: 'Temel', memberLimit: '', expiresAt: '', notes: '', teachEnabled: false });
   const [saving, setSaving] = useState(false);
   const [error, setError] = useState('');
 
@@ -124,6 +129,7 @@ function CreateOrgModal({ onSave, onClose }: {
         memberLimit: pkg.memberLimit ? Number(pkg.memberLimit) : null,
         expiresAt: dateInputToIso(pkg.expiresAt),
         notes: pkg.notes.trim() || null,
+        teachEnabled: pkg.teachEnabled,
       });
       onClose();
     }
@@ -183,6 +189,7 @@ function EditOrgModal({ org, onSave, onClose }: {
     memberLimit: org.member_limit ? String(org.member_limit) : '',
     expiresAt: isoToDateInput(org.expires_at),
     notes: org.notes ?? '',
+    teachEnabled: org.teach_enabled ?? false,
   });
   const [saving, setSaving] = useState(false);
   const [error, setError] = useState('');
@@ -197,6 +204,7 @@ function EditOrgModal({ org, onSave, onClose }: {
         memberLimit: pkg.memberLimit ? Number(pkg.memberLimit) : null,
         expiresAt: dateInputToIso(pkg.expiresAt),
         notes: pkg.notes.trim() || null,
+        teachEnabled: pkg.teachEnabled,
       });
       onClose();
     }

@@ -11,6 +11,7 @@ import type { User as UserType } from '@/types';
 import { Button, Input, Card } from '@/components/ui';
 import { AuthTabs } from '@/components/AuthTabs';
 import { useLocale } from '@/lib/i18n';
+import { teacherHome } from '@/lib/teachApi';
 import { getErrorMessage } from '@/lib/errors';
 import { AppleSignInButton } from '@/components/AppleSignInButton';
 import { GoogleSignInButton } from '@/components/GoogleSignInButton';
@@ -88,7 +89,7 @@ function LoginForm() {
           referral_code: me.referral_code,
         };
         loginToStore(res.access_token, user);
-        router.push(safeNext ?? dashboardFor(user.role));
+        router.push(safeNext ?? await teacherHome(dashboardFor(user.role)));
         return;
       }
 
@@ -112,7 +113,7 @@ function LoginForm() {
         <h1 className="text-2xl font-bold text-slate-800 dark:text-slate-100">{t('loginTitle')}</h1>
       </div>
 
-      {safeNext && (
+      {safeNext && !safeNext.startsWith('/join/') && (
         <div className="mb-6 flex items-center justify-between gap-3 rounded-xl bg-sky-50 dark:bg-sky-500/10 border border-sky-100 dark:border-sky-500/20 px-4 py-3 text-sm text-sky-700 dark:text-sky-400">
           <span>{t('sessionExpiredNotice')}</span>
           <Link href={safeNext} className="inline-flex items-center gap-1 font-medium hover:underline shrink-0">

@@ -43,7 +43,9 @@ function AppLayoutInner({ children }: { children: React.ReactNode }) {
 
   useEffect(() => {
     if (!isLoading && !isAuthenticated) {
-      router.replace('/login');
+      // Davet bağlantısından gelen öğrencinin kodu girişten sonra kaybolmasın.
+      const path = window.location.pathname;
+      router.replace(path.startsWith('/join/') ? `/login?next=${encodeURIComponent(path)}` : '/login');
     }
   }, [isAuthenticated, isLoading, router]);
 

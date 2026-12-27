@@ -9,6 +9,7 @@ import { Button, Card } from '@/components/ui';
 import type { User as UserType } from '@/types';
 import { useLocale, type Locale } from '@/lib/i18n';
 import { getErrorMessage } from '@/lib/errors';
+import { teacherHome } from '@/lib/teachApi';
 
 type VOStrings = {
   invalidLink: string;
@@ -279,7 +280,7 @@ function VerifyOtpContent() {
       // yönlendirilsin — aksi halde /dashboard'a düşüp panele manuel
       // gitmeleri gerekiyordu. `safeNext` varsa (oturum süresi dolup
       // buraya düşüldüyse) her ikisinden de önceliklidir.
-      router.push(safeNext ?? (user.role === 'admin' || user.role === 'admin_readonly' ? '/admin' : '/dashboard'));
+      router.push(safeNext ?? await teacherHome(user.role === 'admin' || user.role === 'admin_readonly' ? '/admin' : '/dashboard'));
     } catch (err) {
       localStorage.removeItem('lexis_token');
       setError(getErrorMessage(err, t.genericVerifyError));

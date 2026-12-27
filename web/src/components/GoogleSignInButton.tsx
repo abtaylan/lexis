@@ -20,6 +20,7 @@
 // (ve tamamen tıklanabilir) renderButton çıktısını opacity:0 ile görünmez
 // şekilde yerleştiren bir katman. Böylece kullanıcı HİÇBİR ZAMAN boş bir kutu
 // görmez; script yüklenince tıklama gerçek Google butonuna gider.
+import { teacherHome } from '@/lib/teachApi';
 import { useEffect, useRef, useState } from 'react';
 import Script from 'next/script';
 import { useRouter } from 'next/navigation';
@@ -90,7 +91,7 @@ export function GoogleSignInButton({ locale, onError }: GoogleSignInButtonProps)
         try {
           const res = await authApi.googleSignIn({ id_token: response.credential });
           const user = await completeSocialSignIn(res, loginToStore);
-          router.push(socialSignInRedirectPath(user));
+          router.push(await teacherHome(socialSignInRedirectPath(user)));
         } catch {
           onError();
         }

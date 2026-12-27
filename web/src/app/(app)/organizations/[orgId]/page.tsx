@@ -24,6 +24,7 @@ import {
 } from 'lucide-react';
 import { organizationsApi, type OrganizationListItem, type OrganizationMember } from '@/lib/api';
 import { useLocale } from '@/lib/i18n';
+import { teachT } from '@/lib/teachStrings';
 import { ORG_MEMBERS_L } from '@/lib/orgMembersLocale';
 import { PageHeader } from '@/components/layout/PageHeader';
 
@@ -52,6 +53,7 @@ export default function OrganizationDetailPage() {
   const roleLabel: Record<string, string> = {
     owner: t.roleOwner,
     admin: t.roleAdmin,
+    teacher: teachT(locale).roleTeacher,
     member: t.roleMember,
   };
 
@@ -60,7 +62,7 @@ export default function OrganizationDetailPage() {
   const [error, setError] = useState<'forbidden' | 'generic' | null>(null);
 
   const [inviteEmail, setInviteEmail] = useState('');
-  const [inviteRole, setInviteRole] = useState<'admin' | 'member'>('member');
+  const [inviteRole, setInviteRole] = useState<'admin' | 'teacher' | 'member'>('member');
   const [inviting, setInviting] = useState(false);
   const [inviteMsg, setInviteMsg] = useState<{ kind: 'ok' | 'err'; text: string } | null>(null);
   const [removingId, setRemovingId] = useState<string | null>(null);
@@ -245,10 +247,11 @@ export default function OrganizationDetailPage() {
                   <label className="block text-xs font-medium text-gray-600 dark:text-slate-300 mb-1">{t.inviteRoleLabel}</label>
                   <select
                     value={inviteRole}
-                    onChange={(e) => setInviteRole(e.target.value as 'admin' | 'member')}
+                    onChange={(e) => setInviteRole(e.target.value as 'admin' | 'teacher' | 'member')}
                     className="px-3 py-2 rounded-lg border border-gray-200 dark:border-slate-700 bg-white dark:bg-slate-800 text-sm text-gray-900 dark:text-slate-100"
                   >
                     <option value="member">{t.inviteRoleMember}</option>
+                    {org.teach_enabled && <option value="teacher">{teachT(locale).roleTeacher}</option>}
                     <option value="admin">{t.inviteRoleAdmin}</option>
                   </select>
                 </div>

@@ -8,6 +8,7 @@
 // Services ID (app.lexis.web) Apple Developer Console'da ayrı bir kimlik
 // olarak kayıtlı (native Bundle ID app.lexis.mobile'dan farklı), Supabase'in
 // Apple sağlayıcısındaki "Client IDs" listesine de eklendi.
+import { teacherHome } from '@/lib/teachApi';
 import { useEffect, useState } from 'react';
 import Script from 'next/script';
 import { useRouter } from 'next/navigation';
@@ -75,7 +76,7 @@ export function AppleSignInButton({ label, onError }: AppleSignInButtonProps) {
       try {
         const res = await authApi.appleSignIn({ id_token: idToken, full_name: fullName || undefined });
         const user = await completeSocialSignIn(res, loginToStore);
-        router.push(socialSignInRedirectPath(user));
+        router.push(await teacherHome(socialSignInRedirectPath(user)));
       } catch {
         onError();
       } finally {

@@ -130,8 +130,8 @@ Tasarım: önce renkli seçenek tuvali (kullanıcı seçer), sonra uygulama. Web
 | 0 | Kod keşfi: organizations route/web, route kaydı prefix'i, ls migrations | Tamam (27 Aralık) |
 | 1 | Şema (175) + RLS + roller | Kod tamam, canlıya uygulandı (27 Aralık). Not: 174 (ÖSYM takvimi) canlıda henüz yok |
 | 2 | Backend `teach.py` (sınıf, davet, katılma, ödev, sonuç) | Kod tamam, testler geçti; deploy edilmedi |
-| 3 | Tasarım tuvali (renkli seçenekler, web + mobil) → kullanıcı seçer | Bekliyor |
-| 4 | Web öğretmen ekranları + öğrenci Ödevlerim/Katıl | Bekliyor |
+| 3 | Tasarım tuvali (renkli seçenekler, web + mobil) → kullanıcı seçer | Tamam: menü yapısı ve prototip (bölüm 11) ile devam edildi |
+| 4 | Web öğretmen ekranları + öğrenci Ödevlerim/Katıl | Kod tamam (27 Aralık): Bugün, Sınıflarım, Ödevler, öğrenci Ödevlerim/Katıl, giriş yönlendirmesi, admin "Teach açık", `teacher` rolü. Diğer menüler "yakında". tsc+lint temiz; tarayıcıda denenmedi |
 | 5 | Mobil öğrenci tarafı + sade öğretmen ekranları (Geri standardı, 13 dil) | Bekliyor |
 | 6 | Ders programı + sınav takvimi (otomatik çekme) + çalışma programı yeniden tasarımı | Bekliyor |
 | 7 | Raporlar + dışa aktarma + rıza/gizlilik | Bekliyor |
