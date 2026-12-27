@@ -289,6 +289,8 @@ function AppTabsLayoutInner() {
           Router sekme çubuğuna varsayılan ikonlu, istenmeyen bir sekme ekler. */}
       <Tabs.Screen name="crossword" options={{ href: null, headerShown: false }} />
       <Tabs.Screen name="clip" options={{ href: null, headerShown: false }} />
+      {/* Listelenmeyen her (app) ekranı alt çubuğa kendiliğinden sekme ekler; telaffuz unutulduğu için 7. (üçgen ikonlu) sekme çıkıyordu. CI: mobile/scripts/check-tabs.js */}
+      <Tabs.Screen name="telaffuz" options={{ href: null, headerShown: false }} />
       <Tabs.Screen name="word-lab-teach" options={{ href: null, headerShown: false }} />
       <Tabs.Screen name="word-lab-map" options={{ href: null, headerShown: false }} />
       <Tabs.Screen name="word-lab-ghost" options={{ href: null, headerShown: false }} />
