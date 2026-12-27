@@ -72,6 +72,7 @@ export default function ExamFlowScreen({ variant }: { variant: 'resources' | 'ex
   const [addedWords, setAddedWords] = useState<Record<string, boolean>>({});
   const [busy, setBusy] = useState(false);
 
+  const [examLang, setExamLang] = useState<string | null>(null);
   const { data: catalog } = useQuery({ queryKey: ['exam-catalog'], queryFn: examsApi.catalog, enabled: variant === 'exams' });
   const { data: examTypes, isLoading: typesLoading } = useQuery({
     queryKey: ['exam-types'],
@@ -273,6 +274,8 @@ export default function ExamFlowScreen({ variant }: { variant: 'resources' | 'ex
           const langs = Array.from(new Set(items.map((i) => i.lang))).sort((x, y) => Number(y === catalog?.learning_lang) - Number(x === catalog?.learning_lang));
           const total = items.reduce((a, i) => a + i.question_count, 0);
           const L = (code: string) => EXAM_LANG_NAMES[code]?.[locale === 'tr' ? 'tr' : 'en'] ?? code.toUpperCase();
+          const curLang = examLang && langs.includes(examLang) ? examLang : (langs[0] ?? '');
+          const langItems = items.filter((i) => i.lang === curLang);
           let n = 0;
           return (
             <>
@@ -289,51 +292,52 @@ export default function ExamFlowScreen({ variant }: { variant: 'resources' | 'ex
                   ))}
                 </View>
               </View>
-              {langs.map((lang) => (
-                <View key={lang} style={{ marginTop: spacing.lg }}>
-                  <Text style={{ color: c.textMuted, fontSize: 12, fontWeight: '800', marginBottom: 8 }}>
-                    {L(lang).toUpperCase()}{lang === catalog?.learning_lang ? (locale === 'tr' ? '  ·  ÖĞRENDİĞİN DİL' : '  ·  YOUR LANGUAGE') : ''}
-                  </Text>
-                  <View style={{ gap: spacing.sm }}>
-                    {items.filter((i) => i.lang === lang).map((info) => {
-                      const type = info.exam_type;
-                      const label = examDisplayName(type);
-                      const hue = hues[n++ % hues.length];
-                      const note = info.playable
-                        ? et.questionCountTpl.replace('{count}', String(info.question_count))
-                        : info.your_language ? et.comingSoonLabel : (locale === 'tr' ? `${L(lang)} öğrenirken açılır` : `Opens when you learn ${L(lang)}`);
-                      return (
-                        <View key={type} style={{ gap: 6 }}>
-                        <Pressable disabled={!info.playable} onPress={() => { setExamType(type); setStage('select-mode'); }}>
-                          <Card style={[styles.typeCard, { opacity: info.playable ? 1 : 0.6, flexDirection: 'row', alignItems: 'center', gap: 12, borderTopWidth: 4, borderTopColor: info.playable ? hue : '#D1D5DB' }]}>
-                            <View style={{ width: 48, height: 48, borderRadius: 14, alignItems: 'center', justifyContent: 'center', backgroundColor: info.playable ? hue : '#9CA3AF' }}>
-                              <Text style={{ color: '#fff', fontWeight: '800', fontSize: 12 }}>{label.replace(/[^A-Za-z0-9ÇĞİÖŞÜçğıöşü]/g, '').slice(0, 3).toUpperCase()}</Text>
-                            </View>
-                            <View style={{ flex: 1 }}>
-                              <Text style={[styles.typeLabel, { color: c.text }]}>{label}</Text>
-                              <Text style={{ color: c.textMuted, fontSize: 12, marginTop: 2 }}>{note}</Text>
-                              <Text style={{ color: info.playable ? '#059669' : c.textMuted, fontSize: 11, fontWeight: '800', marginTop: 4 }}>{info.playable ? (locale === 'tr' ? '● Hazır' : '● Ready') : (locale === 'tr' ? '○ Kilitli' : '○ Locked')}</Text>
-                            </View>
-                          </Card>
-                        </Pressable>
-                        {(type === 'ielts' || type === 'toefl') && (
-                          <View style={{ flexDirection: 'row', gap: 8 }}>
-                            <Pressable onPress={() => { setExamType(type); setStage('select-mode'); }}
-                              style={{ flex: 1, paddingVertical: 10, borderRadius: 12, alignItems: 'center', backgroundColor: c.border }}>
-                              <Text style={{ color: c.primary, fontWeight: '800', fontSize: 13 }}>{locale === 'tr' ? 'Pratik testi' : 'Practice test'}</Text>
-                            </Pressable>
-                            <Pressable onPress={() => router.push({ pathname: '/(app)/cert-mock', params: { exam: type } } as never)}
-                              style={{ flex: 1.4, paddingVertical: 10, borderRadius: 12, alignItems: 'center', backgroundColor: c.primary }}>
-                              <Text style={{ color: '#fff', fontWeight: '800', fontSize: 13 }}>{locale === 'tr' ? 'Tam deneme' : 'Full mock'}</Text>
-                            </Pressable>
-                          </View>
-                        )}
-                        </View>
-                      );
-                    })}
-                  </View>
+              {langs.length > 1 ? (
+                <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 8, marginTop: spacing.md }}>
+                  {langs.map((l) => (
+                    <Pressable key={l} onPress={() => setExamLang(l)} style={{ paddingHorizontal: 14, paddingVertical: 8, borderRadius: 999, backgroundColor: curLang === l ? c.primary : c.border }}>
+                      <Text style={{ color: curLang === l ? '#fff' : c.textMuted, fontWeight: '800' }}>{L(l)}</Text>
+                    </Pressable>
+                  ))}
                 </View>
-              ))}
+              ) : null}
+              <View style={{ flexDirection: 'row', gap: 8, marginTop: spacing.md }}>
+                {([[String(langItems.filter((i) => i.playable).length), locale === 'tr' ? 'Hazır sınav' : 'Ready exams'], [String(langItems.length), locale === 'tr' ? 'Bu dilde sınav' : 'In language'], [langItems.reduce((a, i) => a + i.question_count, 0).toLocaleString(), locale === 'tr' ? 'Soru' : 'Questions']] as [string, string][]).map(([v, l]) => (
+                  <Card key={l} style={{ flex: 1, alignItems: 'center' }}>
+                    <Text style={{ color: c.text, fontSize: 18, fontWeight: '900' }}>{v}</Text>
+                    <Text style={{ color: c.textMuted, fontSize: 10 }}>{l}</Text>
+                  </Card>
+                ))}
+              </View>
+              <View style={{ marginTop: spacing.md, gap: 10 }}>
+                {langItems.map((info) => {
+                  const type = info.exam_type;
+                  const label = examDisplayName(type);
+                  const hue = hues[n++ % hues.length];
+                  const hasMock = type === 'ielts' || type === 'toefl';
+                  const note = info.playable
+                    ? et.questionCountTpl.replace('{count}', String(info.question_count))
+                    : info.your_language ? et.comingSoonLabel : (locale === 'tr' ? `${L(info.lang)} öğrenirken açılır` : `Opens when you learn ${L(info.lang)}`);
+                  return (
+                    <Card key={type} style={{ opacity: info.playable ? 1 : 0.6 }}>
+                      <View style={{ flexDirection: 'row', alignItems: 'center', gap: 12 }}>
+                        <View style={{ width: 46, height: 46, borderRadius: 14, alignItems: 'center', justifyContent: 'center', backgroundColor: info.playable ? hue : '#9CA3AF' }}>
+                          <Text style={{ color: '#fff', fontWeight: '900', fontSize: 13 }}>{label.replace(/[^A-Za-z0-9ÇĞİÖŞÜçğıöşü]/g, '').slice(0, 3).toUpperCase()}</Text>
+                        </View>
+                        <View style={{ flex: 1 }}>
+                          <Text style={{ color: c.text, fontWeight: '800' }}>{label}</Text>
+                          <Text style={{ color: c.textMuted, fontSize: 11 }}>{note}</Text>
+                        </View>
+                        <Text style={{ color: info.playable ? '#059669' : c.textMuted, fontSize: 11, fontWeight: '800' }}>{info.playable ? (locale === 'tr' ? 'Hazır' : 'Ready') : (locale === 'tr' ? 'Kilitli' : 'Locked')}</Text>
+                      </View>
+                      <View style={{ flexDirection: 'row', gap: 8, marginTop: 12 }}>
+                        <View style={{ flex: 1 }}><Button title={locale === 'tr' ? 'Pratik testi' : 'Practice test'} variant="secondary" disabled={!info.playable} onPress={() => { setExamType(type); setStage('select-mode'); }} /></View>
+                        {hasMock ? <View style={{ flex: 1 }}><Button title={locale === 'tr' ? 'Tam deneme' : 'Full mock'} onPress={() => router.push({ pathname: '/(app)/cert-mock', params: { exam: type } } as never)} /></View> : null}
+                      </View>
+                    </Card>
+                  );
+                })}
+              </View>
             </>
           );
         })()}

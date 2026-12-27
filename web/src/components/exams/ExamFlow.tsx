@@ -348,6 +348,7 @@ export default function ExamFlow({ variant }: { variant: 'resources' | 'exams' }
   const et = EXAM_STRINGS[locale] ?? EXAM_STRINGS.tr!;
 
   const [stage, setStage] = useState<Stage>('loading');
+  const [examLang, setExamLang] = useState<string | null>(null);
   const [examType, setExamType] = useState<ExamType | null>(null);
   const [sessionMode, setSessionMode] = useState<ExamSessionMode>('practice');
   const [session, setSession] = useState<ExamSession | null>(null);
@@ -588,6 +589,8 @@ export default function ExamFlow({ variant }: { variant: 'resources' | 'exams' }
             jlpt: ['Japonca yeterlilik sınavı (N5–N1)', 'Japanese proficiency (N5–N1)'], topik: ['Kore dili yeterlilik sınavı', 'Test of Proficiency in Korean'],
             hsk: ['Çince yeterlilik sınavı', 'Chinese proficiency test'], nt2: ['Hollandaca devlet sınavı', 'Dutch state exam'],
           };
+          const curLang = examLang && langs.includes(examLang) ? examLang : (langs[0] ?? '');
+          const langItems = items.filter((i) => i.lang === curLang);
           let n = 0;
           return (
             <>
@@ -601,59 +604,48 @@ export default function ExamFlow({ variant }: { variant: 'resources' | 'exams' }
                   ))}
                 </div>
               </div>
-              {langs.map((lang) => (
-                <section key={lang} className="mt-6">
-                  <h2 className="mb-2 flex items-center gap-2 text-xs font-bold uppercase tracking-wide text-gray-500">
-                    {L(lang)}
-                    {lang === catalog?.learning_lang && <span className="rounded-full bg-blue-50 px-2 py-0.5 text-[10px] font-bold normal-case text-[#378ADD] dark:bg-blue-500/10">{tr ? 'Öğrendiğin dil' : 'Your language'}</span>}
-                  </h2>
-                  <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
-                    {items.filter((i) => i.lang === lang).map((info) => {
-                      const type = info.exam_type;
-                      const label = examDisplayName(type);
-                      const hue = hues[n++ % hues.length];
-                      const note = info.playable
-                        ? et.questionCountTpl.replace('{count}', String(info.question_count))
-                        : info.your_language
-                          ? et.comingSoonLabel
-                          : (tr ? `${L(lang)} öğrenirken açılır` : `Opens when you learn ${L(lang)}`);
-                      return (
-                        <div key={type} className="flex flex-col gap-2">
-                        <button
-                          disabled={!info.playable}
-                          onClick={() => { setExamType(type); setStage('select-mode'); }}
-                          className={`group relative overflow-hidden rounded-2xl border border-gray-100 bg-white p-4 text-left shadow-sm transition-all dark:border-slate-800 dark:bg-slate-900 ${info.playable ? 'cursor-pointer hover:-translate-y-0.5 hover:shadow-md' : 'cursor-not-allowed opacity-60'}`}
-                        >
-                          <span className="absolute inset-x-0 top-0 h-1" style={{ background: info.playable ? `linear-gradient(90deg, ${hue}, ${hue}66)` : '#D1D5DB' }} />
-                          <span className="flex items-start gap-3">
-                            <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl text-sm font-extrabold text-white shadow-sm" style={{ background: info.playable ? `linear-gradient(135deg, ${hue}, ${hue}BB)` : '#9CA3AF' }}>{label.replace(/[^A-Za-z0-9ÇĞİÖŞÜçğıöşü]/g, '').slice(0, 3).toUpperCase()}</span>
-                            <span className="min-w-0 flex-1">
-                              <span className="block truncate text-base font-extrabold text-gray-900 dark:text-slate-100">{label}</span>
-                              <span className="block text-xs text-gray-500 dark:text-slate-400">{DESC[type]?.[tr ? 0 : 1] ?? ''}</span>
-                            </span>
-                            {info.playable && <ChevronRight className="mt-1 h-4 w-4 shrink-0 text-gray-300 transition-transform group-hover:translate-x-0.5 dark:text-slate-600" />}
-                          </span>
-                          <span className="mt-3 flex items-center justify-between">
-                            <span className={`rounded-full px-2.5 py-1 text-[11px] font-bold ${info.playable ? 'bg-emerald-50 text-emerald-700 dark:bg-emerald-500/10' : 'bg-gray-100 text-gray-500 dark:bg-slate-800'}`}>{info.playable ? (tr ? '● Hazır' : '● Ready') : (tr ? '○ Kilitli' : '○ Locked')}</span>
-                            <span className="text-[11px] text-gray-400">{note}</span>
-                          </span>
+              {langs.length > 1 && (
+                <div className="mt-4 flex flex-wrap gap-2">
+                  {langs.map((l) => (
+                    <button key={l} onClick={() => setExamLang(l)} className={`rounded-full px-4 py-2 text-sm font-bold transition-colors ${curLang === l ? 'bg-[#378ADD] text-white shadow' : 'bg-gray-100 text-gray-600 hover:bg-gray-200 dark:bg-slate-800 dark:text-slate-300'}`}>{L(l)}</button>
+                  ))}
+                </div>
+              )}
+              <div className="mt-4 grid grid-cols-3 gap-3">
+                {[[`${langItems.filter((i) => i.playable).length}`, tr ? 'Hazır sınav' : 'Ready exams', ''], [`${langItems.length}`, tr ? 'Bu dilde sınav' : 'Exams in language', ''], [`${langItems.reduce((a, i) => a + i.question_count, 0).toLocaleString()}`, tr ? 'Soru' : 'Questions', 'text-emerald-600']].map(([v, l, cls]) => (
+                  <div key={l} className="rounded-2xl border border-gray-100 bg-white p-3 text-center shadow-sm dark:border-slate-800 dark:bg-slate-900"><p className={`text-xl font-extrabold ${cls}`}>{v}</p><p className="text-[11px] text-gray-400">{l}</p></div>
+                ))}
+              </div>
+              <div className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+                {langItems.map((info) => {
+                  const type = info.exam_type;
+                  const label = examDisplayName(type);
+                  const hue = hues[n++ % hues.length];
+                  const hasMock = type === 'ielts' || type === 'toefl';
+                  return (
+                    <div key={type} className={`group relative overflow-hidden rounded-2xl border border-gray-100 bg-white p-4 shadow-sm transition-all dark:border-slate-800 dark:bg-slate-900 ${info.playable ? 'hover:-translate-y-0.5 hover:shadow-md' : 'opacity-60'}`}>
+                      <span className="absolute inset-x-0 top-0 h-1" style={{ background: info.playable ? `linear-gradient(90deg, ${hue}, ${hue}66)` : '#D1D5DB' }} />
+                      <div className="flex items-start justify-between">
+                        <span className="flex h-12 w-12 items-center justify-center rounded-2xl text-sm font-extrabold text-white shadow-sm" style={{ background: info.playable ? `linear-gradient(135deg, ${hue}, ${hue}BB)` : '#9CA3AF' }}>{label.replace(/[^A-Za-z0-9ÇĞİÖŞÜçğıöşü]/g, '').slice(0, 3).toUpperCase()}</span>
+                        <span className={`rounded-full px-2 py-0.5 text-[10px] font-bold ${info.playable ? 'bg-emerald-50 text-emerald-700 dark:bg-emerald-500/10' : 'bg-gray-100 text-gray-500 dark:bg-slate-800'}`}>{info.playable ? (tr ? 'Hazır' : 'Ready') : (tr ? 'Kilitli' : 'Locked')}</span>
+                      </div>
+                      <p className="mt-3 font-bold">{label}</p>
+                      <p className="text-xs text-gray-400">{DESC[type]?.[tr ? 0 : 1] ?? ''}</p>
+                      <p className="mt-0.5 text-xs text-gray-400">{info.playable ? et.questionCountTpl.replace('{count}', String(info.question_count)) : info.your_language ? et.comingSoonLabel : (tr ? `${L(info.lang)} öğrenirken açılır` : `Opens when you learn ${L(info.lang)}`)}</p>
+                      <div className="mt-3 flex gap-2">
+                        <button disabled={!info.playable} onClick={() => { setExamType(type); setStage('select-mode'); }} className="flex-1 rounded-xl bg-blue-50 py-2.5 text-xs font-bold text-[#378ADD] transition-colors hover:bg-blue-100 disabled:cursor-not-allowed dark:bg-blue-500/10">
+                          {tr ? 'Pratik testi' : 'Practice test'}
                         </button>
-                        {(type === 'ielts' || type === 'toefl') && (
-                          <div className="flex gap-2">
-                            <button onClick={() => { setExamType(type); setStage('select-mode'); }} className="flex-1 rounded-xl bg-blue-50 py-2.5 text-xs font-bold text-[#378ADD] transition-colors hover:bg-blue-100 dark:bg-blue-500/10">
-                              {tr ? 'Pratik testi' : 'Practice test'}
-                            </button>
-                            <button onClick={() => router.push(`/cert-mock/${type}`)} className="flex-[1.4] rounded-xl bg-gradient-to-r from-[#4C6FFF] to-[#7B5CFA] py-2.5 text-xs font-bold text-white">
-                              {tr ? 'Tam deneme (Okuma · Dinleme · Yazma)' : 'Full mock (Reading · Listening · Writing)'}
-                            </button>
-                          </div>
+                        {hasMock && (
+                          <button onClick={() => router.push(`/cert-mock/${type}`)} className="flex-[1.4] rounded-xl bg-gradient-to-r from-[#4C6FFF] to-[#7B5CFA] py-2.5 text-xs font-bold text-white">
+                            {tr ? 'Tam deneme' : 'Full mock'}
+                          </button>
                         )}
-                        </div>
-                      );
-                    })}
-                  </div>
-                </section>
-              ))}
+                      </div>
+                    </div>
+                  );
+                })}
+              </div>
             </>
           );
         })()}
