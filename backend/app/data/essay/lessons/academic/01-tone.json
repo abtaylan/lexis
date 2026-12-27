@@ -2,75 +2,449 @@
   "track": "academic",
   "slug": "academic-tone",
   "title_tr": "Akademik ton",
-  "summary_tr": "Nesnel, açık, resmî.",
+  "summary_tr": "Akademik üslup: nesnellik, açıklık, resmîlik, kişi kullanımı ve ölçülü iddia.",
   "level": "b2",
   "exam_relevance": [],
   "sort_order": 1,
   "steps": {
     "rule": {
       "title_tr": "Akademik üslup",
-      "body_md": "- Kısaltma yok: *do not*, *it is*.\n- Konuşma dili yok: *a lot of* → **many / a considerable amount of**.\n- Abartı yok: *amazing, obviously*.\n- Kişiden çok konu öne: *This study examines…*"
+      "body_md": "Üç özellik:\n- **Nesnel:** kanıta dayanır, duygu sözcüğü azdır\n- **Açık:** her cümlenin işi bellidir\n- **Resmî:** konuşma dili ve kısaltma yoktur\n\nAkademik, **karmaşık** demek değildir."
     },
+    "sections": [
+      {
+        "title_tr": "Konuşma dilinden akademik dile",
+        "body_md": "- *a lot of* → *considerable, numerous*\n- *look into* → *investigate*\n- *go up* → *increase*\n- *kind of* → *somewhat*\n- *big* → *substantial, major*"
+      },
+      {
+        "title_tr": "Kişi kullanımı",
+        "body_md": "Alan ve hocaya göre değişir.\n- Yöntemde: *We interviewed…* birçok alanda kabul edilir\n- *This essay argues…* güvenli seçenektir\n- *you* kullanma; *one* ya da edilgen kullan"
+      },
+      {
+        "title_tr": "Duygu ve abartı",
+        "body_md": "✗ *This shocking problem is absolutely destroying education.*\n✓ *This problem may seriously affect learning.*"
+      },
+      {
+        "title_tr": "İsimleştirme: dozunda",
+        "body_md": "*Temperatures rose* → *the rise in temperature* bilgiyi paketler. Ama üst üste isim yığınları okunmaz."
+      },
+      {
+        "title_tr": "Kaçınılacaklar",
+        "body_md": "- Kısaltma: *can't, it's*\n- *etc., and so on* (listeyi tamamla ya da *such as* kullan)\n- Retorik soru\n- *obviously, of course, everyone knows*"
+      },
+      {
+        "title_tr": "Kesinlik ve tanım",
+        "body_md": "Anahtar terimi **ilk kullanımda tanımla** ve aynı anlamda kullan:\n*In this essay, \"attendance\" refers to physical presence in class.*"
+      },
+      {
+        "title_tr": "Düzeltme listesi",
+        "body_md": "1. Kısaltmalar\n2. Duygu sıfatları\n3. *you* ve konuşma öbekleri\n4. Kanıtsız *all / always / prove*\n5. Belirsiz *this*"
+      }
+    ],
+    "vocab": [
+      {
+        "term": "objective",
+        "meaning_tr": "nesnel",
+        "example": "Keep an objective tone."
+      },
+      {
+        "term": "considerable",
+        "meaning_tr": "hatırı sayılır",
+        "example": "A considerable number left."
+      },
+      {
+        "term": "substantial",
+        "meaning_tr": "büyük, önemli",
+        "example": "There was substantial change."
+      },
+      {
+        "term": "investigate",
+        "meaning_tr": "incelemek",
+        "example": "We investigate the causes."
+      },
+      {
+        "term": "increase",
+        "meaning_tr": "artmak",
+        "example": "Costs increased."
+      },
+      {
+        "term": "somewhat",
+        "meaning_tr": "bir ölçüde",
+        "example": "The result is somewhat weak."
+      },
+      {
+        "term": "refer to",
+        "meaning_tr": "anlamına gelmek",
+        "example": "The term refers to adults."
+      },
+      {
+        "term": "define",
+        "meaning_tr": "tanımlamak",
+        "example": "Define your terms."
+      },
+      {
+        "term": "evidence",
+        "meaning_tr": "kanıt",
+        "example": "The evidence is limited."
+      },
+      {
+        "term": "indicate",
+        "meaning_tr": "göstermek",
+        "example": "The data indicate a trend."
+      },
+      {
+        "term": "argue",
+        "meaning_tr": "savunmak",
+        "example": "This essay argues that…"
+      },
+      {
+        "term": "significant",
+        "meaning_tr": "anlamlı, önemli",
+        "example": "A significant difference."
+      },
+      {
+        "term": "consistent",
+        "meaning_tr": "tutarlı",
+        "example": "Use terms consistently."
+      },
+      {
+        "term": "claim",
+        "meaning_tr": "iddia",
+        "example": "Support each claim."
+      },
+      {
+        "term": "precise",
+        "meaning_tr": "kesin, net",
+        "example": "Be precise."
+      },
+      {
+        "term": "tendency",
+        "meaning_tr": "eğilim",
+        "example": "There is a tendency to delay."
+      }
+    ],
     "example": {
-      "intro_tr": "Aynı fikir, akademik biçimde:",
+      "intro_tr": "Dönüştürme:",
       "segments": [
         {
           "category": "counter",
-          "label_tr": "Günlük",
-          "text": "Loads of students can't sleep because of phones."
-        },
-        {
-          "category": "opening",
-          "label_tr": "Akademik",
-          "text": "Many students appear to experience poor sleep,"
+          "label_tr": "Konuşma",
+          "text": "You can see that loads of students are totally stressed."
         },
         {
           "category": "transition",
-          "label_tr": "Devamı",
-          "text": "which may be associated with late phone use."
+          "label_tr": "Kişi",
+          "text": "It can be seen that many students are stressed."
+        },
+        {
+          "category": "transition",
+          "label_tr": "Duygu",
+          "text": "A considerable number of students report stress."
+        },
+        {
+          "category": "conclusion",
+          "label_tr": "Temkin",
+          "text": "A considerable number of students appear to experience stress."
         }
       ]
     },
+    "models": [
+      {
+        "title_tr": "Model: Akademik paragraf",
+        "prompt_en": "Write about note-taking by hand and on laptops.",
+        "comment_tr": "Terim tanımlanmış; iddia ölçülü.",
+        "segments": [
+          {
+            "category": "opening",
+            "label_tr": "Topic",
+            "text": "The way in which students take notes may influence how well they understand a lecture.",
+            "note_tr": "may."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Tanım",
+            "text": "In this discussion, \"note-taking\" refers to writing that is produced during the lecture itself, not afterwards.",
+            "note_tr": "refers to."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Gelişme",
+            "text": "Those who type are often able to record almost every sentence. Although this appears to be an advantage, it can reduce the need to select and rephrase. Writing by hand is slower and therefore forces a choice about what matters.",
+            "note_tr": "Açıklama."
+          },
+          {
+            "category": "counter",
+            "label_tr": "Sınır",
+            "text": "This does not mean that laptops are unsuitable for every student, particularly those who find handwriting difficult.",
+            "note_tr": "Sınır."
+          },
+          {
+            "category": "conclusion",
+            "label_tr": "Sonuç",
+            "text": "The more relevant question is whether a method encourages the learner to process the material.",
+            "note_tr": "Yeniden çerçeve."
+          }
+        ]
+      },
+      {
+        "title_tr": "Model: Önce ve sonra",
+        "prompt_en": "Revise an emotional claim.",
+        "comment_tr": "Abartı yerine dayanaklı ifade.",
+        "segments": [
+          {
+            "category": "counter",
+            "label_tr": "Önce",
+            "text": "Everyone knows that social media is a total disaster for studying, and it is obviously ruining our brains.",
+            "note_tr": "Abartı."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Köprü",
+            "text": "A revised version makes a narrower claim that can actually be examined.",
+            "note_tr": "Geçiş."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Sonra",
+            "text": "Frequent checking of social media may interrupt concentration during independent study. Each interruption is brief; however, returning to a demanding text often takes additional effort.",
+            "note_tr": "Ölçülü."
+          },
+          {
+            "category": "conclusion",
+            "label_tr": "Sonraki adım",
+            "text": "Whether this leads to lower marks would need to be tested rather than assumed.",
+            "note_tr": "Dürüstlük."
+          }
+        ]
+      }
+    ],
     "mistake": {
-      "wrong": "Kids get a lot of stuff from the internet.",
-      "correct": "Children obtain a considerable amount of information from the internet.",
-      "note_tr": "“stuff” ve “get” gibi belirsiz sözcüklerden kaçın."
+      "wrong": "Students can't focus.",
+      "correct": "Students cannot focus.",
+      "note_tr": "Kısaltma yok."
     },
+    "mistakes": [
+      {
+        "wrong": "a lot of researches",
+        "correct": "a considerable amount of research",
+        "note_tr": "research sayılamaz."
+      },
+      {
+        "wrong": "This proves that all students…",
+        "correct": "This suggests that some students…",
+        "note_tr": "Ölçü."
+      },
+      {
+        "wrong": "phones, tablets, etc.",
+        "correct": "devices such as phones and tablets",
+        "note_tr": "etc. yerine."
+      },
+      {
+        "wrong": "As you know, exams matter.",
+        "correct": "Examinations play an important role.",
+        "note_tr": "you yok."
+      },
+      {
+        "wrong": "The datas show…",
+        "correct": "The data show…",
+        "note_tr": "data çoğul."
+      },
+      {
+        "wrong": "What can we do? Simple!",
+        "correct": "Several measures are possible.",
+        "note_tr": "Retorik soru yok."
+      }
+    ],
     "exercises": [
       {
         "type": "choice",
-        "prompt_tr": "Hangisi akademik tonda?",
+        "prompt_tr": "Akademik karşılık: \"look into\"",
         "sentence": null,
         "options": [
-          "This is super important.",
-          "This issue merits further attention.",
-          "You can't ignore this."
+          "investigate",
+          "watch",
+          "see to"
+        ],
+        "answer": 0,
+        "explain_tr": "investigate."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Nesnel cümle?",
+        "sentence": null,
+        "options": [
+          "This is terrible!",
+          "This may cause delays.",
+          "I hate delays."
         ],
         "answer": 1,
-        "explain_tr": "Ölçülü ve nesnel."
+        "explain_tr": "may."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "\"research\" nasıl kullanılır?",
+        "sentence": null,
+        "options": [
+          "a research",
+          "much research",
+          "many researches"
+        ],
+        "answer": 1,
+        "explain_tr": "Sayılamaz."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Akademik yazıda \"you\"?",
+        "sentence": null,
+        "options": [
+          "Zorunlu",
+          "Sık kullanılır",
+          "Genellikle kaçınılır"
+        ],
+        "answer": 2,
+        "explain_tr": "one/edilgen."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Anahtar terim ne zaman tanımlanır?",
+        "sentence": null,
+        "options": [
+          "Hiç",
+          "Sonuçta",
+          "İlk kullanımda"
+        ],
+        "answer": 2,
+        "explain_tr": "Açıklık."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Güvenli açılış?",
+        "sentence": null,
+        "options": [
+          "This essay argues that…",
+          "So, basically…",
+          "Guess what?"
+        ],
+        "answer": 0,
+        "explain_tr": "Resmî."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Belirsiz \"this\" nasıl düzeltilir?",
+        "sentence": null,
+        "options": [
+          "Silinmez",
+          "this this",
+          "this + isim"
+        ],
+        "answer": 2,
+        "explain_tr": "this trend."
+      },
+      {
+        "type": "order",
+        "prompt_tr": "Sırala.",
+        "items": [
+          "Its effect, however, is not fully clear.",
+          "Sleep is often reduced during exam periods.",
+          "Further study is therefore needed.",
+          "This reduction may affect memory."
+        ],
+        "answer": [
+          1,
+          3,
+          0,
+          2
+        ],
+        "explain_tr": "Gözlem, etki, sınır, sonuç."
       },
       {
         "type": "fill",
         "prompt_tr": "Boşluğu doldur.",
-        "sentence": "A considerable ___ of research has examined this topic. (miktar)",
+        "sentence": "A ___ (hatırı sayılır) number of people disagree.",
         "answers": [
-          "amount"
+          "considerable"
         ],
-        "explain_tr": "a considerable amount of + sayılamayan."
+        "explain_tr": "considerable"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "In this essay, the term ___ to adults over 65.",
+        "answers": [
+          "refers"
+        ],
+        "explain_tr": "refers to"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "The data ___ (gösteriyor) a gradual rise.",
+        "answers": [
+          "indicate",
+          "show",
+          "suggest"
+        ],
+        "explain_tr": "indicate"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "Prices tend to ___ (artmak) in winter.",
+        "answers": [
+          "increase"
+        ],
+        "explain_tr": "increase"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "The result is ___ (bir ölçüde) surprising.",
+        "answers": [
+          "somewhat"
+        ],
+        "explain_tr": "somewhat"
       },
       {
         "type": "rewrite",
-        "prompt_tr": "Akademik yap.",
-        "sentence": "The results don't look good.",
-        "sample_answer": "The results do not appear promising.",
-        "explain_tr": "Kısaltmayı aç, ölçülü ifade kullan."
+        "prompt_tr": "Resmîleştir.",
+        "sentence": "Kids get kind of bored.",
+        "sample_answer": "Children may become somewhat bored.",
+        "explain_tr": "may, somewhat."
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Abartıyı gider.",
+        "sentence": "This obviously destroys society.",
+        "sample_answer": "This may weaken social ties.",
+        "explain_tr": "Ölçü."
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "\"you\" olmadan yaz.",
+        "sentence": "You should check your sources.",
+        "sample_answer": "Sources should be checked.",
+        "explain_tr": "Edilgen."
       }
     ]
   },
   "writing_task": {
-    "prompt_en": "Rewrite your opinion about online classes in academic style.",
-    "instructions_tr": "3 cümle, kısaltma ve konuşma dili yok.",
-    "min_words": 40,
-    "template_slug": "academic-argument"
+    "prompt_en": "Rewrite an informal opinion about university life as an academic paragraph (120–160 words). Define one key term.",
+    "instructions_tr": "Sonra düzeltme listesini uygula.",
+    "min_words": 120,
+    "template_slug": "academic-argument",
+    "checklist_tr": [
+      "Kısaltma ve konuşma dili yok",
+      "Terim tanımlandı",
+      "Duygu sıfatı yok",
+      "İddia ölçülü",
+      "you kullanılmadı",
+      "120–160 kelime"
+    ],
+    "extra_prompts_en": [
+      "Campus food",
+      "Group projects",
+      "Online libraries",
+      "Part-time work"
+    ]
   }
 }

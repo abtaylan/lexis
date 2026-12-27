@@ -247,10 +247,10 @@
         "sentence": null,
         "options": [
           "Although it was late.",
-          "The shop closed.",
-          "Such as apples and pears."
+          "Such as apples and pears.",
+          "The shop closed."
         ],
-        "answer": 1,
+        "answer": 2,
         "explain_tr": "Özne + fiil + tam düşünce."
       },
       {
@@ -258,11 +258,11 @@
         "prompt_tr": "Hangisi kaynaşık cümle?",
         "sentence": null,
         "options": [
-          "It was cold, we stayed in.",
+          "Because it was cold, we stayed in.",
           "It was cold, so we stayed in.",
-          "Because it was cold, we stayed in."
+          "It was cold, we stayed in."
         ],
-        "answer": 0,
+        "answer": 2,
         "explain_tr": "Yalnız virgülle bağlanmış."
       },
       {
@@ -294,11 +294,11 @@
         "prompt_tr": "Doğru cümle?",
         "sentence": null,
         "options": [
-          "There is many reasons.",
           "There are many reasons.",
-          "Are many reasons."
+          "Are many reasons.",
+          "There is many reasons."
         ],
-        "answer": 1,
+        "answer": 0,
         "explain_tr": "there are + çoğul."
       },
       {
@@ -307,8 +307,8 @@
         "sentence": null,
         "options": [
           "Prices have risen since 2020.",
-          "Prices rise since 2020.",
-          "Prices rose since 2020."
+          "Prices rose since 2020.",
+          "Prices rise since 2020."
         ],
         "answer": 0,
         "explain_tr": "since + present perfect."
@@ -318,11 +318,11 @@
         "prompt_tr": "Doğru -ing cümlesi?",
         "sentence": null,
         "options": [
+          "Reading the news, it was long.",
           "Reading the news, the phone rang.",
-          "Reading the news, I heard the phone ring.",
-          "Reading the news, it was long."
+          "Reading the news, I heard the phone ring."
         ],
-        "answer": 1,
+        "answer": 2,
         "explain_tr": "Özne aynı."
       },
       {

@@ -2,80 +2,454 @@
   "track": "business",
   "slug": "business-meeting-follow-up",
   "title_tr": "Toplantı notu ve takip",
-  "summary_tr": "Kararları ve görevleri yazıya dök.",
+  "summary_tr": "Toplantı notu ve takip e-postası: kararlar, görevler, tarihler ve açık konular.",
   "level": "b1",
   "exam_relevance": [],
   "sort_order": 7,
   "steps": {
     "rule": {
       "title_tr": "Kim, neyi, ne zaman",
-      "body_md": "- Teşekkür + toplantının konusu.\n- **Kararlar** madde madde.\n- **Görevler:** isim + fiil + tarih (*Ayşe will update the plan by Friday.*)\n- Düzeltme için kapı bırak: *Please let me know if I have missed anything.*"
+      "body_md": "Takibin kalbi **eylem maddeleri**dir:\n\n| Kim | Ne | Ne zaman |\n\n*Selin – send the price list – by 4 June*"
     },
+    "sections": [
+      {
+        "title_tr": "Neden yazılır?",
+        "body_md": "Herkes aynı toplantıdan farklı şey hatırlar. Yazılı not anlaşmayı sabitler ve görevleri görünür kılar.\n\nAynı gün ya da ertesi sabah gönder."
+      },
+      {
+        "title_tr": "Yapı",
+        "body_md": "1. Teşekkür ve toplantı bilgisi\n2. **Kararlar**\n3. **Görevler**\n4. Açık konular\n5. Sonraki toplantı ve düzeltme daveti"
+      },
+      {
+        "title_tr": "Not tutarken",
+        "body_md": "Konuşmanın tamamını değil, **karar, görev, tarih, açık soru** yaz. Emin olmadığın noktayı hemen sor."
+      },
+      {
+        "title_tr": "Geçmiş ve edilgen",
+        "body_md": "- *We agreed to…* / *We decided that…*\n- *It was agreed that…* (kişiyi öne çıkarmadan)\n- *Ali reported that sales had fallen.*"
+      },
+      {
+        "title_tr": "Görev dili",
+        "body_md": "- Ece **will** book the room by Friday.\n- Ece **to** book the room (Fri). (notlarda kısaltılmış)\n\n\"Someone should…\" görev değildir; bir **ad** yaz."
+      },
+      {
+        "title_tr": "Nesnel kalmak",
+        "body_md": "✗ *Can talked too much about budgets.*\n✓ *The budget was discussed; no decision was reached.*"
+      },
+      {
+        "title_tr": "Düzeltme daveti",
+        "body_md": "*Please let me know by Thursday if I have missed or misunderstood anything.*"
+      }
+    ],
+    "vocab": [
+      {
+        "term": "minutes",
+        "meaning_tr": "toplantı tutanağı",
+        "example": "I will send the minutes."
+      },
+      {
+        "term": "agenda",
+        "meaning_tr": "gündem",
+        "example": "Check the agenda."
+      },
+      {
+        "term": "attend",
+        "meaning_tr": "katılmak",
+        "example": "Six people attended."
+      },
+      {
+        "term": "decision",
+        "meaning_tr": "karar",
+        "example": "A decision was made."
+      },
+      {
+        "term": "agree",
+        "meaning_tr": "anlaşmak",
+        "example": "We agreed on a date."
+      },
+      {
+        "term": "action point",
+        "meaning_tr": "eylem maddesi",
+        "example": "Each action point has a name."
+      },
+      {
+        "term": "assign",
+        "meaning_tr": "görevlendirmek",
+        "example": "Tasks were assigned."
+      },
+      {
+        "term": "postpone",
+        "meaning_tr": "ertelemek",
+        "example": "We postponed the vote."
+      },
+      {
+        "term": "pending",
+        "meaning_tr": "beklemede",
+        "example": "Approval is pending."
+      },
+      {
+        "term": "follow up",
+        "meaning_tr": "takip etmek",
+        "example": "I will follow up."
+      },
+      {
+        "term": "deadline",
+        "meaning_tr": "son tarih",
+        "example": "Meet the deadline."
+      },
+      {
+        "term": "raise",
+        "meaning_tr": "gündeme getirmek",
+        "example": "She raised a concern."
+      },
+      {
+        "term": "summarise",
+        "meaning_tr": "özetlemek",
+        "example": "Let me summarise."
+      },
+      {
+        "term": "apologies",
+        "meaning_tr": "mazeret (katılamayan)",
+        "example": "Apologies: Mert"
+      },
+      {
+        "term": "clarify",
+        "meaning_tr": "netleştirmek",
+        "example": "Please clarify the date."
+      },
+      {
+        "term": "responsible",
+        "meaning_tr": "sorumlu",
+        "example": "Who is responsible?"
+      }
+    ],
     "example": {
-      "intro_tr": "Takip e-postası:",
+      "intro_tr": "Konuşmadan maddeye:",
       "segments": [
         {
-          "category": "opening",
-          "label_tr": "Teşekkür",
-          "text": "Thank you all for joining today's project meeting."
+          "category": "counter",
+          "label_tr": "Konuşma",
+          "text": "Maybe we should look at the posters sometime, I guess Ali could."
         },
         {
           "category": "transition",
           "label_tr": "Karar",
-          "text": "To summarise, we agreed to move the launch to June."
+          "text": "We will use posters."
         },
         {
-          "category": "recommend",
+          "category": "transition",
           "label_tr": "Görev",
-          "text": "Mert will share the new timeline by Friday."
+          "text": "Ali will design a first version."
         },
         {
           "category": "conclusion",
-          "label_tr": "Kapanış",
-          "text": "Please let me know if I have missed anything."
+          "label_tr": "Tarih",
+          "text": "Ali – first poster design – by 10 June"
         }
       ]
     },
+    "models": [
+      {
+        "title_tr": "Model: Takip e-postası",
+        "prompt_en": "Follow up a planning meeting for an open day.",
+        "comment_tr": "Karar, görev, açık konu ayrı.",
+        "segments": [
+          {
+            "category": "opening",
+            "label_tr": "Giriş",
+            "text": "Hi all, thank you for joining this morning's meeting about the open day. Here is a short record.",
+            "note_tr": "Bağlam."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Kararlar",
+            "text": "We agreed that the open day will be held on Saturday 17 May and that visitors will be shown the laboratories in groups of ten.",
+            "note_tr": "Kararlar."
+          },
+          {
+            "category": "recommend",
+            "label_tr": "Görevler",
+            "text": "Nil will book the main hall by Friday. Emre will prepare the welcome leaflet by 2 May. I will ask for student volunteers this week.",
+            "note_tr": "Ad + iş + tarih."
+          },
+          {
+            "category": "counter",
+            "label_tr": "Açık",
+            "text": "The question of free lunch is still open, as we are waiting for the budget.",
+            "note_tr": "Beklemede."
+          },
+          {
+            "category": "conclusion",
+            "label_tr": "Kapanış",
+            "text": "We will meet again on 28 April at 10.00. Please tell me by Wednesday if I have missed anything. Best, Sude",
+            "note_tr": "Düzeltme daveti."
+          }
+        ]
+      },
+      {
+        "title_tr": "Model: Kısa tutanak",
+        "prompt_en": "Write brief minutes of a club meeting.",
+        "comment_tr": "Nesnel ve edilgen kullanım.",
+        "segments": [
+          {
+            "category": "opening",
+            "label_tr": "Başlık",
+            "text": "Film Club meeting, 6 March. Present: five members. Apologies: Berk.",
+            "note_tr": "Bilgi."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Gündem 1",
+            "text": "The low attendance at Friday screenings was discussed. It was agreed that films would be shown on Wednesdays for one month as a trial.",
+            "note_tr": "Karar."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Gündem 2",
+            "text": "Lara reported that the projector had not yet been repaired.",
+            "note_tr": "Rapor."
+          },
+          {
+            "category": "recommend",
+            "label_tr": "Görevler",
+            "text": "Lara to contact the repair shop by 9 March. Deniz to announce the new day.",
+            "note_tr": "Kısa görev."
+          },
+          {
+            "category": "conclusion",
+            "label_tr": "Sonraki",
+            "text": "Next meeting: 3 April, when the trial will be reviewed.",
+            "note_tr": "Takip."
+          }
+        ]
+      }
+    ],
     "mistake": {
-      "wrong": "We talked many things and someone will do them.",
-      "correct": "Selin will contact the supplier by Wednesday.",
-      "note_tr": "Görevin sahibi ve tarihi olmalı."
+      "wrong": "We discussed about the budget.",
+      "correct": "We discussed the budget.",
+      "note_tr": "discuss + nesne."
     },
+    "mistakes": [
+      {
+        "wrong": "We agreed to postpone for Friday.",
+        "correct": "We agreed to postpone it until Friday.",
+        "note_tr": "postpone until."
+      },
+      {
+        "wrong": "Someone will send it.",
+        "correct": "Kerem will send it by Monday.",
+        "note_tr": "Ad ver."
+      },
+      {
+        "wrong": "I will follow up with the minute.",
+        "correct": "I will follow up with the minutes.",
+        "note_tr": "minutes."
+      },
+      {
+        "wrong": "He said that he will come yesterday.",
+        "correct": "He said that he would come.",
+        "note_tr": "would."
+      },
+      {
+        "wrong": "She is responsible from the room.",
+        "correct": "She is responsible for the room.",
+        "note_tr": "for."
+      },
+      {
+        "wrong": "We decided posting online.",
+        "correct": "We decided to post it online.",
+        "note_tr": "decide to."
+      }
+    ],
     "exercises": [
       {
         "type": "choice",
-        "prompt_tr": "İyi bir görev satırı hangisi?",
+        "prompt_tr": "Eylem maddesinde ne bulunur?",
         "sentence": null,
         "options": [
-          "The report should be done.",
-          "Cem will write the report by 5 June.",
-          "We need a report soon."
+          "Ad, iş, tarih",
+          "Hava durumu",
+          "Uzun anekdot"
+        ],
+        "answer": 0,
+        "explain_tr": "Üçlü."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "\"minutes\" burada?",
+        "sentence": null,
+        "options": [
+          "menü",
+          "tutanak",
+          "dakikalar"
         ],
         "answer": 1,
-        "explain_tr": "İsim, fiil, tarih."
+        "explain_tr": "Tutanak."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Doğru yapı?",
+        "sentence": null,
+        "options": [
+          "discuss on it",
+          "discuss it",
+          "discuss about it"
+        ],
+        "answer": 1,
+        "explain_tr": "discuss it."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Nesnel cümle?",
+        "sentence": null,
+        "options": [
+          "Ali was annoying.",
+          "It was boring.",
+          "No decision was reached."
+        ],
+        "answer": 2,
+        "explain_tr": "Yargısız."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Ne zaman gönderilir?",
+        "sentence": null,
+        "options": [
+          "Hiç",
+          "Bir ay sonra",
+          "Aynı ya da ertesi gün"
+        ],
+        "answer": 2,
+        "explain_tr": "Tazeyken."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "\"Someone should check\" neden zayıf?",
+        "sentence": null,
+        "options": [
+          "Çok uzun",
+          "Çok resmî",
+          "Sorumlu belli değil"
+        ],
+        "answer": 2,
+        "explain_tr": "Ad yok."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Karar bildiren?",
+        "sentence": null,
+        "options": [
+          "Maybe…",
+          "We agreed to…",
+          "We wondered about…"
+        ],
+        "answer": 1,
+        "explain_tr": "agreed."
+      },
+      {
+        "type": "order",
+        "prompt_tr": "Sırala.",
+        "items": [
+          "Next meeting: 2 June.",
+          "Thank you for attending.",
+          "Aras will order the chairs by Monday.",
+          "We agreed to rent the larger room."
+        ],
+        "answer": [
+          1,
+          3,
+          2,
+          0
+        ],
+        "explain_tr": "Giriş, karar, görev, sonraki."
       },
       {
         "type": "fill",
         "prompt_tr": "Boşluğu doldur.",
-        "sentence": "We agreed ___ hire one more person.",
+        "sentence": "It was ___ that the fee would stay the same.",
         "answers": [
-          "to"
+          "agreed",
+          "decided"
         ],
-        "explain_tr": "agree to + fiil."
+        "explain_tr": "agreed"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "The vote was ___ (ertelendi) until May.",
+        "answers": [
+          "postponed"
+        ],
+        "explain_tr": "postponed"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "Who is responsible ___ the tickets?",
+        "answers": [
+          "for"
+        ],
+        "explain_tr": "responsible for"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "I will send the ___ (tutanak) tonight.",
+        "answers": [
+          "minutes"
+        ],
+        "explain_tr": "minutes"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "Approval is still ___ (beklemede).",
+        "answers": [
+          "pending"
+        ],
+        "explain_tr": "pending"
       },
       {
         "type": "rewrite",
-        "prompt_tr": "Netleştir.",
-        "sentence": "Someone will book the room later.",
-        "sample_answer": "Ece will book the room by Tuesday.",
-        "explain_tr": "İsim ve tarih ekle."
+        "prompt_tr": "Göreve çevir.",
+        "sentence": "Maybe Zeynep can think about the invitations.",
+        "sample_answer": "Zeynep will send the invitations by 12 May.",
+        "explain_tr": "Kesin görev."
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Nesnelleştir.",
+        "sentence": "Umut would not stop complaining about the price.",
+        "sample_answer": "Concerns about the price were raised.",
+        "explain_tr": "Edilgen."
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Düzeltme daveti yaz.",
+        "sentence": "Bye.",
+        "sample_answer": "Please let me know by Friday if anything needs to be corrected.",
+        "explain_tr": "Açık davet."
       }
     ]
   },
   "writing_task": {
-    "prompt_en": "Write a follow-up email after a meeting with three tasks.",
-    "instructions_tr": "Üç görevi isim ve tarihle yaz.",
-    "min_words": 60,
-    "template_slug": "business-follow-up"
+    "prompt_en": "Write a follow-up email (110–160 words) for an imaginary meeting about organising a student trip.",
+    "instructions_tr": "En az üç görev yaz.",
+    "min_words": 110,
+    "template_slug": "business-follow-up",
+    "checklist_tr": [
+      "Kararlar ayrı",
+      "Her görevde ad ve tarih",
+      "Açık konu belirtildi",
+      "Nesnel dil",
+      "Sonraki adım",
+      "Düzeltme daveti"
+    ],
+    "extra_prompts_en": [
+      "Minutes for a sports club",
+      "Follow-up after a client call",
+      "Notes from a project meeting",
+      "Follow-up after a parents' meeting"
+    ]
   }
 }

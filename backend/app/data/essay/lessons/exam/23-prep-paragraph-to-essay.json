@@ -220,9 +220,9 @@
         "prompt_tr": "Paragraftaki topic sentence'ın essay'deki karşılığı?",
         "sentence": null,
         "options": [
-          "Başlık",
+          "Son cümle",
           "Thesis statement",
-          "Son cümle"
+          "Başlık"
         ],
         "answer": 1,
         "explain_tr": "Tüm metni yönetir."
@@ -232,11 +232,11 @@
         "prompt_tr": "300 kelimelik essay için en sağlam plan?",
         "sentence": null,
         "options": [
+          "1 uzun paragraf",
           "1 giriş + 2 gelişme + 1 sonuç",
-          "6 kısa paragraf",
-          "1 uzun paragraf"
+          "6 kısa paragraf"
         ],
-        "answer": 0,
+        "answer": 1,
         "explain_tr": "Dört paragraf."
       },
       {
@@ -245,10 +245,10 @@
         "sentence": null,
         "options": [
           "Education",
-          "Problems",
-          "Free tutoring in first-year maths courses"
+          "Free tutoring in first-year maths courses",
+          "Problems"
         ],
-        "answer": 2,
+        "answer": 1,
         "explain_tr": "Yazılabilir ve somut."
       },
       {
@@ -256,11 +256,11 @@
         "prompt_tr": "İkinci gelişme paragrafı için en iyi açılış? (1. fikir: stres)",
         "sentence": null,
         "options": [
-          "Exercise reduces stress.",
           "Exercise also helps students make friends.",
-          "In conclusion, sport is good."
+          "In conclusion, sport is good.",
+          "Exercise reduces stress."
         ],
-        "answer": 1,
+        "answer": 0,
         "explain_tr": "Yeni fikir + bağlantı."
       },
       {
@@ -292,11 +292,11 @@
         "prompt_tr": "40 dakikalık görevde plana ne kadar süre?",
         "sentence": null,
         "options": [
-          "0 dk",
           "yaklaşık 5 dk",
-          "20 dk"
+          "20 dk",
+          "0 dk"
         ],
-        "answer": 1,
+        "answer": 0,
         "explain_tr": "Kısa ama şart."
       },
       {

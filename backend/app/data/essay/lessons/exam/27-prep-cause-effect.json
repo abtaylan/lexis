@@ -220,11 +220,11 @@
         "prompt_tr": "\"Why are fewer people reading newspapers?\" hangi tür?",
         "sentence": null,
         "options": [
-          "Cause",
+          "Opinion",
           "Effect",
-          "Opinion"
+          "Cause"
         ],
-        "answer": 0,
+        "answer": 2,
         "explain_tr": "Neden soruluyor."
       },
       {
@@ -233,10 +233,10 @@
         "sentence": null,
         "options": [
           "because of prices rise",
-          "because prices rise",
-          "because of prices are rising"
+          "because of prices are rising",
+          "because prices rise"
         ],
-        "answer": 1,
+        "answer": 2,
         "explain_tr": "because + cümle."
       },
       {
@@ -244,11 +244,11 @@
         "prompt_tr": "\"result from\" ne gösterir?",
         "sentence": null,
         "options": [
-          "Sonucu",
           "Kaynağı (nedeni)",
+          "Sonucu",
           "Zamanı"
         ],
-        "answer": 1,
+        "answer": 0,
         "explain_tr": "A results from B: B neden."
       },
       {
@@ -256,11 +256,11 @@
         "prompt_tr": "En ölçülü cümle?",
         "sentence": null,
         "options": [
-          "Social media causes loneliness.",
           "Social media may contribute to loneliness in some users.",
+          "Social media causes loneliness.",
           "Social media is loneliness."
         ],
-        "answer": 1,
+        "answer": 0,
         "explain_tr": "may + contribute + some."
       },
       {
@@ -268,11 +268,11 @@
         "prompt_tr": "Mantık hatası olan?",
         "sentence": null,
         "options": [
-          "I wore red and passed, so red caused my success.",
+          "Heavy rain can cause floods.",
           "Lack of revision can lower marks.",
-          "Heavy rain can cause floods."
+          "I wore red and passed, so red caused my success."
         ],
-        "answer": 0,
+        "answer": 2,
         "explain_tr": "Sıra neden kanıtlamaz."
       },
       {
@@ -281,10 +281,10 @@
         "sentence": null,
         "options": [
           "There are many reasons for stress.",
-          "Exam stress stems mainly from last-minute study and high expectations.",
-          "Stress is bad."
+          "Stress is bad.",
+          "Exam stress stems mainly from last-minute study and high expectations."
         ],
-        "answer": 1,
+        "answer": 2,
         "explain_tr": "Nedenleri adıyla söylüyor."
       },
       {
@@ -292,11 +292,11 @@
         "prompt_tr": "Kök neden ne demek?",
         "sentence": null,
         "options": [
-          "Zincirin en sonundaki sonuç",
           "Diğerlerini doğuran temel neden",
-          "Bir örnek"
+          "Bir örnek",
+          "Zincirin en sonundaki sonuç"
         ],
-        "answer": 1,
+        "answer": 0,
         "explain_tr": "root cause."
       },
       {

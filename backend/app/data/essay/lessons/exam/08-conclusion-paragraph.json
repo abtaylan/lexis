@@ -261,10 +261,10 @@
         "sentence": null,
         "options": [
           "Görüşün yeniden söylenmesi",
-          "Yeni bir örnek",
-          "Kısa bir öneri"
+          "Kısa bir öneri",
+          "Yeni bir örnek"
         ],
-        "answer": 1,
+        "answer": 2,
         "explain_tr": "Yeni bilgi gelişmeye ait."
       },
       {
@@ -272,9 +272,9 @@
         "prompt_tr": "Thesis'in en iyi yeniden söylenişi? \"Cycling should be encouraged as it improves health.\"",
         "sentence": null,
         "options": [
-          "Cycling should be encouraged as it improves health.",
+          "Cars are fast.",
           "Promoting the bicycle would be a simple way to keep people fitter.",
-          "Cars are fast."
+          "Cycling should be encouraged as it improves health."
         ],
         "answer": 1,
         "explain_tr": "Aynı anlam, yeni kelime ve yapı."
@@ -284,9 +284,9 @@
         "prompt_tr": "Hangisi sonuç açar?",
         "sentence": null,
         "options": [
-          "For instance,",
+          "Firstly,",
           "All things considered,",
-          "Firstly,"
+          "For instance,"
         ],
         "answer": 1,
         "explain_tr": "Genel değerlendirme."
@@ -296,11 +296,11 @@
         "prompt_tr": "Avantaj–dezavantaj essay'inde sonuç ne yapmalı?",
         "sentence": null,
         "options": [
-          "Listeyi tekrar saymak",
           "Tartının sonucunu söylemek",
-          "Yeni dezavantaj eklemek"
+          "Yeni dezavantaj eklemek",
+          "Listeyi tekrar saymak"
         ],
-        "answer": 1,
+        "answer": 0,
         "explain_tr": "Hangisi ağır basıyor?"
       },
       {
@@ -308,9 +308,9 @@
         "prompt_tr": "En iyi kapanış hangisi?",
         "sentence": null,
         "options": [
-          "Save the world now!!!",
+          "That is all.",
           "Local councils should therefore test the scheme for a year.",
-          "That is all."
+          "Save the world now!!!"
         ],
         "answer": 1,
         "explain_tr": "Gerçekçi öneri."
@@ -320,9 +320,9 @@
         "prompt_tr": "Sonuç için uygun uzunluk?",
         "sentence": null,
         "options": [
-          "5–10 kelime",
+          "150 kelime",
           "35–55 kelime",
-          "150 kelime"
+          "5–10 kelime"
         ],
         "answer": 1,
         "explain_tr": "2–3 cümle."
@@ -332,11 +332,11 @@
         "prompt_tr": "Virgül doğru olan hangisi?",
         "sentence": null,
         "options": [
+          "Overall the plan, is sound.",
           "Overall the plan is sound.",
-          "Overall, the plan is sound.",
-          "Overall the plan, is sound."
+          "Overall, the plan is sound."
         ],
-        "answer": 1,
+        "answer": 2,
         "explain_tr": "Açış ifadesinden sonra virgül."
       },
       {

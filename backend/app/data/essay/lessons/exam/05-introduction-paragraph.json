@@ -262,10 +262,10 @@
         "sentence": null,
         "options": [
           "Örnek",
-          "Thesis",
-          "Yeni bir soru"
+          "Yeni bir soru",
+          "Thesis"
         ],
-        "answer": 1,
+        "answer": 2,
         "explain_tr": "Arka plan → daraltma → thesis."
       },
       {
@@ -274,10 +274,10 @@
         "sentence": null,
         "options": [
           "Since ancient times, humans have eaten food.",
-          "Ready meals now fill more supermarket shelves than many people realise.",
-          "In this essay food is discussed."
+          "In this essay food is discussed.",
+          "Ready meals now fill more supermarket shelves than many people realise."
         ],
-        "answer": 1,
+        "answer": 2,
         "explain_tr": "Konuya özel gözlem."
       },
       {
@@ -285,11 +285,11 @@
         "prompt_tr": "\"Many people are moving to big cities\" için en iyi paraphrase?",
         "sentence": null,
         "options": [
-          "Many people are moving to big cities.",
           "Large urban areas are attracting a growing number of residents.",
+          "Many people are moving to big cities.",
           "Big cities are big."
         ],
-        "answer": 1,
+        "answer": 0,
         "explain_tr": "Yapı + eş anlamlı."
       },
       {
@@ -297,9 +297,9 @@
         "prompt_tr": "250 kelimelik essay'de ideal giriş uzunluğu?",
         "sentence": null,
         "options": [
-          "10–15 kelime",
+          "120–150 kelime",
           "40–60 kelime",
-          "120–150 kelime"
+          "10–15 kelime"
         ],
         "answer": 1,
         "explain_tr": "Gelişmeye yer kalsın."
@@ -309,11 +309,11 @@
         "prompt_tr": "Girişte hangisi OLMAMALI?",
         "sentence": null,
         "options": [
+          "Thesis",
           "Arka plan",
-          "Uzun bir kişisel örnek",
-          "Thesis"
+          "Uzun bir kişisel örnek"
         ],
-        "answer": 1,
+        "answer": 2,
         "explain_tr": "Örnekler gelişmeye ait."
       },
       {
@@ -321,11 +321,11 @@
         "prompt_tr": "Daraltma cümlesi hangisi?",
         "sentence": null,
         "options": [
+          "I will now conclude.",
           "Water is a liquid.",
-          "For farmers in dry regions, in particular, this shortage threatens their income.",
-          "I will now conclude."
+          "For farmers in dry regions, in particular, this shortage threatens their income."
         ],
-        "answer": 1,
+        "answer": 2,
         "explain_tr": "Kim için sorun olduğunu gösteriyor."
       },
       {

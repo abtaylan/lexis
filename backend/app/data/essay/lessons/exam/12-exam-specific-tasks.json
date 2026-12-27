@@ -271,11 +271,11 @@
         "prompt_tr": "Akademik tartışmada görüş nerede?",
         "sentence": null,
         "options": [
-          "İlk cümlede",
           "Hiç yazılmaz",
+          "İlk cümlede",
           "Yalnız sonda"
         ],
-        "answer": 0,
+        "answer": 1,
         "explain_tr": "Hemen."
       },
       {
@@ -283,11 +283,11 @@
         "prompt_tr": "Hocaya uygun rica?",
         "sentence": null,
         "options": [
+          "I want time now.",
           "Give me more time.",
-          "Would it be possible to have more time?",
-          "I want time now."
+          "Would it be possible to have more time?"
         ],
-        "answer": 1,
+        "answer": 2,
         "explain_tr": "Kibar."
       },
       {
@@ -295,11 +295,11 @@
         "prompt_tr": "Doğru dolaylı soru?",
         "sentence": null,
         "options": [
+          "Do you know when starts it?",
           "Do you know when does it start?",
-          "Do you know when it starts?",
-          "Do you know when starts it?"
+          "Do you know when it starts?"
         ],
-        "answer": 1,
+        "answer": 2,
         "explain_tr": "özne + fiil."
       },
       {
@@ -307,11 +307,11 @@
         "prompt_tr": "Doğru yapı?",
         "sentence": null,
         "options": [
-          "look forward to meeting you",
           "look forward to meet you",
-          "look forward meet you"
+          "look forward meet you",
+          "look forward to meeting you"
         ],
-        "answer": 0,
+        "answer": 2,
         "explain_tr": "-ing."
       },
       {
@@ -319,11 +319,11 @@
         "prompt_tr": "Raporda ne yardımcı olur?",
         "sentence": null,
         "options": [
+          "Ünlem",
           "Ara başlıklar",
-          "Emoji",
-          "Ünlem"
+          "Emoji"
         ],
-        "answer": 0,
+        "answer": 1,
         "explain_tr": "Heading."
       },
       {
@@ -331,11 +331,11 @@
         "prompt_tr": "E-postada görev üç madde istiyorsa?",
         "sentence": null,
         "options": [
-          "İkisi yeter",
           "Üçü de karşılanır",
-          "Yalnız selam"
+          "Yalnız selam",
+          "İkisi yeter"
         ],
-        "answer": 1,
+        "answer": 0,
         "explain_tr": "Hepsi."
       },
       {
@@ -343,11 +343,11 @@
         "prompt_tr": "Süreli denemede sözlük?",
         "sentence": null,
         "options": [
-          "Kullanılmaz",
+          "Yalnız girişte",
           "Her cümlede",
-          "Yalnız girişte"
+          "Kullanılmaz"
         ],
-        "answer": 0,
+        "answer": 2,
         "explain_tr": "Gerçek koşul."
       },
       {

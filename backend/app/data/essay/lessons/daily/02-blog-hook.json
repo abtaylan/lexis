@@ -2,75 +2,453 @@
   "track": "daily",
   "slug": "daily-blog-hook",
   "title_tr": "Blog girişi (hook)",
-  "summary_tr": "İlk cümlede okuyanı yakala.",
+  "summary_tr": "Blog girişinde okuyanı yakalamak: soru, küçük sahne, şaşırtıcı gözlem; sonra vaat ve köprü.",
   "level": "b1",
   "exam_relevance": [],
   "sort_order": 2,
   "steps": {
     "rule": {
       "title_tr": "Üç hook türü",
-      "body_md": "- **Soru:** *Have you ever…?*\n- **Kısa sahne:** *My alarm rang at 5 a.m.*\n- **Beklenmedik cümle:** *I stopped making to-do lists, and I got more done.*\n\nHook sözünü yazı tutmalı."
+      "body_md": "- **Soru:** *Why do we always remember the song and forget the homework?*\n- **Sahne:** *My alarm rang for the fourth time, and the bus was already gone.*\n- **Şaşırtıcı gözlem:** *The busiest room in our library has no books in it.*"
     },
+    "sections": [
+      {
+        "title_tr": "Girişin üç işi",
+        "body_md": "1. **Yakala** (hook)\n2. **Bağla:** okuyucuya \"bu seninle ilgili\" de\n3. **Vaat et:** yazıda ne bulacak"
+      },
+      {
+        "title_tr": "Uzunluk",
+        "body_md": "Ekranda okunur: 2–4 kısa cümlelik ilk paragraf. Uzun girişte okuyucu gider."
+      },
+      {
+        "title_tr": "Ses",
+        "body_md": "Blog samimidir: *I, you*, kısaltmalar (*it's, don't*) uygundur. Yine de dil düzgün olmalı."
+      },
+      {
+        "title_tr": "Kaçınılacaklar",
+        "body_md": "- *Hello everyone, today I will talk about…*\n- *Since the beginning of time…*\n- Uydurma istatistik\n- Yazının vermediği şeyi vaat eden başlık (clickbait)"
+      },
+      {
+        "title_tr": "İyi soru",
+        "body_md": "Cevabı \"evet/hayır\" olup biten soru zayıftır. Okuyucunun gerçekten merak edeceği, kendinden bildiği bir durum sor."
+      },
+      {
+        "title_tr": "Köprü cümlesi",
+        "body_md": "*If that sounds familiar, …* / *That morning taught me something about…* / *Here are three things I tried.*"
+      },
+      {
+        "title_tr": "En son yaz",
+        "body_md": "Girişi yazı bitince yeniden yaz; iki-üç farklı hook dene ve en dürüst olanı seç."
+      }
+    ],
+    "vocab": [
+      {
+        "term": "hook",
+        "meaning_tr": "yakalayan giriş",
+        "example": "Write a good hook."
+      },
+      {
+        "term": "reader",
+        "meaning_tr": "okuyucu",
+        "example": "Talk to the reader."
+      },
+      {
+        "term": "familiar",
+        "meaning_tr": "tanıdık",
+        "example": "Does this sound familiar?"
+      },
+      {
+        "term": "admit",
+        "meaning_tr": "itiraf etmek",
+        "example": "I admit I was wrong."
+      },
+      {
+        "term": "struggle",
+        "meaning_tr": "zorlanmak",
+        "example": "I struggle with mornings."
+      },
+      {
+        "term": "tip",
+        "meaning_tr": "ipucu",
+        "example": "Here are some tips."
+      },
+      {
+        "term": "promise",
+        "meaning_tr": "vaat etmek",
+        "example": "I promise a simple method."
+      },
+      {
+        "term": "curious",
+        "meaning_tr": "meraklı",
+        "example": "Are you curious?"
+      },
+      {
+        "term": "surprising",
+        "meaning_tr": "şaşırtıcı",
+        "example": "A surprising fact."
+      },
+      {
+        "term": "headline",
+        "meaning_tr": "başlık",
+        "example": "Choose an honest headline."
+      },
+      {
+        "term": "post",
+        "meaning_tr": "yazı, gönderi",
+        "example": "Read my latest post."
+      },
+      {
+        "term": "relatable",
+        "meaning_tr": "kendinden bulunur",
+        "example": "A relatable story."
+      },
+      {
+        "term": "skip",
+        "meaning_tr": "atlamak",
+        "example": "Do not skip breakfast."
+      },
+      {
+        "term": "turn out",
+        "meaning_tr": "ortaya çıkmak",
+        "example": "It turned out to be easy."
+      },
+      {
+        "term": "give up",
+        "meaning_tr": "vazgeçmek",
+        "example": "I nearly gave up."
+      },
+      {
+        "term": "try out",
+        "meaning_tr": "denemek",
+        "example": "I tried out three apps."
+      }
+    ],
     "example": {
-      "intro_tr": "Bir blog açılışı:",
+      "intro_tr": "Aynı konu, üç hook:",
       "segments": [
         {
+          "category": "counter",
+          "label_tr": "Zayıf",
+          "text": "Today I will write about sleep."
+        },
+        {
           "category": "opening",
-          "label_tr": "Hook",
-          "text": "Have you ever opened your phone and forgotten why?"
+          "label_tr": "Soru",
+          "text": "Why is your bed most comfortable five minutes before you have to leave it?"
         },
         {
-          "category": "transition",
-          "label_tr": "Bağlantı",
-          "text": "That happened to me so often last month that I tried something new."
+          "category": "opening",
+          "label_tr": "Sahne",
+          "text": "At 3 a.m. I was still awake, reading about how to fall asleep."
         },
         {
-          "category": "recommend",
-          "label_tr": "Vaat",
-          "text": "Here is the small rule that helped me."
+          "category": "opening",
+          "label_tr": "Gözlem",
+          "text": "I studied more the week I studied less at night."
         }
       ]
     },
+    "models": [
+      {
+        "title_tr": "Model: Ders çalışma blogu",
+        "prompt_en": "Open a post about phone distraction.",
+        "comment_tr": "Sahne + tanıdıklık + vaat.",
+        "segments": [
+          {
+            "category": "opening",
+            "label_tr": "Hook",
+            "text": "I sat down to study at seven, and at half past eight I knew everything about how octopuses open jars.",
+            "note_tr": "Mizahi sahne."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Bağlantı",
+            "text": "If you have ever picked up your phone \"just to check the time\" and surfaced an hour later, you know the feeling.",
+            "note_tr": "you."
+          },
+          {
+            "category": "counter",
+            "label_tr": "İtiraf",
+            "text": "I tried willpower first. It lasted about a day.",
+            "note_tr": "Dürüst."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Vaat",
+            "text": "What finally helped was much duller: three small changes to where the phone sits while I work.",
+            "note_tr": "Ne bulacak."
+          },
+          {
+            "category": "conclusion",
+            "label_tr": "Köprü",
+            "text": "Here they are, starting with the one I resisted most.",
+            "note_tr": "Devam ettirir."
+          }
+        ]
+      },
+      {
+        "title_tr": "Model: Yemek blogu",
+        "prompt_en": "Open a post about cooking on a small budget.",
+        "comment_tr": "Gözlem hook, abartısız vaat.",
+        "segments": [
+          {
+            "category": "opening",
+            "label_tr": "Hook",
+            "text": "The best meal I made last month began with a fridge that looked completely empty.",
+            "note_tr": "Şaşırtıcı."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Bağlantı",
+            "text": "Students will recognise the scene: two eggs, half an onion and a jar of something nobody remembers buying.",
+            "note_tr": "Somut."
+          },
+          {
+            "category": "counter",
+            "label_tr": "Dönüş",
+            "text": "It turns out that this is less of a problem than it seems.",
+            "note_tr": "Merak."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Vaat",
+            "text": "In this post I will share the simple order I now follow to turn leftovers into dinner.",
+            "note_tr": "Açık."
+          },
+          {
+            "category": "conclusion",
+            "label_tr": "Uyarı",
+            "text": "No special equipment, and nothing that needs an oven.",
+            "note_tr": "Beklentiyi sınırla."
+          }
+        ]
+      }
+    ],
     "mistake": {
-      "wrong": "Hello everyone, today I will write about sleep.",
-      "correct": "At 2 a.m. I was still counting the cracks in my ceiling.",
-      "note_tr": "Duyuru yerine sahne ya da soru."
+      "wrong": "Hello guys, today I will talk about sport.",
+      "correct": "I joined the gym three times before I actually went.",
+      "note_tr": "Sahne."
     },
+    "mistakes": [
+      {
+        "wrong": "Do you like food?",
+        "correct": "What do you cook when the fridge is nearly empty?",
+        "note_tr": "Açık soru."
+      },
+      {
+        "wrong": "99% of people do this wrong. (uydurma)",
+        "correct": "Many of my friends do this, and so did I.",
+        "note_tr": "Uydurma yok."
+      },
+      {
+        "wrong": "I will give you some advices.",
+        "correct": "I will share some advice.",
+        "note_tr": "advice sayılamaz."
+      },
+      {
+        "wrong": "Did you ever tried it?",
+        "correct": "Have you ever tried it?",
+        "note_tr": "Have + V3."
+      },
+      {
+        "wrong": "It turned out being easy.",
+        "correct": "It turned out to be easy.",
+        "note_tr": "turn out to."
+      },
+      {
+        "wrong": "I gave up to run.",
+        "correct": "I gave up running.",
+        "note_tr": "give up + -ing."
+      }
+    ],
     "exercises": [
       {
         "type": "choice",
-        "prompt_tr": "En güçlü hook?",
+        "prompt_tr": "Hook nedir?",
         "sentence": null,
         "options": [
-          "This blog is about coffee.",
-          "I gave up coffee for a week, and my mornings changed.",
-          "Coffee is a drink."
+          "Okuyanı yakalayan giriş",
+          "Kaynakça",
+          "Son söz"
+        ],
+        "answer": 0,
+        "explain_tr": "Giriş."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "En güçlüsü?",
+        "sentence": null,
+        "options": [
+          "Travel is important.",
+          "Today I will write about travel.",
+          "I once slept in an airport and recommend the floor by gate 4."
+        ],
+        "answer": 2,
+        "explain_tr": "Özgül."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Blog dilinde kısaltma?",
+        "sentence": null,
+        "options": [
+          "Yasaktır",
+          "Zorunlu büyük harf",
+          "Uygundur"
+        ],
+        "answer": 2,
+        "explain_tr": "Samimi."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "\"advice\"?",
+        "sentence": null,
+        "options": [
+          "some advice",
+          "advices",
+          "an advice"
+        ],
+        "answer": 0,
+        "explain_tr": "Sayılamaz."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Clickbait nedir?",
+        "sentence": null,
+        "options": [
+          "Kısa paragraf",
+          "Yazının vermediğini vaat eden başlık",
+          "İyi köprü"
         ],
         "answer": 1,
-        "explain_tr": "Merak uyandırıyor."
+        "explain_tr": "Güven kaybı."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Doğru soru?",
+        "sentence": null,
+        "options": [
+          "Did you ever missed a train?",
+          "Do you ever missed?",
+          "Have you ever missed a train?"
+        ],
+        "answer": 2,
+        "explain_tr": "Have ever."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Girişin üçüncü işi?",
+        "sentence": null,
+        "options": [
+          "Atıf vermek",
+          "Özür dilemek",
+          "Vaat etmek"
+        ],
+        "answer": 2,
+        "explain_tr": "Ne bulacak."
+      },
+      {
+        "type": "order",
+        "prompt_tr": "Sırala.",
+        "items": [
+          "Here is what I changed.",
+          "My bag weighed more than my little brother.",
+          "If yours does too, read on.",
+          "I was carrying every book to every class."
+        ],
+        "answer": [
+          1,
+          3,
+          2,
+          0
+        ],
+        "explain_tr": "Hook, açıklama, bağ, vaat."
       },
       {
         "type": "fill",
         "prompt_tr": "Boşluğu doldur.",
-        "sentence": "Have you ever ___ your keys? (lose)",
+        "sentence": "Does this sound ___?",
         "answers": [
-          "lost"
+          "familiar"
         ],
-        "explain_tr": "Have you ever + V3."
+        "explain_tr": "familiar"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "I nearly ___ up after a week.",
+        "answers": [
+          "gave"
+        ],
+        "explain_tr": "give up"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "It turned ___ to be simple.",
+        "answers": [
+          "out"
+        ],
+        "explain_tr": "turn out"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "Have you ever ___ (try) studying outside?",
+        "answers": [
+          "tried"
+        ],
+        "explain_tr": "present perfect"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "I ___ (itiraf ediyorum) that I hated mornings.",
+        "answers": [
+          "admit"
+        ],
+        "explain_tr": "admit"
       },
       {
         "type": "rewrite",
-        "prompt_tr": "Hook'a çevir.",
-        "sentence": "I will talk about walking.",
-        "sample_answer": "What if ten minutes of walking could rescue your afternoon?",
-        "explain_tr": "Soru merak uyandırır."
+        "prompt_tr": "Hook’a çevir.",
+        "sentence": "This post is about learning words.",
+        "sample_answer": "I learned the word \"umbrella\" on the one day I really needed one.",
+        "explain_tr": "Sahne."
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Soruyu güçlendir.",
+        "sentence": "Do you study?",
+        "sample_answer": "Why does the night before an exam feel twice as short?",
+        "explain_tr": "Merak."
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Vaat cümlesi yaz.",
+        "sentence": "I will say some things.",
+        "sample_answer": "I will show you the two-list method I use every Sunday.",
+        "explain_tr": "Somut."
       }
     ]
   },
   "writing_task": {
-    "prompt_en": "Write three different openings for a post about mornings.",
-    "instructions_tr": "Soru, sahne, beklenmedik cümle.",
-    "min_words": 35,
-    "template_slug": "daily-blog"
+    "prompt_en": "Write three different hooks for one blog topic, then develop the best one into an opening of 80–120 words.",
+    "instructions_tr": "Hangisini neden seçtiğini not et.",
+    "min_words": 80,
+    "template_slug": "daily-blog",
+    "checklist_tr": [
+      "Üç farklı tür",
+      "Seçilen hook dürüst",
+      "Okuyucuyla bağ",
+      "Net vaat",
+      "Kısa cümleler",
+      "Uydurma bilgi yok"
+    ],
+    "extra_prompts_en": [
+      "Mornings",
+      "Learning a language",
+      "Living with flatmates",
+      "Saving money"
+    ]
   }
 }

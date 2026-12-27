@@ -275,11 +275,11 @@
         "prompt_tr": "Plan yaparken ilk adım?",
         "sentence": null,
         "options": [
+          "Kelime saymak",
           "Giriş yazmak",
-          "Soruyu çözmek (konu, sınır, görev)",
-          "Kelime saymak"
+          "Soruyu çözmek (konu, sınır, görev)"
         ],
-        "answer": 1,
+        "answer": 2,
         "explain_tr": "Yanlış okunan soru her şeyi bozar."
       },
       {
@@ -287,11 +287,11 @@
         "prompt_tr": "\"Discuss the causes of food waste in restaurants.\" Konu dışı olan?",
         "sentence": null,
         "options": [
-          "Portions are too large.",
+          "Families forget food in their fridge.",
           "Menus are too long.",
-          "Families forget food in their fridge."
+          "Portions are too large."
         ],
-        "answer": 2,
+        "answer": 0,
         "explain_tr": "Soru restoranlarla sınırlı."
       },
       {
@@ -299,11 +299,11 @@
         "prompt_tr": "En iyi fikir hangisidir?",
         "sentence": null,
         "options": [
+          "En uzun kelimeli olan",
           "En alışılmadık olan",
-          "Örnek verip açıklayabildiğin",
-          "En uzun kelimeli olan"
+          "Örnek verip açıklayabildiğin"
         ],
-        "answer": 1,
+        "answer": 2,
         "explain_tr": "Geliştirilebilirlik."
       },
       {
@@ -311,11 +311,11 @@
         "prompt_tr": "Örtüşen çift hangisi?",
         "sentence": null,
         "options": [
+          "friends / skills",
           "cost / health",
-          "less traffic / fewer cars on roads",
-          "friends / skills"
+          "less traffic / fewer cars on roads"
         ],
-        "answer": 1,
+        "answer": 2,
         "explain_tr": "Aynı fikir."
       },
       {
@@ -323,11 +323,11 @@
         "prompt_tr": "Planda tam cümle yazılması gereken?",
         "sentence": null,
         "options": [
-          "Her madde",
           "Thesis",
-          "Hiçbiri"
+          "Hiçbiri",
+          "Her madde"
         ],
-        "answer": 1,
+        "answer": 0,
         "explain_tr": "Thesis yönü belirler."
       },
       {
@@ -335,11 +335,11 @@
         "prompt_tr": "\"Both views\" sorusunda B1 ve B2?",
         "sentence": null,
         "options": [
-          "İki örnek",
           "Görüş A ve görüş B",
-          "Giriş ve sonuç"
+          "Giriş ve sonuç",
+          "İki örnek"
         ],
-        "answer": 1,
+        "answer": 0,
         "explain_tr": "Her görüşe bir paragraf."
       },
       {

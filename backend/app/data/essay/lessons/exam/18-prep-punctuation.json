@@ -242,11 +242,11 @@
         "prompt_tr": "Doğru virgül?",
         "sentence": null,
         "options": [
-          "After the lesson we left.",
           "After the lesson, we left.",
-          "After, the lesson we left."
+          "After, the lesson we left.",
+          "After the lesson we left."
         ],
-        "answer": 1,
+        "answer": 0,
         "explain_tr": "Giriş öğesi."
       },
       {
@@ -254,11 +254,11 @@
         "prompt_tr": "Doğru iki nokta kullanımı?",
         "sentence": null,
         "options": [
+          "I: need a pen.",
           "I need: a pen.",
-          "I need two things: a pen and paper.",
-          "I: need a pen."
+          "I need two things: a pen and paper."
         ],
-        "answer": 1,
+        "answer": 2,
         "explain_tr": "Öncesi tam cümle."
       },
       {
@@ -266,11 +266,11 @@
         "prompt_tr": "\"Birden çok öğrencinin odası\"?",
         "sentence": null,
         "options": [
-          "the student's room",
           "the students' room",
-          "the students room's"
+          "the students room's",
+          "the student's room"
         ],
-        "answer": 1,
+        "answer": 0,
         "explain_tr": "Çoğul sahiplik."
       },
       {
@@ -278,11 +278,11 @@
         "prompt_tr": "Doğru olan?",
         "sentence": null,
         "options": [
-          "It's colour is red.",
           "Its colour is red.",
+          "It's colour is red.",
           "Its' colour is red."
         ],
-        "answer": 1,
+        "answer": 0,
         "explain_tr": "its."
       },
       {
@@ -290,9 +290,9 @@
         "prompt_tr": "Büyük harfle yazılmaz:",
         "sentence": null,
         "options": [
-          "tuesday",
+          "turkish",
           "summer",
-          "turkish"
+          "tuesday"
         ],
         "answer": 1,
         "explain_tr": "Mevsim küçük."
@@ -302,11 +302,11 @@
         "prompt_tr": "Tanımlayan ilgi cümlesi (virgülsüz) hangisi?",
         "sentence": null,
         "options": [
-          "Students who revise usually pass.",
           "Students, who revise usually pass.",
-          "Students who revise, usually pass."
+          "Students who revise, usually pass.",
+          "Students who revise usually pass."
         ],
-        "answer": 0,
+        "answer": 2,
         "explain_tr": "Hangi öğrenciler?"
       },
       {
@@ -315,10 +315,10 @@
         "sentence": null,
         "options": [
           "It rained, therefore we stayed.",
-          "It rained; therefore, we stayed.",
-          "It rained therefore, we stayed."
+          "It rained therefore, we stayed.",
+          "It rained; therefore, we stayed."
         ],
-        "answer": 1,
+        "answer": 2,
         "explain_tr": "; therefore,"
       },
       {

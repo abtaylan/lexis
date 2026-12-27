@@ -17,7 +17,7 @@
     "sections": [
       {
         "title_tr": "Soruyu üçe ayır",
-        "body_md": "*Should **young children** use **tablets** **at school**? To what extent do you agree?*\n\n- **Konu:** tablet kullanımı\n- **Sınır:** küçük çocuklar, okulda\n- **Talimat:** ne ölçüde katılıyorsun"
+        "body_md": "Should **young children** use **tablets** **at school**? To what extent do you agree?\n\n- **Konu:** tablet kullanımı\n- **Sınır:** küçük çocuklar, okulda\n- **Talimat:** ne ölçüde katılıyorsun"
       },
       {
         "title_tr": "Sınırlayıcı sözcükler",
@@ -258,11 +258,11 @@
         "prompt_tr": "\"To what extent do you agree?\" tipi?",
         "sentence": null,
         "options": [
-          "Opinion",
+          "Two-part",
           "Problem/solution",
-          "Two-part"
+          "Opinion"
         ],
-        "answer": 0,
+        "answer": 2,
         "explain_tr": "Görüş."
       },
       {
@@ -271,10 +271,10 @@
         "sentence": null,
         "options": [
           "Yalnız kendi görüşün",
-          "İki görüş ve senin görüşün",
-          "Grafik"
+          "Grafik",
+          "İki görüş ve senin görüşün"
         ],
-        "answer": 1,
+        "answer": 2,
         "explain_tr": "İkisi + sen."
       },
       {
@@ -295,8 +295,8 @@
         "sentence": null,
         "options": [
           "Karar verirsin",
-          "Yalnız listelersin",
-          "Konu değiştirirsin"
+          "Konu değiştirirsin",
+          "Yalnız listelersin"
         ],
         "answer": 0,
         "explain_tr": "Tartım."
@@ -318,11 +318,11 @@
         "prompt_tr": "\"the best way\" diyorsa?",
         "sentence": null,
         "options": [
-          "Başka yollarla karşılaştır",
           "Tek yolu öv",
-          "Tanım yaz"
+          "Tanım yaz",
+          "Başka yollarla karşılaştır"
         ],
-        "answer": 0,
+        "answer": 2,
         "explain_tr": "Karşılaştırma."
       },
       {
@@ -330,11 +330,11 @@
         "prompt_tr": "Konu dışı yazmanın sebebi?",
         "sentence": null,
         "options": [
+          "Kontrol etmek",
           "Talimatı okumamak",
-          "Plan yapmak",
-          "Kontrol etmek"
+          "Plan yapmak"
         ],
-        "answer": 0,
+        "answer": 1,
         "explain_tr": "Talimat."
       },
       {

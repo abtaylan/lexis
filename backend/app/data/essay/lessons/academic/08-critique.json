@@ -2,84 +2,454 @@
   "track": "academic",
   "slug": "academic-critique",
   "title_tr": "Karşılaştırma ve eleştiri",
-  "summary_tr": "Özetleme, tart.",
+  "summary_tr": "Karşılaştırma ve eleştiri: adil özet, ölçüt belirleme, güçlü ve zayıf yanları tartma, yargı.",
   "level": "c1",
   "exam_relevance": [],
   "sort_order": 8,
   "steps": {
     "rule": {
       "title_tr": "Eleştiri sırası",
-      "body_md": "1. İki görüşü kısaca ver.\n2. **Ortak ve farklı** yönü söyle.\n3. Güçlü ve zayıf yanı **gerekçeyle** belirt (örneklem, yöntem, kapsam).\n4. Kendi konumunu yaz."
+      "body_md": "**Özetle → ölçüt belirle → güçlü yan → zayıf yan → tart → yargı**"
     },
+    "sections": [
+      {
+        "title_tr": "Eleştiri kusur avı değildir",
+        "body_md": "*critical* = **dikkatle değerlendiren**. İyi eleştiri neyin işe yaradığını da söyler."
+      },
+      {
+        "title_tr": "Ölçütler",
+        "body_md": "- Kanıt yeterli mi?\n- Örneklem uygun mu?\n- Mantık tutarlı mı?\n- Alternatif açıklama var mı?\n- Sonuçlar nereye genellenebilir?"
+      },
+      {
+        "title_tr": "Güçlü ve zayıf yan kalıpları",
+        "body_md": "- *A strength of this study is…*\n- *The account is convincing in that…*\n- *However, it does not consider…*\n- *One weakness is…*"
+      },
+      {
+        "title_tr": "Karşılaştırma yapıları",
+        "body_md": "*Both… and…* · *whereas* · *in contrast* · *similarly* · *unlike A, B…*\n\n**Nokta nokta** (ölçüte göre) düzen, iki ayrı özetten daha güçlüdür."
+      },
+      {
+        "title_tr": "Tartmak",
+        "body_md": "Zayıflıklar eşit değildir: biri sonucu **çökertir**, biri yalnız **sınırlar**. Hangisi olduğunu söyle."
+      },
+      {
+        "title_tr": "Yargı",
+        "body_md": "*On balance, …* · *A is more persuasive than B because…*\n\nÖlçüte dayan; *I liked it* yargı değildir."
+      },
+      {
+        "title_tr": "Saygılı dil",
+        "body_md": "✗ *The author is wrong and careless.*\n✓ *The conclusion goes further than the evidence presented.*"
+      }
+    ],
+    "vocab": [
+      {
+        "term": "critique",
+        "meaning_tr": "eleştirel değerlendirme",
+        "example": "Write a critique."
+      },
+      {
+        "term": "criterion",
+        "meaning_tr": "ölçüt",
+        "example": "Choose a criterion."
+      },
+      {
+        "term": "strength",
+        "meaning_tr": "güçlü yan",
+        "example": "One strength is clarity."
+      },
+      {
+        "term": "weakness",
+        "meaning_tr": "zayıf yan",
+        "example": "A weakness is the sample."
+      },
+      {
+        "term": "convincing",
+        "meaning_tr": "ikna edici",
+        "example": "The case is convincing."
+      },
+      {
+        "term": "persuasive",
+        "meaning_tr": "inandırıcı",
+        "example": "B is more persuasive."
+      },
+      {
+        "term": "overlook",
+        "meaning_tr": "gözden kaçırmak",
+        "example": "It overlooks cost."
+      },
+      {
+        "term": "whereas",
+        "meaning_tr": "oysa",
+        "example": "A is short, whereas B is long."
+      },
+      {
+        "term": "similarly",
+        "meaning_tr": "benzer şekilde",
+        "example": "Similarly, B uses surveys."
+      },
+      {
+        "term": "on balance",
+        "meaning_tr": "tartınca",
+        "example": "On balance, I prefer B."
+      },
+      {
+        "term": "limitation",
+        "meaning_tr": "sınırlılık",
+        "example": "Note the limitation."
+      },
+      {
+        "term": "undermine",
+        "meaning_tr": "zayıflatmak",
+        "example": "This undermines the claim."
+      },
+      {
+        "term": "account for",
+        "meaning_tr": "açıklamak, hesaba katmak",
+        "example": "It does not account for age."
+      },
+      {
+        "term": "approach",
+        "meaning_tr": "yaklaşım",
+        "example": "Their approach differs."
+      },
+      {
+        "term": "rigorous",
+        "meaning_tr": "titiz",
+        "example": "A rigorous method."
+      },
+      {
+        "term": "judgement",
+        "meaning_tr": "yargı",
+        "example": "Give a clear judgement."
+      }
+    ],
     "example": {
-      "intro_tr": "Ölçülü eleştiri (kurgusal isimler):",
+      "intro_tr": "Özetten yargıya:",
       "segments": [
         {
+          "category": "opening",
+          "label_tr": "Özet",
+          "text": "The report argues that longer library hours raise marks."
+        },
+        {
           "category": "transition",
-          "label_tr": "Karşılaştırma",
-          "text": "While Demir (2024) focuses on test scores, Kaya (2023) considers motivation."
+          "label_tr": "Güçlü",
+          "text": "It collected entry records over a whole year."
         },
         {
           "category": "counter",
-          "label_tr": "Eleştiri",
-          "text": "Nevertheless, both studies rely on very small groups."
+          "label_tr": "Zayıf",
+          "text": "Students who visit late may already be more motivated."
         },
         {
           "category": "conclusion",
-          "label_tr": "Konum",
-          "text": "Consequently, their conclusions should be read with caution."
+          "label_tr": "Yargı",
+          "text": "The records show use, but not that the hours caused higher marks."
         }
       ]
     },
+    "models": [
+      {
+        "title_tr": "Model: Tek kaynağın eleştirisi (kurgusal)",
+        "prompt_en": "Critique a small study on note sharing.",
+        "comment_tr": "Adil özet, ölçüt, tartım.",
+        "segments": [
+          {
+            "category": "opening",
+            "label_tr": "Özet",
+            "text": "The study claims that sharing lecture notes in a group improves examination results, on the basis of a survey of forty members of one online group.",
+            "note_tr": "Adil."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Güçlü",
+            "text": "Its main strength is that it asks students about real habits over a full term rather than about a single laboratory task.",
+            "note_tr": "Güçlü yan."
+          },
+          {
+            "category": "counter",
+            "label_tr": "Zayıf 1",
+            "text": "However, all the participants had chosen to join the group, and such students may differ in motivation from those who did not.",
+            "note_tr": "Seçim yanlılığı."
+          },
+          {
+            "category": "counter",
+            "label_tr": "Zayıf 2",
+            "text": "The results were also reported by the students themselves.",
+            "note_tr": "İkincil sınır."
+          },
+          {
+            "category": "conclusion",
+            "label_tr": "Tartım",
+            "text": "The second limitation affects precision, whereas the first undermines the causal claim. The study is therefore better read as a description than as proof.",
+            "note_tr": "Ağırlık."
+          }
+        ]
+      },
+      {
+        "title_tr": "Model: İki yaklaşımı karşılaştırma",
+        "prompt_en": "Compare two ways of learning vocabulary.",
+        "comment_tr": "Ölçüte göre nokta nokta.",
+        "segments": [
+          {
+            "category": "opening",
+            "label_tr": "Ölçüt",
+            "text": "Word lists and extensive reading can be compared in terms of speed and depth.",
+            "note_tr": "İki ölçüt."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Hız",
+            "text": "With regard to speed, lists have a clear advantage, since a learner can meet twenty new items in a few minutes, whereas a story may offer only a handful.",
+            "note_tr": "whereas."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Derinlik",
+            "text": "Reading, in contrast, shows how a word behaves with other words and in what situations it sounds natural.",
+            "note_tr": "in contrast."
+          },
+          {
+            "category": "counter",
+            "label_tr": "Sınır",
+            "text": "Its benefit depends on choosing texts that are not too difficult.",
+            "note_tr": "Koşul."
+          },
+          {
+            "category": "conclusion",
+            "label_tr": "Yargı",
+            "text": "On balance, the two methods answer different needs, so a sensible course would use lists to introduce words and reading to deepen them.",
+            "note_tr": "Gerekçeli."
+          }
+        ]
+      }
+    ],
     "mistake": {
-      "wrong": "This study is bad and useless.",
-      "correct": "The study is limited by its small sample.",
-      "note_tr": "Yargıyı gerekçeye çevir."
+      "wrong": "The author is stupid.",
+      "correct": "The argument does not address the main objection.",
+      "note_tr": "Fikri eleştir."
     },
+    "mistakes": [
+      {
+        "wrong": "It is good because I liked it.",
+        "correct": "It is useful because the method is clearly described.",
+        "note_tr": "Ölçüt."
+      },
+      {
+        "wrong": "(İki ayrı özet, karşılaştırma yok)",
+        "correct": "(Ölçüte göre nokta nokta)",
+        "note_tr": "Sentez."
+      },
+      {
+        "wrong": "Both A or B are useful.",
+        "correct": "Both A and B are useful.",
+        "note_tr": "both… and."
+      },
+      {
+        "wrong": "Unlike with A, but B is slow.",
+        "correct": "Unlike A, B is slow.",
+        "note_tr": "Fazla sözcük."
+      },
+      {
+        "wrong": "It does not account the cost.",
+        "correct": "It does not account for the cost.",
+        "note_tr": "account for."
+      },
+      {
+        "wrong": "In the contrary, …",
+        "correct": "In contrast, …",
+        "note_tr": "Kalıp."
+      }
+    ],
     "exercises": [
       {
         "type": "choice",
-        "prompt_tr": "Yapıcı eleştiri hangisi?",
+        "prompt_tr": "Eleştirinin ilk adımı?",
         "sentence": null,
         "options": [
-          "The author is wrong.",
-          "The method does not account for prior knowledge.",
-          "I did not enjoy it."
+          "Yargı",
+          "Hakaret",
+          "Adil özet"
         ],
-        "answer": 1,
-        "explain_tr": "Somut bir eksik gösteriyor."
+        "answer": 2,
+        "explain_tr": "Önce özet."
       },
       {
-        "type": "fill",
-        "prompt_tr": "Boşluğu doldur.",
-        "sentence": "___ Demir focuses on scores, Kaya studies motivation. (iken)",
-        "answers": [
-          "While",
-          "Whereas"
+        "type": "choice",
+        "prompt_tr": "\"critical\" akademikte?",
+        "sentence": null,
+        "options": [
+          "Dikkatle değerlendiren",
+          "Kızgın",
+          "Acil"
         ],
-        "explain_tr": "While iki yaklaşımı karşılaştırır."
+        "answer": 0,
+        "explain_tr": "Anlam."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Ölçüt örneği?",
+        "sentence": null,
+        "options": [
+          "Kapak rengi",
+          "Sayfa kokusu",
+          "Örneklem uygunluğu"
+        ],
+        "answer": 2,
+        "explain_tr": "Geçerli."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Karşıtlık sözcüğü?",
+        "sentence": null,
+        "options": [
+          "similarly",
+          "whereas",
+          "moreover"
+        ],
+        "answer": 1,
+        "explain_tr": "whereas."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Saygılı eleştiri?",
+        "sentence": null,
+        "options": [
+          "The writer is careless.",
+          "Nonsense.",
+          "The evidence does not fully support the conclusion."
+        ],
+        "answer": 2,
+        "explain_tr": "Metne yönelik."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Daha ciddi zayıflık?",
+        "sentence": null,
+        "options": [
+          "Ana iddiayı çürüten",
+          "Yazım hatası",
+          "Uzun başlık"
+        ],
+        "answer": 0,
+        "explain_tr": "Tartım."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Doğru kalıp?",
+        "sentence": null,
+        "options": [
+          "account to",
+          "account of the",
+          "account for"
+        ],
+        "answer": 2,
+        "explain_tr": "account for."
       },
       {
         "type": "order",
         "prompt_tr": "Sırala.",
         "items": [
-          "Both, however, ignore adult learners.",
-          "One view stresses practice.",
-          "Another stresses feedback."
+          "On balance, its advice should be tested first.",
+          "The guide recommends revising at night.",
+          "It gives a clear timetable.",
+          "It ignores the need for sleep."
         ],
         "answer": [
           1,
           2,
+          3,
           0
         ],
-        "explain_tr": "Görüş 1, görüş 2, ortak zayıflık."
+        "explain_tr": "Özet, güçlü, zayıf, yargı."
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "A ___ of the study is its long duration.",
+        "answers": [
+          "strength"
+        ],
+        "explain_tr": "strength"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "A is cheap, ___ B is expensive.",
+        "answers": [
+          "whereas",
+          "while"
+        ],
+        "explain_tr": "Zıtlık."
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "This gap ___ (zayıflatır) the conclusion.",
+        "answers": [
+          "undermines"
+        ],
+        "explain_tr": "undermines"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "On ___, the first plan is better.",
+        "answers": [
+          "balance"
+        ],
+        "explain_tr": "On balance"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "The report does not account ___ weather.",
+        "answers": [
+          "for"
+        ],
+        "explain_tr": "account for"
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Ölçüte dayandır.",
+        "sentence": "I did not like the article.",
+        "sample_answer": "The article is unconvincing because it relies on a single example.",
+        "explain_tr": "because."
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Karşılaştır.",
+        "sentence": "Buses are cheap. Trains are fast.",
+        "sample_answer": "Whereas buses are cheaper, trains are faster.",
+        "explain_tr": "whereas."
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Yumuşat.",
+        "sentence": "The method is completely useless.",
+        "sample_answer": "The method has serious limitations for this purpose.",
+        "explain_tr": "Ölçü."
       }
     ]
   },
   "writing_task": {
-    "prompt_en": "Compare two opinions about homework and evaluate them.",
-    "instructions_tr": "Fark, zayıf yan, kendi konumun.",
-    "min_words": 90,
-    "template_slug": "academic-argument"
+    "prompt_en": "Choose two short texts or methods and compare them (180–220 words) using two criteria, then give a judgement.",
+    "instructions_tr": "Nokta nokta düzenle.",
+    "min_words": 180,
+    "template_slug": "academic-argument",
+    "checklist_tr": [
+      "Adil özet",
+      "İki ölçüt",
+      "Güçlü ve zayıf yan",
+      "Karşılaştırma bağlaçları",
+      "Zayıflıklar tartıldı",
+      "Gerekçeli yargı"
+    ],
+    "extra_prompts_en": [
+      "Paper vs digital dictionaries",
+      "Two study timetables",
+      "Lectures vs seminars",
+      "Two news reports on one event"
+    ]
   }
 }

@@ -2,75 +2,447 @@
   "track": "academic",
   "slug": "academic-introduction-rq",
   "title_tr": "Giriş ve araştırma sorusu",
-  "summary_tr": "Bağlam, boşluk, soru.",
+  "summary_tr": "Araştırma girişinin huni yapısı: bağlam, boşluk, amaç ve cevaplanabilir araştırma sorusu.",
   "level": "c1",
   "exam_relevance": [],
   "sort_order": 6,
   "steps": {
     "rule": {
       "title_tr": "Huni yapısı",
-      "body_md": "1. **Bağlam:** konu neden önemli?\n2. **Boşluk:** ne henüz bilinmiyor? (*However, little attention has been paid to…*)\n3. **Amaç / soru:** *This study therefore asks…*\n\nGenelden özele ilerle; *Since the beginning of time* ile başlama."
+      "body_md": "**Genel bağlam → dar konu → boşluk → amaç/soru → yol haritası**"
     },
+    "sections": [
+      {
+        "title_tr": "CARS: üç hamle",
+        "body_md": "1. **Alanı kur:** konu neden önemli\n2. **Boşluk göster:** ne bilinmiyor\n3. **Boşluğu doldur:** bu çalışma ne yapacak"
+      },
+      {
+        "title_tr": "Açılış",
+        "body_md": "*Since the beginning of time…* ve *Nowadays everybody…* yazma.\n\nKonuya yakın başla: *Written feedback is a central part of university courses.*"
+      },
+      {
+        "title_tr": "Boşluk kalıpları",
+        "body_md": "- *However, little attention has been paid to…*\n- *It remains unclear whether…*\n- *Previous work has focused on X rather than Y.*\n\nLiteratürü okumadan \"hiç çalışma yok\" deme."
+      },
+      {
+        "title_tr": "İyi araştırma sorusu",
+        "body_md": "- Tek ve net\n- Sınırlı (kim, nerede, ne)\n- Elindeki zamanla cevaplanabilir\n- Evet/hayırdan fazlasını isteyen\n\n*How do first-year students at one university use written feedback?*"
+      },
+      {
+        "title_tr": "Zayıf sorular",
+        "body_md": "- Çok geniş: *How does technology affect people?*\n- Cevabı belli: *Is sleep useful?*\n- Değer yargısı: *Are online courses good?*\n- İki soru birden"
+      },
+      {
+        "title_tr": "Amaç ve hipotez",
+        "body_md": "- *The aim of this paper is to…*\n- Hipotez, sınanabilir bir beklentidir: *Students who… will…*\n\nNitel çalışmada hipotez şart değildir."
+      },
+      {
+        "title_tr": "Yol haritası",
+        "body_md": "*The paper first reviews…, then describes…, and finally discusses…*\n\nKısa ödevde tek cümle yeter."
+      }
+    ],
+    "vocab": [
+      {
+        "term": "context",
+        "meaning_tr": "bağlam",
+        "example": "Set the context."
+      },
+      {
+        "term": "gap",
+        "meaning_tr": "boşluk",
+        "example": "Identify a gap."
+      },
+      {
+        "term": "remain unclear",
+        "meaning_tr": "belirsiz kalmak",
+        "example": "It remains unclear why."
+      },
+      {
+        "term": "pay attention to",
+        "meaning_tr": "dikkat etmek",
+        "example": "Little attention has been paid to it."
+      },
+      {
+        "term": "previous",
+        "meaning_tr": "önceki",
+        "example": "Previous work is limited."
+      },
+      {
+        "term": "focus on",
+        "meaning_tr": "odaklanmak",
+        "example": "We focus on adults."
+      },
+      {
+        "term": "research question",
+        "meaning_tr": "araştırma sorusu",
+        "example": "State your research question."
+      },
+      {
+        "term": "hypothesis",
+        "meaning_tr": "hipotez",
+        "example": "Test the hypothesis."
+      },
+      {
+        "term": "aim",
+        "meaning_tr": "amaç",
+        "example": "The aim is to compare."
+      },
+      {
+        "term": "narrow down",
+        "meaning_tr": "daraltmak",
+        "example": "Narrow down the topic."
+      },
+      {
+        "term": "scope",
+        "meaning_tr": "kapsam",
+        "example": "Define the scope."
+      },
+      {
+        "term": "explore",
+        "meaning_tr": "araştırmak",
+        "example": "We explore their reasons."
+      },
+      {
+        "term": "widely",
+        "meaning_tr": "yaygın olarak",
+        "example": "It is widely used."
+      },
+      {
+        "term": "address",
+        "meaning_tr": "ele almak",
+        "example": "This paper addresses the gap."
+      },
+      {
+        "term": "section",
+        "meaning_tr": "bölüm",
+        "example": "The next section explains."
+      },
+      {
+        "term": "feasible",
+        "meaning_tr": "yapılabilir",
+        "example": "The study is feasible."
+      }
+    ],
     "example": {
-      "intro_tr": "Kısa bir giriş:",
+      "intro_tr": "Daraltma:",
       "segments": [
         {
           "category": "opening",
-          "label_tr": "Bağlam",
-          "text": "Online feedback is now common in language courses."
+          "label_tr": "Alan",
+          "text": "Sleep"
         },
         {
-          "category": "counter",
-          "label_tr": "Boşluk",
-          "text": "However, little attention has been paid to how beginners use it."
+          "category": "transition",
+          "label_tr": "Konu",
+          "text": "Sleep among university students"
         },
         {
-          "category": "opening",
+          "category": "transition",
+          "label_tr": "Dar",
+          "text": "Sleep before morning examinations"
+        },
+        {
+          "category": "conclusion",
           "label_tr": "Soru",
-          "text": "This study therefore asks how beginners respond to written online feedback."
+          "text": "How much do first-year students in one faculty sleep before a morning exam, and why?"
         }
       ]
     },
+    "models": [
+      {
+        "title_tr": "Model giriş (kurgusal çalışma)",
+        "prompt_en": "Introduce a study of feedback use.",
+        "comment_tr": "Huni, boşluk, soru, harita.",
+        "segments": [
+          {
+            "category": "opening",
+            "label_tr": "Bağlam",
+            "text": "Written comments are one of the main ways in which university teachers try to improve student writing, and producing them takes many hours each term.",
+            "note_tr": "Yakın başlangıç."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Dar konu",
+            "text": "The value of this effort depends on what students do with the comments after receiving them.",
+            "note_tr": "Daraltma."
+          },
+          {
+            "category": "counter",
+            "label_tr": "Boşluk",
+            "text": "Much discussion concerns what teachers should write; less attention, at least in the material reviewed for this project, has been paid to how first-year students actually read it.",
+            "note_tr": "Dürüst sınır."
+          },
+          {
+            "category": "recommend",
+            "label_tr": "Soru",
+            "text": "This small study therefore asks: how do first-year students use written feedback when preparing their next assignment?",
+            "note_tr": "Tek, net."
+          },
+          {
+            "category": "conclusion",
+            "label_tr": "Harita",
+            "text": "The sections below describe the interviews, present the main themes and consider what teachers might change.",
+            "note_tr": "Yol haritası."
+          }
+        ]
+      },
+      {
+        "title_tr": "Model: Zayıf girişin onarımı",
+        "prompt_en": "Improve a vague opening.",
+        "comment_tr": "Sorunlar ve yeni sürüm.",
+        "segments": [
+          {
+            "category": "counter",
+            "label_tr": "Zayıf",
+            "text": "Since the dawn of time, people have communicated, and technology is very important today.",
+            "note_tr": "Boş."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Teşhis",
+            "text": "This opening could begin almost any essay, so it tells the reader nothing about the study.",
+            "note_tr": "Neden zayıf."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Yeni",
+            "text": "Many university courses now use group chats alongside official platforms. These chats spread information quickly, but it is unclear how often important announcements are lost among other messages.",
+            "note_tr": "Bağlam + boşluk."
+          },
+          {
+            "category": "conclusion",
+            "label_tr": "Soru",
+            "text": "This project asks how students in one department find deadlines that are announced in such chats.",
+            "note_tr": "Cevaplanabilir."
+          }
+        ]
+      }
+    ],
     "mistake": {
-      "wrong": "Since the beginning of time, people have learned languages.",
-      "correct": "In recent years, many language courses have moved feedback online.",
-      "note_tr": "Çok geniş açılış yerine konuya yakın başla."
+      "wrong": "Since the beginning of time, …",
+      "correct": "Written feedback is central to university study.",
+      "note_tr": "Yakın açılış."
     },
+    "mistakes": [
+      {
+        "wrong": "Nobody has ever studied this.",
+        "correct": "I found little work on this in the sources reviewed.",
+        "note_tr": "Kanıtlanamaz iddia."
+      },
+      {
+        "wrong": "How does technology affect society?",
+        "correct": "How do students in one course use phones during lectures?",
+        "note_tr": "Daralt."
+      },
+      {
+        "wrong": "Is exercise good?",
+        "correct": "How often do office staff at one firm exercise, and what stops them?",
+        "note_tr": "Cevabı belli soru."
+      },
+      {
+        "wrong": "The aim of this study is compare…",
+        "correct": "The aim of this study is to compare…",
+        "note_tr": "to."
+      },
+      {
+        "wrong": "We will focus in adults.",
+        "correct": "We will focus on adults.",
+        "note_tr": "focus on."
+      },
+      {
+        "wrong": "It remains unclearly.",
+        "correct": "It remains unclear.",
+        "note_tr": "remain + sıfat."
+      }
+    ],
     "exercises": [
       {
         "type": "choice",
-        "prompt_tr": "Boşluk cümlesi hangisi?",
+        "prompt_tr": "Huninin yönü?",
         "sentence": null,
         "options": [
-          "Many people use phones.",
-          "However, few studies have looked at older users.",
-          "I like this topic."
+          "Rastgele",
+          "Özelden genele",
+          "Genelden özele"
+        ],
+        "answer": 2,
+        "explain_tr": "Funnel."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "\"Boşluk\" neyi gösterir?",
+        "sentence": null,
+        "options": [
+          "Ne bilinmediğini",
+          "Sayfa boşluğunu",
+          "Sonucu"
+        ],
+        "answer": 0,
+        "explain_tr": "Gap."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "En iyi soru?",
+        "sentence": null,
+        "options": [
+          "How much water do players at one club drink during training?",
+          "What is life?",
+          "Is water important?"
+        ],
+        "answer": 0,
+        "explain_tr": "Sınırlı."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "CARS üçüncü hamle?",
+        "sentence": null,
+        "options": [
+          "Boşluğu doldurmak",
+          "Teşekkür",
+          "Özür"
+        ],
+        "answer": 0,
+        "explain_tr": "Bu çalışma."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Doğru yapı?",
+        "sentence": null,
+        "options": [
+          "focus on",
+          "focus to",
+          "focus in"
+        ],
+        "answer": 0,
+        "explain_tr": "focus on."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Kaçınılacak açılış?",
+        "sentence": null,
+        "options": [
+          "Since the dawn of humanity…",
+          "Written feedback is…",
+          "Many campuses now…"
+        ],
+        "answer": 0,
+        "explain_tr": "Boş."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Hipotez nedir?",
+        "sentence": null,
+        "options": [
+          "Başlık",
+          "Sınanabilir beklenti",
+          "Kaynakça"
         ],
         "answer": 1,
-        "explain_tr": "Eksik olanı gösteriyor."
+        "explain_tr": "Testable."
+      },
+      {
+        "type": "order",
+        "prompt_tr": "Girişi sırala.",
+        "items": [
+          "This study asks how commuters use travel time.",
+          "Commuting takes up much of many students' day.",
+          "Less is known about what they do during it.",
+          "It first describes a short survey."
+        ],
+        "answer": [
+          1,
+          2,
+          0,
+          3
+        ],
+        "explain_tr": "Bağlam, boşluk, soru, harita."
       },
       {
         "type": "fill",
         "prompt_tr": "Boşluğu doldur.",
-        "sentence": "However, little attention has been ___ to this group.",
+        "sentence": "It remains ___ whether the method works.",
+        "answers": [
+          "unclear"
+        ],
+        "explain_tr": "remains unclear"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "Little attention has been ___ to this issue.",
         "answers": [
           "paid"
         ],
-        "explain_tr": "pay attention to."
+        "explain_tr": "pay attention"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "We need to ___ down the topic.",
+        "answers": [
+          "narrow"
+        ],
+        "explain_tr": "narrow down"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "The research ___ is stated in the introduction.",
+        "answers": [
+          "question"
+        ],
+        "explain_tr": "research question"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "___ work has focused on teachers.",
+        "answers": [
+          "previous"
+        ],
+        "explain_tr": "Previous"
       },
       {
         "type": "rewrite",
-        "prompt_tr": "Araştırma sorusuna çevir.",
-        "sentence": "I will look at homework.",
-        "sample_answer": "This study asks how homework affects students' confidence.",
-        "explain_tr": "Neyi, kim üzerinde sorduğun belli olsun."
+        "prompt_tr": "Soruyu daralt.",
+        "sentence": "How does music affect people?",
+        "sample_answer": "How does background music affect reading speed among adult learners?",
+        "explain_tr": "Kim, ne."
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Boşluk cümlesi yaz.",
+        "sentence": "Many studies discuss diet.",
+        "sample_answer": "However, it is less clear how students with very small budgets plan their meals.",
+        "explain_tr": "However + unclear."
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Amaç cümlesi yaz.",
+        "sentence": "I want to see about parking.",
+        "sample_answer": "The aim of this study is to examine how parking affects arrival times.",
+        "explain_tr": "The aim is to."
       }
     ]
   },
   "writing_task": {
-    "prompt_en": "Introduce a study about a topic in your field and state the question.",
-    "instructions_tr": "Bağlam, boşluk, soru.",
-    "min_words": 100,
-    "template_slug": "academic-introduction"
+    "prompt_en": "Write an introduction (150–200 words) for a small research project, ending with one research question.",
+    "instructions_tr": "Huni basamaklarını işaretle.",
+    "min_words": 150,
+    "template_slug": "academic-introduction",
+    "checklist_tr": [
+      "Yakın bağlamla başlıyor",
+      "Daralıyor",
+      "Boşluk dürüst",
+      "Tek, cevaplanabilir soru",
+      "Amaç açık",
+      "Yol haritası"
+    ],
+    "extra_prompts_en": [
+      "Project on library noise",
+      "Project on breakfast habits",
+      "Project on online note sharing",
+      "Project on campus cycling"
+    ]
   }
 }

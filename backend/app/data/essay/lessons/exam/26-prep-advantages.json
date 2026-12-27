@@ -43,10 +43,10 @@
         "sentence": null,
         "options": [
           "What are the pros and cons of city life?",
-          "Do the benefits of city life outweigh the drawbacks?",
-          "Describe the advantages of city life."
+          "Describe the advantages of city life.",
+          "Do the benefits of city life outweigh the drawbacks?"
         ],
-        "answer": 1,
+        "answer": 2,
         "explain_tr": "outweigh = hangisi ağır basıyor."
       },
       {
@@ -54,11 +54,11 @@
         "prompt_tr": "\"Is this a positive or negative development?\" sorusunda ne yaparsın?",
         "sentence": null,
         "options": [
+          "Yalnız örnek veririm",
           "İki tarafı sayıp bırakırım",
-          "Bir karar verip savunurum",
-          "Yalnız örnek veririm"
+          "Bir karar verip savunurum"
         ],
-        "answer": 1,
+        "answer": 2,
         "explain_tr": "Bu da karar sorusudur."
       },
       {
@@ -66,11 +66,11 @@
         "prompt_tr": "Sınırı doğru okuyan fikir hangisi? Soru: gap year'ın ÖĞRENCİLER için avantajı.",
         "sentence": null,
         "options": [
-          "Turizm şirketleri daha çok kazanır.",
           "Öğrenci bölüm seçimini netleştirir.",
+          "Turizm şirketleri daha çok kazanır.",
           "Üniversitelerde sıra boşalır."
         ],
-        "answer": 1,
+        "answer": 0,
         "explain_tr": "Fikir öğrenciyle ilgili olmalı."
       },
       {
@@ -78,11 +78,11 @@
         "prompt_tr": "En iyi thesis (Tip C) hangisi?",
         "sentence": null,
         "options": [
-          "This essay is about gap years.",
+          "Although a gap year delays graduation, its benefits are greater.",
           "Gap years have advantages and disadvantages.",
-          "Although a gap year delays graduation, its benefits are greater."
+          "This essay is about gap years."
         ],
-        "answer": 2,
+        "answer": 0,
         "explain_tr": "İki taraf ve karar tek cümlede."
       },
       {
@@ -159,11 +159,11 @@
         "prompt_tr": "Noktalaması doğru olan hangisi?",
         "sentence": null,
         "options": [
-          "It is fast, however it is costly.",
           "It is fast; however, it is costly.",
-          "It is fast however, it is costly."
+          "It is fast however, it is costly.",
+          "It is fast, however it is costly."
         ],
-        "answer": 1,
+        "answer": 0,
         "explain_tr": "; however,"
       },
       {

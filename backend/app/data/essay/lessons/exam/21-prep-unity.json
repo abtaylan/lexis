@@ -252,11 +252,11 @@
         "prompt_tr": "Unity ne demek?",
         "sentence": null,
         "options": [
+          "Çok bağlaç",
           "Tek ana fikir",
-          "Uzun cümleler",
-          "Çok bağlaç"
+          "Uzun cümleler"
         ],
-        "answer": 0,
+        "answer": 1,
         "explain_tr": "Birlik."
       },
       {
@@ -264,8 +264,8 @@
         "prompt_tr": "Topic: \"Online banking saves time.\" Konu dışı?",
         "sentence": null,
         "options": [
-          "No queue is needed.",
           "Payments take seconds.",
+          "No queue is needed.",
           "Banks often have large buildings."
         ],
         "answer": 2,
@@ -276,11 +276,11 @@
         "prompt_tr": "Karşıtlık bağlacı?",
         "sentence": null,
         "options": [
+          "for instance",
           "furthermore",
-          "on the other hand",
-          "for instance"
+          "on the other hand"
         ],
-        "answer": 1,
+        "answer": 2,
         "explain_tr": "on the other hand."
       },
       {
@@ -288,11 +288,11 @@
         "prompt_tr": "\"Sara told Mia that she had passed.\" sorun?",
         "sentence": null,
         "options": [
+          "Noktalama",
           "Zaman",
-          "Zamir belirsiz",
-          "Noktalama"
+          "Zamir belirsiz"
         ],
-        "answer": 1,
+        "answer": 2,
         "explain_tr": "she kim?"
       },
       {
@@ -300,11 +300,11 @@
         "prompt_tr": "En akıcı ikinci cümle? İlki: \"The city built new cycle lanes.\"",
         "sentence": null,
         "options": [
-          "Cycle lanes are a thing.",
           "These lanes have made many riders feel safer.",
-          "However, rain is wet."
+          "However, rain is wet.",
+          "Cycle lanes are a thing."
         ],
-        "answer": 1,
+        "answer": 0,
         "explain_tr": "Bilinen → yeni."
       },
       {
@@ -313,8 +313,8 @@
         "sentence": null,
         "options": [
           "therefore",
-          "meanwhile",
-          "for example"
+          "for example",
+          "meanwhile"
         ],
         "answer": 0,
         "explain_tr": "therefore."
@@ -324,11 +324,11 @@
         "prompt_tr": "Süreç anlatımında uygun sıra?",
         "sentence": null,
         "options": [
-          "Zaman",
+          "Önem",
           "Mekân",
-          "Önem"
+          "Zaman"
         ],
-        "answer": 0,
+        "answer": 2,
         "explain_tr": "Zaman sırası."
       },
       {

@@ -2,90 +2,458 @@
   "track": "business",
   "slug": "business-email-structure",
   "title_tr": "E-posta yapısı",
-  "summary_tr": "Selamlama, amaç, ayrıntı, rica, kapanış.",
+  "summary_tr": "İş e-postasının beş parçası, tek konu ilkesi, taranabilir düzen ve sık kalıplar.",
   "level": "a2",
   "exam_relevance": [],
   "sort_order": 2,
   "steps": {
     "rule": {
       "title_tr": "Beş parçalı iskelet",
-      "body_md": "1. **Selamlama:** *Dear Ms Brown,*\n2. **Amaç:** ilk cümlede neden yazdığın.\n3. **Ayrıntı:** gereken bilgi, kısa paragraflar.\n4. **Rica / sonraki adım:** kim, neyi, ne zamana kadar.\n5. **Kapanış:** *Kind regards,*\n\nBir e-posta, bir konu."
+      "body_md": "1. **Selamlama**\n2. **Amaç:** neden yazıyorsun\n3. **Ayrıntı:** gereken bilgi\n4. **Rica / sonraki adım:** kim, ne, ne zaman\n5. **Kapanış ve imza**"
     },
+    "sections": [
+      {
+        "title_tr": "Selamlama",
+        "body_md": "- *Dear Mr/Ms + soyad* (resmî)\n- *Dear Sir or Madam* (adı bilinmiyorsa)\n- *Hello/Hi + ad* (yarı resmî)\n- *Hi all* (ekip)\n\n*Ms* medeni durum belirtmez. Addan emin değilsen kontrol et."
+      },
+      {
+        "title_tr": "Amaç cümlesi",
+        "body_md": "- *I am writing to ask about…*\n- *I am writing to confirm…*\n- *Further to our call, …*\n- *Thank you for your message of 3 May.*\n\nİlk iki satır amacı söylemeli."
+      },
+      {
+        "title_tr": "Ayrıntıyı düzenlemek",
+        "body_md": "- Kısa paragraflar (2–3 cümle)\n- Üçten fazla bilgi varsa **liste**\n- Tarih, saat, tutar açık yazılır\n- Gereksiz geçmiş anlatılmaz"
+      },
+      {
+        "title_tr": "Rica ve sonraki adım",
+        "body_md": "Okuyan \"Benden ne bekleniyor?\" sorusunu cevaplayabilmeli.\n\n*Could you confirm your attendance by Friday?*\n\nBirden fazla istek varsa numarala."
+      },
+      {
+        "title_tr": "Kapanış",
+        "body_md": "- *I look forward to hearing from you.*\n- *Please let me know if you have any questions.*\n- *Dear Sir or Madam* → *Yours faithfully*\n- *Dear Ms Kaya* → *Yours sincerely* / *Kind regards*"
+      },
+      {
+        "title_tr": "Ekler ve alıcılar",
+        "body_md": "- *Please find attached…* / *I have attached…*\n- **To:** eylem beklenen · **Cc:** bilgi\n- *Reply all* yalnız herkes gerçekten ilgiliyse"
+      },
+      {
+        "title_tr": "Tek e-posta, tek konu",
+        "body_md": "İki ayrı konu varsa iki e-posta yaz: aranabilir olur ve hiçbiri unutulmaz.\n\nGöndermeden önce: alıcı, konu satırı, ek, tarih."
+      }
+    ],
+    "vocab": [
+      {
+        "term": "greeting",
+        "meaning_tr": "selamlama",
+        "example": "Start with a greeting."
+      },
+      {
+        "term": "purpose",
+        "meaning_tr": "amaç",
+        "example": "State your purpose."
+      },
+      {
+        "term": "attach",
+        "meaning_tr": "eklemek",
+        "example": "Attach the invoice."
+      },
+      {
+        "term": "attachment",
+        "meaning_tr": "ek dosya",
+        "example": "Open the attachment."
+      },
+      {
+        "term": "confirm",
+        "meaning_tr": "teyit etmek",
+        "example": "Please confirm the time."
+      },
+      {
+        "term": "further to",
+        "meaning_tr": "-e istinaden",
+        "example": "Further to our call, …"
+      },
+      {
+        "term": "invoice",
+        "meaning_tr": "fatura",
+        "example": "The invoice is attached."
+      },
+      {
+        "term": "schedule",
+        "meaning_tr": "program",
+        "example": "Here is the schedule."
+      },
+      {
+        "term": "venue",
+        "meaning_tr": "mekân",
+        "example": "The venue has changed."
+      },
+      {
+        "term": "attendance",
+        "meaning_tr": "katılım",
+        "example": "Confirm your attendance."
+      },
+      {
+        "term": "sincerely",
+        "meaning_tr": "içtenlikle",
+        "example": "Yours sincerely"
+      },
+      {
+        "term": "faithfully",
+        "meaning_tr": "saygıyla",
+        "example": "Yours faithfully"
+      },
+      {
+        "term": "look forward to",
+        "meaning_tr": "dört gözle beklemek",
+        "example": "I look forward to meeting you."
+      },
+      {
+        "term": "recipient",
+        "meaning_tr": "alıcı",
+        "example": "Check the recipient."
+      },
+      {
+        "term": "signature",
+        "meaning_tr": "imza",
+        "example": "Add your signature."
+      },
+      {
+        "term": "following",
+        "meaning_tr": "aşağıdaki",
+        "example": "Please note the following changes."
+      }
+    ],
     "example": {
-      "intro_tr": "Kısa ve tam bir e-posta:",
+      "intro_tr": "Beş parça:",
       "segments": [
         {
           "category": "opening",
-          "label_tr": "Selamlama ve amaç",
-          "text": "Dear Ms Brown, I am writing to arrange our next meeting."
+          "label_tr": "Selam",
+          "text": "Dear Ms Yildiz,"
+        },
+        {
+          "category": "transition",
+          "label_tr": "Amaç",
+          "text": "I am writing to confirm our meeting next week."
         },
         {
           "category": "transition",
           "label_tr": "Ayrıntı",
-          "text": "In addition, I have attached the draft agenda."
+          "text": "It will be on Tuesday at 10.00 in Room 4."
         },
         {
           "category": "recommend",
           "label_tr": "Rica",
-          "text": "Could you please tell me which day suits you?"
+          "text": "Could you let me know if you need a projector?"
         },
         {
           "category": "conclusion",
           "label_tr": "Kapanış",
-          "text": "I look forward to hearing from you. Kind regards, Deniz"
+          "text": "Kind regards, Can Aksoy"
         }
       ]
     },
+    "models": [
+      {
+        "title_tr": "Model: Etkinlik teyidi",
+        "prompt_en": "Confirm a training day and ask for information.",
+        "comment_tr": "Liste ile taranabilir bilgi, iki numaralı istek.",
+        "segments": [
+          {
+            "category": "opening",
+            "label_tr": "Selam",
+            "text": "Dear Mr Polat,"
+          },
+          {
+            "category": "transition",
+            "label_tr": "Amaç",
+            "text": "Thank you for registering for our first-aid training day. I am writing to confirm the arrangements.",
+            "note_tr": "İlk satırda amaç."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Ayrıntı",
+            "text": "The course will take place on Saturday 14 June from 9.30 to 16.00 at the Harbour Centre, second floor. Lunch and all materials are included.",
+            "note_tr": "Açık tarih ve yer."
+          },
+          {
+            "category": "recommend",
+            "label_tr": "Rica",
+            "text": "Before the day, could you (1) tell us about any food you cannot eat and (2) send us the name you would like on your certificate? A reply by 6 June would be very helpful.",
+            "note_tr": "Numaralı."
+          },
+          {
+            "category": "conclusion",
+            "label_tr": "Kapanış",
+            "text": "I have attached a map. Please let me know if you have any questions. Yours sincerely, Derya Kurt",
+            "note_tr": "Ek + kapanış."
+          }
+        ]
+      },
+      {
+        "title_tr": "Model: Bilgi isteme",
+        "prompt_en": "Ask a venue about hiring a room.",
+        "comment_tr": "Tanımadığı alıcı: Sir or Madam / faithfully.",
+        "segments": [
+          {
+            "category": "opening",
+            "label_tr": "Selam",
+            "text": "Dear Sir or Madam,"
+          },
+          {
+            "category": "transition",
+            "label_tr": "Amaç",
+            "text": "I am writing to ask whether your meeting room is available for hire in September.",
+            "note_tr": "Tek cümle."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Ayrıntı",
+            "text": "We are a small reading group of about fifteen people and would need the room on one weekday evening, ideally from 18.00 to 20.00.",
+            "note_tr": "Gerekli bilgi."
+          },
+          {
+            "category": "recommend",
+            "label_tr": "Rica",
+            "text": "Could you tell me the available dates and the price per evening? I would also like to know whether there is access for a wheelchair.",
+            "note_tr": "Sorular."
+          },
+          {
+            "category": "conclusion",
+            "label_tr": "Kapanış",
+            "text": "I look forward to hearing from you. Yours faithfully, Burak Sen",
+            "note_tr": "Uyumlu kapanış."
+          }
+        ]
+      }
+    ],
     "mistake": {
-      "wrong": "Dear Sir, how are you? I hope you are fine. My name is Ali. I live in Izmir. I want to ask something.",
-      "correct": "Dear Mr Jones, I am writing to ask about your delivery times.",
-      "note_tr": "Amacı ilk cümlede söyle; uzun giriş yapma."
+      "wrong": "I am writing for confirm.",
+      "correct": "I am writing to confirm.",
+      "note_tr": "to + fiil."
     },
+    "mistakes": [
+      {
+        "wrong": "Please find attach the file.",
+        "correct": "Please find attached the file.",
+        "note_tr": "attached."
+      },
+      {
+        "wrong": "I look forward to meet you.",
+        "correct": "I look forward to meeting you.",
+        "note_tr": "-ing."
+      },
+      {
+        "wrong": "Dear Mr Ahmet,",
+        "correct": "Dear Mr Yilmaz,",
+        "note_tr": "Mr + soyad."
+      },
+      {
+        "wrong": "Dear Sir … Yours sincerely",
+        "correct": "Dear Sir or Madam … Yours faithfully",
+        "note_tr": "Kural."
+      },
+      {
+        "wrong": "I have a question about.",
+        "correct": "I have a question about the invoice.",
+        "note_tr": "Cümleyi tamamla."
+      },
+      {
+        "wrong": "Attached the report.",
+        "correct": "I have attached the report.",
+        "note_tr": "Özne + fiil."
+      }
+    ],
     "exercises": [
       {
+        "type": "choice",
+        "prompt_tr": "E-postada amaç nerede?",
+        "sentence": null,
+        "options": [
+          "İmzada",
+          "İlk satırlarda",
+          "En sonda"
+        ],
+        "answer": 1,
+        "explain_tr": "Başta."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Ad bilinmiyorsa?",
+        "sentence": null,
+        "options": [
+          "Dear Friend",
+          "Hey you",
+          "Dear Sir or Madam"
+        ],
+        "answer": 2,
+        "explain_tr": "Standart."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "\"Dear Sir or Madam\" kapanışı?",
+        "sentence": null,
+        "options": [
+          "Cheers",
+          "Bye",
+          "Yours faithfully"
+        ],
+        "answer": 2,
+        "explain_tr": "faithfully."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Cc kime?",
+        "sentence": null,
+        "options": [
+          "Bilgi alacak kişiye",
+          "Eylem beklenene",
+          "Kimseye"
+        ],
+        "answer": 0,
+        "explain_tr": "Bilgi."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "İki ayrı konu varsa?",
+        "sentence": null,
+        "options": [
+          "İki e-posta",
+          "Tek uzun e-posta",
+          "Hiç yazma"
+        ],
+        "answer": 0,
+        "explain_tr": "Tek konu."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Doğru ek ifadesi?",
+        "sentence": null,
+        "options": [
+          "I have attached the form.",
+          "I attach you the form.",
+          "Form is attach."
+        ],
+        "answer": 0,
+        "explain_tr": "have attached."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Üç-dört tarih vereceksen?",
+        "sentence": null,
+        "options": [
+          "Liste yap",
+          "Tek cümleye sıkıştır",
+          "Yazma"
+        ],
+        "answer": 0,
+        "explain_tr": "Taranabilir."
+      },
+      {
         "type": "order",
-        "prompt_tr": "E-postayı sıraya koy.",
+        "prompt_tr": "Parçaları sırala.",
         "items": [
-          "Could you send us a quote by Monday?",
-          "Dear Mr Novak,",
-          "Kind regards, Elif",
-          "I am writing about our order of office chairs."
+          "Could you reply by Monday?",
+          "Dear Ms Aksoy,",
+          "Kind regards, Ege",
+          "I am writing about the site visit.",
+          "It will start at 9.00."
         ],
         "answer": [
           1,
           3,
+          4,
           0,
           2
         ],
-        "explain_tr": "Selamlama, amaç, rica, kapanış."
-      },
-      {
-        "type": "choice",
-        "prompt_tr": "Amaç cümlesi nerede olmalı?",
-        "sentence": null,
-        "options": [
-          "En sonda",
-          "İlk paragrafta",
-          "İmzanın altında"
-        ],
-        "answer": 1,
-        "explain_tr": "Okuyan hemen anlamalı."
+        "explain_tr": "Beş parça."
       },
       {
         "type": "fill",
         "prompt_tr": "Boşluğu doldur.",
-        "sentence": "I am ___ to ask about your prices.",
+        "sentence": "I am writing ___ ask about the course.",
         "answers": [
-          "writing"
+          "to"
         ],
-        "explain_tr": "Kalıp: I am writing to…"
+        "explain_tr": "to ask"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "Please find ___ the invoice.",
+        "answers": [
+          "attached"
+        ],
+        "explain_tr": "attached"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "I look forward to ___ (hear) from you.",
+        "answers": [
+          "hearing"
+        ],
+        "explain_tr": "-ing"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "___ to our phone call, here are the details.",
+        "answers": [
+          "further"
+        ],
+        "explain_tr": "Further to"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "Yours ___ (Dear Ms Kaya ile).",
+        "answers": [
+          "sincerely"
+        ],
+        "explain_tr": "sincerely"
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Amaç cümlesi yaz.",
+        "sentence": "(Konu: toplantı iptali)",
+        "sample_answer": "I am writing to let you know that Friday's meeting has been cancelled.",
+        "explain_tr": "Amaç açık."
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Ricayı netleştir.",
+        "sentence": "Tell me about it sometime.",
+        "sample_answer": "Could you send me your comments by Wednesday?",
+        "explain_tr": "Ne ve ne zaman."
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Listeye çevir (cümle).",
+        "sentence": "Bring ID and also a pen and do not forget the form.",
+        "sample_answer": "Please bring the following: your ID, a pen and the completed form.",
+        "explain_tr": "the following."
       }
     ]
   },
   "writing_task": {
-    "prompt_en": "Write an email asking a colleague for the sales figures.",
-    "instructions_tr": "Beş parçayı da kullan.",
-    "min_words": 40,
-    "template_slug": "business-follow-up"
+    "prompt_en": "Write an email (100–140 words) inviting a guest speaker to your student club.",
+    "instructions_tr": "Beş parçayı sırayla kur.",
+    "min_words": 100,
+    "template_slug": "business-follow-up",
+    "checklist_tr": [
+      "Doğru selam",
+      "Amaç ilk satırda",
+      "Tarih, saat, yer açık",
+      "Net rica ve son tarih",
+      "Uyumlu kapanış",
+      "Tek konu"
+    ],
+    "extra_prompts_en": [
+      "Confirm a job interview.",
+      "Ask for a price quote.",
+      "Report a broken printer.",
+      "Send the minutes of a meeting."
+    ]
   }
 }

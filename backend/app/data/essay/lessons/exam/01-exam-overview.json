@@ -254,10 +254,10 @@
         "sentence": null,
         "options": [
           "150",
-          "250",
-          "350"
+          "350",
+          "250"
         ],
-        "answer": 1,
+        "answer": 2,
         "explain_tr": "250."
       },
       {
@@ -265,9 +265,9 @@
         "prompt_tr": "Task 2 için önerilen süre?",
         "sentence": null,
         "options": [
-          "20 dk",
+          "60 dk",
           "40 dk",
-          "60 dk"
+          "20 dk"
         ],
         "answer": 1,
         "explain_tr": "40."
@@ -326,10 +326,10 @@
         "sentence": null,
         "options": [
           "Eşit",
-          "İki kat ağırlıklı",
-          "Yarı ağırlıklı"
+          "Yarı ağırlıklı",
+          "İki kat ağırlıklı"
         ],
-        "answer": 1,
+        "answer": 2,
         "explain_tr": "İki kat."
       },
       {

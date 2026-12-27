@@ -2,80 +2,455 @@
   "track": "business",
   "slug": "business-requests",
   "title_tr": "Rica ve talep",
-  "summary_tr": "Kibar ama net iste.",
+  "summary_tr": "Kibar ama net rica: rica merdiveni, gerekçe, son tarih, hatırlatma ve ret.",
   "level": "b1",
   "exam_relevance": [],
   "sort_order": 4,
   "steps": {
     "rule": {
       "title_tr": "Rica merdiveni",
-      "body_md": "- *Could you…?* (günlük iş)\n- *Would you mind sending…?* (-ing ile)\n- *I would appreciate it if you could…* (resmî)\n\nNet bir **tarih** ve kısa bir **neden** ekle: cevap alma ihtimalin artar."
+      "body_md": "- *Can you…?* (yakın)\n- *Could you…, please?*\n- *Would you mind + -ing?*\n- *Would it be possible to…?*\n- *I would be grateful if you could…* (en resmî)"
     },
+    "sections": [
+      {
+        "title_tr": "İyi ricanın dört parçası",
+        "body_md": "**Ne · Ne zaman · Neden · Kolaylaştırıcı**\n\n*Could you send the photos by Friday? The printer needs them on Monday. A link is enough.*"
+      },
+      {
+        "title_tr": "Would you mind",
+        "body_md": "Would you mind **sending** it? → Kabul cevabı: *Not at all.*\n\nWould you mind **if I** left early?"
+      },
+      {
+        "title_tr": "Büyük istekleri yumuşatmak",
+        "body_md": "- *I know you are very busy, but…*\n- *I was wondering whether you might be able to…*\n- Reddetme payı bırak: *If this is not possible, please let me know.*\n\nTek yumuşatma yeter."
+      },
+      {
+        "title_tr": "Son tarih vermek",
+        "body_md": "- *by Friday* (en geç)\n- *no later than 3 June*\n- *at your earliest convenience* (belirsiz; tarih daha iyi)"
+      },
+      {
+        "title_tr": "Hatırlatma",
+        "body_md": "1. *Just a gentle reminder about…*\n2. Asıl isteği tekrar et\n3. Yeni tarih ya da yardım öner\n\n*Why didn't you answer?* yazma."
+      },
+      {
+        "title_tr": "Rica yanıtlamak",
+        "body_md": "- Kabul: *Certainly. I will send it today.*\n- Koşullu: *I can do it, but not before Monday.*\n- Ret: *I am afraid I cannot…, but…*"
+      },
+      {
+        "title_tr": "Sık yapısal hatalar",
+        "body_md": "- ask **to** someone → *ask someone*\n- request **for** the report (fiil) → *request the report*\n- a request **for** help (isim) ✓\n- *explain me* → *explain to me*"
+      }
+    ],
+    "vocab": [
+      {
+        "term": "request",
+        "meaning_tr": "rica; rica etmek",
+        "example": "We request a reply."
+      },
+      {
+        "term": "grateful",
+        "meaning_tr": "minnettar",
+        "example": "I would be grateful."
+      },
+      {
+        "term": "possible",
+        "meaning_tr": "mümkün",
+        "example": "Would it be possible?"
+      },
+      {
+        "term": "mind",
+        "meaning_tr": "sakınca görmek",
+        "example": "Would you mind waiting?"
+      },
+      {
+        "term": "wonder",
+        "meaning_tr": "merak etmek",
+        "example": "I wonder whether you could help."
+      },
+      {
+        "term": "deadline",
+        "meaning_tr": "son tarih",
+        "example": "The deadline is close."
+      },
+      {
+        "term": "no later than",
+        "meaning_tr": "en geç",
+        "example": "Reply no later than Monday."
+      },
+      {
+        "term": "reminder",
+        "meaning_tr": "hatırlatma",
+        "example": "A gentle reminder."
+      },
+      {
+        "term": "convenience",
+        "meaning_tr": "uygunluk",
+        "example": "At your earliest convenience."
+      },
+      {
+        "term": "certainly",
+        "meaning_tr": "elbette",
+        "example": "Certainly, I can."
+      },
+      {
+        "term": "afraid",
+        "meaning_tr": "maalesef",
+        "example": "I am afraid I cannot."
+      },
+      {
+        "term": "favour",
+        "meaning_tr": "iyilik",
+        "example": "May I ask a favour?"
+      },
+      {
+        "term": "provide",
+        "meaning_tr": "sağlamak",
+        "example": "Please provide the details."
+      },
+      {
+        "term": "assistance",
+        "meaning_tr": "yardım",
+        "example": "Thank you for your assistance."
+      },
+      {
+        "term": "approve",
+        "meaning_tr": "onaylamak",
+        "example": "Please approve the plan."
+      },
+      {
+        "term": "extension",
+        "meaning_tr": "süre uzatma",
+        "example": "We request an extension."
+      }
+    ],
     "example": {
-      "intro_tr": "Rica + neden + tarih:",
+      "intro_tr": "Merdiven:",
       "segments": [
         {
           "category": "transition",
-          "label_tr": "Neden",
-          "text": "We are preparing the budget for next month."
+          "label_tr": "Yakın",
+          "text": "Can you check this?"
         },
         {
-          "category": "recommend",
-          "label_tr": "Rica",
-          "text": "Could you please send us your updated price list?"
+          "category": "transition",
+          "label_tr": "Orta",
+          "text": "Could you check this, please?"
         },
         {
-          "category": "recommend",
-          "label_tr": "Tarih",
-          "text": "It would be very helpful to receive it by Thursday."
+          "category": "transition",
+          "label_tr": "Resmî",
+          "text": "Would it be possible for you to check this?"
         },
         {
           "category": "conclusion",
-          "label_tr": "Teşekkür",
-          "text": "Thank you in advance for your help."
+          "label_tr": "En resmî",
+          "text": "I would be grateful if you could check this."
         }
       ]
     },
+    "models": [
+      {
+        "title_tr": "Model: Süre uzatma talebi",
+        "prompt_en": "Ask a client for one more week.",
+        "comment_tr": "Gerekçe dürüst; kolaylaştırıcı öneri var.",
+        "segments": [
+          {
+            "category": "opening",
+            "label_tr": "Selam",
+            "text": "Dear Ms Koc,"
+          },
+          {
+            "category": "transition",
+            "label_tr": "Durum",
+            "text": "We have completed the first two parts of your website, and you can view them using the link below.",
+            "note_tr": "İlerleme."
+          },
+          {
+            "category": "recommend",
+            "label_tr": "Rica",
+            "text": "Would it be possible to deliver the final part on 20 June instead of 13 June?",
+            "note_tr": "Açık istek."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Gerekçe",
+            "text": "The photographs reached us later than planned, and we would rather test the pages properly than hand them over in a hurry.",
+            "note_tr": "Neden."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Kolaylaştırıcı",
+            "text": "If the 13th is essential for you, we can publish the home page on that day and add the rest a week later.",
+            "note_tr": "Seçenek."
+          },
+          {
+            "category": "conclusion",
+            "label_tr": "Kapanış",
+            "text": "Could you let me know which you prefer by Friday? Kind regards, Tolga Er"
+          }
+        ]
+      },
+      {
+        "title_tr": "Model: Nazik hatırlatma",
+        "prompt_en": "Follow up on an unanswered request.",
+        "comment_tr": "Sitem yok; yardım teklifi var.",
+        "segments": [
+          {
+            "category": "opening",
+            "label_tr": "Selam",
+            "text": "Hello Pinar,"
+          },
+          {
+            "category": "transition",
+            "label_tr": "Hatırlatma",
+            "text": "Just a gentle reminder about the list of volunteers for the book fair, which I asked about last week.",
+            "note_tr": "İsteği adlandır."
+          },
+          {
+            "category": "recommend",
+            "label_tr": "Rica",
+            "text": "Would you mind sending it by Thursday? I need it to order the name badges.",
+            "note_tr": "would you mind + -ing."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Yardım",
+            "text": "If you only have some of the names so far, those would already be useful.",
+            "note_tr": "Kolaylaştır."
+          },
+          {
+            "category": "conclusion",
+            "label_tr": "Kapanış",
+            "text": "Many thanks, Arda"
+          }
+        ]
+      }
+    ],
     "mistake": {
-      "wrong": "Would you mind to send the form?",
-      "correct": "Would you mind sending the form?",
-      "note_tr": "Would you mind'den sonra fiil -ing alır."
+      "wrong": "Would you mind to send it?",
+      "correct": "Would you mind sending it?",
+      "note_tr": "mind + -ing."
     },
+    "mistakes": [
+      {
+        "wrong": "I want you send me.",
+        "correct": "I would like you to send me the file.",
+        "note_tr": "would like + to."
+      },
+      {
+        "wrong": "Please explain me the rule.",
+        "correct": "Please explain the rule to me.",
+        "note_tr": "explain to."
+      },
+      {
+        "wrong": "I request for the report.",
+        "correct": "I request the report.",
+        "note_tr": "Fiil nesne alır."
+      },
+      {
+        "wrong": "I am looking forward your reply.",
+        "correct": "I am looking forward to your reply.",
+        "note_tr": "to."
+      },
+      {
+        "wrong": "Reply until Monday.",
+        "correct": "Reply by Monday.",
+        "note_tr": "by."
+      },
+      {
+        "wrong": "I asked to him.",
+        "correct": "I asked him.",
+        "note_tr": "ask + kişi."
+      }
+    ],
     "exercises": [
       {
-        "type": "fill",
-        "prompt_tr": "Boşluğu doldur.",
-        "sentence": "Would you mind ___ the window? (open)",
-        "answers": [
-          "opening"
+        "type": "choice",
+        "prompt_tr": "En resmî rica?",
+        "sentence": null,
+        "options": [
+          "Do it, please.",
+          "I would be grateful if you could…",
+          "Can you?"
         ],
-        "explain_tr": "mind + -ing."
+        "answer": 1,
+        "explain_tr": "En üst basamak."
       },
       {
         "type": "choice",
-        "prompt_tr": "Hangisi en resmî rica?",
+        "prompt_tr": "\"Would you mind ___ the window?\"",
         "sentence": null,
         "options": [
-          "Send it, please.",
-          "Can you send it?",
-          "I would appreciate it if you could send it."
+          "open",
+          "to open",
+          "opening"
         ],
         "answer": 2,
-        "explain_tr": "appreciate it if kalıbı resmîdir."
+        "explain_tr": "-ing."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "\"Would you mind…?\" sorusuna olumlu cevap?",
+        "sentence": null,
+        "options": [
+          "Yes, I mind.",
+          "Not at all.",
+          "Never."
+        ],
+        "answer": 1,
+        "explain_tr": "Sakınca yok."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "İyi ricada ne eksik olmamalı?",
+        "sentence": null,
+        "options": [
+          "Ünlem",
+          "Emoji",
+          "Zaman"
+        ],
+        "answer": 2,
+        "explain_tr": "Son tarih."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Hatırlatmada uygun olan?",
+        "sentence": null,
+        "options": [
+          "ANSWER NOW",
+          "Just a gentle reminder…",
+          "Why did you ignore me?"
+        ],
+        "answer": 1,
+        "explain_tr": "Nazik."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Doğru cümle?",
+        "sentence": null,
+        "options": [
+          "Can you explain it to me?",
+          "Can you explain to me it?",
+          "Can you explain me?"
+        ],
+        "answer": 0,
+        "explain_tr": "explain it to me."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Kibar ret?",
+        "sentence": null,
+        "options": [
+          "I am afraid I cannot make Friday, but Monday works.",
+          "No.",
+          "Impossible!"
+        ],
+        "answer": 0,
+        "explain_tr": "Seçenek."
+      },
+      {
+        "type": "order",
+        "prompt_tr": "Ricayı sırala.",
+        "items": [
+          "The room must be booked on Monday.",
+          "If it helps, a rough number is fine.",
+          "Could you tell me how many are coming?",
+          "Please reply by Friday."
+        ],
+        "answer": [
+          2,
+          0,
+          1,
+          3
+        ],
+        "explain_tr": "Ne, neden, kolaylaştırıcı, ne zaman."
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "Would it be ___ to meet on Tuesday?",
+        "answers": [
+          "possible"
+        ],
+        "explain_tr": "possible"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "Please reply no later ___ 4 June.",
+        "answers": [
+          "than"
+        ],
+        "explain_tr": "no later than"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "I was ___ whether you could help.",
+        "answers": [
+          "wondering"
+        ],
+        "explain_tr": "wondering"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "I am ___ I cannot join.",
+        "answers": [
+          "afraid"
+        ],
+        "explain_tr": "I am afraid"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "May I ask you a ___? (iyilik)",
+        "answers": [
+          "favour"
+        ],
+        "explain_tr": "favour"
       },
       {
         "type": "rewrite",
-        "prompt_tr": "Kibar rica yap.",
-        "sentence": "I need the contract today.",
-        "sample_answer": "Could you please send me the contract today?",
-        "explain_tr": "Soru biçimi ricayı yumuşatır."
+        "prompt_tr": "Gerekçe ekle.",
+        "sentence": "Please send the form today.",
+        "sample_answer": "Could you send the form today, as the office closes for a week tomorrow?",
+        "explain_tr": "Neden."
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Hatırlatmayı yumuşat.",
+        "sentence": "You still have not paid.",
+        "sample_answer": "This is a gentle reminder that payment of the invoice is still outstanding.",
+        "explain_tr": "Yumuşak."
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Would you mind kullan.",
+        "sentence": "Can you move your car?",
+        "sample_answer": "Would you mind moving your car?",
+        "explain_tr": "-ing."
       }
     ]
   },
   "writing_task": {
-    "prompt_en": "Ask your manager for two days of leave.",
-    "instructions_tr": "Neden, tarih ve kibar rica olsun.",
-    "min_words": 35,
-    "template_slug": "business-proposal-email"
+    "prompt_en": "Write an email (90–130 words) asking your manager or lecturer for a two-day extension.",
+    "instructions_tr": "Ne, ne zaman, neden, kolaylaştırıcı.",
+    "min_words": 90,
+    "template_slug": "business-proposal-email",
+    "checklist_tr": [
+      "İstek tek ve açık",
+      "Yeni tarih belli",
+      "Gerekçe kısa ve dürüst",
+      "Seçenek sunuldu",
+      "Ton uygun",
+      "would you mind/explain doğru"
+    ],
+    "extra_prompts_en": [
+      "Ask to borrow equipment.",
+      "Ask a colleague to cover a shift.",
+      "Remind a friend about a form.",
+      "Decline a request politely."
+    ]
   }
 }

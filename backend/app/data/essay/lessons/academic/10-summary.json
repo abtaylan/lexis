@@ -261,11 +261,11 @@
         "prompt_tr": "Özette ne bulunmaz?",
         "sentence": null,
         "options": [
+          "Temel gerekçe",
           "Ana iddia",
-          "Kişisel yargı",
-          "Temel gerekçe"
+          "Kişisel yargı"
         ],
-        "answer": 1,
+        "answer": 2,
         "explain_tr": "Tarafsızlık."
       },
       {
@@ -273,9 +273,9 @@
         "prompt_tr": "En iyi açılış?",
         "sentence": null,
         "options": [
-          "The article is about water.",
+          "I like this article.",
           "The article argues that cities waste water through old pipes.",
-          "I like this article."
+          "The article is about water."
         ],
         "answer": 1,
         "explain_tr": "İddia."
@@ -285,11 +285,11 @@
         "prompt_tr": "Atılabilecek olan?",
         "sentence": null,
         "options": [
-          "Anekdot",
+          "Önemli koşul",
           "Ana iddia",
-          "Önemli koşul"
+          "Anekdot"
         ],
-        "answer": 0,
+        "answer": 2,
         "explain_tr": "Ayrıntı."
       },
       {
@@ -297,11 +297,11 @@
         "prompt_tr": "Doğru yapı?",
         "sentence": null,
         "options": [
-          "According to the writer says,",
           "According to the writer,",
-          "According the writer,"
+          "According the writer,",
+          "According to the writer says,"
         ],
-        "answer": 1,
+        "answer": 0,
         "explain_tr": "according to."
       },
       {
@@ -309,11 +309,11 @@
         "prompt_tr": "Tarafsız fiil?",
         "sentence": null,
         "options": [
-          "boasts",
           "states",
-          "pretends"
+          "pretends",
+          "boasts"
         ],
-        "answer": 1,
+        "answer": 0,
         "explain_tr": "states."
       },
       {
@@ -321,11 +321,11 @@
         "prompt_tr": "\"explain\" doğru kullanımı?",
         "sentence": null,
         "options": [
-          "explains about it",
           "explains it",
+          "explains about it",
           "explains to about it"
         ],
-        "answer": 1,
+        "answer": 0,
         "explain_tr": "explain it."
       },
       {
@@ -333,11 +333,11 @@
         "prompt_tr": "Özetten sonra cevap nasıl verilir?",
         "sentence": null,
         "options": [
-          "Özetin içine gizlenir",
           "Ayrı ve işaretli cümleyle",
+          "Özetin içine gizlenir",
           "Hiç verilemez"
         ],
-        "answer": 1,
+        "answer": 0,
         "explain_tr": "Sınır."
       },
       {

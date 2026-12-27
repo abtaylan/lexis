@@ -2,81 +2,461 @@
   "track": "business",
   "slug": "business-proposal",
   "title_tr": "Teklif (proposal) yazma",
-  "summary_tr": "İhtiyaç, öneri, fayda, sonraki adım.",
+  "summary_tr": "İkna eden kısa teklif: ihtiyaç, öneri, fayda, maliyet, risk ve sonraki adım.",
   "level": "b2",
   "exam_relevance": [],
   "sort_order": 6,
   "steps": {
     "rule": {
       "title_tr": "İkna eden teklif",
-      "body_md": "1. **İhtiyaç:** hangi sorunu çözüyorsun?\n2. **Öneri:** tam olarak ne yapılacak?\n3. **Fayda:** okuyana ne kazandırır?\n4. **Talep:** küçük, net bir adım (deneme, toplantı).\n\nÖlçemediğin sayıyı uydurma."
+      "body_md": "1. **İhtiyaç / sorun**\n2. **Öneri**\n3. **Fayda**\n4. **Maliyet ve zaman**\n5. **Sonraki adım**\n\nOkuyucu önce sorunu kabul etmeli; sonra çözümünü dinler."
     },
+    "sections": [
+      {
+        "title_tr": "Okuyucuyu tanı",
+        "body_md": "Karar veren neyi önemsiyor: para, zaman, müşteri, güvenlik? Faydayı **onun diliyle** yaz."
+      },
+      {
+        "title_tr": "İhtiyaç bölümü",
+        "body_md": "Somut gözlem ver: *At lunchtime, the queue often reaches the door.*\n\nUydurma sayı yazma; emin değilsen *often, several times a week* de."
+      },
+      {
+        "title_tr": "Öneri bölümü",
+        "body_md": "- *We propose that…*\n- *This proposal suggests introducing…*\n\nNe, nerede, kim, ne kadar süre."
+      },
+      {
+        "title_tr": "Fayda ve kanıt",
+        "body_md": "*This would…, which would…*\n\nÖzellik değil sonuç: ✗ *It has two screens.* ✓ *Customers could order without queuing.*"
+      },
+      {
+        "title_tr": "Maliyet, risk, deneme",
+        "body_md": "Maliyeti saklama. Riski kendin söyle ve önlemini ekle.\n\n**Pilot** önermek onayı kolaylaştırır: *a four-week trial*."
+      },
+      {
+        "title_tr": "Dil ve kip",
+        "body_md": "- Öneri: *would, could*\n- Kesin plan: *will*\n- We propose that the café **open** earlier / *should open*"
+      },
+      {
+        "title_tr": "Sonraki adım",
+        "body_md": "Kapanış bir **karar** istemeli:\n\n*If you approve, we could begin on 1 September. Could we discuss this next week?*"
+      }
+    ],
+    "vocab": [
+      {
+        "term": "proposal",
+        "meaning_tr": "teklif",
+        "example": "Submit a proposal."
+      },
+      {
+        "term": "propose",
+        "meaning_tr": "önermek",
+        "example": "We propose a trial."
+      },
+      {
+        "term": "benefit",
+        "meaning_tr": "fayda",
+        "example": "The main benefit is speed."
+      },
+      {
+        "term": "budget",
+        "meaning_tr": "bütçe",
+        "example": "It fits the budget."
+      },
+      {
+        "term": "cost",
+        "meaning_tr": "maliyet",
+        "example": "The cost is low."
+      },
+      {
+        "term": "estimate",
+        "meaning_tr": "tahmin",
+        "example": "This is an estimate."
+      },
+      {
+        "term": "trial",
+        "meaning_tr": "deneme süreci",
+        "example": "Run a short trial."
+      },
+      {
+        "term": "implement",
+        "meaning_tr": "uygulamaya koymak",
+        "example": "Implement the plan."
+      },
+      {
+        "term": "introduce",
+        "meaning_tr": "başlatmak",
+        "example": "Introduce a new system."
+      },
+      {
+        "term": "current",
+        "meaning_tr": "mevcut",
+        "example": "The current system is slow."
+      },
+      {
+        "term": "improve",
+        "meaning_tr": "iyileştirmek",
+        "example": "Improve the service."
+      },
+      {
+        "term": "approve",
+        "meaning_tr": "onaylamak",
+        "example": "Please approve it."
+      },
+      {
+        "term": "risk",
+        "meaning_tr": "risk",
+        "example": "There is a small risk."
+      },
+      {
+        "term": "supplier",
+        "meaning_tr": "tedarikçi",
+        "example": "Ask the supplier."
+      },
+      {
+        "term": "outcome",
+        "meaning_tr": "sonuç",
+        "example": "Measure the outcome."
+      },
+      {
+        "term": "feasible",
+        "meaning_tr": "uygulanabilir",
+        "example": "The plan is feasible."
+      }
+    ],
     "example": {
-      "intro_tr": "Deneme önerisi:",
+      "intro_tr": "Özellikten faydaya:",
       "segments": [
         {
-          "category": "opening",
-          "label_tr": "İhtiyaç",
-          "text": "Our team often loses time when booking meeting rooms."
+          "category": "counter",
+          "label_tr": "Özellik",
+          "text": "We can install a second till."
         },
         {
-          "category": "recommend",
-          "label_tr": "Öneri",
-          "text": "I would like to propose a three-month trial of an online booking system."
+          "category": "transition",
+          "label_tr": "Sonuç",
+          "text": "Two people could be served at once,"
         },
         {
           "category": "transition",
           "label_tr": "Fayda",
-          "text": "This would help staff see free rooms immediately."
+          "text": "so fewer customers would leave the queue,"
         },
         {
           "category": "conclusion",
-          "label_tr": "Talep",
-          "text": "Could we discuss this at Monday's meeting?"
+          "label_tr": "Karar",
+          "text": "which would be worth testing for one month."
         }
       ]
     },
+    "models": [
+      {
+        "title_tr": "Model: Kafeterya teklifi",
+        "prompt_en": "Propose a pre-order system for a campus café.",
+        "comment_tr": "Beş bölüm, risk ve deneme dahil.",
+        "segments": [
+          {
+            "category": "opening",
+            "label_tr": "İhtiyaç",
+            "text": "Between 12.00 and 13.00 the queue at our café often reaches the door, and some students give up and leave without eating.",
+            "note_tr": "Somut."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Öneri",
+            "text": "We propose a simple pre-order service: students would choose a sandwich or soup by message before 11.00 and collect it from a separate shelf.",
+            "note_tr": "Ne ve nasıl."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Fayda",
+            "text": "This would shorten the main queue and help the kitchen to prepare the right quantities, which should also reduce wasted food.",
+            "note_tr": "Sonuçlar."
+          },
+          {
+            "category": "counter",
+            "label_tr": "Maliyet ve risk",
+            "text": "The only new items needed are a shelf and labels. Some orders may not be collected; asking for payment in advance would limit this.",
+            "note_tr": "Dürüst."
+          },
+          {
+            "category": "recommend",
+            "label_tr": "Deneme",
+            "text": "We suggest a four-week trial, after which staff and students would be asked for their views.",
+            "note_tr": "Pilot."
+          },
+          {
+            "category": "conclusion",
+            "label_tr": "Sonraki adım",
+            "text": "If you agree, the trial could start on 3 March. May we discuss it on Monday?",
+            "note_tr": "Karar iste."
+          }
+        ]
+      },
+      {
+        "title_tr": "Model: Ofis bitkileri (kısa teklif)",
+        "prompt_en": "Propose a small improvement to an office.",
+        "comment_tr": "Abartısız fayda dili.",
+        "segments": [
+          {
+            "category": "opening",
+            "label_tr": "İhtiyaç",
+            "text": "Several colleagues have said that the open office feels noisy and bare.",
+            "note_tr": "Kaynak."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Öneri",
+            "text": "I suggest placing a row of tall plants and two soft screens between the phone desks and the design team.",
+            "note_tr": "Somut."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Fayda",
+            "text": "The screens may reduce some of the noise, while the plants would make the room more pleasant to work in.",
+            "note_tr": "may, would."
+          },
+          {
+            "category": "counter",
+            "label_tr": "Maliyet",
+            "text": "I have asked one supplier for an estimate and will ask a second this week. Someone would need to water the plants; I am happy to organise a rota.",
+            "note_tr": "Sorumluluk."
+          },
+          {
+            "category": "conclusion",
+            "label_tr": "Karar",
+            "text": "Could you approve a trial in one corner of the office before we spend more?",
+            "note_tr": "Küçük adım."
+          }
+        ]
+      }
+    ],
     "mistake": {
-      "wrong": "Our system is the best in the world. Buy it.",
-      "correct": "Our system could reduce the time your staff spend on bookings.",
-      "note_tr": "Abartı yerine okuyanın faydasını ölçülü anlat."
+      "wrong": "We propose to you a system.",
+      "correct": "We propose a new system.",
+      "note_tr": "propose + nesne."
     },
+    "mistakes": [
+      {
+        "wrong": "I suggest you to open early.",
+        "correct": "I suggest that you open early.",
+        "note_tr": "suggest to yok."
+      },
+      {
+        "wrong": "It will definitely double sales.",
+        "correct": "It could increase sales.",
+        "note_tr": "Kanıtsız vaat yok."
+      },
+      {
+        "wrong": "The benefit for us are clear.",
+        "correct": "The benefits for us are clear.",
+        "note_tr": "Uyum."
+      },
+      {
+        "wrong": "It costs very cheap.",
+        "correct": "It is very cheap. / It costs very little.",
+        "note_tr": "cost + tutar."
+      },
+      {
+        "wrong": "We can implement it in the next month.",
+        "correct": "We can implement it next month.",
+        "note_tr": "in the yok."
+      },
+      {
+        "wrong": "Looking forward your decision.",
+        "correct": "I look forward to your decision.",
+        "note_tr": "to + özne."
+      }
+    ],
     "exercises": [
       {
         "type": "choice",
-        "prompt_tr": "Teklifte ilk ne anlatılır?",
+        "prompt_tr": "Teklifin ilk bölümü?",
         "sentence": null,
         "options": [
-          "Fiyat",
-          "İhtiyaç/sorun",
-          "İmza"
+          "İmza",
+          "İhtiyaç",
+          "Teşekkür listesi"
         ],
         "answer": 1,
-        "explain_tr": "Okuyan önce sorunu tanımalı."
+        "explain_tr": "Sorun."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Doğru yapı?",
+        "sentence": null,
+        "options": [
+          "I suggest opening.",
+          "I suggest to open.",
+          "I suggest you to open."
+        ],
+        "answer": 0,
+        "explain_tr": "suggest + -ing."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Fayda cümlesi hangisi?",
+        "sentence": null,
+        "options": [
+          "It is model X.",
+          "Customers would wait less.",
+          "It has a blue screen."
+        ],
+        "answer": 1,
+        "explain_tr": "Sonuç."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Riski ne yapmalı?",
+        "sentence": null,
+        "options": [
+          "Küçümsemeli",
+          "Saklamalı",
+          "Söyleyip önlem eklemeli"
+        ],
+        "answer": 2,
+        "explain_tr": "Güven."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Onayı kolaylaştıran?",
+        "sentence": null,
+        "options": [
+          "Daha uzun metin",
+          "Büyük harf",
+          "Pilot deneme"
+        ],
+        "answer": 2,
+        "explain_tr": "Küçük risk."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Ölçülü vaat?",
+        "sentence": null,
+        "options": [
+          "could reduce waiting time",
+          "guarantees success",
+          "will triple profits"
+        ],
+        "answer": 0,
+        "explain_tr": "could."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Kapanış?",
+        "sentence": null,
+        "options": [
+          "Yeni konu açar",
+          "Boş kalır",
+          "Bir karar ya da görüşme ister"
+        ],
+        "answer": 2,
+        "explain_tr": "Eylem."
+      },
+      {
+        "type": "order",
+        "prompt_tr": "Sırala.",
+        "items": [
+          "A four-week trial would cost little.",
+          "Visitors often cannot find the lab.",
+          "Could we meet to discuss it?",
+          "We propose clear signs at both entrances."
+        ],
+        "answer": [
+          1,
+          3,
+          0,
+          2
+        ],
+        "explain_tr": "İhtiyaç, öneri, maliyet, adım."
       },
       {
         "type": "fill",
         "prompt_tr": "Boşluğu doldur.",
-        "sentence": "I would like to ___ a short trial. (önermek)",
+        "sentence": "We ___ (öneriyoruz) a short trial.",
         "answers": [
           "propose",
           "suggest"
         ],
-        "explain_tr": "I would like to propose…"
+        "explain_tr": "propose"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "The main ___ is that staff save time.",
+        "answers": [
+          "benefit"
+        ],
+        "explain_tr": "benefit"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "This is only an ___ of the cost.",
+        "answers": [
+          "estimate"
+        ],
+        "explain_tr": "estimate"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "The plan is cheap and ___ (uygulanabilir).",
+        "answers": [
+          "feasible"
+        ],
+        "explain_tr": "feasible"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "If you ___, we can begin in May.",
+        "answers": [
+          "approve",
+          "agree"
+        ],
+        "explain_tr": "approve"
       },
       {
         "type": "rewrite",
         "prompt_tr": "Faydaya çevir.",
-        "sentence": "Our app has a calendar.",
-        "sample_answer": "With our calendar, your team can plan shifts in minutes.",
-        "explain_tr": "Özellik değil, okuyanın kazancı."
+        "sentence": "The app has notifications.",
+        "sample_answer": "Members would be reminded of classes and would miss fewer of them.",
+        "explain_tr": "Sonuç."
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Ölçülü yaz.",
+        "sentence": "This will solve every problem.",
+        "sample_answer": "This could solve much of the problem.",
+        "explain_tr": "could."
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Deneme öner.",
+        "sentence": "Buy twenty bikes.",
+        "sample_answer": "We could start with five bikes for one term and review their use.",
+        "explain_tr": "Pilot."
       }
     ]
   },
   "writing_task": {
-    "prompt_en": "Propose a new idea that would save time at work or school.",
-    "instructions_tr": "İhtiyaç, öneri, fayda, talep.",
-    "min_words": 70,
-    "template_slug": "business-proposal-email"
+    "prompt_en": "Write a proposal (150–200 words) to improve something at your school or workplace.",
+    "instructions_tr": "Beş bölümü başlıklarla yaz.",
+    "min_words": 150,
+    "template_slug": "business-proposal-email",
+    "checklist_tr": [
+      "Sorun somut",
+      "Öneri açık",
+      "Fayda sonuç olarak",
+      "Maliyet/risk dürüst",
+      "Deneme ya da takvim",
+      "Karar isteniyor"
+    ],
+    "extra_prompts_en": [
+      "A quiet study hour",
+      "A recycling point",
+      "A lift-share list",
+      "A monthly book swap"
+    ]
   }
 }

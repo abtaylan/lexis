@@ -259,11 +259,11 @@
         "prompt_tr": "Concession ne demek?",
         "sentence": null,
         "options": [
-          "Haklı yeri kabul etmek",
           "Konuyu değiştirmek",
+          "Haklı yeri kabul etmek",
           "Özet yapmak"
         ],
-        "answer": 0,
+        "answer": 1,
         "explain_tr": "Kabul."
       },
       {
@@ -272,10 +272,10 @@
         "sentence": null,
         "options": [
           "En zayıf itirazı seçmek",
-          "En güçlü itirazı seçmek",
-          "İtirazı saklamak"
+          "İtirazı saklamak",
+          "En güçlü itirazı seçmek"
         ],
-        "answer": 1,
+        "answer": 2,
         "explain_tr": "Güvenilirlik."
       },
       {
@@ -283,11 +283,11 @@
         "prompt_tr": "Doğru bağlayıcı: \"It is costly. ___, it is necessary.\"",
         "sentence": null,
         "options": [
-          "Nevertheless",
           "Because",
+          "Nevertheless",
           "For example"
         ],
-        "answer": 0,
+        "answer": 1,
         "explain_tr": "Zıtlık."
       },
       {
@@ -295,11 +295,11 @@
         "prompt_tr": "Doğru cümle?",
         "sentence": null,
         "options": [
+          "Despite it costs, it works.",
           "Despite the cost, it works.",
-          "Despite of the cost, it works.",
-          "Despite it costs, it works."
+          "Despite of the cost, it works."
         ],
-        "answer": 0,
+        "answer": 1,
         "explain_tr": "despite + isim."
       },
       {
@@ -307,11 +307,11 @@
         "prompt_tr": "Cevabın \"çöz\" türü?",
         "sentence": null,
         "options": [
-          "A simple rule about noise would remove this problem.",
           "This problem does not interest me.",
+          "A simple rule about noise would remove this problem.",
           "The problem exists."
         ],
-        "answer": 0,
+        "answer": 1,
         "explain_tr": "Önlem."
       },
       {
@@ -320,8 +320,8 @@
         "sentence": null,
         "options": [
           "There is some truth in this.",
-          "This is completely false.",
-          "For instance, buses."
+          "For instance, buses.",
+          "This is completely false."
         ],
         "answer": 0,
         "explain_tr": "Kabul."
@@ -331,11 +331,11 @@
         "prompt_tr": "Cevapsız bırakılan itiraz ne yapar?",
         "sentence": null,
         "options": [
+          "Fark etmez",
           "Tezi güçlendirir",
-          "Tezi zayıflatır",
-          "Fark etmez"
+          "Tezi zayıflatır"
         ],
-        "answer": 1,
+        "answer": 2,
         "explain_tr": "Okuyucu ikna olmaz."
       },
       {

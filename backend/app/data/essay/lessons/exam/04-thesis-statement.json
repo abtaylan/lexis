@@ -241,11 +241,11 @@
         "prompt_tr": "Hangisi thesis statement?",
         "sentence": null,
         "options": [
-          "Many people travel abroad every year.",
           "Travelling abroad teaches young people to solve problems on their own.",
-          "What are the benefits of travel?"
+          "What are the benefits of travel?",
+          "Many people travel abroad every year."
         ],
-        "answer": 1,
+        "answer": 0,
         "explain_tr": "Konu + savunulabilir görüş."
       },
       {
@@ -253,11 +253,11 @@
         "prompt_tr": "\"Do you agree or disagree?\" sorusunda thesis ne içermeli?",
         "sentence": null,
         "options": [
-          "Yalnız konunun adını",
           "Katılma derecen ve gerekçen",
-          "Sorunun aynen tekrarı"
+          "Sorunun aynen tekrarı",
+          "Yalnız konunun adını"
         ],
-        "answer": 1,
+        "answer": 0,
         "explain_tr": "Cevap net olmalı."
       },
       {
@@ -266,10 +266,10 @@
         "sentence": null,
         "options": [
           "People move to cities for work.",
-          "This trend is mainly caused by the search for jobs, and in my view it brings more problems than benefits.",
-          "This essay is about cities."
+          "This essay is about cities.",
+          "This trend is mainly caused by the search for jobs, and in my view it brings more problems than benefits."
         ],
-        "answer": 1,
+        "answer": 2,
         "explain_tr": "İki soruya da cevap."
       },
       {
@@ -277,11 +277,11 @@
         "prompt_tr": "Paralel yapı doğru olan hangisi?",
         "sentence": null,
         "options": [
-          "It saves time and the reduction of stress.",
           "It saves time and reduces stress.",
+          "It saves time and the reduction of stress.",
           "It is saving time and reduce stress."
         ],
-        "answer": 1,
+        "answer": 0,
         "explain_tr": "saves … reduces"
       },
       {
@@ -289,11 +289,11 @@
         "prompt_tr": "En ölçülü thesis hangisi?",
         "sentence": null,
         "options": [
+          "Television is never educational.",
           "Television ruins all children.",
-          "Too much television can limit the time children spend playing.",
-          "Television is never educational."
+          "Too much television can limit the time children spend playing."
         ],
-        "answer": 1,
+        "answer": 2,
         "explain_tr": "can + too much."
       },
       {
@@ -301,9 +301,9 @@
         "prompt_tr": "Thesis: \"…because it is cheap and healthy.\" 1. gelişme paragrafı neyle başlamalı?",
         "sentence": null,
         "options": [
-          "Sağlık",
+          "Tarihçe",
           "Ucuzluk",
-          "Tarihçe"
+          "Sağlık"
         ],
         "answer": 1,
         "explain_tr": "Sıra thesis ile aynı olmalı."
@@ -313,11 +313,11 @@
         "prompt_tr": "Thesis girişte genellikle nerede durur?",
         "sentence": null,
         "options": [
-          "İlk cümlede",
           "Giriş paragrafının son cümlesinde",
+          "İlk cümlede",
           "Başlıkta"
         ],
-        "answer": 1,
+        "answer": 0,
         "explain_tr": "Okuyucu arkadan planı izler."
       },
       {

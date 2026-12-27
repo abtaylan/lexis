@@ -265,11 +265,11 @@
         "prompt_tr": "Doğru koşul?",
         "sentence": null,
         "options": [
-          "If they would invest, we will gain.",
           "If they invested, we would gain.",
+          "If they would invest, we will gain.",
           "If they invest, we would gained."
         ],
-        "answer": 1,
+        "answer": 0,
         "explain_tr": "2. koşul."
       },
       {
@@ -277,9 +277,9 @@
         "prompt_tr": "\"The woman ___ teaches us is kind.\"",
         "sentence": null,
         "options": [
-          "which",
+          "where",
           "who",
-          "where"
+          "which"
         ],
         "answer": 1,
         "explain_tr": "who."
@@ -289,9 +289,9 @@
         "prompt_tr": "Edilgen doğru olan?",
         "sentence": null,
         "options": [
-          "It should be encourage.",
+          "It should encouraged.",
           "It should be encouraged.",
-          "It should encouraged."
+          "It should be encourage."
         ],
         "answer": 1,
         "explain_tr": "be + V3."
@@ -301,11 +301,11 @@
         "prompt_tr": "Sayılamayan?",
         "sentence": null,
         "options": [
-          "chair",
           "advice",
-          "student"
+          "student",
+          "chair"
         ],
-        "answer": 1,
+        "answer": 0,
         "explain_tr": "advice."
       },
       {
@@ -313,11 +313,11 @@
         "prompt_tr": "Doğru edat?",
         "sentence": null,
         "options": [
+          "depend to",
           "depend of",
-          "depend on",
-          "depend to"
+          "depend on"
         ],
-        "answer": 1,
+        "answer": 2,
         "explain_tr": "on."
       },
       {
@@ -325,11 +325,11 @@
         "prompt_tr": "\"unless\" anlamı?",
         "sentence": null,
         "options": [
+          "oysa",
           "-medikçe",
-          "çünkü",
-          "oysa"
+          "çünkü"
         ],
-        "answer": 0,
+        "answer": 1,
         "explain_tr": "if not."
       },
       {
@@ -337,9 +337,9 @@
         "prompt_tr": "Tüm cümleye gönderme yapan?",
         "sentence": null,
         "options": [
-          ", that",
+          ", who",
           ", which",
-          ", who"
+          ", that"
         ],
         "answer": 1,
         "explain_tr": ", which."

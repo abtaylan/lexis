@@ -2,75 +2,453 @@
   "track": "academic",
   "slug": "academic-citation",
   "title_tr": "Kaynak ve atıf",
-  "summary_tr": "Kimin fikriyse onu göster.",
+  "summary_tr": "Atıf: neden, ne zaman, APA ve MLA metin içi biçimleri, kaynakça ve kaynak güvenilirliği.",
   "level": "b2",
   "exam_relevance": [],
   "sort_order": 3,
   "steps": {
     "rule": {
-      "title_tr": "İki atıf biçimi",
-      "body_md": "- **Yazar cümlede:** *Demir (2024) argues that…*\n- **Yazar parantezde:** *…improves recall (Demir, 2024).*\n\nBuradaki isimler yalnız biçim örneğidir. Okumadığın kaynağı gösterme; kurumunun istediği stili (APA, MLA, Harvard) kullan."
+      "title_tr": "Kimin fikriyse onu göster",
+      "body_md": "Atıf; dürüstlük, okuyucuya iz sürme imkânı ve iddiana dayanak sağlar.\n\nAtıf gerekir: alıntı, paraphrase, veri, görsel, başkasına ait fikir. Genel bilgi için gerekmez; emin değilsen ver."
     },
+    "sections": [
+      {
+        "title_tr": "APA metin içi",
+        "body_md": "**Yazar–yıl:**\n- *(Surname, 2024)*\n- *Surname (2024) argues that…*\n- Doğrudan alıntıda sayfa: *(Surname, 2024, p. 15)*\n- Üç ve daha çok yazar: *(Surname et al., 2024)*"
+      },
+      {
+        "title_tr": "MLA metin içi",
+        "body_md": "**Yazar–sayfa:**\n- *(Surname 15)*\n- *As Surname notes, \"…\" (15).*\n\nYıl metin içinde genellikle yazılmaz."
+      },
+      {
+        "title_tr": "Anlatı ve parantez atfı",
+        "body_md": "- **Narrative:** yazar cümlenin parçası — fikrin sahibini öne çıkarır\n- **Parenthetical:** sonda parantez — fikri öne çıkarır"
+      },
+      {
+        "title_tr": "Kaynakça",
+        "body_md": "Metindeki her atıf listede, listedeki her kaynak metinde bulunmalı.\n\nTemel öğeler: yazar, tarih, başlık, yayın yeri/dergi, DOI ya da bağlantı. Ayrıntı için güncel **stil kılavuzuna** bak."
+      },
+      {
+        "title_tr": "Kaynağı değerlendir",
+        "body_md": "- Yazar kim, uzmanlığı ne?\n- Hakemli mi, kurum mu?\n- Tarih güncel mi?\n- Kanıt gösteriyor mu?\n- Çıkar ilişkisi var mı?"
+      },
+      {
+        "title_tr": "Uydurma kaynak",
+        "body_md": "Görmediğin bir çalışmayı **asla** yazma. Yapay zekâ araçları var olmayan kaynak üretebilir; her kaynağı kendin aç ve oku. Araç kullanım kuralı için dersin yönergesine bak."
+      },
+      {
+        "title_tr": "İkincil atıf ve araçlar",
+        "body_md": "Aslını okuyamadıysan: *(A, as cited in B, 2020)*; mümkünse aslına git.\n\nKaynak yöneticileri (ör. Zotero) not tutmayı kolaylaştırır; çıktıyı yine de kontrol et."
+      }
+    ],
+    "vocab": [
+      {
+        "term": "cite",
+        "meaning_tr": "atıf yapmak",
+        "example": "Cite all sources."
+      },
+      {
+        "term": "citation",
+        "meaning_tr": "atıf",
+        "example": "A citation is missing."
+      },
+      {
+        "term": "reference list",
+        "meaning_tr": "kaynakça",
+        "example": "Check the reference list."
+      },
+      {
+        "term": "author",
+        "meaning_tr": "yazar",
+        "example": "Name the author."
+      },
+      {
+        "term": "publication",
+        "meaning_tr": "yayın",
+        "example": "Note the publication year."
+      },
+      {
+        "term": "peer-reviewed",
+        "meaning_tr": "hakemli",
+        "example": "Use peer-reviewed articles."
+      },
+      {
+        "term": "reliable",
+        "meaning_tr": "güvenilir",
+        "example": "Is the source reliable?"
+      },
+      {
+        "term": "page number",
+        "meaning_tr": "sayfa numarası",
+        "example": "Add the page number."
+      },
+      {
+        "term": "journal",
+        "meaning_tr": "akademik dergi",
+        "example": "It appeared in a journal."
+      },
+      {
+        "term": "primary source",
+        "meaning_tr": "birincil kaynak",
+        "example": "Read the primary source."
+      },
+      {
+        "term": "secondary source",
+        "meaning_tr": "ikincil kaynak",
+        "example": "This is a secondary source."
+      },
+      {
+        "term": "acknowledge",
+        "meaning_tr": "belirtmek",
+        "example": "Acknowledge your debt."
+      },
+      {
+        "term": "retrieve",
+        "meaning_tr": "erişmek",
+        "example": "Retrieve the file."
+      },
+      {
+        "term": "access",
+        "meaning_tr": "erişim",
+        "example": "I had no access."
+      },
+      {
+        "term": "common knowledge",
+        "meaning_tr": "genel bilgi",
+        "example": "It is common knowledge."
+      },
+      {
+        "term": "style guide",
+        "meaning_tr": "stil kılavuzu",
+        "example": "Follow the style guide."
+      }
+    ],
     "example": {
-      "intro_tr": "Atıflı cümleler (kurgusal isimler):",
+      "intro_tr": "Aynı fikir, iki biçim (kurgusal yazar):",
       "segments": [
         {
           "category": "transition",
-          "label_tr": "Aktarım",
-          "text": "According to Demir (2024), spaced practice supports long-term memory."
+          "label_tr": "APA anlatı",
+          "text": "Kaya (2024) argues that short breaks help attention."
         },
         {
-          "category": "counter",
-          "label_tr": "Karşı bulgu",
-          "text": "In contrast, Kaya (2023) reports only a small effect."
+          "category": "transition",
+          "label_tr": "APA parantez",
+          "text": "Short breaks may help attention (Kaya, 2024)."
+        },
+        {
+          "category": "transition",
+          "label_tr": "MLA",
+          "text": "Short breaks may help attention (Kaya 12)."
         },
         {
           "category": "conclusion",
-          "label_tr": "Değerlendirme",
-          "text": "Taken together, these views suggest that context matters."
+          "label_tr": "Not",
+          "text": "The author is invented for practice; never cite a source you have not read."
         }
       ]
     },
+    "models": [
+      {
+        "title_tr": "Model: Atıflı paragraf (kurgusal kaynaklar)",
+        "prompt_en": "Integrate two sources.",
+        "comment_tr": "Yazarlar alıştırma için kurgusaldır.",
+        "segments": [
+          {
+            "category": "opening",
+            "label_tr": "Topic",
+            "text": "The timing of feedback appears to matter as much as its content.",
+            "note_tr": "Kendi iddian."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Kaynak 1",
+            "text": "In the invented study used for this exercise, Aksoy (2023) found that students revised more when comments arrived within a week.",
+            "note_tr": "Anlatı atfı."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Kaynak 2",
+            "text": "A similar point is made in a fictional classroom report, which notes that late comments are often left unread (Ersoy & Tan, 2022).",
+            "note_tr": "Parantez atfı."
+          },
+          {
+            "category": "counter",
+            "label_tr": "Yorum",
+            "text": "Neither example shows that speed alone improves writing; a quick but vague remark is unlikely to help.",
+            "note_tr": "Kendi sesin."
+          },
+          {
+            "category": "conclusion",
+            "label_tr": "Sonuç",
+            "text": "Courses should therefore aim for feedback that is both prompt and specific.",
+            "note_tr": "Sonuç."
+          }
+        ]
+      },
+      {
+        "title_tr": "Model: Kaynak değerlendirme",
+        "prompt_en": "Explain why you would or would not use a web page.",
+        "comment_tr": "Ölçütler uygulanıyor.",
+        "segments": [
+          {
+            "category": "opening",
+            "label_tr": "Durum",
+            "text": "While searching for information about study habits, I found a colourful page that promised to double anyone's memory in a week.",
+            "note_tr": "Kurgusal sayfa."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Yazar",
+            "text": "No author was named, and the page gave no date.",
+            "note_tr": "Ölçüt 1-2."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Kanıt",
+            "text": "It mentioned \"scientists\" without saying who they were or where their work had appeared.",
+            "note_tr": "Ölçüt 3."
+          },
+          {
+            "category": "counter",
+            "label_tr": "Çıkar",
+            "text": "The same page was selling a memory pill, which gave its owner a clear reason to exaggerate.",
+            "note_tr": "Ölçüt 4."
+          },
+          {
+            "category": "conclusion",
+            "label_tr": "Karar",
+            "text": "I did not cite it and looked instead for articles in journals available through the university library.",
+            "note_tr": "Karar."
+          }
+        ]
+      }
+    ],
     "mistake": {
-      "wrong": "Scientists say that reading is useful.",
-      "correct": "Aydın (2022) argues that regular reading supports vocabulary growth.",
-      "note_tr": "“Scientists say” kimin söylediğini gizler."
+      "wrong": "(Kaya) 2024 says…",
+      "correct": "Kaya (2024) says…",
+      "note_tr": "Yıl parantezde."
     },
+    "mistakes": [
+      {
+        "wrong": "(Kaya, 2024 p.5)",
+        "correct": "(Kaya, 2024, p. 5)",
+        "note_tr": "Virgül ve nokta."
+      },
+      {
+        "wrong": "(Kaya, Demir, Can, Er, 2024)",
+        "correct": "(Kaya et al., 2024)",
+        "note_tr": "et al."
+      },
+      {
+        "wrong": "(Kaynakçada olmayan atıf)",
+        "correct": "(Her atıf kaynakçada)",
+        "note_tr": "Eşleşme."
+      },
+      {
+        "wrong": "According to the internet, …",
+        "correct": "According to (kurum/yazar), …",
+        "note_tr": "Kaynağı adlandır."
+      },
+      {
+        "wrong": "(Kendi cümlen diye atıf yok)",
+        "correct": "(Paraphrase'e de atıf)",
+        "note_tr": "Fikir sahibinin."
+      },
+      {
+        "wrong": "et all.",
+        "correct": "et al.",
+        "note_tr": "Yazım."
+      }
+    ],
     "exercises": [
       {
         "type": "choice",
-        "prompt_tr": "Parantez içi atıf hangisi?",
+        "prompt_tr": "APA metin içi temel biçim?",
         "sentence": null,
         "options": [
-          "Demir 2024 says it.",
-          "Recall improves with practice (Demir, 2024).",
-          "(says Demir) recall improves."
+          "(Yazar, yıl)",
+          "(Yıl, sayfa)",
+          "(Başlık)"
+        ],
+        "answer": 0,
+        "explain_tr": "Author–date."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "MLA temel biçim?",
+        "sentence": null,
+        "options": [
+          "(Yazar, yıl)",
+          "(Yazar sayfa)",
+          "(yalnız yıl)"
         ],
         "answer": 1,
-        "explain_tr": "(Yazar, yıl) cümle sonunda."
+        "explain_tr": "Author–page."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Paraphrase için atıf?",
+        "sentence": null,
+        "options": [
+          "Gerekir",
+          "Gerekmez",
+          "Yalnız alıntıda"
+        ],
+        "answer": 0,
+        "explain_tr": "Gerekir."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Üçten çok yazar (APA)?",
+        "sentence": null,
+        "options": [
+          "İlk yazar + et al.",
+          "Hiçbiri",
+          "Hepsi her zaman"
+        ],
+        "answer": 0,
+        "explain_tr": "et al."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Güvenilirlik işareti?",
+        "sentence": null,
+        "options": [
+          "Hakemli dergi",
+          "Parlak renkler",
+          "Çok ünlem"
+        ],
+        "answer": 0,
+        "explain_tr": "Peer review."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Açamadığın bir kaynak?",
+        "sentence": null,
+        "options": [
+          "Okumadan atıf verme",
+          "Uydur",
+          "Yine de yaz"
+        ],
+        "answer": 0,
+        "explain_tr": "Dürüstlük."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Alıntıda APA ne ekler?",
+        "sentence": null,
+        "options": [
+          "Renk",
+          "Fiyat",
+          "Sayfa numarası"
+        ],
+        "answer": 2,
+        "explain_tr": "p."
+      },
+      {
+        "type": "order",
+        "prompt_tr": "Kaynağı kullanma adımları.",
+        "items": [
+          "Metinde atıf ver.",
+          "Kaynağı bul ve oku.",
+          "Kaynakçaya ekle.",
+          "Güvenilirliğini değerlendir."
+        ],
+        "answer": [
+          1,
+          3,
+          0,
+          2
+        ],
+        "explain_tr": "Oku, değerlendir, atıf, liste."
       },
       {
         "type": "fill",
         "prompt_tr": "Boşluğu doldur.",
-        "sentence": "___ to Kaya (2023), the effect is small.",
+        "sentence": "Kaya et ___. (2024) report similar results.",
         "answers": [
-          "According"
+          "al"
         ],
-        "explain_tr": "According to…"
+        "explain_tr": "et al."
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "The article appeared in a ___-reviewed journal.",
+        "answers": [
+          "peer"
+        ],
+        "explain_tr": "peer-reviewed"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "Every citation must appear in the reference ___.",
+        "answers": [
+          "list"
+        ],
+        "explain_tr": "reference list"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "You must ___ (atıf yapmak) the data.",
+        "answers": [
+          "cite"
+        ],
+        "explain_tr": "cite"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "This is ___ knowledge, so no citation is needed.",
+        "answers": [
+          "common"
+        ],
+        "explain_tr": "common knowledge"
       },
       {
         "type": "rewrite",
-        "prompt_tr": "Yazarı cümleye al.",
-        "sentence": "Sleep affects memory (Yilmaz, 2021).",
-        "sample_answer": "Yilmaz (2021) argues that sleep affects memory.",
-        "explain_tr": "Yazar özne olur, yıl yanında kalır."
+        "prompt_tr": "APA anlatı atfına çevir.",
+        "sentence": "Phones distract (Demir, 2023).",
+        "sample_answer": "Demir (2023) argues that phones distract.",
+        "explain_tr": "Anlatı."
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Parantez atfına çevir.",
+        "sentence": "Yurt (2022) states that sleep helps memory.",
+        "sample_answer": "Sleep helps memory (Yurt, 2022).",
+        "explain_tr": "Parantez."
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Belirsiz kaynağı adlandır.",
+        "sentence": "Studies say reading is good.",
+        "sample_answer": "The course handbook states that regular reading supports vocabulary growth.",
+        "explain_tr": "Adlandır."
       }
     ]
   },
   "writing_task": {
-    "prompt_en": "Report one idea from a text you have read, with a citation.",
-    "instructions_tr": "Gerçekten okuduğun bir kaynağı kullan.",
-    "min_words": 35,
-    "template_slug": "academic-argument"
+    "prompt_en": "Find one real article or book you can open. Write 80–120 words using one paraphrase and one short quotation from it, with citations and a reference entry.",
+    "instructions_tr": "Kaynağı gerçekten okuduğundan emin ol.",
+    "min_words": 80,
+    "template_slug": "academic-argument",
+    "checklist_tr": [
+      "Kaynak gerçek ve okundu",
+      "Paraphrase atıflı",
+      "Alıntı sayfalı",
+      "Biçim tutarlı",
+      "Kaynakça girdisi var",
+      "Güvenilirlik değerlendirildi"
+    ],
+    "extra_prompts_en": [
+      "Cite a textbook definition.",
+      "Cite an official web page.",
+      "Cite a journal article.",
+      "Evaluate a blog post."
+    ]
   }
 }

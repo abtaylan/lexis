@@ -265,11 +265,11 @@
         "prompt_tr": "Planın ilk adımı?",
         "sentence": null,
         "options": [
-          "Sonucu yazmak",
           "Soruyu işaretleyip konum seçmek",
-          "Kelime saymak"
+          "Kelime saymak",
+          "Sonucu yazmak"
         ],
-        "answer": 1,
+        "answer": 0,
         "explain_tr": "Soru."
       },
       {
@@ -277,11 +277,11 @@
         "prompt_tr": "Kaç ana gelişme fikri çoğu essay için yeterli?",
         "sentence": null,
         "options": [
-          "Altı",
           "İki",
+          "Altı",
           "Bir sözcük"
         ],
-        "answer": 1,
+        "answer": 0,
         "explain_tr": "İki iyi fikir."
       },
       {
@@ -290,8 +290,8 @@
         "sentence": null,
         "options": [
           "Link",
-          "List",
-          "Length"
+          "Length",
+          "List"
         ],
         "answer": 0,
         "explain_tr": "Soruya bağla."
@@ -301,11 +301,11 @@
         "prompt_tr": "Paydaş sorusu?",
         "sentence": null,
         "options": [
+          "Hangi kalem?",
           "Kim etkilenir?",
-          "Kaç kelime?",
-          "Hangi kalem?"
+          "Kaç kelime?"
         ],
-        "answer": 0,
+        "answer": 1,
         "explain_tr": "Kim."
       },
       {
@@ -314,8 +314,8 @@
         "sentence": null,
         "options": [
           "Anahtar sözcükler",
-          "Tam essay",
-          "Yalnız başlık"
+          "Yalnız başlık",
+          "Tam essay"
         ],
         "answer": 0,
         "explain_tr": "Kısa."
@@ -325,11 +325,11 @@
         "prompt_tr": "Fikir seçme ölçütü?",
         "sentence": null,
         "options": [
-          "Örneğini bulabilmek",
           "En uzun sözcük",
-          "En tuhaf olmak"
+          "En tuhaf olmak",
+          "Örneğini bulabilmek"
         ],
-        "answer": 0,
+        "answer": 2,
         "explain_tr": "Geliştirilebilirlik."
       },
       {
@@ -337,11 +337,11 @@
         "prompt_tr": "Paragrafta takılınca?",
         "sentence": null,
         "options": [
+          "Her şeyi sil",
           "Boş bırak ve bitir",
-          "Sade cümleyle ilerle",
-          "Her şeyi sil"
+          "Sade cümleyle ilerle"
         ],
-        "answer": 1,
+        "answer": 2,
         "explain_tr": "İlerle."
       },
       {

@@ -259,11 +259,11 @@
         "prompt_tr": "Resmî karşılık: \"a lot of problems\"",
         "sentence": null,
         "options": [
-          "many problems",
           "loads of problems",
+          "many problems",
           "tons of problems"
         ],
-        "answer": 0,
+        "answer": 1,
         "explain_tr": "many."
       },
       {
@@ -283,9 +283,9 @@
         "prompt_tr": "\"Smoking has a bad ___.\"",
         "sentence": null,
         "options": [
-          "affect",
+          "effecting",
           "effect",
-          "effecting"
+          "affect"
         ],
         "answer": 1,
         "explain_tr": "isim: effect."
@@ -295,9 +295,9 @@
         "prompt_tr": "Tutumlu anlamında?",
         "sentence": null,
         "options": [
-          "economic",
+          "economy",
           "economical",
-          "economy"
+          "economic"
         ],
         "answer": 1,
         "explain_tr": "economical."
@@ -307,11 +307,11 @@
         "prompt_tr": "Doğru cümle?",
         "sentence": null,
         "options": [
+          "Taxes raised.",
           "The government rose taxes.",
-          "The government raised taxes.",
-          "Taxes raised."
+          "The government raised taxes."
         ],
-        "answer": 1,
+        "answer": 2,
         "explain_tr": "raise + nesne."
       },
       {
@@ -319,9 +319,9 @@
         "prompt_tr": "Temkinli olan?",
         "sentence": null,
         "options": [
-          "All teenagers hate books.",
+          "Nobody reads.",
           "Some teenagers may avoid books.",
-          "Nobody reads."
+          "All teenagers hate books."
         ],
         "answer": 1,
         "explain_tr": "may, some."
@@ -332,10 +332,10 @@
         "sentence": null,
         "options": [
           "amount",
-          "number",
-          "much"
+          "much",
+          "number"
         ],
-        "answer": 1,
+        "answer": 2,
         "explain_tr": "sayılabilen."
       },
       {

@@ -2,75 +2,448 @@
   "track": "business",
   "slug": "business-subject-line",
   "title_tr": "Konu satırı ve açılış",
-  "summary_tr": "Açılmadan anlaşılan konu, hedefe giden ilk cümle.",
+  "summary_tr": "Açtıran ve aranabilen konu satırı; e-postanın ilk cümlesiyle okuyucuyu hedefe götürmek.",
   "level": "b1",
   "exam_relevance": [],
   "sort_order": 3,
   "steps": {
     "rule": {
       "title_tr": "Konu satırı formülü",
-      "body_md": "**Konu + eylem/tarih:** *Budget review – reply needed by Friday*\n\n- 4-8 sözcük yeter.\n- *Hello* veya *Important* tek başına konu değildir.\n\n**Açılış:** *I am writing to…*, *Further to our call,…*, *Thank you for your email about…*"
+      "body_md": "**Konu + eylem/durum + tarih**\n\n- *Budget meeting – moved to Tuesday 10.00*\n- *Invoice 214 – payment due 5 June*\n- *Action needed: confirm lunch order by Friday*"
     },
+    "sections": [
+      {
+        "title_tr": "Neden önemli?",
+        "body_md": "Alıcı e-postayı açıp açmamaya, ne zaman okuyacağına ve sonra nasıl bulacağına konu satırından karar verir."
+      },
+      {
+        "title_tr": "Zayıf konular",
+        "body_md": "*Hello · Question · Important!!! · Meeting · (boş)*\n\nHiçbiri içeriği söylemez; bazıları istenmeyen ileti gibi görünür."
+      },
+      {
+        "title_tr": "Etiketler",
+        "body_md": "- *Action needed:* eylem bekleniyor\n- *For information:* yalnız bilgi\n- *Reminder:* hatırlatma\n- *Urgent:* yalnız gerçekten acilse\n\nHer iletiye *urgent* yazarsan kimse inanmaz."
+      },
+      {
+        "title_tr": "Uzunluk ve biçim",
+        "body_md": "- Yaklaşık 4–9 sözcük\n- Önemli bilgi **başta** (telefon ekranı sonu keser)\n- Tamamı büyük harf yok\n- Konu değiştiyse satırı da güncelle"
+      },
+      {
+        "title_tr": "Açılış cümlesi",
+        "body_md": "Konu satırını **açar**, tekrar etmez:\n- *I am writing to let you know that…*\n- *Could you help me with…?*\n- *Following our meeting this morning, …*"
+      },
+      {
+        "title_tr": "Gecikmeli açılış",
+        "body_md": "✗ *I hope you are well. As you know, last year we started… (5 satır) …so I need your signature.*\n✓ *Could you sign the attached form by Thursday? Here is the background: …*"
+      },
+      {
+        "title_tr": "Kontrol",
+        "body_md": "- Yalnız konuyu okuyan ne anlar?\n- Üç ay sonra hangi sözcükle ararım?\n- İlk cümle amacı söylüyor mu?"
+      }
+    ],
+    "vocab": [
+      {
+        "term": "subject line",
+        "meaning_tr": "konu satırı",
+        "example": "Write a clear subject line."
+      },
+      {
+        "term": "action needed",
+        "meaning_tr": "eylem gerekli",
+        "example": "Action needed: sign the form."
+      },
+      {
+        "term": "reminder",
+        "meaning_tr": "hatırlatma",
+        "example": "Reminder: fees due Friday."
+      },
+      {
+        "term": "urgent",
+        "meaning_tr": "acil",
+        "example": "Only urgent cases."
+      },
+      {
+        "term": "due",
+        "meaning_tr": "son günü gelen",
+        "example": "Payment is due on Monday."
+      },
+      {
+        "term": "rescheduled",
+        "meaning_tr": "yeniden planlanan",
+        "example": "The class is rescheduled."
+      },
+      {
+        "term": "cancelled",
+        "meaning_tr": "iptal edilen",
+        "example": "The event is cancelled."
+      },
+      {
+        "term": "update",
+        "meaning_tr": "güncelleme",
+        "example": "Here is an update."
+      },
+      {
+        "term": "request",
+        "meaning_tr": "rica",
+        "example": "Request for leave"
+      },
+      {
+        "term": "approval",
+        "meaning_tr": "onay",
+        "example": "We need your approval."
+      },
+      {
+        "term": "deadline",
+        "meaning_tr": "son tarih",
+        "example": "The deadline has moved."
+      },
+      {
+        "term": "vague",
+        "meaning_tr": "belirsiz",
+        "example": "Avoid vague titles."
+      },
+      {
+        "term": "search",
+        "meaning_tr": "aramak",
+        "example": "You can search by name."
+      },
+      {
+        "term": "forward",
+        "meaning_tr": "iletmek",
+        "example": "Please forward this."
+      },
+      {
+        "term": "following",
+        "meaning_tr": "-in ardından",
+        "example": "Following our call, …"
+      },
+      {
+        "term": "sign",
+        "meaning_tr": "imzalamak",
+        "example": "Please sign the form."
+      }
+    ],
     "example": {
-      "intro_tr": "Konu satırı ve açılış:",
+      "intro_tr": "Güçlendirme:",
       "segments": [
         {
-          "category": "opening",
-          "label_tr": "Konu",
-          "text": "Training session on 12 May – please confirm"
+          "category": "counter",
+          "label_tr": "Zayıf",
+          "text": "Meeting"
         },
         {
           "category": "transition",
-          "label_tr": "Bağlantı",
-          "text": "Further to our conversation on Monday,"
+          "label_tr": "Konu",
+          "text": "Project meeting"
         },
         {
-          "category": "opening",
-          "label_tr": "Amaç",
-          "text": "I am writing to confirm the time of the training session."
+          "category": "transition",
+          "label_tr": "Durum",
+          "text": "Project meeting moved"
+        },
+        {
+          "category": "conclusion",
+          "label_tr": "Tarih",
+          "text": "Project meeting moved to Thu 12 June, 14.00"
         }
       ]
     },
+    "models": [
+      {
+        "title_tr": "Model: Değişiklik bildirimi",
+        "prompt_en": "Tell a team that training has moved.",
+        "comment_tr": "Konu satırı her şeyi söylüyor; ilk cümle eylemi veriyor.",
+        "segments": [
+          {
+            "category": "opening",
+            "label_tr": "Konu",
+            "text": "Subject: Safety training moved to Friday 9.00"
+          },
+          {
+            "category": "transition",
+            "label_tr": "Açılış",
+            "text": "Hi all, please note that Wednesday's safety training will now take place on Friday at 9.00 in the same room.",
+            "note_tr": "Bilgi ilk cümlede."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Neden",
+            "text": "The instructor is unwell and cannot travel before then.",
+            "note_tr": "Kısa gerekçe."
+          },
+          {
+            "category": "recommend",
+            "label_tr": "Eylem",
+            "text": "If you cannot attend on Friday, please tell me by Wednesday noon so that I can book you into the July session.",
+            "note_tr": "Net adım."
+          },
+          {
+            "category": "conclusion",
+            "label_tr": "Kapanış",
+            "text": "Sorry for the late change. Thanks, Melis"
+          }
+        ]
+      },
+      {
+        "title_tr": "Model: Onay isteme",
+        "prompt_en": "Ask a manager to approve a purchase.",
+        "comment_tr": "Etiket, tutar ve son gün başta.",
+        "segments": [
+          {
+            "category": "opening",
+            "label_tr": "Konu",
+            "text": "Subject: Action needed – approve new printer by 3 June"
+          },
+          {
+            "category": "transition",
+            "label_tr": "Açılış",
+            "text": "Dear Mr Aydin, could you approve the purchase of a new printer for the front office by Tuesday 3 June?",
+            "note_tr": "İstek ilk cümlede."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Gerekçe",
+            "text": "The current one has broken down four times this month, and repairs have now cost more than a third of the price of a replacement.",
+            "note_tr": "Somut."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Bilgi",
+            "text": "I have attached two quotes. The cheaper model meets all our needs.",
+            "note_tr": "Seçim kolaylaşıyor."
+          },
+          {
+            "category": "conclusion",
+            "label_tr": "Kapanış",
+            "text": "The lower price is valid only until Friday 6 June. Kind regards, Onur Bas",
+            "note_tr": "Zaman baskısı dürüst."
+          }
+        ]
+      }
+    ],
     "mistake": {
-      "wrong": "Subject: Question",
-      "correct": "Subject: Invoice 204 – payment date query",
-      "note_tr": "Konu satırı hangi iş olduğunu söylemeli."
+      "wrong": "Subject: Hi",
+      "correct": "Subject: Question about May invoice",
+      "note_tr": "İçeriği söyle."
     },
+    "mistakes": [
+      {
+        "wrong": "Subject: URGENT!!!",
+        "correct": "Subject: Action needed today: sign contract",
+        "note_tr": "Somut."
+      },
+      {
+        "wrong": "Subject: Meeting tomorrow (üç hafta sonra)",
+        "correct": "Subject: Meeting 21 June – agenda",
+        "note_tr": "Tarih yaz."
+      },
+      {
+        "wrong": "The meeting is rescheduled to next week Monday.",
+        "correct": "The meeting has been rescheduled to Monday 9 June.",
+        "note_tr": "Tarih net."
+      },
+      {
+        "wrong": "Please sign until Friday.",
+        "correct": "Please sign by Friday.",
+        "note_tr": "by = en geç."
+      },
+      {
+        "wrong": "Following of our call, …",
+        "correct": "Following our call, …",
+        "note_tr": "of yok."
+      },
+      {
+        "wrong": "I inform you that…",
+        "correct": "I am writing to let you know that…",
+        "note_tr": "Doğal kalıp."
+      }
+    ],
     "exercises": [
       {
         "type": "choice",
-        "prompt_tr": "En iyi konu satırı hangisi?",
+        "prompt_tr": "En iyi konu satırı?",
         "sentence": null,
         "options": [
-          "Hi",
-          "Very urgent!!!",
-          "Project plan – comments needed by Tuesday"
+          "Hello there",
+          "Library closed Saturday 7 June",
+          "Important"
+        ],
+        "answer": 1,
+        "explain_tr": "Bilgi verir."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Eylem bekliyorsan etiket?",
+        "sentence": null,
+        "options": [
+          "Fun",
+          "FYI only",
+          "Action needed"
         ],
         "answer": 2,
-        "explain_tr": "Konu, eylem ve tarih var."
+        "explain_tr": "Eylem."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Önemli bilgi nerede?",
+        "sentence": null,
+        "options": [
+          "Başta",
+          "Gövdede gizli",
+          "Sonda"
+        ],
+        "answer": 0,
+        "explain_tr": "Ekran keser."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "\"En geç cuma\" nasıl?",
+        "sentence": null,
+        "options": [
+          "in Friday",
+          "until Friday",
+          "by Friday"
+        ],
+        "answer": 2,
+        "explain_tr": "by."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Her e-postaya \"Urgent\" yazmak?",
+        "sentence": null,
+        "options": [
+          "Saygılıdır",
+          "Zorunludur",
+          "Etkiyi yok eder"
+        ],
+        "answer": 2,
+        "explain_tr": "Güven kaybı."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "İyi açılış?",
+        "sentence": null,
+        "options": [
+          "So, as you may or may not remember from long ago…",
+          "Hmm.",
+          "Could you check the draft by noon?"
+        ],
+        "answer": 2,
+        "explain_tr": "Doğrudan."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Konu değişince?",
+        "sentence": null,
+        "options": [
+          "Eski satırı bırak",
+          "Satırı güncelle",
+          "Boş bırak"
+        ],
+        "answer": 1,
+        "explain_tr": "Aranabilirlik."
+      },
+      {
+        "type": "order",
+        "prompt_tr": "Formülü sırala.",
+        "items": [
+          "by 5 June",
+          "Action needed:",
+          "confirm your seat"
+        ],
+        "answer": [
+          1,
+          2,
+          0
+        ],
+        "explain_tr": "Etiket, eylem, tarih."
       },
       {
         "type": "fill",
         "prompt_tr": "Boşluğu doldur.",
-        "sentence": "Further ___ our meeting, I am sending the notes.",
+        "sentence": "Payment is ___ on 1 July.",
         "answers": [
-          "to"
+          "due"
         ],
-        "explain_tr": "Further to = …'ye istinaden."
+        "explain_tr": "due"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "___ our meeting, I attach the notes.",
+        "answers": [
+          "following"
+        ],
+        "explain_tr": "Following"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "The class has been ___ (yeniden planlandı).",
+        "answers": [
+          "rescheduled"
+        ],
+        "explain_tr": "rescheduled"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "Please reply ___ Monday at the latest.",
+        "answers": [
+          "by"
+        ],
+        "explain_tr": "by"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "We need your ___ (onay) before we order.",
+        "answers": [
+          "approval"
+        ],
+        "explain_tr": "approval"
       },
       {
         "type": "rewrite",
-        "prompt_tr": "Daha doğrudan yaz.",
-        "sentence": "I want to say something about the holiday dates.",
-        "sample_answer": "I am writing to confirm the holiday dates.",
-        "explain_tr": "Kalıp amacı hemen söyler."
+        "prompt_tr": "Konu satırı yaz.",
+        "sentence": "(Yemekhane pazartesi kapalı)",
+        "sample_answer": "Canteen closed Monday 9 June",
+        "explain_tr": "Kim, ne, ne zaman."
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Açılışı öne al.",
+        "sentence": "I hope you are well. It has been busy. Anyway, can you send the list?",
+        "sample_answer": "Could you send me the guest list today?",
+        "explain_tr": "Amaç başta."
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Belirsizliği gider.",
+        "sentence": "Subject: The thing we discussed",
+        "sample_answer": "Subject: Website photos – choose by Thursday",
+        "explain_tr": "Somut."
       }
     ]
   },
   "writing_task": {
-    "prompt_en": "Write a subject line and opening sentence to reschedule an interview.",
-    "instructions_tr": "Konu satırı + 1 cümle.",
-    "min_words": 18,
-    "template_slug": "business-follow-up"
+    "prompt_en": "Write subject lines and opening sentences for four situations: a cancelled class, a late payment, a job application, a lost key card. Then expand one into a short email.",
+    "instructions_tr": "Her konu satırı 9 sözcüğü geçmesin.",
+    "min_words": 80,
+    "template_slug": "business-follow-up",
+    "checklist_tr": [
+      "Konu içeriği söylüyor",
+      "Gerekliyse tarih var",
+      "Açılış amacı söylüyor",
+      "Büyük harf bağırması yok",
+      "Etiket yerinde",
+      "Seçilen e-posta tam"
+    ],
+    "extra_prompts_en": [
+      "Subject: a room change",
+      "Subject: a volunteer call",
+      "Subject: an exam result query",
+      "Subject: a software update"
+    ]
   }
 }

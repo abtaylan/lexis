@@ -2,90 +2,453 @@
   "track": "daily",
   "slug": "daily-opinion-piece",
   "title_tr": "Görüş yazısı",
-  "summary_tr": "Net görüş, iki neden, öbür taraf.",
+  "summary_tr": "Günlük görüş yazısı: net görüş, iki somut neden, öbür tarafın hakkı ve akılda kalan kapanış.",
   "level": "b1",
   "exam_relevance": [],
   "sort_order": 3,
   "steps": {
     "rule": {
       "title_tr": "Günlük görüş yazısı",
-      "body_md": "Essay'den daha samimidir: *I think*, *To me* kullanabilirsin.\n\n**Görüş → iki neden → öbür tarafı kabul → son söz.**"
+      "body_md": "**Net görüş → neden 1 → neden 2 → öbür taraf → kapanış**\n\nAkademik essay'den daha rahat, ama yine gerekçeli."
     },
+    "sections": [
+      {
+        "title_tr": "Görüşü söylemek",
+        "body_md": "*I think… / In my view… / I'm convinced that…*\n\nHer cümleye *I think* ekleme; bir kez yeter."
+      },
+      {
+        "title_tr": "Somut neden",
+        "body_md": "*It's good* yerine yaşanan durum: *You can get to class without waiting for two full buses.*"
+      },
+      {
+        "title_tr": "Kişisel örnek",
+        "body_md": "Kendi deneyimin güçlüdür ama herkesi temsil etmez: *At least in my building, …*"
+      },
+      {
+        "title_tr": "Öbür taraf",
+        "body_md": "*Fair enough, … / I can see why people say… / That's true, but…*"
+      },
+      {
+        "title_tr": "Ton",
+        "body_md": "Kızgın değil, ikna edici. Karşı görüştekilere *lazy, stupid* deme."
+      },
+      {
+        "title_tr": "Bağlaçlar",
+        "body_md": "*for one thing, for another, besides, on top of that, still, all the same*"
+      },
+      {
+        "title_tr": "Kapanış",
+        "body_md": "Girişe dön, bir öneri yap ya da okuyucuya gerçek bir soru sor. Yeni bir neden açma."
+      }
+    ],
+    "vocab": [
+      {
+        "term": "in my view",
+        "meaning_tr": "bence",
+        "example": "In my view, it is worth it."
+      },
+      {
+        "term": "convinced",
+        "meaning_tr": "ikna olmuş",
+        "example": "I am convinced."
+      },
+      {
+        "term": "fair enough",
+        "meaning_tr": "haklısın, peki",
+        "example": "Fair enough, it costs money."
+      },
+      {
+        "term": "for one thing",
+        "meaning_tr": "bir kere",
+        "example": "For one thing, it is slow."
+      },
+      {
+        "term": "on top of that",
+        "meaning_tr": "üstüne üstlük",
+        "example": "On top of that, it is noisy."
+      },
+      {
+        "term": "all the same",
+        "meaning_tr": "yine de",
+        "example": "All the same, I would try it."
+      },
+      {
+        "term": "besides",
+        "meaning_tr": "ayrıca",
+        "example": "Besides, it is free."
+      },
+      {
+        "term": "worth",
+        "meaning_tr": "değer",
+        "example": "It is worth trying."
+      },
+      {
+        "term": "afford",
+        "meaning_tr": "parası yetmek",
+        "example": "Not everyone can afford it."
+      },
+      {
+        "term": "ban",
+        "meaning_tr": "yasaklamak",
+        "example": "Should we ban it?"
+      },
+      {
+        "term": "allow",
+        "meaning_tr": "izin vermek",
+        "example": "They should allow it."
+      },
+      {
+        "term": "at least",
+        "meaning_tr": "en azından",
+        "example": "At least in my town."
+      },
+      {
+        "term": "point",
+        "meaning_tr": "haklı nokta",
+        "example": "You have a point."
+      },
+      {
+        "term": "nonsense",
+        "meaning_tr": "saçmalık",
+        "example": "Do not call it nonsense."
+      },
+      {
+        "term": "benefit",
+        "meaning_tr": "yarar",
+        "example": "Everyone would benefit."
+      },
+      {
+        "term": "suppose",
+        "meaning_tr": "farz etmek",
+        "example": "Suppose you have no car."
+      }
+    ],
     "example": {
-      "intro_tr": "Kısa görüş:",
+      "intro_tr": "İskelet:",
       "segments": [
         {
           "category": "opening",
           "label_tr": "Görüş",
-          "text": "I think every neighbourhood needs a small library."
+          "text": "I think our campus café should stay open in the evenings."
         },
         {
           "category": "transition",
-          "label_tr": "Neden",
-          "text": "For one thing, it gives people a quiet place to sit."
+          "label_tr": "Neden 1",
+          "text": "Many of us have classes until seven."
+        },
+        {
+          "category": "transition",
+          "label_tr": "Neden 2",
+          "text": "It is the only warm place to wait for the late bus."
         },
         {
           "category": "counter",
           "label_tr": "Öbür taraf",
-          "text": "Some might say that everything is online now."
-        },
-        {
-          "category": "conclusion",
-          "label_tr": "Son söz",
-          "text": "All in all, a screen cannot replace a welcoming room."
+          "text": "I know staff cost money, but a smaller menu would help."
         }
       ]
     },
+    "models": [
+      {
+        "title_tr": "Model: Kütüphanede yemek",
+        "prompt_en": "Should food be allowed in the library?",
+        "comment_tr": "İki neden, adil karşı görüş, öneri.",
+        "segments": [
+          {
+            "category": "opening",
+            "label_tr": "Görüş",
+            "text": "I used to think food in a library was a terrible idea. Now I believe one floor should allow it.",
+            "note_tr": "Değişen görüş dikkat çeker."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Neden 1",
+            "text": "For one thing, students who study all day already eat there; they just do it badly, crouched behind their laptops.",
+            "note_tr": "Gözlem."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Neden 2",
+            "text": "On top of that, packing up to eat means losing your seat, especially during exams.",
+            "note_tr": "Somut."
+          },
+          {
+            "category": "counter",
+            "label_tr": "Öbür taraf",
+            "text": "Fair enough, nobody wants to read a book that smells of garlic. That is why the rule should cover one floor only, with no hot food.",
+            "note_tr": "Haklı nokta + çözüm."
+          },
+          {
+            "category": "conclusion",
+            "label_tr": "Kapanış",
+            "text": "We cannot stop hungry people. We can decide where they sit.",
+            "note_tr": "Akılda kalan."
+          }
+        ]
+      },
+      {
+        "title_tr": "Model: Kameralar açık mı?",
+        "prompt_en": "Should cameras be on in online classes?",
+        "comment_tr": "Ölçülü ton.",
+        "segments": [
+          {
+            "category": "opening",
+            "label_tr": "Görüş",
+            "text": "In my view, cameras in online classes should be encouraged, not required.",
+            "note_tr": "Net."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Neden 1",
+            "text": "Some students share a small room with family members who never agreed to appear in a lesson.",
+            "note_tr": "Somut."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Neden 2",
+            "text": "A weak internet connection often copes with sound but not with video.",
+            "note_tr": "İkinci neden."
+          },
+          {
+            "category": "counter",
+            "label_tr": "Öbür taraf",
+            "text": "Teachers have a point when they say that talking to black squares is hard. Short moments with cameras on, announced in advance, might help.",
+            "note_tr": "Uzlaşma."
+          },
+          {
+            "category": "conclusion",
+            "label_tr": "Kapanış",
+            "text": "Attention is what we want, and a camera does not guarantee it.",
+            "note_tr": "Sonuç."
+          }
+        ]
+      }
+    ],
     "mistake": {
-      "wrong": "In my opinion I think that parks are good.",
-      "correct": "I think parks are essential.",
-      "note_tr": "“In my opinion” ile “I think” aynı cümlede tekrar olur."
+      "wrong": "According to me, it is wrong.",
+      "correct": "In my view, it is wrong.",
+      "note_tr": "Doğal ifade."
     },
+    "mistakes": [
+      {
+        "wrong": "I am agree.",
+        "correct": "I agree.",
+        "note_tr": "agree fiil."
+      },
+      {
+        "wrong": "It is worth to try.",
+        "correct": "It is worth trying.",
+        "note_tr": "worth + -ing."
+      },
+      {
+        "wrong": "People can't afford to buying it.",
+        "correct": "People can't afford to buy it.",
+        "note_tr": "afford to."
+      },
+      {
+        "wrong": "They should to ban it.",
+        "correct": "They should ban it.",
+        "note_tr": "should + yalın."
+      },
+      {
+        "wrong": "Besides of that, …",
+        "correct": "Besides that, …",
+        "note_tr": "of yok."
+      },
+      {
+        "wrong": "You have right.",
+        "correct": "You are right.",
+        "note_tr": "be right."
+      }
+    ],
     "exercises": [
       {
         "type": "choice",
-        "prompt_tr": "Öbür tarafı tanıtan?",
+        "prompt_tr": "\"Bence\" için doğal?",
         "sentence": null,
         "options": [
-          "Some might say that…",
-          "For example,",
-          "To sum up,"
+          "By me opinion",
+          "In my view",
+          "According to me"
         ],
-        "answer": 0,
-        "explain_tr": "Karşı görüş kalıbı."
+        "answer": 1,
+        "explain_tr": "In my view."
       },
       {
-        "type": "fill",
-        "prompt_tr": "Boşluğu doldur.",
-        "sentence": "___ one thing, cycling keeps you fit.",
-        "answers": [
-          "For"
+        "type": "choice",
+        "prompt_tr": "Doğru?",
+        "sentence": null,
+        "options": [
+          "I am agree.",
+          "I agreeing.",
+          "I agree."
         ],
-        "explain_tr": "For one thing… ilk nedeni açar."
+        "answer": 2,
+        "explain_tr": "agree."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "\"worth ___\"",
+        "sentence": null,
+        "options": [
+          "reading",
+          "read",
+          "to read"
+        ],
+        "answer": 0,
+        "explain_tr": "-ing."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Karşı görüşü tanıyan?",
+        "sentence": null,
+        "options": [
+          "Fair enough, but…",
+          "Nonsense!",
+          "Whatever."
+        ],
+        "answer": 0,
+        "explain_tr": "Adil."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "En somut neden?",
+        "sentence": null,
+        "options": [
+          "The last bus leaves before the class ends.",
+          "It is good for everyone.",
+          "It is nice."
+        ],
+        "answer": 0,
+        "explain_tr": "Durum."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Kapanışta yapılmaması gereken?",
+        "sentence": null,
+        "options": [
+          "Girişe dönmek",
+          "Yeni neden açmak",
+          "Öneri"
+        ],
+        "answer": 1,
+        "explain_tr": "Kapat."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "\"üstüne üstlük\"?",
+        "sentence": null,
+        "options": [
+          "on top of that",
+          "for one thing",
+          "all the same"
+        ],
+        "answer": 0,
+        "explain_tr": "Ekleme."
       },
       {
         "type": "order",
         "prompt_tr": "Sırala.",
         "items": [
-          "Still, some people miss the office.",
-          "I believe working from home is great.",
-          "All in all, a mix works best.",
-          "You save time on travel."
+          "I see the point about cost, but sharing would cut it.",
+          "Every street should have bins for glass.",
+          "For one thing, bottles break on pavements.",
+          "Besides, glass can be used again."
         ],
         "answer": [
           1,
+          2,
           3,
-          0,
-          2
+          0
         ],
-        "explain_tr": "Görüş, neden, öbür taraf, son söz."
+        "explain_tr": "Görüş, neden, neden, karşı."
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "For one ___, it is too expensive.",
+        "answers": [
+          "thing"
+        ],
+        "explain_tr": "for one thing"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "Not everyone can ___ a new laptop.",
+        "answers": [
+          "afford"
+        ],
+        "explain_tr": "afford"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "The museum is worth ___ (visit).",
+        "answers": [
+          "visiting"
+        ],
+        "explain_tr": "worth -ing"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "All the ___, I would vote yes.",
+        "answers": [
+          "same"
+        ],
+        "explain_tr": "all the same"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "I am ___ (ikna olmuş) that it works.",
+        "answers": [
+          "convinced"
+        ],
+        "explain_tr": "convinced"
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Somutlaştır.",
+        "sentence": "Parks are good.",
+        "sample_answer": "A park gives children in small flats somewhere to run.",
+        "explain_tr": "Somut."
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Tonu yumuşat.",
+        "sentence": "Only lazy people drive.",
+        "sample_answer": "I understand why people drive, but short trips could often be walked.",
+        "explain_tr": "Saygı."
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Karşı görüş cümlesi yaz.",
+        "sentence": "Homework should be shorter.",
+        "sample_answer": "Teachers may say practice is essential, and they have a point.",
+        "explain_tr": "Hak."
       }
     ]
   },
   "writing_task": {
-    "prompt_en": "Should phones be banned at the dinner table?",
-    "instructions_tr": "Görüş, iki neden, öbür taraf, son söz.",
-    "min_words": 90,
-    "template_slug": "daily-opinion"
+    "prompt_en": "Write an opinion piece (150–200 words) on a question from your daily life.",
+    "instructions_tr": "Bir karşı görüşü mutlaka ele al.",
+    "min_words": 150,
+    "template_slug": "daily-opinion",
+    "checklist_tr": [
+      "Görüş ilk paragrafta",
+      "İki somut neden",
+      "Öbür taraf adil",
+      "Bağlaçlar",
+      "Hakaretsiz ton",
+      "Akılda kalan kapanış"
+    ],
+    "extra_prompts_en": [
+      "Should shops close on Sundays?",
+      "Are school uniforms useful?",
+      "Should buses be free for students?",
+      "Is it rude to use phones at dinner?"
+    ]
   }
 }

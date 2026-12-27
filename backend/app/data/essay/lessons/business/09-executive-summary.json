@@ -2,75 +2,364 @@
   "track": "business",
   "slug": "business-executive-summary",
   "title_tr": "Yönetici özeti",
-  "summary_tr": "Meşgul okuyucu için tek bakışta sonuç.",
+  "summary_tr": "Yönetici özeti: sonucu ve istenen kararı başta vermek; gerekçe, maliyet ve riski kısaca sunmak.",
   "level": "c1",
   "exam_relevance": [],
   "sort_order": 9,
   "steps": {
     "rule": {
       "title_tr": "Önce sonuç",
-      "body_md": "Yönetici özeti tek başına okunabilmelidir: **durum → ana bulgu → öneri → sonraki adım.**\n\n- Raporun ayrıntısını tekrarlama.\n- En önemli cümle en başta.\n- Özette raporda olmayan bilgi verme."
+      "body_md": "Meşgul okuyucu **ilk üç cümlede** ne önerdiğini ve ne karar istediğini anlamalı. Hikâye sonra gelir, gerekiyorsa hiç gelmez."
     },
+    "sections": [
+      {
+        "title_tr": "Özet ne içerir?",
+        "body_md": "1. Öneri / sonuç\n2. İstenen karar\n3. En önemli 2–3 gerekçe\n4. Maliyet ve zaman\n5. Ana risk"
+      },
+      {
+        "title_tr": "Ne içermez?",
+        "body_md": "- Yöntem ayrıntısı\n- Bütün veriler\n- Arka plan tarihi\n- Raporda olmayan **yeni** bilgi"
+      },
+      {
+        "title_tr": "Uzunluk",
+        "body_md": "Raporun küçük bir bölümü; çoğu zaman tek sayfa. Raporu okumayan biri yine de karar verebilmeli."
+      },
+      {
+        "title_tr": "En son yaz",
+        "body_md": "Özet raporun başında durur ama **en son** yazılır: önce neye vardığını bilmelisin."
+      },
+      {
+        "title_tr": "Kalıplar",
+        "body_md": "- *We recommend that…*\n- *A decision is needed by…*\n- *The main reasons are…*\n- *The principal risk is…, which can be reduced by…*"
+      },
+      {
+        "title_tr": "Sayıları sunmak",
+        "body_md": "Az ve anlamlı sayı ver; karşılaştırma ekle. Kaynağı olmayan sayı yazma. Tahminse *approximately, an estimated* de."
+      },
+      {
+        "title_tr": "Sıkılaştırma",
+        "body_md": "- *in order to* → *to*\n- *due to the fact that* → *because*\n- *at this point in time* → *now*\n\nHer cümle için: karar için gerekli mi?"
+      }
+    ],
+    "vocab": [
+      {
+        "term": "executive summary",
+        "meaning_tr": "yönetici özeti",
+        "example": "Read the executive summary."
+      },
+      {
+        "term": "recommend",
+        "meaning_tr": "önermek",
+        "example": "We recommend option B."
+      },
+      {
+        "term": "decision",
+        "meaning_tr": "karar",
+        "example": "A decision is needed."
+      },
+      {
+        "term": "approve",
+        "meaning_tr": "onaylamak",
+        "example": "Please approve the budget."
+      },
+      {
+        "term": "principal",
+        "meaning_tr": "başlıca",
+        "example": "The principal risk is delay."
+      },
+      {
+        "term": "estimated",
+        "meaning_tr": "tahmini",
+        "example": "The estimated cost is low."
+      },
+      {
+        "term": "approximately",
+        "meaning_tr": "yaklaşık",
+        "example": "Approximately two weeks."
+      },
+      {
+        "term": "option",
+        "meaning_tr": "seçenek",
+        "example": "We compared two options."
+      },
+      {
+        "term": "reject",
+        "meaning_tr": "reddetmek",
+        "example": "We rejected the first."
+      },
+      {
+        "term": "reason",
+        "meaning_tr": "gerekçe",
+        "example": "There are three reasons."
+      },
+      {
+        "term": "timeline",
+        "meaning_tr": "zaman çizelgesi",
+        "example": "The timeline is short."
+      },
+      {
+        "term": "saving",
+        "meaning_tr": "tasarruf",
+        "example": "It brings a saving."
+      },
+      {
+        "term": "concise",
+        "meaning_tr": "özlü",
+        "example": "Be concise."
+      },
+      {
+        "term": "key",
+        "meaning_tr": "kilit, ana",
+        "example": "The key point is cost."
+      },
+      {
+        "term": "proceed",
+        "meaning_tr": "devam etmek",
+        "example": "We can proceed in May."
+      },
+      {
+        "term": "delay",
+        "meaning_tr": "gecikme",
+        "example": "Avoid further delay."
+      }
+    ],
     "example": {
-      "intro_tr": "Dört cümlelik özet:",
+      "intro_tr": "Ters çevirme:",
       "segments": [
         {
+          "category": "counter",
+          "label_tr": "Kronolojik",
+          "text": "In January we noticed problems. We then spoke to staff. After many meetings, we think a new system is needed."
+        },
+        {
           "category": "opening",
-          "label_tr": "Durum",
-          "text": "This summary presents the results of our recent customer survey."
+          "label_tr": "Sonuç önce",
+          "text": "We recommend replacing the booking system before September."
         },
         {
           "category": "transition",
-          "label_tr": "Bulgu",
-          "text": "Overall, slow replies are the most common complaint."
-        },
-        {
-          "category": "recommend",
-          "label_tr": "Öneri",
-          "text": "We recommend setting a one-day response target."
+          "label_tr": "Gerekçe",
+          "text": "Double bookings occur every week, and staff spend hours correcting them."
         },
         {
           "category": "conclusion",
-          "label_tr": "Sonraki adım",
-          "text": "The support team will test this target next month."
+          "label_tr": "Karar",
+          "text": "Approval is requested by 30 June."
         }
       ]
     },
+    "models": [
+      {
+        "title_tr": "Model: Sistem değişikliği",
+        "prompt_en": "Summarise a report recommending a new booking system.",
+        "comment_tr": "Öneri, karar, gerekçe, maliyet, risk.",
+        "segments": [
+          {
+            "category": "opening",
+            "label_tr": "Öneri",
+            "text": "We recommend replacing the current paper booking system for meeting rooms with a shared online calendar before September.",
+            "note_tr": "İlk cümle."
+          },
+          {
+            "category": "recommend",
+            "label_tr": "Karar",
+            "text": "Approval for a one-month trial is requested by 30 June.",
+            "note_tr": "Ne, ne zaman."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Gerekçe",
+            "text": "The paper book can be checked by only one person at a time, and rooms are often reserved twice. A shared calendar would show availability to all staff and record who made each booking.",
+            "note_tr": "İki gerekçe."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Maliyet",
+            "text": "The organisation already pays for software that includes a calendar, so no new licence is expected; the main cost is about half a day of training.",
+            "note_tr": "Dürüst."
+          },
+          {
+            "category": "counter",
+            "label_tr": "Risk",
+            "text": "The principal risk is that some colleagues continue to use the book. Removing it on the first day of the trial would prevent this.",
+            "note_tr": "Risk + önlem."
+          },
+          {
+            "category": "conclusion",
+            "label_tr": "Sonuç",
+            "text": "If the trial succeeds, the calendar will be adopted permanently in October.",
+            "note_tr": "Sonraki adım."
+          }
+        ]
+      },
+      {
+        "title_tr": "Model: Seçenek karşılaştırma",
+        "prompt_en": "Recommend one of two venues.",
+        "comment_tr": "Reddedilen seçenek de gerekçeli.",
+        "segments": [
+          {
+            "category": "opening",
+            "label_tr": "Öneri",
+            "text": "The college hall is recommended for this year's graduation dinner.",
+            "note_tr": "Sonuç."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Gerekçe",
+            "text": "It is large enough for all guests, can be reached by two bus lines and allows us to use our own caterer.",
+            "note_tr": "Üç neden."
+          },
+          {
+            "category": "counter",
+            "label_tr": "Diğer seçenek",
+            "text": "The hotel by the lake is more attractive, but it is far from public transport and its price would require a higher ticket fee.",
+            "note_tr": "Neden reddedildi."
+          },
+          {
+            "category": "counter",
+            "label_tr": "Risk",
+            "text": "The hall has a weak sound system, so speakers will need to be hired.",
+            "note_tr": "Risk."
+          },
+          {
+            "category": "recommend",
+            "label_tr": "Karar",
+            "text": "Please confirm the choice by Friday, after which the date can no longer be held.",
+            "note_tr": "Aciliyet gerçek."
+          }
+        ]
+      }
+    ],
     "mistake": {
-      "wrong": "This report has many pages. First we will explain the history of the company.",
-      "correct": "Slow replies are the main complaint, and we recommend a one-day response target.",
-      "note_tr": "Tarihçeyle değil sonuçla başla."
+      "wrong": "(Özet arka planla başlıyor)",
+      "correct": "(Özet öneriyle başlıyor)",
+      "note_tr": "Önce sonuç."
     },
+    "mistakes": [
+      {
+        "wrong": "We recommend to replace it.",
+        "correct": "We recommend replacing it.",
+        "note_tr": "-ing."
+      },
+      {
+        "wrong": "Due to the fact that it is old, …",
+        "correct": "Because it is old, …",
+        "note_tr": "Sade."
+      },
+      {
+        "wrong": "A decision is needed until June.",
+        "correct": "A decision is needed by June.",
+        "note_tr": "by."
+      },
+      {
+        "wrong": "The cost is approximately about 100 lira.",
+        "correct": "The cost is approximately 100 lira.",
+        "note_tr": "Çift sözcük."
+      },
+      {
+        "wrong": "(Özette raporda olmayan yeni veri)",
+        "correct": "(Yalnız rapordaki bilgiler)",
+        "note_tr": "Tutarlılık."
+      },
+      {
+        "wrong": "The principle risk is delay.",
+        "correct": "The principal risk is delay.",
+        "note_tr": "principal."
+      }
+    ],
     "exercises": [
       {
         "type": "choice",
-        "prompt_tr": "Özette hangisi olmamalı?",
+        "prompt_tr": "Özetin ilk cümlesi?",
         "sentence": null,
         "options": [
-          "Ana bulgu",
-          "Öneri",
-          "Raporda geçmeyen yeni veri"
+          "Tarihçe",
+          "Öneri/sonuç",
+          "Teşekkür"
         ],
-        "answer": 2,
-        "explain_tr": "Özet yalnız raporu özetler."
+        "answer": 1,
+        "explain_tr": "BLUF."
       },
       {
-        "type": "fill",
-        "prompt_tr": "Boşluğu doldur.",
-        "sentence": "___, customers are satisfied with product quality. (genel olarak)",
-        "answers": [
-          "Overall"
+        "type": "choice",
+        "prompt_tr": "Özet ne zaman yazılır?",
+        "sentence": null,
+        "options": [
+          "En son",
+          "Hiç",
+          "En önce"
         ],
-        "explain_tr": "Overall, ana sonucu verir."
+        "answer": 0,
+        "explain_tr": "Sonucu bilince."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Özette olmaması gereken?",
+        "sentence": null,
+        "options": [
+          "Risk",
+          "Yeni bilgi",
+          "Karar"
+        ],
+        "answer": 1,
+        "explain_tr": "Tutarlılık."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "\"due to the fact that\" sadesi?",
+        "sentence": null,
+        "options": [
+          "because",
+          "although",
+          "so"
+        ],
+        "answer": 0,
+        "explain_tr": "because."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "\"başlıca\" anlamı?",
+        "sentence": null,
+        "options": [
+          "principle",
+          "principally of",
+          "principal"
+        ],
+        "answer": 2,
+        "explain_tr": "principal."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Tahmini maliyet?",
+        "sentence": null,
+        "options": [
+          "costly estimate of",
+          "a cost exact maybe",
+          "an estimated cost"
+        ],
+        "answer": 2,
+        "explain_tr": "estimated."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "İyi özetten sonra okuyucu?",
+        "sentence": null,
+        "options": [
+          "Karar verebilir",
+          "Yeni rapor ister",
+          "Raporu okumadan hiçbir şey anlamaz"
+        ],
+        "answer": 0,
+        "explain_tr": "Bağımsız."
       },
       {
         "type": "order",
         "prompt_tr": "Sırala.",
         "items": [
-          "The team will start in March.",
-          "Our survey looked at staff training needs.",
-          "We suggest short monthly sessions.",
-          "Most people want help with spreadsheets."
+          "The main risk is staff absence in August.",
+          "We recommend opening on Saturdays.",
+          "It would cost two extra shifts a week.",
+          "Many customers cannot visit on weekdays."
         ],
         "answer": [
           1,
@@ -78,14 +367,94 @@
           2,
           0
         ],
-        "explain_tr": "Durum, bulgu, öneri, adım."
+        "explain_tr": "Öneri, gerekçe, maliyet, risk."
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "We ___ that the contract be renewed.",
+        "answers": [
+          "recommend"
+        ],
+        "explain_tr": "recommend"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "A decision is needed ___ 1 May.",
+        "answers": [
+          "by"
+        ],
+        "explain_tr": "by"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "The ___ (tahmini) saving is small but real.",
+        "answers": [
+          "estimated"
+        ],
+        "explain_tr": "estimated"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "The ___ (başlıca) risk is a late delivery.",
+        "answers": [
+          "principal"
+        ],
+        "explain_tr": "principal"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "We cannot ___ without your approval.",
+        "answers": [
+          "proceed"
+        ],
+        "explain_tr": "proceed"
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Sonucu öne al.",
+        "sentence": "After studying many things, we finally came to think a second entrance is useful.",
+        "sample_answer": "We recommend adding a second entrance.",
+        "explain_tr": "Doğrudan."
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Sadeleştir.",
+        "sentence": "At this point in time we are in a position to proceed.",
+        "sample_answer": "We can now proceed.",
+        "explain_tr": "Kısa."
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Karar iste.",
+        "sentence": "Let us know what you think sometime.",
+        "sample_answer": "Please approve or reject the plan by 15 May.",
+        "explain_tr": "Net."
       }
     ]
   },
   "writing_task": {
-    "prompt_en": "Summarise a report about delays in a delivery service.",
-    "instructions_tr": "Durum, bulgu, öneri, sonraki adım.",
-    "min_words": 60,
-    "template_slug": "business-executive-summary"
+    "prompt_en": "Write an executive summary (100–150 words) for a report recommending one change at your school or workplace.",
+    "instructions_tr": "İlk cümle öneri olsun.",
+    "min_words": 100,
+    "template_slug": "business-executive-summary",
+    "checklist_tr": [
+      "Öneri ilk cümlede",
+      "İstenen karar ve tarih",
+      "2–3 gerekçe",
+      "Maliyet/zaman",
+      "Ana risk",
+      "Yeni ve gereksiz bilgi yok"
+    ],
+    "extra_prompts_en": [
+      "Summary: longer library hours",
+      "Summary: new software",
+      "Summary: a different caterer",
+      "Summary: hybrid meetings"
+    ]
   }
 }

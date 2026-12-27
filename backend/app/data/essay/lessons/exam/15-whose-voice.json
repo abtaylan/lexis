@@ -260,10 +260,10 @@
         "sentence": null,
         "options": [
           "Critics say it failed.",
-          "In my view, it was only partly successful.",
-          "According to them, it failed."
+          "According to them, it failed.",
+          "In my view, it was only partly successful."
         ],
-        "answer": 1,
+        "answer": 2,
         "explain_tr": "In my view."
       },
       {
@@ -272,8 +272,8 @@
         "sentence": null,
         "options": [
           "claims",
-          "shows",
-          "explains"
+          "explains",
+          "shows"
         ],
         "answer": 0,
         "explain_tr": "claims."
@@ -283,11 +283,11 @@
         "prompt_tr": "Kendin için kullanılmayan?",
         "sentence": null,
         "options": [
+          "I would argue",
           "In my opinion",
-          "According to me",
-          "I would argue"
+          "According to me"
         ],
-        "answer": 1,
+        "answer": 2,
         "explain_tr": "according to başkası."
       },
       {
@@ -296,10 +296,10 @@
         "sentence": null,
         "options": [
           "It always works.",
-          "It may help in some cases.",
-          "It proves everything."
+          "It proves everything.",
+          "It may help in some cases."
         ],
-        "answer": 1,
+        "answer": 2,
         "explain_tr": "may."
       },
       {
@@ -308,10 +308,10 @@
         "sentence": null,
         "options": [
           "She told that it is late.",
-          "She said that it was late.",
-          "She said me it was late."
+          "She said me it was late.",
+          "She said that it was late."
         ],
-        "answer": 1,
+        "answer": 2,
         "explain_tr": "say that."
       },
       {
@@ -331,11 +331,11 @@
         "prompt_tr": "O sesinden B sesine geçiş sözü?",
         "sentence": null,
         "options": [
-          "However, I am not convinced.",
           "Also they say.",
+          "However, I am not convinced.",
           "Moreover, according to them."
         ],
-        "answer": 0,
+        "answer": 1,
         "explain_tr": "Dönüş."
       },
       {

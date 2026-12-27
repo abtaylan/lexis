@@ -2,83 +2,454 @@
   "track": "daily",
   "slug": "daily-storytelling",
   "title_tr": "Hikâye anlatımı",
-  "summary_tr": "Sahne, olay, dönüm, sonuç.",
+  "summary_tr": "Kişisel hikâye anlatımı: sahne, olay, dönüm noktası, sonuç; geçmiş zamanlar ve gösterme.",
   "level": "a2",
   "exam_relevance": [],
   "sort_order": 1,
   "steps": {
     "rule": {
       "title_tr": "Dört adım",
-      "body_md": "1. **Ne zaman, nerede?**\n2. **Ne oldu?** (past simple)\n3. **Dönüm:** *Suddenly, …*\n4. **Sonuç / his.**\n\nArka plan için past continuous: *It was raining when I left.*"
+      "body_md": "**Sahne → olay → dönüm noktası → sonuç / anlam**\n\nOkuyucu nerede olduğunu, neyin değiştiğini ve neden anlattığını bilmeli."
     },
+    "sections": [
+      {
+        "title_tr": "Sahneyi kurmak",
+        "body_md": "Kim, nerede, ne zaman — iki cümle yeter.\n\n*It was the last week of August, and the bus station was almost empty.*"
+      },
+      {
+        "title_tr": "Geçmiş zamanlar",
+        "body_md": "- **Past simple:** olayların sırası — *I opened the door.*\n- **Past continuous:** arka plan — *It was raining.*\n- **Past perfect:** daha önce olan — *The bus had already left.*"
+      },
+      {
+        "title_tr": "Zaman bağlaçları",
+        "body_md": "*when, while, as soon as, after a while, suddenly, eventually, in the end*\n\n*suddenly* sözcüğünü bir kez kullan."
+      },
+      {
+        "title_tr": "Gösterme",
+        "body_md": "✗ *I was very nervous.*\n✓ *I read the same line of my ticket three times.*"
+      },
+      {
+        "title_tr": "Diyalog",
+        "body_md": "Kısa ve amaçlı olsun: *\"You're on the wrong platform,\" she said.*\n\nNoktalama tırnağın **içinde** kalır (İngiliz kullanımında farklılık olabilir)."
+      },
+      {
+        "title_tr": "Dönüm noktası",
+        "body_md": "Beklenti bozulur, karar verilir ya da bir şey fark edilir. Hikâyeyi hikâye yapan budur."
+      },
+      {
+        "title_tr": "Sonuç",
+        "body_md": "Dersi uzun uzun açıklama; bir cümle ya da küçük bir görüntü yeter."
+      }
+    ],
+    "vocab": [
+      {
+        "term": "suddenly",
+        "meaning_tr": "aniden",
+        "example": "Suddenly the lights went out."
+      },
+      {
+        "term": "eventually",
+        "meaning_tr": "sonunda",
+        "example": "Eventually we found it."
+      },
+      {
+        "term": "meanwhile",
+        "meaning_tr": "bu sırada",
+        "example": "Meanwhile, the train left."
+      },
+      {
+        "term": "as soon as",
+        "meaning_tr": "-er -mez",
+        "example": "As soon as I sat, it rang."
+      },
+      {
+        "term": "realise",
+        "meaning_tr": "fark etmek",
+        "example": "I realised my mistake."
+      },
+      {
+        "term": "notice",
+        "meaning_tr": "dikkat etmek",
+        "example": "She noticed the time."
+      },
+      {
+        "term": "whisper",
+        "meaning_tr": "fısıldamak",
+        "example": "He whispered my name."
+      },
+      {
+        "term": "rush",
+        "meaning_tr": "acele etmek",
+        "example": "We rushed to the gate."
+      },
+      {
+        "term": "nervous",
+        "meaning_tr": "gergin",
+        "example": "I felt nervous."
+      },
+      {
+        "term": "relieved",
+        "meaning_tr": "rahatlamış",
+        "example": "I was relieved."
+      },
+      {
+        "term": "turning point",
+        "meaning_tr": "dönüm noktası",
+        "example": "That was the turning point."
+      },
+      {
+        "term": "decide",
+        "meaning_tr": "karar vermek",
+        "example": "I decided to stay."
+      },
+      {
+        "term": "stranger",
+        "meaning_tr": "yabancı",
+        "example": "A stranger helped me."
+      },
+      {
+        "term": "by the time",
+        "meaning_tr": "-diğinde çoktan",
+        "example": "By the time I arrived, it had closed."
+      },
+      {
+        "term": "memory",
+        "meaning_tr": "anı",
+        "example": "It is a happy memory."
+      },
+      {
+        "term": "in the end",
+        "meaning_tr": "en sonunda",
+        "example": "In the end, we laughed."
+      }
+    ],
     "example": {
-      "intro_tr": "Kısa bir hikâye:",
+      "intro_tr": "Dört adım:",
       "segments": [
         {
           "category": "opening",
           "label_tr": "Sahne",
-          "text": "Last winter, I was waiting for a bus late at night."
+          "text": "I was waiting for the night bus with a heavy suitcase."
         },
         {
           "category": "transition",
           "label_tr": "Olay",
-          "text": "After a while, a small dog sat down next to me."
+          "text": "When it arrived, I realised my wallet was gone."
         },
         {
           "category": "counter",
           "label_tr": "Dönüm",
-          "text": "Suddenly, I realised that it was wearing my neighbour's collar."
+          "text": "A woman I had never seen paid my fare without asking a single question."
         },
         {
           "category": "conclusion",
-          "label_tr": "Sonuç",
-          "text": "In the end, we walked home together."
+          "label_tr": "Anlam",
+          "text": "I still think of her whenever someone ahead of me is counting coins."
         }
       ]
     },
+    "models": [
+      {
+        "title_tr": "Model: Yanlış otobüs",
+        "prompt_en": "Tell about a time you got lost.",
+        "comment_tr": "Üç geçmiş zaman, gösterme, küçük kapanış.",
+        "segments": [
+          {
+            "category": "opening",
+            "label_tr": "Sahne",
+            "text": "On my first morning in the city, I was so pleased to find an empty seat that I did not check the number on the bus.",
+            "note_tr": "Bağlam."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Olay",
+            "text": "We had been moving for half an hour when the tall buildings disappeared and fields began to roll past the window.",
+            "note_tr": "Past perfect continuous."
+          },
+          {
+            "category": "counter",
+            "label_tr": "Dönüm",
+            "text": "At the last stop the driver switched off the engine, looked at me in the mirror and said, \"University? Other side of town, my friend.\"",
+            "note_tr": "Diyalog."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Devam",
+            "text": "He was going back in ten minutes. While we waited, he shared his sunflower seeds and drew me a map on an old ticket.",
+            "note_tr": "Ayrıntı."
+          },
+          {
+            "category": "conclusion",
+            "label_tr": "Anlam",
+            "text": "I missed my first lecture, but I had made my first friend.",
+            "note_tr": "Kısa kapanış."
+          }
+        ]
+      },
+      {
+        "title_tr": "Model: Verilen söz",
+        "prompt_en": "Write about a small decision that mattered.",
+        "comment_tr": "Gerginlik ayrıntıyla gösteriliyor.",
+        "segments": [
+          {
+            "category": "opening",
+            "label_tr": "Sahne",
+            "text": "The list for the debate team was pinned to the door, and there was one space left.",
+            "note_tr": "Sahne."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Olay",
+            "text": "I picked up the pen, put it down and pretended to read a poster about library fines.",
+            "note_tr": "Gösterme."
+          },
+          {
+            "category": "counter",
+            "label_tr": "Dönüm",
+            "text": "Then a girl behind me asked politely whether I was waiting or just standing there. Before I had time to think, I wrote my name.",
+            "note_tr": "Karar."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Sonraki",
+            "text": "My first speech was short and my voice shook the whole way through.",
+            "note_tr": "Dürüstlük."
+          },
+          {
+            "category": "conclusion",
+            "label_tr": "Anlam",
+            "text": "I have kept the pen.",
+            "note_tr": "Görüntü."
+          }
+        ]
+      }
+    ],
     "mistake": {
-      "wrong": "Yesterday I go to the market and I see my friend.",
-      "correct": "Yesterday I went to the market and saw my friend.",
-      "note_tr": "Geçmiş olayda fiil past simple olur."
+      "wrong": "When I arrived, the bus left already.",
+      "correct": "When I arrived, the bus had already left.",
+      "note_tr": "Past perfect."
     },
+    "mistakes": [
+      {
+        "wrong": "While I walked, I was seeing a dog.",
+        "correct": "While I was walking, I saw a dog.",
+        "note_tr": "Arka plan / olay."
+      },
+      {
+        "wrong": "I was very exciting.",
+        "correct": "I was very excited.",
+        "note_tr": "-ed duygu."
+      },
+      {
+        "wrong": "She said me to wait.",
+        "correct": "She told me to wait.",
+        "note_tr": "tell + kişi."
+      },
+      {
+        "wrong": "Suddenly, suddenly it happened.",
+        "correct": "Suddenly it happened.",
+        "note_tr": "Bir kez."
+      },
+      {
+        "wrong": "\"I am lost\" I said.",
+        "correct": "\"I am lost,\" I said.",
+        "note_tr": "Virgül."
+      },
+      {
+        "wrong": "After I ate, I was going home.",
+        "correct": "After I had eaten, I went home.",
+        "note_tr": "Sıra."
+      }
+    ],
     "exercises": [
       {
+        "type": "choice",
+        "prompt_tr": "Arka plan için zaman?",
+        "sentence": null,
+        "options": [
+          "past continuous",
+          "present simple",
+          "future"
+        ],
+        "answer": 0,
+        "explain_tr": "was raining."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "\"Daha önce olmuş\" için?",
+        "sentence": null,
+        "options": [
+          "will",
+          "present continuous",
+          "past perfect"
+        ],
+        "answer": 2,
+        "explain_tr": "had + V3."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Gösteren cümle?",
+        "sentence": null,
+        "options": [
+          "I was scared.",
+          "My hand would not fit the key into the lock.",
+          "It was scary."
+        ],
+        "answer": 1,
+        "explain_tr": "Ayrıntı."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Doğru biçim?",
+        "sentence": null,
+        "options": [
+          "I bored in class was.",
+          "I was bored in class.",
+          "I was boring in class."
+        ],
+        "answer": 1,
+        "explain_tr": "-ed."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Hikâyeyi hikâye yapan?",
+        "sentence": null,
+        "options": [
+          "Başlık boyu",
+          "Dönüm noktası",
+          "Kaynakça"
+        ],
+        "answer": 1,
+        "explain_tr": "Değişim."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Doğru?",
+        "sentence": null,
+        "options": [
+          "He said me to stop.",
+          "He told me to stop.",
+          "He told to me stop."
+        ],
+        "answer": 1,
+        "explain_tr": "told me."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "İyi kapanış?",
+        "sentence": null,
+        "options": [
+          "Uzun ders verme",
+          "Yeni hikâye",
+          "Kısa anlam ya da görüntü"
+        ],
+        "answer": 2,
+        "explain_tr": "Sade."
+      },
+      {
         "type": "order",
-        "prompt_tr": "Hikâyeyi sırala.",
+        "prompt_tr": "Sırala.",
         "items": [
-          "Then the lights went out.",
-          "We were having dinner.",
-          "In the end, we ate by candlelight."
+          "An old man returned it the next day.",
+          "I left my bag on a park bench.",
+          "I have been more careful ever since.",
+          "I was sitting in the park after school."
         ],
         "answer": [
+          3,
           1,
           0,
           2
         ],
-        "explain_tr": "Sahne, olay, sonuç."
+        "explain_tr": "Sahne, olay, dönüm, sonuç."
       },
       {
         "type": "fill",
         "prompt_tr": "Boşluğu doldur.",
-        "sentence": "It ___ raining when I left home.",
+        "sentence": "I ___ (walk) home when it started to snow.",
         "answers": [
-          "was"
+          "was walking"
         ],
-        "explain_tr": "Arka plan: was + -ing."
+        "explain_tr": "past continuous"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "By the time we arrived, the film had ___ (start).",
+        "answers": [
+          "started"
+        ],
+        "explain_tr": "past perfect"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "As ___ as I heard the news, I called her.",
+        "answers": [
+          "soon"
+        ],
+        "explain_tr": "as soon as"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "___ (sonunda), we found the right door.",
+        "answers": [
+          "eventually",
+          "finally"
+        ],
+        "explain_tr": "eventually"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "I was ___ (rahatlamış) to see my keys.",
+        "answers": [
+          "relieved"
+        ],
+        "explain_tr": "relieved"
       },
       {
         "type": "rewrite",
-        "prompt_tr": "Geçmişe çevir.",
-        "sentence": "I open the door and a cat runs in.",
-        "sample_answer": "I opened the door and a cat ran in.",
-        "explain_tr": "open → opened, run → ran."
+        "prompt_tr": "Göster.",
+        "sentence": "He was tired.",
+        "sample_answer": "He fell asleep with his shoes still on.",
+        "explain_tr": "Ayrıntı."
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Zamanı düzelt.",
+        "sentence": "When I reached the shop, it closed.",
+        "sample_answer": "When I reached the shop, it had closed.",
+        "explain_tr": "had closed."
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Diyaloğa çevir.",
+        "sentence": "She asked if I was all right.",
+        "sample_answer": "\"Are you all right?\" she asked.",
+        "explain_tr": "Tırnak."
       }
     ]
   },
   "writing_task": {
-    "prompt_en": "Tell a short story about a day that surprised you.",
-    "instructions_tr": "Sahne, olay, dönüm, sonuç.",
-    "min_words": 70,
-    "template_slug": "daily-blog"
+    "prompt_en": "Tell a true or invented story (150–200 words) about a day when something did not go as planned.",
+    "instructions_tr": "Dört adımı kullan.",
+    "min_words": 150,
+    "template_slug": "daily-blog",
+    "checklist_tr": [
+      "Sahne net",
+      "Üç geçmiş zamandan en az ikisi",
+      "En az bir gösteren ayrıntı",
+      "Dönüm noktası",
+      "Kısa kapanış",
+      "Zaman bağlaçları"
+    ],
+    "extra_prompts_en": [
+      "A lost object",
+      "A first day",
+      "A surprising kindness",
+      "A journey that went wrong"
+    ]
   }
 }

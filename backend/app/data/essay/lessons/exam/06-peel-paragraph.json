@@ -277,9 +277,9 @@
         "prompt_tr": "Hangisi iyi bir Point cümlesi?",
         "sentence": null,
         "options": [
-          "This paragraph is about sports.",
+          "Many schools have a football pitch.",
           "Team sports teach children to accept defeat.",
-          "Many schools have a football pitch."
+          "This paragraph is about sports."
         ],
         "answer": 1,
         "explain_tr": "Tartışılabilir bir iddia ve controlling idea içeriyor."
@@ -290,10 +290,10 @@
         "sentence": null,
         "options": [
           "team sports",
-          "children",
-          "teach to accept defeat"
+          "teach to accept defeat",
+          "children"
         ],
-        "answer": 2,
+        "answer": 1,
         "explain_tr": "Paragraf bunu kanıtlayacak."
       },
       {
@@ -301,9 +301,9 @@
         "prompt_tr": "Bu iddiaya en uygun örnek hangisi?",
         "sentence": null,
         "options": [
-          "Football is popular all over the world.",
+          "Sports equipment can be expensive.",
           "A ten-year-old loses a match and is training again two days later.",
-          "Sports equipment can be expensive."
+          "Football is popular all over the world."
         ],
         "answer": 1,
         "explain_tr": "Yenilgiyi kabul etmeyi gösteren somut durum."
@@ -313,11 +313,11 @@
         "prompt_tr": "\"Explain\" cümlesi hangisi?",
         "sentence": null,
         "options": [
-          "For instance, she plays volleyball.",
           "This repeated experience shows her that one loss is not the end.",
-          "Firstly, sport is healthy."
+          "Firstly, sport is healthy.",
+          "For instance, she plays volleyball."
         ],
-        "answer": 1,
+        "answer": 0,
         "explain_tr": "Örneğin ne anlama geldiğini söylüyor."
       },
       {
@@ -325,11 +325,11 @@
         "prompt_tr": "Hangi cümle paragrafa ait değil? (Konu: bisiklet ucuz ulaşımdır)",
         "sentence": null,
         "options": [
-          "A bicycle needs no fuel.",
           "Repairs usually cost little.",
-          "Cycling is an Olympic sport."
+          "Cycling is an Olympic sport.",
+          "A bicycle needs no fuel."
         ],
-        "answer": 2,
+        "answer": 1,
         "explain_tr": "Ucuzlukla ilgisi yok: unity bozuluyor."
       },
       {
@@ -337,11 +337,11 @@
         "prompt_tr": "En iyi Link cümlesi hangisi?",
         "sentence": null,
         "options": [
+          "Another point is health.",
           "So cycling is cheap.",
-          "For students on small budgets, this saving can make daily travel to class possible.",
-          "Another point is health."
+          "For students on small budgets, this saving can make daily travel to class possible."
         ],
-        "answer": 1,
+        "answer": 2,
         "explain_tr": "Tekrar etmeden bir adım ileri gidiyor."
       },
       {

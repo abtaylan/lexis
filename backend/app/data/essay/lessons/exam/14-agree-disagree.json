@@ -260,8 +260,8 @@
         "sentence": null,
         "options": [
           "Derece belirtmeni",
-          "Yalnız evet/hayır",
-          "Tanım"
+          "Tanım",
+          "Yalnız evet/hayır"
         ],
         "answer": 0,
         "explain_tr": "Ne ölçüde."
@@ -272,10 +272,10 @@
         "sentence": null,
         "options": [
           "I agree. It is right.",
-          "I agree, and it also helps people who work at night.",
-          "Yes, very."
+          "Yes, very.",
+          "I agree, and it also helps people who work at night."
         ],
-        "answer": 1,
+        "answer": 2,
         "explain_tr": "Yeni neden ekler."
       },
       {
@@ -283,11 +283,11 @@
         "prompt_tr": "\"Varsayım yanlış\" itirazı?",
         "sentence": null,
         "options": [
-          "This assumes everyone has internet access.",
           "I do not like it.",
+          "This assumes everyone has internet access.",
           "It is boring."
         ],
-        "answer": 0,
+        "answer": 1,
         "explain_tr": "Assumes…"
       },
       {
@@ -295,11 +295,11 @@
         "prompt_tr": "Kısmen katılma?",
         "sentence": null,
         "options": [
+          "It is nonsense.",
           "This holds for adults, but not for children.",
-          "It is totally true.",
-          "It is nonsense."
+          "It is totally true."
         ],
-        "answer": 0,
+        "answer": 1,
         "explain_tr": "Sınır."
       },
       {
@@ -307,11 +307,11 @@
         "prompt_tr": "Doğru yapı?",
         "sentence": null,
         "options": [
-          "I am agree with you.",
           "I agree with you.",
-          "I agree to you."
+          "I agree to you.",
+          "I am agree with you."
         ],
-        "answer": 1,
+        "answer": 0,
         "explain_tr": "agree with."
       },
       {
@@ -319,11 +319,11 @@
         "prompt_tr": "Girişte \"largely agree\" dedin; gelişmede?",
         "sentence": null,
         "options": [
-          "Ağırlık karşı tarafta",
           "Ağırlık katıldığın tarafta",
-          "Konu değişir"
+          "Konu değişir",
+          "Ağırlık karşı tarafta"
         ],
-        "answer": 1,
+        "answer": 0,
         "explain_tr": "Tutarlılık."
       },
       {
@@ -331,11 +331,11 @@
         "prompt_tr": "\"Discuss both views\" görevi?",
         "sentence": null,
         "options": [
-          "Tek taraf yazılır",
           "İki taraf + kendi görüşün",
+          "Tek taraf yazılır",
           "Yalnız kendi görüşün"
         ],
-        "answer": 1,
+        "answer": 0,
         "explain_tr": "İkisi de işlenir."
       },
       {

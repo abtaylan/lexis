@@ -259,11 +259,11 @@
         "prompt_tr": "İyi girişin iki hamlesi?",
         "sentence": null,
         "options": [
-          "Başkaları ne diyor + ben ne diyorum",
           "İki soru + bir ünlem",
+          "Başkaları ne diyor + ben ne diyorum",
           "Tanım + sözlük alıntısı"
         ],
-        "answer": 0,
+        "answer": 1,
         "explain_tr": "Tartışmaya katılmak."
       },
       {
@@ -272,10 +272,10 @@
         "sentence": null,
         "options": [
           "claim",
-          "say",
-          "boast"
+          "boast",
+          "say"
         ],
-        "answer": 1,
+        "answer": 2,
         "explain_tr": "say nötr."
       },
       {
@@ -283,11 +283,11 @@
         "prompt_tr": "Dürüst aktarım hangisi?",
         "sentence": null,
         "options": [
-          "Lazy students want no exams.",
           "Some students argue that exams cause too much stress.",
-          "Only fools like exams."
+          "Only fools like exams.",
+          "Lazy students want no exams."
         ],
-        "answer": 1,
+        "answer": 0,
         "explain_tr": "Sahibi kabul eder."
       },
       {
@@ -295,9 +295,9 @@
         "prompt_tr": "Doğru kendi görüş ifadesi?",
         "sentence": null,
         "options": [
-          "According to me",
+          "As for my according",
           "In my view",
-          "As for my according"
+          "According to me"
         ],
         "answer": 1,
         "explain_tr": "In my view."
@@ -307,11 +307,11 @@
         "prompt_tr": "Dönüş cümlesi hangisi?",
         "sentence": null,
         "options": [
-          "This view overlooks the cost of transport.",
           "For example, buses.",
-          "Firstly, cars."
+          "Firstly, cars.",
+          "This view overlooks the cost of transport."
         ],
-        "answer": 0,
+        "answer": 2,
         "explain_tr": "Onlardan bene köprü."
       },
       {
@@ -319,11 +319,11 @@
         "prompt_tr": "Soru cümlesini girişte nasıl kullanırsın?",
         "sentence": null,
         "options": [
+          "Hiç değinmem",
           "Aynen kopyalarım",
-          "Kendi sözcüklerimle aktarırım",
-          "Hiç değinmem"
+          "Kendi sözcüklerimle aktarırım"
         ],
-        "answer": 1,
+        "answer": 2,
         "explain_tr": "Paraphrase."
       },
       {
@@ -332,8 +332,8 @@
         "sentence": null,
         "options": [
           "While this is partly true, it is not the whole story.",
-          "I totally reject it.",
-          "It is exactly right."
+          "It is exactly right.",
+          "I totally reject it."
         ],
         "answer": 0,
         "explain_tr": "partly true."

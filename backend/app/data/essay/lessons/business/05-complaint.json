@@ -2,91 +2,461 @@
   "track": "business",
   "slug": "business-complaint",
   "title_tr": "Şikâyet ve özür",
-  "summary_tr": "Sakin, somut, çözüm odaklı.",
+  "summary_tr": "Sakin ve etkili şikâyet, içten ve çözüm odaklı özür: sıra, kalıplar ve sınırlar.",
   "level": "b2",
   "exam_relevance": [],
   "sort_order": 5,
   "steps": {
     "rule": {
-      "title_tr": "Şikâyet ve özürde sıra",
-      "body_md": "**Şikâyet:** ne oldu → ne zaman → etkisi → ne istiyorsun.\n\n**Özür:** özür → kısa açıklama → çözüm → güvence.\n\nSuçlayıcı *you* yerine durumu anlat: *The order has not arrived.*"
+      "title_tr": "Şikâyette sıra",
+      "body_md": "1. Ne aldın / ne oldu, ne zaman\n2. Sorun nedir (somut)\n3. Etkisi\n4. Ne istiyorsun\n5. Makul süre"
     },
+    "sections": [
+      {
+        "title_tr": "Gerçek, duygu değil",
+        "body_md": "✗ *Your service is a disaster!*\n✓ *The parcel arrived eight days late and one of the two lamps was broken.*\n\nSipariş numarası, tarih ve fotoğraf iddianı güçlendirir."
+      },
+      {
+        "title_tr": "Ne istediğini söyle",
+        "body_md": "*refund* (para iadesi), *replacement* (değişim), *repair* (onarım), *explanation*\n\n*I would like a replacement or a full refund.*"
+      },
+      {
+        "title_tr": "Şikâyet kalıpları",
+        "body_md": "- *I am writing to complain about…*\n- *Unfortunately, …*\n- *As a result, …*\n- *I would be grateful if you could…*\n- *I expect to hear from you within ten days.*"
+      },
+      {
+        "title_tr": "Özürde sıra",
+        "body_md": "1. Özür dile\n2. Sorunu anladığını göster\n3. Kısa neden (bahane değil)\n4. Çözüm\n5. Tekrarlanmaması için önlem"
+      },
+      {
+        "title_tr": "Özür kalıpları",
+        "body_md": "- *Please accept our apologies for…*\n- *We are very sorry that…*\n- *This is not the standard we aim for.*\n\nWe are sorry **if** you felt… özür gibi durmaz."
+      },
+      {
+        "title_tr": "Yanıtta vaatler",
+        "body_md": "Yalnız **yapabileceğin** şeyi söz ver ve tarih belirt: *The new item will be sent on Tuesday.*"
+      },
+      {
+        "title_tr": "Sakin kalmak",
+        "body_md": "Taslağı yaz, ara ver, yargı sıfatlarını sil, gerçekleri bırak.\n\nYetki ve haklar ülkeye göre değişir; ciddi konularda ilgili kurumun resmî bilgisine bak."
+      }
+    ],
+    "vocab": [
+      {
+        "term": "complain",
+        "meaning_tr": "şikâyet etmek",
+        "example": "I am writing to complain."
+      },
+      {
+        "term": "complaint",
+        "meaning_tr": "şikâyet",
+        "example": "We received your complaint."
+      },
+      {
+        "term": "refund",
+        "meaning_tr": "para iadesi",
+        "example": "I would like a refund."
+      },
+      {
+        "term": "replacement",
+        "meaning_tr": "yenisiyle değişim",
+        "example": "Please send a replacement."
+      },
+      {
+        "term": "faulty",
+        "meaning_tr": "arızalı",
+        "example": "The heater is faulty."
+      },
+      {
+        "term": "damaged",
+        "meaning_tr": "hasarlı",
+        "example": "The box was damaged."
+      },
+      {
+        "term": "receipt",
+        "meaning_tr": "fiş",
+        "example": "I attach the receipt."
+      },
+      {
+        "term": "apologise",
+        "meaning_tr": "özür dilemek",
+        "example": "We apologise for the delay."
+      },
+      {
+        "term": "apology",
+        "meaning_tr": "özür",
+        "example": "Please accept our apology."
+      },
+      {
+        "term": "resolve",
+        "meaning_tr": "çözmek",
+        "example": "We will resolve it."
+      },
+      {
+        "term": "compensation",
+        "meaning_tr": "telafi",
+        "example": "We offer compensation."
+      },
+      {
+        "term": "within",
+        "meaning_tr": "içinde",
+        "example": "Reply within ten days."
+      },
+      {
+        "term": "order number",
+        "meaning_tr": "sipariş numarası",
+        "example": "Quote the order number."
+      },
+      {
+        "term": "standard",
+        "meaning_tr": "standart",
+        "example": "This is below our standard."
+      },
+      {
+        "term": "prevent",
+        "meaning_tr": "önlemek",
+        "example": "Steps to prevent this."
+      },
+      {
+        "term": "inconvenience",
+        "meaning_tr": "sıkıntı",
+        "example": "Sorry for the inconvenience."
+      }
+    ],
     "example": {
-      "intro_tr": "Sakin bir şikâyet:",
+      "intro_tr": "Duygudan gerçeğe:",
       "segments": [
         {
-          "category": "opening",
-          "label_tr": "Sorun",
-          "text": "I am writing to report a problem with our order of 3 May."
+          "category": "counter",
+          "label_tr": "Duygu",
+          "text": "You ruined my day with your useless shop!"
+        },
+        {
+          "category": "transition",
+          "label_tr": "Gerçek",
+          "text": "The kettle I bought on 2 May stopped working after three days."
         },
         {
           "category": "transition",
           "label_tr": "Etki",
-          "text": "As a result, our team has been unable to start work."
-        },
-        {
-          "category": "recommend",
-          "label_tr": "Çözüm",
-          "text": "We would ask you to send replacements this week."
+          "text": "I have had to borrow one from a neighbour."
         },
         {
           "category": "conclusion",
-          "label_tr": "Kapanış",
-          "text": "I look forward to your prompt reply."
+          "label_tr": "İstek",
+          "text": "I would like a replacement or a refund."
         }
       ]
     },
+    "models": [
+      {
+        "title_tr": "Model: Şikâyet",
+        "prompt_en": "Complain about a faulty heater.",
+        "comment_tr": "Tarih, sorun, etki, istek, süre.",
+        "segments": [
+          {
+            "category": "opening",
+            "label_tr": "Selam",
+            "text": "Dear Sir or Madam,"
+          },
+          {
+            "category": "transition",
+            "label_tr": "Olay",
+            "text": "I am writing about the electric heater (order 5821) that I bought from your website on 4 November.",
+            "note_tr": "Kimlik."
+          },
+          {
+            "category": "counter",
+            "label_tr": "Sorun",
+            "text": "Since its second day of use, it has switched itself off after about five minutes, even on the lowest setting.",
+            "note_tr": "Somut."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Etki",
+            "text": "As it is the only heating in my study room, I have been unable to work there in the evenings.",
+            "note_tr": "Etki."
+          },
+          {
+            "category": "recommend",
+            "label_tr": "İstek",
+            "text": "I would be grateful if you could send a replacement or refund the full price. I attach a copy of the receipt and a short video of the fault.",
+            "note_tr": "Net + kanıt."
+          },
+          {
+            "category": "conclusion",
+            "label_tr": "Süre",
+            "text": "I look forward to your reply within ten days. Yours faithfully, Kaan Ozturk"
+          }
+        ]
+      },
+      {
+        "title_tr": "Model: Özür yanıtı",
+        "prompt_en": "Reply to the complaint.",
+        "comment_tr": "Koşulsuz özür, somut çözüm, tarih.",
+        "segments": [
+          {
+            "category": "opening",
+            "label_tr": "Selam",
+            "text": "Dear Mr Ozturk,"
+          },
+          {
+            "category": "transition",
+            "label_tr": "Özür",
+            "text": "Thank you for letting us know about the fault, and please accept our apologies.",
+            "note_tr": "Koşulsuz."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Anlayış",
+            "text": "Being without heating in November is more than a small inconvenience.",
+            "note_tr": "Etkiyi tanı."
+          },
+          {
+            "category": "recommend",
+            "label_tr": "Çözüm",
+            "text": "A new heater will be sent to you on Wednesday. The driver will collect the faulty one at the same time, so you will not need to visit a post office.",
+            "note_tr": "Tarih."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Önlem",
+            "text": "We have also passed your video to our quality team, who will test the remaining stock.",
+            "note_tr": "Tekrarı önle."
+          },
+          {
+            "category": "conclusion",
+            "label_tr": "Kapanış",
+            "text": "If the new heater does not solve the problem, we will refund you in full. Kind regards, Ayla Demir"
+          }
+        ]
+      }
+    ],
     "mistake": {
-      "wrong": "You sent wrong product! This is terrible!",
-      "correct": "Unfortunately, the item we received is not the one we ordered.",
-      "note_tr": "Duygu yerine olguyu yaz."
+      "wrong": "I am writing to complaint.",
+      "correct": "I am writing to complain.",
+      "note_tr": "complain fiil."
     },
+    "mistakes": [
+      {
+        "wrong": "I want my money return.",
+        "correct": "I would like a refund.",
+        "note_tr": "refund."
+      },
+      {
+        "wrong": "We are sorry for delay you.",
+        "correct": "We are sorry for delaying your order.",
+        "note_tr": "for + -ing."
+      },
+      {
+        "wrong": "We are sorry if you are upset.",
+        "correct": "We are sorry that this happened.",
+        "note_tr": "Koşulsuz."
+      },
+      {
+        "wrong": "The product is damage.",
+        "correct": "The product is damaged.",
+        "note_tr": "damaged."
+      },
+      {
+        "wrong": "I will wait your answer during ten days.",
+        "correct": "I expect your answer within ten days.",
+        "note_tr": "within."
+      },
+      {
+        "wrong": "It is not our fault, but sorry.",
+        "correct": "We are sorry, and we will put it right.",
+        "note_tr": "Bahane yok."
+      }
+    ],
     "exercises": [
       {
         "type": "choice",
-        "prompt_tr": "Özür e-postasının ilk adımı?",
+        "prompt_tr": "Şikâyette ilk bilgi?",
         "sentence": null,
         "options": [
-          "Bahane",
-          "Açık özür",
-          "Yeni teklif"
+          "Hakaret",
+          "Kapanış",
+          "Ne ve ne zaman"
         ],
-        "answer": 1,
-        "explain_tr": "Önce özür, sonra açıklama."
+        "answer": 2,
+        "explain_tr": "Kimlik."
       },
       {
-        "type": "fill",
-        "prompt_tr": "Boşluğu doldur.",
-        "sentence": "Please accept our ___ for the delay. (özür)",
-        "answers": [
-          "apologies",
-          "apology"
+        "type": "choice",
+        "prompt_tr": "En etkili cümle?",
+        "sentence": null,
+        "options": [
+          "The order arrived two weeks late.",
+          "You are terrible!",
+          "I hate this."
         ],
-        "explain_tr": "Please accept our apologies."
+        "answer": 0,
+        "explain_tr": "Gerçek."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Para iadesi?",
+        "sentence": null,
+        "options": [
+          "repair",
+          "refund",
+          "replacement"
+        ],
+        "answer": 1,
+        "explain_tr": "refund."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Güçlü özür?",
+        "sentence": null,
+        "options": [
+          "We apologise for sending the wrong size.",
+          "Sorry if you feel bad.",
+          "Mistakes happen."
+        ],
+        "answer": 0,
+        "explain_tr": "Somut ve koşulsuz."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Doğru yapı?",
+        "sentence": null,
+        "options": [
+          "apologise for the error",
+          "apologise about error",
+          "apologise the error"
+        ],
+        "answer": 0,
+        "explain_tr": "apologise for."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Özürden sonra ne gelmeli?",
+        "sentence": null,
+        "options": [
+          "Suçlama",
+          "Çözüm ve tarih",
+          "Reklam"
+        ],
+        "answer": 1,
+        "explain_tr": "Eylem."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Söz verirken?",
+        "sentence": null,
+        "options": [
+          "Yapabileceğini ve tarihini yaz",
+          "Belirsiz kal",
+          "Her şeyi vaat et"
+        ],
+        "answer": 0,
+        "explain_tr": "Güven."
       },
       {
         "type": "order",
-        "prompt_tr": "Özrü sıraya koy.",
+        "prompt_tr": "Özür sırası.",
         "items": [
-          "We will send the goods tomorrow.",
-          "Please accept our apologies for the delay.",
-          "We will check orders twice from now on.",
-          "This was caused by a fault in our system."
+          "We will send a new one tomorrow.",
+          "Please accept our apologies.",
+          "Our packing team used the wrong box.",
+          "We understand you needed it for a gift."
         ],
         "answer": [
           1,
           3,
-          0,
-          2
+          2,
+          0
         ],
-        "explain_tr": "Özür, neden, çözüm, güvence."
+        "explain_tr": "Özür, anlayış, neden, çözüm."
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "I am writing to ___ about the noise.",
+        "answers": [
+          "complain"
+        ],
+        "explain_tr": "complain"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "I would like a full ___.",
+        "answers": [
+          "refund"
+        ],
+        "explain_tr": "refund"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "Please accept our ___.",
+        "answers": [
+          "apologies"
+        ],
+        "explain_tr": "apologies"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "We will reply ___ five working days.",
+        "answers": [
+          "within"
+        ],
+        "explain_tr": "within"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "The screen was ___ (hasarlı) when it arrived.",
+        "answers": [
+          "damaged"
+        ],
+        "explain_tr": "damaged"
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Duyguyu gerçeğe çevir.",
+        "sentence": "Your delivery people are hopeless.",
+        "sample_answer": "The parcel was left outside in the rain although I was at home.",
+        "explain_tr": "Somut."
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Özrü güçlendir.",
+        "sentence": "Sorry, but it happens.",
+        "sample_answer": "We are very sorry that your booking was lost.",
+        "explain_tr": "Koşulsuz."
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "İsteği netleştir.",
+        "sentence": "Do something about it.",
+        "sample_answer": "I would like the heater to be repaired this week.",
+        "explain_tr": "Ne ve ne zaman."
       }
     ]
   },
   "writing_task": {
-    "prompt_en": "Apologise to a customer for a late delivery.",
-    "instructions_tr": "Özür, neden, çözüm ve güvence yaz.",
-    "min_words": 50,
-    "template_slug": "business-complaint"
+    "prompt_en": "Write a complaint (120–160 words) about a course, product or service, then a short apology reply (60–90 words).",
+    "instructions_tr": "İkisinde de somut ol.",
+    "min_words": 180,
+    "template_slug": "business-complaint",
+    "checklist_tr": [
+      "Tarih ve ayrıntı",
+      "Etki anlatıldı",
+      "Net istek ve süre",
+      "Hakaret yok",
+      "Koşulsuz özür",
+      "Tarihli çözüm"
+    ],
+    "extra_prompts_en": [
+      "A cancelled bus service",
+      "A wrong online order",
+      "A noisy hotel room",
+      "A broken gym machine"
+    ]
   }
 }

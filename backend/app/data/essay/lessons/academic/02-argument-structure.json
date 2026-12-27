@@ -2,88 +2,455 @@
   "track": "academic",
   "slug": "academic-argument-structure",
   "title_tr": "Argüman yapısı",
-  "summary_tr": "İddia, gerekçe, kanıt, sınır.",
+  "summary_tr": "Argümanın dört yapı taşı: iddia, gerekçe, kanıt ve sınır; aradaki varsayım.",
   "level": "b2",
   "exam_relevance": [],
   "sort_order": 2,
   "steps": {
     "rule": {
       "title_tr": "Dört yapı taşı",
-      "body_md": "1. **Claim:** savunduğun şey.\n2. **Reason:** neden?\n3. **Evidence:** veri, örnek, kaynak.\n4. **Limitation / counter:** hangi durumda geçerli değil?\n\nKanıtsız iddia görüş olarak kalır."
+      "body_md": "1. **Claim:** savunduğun şey\n2. **Reason:** neden\n3. **Evidence:** dayanak\n4. **Limitation:** nerede geçerli değil"
     },
+    "sections": [
+      {
+        "title_tr": "İddia türleri",
+        "body_md": "- **Gerçek:** *X causes Y*\n- **Değer:** *X is unfair*\n- **Politika:** *X should be done*\n\nHer tür farklı kanıt ister."
+      },
+      {
+        "title_tr": "İyi iddia",
+        "body_md": "- Tartışılabilir\n- Sınırlı (*in large first-year courses*)\n- Kanıtlanabilir\n\n*Education is important* iddia sayılmaz; kimse itiraz etmez."
+      },
+      {
+        "title_tr": "Gerekçe ve kanıt farkı",
+        "body_md": "*Attendance should be optional* (iddia) **because** *adults should manage their time* (gerekçe).\n\nKanıt: gözlem, veri, örnek, uzman çalışması. Görmediğin veriyi yazma."
+      },
+      {
+        "title_tr": "Gizli varsayım (warrant)",
+        "body_md": "Gerekçe ile iddia arasındaki söylenmemiş köprü: *Yetişkinlerin özgürlüğü, öğrenme sonucundan daha önemlidir.*\n\nOkuyucu katılmayabilecekse **açıkça savun**."
+      },
+      {
+        "title_tr": "Kanıtın gücü",
+        "body_md": "- Tek anekdot: örnekler, kanıtlamaz\n- Küçük gözlem: *suggests*\n- Çok sayıda güvenilir çalışma: daha güçlü ifade\n\nİlişki (correlation) neden-sonuç değildir."
+      },
+      {
+        "title_tr": "Sık mantık hataları",
+        "body_md": "- Aceleci genelleme\n- İkili tuzak (*either… or*)\n- Döngüsel gerekçe\n- Kişiye saldırı\n- Kaygan zemin"
+      },
+      {
+        "title_tr": "Argüman haritası",
+        "body_md": "İddia → neden 1 (kanıt) → neden 2 (kanıt) → itiraz → cevap → sınır.\n\nYazmadan önce bir sayfaya çiz."
+      }
+    ],
+    "vocab": [
+      {
+        "term": "claim",
+        "meaning_tr": "iddia",
+        "example": "State your claim."
+      },
+      {
+        "term": "reason",
+        "meaning_tr": "gerekçe",
+        "example": "Give a reason."
+      },
+      {
+        "term": "evidence",
+        "meaning_tr": "kanıt",
+        "example": "What is the evidence?"
+      },
+      {
+        "term": "limitation",
+        "meaning_tr": "sınırlılık",
+        "example": "Admit the limitation."
+      },
+      {
+        "term": "assumption",
+        "meaning_tr": "varsayım",
+        "example": "Question the assumption."
+      },
+      {
+        "term": "support",
+        "meaning_tr": "desteklemek",
+        "example": "The data support it."
+      },
+      {
+        "term": "generalise",
+        "meaning_tr": "genellemek",
+        "example": "Do not generalise."
+      },
+      {
+        "term": "cause",
+        "meaning_tr": "neden olmak",
+        "example": "Does it cause stress?"
+      },
+      {
+        "term": "correlation",
+        "meaning_tr": "ilişki",
+        "example": "Correlation is not cause."
+      },
+      {
+        "term": "anecdote",
+        "meaning_tr": "anekdot",
+        "example": "One anecdote is weak."
+      },
+      {
+        "term": "policy",
+        "meaning_tr": "politika, uygulama",
+        "example": "A new policy is needed."
+      },
+      {
+        "term": "debatable",
+        "meaning_tr": "tartışılabilir",
+        "example": "A claim should be debatable."
+      },
+      {
+        "term": "justify",
+        "meaning_tr": "gerekçelendirmek",
+        "example": "Justify your view."
+      },
+      {
+        "term": "scope",
+        "meaning_tr": "kapsam",
+        "example": "Limit the scope."
+      },
+      {
+        "term": "valid",
+        "meaning_tr": "geçerli",
+        "example": "Is the reasoning valid?"
+      },
+      {
+        "term": "conclude",
+        "meaning_tr": "sonuca varmak",
+        "example": "We cannot conclude that."
+      }
+    ],
     "example": {
-      "intro_tr": "Kısa bir argüman:",
+      "intro_tr": "İskelet:",
       "segments": [
         {
           "category": "opening",
           "label_tr": "İddia",
-          "text": "This essay argues that short breaks improve learning in long lectures."
+          "text": "Short weekly quizzes should be used in large introductory courses."
         },
         {
           "category": "transition",
           "label_tr": "Gerekçe",
-          "text": "This is because attention tends to fall over time."
+          "text": "They make students return to the material regularly."
         },
         {
-          "category": "counter",
-          "label_tr": "Sınır",
-          "text": "However, very frequent breaks may interrupt complex explanations."
+          "category": "transition",
+          "label_tr": "Kanıt",
+          "text": "In our class, more students asked questions in weeks with a quiz."
         },
         {
           "category": "conclusion",
-          "label_tr": "Sonuç",
-          "text": "Therefore, one planned break seems a reasonable compromise."
+          "label_tr": "Sınır",
+          "text": "This single class cannot show that marks improve."
         }
       ]
     },
+    "models": [
+      {
+        "title_tr": "Model: Tam argüman",
+        "prompt_en": "Should lecture attendance be optional for final-year students?",
+        "comment_tr": "İddia, gerekçe, varsayım, sınır açık.",
+        "segments": [
+          {
+            "category": "opening",
+            "label_tr": "İddia",
+            "text": "Attendance at lectures should be optional for final-year students in courses without practical work.",
+            "note_tr": "Sınırlı."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Gerekçe",
+            "text": "By that stage, students have usually learned how they study best, and many are combining their courses with work or applications.",
+            "note_tr": "Neden."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Varsayım",
+            "text": "This argument assumes that adults who are given responsibility will, on the whole, use it sensibly, which seems reasonable when the final mark still depends on their own effort.",
+            "note_tr": "Warrant."
+          },
+          {
+            "category": "counter",
+            "label_tr": "İtiraz",
+            "text": "Some will say that absent students miss discussion. That is a real loss, but it is better met by seminars worth attending than by a register.",
+            "note_tr": "Cevap."
+          },
+          {
+            "category": "conclusion",
+            "label_tr": "Sınır",
+            "text": "The case does not extend to laboratory or clinical courses, where presence is part of what is being learned.",
+            "note_tr": "Kapsam."
+          }
+        ]
+      },
+      {
+        "title_tr": "Model: Kanıtı ölçmek",
+        "prompt_en": "Write about a small observation honestly.",
+        "comment_tr": "Gözlem sınırıyla sunuluyor.",
+        "segments": [
+          {
+            "category": "opening",
+            "label_tr": "İddia",
+            "text": "Keeping phones in bags may help study groups to stay on task.",
+            "note_tr": "may."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Gözlem",
+            "text": "Over three weeks, our group of five tried this at half of its meetings. We finished the planned exercises more often when the phones were out of sight.",
+            "note_tr": "Yalnız gözlem."
+          },
+          {
+            "category": "counter",
+            "label_tr": "Alternatif",
+            "text": "Other explanations are possible: the phone-free meetings were held in the morning, when everyone was less tired.",
+            "note_tr": "Karıştırıcı etken."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Sonraki adım",
+            "text": "A better test would alternate the rule at the same hour.",
+            "note_tr": "Öneri."
+          },
+          {
+            "category": "conclusion",
+            "label_tr": "Sonuç",
+            "text": "For now, the observation is a reason to try the practice, not proof that it works.",
+            "note_tr": "Dürüst."
+          }
+        ]
+      }
+    ],
     "mistake": {
-      "wrong": "Breaks are good. Everyone knows this.",
-      "correct": "Breaks may support concentration, particularly in sessions longer than an hour.",
-      "note_tr": "“Everyone knows” kanıt değildir."
+      "wrong": "Education is important. (iddia)",
+      "correct": "Universities should teach study skills in the first term.",
+      "note_tr": "Tartışılabilir olsun."
     },
+    "mistakes": [
+      {
+        "wrong": "It is good because it is beneficial.",
+        "correct": "It is good because it saves time.",
+        "note_tr": "Döngüsel."
+      },
+      {
+        "wrong": "One friend failed, so the course is bad.",
+        "correct": "One friend's failure does not show that the course is bad.",
+        "note_tr": "Genelleme."
+      },
+      {
+        "wrong": "Either ban phones or nobody will learn.",
+        "correct": "There are several ways to limit distraction.",
+        "note_tr": "İkili tuzak."
+      },
+      {
+        "wrong": "A and B rise together, so A causes B.",
+        "correct": "A and B are linked, but the cause is unclear.",
+        "note_tr": "Correlation."
+      },
+      {
+        "wrong": "The data supports my claim strongly. (veri yok)",
+        "correct": "I have no data, so I present this as an opinion.",
+        "note_tr": "Dürüstlük."
+      },
+      {
+        "wrong": "The reason is because…",
+        "correct": "The reason is that…",
+        "note_tr": "Kalıp."
+      }
+    ],
     "exercises": [
       {
-        "type": "order",
-        "prompt_tr": "Argümanı sıraya koy.",
-        "items": [
-          "However, this may not suit all subjects.",
-          "Group work can deepen understanding.",
-          "This is because students must explain ideas to each other."
+        "type": "choice",
+        "prompt_tr": "Politika iddiası?",
+        "sentence": null,
+        "options": [
+          "Cities should add shade.",
+          "Water boils.",
+          "Blue is calm."
         ],
-        "answer": [
-          1,
-          2,
-          0
-        ],
-        "explain_tr": "İddia, gerekçe, sınır."
+        "answer": 0,
+        "explain_tr": "should."
       },
       {
         "type": "choice",
-        "prompt_tr": "Kanıt hangisi?",
+        "prompt_tr": "Gerekçe hangisi?",
         "sentence": null,
         "options": [
-          "I feel it is true.",
-          "A class observation in which pupils asked more questions.",
-          "It is obvious."
+          "for example, Ankara",
+          "because it saves energy",
+          "in conclusion"
         ],
         "answer": 1,
-        "explain_tr": "Gözlenebilir bir veri."
+        "explain_tr": "Neden."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Söylenmemiş köprü?",
+        "sentence": null,
+        "options": [
+          "warrant",
+          "citation",
+          "title"
+        ],
+        "answer": 0,
+        "explain_tr": "Varsayım."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Tek anekdot ne yapar?",
+        "sentence": null,
+        "options": [
+          "Örnekler",
+          "Kanıtlar",
+          "Çürütür her şeyi"
+        ],
+        "answer": 0,
+        "explain_tr": "Sınırlı."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "\"Either we ban cars or the city dies\" hatası?",
+        "sentence": null,
+        "options": [
+          "Atıf eksikliği",
+          "Anekdot",
+          "İkili tuzak"
+        ],
+        "answer": 2,
+        "explain_tr": "False dilemma."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Doğru kalıp?",
+        "sentence": null,
+        "options": [
+          "The reason is that…",
+          "The reason is because…",
+          "Because the reason…"
+        ],
+        "answer": 0,
+        "explain_tr": "is that."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "İyi iddia?",
+        "sentence": null,
+        "options": [
+          "Everything matters.",
+          "First-year students should be offered free swimming lessons.",
+          "Sport exists."
+        ],
+        "answer": 1,
+        "explain_tr": "Sınırlı, tartışılır."
+      },
+      {
+        "type": "order",
+        "prompt_tr": "Sırala.",
+        "items": [
+          "However, this applies only to small groups.",
+          "Peer feedback should be part of writing courses.",
+          "In our class, drafts improved after exchange.",
+          "It gives writers a real reader."
+        ],
+        "answer": [
+          1,
+          3,
+          2,
+          0
+        ],
+        "explain_tr": "İddia, gerekçe, kanıt, sınır."
       },
       {
         "type": "fill",
         "prompt_tr": "Boşluğu doldur.",
-        "sentence": "This is ___ students learn by explaining. (çünkü)",
+        "sentence": "Correlation is not the same as ___.",
         "answers": [
-          "because"
+          "cause",
+          "causation"
         ],
-        "explain_tr": "This is because… gerekçe açar."
+        "explain_tr": "Neden-sonuç."
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "This argument rests on an ___ (varsayım).",
+        "answers": [
+          "assumption"
+        ],
+        "explain_tr": "assumption"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "The evidence does not ___ such a strong claim.",
+        "answers": [
+          "support"
+        ],
+        "explain_tr": "support"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "We should not ___ from one example.",
+        "answers": [
+          "generalise",
+          "generalize"
+        ],
+        "explain_tr": "genellemek"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "A good claim is ___ (tartışılabilir).",
+        "answers": [
+          "debatable"
+        ],
+        "explain_tr": "debatable"
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "İddiayı sınırla.",
+        "sentence": "Homework should be banned.",
+        "sample_answer": "Written homework should be limited for children under nine.",
+        "explain_tr": "Kapsam."
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Gerekçe ekle.",
+        "sentence": "Libraries should open on Sundays.",
+        "sample_answer": "Libraries should open on Sundays because many students work during the week.",
+        "explain_tr": "because."
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Sınır ekle.",
+        "sentence": "Online lessons work.",
+        "sample_answer": "Online lessons can work well for adults who have a quiet place to study.",
+        "explain_tr": "Koşul."
       }
     ]
   },
   "writing_task": {
-    "prompt_en": "Argue for or against open-book exams.",
-    "instructions_tr": "İddia, gerekçe, örnek ve sınır yaz.",
-    "min_words": 80,
-    "template_slug": "academic-argument"
+    "prompt_en": "Build an argument (150–200 words) with a claim, two reasons, evidence you really have, one objection and one limitation.",
+    "instructions_tr": "Önce haritasını çiz.",
+    "min_words": 150,
+    "template_slug": "academic-argument",
+    "checklist_tr": [
+      "İddia tartışılabilir ve sınırlı",
+      "İki gerekçe",
+      "Uydurma kanıt yok",
+      "Varsayım düşünüldü",
+      "İtiraz cevaplandı",
+      "Sınır belirtildi"
+    ],
+    "extra_prompts_en": [
+      "Should exams be open-book?",
+      "Should campuses be car-free?",
+      "Is group work fair?",
+      "Should libraries allow food?"
+    ]
   }
 }

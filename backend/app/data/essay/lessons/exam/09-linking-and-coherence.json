@@ -266,10 +266,10 @@
         "sentence": null,
         "options": [
           "Although",
-          "Despite",
-          "Because"
+          "Because",
+          "Despite"
         ],
-        "answer": 1,
+        "answer": 2,
         "explain_tr": "despite + isim."
       },
       {
@@ -277,11 +277,11 @@
         "prompt_tr": "Sonuç bağlacı?",
         "sentence": null,
         "options": [
-          "consequently",
           "whereas",
-          "for instance"
+          "for instance",
+          "consequently"
         ],
-        "answer": 0,
+        "answer": 2,
         "explain_tr": "consequently."
       },
       {
@@ -289,11 +289,11 @@
         "prompt_tr": "İddiayı tersine çeviren?",
         "sentence": null,
         "options": [
-          "on the contrary",
           "in addition",
+          "on the contrary",
           "such as"
         ],
-        "answer": 0,
+        "answer": 1,
         "explain_tr": "on the contrary."
       },
       {
@@ -301,11 +301,11 @@
         "prompt_tr": "Doğru cümle?",
         "sentence": null,
         "options": [
-          "Due to fog, flights stopped.",
           "Due to it was foggy, flights stopped.",
+          "Due to fog, flights stopped.",
           "Due fog, flights stopped."
         ],
-        "answer": 0,
+        "answer": 1,
         "explain_tr": "due to + isim."
       },
       {
@@ -314,8 +314,8 @@
         "sentence": null,
         "options": [
           "Fikir düzeni",
-          "Yazım",
-          "Yazı tipi"
+          "Yazı tipi",
+          "Yazım"
         ],
         "answer": 0,
         "explain_tr": "Mantıklı sıra."
@@ -325,11 +325,11 @@
         "prompt_tr": "Bağlaçsız bağlantı aracı?",
         "sentence": null,
         "options": [
-          "this + özet isim",
           "çok ünlem",
-          "uzun başlık"
+          "uzun başlık",
+          "this + özet isim"
         ],
-        "answer": 0,
+        "answer": 2,
         "explain_tr": "this trend."
       },
       {
@@ -337,11 +337,11 @@
         "prompt_tr": "Aşırı bağlaç testi?",
         "sentence": null,
         "options": [
+          "Yalnız moreover kullan",
           "Silince ilişki kaybolmuyorsa sil",
-          "Her cümleye ekle",
-          "Yalnız moreover kullan"
+          "Her cümleye ekle"
         ],
-        "answer": 0,
+        "answer": 1,
         "explain_tr": "İşlev."
       },
       {

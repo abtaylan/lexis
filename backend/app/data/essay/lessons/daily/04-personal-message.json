@@ -2,80 +2,453 @@
   "track": "daily",
   "slug": "daily-personal-message",
   "title_tr": "Kişisel e-posta ve mesaj",
-  "summary_tr": "Sıcak, kısa, doğal.",
+  "summary_tr": "Arkadaşa ve tanıdığa sıcak, kısa, doğal yazmak: açılış, haber, soru, plan ve kapanış.",
   "level": "a2",
   "exam_relevance": [],
   "sort_order": 4,
   "steps": {
     "rule": {
       "title_tr": "Arkadaşa yazarken",
-      "body_md": "- **Selam:** *Hi Sam,*\n- **Hal hatır:** *How are things?*\n- **Haber / davet:** *Are you free on Saturday?*\n- **Kapanış:** *Talk soon,*\n\nKısaltma serbest: *I'm, can't*."
+      "body_md": "**Selam → hâl hatır → asıl konu → soru → kapanış**\n\nKısa paragraflar, doğal dil, kısaltmalar serbest."
     },
+    "sections": [
+      {
+        "title_tr": "Açılışlar",
+        "body_md": "*Hi Sam! / Hey, how are you doing? / Sorry I've been so quiet. / It was lovely to hear from you.*"
+      },
+      {
+        "title_tr": "Haber vermek",
+        "body_md": "**Present perfect** yeni haber için: *I've moved! I've started a new job.*\n\nAyrıntı ve zaman için past simple: *I moved last week.*"
+      },
+      {
+        "title_tr": "Davet ve plan",
+        "body_md": "- *Do you fancy…? (-ing)*\n- *How about…? (-ing)*\n- *Are you free on Saturday?*\n- *We're meeting at six.* (kesin plan: present continuous)"
+      },
+      {
+        "title_tr": "Duygu paylaşmak",
+        "body_md": "- *I'm so happy for you!*\n- *I'm really sorry to hear that.*\n- *Thinking of you.*\n- *Let me know if there's anything I can do.*"
+      },
+      {
+        "title_tr": "Teşekkür ve özür",
+        "body_md": "*Thanks a million for… (-ing)* · *Sorry for not replying sooner.*\n\nUzun bahane yazma."
+      },
+      {
+        "title_tr": "Kapanış",
+        "body_md": "*Speak soon · Take care · Lots of love (yakınlara) · See you on Friday*"
+      },
+      {
+        "title_tr": "Kanal farkı",
+        "body_md": "Mesaj çok kısa; e-posta biraz daha düzenli. Zor konuları (kırgınlık, ayrılık) yazıyla değil, mümkünse konuşarak çöz."
+      }
+    ],
+    "vocab": [
+      {
+        "term": "catch up",
+        "meaning_tr": "hasret gidermek",
+        "example": "Let's catch up soon."
+      },
+      {
+        "term": "fancy",
+        "meaning_tr": "canı istemek",
+        "example": "Do you fancy a walk?"
+      },
+      {
+        "term": "how about",
+        "meaning_tr": "-e ne dersin",
+        "example": "How about Sunday?"
+      },
+      {
+        "term": "look forward to",
+        "meaning_tr": "iple çekmek",
+        "example": "I'm looking forward to it."
+      },
+      {
+        "term": "hang out",
+        "meaning_tr": "takılmak",
+        "example": "We can hang out."
+      },
+      {
+        "term": "make it",
+        "meaning_tr": "gelebilmek",
+        "example": "Sorry, I can't make it."
+      },
+      {
+        "term": "get back to",
+        "meaning_tr": "dönüş yapmak",
+        "example": "I'll get back to you."
+      },
+      {
+        "term": "drop by",
+        "meaning_tr": "uğramak",
+        "example": "Drop by any time."
+      },
+      {
+        "term": "lovely",
+        "meaning_tr": "çok hoş",
+        "example": "It was lovely to see you."
+      },
+      {
+        "term": "miss",
+        "meaning_tr": "özlemek",
+        "example": "I miss you all."
+      },
+      {
+        "term": "congratulations",
+        "meaning_tr": "tebrikler",
+        "example": "Congratulations on the job!"
+      },
+      {
+        "term": "take care",
+        "meaning_tr": "kendine iyi bak",
+        "example": "Take care, Ali."
+      },
+      {
+        "term": "by the way",
+        "meaning_tr": "bu arada",
+        "example": "By the way, I got a cat."
+      },
+      {
+        "term": "guess what",
+        "meaning_tr": "bil bakalım ne oldu",
+        "example": "Guess what? I passed!"
+      },
+      {
+        "term": "get well soon",
+        "meaning_tr": "geçmiş olsun",
+        "example": "Get well soon!"
+      },
+      {
+        "term": "reply",
+        "meaning_tr": "cevap vermek",
+        "example": "Reply when you can."
+      }
+    ],
     "example": {
-      "intro_tr": "Davet mesajı:",
+      "intro_tr": "Sert mesajdan sıcak mesaja:",
       "segments": [
         {
-          "category": "opening",
-          "label_tr": "Selam",
-          "text": "Hi Sam, how are things?"
+          "category": "counter",
+          "label_tr": "Kuru",
+          "text": "Party Saturday. Come."
         },
         {
           "category": "transition",
-          "label_tr": "Haber",
-          "text": "By the way, I've finally moved into my new flat."
+          "label_tr": "Selam",
+          "text": "Hi Mia! Hope your week's going well."
         },
         {
-          "category": "recommend",
+          "category": "transition",
           "label_tr": "Davet",
-          "text": "Why don't you come over on Saturday?"
+          "text": "We're having a few people round on Saturday. Do you fancy coming?"
         },
         {
           "category": "conclusion",
           "label_tr": "Kapanış",
-          "text": "Let me know. Talk soon!"
+          "text": "No pressure. Just let me know!"
         }
       ]
     },
+    "models": [
+      {
+        "title_tr": "Model: Haber ve davet",
+        "prompt_en": "Write to a friend you have not seen for months.",
+        "comment_tr": "Present perfect haber, açık soru, plan.",
+        "segments": [
+          {
+            "category": "opening",
+            "label_tr": "Açılış",
+            "text": "Hey Jo! Sorry I've been so quiet. The last two months have been a bit mad.",
+            "note_tr": "Samimi."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Haber",
+            "text": "Guess what? I've moved into a flat near the river, and I've even learned to cook something that isn't pasta.",
+            "note_tr": "Present perfect."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Soru",
+            "text": "How are things with you? Are you still doing those evening classes?",
+            "note_tr": "İlgi."
+          },
+          {
+            "category": "recommend",
+            "label_tr": "Davet",
+            "text": "Do you fancy coming over on Sunday? We could have lunch and catch up properly.",
+            "note_tr": "fancy + -ing."
+          },
+          {
+            "category": "conclusion",
+            "label_tr": "Kapanış",
+            "text": "Let me know if you can make it. Love, Ash",
+            "note_tr": "Kapanış."
+          }
+        ]
+      },
+      {
+        "title_tr": "Model: Geçmiş olsun",
+        "prompt_en": "Write to a friend who is ill.",
+        "comment_tr": "Destek somut; baskı yok.",
+        "segments": [
+          {
+            "category": "opening",
+            "label_tr": "Açılış",
+            "text": "Hi Ben, Lara told me you've been in bed all week. I'm really sorry to hear that.",
+            "note_tr": "Duygu."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Destek",
+            "text": "I've saved my notes from Tuesday and Thursday for you, so please don't worry about class.",
+            "note_tr": "Somut yardım."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Teklif",
+            "text": "I'm passing your street tomorrow. I can leave some soup at the door if you like.",
+            "note_tr": "Seçim ona ait."
+          },
+          {
+            "category": "counter",
+            "label_tr": "Baskısız",
+            "text": "No need to reply if you're asleep.",
+            "note_tr": "Nazik."
+          },
+          {
+            "category": "conclusion",
+            "label_tr": "Kapanış",
+            "text": "Get well soon. Sam",
+            "note_tr": "Kısa."
+          }
+        ]
+      }
+    ],
     "mistake": {
-      "wrong": "Dear Sir Sam, I am writing to invite you to my house.",
-      "correct": "Hi Sam, do you want to come over on Friday?",
-      "note_tr": "Arkadaşa resmî kalıp soğuk durur."
+      "wrong": "I am looking forward to see you.",
+      "correct": "I am looking forward to seeing you.",
+      "note_tr": "-ing."
     },
+    "mistakes": [
+      {
+        "wrong": "Do you fancy to come?",
+        "correct": "Do you fancy coming?",
+        "note_tr": "fancy + -ing."
+      },
+      {
+        "wrong": "I've moved last week.",
+        "correct": "I moved last week.",
+        "note_tr": "Belirli zaman."
+      },
+      {
+        "wrong": "How about to meet?",
+        "correct": "How about meeting?",
+        "note_tr": "about + -ing."
+      },
+      {
+        "wrong": "Congratulations for your new job!",
+        "correct": "Congratulations on your new job!",
+        "note_tr": "on."
+      },
+      {
+        "wrong": "I miss you very much too much.",
+        "correct": "I miss you so much.",
+        "note_tr": "Doğal."
+      },
+      {
+        "wrong": "Thanks for invite me.",
+        "correct": "Thanks for inviting me.",
+        "note_tr": "for + -ing."
+      }
+    ],
     "exercises": [
       {
         "type": "choice",
-        "prompt_tr": "Arkadaşa hangisi uygun?",
+        "prompt_tr": "\"Do you fancy ___ out?\"",
         "sentence": null,
         "options": [
-          "Yours faithfully,",
-          "Talk soon,",
-          "I await your response."
+          "to go",
+          "go",
+          "going"
+        ],
+        "answer": 2,
+        "explain_tr": "-ing."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Yeni haber için?",
+        "sentence": null,
+        "options": [
+          "I had got a job yesterday tomorrow.",
+          "I've got a job!",
+          "I get a job next year ago."
         ],
         "answer": 1,
-        "explain_tr": "Samimi kapanış."
+        "explain_tr": "Present perfect."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "\"Gelemiyorum\" doğal?",
+        "sentence": null,
+        "options": [
+          "I can't make it.",
+          "I not arrive.",
+          "I can't do come."
+        ],
+        "answer": 0,
+        "explain_tr": "make it."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Tebrik edatı?",
+        "sentence": null,
+        "options": [
+          "for",
+          "at",
+          "on"
+        ],
+        "answer": 2,
+        "explain_tr": "on."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Hasta arkadaşa?",
+        "sentence": null,
+        "options": [
+          "Well done!",
+          "Have fun!",
+          "Get well soon."
+        ],
+        "answer": 2,
+        "explain_tr": "Geçmiş olsun."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Kesin plan?",
+        "sentence": null,
+        "options": [
+          "We have met at six tomorrow.",
+          "We meet maybe was six.",
+          "We're meeting at six."
+        ],
+        "answer": 2,
+        "explain_tr": "Present continuous."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Bu arada?",
+        "sentence": null,
+        "options": [
+          "on my way of",
+          "in the way",
+          "by the way"
+        ],
+        "answer": 2,
+        "explain_tr": "by the way."
+      },
+      {
+        "type": "order",
+        "prompt_tr": "Sırala.",
+        "items": [
+          "Are you free next weekend?",
+          "Hi Noor, it's been ages!",
+          "Speak soon, Eli",
+          "I've just got back from my grandparents'."
+        ],
+        "answer": [
+          1,
+          3,
+          0,
+          2
+        ],
+        "explain_tr": "Selam, haber, soru, kapanış."
       },
       {
         "type": "fill",
         "prompt_tr": "Boşluğu doldur.",
-        "sentence": "Why don't you ___ over on Sunday? (gelmek)",
+        "sentence": "Let's ___ up over coffee.",
         "answers": [
-          "come"
+          "catch"
         ],
-        "explain_tr": "come over = evine gelmek."
+        "explain_tr": "catch up"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "I look forward to ___ (hear) from you.",
+        "answers": [
+          "hearing"
+        ],
+        "explain_tr": "-ing"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "How about ___ (watch) a film?",
+        "answers": [
+          "watching"
+        ],
+        "explain_tr": "-ing"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "I'll get ___ to you tonight.",
+        "answers": [
+          "back"
+        ],
+        "explain_tr": "get back to"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "Thanks for ___ (help) me move.",
+        "answers": [
+          "helping"
+        ],
+        "explain_tr": "for -ing"
       },
       {
         "type": "rewrite",
-        "prompt_tr": "Samimi yaz.",
-        "sentence": "I would like to enquire whether you are available.",
-        "sample_answer": "Are you free?",
-        "explain_tr": "Kısa ve doğal."
+        "prompt_tr": "Sıcaklaştır.",
+        "sentence": "I cannot attend.",
+        "sample_answer": "Ah, I'd love to, but I can't make it this time.",
+        "explain_tr": "Samimi."
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Davete çevir.",
+        "sentence": "I will be at the park.",
+        "sample_answer": "I'm going to the park on Sunday. Fancy joining me?",
+        "explain_tr": "Davet."
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Özrü doğal yaz.",
+        "sentence": "I apologise for the delay of my response.",
+        "sample_answer": "Sorry for not replying sooner!",
+        "explain_tr": "Doğal."
       }
     ]
   },
   "writing_task": {
-    "prompt_en": "Invite a friend to a weekend activity.",
-    "instructions_tr": "Selam, haber, davet, kapanış.",
-    "min_words": 40,
-    "template_slug": "daily-blog"
+    "prompt_en": "Write a message (80–120 words) to a friend: give one piece of news, ask about them and suggest a plan.",
+    "instructions_tr": "Doğal ve sıcak yaz.",
+    "min_words": 80,
+    "template_slug": "daily-blog",
+    "checklist_tr": [
+      "Uygun selam",
+      "Haber zamanı doğru",
+      "Karşı tarafı soruyor",
+      "Net davet",
+      "fancy/how about + -ing",
+      "Sıcak kapanış"
+    ],
+    "extra_prompts_en": [
+      "Invite a friend to a birthday",
+      "Thank a neighbour",
+      "Congratulate a cousin",
+      "Cancel and suggest another day"
+    ]
   }
 }

@@ -2,75 +2,448 @@
   "track": "academic",
   "slug": "academic-hedging",
   "title_tr": "Temkinli dil (hedging)",
-  "summary_tr": "Kesin değilse kesinmiş gibi yazma.",
+  "summary_tr": "Temkinli dil: kanıtın gücüne uygun kesinlik; kipler, zarflar, fiiller ve aşırı yumuşatmadan kaçınma.",
   "level": "c1",
   "exam_relevance": [],
   "sort_order": 7,
   "steps": {
     "rule": {
-      "title_tr": "Yumuşatma araçları",
-      "body_md": "- Fiil: **may, might, could, suggest, appear, tend to**\n- Zarf: **possibly, generally, often**\n- Kalıp: *The results seem to indicate…*\n\nHer cümleyi yumuşatma; bir iddiaya bir araç yeter."
+      "title_tr": "Neden temkin?",
+      "body_md": "Akademik yazıda iddianın gücü **kanıtın gücüne** eşit olmalıdır. Temkin, kararsızlık değil **doğruluktur**."
     },
+    "sections": [
+      {
+        "title_tr": "Kip fiilleri",
+        "body_md": "*may, might, could* (olasılık) · *can* (bazen olur) · *should* (beklenti) · *will* (kesin)"
+      },
+      {
+        "title_tr": "Fiiller",
+        "body_md": "*suggest, indicate, appear, seem, tend to*\n\n*prove* sözcüğünden kaçın; tek çalışma nadiren kanıtlar."
+      },
+      {
+        "title_tr": "Zarf ve sıfatlar",
+        "body_md": "*possibly, probably, likely, generally, often, in many cases, to some extent*\n\n*It is likely that… / X is likely to…*"
+      },
+      {
+        "title_tr": "Kapsamı sınırlamak",
+        "body_md": "*in this sample, among these students, under these conditions, for short texts*\n\nSınır belirtmek kipten daha bilgilendiricidir."
+      },
+      {
+        "title_tr": "Kesinlik ölçeği",
+        "body_md": "*will* → *is very likely to* → *is likely to* → *may* → *might possibly*"
+      },
+      {
+        "title_tr": "Aşırı temkin",
+        "body_md": "✗ *It might possibly perhaps suggest that there may be…*\n✓ *This may suggest…*\n\nCümlede **bir** temkin işareti çoğu zaman yeter."
+      },
+      {
+        "title_tr": "Güçlendiriciler (boosters)",
+        "body_md": "*clearly, strongly, consistently* yalnız kanıt gerçekten güçlüyse.\n\nBilinen gerçeği yumuşatma: *Water consists of hydrogen and oxygen.*"
+      }
+    ],
+    "vocab": [
+      {
+        "term": "may",
+        "meaning_tr": "-ebilir",
+        "example": "It may help."
+      },
+      {
+        "term": "might",
+        "meaning_tr": "-ebilir (zayıf)",
+        "example": "It might be useful."
+      },
+      {
+        "term": "suggest",
+        "meaning_tr": "düşündürmek",
+        "example": "Data suggest a link."
+      },
+      {
+        "term": "appear",
+        "meaning_tr": "görünmek",
+        "example": "It appears to work."
+      },
+      {
+        "term": "tend to",
+        "meaning_tr": "eğiliminde olmak",
+        "example": "Men tend to report less."
+      },
+      {
+        "term": "likely",
+        "meaning_tr": "olası",
+        "example": "It is likely to rise."
+      },
+      {
+        "term": "probably",
+        "meaning_tr": "muhtemelen",
+        "example": "This is probably true."
+      },
+      {
+        "term": "possibly",
+        "meaning_tr": "belki",
+        "example": "Possibly, age matters."
+      },
+      {
+        "term": "generally",
+        "meaning_tr": "genellikle",
+        "example": "Generally, it holds."
+      },
+      {
+        "term": "to some extent",
+        "meaning_tr": "bir ölçüde",
+        "example": "It is true to some extent."
+      },
+      {
+        "term": "evidence",
+        "meaning_tr": "kanıt",
+        "example": "The evidence is weak."
+      },
+      {
+        "term": "certain",
+        "meaning_tr": "kesin",
+        "example": "We cannot be certain."
+      },
+      {
+        "term": "tentative",
+        "meaning_tr": "geçici, ihtiyatlı",
+        "example": "A tentative conclusion."
+      },
+      {
+        "term": "indicate",
+        "meaning_tr": "göstermek",
+        "example": "Results indicate a change."
+      },
+      {
+        "term": "under these conditions",
+        "meaning_tr": "bu koşullarda",
+        "example": "Under these conditions, it works."
+      },
+      {
+        "term": "overstate",
+        "meaning_tr": "abartmak",
+        "example": "Do not overstate results."
+      }
+    ],
     "example": {
-      "intro_tr": "Kesin ve temkinli:",
+      "intro_tr": "Gücü ayarlamak:",
       "segments": [
         {
           "category": "counter",
-          "label_tr": "Fazla kesin",
-          "text": "Music improves memory."
+          "label_tr": "Fazla",
+          "text": "Music improves studying."
         },
         {
           "category": "transition",
-          "label_tr": "Temkinli",
-          "text": "The findings suggest that music may support memory"
+          "label_tr": "Kapsam",
+          "text": "Quiet music improved concentration for some students in our group."
+        },
+        {
+          "category": "transition",
+          "label_tr": "Temkin",
+          "text": "Quiet music may help some students to concentrate."
         },
         {
           "category": "conclusion",
-          "label_tr": "Sınır",
-          "text": "under certain conditions."
+          "label_tr": "Dürüst",
+          "text": "Our observation suggests that quiet music may help some students, but it was too small to show this reliably."
         }
       ]
     },
+    "models": [
+      {
+        "title_tr": "Model: Temkinli bulgu paragrafı",
+        "prompt_en": "Report a small classroom observation.",
+        "comment_tr": "Kapsam + kip + alternatif.",
+        "segments": [
+          {
+            "category": "opening",
+            "label_tr": "Bulgu",
+            "text": "In the two groups observed, students who sat in a circle spoke more often than those who sat in rows.",
+            "note_tr": "Kesin gözlem."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Yorum",
+            "text": "This suggests that seating may influence participation.",
+            "note_tr": "suggests, may."
+          },
+          {
+            "category": "counter",
+            "label_tr": "Alternatif",
+            "text": "It is also possible, however, that the difference reflects the teachers, since each group had a different one.",
+            "note_tr": "possible."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Kapsam",
+            "text": "The observation covered only four lessons, so any conclusion must be tentative.",
+            "note_tr": "Sınır."
+          },
+          {
+            "category": "conclusion",
+            "label_tr": "Sonraki adım",
+            "text": "Swapping the seating plans between the two classes would probably give a clearer picture.",
+            "note_tr": "probably."
+          }
+        ]
+      },
+      {
+        "title_tr": "Model: Aşırı kesinlik ve aşırı temkin",
+        "prompt_en": "Fix both problems.",
+        "comment_tr": "Üç sürüm karşılaştırılıyor.",
+        "segments": [
+          {
+            "category": "counter",
+            "label_tr": "Aşırı kesin",
+            "text": "Phones destroy the memory of every student who uses them.",
+            "note_tr": "Kanıtsız."
+          },
+          {
+            "category": "counter",
+            "label_tr": "Aşırı temkin",
+            "text": "It could perhaps be somewhat possible that phones might sometimes seem to affect memory in some way.",
+            "note_tr": "Hiçbir şey söylemiyor."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Dengeli",
+            "text": "Frequent phone use during study may make it harder for some students to remember what they have read.",
+            "note_tr": "Tek kip, net grup."
+          },
+          {
+            "category": "conclusion",
+            "label_tr": "Ders",
+            "text": "The balanced version still makes a claim that can be tested, and it does not promise more than a writer could reasonably defend.",
+            "note_tr": "İlke."
+          }
+        ]
+      }
+    ],
     "mistake": {
-      "wrong": "This proves that all students learn better online.",
-      "correct": "This suggests that some students may learn better online.",
-      "note_tr": "Küçük bir bulgu “kanıtlar” demeye yetmez."
+      "wrong": "This proves that…",
+      "correct": "This suggests that…",
+      "note_tr": "prove güçlü."
     },
+    "mistakes": [
+      {
+        "wrong": "It is likely that will rise.",
+        "correct": "It is likely to rise.",
+        "note_tr": "likely to."
+      },
+      {
+        "wrong": "It may can help.",
+        "correct": "It may help.",
+        "note_tr": "İki kip olmaz."
+      },
+      {
+        "wrong": "This suggest a link.",
+        "correct": "This suggests a link.",
+        "note_tr": "-s."
+      },
+      {
+        "wrong": "Students tend being tired.",
+        "correct": "Students tend to be tired.",
+        "note_tr": "tend to."
+      },
+      {
+        "wrong": "It might possibly maybe work.",
+        "correct": "It might work.",
+        "note_tr": "Tek işaret."
+      },
+      {
+        "wrong": "The Earth may go round the Sun.",
+        "correct": "The Earth goes round the Sun.",
+        "note_tr": "Gerçek yumuşatılmaz."
+      }
+    ],
     "exercises": [
       {
         "type": "choice",
-        "prompt_tr": "En uygun temkinli cümle?",
+        "prompt_tr": "En temkinli?",
         "sentence": null,
         "options": [
-          "This proves it.",
-          "This appears to support the idea.",
-          "This might possibly perhaps be true."
+          "might possibly affect",
+          "will cause",
+          "causes"
+        ],
+        "answer": 0,
+        "explain_tr": "might possibly."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Doğru yapı?",
+        "sentence": null,
+        "options": [
+          "likely that to increase",
+          "is likely increase",
+          "is likely to increase"
+        ],
+        "answer": 2,
+        "explain_tr": "likely to."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "\"prove\" yerine?",
+        "sentence": null,
+        "options": [
+          "promise",
+          "suggest",
+          "destroy"
         ],
         "answer": 1,
-        "explain_tr": "Tek ve net yumuşatma."
+        "explain_tr": "suggest."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Kapsam sınırlayan?",
+        "sentence": null,
+        "options": [
+          "always",
+          "in this sample",
+          "everywhere"
+        ],
+        "answer": 1,
+        "explain_tr": "Sınır."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Aşırı temkin hangisi?",
+        "sentence": null,
+        "options": [
+          "It could perhaps possibly maybe help a bit.",
+          "It may help.",
+          "It helps some."
+        ],
+        "answer": 0,
+        "explain_tr": "Yığılma."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Temkin gerektirmeyen?",
+        "sentence": null,
+        "options": [
+          "Diet may affect mood.",
+          "Exercise might help sleep.",
+          "A triangle has three sides."
+        ],
+        "answer": 2,
+        "explain_tr": "Tanım."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Güçlendirici ne zaman?",
+        "sentence": null,
+        "options": [
+          "Kanıt güçlüyse",
+          "Hiç kanıt yokken",
+          "Her cümlede"
+        ],
+        "answer": 0,
+        "explain_tr": "Koşul."
+      },
+      {
+        "type": "order",
+        "prompt_tr": "Kesinlik azalarak sırala.",
+        "items": [
+          "may rise",
+          "will rise",
+          "is likely to rise",
+          "might possibly rise"
+        ],
+        "answer": [
+          1,
+          2,
+          0,
+          3
+        ],
+        "explain_tr": "Ölçek."
       },
       {
         "type": "fill",
         "prompt_tr": "Boşluğu doldur.",
-        "sentence": "Older learners ___ to prefer written instructions. (eğilimindedir)",
+        "sentence": "The results ___ that sleep matters.",
+        "answers": [
+          "suggest",
+          "indicate"
+        ],
+        "explain_tr": "suggest"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "Young drivers ___ to take more risks.",
         "answers": [
           "tend"
         ],
-        "explain_tr": "tend to + fiil."
+        "explain_tr": "tend to"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "This is true to some ___.",
+        "answers": [
+          "extent"
+        ],
+        "explain_tr": "to some extent"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "The method appears ___ work.",
+        "answers": [
+          "to"
+        ],
+        "explain_tr": "appear to"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "We should not ___ (abartmak) these findings.",
+        "answers": [
+          "overstate"
+        ],
+        "explain_tr": "overstate"
       },
       {
         "type": "rewrite",
-        "prompt_tr": "Yumuşat.",
-        "sentence": "Social media causes loneliness.",
-        "sample_answer": "Social media use may be linked to feelings of loneliness.",
-        "explain_tr": "may + linked to nedensellik iddiasını azaltır."
+        "prompt_tr": "Temkin ekle.",
+        "sentence": "Coffee causes poor sleep.",
+        "sample_answer": "Coffee late in the day may disturb sleep in some people.",
+        "explain_tr": "may, kapsam."
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Aşırı temkini azalt.",
+        "sentence": "It may perhaps possibly be that fees could matter.",
+        "sample_answer": "Fees may matter.",
+        "explain_tr": "Tek kip."
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Kapsam ekle.",
+        "sentence": "Students prefer morning classes.",
+        "sample_answer": "Among the students we asked, most preferred morning classes.",
+        "explain_tr": "Among…"
       }
     ]
   },
   "writing_task": {
-    "prompt_en": "Write three cautious sentences about the effects of working at night.",
-    "instructions_tr": "may, tend to, suggest kullan.",
-    "min_words": 35,
-    "template_slug": "academic-argument"
+    "prompt_en": "Write a paragraph (100–140 words) reporting something you have observed, with appropriate hedging and one alternative explanation.",
+    "instructions_tr": "Temkin işaretlerinin altını çiz.",
+    "min_words": 100,
+    "template_slug": "academic-argument",
+    "checklist_tr": [
+      "Gözlem net",
+      "Kanıta uygun güç",
+      "Kapsam belirtildi",
+      "Alternatif açıklama",
+      "Temkin yığılması yok",
+      "prove yok"
+    ],
+    "extra_prompts_en": [
+      "Observation about queue times",
+      "Observation about study habits",
+      "Observation about traffic near a school",
+      "Observation about plant growth"
+    ]
   }
 }

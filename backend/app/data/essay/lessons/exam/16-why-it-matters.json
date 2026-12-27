@@ -259,11 +259,11 @@
         "prompt_tr": "\"So what?\" neyi sorar?",
         "sentence": null,
         "options": [
+          "Kelime sayısını",
           "Sonucun önemini",
-          "Yazım kuralını",
-          "Kelime sayısını"
+          "Yazım kuralını"
         ],
-        "answer": 0,
+        "answer": 1,
         "explain_tr": "Ne fark eder."
       },
       {
@@ -271,11 +271,11 @@
         "prompt_tr": "En iyi \"kim\" cevabı?",
         "sentence": null,
         "options": [
-          "everyone",
           "commuters who start work before six",
-          "people"
+          "people",
+          "everyone"
         ],
-        "answer": 1,
+        "answer": 0,
         "explain_tr": "Belirli grup."
       },
       {
@@ -295,11 +295,11 @@
         "prompt_tr": "Ölçülü ifade?",
         "sentence": null,
         "options": [
+          "destroys forever",
           "will certainly ruin",
-          "may weaken",
-          "destroys forever"
+          "may weaken"
         ],
-        "answer": 1,
+        "answer": 2,
         "explain_tr": "may."
       },
       {
@@ -307,11 +307,11 @@
         "prompt_tr": "Zincirde kaç halkadan fazlası riskli?",
         "sentence": null,
         "options": [
-          "Üç",
           "On",
-          "Sınır yok"
+          "Sınır yok",
+          "Üç"
         ],
-        "answer": 0,
+        "answer": 2,
         "explain_tr": "Abartı."
       },
       {
@@ -319,11 +319,11 @@
         "prompt_tr": "Doğru kalıp?",
         "sentence": null,
         "options": [
-          "What is at stake is public health.",
+          "What stakes is health.",
           "What is in stake is health.",
-          "What stakes is health."
+          "What is at stake is public health."
         ],
-        "answer": 0,
+        "answer": 2,
         "explain_tr": "at stake."
       },
       {
@@ -332,10 +332,10 @@
         "sentence": null,
         "options": [
           "Yalnız başlığa",
-          "Giriş, paragraf sonu ya da sonuç",
-          "Hiçbir yere"
+          "Hiçbir yere",
+          "Giriş, paragraf sonu ya da sonuç"
         ],
-        "answer": 1,
+        "answer": 2,
         "explain_tr": "Üç yer."
       },
       {

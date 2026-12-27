@@ -220,9 +220,9 @@
         "prompt_tr": "En somut sorun cümlesi?",
         "sentence": null,
         "options": [
-          "Pollution is bad.",
+          "There are problems.",
           "Morning traffic outside the school makes walking unsafe.",
-          "There are problems."
+          "Pollution is bad."
         ],
         "answer": 1,
         "explain_tr": "Kim, ne, nerede."
@@ -233,10 +233,10 @@
         "sentence": null,
         "options": [
           "Cheaper books",
-          "Automatic weekly reminders",
-          "Longer holidays"
+          "Longer holidays",
+          "Automatic weekly reminders"
         ],
-        "answer": 1,
+        "answer": 2,
         "explain_tr": "Unutmaya cevap."
       },
       {
@@ -244,9 +244,9 @@
         "prompt_tr": "Doğru yapı?",
         "sentence": null,
         "options": [
-          "the solution of the problem",
+          "the solution for to problem",
           "the solution to the problem",
-          "the solution for to problem"
+          "the solution of the problem"
         ],
         "answer": 1,
         "explain_tr": "solution to"
@@ -257,10 +257,10 @@
         "sentence": null,
         "options": [
           "This will end all waste.",
-          "This could significantly reduce waste.",
-          "Waste must vanish."
+          "Waste must vanish.",
+          "This could significantly reduce waste."
         ],
-        "answer": 1,
+        "answer": 2,
         "explain_tr": "could."
       },
       {
@@ -268,11 +268,11 @@
         "prompt_tr": "Nokta düzeni nedir?",
         "sentence": null,
         "options": [
-          "Her paragrafta sorun + çözümü",
+          "Yalnız çözümler",
           "Tüm sorunlar sonra tüm çözümler",
-          "Yalnız çözümler"
+          "Her paragrafta sorun + çözümü"
         ],
-        "answer": 0,
+        "answer": 2,
         "explain_tr": "Eşleşme kolay."
       },
       {
@@ -280,11 +280,11 @@
         "prompt_tr": "Çözümü güçlendiren?",
         "sentence": null,
         "options": [
-          "Kimin uygulayacağını söylemek",
+          "Üç kez tekrar etmek",
           "Ünlem eklemek",
-          "Üç kez tekrar etmek"
+          "Kimin uygulayacağını söylemek"
         ],
-        "answer": 0,
+        "answer": 2,
         "explain_tr": "Uygulanabilirlik."
       },
       {
@@ -292,11 +292,11 @@
         "prompt_tr": "\"feasible\" ne demek?",
         "sentence": null,
         "options": [
-          "pahalı",
           "uygulanabilir",
+          "pahalı",
           "zararlı"
         ],
-        "answer": 1,
+        "answer": 0,
         "explain_tr": "Yapılabilir."
       },
       {

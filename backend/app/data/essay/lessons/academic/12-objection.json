@@ -2,84 +2,453 @@
   "track": "academic",
   "slug": "academic-naysayer",
   "title_tr": "İtirazı sen getir",
-  "summary_tr": "Şüpheci okuyucuyu yazının içine al.",
+  "summary_tr": "Şüpheci okuyucuyu yazıya davet etmek: itirazı adlandırmak, hakkını vermek, cevaplamak ve gerekirse tezi daraltmak.",
   "level": "c1",
   "exam_relevance": [],
   "sort_order": 12,
   "steps": {
     "rule": {
       "title_tr": "Dört adım",
-      "body_md": "1. **İtirazı kur:** *A sceptical reader might ask…*\n2. **Adil anlat:** güçlü halini yaz, alay etme.\n3. **Hakkını ver:** *This worry is reasonable.*\n4. **Cevapla:** *Yet…*\n\nCevaplayamıyorsan iddianı daralt."
+      "body_md": "1. İtirazı **sen** dile getir\n2. İtiraz edeni adlandır\n3. Hakkını ver\n4. Cevapla"
     },
+    "sections": [
+      {
+        "title_tr": "Neden işe yarar?",
+        "body_md": "Okuyucu \"ama…\" dediği anda yazıdan kopar. Onu sen söylersen düşündüğünü gösterirsin ve argümanın sağlamlaşır."
+      },
+      {
+        "title_tr": "İtirazcıyı adlandır",
+        "body_md": "*Parents might reply…, economists may point out…, readers who have shared a room will object…*\n\n*Some people* yerine belirli grup."
+      },
+      {
+        "title_tr": "İtiraz kalıpları",
+        "body_md": "- *At this point, a sceptical reader might ask…*\n- *Yet is it really true that…?*\n- *Of course, many will disagree on the grounds that…*"
+      },
+      {
+        "title_tr": "Hakkını vermek",
+        "body_md": "İtirazı **en güçlü haliyle** yaz. Bir-iki cümle ayır, alay etme."
+      },
+      {
+        "title_tr": "Cevap ve taviz",
+        "body_md": "- *Although I grant that…, I still maintain that…*\n- *X is right that…, but wrong to conclude that…*\n- *This is a reason to …, not to abandon…*"
+      },
+      {
+        "title_tr": "Tezi daraltmak",
+        "body_md": "İtiraz haklıysa iddianı **değiştir**: *in large courses*, *for adults*.\n\nBu yenilgi değil, iyi düşünmenin işaretidir."
+      },
+      {
+        "title_tr": "Ölçü",
+        "body_md": "Her cümleye itiraz ekleme; en ciddi **bir-iki** tanesini seç ve yazının akışını bozmayacak yere koy."
+      }
+    ],
+    "vocab": [
+      {
+        "term": "sceptical",
+        "meaning_tr": "kuşkucu",
+        "example": "A sceptical reader may ask."
+      },
+      {
+        "term": "naysayer",
+        "meaning_tr": "karşı çıkan",
+        "example": "Answer the naysayer."
+      },
+      {
+        "term": "grant",
+        "meaning_tr": "kabul etmek",
+        "example": "I grant that it costs money."
+      },
+      {
+        "term": "maintain",
+        "meaning_tr": "savunmayı sürdürmek",
+        "example": "I maintain my view."
+      },
+      {
+        "term": "grounds",
+        "meaning_tr": "gerekçe",
+        "example": "On the grounds that…"
+      },
+      {
+        "term": "reply",
+        "meaning_tr": "cevap vermek",
+        "example": "Critics might reply."
+      },
+      {
+        "term": "of course",
+        "meaning_tr": "elbette",
+        "example": "Of course, some disagree."
+      },
+      {
+        "term": "abandon",
+        "meaning_tr": "vazgeçmek",
+        "example": "Do not abandon the plan."
+      },
+      {
+        "term": "qualify",
+        "meaning_tr": "sınırlandırmak",
+        "example": "Qualify your claim."
+      },
+      {
+        "term": "serious",
+        "meaning_tr": "ciddi",
+        "example": "A serious objection."
+      },
+      {
+        "term": "point out",
+        "meaning_tr": "belirtmek",
+        "example": "They point out a risk."
+      },
+      {
+        "term": "wrong to conclude",
+        "meaning_tr": "yanlış sonuca varmak",
+        "example": "He is wrong to conclude that."
+      },
+      {
+        "term": "anticipate",
+        "meaning_tr": "önceden görmek",
+        "example": "Anticipate objections."
+      },
+      {
+        "term": "fairly",
+        "meaning_tr": "adil biçimde",
+        "example": "State it fairly."
+      },
+      {
+        "term": "nonetheless",
+        "meaning_tr": "yine de",
+        "example": "Nonetheless, I disagree."
+      },
+      {
+        "term": "respond",
+        "meaning_tr": "yanıtlamak",
+        "example": "Respond briefly."
+      }
+    ],
     "example": {
-      "intro_tr": "İtiraz ve cevap:",
+      "intro_tr": "Dört adım:",
       "segments": [
         {
           "category": "counter",
-          "label_tr": "İtiraz",
-          "text": "A sceptical reader might ask whether small schools can afford such support."
+          "label_tr": "İtiraz + sahibi",
+          "text": "Students who work at night might say that early tutorials shut them out."
         },
         {
           "category": "transition",
-          "label_tr": "Hakkını verme",
-          "text": "The worry is reasonable, as budgets are tight."
+          "label_tr": "Hak",
+          "text": "This is a serious point, since missing sleep is not a solution."
+        },
+        {
+          "category": "transition",
+          "label_tr": "Cevap",
+          "text": "Yet the answer is to offer two times, not to cancel tutorials."
         },
         {
           "category": "conclusion",
-          "label_tr": "Cevap",
-          "text": "Yet the first step, a weekly reading hour, costs nothing but planning."
+          "label_tr": "Daraltılmış tez",
+          "text": "Small tutorials should be offered at both morning and evening hours."
         }
       ]
     },
+    "models": [
+      {
+        "title_tr": "Model: İtirazcılı paragraf",
+        "prompt_en": "Argue for written rather than spoken exams being supplemented.",
+        "comment_tr": "Belirli itirazcı; dürüst hak; cevap.",
+        "segments": [
+          {
+            "category": "opening",
+            "label_tr": "Tez",
+            "text": "Language courses should include a short spoken test alongside the written examination.",
+            "note_tr": "İddia."
+          },
+          {
+            "category": "counter",
+            "label_tr": "İtiraz",
+            "text": "Students who are shy may well object that this measures nerves rather than knowledge.",
+            "note_tr": "Belirli grup."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Hak",
+            "text": "Anyone who has forgotten a simple word in front of an examiner knows that the objection is not imaginary.",
+            "note_tr": "Dürüst."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Cevap",
+            "text": "It is, however, an argument about how the test should be run rather than whether it should exist. A conversation in pairs, with a few minutes to prepare, reduces much of the pressure.",
+            "note_tr": "Ayrım."
+          },
+          {
+            "category": "conclusion",
+            "label_tr": "Sonuç",
+            "text": "A skill that courses claim to teach ought not to disappear from their assessment because it is uncomfortable to measure.",
+            "note_tr": "Güçlü kapanış."
+          }
+        ]
+      },
+      {
+        "title_tr": "Model: Tezi daraltan yazar",
+        "prompt_en": "Revise a claim after an objection.",
+        "comment_tr": "İtiraz haklı bulunup iddia değiştiriliyor.",
+        "segments": [
+          {
+            "category": "opening",
+            "label_tr": "İlk tez",
+            "text": "All university lectures should be recorded and published.",
+            "note_tr": "Geniş."
+          },
+          {
+            "category": "counter",
+            "label_tr": "İtiraz",
+            "text": "Teachers of sensitive subjects might reply that students would stop asking personal questions if every word were stored.",
+            "note_tr": "Haklı kaygı."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Kabul",
+            "text": "I had not given this enough weight.",
+            "note_tr": "Dürüstlük."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Yeni tez",
+            "text": "The case for recording is strong for large lectures in which students mainly listen, but much weaker for discussion classes.",
+            "note_tr": "Daraltma."
+          },
+          {
+            "category": "conclusion",
+            "label_tr": "Sonuç",
+            "text": "A policy that makes this distinction keeps most of the benefit and avoids the worst of the harm.",
+            "note_tr": "Uzlaşı."
+          }
+        ]
+      }
+    ],
     "mistake": {
-      "wrong": "Only a fool would disagree with this plan.",
-      "correct": "Some may fear that the plan is costly; this concern deserves an answer.",
-      "note_tr": "Alay, kararsız okuyucuyu kaybettirir."
+      "wrong": "Some people are against. They are wrong.",
+      "correct": "Some teachers object that it takes time; this is true, but…",
+      "note_tr": "Gerekçeli."
     },
+    "mistakes": [
+      {
+        "wrong": "I grant you are stupid.",
+        "correct": "I grant that the cost is high.",
+        "note_tr": "Fikre odaklan."
+      },
+      {
+        "wrong": "Although I grant that, but I disagree.",
+        "correct": "Although I grant that, I disagree.",
+        "note_tr": "but yok."
+      },
+      {
+        "wrong": "On the grounds of it is costly.",
+        "correct": "On the grounds that it is costly.",
+        "note_tr": "grounds that."
+      },
+      {
+        "wrong": "(Zayıf itiraz uydurmak)",
+        "correct": "(En güçlü itirazı seçmek)",
+        "note_tr": "Straw man."
+      },
+      {
+        "wrong": "Critics point that the plan fails.",
+        "correct": "Critics point out that the plan fails.",
+        "note_tr": "point out."
+      },
+      {
+        "wrong": "He is wrong to concluding that.",
+        "correct": "He is wrong to conclude that.",
+        "note_tr": "to + yalın."
+      }
+    ],
     "exercises": [
       {
         "type": "choice",
-        "prompt_tr": "Hangisi itirazı adil anlatıyor?",
+        "prompt_tr": "İlk adım?",
         "sentence": null,
         "options": [
-          "Silly people say it is bad.",
-          "Some parents worry that the change will lengthen the day.",
-          "There is no real objection."
+          "Konuyu kapat",
+          "Özür dile",
+          "İtirazı sen dile getir"
         ],
-        "answer": 1,
-        "explain_tr": "Kim, neden kaygılı belli."
+        "answer": 2,
+        "explain_tr": "Naysayer."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "En iyi itirazcı tanımı?",
+        "sentence": null,
+        "options": [
+          "some people",
+          "everyone",
+          "night-shift students"
+        ],
+        "answer": 2,
+        "explain_tr": "Belirli."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "\"I grant that\" anlamı?",
+        "sentence": null,
+        "options": [
+          "Soruyorum",
+          "Reddediyorum",
+          "Kabul ediyorum ki"
+        ],
+        "answer": 2,
+        "explain_tr": "Taviz."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "İtiraz haklıysa?",
+        "sentence": null,
+        "options": [
+          "Yok say",
+          "Hakaret et",
+          "Tezi daralt"
+        ],
+        "answer": 2,
+        "explain_tr": "Qualify."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Doğru yapı?",
+        "sentence": null,
+        "options": [
+          "on the grounds that",
+          "on the ground of that",
+          "in grounds"
+        ],
+        "answer": 0,
+        "explain_tr": "Kalıp."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Kaç itiraz genellikle yeter?",
+        "sentence": null,
+        "options": [
+          "On beş",
+          "Her cümlede",
+          "Bir-iki ciddi"
+        ],
+        "answer": 2,
+        "explain_tr": "Ölçü."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Adil aktarım?",
+        "sentence": null,
+        "options": [
+          "Opponents worry about privacy.",
+          "Only lazy people oppose it.",
+          "Haters disagree."
+        ],
+        "answer": 0,
+        "explain_tr": "Saygı."
+      },
+      {
+        "type": "order",
+        "prompt_tr": "Sırala.",
+        "items": [
+          "Still, a short limit would solve much of this.",
+          "Cafés should welcome students.",
+          "That concern is understandable.",
+          "Owners may say laptops block tables."
+        ],
+        "answer": [
+          1,
+          3,
+          2,
+          0
+        ],
+        "explain_tr": "Tez, itiraz, hak, cevap."
       },
       {
         "type": "fill",
         "prompt_tr": "Boşluğu doldur.",
-        "sentence": "This concern is understandable; ___, the evidence is limited. (ancak)",
+        "sentence": "I ___ that the plan is not cheap.",
         "answers": [
-          "however",
-          "nevertheless"
+          "grant"
         ],
-        "explain_tr": "; however,"
+        "explain_tr": "grant"
       },
       {
-        "type": "order",
-        "prompt_tr": "Sıraya koy.",
-        "items": [
-          "That risk is real.",
-          "Someone may object that online courses isolate learners.",
-          "Regular group tasks, however, can reduce it."
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "A ___ (kuşkucu) reader might disagree.",
+        "answers": [
+          "sceptical"
         ],
-        "answer": [
-          1,
-          0,
-          2
+        "explain_tr": "sceptical"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "They object on the ___ that it is unfair.",
+        "answers": [
+          "grounds"
         ],
-        "explain_tr": "İtiraz, hak verme, cevap."
+        "explain_tr": "on the grounds that"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "This is no reason to ___ the idea.",
+        "answers": [
+          "abandon"
+        ],
+        "explain_tr": "abandon"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "Critics point ___ that data are missing.",
+        "answers": [
+          "out"
+        ],
+        "explain_tr": "point out"
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "İtirazcıyı adlandır.",
+        "sentence": "Some people dislike the rule.",
+        "sample_answer": "Parents of very young children may find the rule difficult.",
+        "explain_tr": "Belirli."
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Kabul + cevap.",
+        "sentence": "It costs a lot. Do it anyway.",
+        "sample_answer": "Although it is costly, the savings in later repairs justify it.",
+        "explain_tr": "Although."
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Tezi daralt.",
+        "sentence": "Phones should be banned in schools.",
+        "sample_answer": "Phones should be put away during lessons in primary schools.",
+        "explain_tr": "Kapsam."
       }
     ]
   },
   "writing_task": {
-    "prompt_en": "Write an objection to your own idea and answer it.",
-    "instructions_tr": "Adil anlat, hak ver, cevapla.",
-    "min_words": 70,
-    "template_slug": "academic-argument"
+    "prompt_en": "Write a paragraph (120–160 words) defending a view, introducing a named sceptic, granting their point and replying.",
+    "instructions_tr": "Gerekirse tezini daralt.",
+    "min_words": 120,
+    "template_slug": "academic-argument",
+    "checklist_tr": [
+      "İtirazcı belirli",
+      "İtiraz güçlü ve adil",
+      "Hak verildi",
+      "Cevap gerekçeli",
+      "Tez tutarlı ya da daraltıldı",
+      "although…but yok"
+    ],
+    "extra_prompts_en": [
+      "Silent study floors",
+      "Compulsory internships",
+      "Free museum entry",
+      "A four-day study week"
+    ]
   }
 }

@@ -42,7 +42,7 @@
           "opening"
         ],
         "word_target": 45,
-        "hint_tr": "Konuyu kendi sözlerinle aktar, sonra görüşünü tek cümlede söyle."
+        "hint_tr": "1) Soruyu kendi sözlerinle yeniden yaz; soru cümlesini kopyalama. 2) Görüşünü tek cümlede net söyle. 3) İstersen iki nedenini kısaca haber ver. Başlangıç: \"I firmly believe that ... because ...\""
       },
       {
         "key": "body1",
@@ -54,7 +54,7 @@
           "recommend"
         ],
         "word_target": 95,
-        "hint_tr": "En güçlü nedenin + somut bir örnek."
+        "hint_tr": "En güçlü nedenini konu cümlesinde söyle, nasıl işlediğini 2 cümleyle açıkla, somut bir örnek ver ve görüşüne bağla. Tek paragrafta tek fikir. Başlangıç: \"The main reason is that ... For instance, ...\""
       },
       {
         "key": "body2",
@@ -66,7 +66,7 @@
           "transition"
         ],
         "word_target": 90,
-        "hint_tr": "Karşı görüşü kabul et, sonra neden yetersiz olduğunu göster."
+        "hint_tr": "Karşı görüşü adil biçimde aktar, haklı yanını kabul et, sonra neden yeterli olmadığını gösterip kendi ikinci nedenine geç. Başlangıç: \"Admittedly, ... However, ...\""
       },
       {
         "key": "conclusion",
@@ -78,7 +78,7 @@
           "recommend"
         ],
         "word_target": 40,
-        "hint_tr": "Görüşünü farklı kelimelerle yinele. Yeni fikir ekleme."
+        "hint_tr": "Görüşünü farklı sözcüklerle yinele ve iki nedeni tek cümlede topla. Yeni fikir ya da örnek ekleme. Başlangıç: \"In conclusion, ... for the reasons given above.\""
       }
     ],
     "sort_order": 1
@@ -126,7 +126,7 @@
           "opening"
         ],
         "word_target": 45,
-        "hint_tr": "Tartışmayı tanıt, iki görüşü de ele alacağını ve görüşünü söyle."
+        "hint_tr": "1) Konuyu kendi sözlerinle tanıt. 2) İki görüşü de adlandır. 3) Kendi tarafını bir cümleyle söyle: soru görüşünü istiyor. Başlangıç: \"While some people argue that ..., others believe that ... In my view, ...\""
       },
       {
         "key": "body1",
@@ -138,7 +138,7 @@
           "recommend"
         ],
         "word_target": 95,
-        "hint_tr": "Birinci görüş: neden savunuluyor? Örnek ver."
+        "hint_tr": "Birinci görüşü savunanların gerekçesini açıkla ve örnek ver. Burada onu çürütme; önce adil anlat. Başlangıç: \"Those who support this view point out that ...\""
       },
       {
         "key": "body2",
@@ -150,7 +150,7 @@
           "recommend"
         ],
         "word_target": 90,
-        "hint_tr": "İkinci görüş: neden savunuluyor? Örnek ver."
+        "hint_tr": "İkinci görüşün gerekçesini ve örneğini ver; kendi görüşün buradaysa neden daha güçlü olduğunu göster. Başlangıç: \"On the other hand, there is a stronger case for ... because ...\""
       },
       {
         "key": "conclusion",
@@ -162,7 +162,7 @@
           "recommend"
         ],
         "word_target": 40,
-        "hint_tr": "Hangi tarafa yakın olduğunu ve nedenini söyle."
+        "hint_tr": "İki tarafı tartıp hangisine yakın olduğunu ve belirleyici nedeni yaz. Başlangıç: \"Weighing both sides, I believe that ...\""
       }
     ],
     "sort_order": 2
@@ -210,7 +210,7 @@
           "opening"
         ],
         "word_target": 45,
-        "hint_tr": "Konuyu aktar; iki tarafı da inceleyeceğini (soruyorsa hangisinin ağır bastığını) söyle."
+        "hint_tr": "Konuyu kendi sözlerinle aktar. Soru \"outweigh\" diyorsa hangi tarafın ağır bastığını hemen söyle; demiyorsa iki tarafı inceleyeceğini belirt."
       },
       {
         "key": "body1",
@@ -222,7 +222,7 @@
           "recommend"
         ],
         "word_target": 95,
-        "hint_tr": "En önemli avantaj(lar) + örnek."
+        "hint_tr": "En önemli bir ya da iki avantajı seç. Her biri için: ne sağlıyor, kime, hangi örnekte? Liste yapma, açıkla. Başlangıç: \"The most obvious benefit is that ...\""
       },
       {
         "key": "body2",
@@ -234,7 +234,7 @@
           "transition"
         ],
         "word_target": 90,
-        "hint_tr": "En önemli dezavantaj(lar) + örnek."
+        "hint_tr": "En önemli dezavantajları aynı derinlikte ele al; mümkünse hangi koşulda ortaya çıktığını söyle. Başlangıç: \"On the downside, ...\""
       },
       {
         "key": "conclusion",
@@ -246,7 +246,7 @@
           "recommend"
         ],
         "word_target": 40,
-        "hint_tr": "Hangi taraf ağır basıyor? Net söyle."
+        "hint_tr": "Ağır basan tarafı net söyle ve nedenini bir cümleyle ver. Koşul ekleyebilirsin: \"... provided that ...\""
       }
     ],
     "sort_order": 3
@@ -294,7 +294,7 @@
           "opening"
         ],
         "word_target": 45,
-        "hint_tr": "Sorunu kendi sözlerinle tanıt ve yazının ne yapacağını söyle."
+        "hint_tr": "Sorunu kendi sözlerinle tanıt, neden önemli olduğunu bir cümleyle belirt ve yazının neyi ele alacağını söyle. Başlangıç: \"This essay examines the causes of ... and suggests ...\""
       },
       {
         "key": "body1",
@@ -306,7 +306,7 @@
           "recommend"
         ],
         "word_target": 95,
-        "hint_tr": "Sorunlar/nedenler: en fazla iki tane, açıklayarak."
+        "hint_tr": "En fazla iki sorun ya da neden seç. Her birini nasıl işlediğini göstererek açıkla; yalnız adını yazma. Başlangıç: \"One major cause is that ... As a result, ...\""
       },
       {
         "key": "body2",
@@ -318,7 +318,7 @@
           "recommend"
         ],
         "word_target": 90,
-        "hint_tr": "Her nedene karşılık bir çözüm: kim, ne yapacak?"
+        "hint_tr": "Her nedene karşılık bir çözüm ver: kim, ne yapacak, nasıl işe yarayacak ve hangi koşulda? Başlangıç: \"To address this, local authorities could ... This would ...\""
       },
       {
         "key": "conclusion",
@@ -330,7 +330,7 @@
           "recommend"
         ],
         "word_target": 40,
-        "hint_tr": "Sorunu ve ana çözümü özetle."
+        "hint_tr": "Sorunu ve ana çözümleri yeni sözcüklerle özetle; beklenen etkiyi ölçülü dille söyle: \"... is likely to ...\""
       }
     ],
     "sort_order": 4
@@ -378,7 +378,7 @@
           "opening"
         ],
         "word_target": 45,
-        "hint_tr": "Konuyu aktar, iki soruya da kısa cevabını ver."
+        "hint_tr": "Konuyu aktar ve iki soruya da birer cümlelik kısa cevap ver; okuyucu yönünü baştan bilsin."
       },
       {
         "key": "body1",
@@ -390,7 +390,7 @@
           "recommend"
         ],
         "word_target": 95,
-        "hint_tr": "Birinci sorunun cevabı."
+        "hint_tr": "Yalnız birinci soruyu cevapla: konu cümlesi, açıklama, örnek. Sorudaki anahtar sözcüğü kullan."
       },
       {
         "key": "body2",
@@ -402,7 +402,7 @@
           "recommend"
         ],
         "word_target": 90,
-        "hint_tr": "İkinci sorunun cevabı."
+        "hint_tr": "Yalnız ikinci soruyu cevapla ve aynı derinlikte yaz; bu paragraf kısa kalırsa görev eksik sayılır."
       },
       {
         "key": "conclusion",
@@ -414,7 +414,7 @@
           "recommend"
         ],
         "word_target": 40,
-        "hint_tr": "İki cevabı birer cümleyle özetle."
+        "hint_tr": "İki cevabı birer cümleyle özetle. Yeni fikir ekleme."
       }
     ],
     "sort_order": 5
@@ -457,7 +457,7 @@
           "opening"
         ],
         "word_target": 25,
-        "hint_tr": "Soruya doğrudan cevap ver."
+        "hint_tr": "İlk cümlede sorulan soruya doğrudan cevap ver. Soruyu tekrar etme. Başlangıç: \"I think the most important factor is ... \""
       },
       {
         "key": "reason",
@@ -469,7 +469,7 @@
           "recommend"
         ],
         "word_target": 75,
-        "hint_tr": "Bir güçlü neden ve somut örnek; başka bir öğrencinin fikrine değinebilirsin."
+        "hint_tr": "Tek güçlü neden seç ve somut, kendine ait bir örnekle aç. İstersen bir öğrencinin fikrine değin: \"I see why Alex mentions ..., but ...\". Uzun giriş yapma."
       },
       {
         "key": "wrap",
@@ -481,7 +481,7 @@
           "recommend"
         ],
         "word_target": 20,
-        "hint_tr": "Tek cümleyle noktayı koy."
+        "hint_tr": "Nedenini soruya bağlayan tek cümle yaz ve dur. Süre yaklaşık 10 dakika; son bir dakikayı kontrole ayır."
       }
     ],
     "sort_order": 6
@@ -534,7 +534,7 @@
           "opening"
         ],
         "word_target": 8,
-        "hint_tr": "Dear ... / Hi ..."
+        "hint_tr": "Alıcıyı tanıyorsan \"Hi + ad\", resmîyse \"Dear Professor/Mr/Ms + soyad\"."
       },
       {
         "key": "purpose",
@@ -545,7 +545,7 @@
           "opening"
         ],
         "word_target": 30,
-        "hint_tr": "Neden yazıyorsun?"
+        "hint_tr": "İlk iki cümlede neden yazdığını söyle. Başlangıç: \"I am writing to ask about ...\" ya da \"I wanted to let you know that ...\""
       },
       {
         "key": "details",
@@ -557,7 +557,7 @@
           "recommend"
         ],
         "word_target": 45,
-        "hint_tr": "İstenen her maddeyi tek tek karşıla."
+        "hint_tr": "Görevdeki her maddeyi ayrı bir-iki cümleyle karşıla; hiçbirini atlama. Kim, ne, ne zaman bilgilerini somut ver."
       },
       {
         "key": "request",
@@ -568,7 +568,7 @@
           "recommend"
         ],
         "word_target": 20,
-        "hint_tr": "Ne istiyorsun?"
+        "hint_tr": "Tek ve net bir istek yaz: \"Could you let me know whether ...?\""
       },
       {
         "key": "closing",
@@ -579,7 +579,7 @@
           "conclusion"
         ],
         "word_target": 7,
-        "hint_tr": "Kind regards + ad."
+        "hint_tr": "Kısa teşekkür + \"Kind regards\" / \"Best\" + adın. Tonu selamlamayla uyumlu tut."
       }
     ],
     "sort_order": 7
@@ -627,7 +627,7 @@
           "opening"
         ],
         "word_target": 40,
-        "hint_tr": "Genel konuyu tanıt."
+        "hint_tr": "Soruyu kendi sözlerinle genel bir bağlama oturt ve hangi iki maddeyi ele alacağını sezdir. Görüşünü burada ya da sonda söyleyebilirsin."
       },
       {
         "key": "body1",
@@ -639,7 +639,7 @@
           "recommend"
         ],
         "word_target": 80,
-        "hint_tr": "Seçtiğin birinci madde + gerekçe."
+        "hint_tr": "Verilen notlardan birini seç: konu cümlesi, gerekçe, örnek. Notu kopyalamak yerine kendi sözlerinle yaz."
       },
       {
         "key": "body2",
@@ -651,7 +651,7 @@
           "recommend"
         ],
         "word_target": 80,
-        "hint_tr": "Seçtiğin ikinci madde + gerekçe."
+        "hint_tr": "İkinci maddeyi aynı düzende işle ve birinciyle ilişkisini kur: \"Equally important is ...\""
       },
       {
         "key": "conclusion",
@@ -663,7 +663,7 @@
           "recommend"
         ],
         "word_target": 45,
-        "hint_tr": "Hangisi daha önemli? Nedenini söyle."
+        "hint_tr": "Hangisinin daha önemli olduğunu ve neden olduğunu net söyle; soru bunu istiyor. Başlangıç: \"On balance, ... matters more because ...\""
       }
     ],
     "sort_order": 8
@@ -716,7 +716,7 @@
           "opening"
         ],
         "word_target": 8,
-        "hint_tr": "Kişiye adıyla hitap et."
+        "hint_tr": "Adıyla hitap et: \"Dear Ms ...\". Addan emin değilsen kontrol et."
       },
       {
         "key": "purpose",
@@ -727,7 +727,7 @@
           "opening"
         ],
         "word_target": 30,
-        "hint_tr": "Neden yazdığını ilk cümlede söyle."
+        "hint_tr": "İlk cümlede neden yazdığını ve neyi önerdiğini söyle. Gerekiyorsa gördüğün sorunu tek cümleyle ekle. Başlangıç: \"I am writing to propose ...\""
       },
       {
         "key": "benefit",
@@ -739,7 +739,7 @@
           "recommend"
         ],
         "word_target": 60,
-        "hint_tr": "Karşı tarafın kazancını somut anlat."
+        "hint_tr": "Özellik değil sonuç yaz: karşı taraf ne kazanacak (zaman, maliyet, kolaylık)? Uydurma rakam verme; tahminse \"we estimate\" de."
       },
       {
         "key": "request",
@@ -750,7 +750,7 @@
           "recommend"
         ],
         "word_target": 35,
-        "hint_tr": "Tek ve net bir sonraki adım iste."
+        "hint_tr": "Tek bir sonraki adım iste ve tarih ver: \"Could we arrange a 20-minute call next week?\""
       },
       {
         "key": "closing",
@@ -761,7 +761,7 @@
           "conclusion"
         ],
         "word_target": 17,
-        "hint_tr": "Teşekkür et."
+        "hint_tr": "Zaman ayırdığı için teşekkür et, soru sorabileceğini belirt, \"Kind regards\" + ad."
       }
     ],
     "sort_order": 9
@@ -809,7 +809,7 @@
           "opening"
         ],
         "word_target": 35,
-        "hint_tr": "Ne incelendi, neden?"
+        "hint_tr": "Neyin, neden incelendiğini iki cümleyle söyle. Meşgul okuyucu için asıl öneriyi ilk cümleye de koyabilirsin."
       },
       {
         "key": "findings",
@@ -821,7 +821,7 @@
           "recommend"
         ],
         "word_target": 50,
-        "hint_tr": "En önemli 2–3 sonuç, sayılarla."
+        "hint_tr": "Kararı etkileyen 2–3 bulguyu ver; elindeki sayıları karşılaştırmayla sun, ayrıntıyı rapora bırak."
       },
       {
         "key": "recommendation",
@@ -832,7 +832,7 @@
           "recommend"
         ],
         "word_target": 45,
-        "hint_tr": "Ne yapılmalı?"
+        "hint_tr": "Ne yapılmasını önerdiğini ve temel gerekçeyi yaz; maliyet ve ana riski de belirt. Başlangıç: \"We recommend that ...\""
       },
       {
         "key": "next",
@@ -843,7 +843,7 @@
           "conclusion"
         ],
         "word_target": 30,
-        "hint_tr": "Kim, ne zaman?"
+        "hint_tr": "Hangi kararı, kimden, ne zamana kadar istediğini söyle: \"Approval is requested by ...\""
       }
     ],
     "sort_order": 10
@@ -896,7 +896,7 @@
           "opening"
         ],
         "word_target": 8,
-        "hint_tr": "Resmî hitap."
+        "hint_tr": "Ad biliniyorsa \"Dear Mr/Ms ...\", bilinmiyorsa \"Dear Sir or Madam\"."
       },
       {
         "key": "purpose",
@@ -907,7 +907,7 @@
           "opening"
         ],
         "word_target": 35,
-        "hint_tr": "Ne oldu, ne zaman?"
+        "hint_tr": "Ne aldığını ve ne olduğunu tarih ve sipariş numarasıyla söyle. Başlangıç: \"I am writing to complain about ...\""
       },
       {
         "key": "details",
@@ -919,7 +919,7 @@
           "recommend"
         ],
         "word_target": 50,
-        "hint_tr": "Suçlamadan, olgularla yaz."
+        "hint_tr": "Olguları sırayla yaz: ne zaman ne oldu, sana etkisi ne? Sıfat ve suçlama yerine gözlem kullan. Kanıtın varsa ekle."
       },
       {
         "key": "request",
@@ -930,7 +930,7 @@
           "recommend"
         ],
         "word_target": 35,
-        "hint_tr": "Ne bekliyorsun ya da ne yapacaksın?"
+        "hint_tr": "Ne istediğini açıkça yaz (iade, değişim, onarım) ve makul bir süre ver: \"within ten days\"."
       },
       {
         "key": "closing",
@@ -941,7 +941,7 @@
           "conclusion"
         ],
         "word_target": 12,
-        "hint_tr": "Nazik bitir."
+        "hint_tr": "\"I look forward to your reply.\" + \"Yours faithfully/sincerely\" + ad."
       }
     ],
     "sort_order": 11
@@ -989,7 +989,7 @@
           "opening"
         ],
         "word_target": 8,
-        "hint_tr": "Ekibe hitap et."
+        "hint_tr": "\"Hi all\" ya da \"Dear team\"."
       },
       {
         "key": "purpose",
@@ -1000,7 +1000,7 @@
           "opening"
         ],
         "word_target": 20,
-        "hint_tr": "Hangi toplantı?"
+        "hint_tr": "Hangi toplantı, hangi gün ve neden yazdığın: \"Thank you for joining ... Here is a short record.\""
       },
       {
         "key": "decisions",
@@ -1012,7 +1012,7 @@
           "recommend"
         ],
         "word_target": 65,
-        "hint_tr": "Kim, neyi, ne zamana?"
+        "hint_tr": "Kararları ve görevleri ayır. Her görevde ad + iş + tarih olsun: \"Ece will book the room by Friday.\" Açık kalan konuyu ayrıca yaz."
       },
       {
         "key": "closing",
@@ -1023,7 +1023,7 @@
           "conclusion"
         ],
         "word_target": 27,
-        "hint_tr": "Eksik varsa bildirmelerini iste."
+        "hint_tr": "Düzeltme için süre tanı ve sonraki toplantıyı belirt: \"Please tell me by Wednesday if I have missed anything.\""
       }
     ],
     "sort_order": 12
@@ -1066,7 +1066,7 @@
           "opening"
         ],
         "word_target": 35,
-        "hint_tr": "Raporun amacı."
+        "hint_tr": "Raporun amacını ve bilgiyi nasıl topladığını yaz. Başlangıç: \"The aim of this report is to ...\""
       },
       {
         "key": "findings",
@@ -1078,7 +1078,7 @@
           "recommend"
         ],
         "word_target": 90,
-        "hint_tr": "Alt başlık kullanabilirsin."
+        "hint_tr": "Yalnız gözlemlediklerini yaz; alt başlıklarla grupla. Yorum ve öneriyi buraya karıştırma."
       },
       {
         "key": "conclusion",
@@ -1090,7 +1090,7 @@
           "recommend"
         ],
         "word_target": 75,
-        "hint_tr": "Bulgulara dayan."
+        "hint_tr": "Bulguların ne anlama geldiğini söyle ve uygulanabilir öneri ver: \"It is recommended that ...\". Yeni bulgu ekleme."
       }
     ],
     "sort_order": 13
@@ -1138,7 +1138,7 @@
           "opening"
         ],
         "word_target": 50,
-        "hint_tr": "Boşluk ve amaç."
+        "hint_tr": "Konunun bağlamını, bilinmeyeni ve çalışmanın amacını ver. Başlangıç: \"Little is known about ... This study examines ...\""
       },
       {
         "key": "method",
@@ -1150,7 +1150,7 @@
           "recommend"
         ],
         "word_target": 45,
-        "hint_tr": "Kim, nasıl?"
+        "hint_tr": "Kim, kaç kişi, hangi yöntem, ne kadar süre? Geçmiş zaman ve çoğunlukla edilgen: \"Data were collected ...\""
       },
       {
         "key": "results",
@@ -1162,7 +1162,7 @@
           "recommend"
         ],
         "word_target": 55,
-        "hint_tr": "Ana sonuç."
+        "hint_tr": "En önemli bulguyu somut yaz. \"Results are discussed\" deme. Henüz bulgu yoksa planlandığını açıkça belirt."
       },
       {
         "key": "conclusion",
@@ -1174,7 +1174,7 @@
           "recommend"
         ],
         "word_target": 30,
-        "hint_tr": "Ne anlama geliyor? Temkinli dil kullan."
+        "hint_tr": "Bulgunun anlamını temkinli dille söyle: \"These findings suggest that ...\""
       }
     ],
     "sort_order": 14
@@ -1217,7 +1217,7 @@
           "opening"
         ],
         "word_target": 70,
-        "hint_tr": "Konu neden önemli?"
+        "hint_tr": "Konuya yakın bir cümleyle başla, neden önemli olduğunu göster ve dar konuya in. \"Since the beginning of time\" gibi açılışlardan kaçın."
       },
       {
         "key": "gap",
@@ -1229,7 +1229,7 @@
           "transition"
         ],
         "word_target": 80,
-        "hint_tr": "Neyi henüz bilmiyoruz?"
+        "hint_tr": "Okuduğun kaynakların neyi ele aldığını, neyin eksik kaldığını yaz: \"However, less attention has been paid to ...\". Okumadığın çalışmayı anma."
       },
       {
         "key": "question",
@@ -1240,7 +1240,7 @@
           "opening"
         ],
         "word_target": 70,
-        "hint_tr": "Amaç ve soru."
+        "hint_tr": "Amacı ve tek, cevaplanabilir araştırma sorusunu yaz; ardından yazının sırasını bir cümleyle ver."
       }
     ],
     "sort_order": 15
@@ -1288,7 +1288,7 @@
           "opening"
         ],
         "word_target": 25,
-        "hint_tr": "Tek cümle."
+        "hint_tr": "Tartışılabilir ve sınırlı bir iddiayı tek cümlede yaz: kim için, hangi koşulda?"
       },
       {
         "key": "evidence",
@@ -1300,7 +1300,7 @@
           "recommend"
         ],
         "word_target": 60,
-        "hint_tr": "Kaynak ya da veri."
+        "hint_tr": "Gerekçeni ve gerçekten sahip olduğun kanıtı ver; kaynağı atıfla göster ve kanıtın iddiayı nasıl desteklediğini açıkla."
       },
       {
         "key": "limit",
@@ -1312,7 +1312,7 @@
           "transition"
         ],
         "word_target": 45,
-        "hint_tr": "Hangi itiraz olabilir?"
+        "hint_tr": "Makul bir itirazı ya da iddianın geçerli olmadığı durumu yaz, sonra cevapla ya da kapsamı daralt."
       },
       {
         "key": "wrap",
@@ -1324,7 +1324,7 @@
           "recommend"
         ],
         "word_target": 30,
-        "hint_tr": "İddiaya dön."
+        "hint_tr": "Kanıtın izin verdiği güçte iddiaya dön: \"This suggests that ...\""
       }
     ],
     "sort_order": 16
@@ -1367,7 +1367,7 @@
           "opening"
         ],
         "word_target": 40,
-        "hint_tr": "Soru, sahne ya da itiraf."
+        "hint_tr": "İlk cümle tek başına merak uyandırsın: küçük bir sahne, soru ya da itiraf. Ardından okuyucuya ne bulacağını söyle."
       },
       {
         "key": "story",
@@ -1379,7 +1379,7 @@
           "recommend"
         ],
         "word_target": 140,
-        "hint_tr": "Kısa paragraflar, kişisel örnek."
+        "hint_tr": "2–4 kısa paragraf yaz. Başından geçeni sırayla anlat, en az bir somut ayrıntı ve ne öğrendiğini ekle."
       },
       {
         "key": "closing",
@@ -1390,7 +1390,7 @@
           "conclusion"
         ],
         "word_target": 40,
-        "hint_tr": "Okura soru sor."
+        "hint_tr": "Girişe küçük bir dönüş yap, tek cümlelik öneri ver ve okura gerçekten merak ettiğin bir soru sor."
       }
     ],
     "sort_order": 17
@@ -1438,7 +1438,7 @@
           "opening"
         ],
         "word_target": 40,
-        "hint_tr": "Net söyle."
+        "hint_tr": "Görüşünü ilk paragrafta açıkça söyle: \"In my view, ...\""
       },
       {
         "key": "reasons",
@@ -1450,7 +1450,7 @@
           "recommend"
         ],
         "word_target": 100,
-        "hint_tr": "İki neden + örnek."
+        "hint_tr": "İki somut neden ver; her birine günlük hayattan bir örnek ekle. \"For one thing, ... On top of that, ...\""
       },
       {
         "key": "other",
@@ -1462,7 +1462,7 @@
           "transition"
         ],
         "word_target": 50,
-        "hint_tr": "Dürüstçe yer ver."
+        "hint_tr": "Karşı görüşün haklı yanını söyle, sonra neden yine de fikrini değiştirmediğini göster: \"Fair enough, ... but ...\""
       },
       {
         "key": "wrap",
@@ -1474,7 +1474,7 @@
           "recommend"
         ],
         "word_target": 30,
-        "hint_tr": "Akılda kalıcı bitir."
+        "hint_tr": "Yeni neden açma. Öneriyle, girişe dönerek ya da soruyla bitir."
       }
     ],
     "sort_order": 18
@@ -1522,7 +1522,7 @@
           "opening"
         ],
         "word_target": 30,
-        "hint_tr": "Neyi denedin?"
+        "hint_tr": "Neyi, ne zaman, ne kadar süre denediğini söyle; okuyucu yargını buna göre tartar."
       },
       {
         "key": "good",
@@ -1534,7 +1534,7 @@
           "recommend"
         ],
         "word_target": 60,
-        "hint_tr": "Somut ayrıntı."
+        "hint_tr": "En iyi iki yanı ölçülebilir ya da görülebilir ayrıntıyla yaz."
       },
       {
         "key": "bad",
@@ -1546,7 +1546,7 @@
           "transition"
         ],
         "word_target": 40,
-        "hint_tr": "Ölçülü ol."
+        "hint_tr": "Zayıf yanı dürüst ve ölçülü anlat; kişileri hedef alma, sonunu ele verme."
       },
       {
         "key": "verdict",
@@ -1558,7 +1558,7 @@
           "recommend"
         ],
         "word_target": 30,
-        "hint_tr": "Kime önerirsin?"
+        "hint_tr": "Kime uyup kime uymayacağını ve genel puanını söyle: \"I would recommend it to ...\""
       }
     ],
     "sort_order": 19
@@ -1581,7 +1581,7 @@
           "opening"
         ],
         "word_target": 50,
-        "hint_tr": "Tartışmayı ve cevap vereceğin görüşü anlat."
+        "hint_tr": "Cevap vereceğin görüşü adil biçimde ve bir iki cümlede aktar: \"Many people argue that ...\". Karikatürleştirme."
       },
       {
         "key": "reply",
@@ -1593,7 +1593,7 @@
           "opening"
         ],
         "word_target": 90,
-        "hint_tr": "Katıl / karşı çık / kısmen; gerekçe ve örnek ver."
+        "hint_tr": "Katılıyor, karşı çıkıyor ya da kısmen katılıyorsan bunu ilk cümlede belli et; gerekçe ve somut örnek ver."
       },
       {
         "key": "objection",
@@ -1604,7 +1604,7 @@
           "counter"
         ],
         "word_target": 80,
-        "hint_tr": "Güçlü bir itirazı adil anlat, sonra cevapla."
+        "hint_tr": "En güçlü itirazı seç, sahibini adlandır, hakkını ver ve cevapla: \"Of course, ... may object that ... Yet ...\""
       },
       {
         "key": "why",
@@ -1615,7 +1615,7 @@
           "conclusion"
         ],
         "word_target": 40,
-        "hint_tr": "Kimi ilgilendiriyor, ne değişir?"
+        "hint_tr": "\"Peki bundan ne çıkar?\" sorusunu cevapla: kimi etkiliyor, ne değişmeli?"
       }
     ],
     "model_essay": {
@@ -1663,7 +1663,7 @@
           "transition"
         ],
         "word_target": 70,
-        "hint_tr": "Yazarın ana iddiası; liste yapma."
+        "hint_tr": "Yazarın ana iddiasını kendi sözlerinle ve atıfla ver; paragraf paragraf liste yapma."
       },
       {
         "key": "response",
@@ -1674,7 +1674,7 @@
           "transition"
         ],
         "word_target": 70,
-        "hint_tr": "Neye, neden katılıyorsun ya da katılmıyorsun?"
+        "hint_tr": "Hangi noktaya, neden katıldığını ya da katılmadığını söyle; kendi gerekçe ve kanıtını ekle. \"X is right that ..., but ...\""
       },
       {
         "key": "limit",
@@ -1685,7 +1685,7 @@
           "counter"
         ],
         "word_target": 50,
-        "hint_tr": "Kendi yanıtına gelebilecek itiraz."
+        "hint_tr": "Senin cevabına yöneltilebilecek itirazı ya da sınırı yaz ve kısaca karşıla."
       },
       {
         "key": "close",
@@ -1696,7 +1696,7 @@
           "conclusion"
         ],
         "word_target": 30,
-        "hint_tr": "Tek cümlelik çıkarım."
+        "hint_tr": "Tartışmaya ne kattığını tek cümleyle belirt."
       }
     ],
     "model_essay": {
@@ -1746,7 +1746,7 @@
           "opening"
         ],
         "word_target": 20,
-        "hint_tr": "Konu + ana fikir."
+        "hint_tr": "Topic sentence: konu + ana fikir. Örnek kalıp: \"... has several benefits for ...\""
       },
       {
         "key": "support",
@@ -1757,7 +1757,7 @@
           "transition"
         ],
         "word_target": 80,
-        "hint_tr": "2 destek, her birine örnek."
+        "hint_tr": "İki destek cümlesi ver; her birini bir açıklama ve örnekle aç. Geçiş: \"First, ... For example, ... Second, ...\""
       },
       {
         "key": "close",
@@ -1768,7 +1768,7 @@
           "conclusion"
         ],
         "word_target": 20,
-        "hint_tr": "Yeni fikir açma."
+        "hint_tr": "Ana fikri farklı sözcüklerle yinele; yeni nokta açma."
       }
     ],
     "model_essay": {
@@ -1811,7 +1811,7 @@
           "opening"
         ],
         "word_target": 50,
-        "hint_tr": "Konu ve thesis."
+        "hint_tr": "Konuyu 2–3 cümleyle tanıt ve thesis'te neden mi, sonuç mu (ya da ikisi) ele alacağını söyle."
       },
       {
         "key": "body1",
@@ -1822,7 +1822,7 @@
           "transition"
         ],
         "word_target": 90,
-        "hint_tr": "İki neden, örnekli."
+        "hint_tr": "İki neden ver; her birinin sonuca nasıl yol açtığını adım adım açıkla. \"This is because ... / leads to ...\""
       },
       {
         "key": "body2",
@@ -1833,7 +1833,7 @@
           "transition"
         ],
         "word_target": 80,
-        "hint_tr": "İki sonuç."
+        "hint_tr": "İki sonuç ver ve örnekle: \"As a result, ... Consequently, ...\". İlişkiyi neden-sonuç sanma."
       },
       {
         "key": "close",
@@ -1844,7 +1844,7 @@
           "conclusion"
         ],
         "word_target": 40,
-        "hint_tr": "Toparla, öneri ekle."
+        "hint_tr": "Zinciri tek cümlede özetle ve uygulanabilir bir öneri ekle."
       }
     ],
     "model_essay": {
@@ -1892,7 +1892,7 @@
           "opening"
         ],
         "word_target": 50,
-        "hint_tr": "A, B ve ölçütler."
+        "hint_tr": "İki şeyi tanıt, karşılaştırma ölçütlerini söyle ve thesis'te ana farkı ya da benzerliği belirt."
       },
       {
         "key": "body1",
@@ -1903,7 +1903,7 @@
           "transition"
         ],
         "word_target": 85,
-        "hint_tr": "İkisini birlikte ver."
+        "hint_tr": "Birinci ölçütte A ve B'yi birlikte ele al: \"Whereas ..., ... / Similarly, ...\""
       },
       {
         "key": "body2",
@@ -1914,7 +1914,7 @@
           "transition"
         ],
         "word_target": 85,
-        "hint_tr": "İkisini birlikte ver."
+        "hint_tr": "İkinci ölçütte yine ikisini birlikte ver; yalnız birini anlatan paragraf yazma."
       },
       {
         "key": "close",
@@ -1925,7 +1925,7 @@
           "conclusion"
         ],
         "word_target": 40,
-        "hint_tr": "Hangi durumda hangisi?"
+        "hint_tr": "Hangi durumda hangisinin uygun olduğunu söyle."
       }
     ],
     "model_essay": {
@@ -1973,7 +1973,7 @@
           "opening"
         ],
         "word_target": 45,
-        "hint_tr": "Ölçüt ve gruplar."
+        "hint_tr": "Tek bir sınıflandırma ölçütü seç, grup sayısını ve adlarını thesis'te ver."
       },
       {
         "key": "body1",
@@ -1984,7 +1984,7 @@
           "transition"
         ],
         "word_target": 100,
-        "hint_tr": "Tanım + örnek."
+        "hint_tr": "İlk grup(lar): tanım, ayırt edici özellik, örnek. \"The first type is ... who ...\""
       },
       {
         "key": "body2",
@@ -1995,7 +1995,7 @@
           "transition"
         ],
         "word_target": 70,
-        "hint_tr": "Tanım + örnek."
+        "hint_tr": "Kalan grup(lar)ı aynı düzende ver; gruplar çakışmasın."
       },
       {
         "key": "close",
@@ -2006,7 +2006,7 @@
           "conclusion"
         ],
         "word_target": 35,
-        "hint_tr": "Ne öğreniyoruz?"
+        "hint_tr": "Sınıflandırmanın okuyucuya ne gösterdiğini söyle."
       }
     ],
     "model_essay": {
@@ -2054,7 +2054,7 @@
           "opening"
         ],
         "word_target": 40,
-        "hint_tr": "Süreç ve aşama sayısı."
+        "hint_tr": "Süreci, sonucunu ve kaç aşama olduğunu söyle."
       },
       {
         "key": "body1",
@@ -2065,7 +2065,7 @@
           "transition"
         ],
         "word_target": 65,
-        "hint_tr": "Ne yapılır, neden?"
+        "hint_tr": "İlk aşamaları sırayla anlat: ne yapılır, neden? \"First, ... Once ... has been ..., ...\""
       },
       {
         "key": "body2",
@@ -2076,7 +2076,7 @@
           "transition"
         ],
         "word_target": 85,
-        "hint_tr": "Sıra sözcükleri kullan."
+        "hint_tr": "Kalan aşamaları sıra sözcükleriyle ver; dikkat edilmesi gereken noktayı ekle. Edilgen ve emir kipini karıştırma."
       },
       {
         "key": "close",
@@ -2087,7 +2087,7 @@
           "conclusion"
         ],
         "word_target": 30,
-        "hint_tr": "Son öneri."
+        "hint_tr": "Sonucu ve en sık yapılan hatayı ya da son öneriyi yaz."
       }
     ],
     "model_essay": {

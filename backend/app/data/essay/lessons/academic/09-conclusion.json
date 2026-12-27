@@ -2,85 +2,448 @@
   "track": "academic",
   "slug": "academic-conclusion",
   "title_tr": "Sonuç ve sınırlılıklar",
-  "summary_tr": "Yanıtla, sınırla, yön göster.",
+  "summary_tr": "Araştırma yazısında sonuç: soruyu yanıtlamak, katkı, sınırlılıklar, öneri ve güçlü kapanış.",
   "level": "c1",
   "exam_relevance": [],
   "sort_order": 9,
   "steps": {
     "rule": {
       "title_tr": "Sonuç bölümü",
-      "body_md": "- Araştırma sorusunu **yanıtla**.\n- Ana bulguyu yeni sözlerle ver.\n- **Sınırlılık:** *A limitation of this study is…*\n- **Gelecek çalışma:** *Further research could…*\n\nSonuçta yeni kanıt açma."
+      "body_md": "**Soruya dön → ana bulgu → anlamı → sınırlılık → gelecek adım**\n\nGiriş huniyse sonuç **ters huni**dir: özelden genele."
     },
+    "sections": [
+      {
+        "title_tr": "Soruyu yanıtla",
+        "body_md": "*This study asked whether… The results indicate that…*\n\nOkuyucu yalnız sonucu okusa cevabı bulmalı."
+      },
+      {
+        "title_tr": "Özet tekrar değil",
+        "body_md": "Bulguları sırayla kopyalama; **birlikte ne söylediklerini** yaz."
+      },
+      {
+        "title_tr": "Anlam ve katkı",
+        "body_md": "- *These findings matter for…*\n- *Teachers might…*\n\nKanıtın izin verdiğinden uzağa gitme."
+      },
+      {
+        "title_tr": "Sınırlılıklar",
+        "body_md": "Küçük örneklem, kısa süre, tek yer, öz bildirim…\n\nSınırı söyle ve **neyi etkilediğini** açıkla. Özür dileme."
+      },
+      {
+        "title_tr": "Gelecek araştırma",
+        "body_md": "*Further research could examine…*\n\nSomut ol: hangi grup, hangi yöntem."
+      },
+      {
+        "title_tr": "Yapılmaması gerekenler",
+        "body_md": "- Yeni veri ya da kaynak\n- *In conclusion, this is a very important topic.*\n- Çalışmayı değersizleştirmek\n- Abartılı öneri"
+      },
+      {
+        "title_tr": "Kalıplar",
+        "body_md": "- *Taken together, …*\n- *Within the limits of this study, …*\n- *A wider sample would be needed to…*"
+      }
+    ],
+    "vocab": [
+      {
+        "term": "conclude",
+        "meaning_tr": "sonuca varmak",
+        "example": "We conclude that it helps."
+      },
+      {
+        "term": "finding",
+        "meaning_tr": "bulgu",
+        "example": "The finding is modest."
+      },
+      {
+        "term": "taken together",
+        "meaning_tr": "birlikte ele alınca",
+        "example": "Taken together, the data agree."
+      },
+      {
+        "term": "limitation",
+        "meaning_tr": "sınırlılık",
+        "example": "A limitation is the sample."
+      },
+      {
+        "term": "further research",
+        "meaning_tr": "ileri araştırma",
+        "example": "Further research is needed."
+      },
+      {
+        "term": "implication",
+        "meaning_tr": "çıkarım",
+        "example": "The implication is practical."
+      },
+      {
+        "term": "contribution",
+        "meaning_tr": "katkı",
+        "example": "Its contribution is small."
+      },
+      {
+        "term": "generalise",
+        "meaning_tr": "genellemek",
+        "example": "We cannot generalise."
+      },
+      {
+        "term": "sample",
+        "meaning_tr": "örneklem",
+        "example": "The sample was small."
+      },
+      {
+        "term": "self-reported",
+        "meaning_tr": "öz bildirime dayalı",
+        "example": "Data were self-reported."
+      },
+      {
+        "term": "within",
+        "meaning_tr": "dahilinde",
+        "example": "Within these limits, …"
+      },
+      {
+        "term": "apologise",
+        "meaning_tr": "özür dilemek",
+        "example": "Do not apologise."
+      },
+      {
+        "term": "restate",
+        "meaning_tr": "yeniden ifade etmek",
+        "example": "Restate the question."
+      },
+      {
+        "term": "recommend",
+        "meaning_tr": "önermek",
+        "example": "We recommend a trial."
+      },
+      {
+        "term": "modest",
+        "meaning_tr": "mütevazı",
+        "example": "The effect was modest."
+      },
+      {
+        "term": "broader",
+        "meaning_tr": "daha geniş",
+        "example": "The broader lesson is clear."
+      }
+    ],
     "example": {
-      "intro_tr": "Sonuç paragrafı:",
+      "intro_tr": "Ters huni:",
       "segments": [
         {
-          "category": "conclusion",
-          "label_tr": "Yanıt",
-          "text": "In conclusion, the beginners in this study generally welcomed online feedback."
+          "category": "opening",
+          "label_tr": "Soru",
+          "text": "This project asked how students use feedback."
+        },
+        {
+          "category": "transition",
+          "label_tr": "Cevap",
+          "text": "Most used it only for the next similar task."
         },
         {
           "category": "counter",
           "label_tr": "Sınır",
-          "text": "Admittedly, only one course was observed."
+          "text": "Only eight students took part."
         },
         {
-          "category": "recommend",
-          "label_tr": "Gelecek",
-          "text": "Further research could compare several institutions."
+          "category": "conclusion",
+          "label_tr": "Genel",
+          "text": "Linking comments to future tasks may make them more useful."
         }
       ]
     },
+    "models": [
+      {
+        "title_tr": "Model sonuç (kurgusal çalışma)",
+        "prompt_en": "Conclude a study of feedback use.",
+        "comment_tr": "Beş hamle sırayla.",
+        "segments": [
+          {
+            "category": "opening",
+            "label_tr": "Soru",
+            "text": "This study set out to discover how first-year students use written feedback.",
+            "note_tr": "Dönüş."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Cevap",
+            "text": "Taken together, the interviews indicate that comments are read mainly as an explanation of the mark, and much less as advice for future writing.",
+            "note_tr": "Sentez."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Anlam",
+            "text": "Teachers who want their remarks to be used might therefore connect each one to the next assignment.",
+            "note_tr": "might."
+          },
+          {
+            "category": "counter",
+            "label_tr": "Sınır",
+            "text": "The interviews involved eight volunteers from a single course, so the pattern cannot be assumed to hold elsewhere.",
+            "note_tr": "Etkisi belirtilmiş."
+          },
+          {
+            "category": "conclusion",
+            "label_tr": "Gelecek",
+            "text": "Further research could follow a larger group across two assignments and compare what students say with what they actually change.",
+            "note_tr": "Somut."
+          }
+        ]
+      },
+      {
+        "title_tr": "Model: Zayıf ve güçlü kapanış",
+        "prompt_en": "Improve a weak conclusion.",
+        "comment_tr": "Karşılaştırma.",
+        "segments": [
+          {
+            "category": "counter",
+            "label_tr": "Zayıf",
+            "text": "In conclusion, feedback is very important. There are many things about it. I hope this study was good. More research is needed.",
+            "note_tr": "Boş."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Teşhis",
+            "text": "Nothing here answers the question, and the final sentence does not say what kind of research is meant.",
+            "note_tr": "İki sorun."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Güçlü",
+            "text": "The answer suggested by this small project is that students do not ignore feedback; they struggle to see how it applies to a different task.",
+            "note_tr": "Net cevap."
+          },
+          {
+            "category": "conclusion",
+            "label_tr": "Gelecek",
+            "text": "A study that asks students to plan their next essay with the old comments in front of them could test this explanation.",
+            "note_tr": "Somut öneri."
+          }
+        ]
+      }
+    ],
     "mistake": {
-      "wrong": "This study has no weaknesses.",
-      "correct": "A limitation of this study is that it covers a single course.",
-      "note_tr": "Sınırı söylemek güvenilirliği artırır."
+      "wrong": "In conclusion, this topic is very important.",
+      "correct": "Taken together, the results show that timing matters.",
+      "note_tr": "Somut cevap."
     },
+    "mistakes": [
+      {
+        "wrong": "(Sonuçta yeni veri)",
+        "correct": "(Yalnız tartışılmış bulgular)",
+        "note_tr": "Yeni bilgi yok."
+      },
+      {
+        "wrong": "I am sorry that my sample was small.",
+        "correct": "The small sample limits generalisation.",
+        "note_tr": "Özür yok."
+      },
+      {
+        "wrong": "More research is needed.",
+        "correct": "Research with older learners would show whether the pattern holds.",
+        "note_tr": "Somut."
+      },
+      {
+        "wrong": "This study proves for all students…",
+        "correct": "Within this group, the results suggest…",
+        "note_tr": "Genelleme."
+      },
+      {
+        "wrong": "We can conclude, that…",
+        "correct": "We can conclude that…",
+        "note_tr": "Virgül yok."
+      },
+      {
+        "wrong": "The findings has implications.",
+        "correct": "The findings have implications.",
+        "note_tr": "Uyum."
+      }
+    ],
     "exercises": [
       {
         "type": "choice",
-        "prompt_tr": "Sonuçta ne olmaz?",
+        "prompt_tr": "Sonucun yönü?",
         "sentence": null,
         "options": [
-          "Ana bulgu",
-          "Yeni bir veri tablosu",
-          "Sınırlılık"
+          "Özelden genele",
+          "Fark etmez",
+          "Genelden özele"
         ],
-        "answer": 1,
-        "explain_tr": "Yeni kanıt gövdede verilir."
+        "answer": 0,
+        "explain_tr": "Ters huni."
       },
       {
-        "type": "fill",
-        "prompt_tr": "Boşluğu doldur.",
-        "sentence": "A ___ of this study is its short duration.",
-        "answers": [
-          "limitation"
+        "type": "choice",
+        "prompt_tr": "Sonuçta olmaması gereken?",
+        "sentence": null,
+        "options": [
+          "Sınırlılık",
+          "Yeni kaynak ve veri",
+          "Cevap"
         ],
-        "explain_tr": "A limitation of this study is…"
+        "answer": 1,
+        "explain_tr": "Yeni yok."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "İyi sınırlılık cümlesi?",
+        "sentence": null,
+        "options": [
+          "Sorry, it is weak.",
+          "The single site limits how far the results apply.",
+          "No limits."
+        ],
+        "answer": 1,
+        "explain_tr": "Etki."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Somut gelecek önerisi?",
+        "sentence": null,
+        "options": [
+          "A study comparing two age groups.",
+          "More research.",
+          "Someone should think."
+        ],
+        "answer": 0,
+        "explain_tr": "Grup ve yöntem."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "\"Taken together\" ne yapar?",
+        "sentence": null,
+        "options": [
+          "Bulguları birleştirir",
+          "Yeni konu açar",
+          "Atıf verir"
+        ],
+        "answer": 0,
+        "explain_tr": "Sentez."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Ölçülü öneri?",
+        "sentence": null,
+        "options": [
+          "Everyone will…",
+          "All schools must…",
+          "Schools might consider…"
+        ],
+        "answer": 2,
+        "explain_tr": "might."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "İlk hamle?",
+        "sentence": null,
+        "options": [
+          "Soruya dönmek",
+          "Yeni bulgu",
+          "Teşekkür"
+        ],
+        "answer": 0,
+        "explain_tr": "Soru."
       },
       {
         "type": "order",
         "prompt_tr": "Sırala.",
         "items": [
-          "Further research could follow learners for a year.",
-          "The study set out to see whether short quizzes help.",
-          "However, it lasted only four weeks.",
-          "They appeared to help recall."
+          "A longer study could test this.",
+          "We asked why seats stay empty.",
+          "The main reason was early reservation.",
+          "Our observation covered only one room."
         ],
         "answer": [
           1,
-          3,
           2,
+          3,
           0
         ],
-        "explain_tr": "Soru, yanıt, sınır, gelecek."
+        "explain_tr": "Soru, cevap, sınır, gelecek."
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "___ together, the results are consistent.",
+        "answers": [
+          "taken"
+        ],
+        "explain_tr": "Taken together"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "A ___ (sınırlılık) is the short period.",
+        "answers": [
+          "limitation"
+        ],
+        "explain_tr": "limitation"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "Further ___ could include older adults.",
+        "answers": [
+          "research"
+        ],
+        "explain_tr": "Further research"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "We cannot ___ from one class.",
+        "answers": [
+          "generalise",
+          "generalize"
+        ],
+        "explain_tr": "genellemek"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "___ the limits of this study, the method seems useful.",
+        "answers": [
+          "within"
+        ],
+        "explain_tr": "Within"
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Somutlaştır.",
+        "sentence": "More research is needed.",
+        "sample_answer": "Further research could repeat the survey in a rural school.",
+        "explain_tr": "Somut."
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Özrü kaldır.",
+        "sentence": "Sorry, we only asked ten people.",
+        "sample_answer": "Because only ten people were asked, the results are indicative rather than general.",
+        "explain_tr": "Etki."
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Cevap cümlesi yaz.",
+        "sentence": "Sleep is an interesting topic.",
+        "sample_answer": "The results suggest that most students sleep less than usual before exams.",
+        "explain_tr": "Cevap."
       }
     ]
   },
   "writing_task": {
-    "prompt_en": "Write a conclusion with one limitation and one idea for future research.",
-    "instructions_tr": "Yanıt, sınır, gelecek çalışma.",
-    "min_words": 70,
-    "template_slug": "academic-abstract"
+    "prompt_en": "Write a conclusion (130–180 words) for a small study, answering its question and stating one limitation and one next step.",
+    "instructions_tr": "Beş hamleyi kontrol et.",
+    "min_words": 130,
+    "template_slug": "academic-abstract",
+    "checklist_tr": [
+      "Soru yanıtlandı",
+      "Bulgular birleştirildi",
+      "Kanıtla uyumlu anlam",
+      "Sınır ve etkisi",
+      "Somut sonraki adım",
+      "Yeni veri yok"
+    ],
+    "extra_prompts_en": [
+      "Conclude: study of bus delays",
+      "Conclude: study of note-taking",
+      "Conclude: study of canteen waste",
+      "Conclude: study of phone use"
+    ]
   }
 }

@@ -225,11 +225,11 @@
         "prompt_tr": "\"Contrast\" ne ister?",
         "sentence": null,
         "options": [
+          "Neden",
           "Benzerlik",
-          "Fark",
-          "Neden"
+          "Fark"
         ],
-        "answer": 1,
+        "answer": 2,
         "explain_tr": "Farkları göster."
       },
       {
@@ -249,11 +249,11 @@
         "prompt_tr": "Blok düzeninde P3 ne yapmalı?",
         "sentence": null,
         "options": [
+          "A'yı tekrar anlatmalı",
           "Aynı ölçütleri aynı sırayla ele almalı",
-          "Yeni ölçütler seçmeli",
-          "A'yı tekrar anlatmalı"
+          "Yeni ölçütler seçmeli"
         ],
-        "answer": 0,
+        "answer": 1,
         "explain_tr": "Koşutluk."
       },
       {
@@ -261,11 +261,11 @@
         "prompt_tr": "Tek cümlede fark gösteren?",
         "sentence": null,
         "options": [
+          "for example",
           "whereas",
-          "moreover",
-          "for example"
+          "moreover"
         ],
-        "answer": 0,
+        "answer": 1,
         "explain_tr": "whereas."
       },
       {
@@ -273,11 +273,11 @@
         "prompt_tr": "Doğru cümle?",
         "sentence": null,
         "options": [
+          "It is cheap than.",
           "It is more cheaper.",
-          "It is much cheaper.",
-          "It is cheap than."
+          "It is much cheaper."
         ],
-        "answer": 1,
+        "answer": 2,
         "explain_tr": "much + karşılaştırma."
       },
       {
@@ -285,11 +285,11 @@
         "prompt_tr": "En iyi thesis?",
         "sentence": null,
         "options": [
-          "This essay compares two things.",
           "Though both teach grammar, apps and classes differ greatly in feedback and motivation.",
+          "This essay compares two things.",
           "Apps are nice."
         ],
-        "answer": 1,
+        "answer": 0,
         "explain_tr": "Benzerlik + fark + ölçüt."
       },
       {
@@ -297,11 +297,11 @@
         "prompt_tr": "\"Which is better?\" sorusunda gereken?",
         "sentence": null,
         "options": [
-          "Karar",
+          "Tarihçe",
           "Yalnız liste",
-          "Tarihçe"
+          "Karar"
         ],
-        "answer": 0,
+        "answer": 2,
         "explain_tr": "Sonuçta seç."
       },
       {

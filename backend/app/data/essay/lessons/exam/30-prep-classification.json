@@ -237,11 +237,11 @@
         "prompt_tr": "Ölçütü bozan liste?",
         "sentence": null,
         "options": [
-          "buses, trains, ferries",
           "short, medium, long films",
-          "morning, evening and clever students"
+          "morning, evening and clever students",
+          "buses, trains, ferries"
         ],
-        "answer": 2,
+        "answer": 1,
         "explain_tr": "clever başka ölçüt."
       },
       {
@@ -250,10 +250,10 @@
         "sentence": null,
         "options": [
           "Essay güçlenir",
-          "Sınıflandırma belirsizleşir",
-          "Bir şey olmaz"
+          "Bir şey olmaz",
+          "Sınıflandırma belirsizleşir"
         ],
-        "answer": 1,
+        "answer": 2,
         "explain_tr": "Ayrım netliği."
       },
       {
@@ -261,11 +261,11 @@
         "prompt_tr": "Sınav uzunluğunda ideal grup sayısı?",
         "sentence": null,
         "options": [
-          "3",
           "9",
-          "1"
+          "1",
+          "3"
         ],
-        "answer": 0,
+        "answer": 2,
         "explain_tr": "Her birine bir paragraf."
       },
       {
@@ -273,11 +273,11 @@
         "prompt_tr": "Doğru?",
         "sentence": null,
         "options": [
-          "consist of",
           "consist from",
-          "consist with of"
+          "consist with of",
+          "consist of"
         ],
-        "answer": 0,
+        "answer": 2,
         "explain_tr": "consist of."
       },
       {
@@ -285,11 +285,11 @@
         "prompt_tr": "En iyi thesis?",
         "sentence": null,
         "options": [
-          "There are many drivers.",
           "According to how they react to delays, drivers fall into three types: the calm, the complaining and the risky.",
+          "There are many drivers.",
           "Driving is hard."
         ],
-        "answer": 1,
+        "answer": 0,
         "explain_tr": "Ölçüt + gruplar."
       },
       {
@@ -297,11 +297,11 @@
         "prompt_tr": "\"the latter\" neyi gösterir?",
         "sentence": null,
         "options": [
-          "İlk söyleneni",
           "Son söyleneni",
+          "İlk söyleneni",
           "Hepsini"
         ],
-        "answer": 1,
+        "answer": 0,
         "explain_tr": "İkiliden sonuncusu."
       },
       {

@@ -2,75 +2,453 @@
   "track": "business",
   "slug": "business-plain-english",
   "title_tr": "Sade İngilizce ve son düzeltme",
-  "summary_tr": "Kısa sözcük, etken cümle, son okuma.",
+  "summary_tr": "Sade İngilizce: kısa sözcük, etken yapı, fiille anlatım, gereksiz sözü atma ve son okuma.",
   "level": "b2",
   "exam_relevance": [],
   "sort_order": 10,
   "steps": {
     "rule": {
       "title_tr": "Sadeleştirme",
-      "body_md": "- *in order to* → **to**\n- *due to the fact that* → **because**\n- *at this point in time* → **now**\n- Etken yaz: *We will review it.*\n\n**Son kontrol:** alıcı adı, tarihler, ekler, yazım. Sesli oku."
+      "body_md": "- Kısa sözcük: *use* (utilise değil), *help* (facilitate değil), *start* (commence değil)\n- Kısa cümle: ortalama 15–20 sözcük\n- Tek cümle, tek fikir"
     },
+    "sections": [
+      {
+        "title_tr": "Etken yapı",
+        "body_md": "*The report was written by our team* → *Our team wrote the report.*\n\nYapan önemsizse ya da bilinmiyorsa edilgen kalabilir."
+      },
+      {
+        "title_tr": "Fiili geri getir",
+        "body_md": "İsimleştirme cümleyi ağırlaştırır:\n- *make a decision* → *decide*\n- *carry out an investigation of* → *investigate*\n- *provide assistance to* → *help*"
+      },
+      {
+        "title_tr": "Gereksiz sözcükler",
+        "body_md": "- *in order to* → *to*\n- *in the event that* → *if*\n- *prior to* → *before*\n- *a large number of* → *many*\n- *future plans* → *plans*"
+      },
+      {
+        "title_tr": "Jargon",
+        "body_md": "Okuyucunun bilmediği kısaltmayı ilk geçtiği yerde aç. *leverage synergies* gibi boş kalıplardan kaçın."
+      },
+      {
+        "title_tr": "Olumlu biçim",
+        "body_md": "*not many* → *few* · *did not remember* → *forgot*\n\nÇifte olumsuzluk anlamayı zorlaştırır: *It is not uncommon* → *It is common*."
+      },
+      {
+        "title_tr": "Son okuma",
+        "body_md": "1. Ara ver.\n2. Yüksek sesle oku.\n3. İlk turda **anlam**, ikinci turda **dil**, üçüncü turda **ad, tarih, rakam**."
+      },
+      {
+        "title_tr": "Sınır",
+        "body_md": "Sade, kaba ya da basit demek değildir. Kibarlık ve gerekli ayrıntı kalır."
+      }
+    ],
+    "vocab": [
+      {
+        "term": "plain",
+        "meaning_tr": "sade",
+        "example": "Use plain English."
+      },
+      {
+        "term": "wordy",
+        "meaning_tr": "laf kalabalığı yapan",
+        "example": "This sentence is wordy."
+      },
+      {
+        "term": "concise",
+        "meaning_tr": "özlü",
+        "example": "Be concise."
+      },
+      {
+        "term": "decide",
+        "meaning_tr": "karar vermek",
+        "example": "We will decide soon."
+      },
+      {
+        "term": "investigate",
+        "meaning_tr": "araştırmak",
+        "example": "They will investigate."
+      },
+      {
+        "term": "assist",
+        "meaning_tr": "yardım etmek",
+        "example": "Staff can assist you."
+      },
+      {
+        "term": "before",
+        "meaning_tr": "önce",
+        "example": "Arrive before nine."
+      },
+      {
+        "term": "if",
+        "meaning_tr": "eğer",
+        "example": "Call if it rains."
+      },
+      {
+        "term": "many",
+        "meaning_tr": "birçok",
+        "example": "Many people agree."
+      },
+      {
+        "term": "jargon",
+        "meaning_tr": "meslek jargonu",
+        "example": "Avoid jargon."
+      },
+      {
+        "term": "proofread",
+        "meaning_tr": "son okuma yapmak",
+        "example": "Proofread the letter."
+      },
+      {
+        "term": "omit",
+        "meaning_tr": "atmak",
+        "example": "Omit needless words."
+      },
+      {
+        "term": "clarity",
+        "meaning_tr": "açıklık",
+        "example": "Clarity comes first."
+      },
+      {
+        "term": "replace",
+        "meaning_tr": "değiştirmek",
+        "example": "Replace long phrases."
+      },
+      {
+        "term": "abbreviation",
+        "meaning_tr": "kısaltma",
+        "example": "Explain each abbreviation."
+      },
+      {
+        "term": "revise",
+        "meaning_tr": "gözden geçirmek",
+        "example": "Revise your draft."
+      }
+    ],
     "example": {
-      "intro_tr": "Uzun cümleden sade cümleye:",
+      "intro_tr": "Üç turda sadeleşme:",
       "segments": [
         {
           "category": "counter",
-          "label_tr": "Uzun",
-          "text": "Due to the fact that the system is being updated at this point in time,"
+          "label_tr": "Ağır",
+          "text": "In the event that you are in need of assistance, please do not hesitate to make contact with a member of our staff."
         },
         {
-          "category": "recommend",
-          "label_tr": "Sade",
-          "text": "Because we are updating the system now,"
+          "category": "transition",
+          "label_tr": "1. tur",
+          "text": "If you are in need of help, please contact a member of staff."
+        },
+        {
+          "category": "transition",
+          "label_tr": "2. tur",
+          "text": "If you need help, please contact our staff."
         },
         {
           "category": "conclusion",
           "label_tr": "Sonuç",
-          "text": "you cannot log in until 5 p.m."
+          "text": "If you need help, please ask us."
         }
       ]
     },
+    "models": [
+      {
+        "title_tr": "Model: Duyuru, önce ve sonra",
+        "prompt_en": "Rewrite a heavy notice.",
+        "comment_tr": "Aynı bilgi, yarı uzunluk.",
+        "segments": [
+          {
+            "category": "counter",
+            "label_tr": "Önce",
+            "text": "Prior to the commencement of the examination, candidates are required to ensure that all electronic devices have been switched off and subsequently placed in the designated area.",
+            "note_tr": "Ağır."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Sonra",
+            "text": "Before the exam starts, please switch off all electronic devices and put them on the table by the door.",
+            "note_tr": "Sade."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Açıklama",
+            "text": "The new version uses everyday words and tells the reader exactly where to go.",
+            "note_tr": "Somut yer."
+          },
+          {
+            "category": "counter",
+            "label_tr": "Sınır",
+            "text": "It is still polite, and nothing important has been removed.",
+            "note_tr": "Nezaket kalır."
+          },
+          {
+            "category": "conclusion",
+            "label_tr": "Ders",
+            "text": "Replacing nouns with verbs did most of the work: commencement became starts.",
+            "note_tr": "Teknik."
+          }
+        ]
+      },
+      {
+        "title_tr": "Model: Sade bir müşteri mektubu",
+        "prompt_en": "Explain a price change clearly.",
+        "comment_tr": "Etken yapı ve kısa cümleler.",
+        "segments": [
+          {
+            "category": "opening",
+            "label_tr": "Haber",
+            "text": "From 1 September, the monthly fee for your locker will go up.",
+            "note_tr": "Başta."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Neden",
+            "text": "We have replaced the old doors with safer ones, and our cleaning costs have also risen.",
+            "note_tr": "Etken."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Seçenek",
+            "text": "You do not need to do anything if you want to keep your locker. If you prefer to give it up, tell us before 15 August and you will pay nothing extra.",
+            "note_tr": "Net eylem."
+          },
+          {
+            "category": "recommend",
+            "label_tr": "Yardım",
+            "text": "Questions? Visit the front desk or send us a message.",
+            "note_tr": "Kısa."
+          },
+          {
+            "category": "conclusion",
+            "label_tr": "Teşekkür",
+            "text": "Thank you for staying with us.",
+            "note_tr": "Kibar."
+          }
+        ]
+      }
+    ],
     "mistake": {
-      "wrong": "We are in the process of making a decision regarding the matter.",
-      "correct": "We are deciding.",
-      "note_tr": "Aynı anlam, daha az sözcük."
+      "wrong": "utilise the printer",
+      "correct": "use the printer",
+      "note_tr": "Kısa sözcük."
     },
+    "mistakes": [
+      {
+        "wrong": "in order to save",
+        "correct": "to save",
+        "note_tr": "in order gereksiz."
+      },
+      {
+        "wrong": "We made a decision to stop.",
+        "correct": "We decided to stop.",
+        "note_tr": "Fiil."
+      },
+      {
+        "wrong": "due to the fact that",
+        "correct": "because",
+        "note_tr": "Sade."
+      },
+      {
+        "wrong": "return back the form",
+        "correct": "return the form",
+        "note_tr": "return yeter."
+      },
+      {
+        "wrong": "a large number of peoples",
+        "correct": "many people",
+        "note_tr": "people çoğul."
+      },
+      {
+        "wrong": "It is not uncommon to be late.",
+        "correct": "It is common to be late.",
+        "note_tr": "Olumlu."
+      }
+    ],
     "exercises": [
       {
-        "type": "fill",
-        "prompt_tr": "Sade hali: boşluğu tek sözcükle doldur.",
-        "sentence": "We met ___ discuss prices.",
-        "answers": [
-          "to"
+        "type": "choice",
+        "prompt_tr": "\"commence\" sadesi?",
+        "sentence": null,
+        "options": [
+          "start",
+          "conclude",
+          "delay"
         ],
-        "explain_tr": "in order to → to."
+        "answer": 0,
+        "explain_tr": "start."
       },
       {
         "type": "choice",
-        "prompt_tr": "“due to the fact that” yerine?",
+        "prompt_tr": "Etken cümle?",
         "sentence": null,
         "options": [
-          "because",
-          "although",
-          "despite"
+          "The form is being signed.",
+          "She signed the form.",
+          "The form was signed by her."
+        ],
+        "answer": 1,
+        "explain_tr": "Özne eylemde."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "\"carry out an investigation of\" →",
+        "sentence": null,
+        "options": [
+          "investigation",
+          "invest",
+          "investigate"
+        ],
+        "answer": 2,
+        "explain_tr": "Fiil."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Fazlalık içeren?",
+        "sentence": null,
+        "options": [
+          "future plans",
+          "next plan",
+          "plans"
         ],
         "answer": 0,
-        "explain_tr": "because."
+        "explain_tr": "plan zaten gelecek."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Edilgen ne zaman uygun?",
+        "sentence": null,
+        "options": [
+          "Yapan bilinmiyor/önemsizse",
+          "Hiç",
+          "Her zaman"
+        ],
+        "answer": 0,
+        "explain_tr": "İşlev."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "\"prior to\" →",
+        "sentence": null,
+        "options": [
+          "during",
+          "before",
+          "after"
+        ],
+        "answer": 1,
+        "explain_tr": "before."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Son okumada ayrı tur?",
+        "sentence": null,
+        "options": [
+          "Selfie",
+          "Ad, tarih, rakam",
+          "Yazı tipi rengi"
+        ],
+        "answer": 1,
+        "explain_tr": "Kritik bilgi."
+      },
+      {
+        "type": "order",
+        "prompt_tr": "Düzeltme turlarını sırala.",
+        "items": [
+          "Ad ve rakamları kontrol et.",
+          "Ara ver.",
+          "Dili düzelt.",
+          "Anlamı kontrol et."
+        ],
+        "answer": [
+          1,
+          3,
+          2,
+          0
+        ],
+        "explain_tr": "Ara, anlam, dil, rakam."
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "___ you have any questions, ask us.",
+        "answers": [
+          "if"
+        ],
+        "explain_tr": "if"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "We will ___ (karar vermek) on Monday.",
+        "answers": [
+          "decide"
+        ],
+        "explain_tr": "decide"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "___ to the meeting, read the notes.",
+        "answers": [
+          "prior"
+        ],
+        "explain_tr": "Prior to (daha sade: Before)."
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "Please ___ (son okuma yap) before sending.",
+        "answers": [
+          "proofread"
+        ],
+        "explain_tr": "proofread"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "___ (birçok) customers prefer email.",
+        "answers": [
+          "many"
+        ],
+        "explain_tr": "many"
       },
       {
         "type": "rewrite",
-        "prompt_tr": "Sadeleştir ve etken yap.",
-        "sentence": "The invoice will be checked by our team in the near future.",
-        "sample_answer": "Our team will check the invoice soon.",
-        "explain_tr": "Etken ve kısa."
+        "prompt_tr": "Fiille yaz.",
+        "sentence": "The committee gave approval to the plan.",
+        "sample_answer": "The committee approved the plan.",
+        "explain_tr": "approve."
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Etken yap.",
+        "sentence": "Mistakes were made by us.",
+        "sample_answer": "We made mistakes.",
+        "explain_tr": "Etken."
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Kısalt.",
+        "sentence": "At the present time we are not in possession of that information.",
+        "sample_answer": "We do not have that information yet.",
+        "explain_tr": "Sade."
       }
     ]
   },
   "writing_task": {
-    "prompt_en": "Rewrite a long work email you might send, using plain English.",
-    "instructions_tr": "Kısa cümleler, etken yapı.",
-    "min_words": 40,
-    "template_slug": "business-follow-up"
+    "prompt_en": "Find or write a heavy paragraph of about 100 words and rewrite it in plain English in 50–70 words.",
+    "instructions_tr": "Hangi değişiklikleri yaptığını not et.",
+    "min_words": 50,
+    "template_slug": "business-follow-up",
+    "checklist_tr": [
+      "Anlam korundu",
+      "Kısa sözcükler",
+      "Etken yapı",
+      "İsimleştirme azaldı",
+      "Fazlalık atıldı",
+      "Son okuma yapıldı"
+    ],
+    "extra_prompts_en": [
+      "Simplify a library rule.",
+      "Simplify a bank-style notice.",
+      "Simplify a course description.",
+      "Simplify an instruction sheet."
+    ]
   }
 }

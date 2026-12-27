@@ -249,11 +249,11 @@
         "prompt_tr": "Topic: \"Gardening calms the mind.\" En iyi bitiş?",
         "sentence": null,
         "options": [
-          "Gardening calms the mind.",
           "An hour among plants can be a quiet cure for a noisy week.",
+          "Gardening calms the mind.",
           "Tomatoes are red."
         ],
-        "answer": 1,
+        "answer": 0,
         "explain_tr": "Yeni sözcük + yorum."
       },
       {
@@ -273,11 +273,11 @@
         "prompt_tr": "Öneriyle biten cümle?",
         "sentence": null,
         "options": [
-          "Schools could offer a weekly cookery class.",
           "Cooking is cooking.",
-          "I am finished."
+          "I am finished.",
+          "Schools could offer a weekly cookery class."
         ],
-        "answer": 0,
+        "answer": 2,
         "explain_tr": "could."
       },
       {
@@ -285,9 +285,9 @@
         "prompt_tr": "Essay'in ara paragrafında kaçınılacak açış?",
         "sentence": null,
         "options": [
-          "For these reasons",
+          "Clearly",
           "In conclusion",
-          "Clearly"
+          "For these reasons"
         ],
         "answer": 1,
         "explain_tr": "Sonuç paragrafına ait."
@@ -298,8 +298,8 @@
         "sentence": null,
         "options": [
           "Cheap, healthy and simple, walking is hard to beat.",
-          "Also, buses exist.",
-          "Why not?"
+          "Why not?",
+          "Also, buses exist."
         ],
         "answer": 0,
         "explain_tr": "Noktaları topluyor."
@@ -310,10 +310,10 @@
         "sentence": null,
         "options": [
           "Cümleyi uzatmaya",
-          "Yorum ekleyip ileri gitmeye",
-          "Bağlaç seçmeye"
+          "Bağlaç seçmeye",
+          "Yorum ekleyip ileri gitmeye"
         ],
-        "answer": 1,
+        "answer": 2,
         "explain_tr": "Anlam."
       },
       {

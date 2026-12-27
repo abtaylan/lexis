@@ -2,90 +2,455 @@
   "track": "daily",
   "slug": "daily-review-writing",
   "title_tr": "İnceleme (review) yazma",
-  "summary_tr": "Ne, iyi yan, kötü yan, karar.",
+  "summary_tr": "Dürüst ve işe yarar inceleme: ne olduğu, iyi ve kötü yanlar, kime uygun olduğu ve karar.",
   "level": "b1",
   "exam_relevance": [],
   "sort_order": 5,
   "steps": {
     "rule": {
       "title_tr": "Dürüst inceleme",
-      "body_md": "1. Ne / nerede / ne zaman.\n2. **İyi yanlar** (somut).\n3. **Zayıf yanlar**.\n4. **Karar:** kime önerirsin?\n\n*nice* yerine: **cosy, crowded, tasty, overpriced**."
+      "body_md": "**Ne? → iyi yan → kötü yan → kime uygun → karar**"
     },
+    "sections": [
+      {
+        "title_tr": "Giriş",
+        "body_md": "Neyi, ne zaman, ne kadar süre denediğini söyle: *I've used this app every day for a month.*\n\nOkuyucu yargını buna göre tartar."
+      },
+      {
+        "title_tr": "Somut ayrıntı",
+        "body_md": "✗ *The café is nice.*\n✓ *The tables are far enough apart to talk without shouting.*"
+      },
+      {
+        "title_tr": "Derecelendirme sıfatları",
+        "body_md": "*fine → good → excellent* · *disappointing → poor → awful*\n\n*very excellent* denmez; *absolutely excellent* denir."
+      },
+      {
+        "title_tr": "Karşıtlık",
+        "body_md": "*Although…, …* · *…, but…* · *On the plus side / On the downside*"
+      },
+      {
+        "title_tr": "Tavsiye",
+        "body_md": "*I'd recommend it to… (kişi)* · *It's ideal for…* · *Give it a miss if…*\n\n*recommend + -ing*: *I recommend booking early.*"
+      },
+      {
+        "title_tr": "Spoiler ve dürüstlük",
+        "body_md": "Film ve kitapta sonu söyleme. Denemediğin şeye inceleme yazma; karşılık aldıysan belirt."
+      },
+      {
+        "title_tr": "Adil olmak",
+        "body_md": "Kişileri hedef alma; deneyimi anlat. Tek bir kötü anı bütün yer için genelleme yaparken dikkatli ol."
+      }
+    ],
+    "vocab": [
+      {
+        "term": "review",
+        "meaning_tr": "inceleme",
+        "example": "I wrote a review."
+      },
+      {
+        "term": "rating",
+        "meaning_tr": "puan",
+        "example": "It has a high rating."
+      },
+      {
+        "term": "recommend",
+        "meaning_tr": "tavsiye etmek",
+        "example": "I recommend the soup."
+      },
+      {
+        "term": "disappointing",
+        "meaning_tr": "hayal kırıklığı yaratan",
+        "example": "The ending was disappointing."
+      },
+      {
+        "term": "overpriced",
+        "meaning_tr": "fazla pahalı",
+        "example": "The drinks are overpriced."
+      },
+      {
+        "term": "value for money",
+        "meaning_tr": "fiyatına değer",
+        "example": "Good value for money."
+      },
+      {
+        "term": "staff",
+        "meaning_tr": "personel",
+        "example": "The staff were kind."
+      },
+      {
+        "term": "crowded",
+        "meaning_tr": "kalabalık",
+        "example": "It gets crowded."
+      },
+      {
+        "term": "plot",
+        "meaning_tr": "olay örgüsü",
+        "example": "The plot is simple."
+      },
+      {
+        "term": "easy to use",
+        "meaning_tr": "kullanımı kolay",
+        "example": "The app is easy to use."
+      },
+      {
+        "term": "downside",
+        "meaning_tr": "olumsuz yan",
+        "example": "The downside is noise."
+      },
+      {
+        "term": "highlight",
+        "meaning_tr": "en iyi an",
+        "example": "The highlight was the view."
+      },
+      {
+        "term": "book in advance",
+        "meaning_tr": "önceden yer ayırtmak",
+        "example": "Book in advance."
+      },
+      {
+        "term": "worth a visit",
+        "meaning_tr": "görülmeye değer",
+        "example": "It is worth a visit."
+      },
+      {
+        "term": "give it a miss",
+        "meaning_tr": "uzak durmak",
+        "example": "I would give it a miss."
+      },
+      {
+        "term": "overall",
+        "meaning_tr": "genel olarak",
+        "example": "Overall, I enjoyed it."
+      }
+    ],
     "example": {
-      "intro_tr": "Kafe incelemesi:",
+      "intro_tr": "Belirsizden yararlıya:",
       "segments": [
         {
-          "category": "opening",
-          "label_tr": "Tanıtım",
-          "text": "I visited the corner café near my school last Friday."
+          "category": "counter",
+          "label_tr": "Zayıf",
+          "text": "The place is good and the food is nice."
         },
         {
           "category": "transition",
           "label_tr": "İyi yan",
-          "text": "What I liked most was the cosy seating by the window."
+          "text": "The lentil soup is thick, hot and comes with fresh bread."
         },
         {
-          "category": "counter",
-          "label_tr": "Zayıf yan",
-          "text": "However, the service was rather slow."
+          "category": "transition",
+          "label_tr": "Kötü yan",
+          "text": "At lunchtime you may wait twenty minutes."
         },
         {
-          "category": "recommend",
+          "category": "conclusion",
           "label_tr": "Karar",
-          "text": "I would recommend it to anyone who is not in a hurry."
+          "text": "Ideal if you have time; less so between two classes."
         }
       ]
     },
+    "models": [
+      {
+        "title_tr": "Model: Kafe incelemesi",
+        "prompt_en": "Review a small café (invented).",
+        "comment_tr": "Deneyim süresi, denge, kime uygun.",
+        "segments": [
+          {
+            "category": "opening",
+            "label_tr": "Ne",
+            "text": "I've been going to the little café behind the bus station twice a week since September.",
+            "note_tr": "Güvenilirlik."
+          },
+          {
+            "category": "transition",
+            "label_tr": "İyi",
+            "text": "The soup changes daily and is always hot, and the owner remembers who hates onions.",
+            "note_tr": "Somut."
+          },
+          {
+            "category": "counter",
+            "label_tr": "Kötü",
+            "text": "On the downside, there are only five tables, and the one by the door is freezing.",
+            "note_tr": "Dürüst."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Kime",
+            "text": "It's ideal for a quiet lunch alone, but not for a group of friends.",
+            "note_tr": "Hedef okuyucu."
+          },
+          {
+            "category": "conclusion",
+            "label_tr": "Karar",
+            "text": "Overall, it's the best value I've found near campus. Just bring a jumper.",
+            "note_tr": "Akılda kalan."
+          }
+        ]
+      },
+      {
+        "title_tr": "Model: Uygulama incelemesi",
+        "prompt_en": "Review a note-taking app (invented).",
+        "comment_tr": "Spoiler yerine özellik; net karar.",
+        "segments": [
+          {
+            "category": "opening",
+            "label_tr": "Ne",
+            "text": "I used this note app for every lecture for six weeks.",
+            "note_tr": "Süre."
+          },
+          {
+            "category": "transition",
+            "label_tr": "İyi",
+            "text": "Searching is excellent: type one word and it finds the page, even in an old folder.",
+            "note_tr": "Somut güç."
+          },
+          {
+            "category": "counter",
+            "label_tr": "Kötü",
+            "text": "Although it looks clean, sharing notes takes too many taps, and it crashed twice when I added large photos.",
+            "note_tr": "Zayıf yanlar."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Kime",
+            "text": "If you mostly type, you'll be happy. If you draw diagrams, give it a miss.",
+            "note_tr": "Koşullu tavsiye."
+          },
+          {
+            "category": "conclusion",
+            "label_tr": "Karar",
+            "text": "Three stars out of five: useful, not yet reliable.",
+            "note_tr": "Net."
+          }
+        ]
+      }
+    ],
     "mistake": {
-      "wrong": "The food was nice and the place was nice.",
-      "correct": "The soup was tasty and the room felt calm.",
-      "note_tr": "Aynı genel sıfat yerine somut sıfat."
+      "wrong": "I recommend you to go.",
+      "correct": "I recommend going. / I recommend that you go.",
+      "note_tr": "recommend yapısı."
     },
+    "mistakes": [
+      {
+        "wrong": "It is very excellent.",
+        "correct": "It is absolutely excellent.",
+        "note_tr": "Uç sıfat."
+      },
+      {
+        "wrong": "The film was bored.",
+        "correct": "The film was boring.",
+        "note_tr": "-ing şeyler için."
+      },
+      {
+        "wrong": "The staffs were kind.",
+        "correct": "The staff were kind.",
+        "note_tr": "staff çoğul eki almaz."
+      },
+      {
+        "wrong": "It worths the money.",
+        "correct": "It is worth the money.",
+        "note_tr": "be worth."
+      },
+      {
+        "wrong": "Although it is cheap, but it is good.",
+        "correct": "Although it is cheap, it is good.",
+        "note_tr": "but yok."
+      },
+      {
+        "wrong": "It's a good value for the money price.",
+        "correct": "It's good value for money.",
+        "note_tr": "Kalıp."
+      }
+    ],
     "exercises": [
       {
         "type": "choice",
-        "prompt_tr": "“overpriced” ne demek?",
+        "prompt_tr": "\"very\" ile kullanılmayan?",
         "sentence": null,
         "options": [
-          "Ucuz",
-          "Fazla pahalı",
-          "Kalabalık"
+          "good",
+          "small",
+          "excellent"
         ],
-        "answer": 1,
-        "explain_tr": "Değerinden pahalı."
+        "answer": 2,
+        "explain_tr": "Uç sıfat."
       },
       {
-        "type": "fill",
-        "prompt_tr": "Boşluğu doldur.",
-        "sentence": "I would ___ it to families. (tavsiye etmek)",
-        "answers": [
-          "recommend"
+        "type": "choice",
+        "prompt_tr": "Doğru?",
+        "sentence": null,
+        "options": [
+          "The book was interested.",
+          "The book was interesting.",
+          "I was interesting in it boring."
         ],
-        "explain_tr": "I would recommend it to…"
+        "answer": 1,
+        "explain_tr": "-ing."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Doğru yapı?",
+        "sentence": null,
+        "options": [
+          "recommend you to book",
+          "recommend to book",
+          "recommend booking"
+        ],
+        "answer": 2,
+        "explain_tr": "-ing."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "\"Fiyatına değer\"?",
+        "sentence": null,
+        "options": [
+          "value for money",
+          "cheap money",
+          "money of value price"
+        ],
+        "answer": 0,
+        "explain_tr": "Kalıp."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "İncelemede ne olmamalı?",
+        "sentence": null,
+        "options": [
+          "Filmin sonu",
+          "Kime uygun olduğu",
+          "Ne kadar denediğin"
+        ],
+        "answer": 0,
+        "explain_tr": "Spoiler."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "En yararlı cümle?",
+        "sentence": null,
+        "options": [
+          "I like things.",
+          "It's nice.",
+          "The battery lasted two full days."
+        ],
+        "answer": 2,
+        "explain_tr": "Ölçülebilir."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "\"Olumsuz yanı\"?",
+        "sentence": null,
+        "options": [
+          "on the plus side",
+          "overall",
+          "on the downside"
+        ],
+        "answer": 2,
+        "explain_tr": "downside."
       },
       {
         "type": "order",
         "prompt_tr": "Sırala.",
         "items": [
-          "The only problem was the noise.",
-          "I watched the new play on Sunday.",
-          "It is worth seeing if you like comedy.",
-          "The actors were excellent."
+          "I'd recommend it to beginners.",
+          "I joined this gym in May.",
+          "However, the showers are often cold.",
+          "The trainers explain everything patiently."
         ],
         "answer": [
           1,
           3,
-          0,
-          2
+          2,
+          0
         ],
-        "explain_tr": "Ne, iyi, zayıf, karar."
+        "explain_tr": "Ne, iyi, kötü, karar."
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "The museum is ___ a visit.",
+        "answers": [
+          "worth"
+        ],
+        "explain_tr": "worth a visit"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "The drinks are ___ (fazla pahalı).",
+        "answers": [
+          "overpriced"
+        ],
+        "explain_tr": "overpriced"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "I'd ___ it a miss.",
+        "answers": [
+          "give"
+        ],
+        "explain_tr": "give it a miss"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "The staff ___ very helpful.",
+        "answers": [
+          "were",
+          "are",
+          "was"
+        ],
+        "explain_tr": "Personel."
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "___ , I enjoyed the evening. (genel olarak)",
+        "answers": [
+          "overall"
+        ],
+        "explain_tr": "Overall"
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Somutlaştır.",
+        "sentence": "The room was bad.",
+        "sample_answer": "The window did not close and the heater made a loud noise.",
+        "explain_tr": "Somut."
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Karşıtlık kur.",
+        "sentence": "It is cheap. It is noisy.",
+        "sample_answer": "Although it is noisy, it is very cheap.",
+        "explain_tr": "Although."
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Tavsiyeyi düzelt.",
+        "sentence": "I recommend you to try the cake.",
+        "sample_answer": "I recommend trying the cake.",
+        "explain_tr": "-ing."
       }
     ]
   },
   "writing_task": {
-    "prompt_en": "Review a film, app or café you know well.",
-    "instructions_tr": "İyi ve zayıf yan + karar.",
-    "min_words": 80,
-    "template_slug": "daily-review"
+    "prompt_en": "Write a review (120–180 words) of a place, app, film or book you have really tried.",
+    "instructions_tr": "Sonunu ele verme.",
+    "min_words": 120,
+    "template_slug": "daily-review",
+    "checklist_tr": [
+      "Deneyim süresi belli",
+      "Somut iyi yan",
+      "Somut kötü yan",
+      "Kime uygun",
+      "Net karar",
+      "Spoiler yok"
+    ],
+    "extra_prompts_en": [
+      "A library or study space",
+      "A phone app",
+      "A film",
+      "A local restaurant"
+    ]
   }
 }

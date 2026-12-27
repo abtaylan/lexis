@@ -261,11 +261,11 @@
         "prompt_tr": "Hangisi destek türü örnektir?",
         "sentence": null,
         "options": [
+          "Therefore, it is useful.",
           "This means that habits matter.",
-          "For instance, he walks to work.",
-          "Therefore, it is useful."
+          "For instance, he walks to work."
         ],
-        "answer": 1,
+        "answer": 2,
         "explain_tr": "Somut durum."
       },
       {
@@ -285,11 +285,11 @@
         "prompt_tr": "En somut cümle?",
         "sentence": null,
         "options": [
+          "Soft piano music helps me stay at my desk for an hour.",
           "Music helps people.",
-          "Music can help students.",
-          "Soft piano music helps me stay at my desk for an hour."
+          "Music can help students."
         ],
-        "answer": 2,
+        "answer": 0,
         "explain_tr": "Bir sahne."
       },
       {
@@ -298,10 +298,10 @@
         "sentence": null,
         "options": [
           "Tam cümle",
-          "İsim ya da isim listesi",
-          "Fiil çekimi"
+          "Fiil çekimi",
+          "İsim ya da isim listesi"
         ],
-        "answer": 1,
+        "answer": 2,
         "explain_tr": "such as + isim."
       },
       {
@@ -310,8 +310,8 @@
         "sentence": null,
         "options": [
           "It is nice because it is nice.",
-          "It saves bus fare.",
-          "It takes only ten minutes."
+          "It takes only ten minutes.",
+          "It saves bus fare."
         ],
         "answer": 0,
         "explain_tr": "Döngü/tekrar."
@@ -322,8 +322,8 @@
         "sentence": null,
         "options": [
           "No fuel is needed.",
-          "Bicycles have two wheels.",
-          "I like blue bikes."
+          "I like blue bikes.",
+          "Bicycles have two wheels."
         ],
         "answer": 0,
         "explain_tr": "Para ile ilgili."

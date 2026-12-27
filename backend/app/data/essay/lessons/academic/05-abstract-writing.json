@@ -2,92 +2,454 @@
   "track": "academic",
   "slug": "academic-abstract-writing",
   "title_tr": "Abstract yazma",
-  "summary_tr": "Çalışmanın küçük haritası.",
+  "summary_tr": "Abstract: amaç, yöntem, bulgu ve sonuç hamleleri; zaman, uzunluk ve anahtar sözcükler.",
   "level": "c1",
   "exam_relevance": [],
   "sort_order": 5,
   "steps": {
     "rule": {
       "title_tr": "Dört hamle",
-      "body_md": "- **Arka plan ve amaç** (1-2 cümle)\n- **Yöntem** (kim, ne, nasıl)\n- **Bulgular** (en önemlisi)\n- **Çıkarım** (ne anlama geliyor?)\n\nAtıf ve ayrıntı koyma; bulgusu olmayan abstract eksiktir."
+      "body_md": "1. **Arka plan ve amaç**\n2. **Yöntem**\n3. **Bulgular**\n4. **Sonuç / anlam**\n\nOkuyucu yalnız abstract'ı okuyup çalışmayı okuyup okumayacağına karar verir."
     },
+    "sections": [
+      {
+        "title_tr": "Uzunluk",
+        "body_md": "Çoğu dergi ve ödevde **150–250** kelime arasıdır; **yönergeye** uy. Genellikle tek paragraftır."
+      },
+      {
+        "title_tr": "Zamanlar",
+        "body_md": "- Arka plan: geniş zaman / present perfect\n- Amaç: *This study examines / examined*\n- Yöntem ve bulgu: **geçmiş**\n- Sonuç: geniş zaman + temkin (*suggests*)"
+      },
+      {
+        "title_tr": "Hamle kalıpları",
+        "body_md": "- *Little is known about…*\n- *This study aimed to…*\n- *Data were collected from…*\n- *The results showed that…*\n- *These findings suggest that…*"
+      },
+      {
+        "title_tr": "Ne konmaz?",
+        "body_md": "- Atıf (çoğu alanda)\n- Metinde olmayan bilgi\n- Uzun arka plan\n- Açıklanmamış kısaltma\n- Tablo ve şekil gönderimi"
+      },
+      {
+        "title_tr": "Somut bulgu",
+        "body_md": "✗ *Results are discussed.*\n✓ *Students who received comments within a week revised more often.*\n\nBulgu yoksa (öneri aşaması) *This study will…* yaz; sonuç uydurma."
+      },
+      {
+        "title_tr": "Anahtar sözcükler",
+        "body_md": "3–6 sözcük/öbek. Başkasının aramada yazacağı terimler: *feedback, revision, academic writing*."
+      },
+      {
+        "title_tr": "En son yaz",
+        "body_md": "Metin bitince her bölümden bir-iki cümle çıkar, birleştir, akıcılaştır ve sayıları metinle karşılaştır."
+      }
+    ],
+    "vocab": [
+      {
+        "term": "abstract",
+        "meaning_tr": "öz",
+        "example": "Read the abstract first."
+      },
+      {
+        "term": "aim",
+        "meaning_tr": "amaç; amaçlamak",
+        "example": "We aimed to compare."
+      },
+      {
+        "term": "examine",
+        "meaning_tr": "incelemek",
+        "example": "This study examines habits."
+      },
+      {
+        "term": "method",
+        "meaning_tr": "yöntem",
+        "example": "The method was simple."
+      },
+      {
+        "term": "participant",
+        "meaning_tr": "katılımcı",
+        "example": "Participants were students."
+      },
+      {
+        "term": "collect",
+        "meaning_tr": "toplamak",
+        "example": "Data were collected."
+      },
+      {
+        "term": "interview",
+        "meaning_tr": "görüşme",
+        "example": "Interviews were held."
+      },
+      {
+        "term": "finding",
+        "meaning_tr": "bulgu",
+        "example": "The main finding is clear."
+      },
+      {
+        "term": "reveal",
+        "meaning_tr": "ortaya koymak",
+        "example": "The results reveal a gap."
+      },
+      {
+        "term": "suggest",
+        "meaning_tr": "düşündürmek",
+        "example": "This suggests a link."
+      },
+      {
+        "term": "implication",
+        "meaning_tr": "çıkarım, sonuç",
+        "example": "It has implications for teaching."
+      },
+      {
+        "term": "keyword",
+        "meaning_tr": "anahtar sözcük",
+        "example": "Add five keywords."
+      },
+      {
+        "term": "sample",
+        "meaning_tr": "örneklem",
+        "example": "The sample was small."
+      },
+      {
+        "term": "propose",
+        "meaning_tr": "önermek",
+        "example": "We propose a study."
+      },
+      {
+        "term": "address",
+        "meaning_tr": "ele almak",
+        "example": "The paper addresses a gap."
+      },
+      {
+        "term": "respectively",
+        "meaning_tr": "sırasıyla",
+        "example": "Two and five, respectively."
+      }
+    ],
     "example": {
-      "intro_tr": "Kurgusal bir çalışmanın özeti:",
+      "intro_tr": "Dört cümlede iskelet (kurgusal çalışma):",
       "segments": [
         {
           "category": "opening",
           "label_tr": "Amaç",
-          "text": "This study examines how students use phones before sleep."
+          "text": "This small study examined how students use written feedback."
         },
         {
           "category": "transition",
           "label_tr": "Yöntem",
-          "text": "A short survey was completed by a group of university students."
+          "text": "Eight first-year students were interviewed."
         },
         {
           "category": "transition",
           "label_tr": "Bulgu",
-          "text": "In particular, late use was often linked with later bedtimes."
+          "text": "Most said that they read the mark first and often skipped the comments."
         },
         {
           "category": "conclusion",
-          "label_tr": "Çıkarım",
-          "text": "These results suggest that simple evening routines may help."
+          "label_tr": "Sonuç",
+          "text": "Giving comments before marks may encourage closer reading."
         }
       ]
     },
-    "mistake": {
-      "wrong": "In this paper many interesting things will be discussed.",
-      "correct": "This paper examines the link between phone use and bedtime.",
-      "note_tr": "Abstract vaat değil, içerik verir."
-    },
-    "exercises": [
+    "models": [
       {
-        "type": "order",
-        "prompt_tr": "Abstract sırası:",
-        "items": [
-          "Interviews were held with ten teachers.",
-          "The findings indicate that time is the main barrier.",
-          "This study explores why teachers avoid new tools.",
-          "Schools may need to plan training time."
-        ],
-        "answer": [
-          2,
-          0,
-          1,
-          3
-        ],
-        "explain_tr": "Amaç, yöntem, bulgu, çıkarım."
+        "title_tr": "Model abstract (kurgusal çalışma)",
+        "prompt_en": "Abstract on study-space use.",
+        "comment_tr": "Dört hamle; sınır belirtilmiş.",
+        "segments": [
+          {
+            "category": "opening",
+            "label_tr": "Arka plan",
+            "text": "University libraries are often crowded before examinations, yet little is known about how long seats remain unused while they are reserved by personal belongings.",
+            "note_tr": "Boşluk."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Amaç ve yöntem",
+            "text": "This exploratory study observed one reading room on ten afternoons and recorded, every thirty minutes, the number of desks that held belongings but had no user.",
+            "note_tr": "Yöntem."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Bulgu",
+            "text": "Unattended but reserved desks were common after lunch and much rarer in the evening.",
+            "note_tr": "Somut."
+          },
+          {
+            "category": "conclusion",
+            "label_tr": "Sonuç",
+            "text": "The findings suggest that a simple time limit at midday could free seats without building new space, although observation of other rooms would be needed before any general conclusion.",
+            "note_tr": "Temkin."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Anahtar",
+            "text": "Keywords: study space, university library, seat reservation, observation.",
+            "note_tr": "4 öğe."
+          }
+        ]
       },
       {
-        "type": "fill",
-        "prompt_tr": "Boşluğu doldur.",
-        "sentence": "This study ___ the effect of noise on reading. (inceler)",
-        "answers": [
-          "examines",
-          "investigates",
-          "explores"
+        "title_tr": "Model: Öneri (proposal) özeti",
+        "prompt_en": "Abstract for a study not yet carried out.",
+        "comment_tr": "Gelecek zaman; sonuç uydurulmuyor.",
+        "segments": [
+          {
+            "category": "opening",
+            "label_tr": "Arka plan",
+            "text": "Many language learners keep vocabulary notebooks, but they differ greatly in how often they return to them.",
+            "note_tr": "Bağlam."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Amaç",
+            "text": "The proposed study will examine whether a weekly reminder changes this habit.",
+            "note_tr": "will."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Yöntem",
+            "text": "Volunteers from two classes will record their review sessions for eight weeks; only one class will receive a reminder.",
+            "note_tr": "Tasarım."
+          },
+          {
+            "category": "counter",
+            "label_tr": "Sınır",
+            "text": "Because participants will report their own behaviour, the records may not be fully accurate.",
+            "note_tr": "Sınırlılık."
+          },
+          {
+            "category": "conclusion",
+            "label_tr": "Beklenen katkı",
+            "text": "The results could help teachers decide whether reminders are worth the time they require.",
+            "note_tr": "could."
+          }
+        ]
+      }
+    ],
+    "mistake": {
+      "wrong": "In this study will be discussed…",
+      "correct": "This study discusses…",
+      "note_tr": "Özne-fiil."
+    },
+    "mistakes": [
+      {
+        "wrong": "The results will be shown in Table 2. (abstract içinde)",
+        "correct": "The results showed a clear rise.",
+        "note_tr": "Bulguyu yaz."
+      },
+      {
+        "wrong": "The data was collect from students.",
+        "correct": "Data were collected from students.",
+        "note_tr": "be + V3."
+      },
+      {
+        "wrong": "This study aim to…",
+        "correct": "This study aims to…",
+        "note_tr": "-s."
+      },
+      {
+        "wrong": "Results are very interesting.",
+        "correct": "Students revised more after prompt comments.",
+        "note_tr": "Somut."
+      },
+      {
+        "wrong": "(Abstract'ta yeni bilgi)",
+        "correct": "(Yalnız metindeki bilgi)",
+        "note_tr": "Tutarlılık."
+      },
+      {
+        "wrong": "This proves that…",
+        "correct": "These findings suggest that…",
+        "note_tr": "Temkin."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "choice",
+        "prompt_tr": "Dört hamlenin ikincisi?",
+        "sentence": null,
+        "options": [
+          "Yöntem",
+          "Teşekkür",
+          "Kaynakça"
         ],
-        "explain_tr": "This study examines…"
+        "answer": 0,
+        "explain_tr": "Method."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Bulgu cümlesinde zaman?",
+        "sentence": null,
+        "options": [
+          "geçmiş",
+          "gelecek her zaman",
+          "emir"
+        ],
+        "answer": 0,
+        "explain_tr": "Yapılmış."
       },
       {
         "type": "choice",
         "prompt_tr": "Abstract'ta genellikle ne olmaz?",
         "sentence": null,
         "options": [
-          "Bulgu",
-          "Yöntem",
-          "Uzun alıntılar"
+          "Amaç",
+          "Uzun alıntı ve atıflar",
+          "Sonuç"
+        ],
+        "answer": 1,
+        "explain_tr": "Atıf yok."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "En iyi bulgu cümlesi?",
+        "sentence": null,
+        "options": [
+          "Findings are presented.",
+          "See below.",
+          "Most participants skipped the comments."
         ],
         "answer": 2,
-        "explain_tr": "Özet kendi sözlerindir."
+        "explain_tr": "Somut."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Henüz yapılmamış çalışma?",
+        "sentence": null,
+        "options": [
+          "will examine",
+          "showed",
+          "proved"
+        ],
+        "answer": 0,
+        "explain_tr": "will."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Abstract ne zaman yazılır?",
+        "sentence": null,
+        "options": [
+          "Hiç",
+          "İlk gün, değişmeden",
+          "En son"
+        ],
+        "answer": 2,
+        "explain_tr": "Metin bitince."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Anahtar sözcük sayısı?",
+        "sentence": null,
+        "options": [
+          "0 zorunlu",
+          "50",
+          "3–6"
+        ],
+        "answer": 2,
+        "explain_tr": "Tipik."
+      },
+      {
+        "type": "order",
+        "prompt_tr": "Hamleleri sırala.",
+        "items": [
+          "The findings suggest a need for quieter rooms.",
+          "Noise is a frequent complaint in dormitories.",
+          "Most reports of noise came after midnight.",
+          "This study recorded complaints for one term."
+        ],
+        "answer": [
+          1,
+          3,
+          2,
+          0
+        ],
+        "explain_tr": "Arka plan, yöntem, bulgu, sonuç."
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "This study ___ (amaçladı) to compare two methods.",
+        "answers": [
+          "aimed"
+        ],
+        "explain_tr": "aimed to"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "Data were ___ through a short survey.",
+        "answers": [
+          "collected"
+        ],
+        "explain_tr": "collected"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "The ___ (katılımcılar) were volunteers.",
+        "answers": [
+          "participants"
+        ],
+        "explain_tr": "participants"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "These findings ___ that timing matters.",
+        "answers": [
+          "suggest",
+          "indicate"
+        ],
+        "explain_tr": "suggest"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "Little is ___ about this habit.",
+        "answers": [
+          "known"
+        ],
+        "explain_tr": "Little is known"
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Somut bulgu yaz.",
+        "sentence": "The results are discussed.",
+        "sample_answer": "Students who planned their week reported fewer missed deadlines.",
+        "explain_tr": "Somut."
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Temkinli sonuç.",
+        "sentence": "This proves reminders work.",
+        "sample_answer": "The results suggest that reminders may help some learners.",
+        "explain_tr": "suggest, may."
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Yöntemi edilgen yap.",
+        "sentence": "I asked twenty people.",
+        "sample_answer": "Twenty people were asked.",
+        "explain_tr": "Edilgen."
       }
     ]
   },
   "writing_task": {
-    "prompt_en": "Write an abstract for a small study you would like to do.",
-    "instructions_tr": "Amaç, yöntem, beklenen bulgu, çıkarım.",
-    "min_words": 90,
-    "template_slug": "academic-abstract"
+    "prompt_en": "Write a 150–200 word abstract for a small study you have done or plan to do.",
+    "instructions_tr": "Dört hamleyi numaralayarak kontrol et.",
+    "min_words": 150,
+    "template_slug": "academic-abstract",
+    "checklist_tr": [
+      "Amaç açık",
+      "Yöntem kim/kaç/nasıl",
+      "Bulgu somut ya da açıkça planlı",
+      "Sonuç temkinli",
+      "Atıf ve yeni bilgi yok",
+      "Anahtar sözcükler"
+    ],
+    "extra_prompts_en": [
+      "A study of sleep before exams",
+      "A study of bus delays",
+      "A study of reading habits",
+      "A study of group work"
+    ]
   }
 }

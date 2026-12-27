@@ -247,11 +247,11 @@
         "prompt_tr": "\"How glass is made\" hangi türdür?",
         "sentence": null,
         "options": [
-          "Yönerge",
           "Açıklayıcı süreç",
-          "Görüş"
+          "Görüş",
+          "Yönerge"
         ],
-        "answer": 1,
+        "answer": 0,
         "explain_tr": "Okuyucu anlayacak."
       },
       {
@@ -259,9 +259,9 @@
         "prompt_tr": "Doğru cümle?",
         "sentence": null,
         "options": [
-          "Once you will arrive, call me.",
+          "Once you arriving, call me.",
           "Once you arrive, call me.",
-          "Once you arriving, call me."
+          "Once you will arrive, call me."
         ],
         "answer": 1,
         "explain_tr": "Zaman cümlesinde geniş zaman."
@@ -271,11 +271,11 @@
         "prompt_tr": "Edilgen doğru olan?",
         "sentence": null,
         "options": [
-          "The fruit is wash.",
           "The fruit is washed.",
+          "The fruit is wash.",
           "The fruit washed is."
         ],
-        "answer": 1,
+        "answer": 0,
         "explain_tr": "be + V3"
       },
       {
@@ -283,11 +283,11 @@
         "prompt_tr": "12 adımı nasıl düzenlersin?",
         "sentence": null,
         "options": [
+          "Tek paragraf liste",
           "12 paragraf",
-          "3 aşamada gruplayarak",
-          "Tek paragraf liste"
+          "3 aşamada gruplayarak"
         ],
-        "answer": 1,
+        "answer": 2,
         "explain_tr": "Gruplama."
       },
       {
@@ -295,11 +295,11 @@
         "prompt_tr": "Aynı anda olan iş için?",
         "sentence": null,
         "options": [
-          "meanwhile",
+          "previously",
           "finally",
-          "previously"
+          "meanwhile"
         ],
-        "answer": 0,
+        "answer": 2,
         "explain_tr": "bu sırada."
       },
       {
@@ -307,11 +307,11 @@
         "prompt_tr": "En iyi thesis?",
         "sentence": null,
         "options": [
-          "I will tell you about cooking.",
           "A good soup depends on three stages: preparing, simmering and seasoning.",
-          "Soup is food."
+          "Soup is food.",
+          "I will tell you about cooking."
         ],
-        "answer": 1,
+        "answer": 0,
         "explain_tr": "Aşamaları söylüyor."
       },
       {
@@ -319,9 +319,9 @@
         "prompt_tr": "\"At first\" ne anlatır?",
         "sentence": null,
         "options": [
-          "Listede birinci adım",
+          "Son adım",
           "Başlangıçtaki, sonra değişen durum",
-          "Son adım"
+          "Listede birinci adım"
         ],
         "answer": 1,
         "explain_tr": "First ile karıştırma."

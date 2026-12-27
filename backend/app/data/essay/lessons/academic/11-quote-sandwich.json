@@ -261,11 +261,11 @@
         "prompt_tr": "Sandviçin üç katmanı?",
         "sentence": null,
         "options": [
-          "Tanıt, alıntıla, açıkla",
           "Alıntıla, alıntıla, bitir",
-          "Başlık, soru, ünlem"
+          "Başlık, soru, ünlem",
+          "Tanıt, alıntıla, açıkla"
         ],
-        "answer": 0,
+        "answer": 2,
         "explain_tr": "ICE."
       },
       {
@@ -273,11 +273,11 @@
         "prompt_tr": "Doğru ifade?",
         "sentence": null,
         "options": [
-          "As the author puts,",
           "As the author puts it,",
-          "As the author puts that,"
+          "As the author puts that,",
+          "As the author puts,"
         ],
-        "answer": 1,
+        "answer": 0,
         "explain_tr": "puts it."
       },
       {
@@ -285,11 +285,11 @@
         "prompt_tr": "Neyi alıntılamak daha uygun?",
         "sentence": null,
         "options": [
-          "Çarpıcı bir tanım",
           "Sıradan bir sayı",
-          "Uzun bir özet"
+          "Uzun bir özet",
+          "Çarpıcı bir tanım"
         ],
-        "answer": 0,
+        "answer": 2,
         "explain_tr": "Sözün biçimi önemli."
       },
       {
@@ -297,11 +297,11 @@
         "prompt_tr": "Doğru noktalama?",
         "sentence": null,
         "options": [
-          "He wrote that, \"it works\".",
           "He wrote that \"it works\".",
-          "He wrote, that \"it works\"."
+          "He wrote, that \"it works\".",
+          "He wrote that, \"it works\"."
         ],
-        "answer": 1,
+        "answer": 0,
         "explain_tr": "that ile virgül yok."
       },
       {
@@ -310,8 +310,8 @@
         "sentence": null,
         "options": [
           "Alıntıda yaptığın küçük değişikliği göstermek",
-          "Süs",
-          "Kaynak gizlemek"
+          "Kaynak gizlemek",
+          "Süs"
         ],
         "answer": 0,
         "explain_tr": "[ ]."
@@ -321,11 +321,11 @@
         "prompt_tr": "Açıklama cümlesi hangisi?",
         "sentence": null,
         "options": [
+          "The end.",
           "The point here is that cost is not only money.",
-          "\"Cost matters.\"",
-          "The end."
+          "\"Cost matters.\""
         ],
-        "answer": 0,
+        "answer": 1,
         "explain_tr": "Yorum."
       },
       {
@@ -333,11 +333,11 @@
         "prompt_tr": "Kurgusal örnekte kaynak?",
         "sentence": null,
         "options": [
-          "Ünlü birine atfet",
           "Açıkça kurgusal de",
-          "Kaynak uydur"
+          "Kaynak uydur",
+          "Ünlü birine atfet"
         ],
-        "answer": 1,
+        "answer": 0,
         "explain_tr": "Dürüstlük."
       },
       {

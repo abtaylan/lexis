@@ -226,8 +226,8 @@
         "sentence": null,
         "options": [
           "Ne kadar katıldığını",
-          "Konunun tarihini",
-          "Yalnız karşı görüşü"
+          "Yalnız karşı görüşü",
+          "Konunun tarihini"
         ],
         "answer": 0,
         "explain_tr": "Derece ve gerekçe ister."
@@ -237,11 +237,11 @@
         "prompt_tr": "Hangisi bir tutumdur?",
         "sentence": null,
         "options": [
-          "There are many views.",
           "I partly agree, but the costs matter more.",
-          "This topic is popular."
+          "This topic is popular.",
+          "There are many views."
         ],
-        "answer": 1,
+        "answer": 0,
         "explain_tr": "Taraf ve ağırlık belli."
       },
       {
@@ -249,11 +249,11 @@
         "prompt_tr": "Tutum seçerken en iyi ölçüt?",
         "sentence": null,
         "options": [
-          "Daha kolay örnekleyebildiğin",
           "Daha kısa olan",
-          "Herkesin seçtiği"
+          "Herkesin seçtiği",
+          "Daha kolay örnekleyebildiğin"
         ],
-        "answer": 0,
+        "answer": 2,
         "explain_tr": "Geliştirilebilirlik."
       },
       {
@@ -262,10 +262,10 @@
         "sentence": null,
         "options": [
           "exams",
-          "only",
-          "way"
+          "way",
+          "only"
         ],
-        "answer": 1,
+        "answer": 2,
         "explain_tr": "only tartışmayı belirler."
       },
       {
@@ -273,11 +273,11 @@
         "prompt_tr": "Doğru cümle?",
         "sentence": null,
         "options": [
+          "I am not agree.",
           "I am disagree.",
-          "I disagree.",
-          "I am not agree."
+          "I disagree."
         ],
-        "answer": 1,
+        "answer": 2,
         "explain_tr": "disagree fiildir."
       },
       {
@@ -285,11 +285,11 @@
         "prompt_tr": "İtiraz paragrafında sıra?",
         "sentence": null,
         "options": [
-          "Cevap, aktarma",
           "Aktarma, hakkını verme, cevap",
+          "Cevap, aktarma",
           "Yalnız aktarma"
         ],
-        "answer": 1,
+        "answer": 0,
         "explain_tr": "Üç hamle."
       },
       {
@@ -297,11 +297,11 @@
         "prompt_tr": "En ikna edici destek?",
         "sentence": null,
         "options": [
+          "It is obviously true.",
           "Everybody agrees.",
-          "A concrete case that shows the effect.",
-          "It is obviously true."
+          "A concrete case that shows the effect."
         ],
-        "answer": 1,
+        "answer": 2,
         "explain_tr": "Somutluk."
       },
       {

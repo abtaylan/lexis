@@ -2,81 +2,457 @@
   "track": "academic",
   "slug": "academic-connecting",
   "title_tr": "Cümleleri bağla",
-  "summary_tr": "Geçiş sözü, gösterme sözü, anahtar terim.",
+  "summary_tr": "Cümleleri bağlayan dört araç: geçiş sözü, gösterme sözü, anahtar terim ve farklı sözcükle yineleme.",
   "level": "b2",
   "exam_relevance": [],
   "sort_order": 13,
   "steps": {
     "rule": {
       "title_tr": "Dört bağ",
-      "body_md": "- **Geçiş:** *therefore, yet, for instance*\n- **Gösterme + isim:** *this delay*, *these figures* (tek başına *this* bulanıktır)\n- **Anahtar terimi yinele** ya da yakın anlamlısını kullan.\n- **Yol göster:** *My point is not that… but that…*"
+      "body_md": "1. **Geçiş sözü:** *however, therefore*\n2. **Gösterme sözü:** *this, these, such*\n3. **Anahtar terim** tekrarı\n4. **Aynı fikri başka sözle** yineleme"
     },
+    "sections": [
+      {
+        "title_tr": "Geçiş sözleri haritası",
+        "body_md": "- ekleme: *also, moreover*\n- örnek: *for instance*\n- ayrıntı: *in fact, indeed*\n- karşıtlık: *yet, however*\n- taviz: *admittedly*\n- sonuç: *thus, hence*"
+      },
+      {
+        "title_tr": "Gösterme + isim",
+        "body_md": "Tek başına *this* belirsiz olabilir: ✗ *This shows…* ✓ *This difference shows…*"
+      },
+      {
+        "title_tr": "Anahtar terim",
+        "body_md": "Akademik yazıda ana kavramı **değiştirme** korkusu olmasın: *feedback* hep *feedback* kalabilir. Eş anlamlı okuyucuyu \"yeni bir şey mi?\" diye düşündürür."
+      },
+      {
+        "title_tr": "Yineleyerek ilerlemek",
+        "body_md": "*In other words, …* / *That is, …* ile önceki fikri açıp bir adım ileri götür."
+      },
+      {
+        "title_tr": "Eski → yeni",
+        "body_md": "Cümle başı tanıdık bilgi, sonu yeni bilgi. Sonraki cümle o yeniden başlar."
+      },
+      {
+        "title_tr": "such, the former, the latter",
+        "body_md": "- *such a change* (bu tür)\n- *the former / the latter* iki öğede; okuyucu geri dönmek zorunda kalıyorsa isimleri yaz"
+      },
+      {
+        "title_tr": "Kopukluğu teşhis",
+        "body_md": "Her cümlede **önceki cümleye bağlanan** sözcüğü daire içine al. Hiç yoksa köprü kur."
+      }
+    ],
+    "vocab": [
+      {
+        "term": "transition",
+        "meaning_tr": "geçiş",
+        "example": "Add a transition."
+      },
+      {
+        "term": "indeed",
+        "meaning_tr": "gerçekten de",
+        "example": "Indeed, it is common."
+      },
+      {
+        "term": "hence",
+        "meaning_tr": "bu nedenle",
+        "example": "Hence the delay."
+      },
+      {
+        "term": "thus",
+        "meaning_tr": "böylece",
+        "example": "Thus, costs fell."
+      },
+      {
+        "term": "admittedly",
+        "meaning_tr": "kabul edelim ki",
+        "example": "Admittedly, it is slow."
+      },
+      {
+        "term": "such",
+        "meaning_tr": "böyle bir",
+        "example": "Such a rule helps."
+      },
+      {
+        "term": "the former",
+        "meaning_tr": "ilki",
+        "example": "The former is cheaper."
+      },
+      {
+        "term": "the latter",
+        "meaning_tr": "ikincisi",
+        "example": "The latter is safer."
+      },
+      {
+        "term": "that is",
+        "meaning_tr": "yani",
+        "example": "That is, it is optional."
+      },
+      {
+        "term": "key term",
+        "meaning_tr": "anahtar terim",
+        "example": "Repeat the key term."
+      },
+      {
+        "term": "refer back",
+        "meaning_tr": "geriye gönderme yapmak",
+        "example": "Refer back to the idea."
+      },
+      {
+        "term": "in fact",
+        "meaning_tr": "aslında",
+        "example": "In fact, it rose."
+      },
+      {
+        "term": "yet",
+        "meaning_tr": "yine de",
+        "example": "Yet few use it."
+      },
+      {
+        "term": "difference",
+        "meaning_tr": "fark",
+        "example": "This difference matters."
+      },
+      {
+        "term": "pattern",
+        "meaning_tr": "örüntü",
+        "example": "This pattern is clear."
+      },
+      {
+        "term": "respectively",
+        "meaning_tr": "sırasıyla",
+        "example": "A and B cost 2 and 3, respectively."
+      }
+    ],
     "example": {
-      "intro_tr": "Kopuk değil, zincir:",
+      "intro_tr": "Bağ kurma:",
       "segments": [
         {
-          "category": "opening",
-          "label_tr": "Fikir",
-          "text": "The library closes at five."
+          "category": "counter",
+          "label_tr": "Kopuk",
+          "text": "Students receive comments. Marks are important. Revision is rare."
+        },
+        {
+          "category": "transition",
+          "label_tr": "Anahtar terim",
+          "text": "Students receive comments together with marks."
         },
         {
           "category": "transition",
           "label_tr": "Gösterme",
-          "text": "This early closing affects students with part-time jobs."
+          "text": "Because of this arrangement, many read only the number."
         },
         {
           "category": "conclusion",
           "label_tr": "Sonuç",
-          "text": "As a result, those students study where they can."
-        },
-        {
-          "category": "counter",
-          "label_tr": "Yol gösterme",
-          "text": "My point is not that staff should work longer, but that hours could shift."
+          "text": "Thus, the comments rarely lead to revision."
         }
       ]
     },
+    "models": [
+      {
+        "title_tr": "Model: Dört bağ birlikte",
+        "prompt_en": "Explain why small classes help feedback.",
+        "comment_tr": "Geçiş, this+isim, terim, yineleme.",
+        "segments": [
+          {
+            "category": "opening",
+            "label_tr": "Topic",
+            "text": "Class size affects the kind of feedback that a teacher can give.",
+            "note_tr": "Anahtar: feedback."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Gelişme",
+            "text": "In a class of fifteen, feedback can often be spoken and immediate. Such feedback allows a student to ask what a comment means.",
+            "note_tr": "Such."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Karşıtlık",
+            "text": "In a class of a hundred, however, written feedback usually arrives days later.",
+            "note_tr": "however."
+          },
+          {
+            "category": "transition",
+            "label_tr": "this + isim",
+            "text": "This delay matters because the task is no longer fresh in the writer's mind.",
+            "note_tr": "This delay."
+          },
+          {
+            "category": "conclusion",
+            "label_tr": "Yineleme",
+            "text": "In other words, the number of students shapes not only how much a teacher says but also whether it can still be used.",
+            "note_tr": "In other words."
+          }
+        ]
+      },
+      {
+        "title_tr": "Model: Eski-yeni zinciri",
+        "prompt_en": "Describe how a habit spreads.",
+        "comment_tr": "Her cümle öncekinin sonundan başlıyor.",
+        "segments": [
+          {
+            "category": "opening",
+            "label_tr": "1",
+            "text": "Many first-year students form a study group.",
+            "note_tr": "Yeni: group."
+          },
+          {
+            "category": "transition",
+            "label_tr": "2",
+            "text": "In these groups, one member often keeps the shared notes.",
+            "note_tr": "these groups → notes."
+          },
+          {
+            "category": "transition",
+            "label_tr": "3",
+            "text": "Such notes are useful before exams, when time is short.",
+            "note_tr": "Such notes → exams."
+          },
+          {
+            "category": "transition",
+            "label_tr": "4",
+            "text": "At that stage, however, students who have only read them may discover that they cannot explain the ideas.",
+            "note_tr": "At that stage → explain."
+          },
+          {
+            "category": "conclusion",
+            "label_tr": "5",
+            "text": "Explaining aloud, then, should be part of the group from the start.",
+            "note_tr": "explain → sonuç."
+          }
+        ]
+      }
+    ],
     "mistake": {
-      "wrong": "The fee rose. This is bad.",
-      "correct": "The fee rose. This increase may keep poorer students away.",
-      "note_tr": "“This”ten sonra isim yaz."
+      "wrong": "This shows it is bad.",
+      "correct": "This delay shows that the system is slow.",
+      "note_tr": "this + isim."
     },
+    "mistakes": [
+      {
+        "wrong": "Feedback… comments… remarks… responses (hepsi aynı şey)",
+        "correct": "Feedback… feedback…",
+        "note_tr": "Terimi koru."
+      },
+      {
+        "wrong": "However, moreover, it rose.",
+        "correct": "Moreover, it rose.",
+        "note_tr": "Çelişen bağlaç."
+      },
+      {
+        "wrong": "The former and the latter and the other (üç öğe)",
+        "correct": "(İsimleri yaz)",
+        "note_tr": "former/latter iki öğede."
+      },
+      {
+        "wrong": "Such a changes",
+        "correct": "Such changes",
+        "note_tr": "such a + tekil."
+      },
+      {
+        "wrong": "Hence, because it rains.",
+        "correct": "It is raining; hence the delay.",
+        "note_tr": "Kullanım."
+      },
+      {
+        "wrong": "In other word, …",
+        "correct": "In other words, …",
+        "note_tr": "words."
+      }
+    ],
     "exercises": [
       {
         "type": "choice",
         "prompt_tr": "Daha açık olan?",
         "sentence": null,
         "options": [
-          "This shows it.",
-          "This fall in numbers shows the problem.",
-          "It shows that."
+          "This is important.",
+          "This trend is important.",
+          "It this is."
         ],
         "answer": 1,
         "explain_tr": "this + isim."
       },
       {
+        "type": "choice",
+        "prompt_tr": "Sonuç sözcüğü?",
+        "sentence": null,
+        "options": [
+          "for instance",
+          "yet",
+          "thus"
+        ],
+        "answer": 2,
+        "explain_tr": "thus."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "\"the latter\" hangisini gösterir?",
+        "sentence": null,
+        "options": [
+          "İkinciyi",
+          "İlkini",
+          "Üçüncüyü"
+        ],
+        "answer": 0,
+        "explain_tr": "latter."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Akademik yazıda anahtar terim?",
+        "sentence": null,
+        "options": [
+          "Her cümlede değişmeli",
+          "Silinmeli",
+          "Tutarlı kalabilir"
+        ],
+        "answer": 2,
+        "explain_tr": "Açıklık."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "\"yani\" anlamında?",
+        "sentence": null,
+        "options": [
+          "hence",
+          "yet",
+          "that is"
+        ],
+        "answer": 2,
+        "explain_tr": "that is."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Doğru yapı?",
+        "sentence": null,
+        "options": [
+          "such a rule",
+          "such rule a",
+          "a such rule"
+        ],
+        "answer": 0,
+        "explain_tr": "such a."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Eski-yeni ilkesi?",
+        "sentence": null,
+        "options": [
+          "Yeniyle başla her zaman",
+          "Tanıdıkla başla, yeniyle bitir",
+          "Rastgele"
+        ],
+        "answer": 1,
+        "explain_tr": "Akış."
+      },
+      {
+        "type": "order",
+        "prompt_tr": "Zinciri sırala.",
+        "items": [
+          "This cost is then passed to customers.",
+          "Fuel prices rose.",
+          "Higher prices increased transport costs.",
+          "Shoppers, in turn, bought less."
+        ],
+        "answer": [
+          1,
+          2,
+          0,
+          3
+        ],
+        "explain_tr": "Her cümle öncekine bağlanıyor."
+      },
+      {
         "type": "fill",
         "prompt_tr": "Boşluğu doldur.",
-        "sentence": "The test was hard. ___, most students passed. (yine de)",
+        "sentence": "Sales fell. This ___ (düşüş) surprised the owners.",
         "answers": [
-          "Nevertheless",
-          "However"
+          "fall",
+          "drop",
+          "decline"
         ],
-        "explain_tr": "Zıt sonuç."
+        "explain_tr": "this + isim."
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "We offer tea and coffee; the ___ (ikincisi) is free.",
+        "answers": [
+          "latter"
+        ],
+        "explain_tr": "latter"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "In other ___, practice beats memorising.",
+        "answers": [
+          "words"
+        ],
+        "explain_tr": "In other words"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "___ (böyle) problems are common.",
+        "answers": [
+          "such"
+        ],
+        "explain_tr": "Such"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "The data are limited; ___, we should be careful.",
+        "answers": [
+          "thus",
+          "therefore",
+          "hence"
+        ],
+        "explain_tr": "Sonuç."
       },
       {
         "type": "rewrite",
-        "prompt_tr": "Bağla.",
-        "sentence": "Bikes are cheap. Roads are unsafe. Few people cycle.",
-        "sample_answer": "Although bikes are cheap, few people cycle because the roads are unsafe.",
-        "explain_tr": "Although ve because ilişkiyi gösterir."
+        "prompt_tr": "this + isim ekle.",
+        "sentence": "More people cycle now. This is good.",
+        "sample_answer": "More people cycle now. This change is reducing traffic.",
+        "explain_tr": "Özet isim."
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Terimi sabitle.",
+        "sentence": "The app helps. The tool is free. The product is small.",
+        "sample_answer": "The app helps. The app is free and small.",
+        "explain_tr": "Tutarlılık."
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Köprü kur.",
+        "sentence": "Trees give shade. Summers are hotter.",
+        "sample_answer": "Summers are becoming hotter; for this reason, the shade that trees give matters more.",
+        "explain_tr": "for this reason."
       }
     ]
   },
   "writing_task": {
-    "prompt_en": "Write a linked paragraph about a problem at your school or workplace.",
-    "instructions_tr": "Geçiş, this + isim, anahtar terim.",
-    "min_words": 70,
-    "template_slug": "academic-argument"
+    "prompt_en": "Write a paragraph (130–170 words) using all four kinds of connection, then underline them.",
+    "instructions_tr": "Her cümlede geriye bağlanan sözcüğü bul.",
+    "min_words": 130,
+    "template_slug": "academic-argument",
+    "checklist_tr": [
+      "Geçiş sözü işlevli",
+      "this/these + isim",
+      "Anahtar terim tutarlı",
+      "Yineleme ile ilerleme",
+      "Eski-yeni akışı",
+      "Belirsiz zamir yok"
+    ],
+    "extra_prompts_en": [
+      "How a rumour spreads",
+      "Why queues form",
+      "How a habit changes",
+      "What happens during revision"
+    ]
   }
 }

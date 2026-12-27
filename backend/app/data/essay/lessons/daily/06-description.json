@@ -2,80 +2,457 @@
   "track": "daily",
   "slug": "daily-description",
   "title_tr": "Betimleme",
-  "summary_tr": "Okuyana gördür, duyur, hissettir.",
+  "summary_tr": "Betimleme: duyular, somut isim ve güçlü fiil, mekânsal düzen ve tek bir baskın izlenim.",
   "level": "b1",
   "exam_relevance": [],
   "sort_order": 6,
   "steps": {
     "rule": {
       "title_tr": "Duyularla yaz",
-      "body_md": "- **Görme, ses, koku, dokunma.**\n- Genel sıfat yerine ayrıntı.\n- Sıfat sırası: *a small old wooden table* (boyut, yaş, malzeme).\n- Yer: *next to, opposite, in the corner*."
+      "body_md": "*see, hear, smell, touch, taste*\n\nBeşini birden doldurmak gerekmez; en iyi iki-üçünü seç."
     },
+    "sections": [
+      {
+        "title_tr": "Baskın izlenim",
+        "body_md": "Yeri tek sözcükle düşün: *huzurlu, telaşlı, unutulmuş.* Her ayrıntı bu izlenimi desteklesin."
+      },
+      {
+        "title_tr": "Somut isim",
+        "body_md": "*flower* → *jasmine* · *food* → *warm flatbread* · *vehicle* → *rusty van*"
+      },
+      {
+        "title_tr": "Güçlü fiil",
+        "body_md": "*walk* → *stroll, hurry, shuffle* · *look* → *stare, glance*\n\nDoğru fiil çoğu zaman sıfattan güçlüdür."
+      },
+      {
+        "title_tr": "Sıfat sırası",
+        "body_md": "görüş → boyut → yaş → şekil → renk → köken → malzeme:\n*a lovely small old round wooden table*\n\nPratikte iki-üç sıfatla yetin."
+      },
+      {
+        "title_tr": "Mekânsal düzen",
+        "body_md": "Soldan sağa, uzaktan yakına, dışarıdan içeriye: *In the corner…, Next to it…, Above…*"
+      },
+      {
+        "title_tr": "Benzetme",
+        "body_md": "- The streets were **like** rivers. (simile)\n- *The city is a furnace.* (metaphor)\n\nBir-iki tane yeter; klişeden kaçın."
+      },
+      {
+        "title_tr": "There is ve sonrası",
+        "body_md": "Art arda *There is… There is…* yazma:\n*A clock ticks above the door.*"
+      }
+    ],
+    "vocab": [
+      {
+        "term": "smell",
+        "meaning_tr": "koku; kokmak",
+        "example": "It smells of coffee."
+      },
+      {
+        "term": "sound",
+        "meaning_tr": "ses",
+        "example": "The sound of rain."
+      },
+      {
+        "term": "rough",
+        "meaning_tr": "pürüzlü",
+        "example": "Rough stone walls."
+      },
+      {
+        "term": "smooth",
+        "meaning_tr": "pürüzsüz",
+        "example": "A smooth table."
+      },
+      {
+        "term": "faint",
+        "meaning_tr": "belli belirsiz",
+        "example": "A faint smell of soap."
+      },
+      {
+        "term": "bright",
+        "meaning_tr": "parlak",
+        "example": "Bright windows."
+      },
+      {
+        "term": "narrow",
+        "meaning_tr": "dar",
+        "example": "A narrow street."
+      },
+      {
+        "term": "crowded",
+        "meaning_tr": "kalabalık",
+        "example": "A crowded market."
+      },
+      {
+        "term": "glance",
+        "meaning_tr": "göz atmak",
+        "example": "She glanced up."
+      },
+      {
+        "term": "hum",
+        "meaning_tr": "uğultu; uğuldamak",
+        "example": "The fridge hums."
+      },
+      {
+        "term": "drift",
+        "meaning_tr": "süzülmek",
+        "example": "Smoke drifted in."
+      },
+      {
+        "term": "rusty",
+        "meaning_tr": "paslı",
+        "example": "A rusty gate."
+      },
+      {
+        "term": "beneath",
+        "meaning_tr": "altında",
+        "example": "Beneath the stairs."
+      },
+      {
+        "term": "opposite",
+        "meaning_tr": "karşısında",
+        "example": "Opposite the door."
+      },
+      {
+        "term": "steam",
+        "meaning_tr": "buhar",
+        "example": "Steam rose from the pot."
+      },
+      {
+        "term": "creak",
+        "meaning_tr": "gıcırdamak",
+        "example": "The floor creaks."
+      }
+    ],
     "example": {
-      "intro_tr": "Bir yeri betimleme:",
+      "intro_tr": "Katman katman:",
       "segments": [
         {
-          "category": "opening",
-          "label_tr": "Genel görünüm",
-          "text": "My grandmother's kitchen is a small, bright room."
+          "category": "counter",
+          "label_tr": "Düz",
+          "text": "The kitchen was nice."
         },
         {
           "category": "transition",
-          "label_tr": "Ayrıntı",
-          "text": "In the corner, an old blue kettle whistles softly."
+          "label_tr": "Somut",
+          "text": "The kitchen had a long wooden table."
         },
         {
           "category": "transition",
-          "label_tr": "Koku",
-          "text": "What is more, the air always smells of warm bread."
+          "label_tr": "Duyu",
+          "text": "Bread was cooling on it, and the window had steamed up."
         },
         {
           "category": "conclusion",
-          "label_tr": "His",
-          "text": "Above all, it is the place where I feel calm."
+          "label_tr": "İzlenim",
+          "text": "It was the warmest room in the house, even in summer when we complained."
         }
       ]
     },
+    "models": [
+      {
+        "title_tr": "Model: Sabah pazarı",
+        "prompt_en": "Describe a market. Dominant impression: lively.",
+        "comment_tr": "Ses, koku, hareket.",
+        "segments": [
+          {
+            "category": "opening",
+            "label_tr": "Giriş",
+            "text": "By eight o'clock the narrow street behind the mosque is no longer a street at all.",
+            "note_tr": "Merak."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Görme",
+            "text": "Pyramids of tomatoes lean against crates of parsley that are still wet.",
+            "note_tr": "Somut."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Ses",
+            "text": "Sellers shout prices over one another, and somewhere a bicycle bell rings without the slightest hope.",
+            "note_tr": "Hareket."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Koku",
+            "text": "The air smells of mint, frying dough and, near the far end, fish.",
+            "note_tr": "Koku."
+          },
+          {
+            "category": "conclusion",
+            "label_tr": "İzlenim",
+            "text": "You may arrive for one onion, but you will leave with four bags.",
+            "note_tr": "Canlılık."
+          }
+        ]
+      },
+      {
+        "title_tr": "Model: Bekleme odası",
+        "prompt_en": "Describe a waiting room. Impression: slow.",
+        "comment_tr": "Her ayrıntı yavaşlığı destekliyor.",
+        "segments": [
+          {
+            "category": "opening",
+            "label_tr": "Giriş",
+            "text": "The clock in the waiting room is five minutes behind, and nothing else seems in a hurry either.",
+            "note_tr": "Tema."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Sol",
+            "text": "Along the left wall, six grey chairs stand in a row, each polished by years of coats.",
+            "note_tr": "Mekân sırası."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Ses",
+            "text": "A radiator ticks. Behind the glass, someone turns a page very slowly.",
+            "note_tr": "Ses."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Dokunma",
+            "text": "The magazine on my knee is as soft as old cloth.",
+            "note_tr": "Benzetme."
+          },
+          {
+            "category": "conclusion",
+            "label_tr": "Kapanış",
+            "text": "When a name is finally called, three of us look up as if we have forgotten our own.",
+            "note_tr": "Güçlü son."
+          }
+        ]
+      }
+    ],
     "mistake": {
-      "wrong": "It is a wooden old small table.",
-      "correct": "It is a small old wooden table.",
-      "note_tr": "Sıfat sırası: boyut, yaş, malzeme."
+      "wrong": "It smells like to coffee.",
+      "correct": "It smells of coffee.",
+      "note_tr": "smell of."
     },
+    "mistakes": [
+      {
+        "wrong": "a wooden old big table",
+        "correct": "a big old wooden table",
+        "note_tr": "Sıfat sırası."
+      },
+      {
+        "wrong": "She looked at the window through.",
+        "correct": "She looked through the window.",
+        "note_tr": "Sözcük sırası."
+      },
+      {
+        "wrong": "In the corner there is being a chair.",
+        "correct": "In the corner there is a chair.",
+        "note_tr": "there is."
+      },
+      {
+        "wrong": "The soup tastes deliciously.",
+        "correct": "The soup tastes delicious.",
+        "note_tr": "Duyu fiili + sıfat."
+      },
+      {
+        "wrong": "as quiet than a mouse",
+        "correct": "as quiet as a mouse",
+        "note_tr": "as…as."
+      },
+      {
+        "wrong": "The room was full with people.",
+        "correct": "The room was full of people.",
+        "note_tr": "full of."
+      }
+    ],
     "exercises": [
       {
         "type": "choice",
-        "prompt_tr": "Hangisi gösteriyor, söylemiyor?",
+        "prompt_tr": "Duyu fiilinden sonra?",
         "sentence": null,
         "options": [
-          "The room was nice.",
-          "Sunlight fell across the dusty piano keys.",
-          "It was a good day."
+          "isim-fiil",
+          "zarf",
+          "sıfat"
+        ],
+        "answer": 2,
+        "explain_tr": "smells good."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Doğru sıra?",
+        "sentence": null,
+        "options": [
+          "a red small car",
+          "a small red car",
+          "red a small car"
         ],
         "answer": 1,
-        "explain_tr": "Görülebilir ayrıntı."
+        "explain_tr": "boyut → renk."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Daha somut?",
+        "sentence": null,
+        "options": [
+          "a tree",
+          "a thing",
+          "an old fig tree"
+        ],
+        "answer": 2,
+        "explain_tr": "Özgül."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Güçlü fiil?",
+        "sentence": null,
+        "options": [
+          "He did walking.",
+          "He shuffled.",
+          "He walked slowly and tiredly."
+        ],
+        "answer": 1,
+        "explain_tr": "shuffle."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "\"full ___ people\"",
+        "sentence": null,
+        "options": [
+          "with",
+          "of",
+          "from"
+        ],
+        "answer": 1,
+        "explain_tr": "full of."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Simile hangisi?",
+        "sentence": null,
+        "options": [
+          "The night was like ink.",
+          "It was night.",
+          "The night was ink."
+        ],
+        "answer": 0,
+        "explain_tr": "like."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Baskın izlenim ne sağlar?",
+        "sentence": null,
+        "options": [
+          "Kelime sayar",
+          "Kaynakça",
+          "Ayrıntı seçimini yönlendirir"
+        ],
+        "answer": 2,
+        "explain_tr": "Bütünlük."
+      },
+      {
+        "type": "order",
+        "prompt_tr": "Dışarıdan içeriye sırala.",
+        "items": [
+          "On the table, a single lamp is lit.",
+          "From the road, the house looks dark.",
+          "Behind the door, a narrow hall smells of rain.",
+          "At the gate, the hinge creaks."
+        ],
+        "answer": [
+          1,
+          3,
+          2,
+          0
+        ],
+        "explain_tr": "Uzaktan yakına."
       },
       {
         "type": "fill",
         "prompt_tr": "Boşluğu doldur.",
-        "sentence": "The lamp is ___ to the sofa. (yanında)",
+        "sentence": "The bread smells ___ (harika, sıfat).",
         "answers": [
-          "next"
+          "wonderful",
+          "delicious",
+          "lovely",
+          "great",
+          "amazing"
         ],
-        "explain_tr": "next to."
+        "explain_tr": "Sıfat."
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "The walls were as cold ___ ice.",
+        "answers": [
+          "as"
+        ],
+        "explain_tr": "as…as"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "A ___ (belli belirsiz) smell of smoke remained.",
+        "answers": [
+          "faint"
+        ],
+        "explain_tr": "faint"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "The old stairs ___ (gıcırdar) at night.",
+        "answers": [
+          "creak"
+        ],
+        "explain_tr": "creak"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "The bank is ___ (karşısında) the school.",
+        "answers": [
+          "opposite"
+        ],
+        "explain_tr": "opposite"
       },
       {
         "type": "rewrite",
-        "prompt_tr": "Canlandır.",
-        "sentence": "The street was noisy.",
-        "sample_answer": "Horns blared and sellers shouted along the narrow street.",
-        "explain_tr": "Sesleri göster."
+        "prompt_tr": "Fiili güçlendir.",
+        "sentence": "The child went quickly to the door.",
+        "sample_answer": "The child dashed to the door.",
+        "explain_tr": "dash."
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "There is kaldır.",
+        "sentence": "There is a cat that sleeps on the step.",
+        "sample_answer": "A cat sleeps on the step.",
+        "explain_tr": "Doğrudan."
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Duyu ekle.",
+        "sentence": "The café was busy.",
+        "sample_answer": "Cups clattered, and the whole café smelled of roasted coffee.",
+        "explain_tr": "Ses, koku."
       }
     ]
   },
   "writing_task": {
-    "prompt_en": "Describe a place you love.",
+    "prompt_en": "Describe a place you know well (130–180 words) so that a reader feels one dominant impression.",
     "instructions_tr": "En az üç duyu kullan.",
-    "min_words": 70,
-    "template_slug": "daily-blog"
+    "min_words": 130,
+    "template_slug": "daily-blog",
+    "checklist_tr": [
+      "Tek baskın izlenim",
+      "En az üç duyu",
+      "Somut isim, güçlü fiil",
+      "Mekânsal düzen",
+      "En fazla iki benzetme",
+      "Art arda there is yok"
+    ],
+    "extra_prompts_en": [
+      "Your room at night",
+      "A bus stop in rain",
+      "A family kitchen",
+      "A park in early morning"
+    ]
   }
 }

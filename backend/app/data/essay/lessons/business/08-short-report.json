@@ -2,84 +2,457 @@
   "track": "business",
   "slug": "business-short-report",
   "title_tr": "Kısa rapor",
-  "summary_tr": "Amaç, bulgular, sonuç ve öneri.",
+  "summary_tr": "Kısa rapor: başlıklı yapı, gözlem–sonuç–öneri ayrımı ve nesnel dil.",
   "level": "b2",
   "exam_relevance": [],
   "sort_order": 8,
   "steps": {
     "rule": {
       "title_tr": "Başlıklı yapı",
-      "body_md": "- **Purpose:** *The aim of this report is to…*\n- **Findings:** olgular; alt başlık ya da maddeler.\n- **Conclusion and recommendations:** bulgulardan çıkan öneri.\n\nRapor dili tarafsızdır; *I think* yerine *It appears that*."
+      "body_md": "1. **Introduction / Purpose**\n2. **Method** (bilgiyi nasıl topladın)\n3. **Findings**\n4. **Conclusion**\n5. **Recommendations**"
     },
+    "sections": [
+      {
+        "title_tr": "Rapor, essay değil",
+        "body_md": "Okuyucu **tarar**: başlık, kısa paragraf, gerekirse liste. Süslü giriş yoktur."
+      },
+      {
+        "title_tr": "Amaç cümlesi",
+        "body_md": "- *The aim of this report is to…*\n- *This report examines… and recommends…*"
+      },
+      {
+        "title_tr": "Yöntem",
+        "body_md": "*Ten regular users were asked…* / *The room was observed on three afternoons.*\n\nKüçük bir gözlemden büyük sonuç çıkarma."
+      },
+      {
+        "title_tr": "Bulgular",
+        "body_md": "Yalnız **gördüğünü** yaz, yorum ekleme.\n\n*Most of those asked, several, a few, none* — sayıyı biliyorsan yaz, uydurma."
+      },
+      {
+        "title_tr": "Sonuç ve öneri",
+        "body_md": "- Conclusion: bulgular **ne anlama** geliyor\n- Recommendations: **ne yapılmalı**\n\n*It is recommended that… / The library should…*"
+      },
+      {
+        "title_tr": "Nesnel dil",
+        "body_md": "- Edilgen: *It was found that…*\n- *appear, seem, suggest*\n- *I think it is awful* yok"
+      },
+      {
+        "title_tr": "Cambridge ve iş raporu",
+        "body_md": "Sınav raporunda da başlık kullanmak düzeni gösterir; verilen her maddeyi bir başlık altında karşıla ve kelime aralığına uy."
+      }
+    ],
+    "vocab": [
+      {
+        "term": "report",
+        "meaning_tr": "rapor",
+        "example": "Write a short report."
+      },
+      {
+        "term": "aim",
+        "meaning_tr": "amaç",
+        "example": "The aim is clear."
+      },
+      {
+        "term": "method",
+        "meaning_tr": "yöntem",
+        "example": "Describe your method."
+      },
+      {
+        "term": "findings",
+        "meaning_tr": "bulgular",
+        "example": "The findings are below."
+      },
+      {
+        "term": "conclusion",
+        "meaning_tr": "sonuç",
+        "example": "Draw a conclusion."
+      },
+      {
+        "term": "recommendation",
+        "meaning_tr": "öneri",
+        "example": "We make two recommendations."
+      },
+      {
+        "term": "recommend",
+        "meaning_tr": "önermek",
+        "example": "I recommend longer hours."
+      },
+      {
+        "term": "survey",
+        "meaning_tr": "anket",
+        "example": "A survey was carried out."
+      },
+      {
+        "term": "observe",
+        "meaning_tr": "gözlemlemek",
+        "example": "The queue was observed."
+      },
+      {
+        "term": "respondent",
+        "meaning_tr": "yanıtlayan",
+        "example": "Some respondents agreed."
+      },
+      {
+        "term": "majority",
+        "meaning_tr": "çoğunluk",
+        "example": "The majority preferred it."
+      },
+      {
+        "term": "indicate",
+        "meaning_tr": "göstermek",
+        "example": "The results indicate a need."
+      },
+      {
+        "term": "carry out",
+        "meaning_tr": "yürütmek",
+        "example": "We carried out interviews."
+      },
+      {
+        "term": "heading",
+        "meaning_tr": "başlık",
+        "example": "Use headings."
+      },
+      {
+        "term": "overall",
+        "meaning_tr": "genel olarak",
+        "example": "Overall, users are satisfied."
+      },
+      {
+        "term": "issue",
+        "meaning_tr": "sorun",
+        "example": "The main issue is noise."
+      }
+    ],
     "example": {
-      "intro_tr": "Rapor paragrafı:",
+      "intro_tr": "Bulgudan öneriye:",
       "segments": [
-        {
-          "category": "opening",
-          "label_tr": "Amaç",
-          "text": "The aim of this report is to review the use of the staff kitchen."
-        },
         {
           "category": "transition",
           "label_tr": "Bulgu",
-          "text": "In particular, most complaints concern the lunch hour."
+          "text": "Seven of the ten users asked said that the room was too noisy after 4 p.m."
+        },
+        {
+          "category": "transition",
+          "label_tr": "Sonuç",
+          "text": "Noise appears to be the main problem in the late afternoon."
         },
         {
           "category": "recommend",
           "label_tr": "Öneri",
-          "text": "It is recommended that a second microwave be provided."
+          "text": "A quiet zone should be marked from 4 p.m."
+        },
+        {
+          "category": "conclusion",
+          "label_tr": "Takip",
+          "text": "Its effect should be reviewed after a month."
         }
       ]
     },
+    "models": [
+      {
+        "title_tr": "Model: Çalışma odası raporu",
+        "prompt_en": "Report on the use of a study room.",
+        "comment_tr": "Başlıklar; küçük örneklem açıkça belirtiliyor.",
+        "segments": [
+          {
+            "category": "opening",
+            "label_tr": "Introduction",
+            "text": "Introduction. The aim of this report is to describe problems in the second-floor study room and to suggest improvements.",
+            "note_tr": "Amaç."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Method",
+            "text": "Method. The room was observed on three afternoons, and twelve students using it were asked two short questions.",
+            "note_tr": "Yöntem."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Findings",
+            "text": "Findings. All the desks near the windows were occupied by 2 p.m. Eight of the twelve students mentioned a shortage of sockets, and five complained about conversations.",
+            "note_tr": "Gözlem."
+          },
+          {
+            "category": "counter",
+            "label_tr": "Conclusion",
+            "text": "Conclusion. Although the sample is small, the results suggest that sockets are a more urgent issue than seating.",
+            "note_tr": "Sınır."
+          },
+          {
+            "category": "conclusion",
+            "label_tr": "Recommendations",
+            "text": "Recommendations. It is recommended that extension units be added to the central desks and that a sign asking for quiet be placed by the door.",
+            "note_tr": "Uygulanabilir."
+          }
+        ]
+      },
+      {
+        "title_tr": "Model: Etkinlik değerlendirmesi",
+        "prompt_en": "Report on a careers day.",
+        "comment_tr": "Olumlu ve olumsuz dengeli.",
+        "segments": [
+          {
+            "category": "opening",
+            "label_tr": "Purpose",
+            "text": "Purpose. This report reviews the careers day held on 8 April and considers whether it should be repeated.",
+            "note_tr": "Amaç."
+          },
+          {
+            "category": "transition",
+            "label_tr": "What worked",
+            "text": "What worked well. The talks by former students were well attended, and many visitors stayed afterwards to ask questions.",
+            "note_tr": "Gözlem."
+          },
+          {
+            "category": "counter",
+            "label_tr": "Problems",
+            "text": "Problems. The employers' tables were placed in a narrow corridor, which caused crowding at midday. Several first-year students said they did not know what to ask.",
+            "note_tr": "Sorunlar."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Conclusion",
+            "text": "Conclusion. Overall, the event appears to have been useful, mainly because of the personal contact it offered.",
+            "note_tr": "appears."
+          },
+          {
+            "category": "conclusion",
+            "label_tr": "Recommendations",
+            "text": "Recommendations. Next year the tables should be moved to the sports hall, and a short list of sample questions should be given out at the entrance.",
+            "note_tr": "İki öneri."
+          }
+        ]
+      }
+    ],
     "mistake": {
-      "wrong": "I think the kitchen is very bad and everybody hates it.",
-      "correct": "The findings suggest that the kitchen is overcrowded at lunchtime.",
-      "note_tr": "Kişisel yargı yerine bulguya dayan."
+      "wrong": "The aim of this report is describe…",
+      "correct": "The aim of this report is to describe…",
+      "note_tr": "to."
     },
+    "mistakes": [
+      {
+        "wrong": "It was carried a survey.",
+        "correct": "A survey was carried out.",
+        "note_tr": "carry out."
+      },
+      {
+        "wrong": "I recommend to add sockets.",
+        "correct": "I recommend adding sockets.",
+        "note_tr": "recommend + -ing."
+      },
+      {
+        "wrong": "The majority of students thinks…",
+        "correct": "The majority of students think…",
+        "note_tr": "çoğul."
+      },
+      {
+        "wrong": "The findings shows…",
+        "correct": "The findings show…",
+        "note_tr": "Uyum."
+      },
+      {
+        "wrong": "In the conclusion, …",
+        "correct": "In conclusion, …",
+        "note_tr": "Kalıp."
+      },
+      {
+        "wrong": "It is obvious that everyone hates it.",
+        "correct": "The results suggest that many users are unhappy.",
+        "note_tr": "Ölçülü."
+      }
+    ],
     "exercises": [
       {
         "type": "choice",
-        "prompt_tr": "Öneri cümlesi hangisi?",
+        "prompt_tr": "Bulgular bölümünde ne olur?",
         "sentence": null,
         "options": [
-          "The room was built in 2010.",
-          "It is recommended that the hours be extended.",
-          "Staff use the room."
+          "Reklam",
+          "Gözlem",
+          "Hayal"
         ],
         "answer": 1,
-        "explain_tr": "It is recommended that…"
+        "explain_tr": "Gördüğün."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Öneri hangi bölümde?",
+        "sentence": null,
+        "options": [
+          "Recommendations",
+          "Method",
+          "Title"
+        ],
+        "answer": 0,
+        "explain_tr": "Öneri."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Doğru yapı?",
+        "sentence": null,
+        "options": [
+          "recommend opening",
+          "recommend you open to",
+          "recommend to open"
+        ],
+        "answer": 0,
+        "explain_tr": "-ing."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Küçük örneklemde dil?",
+        "sentence": null,
+        "options": [
+          "guarantee",
+          "suggest",
+          "prove"
+        ],
+        "answer": 1,
+        "explain_tr": "suggest."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Raporu okunur yapan?",
+        "sentence": null,
+        "options": [
+          "Uzun tek paragraf",
+          "Başlıklar",
+          "Ünlemler"
+        ],
+        "answer": 1,
+        "explain_tr": "Tarama."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Doğru edilgen?",
+        "sentence": null,
+        "options": [
+          "It was carried out a survey.",
+          "A survey carried out.",
+          "A survey was carried out."
+        ],
+        "answer": 2,
+        "explain_tr": "was carried out."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Nesnel cümle?",
+        "sentence": null,
+        "options": [
+          "I hate it.",
+          "The canteen is disgusting.",
+          "Several users said the food was cold."
+        ],
+        "answer": 2,
+        "explain_tr": "Kaynaklı."
+      },
+      {
+        "type": "order",
+        "prompt_tr": "Bölümleri sırala.",
+        "items": [
+          "Findings",
+          "Recommendations",
+          "Introduction",
+          "Conclusion",
+          "Method"
+        ],
+        "answer": [
+          2,
+          4,
+          0,
+          3,
+          1
+        ],
+        "explain_tr": "Standart sıra."
       },
       {
         "type": "fill",
         "prompt_tr": "Boşluğu doldur.",
-        "sentence": "The ___ of this report is to describe our results. (amaç)",
+        "sentence": "The ___ of this report is to review the service.",
         "answers": [
-          "aim",
-          "purpose"
+          "aim"
         ],
-        "explain_tr": "The aim of this report is…"
+        "explain_tr": "aim"
       },
       {
-        "type": "order",
-        "prompt_tr": "Rapor sırasını kur.",
-        "items": [
-          "We recommend adding a second desk.",
-          "This report looks at the reception area.",
-          "Visitors often wait more than one person can handle."
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "Interviews were carried ___ in May.",
+        "answers": [
+          "out"
         ],
-        "answer": [
-          1,
-          2,
-          0
+        "explain_tr": "carry out"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "The results ___ (gösteriyor) a need for more staff.",
+        "answers": [
+          "indicate",
+          "suggest",
+          "show"
         ],
-        "explain_tr": "Amaç, bulgu, öneri."
+        "explain_tr": "indicate"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "The ___ (çoğunluk) preferred the old timetable.",
+        "answers": [
+          "majority"
+        ],
+        "explain_tr": "majority"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "It is ___ that the hours be extended.",
+        "answers": [
+          "recommended"
+        ],
+        "explain_tr": "It is recommended that"
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Nesnelleştir.",
+        "sentence": "Everyone hates the new menu.",
+        "sample_answer": "Many of the customers asked were unhappy with the new menu.",
+        "explain_tr": "Sınırla."
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Öneriye çevir.",
+        "sentence": "The lights are bad.",
+        "sample_answer": "The corridor lights should be replaced before winter.",
+        "explain_tr": "should."
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Bulgu ve yorumu ayır.",
+        "sentence": "The poor students had to wait ages.",
+        "sample_answer": "Students waited for up to twenty minutes.",
+        "explain_tr": "Yorum yok."
       }
     ]
   },
   "writing_task": {
-    "prompt_en": "Report on how students or staff use a shared space.",
-    "instructions_tr": "Amaç, iki bulgu, bir öneri.",
-    "min_words": 80,
-    "template_slug": "business-short-report"
+    "prompt_en": "Write a report (160–220 words) on a service you use (canteen, bus, library). Use headings.",
+    "instructions_tr": "Gözlem uydurma; kendi gözlemini yaz.",
+    "min_words": 160,
+    "template_slug": "business-short-report",
+    "checklist_tr": [
+      "Amaç açık",
+      "Yöntem belirtildi",
+      "Bulgular yorumsuz",
+      "Sonuç ölçülü",
+      "Uygulanabilir öneri",
+      "Başlıklar var"
+    ],
+    "extra_prompts_en": [
+      "Report on a sports centre",
+      "Report on student housing",
+      "Report on a club event",
+      "Report on parking"
+    ]
   }
 }

@@ -2,75 +2,459 @@
   "track": "business",
   "slug": "business-tone",
   "title_tr": "Ton ve resmiyet",
-  "summary_tr": "Alıcıya göre doğru tonu seç.",
+  "summary_tr": "İş yazısında ton: üç resmiyet seviyesi, alıcıya göre seçim, kibarlık yapıları ve kaçınılacaklar.",
   "level": "b1",
   "exam_relevance": [],
   "sort_order": 1,
   "steps": {
     "rule": {
       "title_tr": "Üç resmiyet seviyesi",
-      "body_md": "- **Resmî:** tanımadığın kişi, müşteri, üst yönetim. *I would be grateful if…*\n- **Nötr:** iş arkadaşı, düzenli tedarikçi. *Could you please…*\n- **Samimi:** yakın ekip. *Can you…?*\n\nKarşı taraf nasıl yazıyorsa bir basamak daha resmî başla. Resmî metinde kısaltma (*can't, ASAP*) kullanma."
+      "body_md": "- **Resmî:** tanımadığın kişi, üst yönetim, müşteri şikâyeti — *Dear Ms Aydin, I would be grateful if…*\n- **Yarı resmî:** iş arkadaşı, sık yazıştığın müşteri — *Hi Deniz, could you…?*\n- **Samimi:** yakın ekip — *Thanks! Can you check this?*\n\nEmin değilsen **bir kademe resmî** başla, karşı tarafın tonunu izle."
     },
+    "sections": [
+      {
+        "title_tr": "Tonu belirleyen üç soru",
+        "body_md": "1. Kime yazıyorum?\n2. Ne istiyorum ve bu ne kadar büyük bir istek?\n3. Bu ileti başkasına iletilirse rahat olur muyum?"
+      },
+      {
+        "title_tr": "Kibarlık araçları",
+        "body_md": "- Soru biçimi: *Could you…?*\n- Koşul kipi: *would, could, might*\n- Yumuşatma: *I was wondering whether…*\n- Gerekçe: *…, as we need it by Friday.*"
+      },
+      {
+        "title_tr": "Doğrudan ama kibar",
+        "body_md": "Aşırı dolaylı yazı isteği gizler.\n\n✗ *I just wanted to maybe possibly ask if you might perhaps…*\n✓ *Could you send the figures by Thursday, please?*"
+      },
+      {
+        "title_tr": "Olumsuz haberi vermek",
+        "body_md": "- Önce bağlam, sonra haber, ardından seçenek\n- *Unfortunately, we are unable to…*\n- *What we can do is…*\n\n\"*You failed to…*\" yerine \"*We have not yet received…*\""
+      },
+      {
+        "title_tr": "Kaçınılacaklar",
+        "body_md": "- BÜYÜK HARFLE yazmak (bağırma)\n- Çok sayıda ünlem\n- *ASAP* yerine tarih ver\n- İroni ve sitem: *As I already told you…*\n- Resmî iletide emoji"
+      },
+      {
+        "title_tr": "Kalıp dönüşümleri",
+        "body_md": "- *Send it* → *Could you send it, please?*\n- *You are wrong* → *I think there may be a mistake.*\n- *I need* → *I would appreciate it if…*\n- *No* → *I am afraid that is not possible.*"
+      },
+      {
+        "title_tr": "Gönderme öncesi kontrol",
+        "body_md": "- Selam ve kapanış tonu uyumlu mu? (*Dear…* ile *Cheers* uyumsuz)\n- İstek ve tarih açık mı?\n- Sinirliyken yazdıysan bir saat bekle."
+      }
+    ],
+    "vocab": [
+      {
+        "term": "tone",
+        "meaning_tr": "ton",
+        "example": "Watch your tone."
+      },
+      {
+        "term": "formal",
+        "meaning_tr": "resmî",
+        "example": "Use a formal style."
+      },
+      {
+        "term": "polite",
+        "meaning_tr": "kibar",
+        "example": "Be polite but clear."
+      },
+      {
+        "term": "grateful",
+        "meaning_tr": "minnettar",
+        "example": "I would be grateful for your help."
+      },
+      {
+        "term": "unfortunately",
+        "meaning_tr": "maalesef",
+        "example": "Unfortunately, we cannot attend."
+      },
+      {
+        "term": "unable",
+        "meaning_tr": "-emeyen",
+        "example": "We are unable to deliver today."
+      },
+      {
+        "term": "appreciate",
+        "meaning_tr": "takdir etmek",
+        "example": "I appreciate your patience."
+      },
+      {
+        "term": "by Friday",
+        "meaning_tr": "Cumaya kadar",
+        "example": "Please reply by Friday."
+      },
+      {
+        "term": "colleague",
+        "meaning_tr": "iş arkadaşı",
+        "example": "Ask a colleague."
+      },
+      {
+        "term": "client",
+        "meaning_tr": "müşteri",
+        "example": "The client called."
+      },
+      {
+        "term": "inconvenience",
+        "meaning_tr": "sıkıntı",
+        "example": "We apologise for the inconvenience."
+      },
+      {
+        "term": "kind regards",
+        "meaning_tr": "saygılarımla",
+        "example": "Kind regards, Ali"
+      },
+      {
+        "term": "wonder",
+        "meaning_tr": "merak etmek",
+        "example": "I was wondering whether you are free."
+      },
+      {
+        "term": "figures",
+        "meaning_tr": "rakamlar",
+        "example": "Please check the figures."
+      },
+      {
+        "term": "confirm",
+        "meaning_tr": "teyit etmek",
+        "example": "Could you confirm the date?"
+      },
+      {
+        "term": "delay",
+        "meaning_tr": "gecikme",
+        "example": "We regret the delay."
+      }
+    ],
     "example": {
-      "intro_tr": "Aynı rica, üç ton:",
+      "intro_tr": "Aynı istek, üç ton:",
       "segments": [
         {
-          "category": "opening",
-          "label_tr": "Samimi",
-          "text": "Can you send me the file today?"
+          "category": "counter",
+          "label_tr": "Sert",
+          "text": "Send me the report now."
         },
         {
           "category": "transition",
-          "label_tr": "Nötr",
-          "text": "Could you please send me the file today?"
+          "label_tr": "Samimi",
+          "text": "Can you send me the report today? Thanks!"
         },
         {
-          "category": "recommend",
+          "category": "transition",
+          "label_tr": "Yarı resmî",
+          "text": "Could you send me the report by five, please?"
+        },
+        {
+          "category": "conclusion",
           "label_tr": "Resmî",
-          "text": "I would be grateful if you could send me the file today."
+          "text": "I would be grateful if you could send me the report by 5 p.m. today."
         }
       ]
     },
+    "models": [
+      {
+        "title_tr": "Model: Resmî olumsuz yanıt",
+        "prompt_en": "Tell a client that a delivery date cannot be met.",
+        "comment_tr": "Sorumluluk alıyor, seçenek sunuyor.",
+        "segments": [
+          {
+            "category": "opening",
+            "label_tr": "Selam",
+            "text": "Dear Mr Kaya,",
+            "note_tr": "Resmî."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Bağlam",
+            "text": "Thank you for your order of 3 May for twenty office chairs.",
+            "note_tr": "Hatırlatma."
+          },
+          {
+            "category": "counter",
+            "label_tr": "Haber",
+            "text": "Unfortunately, our supplier has informed us that one part will arrive late, and we are therefore unable to deliver the full order on the date we promised.",
+            "note_tr": "Açık, suçlamasız."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Seçenek",
+            "text": "What we can do is send twelve chairs this Friday and the remaining eight the following week, at no extra charge. Alternatively, you may wait and receive them all together.",
+            "note_tr": "İki yol."
+          },
+          {
+            "category": "recommend",
+            "label_tr": "Rica",
+            "text": "Could you let us know by Wednesday which option suits you better?",
+            "note_tr": "Net tarih."
+          },
+          {
+            "category": "conclusion",
+            "label_tr": "Kapanış",
+            "text": "We are very sorry for the inconvenience. Kind regards, Selin Arslan",
+            "note_tr": "Özür + imza."
+          }
+        ]
+      },
+      {
+        "title_tr": "Model: Yarı resmî hatırlatma",
+        "prompt_en": "Remind a colleague about missing figures.",
+        "comment_tr": "Sitem yok; gerekçe ve tarih var.",
+        "segments": [
+          {
+            "category": "opening",
+            "label_tr": "Selam",
+            "text": "Hi Deniz,",
+            "note_tr": "Yarı resmî."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Bağlam",
+            "text": "I am putting together the slides for Thursday's meeting, and the sales figures for April are the only part still missing.",
+            "note_tr": "Neden."
+          },
+          {
+            "category": "recommend",
+            "label_tr": "Rica",
+            "text": "Could you send them over by midday on Wednesday? That would give me time to check the charts before the team sees them.",
+            "note_tr": "Tarih + gerekçe."
+          },
+          {
+            "category": "transition",
+            "label_tr": "Yardım",
+            "text": "If something is holding them up, just let me know and I can help.",
+            "note_tr": "Destek."
+          },
+          {
+            "category": "conclusion",
+            "label_tr": "Kapanış",
+            "text": "Thanks a lot, Ece",
+            "note_tr": "Ton uyumlu."
+          }
+        ]
+      }
+    ],
     "mistake": {
-      "wrong": "Send me the report now.",
-      "correct": "Could you please send me the report by 3 p.m.?",
-      "note_tr": "Emir cümlesi İngilizcede kaba durur; soru biçimi ve net bir saat kullan."
+      "wrong": "I want that you send it.",
+      "correct": "I would like you to send it.",
+      "note_tr": "would like + kişi + to."
     },
+    "mistakes": [
+      {
+        "wrong": "Please reply ASAP.",
+        "correct": "Please reply by Tuesday.",
+        "note_tr": "Tarih ver."
+      },
+      {
+        "wrong": "As I already told you, …",
+        "correct": "As mentioned in my last message, …",
+        "note_tr": "Sitem yok."
+      },
+      {
+        "wrong": "You did not pay.",
+        "correct": "We have not yet received your payment.",
+        "note_tr": "Yumuşak."
+      },
+      {
+        "wrong": "I am waiting your answer.",
+        "correct": "I am waiting for your answer.",
+        "note_tr": "wait for."
+      },
+      {
+        "wrong": "Thanks for your understand.",
+        "correct": "Thank you for your understanding.",
+        "note_tr": "isim."
+      },
+      {
+        "wrong": "Dear Sir, … Cheers",
+        "correct": "Dear Sir, … Yours faithfully",
+        "note_tr": "Ton uyumu."
+      }
+    ],
     "exercises": [
       {
         "type": "choice",
-        "prompt_tr": "Yeni bir müşteriye hangisi uygun?",
+        "prompt_tr": "En resmî rica?",
         "sentence": null,
         "options": [
-          "Hey, what's up?",
-          "I would be grateful if you could confirm the date.",
-          "Confirm the date ASAP."
+          "Can you send it?",
+          "Send it.",
+          "I would be grateful if you could send it."
+        ],
+        "answer": 2,
+        "explain_tr": "would be grateful."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Tanımadığın birine nasıl başlarsın?",
+        "sentence": null,
+        "options": [
+          "Dear Ms Demir,",
+          "Yo,",
+          "Hey!"
+        ],
+        "answer": 0,
+        "explain_tr": "Resmî."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Suçlamayan ifade?",
+        "sentence": null,
+        "options": [
+          "Where is it?!",
+          "We have not yet received the form.",
+          "You forgot again."
         ],
         "answer": 1,
-        "explain_tr": "Resmî ve kibar."
+        "explain_tr": "Nesnel."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Olumsuz haberde ne eklemek iyidir?",
+        "sentence": null,
+        "options": [
+          "Seçenek",
+          "Sitem",
+          "Ünlem"
+        ],
+        "answer": 0,
+        "explain_tr": "Çözüm."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "\"ASAP\" yerine?",
+        "sentence": null,
+        "options": [
+          "Daha büyük harf",
+          "Net tarih",
+          "Üç ünlem"
+        ],
+        "answer": 1,
+        "explain_tr": "Belirsizliği giderir."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Doğru yapı?",
+        "sentence": null,
+        "options": [
+          "I would appreciate it if you could help.",
+          "I would appreciate if you help.",
+          "I appreciate you will help."
+        ],
+        "answer": 0,
+        "explain_tr": "appreciate it if."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Aşırı dolaylı olan?",
+        "sentence": null,
+        "options": [
+          "I just wondered if maybe you might possibly perhaps check.",
+          "Could you check this?",
+          "Please check this by noon."
+        ],
+        "answer": 0,
+        "explain_tr": "İstek kaybolur."
+      },
+      {
+        "type": "order",
+        "prompt_tr": "Olumsuz haber sırası.",
+        "items": [
+          "We can offer Friday instead.",
+          "Thank you for your booking.",
+          "Could you confirm?",
+          "Unfortunately, Monday is full."
+        ],
+        "answer": [
+          1,
+          3,
+          0,
+          2
+        ],
+        "explain_tr": "Bağlam, haber, seçenek, rica."
       },
       {
         "type": "fill",
         "prompt_tr": "Boşluğu doldur.",
-        "sentence": "I would be ___ if you could reply by Friday.",
+        "sentence": "I would be ___ if you could reply today.",
         "answers": [
           "grateful"
         ],
-        "explain_tr": "Kalıp: I would be grateful if…"
+        "explain_tr": "grateful"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "We are ___ to attend the meeting.",
+        "answers": [
+          "unable"
+        ],
+        "explain_tr": "unable to"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "We apologise for the ___.",
+        "answers": [
+          "inconvenience"
+        ],
+        "explain_tr": "inconvenience"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "I was ___ whether you are free on Monday.",
+        "answers": [
+          "wondering"
+        ],
+        "explain_tr": "I was wondering"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "I am waiting ___ your reply.",
+        "answers": [
+          "for"
+        ],
+        "explain_tr": "wait for"
       },
       {
         "type": "rewrite",
-        "prompt_tr": "Daha resmî yaz.",
-        "sentence": "I can't come to the meeting.",
-        "sample_answer": "Unfortunately, I will not be able to attend the meeting.",
-        "explain_tr": "Kısaltmayı aç, yumuşatıcı ekle."
+        "prompt_tr": "Kibarlaştır.",
+        "sentence": "Change the date.",
+        "sample_answer": "Would it be possible to change the date?",
+        "explain_tr": "Would it be possible."
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Suçlamayı kaldır.",
+        "sentence": "You sent the wrong file.",
+        "sample_answer": "I think the wrong file may have been attached.",
+        "explain_tr": "may, edilgen."
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Hayır de.",
+        "sentence": "No, we can't.",
+        "sample_answer": "I am afraid that will not be possible this week.",
+        "explain_tr": "I am afraid."
       }
     ]
   },
   "writing_task": {
-    "prompt_en": "Ask a new client to confirm the meeting time.",
-    "instructions_tr": "Resmî tonda 2-3 cümle yaz.",
-    "min_words": 25,
-    "template_slug": "business-follow-up"
+    "prompt_en": "Write two versions (60–90 words each) of an email asking to move a meeting: one to a close colleague, one to a client you have never met.",
+    "instructions_tr": "Selam, istek, gerekçe, kapanış.",
+    "min_words": 120,
+    "template_slug": "business-follow-up",
+    "checklist_tr": [
+      "İki ton belirgin biçimde farklı",
+      "İstek açık",
+      "Yeni tarih önerildi",
+      "Gerekçe var",
+      "Selam-kapanış uyumlu",
+      "Sitem ve ünlem yok"
+    ],
+    "extra_prompts_en": [
+      "Ask for a day off.",
+      "Decline an invitation.",
+      "Remind someone about a payment.",
+      "Thank a supplier."
+    ]
   }
 }

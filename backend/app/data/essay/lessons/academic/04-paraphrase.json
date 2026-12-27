@@ -254,11 +254,11 @@
         "prompt_tr": "Kendi sözcüklerinle yazınca atıf gerekir mi?",
         "sentence": null,
         "options": [
-          "Hayır",
           "Evet",
-          "Yalnız sayı varsa"
+          "Yalnız sayı varsa",
+          "Hayır"
         ],
-        "answer": 1,
+        "answer": 0,
         "explain_tr": "Fikir kaynağın."
       },
       {
@@ -290,11 +290,11 @@
         "prompt_tr": "\"Prices fell\" için doğru isimleştirme?",
         "sentence": null,
         "options": [
-          "There was a fall in prices.",
           "There was fall of price.",
-          "A fall was prices."
+          "A fall was prices.",
+          "There was a fall in prices."
         ],
-        "answer": 0,
+        "answer": 2,
         "explain_tr": "fall in."
       },
       {
@@ -302,11 +302,11 @@
         "prompt_tr": "Hangisi değiştirilmez?",
         "sentence": null,
         "options": [
-          "Teknik terim",
+          "Fiil",
           "Cümle sırası",
-          "Fiil"
+          "Teknik terim"
         ],
-        "answer": 0,
+        "answer": 2,
         "explain_tr": "Terimler kalır."
       },
       {
@@ -314,11 +314,11 @@
         "prompt_tr": "\"may cause\" nasıl aktarılır?",
         "sentence": null,
         "options": [
+          "always causes",
           "causes",
-          "might lead to",
-          "always causes"
+          "might lead to"
         ],
-        "answer": 1,
+        "answer": 2,
         "explain_tr": "Temkin."
       },
       {
@@ -326,9 +326,9 @@
         "prompt_tr": "İlk adımlardan sonra metin?",
         "sentence": null,
         "options": [
-          "Açık tutulup kopyalanır",
+          "Silinir",
           "Kapatılıp yazılır",
-          "Silinir"
+          "Açık tutulup kopyalanır"
         ],
         "answer": 1,
         "explain_tr": "Kapat ve yaz."

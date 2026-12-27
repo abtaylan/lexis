@@ -255,11 +255,11 @@
         "prompt_tr": "\"Online classes require strong self-discipline.\" controlling idea?",
         "sentence": null,
         "options": [
-          "online classes",
           "require strong self-discipline",
+          "online classes",
           "classes"
         ],
-        "answer": 1,
+        "answer": 0,
         "explain_tr": "Söylenen şey."
       },
       {
@@ -291,11 +291,11 @@
         "prompt_tr": "Topic sentence: \"Walking is a cheap way to stay healthy.\" Konu dışı cümle?",
         "sentence": null,
         "options": [
+          "Some famous athletes swim.",
           "It needs no equipment.",
-          "No membership fee is paid.",
-          "Some famous athletes swim."
+          "No membership fee is paid."
         ],
-        "answer": 2,
+        "answer": 0,
         "explain_tr": "Yürüyüş ve ucuzlukla ilgisiz."
       },
       {
@@ -303,11 +303,11 @@
         "prompt_tr": "Sınavda topic sentence en güvenli nerede?",
         "sentence": null,
         "options": [
+          "Yazılmaz",
           "Sonda",
-          "Başta",
-          "Yazılmaz"
+          "Başta"
         ],
-        "answer": 1,
+        "answer": 2,
         "explain_tr": "Açıklık."
       },
       {
@@ -316,8 +316,8 @@
         "sentence": null,
         "options": [
           "Üç yarar anlatırsın",
-          "İki yeter",
-          "Sayı önemsiz"
+          "Sayı önemsiz",
+          "İki yeter"
         ],
         "answer": 0,
         "explain_tr": "Söz tutulmalı."
