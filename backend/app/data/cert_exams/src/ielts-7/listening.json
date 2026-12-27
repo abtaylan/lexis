@@ -1,0 +1,512 @@
+{
+ "groups": [
+  {
+   "key": "l1",
+   "title": "Section 1: Enquiring about a cooking class",
+   "passage": "Assistant: Good morning, Taste Kitchen cookery school.\nCaller: Hello, I'm interested in your beginners' cooking course.\nAssistant: Certainly. It runs for six weeks, on Tuesday evenings from half past six until nine.\nCaller: When does the next one start?\nAssistant: On the ninth of October. There are still four places left.\nCaller: What is the fee?\nAssistant: It's two hundred and forty pounds, and that includes all ingredients. You only need to bring an apron and a box to take food home.\nCaller: And what will we make?\nAssistant: In the first week it's soups and bread, then pasta, then fish, and in the final week you plan and cook a three-course meal for the other students.\nCaller: That sounds good. Is there any discount?\nAssistant: Students and people over sixty get ten per cent off.\nCaller: I'm a student. Where is the school?\nAssistant: On Baker Lane, opposite the library, and there's a car park behind the building.\nCaller: Great. Can I pay by card?\nAssistant: Yes, or by bank transfer. I just need some details. Your name?\nCaller: Daniel Whitfield, W-H-I-T-F-I-E-L-D.\nAssistant: And a contact number?\nCaller: Oh-seven-seven-oh-nine, three-three-one, six-four-two.\nAssistant: Thank you. I'll send a form by email this afternoon.",
+   "qs": [
+    {
+     "q": "On which day does the course take place?",
+     "o": [
+      "Monday",
+      "Tuesday",
+      "Thursday",
+      "Saturday"
+     ],
+     "c": "b",
+     "e": "The course runs on Tuesday evenings.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "How many weeks does the course last?",
+     "o": [
+      "four",
+      "five",
+      "six",
+      "eight"
+     ],
+     "c": "c",
+     "e": "The course runs for six weeks.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "When does the next course start?",
+     "o": [
+      "9 October",
+      "19 October",
+      "9 November",
+      "29 October"
+     ],
+     "c": "a",
+     "e": "It starts on the ninth of October.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "How many places are left?",
+     "o": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ],
+     "c": "d",
+     "e": "There are four places left.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "What is the course fee?",
+     "o": [
+      "150 pounds",
+      "240 pounds",
+      "420 pounds",
+      "204 pounds"
+     ],
+     "c": "b",
+     "e": "The fee is two hundred and forty pounds.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "What must students bring?",
+     "o": [
+      "an apron and a box",
+      "knives",
+      "ingredients",
+      "a recipe book"
+     ],
+     "c": "a",
+     "e": "They need to bring an apron and a box.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "What will students cook in the final week?",
+     "o": [
+      "a pizza",
+      "a fish dish",
+      "a three-course meal",
+      "a dessert only"
+     ],
+     "c": "c",
+     "e": "In the final week they cook a three-course meal.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "What discount do students receive?",
+     "o": [
+      "5 per cent",
+      "10 per cent",
+      "15 per cent",
+      "20 per cent"
+     ],
+     "c": "b",
+     "e": "Students get ten per cent off.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Where is the school?",
+     "o": [
+      "beside the station",
+      "behind the library",
+      "in the park",
+      "opposite the library on Baker Lane"
+     ],
+     "c": "d",
+     "e": "The school is on Baker Lane, opposite the library.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "How is the caller's surname spelled?",
+     "o": [
+      "W-H-I-T-F-I-E-L-D",
+      "W-I-T-F-I-E-L-D",
+      "W-H-I-T-F-E-L-D",
+      "W-H-I-T-F-I-L-D"
+     ],
+     "c": "a",
+     "e": "The caller spells it W-H-I-T-F-I-E-L-D.",
+     "t": "form_completion"
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "Section 2: A talk about the new city tram line",
+   "passage": "Speaker: Thank you for coming to this meeting about the new tram line. I'll describe the route, the timetable and the costs.\nThe line will be eleven kilometres long, running from the airport in the north to the university in the south. There will be eighteen stops, and the journey from end to end will take thirty-five minutes. The central section will pass through Market Square, where we have designed a car-free zone.\nConstruction will begin in January next year and will take about two years. During that time, parts of Market Square will be closed, and buses will be diverted along Queen Street. We know this will cause some inconvenience, and we have set up a helpline for local businesses.\nThe trams will run every ten minutes during the day and every twenty minutes after nine in the evening. The first tram will leave at five thirty in the morning and the last at midnight.\nA single ticket will cost two pounds fifty, which is the same as the bus fare. A day pass will cost six pounds, and students will pay half price. People will also be able to pay by tapping a bank card.\nThe total cost is estimated at three hundred and eighty million pounds. Half will come from the national government, a third from the city council and the rest from a private company, which will operate the trams for thirty years.\nWe expect the line to take about eight thousand cars off the road each day. Some residents have worried about noise. The trams are electric and quieter than buses, and we will plant trees along the route to reduce sound. Now, are there any questions?",
+   "qs": [
+    {
+     "q": "How long is the tram line?",
+     "o": [
+      "8 kilometres",
+      "10 kilometres",
+      "11 kilometres",
+      "18 kilometres"
+     ],
+     "c": "c",
+     "e": "The line will be eleven kilometres long.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "How many stops will there be?",
+     "o": [
+      "11",
+      "18",
+      "35",
+      "20"
+     ],
+     "c": "b",
+     "e": "There will be eighteen stops.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "How long will the journey from end to end take?",
+     "o": [
+      "35 minutes",
+      "53 minutes",
+      "30 minutes",
+      "45 minutes"
+     ],
+     "c": "a",
+     "e": "The journey takes thirty-five minutes.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "What is planned for Market Square?",
+     "o": [
+      "a car park",
+      "a market hall",
+      "a bus station",
+      "a car-free zone"
+     ],
+     "c": "d",
+     "e": "The speaker says they have designed a car-free zone in Market Square.",
+     "t": "map_labeling"
+    },
+    {
+     "q": "Where will buses be diverted during construction?",
+     "o": [
+      "along Market Street",
+      "along Queen Street",
+      "through the university",
+      "around the airport"
+     ],
+     "c": "b",
+     "e": "Buses will be diverted along Queen Street.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "How often will trams run during the day?",
+     "o": [
+      "every 5 minutes",
+      "every 8 minutes",
+      "every 10 minutes",
+      "every 20 minutes"
+     ],
+     "c": "c",
+     "e": "Trams will run every ten minutes during the day.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "What will a single ticket cost?",
+     "o": [
+      "2 pounds 50",
+      "2 pounds",
+      "3 pounds",
+      "6 pounds"
+     ],
+     "c": "a",
+     "e": "A single ticket costs two pounds fifty.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "How much will students pay for a day pass?",
+     "o": [
+      "6 pounds",
+      "4 pounds",
+      "5 pounds",
+      "3 pounds"
+     ],
+     "c": "d",
+     "e": "The day pass costs six pounds and students pay half price, which is three pounds.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Who will pay the largest share of the cost?",
+     "o": [
+      "the city council",
+      "the national government",
+      "a private company",
+      "the university"
+     ],
+     "c": "b",
+     "e": "Half the cost comes from the national government.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "How will noise be reduced?",
+     "o": [
+      "by building walls",
+      "by limiting speed",
+      "by planting trees along the route",
+      "by closing the line at night"
+     ],
+     "c": "c",
+     "e": "The speaker says they will plant trees along the route to reduce sound.",
+     "t": "mcq_detail"
+    }
+   ]
+  },
+  {
+   "key": "l3",
+   "title": "Section 3: A student and tutor discuss a dissertation on marine plastic",
+   "passage": "Tutor: Come in, Priya. How is the dissertation on plastic in the oceans going?\nPriya: I've finished the literature review, but I'm not sure about my method.\nTutor: Remind me what you're planning.\nPriya: I want to collect sand samples from five beaches and count the tiny plastic fragments in each one.\nTutor: Five is a good number. How will you choose the beaches?\nPriya: I thought of using beaches with different levels of tourism, so I can compare busy and quiet ones.\nTutor: That's sensible, but you should also think about the direction of the sea currents, because they bring plastic from elsewhere.\nPriya: I hadn't thought of that. Perhaps I could include one beach far from any town.\nTutor: Good. And how will you separate the plastic from the sand?\nPriya: By mixing the sample with salt water. The sand sinks and the plastic floats.\nTutor: Excellent, that's a standard method. Do you have access to a microscope?\nPriya: The lab has one, but I need to book it.\nTutor: Do that early, because it's busy in the spring. What about the timeline?\nPriya: I plan to collect the samples in March and analyse them in April.\nTutor: That's tight. Try to finish the sampling by the end of February, and write the analysis chapter as you go.\nPriya: All right. Should I include photographs?\nTutor: Yes, but only the clearest ones, with a scale bar.",
+   "qs": [
+    {
+     "q": "What is Priya unsure about?",
+     "o": [
+      "her literature review",
+      "her method",
+      "her title",
+      "her supervisor"
+     ],
+     "c": "b",
+     "e": "Priya says she is not sure about her method.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "How many beaches will she sample?",
+     "o": [
+      "3",
+      "4",
+      "5",
+      "6"
+     ],
+     "c": "c",
+     "e": "She plans to sample five beaches.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "How does she plan to choose the beaches?",
+     "o": [
+      "by levels of tourism",
+      "by the colour of the sand",
+      "by their size",
+      "by the price of parking"
+     ],
+     "c": "a",
+     "e": "She thought of using beaches with different levels of tourism.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "What does the tutor say she should also consider?",
+     "o": [
+      "the weather",
+      "the tide times",
+      "the beach owners",
+      "the direction of sea currents"
+     ],
+     "c": "d",
+     "e": "The tutor mentions the direction of the sea currents.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "What extra beach will she include?",
+     "o": [
+      "one with no sand",
+      "one far from any town",
+      "one with a harbour",
+      "one with a river"
+     ],
+     "c": "b",
+     "e": "She suggests a beach far from any town.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "How will she separate plastic from sand?",
+     "o": [
+      "by using a magnet",
+      "by heating the sand",
+      "by mixing the sample with salt water",
+      "by washing with soap"
+     ],
+     "c": "c",
+     "e": "She will mix the sample with salt water so the plastic floats.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Why must she book the microscope early?",
+     "o": [
+      "It is busy in spring.",
+      "It is broken.",
+      "It is expensive.",
+      "It is in another building."
+     ],
+     "c": "a",
+     "e": "The tutor says the microscope is busy in the spring.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "When does the tutor advise her to finish sampling?",
+     "o": [
+      "end of January",
+      "end of March",
+      "end of April",
+      "end of February"
+     ],
+     "c": "d",
+     "e": "The tutor advises finishing the sampling by the end of February.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "What does the tutor say about the timeline?",
+     "o": [
+      "It is too generous.",
+      "It is tight.",
+      "It is perfect.",
+      "It is unrealistic."
+     ],
+     "c": "b",
+     "e": "The tutor says the timeline is tight.",
+     "t": "opinion"
+    },
+    {
+     "q": "What does the tutor say about photographs?",
+     "o": [
+      "They are not allowed.",
+      "Use as many as possible.",
+      "Use only clear ones with a scale bar.",
+      "They should be in colour only."
+     ],
+     "c": "c",
+     "e": "The tutor says to include only the clearest ones with a scale bar.",
+     "t": "mcq_detail"
+    }
+   ]
+  },
+  {
+   "key": "l4",
+   "title": "Section 4: A lecture about volcanoes",
+   "passage": "Lecturer: In today's lecture I want to examine why volcanoes erupt and what we can do to predict eruptions.\nA volcano is an opening in the Earth's crust through which molten rock, called magma, rises to the surface. Most volcanoes are found along the edges of the great plates that make up the crust, particularly around the Pacific Ocean, in a region known as the Ring of Fire.\nThere are three main types. Shield volcanoes, like those in Hawaii, have gentle slopes and produce runny lava that flows for long distances. Cone volcanoes, such as Mount Fuji, are steep and built from layers of ash and lava; they tend to erupt violently. The third type, the caldera, forms when a volcano empties its magma chamber so quickly that the ground collapses, leaving a huge crater.\nThe danger of an eruption depends on the gas trapped in the magma. When the magma is thick and sticky, the gas cannot escape easily, pressure builds up, and the result can be an explosion. The 1980 eruption of Mount St Helens in the United States blew away the entire top of the mountain.\nPrediction has improved. Scientists measure small earthquakes beneath a volcano, since moving magma shakes the rock. They also use satellites to detect changes in the shape of the ground, and instruments to measure the gases escaping from vents.\nHowever, predictions remain uncertain, because volcanoes can show warning signs for years without erupting. For this reason, authorities in many countries use a colour-coded alert system, and they plan evacuation routes in advance.\nDespite the dangers, many people live near volcanoes, because the ash makes the soil extremely fertile. For millions of farmers, this benefit outweighs the risk.",
+   "qs": [
+    {
+     "q": "What is magma?",
+     "o": [
+      "molten rock below the surface",
+      "volcanic ash",
+      "a type of gas",
+      "a kind of crater"
+     ],
+     "c": "a",
+     "e": "The lecturer defines magma as molten rock that rises through the crust.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Where are most volcanoes found?",
+     "o": [
+      "in the middle of continents",
+      "in deserts",
+      "along the edges of plates",
+      "only in Hawaii"
+     ],
+     "c": "c",
+     "e": "Most volcanoes are along the edges of the plates.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "What is special about shield volcanoes?",
+     "o": [
+      "They are very steep.",
+      "They have gentle slopes and runny lava.",
+      "They are always extinct.",
+      "They erupt only underwater."
+     ],
+     "c": "b",
+     "e": "Shield volcanoes have gentle slopes and runny lava.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Which volcano is given as an example of a cone volcano?",
+     "o": [
+      "Mount St Helens",
+      "Mauna Loa",
+      "Vesuvius",
+      "Mount Fuji"
+     ],
+     "c": "d",
+     "e": "The lecturer names Mount Fuji as a cone volcano.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "How does a caldera form?",
+     "o": [
+      "The ground collapses after the magma chamber empties.",
+      "Lava cools quickly.",
+      "Ash builds up in layers.",
+      "An earthquake splits the volcano."
+     ],
+     "c": "a",
+     "e": "A caldera forms when the ground collapses over an emptied magma chamber.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Why can thick magma lead to an explosion?",
+     "o": [
+      "It is very hot.",
+      "It is heavy.",
+      "The gas cannot escape and pressure builds up.",
+      "It contains water."
+     ],
+     "c": "c",
+     "e": "Thick magma traps the gas, so pressure builds up.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Which signal do scientists measure using small earthquakes?",
+     "o": [
+      "the amount of ash",
+      "the movement of magma",
+      "the temperature of the sea",
+      "the wind direction"
+     ],
+     "c": "b",
+     "e": "Moving magma shakes the rock, causing small earthquakes.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "What do satellites detect?",
+     "o": [
+      "gas escaping",
+      "volcanic noise",
+      "temperature of lava",
+      "changes in the shape of the ground"
+     ],
+     "c": "d",
+     "e": "Satellites detect changes in the shape of the ground.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Why do predictions remain uncertain?",
+     "o": [
+      "Volcanoes can show warning signs for years without erupting.",
+      "Instruments are too expensive.",
+      "Scientists disagree about magma.",
+      "Eruptions are always sudden."
+     ],
+     "c": "a",
+     "e": "The lecturer says warning signs can continue for years without an eruption.",
+     "t": "opinion"
+    },
+    {
+     "q": "Why do many people live near volcanoes?",
+     "o": [
+      "The air is cleaner.",
+      "Houses are cheaper.",
+      "The ash makes the soil fertile.",
+      "They are not aware of the risk."
+     ],
+     "c": "c",
+     "e": "The lecturer says ash makes the soil extremely fertile.",
+     "t": "inference"
+    }
+   ]
+  }
+ ]
+}

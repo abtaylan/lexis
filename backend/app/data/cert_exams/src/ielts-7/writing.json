@@ -1,0 +1,34 @@
+{
+ "tasks": [
+  {
+   "prompt": "WRITING TASK 1\nThe table shows the percentage of households with internet access in four countries in 2005, 2012 and 2020.\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+   "data": "Households with internet access (%)\n\nCountry | 2005 | 2012 | 2020\nNorway | 69 | 93 | 98\nSpain | 37 | 68 | 95\nBrazil | 18 | 40 | 83\nIndia | 3 | 11 | 54",
+   "min_words": 150,
+   "minutes": 20,
+   "rubric": [
+    "Task Achievement: you wrote an overview stating that access rose in every country and that the gap between countries narrowed",
+    "Task Achievement: you used accurate figures, for example India rising from 3 per cent to 54 per cent",
+    "Task Achievement: you compared the countries, noting that Norway started highest and India lowest",
+    "Coherence and Cohesion: your paragraphs are logical, with a clear introduction, overview and details",
+    "Lexical Resource: you used varied vocabulary for increase, rapid growth and proportion",
+    "Grammatical Range: you wrote at least 150 words and used past tenses and comparatives correctly"
+   ],
+   "model": "The table compares the proportion of households with internet access in Norway, Spain, Brazil and India in 2005, 2012 and 2020. Overall, access rose significantly in all four countries, and the difference between the richest and the poorest narrowed considerably by the end of the period.\n\nIn 2005, Norway had by far the highest level of access, at 69 per cent, followed by Spain at 37 per cent. Brazil was well behind with 18 per cent, while India had almost no connected households, at only 3 per cent.\n\nBy 2012, Norway's figure had climbed to 93 per cent and Spain's had almost doubled to 68 per cent. Brazil reached 40 per cent, and India rose modestly to 11 per cent.\n\nThe most striking changes happened between 2012 and 2020. Spain's figure increased by 27 percentage points to 95 per cent, almost matching Norway, which had by then reached 98 per cent. Brazil more than doubled its figure to 83 per cent, and India recorded the fastest growth, rising from 11 to 54 per cent. Even so, India remained the lowest of the four countries."
+  },
+  {
+   "prompt": "WRITING TASK 2\nSome people think that universities should accept equal numbers of male and female students in every subject.\nTo what extent do you agree or disagree?\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\nWrite at least 250 words.",
+   "data": null,
+   "min_words": 250,
+   "minutes": 40,
+   "rubric": [
+    "Task Response: you stated a clear position and developed it through the whole essay",
+    "Task Response: you considered the opposite view and explained why you find it less convincing",
+    "Coherence and Cohesion: your paragraphs are logically ordered with clear topic sentences",
+    "Lexical Resource: you used precise vocabulary such as quota, gender balance, admission, stereotypes, merit",
+    "Grammatical Range and Accuracy: you used a range of complex sentences and kept errors to a minimum",
+    "Length: you wrote at least 250 words"
+   ],
+   "model": "In many countries, certain university subjects are dominated by one gender. Engineering classes may be mostly male, while nursing and education are mostly female. Some people argue that universities should therefore require equal numbers of men and women in every subject. I disagree with a strict rule of this kind, although I believe that universities should do more to encourage balance.\n\nThe main argument in favour of equal numbers is that it would challenge stereotypes and give both sexes the chance to enter well-paid professions. If half of all engineers were women, for instance, the profession would benefit from a wider range of ideas, and young girls would have more role models.\n\nHowever, a quota system has serious weaknesses. First, it would be unfair to individual applicants. A well-qualified woman might be refused a place in a subject where women are already numerous, simply because the quota had been filled, while a less able man was accepted. Admission should be based on merit and not on gender. Second, a quota would be difficult to apply in practice. If very few men apply for nursing, the university would be forced either to leave places empty or to admit unsuitable candidates.\n\nA better solution is to deal with the causes of imbalance at an earlier stage. Schools can introduce all pupils to a wide range of subjects, and universities can run open days, scholarships and mentoring schemes aimed at the under-represented gender. Some countries have raised the number of women in science through campaigns of this kind, without forcing anyone's choice.\n\nIn conclusion, equal numbers in every subject may be a worthwhile long-term aim, but making it compulsory would be unfair and unworkable. Encouragement and early education are the more sensible way forward."
+  }
+ ]
+}

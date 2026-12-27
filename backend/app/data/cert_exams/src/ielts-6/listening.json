@@ -1,0 +1,512 @@
+{
+ "groups": [
+  {
+   "key": "l1",
+   "title": "Section 1: Booking a conference venue",
+   "passage": "Receptionist: Lakeside Hotel, events team. How can I help?\nCaller: Hello. I'd like to book a room for a one-day conference in the spring.\nReceptionist: Of course. What date were you thinking of?\nCaller: The fourteenth of March, which is a Thursday.\nReceptionist: Let me check. Yes, that's free. How many delegates will there be?\nCaller: Forty-five, though a few more might join at the last minute.\nReceptionist: Then I'd suggest the Willow Suite, which seats sixty. The Oak Room only holds thirty.\nCaller: The Willow Suite sounds right. We'll need a projector and a microphone.\nReceptionist: Both are included. If you want a whiteboard, that's an extra charge.\nCaller: We won't need one. What about food?\nReceptionist: We offer a lunch package at thirty-eight pounds per person, including tea and coffee all day.\nCaller: Fine. About eight of the delegates are vegetarian.\nReceptionist: No problem. Is parking needed?\nCaller: Yes, for around thirty cars.\nReceptionist: The first twenty spaces are free, and after that it's five pounds a car.\nCaller: That's acceptable. How do I secure the booking?\nReceptionist: We take a deposit of twenty per cent, payable by card within a week.\nCaller: Understood. My name is Grace Okafor, O-K-A-F-O-R.\nReceptionist: Thank you, Ms Okafor. Shall I send the confirmation by post or email?\nCaller: Email, please.",
+   "qs": [
+    {
+     "q": "On what date will the conference take place?",
+     "o": [
+      "4 March",
+      "13 March",
+      "14 March",
+      "24 March"
+     ],
+     "c": "c",
+     "e": "The caller says the fourteenth of March.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "How many delegates are expected?",
+     "o": [
+      "45",
+      "35",
+      "54",
+      "60"
+     ],
+     "c": "a",
+     "e": "The caller says forty-five delegates.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Which room does the caller choose?",
+     "o": [
+      "the Oak Room",
+      "the Willow Suite",
+      "the Garden Hall",
+      "the Library"
+     ],
+     "c": "b",
+     "e": "The caller says the Willow Suite sounds right.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Which item will the caller NOT need?",
+     "o": [
+      "a projector",
+      "a microphone",
+      "a lunch package",
+      "a whiteboard"
+     ],
+     "c": "d",
+     "e": "The caller says they will not need a whiteboard.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "What is the price of the lunch package per person?",
+     "o": [
+      "28 pounds",
+      "38 pounds",
+      "48 pounds",
+      "18 pounds"
+     ],
+     "c": "b",
+     "e": "The package costs thirty-eight pounds per person.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "How many delegates are vegetarian?",
+     "o": [
+      "5",
+      "6",
+      "8",
+      "10"
+     ],
+     "c": "c",
+     "e": "The caller says about eight delegates are vegetarian.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "How many parking spaces are free?",
+     "o": [
+      "20",
+      "30",
+      "5",
+      "45"
+     ],
+     "c": "a",
+     "e": "The first twenty spaces are free.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "What percentage of the cost is the deposit?",
+     "o": [
+      "5 per cent",
+      "10 per cent",
+      "15 per cent",
+      "20 per cent"
+     ],
+     "c": "d",
+     "e": "The hotel takes a deposit of twenty per cent.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "How is the caller's surname spelled?",
+     "o": [
+      "O-K-A-F-A-R",
+      "O-K-A-F-O-R",
+      "O-C-A-F-O-R",
+      "A-K-A-F-O-R"
+     ],
+     "c": "b",
+     "e": "The caller spells it O-K-A-F-O-R.",
+     "t": "form_completion"
+    },
+    {
+     "q": "How does the caller want to receive the confirmation?",
+     "o": [
+      "by post",
+      "by phone",
+      "by email",
+      "in person"
+     ],
+     "c": "c",
+     "e": "The caller asks for the confirmation by email.",
+     "t": "mcq_detail"
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "Section 2: A guided walk in a nature reserve",
+   "passage": "Ranger: Welcome to Marsh End Nature Reserve. Before we set off, here is a quick orientation.\nWe are standing at the visitor centre, which is at the south end of the reserve. The main path runs north from here, and after about four hundred metres you reach the first lake, called Reed Lake. This is the best place to see ducks and geese, and there is a bird hide on its eastern shore.\nBeyond the lake, the path divides. The left branch leads to the woodland trail, which takes about an hour and is suitable for pushchairs. The right branch leads to the wetland boardwalk. It is narrow, and dogs are not allowed on it because of the nesting birds.\nAt the far north end, there is a small picnic area beside the old windmill. Please take all your rubbish home, because there are no bins in the reserve. The toilets are at the visitor centre only.\nNow a few rules. Please keep to the paths. In spring and early summer, certain areas are closed to protect nesting birds, and these are marked with red signs. Dogs must be kept on a lead everywhere else. Please do not feed the birds, as bread harms them.\nOur most famous visitor is the bittern, a shy bird that is hard to see but whose loud booming call can be heard in April and May. If you want to see one, the best time is at dawn, and we run a special early morning walk on the first Sunday of each month. It costs six pounds, and you need to book at the visitor centre.\nFinally, the reserve relies on volunteers. If you would like to help with path repair or counting birds, there is a leaflet in the centre. Enjoy your walk.",
+   "qs": [
+    {
+     "q": "Where is the visitor centre?",
+     "o": [
+      "at the south end of the reserve",
+      "at the north end of the reserve",
+      "beside the windmill",
+      "on the eastern shore of the lake"
+     ],
+     "c": "a",
+     "e": "The ranger says the visitor centre is at the south end.",
+     "t": "map_labeling"
+    },
+    {
+     "q": "How far from the visitor centre is Reed Lake?",
+     "o": [
+      "about 200 metres",
+      "about 400 metres",
+      "about 800 metres",
+      "about 4 kilometres"
+     ],
+     "c": "b",
+     "e": "The lake is about four hundred metres along the main path.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Where is the bird hide?",
+     "o": [
+      "on the woodland trail",
+      "at the visitor centre",
+      "beside the windmill",
+      "on the eastern shore of Reed Lake"
+     ],
+     "c": "d",
+     "e": "The ranger says there is a bird hide on the eastern shore of the lake.",
+     "t": "map_labeling"
+    },
+    {
+     "q": "Which trail is suitable for pushchairs?",
+     "o": [
+      "the wetland boardwalk",
+      "the main path only",
+      "the woodland trail",
+      "the windmill path"
+     ],
+     "c": "c",
+     "e": "The woodland trail is described as suitable for pushchairs.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Why are dogs not allowed on the boardwalk?",
+     "o": [
+      "because of nesting birds",
+      "because it is slippery",
+      "because it is narrow only",
+      "because of the wind"
+     ],
+     "c": "a",
+     "e": "The ranger says dogs are not allowed because of the nesting birds.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Where are the toilets?",
+     "o": [
+      "beside the windmill",
+      "at the visitor centre only",
+      "at Reed Lake",
+      "on the boardwalk"
+     ],
+     "c": "b",
+     "e": "The toilets are at the visitor centre only.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "What do red signs show?",
+     "o": [
+      "where to find the bittern",
+      "where to park",
+      "where food is allowed",
+      "areas closed for nesting birds"
+     ],
+     "c": "d",
+     "e": "Red signs mark areas closed to protect nesting birds.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Why should visitors not feed the birds?",
+     "o": [
+      "It frightens them.",
+      "It is expensive.",
+      "Bread harms them.",
+      "It is against local law."
+     ],
+     "c": "c",
+     "e": "The ranger says bread harms the birds.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "How much does the early morning walk cost?",
+     "o": [
+      "six pounds",
+      "ten pounds",
+      "sixteen pounds",
+      "free"
+     ],
+     "c": "a",
+     "e": "The special walk costs six pounds.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "When is the early morning walk held?",
+     "o": [
+      "every Saturday",
+      "on the first Sunday of each month",
+      "in April and May only",
+      "on the last day of the month"
+     ],
+     "c": "b",
+     "e": "It is held on the first Sunday of each month.",
+     "t": "numbers_dates"
+    }
+   ]
+  },
+  {
+   "key": "l3",
+   "title": "Section 3: Two students plan a presentation about sleep",
+   "passage": "Hannah: Raj, shall we decide how to organise our presentation on sleep and memory?\nRaj: Yes. We have fifteen minutes, so I think we need a short introduction, two main sections and a conclusion.\nHannah: Agreed. I'd like to open with a surprising fact, perhaps that people spend a third of their lives asleep.\nRaj: That's good, but isn't it too well known? I found something better in the journal article: students who slept eight hours after learning vocabulary remembered twice as much as those who stayed awake.\nHannah: That's much more striking. For the first main section, we could explain how the brain stores memories during deep sleep.\nRaj: I can do that, but I'm worried about the technical vocabulary. The audience is first-year students.\nHannah: Then use a simple diagram instead of long explanations. I'll make one on the computer.\nRaj: Great. For the second section, we planned to talk about the survey we did.\nHannah: Yes, we asked sixty students about their sleep habits, and the most surprising result was that forty of them use their phones in bed.\nRaj: Should we show that in a pie chart or a bar chart?\nHannah: A bar chart would be clearer, I think, because we have several categories.\nRaj: Okay. And for the conclusion, we should give some practical advice.\nHannah: Such as going to bed at a regular time and keeping screens out of the bedroom.\nRaj: Exactly. Shall we practise on Wednesday afternoon in the library?\nHannah: I have a seminar then. How about Thursday at two?\nRaj: Thursday at two is fine. I'll book a study room.",
+   "qs": [
+    {
+     "q": "How long is the presentation?",
+     "o": [
+      "5 minutes",
+      "10 minutes",
+      "15 minutes",
+      "30 minutes"
+     ],
+     "c": "c",
+     "e": "Raj says they have fifteen minutes.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Why does Raj reject Hannah's idea for the opening?",
+     "o": [
+      "It is too well known.",
+      "It is not accurate.",
+      "It is too long.",
+      "It is not about memory."
+     ],
+     "c": "a",
+     "e": "Raj says it is too well known and suggests a better fact.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "What did students who slept after learning vocabulary do?",
+     "o": [
+      "They remembered half as much.",
+      "They remembered twice as much.",
+      "They learned faster.",
+      "They forgot everything."
+     ],
+     "c": "b",
+     "e": "The article found they remembered twice as much.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "How will they deal with technical vocabulary?",
+     "o": [
+      "by giving the audience a glossary",
+      "by using a short quiz",
+      "by avoiding the topic",
+      "by using a simple diagram"
+     ],
+     "c": "d",
+     "e": "Hannah suggests a simple diagram instead of long explanations.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "How many students did they survey?",
+     "o": [
+      "40",
+      "60",
+      "16",
+      "100"
+     ],
+     "c": "b",
+     "e": "They asked sixty students.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "How many of the students use phones in bed?",
+     "o": [
+      "20",
+      "30",
+      "40",
+      "60"
+     ],
+     "c": "c",
+     "e": "The most surprising result was that forty use phones in bed.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Which type of chart will they use for the survey?",
+     "o": [
+      "a bar chart",
+      "a pie chart",
+      "a line graph",
+      "a table"
+     ],
+     "c": "a",
+     "e": "Hannah thinks a bar chart is clearer for several categories.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "What advice do they plan to give in the conclusion?",
+     "o": [
+      "sleep as little as possible",
+      "study all night",
+      "keep a regular bedtime and no screens in the bedroom",
+      "take sleeping pills"
+     ],
+     "c": "c",
+     "e": "Hannah suggests going to bed at a regular time and keeping screens out.",
+     "t": "opinion"
+    },
+    {
+     "q": "Why can Hannah not practise on Wednesday?",
+     "o": [
+      "She is ill.",
+      "She has a seminar.",
+      "The library is closed.",
+      "She has a part-time job."
+     ],
+     "c": "b",
+     "e": "Hannah says she has a seminar on Wednesday afternoon.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "When will they practise?",
+     "o": [
+      "Wednesday at two",
+      "Wednesday at four",
+      "Thursday at four",
+      "Thursday at two"
+     ],
+     "c": "d",
+     "e": "They agree on Thursday at two.",
+     "t": "numbers_dates"
+    }
+   ]
+  },
+  {
+   "key": "l4",
+   "title": "Section 4: A lecture on the history of the bicycle",
+   "passage": "Lecturer: Today we are looking at the history of the bicycle, a machine that seems simple but took nearly a century to perfect.\nThe story begins in 1817, when a German inventor built the first two-wheeled vehicle, a wooden frame with no pedals. The rider pushed along the ground with his feet. It was called a running machine, and it became briefly fashionable, but the roads were so poor that interest faded.\nThe next advance came in the 1860s, when French workshops added pedals to the front wheel. These machines were heavy and uncomfortable, and were nicknamed bone-shakers because of the iron tyres on rough roads.\nIn the 1870s, designers made the front wheel enormous, because a larger wheel meant a higher speed for each turn of the pedals. The result was the high-wheeler, or penny-farthing. It was fast, but dangerous. Riders sat high above the ground, and a sudden stop could throw them over the handlebars.\nThe breakthrough came in 1885, when an English engineer produced the safety bicycle, with two wheels of equal size and a chain driving the rear wheel. Three years later, a Scottish veterinary surgeon invented the pneumatic tyre, filled with air, to give his son a smoother ride on a tricycle. Together, these two inventions made cycling comfortable and safe, and sales rose dramatically.\nThe social effects were considerable. For many women, the bicycle offered the first chance to travel independently, and campaigners for women's rights praised it. It also allowed workers to live farther from factories.\nToday, the bicycle is experiencing a revival, as cities encourage cycling to reduce traffic and pollution.",
+   "qs": [
+    {
+     "q": "In which year was the first two-wheeled vehicle built?",
+     "o": [
+      "1817",
+      "1860",
+      "1885",
+      "1888"
+     ],
+     "c": "a",
+     "e": "The lecturer says the first two-wheeled vehicle was built in 1817.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "How did the rider of the first machine move it?",
+     "o": [
+      "by pedalling",
+      "by turning a handle",
+      "by pushing along the ground with his feet",
+      "by using a chain"
+     ],
+     "c": "c",
+     "e": "The rider pushed along the ground with his feet.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Why did interest in the running machine fade?",
+     "o": [
+      "It was too expensive.",
+      "The roads were very poor.",
+      "It was banned.",
+      "It was too fast."
+     ],
+     "c": "b",
+     "e": "The lecturer says the roads were so poor that interest faded.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Why were the 1860s machines called bone-shakers?",
+     "o": [
+      "They had no seat.",
+      "They were too light.",
+      "They had no brakes.",
+      "They had iron tyres on rough roads."
+     ],
+     "c": "d",
+     "e": "The nickname came from iron tyres on rough roads.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Why was the front wheel of the high-wheeler so large?",
+     "o": [
+      "A bigger wheel gave a higher speed.",
+      "It looked more fashionable.",
+      "It made the bicycle lighter.",
+      "It improved braking."
+     ],
+     "c": "a",
+     "e": "A larger wheel meant a higher speed for each turn of the pedals.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "What was a danger of the high-wheeler?",
+     "o": [
+      "Its tyres burst easily.",
+      "The chain often broke.",
+      "Riders could be thrown over the handlebars.",
+      "It was too slow."
+     ],
+     "c": "c",
+     "e": "A sudden stop could throw riders over the handlebars.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "What was special about the safety bicycle?",
+     "o": [
+      "It had three wheels.",
+      "Its wheels were equal in size and a chain drove the rear one.",
+      "It had a motor.",
+      "It had pneumatic tyres only."
+     ],
+     "c": "b",
+     "e": "The safety bicycle had equal wheels and a chain drive to the rear wheel.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Why did the Scottish inventor create the pneumatic tyre?",
+     "o": [
+      "to win races",
+      "to sell to the army",
+      "to reduce costs",
+      "to give his son a smoother ride"
+     ],
+     "c": "d",
+     "e": "He wanted to give his son a smoother ride on a tricycle.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "What did the bicycle offer many women?",
+     "o": [
+      "the first chance to travel independently",
+      "a job in factories",
+      "free education",
+      "protection from weather"
+     ],
+     "c": "a",
+     "e": "The lecturer says it offered many women the first chance to travel independently.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Why are cities encouraging cycling today?",
+     "o": [
+      "to raise taxes",
+      "to attract factories",
+      "to reduce traffic and pollution",
+      "to make roads narrower"
+     ],
+     "c": "c",
+     "e": "The lecturer says cities encourage cycling to reduce traffic and pollution.",
+     "t": "inference"
+    }
+   ]
+  }
+ ]
+}
