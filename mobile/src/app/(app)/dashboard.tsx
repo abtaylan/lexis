@@ -13,6 +13,7 @@ import { WLCardIcon, WLGhostIcon, WLGroupIcon, WLMapIcon, WLRadioIcon, WLTeachIc
 import { REWARDS_STRINGS } from '@/i18n/rewardsStrings';
 import { examSoon } from '@/i18n/examSoon';
 import { useLocale } from '@/i18n';
+import { essayT } from '@/i18n/essayStrings';
 import type { Locale } from '@/i18n/locales';
 import { FRIENDS_STRINGS } from '@/i18n/friendsStrings';
 import { DUELS_STRINGS } from '@/i18n/duelsStrings';
@@ -397,7 +398,7 @@ export default function DashboardScreen() {
     registerTourScroller(tourScrollRef);
     return () => registerTourScroller(null);
   }, []);
-  const { t, mt, locale, et } = useLocale();
+  const { t, mt, locale, uiLocale, et } = useLocale();
   const c = useThemeColors();
   const { user } = useAuth();
   const fs = FRIENDS_STRINGS[locale] ?? FRIENDS_STRINGS.tr;
@@ -612,6 +613,7 @@ export default function DashboardScreen() {
     { key: 'exam', title: L('Sınava hazırlan', 'Exam prep'), mascots: [{ who: 'lexo', pose: 'bekliyor' }], items: [
       mk('tactics', Lightbulb, et.examTacticsPageTitle, '/(app)/exam-tactics', 'successSoft', 'success'),
       mk('examPrep', GradCap, L('Sınav Hazırlık', 'Exam Prep'), '/(app)/exam-prep', 'primarySoft', 'primary'),
+      mk('essay', NotebookPen, essayT(uiLocale).title, '/(app)/essay-home', 'accentSoft', 'accent'),
     ] },
     { key: 'exams', title: L('Sınavlar', 'Exams'), mascots: [{ who: 'lexa', pose: 'dusunuyor' }], items: [
       mk('liveExams', Radio, L('Canlı Sınavlar', `Live Exams${soonTag}`), '/(app)/live-exams', 'dangerSoft', 'danger'),
