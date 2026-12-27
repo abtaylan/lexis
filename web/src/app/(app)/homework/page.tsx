@@ -9,6 +9,7 @@ import { TYPE_KEY } from '@/lib/teachTypes';
 import { ClassProgram } from '@/components/teach/ClassProgram';
 import { Announcements } from '@/components/teach/Announcements';
 import { MyReportCards } from '@/components/teach/MyReportCards';
+import { MyMotivation } from '@/components/teach/MyMotivation';
 import { ErrorNote, Note, Panel, fieldClass, fmtDate, primaryBtn, useLoad, useTeachT } from '@/components/teach/ui';
 
 const load = async () => {
@@ -52,6 +53,7 @@ export default function HomeworkPage() {
         </Panel>
       )}
       <Announcements />
+      <MyMotivation />
       <ClassProgram />
       <MyReportCards />
       {data && data.classes.length > 0 && (

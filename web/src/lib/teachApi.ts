@@ -51,7 +51,20 @@ export interface TeachAnalytics {
 export interface TeachGradingRow { assignment_id: string; user_id: string; title: string; class_name: string; username: string | null; finished_at: string | null; late: boolean; score: number | null; teacher_score: number | null; feedback: string | null; graded: boolean }
 export interface TeachTemplate { id: string; title: string; type: TeachType; instructions: string | null; payload: { set_id?: string; path?: string; name?: string } }
 
+export const BADGE_KEYS = ['star', 'effort', 'punctual', 'progress', 'champion', 'helper'] as const;
+export type BadgeKey = (typeof BADGE_KEYS)[number];
+export interface TeachGoal { title: string; target: number; due: string | null; done: number }
+export interface TeachBadge { id: string; user_id: string; username: string | null; badge: BadgeKey; note: string | null; created_at: string }
+export interface TeachLeagueRow { user_id: string; username: string | null; rank: number; points: number; completed: number }
+export interface TeachMotivation { class_name: string; league_visible: boolean; goal: TeachGoal | null; league: TeachLeagueRow[]; badges: TeachBadge[] }
+export interface TeachMyMotivation { class_id: string; class_name: string; goal: TeachGoal | null; league: { rank: number; username: string | null; points: number; me: boolean }[] | null; badges: TeachBadge[] }
+
 export const teachApi = {
+  myMotivation: async () => (await api.get<{ items: TeachMyMotivation[] }>('/teach/my/motivation')).data.items,
+  motivation: async (classId: string) => (await api.get<TeachMotivation>(`/teach/motivation/${classId}`)).data,
+  saveMotivation: async (classId: string, b: { league_visible?: boolean; goal?: { title: string; target: number; due: string | null } | null }) => { await api.put(`/teach/motivation/${classId}`, b); },
+  awardBadge: async (b: { class_id: string; user_id: string; badge: BadgeKey; note: string | null }) => (await api.post<TeachBadge>('/teach/badges', b)).data,
+  removeBadge: async (id: string) => { await api.delete(`/teach/badges/${id}`); },
   grading: async () => (await api.get<{ items: TeachGradingRow[] }>('/teach/grading')).data.items,
   grade: async (assignmentId: string, userId: string, score: number | null, feedback: string | null) => { await api.put(`/teach/assignments/${assignmentId}/submissions/${userId}/grade`, { score, feedback }); },
   templates: async () => (await api.get<{ items: TeachTemplate[] }>('/teach/templates')).data.items,

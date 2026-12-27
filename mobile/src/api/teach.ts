@@ -33,7 +33,16 @@ export interface TeachReportCard {
   items: { id: string; title: string; due_at: string | null; done: boolean; late: boolean; score: number | null }[];
 }
 
+export const BADGE_KEYS = ['star', 'effort', 'punctual', 'progress', 'champion', 'helper'] as const;
+export type BadgeKey = (typeof BADGE_KEYS)[number];
+export interface TeachGoal { title: string; target: number; due: string | null; done: number }
+export interface TeachBadge { id: string; user_id: string; username: string | null; badge: BadgeKey; note: string | null; created_at: string }
+export interface TeachLeagueRow { user_id: string; username: string | null; rank: number; points: number; completed: number }
+export interface TeachMotivation { class_name: string; league_visible: boolean; goal: TeachGoal | null; league: TeachLeagueRow[]; badges: TeachBadge[] }
+export interface TeachMyMotivation { class_id: string; class_name: string; goal: TeachGoal | null; league: { rank: number; username: string | null; points: number; me: boolean }[] | null; badges: TeachBadge[] }
+
 export const teachApi = {
+  myMotivation: async () => (await api.get<{ items: TeachMyMotivation[] }>('/teach/my/motivation')).data.items,
   myReportCards: async () => (await api.get<{ items: TeachReportCard[] }>('/teach/my/report-cards')).data.items,
   myAnnouncements: async () => (await api.get<{ items: TeachAnnouncement[] }>('/teach/my/announcements')).data.items,
   classReport: async (classId: string, days: number) => (await api.get<TeachReport>(`/teach/reports/class/${classId}`, { params: { days } })).data,

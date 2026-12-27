@@ -14,7 +14,7 @@ export const TEACH_MENU: TeachSection[] = [
   { key: 'calendar', color: '#0369A1', subs: [{ key: 'timetable', href: '/teach/timetable' }, { key: 'examDates', href: '/teach/exams' }, { key: 'studyPlan', href: '/teach/study-plans' }] },
   { key: 'analytics', color: '#4D7C0F', subs: [{ key: 'classStats', href: '/teach/class-stats' }, { key: 'heatmap', href: '/teach/heatmap' }, { key: 'hardWords', href: '/teach/hard-words' }, { key: 'reportCard', href: '/teach/report-card' }, { key: 'reports', href: '/teach/reports' }] },
   { key: 'messages', color: '#C2410C', subs: [{ key: 'announcements', href: '/teach/announcements' }, { key: 'questions' }, { key: 'parents' }] },
-  { key: 'motivation', color: '#A21CAF', subs: [{ key: 'classLeague' }, { key: 'badges' }, { key: 'classGoal' }] },
+  { key: 'motivation', color: '#A21CAF', subs: [{ key: 'classLeague', href: '/teach/class-league' }, { key: 'badges', href: '/teach/badges' }, { key: 'classGoal', href: '/teach/class-goal' }] },
   { key: 'org', color: '#334155', managersOnly: true, subs: [{ key: 'teachers', href: '/teach/team' }, { key: 'orgStats' }, { key: 'agreement' }] },
   { key: 'settings', color: '#475569', subs: [{ key: 'profile', href: '/profile', external: true }, { key: 'notifications' }] },
 ];

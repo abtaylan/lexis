@@ -39,6 +39,7 @@ from app.schemas.teach import (
     AnnouncementCreate,
     AssignmentCreate,
     AttendanceSave,
+    BadgeCreate,
     ClassCreate,
     ClassUpdate,
     GradeSave,
@@ -46,6 +47,7 @@ from app.schemas.teach import (
     GroupMember,
     InviteCreate,
     JoinRequest,
+    MotivationSave,
     ReportNote,
     StudyPlanSave,
     SubmissionCreate,
@@ -1272,3 +1274,141 @@ async def create_template(body: TemplateCreate, current_user=Depends(get_current
 @router.delete("/templates/{template_id}", status_code=204)
 async def delete_template(template_id: UUID, current_user=Depends(get_current_user)):
     supabase_admin.table("teach_templates").delete().eq("id", str(template_id)).eq("owner_id", current_user.id).execute()
+
+
+# ---------- motivasyon: sınıf ligi, sınıf hedefi, rozetler ----------
+LEAGUE_DAYS = 30
+
+
+def _motivation(class_id: str) -> dict:
+    return _one("teach_class_motivation", "class_id", class_id) or {}
+
+
+def _class_work(class_id: str) -> tuple[list[str], list[dict], dict]:
+    """Sınıfın öğrencileri, ödevleri ve (ödev, öğrenci) -> tamamlanan teslim."""
+    student_ids = _student_ids(class_id)
+    rows = _in("teach_assignments", "*", "class_id", [class_id])
+    subs = {
+        (s["assignment_id"], s["user_id"]): s
+        for s in _in("teach_submissions", "assignment_id,user_id,status,score,teacher_score,finished_at", "assignment_id", [a["id"] for a in rows])
+        if s["status"] == "completed" and s.get("finished_at")
+    }
+    return student_ids, rows, subs
+
+
+def _league(student_ids: list[str], rows: list[dict], subs: dict) -> list[dict]:
+    """Tamamlanan ödev 10, puan en çok 10, zamanında teslim 5. Eşit puan aynı sırayı alır."""
+    since = datetime.now(UTC) - timedelta(days=LEAGUE_DAYS)
+    totals = {uid: {"points": 0, "completed": 0} for uid in student_ids}
+    due = {a["id"]: a.get("due_at") for a in rows}
+    for (aid, uid), sub in subs.items():
+        if uid not in totals or datetime.fromisoformat(sub["finished_at"]) < since:
+            continue
+        points = 10 + round((_score(sub) or 0) / 10)
+        if due.get(aid) and not _is_late(due[aid], sub["finished_at"]):
+            points += 5
+        totals[uid]["points"] += points
+        totals[uid]["completed"] += 1
+    names = _usernames(student_ids)
+    ordered = sorted(totals.items(), key=lambda kv: (-kv[1]["points"], (names.get(kv[0]) or "").lower()))
+    out: list[dict] = []
+    for index, (uid, total) in enumerate(ordered):
+        rank = out[-1]["rank"] if out and out[-1]["points"] == total["points"] else index + 1
+        out.append({"user_id": uid, "username": names.get(uid), "rank": rank, **total})
+    return out
+
+
+def _goal(settings: dict, subs: dict) -> dict | None:
+    if not settings.get("goal_target"):
+        return None
+    started = datetime.fromisoformat(settings["goal_started_at"])
+    done = sum(1 for s in subs.values() if datetime.fromisoformat(s["finished_at"]) >= started)
+    return {"title": settings.get("goal_title"), "target": settings["goal_target"], "due": settings.get("goal_due"), "done": done}
+
+
+def _badge_view(badge: dict, names: dict) -> dict:
+    return {**{k: badge[k] for k in ("id", "user_id", "badge", "note", "created_at")}, "username": names.get(badge["user_id"])}
+
+
+@router.get("/motivation/{class_id}")
+async def get_motivation(class_id: UUID, current_user=Depends(get_current_user)):
+    cls = _managed_class(str(class_id), current_user.id)
+    student_ids, rows, subs = _class_work(cls["id"])
+    settings = _motivation(cls["id"])
+    badges = sorted(_in("teach_badges", "*", "class_id", [cls["id"]]), key=lambda b: b["created_at"], reverse=True)
+    names = _usernames(list({b["user_id"] for b in badges}))
+    return {
+        "class_name": cls["name"],
+        "league_visible": bool(settings.get("league_visible")),
+        "goal": _goal(settings, subs),
+        "league": _league(student_ids, rows, subs),
+        "badges": [_badge_view(b, names) for b in badges if b["user_id"] in student_ids],
+    }
+
+
+@router.put("/motivation/{class_id}", status_code=204)
+async def save_motivation(class_id: UUID, body: MotivationSave, current_user=Depends(get_current_user)):
+    cls = _writable_class(str(class_id), current_user.id)
+    old = _motivation(cls["id"])
+    changes: dict = {}
+    if body.league_visible is not None:
+        changes["league_visible"] = body.league_visible
+    if "goal" in body.model_fields_set:
+        goal = body.goal
+        # Ad veya sayı değişirse yeni hedeftir ve sayaç sıfırdan başlar; yalnız tarih değişirse sürer.
+        same = goal is not None and (goal.title, goal.target) == (old.get("goal_title"), old.get("goal_target"))
+        changes.update(
+            goal_title=goal.title if goal else None,
+            goal_target=goal.target if goal else None,
+            goal_due=goal.due.isoformat() if goal and goal.due else None,
+            goal_started_at=old.get("goal_started_at") if same else (datetime.now(UTC).isoformat() if goal else None),
+        )
+    supabase_admin.table("teach_class_motivation").upsert(
+        {"class_id": cls["id"], **changes, "updated_at": datetime.now(UTC).isoformat()}, on_conflict="class_id"
+    ).execute()
+
+
+@router.post("/badges", status_code=201)
+async def award_badge(body: BadgeCreate, current_user=Depends(get_current_user)):
+    cls = _writable_class(str(body.class_id), current_user.id)
+    _require_student(cls["id"], str(body.user_id))
+    row = supabase_admin.table("teach_badges").insert(
+        {"class_id": cls["id"], "user_id": str(body.user_id), "badge": body.badge,
+         "note": (body.note or "").strip() or None, "awarded_by": current_user.id}
+    ).execute().data[0]
+    return _badge_view(row, _usernames([row["user_id"]]))
+
+
+@router.delete("/badges/{badge_id}", status_code=204)
+async def delete_badge(badge_id: UUID, current_user=Depends(get_current_user)):
+    badge = _one("teach_badges", "id", str(badge_id))
+    if not badge:
+        raise HTTPException(status_code=404, detail="Rozet bulunamadı.")
+    _writable_class(badge["class_id"], current_user.id)
+    supabase_admin.table("teach_badges").delete().eq("id", badge["id"]).execute()
+
+
+@router.get("/my/motivation")
+async def my_motivation(current_user=Depends(get_current_user)):
+    """Öğrenci: hedef, rozetlerim ve (açıksa) ligde ilk 3 kişi ile kendi sıram."""
+    classes = _my_active_classes(current_user.id)
+    badges = sorted(_in("teach_badges", "*", "user_id", [current_user.id]), key=lambda b: b["created_at"], reverse=True)
+    names = _usernames([current_user.id])
+    items = []
+    for class_id, class_name in classes.items():
+        settings = _motivation(class_id)
+        league = goal = None
+        if settings.get("league_visible") or settings.get("goal_target"):
+            student_ids, rows, subs = _class_work(class_id)
+            goal = _goal(settings, subs)
+            if settings.get("league_visible"):
+                league = [
+                    {"rank": r["rank"], "username": r["username"], "points": r["points"], "me": r["user_id"] == current_user.id}
+                    for i, r in enumerate(_league(student_ids, rows, subs))
+                    if i < 3 or r["user_id"] == current_user.id
+                ]
+        items.append({
+            "class_id": class_id, "class_name": class_name, "goal": goal, "league": league,
+            "badges": [_badge_view(b, names) for b in badges if b["class_id"] == class_id],
+        })
+    return {"items": items}

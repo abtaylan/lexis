@@ -129,5 +129,23 @@ class GradeSave(BaseModel):
     feedback: str | None = Field(default=None, max_length=1000)
 
 
+class GoalIn(BaseModel):
+    title: str = Field(min_length=2, max_length=120)
+    target: int = Field(ge=1, le=100000)
+    due: date | None = None
+
+
+class MotivationSave(BaseModel):
+    league_visible: bool | None = None
+    goal: GoalIn | None = None  # alan gönderilip null ise hedef kaldırılır
+
+
+class BadgeCreate(BaseModel):
+    class_id: UUID
+    user_id: UUID
+    badge: Literal["star", "effort", "punctual", "progress", "champion", "helper"]
+    note: str | None = Field(default=None, max_length=300)
+
+
 class TemplateCreate(BaseModel):
     assignment_id: UUID
