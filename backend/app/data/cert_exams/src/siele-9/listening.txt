@@ -1,0 +1,89 @@
+=== l1 | Tarea 1: Diálogos breves (A1)
+Diálogo 1. Hombre: ¿Qué hora es? Mujer: Son las siete y media.
+Diálogo 2. Mujer: ¿Cuántos hijos tienes? Hombre: Tengo tres, dos niñas y un niño.
+Diálogo 3. Hombre: ¿Dónde está el baño? Mujer: Al fondo del pasillo, a la izquierda.
+Diálogo 4. Mujer: ¿Qué estás leyendo? Hombre: Una novela de aventuras.
+Diálogo 5. Hombre: ¿Cómo está hoy el tiempo? Mujer: Hace calor y hay mucho sol.
+---
+Q|numbers_dates|a|Diálogo 1: ¿Qué hora es?|Las siete y media|Las ocho|Las seis y media|Las siete|La mujer dice que son las siete y media.
+Q|numbers_dates|c|Diálogo 2: ¿Cuántos hijos tiene el hombre?|Uno|Dos|Tres|Cuatro|Dos niñas y un niño suman tres hijos en total.
+Q|detail|b|Diálogo 3: ¿Dónde está el baño?|A la derecha de la entrada|Al fondo del pasillo, a la izquierda|Arriba|En el jardín|La mujer da una indicación precisa.
+Q|detail|a|Diálogo 4: ¿Qué lee el hombre?|Una novela de aventuras|Un periódico|Una revista|Un cómic|El hombre menciona el género del libro.
+Q|detail|c|Diálogo 5: ¿Qué tiempo hace?|Llueve|Hace frío|Hace calor y mucho sol|Hay niebla|La mujer lo describe en pocas palabras.
+=== l2 | Tarea 2: Conversación en un hotel (A2)
+Recepcionista: Buenas tardes, bienvenida al Hotel Mirador. ¿Tiene reserva?
+Clienta: Sí, a nombre de Paula Vidal, para tres noches.
+Recepcionista: Un momento... Sí, aquí está. Una habitación doble con vistas al mar. Su habitación es la 305, en la tercera planta. Esta es su tarjeta.
+Clienta: Gracias. ¿A qué hora es el desayuno?
+Recepcionista: De siete a diez y media en el comedor de la planta baja. Y la piscina está en la azotea, abierta hasta las nueve de la noche.
+Clienta: ¿Hay wifi gratis?
+Recepcionista: Sí, la clave está en la tarjeta. Y recuerde que el día de salida debe dejar la habitación antes de las doce.
+Clienta: Perfecto. Muchas gracias.
+---
+Q|numbers_dates|b|¿Cuántas noches se queda la clienta?|Dos|Tres|Cinco|Una|La reserva es para tres noches.
+Q|numbers_dates|c|¿Cuál es el número de su habitación?|La 103|La 503|La 305|La 350|Está en la tercera planta con vistas al mar.
+Q|detail|a|¿Dónde se sirve el desayuno?|En el comedor de la planta baja|En la habitación|En la azotea|En la calle|El horario va de siete a diez y media.
+Q|detail|b|¿Dónde está la piscina?|En el sótano|En la azotea|En la planta baja|En el jardín|Está abierta hasta las nueve de la noche.
+Q|detail|c|¿Cuándo debe dejar la habitación el día de salida?|Antes de las diez|Antes de las dos|Antes de las doce|A medianoche|La recepcionista lo recuerda al final.
+=== l3 | Tarea 3: Entrevista a una médica (B1)
+Periodista: Hoy nos acompaña la doctora Elena Prieto, médica de familia. Doctora, ¿qué es lo más importante para mantenerse sano?
+Elena: Los hábitos básicos: una alimentación equilibrada, ejercicio regular y dormir lo suficiente. No hay pastillas milagrosas.
+Periodista: ¿Cuánto ejercicio recomienda?
+Elena: Al menos treinta minutos al día, cinco días a la semana. No hace falta ir al gimnasio: caminar a paso rápido es suficiente.
+Periodista: ¿Cuál es el mayor error de sus pacientes?
+Elena: Buscar información en internet y automedicarse. A veces consultan síntomas, se asustan innecesariamente o toman medicamentos sin necesidad.
+Periodista: ¿Con qué frecuencia debemos hacernos revisiones?
+Elena: Una vez al año, aunque nos encontremos bien. Muchas enfermedades, como la hipertensión, no dan síntomas al principio.
+Periodista: ¿Algún consejo para el estrés?
+Elena: Sí. Reservar tiempo para el descanso y las aficiones, y hablar de lo que nos preocupa con alguien de confianza. Si el estrés se prolonga, conviene consultar.
+---
+Q|detail|a|¿Qué es lo más importante para mantenerse sano?|Alimentación equilibrada, ejercicio y dormir lo suficiente|Tomar vitaminas|Ir al gimnasio|Beber mucho|La doctora insiste en los hábitos básicos.
+Q|numbers_dates|b|¿Cuánto ejercicio recomienda al día?|Diez minutos|Al menos treinta minutos|Dos horas|Cinco horas|Lo recomienda cinco días por semana.
+Q|detail|c|¿Cuál es el mayor error de sus pacientes?|Fumar|Comer mucho|Buscar información en internet y automedicarse|Dormir poco|Se asustan innecesariamente.
+Q|numbers_dates|a|¿Con qué frecuencia recomienda las revisiones?|Una vez al año|Cada diez años|Cada mes|Nunca|Aunque nos encontremos bien.
+Q|detail|b|¿Por qué conviene revisarse aunque uno se encuentre bien?|Por obligación|Porque algunas enfermedades no dan síntomas al principio|Por dinero|Por costumbre|Menciona la hipertensión como ejemplo.
+Q|detail|c|¿Qué recomienda para el estrés?|Beber café|Trabajar más|Reservar tiempo para descanso y aficiones y hablar con alguien de confianza|Ver televisión|Si se prolonga, conviene consultar.
+=== l4 | Tarea 4: Programa de radio sobre la lectura (B2)
+Locutor: Nos preguntamos hoy si leemos menos que antes. Según un informe, el sesenta por ciento de los españoles afirma leer por placer al menos una vez al trimestre, una cifra que se ha mantenido estable en la última década.
+Invitada: Los datos, sin embargo, esconden diferencias importantes. Los jóvenes leen más libros que sus padres, aunque lo hacen en formatos distintos. El libro electrónico y el audiolibro han ganado terreno, sobre todo entre los lectores de treinta a cuarenta y cinco años.
+Locutor: ¿Se lee más ficción o no ficción?
+Invitada: La ficción sigue dominando, con la novela a la cabeza, pero crece el interés por los ensayos divulgativos y la novela gráfica. Los clubes de lectura también viven un auge, porque ofrecen un componente social.
+Locutor: ¿Qué influye en los hábitos lectores?
+Invitada: El factor decisivo es el ejemplo en la infancia. Los niños que ven leer a sus padres tienen muchas más probabilidades de convertirse en lectores adultos. Y también influyen las bibliotecas públicas, que cada vez organizan más actividades.
+Locutor: Un consejo para animarse a leer.
+Invitada: Empezar por lo que nos gusta, sin obligaciones, y dedicar unos minutos al día. El hábito se construye poco a poco.
+---
+Q|numbers_dates|b|¿Qué proporción de españoles lee por placer al menos una vez al trimestre?|El diez por ciento|El sesenta por ciento|El noventa por ciento|El veinte por ciento|La cifra se ha mantenido estable.
+Q|detail|a|¿Quiénes leen más libros, según la invitada?|Los jóvenes, aunque en formatos distintos|Los mayores|Los niños|Nadie|La invitada compara a los jóvenes lectores con sus padres.
+Q|detail|c|¿Qué formatos han ganado terreno?|El periódico|La revista|El libro electrónico y el audiolibro|El cómic|Sobre todo entre treinta y cuarenta y cinco años.
+Q|detail|b|¿Por qué viven un auge los clubes de lectura?|Son baratos|Ofrecen un componente social|Son obligatorios|Son cortos|La invitada lo señala claramente.
+Q|detail|a|¿Cuál es el factor decisivo en los hábitos lectores?|El ejemplo en la infancia|El dinero|La edad|El clima|Los niños que ven leer a sus padres leen más.
+Q|detail|c|¿Qué aconseja para animarse a leer?|Leer obligatoriamente|Leer solo clásicos|Empezar por lo que gusta y dedicar unos minutos al día|Leer de noche|El hábito se construye poco a poco.
+=== l5 | Tarea 5: Presentación sobre el aprendizaje de idiomas en línea (B2)
+Buenos días. Hoy voy a hablarles de una tendencia que ha transformado la enseñanza de lenguas: el aprendizaje en línea. En la última década, las aplicaciones y plataformas han democratizado el acceso a los idiomas, permitiendo que millones de personas estudien en cualquier momento y lugar con un coste muy reducido.
+Las ventajas son claras. La flexibilidad horaria permite compatibilizar el estudio con el trabajo. Además, muchas herramientas utilizan técnicas de repetición espaciada, que ayudan a retener el vocabulario, y ofrecen retroalimentación inmediata. La gamificación, es decir, la incorporación de elementos de juego como puntos o rachas, aumenta la motivación.
+Sin embargo, el aprendizaje en línea tiene limitaciones. Las aplicaciones destacan en vocabulario y gramática básica, pero son menos eficaces para desarrollar la conversación espontánea. Además, la motivación suele decaer con el tiempo, y se estima que la mayoría de los usuarios abandona antes de los tres meses.
+Por eso, los especialistas recomiendan combinar las plataformas con la práctica real: intercambios con hablantes nativos, clases con un profesor o inmersión en la cultura mediante series, música o lectura. En definitiva, la tecnología es una herramienta valiosa, pero el progreso depende, en última instancia, de la constancia y de la práctica comunicativa del estudiante. Muchas gracias.
+---
+Q|detail|a|¿Qué ha democratizado el acceso a los idiomas?|Las aplicaciones y plataformas en línea|Los libros|La televisión|Los viajes|Permiten estudiar en cualquier momento con bajo coste.
+Q|detail|b|¿Qué permite la flexibilidad horaria?|Estudiar menos|Compatibilizar el estudio con el trabajo|Dormir más|Viajar|Es la primera ventaja que se cita.
+Q|detail|c|¿Para qué sirve la repetición espaciada?|Para jugar|Para pagar menos|Para retener el vocabulario|Para viajar|Es una técnica de muchas herramientas.
+Q|detail|a|¿Qué es la gamificación?|La incorporación de elementos de juego como puntos o rachas|Un tipo de examen|Un libro|Una película|Aumenta la motivación del estudiante.
+Q|detail|b|¿En qué son menos eficaces las aplicaciones?|En vocabulario|En desarrollar la conversación espontánea|En gramática|En escritura|Es su principal limitación.
+Q|numbers_dates|c|¿Cuándo abandona la mayoría de los usuarios?|Antes de una semana|Antes de un año|Antes de los tres meses|Después de dos años|Es una estimación mencionada por el orador.
+Q|detail|a|¿Qué recomiendan los especialistas?|Combinar las plataformas con práctica real|Abandonar las apps|Usar solo apps|Estudiar solo gramática|Proponen intercambios, clases o inmersión.
+Q|main_idea|b|¿Cuál es la idea principal de la presentación?|Las apps son perfectas|El aprendizaje en línea es útil pero requiere práctica real y constancia|Los idiomas no se aprenden|Las clases son inútiles|Resume ventajas, límites y consejo.
+=== l6 | Tarea 6: Conferencia sobre la economía colaborativa (C1)
+Buenas tardes. Quisiera reflexionar hoy sobre un fenómeno que ha cambiado nuestra manera de consumir: la economía colaborativa. Plataformas que permiten alquilar un apartamento, compartir un coche o contratar servicios entre particulares se han extendido con una rapidez notable, y han alterado sectores enteros, desde el turismo hasta el transporte.
+En su origen, esta economía se presentó con un discurso idealista: aprovechar mejor los recursos infrautilizados, fomentar la confianza entre desconocidos y ofrecer alternativas más baratas y sostenibles. Y, en cierta medida, ha cumplido algunas de esas promesas: ha dado acceso a servicios más asequibles y ha permitido a muchas personas obtener ingresos complementarios.
+No obstante, su evolución ha puesto de manifiesto contradicciones. Las plataformas más grandes se han convertido en empresas poderosas que concentran los beneficios, mientras que los trabajadores, formalmente autónomos, carecen a menudo de protección social y de estabilidad. En las ciudades turísticas, el alquiler de viviendas a visitantes ha contribuido a encarecer el alquiler residencial y a expulsar a los vecinos de los barrios céntricos.
+Esto plantea un desafío regulatorio: ¿cómo preservar la innovación sin permitir la precarización ni los efectos negativos sobre el entorno? Diferentes ciudades ensayan respuestas: límites al número de días de alquiler, licencias obligatorias o reconocimiento de derechos laborales a los trabajadores de las plataformas. Parece claro que el debate no se ha cerrado, y que el reto consiste en encontrar un equilibrio entre la libertad económica y la protección de lo común. Muchas gracias.
+---
+Q|mcq_detail|b|¿Qué ha cambiado la economía colaborativa?|La política|Nuestra manera de consumir|La educación|La medicina|Ha alterado sectores como el turismo y el transporte.
+Q|mcq_detail|a|¿Qué promesas hizo originalmente la economía colaborativa?|Aprovechar recursos infrautilizados y ofrecer alternativas más baratas y sostenibles|Aumentar los precios|Eliminar el trabajo|Crear grandes empresas|Era un discurso idealista.
+Q|inference|c|¿Qué beneficio real ha tenido?|Ha eliminado las plataformas|Ha subido los precios|Ha dado acceso a servicios asequibles e ingresos complementarios|Ha creado desempleo|El orador reconoce que cumplió algunas promesas.
+Q|inference|b|¿Qué contradicción señala el orador?|Los trabajadores tienen mucha protección|Las grandes plataformas concentran los beneficios mientras los trabajadores carecen de protección|Los precios bajan|Las empresas son pequeñas|Los autónomos no tienen derechos plenos.
+Q|mcq_detail|a|¿Qué efecto tiene el alquiler turístico en las ciudades?|Encarece el alquiler residencial y expulsa a vecinos|Baja los precios|Aumenta las viviendas|Mejora los barrios|Afecta sobre todo a los barrios céntricos.
+Q|mcq_detail|c|¿Qué medidas ensayan algunas ciudades?|Prohibir internet|Eliminar plataformas|Límites de días de alquiler, licencias y derechos laborales|Bajar impuestos|Son respuestas regulatorias diversas.
+Q|attitude|b|¿Qué dice el orador sobre el debate?|Está cerrado|No se ha cerrado y exige equilibrio|Es innecesario|Es sencillo|El reto es equilibrar libertad económica y protección.
+Q|main_idea|a|¿Cuál es la idea principal de la conferencia?|La economía colaborativa trajo beneficios pero también contradicciones que requieren regulación|La economía colaborativa es perfecta|La economía colaborativa ha fracasado|Hay que prohibirla|Resume el balance del orador.

@@ -1,0 +1,502 @@
+{
+ "groups": [
+  {
+   "key": "l1",
+   "title": "Tarea 1: Diálogos breves (A1)",
+   "passage": "Diálogo 1. Hombre: ¿Qué hora es? Mujer: Son las siete y media.\nDiálogo 2. Mujer: ¿Cuántos hijos tienes? Hombre: Tengo tres, dos niñas y un niño.\nDiálogo 3. Hombre: ¿Dónde está el baño? Mujer: Al fondo del pasillo, a la izquierda.\nDiálogo 4. Mujer: ¿Qué estás leyendo? Hombre: Una novela de aventuras.\nDiálogo 5. Hombre: ¿Cómo está hoy el tiempo? Mujer: Hace calor y hay mucho sol.",
+   "qs": [
+    {
+     "q": "Diálogo 1: ¿Qué hora es?",
+     "o": [
+      "Las siete y media",
+      "Las ocho",
+      "Las seis y media",
+      "Las siete"
+     ],
+     "c": "a",
+     "e": "La mujer dice que son las siete y media.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Diálogo 2: ¿Cuántos hijos tiene el hombre?",
+     "o": [
+      "Uno",
+      "Dos",
+      "Tres",
+      "Cuatro"
+     ],
+     "c": "c",
+     "e": "Dos niñas y un niño suman tres hijos en total.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Diálogo 3: ¿Dónde está el baño?",
+     "o": [
+      "A la derecha de la entrada",
+      "Al fondo del pasillo, a la izquierda",
+      "Arriba",
+      "En el jardín"
+     ],
+     "c": "b",
+     "e": "La mujer da una indicación precisa.",
+     "t": "detail"
+    },
+    {
+     "q": "Diálogo 4: ¿Qué lee el hombre?",
+     "o": [
+      "Una novela de aventuras",
+      "Un periódico",
+      "Una revista",
+      "Un cómic"
+     ],
+     "c": "a",
+     "e": "El hombre menciona el género del libro.",
+     "t": "detail"
+    },
+    {
+     "q": "Diálogo 5: ¿Qué tiempo hace?",
+     "o": [
+      "Llueve",
+      "Hace frío",
+      "Hace calor y mucho sol",
+      "Hay niebla"
+     ],
+     "c": "c",
+     "e": "La mujer lo describe en pocas palabras.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "Tarea 2: Conversación en un hotel (A2)",
+   "passage": "Recepcionista: Buenas tardes, bienvenida al Hotel Mirador. ¿Tiene reserva?\nClienta: Sí, a nombre de Paula Vidal, para tres noches.\nRecepcionista: Un momento... Sí, aquí está. Una habitación doble con vistas al mar. Su habitación es la 305, en la tercera planta. Esta es su tarjeta.\nClienta: Gracias. ¿A qué hora es el desayuno?\nRecepcionista: De siete a diez y media en el comedor de la planta baja. Y la piscina está en la azotea, abierta hasta las nueve de la noche.\nClienta: ¿Hay wifi gratis?\nRecepcionista: Sí, la clave está en la tarjeta. Y recuerde que el día de salida debe dejar la habitación antes de las doce.\nClienta: Perfecto. Muchas gracias.",
+   "qs": [
+    {
+     "q": "¿Cuántas noches se queda la clienta?",
+     "o": [
+      "Dos",
+      "Tres",
+      "Cinco",
+      "Una"
+     ],
+     "c": "b",
+     "e": "La reserva es para tres noches.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "¿Cuál es el número de su habitación?",
+     "o": [
+      "La 103",
+      "La 503",
+      "La 305",
+      "La 350"
+     ],
+     "c": "c",
+     "e": "Está en la tercera planta con vistas al mar.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "¿Dónde se sirve el desayuno?",
+     "o": [
+      "En el comedor de la planta baja",
+      "En la habitación",
+      "En la azotea",
+      "En la calle"
+     ],
+     "c": "a",
+     "e": "El horario va de siete a diez y media.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Dónde está la piscina?",
+     "o": [
+      "En el sótano",
+      "En la azotea",
+      "En la planta baja",
+      "En el jardín"
+     ],
+     "c": "b",
+     "e": "Está abierta hasta las nueve de la noche.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Cuándo debe dejar la habitación el día de salida?",
+     "o": [
+      "Antes de las diez",
+      "Antes de las dos",
+      "Antes de las doce",
+      "A medianoche"
+     ],
+     "c": "c",
+     "e": "La recepcionista lo recuerda al final.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l3",
+   "title": "Tarea 3: Entrevista a una médica (B1)",
+   "passage": "Periodista: Hoy nos acompaña la doctora Elena Prieto, médica de familia. Doctora, ¿qué es lo más importante para mantenerse sano?\nElena: Los hábitos básicos: una alimentación equilibrada, ejercicio regular y dormir lo suficiente. No hay pastillas milagrosas.\nPeriodista: ¿Cuánto ejercicio recomienda?\nElena: Al menos treinta minutos al día, cinco días a la semana. No hace falta ir al gimnasio: caminar a paso rápido es suficiente.\nPeriodista: ¿Cuál es el mayor error de sus pacientes?\nElena: Buscar información en internet y automedicarse. A veces consultan síntomas, se asustan innecesariamente o toman medicamentos sin necesidad.\nPeriodista: ¿Con qué frecuencia debemos hacernos revisiones?\nElena: Una vez al año, aunque nos encontremos bien. Muchas enfermedades, como la hipertensión, no dan síntomas al principio.\nPeriodista: ¿Algún consejo para el estrés?\nElena: Sí. Reservar tiempo para el descanso y las aficiones, y hablar de lo que nos preocupa con alguien de confianza. Si el estrés se prolonga, conviene consultar.",
+   "qs": [
+    {
+     "q": "¿Qué es lo más importante para mantenerse sano?",
+     "o": [
+      "Alimentación equilibrada, ejercicio y dormir lo suficiente",
+      "Tomar vitaminas",
+      "Ir al gimnasio",
+      "Beber mucho"
+     ],
+     "c": "a",
+     "e": "La doctora insiste en los hábitos básicos.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Cuánto ejercicio recomienda al día?",
+     "o": [
+      "Diez minutos",
+      "Al menos treinta minutos",
+      "Dos horas",
+      "Cinco horas"
+     ],
+     "c": "b",
+     "e": "Lo recomienda cinco días por semana.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "¿Cuál es el mayor error de sus pacientes?",
+     "o": [
+      "Fumar",
+      "Comer mucho",
+      "Buscar información en internet y automedicarse",
+      "Dormir poco"
+     ],
+     "c": "c",
+     "e": "Se asustan innecesariamente.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Con qué frecuencia recomienda las revisiones?",
+     "o": [
+      "Una vez al año",
+      "Cada diez años",
+      "Cada mes",
+      "Nunca"
+     ],
+     "c": "a",
+     "e": "Aunque nos encontremos bien.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "¿Por qué conviene revisarse aunque uno se encuentre bien?",
+     "o": [
+      "Por obligación",
+      "Porque algunas enfermedades no dan síntomas al principio",
+      "Por dinero",
+      "Por costumbre"
+     ],
+     "c": "b",
+     "e": "Menciona la hipertensión como ejemplo.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Qué recomienda para el estrés?",
+     "o": [
+      "Beber café",
+      "Trabajar más",
+      "Reservar tiempo para descanso y aficiones y hablar con alguien de confianza",
+      "Ver televisión"
+     ],
+     "c": "c",
+     "e": "Si se prolonga, conviene consultar.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l4",
+   "title": "Tarea 4: Programa de radio sobre la lectura (B2)",
+   "passage": "Locutor: Nos preguntamos hoy si leemos menos que antes. Según un informe, el sesenta por ciento de los españoles afirma leer por placer al menos una vez al trimestre, una cifra que se ha mantenido estable en la última década.\nInvitada: Los datos, sin embargo, esconden diferencias importantes. Los jóvenes leen más libros que sus padres, aunque lo hacen en formatos distintos. El libro electrónico y el audiolibro han ganado terreno, sobre todo entre los lectores de treinta a cuarenta y cinco años.\nLocutor: ¿Se lee más ficción o no ficción?\nInvitada: La ficción sigue dominando, con la novela a la cabeza, pero crece el interés por los ensayos divulgativos y la novela gráfica. Los clubes de lectura también viven un auge, porque ofrecen un componente social.\nLocutor: ¿Qué influye en los hábitos lectores?\nInvitada: El factor decisivo es el ejemplo en la infancia. Los niños que ven leer a sus padres tienen muchas más probabilidades de convertirse en lectores adultos. Y también influyen las bibliotecas públicas, que cada vez organizan más actividades.\nLocutor: Un consejo para animarse a leer.\nInvitada: Empezar por lo que nos gusta, sin obligaciones, y dedicar unos minutos al día. El hábito se construye poco a poco.",
+   "qs": [
+    {
+     "q": "¿Qué proporción de españoles lee por placer al menos una vez al trimestre?",
+     "o": [
+      "El diez por ciento",
+      "El sesenta por ciento",
+      "El noventa por ciento",
+      "El veinte por ciento"
+     ],
+     "c": "b",
+     "e": "La cifra se ha mantenido estable.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "¿Quiénes leen más libros, según la invitada?",
+     "o": [
+      "Los jóvenes, aunque en formatos distintos",
+      "Los mayores",
+      "Los niños",
+      "Nadie"
+     ],
+     "c": "a",
+     "e": "La invitada compara a los jóvenes lectores con sus padres.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Qué formatos han ganado terreno?",
+     "o": [
+      "El periódico",
+      "La revista",
+      "El libro electrónico y el audiolibro",
+      "El cómic"
+     ],
+     "c": "c",
+     "e": "Sobre todo entre treinta y cuarenta y cinco años.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Por qué viven un auge los clubes de lectura?",
+     "o": [
+      "Son baratos",
+      "Ofrecen un componente social",
+      "Son obligatorios",
+      "Son cortos"
+     ],
+     "c": "b",
+     "e": "La invitada lo señala claramente.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Cuál es el factor decisivo en los hábitos lectores?",
+     "o": [
+      "El ejemplo en la infancia",
+      "El dinero",
+      "La edad",
+      "El clima"
+     ],
+     "c": "a",
+     "e": "Los niños que ven leer a sus padres leen más.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Qué aconseja para animarse a leer?",
+     "o": [
+      "Leer obligatoriamente",
+      "Leer solo clásicos",
+      "Empezar por lo que gusta y dedicar unos minutos al día",
+      "Leer de noche"
+     ],
+     "c": "c",
+     "e": "El hábito se construye poco a poco.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l5",
+   "title": "Tarea 5: Presentación sobre el aprendizaje de idiomas en línea (B2)",
+   "passage": "Buenos días. Hoy voy a hablarles de una tendencia que ha transformado la enseñanza de lenguas: el aprendizaje en línea. En la última década, las aplicaciones y plataformas han democratizado el acceso a los idiomas, permitiendo que millones de personas estudien en cualquier momento y lugar con un coste muy reducido.\nLas ventajas son claras. La flexibilidad horaria permite compatibilizar el estudio con el trabajo. Además, muchas herramientas utilizan técnicas de repetición espaciada, que ayudan a retener el vocabulario, y ofrecen retroalimentación inmediata. La gamificación, es decir, la incorporación de elementos de juego como puntos o rachas, aumenta la motivación.\nSin embargo, el aprendizaje en línea tiene limitaciones. Las aplicaciones destacan en vocabulario y gramática básica, pero son menos eficaces para desarrollar la conversación espontánea. Además, la motivación suele decaer con el tiempo, y se estima que la mayoría de los usuarios abandona antes de los tres meses.\nPor eso, los especialistas recomiendan combinar las plataformas con la práctica real: intercambios con hablantes nativos, clases con un profesor o inmersión en la cultura mediante series, música o lectura. En definitiva, la tecnología es una herramienta valiosa, pero el progreso depende, en última instancia, de la constancia y de la práctica comunicativa del estudiante. Muchas gracias.",
+   "qs": [
+    {
+     "q": "¿Qué ha democratizado el acceso a los idiomas?",
+     "o": [
+      "Las aplicaciones y plataformas en línea",
+      "Los libros",
+      "La televisión",
+      "Los viajes"
+     ],
+     "c": "a",
+     "e": "Permiten estudiar en cualquier momento con bajo coste.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Qué permite la flexibilidad horaria?",
+     "o": [
+      "Estudiar menos",
+      "Compatibilizar el estudio con el trabajo",
+      "Dormir más",
+      "Viajar"
+     ],
+     "c": "b",
+     "e": "Es la primera ventaja que se cita.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Para qué sirve la repetición espaciada?",
+     "o": [
+      "Para jugar",
+      "Para pagar menos",
+      "Para retener el vocabulario",
+      "Para viajar"
+     ],
+     "c": "c",
+     "e": "Es una técnica de muchas herramientas.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Qué es la gamificación?",
+     "o": [
+      "La incorporación de elementos de juego como puntos o rachas",
+      "Un tipo de examen",
+      "Un libro",
+      "Una película"
+     ],
+     "c": "a",
+     "e": "Aumenta la motivación del estudiante.",
+     "t": "detail"
+    },
+    {
+     "q": "¿En qué son menos eficaces las aplicaciones?",
+     "o": [
+      "En vocabulario",
+      "En desarrollar la conversación espontánea",
+      "En gramática",
+      "En escritura"
+     ],
+     "c": "b",
+     "e": "Es su principal limitación.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Cuándo abandona la mayoría de los usuarios?",
+     "o": [
+      "Antes de una semana",
+      "Antes de un año",
+      "Antes de los tres meses",
+      "Después de dos años"
+     ],
+     "c": "c",
+     "e": "Es una estimación mencionada por el orador.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "¿Qué recomiendan los especialistas?",
+     "o": [
+      "Combinar las plataformas con práctica real",
+      "Abandonar las apps",
+      "Usar solo apps",
+      "Estudiar solo gramática"
+     ],
+     "c": "a",
+     "e": "Proponen intercambios, clases o inmersión.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Cuál es la idea principal de la presentación?",
+     "o": [
+      "Las apps son perfectas",
+      "El aprendizaje en línea es útil pero requiere práctica real y constancia",
+      "Los idiomas no se aprenden",
+      "Las clases son inútiles"
+     ],
+     "c": "b",
+     "e": "Resume ventajas, límites y consejo.",
+     "t": "main_idea"
+    }
+   ]
+  },
+  {
+   "key": "l6",
+   "title": "Tarea 6: Conferencia sobre la economía colaborativa (C1)",
+   "passage": "Buenas tardes. Quisiera reflexionar hoy sobre un fenómeno que ha cambiado nuestra manera de consumir: la economía colaborativa. Plataformas que permiten alquilar un apartamento, compartir un coche o contratar servicios entre particulares se han extendido con una rapidez notable, y han alterado sectores enteros, desde el turismo hasta el transporte.\nEn su origen, esta economía se presentó con un discurso idealista: aprovechar mejor los recursos infrautilizados, fomentar la confianza entre desconocidos y ofrecer alternativas más baratas y sostenibles. Y, en cierta medida, ha cumplido algunas de esas promesas: ha dado acceso a servicios más asequibles y ha permitido a muchas personas obtener ingresos complementarios.\nNo obstante, su evolución ha puesto de manifiesto contradicciones. Las plataformas más grandes se han convertido en empresas poderosas que concentran los beneficios, mientras que los trabajadores, formalmente autónomos, carecen a menudo de protección social y de estabilidad. En las ciudades turísticas, el alquiler de viviendas a visitantes ha contribuido a encarecer el alquiler residencial y a expulsar a los vecinos de los barrios céntricos.\nEsto plantea un desafío regulatorio: ¿cómo preservar la innovación sin permitir la precarización ni los efectos negativos sobre el entorno? Diferentes ciudades ensayan respuestas: límites al número de días de alquiler, licencias obligatorias o reconocimiento de derechos laborales a los trabajadores de las plataformas. Parece claro que el debate no se ha cerrado, y que el reto consiste en encontrar un equilibrio entre la libertad económica y la protección de lo común. Muchas gracias.",
+   "qs": [
+    {
+     "q": "¿Qué ha cambiado la economía colaborativa?",
+     "o": [
+      "La política",
+      "Nuestra manera de consumir",
+      "La educación",
+      "La medicina"
+     ],
+     "c": "b",
+     "e": "Ha alterado sectores como el turismo y el transporte.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué promesas hizo originalmente la economía colaborativa?",
+     "o": [
+      "Aprovechar recursos infrautilizados y ofrecer alternativas más baratas y sostenibles",
+      "Aumentar los precios",
+      "Eliminar el trabajo",
+      "Crear grandes empresas"
+     ],
+     "c": "a",
+     "e": "Era un discurso idealista.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué beneficio real ha tenido?",
+     "o": [
+      "Ha eliminado las plataformas",
+      "Ha subido los precios",
+      "Ha dado acceso a servicios asequibles e ingresos complementarios",
+      "Ha creado desempleo"
+     ],
+     "c": "c",
+     "e": "El orador reconoce que cumplió algunas promesas.",
+     "t": "inference"
+    },
+    {
+     "q": "¿Qué contradicción señala el orador?",
+     "o": [
+      "Los trabajadores tienen mucha protección",
+      "Las grandes plataformas concentran los beneficios mientras los trabajadores carecen de protección",
+      "Los precios bajan",
+      "Las empresas son pequeñas"
+     ],
+     "c": "b",
+     "e": "Los autónomos no tienen derechos plenos.",
+     "t": "inference"
+    },
+    {
+     "q": "¿Qué efecto tiene el alquiler turístico en las ciudades?",
+     "o": [
+      "Encarece el alquiler residencial y expulsa a vecinos",
+      "Baja los precios",
+      "Aumenta las viviendas",
+      "Mejora los barrios"
+     ],
+     "c": "a",
+     "e": "Afecta sobre todo a los barrios céntricos.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué medidas ensayan algunas ciudades?",
+     "o": [
+      "Prohibir internet",
+      "Eliminar plataformas",
+      "Límites de días de alquiler, licencias y derechos laborales",
+      "Bajar impuestos"
+     ],
+     "c": "c",
+     "e": "Son respuestas regulatorias diversas.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué dice el orador sobre el debate?",
+     "o": [
+      "Está cerrado",
+      "No se ha cerrado y exige equilibrio",
+      "Es innecesario",
+      "Es sencillo"
+     ],
+     "c": "b",
+     "e": "El reto es equilibrar libertad económica y protección.",
+     "t": "attitude"
+    },
+    {
+     "q": "¿Cuál es la idea principal de la conferencia?",
+     "o": [
+      "La economía colaborativa trajo beneficios pero también contradicciones que requieren regulación",
+      "La economía colaborativa es perfecta",
+      "La economía colaborativa ha fracasado",
+      "Hay que prohibirla"
+     ],
+     "c": "a",
+     "e": "Resume el balance del orador.",
+     "t": "main_idea"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,487 @@
+{
+ "groups": [
+  {
+   "key": "r1",
+   "title": "Tarea 1: Textos breves (A1)",
+   "passage": "Texto 1 (cartel en una piscina): Horario de baño: de 10:00 a 20:00. Los niños deben ir con un adulto.\nTexto 2 (mensaje): Carlos, la reunión es a las 16:00, no a las 15:00. Nos vemos en la sala 3. Ana.\nTexto 3 (anuncio): Clases particulares de matemáticas. Precio: 15 euros la hora. Llamar al 622 333 444.\nTexto 4 (cartel en una tienda): Se admiten tarjetas de crédito. No se aceptan cheques.\nTexto 5 (nota): Cariño, la cena está en la nevera. Caliéntala dos minutos. Besos.",
+   "qs": [
+    {
+     "q": "Texto 1: ¿Quién debe ir con un adulto a la piscina?",
+     "o": [
+      "Los niños",
+      "Los jóvenes",
+      "Los mayores",
+      "Todos"
+     ],
+     "c": "a",
+     "e": "El cartel exige compañía de un adulto para los niños.",
+     "t": "detail"
+    },
+    {
+     "q": "Texto 2: ¿A qué hora es la reunión?",
+     "o": [
+      "A las tres",
+      "A las cuatro",
+      "A las cinco",
+      "A las seis"
+     ],
+     "c": "b",
+     "e": "Ana corrige la hora y dice que es a las 16:00.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Texto 3: ¿Cuánto cuesta una hora de clase?",
+     "o": [
+      "Diez euros",
+      "Veinte euros",
+      "Quince euros",
+      "Cinco euros"
+     ],
+     "c": "c",
+     "e": "El anuncio fija quince euros por hora de clase.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Texto 4: ¿Qué no se acepta en la tienda?",
+     "o": [
+      "Cheques",
+      "Tarjetas",
+      "Efectivo",
+      "Monedas"
+     ],
+     "c": "a",
+     "e": "El cartel dice que no se aceptan cheques.",
+     "t": "detail"
+    },
+    {
+     "q": "Texto 5: ¿Qué hay que hacer con la cena?",
+     "o": [
+      "Comerla fría",
+      "Calentarla dos minutos",
+      "Congelarla",
+      "Tirarla"
+     ],
+     "c": "b",
+     "e": "La nota indica que está en la nevera y hay que calentarla.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "r2",
+   "title": "Tarea 2: Una carta de presentación (A2)",
+   "passage": "Me llamo Andrés Molina y tengo veintiocho años. Nací en Bogotá, pero vivo en Madrid desde hace tres años. Trabajo como camarero en un restaurante italiano, aunque mi sueño es ser cocinero. Por eso, por las tardes estudio un curso de cocina profesional.\nEn mi tiempo libre me gusta practicar deporte. Juego al fútbol con unos amigos los sábados por la mañana y, cuando hace buen tiempo, salgo a correr por el parque del Retiro. También me gusta leer novelas de misterio y ver series en versión original para mejorar mi inglés.\nVivo en un piso compartido con dos compañeros colombianos. Nos llevamos muy bien y cocinamos juntos los domingos. Mi plato estrella es el ajiaco, una sopa típica de mi ciudad. A veces invitamos a otros amigos y hacemos una pequeña fiesta.\nBusco un trabajo en una cocina para empezar mi carrera. Soy responsable, puntual y trabajador, y aprendo con rapidez.",
+   "qs": [
+    {
+     "q": "¿Cuántos años tiene Andrés?",
+     "o": [
+      "Veinticinco",
+      "Veintiocho",
+      "Treinta",
+      "Veintidós"
+     ],
+     "c": "b",
+     "e": "Andrés dice que tiene veintiocho años de edad.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "¿Cuánto tiempo lleva en Madrid?",
+     "o": [
+      "Un año",
+      "Dos años",
+      "Tres años",
+      "Diez años"
+     ],
+     "c": "c",
+     "e": "Vive allí desde hace tres años.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Qué estudia por las tardes?",
+     "o": [
+      "Un curso de cocina profesional",
+      "Inglés",
+      "Música",
+      "Medicina"
+     ],
+     "c": "a",
+     "e": "Quiere ser cocinero algún día.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Cuándo juega al fútbol?",
+     "o": [
+      "Los domingos",
+      "Los sábados por la mañana",
+      "Por las tardes",
+      "Los viernes"
+     ],
+     "c": "b",
+     "e": "Juega con unos amigos esos días.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Qué es el ajiaco?",
+     "o": [
+      "Un postre",
+      "Un deporte",
+      "Una sopa típica de su ciudad",
+      "Una serie"
+     ],
+     "c": "c",
+     "e": "El ajiaco es su plato estrella y una sopa típica de Bogotá.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "r3",
+   "title": "Tarea 3: Tres reseñas de un libro (B1)",
+   "passage": "RESEÑA A: Una novela fascinante desde la primera página. La autora construye personajes muy creíbles y una trama llena de giros inesperados. La leí en dos días porque no podía soltarla. Lo único que no me convenció fue el final, demasiado apresurado.\nRESEÑA B: Esperaba mucho más de este libro. El argumento es previsible y los diálogos resultan poco naturales. Además, tiene demasiadas descripciones que ralentizan la lectura. Solo lo recomendaría a quienes disfruten del género histórico, pues está muy bien documentado.\nRESEÑA C: Un libro conmovedor que trata sobre la amistad y la pérdida. El estilo es sencillo, pero muy poético. Me hizo reflexionar sobre mi propia vida y lloré en varios capítulos. Es una lectura ideal para quienes buscan algo emotivo y profundo.",
+   "qs": [
+    {
+     "q": "¿Qué reseña elogia la trama con giros inesperados?",
+     "o": [
+      "Reseña A",
+      "Reseña B",
+      "Reseña C"
+     ],
+     "c": "a",
+     "e": "La reseña A destaca los giros de la trama.",
+     "t": "matching_info"
+    },
+    {
+     "q": "¿Qué reseña critica los diálogos poco naturales?",
+     "o": [
+      "Reseña A",
+      "Reseña B",
+      "Reseña C"
+     ],
+     "c": "b",
+     "e": "La reseña B se queja de diálogos artificiales.",
+     "t": "matching_info"
+    },
+    {
+     "q": "¿Qué reseña habla de amistad y pérdida?",
+     "o": [
+      "Reseña A",
+      "Reseña B",
+      "Reseña C"
+     ],
+     "c": "c",
+     "e": "La reseña C resume así el tema del libro.",
+     "t": "matching_info"
+    },
+    {
+     "q": "¿Qué reseña critica el final?",
+     "o": [
+      "Reseña A",
+      "Reseña B",
+      "Reseña C"
+     ],
+     "c": "a",
+     "e": "La reseña A considera el desenlace demasiado rápido.",
+     "t": "matching_info"
+    },
+    {
+     "q": "¿Qué reseña destaca la buena documentación histórica?",
+     "o": [
+      "Reseña A",
+      "Reseña B",
+      "Reseña C"
+     ],
+     "c": "b",
+     "e": "La reseña B reconoce el trabajo de documentación.",
+     "t": "matching_info"
+    },
+    {
+     "q": "¿Qué reseña dice que provocó emoción y llanto?",
+     "o": [
+      "Reseña A",
+      "Reseña B",
+      "Reseña C"
+     ],
+     "c": "c",
+     "e": "La reseña C menciona que lloró varias veces.",
+     "t": "matching_info"
+    },
+    {
+     "q": "¿Qué reseña dice que se leyó en dos días?",
+     "o": [
+      "Reseña A",
+      "Reseña B",
+      "Reseña C"
+     ],
+     "c": "a",
+     "e": "La reseña A no podía dejar de leer.",
+     "t": "matching_info"
+    },
+    {
+     "q": "¿Qué reseña dice que el argumento es previsible?",
+     "o": [
+      "Reseña A",
+      "Reseña B",
+      "Reseña C"
+     ],
+     "c": "b",
+     "e": "La reseña B esperaba más del argumento.",
+     "t": "matching_info"
+    }
+   ]
+  },
+  {
+   "key": "r4",
+   "title": "Tarea 4: Un artículo sobre el cambio climático y la agricultura (B2)",
+   "passage": "El cambio climático está transformando de manera visible la agricultura española. El aumento de las temperaturas y la reducción de las lluvias, especialmente en el sur y el este peninsular, han hecho que cultivos tradicionales como el olivo o la vid se vean sometidos a un estrés hídrico cada vez mayor. En algunas zonas, los agricultores ya han adelantado la fecha de la vendimia casi un mes respecto a hace cuatro décadas.\nAnte esta situación, el sector busca soluciones. La más extendida es el riego por goteo, que reduce considerablemente el consumo de agua. Otros agricultores están sustituyendo variedades tradicionales por otras más resistentes a la sequía, o cultivando a mayor altitud, donde las temperaturas son más frescas. También se investigan nuevas técnicas, como la agricultura de precisión, que utiliza sensores y datos para aplicar el agua y los fertilizantes solo donde y cuando hacen falta.\nSin embargo, estas adaptaciones requieren inversión, y no todos los agricultores pueden afrontarla. Los pequeños productores, que son mayoría, advierten de que sin ayudas públicas muchos tendrán que abandonar la actividad. Esto plantea un riesgo añadido: el despoblamiento de las zonas rurales, donde la agricultura es a menudo la principal fuente de empleo.\nLos expertos insisten en que la adaptación debe ir acompañada de medidas para reducir las emisiones, pues de lo contrario el problema seguirá agravándose.",
+   "qs": [
+    {
+     "q": "¿Qué cultivos sufren estrés hídrico?",
+     "o": [
+      "El maíz y el trigo",
+      "El olivo y la vid",
+      "Las patatas",
+      "Las naranjas"
+     ],
+     "c": "b",
+     "e": "El texto cita estos dos cultivos tradicionales.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Cuánto se ha adelantado la vendimia en algunas zonas?",
+     "o": [
+      "Casi un mes",
+      "Un año",
+      "Una semana",
+      "Dos días"
+     ],
+     "c": "a",
+     "e": "El adelanto es respecto a hace cuatro décadas.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "¿Cuál es la solución más extendida para ahorrar agua?",
+     "o": [
+      "Sembrar menos",
+      "Cambiar de oficio",
+      "El riego por goteo",
+      "Importar agua"
+     ],
+     "c": "c",
+     "e": "Reduce considerablemente el consumo de agua.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué es la agricultura de precisión?",
+     "o": [
+      "Cultivar sin agua",
+      "Usar sensores y datos para aplicar agua y fertilizantes solo cuando hacen falta",
+      "Plantar a mano",
+      "Usar más abono"
+     ],
+     "c": "b",
+     "e": "El texto la describe con detalle.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué dificultad tienen los pequeños productores?",
+     "o": [
+      "No siempre pueden afrontar la inversión necesaria",
+      "No tienen tierras",
+      "No quieren cambiar",
+      "No tienen clientes"
+     ],
+     "c": "a",
+     "e": "Sin ayudas públicas, advierten, abandonarán.",
+     "t": "inference"
+    },
+    {
+     "q": "¿Qué riesgo añadido se menciona?",
+     "o": [
+      "La subida de precios",
+      "El exceso de producción",
+      "El despoblamiento de las zonas rurales",
+      "La falta de turistas"
+     ],
+     "c": "c",
+     "e": "La agricultura es una fuente de empleo en el campo.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué insisten los expertos?",
+     "o": [
+      "Que basta con adaptarse",
+      "Que la adaptación debe acompañarse de reducir emisiones",
+      "Que no hay solución",
+      "Que se importe más"
+     ],
+     "c": "b",
+     "e": "De lo contrario, el problema se agrava.",
+     "t": "attitude"
+    },
+    {
+     "q": "¿Cuál es la idea principal del texto?",
+     "o": [
+      "El cambio climático obliga a la agricultura a adaptarse, lo que exige inversión y ayudas",
+      "El clima no afecta",
+      "La agricultura es rentable",
+      "El agua es abundante"
+     ],
+     "c": "a",
+     "e": "Resume problema, soluciones y límites.",
+     "t": "main_idea"
+    }
+   ]
+  },
+  {
+   "key": "r5",
+   "title": "Tarea 5: Un artículo de opinión sobre la privacidad (C1)",
+   "passage": "La privacidad, que durante siglos se concibió como el derecho a que nos dejaran en paz, ha cambiado de naturaleza en la era digital. Hoy no se trata solo de impedir que alguien entre en nuestra casa, sino de decidir quién puede acceder a los rastros que dejamos al navegar, comprar o desplazarnos. Aunque muchos aseguran valorarla, sus comportamientos suelen contradecirlos: aceptamos sin leer condiciones interminables a cambio de acceder a un servicio gratuito. Los especialistas hablan de la «paradoja de la privacidad».\nCabe preguntarse por qué ocurre esto. Una explicación apunta a que los costes de ceder datos son difusos y futuros, mientras que los beneficios son inmediatos y tangibles. Otra señala el diseño deliberado de las plataformas, que dificultan la comprensión de lo que se acepta. Y una tercera subraya un sentimiento de resignación: si todo el mundo cede sus datos, ¿qué sentido tiene negarse?\nLas consecuencias, sin embargo, no son banales. La acumulación de información permite elaborar perfiles detallados que se utilizan para orientar la publicidad, pero también para decidir quién obtiene un crédito o un empleo. Y los sesgos que esos sistemas incorporan pueden perjudicar sistemáticamente a ciertos colectivos sin que nadie lo advierta.\nFrente a ello, la respuesta no puede recaer solo en la responsabilidad individual. Exigir a cada usuario que lea y comprenda decenas de políticas de privacidad es, en la práctica, un requisito imposible. Parece más razonable apostar por normas que obliguen a las empresas a recopilar solo lo necesario, a explicar con claridad qué hacen con los datos y a ofrecer al usuario un control efectivo. La privacidad no debería ser un lujo reservado a quienes tienen tiempo y conocimientos para defenderla.",
+   "qs": [
+    {
+     "q": "¿Cómo ha cambiado la naturaleza de la privacidad en la era digital?",
+     "o": [
+      "Ya no importa",
+      "Ahora implica decidir quién accede a nuestros rastros digitales",
+      "Es igual que antes",
+      "Es solo física"
+     ],
+     "c": "b",
+     "e": "Hoy se centra en los datos que dejamos.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué es la «paradoja de la privacidad»?",
+     "o": [
+      "Valorar la privacidad pero aceptar condiciones sin leerlas",
+      "Odiar internet",
+      "No usar redes",
+      "Cobrar por datos"
+     ],
+     "c": "a",
+     "e": "El comportamiento contradice lo que se dice valorar.",
+     "t": "inference"
+    },
+    {
+     "q": "¿Qué explica la primera razón?",
+     "o": [
+      "El diseño de las plataformas",
+      "La resignación",
+      "Que los costes son difusos y futuros y los beneficios inmediatos",
+      "La ignorancia"
+     ],
+     "c": "c",
+     "e": "Es la primera explicación del texto.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué sugiere el diseño deliberado de las plataformas?",
+     "o": [
+      "Que es claro",
+      "Que dificulta comprender lo que se acepta",
+      "Que es gratuito",
+      "Que es breve"
+     ],
+     "c": "b",
+     "e": "Es la segunda explicación.",
+     "t": "inference"
+    },
+    {
+     "q": "¿Para qué se pueden usar los perfiles detallados además de la publicidad?",
+     "o": [
+      "Para entretener",
+      "Para educar",
+      "Para decidir quién obtiene un crédito o un empleo",
+      "Para viajar"
+     ],
+     "c": "c",
+     "e": "El texto muestra consecuencias serias.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué riesgo implican los sesgos de esos sistemas?",
+     "o": [
+      "Pueden perjudicar sistemáticamente a ciertos colectivos sin que nadie lo advierta",
+      "Aumentan la privacidad",
+      "Mejoran la justicia",
+      "No tienen efecto"
+     ],
+     "c": "a",
+     "e": "Es una consecuencia no banal.",
+     "t": "inference"
+    },
+    {
+     "q": "¿Qué opina el autor de la responsabilidad individual?",
+     "o": [
+      "Es suficiente",
+      "No puede ser la única respuesta",
+      "Es irrelevante",
+      "Debe aumentar"
+     ],
+     "c": "b",
+     "e": "Leer decenas de políticas es un requisito imposible.",
+     "t": "attitude"
+    },
+    {
+     "q": "¿Qué normas considera razonables?",
+     "o": [
+      "Que las empresas recopilen solo lo necesario y den control efectivo",
+      "Que se prohíba internet",
+      "Que se cobre",
+      "Que se ignore la privacidad"
+     ],
+     "c": "a",
+     "e": "Son sus propuestas finales.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "En el texto, «difusos» significa...",
+     "o": [
+      "Muy altos",
+      "Visibles",
+      "Poco claros o dispersos",
+      "Falsos"
+     ],
+     "c": "c",
+     "e": "Un coste difuso no es nítido ni inmediato.",
+     "t": "vocab_in_context"
+    },
+    {
+     "q": "En el texto, «banales» significa...",
+     "o": [
+      "Poco importantes",
+      "Muy caras",
+      "Muy tristes",
+      "Recientes"
+     ],
+     "c": "a",
+     "e": "Las consecuencias no son banales: son importantes.",
+     "t": "vocab_in_context"
+    },
+    {
+     "q": "¿Cuál es el propósito del autor?",
+     "o": [
+      "Vender un servicio",
+      "Analizar un problema y defender una respuesta colectiva",
+      "Criticar al usuario",
+      "Entretener"
+     ],
+     "c": "b",
+     "e": "Argumenta a favor de normas.",
+     "t": "author_purpose"
+    },
+    {
+     "q": "¿Cuál es la idea principal?",
+     "o": [
+      "La privacidad ha desaparecido",
+      "Nadie la valora",
+      "La privacidad es un derecho amenazado que requiere normas, no solo responsabilidad individual",
+      "Hay que dejar internet"
+     ],
+     "c": "c",
+     "e": "La respuesta correcta resume la tesis central del artículo de opinión.",
+     "t": "main_idea"
+    }
+   ]
+  }
+ ]
+}

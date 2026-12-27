@@ -1,0 +1,282 @@
+{
+ "groups": [
+  {
+   "key": "r1",
+   "title": "Exercice 1 : Le télétravail change nos villes",
+   "passage": "Depuis quelques années, le télétravail s'est installé durablement dans le paysage professionnel français. Selon une enquête récente, près d'un salarié sur trois peut désormais travailler à distance au moins un jour par semaine. Cette évolution, accélérée par la crise sanitaire, modifie en profondeur l'organisation de nos villes.\nLes grandes métropoles, d'abord, voient leurs centres d'affaires se vider en milieu de semaine. Les commerçants et les restaurateurs de ces quartiers, qui dépendaient de la clientèle de bureau, constatent une baisse de fréquentation et s'interrogent sur leur avenir. À l'inverse, les commerces de proximité situés dans les quartiers résidentiels profitent de la présence accrue des habitants en journée.\nLes prix de l'immobilier reflètent aussi ce changement. Beaucoup de ménages, libérés de la contrainte des trajets quotidiens, quittent les grandes villes pour des communes plus éloignées, où les logements sont plus spacieux et moins chers. Certaines villes moyennes, comme Angers ou Poitiers, attirent ainsi de nouveaux habitants et connaissent un regain d'activité.\nPour autant, le télétravail n'a pas que des partisans. Plusieurs études soulignent le risque d'isolement et la difficulté de séparer vie privée et vie professionnelle. Des managers regrettent la perte de la spontanéité des échanges, et certains jeunes salariés estiment qu'ils apprennent moins vite sans la présence de collègues expérimentés.\nFace à ces constats, de nombreuses entreprises adoptent un modèle hybride : deux ou trois jours au bureau, le reste à la maison. Les spécialistes jugent cette formule plus équilibrée, à condition que les règles soient claires et que les bureaux soient repensés comme des lieux de collaboration plutôt que de travail individuel.",
+   "qs": [
+    {
+     "q": "Quelle proportion de salariés peut travailler à distance au moins un jour par semaine ?",
+     "o": [
+      "Environ un sur dix",
+      "Près d'un sur trois",
+      "La moitié",
+      "Presque tous"
+     ],
+     "c": "b",
+     "e": "L'enquête cite près d'un salarié sur trois.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Qu'est-ce qui a accéléré le développement du télétravail ?",
+     "o": [
+      "La crise sanitaire",
+      "La baisse des prix",
+      "Une nouvelle loi",
+      "Les vacances"
+     ],
+     "c": "a",
+     "e": "Le texte précise que la crise l'a accéléré.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Que constatent les commerçants des centres d'affaires ?",
+     "o": [
+      "Une hausse des ventes",
+      "Une stabilité",
+      "Une baisse de fréquentation",
+      "Un changement de clientèle"
+     ],
+     "c": "c",
+     "e": "Ils dépendaient de la clientèle de bureau.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Quels commerces profitent du télétravail ?",
+     "o": [
+      "Ceux des centres d'affaires",
+      "Les commerces de proximité des quartiers résidentiels",
+      "Les grands magasins",
+      "Les restaurants d'entreprise"
+     ],
+     "c": "b",
+     "e": "Les habitants sont plus présents en journée.",
+     "t": "inference"
+    },
+    {
+     "q": "Pourquoi certains ménages quittent-ils les grandes villes ?",
+     "o": [
+      "Pour avoir des logements plus spacieux et moins chers",
+      "Pour trouver un emploi",
+      "Pour changer de métier",
+      "Pour étudier"
+     ],
+     "c": "a",
+     "e": "Ils sont libérés des trajets quotidiens.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Que connaissent des villes comme Angers ou Poitiers ?",
+     "o": [
+      "Un déclin",
+      "Un regain d'activité",
+      "Une crise du logement",
+      "Un exode"
+     ],
+     "c": "b",
+     "e": "Elles attirent de nouveaux habitants.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Quel risque du télétravail est mentionné ?",
+     "o": [
+      "Le bruit",
+      "Le coût",
+      "L'isolement",
+      "La fatigue visuelle"
+     ],
+     "c": "c",
+     "e": "Le texte parle aussi de la séparation vie privée et professionnelle.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Que regrettent certains managers ?",
+     "o": [
+      "La perte de la spontanéité des échanges",
+      "Le manque de bureaux",
+      "Les retards",
+      "Les salaires"
+     ],
+     "c": "a",
+     "e": "Ils pensent que les échanges spontanés sont moins fréquents.",
+     "t": "inference"
+    },
+    {
+     "q": "Que pensent certains jeunes salariés ?",
+     "o": [
+      "Qu'ils sont plus libres",
+      "Qu'ils apprennent moins vite sans collègues expérimentés",
+      "Qu'ils gagnent plus",
+      "Qu'ils travaillent moins"
+     ],
+     "c": "b",
+     "e": "Ils estiment qu'ils sont moins bien formés.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Quel modèle adoptent de nombreuses entreprises ?",
+     "o": [
+      "Le tout-présentiel",
+      "Le tout-télétravail",
+      "Le modèle hybride",
+      "Le temps partiel"
+     ],
+     "c": "c",
+     "e": "Deux ou trois jours au bureau.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Quelle est l'idée principale du texte ?",
+     "o": [
+      "Le télétravail transforme les villes et pose de nouveaux défis",
+      "Le télétravail disparaît",
+      "Les villes sont vides",
+      "Les bureaux sont inutiles"
+     ],
+     "c": "a",
+     "e": "Le texte présente effets, limites et solution hybride.",
+     "t": "main_idea"
+    }
+   ]
+  },
+  {
+   "key": "r2",
+   "title": "Exercice 2 : Faut-il interdire la publicité destinée aux enfants ?",
+   "passage": "Chaque année, les enfants français voient des milliers de publicités, à la télévision comme sur internet. Faut-il pour autant en interdire la diffusion ? Le débat est vif, et les arguments des deux camps méritent d'être examinés.\nLes partisans de l'interdiction partent d'un constat : avant l'âge de huit ans environ, un enfant ne distingue pas clairement un message publicitaire d'un programme ordinaire. Il est donc plus vulnérable aux techniques de persuasion. Or, les produits les plus promus auprès des plus jeunes sont souvent sucrés ou gras, ce qui contribue, selon les nutritionnistes, à l'augmentation de l'obésité infantile. Plusieurs pays, comme la Suède, ont d'ailleurs interdit toute publicité ciblant les moins de douze ans.\nLes opposants rétorquent que l'interdiction totale serait une atteinte à la liberté d'expression commerciale et priverait les chaînes de télévision d'une source de revenus importante, au risque de diminuer la qualité des programmes jeunesse. Selon eux, ce sont d'abord les parents qui doivent éduquer leurs enfants à la consommation, et non l'État qui doit se substituer à eux.\nEntre ces deux positions, une troisième voie se dessine. Elle consiste à encadrer plutôt qu'à interdire : limiter les publicités pour les produits les moins sains, interdire l'usage de personnages populaires pour les promouvoir et renforcer l'éducation aux médias dès l'école primaire. Cette approche, défendue par de nombreux spécialistes, a l'avantage de respecter à la fois la protection des enfants et la liberté des acteurs économiques.\nReste une question que personne ne peut éluder : comment réguler efficacement les contenus sur les plateformes numériques, où les frontières entre divertissement et publicité sont de plus en plus floues ?",
+   "qs": [
+    {
+     "q": "Selon les partisans de l'interdiction, que ne fait pas un jeune enfant ?",
+     "o": [
+      "Il ne regarde pas la télévision",
+      "Il ne distingue pas clairement la publicité d'un programme",
+      "Il ne comprend pas les mots",
+      "Il ne retient rien"
+     ],
+     "c": "b",
+     "e": "Ils citent l'âge de huit ans environ.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Quels produits sont souvent promus auprès des plus jeunes ?",
+     "o": [
+      "Des produits sucrés ou gras",
+      "Des produits sportifs",
+      "Des livres",
+      "Des jouets éducatifs"
+     ],
+     "c": "a",
+     "e": "Ils contribuent à l'obésité infantile.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Que fait la Suède, selon le texte ?",
+     "o": [
+      "Elle limite la publicité",
+      "Elle l'autorise",
+      "Elle interdit la publicité ciblant les moins de douze ans",
+      "Elle la taxe"
+     ],
+     "c": "c",
+     "e": "C'est un exemple cité par les partisans.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Que craignent les opposants à l'interdiction ?",
+     "o": [
+      "Une hausse des prix",
+      "Une baisse des revenus des chaînes et de la qualité des programmes",
+      "Une baisse de la consommation",
+      "Un excès de contrôle des parents"
+     ],
+     "c": "b",
+     "e": "Ils parlent d'une source de revenus importante.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Qui doit éduquer les enfants à la consommation selon les opposants ?",
+     "o": [
+      "Les parents",
+      "L'État",
+      "Les enseignants",
+      "Les annonceurs"
+     ],
+     "c": "a",
+     "e": "Ils refusent que l'État se substitue aux parents.",
+     "t": "inference"
+    },
+    {
+     "q": "En quoi consiste la « troisième voie » ?",
+     "o": [
+      "Interdire totalement",
+      "Ne rien faire",
+      "Encadrer plutôt qu'interdire",
+      "Taxer les annonceurs"
+     ],
+     "c": "c",
+     "e": "Elle propose des limites et de l'éducation aux médias.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Que propose-t-on pour les personnages populaires ?",
+     "o": [
+      "De les multiplier",
+      "D'interdire leur usage pour promouvoir ces produits",
+      "De les rémunérer",
+      "De les supprimer des écrans"
+     ],
+     "c": "b",
+     "e": "C'est l'une des mesures d'encadrement.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Quel est l'avantage de cette approche ?",
+     "o": [
+      "Elle respecte la protection des enfants et la liberté économique",
+      "Elle est moins chère",
+      "Elle est plus simple",
+      "Elle est plus rapide"
+     ],
+     "c": "a",
+     "e": "Le texte la présente comme équilibrée.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Quelle question reste sans réponse à la fin du texte ?",
+     "o": [
+      "Comment éduquer les parents",
+      "Comment payer les chaînes",
+      "Comment réguler les contenus sur les plateformes numériques",
+      "Comment interdire la télévision"
+     ],
+     "c": "c",
+     "e": "Les frontières entre divertissement et publicité y sont floues.",
+     "t": "inference"
+    },
+    {
+     "q": "Que signifie « rétorquent » dans le texte ?",
+     "o": [
+      "Répètent",
+      "Répondent en contredisant",
+      "Approuvent",
+      "Demandent"
+     ],
+     "c": "b",
+     "e": "Rétorquer, c'est répondre avec un argument contraire.",
+     "t": "vocab_in_context"
+    },
+    {
+     "q": "Quel est le but de l'auteur ?",
+     "o": [
+      "Présenter les arguments des différentes positions",
+      "Défendre l'interdiction",
+      "Défendre la publicité",
+      "Critiquer les parents"
+     ],
+     "c": "a",
+     "e": "Le texte examine les arguments des deux camps.",
+     "t": "author_purpose"
+    }
+   ]
+  }
+ ]
+}

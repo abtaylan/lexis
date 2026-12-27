@@ -1,0 +1,258 @@
+{
+ "groups": [
+  {
+   "key": "l1",
+   "title": "Exercice 1 : Interview d'une médecin urgentiste",
+   "passage": "Journaliste : Docteure Martin, vous travaillez aux urgences d'un grand hôpital. À quoi ressemble une journée type ?\nDr Martin : Il n'y en a pas, justement. On ne sait jamais ce qui va arriver. Une journée peut commencer par un patient âgé qui a chuté, se poursuivre avec un accident de la route et finir par une crise d'asthme chez un enfant. Il faut donc être capable de passer d'une situation à l'autre très vite.\nJournaliste : Qu'est-ce qui est le plus difficile ?\nDr Martin : Le manque de temps et de lits. Aujourd'hui, les patients attendent en moyenne quatre heures avant d'être pris en charge. Cela provoque de la frustration, parfois de l'agressivité, alors que nous faisons de notre mieux. Et puis il y a la fatigue : je travaille souvent douze heures d'affilée, y compris la nuit.\nJournaliste : Pourquoi avoir choisi ce métier ?\nDr Martin : Pour l'adrénaline, je dois l'avouer, mais surtout pour l'utilité immédiate. En quelques minutes, on peut sauver une vie. Cette responsabilité est lourde, mais très motivante.\nJournaliste : Que faites-vous pour décompresser ?\nDr Martin : Du sport, surtout de la course à pied. Et je parle avec mes collègues : le soutien de l'équipe est essentiel. Nous avons aussi des séances avec un psychologue après les situations les plus dures.\nJournaliste : Un message pour le public ?\nDr Martin : Ne venez aux urgences que pour de vraies urgences. Pour un rhume ou une petite blessure, mieux vaut consulter un médecin généraliste ou appeler le numéro de régulation avant de vous déplacer. Cela permet de libérer du temps pour les cas graves.",
+   "qs": [
+    {
+     "q": "Pourquoi n'y a-t-il pas de journée type aux urgences ?",
+     "o": [
+      "On ne sait jamais ce qui va arriver",
+      "Il y a toujours le même programme",
+      "Il y a peu de patients",
+      "Les horaires sont fixes"
+     ],
+     "c": "a",
+     "e": "Elle donne des exemples très variés.",
+     "t": "detail"
+    },
+    {
+     "q": "Combien de temps les patients attendent-ils en moyenne ?",
+     "o": [
+      "Une heure",
+      "Quatre heures",
+      "Dix heures",
+      "Vingt minutes"
+     ],
+     "c": "b",
+     "e": "Elle explique que cela provoque de la frustration.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Quel autre problème évoque-t-elle ?",
+     "o": [
+      "Le bruit",
+      "Le froid",
+      "Le manque de temps et de lits",
+      "Le manque de médicaments"
+     ],
+     "c": "c",
+     "e": "Elle parle aussi de la fatigue.",
+     "t": "detail"
+    },
+    {
+     "q": "Combien d'heures travaille-t-elle souvent d'affilée ?",
+     "o": [
+      "Douze heures",
+      "Six heures",
+      "Huit heures",
+      "Vingt-quatre heures"
+     ],
+     "c": "a",
+     "e": "Ses journées de douze heures incluent souvent la nuit.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Pourquoi a-t-elle choisi ce métier ?",
+     "o": [
+      "Pour l'argent",
+      "Pour l'utilité immédiate, en plus de l'adrénaline",
+      "Pour la tranquillité",
+      "Pour voyager"
+     ],
+     "c": "b",
+     "e": "On peut sauver une vie en quelques minutes.",
+     "t": "detail"
+    },
+    {
+     "q": "Comment décompresse-t-elle ?",
+     "o": [
+      "En lisant",
+      "En voyageant",
+      "Par le sport et en parlant avec ses collègues",
+      "En dormant"
+     ],
+     "c": "c",
+     "e": "Elle mentionne aussi des séances avec un psychologue.",
+     "t": "detail"
+    },
+    {
+     "q": "Quand ont lieu les séances avec un psychologue ?",
+     "o": [
+      "Après les situations les plus dures",
+      "Chaque jour",
+      "Chaque mois",
+      "Avant le travail"
+     ],
+     "c": "a",
+     "e": "Elles font partie du soutien à l'équipe.",
+     "t": "detail"
+    },
+    {
+     "q": "Quand vaut-il mieux ne pas aller aux urgences ?",
+     "o": [
+      "Pour un accident grave",
+      "Pour un rhume ou une petite blessure",
+      "Pour une crise cardiaque",
+      "Pour une chute grave"
+     ],
+     "c": "b",
+     "e": "Elle conseille un généraliste dans ces cas.",
+     "t": "detail"
+    },
+    {
+     "q": "Que conseille-t-elle de faire avant de se déplacer ?",
+     "o": [
+      "Attendre",
+      "Rester chez soi",
+      "Appeler le numéro de régulation",
+      "Écrire un courriel"
+     ],
+     "c": "c",
+     "e": "Cela libère du temps pour les cas graves.",
+     "t": "detail"
+    },
+    {
+     "q": "Quel est le message principal de l'interview ?",
+     "o": [
+      "Les urgences sont sous tension, il faut les réserver aux vraies urgences",
+      "Les urgences sont vides",
+      "Le métier est facile",
+      "Il faut éviter les hôpitaux"
+     ],
+     "c": "a",
+     "e": "Elle conclut par un appel à l'usage raisonné.",
+     "t": "main_idea"
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "Exercice 2 : Reportage radio sur le télétravail des seniors",
+   "passage": "Présentateur : Aujourd'hui, un reportage sur les seniors et le numérique. Selon l'Insee, un Français de plus de soixante-quinze ans sur trois ne se connecte jamais à internet. Notre reporter Sophie s'est rendue dans un atelier informatique pour retraités.\nSophie : Je suis dans une salle d'une médiathèque de Nantes, où une vingtaine de personnes apprennent à utiliser une tablette. Bonjour Jeanne, vous avez soixante-dix-huit ans. Pourquoi êtes-vous là ?\nJeanne : Mes petits-enfants vivent à l'étranger et je voulais pouvoir les voir par visioconférence. Au début, j'avais peur de tout casser, mais l'animateur est très patient.\nSophie : Quel est le contenu de l'atelier ?\nL'animateur : On commence par les bases : allumer l'appareil, envoyer un message. Puis on aborde les démarches administratives en ligne, comme la déclaration d'impôts, car de nombreux services publics ne sont plus accessibles qu'en ligne. On leur apprend aussi à repérer les arnaques, très fréquentes chez les personnes âgées.\nSophie : Quelles sont les difficultés ?\nL'animateur : La peur de se tromper, surtout. Et le vocabulaire : tout est en anglais. Alors on fabrique des fiches simples, avec des dessins, qu'ils emportent chez eux.\nSophie : Les ateliers sont-ils payants ?\nL'animateur : Non, ils sont gratuits, financés par la ville. Il y a deux séances par semaine et une liste d'attente de trois mois, ce qui montre le besoin.\nPrésentateur : Merci Sophie. À retenir : l'inclusion numérique est un enjeu majeur, et plusieurs associations demandent un accompagnement humain pour toutes les démarches en ligne.",
+   "qs": [
+    {
+     "q": "Quelle proportion des plus de soixante-quinze ans ne se connecte jamais ?",
+     "o": [
+      "Un sur dix",
+      "Un sur trois",
+      "La moitié",
+      "Presque aucun"
+     ],
+     "c": "b",
+     "e": "Ce chiffre vient de l'Insee.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Où a lieu l'atelier ?",
+     "o": [
+      "Dans une médiathèque de Nantes",
+      "Dans une école",
+      "Dans un hôpital",
+      "Chez un particulier"
+     ],
+     "c": "a",
+     "e": "Une vingtaine de personnes y apprennent à utiliser une tablette.",
+     "t": "detail"
+    },
+    {
+     "q": "Pourquoi Jeanne suit-elle l'atelier ?",
+     "o": [
+      "Pour travailler",
+      "Pour s'occuper",
+      "Pour voir ses petits-enfants à l'étranger par visioconférence",
+      "Pour acheter en ligne"
+     ],
+     "c": "c",
+     "e": "Elle avait peur de tout casser au début.",
+     "t": "detail"
+    },
+    {
+     "q": "Que fait-on après les bases ?",
+     "o": [
+      "On joue",
+      "On aborde les démarches administratives en ligne",
+      "On apprend à coder",
+      "On vend des tablettes"
+     ],
+     "c": "b",
+     "e": "Par exemple, la déclaration d'impôts.",
+     "t": "detail"
+    },
+    {
+     "q": "Pourquoi apprend-on à repérer les arnaques ?",
+     "o": [
+      "Elles sont très fréquentes chez les personnes âgées",
+      "Elles sont rares",
+      "Elles sont légales",
+      "Elles sont gratuites"
+     ],
+     "c": "a",
+     "e": "L'animateur insiste sur ce point lors de l'atelier.",
+     "t": "detail"
+    },
+    {
+     "q": "Quelle est la principale difficulté des participants ?",
+     "o": [
+      "Le prix",
+      "L'horaire",
+      "La peur de se tromper et le vocabulaire en anglais",
+      "La distance"
+     ],
+     "c": "c",
+     "e": "Ils reçoivent des fiches simples avec des dessins.",
+     "t": "detail"
+    },
+    {
+     "q": "Comment l'animateur aide-t-il avec le vocabulaire ?",
+     "o": [
+      "Il traduit en direct",
+      "Il fabrique des fiches simples avec des dessins",
+      "Il interdit l'anglais",
+      "Il distribue un dictionnaire"
+     ],
+     "c": "b",
+     "e": "Les participants les emportent chez eux.",
+     "t": "detail"
+    },
+    {
+     "q": "Qui finance les ateliers ?",
+     "o": [
+      "La ville",
+      "Les participants",
+      "Une entreprise",
+      "L'État seul"
+     ],
+     "c": "a",
+     "e": "Les ateliers sont gratuits car la ville les finance.",
+     "t": "detail"
+    },
+    {
+     "q": "Quelle est la durée de la liste d'attente ?",
+     "o": [
+      "Un mois",
+      "Deux semaines",
+      "Trois mois",
+      "Un an"
+     ],
+     "c": "c",
+     "e": "Cette longue attente montre le grand besoin des seniors.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Que demandent plusieurs associations ?",
+     "o": [
+      "Supprimer internet",
+      "Un accompagnement humain pour les démarches en ligne",
+      "Des tablettes gratuites",
+      "Moins d'ateliers"
+     ],
+     "c": "b",
+     "e": "La présentatrice termine sur l'inclusion numérique.",
+     "t": "main_idea"
+    }
+   ]
+  }
+ ]
+}

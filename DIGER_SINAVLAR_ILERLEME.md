@@ -52,3 +52,11 @@ IELTS 1-10 TAMAM (ielts-1..10.json). Siradaki: TOEFL 1.
 - DELE B2 Mock 1–10 hazır (her biri 68 madde: okuma 36, dinleme 30, yazma 2 görev). Yükleme bekliyor.
 - Ön yüz: CERT_LANG (web+mobil) ve hasMock (ExamFlow, ExamFlowScreen) içine `dele` eklendi.
 - Kalan: SIELE, DELF, TCF, CELI, CILS, JLPT, HSK, TOPIK, NT2, CAPLE, CELPE-Bras, TORFL, Arapça.
+
+## SIELE Global tamamlandı (27 Aralık 2026)
+- Format: Okuma 60 dk / 38 madde (5 görev, A1→C1), Dinleme 55 dk / 38 madde (6 görev), Yazma 2 görev; konuşma yok.
+- Profil: `backend/app/services/cert_profiles.py` → `siele`.
+- İçerik: `backend/app/data/cert_exams/siele-1.json … siele-10.json` (kaynak: `src/siele-N/`), her biri 78 madde.
+- Ön yüz: web + mobil `CERT_LANG` (siele: es) ve `hasMock` listesine `siele` eklendi.
+- Yükleme: `foreach ($i in 1..10) { python scripts/cert/upload_cert_mock.py app/data/cert_exams/siele-$i.json --yaz }`
+- Sıradaki: DELF, TCF, CELI, CILS, JLPT, HSK, TOPIK, NT2, CAPLE, CELPE-Bras, TORFL, Arapça.

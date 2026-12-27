@@ -1,0 +1,502 @@
+{
+ "groups": [
+  {
+   "key": "l1",
+   "title": "Tarea 1: Diálogos breves (A1)",
+   "passage": "Diálogo 1. Hombre: ¿Tienes hambre? Mujer: Sí, un poco. ¿Comemos una pizza?\nDiálogo 2. Mujer: ¿Cuál es tu color favorito? Hombre: El verde.\nDiálogo 3. Hombre: ¿Qué haces los domingos? Mujer: Voy al campo con mi familia.\nDiálogo 4. Mujer: ¿Cuánto cuesta el billete? Hombre: Cuesta tres euros.\nDiálogo 5. Hombre: ¿A qué hora te levantas? Mujer: A las siete.",
+   "qs": [
+    {
+     "q": "Diálogo 1: ¿Qué proponen comer?",
+     "o": [
+      "Una ensalada",
+      "Una pizza",
+      "Pasta",
+      "Pescado"
+     ],
+     "c": "b",
+     "e": "La mujer propone comer una pizza porque tiene hambre.",
+     "t": "detail"
+    },
+    {
+     "q": "Diálogo 2: ¿Cuál es el color favorito del hombre?",
+     "o": [
+      "El verde",
+      "El rojo",
+      "El azul",
+      "El negro"
+     ],
+     "c": "a",
+     "e": "El hombre responde con el color verde.",
+     "t": "detail"
+    },
+    {
+     "q": "Diálogo 3: ¿Qué hace la mujer los domingos?",
+     "o": [
+      "Estudia",
+      "Trabaja",
+      "Va al campo con su familia",
+      "Duerme"
+     ],
+     "c": "c",
+     "e": "La mujer sale de la ciudad con su familia.",
+     "t": "detail"
+    },
+    {
+     "q": "Diálogo 4: ¿Cuánto cuesta el billete?",
+     "o": [
+      "Tres euros",
+      "Treinta euros",
+      "Un euro",
+      "Diez euros"
+     ],
+     "c": "a",
+     "e": "El hombre indica el precio del billete.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Diálogo 5: ¿A qué hora se levanta la mujer?",
+     "o": [
+      "A las seis",
+      "A las siete",
+      "A las ocho",
+      "A las nueve"
+     ],
+     "c": "b",
+     "e": "La mujer dice que se levanta a las siete.",
+     "t": "numbers_dates"
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "Tarea 2: Conversación sobre una mudanza (A2)",
+   "passage": "Julia: Hola, Óscar. ¿Es verdad que te mudas?\nÓscar: Sí, el mes que viene. Me voy a un piso más grande, porque en el actual no cabe todo.\nJulia: ¿Dónde está el nuevo?\nÓscar: En el barrio de Chamberí, a quince minutos del trabajo andando. Tiene dos habitaciones, un salón luminoso y una cocina pequeña.\nJulia: ¿Y cuánto vas a pagar?\nÓscar: Setecientos euros al mes, un poco más que ahora, pero merece la pena.\nJulia: ¿Necesitas ayuda con la mudanza?\nÓscar: Sí, el sábado quince vienen dos amigos con una furgoneta. Si puedes venir, te invito a comer después.\nJulia: Claro que sí. Cuenta conmigo.",
+   "qs": [
+    {
+     "q": "¿Por qué se muda Óscar?",
+     "o": [
+      "Por trabajo",
+      "Porque el piso actual es pequeño",
+      "Por el precio",
+      "Por el ruido"
+     ],
+     "c": "b",
+     "e": "En el piso actual no cabe todo.",
+     "t": "detail"
+    },
+    {
+     "q": "¿A cuántos minutos del trabajo está el nuevo piso?",
+     "o": [
+      "A cinco",
+      "A diez",
+      "A quince andando",
+      "A treinta"
+     ],
+     "c": "c",
+     "e": "Está en el barrio de Chamberí.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "¿Cuánto pagará de alquiler?",
+     "o": [
+      "Setecientos euros",
+      "Quinientos euros",
+      "Mil euros",
+      "Trescientos euros"
+     ],
+     "c": "a",
+     "e": "Es un poco más que ahora.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "¿Qué día es la mudanza?",
+     "o": [
+      "El domingo",
+      "El sábado quince",
+      "El viernes",
+      "El lunes"
+     ],
+     "c": "b",
+     "e": "Dos amigos irán con una furgoneta.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Qué ofrece Óscar a Julia?",
+     "o": [
+      "Dinero",
+      "Un regalo",
+      "Invitarla a comer después",
+      "Un mueble"
+     ],
+     "c": "c",
+     "e": "Si ella ayuda, la invitará.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l3",
+   "title": "Tarea 3: Entrevista a un chef (B1)",
+   "passage": "Periodista: Hoy está con nosotros Diego Salinas, chef de un restaurante con una estrella Michelin. Diego, ¿cómo llegó a la cocina?\nDiego: Por casualidad. Estudiaba Derecho, pero trabajaba los fines de semana de camarero para pagarme los estudios. Un día el cocinero faltó y me pidieron que lo sustituyera. Me enamoré de aquel mundo.\nPeriodista: ¿Cómo describiría su estilo?\nDiego: Cocina de producto, con ingredientes locales y de temporada. Respeto la tradición, pero me gusta sorprender con técnicas modernas.\nPeriodista: ¿Cómo es un día en su restaurante?\nDiego: Llego a las ocho de la mañana para recibir el pescado y las verduras. A mediodía servimos la comida, y por la tarde preparamos la cena. Suelo salir de la cocina pasada la medianoche.\nPeriodista: ¿Qué es lo más duro?\nDiego: Sin duda la presión. Un solo error puede estropear la experiencia de un cliente, y eso exige una concentración enorme de todo el equipo.\nPeriodista: ¿Qué recomienda a quienes quieren ser cocineros?\nDiego: Que sean humildes y trabajadores. Hay que empezar desde abajo, pelando patatas, y aprender de todos.",
+   "qs": [
+    {
+     "q": "¿Cómo llegó Diego a la cocina?",
+     "o": [
+      "Por casualidad, al sustituir a un cocinero",
+      "Por tradición familiar",
+      "Por un curso",
+      "Por un concurso"
+     ],
+     "c": "a",
+     "e": "Estudiaba Derecho y trabajaba de camarero.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Cómo describe su estilo?",
+     "o": [
+      "Cocina rápida",
+      "Cocina extranjera",
+      "Cocina de producto con ingredientes locales y de temporada",
+      "Cocina fría"
+     ],
+     "c": "c",
+     "e": "Respeta la tradición y sorprende con técnicas modernas.",
+     "t": "detail"
+    },
+    {
+     "q": "¿A qué hora llega al restaurante?",
+     "o": [
+      "A las seis",
+      "A las ocho de la mañana",
+      "A las diez",
+      "A mediodía"
+     ],
+     "c": "b",
+     "e": "Llega para recibir el pescado y las verduras.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "¿Qué es lo más duro de su trabajo?",
+     "o": [
+      "La presión",
+      "El sueldo",
+      "El frío",
+      "Las compras"
+     ],
+     "c": "a",
+     "e": "Un solo error puede estropear la experiencia.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Qué recomienda a quienes quieren ser cocineros?",
+     "o": [
+      "Ser famosos",
+      "Ser humildes y trabajadores",
+      "Estudiar Derecho",
+      "Viajar mucho"
+     ],
+     "c": "b",
+     "e": "Hay que empezar desde abajo.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Cuándo suele salir de la cocina?",
+     "o": [
+      "A las seis",
+      "A las diez",
+      "Pasada la medianoche",
+      "A mediodía"
+     ],
+     "c": "c",
+     "e": "Su jornada en el restaurante es muy larga y termina tarde.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l4",
+   "title": "Tarea 4: Programa de radio sobre la inmigración (B2)",
+   "passage": "Locutora: Hoy hablamos de la integración de los inmigrantes en nuestras ciudades. Según los datos más recientes, cerca de uno de cada siete residentes en España ha nacido en el extranjero, y su contribución a la economía y a la sociedad es cada vez más visible.\nInvitado: Es importante recordar que la mayoría trabaja y paga impuestos, y que muchos ocupan puestos esenciales en sectores como la agricultura, los cuidados o la hostelería. Además, aportan diversidad cultural y contribuyen a rejuvenecer una población que envejece.\nLocutora: ¿Cuáles son los principales retos de la integración?\nInvitado: El idioma, el reconocimiento de títulos y el acceso a una vivienda digna. Muchos inmigrantes con estudios superiores acaban desempeñando trabajos por debajo de su cualificación. También persisten los prejuicios, que dificultan las relaciones cotidianas y el acceso al empleo.\nLocutora: ¿Qué funciona en los programas de integración?\nInvitado: Los que combinan formación lingüística con orientación laboral y espacios de encuentro con la población local. La integración es un proceso de doble sentido: requiere el esfuerzo tanto de quienes llegan como de quienes reciben.\nLocutora: ¿Y qué puede hacer cada uno?\nInvitado: Practicar la empatía, informarse con datos fiables y rechazar los estereotipos. Los gestos pequeños, como conversar con un vecino recién llegado, tienen un efecto enorme.",
+   "qs": [
+    {
+     "q": "¿Qué proporción de residentes en España ha nacido en el extranjero?",
+     "o": [
+      "Cerca de uno de cada siete",
+      "La mitad",
+      "Casi nadie",
+      "Uno de cada veinte"
+     ],
+     "c": "a",
+     "e": "Es un dato reciente citado por la locutora.",
+     "t": "detail"
+    },
+    {
+     "q": "¿En qué sectores ocupan puestos esenciales?",
+     "o": [
+      "Solo en finanzas",
+      "Agricultura, cuidados y hostelería",
+      "Solo tecnología",
+      "Solo educación"
+     ],
+     "c": "b",
+     "e": "El invitado cita varios ejemplos.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Qué contribuyen a rejuvenecer?",
+     "o": [
+      "La economía",
+      "Las ciudades",
+      "Una población que envejece",
+      "Las empresas"
+     ],
+     "c": "c",
+     "e": "Aportan además diversidad cultural.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Cuáles son retos de la integración?",
+     "o": [
+      "El idioma, el reconocimiento de títulos y el acceso a la vivienda",
+      "El clima",
+      "La comida",
+      "Los deportes"
+     ],
+     "c": "a",
+     "e": "El invitado enumera varios obstáculos.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Qué ocurre con muchos inmigrantes con estudios superiores?",
+     "o": [
+      "Se jubilan",
+      "Trabajan por debajo de su cualificación",
+      "Emigran de nuevo",
+      "Estudian más"
+     ],
+     "c": "b",
+     "e": "Es una consecuencia del no reconocimiento de títulos.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Cómo es la integración, según el invitado?",
+     "o": [
+      "Un proceso de un solo sentido",
+      "Un trámite",
+      "Un proceso de doble sentido que requiere esfuerzo de ambas partes",
+      "Un problema"
+     ],
+     "c": "c",
+     "e": "Lo dice al explicar los programas.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l5",
+   "title": "Tarea 5: Presentación sobre los idiomas en peligro (B2)",
+   "passage": "Buenas tardes. Hoy les propongo reflexionar sobre un fenómeno silencioso pero de enorme trascendencia: la desaparición de las lenguas. En el mundo se hablan unas siete mil lenguas, pero se calcula que cerca de la mitad podría desaparecer antes de finales de este siglo. Cada dos semanas, aproximadamente, muere una lengua, y con ella se pierde una forma única de entender el mundo.\n¿Por qué desaparecen? Las causas son varias. En primer lugar, la globalización y la presión económica empujan a los hablantes hacia las lenguas dominantes, que ofrecen más oportunidades laborales. En segundo lugar, la escolarización en una sola lengua mayoritaria interrumpe la transmisión entre generaciones. Y, en tercer lugar, la migración a las ciudades dispersa a las comunidades.\nSin embargo, no todo está perdido. Existen experiencias de revitalización que han tenido éxito, como la del maorí en Nueva Zelanda, con escuelas inmersivas y medios de comunicación propios, o la del galés en Gales. Las tecnologías digitales ofrecen también nuevas posibilidades: aplicaciones, diccionarios en línea y redes sociales permiten a los hablantes jóvenes utilizar su lengua en entornos modernos.\nCon todo, los especialistas recuerdan que la clave reside en la voluntad de las propias comunidades y en políticas públicas que reconozcan el valor de la diversidad lingüística. Muchas gracias.",
+   "qs": [
+    {
+     "q": "¿Cuántas lenguas se hablan aproximadamente en el mundo?",
+     "o": [
+      "Setecientas",
+      "Siete mil",
+      "Setenta mil",
+      "Cien"
+     ],
+     "c": "b",
+     "e": "Cerca de la mitad podría desaparecer este siglo.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "¿Cada cuánto tiempo, aproximadamente, muere una lengua?",
+     "o": [
+      "Cada dos semanas",
+      "Cada día",
+      "Cada año",
+      "Cada siglo"
+     ],
+     "c": "a",
+     "e": "El orador da un ritmo de desaparición.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "¿Cuál es la primera causa de la desaparición?",
+     "o": [
+      "La guerra",
+      "El clima",
+      "La globalización y la presión económica hacia lenguas dominantes",
+      "La tecnología"
+     ],
+     "c": "c",
+     "e": "Esas lenguas ofrecen más oportunidades laborales.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Qué interrumpe la escolarización en una sola lengua?",
+     "o": [
+      "La salud",
+      "La transmisión entre generaciones",
+      "El empleo",
+      "Los viajes"
+     ],
+     "c": "b",
+     "e": "Es la segunda causa mencionada.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Qué ejemplo de revitalización exitosa se menciona?",
+     "o": [
+      "El maorí en Nueva Zelanda",
+      "El latín",
+      "El inglés",
+      "El chino"
+     ],
+     "c": "a",
+     "e": "Se logró con escuelas inmersivas y medios propios.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Cómo ayudan las tecnologías digitales?",
+     "o": [
+      "Eliminan lenguas",
+      "Reducen costes",
+      "Permiten a los jóvenes usar su lengua en entornos modernos",
+      "Sustituyen a los profesores"
+     ],
+     "c": "c",
+     "e": "Se citan aplicaciones y redes sociales.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Qué es la clave, según los especialistas?",
+     "o": [
+      "El dinero",
+      "La voluntad de las comunidades y las políticas públicas",
+      "La tecnología",
+      "El turismo"
+     ],
+     "c": "b",
+     "e": "Reconocer el valor de la diversidad lingüística.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Cuál es la idea principal de la presentación?",
+     "o": [
+      "Muchas lenguas están en peligro, pero existen vías de revitalización",
+      "Las lenguas no cambian",
+      "Todas las lenguas son iguales",
+      "No hay solución"
+     ],
+     "c": "a",
+     "e": "Resume causas, ejemplos y claves.",
+     "t": "main_idea"
+    }
+   ]
+  },
+  {
+   "key": "l6",
+   "title": "Tarea 6: Conferencia sobre el arte y la inteligencia artificial (C1)",
+   "passage": "Buenas tardes. La irrupción de sistemas capaces de generar imágenes, música o textos ha reabierto un debate antiguo con una urgencia renovada: ¿qué es la creatividad y quién puede reclamarla? Para algunos, estas herramientas son un instrumento más, comparable a la cámara fotográfica, que en su momento también fue acusada de matar la pintura. Para otros, representan una amenaza para los artistas, cuyo trabajo ha servido, a menudo sin su consentimiento, para entrenar a esos sistemas.\nConviene separar dos cuestiones. La primera es jurídica y económica: ¿cómo se protegen los derechos de los creadores y cómo se les remunera cuando sus obras se utilizan para alimentar los modelos? Se trata de un terreno todavía en disputa, con litigios en curso y legislaciones desiguales.\nLa segunda es más filosófica: ¿puede considerarse arte lo que produce un sistema sin conciencia ni intención? Quienes responden negativamente sostienen que el arte es comunicación entre seres humanos, y que su valor reside en la experiencia y la intención que lo originan. Quienes responden afirmativamente subrayan que el significado se construye en la recepción: si una obra conmueve a un espectador, poco importa cómo se haya generado.\nProbablemente, la historia del arte sugiere que las nuevas tecnologías no suprimen la creación humana, sino que la transforman, al desplazar el interés hacia nuevas formas de selección, curaduría y concepto. Pero esa transición no será indolora, y exigirá marcos legales que garanticen una distribución justa de sus beneficios. Muchas gracias.",
+   "qs": [
+    {
+     "q": "¿Qué debate reabre la irrupción de las herramientas generativas?",
+     "o": [
+      "Un debate sobre precios",
+      "Qué es la creatividad y quién puede reclamarla",
+      "Un debate sobre la edad",
+      "Un debate sobre museos"
+     ],
+     "c": "b",
+     "e": "Es la pregunta con la que abre el orador.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Con qué compara algunos estas herramientas?",
+     "o": [
+      "Con la cámara fotográfica",
+      "Con la televisión",
+      "Con el teléfono",
+      "Con la radio"
+     ],
+     "c": "a",
+     "e": "La cámara también fue acusada de matar la pintura.",
+     "t": "inference"
+    },
+    {
+     "q": "¿Qué denuncian quienes ven una amenaza?",
+     "o": [
+      "Su precio",
+      "Su velocidad",
+      "Que el trabajo de los artistas ha servido, a menudo sin consentimiento, para entrenarlas",
+      "Su tamaño"
+     ],
+     "c": "c",
+     "e": "Es una queja sobre el uso de obras.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Cómo describe el orador la cuestión jurídica?",
+     "o": [
+      "Resuelta",
+      "Un terreno en disputa con litigios y legislaciones desiguales",
+      "Sin importancia",
+      "Simple"
+     ],
+     "c": "b",
+     "e": "Se discute cómo proteger y remunerar a los creadores.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué sostienen quienes niegan que sea arte?",
+     "o": [
+      "Que es caro",
+      "Que es rápido",
+      "Que el arte es comunicación entre humanos y su valor reside en la intención",
+      "Que es nuevo"
+     ],
+     "c": "c",
+     "e": "Su argumento se basa en la experiencia y la intención.",
+     "t": "inference"
+    },
+    {
+     "q": "¿Qué subrayan quienes afirman que sí es arte?",
+     "o": [
+      "El significado se construye en la recepción",
+      "El coste",
+      "La técnica",
+      "La rapidez"
+     ],
+     "c": "a",
+     "e": "Si una obra conmueve, poco importa cómo se generó.",
+     "t": "inference"
+    },
+    {
+     "q": "¿Qué sugiere la historia del arte, según el orador?",
+     "o": [
+      "Que las tecnologías suprimen la creación",
+      "Que las tecnologías transforman la creación humana",
+      "Que no cambia nada",
+      "Que el arte desaparece"
+     ],
+     "c": "b",
+     "e": "Desplazan el interés hacia selección, curaduría y concepto.",
+     "t": "attitude"
+    },
+    {
+     "q": "¿Cuál es la idea principal?",
+     "o": [
+      "La IA es buena para el arte",
+      "La IA destruye el arte",
+      "Es un debate abierto con cuestiones legales y filosóficas que exige marcos justos",
+      "La IA no genera arte"
+     ],
+     "c": "c",
+     "e": "Resume el planteamiento global.",
+     "t": "main_idea"
+    }
+   ]
+  }
+ ]
+}

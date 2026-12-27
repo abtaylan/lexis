@@ -1,0 +1,32 @@
+{
+ "tasks": [
+  {
+   "prompt": "Tarea 1. Usted quiere apuntarse a un curso de cocina. Escriba un correo electrónico a la escuela. En el correo: salude y diga qué curso le interesa; pregunte por los horarios y el precio; indique cuándo podría empezar. Número de palabras: entre 100 y 120.",
+   "data": null,
+   "min_words": 100,
+   "minutes": 25,
+   "rubric": [
+    "Utiliza saludo y despedida adecuados",
+    "Responde a los tres puntos de la tarea",
+    "Escribe frases claras y bien conectadas",
+    "Usa vocabulario adecuado al tema",
+    "Respeta la extensión pedida"
+   ],
+   "model": "Asunto: Información sobre el curso de cocina\n\nBuenos días:\n\nMe llamo Irene Castro y estoy interesada en el curso de cocina mediterránea para principiantes que anuncian en su página web. Siempre me ha gustado cocinar, pero nunca he recibido clases y quiero aprender técnicas básicas.\n\n¿Podrían decirme qué horarios hay disponibles? Trabajo por las mañanas, así que me vendría mejor un grupo de tarde o de fin de semana. También quisiera saber cuánto cuesta el curso completo y si el material está incluido.\n\nMe gustaría empezar el próximo mes, si todavía quedan plazas.\n\nQuedo a la espera de su respuesta.\n\nUn cordial saludo,\nIrene Castro"
+  },
+  {
+   "prompt": "Tarea 2. Escriba un artículo para la revista de su universidad sobre si los estudiantes deberían trabajar mientras estudian. Dé su opinión con argumentos. Número de palabras: entre 120 y 150.",
+   "data": null,
+   "min_words": 120,
+   "minutes": 25,
+   "rubric": [
+    "Expresa una opinión clara con argumentos",
+    "Considera ventajas e inconvenientes",
+    "Organiza el texto en párrafos con conectores",
+    "Usa vocabulario variado",
+    "Respeta la extensión pedida"
+   ],
+   "model": "¿Estudiar y trabajar a la vez?\n\nCada vez más estudiantes trabajan mientras estudian, y creo que esta combinación puede ser positiva siempre que se mantenga un equilibrio. En primer lugar, trabajar enseña responsabilidad y gestión del tiempo, dos habilidades que no siempre se aprenden en las aulas. Además, la experiencia laboral facilita el acceso al mercado de trabajo después de graduarse, y el dinero ganado ayuda a pagar los gastos sin depender tanto de la familia.\n\nSin embargo, no hay que olvidar los inconvenientes. Trabajar demasiadas horas puede perjudicar el rendimiento académico y provocar cansancio y estrés. Por eso, recomiendo empleos a tiempo parcial o flexibles, preferiblemente relacionados con la carrera.\n\nEn definitiva, trabajar y estudiar es posible y beneficioso si se organiza bien, pero la prioridad debe seguir siendo la formación."
+  }
+ ]
+}

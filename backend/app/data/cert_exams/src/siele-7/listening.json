@@ -1,0 +1,502 @@
+{
+ "groups": [
+  {
+   "key": "l1",
+   "title": "Tarea 1: Diálogos breves (A1)",
+   "passage": "Diálogo 1. Hombre: ¿Dónde vives? Mujer: Vivo en Sevilla, en un piso pequeño.\nDiálogo 2. Mujer: ¿Cuánto es todo? Hombre: Son ocho euros con cincuenta.\nDiálogo 3. Hombre: ¿Qué tiempo hace hoy? Mujer: Hace mucho viento y está nublado.\nDiálogo 4. Mujer: ¿Qué hora es? Hombre: Son las cuatro menos cuarto.\nDiálogo 5. Hombre: ¿Te gusta el fútbol? Mujer: No mucho. Prefiero el tenis.",
+   "qs": [
+    {
+     "q": "Diálogo 1: ¿Dónde vive la mujer?",
+     "o": [
+      "En Sevilla",
+      "En Madrid",
+      "En Bilbao",
+      "En Córdoba"
+     ],
+     "c": "a",
+     "e": "La mujer dice que vive en un piso pequeño de Sevilla.",
+     "t": "detail"
+    },
+    {
+     "q": "Diálogo 2: ¿Cuánto cuesta todo?",
+     "o": [
+      "Ocho euros",
+      "Ocho euros con cincuenta",
+      "Diez euros",
+      "Cinco euros"
+     ],
+     "c": "b",
+     "e": "El hombre indica ocho euros con cincuenta.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Diálogo 3: ¿Qué tiempo hace hoy?",
+     "o": [
+      "Hace sol",
+      "Llueve",
+      "Hace viento y está nublado",
+      "Nieva"
+     ],
+     "c": "c",
+     "e": "La mujer habla de viento y cielo nublado.",
+     "t": "detail"
+    },
+    {
+     "q": "Diálogo 4: ¿Qué hora es?",
+     "o": [
+      "Las cuatro menos cuarto",
+      "Las cuatro y cuarto",
+      "Las cinco",
+      "Las tres"
+     ],
+     "c": "a",
+     "e": "El hombre dice que son las cuatro menos cuarto.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Diálogo 5: ¿Qué deporte prefiere la mujer?",
+     "o": [
+      "El fútbol",
+      "El tenis",
+      "El baloncesto",
+      "La natación"
+     ],
+     "c": "b",
+     "e": "La mujer prefiere el tenis al fútbol.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "Tarea 2: Conversación en una tienda de ropa (A2)",
+   "passage": "Dependienta: Buenas tardes. ¿Puedo ayudarle?\nCliente: Sí, busco una chaqueta de cuero negra, talla cuarenta y dos.\nDependienta: Tenemos esta, que está en rebajas. Antes costaba ciento veinte euros y ahora está a noventa.\nCliente: ¿Puedo probármela?\nDependienta: Claro. El probador está al fondo, a la izquierda.\nCliente: Me queda un poco grande. ¿Tiene una talla menos?\nDependienta: Un momento, voy a mirar. Sí, tenemos la cuarenta. Aquí tiene.\nCliente: Perfecto, me la quedo. ¿Puedo pagar con tarjeta?\nDependienta: Por supuesto. Y si no le gusta, puede cambiarla durante quince días con el ticket.",
+   "qs": [
+    {
+     "q": "¿Qué busca el cliente?",
+     "o": [
+      "Un abrigo gris",
+      "Una chaqueta de cuero negra",
+      "Un jersey",
+      "Unos zapatos"
+     ],
+     "c": "b",
+     "e": "El cliente la pide con una talla concreta.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Cuánto cuesta la chaqueta en rebajas?",
+     "o": [
+      "Ciento veinte euros",
+      "Treinta euros",
+      "Noventa euros",
+      "Doscientos euros"
+     ],
+     "c": "c",
+     "e": "Antes costaba ciento veinte y ahora noventa.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "¿Dónde está el probador?",
+     "o": [
+      "Al fondo, a la izquierda",
+      "En la entrada",
+      "Arriba",
+      "A la derecha"
+     ],
+     "c": "a",
+     "e": "La dependienta lo indica con esas palabras.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Qué talla se lleva finalmente?",
+     "o": [
+      "La cuarenta y dos",
+      "La cuarenta",
+      "La treinta y ocho",
+      "La cuarenta y cuatro"
+     ],
+     "c": "b",
+     "e": "La cuarenta y dos le queda grande.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "¿Cuánto tiempo hay para cambiar la chaqueta?",
+     "o": [
+      "Una semana",
+      "Un mes",
+      "Quince días con el ticket",
+      "No se puede"
+     ],
+     "c": "c",
+     "e": "La dependienta explica la política de cambios.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l3",
+   "title": "Tarea 3: Entrevista a un deportista (B1)",
+   "passage": "Periodista: Hoy está con nosotros Raúl Mena, campeón de ciclismo. Raúl, ¿cuándo empezaste a montar en bicicleta?\nRaúl: A los seis años. Mi padre era aficionado y me llevaba a las carreras los domingos. A los quince entré en un club juvenil.\nPeriodista: ¿Cómo es tu rutina de entrenamiento?\nRaúl: Entreno unas cinco horas al día, seis días a la semana. Combino salidas largas por carretera con ejercicios de fuerza en el gimnasio. El domingo es mi día de descanso.\nPeriodista: ¿Qué es lo más difícil de tu profesión?\nRaúl: Estar lejos de la familia. Paso más de cien días al año fuera de casa, en concentraciones y competiciones. También las lesiones: tuve una caída hace dos años y estuve cuatro meses sin competir.\nPeriodista: ¿Cómo cuidas tu alimentación?\nRaúl: Tengo una nutricionista que me prepara los menús. Como mucha pasta, fruta y verduras, y evito los fritos.\nPeriodista: ¿Qué planes tienes?\nRaúl: Quiero participar en los Juegos Olímpicos del año que viene. Es mi gran sueño.",
+   "qs": [
+    {
+     "q": "¿A qué edad empezó a montar en bicicleta?",
+     "o": [
+      "A los seis años",
+      "A los quince",
+      "A los diez",
+      "A los veinte"
+     ],
+     "c": "a",
+     "e": "Su padre lo llevaba a las carreras los domingos.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "¿Cuántos días a la semana entrena?",
+     "o": [
+      "Tres",
+      "Cinco",
+      "Seis",
+      "Siete"
+     ],
+     "c": "c",
+     "e": "Descansa los domingos y entrena el resto.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "¿Qué es lo más difícil de su profesión?",
+     "o": [
+      "El dinero",
+      "Estar lejos de la familia y las lesiones",
+      "La comida",
+      "El clima"
+     ],
+     "c": "b",
+     "e": "Menciona más de cien días fuera de casa.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Cuántos meses estuvo sin competir tras la caída?",
+     "o": [
+      "Dos",
+      "Cuatro",
+      "Seis",
+      "Doce"
+     ],
+     "c": "b",
+     "e": "La caída ocurrió hace dos años.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "¿Quién prepara sus menús?",
+     "o": [
+      "Una nutricionista",
+      "Su madre",
+      "Él mismo",
+      "Un entrenador"
+     ],
+     "c": "a",
+     "e": "Come mucha pasta, fruta y verduras.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Cuál es su gran sueño?",
+     "o": [
+      "Ser entrenador",
+      "Retirarse",
+      "Participar en los Juegos Olímpicos",
+      "Vivir en el extranjero"
+     ],
+     "c": "c",
+     "e": "Lo dice al final de la entrevista.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l4",
+   "title": "Tarea 4: Programa de radio sobre el voluntariado juvenil (B2)",
+   "passage": "Locutora: Hoy hablamos del voluntariado entre los jóvenes. Un informe indica que uno de cada cuatro menores de treinta años ha colaborado con alguna organización en el último año, una cifra que ha aumentado un diez por ciento desde hace una década.\nInvitado: Es una tendencia muy positiva. Los jóvenes sienten un compromiso creciente con causas como el medio ambiente, la igualdad o la ayuda a los refugiados. Además, el voluntariado les aporta experiencia y habilidades que valoran los empleadores, como el trabajo en equipo.\nLocutora: ¿Qué obstáculos encuentran?\nInvitado: El principal es la falta de tiempo, sobre todo entre quienes estudian y trabajan a la vez. Otros señalan que no saben cómo empezar o que las organizaciones no ofrecen tareas realmente significativas.\nLocutora: ¿Y qué pueden hacer las ONG para atraerlos?\nInvitado: Ofrecer flexibilidad, formatos cortos, como proyectos de fin de semana, y reconocer su labor con certificados útiles para el currículum. También es importante que los jóvenes tengan voz en la toma de decisiones, no solo que ejecuten tareas.\nLocutora: Una última pregunta: ¿cómo empezar?\nInvitado: Buscar causas cercanas a los propios intereses y probar. No hay que comprometerse de por vida desde el primer día.",
+   "qs": [
+    {
+     "q": "¿Qué proporción de menores de treinta años ha colaborado con alguna organización?",
+     "o": [
+      "Uno de cada cuatro",
+      "La mitad",
+      "Casi nadie",
+      "Uno de cada diez"
+     ],
+     "c": "a",
+     "e": "El informe da esa cifra en el último año.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Cuánto ha aumentado esa cifra en una década?",
+     "o": [
+      "Un cinco por ciento",
+      "Un diez por ciento",
+      "Un veinte por ciento",
+      "Un cuarenta por ciento"
+     ],
+     "c": "b",
+     "e": "Es un aumento moderado pero sostenido.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "¿Qué ventaja aporta el voluntariado para el empleo?",
+     "o": [
+      "Más dinero",
+      "Más vacaciones",
+      "Experiencia y habilidades como el trabajo en equipo",
+      "Menos horas"
+     ],
+     "c": "c",
+     "e": "Los empleadores valoran estas habilidades.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Cuál es el principal obstáculo?",
+     "o": [
+      "El dinero",
+      "La falta de tiempo",
+      "La edad",
+      "El idioma"
+     ],
+     "c": "b",
+     "e": "Es sobre todo para quienes estudian y trabajan.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Qué sugiere el invitado para atraer a jóvenes?",
+     "o": [
+      "Flexibilidad, formatos cortos y certificados",
+      "Pagar más",
+      "Exigir compromiso",
+      "Reducir tareas"
+     ],
+     "c": "a",
+     "e": "También propone voz en las decisiones.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Cuál es su consejo final para empezar?",
+     "o": [
+      "Comprometerse de por vida",
+      "Esperar",
+      "Buscar causas cercanas a los propios intereses y probar",
+      "Evitar organizaciones"
+     ],
+     "c": "c",
+     "e": "No hay que comprometerse para siempre desde el principio.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l5",
+   "title": "Tarea 5: Presentación sobre una profesión del futuro (B2)",
+   "passage": "Buenas tardes. Hoy les voy a presentar una de las profesiones con más proyección en las próximas décadas: la de analista de datos. Vivimos rodeados de información: cada día generamos cantidades enormes de datos con nuestros móviles, compras y búsquedas. Pero los datos, por sí solos, no valen nada. Lo que resulta valioso es la capacidad de interpretarlos y extraer conclusiones útiles.\n¿Qué hace un analista de datos? En primer lugar, recopila y limpia la información, una tarea que ocupa buena parte de su tiempo. Después, aplica técnicas estadísticas y herramientas informáticas para detectar patrones. Por último, y esto es fundamental, comunica los resultados a personas que no son expertas, utilizando gráficos y un lenguaje claro.\nLas empresas de todos los sectores, desde la banca hasta la sanidad y el deporte, buscan estos perfiles, y los salarios son superiores a la media. Sin embargo, es una profesión exigente: requiere formación continua porque las tecnologías evolucionan rápidamente.\nPara quien le interese, mi consejo es combinar conocimientos de matemáticas e informática con curiosidad y capacidad de comunicación. Estas cualidades, más que cualquier título, marcan la diferencia. Muchas gracias.",
+   "qs": [
+    {
+     "q": "¿Qué profesión presenta el orador?",
+     "o": [
+      "Analista de datos",
+      "Programador de videojuegos",
+      "Médico",
+      "Profesor"
+     ],
+     "c": "a",
+     "e": "La presenta como profesión con proyección.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Qué es lo realmente valioso, según el orador?",
+     "o": [
+      "Tener muchos datos",
+      "La capacidad de interpretarlos y extraer conclusiones útiles",
+      "Los móviles",
+      "Las compras"
+     ],
+     "c": "b",
+     "e": "Los datos por sí solos no valen nada.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Qué tarea ocupa buena parte del tiempo del analista?",
+     "o": [
+      "Hacer informes",
+      "Dar charlas",
+      "Recopilar y limpiar la información",
+      "Programar apps"
+     ],
+     "c": "c",
+     "e": "Es la primera tarea que describe.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Qué es fundamental al final del proceso?",
+     "o": [
+      "Comunicar resultados a no expertos con gráficos y lenguaje claro",
+      "Guardar los datos",
+      "Borrar los datos",
+      "Vender los datos"
+     ],
+     "c": "a",
+     "e": "El orador lo destaca como fundamental.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Qué sectores buscan estos perfiles?",
+     "o": [
+      "Solo la banca",
+      "Muchos sectores, como banca, sanidad y deporte",
+      "Solo la educación",
+      "Solo la tecnología"
+     ],
+     "c": "b",
+     "e": "Se citan varios ejemplos.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Por qué es una profesión exigente?",
+     "o": [
+      "Por el horario",
+      "Por el lugar",
+      "Porque requiere formación continua",
+      "Por el salario bajo"
+     ],
+     "c": "c",
+     "e": "Las tecnologías evolucionan rápido.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Qué cualidades marcan la diferencia, según el consejo final?",
+     "o": [
+      "Matemáticas, informática, curiosidad y comunicación",
+      "Solo un título",
+      "Solo la experiencia",
+      "La suerte"
+     ],
+     "c": "a",
+     "e": "El orador enumera estas cualidades al dar su consejo final.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Cuál es la idea principal?",
+     "o": [
+      "Los datos son inútiles",
+      "El analista de datos es una profesión con futuro que exige formación y comunicación",
+      "Todos deben programar",
+      "Los salarios son bajos"
+     ],
+     "c": "b",
+     "e": "Resume contenido y consejo.",
+     "t": "main_idea"
+    }
+   ]
+  },
+  {
+   "key": "l6",
+   "title": "Tarea 6: Conferencia sobre el multilingüismo (C1)",
+   "passage": "Buenos días. Quisiera dedicar esta intervención a un tema que me apasiona: los beneficios del multilingüismo. Durante buena parte del siglo veinte se creyó que criar a un niño en dos lenguas podía confundirle y retrasar su desarrollo. Hoy sabemos que esa creencia carecía de fundamento. Lejos de perjudicarles, los niños bilingües suelen desarrollar una notable flexibilidad cognitiva.\nLa investigación ha descrito lo que se denomina «ventaja bilingüe»: los hablantes de dos lenguas, al tener que seleccionar constantemente cuál usar e inhibir la otra, ejercitan funciones de control de la atención. Algunos estudios han vinculado esta ejercitación con una aparición más tardía de los síntomas de la demencia, aunque conviene señalar que los resultados no son unánimes, y que otros trabajos no han hallado diferencias significativas.\nMás allá de lo cognitivo, existen beneficios sociales y culturales evidentes. Hablar varias lenguas facilita el acceso a otras formas de ver el mundo, fomenta la empatía y abre oportunidades profesionales. Cabe subrayar, además, que no es preciso dominar un idioma a la perfección para obtener ventajas: incluso un conocimiento moderado ensancha nuestra perspectiva.\nPor tanto, mi mensaje es doble: a las familias, que no teman criar a sus hijos en varios idiomas, y a quienes han dejado de estudiar, que nunca es tarde para empezar. Muchas gracias.",
+   "qs": [
+    {
+     "q": "¿Qué se creyó durante buena parte del siglo veinte?",
+     "o": [
+      "Que el bilingüismo mejora la inteligencia",
+      "Que criar a un niño en dos lenguas podía confundirle",
+      "Que solo los adultos aprenden",
+      "Que hay que aprender solo una lengua"
+     ],
+     "c": "b",
+     "e": "La creencia carecía de fundamento.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué desarrollan los niños bilingües, según el orador?",
+     "o": [
+      "Una notable flexibilidad cognitiva",
+      "Más confusión",
+      "Peor memoria",
+      "Menos vocabulario"
+     ],
+     "c": "a",
+     "e": "Lo contrario de lo que se creía.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿En qué consiste la «ventaja bilingüe»?",
+     "o": [
+      "En hablar más rápido",
+      "En tener más vocabulario",
+      "En ejercitar el control de la atención al seleccionar una lengua e inhibir la otra",
+      "En viajar más"
+     ],
+     "c": "c",
+     "e": "Es el mecanismo propuesto por los estudios.",
+     "t": "inference"
+    },
+    {
+     "q": "¿Qué matiza sobre los estudios de demencia?",
+     "o": [
+      "Que son concluyentes",
+      "Que los resultados no son unánimes",
+      "Que son falsos",
+      "Que no existen"
+     ],
+     "c": "b",
+     "e": "El orador es prudente y señala que los resultados no son unánimes.",
+     "t": "attitude"
+    },
+    {
+     "q": "¿Qué beneficios sociales menciona?",
+     "o": [
+      "Acceso a otras visiones del mundo, empatía y oportunidades profesionales",
+      "Más dinero",
+      "Menos viajes",
+      "Mejor clima"
+     ],
+     "c": "a",
+     "e": "Los enumera tras los cognitivos.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué ocurre con quienes no dominan un idioma a la perfección?",
+     "o": [
+      "No obtienen nada",
+      "Deben dejarlo",
+      "Incluso un conocimiento moderado ensancha la perspectiva",
+      "Pierden tiempo"
+     ],
+     "c": "c",
+     "e": "El orador afirma que no se necesita perfección.",
+     "t": "inference"
+    },
+    {
+     "q": "¿Cuál es el mensaje doble del orador?",
+     "o": [
+      "Estudiar y trabajar",
+      "A las familias, no temer criar hijos en varios idiomas; a los adultos, nunca es tarde para empezar",
+      "Aprender solo inglés",
+      "No aprender idiomas"
+     ],
+     "c": "b",
+     "e": "Cierra con un mensaje de ánimo.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Cuál es la idea principal de la conferencia?",
+     "o": [
+      "El multilingüismo aporta beneficios cognitivos, sociales y profesionales",
+      "El multilingüismo es peligroso",
+      "Solo los niños deben aprender idiomas",
+      "Un idioma basta"
+     ],
+     "c": "a",
+     "e": "La respuesta correcta resume los argumentos de la conferencia.",
+     "t": "main_idea"
+    }
+   ]
+  }
+ ]
+}

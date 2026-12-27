@@ -1,0 +1,18 @@
+{
+ "tasks": [
+  {
+   "prompt": "Production écrite. Vous participez à un forum en ligne sur le thème « Faut-il instaurer une semaine de travail de quatre jours ? » Vous écrivez une contribution d'au moins 250 mots dans laquelle vous donnez votre opinion, vous présentez des arguments et vous répondez à une objection possible.",
+   "data": null,
+   "min_words": 250,
+   "minutes": 60,
+   "rubric": [
+    "Respecter la consigne (contribution à un forum) et le registre",
+    "Défendre une opinion avec des arguments structurés",
+    "Répondre à une objection possible",
+    "Utiliser des connecteurs logiques et un lexique varié de niveau B2",
+    "Écrire des phrases complexes correctes et atteindre 250 mots minimum"
+   ],
+   "model": "Pour une semaine de quatre jours\n\nBonjour à tous,\n\nLe débat sur la semaine de quatre jours revient régulièrement, et je souhaite y apporter mon point de vue : je suis favorable à cette mesure, à condition qu'elle soit bien encadrée.\n\nMon premier argument concerne le bien-être des salariés. Avoir un jour de repos supplémentaire permet de mieux récupérer, de passer du temps en famille et de s'occuper de ses démarches personnelles. Plusieurs entreprises qui ont testé ce modèle, notamment au Royaume-Uni, ont constaté une baisse du stress et de l'absentéisme.\n\nDeuxièmement, contrairement à ce que l'on pourrait croire, la productivité ne diminue pas forcément. Des salariés plus reposés sont plus concentrés et plus motivés pendant leurs heures de travail. Dans un service de comptabilité que je connais, le passage à quatre jours s'est accompagné d'une réorganisation des réunions, désormais plus courtes, et le travail a été accompli dans les mêmes délais.\n\nEnfin, cette mesure peut avoir des effets positifs pour l'environnement : moins de déplacements domicile-travail signifie moins de pollution et moins d'embouteillages aux heures de pointe, ce qui profite à toute la collectivité.\n\nOn m'opposera sans doute que certains métiers, comme ceux de la santé ou du commerce, ne peuvent pas fonctionner avec quatre jours. C'est vrai, mais cela ne remet pas en cause le principe : on peut organiser des roulements d'équipes pour assurer la continuité du service, ou adapter la mesure secteur par secteur.\n\nEn conclusion, la semaine de quatre jours n'est pas une solution miracle, mais elle mérite d'être expérimentée plus largement, avec des évaluations régulières. Qu'en pensez-vous ?"
+  }
+ ]
+}

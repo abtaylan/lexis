@@ -1,0 +1,487 @@
+{
+ "groups": [
+  {
+   "key": "r1",
+   "title": "Tarea 1: Textos breves (A1)",
+   "passage": "Texto 1 (cartel en una farmacia): Horario: de lunes a sábado, de 9:00 a 20:00. Domingos cerrado.\nTexto 2 (mensaje): Luis, he comprado las entradas del concierto. Es el viernes a las 21:00. Carmen.\nTexto 3 (anuncio): Se vende sofá de tres plazas. Color gris. Precio: 200 euros.\nTexto 4 (aviso en la escuela): Mañana no hay clase de gimnasia. La profesora está enferma.\nTexto 5 (nota): Pablo, he dejado las llaves en el buzón. Hasta mañana. Rosa.",
+   "qs": [
+    {
+     "q": "Texto 1: ¿Cuándo está cerrada la farmacia?",
+     "o": [
+      "Los domingos",
+      "Los sábados",
+      "Los lunes",
+      "Los viernes"
+     ],
+     "c": "a",
+     "e": "El cartel indica que los domingos permanece cerrada.",
+     "t": "detail"
+    },
+    {
+     "q": "Texto 2: ¿Cuándo es el concierto?",
+     "o": [
+      "El jueves",
+      "El viernes a las 21:00",
+      "El sábado",
+      "El domingo"
+     ],
+     "c": "b",
+     "e": "Carmen avisa de que el concierto es el viernes por la noche.",
+     "t": "detail"
+    },
+    {
+     "q": "Texto 3: ¿De qué color es el sofá?",
+     "o": [
+      "Negro",
+      "Azul",
+      "Gris",
+      "Rojo"
+     ],
+     "c": "c",
+     "e": "El anuncio dice que el sofá de tres plazas es gris.",
+     "t": "detail"
+    },
+    {
+     "q": "Texto 4: ¿Por qué no hay clase de gimnasia?",
+     "o": [
+      "Hay examen",
+      "La profesora está enferma",
+      "Es fiesta",
+      "No hay sala"
+     ],
+     "c": "b",
+     "e": "La nota explica que la profesora está enferma hoy.",
+     "t": "detail"
+    },
+    {
+     "q": "Texto 5: ¿Dónde ha dejado Rosa las llaves?",
+     "o": [
+      "En el buzón",
+      "En la mesa",
+      "En el bolso",
+      "En el coche"
+     ],
+     "c": "a",
+     "e": "Rosa dice que ha dejado las llaves en el buzón.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "r2",
+   "title": "Tarea 2: Una postal (A2)",
+   "passage": "Querida abuela:\nTe escribo desde Valencia, donde estoy pasando una semana de vacaciones con mis amigas. El tiempo es magnífico: hace sol todos los días y la temperatura es de unos treinta grados. Por las mañanas vamos a la playa y por las tardes visitamos la ciudad.\nAyer fuimos a la Ciudad de las Artes y las Ciencias, que es un conjunto de edificios muy modernos. Hicimos muchas fotos. Por la noche cenamos paella en un restaurante cerca del mar. Estaba riquísima, aunque Marta dice que la tuya es mejor.\nMañana vamos a visitar el mercado central, donde quiero comprarte un regalo. No te lo digo para que sea sorpresa. Volveré a casa el domingo y te llamaré el lunes.\nMuchos besos de tu nieta,\nBeatriz",
+   "qs": [
+    {
+     "q": "¿Con quién viaja Beatriz?",
+     "o": [
+      "Con su familia",
+      "Con sus amigas",
+      "Con su novio",
+      "Sola"
+     ],
+     "c": "b",
+     "e": "Beatriz dice que pasa la semana con sus amigas.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Qué temperatura hace?",
+     "o": [
+      "Diez grados",
+      "Veinte grados",
+      "Unos treinta grados",
+      "Cuarenta grados"
+     ],
+     "c": "c",
+     "e": "Hace sol y unos treinta grados de temperatura.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "¿Qué hicieron ayer?",
+     "o": [
+      "Visitaron la Ciudad de las Artes y las Ciencias",
+      "Fueron al mercado",
+      "Fueron al cine",
+      "Descansaron"
+     ],
+     "c": "a",
+     "e": "Allí hicieron muchas fotos de los edificios.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Qué cenaron?",
+     "o": [
+      "Pizza",
+      "Paella",
+      "Pescado",
+      "Ensalada"
+     ],
+     "c": "b",
+     "e": "La paella estaba riquísima, según Beatriz.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Cuándo llamará a su abuela?",
+     "o": [
+      "El sábado",
+      "El domingo",
+      "El lunes",
+      "Mañana"
+     ],
+     "c": "c",
+     "e": "Volverá el domingo y la llamará el lunes.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "r3",
+   "title": "Tarea 3: Tres anuncios de empleo (B1)",
+   "passage": "ANUNCIO A: Se busca recepcionista para hotel de cuatro estrellas. Imprescindible hablar inglés y francés. Se valora experiencia previa. Contrato de un año, con posibilidad de renovación. Turnos rotativos, incluidos fines de semana.\nANUNCIO B: Empresa de informática busca programador júnior. No se requiere experiencia, pero sí conocimientos de Python. Ofrecemos formación y horario flexible. Posibilidad de teletrabajo dos días por semana. Salario según valía.\nANUNCIO C: Restaurante familiar necesita ayudante de cocina. Trabajo a tiempo parcial, por las tardes, de lunes a jueves. No es necesaria experiencia. Se ofrece comida gratis durante el turno y un ambiente agradable.",
+   "qs": [
+    {
+     "q": "¿Qué anuncio exige hablar idiomas?",
+     "o": [
+      "Anuncio A",
+      "Anuncio B",
+      "Anuncio C"
+     ],
+     "c": "a",
+     "e": "El anuncio A pide inglés y francés.",
+     "t": "matching_info"
+    },
+    {
+     "q": "¿Qué anuncio ofrece teletrabajo?",
+     "o": [
+      "Anuncio A",
+      "Anuncio B",
+      "Anuncio C"
+     ],
+     "c": "b",
+     "e": "El anuncio B permite teletrabajar dos días por semana.",
+     "t": "matching_info"
+    },
+    {
+     "q": "¿Qué anuncio ofrece comida gratis?",
+     "o": [
+      "Anuncio A",
+      "Anuncio B",
+      "Anuncio C"
+     ],
+     "c": "c",
+     "e": "El anuncio C ofrece comida durante el turno.",
+     "t": "matching_info"
+    },
+    {
+     "q": "¿Qué anuncio exige trabajar fines de semana?",
+     "o": [
+      "Anuncio A",
+      "Anuncio B",
+      "Anuncio C"
+     ],
+     "c": "a",
+     "e": "El anuncio A tiene turnos rotativos con fines de semana.",
+     "t": "matching_info"
+    },
+    {
+     "q": "¿Qué anuncio requiere saber Python?",
+     "o": [
+      "Anuncio A",
+      "Anuncio B",
+      "Anuncio C"
+     ],
+     "c": "b",
+     "e": "El anuncio B pide conocimientos de Python.",
+     "t": "matching_info"
+    },
+    {
+     "q": "¿Qué anuncio es de trabajo a tiempo parcial por las tardes?",
+     "o": [
+      "Anuncio A",
+      "Anuncio B",
+      "Anuncio C"
+     ],
+     "c": "c",
+     "e": "El anuncio C es solo por las tardes de lunes a jueves.",
+     "t": "matching_info"
+    },
+    {
+     "q": "¿Qué anuncio ofrece un contrato de un año?",
+     "o": [
+      "Anuncio A",
+      "Anuncio B",
+      "Anuncio C"
+     ],
+     "c": "a",
+     "e": "El anuncio A menciona un contrato renovable anual.",
+     "t": "matching_info"
+    },
+    {
+     "q": "¿Qué anuncio ofrece formación y horario flexible?",
+     "o": [
+      "Anuncio A",
+      "Anuncio B",
+      "Anuncio C"
+     ],
+     "c": "b",
+     "e": "El anuncio B ofrece ambas cosas al nuevo empleado.",
+     "t": "matching_info"
+    }
+   ]
+  },
+  {
+   "key": "r4",
+   "title": "Tarea 4: Un artículo sobre la vivienda joven (B2)",
+   "passage": "Conseguir una vivienda es, para muchos jóvenes españoles, una meta cada vez más lejana. La edad media de emancipación se sitúa en torno a los treinta años, una de las más altas de Europa. Los expertos coinciden en que el problema combina varios factores: salarios bajos, precarización del empleo y un incremento sostenido de los precios del alquiler y de la compra.\nLas consecuencias van más allá de lo económico. Retrasar la emancipación implica posponer también otros proyectos vitales, como formar una familia, y se asocia con un descenso de la natalidad. Además, muchos jóvenes con formación superior optan por emigrar en busca de mejores condiciones.\nLas administraciones han ensayado diversas respuestas. Algunas han apostado por aumentar el parque de vivienda pública en alquiler asequible, otras por limitar la subida de los alquileres o por ofrecer ayudas directas. Los resultados son controvertidos: los defensores de regular los precios afirman que protege a los inquilinos, mientras que sus detractores advierten de que puede reducir la oferta de pisos.\nPara muchos especialistas, la solución pasa por construir más vivienda y facilitar el acceso al suelo, combinándolo con ayudas dirigidas a quienes más las necesitan. Sin embargo, estos cambios requieren tiempo y consenso político.",
+   "qs": [
+    {
+     "q": "¿En torno a qué edad se emancipan los jóvenes españoles de media?",
+     "o": [
+      "Veinte años",
+      "Treinta años",
+      "Cuarenta años",
+      "Diecisiete años"
+     ],
+     "c": "b",
+     "e": "El texto señala una de las edades más altas de Europa.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "¿Qué factores combina el problema?",
+     "o": [
+      "Salarios bajos, empleo precario y precios en alza",
+      "Falta de interés",
+      "Exceso de vivienda",
+      "Impuestos bajos"
+     ],
+     "c": "a",
+     "e": "El texto enumera tres factores económicos.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué proyecto vital se pospone al retrasar la emancipación?",
+     "o": [
+      "Estudiar",
+      "Viajar",
+      "Formar una familia",
+      "Cambiar de trabajo"
+     ],
+     "c": "c",
+     "e": "Se menciona un descenso de la natalidad.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué hacen muchos jóvenes con formación superior?",
+     "o": [
+      "Se quedan sin trabajo",
+      "Optan por emigrar",
+      "Compran casa",
+      "Estudian más"
+     ],
+     "c": "b",
+     "e": "Buscan mejores condiciones fuera.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué ha hecho alguna administración?",
+     "o": [
+      "Aumentar el parque de vivienda pública en alquiler asequible",
+      "Prohibir alquilar",
+      "Eliminar ayudas",
+      "Subir impuestos"
+     ],
+     "c": "a",
+     "e": "Es una de las respuestas citadas.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué advierten los detractores de regular los precios?",
+     "o": [
+      "Que sube el precio",
+      "Que beneficia a todos",
+      "Que puede reducir la oferta de pisos",
+      "Que no tiene efectos"
+     ],
+     "c": "c",
+     "e": "Es su principal objeción.",
+     "t": "inference"
+    },
+    {
+     "q": "¿Qué solución proponen muchos especialistas?",
+     "o": [
+      "Prohibir vender",
+      "Construir más y facilitar el acceso al suelo, con ayudas dirigidas",
+      "Subir sueldos solamente",
+      "Reducir población"
+     ],
+     "c": "b",
+     "e": "Lo presentan como vía más equilibrada.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Cuál es la idea principal del texto?",
+     "o": [
+      "El acceso a la vivienda joven es un problema complejo sin solución rápida",
+      "La vivienda es barata",
+      "Los jóvenes no quieren casa",
+      "El alquiler está regulado"
+     ],
+     "c": "a",
+     "e": "Resume problema y respuestas.",
+     "t": "main_idea"
+    }
+   ]
+  },
+  {
+   "key": "r5",
+   "title": "Tarea 5: Un ensayo sobre el lenguaje y el pensamiento (C1)",
+   "passage": "¿Condiciona la lengua que hablamos la manera en que pensamos? La pregunta, formulada ya en el siglo diecinueve, ha dado lugar a uno de los debates más persistentes de la lingüística. Su versión más radical, conocida como determinismo lingüístico, sostiene que el lenguaje limita lo que podemos pensar: quien carece de una palabra para un concepto no podría concebirlo. Pocos investigadores la defienden hoy.\nLa evidencia ha ido en otra dirección. Se ha demostrado, por ejemplo, que los hablantes de lenguas con muchos términos para los colores discriminan con más rapidez los tonos cercanos, pero esto no significa que los demás no los perciban. Los efectos observados son sutiles: el lenguaje no determina el pensamiento, pero sí orienta la atención hacia ciertos aspectos de la realidad.\nUn ejemplo ilustrativo lo ofrecen las lenguas que obligan a especificar el género de los objetos o la fuente de la información. Los hablantes de estas lenguas desarrollan, al parecer, una sensibilidad particular hacia esos rasgos, aunque la magnitud del efecto sigue siendo objeto de discusión y algunos resultados no se han replicado.\nCabe concluir, entonces, que la relación es bidireccional y compleja. Pensamos con independencia del lenguaje en muchos ámbitos, pero este constituye una herramienta que moldea hábitos de percepción y de razonamiento. Esa interdependencia explica la fascinación de la cuestión, y la prudencia con que conviene tratar sus conclusiones.",
+   "qs": [
+    {
+     "q": "¿Qué sostiene el determinismo lingüístico?",
+     "o": [
+      "Que las lenguas son iguales",
+      "Que el lenguaje limita lo que podemos pensar",
+      "Que el pensamiento crea las lenguas",
+      "Que no hay relación"
+     ],
+     "c": "b",
+     "e": "Es la versión más radical del debate.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Cuál es la situación actual de esta teoría radical?",
+     "o": [
+      "Pocos investigadores la defienden",
+      "Es la teoría dominante",
+      "Se ha demostrado",
+      "Es nueva"
+     ],
+     "c": "a",
+     "e": "El autor lo afirma al presentarla.",
+     "t": "inference"
+    },
+    {
+     "q": "¿Qué se ha demostrado sobre los colores?",
+     "o": [
+      "Que no hay diferencias",
+      "Que todos los percibimos igual",
+      "Que los hablantes con más términos discriminan más rápido los tonos cercanos, sin que otros no los perciban",
+      "Que no existen los colores"
+     ],
+     "c": "c",
+     "e": "El texto aclara que el efecto observado es sutil y no total.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué papel tiene el lenguaje, según la evidencia?",
+     "o": [
+      "Determina el pensamiento",
+      "Orienta la atención hacia ciertos aspectos de la realidad",
+      "Es irrelevante",
+      "Limita la percepción"
+     ],
+     "c": "b",
+     "e": "Se habla de efectos sutiles.",
+     "t": "inference"
+    },
+    {
+     "q": "¿Qué ejemplo se da de lenguas que obligan a especificar rasgos?",
+     "o": [
+      "El género de los objetos o la fuente de la información",
+      "El tiempo del verbo",
+      "La conjugación",
+      "La cantidad"
+     ],
+     "c": "a",
+     "e": "Estas lenguas desarrollarían sensibilidades particulares.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué dice el autor sobre la magnitud de estos efectos?",
+     "o": [
+      "Es enorme",
+      "Es nula",
+      "Sigue siendo objeto de discusión y algunos resultados no se han replicado",
+      "Es indiscutible"
+     ],
+     "c": "c",
+     "e": "El autor se muestra prudente ante la magnitud de los efectos.",
+     "t": "attitude"
+    },
+    {
+     "q": "¿Cómo describe el autor la relación entre lenguaje y pensamiento?",
+     "o": [
+      "Unilateral",
+      "Bidireccional y compleja",
+      "Inexistente",
+      "Obvia"
+     ],
+     "c": "b",
+     "e": "Es la conclusión del ensayo.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "En el texto, «sutiles» significa...",
+     "o": [
+      "Poco evidentes, delicados",
+      "Enormes",
+      "Falsos",
+      "Rápidos"
+     ],
+     "c": "a",
+     "e": "Sutil es lo que apenas se nota.",
+     "t": "vocab_in_context"
+    },
+    {
+     "q": "¿Qué significa «moldea» en el último párrafo?",
+     "o": [
+      "Rompe",
+      "Copia",
+      "Da forma gradualmente",
+      "Elimina"
+     ],
+     "c": "c",
+     "e": "Moldear es dar forma a algo.",
+     "t": "vocab_in_context"
+    },
+    {
+     "q": "¿Cuál es el propósito del autor?",
+     "o": [
+      "Defender una teoría radical",
+      "Exponer con prudencia el estado de un debate científico",
+      "Criticar a los lingüistas",
+      "Enseñar idiomas"
+     ],
+     "c": "b",
+     "e": "El texto es expositivo y matizado.",
+     "t": "author_purpose"
+    },
+    {
+     "q": "¿Qué actitud recomienda ante las conclusiones sobre el tema?",
+     "o": [
+      "Prudencia",
+      "Entusiasmo ciego",
+      "Rechazo",
+      "Indiferencia"
+     ],
+     "c": "a",
+     "e": "Cierra con una nota de cautela.",
+     "t": "attitude"
+    },
+    {
+     "q": "¿Cuál es la idea principal?",
+     "o": [
+      "El lenguaje determina el pensamiento",
+      "El lenguaje no tiene efecto",
+      "El lenguaje influye sin determinar, en una relación compleja",
+      "El pensamiento es independiente"
+     ],
+     "c": "c",
+     "e": "La respuesta correcta sintetiza el contenido de todos los párrafos.",
+     "t": "main_idea"
+    }
+   ]
+  }
+ ]
+}

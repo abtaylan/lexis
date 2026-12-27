@@ -1,0 +1,487 @@
+{
+ "groups": [
+  {
+   "key": "r1",
+   "title": "Tarea 1: Textos breves (A1)",
+   "passage": "Texto 1 (cartel en una biblioteca): Los libros se prestan por quince días. Se pueden renovar una vez.\nTexto 2 (mensaje): Marta, no encuentro mi paraguas. ¿Lo tienes tú? Llueve mucho. Ismael.\nTexto 3 (anuncio): Academia de idiomas. Matrícula abierta. Descuento del 20 % si te apuntas en junio.\nTexto 4 (aviso en un tren): Próxima estación: Zaragoza. Cambio de tren a Barcelona.\nTexto 5 (nota): Hijo, he ido al médico. Vuelvo a las doce. Haz los deberes. Mamá.",
+   "qs": [
+    {
+     "q": "Texto 1: ¿Por cuántos días se prestan los libros?",
+     "o": [
+      "Quince días",
+      "Treinta días",
+      "Siete días",
+      "Un día"
+     ],
+     "c": "a",
+     "e": "El cartel indica ese plazo y permite renovar una vez.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Texto 2: ¿Qué busca Ismael?",
+     "o": [
+      "Su móvil",
+      "Su paraguas",
+      "Sus llaves",
+      "Su cartera"
+     ],
+     "c": "b",
+     "e": "Ismael pregunta si Marta tiene su paraguas porque llueve.",
+     "t": "detail"
+    },
+    {
+     "q": "Texto 3: ¿Cuánto es el descuento en junio?",
+     "o": [
+      "El diez por ciento",
+      "El cincuenta por ciento",
+      "El veinte por ciento",
+      "El cinco por ciento"
+     ],
+     "c": "c",
+     "e": "El anuncio ofrece el descuento a quien se apunte en junio.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Texto 4: ¿Qué se puede hacer en Zaragoza?",
+     "o": [
+      "Comer",
+      "Cambiar de tren a Barcelona",
+      "Comprar billetes",
+      "Bajar la maleta"
+     ],
+     "c": "b",
+     "e": "El aviso anuncia esa conexión.",
+     "t": "detail"
+    },
+    {
+     "q": "Texto 5: ¿Adónde ha ido la madre?",
+     "o": [
+      "Al médico",
+      "Al trabajo",
+      "Al mercado",
+      "Al banco"
+     ],
+     "c": "a",
+     "e": "La nota dice que volverá a las doce.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "r2",
+   "title": "Tarea 2: Un blog sobre una receta (A2)",
+   "passage": "Hoy les traigo la receta de mi sopa de tomate favorita, que aprendí de mi abuela. Es muy fácil de preparar y perfecta para los días fríos.\nIngredientes: un kilo de tomates maduros, una cebolla, dos dientes de ajo, un poco de aceite de oliva, sal, pimienta y unas hojas de albahaca. Para decorar, unos trozos de pan tostado.\nPreparación: primero, corte la cebolla y el ajo en trozos pequeños y fríalos en una olla con aceite durante cinco minutos. Después, añada los tomates troceados y cocínelos a fuego medio unos veinte minutos. Cuando estén blandos, triture todo con una batidora y agregue sal y pimienta. Sirva caliente con el pan tostado y las hojas de albahaca.\nConsejo: si le gusta más picante, puede añadir una pizca de guindilla. La sopa se conserva en la nevera hasta tres días, y también se puede congelar. ¡Buen provecho!",
+   "qs": [
+    {
+     "q": "¿Quién enseñó la receta a la autora?",
+     "o": [
+      "Su abuela",
+      "Su madre",
+      "Una amiga",
+      "Un cocinero"
+     ],
+     "c": "a",
+     "e": "La autora la aprendió de su abuela.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Cuántos kilos de tomates se necesitan?",
+     "o": [
+      "Medio kilo",
+      "Dos kilos",
+      "Un kilo",
+      "Cinco kilos"
+     ],
+     "c": "c",
+     "e": "Es el ingrediente principal de la sopa.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "¿Cuánto tiempo se cocinan los tomates?",
+     "o": [
+      "Cinco minutos",
+      "Unos veinte minutos",
+      "Una hora",
+      "Dos horas"
+     ],
+     "c": "b",
+     "e": "Se cocinan a fuego medio tras añadirlos.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "¿Cómo se tritura la sopa?",
+     "o": [
+      "Con una batidora",
+      "Con las manos",
+      "Con un cuchillo",
+      "No se tritura"
+     ],
+     "c": "a",
+     "e": "Se hace cuando los tomates están blandos.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Cuánto tiempo se conserva en la nevera?",
+     "o": [
+      "Un día",
+      "Una semana",
+      "Hasta tres días",
+      "Un mes"
+     ],
+     "c": "c",
+     "e": "También se puede congelar.",
+     "t": "numbers_dates"
+    }
+   ]
+  },
+  {
+   "key": "r3",
+   "title": "Tarea 3: Tres opiniones sobre las ciudades grandes (B1)",
+   "passage": "OPINIÓN A: Vivo en Madrid desde siempre y no me imagino viviendo en otro sitio. Hay mil cosas que hacer: teatros, museos, restaurantes... Además, el transporte público es excelente y encuentro trabajo con facilidad. Lo malo es el ruido y los precios de la vivienda.\nOPINIÓN B: Me mudé a un pueblo pequeño hace dos años y soy muy feliz. Aquí el aire es limpio, todos nos conocemos y el ritmo de vida es tranquilo. Lo único que echo de menos es tener cines y tiendas cerca; para eso hay que viajar media hora.\nOPINIÓN C: Para mí, lo ideal es vivir en una ciudad mediana. No hay tanto tráfico como en las grandes, pero tampoco falta de servicios. Puedo ir andando a casi todos los sitios, y el campo está cerca para pasear los fines de semana.",
+   "qs": [
+    {
+     "q": "¿Quién valora el transporte público y las oportunidades de trabajo?",
+     "o": [
+      "Opinión A",
+      "Opinión B",
+      "Opinión C"
+     ],
+     "c": "a",
+     "e": "La opinión A los menciona como grandes ventajas.",
+     "t": "matching_info"
+    },
+    {
+     "q": "¿Quién destaca el aire limpio y el ritmo tranquilo?",
+     "o": [
+      "Opinión A",
+      "Opinión B",
+      "Opinión C"
+     ],
+     "c": "b",
+     "e": "La opinión B vive en un pueblo pequeño.",
+     "t": "matching_info"
+    },
+    {
+     "q": "¿Quién prefiere una ciudad mediana?",
+     "o": [
+      "Opinión A",
+      "Opinión B",
+      "Opinión C"
+     ],
+     "c": "c",
+     "e": "La opinión C la considera la opción ideal.",
+     "t": "matching_info"
+    },
+    {
+     "q": "¿Quién se queja del precio de la vivienda?",
+     "o": [
+      "Opinión A",
+      "Opinión B",
+      "Opinión C"
+     ],
+     "c": "a",
+     "e": "La opinión A habla de ruido y precios altos.",
+     "t": "matching_info"
+    },
+    {
+     "q": "¿Quién echa de menos cines y tiendas cerca?",
+     "o": [
+      "Opinión A",
+      "Opinión B",
+      "Opinión C"
+     ],
+     "c": "b",
+     "e": "La opinión B debe viajar media hora para ello.",
+     "t": "matching_info"
+    },
+    {
+     "q": "¿Quién puede ir andando a casi todos los sitios?",
+     "o": [
+      "Opinión A",
+      "Opinión B",
+      "Opinión C"
+     ],
+     "c": "c",
+     "e": "La opinión C valora la comodidad de la ciudad mediana.",
+     "t": "matching_info"
+    },
+    {
+     "q": "¿Quién ha vivido siempre en la misma ciudad?",
+     "o": [
+      "Opinión A",
+      "Opinión B",
+      "Opinión C"
+     ],
+     "c": "a",
+     "e": "La opinión A no se imagina viviendo en otro sitio.",
+     "t": "matching_info"
+    },
+    {
+     "q": "¿Quién se mudó hace dos años?",
+     "o": [
+      "Opinión A",
+      "Opinión B",
+      "Opinión C"
+     ],
+     "c": "b",
+     "e": "La opinión B cambió de lugar de residencia.",
+     "t": "matching_info"
+    }
+   ]
+  },
+  {
+   "key": "r4",
+   "title": "Tarea 4: Un artículo sobre el sueño de los adolescentes (B2)",
+   "passage": "Dormir es esencial para el desarrollo, pero los adolescentes españoles duermen, en promedio, entre una y dos horas menos de las recomendadas, que son entre ocho y diez. Los expertos advierten de las consecuencias: menor rendimiento escolar, más irritabilidad y mayor riesgo de problemas de salud mental.\nLas causas son varias. Por un lado, durante la adolescencia el reloj biológico se retrasa de forma natural, de manera que los jóvenes tienden a acostarse más tarde y a despertarse más tarde. Por otro, el uso de pantallas por la noche reduce la producción de melatonina y estimula el cerebro. A esto se suman las actividades extraescolares y los horarios de clase, que a menudo empiezan demasiado temprano.\nAlgunos países han experimentado con retrasar el inicio de las clases. Los resultados son alentadores: los estudiantes duermen más, mejoran sus notas y tienen menos retrasos y ausencias. No obstante, esta medida plantea dificultades logísticas, como la coordinación con los horarios laborales de los padres o el transporte escolar.\nLos especialistas aconsejan, entretanto, establecer rutinas regulares de sueño, evitar las pantallas al menos una hora antes de acostarse y no consumir bebidas con cafeína por la tarde. La clave, subrayan, es que familias y escuelas tomen conciencia de que el sueño no es un lujo, sino una necesidad.",
+   "qs": [
+    {
+     "q": "¿Cuántas horas recomendadas de sueño se citan para adolescentes?",
+     "o": [
+      "Entre seis y siete",
+      "Entre ocho y diez",
+      "Entre doce y catorce",
+      "Entre cuatro y cinco"
+     ],
+     "c": "b",
+     "e": "Duermen entre una y dos horas menos de lo recomendado.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "¿Qué consecuencia tiene dormir poco?",
+     "o": [
+      "Menor rendimiento escolar e irritabilidad",
+      "Más energía",
+      "Mejores notas",
+      "Menos estrés"
+     ],
+     "c": "a",
+     "e": "El texto lo enumera junto a riesgos de salud mental.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué ocurre con el reloj biológico en la adolescencia?",
+     "o": [
+      "Se adelanta",
+      "Se detiene",
+      "Se retrasa de forma natural",
+      "No cambia"
+     ],
+     "c": "c",
+     "e": "Los jóvenes tienden a acostarse y levantarse más tarde.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Cómo afectan las pantallas por la noche?",
+     "o": [
+      "Aumentan la melatonina",
+      "Reducen la producción de melatonina y estimulan el cerebro",
+      "No afectan",
+      "Relajan"
+     ],
+     "c": "b",
+     "e": "Es una causa importante del problema.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué se ha observado al retrasar el inicio de las clases?",
+     "o": [
+      "Los estudiantes duermen más y mejoran sus notas",
+      "Duermen menos",
+      "Se ausentan más",
+      "Pierden clases"
+     ],
+     "c": "a",
+     "e": "Los resultados son alentadores.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué dificultad plantea esta medida?",
+     "o": [
+      "La falta de profesores",
+      "El coste",
+      "La coordinación con horarios laborales y transporte",
+      "Las notas"
+     ],
+     "c": "c",
+     "e": "Son problemas logísticos.",
+     "t": "inference"
+    },
+    {
+     "q": "¿Qué aconsejan los especialistas?",
+     "o": [
+      "Dormir de día",
+      "Rutinas regulares, evitar pantallas una hora antes y no tomar cafeína por la tarde",
+      "Tomar café",
+      "Acostarse tarde"
+     ],
+     "c": "b",
+     "e": "Son consejos prácticos entretanto.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Cuál es la idea principal del texto?",
+     "o": [
+      "El sueño de los adolescentes es insuficiente y requiere atención de familias y escuelas",
+      "Los adolescentes duermen demasiado",
+      "El sueño no importa",
+      "Hay que prohibir pantallas"
+     ],
+     "c": "a",
+     "e": "Resume causas, soluciones y consejos.",
+     "t": "main_idea"
+    }
+   ]
+  },
+  {
+   "key": "r5",
+   "title": "Tarea 5: Un artículo de opinión sobre el tiempo libre (C1)",
+   "passage": "En una sociedad que valora la productividad por encima de casi todo, el ocio corre el riesgo de convertirse en una prolongación del trabajo. Se estudia inglés en el tren, se escuchan podcasts formativos mientras se corre y hasta las vacaciones se planifican como si fueran proyectos con objetivos medibles. Cabe preguntarse si hemos olvidado una idea muy antigua: que el descanso verdadero consiste en hacer cosas por el simple placer de hacerlas.\nLos filósofos clásicos distinguían entre el tiempo dedicado a lo útil y aquel que se dedica a lo que es valioso en sí mismo. Para ellos, la contemplación, la conversación o el juego no necesitaban justificación alguna. Esa tradición contrasta con la actual obsesión por optimizar cada minuto, que paradójicamente genera más estrés que bienestar.\nLa investigación psicológica ofrece indicios en esa dirección. Las personas que dedican tiempo a actividades «improductivas», como pasear sin rumbo o conversar sin prisa, declaran niveles superiores de satisfacción vital y mayor creatividad. El aburrimiento mismo, tan temido, parece cumplir una función: deja que la mente divague y establezca asociaciones inesperadas.\nPor supuesto, no se trata de menospreciar el esfuerzo ni la disciplina. Pero conviene defender un espacio donde no se rindan cuentas, donde no se mida ni se mejore nada. En una época de agendas saturadas y notificaciones constantes, quizá el gesto más subversivo sea, sencillamente, no hacer nada con sentido útil.",
+   "qs": [
+    {
+     "q": "¿Qué riesgo corre el ocio, según el autor?",
+     "o": [
+      "Desaparecer",
+      "Convertirse en una prolongación del trabajo",
+      "Ser demasiado barato",
+      "Ser aburrido"
+     ],
+     "c": "b",
+     "e": "Se planifica como un proyecto con objetivos.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué idea antigua cree el autor que hemos olvidado?",
+     "o": [
+      "Que el descanso verdadero es hacer cosas por puro placer",
+      "Que hay que trabajar más",
+      "Que el ocio es peligroso",
+      "Que hay que planificar"
+     ],
+     "c": "a",
+     "e": "Lo plantea como una pregunta retórica.",
+     "t": "inference"
+    },
+    {
+     "q": "¿Qué distinguían los filósofos clásicos?",
+     "o": [
+      "El día y la noche",
+      "El trabajo y el sueño",
+      "Lo útil y lo valioso en sí mismo",
+      "La riqueza y la pobreza"
+     ],
+     "c": "c",
+     "e": "La contemplación o el juego no necesitaban justificación.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué genera la obsesión por optimizar cada minuto?",
+     "o": [
+      "Más bienestar",
+      "Más estrés",
+      "Más tiempo",
+      "Más silencio"
+     ],
+     "c": "b",
+     "e": "El autor señala una paradoja.",
+     "t": "inference"
+    },
+    {
+     "q": "¿Qué muestra la investigación sobre las actividades «improductivas»?",
+     "o": [
+      "Se asocian a mayor satisfacción vital y creatividad",
+      "Son una pérdida de tiempo",
+      "Causan estrés",
+      "Reducen la memoria"
+     ],
+     "c": "a",
+     "e": "Los estudios son indicios, no pruebas.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué función parece cumplir el aburrimiento?",
+     "o": [
+      "Ninguna",
+      "Provocar estrés",
+      "Dejar que la mente divague y establezca asociaciones inesperadas",
+      "Cansar"
+     ],
+     "c": "c",
+     "e": "El autor lo presenta de forma positiva.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué matiza el autor sobre el esfuerzo y la disciplina?",
+     "o": [
+      "Los rechaza",
+      "No pretende menospreciarlos",
+      "Los fomenta",
+      "Los ignora"
+     ],
+     "c": "b",
+     "e": "Aclara que no se trata de despreciarlos.",
+     "t": "attitude"
+    },
+    {
+     "q": "¿Qué defiende el autor al final?",
+     "o": [
+      "Un espacio donde no se rindan cuentas ni se mida nada",
+      "Más trabajo",
+      "Más agenda",
+      "Más notificaciones"
+     ],
+     "c": "a",
+     "e": "Lo califica de gesto subversivo.",
+     "t": "attitude"
+    },
+    {
+     "q": "En el texto, «subversivo» significa...",
+     "o": [
+      "Peligroso",
+      "Obediente",
+      "Que va contra lo establecido",
+      "Lento"
+     ],
+     "c": "c",
+     "e": "Es un gesto que desafía la lógica dominante.",
+     "t": "vocab_in_context"
+    },
+    {
+     "q": "En el texto, «divague» significa que la mente...",
+     "o": [
+      "Vaga sin rumbo fijo",
+      "Se concentra",
+      "Se bloquea",
+      "Se duerme"
+     ],
+     "c": "a",
+     "e": "Divagar es pasar de un tema a otro libremente.",
+     "t": "vocab_in_context"
+    },
+    {
+     "q": "¿Cuál es el propósito del autor?",
+     "o": [
+      "Vender una agenda",
+      "Reivindicar el valor del ocio sin utilidad",
+      "Criticar el trabajo",
+      "Dar consejos de productividad"
+     ],
+     "c": "b",
+     "e": "Argumenta contra la optimización total.",
+     "t": "author_purpose"
+    },
+    {
+     "q": "¿Cuál es la idea principal?",
+     "o": [
+      "El ocio debe ser productivo",
+      "El trabajo es malo",
+      "Es valioso preservar un tiempo libre sin objetivos ni rendimiento",
+      "Hay que descansar siempre"
+     ],
+     "c": "c",
+     "e": "Resume la tesis del artículo.",
+     "t": "main_idea"
+    }
+   ]
+  }
+ ]
+}

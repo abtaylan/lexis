@@ -1,0 +1,2225 @@
+{
+ "exam_type": "siele",
+ "lang": "es",
+ "field": null,
+ "mock_no": 10,
+ "source": "Lexis ozgun icerik",
+ "questions": [
+  {
+   "position": 1,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "Tarea 1: Textos breves (A1)",
+   "passage": "Texto 1 (cartel en una biblioteca): Los libros se prestan por quince días. Se pueden renovar una vez.\nTexto 2 (mensaje): Marta, no encuentro mi paraguas. ¿Lo tienes tú? Llueve mucho. Ismael.\nTexto 3 (anuncio): Academia de idiomas. Matrícula abierta. Descuento del 20 % si te apuntas en junio.\nTexto 4 (aviso en un tren): Próxima estación: Zaragoza. Cambio de tren a Barcelona.\nTexto 5 (nota): Hijo, he ido al médico. Vuelvo a las doce. Haz los deberes. Mamá.",
+   "question_text": "Texto 1: ¿Por cuántos días se prestan los libros?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Quince días"
+    },
+    {
+     "id": "b",
+     "text": "Treinta días"
+    },
+    {
+     "id": "c",
+     "text": "Siete días"
+    },
+    {
+     "id": "d",
+     "text": "Un día"
+    }
+   ],
+   "correct": "a",
+   "explanation": "El cartel indica ese plazo y permite renovar una vez.",
+   "topic_tag": "numbers_dates"
+  },
+  {
+   "position": 2,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "Tarea 1: Textos breves (A1)",
+   "passage": "Texto 1 (cartel en una biblioteca): Los libros se prestan por quince días. Se pueden renovar una vez.\nTexto 2 (mensaje): Marta, no encuentro mi paraguas. ¿Lo tienes tú? Llueve mucho. Ismael.\nTexto 3 (anuncio): Academia de idiomas. Matrícula abierta. Descuento del 20 % si te apuntas en junio.\nTexto 4 (aviso en un tren): Próxima estación: Zaragoza. Cambio de tren a Barcelona.\nTexto 5 (nota): Hijo, he ido al médico. Vuelvo a las doce. Haz los deberes. Mamá.",
+   "question_text": "Texto 2: ¿Qué busca Ismael?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Su paraguas"
+    },
+    {
+     "id": "b",
+     "text": "Su móvil"
+    },
+    {
+     "id": "c",
+     "text": "Sus llaves"
+    },
+    {
+     "id": "d",
+     "text": "Su cartera"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Ismael pregunta si Marta tiene su paraguas porque llueve.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 3,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "Tarea 1: Textos breves (A1)",
+   "passage": "Texto 1 (cartel en una biblioteca): Los libros se prestan por quince días. Se pueden renovar una vez.\nTexto 2 (mensaje): Marta, no encuentro mi paraguas. ¿Lo tienes tú? Llueve mucho. Ismael.\nTexto 3 (anuncio): Academia de idiomas. Matrícula abierta. Descuento del 20 % si te apuntas en junio.\nTexto 4 (aviso en un tren): Próxima estación: Zaragoza. Cambio de tren a Barcelona.\nTexto 5 (nota): Hijo, he ido al médico. Vuelvo a las doce. Haz los deberes. Mamá.",
+   "question_text": "Texto 3: ¿Cuánto es el descuento en junio?",
+   "options": [
+    {
+     "id": "a",
+     "text": "El diez por ciento"
+    },
+    {
+     "id": "b",
+     "text": "El cincuenta por ciento"
+    },
+    {
+     "id": "c",
+     "text": "El veinte por ciento"
+    },
+    {
+     "id": "d",
+     "text": "El cinco por ciento"
+    }
+   ],
+   "correct": "c",
+   "explanation": "El anuncio ofrece el descuento a quien se apunte en junio.",
+   "topic_tag": "numbers_dates"
+  },
+  {
+   "position": 4,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "Tarea 1: Textos breves (A1)",
+   "passage": "Texto 1 (cartel en una biblioteca): Los libros se prestan por quince días. Se pueden renovar una vez.\nTexto 2 (mensaje): Marta, no encuentro mi paraguas. ¿Lo tienes tú? Llueve mucho. Ismael.\nTexto 3 (anuncio): Academia de idiomas. Matrícula abierta. Descuento del 20 % si te apuntas en junio.\nTexto 4 (aviso en un tren): Próxima estación: Zaragoza. Cambio de tren a Barcelona.\nTexto 5 (nota): Hijo, he ido al médico. Vuelvo a las doce. Haz los deberes. Mamá.",
+   "question_text": "Texto 4: ¿Qué se puede hacer en Zaragoza?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Comer"
+    },
+    {
+     "id": "b",
+     "text": "Cambiar de tren a Barcelona"
+    },
+    {
+     "id": "c",
+     "text": "Comprar billetes"
+    },
+    {
+     "id": "d",
+     "text": "Bajar la maleta"
+    }
+   ],
+   "correct": "b",
+   "explanation": "El aviso anuncia esa conexión.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 5,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "Tarea 1: Textos breves (A1)",
+   "passage": "Texto 1 (cartel en una biblioteca): Los libros se prestan por quince días. Se pueden renovar una vez.\nTexto 2 (mensaje): Marta, no encuentro mi paraguas. ¿Lo tienes tú? Llueve mucho. Ismael.\nTexto 3 (anuncio): Academia de idiomas. Matrícula abierta. Descuento del 20 % si te apuntas en junio.\nTexto 4 (aviso en un tren): Próxima estación: Zaragoza. Cambio de tren a Barcelona.\nTexto 5 (nota): Hijo, he ido al médico. Vuelvo a las doce. Haz los deberes. Mamá.",
+   "question_text": "Texto 5: ¿Adónde ha ido la madre?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Al mercado"
+    },
+    {
+     "id": "b",
+     "text": "Al trabajo"
+    },
+    {
+     "id": "c",
+     "text": "Al médico"
+    },
+    {
+     "id": "d",
+     "text": "Al banco"
+    }
+   ],
+   "correct": "c",
+   "explanation": "La nota dice que volverá a las doce.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 6,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "Tarea 2: Un blog sobre una receta (A2)",
+   "passage": "Hoy les traigo la receta de mi sopa de tomate favorita, que aprendí de mi abuela. Es muy fácil de preparar y perfecta para los días fríos.\nIngredientes: un kilo de tomates maduros, una cebolla, dos dientes de ajo, un poco de aceite de oliva, sal, pimienta y unas hojas de albahaca. Para decorar, unos trozos de pan tostado.\nPreparación: primero, corte la cebolla y el ajo en trozos pequeños y fríalos en una olla con aceite durante cinco minutos. Después, añada los tomates troceados y cocínelos a fuego medio unos veinte minutos. Cuando estén blandos, triture todo con una batidora y agregue sal y pimienta. Sirva caliente con el pan tostado y las hojas de albahaca.\nConsejo: si le gusta más picante, puede añadir una pizca de guindilla. La sopa se conserva en la nevera hasta tres días, y también se puede congelar. ¡Buen provecho!",
+   "question_text": "¿Quién enseñó la receta a la autora?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Un cocinero"
+    },
+    {
+     "id": "b",
+     "text": "Su madre"
+    },
+    {
+     "id": "c",
+     "text": "Una amiga"
+    },
+    {
+     "id": "d",
+     "text": "Su abuela"
+    }
+   ],
+   "correct": "d",
+   "explanation": "La autora la aprendió de su abuela.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 7,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "Tarea 2: Un blog sobre una receta (A2)",
+   "passage": "Hoy les traigo la receta de mi sopa de tomate favorita, que aprendí de mi abuela. Es muy fácil de preparar y perfecta para los días fríos.\nIngredientes: un kilo de tomates maduros, una cebolla, dos dientes de ajo, un poco de aceite de oliva, sal, pimienta y unas hojas de albahaca. Para decorar, unos trozos de pan tostado.\nPreparación: primero, corte la cebolla y el ajo en trozos pequeños y fríalos en una olla con aceite durante cinco minutos. Después, añada los tomates troceados y cocínelos a fuego medio unos veinte minutos. Cuando estén blandos, triture todo con una batidora y agregue sal y pimienta. Sirva caliente con el pan tostado y las hojas de albahaca.\nConsejo: si le gusta más picante, puede añadir una pizca de guindilla. La sopa se conserva en la nevera hasta tres días, y también se puede congelar. ¡Buen provecho!",
+   "question_text": "¿Cuántos kilos de tomates se necesitan?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Medio kilo"
+    },
+    {
+     "id": "b",
+     "text": "Dos kilos"
+    },
+    {
+     "id": "c",
+     "text": "Un kilo"
+    },
+    {
+     "id": "d",
+     "text": "Cinco kilos"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Es el ingrediente principal de la sopa.",
+   "topic_tag": "numbers_dates"
+  },
+  {
+   "position": 8,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "Tarea 2: Un blog sobre una receta (A2)",
+   "passage": "Hoy les traigo la receta de mi sopa de tomate favorita, que aprendí de mi abuela. Es muy fácil de preparar y perfecta para los días fríos.\nIngredientes: un kilo de tomates maduros, una cebolla, dos dientes de ajo, un poco de aceite de oliva, sal, pimienta y unas hojas de albahaca. Para decorar, unos trozos de pan tostado.\nPreparación: primero, corte la cebolla y el ajo en trozos pequeños y fríalos en una olla con aceite durante cinco minutos. Después, añada los tomates troceados y cocínelos a fuego medio unos veinte minutos. Cuando estén blandos, triture todo con una batidora y agregue sal y pimienta. Sirva caliente con el pan tostado y las hojas de albahaca.\nConsejo: si le gusta más picante, puede añadir una pizca de guindilla. La sopa se conserva en la nevera hasta tres días, y también se puede congelar. ¡Buen provecho!",
+   "question_text": "¿Cuánto tiempo se cocinan los tomates?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Cinco minutos"
+    },
+    {
+     "id": "b",
+     "text": "Unos veinte minutos"
+    },
+    {
+     "id": "c",
+     "text": "Una hora"
+    },
+    {
+     "id": "d",
+     "text": "Dos horas"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Se cocinan a fuego medio tras añadirlos.",
+   "topic_tag": "numbers_dates"
+  },
+  {
+   "position": 9,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "Tarea 2: Un blog sobre una receta (A2)",
+   "passage": "Hoy les traigo la receta de mi sopa de tomate favorita, que aprendí de mi abuela. Es muy fácil de preparar y perfecta para los días fríos.\nIngredientes: un kilo de tomates maduros, una cebolla, dos dientes de ajo, un poco de aceite de oliva, sal, pimienta y unas hojas de albahaca. Para decorar, unos trozos de pan tostado.\nPreparación: primero, corte la cebolla y el ajo en trozos pequeños y fríalos en una olla con aceite durante cinco minutos. Después, añada los tomates troceados y cocínelos a fuego medio unos veinte minutos. Cuando estén blandos, triture todo con una batidora y agregue sal y pimienta. Sirva caliente con el pan tostado y las hojas de albahaca.\nConsejo: si le gusta más picante, puede añadir una pizca de guindilla. La sopa se conserva en la nevera hasta tres días, y también se puede congelar. ¡Buen provecho!",
+   "question_text": "¿Cómo se tritura la sopa?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Con una batidora"
+    },
+    {
+     "id": "b",
+     "text": "Con las manos"
+    },
+    {
+     "id": "c",
+     "text": "Con un cuchillo"
+    },
+    {
+     "id": "d",
+     "text": "No se tritura"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Se hace cuando los tomates están blandos.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 10,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "Tarea 2: Un blog sobre una receta (A2)",
+   "passage": "Hoy les traigo la receta de mi sopa de tomate favorita, que aprendí de mi abuela. Es muy fácil de preparar y perfecta para los días fríos.\nIngredientes: un kilo de tomates maduros, una cebolla, dos dientes de ajo, un poco de aceite de oliva, sal, pimienta y unas hojas de albahaca. Para decorar, unos trozos de pan tostado.\nPreparación: primero, corte la cebolla y el ajo en trozos pequeños y fríalos en una olla con aceite durante cinco minutos. Después, añada los tomates troceados y cocínelos a fuego medio unos veinte minutos. Cuando estén blandos, triture todo con una batidora y agregue sal y pimienta. Sirva caliente con el pan tostado y las hojas de albahaca.\nConsejo: si le gusta más picante, puede añadir una pizca de guindilla. La sopa se conserva en la nevera hasta tres días, y también se puede congelar. ¡Buen provecho!",
+   "question_text": "¿Cuánto tiempo se conserva en la nevera?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Un día"
+    },
+    {
+     "id": "b",
+     "text": "Una semana"
+    },
+    {
+     "id": "c",
+     "text": "Hasta tres días"
+    },
+    {
+     "id": "d",
+     "text": "Un mes"
+    }
+   ],
+   "correct": "c",
+   "explanation": "También se puede congelar.",
+   "topic_tag": "numbers_dates"
+  },
+  {
+   "position": 11,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "Tarea 3: Tres opiniones sobre las ciudades grandes (B1)",
+   "passage": "OPINIÓN A: Vivo en Madrid desde siempre y no me imagino viviendo en otro sitio. Hay mil cosas que hacer: teatros, museos, restaurantes... Además, el transporte público es excelente y encuentro trabajo con facilidad. Lo malo es el ruido y los precios de la vivienda.\nOPINIÓN B: Me mudé a un pueblo pequeño hace dos años y soy muy feliz. Aquí el aire es limpio, todos nos conocemos y el ritmo de vida es tranquilo. Lo único que echo de menos es tener cines y tiendas cerca; para eso hay que viajar media hora.\nOPINIÓN C: Para mí, lo ideal es vivir en una ciudad mediana. No hay tanto tráfico como en las grandes, pero tampoco falta de servicios. Puedo ir andando a casi todos los sitios, y el campo está cerca para pasear los fines de semana.",
+   "question_text": "¿Quién valora el transporte público y las oportunidades de trabajo?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Opinión A"
+    },
+    {
+     "id": "b",
+     "text": "Opinión B"
+    },
+    {
+     "id": "c",
+     "text": "Opinión C"
+    }
+   ],
+   "correct": "a",
+   "explanation": "La opinión A los menciona como grandes ventajas.",
+   "topic_tag": "matching_info"
+  },
+  {
+   "position": 12,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "Tarea 3: Tres opiniones sobre las ciudades grandes (B1)",
+   "passage": "OPINIÓN A: Vivo en Madrid desde siempre y no me imagino viviendo en otro sitio. Hay mil cosas que hacer: teatros, museos, restaurantes... Además, el transporte público es excelente y encuentro trabajo con facilidad. Lo malo es el ruido y los precios de la vivienda.\nOPINIÓN B: Me mudé a un pueblo pequeño hace dos años y soy muy feliz. Aquí el aire es limpio, todos nos conocemos y el ritmo de vida es tranquilo. Lo único que echo de menos es tener cines y tiendas cerca; para eso hay que viajar media hora.\nOPINIÓN C: Para mí, lo ideal es vivir en una ciudad mediana. No hay tanto tráfico como en las grandes, pero tampoco falta de servicios. Puedo ir andando a casi todos los sitios, y el campo está cerca para pasear los fines de semana.",
+   "question_text": "¿Quién destaca el aire limpio y el ritmo tranquilo?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Opinión A"
+    },
+    {
+     "id": "b",
+     "text": "Opinión B"
+    },
+    {
+     "id": "c",
+     "text": "Opinión C"
+    }
+   ],
+   "correct": "b",
+   "explanation": "La opinión B vive en un pueblo pequeño.",
+   "topic_tag": "matching_info"
+  },
+  {
+   "position": 13,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "Tarea 3: Tres opiniones sobre las ciudades grandes (B1)",
+   "passage": "OPINIÓN A: Vivo en Madrid desde siempre y no me imagino viviendo en otro sitio. Hay mil cosas que hacer: teatros, museos, restaurantes... Además, el transporte público es excelente y encuentro trabajo con facilidad. Lo malo es el ruido y los precios de la vivienda.\nOPINIÓN B: Me mudé a un pueblo pequeño hace dos años y soy muy feliz. Aquí el aire es limpio, todos nos conocemos y el ritmo de vida es tranquilo. Lo único que echo de menos es tener cines y tiendas cerca; para eso hay que viajar media hora.\nOPINIÓN C: Para mí, lo ideal es vivir en una ciudad mediana. No hay tanto tráfico como en las grandes, pero tampoco falta de servicios. Puedo ir andando a casi todos los sitios, y el campo está cerca para pasear los fines de semana.",
+   "question_text": "¿Quién prefiere una ciudad mediana?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Opinión A"
+    },
+    {
+     "id": "b",
+     "text": "Opinión B"
+    },
+    {
+     "id": "c",
+     "text": "Opinión C"
+    }
+   ],
+   "correct": "c",
+   "explanation": "La opinión C la considera la opción ideal.",
+   "topic_tag": "matching_info"
+  },
+  {
+   "position": 14,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "Tarea 3: Tres opiniones sobre las ciudades grandes (B1)",
+   "passage": "OPINIÓN A: Vivo en Madrid desde siempre y no me imagino viviendo en otro sitio. Hay mil cosas que hacer: teatros, museos, restaurantes... Además, el transporte público es excelente y encuentro trabajo con facilidad. Lo malo es el ruido y los precios de la vivienda.\nOPINIÓN B: Me mudé a un pueblo pequeño hace dos años y soy muy feliz. Aquí el aire es limpio, todos nos conocemos y el ritmo de vida es tranquilo. Lo único que echo de menos es tener cines y tiendas cerca; para eso hay que viajar media hora.\nOPINIÓN C: Para mí, lo ideal es vivir en una ciudad mediana. No hay tanto tráfico como en las grandes, pero tampoco falta de servicios. Puedo ir andando a casi todos los sitios, y el campo está cerca para pasear los fines de semana.",
+   "question_text": "¿Quién se queja del precio de la vivienda?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Opinión A"
+    },
+    {
+     "id": "b",
+     "text": "Opinión B"
+    },
+    {
+     "id": "c",
+     "text": "Opinión C"
+    }
+   ],
+   "correct": "a",
+   "explanation": "La opinión A habla de ruido y precios altos.",
+   "topic_tag": "matching_info"
+  },
+  {
+   "position": 15,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "Tarea 3: Tres opiniones sobre las ciudades grandes (B1)",
+   "passage": "OPINIÓN A: Vivo en Madrid desde siempre y no me imagino viviendo en otro sitio. Hay mil cosas que hacer: teatros, museos, restaurantes... Además, el transporte público es excelente y encuentro trabajo con facilidad. Lo malo es el ruido y los precios de la vivienda.\nOPINIÓN B: Me mudé a un pueblo pequeño hace dos años y soy muy feliz. Aquí el aire es limpio, todos nos conocemos y el ritmo de vida es tranquilo. Lo único que echo de menos es tener cines y tiendas cerca; para eso hay que viajar media hora.\nOPINIÓN C: Para mí, lo ideal es vivir en una ciudad mediana. No hay tanto tráfico como en las grandes, pero tampoco falta de servicios. Puedo ir andando a casi todos los sitios, y el campo está cerca para pasear los fines de semana.",
+   "question_text": "¿Quién echa de menos cines y tiendas cerca?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Opinión A"
+    },
+    {
+     "id": "b",
+     "text": "Opinión B"
+    },
+    {
+     "id": "c",
+     "text": "Opinión C"
+    }
+   ],
+   "correct": "b",
+   "explanation": "La opinión B debe viajar media hora para ello.",
+   "topic_tag": "matching_info"
+  },
+  {
+   "position": 16,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "Tarea 3: Tres opiniones sobre las ciudades grandes (B1)",
+   "passage": "OPINIÓN A: Vivo en Madrid desde siempre y no me imagino viviendo en otro sitio. Hay mil cosas que hacer: teatros, museos, restaurantes... Además, el transporte público es excelente y encuentro trabajo con facilidad. Lo malo es el ruido y los precios de la vivienda.\nOPINIÓN B: Me mudé a un pueblo pequeño hace dos años y soy muy feliz. Aquí el aire es limpio, todos nos conocemos y el ritmo de vida es tranquilo. Lo único que echo de menos es tener cines y tiendas cerca; para eso hay que viajar media hora.\nOPINIÓN C: Para mí, lo ideal es vivir en una ciudad mediana. No hay tanto tráfico como en las grandes, pero tampoco falta de servicios. Puedo ir andando a casi todos los sitios, y el campo está cerca para pasear los fines de semana.",
+   "question_text": "¿Quién puede ir andando a casi todos los sitios?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Opinión A"
+    },
+    {
+     "id": "b",
+     "text": "Opinión B"
+    },
+    {
+     "id": "c",
+     "text": "Opinión C"
+    }
+   ],
+   "correct": "c",
+   "explanation": "La opinión C valora la comodidad de la ciudad mediana.",
+   "topic_tag": "matching_info"
+  },
+  {
+   "position": 17,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "Tarea 3: Tres opiniones sobre las ciudades grandes (B1)",
+   "passage": "OPINIÓN A: Vivo en Madrid desde siempre y no me imagino viviendo en otro sitio. Hay mil cosas que hacer: teatros, museos, restaurantes... Además, el transporte público es excelente y encuentro trabajo con facilidad. Lo malo es el ruido y los precios de la vivienda.\nOPINIÓN B: Me mudé a un pueblo pequeño hace dos años y soy muy feliz. Aquí el aire es limpio, todos nos conocemos y el ritmo de vida es tranquilo. Lo único que echo de menos es tener cines y tiendas cerca; para eso hay que viajar media hora.\nOPINIÓN C: Para mí, lo ideal es vivir en una ciudad mediana. No hay tanto tráfico como en las grandes, pero tampoco falta de servicios. Puedo ir andando a casi todos los sitios, y el campo está cerca para pasear los fines de semana.",
+   "question_text": "¿Quién ha vivido siempre en la misma ciudad?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Opinión A"
+    },
+    {
+     "id": "b",
+     "text": "Opinión B"
+    },
+    {
+     "id": "c",
+     "text": "Opinión C"
+    }
+   ],
+   "correct": "a",
+   "explanation": "La opinión A no se imagina viviendo en otro sitio.",
+   "topic_tag": "matching_info"
+  },
+  {
+   "position": 18,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "Tarea 3: Tres opiniones sobre las ciudades grandes (B1)",
+   "passage": "OPINIÓN A: Vivo en Madrid desde siempre y no me imagino viviendo en otro sitio. Hay mil cosas que hacer: teatros, museos, restaurantes... Además, el transporte público es excelente y encuentro trabajo con facilidad. Lo malo es el ruido y los precios de la vivienda.\nOPINIÓN B: Me mudé a un pueblo pequeño hace dos años y soy muy feliz. Aquí el aire es limpio, todos nos conocemos y el ritmo de vida es tranquilo. Lo único que echo de menos es tener cines y tiendas cerca; para eso hay que viajar media hora.\nOPINIÓN C: Para mí, lo ideal es vivir en una ciudad mediana. No hay tanto tráfico como en las grandes, pero tampoco falta de servicios. Puedo ir andando a casi todos los sitios, y el campo está cerca para pasear los fines de semana.",
+   "question_text": "¿Quién se mudó hace dos años?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Opinión A"
+    },
+    {
+     "id": "b",
+     "text": "Opinión B"
+    },
+    {
+     "id": "c",
+     "text": "Opinión C"
+    }
+   ],
+   "correct": "b",
+   "explanation": "La opinión B cambió de lugar de residencia.",
+   "topic_tag": "matching_info"
+  },
+  {
+   "position": 19,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "Tarea 4: Un artículo sobre el sueño de los adolescentes (B2)",
+   "passage": "Dormir es esencial para el desarrollo, pero los adolescentes españoles duermen, en promedio, entre una y dos horas menos de las recomendadas, que son entre ocho y diez. Los expertos advierten de las consecuencias: menor rendimiento escolar, más irritabilidad y mayor riesgo de problemas de salud mental.\nLas causas son varias. Por un lado, durante la adolescencia el reloj biológico se retrasa de forma natural, de manera que los jóvenes tienden a acostarse más tarde y a despertarse más tarde. Por otro, el uso de pantallas por la noche reduce la producción de melatonina y estimula el cerebro. A esto se suman las actividades extraescolares y los horarios de clase, que a menudo empiezan demasiado temprano.\nAlgunos países han experimentado con retrasar el inicio de las clases. Los resultados son alentadores: los estudiantes duermen más, mejoran sus notas y tienen menos retrasos y ausencias. No obstante, esta medida plantea dificultades logísticas, como la coordinación con los horarios laborales de los padres o el transporte escolar.\nLos especialistas aconsejan, entretanto, establecer rutinas regulares de sueño, evitar las pantallas al menos una hora antes de acostarse y no consumir bebidas con cafeína por la tarde. La clave, subrayan, es que familias y escuelas tomen conciencia de que el sueño no es un lujo, sino una necesidad.",
+   "question_text": "¿Cuántas horas recomendadas de sueño se citan para adolescentes?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Entre seis y siete"
+    },
+    {
+     "id": "b",
+     "text": "Entre ocho y diez"
+    },
+    {
+     "id": "c",
+     "text": "Entre doce y catorce"
+    },
+    {
+     "id": "d",
+     "text": "Entre cuatro y cinco"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Duermen entre una y dos horas menos de lo recomendado.",
+   "topic_tag": "numbers_dates"
+  },
+  {
+   "position": 20,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "Tarea 4: Un artículo sobre el sueño de los adolescentes (B2)",
+   "passage": "Dormir es esencial para el desarrollo, pero los adolescentes españoles duermen, en promedio, entre una y dos horas menos de las recomendadas, que son entre ocho y diez. Los expertos advierten de las consecuencias: menor rendimiento escolar, más irritabilidad y mayor riesgo de problemas de salud mental.\nLas causas son varias. Por un lado, durante la adolescencia el reloj biológico se retrasa de forma natural, de manera que los jóvenes tienden a acostarse más tarde y a despertarse más tarde. Por otro, el uso de pantallas por la noche reduce la producción de melatonina y estimula el cerebro. A esto se suman las actividades extraescolares y los horarios de clase, que a menudo empiezan demasiado temprano.\nAlgunos países han experimentado con retrasar el inicio de las clases. Los resultados son alentadores: los estudiantes duermen más, mejoran sus notas y tienen menos retrasos y ausencias. No obstante, esta medida plantea dificultades logísticas, como la coordinación con los horarios laborales de los padres o el transporte escolar.\nLos especialistas aconsejan, entretanto, establecer rutinas regulares de sueño, evitar las pantallas al menos una hora antes de acostarse y no consumir bebidas con cafeína por la tarde. La clave, subrayan, es que familias y escuelas tomen conciencia de que el sueño no es un lujo, sino una necesidad.",
+   "question_text": "¿Qué consecuencia tiene dormir poco?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Más energía"
+    },
+    {
+     "id": "b",
+     "text": "Menor rendimiento escolar e irritabilidad"
+    },
+    {
+     "id": "c",
+     "text": "Mejores notas"
+    },
+    {
+     "id": "d",
+     "text": "Menos estrés"
+    }
+   ],
+   "correct": "b",
+   "explanation": "El texto lo enumera junto a riesgos de salud mental.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 21,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "Tarea 4: Un artículo sobre el sueño de los adolescentes (B2)",
+   "passage": "Dormir es esencial para el desarrollo, pero los adolescentes españoles duermen, en promedio, entre una y dos horas menos de las recomendadas, que son entre ocho y diez. Los expertos advierten de las consecuencias: menor rendimiento escolar, más irritabilidad y mayor riesgo de problemas de salud mental.\nLas causas son varias. Por un lado, durante la adolescencia el reloj biológico se retrasa de forma natural, de manera que los jóvenes tienden a acostarse más tarde y a despertarse más tarde. Por otro, el uso de pantallas por la noche reduce la producción de melatonina y estimula el cerebro. A esto se suman las actividades extraescolares y los horarios de clase, que a menudo empiezan demasiado temprano.\nAlgunos países han experimentado con retrasar el inicio de las clases. Los resultados son alentadores: los estudiantes duermen más, mejoran sus notas y tienen menos retrasos y ausencias. No obstante, esta medida plantea dificultades logísticas, como la coordinación con los horarios laborales de los padres o el transporte escolar.\nLos especialistas aconsejan, entretanto, establecer rutinas regulares de sueño, evitar las pantallas al menos una hora antes de acostarse y no consumir bebidas con cafeína por la tarde. La clave, subrayan, es que familias y escuelas tomen conciencia de que el sueño no es un lujo, sino una necesidad.",
+   "question_text": "¿Qué ocurre con el reloj biológico en la adolescencia?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Se adelanta"
+    },
+    {
+     "id": "b",
+     "text": "Se detiene"
+    },
+    {
+     "id": "c",
+     "text": "Se retrasa de forma natural"
+    },
+    {
+     "id": "d",
+     "text": "No cambia"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Los jóvenes tienden a acostarse y levantarse más tarde.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 22,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "Tarea 4: Un artículo sobre el sueño de los adolescentes (B2)",
+   "passage": "Dormir es esencial para el desarrollo, pero los adolescentes españoles duermen, en promedio, entre una y dos horas menos de las recomendadas, que son entre ocho y diez. Los expertos advierten de las consecuencias: menor rendimiento escolar, más irritabilidad y mayor riesgo de problemas de salud mental.\nLas causas son varias. Por un lado, durante la adolescencia el reloj biológico se retrasa de forma natural, de manera que los jóvenes tienden a acostarse más tarde y a despertarse más tarde. Por otro, el uso de pantallas por la noche reduce la producción de melatonina y estimula el cerebro. A esto se suman las actividades extraescolares y los horarios de clase, que a menudo empiezan demasiado temprano.\nAlgunos países han experimentado con retrasar el inicio de las clases. Los resultados son alentadores: los estudiantes duermen más, mejoran sus notas y tienen menos retrasos y ausencias. No obstante, esta medida plantea dificultades logísticas, como la coordinación con los horarios laborales de los padres o el transporte escolar.\nLos especialistas aconsejan, entretanto, establecer rutinas regulares de sueño, evitar las pantallas al menos una hora antes de acostarse y no consumir bebidas con cafeína por la tarde. La clave, subrayan, es que familias y escuelas tomen conciencia de que el sueño no es un lujo, sino una necesidad.",
+   "question_text": "¿Cómo afectan las pantallas por la noche?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Aumentan la melatonina"
+    },
+    {
+     "id": "b",
+     "text": "Relajan"
+    },
+    {
+     "id": "c",
+     "text": "No afectan"
+    },
+    {
+     "id": "d",
+     "text": "Reducen la producción de melatonina y estimulan el cerebro"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Es una causa importante del problema.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 23,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "Tarea 4: Un artículo sobre el sueño de los adolescentes (B2)",
+   "passage": "Dormir es esencial para el desarrollo, pero los adolescentes españoles duermen, en promedio, entre una y dos horas menos de las recomendadas, que son entre ocho y diez. Los expertos advierten de las consecuencias: menor rendimiento escolar, más irritabilidad y mayor riesgo de problemas de salud mental.\nLas causas son varias. Por un lado, durante la adolescencia el reloj biológico se retrasa de forma natural, de manera que los jóvenes tienden a acostarse más tarde y a despertarse más tarde. Por otro, el uso de pantallas por la noche reduce la producción de melatonina y estimula el cerebro. A esto se suman las actividades extraescolares y los horarios de clase, que a menudo empiezan demasiado temprano.\nAlgunos países han experimentado con retrasar el inicio de las clases. Los resultados son alentadores: los estudiantes duermen más, mejoran sus notas y tienen menos retrasos y ausencias. No obstante, esta medida plantea dificultades logísticas, como la coordinación con los horarios laborales de los padres o el transporte escolar.\nLos especialistas aconsejan, entretanto, establecer rutinas regulares de sueño, evitar las pantallas al menos una hora antes de acostarse y no consumir bebidas con cafeína por la tarde. La clave, subrayan, es que familias y escuelas tomen conciencia de que el sueño no es un lujo, sino una necesidad.",
+   "question_text": "¿Qué se ha observado al retrasar el inicio de las clases?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Los estudiantes duermen más y mejoran sus notas"
+    },
+    {
+     "id": "b",
+     "text": "Duermen menos"
+    },
+    {
+     "id": "c",
+     "text": "Se ausentan más"
+    },
+    {
+     "id": "d",
+     "text": "Pierden clases"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Los resultados son alentadores.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 24,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "Tarea 4: Un artículo sobre el sueño de los adolescentes (B2)",
+   "passage": "Dormir es esencial para el desarrollo, pero los adolescentes españoles duermen, en promedio, entre una y dos horas menos de las recomendadas, que son entre ocho y diez. Los expertos advierten de las consecuencias: menor rendimiento escolar, más irritabilidad y mayor riesgo de problemas de salud mental.\nLas causas son varias. Por un lado, durante la adolescencia el reloj biológico se retrasa de forma natural, de manera que los jóvenes tienden a acostarse más tarde y a despertarse más tarde. Por otro, el uso de pantallas por la noche reduce la producción de melatonina y estimula el cerebro. A esto se suman las actividades extraescolares y los horarios de clase, que a menudo empiezan demasiado temprano.\nAlgunos países han experimentado con retrasar el inicio de las clases. Los resultados son alentadores: los estudiantes duermen más, mejoran sus notas y tienen menos retrasos y ausencias. No obstante, esta medida plantea dificultades logísticas, como la coordinación con los horarios laborales de los padres o el transporte escolar.\nLos especialistas aconsejan, entretanto, establecer rutinas regulares de sueño, evitar las pantallas al menos una hora antes de acostarse y no consumir bebidas con cafeína por la tarde. La clave, subrayan, es que familias y escuelas tomen conciencia de que el sueño no es un lujo, sino una necesidad.",
+   "question_text": "¿Qué dificultad plantea esta medida?",
+   "options": [
+    {
+     "id": "a",
+     "text": "La falta de profesores"
+    },
+    {
+     "id": "b",
+     "text": "La coordinación con horarios laborales y transporte"
+    },
+    {
+     "id": "c",
+     "text": "El coste"
+    },
+    {
+     "id": "d",
+     "text": "Las notas"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Son problemas logísticos.",
+   "topic_tag": "inference"
+  },
+  {
+   "position": 25,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "Tarea 4: Un artículo sobre el sueño de los adolescentes (B2)",
+   "passage": "Dormir es esencial para el desarrollo, pero los adolescentes españoles duermen, en promedio, entre una y dos horas menos de las recomendadas, que son entre ocho y diez. Los expertos advierten de las consecuencias: menor rendimiento escolar, más irritabilidad y mayor riesgo de problemas de salud mental.\nLas causas son varias. Por un lado, durante la adolescencia el reloj biológico se retrasa de forma natural, de manera que los jóvenes tienden a acostarse más tarde y a despertarse más tarde. Por otro, el uso de pantallas por la noche reduce la producción de melatonina y estimula el cerebro. A esto se suman las actividades extraescolares y los horarios de clase, que a menudo empiezan demasiado temprano.\nAlgunos países han experimentado con retrasar el inicio de las clases. Los resultados son alentadores: los estudiantes duermen más, mejoran sus notas y tienen menos retrasos y ausencias. No obstante, esta medida plantea dificultades logísticas, como la coordinación con los horarios laborales de los padres o el transporte escolar.\nLos especialistas aconsejan, entretanto, establecer rutinas regulares de sueño, evitar las pantallas al menos una hora antes de acostarse y no consumir bebidas con cafeína por la tarde. La clave, subrayan, es que familias y escuelas tomen conciencia de que el sueño no es un lujo, sino una necesidad.",
+   "question_text": "¿Qué aconsejan los especialistas?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Dormir de día"
+    },
+    {
+     "id": "b",
+     "text": "Tomar café"
+    },
+    {
+     "id": "c",
+     "text": "Rutinas regulares, evitar pantallas una hora antes y no tomar cafeína por la tarde"
+    },
+    {
+     "id": "d",
+     "text": "Acostarse tarde"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Son consejos prácticos entretanto.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 26,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "Tarea 4: Un artículo sobre el sueño de los adolescentes (B2)",
+   "passage": "Dormir es esencial para el desarrollo, pero los adolescentes españoles duermen, en promedio, entre una y dos horas menos de las recomendadas, que son entre ocho y diez. Los expertos advierten de las consecuencias: menor rendimiento escolar, más irritabilidad y mayor riesgo de problemas de salud mental.\nLas causas son varias. Por un lado, durante la adolescencia el reloj biológico se retrasa de forma natural, de manera que los jóvenes tienden a acostarse más tarde y a despertarse más tarde. Por otro, el uso de pantallas por la noche reduce la producción de melatonina y estimula el cerebro. A esto se suman las actividades extraescolares y los horarios de clase, que a menudo empiezan demasiado temprano.\nAlgunos países han experimentado con retrasar el inicio de las clases. Los resultados son alentadores: los estudiantes duermen más, mejoran sus notas y tienen menos retrasos y ausencias. No obstante, esta medida plantea dificultades logísticas, como la coordinación con los horarios laborales de los padres o el transporte escolar.\nLos especialistas aconsejan, entretanto, establecer rutinas regulares de sueño, evitar las pantallas al menos una hora antes de acostarse y no consumir bebidas con cafeína por la tarde. La clave, subrayan, es que familias y escuelas tomen conciencia de que el sueño no es un lujo, sino una necesidad.",
+   "question_text": "¿Cuál es la idea principal del texto?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Hay que prohibir pantallas"
+    },
+    {
+     "id": "b",
+     "text": "Los adolescentes duermen demasiado"
+    },
+    {
+     "id": "c",
+     "text": "El sueño no importa"
+    },
+    {
+     "id": "d",
+     "text": "El sueño de los adolescentes es insuficiente y requiere atención de familias y escuelas"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Resume causas, soluciones y consejos.",
+   "topic_tag": "main_idea"
+  },
+  {
+   "position": 27,
+   "category": "reading",
+   "group": "r5",
+   "group_title": "Tarea 5: Un artículo de opinión sobre el tiempo libre (C1)",
+   "passage": "En una sociedad que valora la productividad por encima de casi todo, el ocio corre el riesgo de convertirse en una prolongación del trabajo. Se estudia inglés en el tren, se escuchan podcasts formativos mientras se corre y hasta las vacaciones se planifican como si fueran proyectos con objetivos medibles. Cabe preguntarse si hemos olvidado una idea muy antigua: que el descanso verdadero consiste en hacer cosas por el simple placer de hacerlas.\nLos filósofos clásicos distinguían entre el tiempo dedicado a lo útil y aquel que se dedica a lo que es valioso en sí mismo. Para ellos, la contemplación, la conversación o el juego no necesitaban justificación alguna. Esa tradición contrasta con la actual obsesión por optimizar cada minuto, que paradójicamente genera más estrés que bienestar.\nLa investigación psicológica ofrece indicios en esa dirección. Las personas que dedican tiempo a actividades «improductivas», como pasear sin rumbo o conversar sin prisa, declaran niveles superiores de satisfacción vital y mayor creatividad. El aburrimiento mismo, tan temido, parece cumplir una función: deja que la mente divague y establezca asociaciones inesperadas.\nPor supuesto, no se trata de menospreciar el esfuerzo ni la disciplina. Pero conviene defender un espacio donde no se rindan cuentas, donde no se mida ni se mejore nada. En una época de agendas saturadas y notificaciones constantes, quizá el gesto más subversivo sea, sencillamente, no hacer nada con sentido útil.",
+   "question_text": "¿Qué riesgo corre el ocio, según el autor?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Convertirse en una prolongación del trabajo"
+    },
+    {
+     "id": "b",
+     "text": "Desaparecer"
+    },
+    {
+     "id": "c",
+     "text": "Ser demasiado barato"
+    },
+    {
+     "id": "d",
+     "text": "Ser aburrido"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Se planifica como un proyecto con objetivos.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 28,
+   "category": "reading",
+   "group": "r5",
+   "group_title": "Tarea 5: Un artículo de opinión sobre el tiempo libre (C1)",
+   "passage": "En una sociedad que valora la productividad por encima de casi todo, el ocio corre el riesgo de convertirse en una prolongación del trabajo. Se estudia inglés en el tren, se escuchan podcasts formativos mientras se corre y hasta las vacaciones se planifican como si fueran proyectos con objetivos medibles. Cabe preguntarse si hemos olvidado una idea muy antigua: que el descanso verdadero consiste en hacer cosas por el simple placer de hacerlas.\nLos filósofos clásicos distinguían entre el tiempo dedicado a lo útil y aquel que se dedica a lo que es valioso en sí mismo. Para ellos, la contemplación, la conversación o el juego no necesitaban justificación alguna. Esa tradición contrasta con la actual obsesión por optimizar cada minuto, que paradójicamente genera más estrés que bienestar.\nLa investigación psicológica ofrece indicios en esa dirección. Las personas que dedican tiempo a actividades «improductivas», como pasear sin rumbo o conversar sin prisa, declaran niveles superiores de satisfacción vital y mayor creatividad. El aburrimiento mismo, tan temido, parece cumplir una función: deja que la mente divague y establezca asociaciones inesperadas.\nPor supuesto, no se trata de menospreciar el esfuerzo ni la disciplina. Pero conviene defender un espacio donde no se rindan cuentas, donde no se mida ni se mejore nada. En una época de agendas saturadas y notificaciones constantes, quizá el gesto más subversivo sea, sencillamente, no hacer nada con sentido útil.",
+   "question_text": "¿Qué idea antigua cree el autor que hemos olvidado?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Que hay que trabajar más"
+    },
+    {
+     "id": "b",
+     "text": "Que el descanso verdadero es hacer cosas por puro placer"
+    },
+    {
+     "id": "c",
+     "text": "Que el ocio es peligroso"
+    },
+    {
+     "id": "d",
+     "text": "Que hay que planificar"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Lo plantea como una pregunta retórica.",
+   "topic_tag": "inference"
+  },
+  {
+   "position": 29,
+   "category": "reading",
+   "group": "r5",
+   "group_title": "Tarea 5: Un artículo de opinión sobre el tiempo libre (C1)",
+   "passage": "En una sociedad que valora la productividad por encima de casi todo, el ocio corre el riesgo de convertirse en una prolongación del trabajo. Se estudia inglés en el tren, se escuchan podcasts formativos mientras se corre y hasta las vacaciones se planifican como si fueran proyectos con objetivos medibles. Cabe preguntarse si hemos olvidado una idea muy antigua: que el descanso verdadero consiste en hacer cosas por el simple placer de hacerlas.\nLos filósofos clásicos distinguían entre el tiempo dedicado a lo útil y aquel que se dedica a lo que es valioso en sí mismo. Para ellos, la contemplación, la conversación o el juego no necesitaban justificación alguna. Esa tradición contrasta con la actual obsesión por optimizar cada minuto, que paradójicamente genera más estrés que bienestar.\nLa investigación psicológica ofrece indicios en esa dirección. Las personas que dedican tiempo a actividades «improductivas», como pasear sin rumbo o conversar sin prisa, declaran niveles superiores de satisfacción vital y mayor creatividad. El aburrimiento mismo, tan temido, parece cumplir una función: deja que la mente divague y establezca asociaciones inesperadas.\nPor supuesto, no se trata de menospreciar el esfuerzo ni la disciplina. Pero conviene defender un espacio donde no se rindan cuentas, donde no se mida ni se mejore nada. En una época de agendas saturadas y notificaciones constantes, quizá el gesto más subversivo sea, sencillamente, no hacer nada con sentido útil.",
+   "question_text": "¿Qué distinguían los filósofos clásicos?",
+   "options": [
+    {
+     "id": "a",
+     "text": "El día y la noche"
+    },
+    {
+     "id": "b",
+     "text": "El trabajo y el sueño"
+    },
+    {
+     "id": "c",
+     "text": "Lo útil y lo valioso en sí mismo"
+    },
+    {
+     "id": "d",
+     "text": "La riqueza y la pobreza"
+    }
+   ],
+   "correct": "c",
+   "explanation": "La contemplación o el juego no necesitaban justificación.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 30,
+   "category": "reading",
+   "group": "r5",
+   "group_title": "Tarea 5: Un artículo de opinión sobre el tiempo libre (C1)",
+   "passage": "En una sociedad que valora la productividad por encima de casi todo, el ocio corre el riesgo de convertirse en una prolongación del trabajo. Se estudia inglés en el tren, se escuchan podcasts formativos mientras se corre y hasta las vacaciones se planifican como si fueran proyectos con objetivos medibles. Cabe preguntarse si hemos olvidado una idea muy antigua: que el descanso verdadero consiste en hacer cosas por el simple placer de hacerlas.\nLos filósofos clásicos distinguían entre el tiempo dedicado a lo útil y aquel que se dedica a lo que es valioso en sí mismo. Para ellos, la contemplación, la conversación o el juego no necesitaban justificación alguna. Esa tradición contrasta con la actual obsesión por optimizar cada minuto, que paradójicamente genera más estrés que bienestar.\nLa investigación psicológica ofrece indicios en esa dirección. Las personas que dedican tiempo a actividades «improductivas», como pasear sin rumbo o conversar sin prisa, declaran niveles superiores de satisfacción vital y mayor creatividad. El aburrimiento mismo, tan temido, parece cumplir una función: deja que la mente divague y establezca asociaciones inesperadas.\nPor supuesto, no se trata de menospreciar el esfuerzo ni la disciplina. Pero conviene defender un espacio donde no se rindan cuentas, donde no se mida ni se mejore nada. En una época de agendas saturadas y notificaciones constantes, quizá el gesto más subversivo sea, sencillamente, no hacer nada con sentido útil.",
+   "question_text": "¿Qué genera la obsesión por optimizar cada minuto?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Más bienestar"
+    },
+    {
+     "id": "b",
+     "text": "Más silencio"
+    },
+    {
+     "id": "c",
+     "text": "Más tiempo"
+    },
+    {
+     "id": "d",
+     "text": "Más estrés"
+    }
+   ],
+   "correct": "d",
+   "explanation": "El autor señala una paradoja.",
+   "topic_tag": "inference"
+  },
+  {
+   "position": 31,
+   "category": "reading",
+   "group": "r5",
+   "group_title": "Tarea 5: Un artículo de opinión sobre el tiempo libre (C1)",
+   "passage": "En una sociedad que valora la productividad por encima de casi todo, el ocio corre el riesgo de convertirse en una prolongación del trabajo. Se estudia inglés en el tren, se escuchan podcasts formativos mientras se corre y hasta las vacaciones se planifican como si fueran proyectos con objetivos medibles. Cabe preguntarse si hemos olvidado una idea muy antigua: que el descanso verdadero consiste en hacer cosas por el simple placer de hacerlas.\nLos filósofos clásicos distinguían entre el tiempo dedicado a lo útil y aquel que se dedica a lo que es valioso en sí mismo. Para ellos, la contemplación, la conversación o el juego no necesitaban justificación alguna. Esa tradición contrasta con la actual obsesión por optimizar cada minuto, que paradójicamente genera más estrés que bienestar.\nLa investigación psicológica ofrece indicios en esa dirección. Las personas que dedican tiempo a actividades «improductivas», como pasear sin rumbo o conversar sin prisa, declaran niveles superiores de satisfacción vital y mayor creatividad. El aburrimiento mismo, tan temido, parece cumplir una función: deja que la mente divague y establezca asociaciones inesperadas.\nPor supuesto, no se trata de menospreciar el esfuerzo ni la disciplina. Pero conviene defender un espacio donde no se rindan cuentas, donde no se mida ni se mejore nada. En una época de agendas saturadas y notificaciones constantes, quizá el gesto más subversivo sea, sencillamente, no hacer nada con sentido útil.",
+   "question_text": "¿Qué muestra la investigación sobre las actividades «improductivas»?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Se asocian a mayor satisfacción vital y creatividad"
+    },
+    {
+     "id": "b",
+     "text": "Son una pérdida de tiempo"
+    },
+    {
+     "id": "c",
+     "text": "Causan estrés"
+    },
+    {
+     "id": "d",
+     "text": "Reducen la memoria"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Los estudios son indicios, no pruebas.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 32,
+   "category": "reading",
+   "group": "r5",
+   "group_title": "Tarea 5: Un artículo de opinión sobre el tiempo libre (C1)",
+   "passage": "En una sociedad que valora la productividad por encima de casi todo, el ocio corre el riesgo de convertirse en una prolongación del trabajo. Se estudia inglés en el tren, se escuchan podcasts formativos mientras se corre y hasta las vacaciones se planifican como si fueran proyectos con objetivos medibles. Cabe preguntarse si hemos olvidado una idea muy antigua: que el descanso verdadero consiste en hacer cosas por el simple placer de hacerlas.\nLos filósofos clásicos distinguían entre el tiempo dedicado a lo útil y aquel que se dedica a lo que es valioso en sí mismo. Para ellos, la contemplación, la conversación o el juego no necesitaban justificación alguna. Esa tradición contrasta con la actual obsesión por optimizar cada minuto, que paradójicamente genera más estrés que bienestar.\nLa investigación psicológica ofrece indicios en esa dirección. Las personas que dedican tiempo a actividades «improductivas», como pasear sin rumbo o conversar sin prisa, declaran niveles superiores de satisfacción vital y mayor creatividad. El aburrimiento mismo, tan temido, parece cumplir una función: deja que la mente divague y establezca asociaciones inesperadas.\nPor supuesto, no se trata de menospreciar el esfuerzo ni la disciplina. Pero conviene defender un espacio donde no se rindan cuentas, donde no se mida ni se mejore nada. En una época de agendas saturadas y notificaciones constantes, quizá el gesto más subversivo sea, sencillamente, no hacer nada con sentido útil.",
+   "question_text": "¿Qué función parece cumplir el aburrimiento?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Ninguna"
+    },
+    {
+     "id": "b",
+     "text": "Dejar que la mente divague y establezca asociaciones inesperadas"
+    },
+    {
+     "id": "c",
+     "text": "Provocar estrés"
+    },
+    {
+     "id": "d",
+     "text": "Cansar"
+    }
+   ],
+   "correct": "b",
+   "explanation": "El autor lo presenta de forma positiva.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 33,
+   "category": "reading",
+   "group": "r5",
+   "group_title": "Tarea 5: Un artículo de opinión sobre el tiempo libre (C1)",
+   "passage": "En una sociedad que valora la productividad por encima de casi todo, el ocio corre el riesgo de convertirse en una prolongación del trabajo. Se estudia inglés en el tren, se escuchan podcasts formativos mientras se corre y hasta las vacaciones se planifican como si fueran proyectos con objetivos medibles. Cabe preguntarse si hemos olvidado una idea muy antigua: que el descanso verdadero consiste en hacer cosas por el simple placer de hacerlas.\nLos filósofos clásicos distinguían entre el tiempo dedicado a lo útil y aquel que se dedica a lo que es valioso en sí mismo. Para ellos, la contemplación, la conversación o el juego no necesitaban justificación alguna. Esa tradición contrasta con la actual obsesión por optimizar cada minuto, que paradójicamente genera más estrés que bienestar.\nLa investigación psicológica ofrece indicios en esa dirección. Las personas que dedican tiempo a actividades «improductivas», como pasear sin rumbo o conversar sin prisa, declaran niveles superiores de satisfacción vital y mayor creatividad. El aburrimiento mismo, tan temido, parece cumplir una función: deja que la mente divague y establezca asociaciones inesperadas.\nPor supuesto, no se trata de menospreciar el esfuerzo ni la disciplina. Pero conviene defender un espacio donde no se rindan cuentas, donde no se mida ni se mejore nada. En una época de agendas saturadas y notificaciones constantes, quizá el gesto más subversivo sea, sencillamente, no hacer nada con sentido útil.",
+   "question_text": "¿Qué matiza el autor sobre el esfuerzo y la disciplina?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Los rechaza"
+    },
+    {
+     "id": "b",
+     "text": "Los fomenta"
+    },
+    {
+     "id": "c",
+     "text": "No pretende menospreciarlos"
+    },
+    {
+     "id": "d",
+     "text": "Los ignora"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Aclara que no se trata de despreciarlos.",
+   "topic_tag": "attitude"
+  },
+  {
+   "position": 34,
+   "category": "reading",
+   "group": "r5",
+   "group_title": "Tarea 5: Un artículo de opinión sobre el tiempo libre (C1)",
+   "passage": "En una sociedad que valora la productividad por encima de casi todo, el ocio corre el riesgo de convertirse en una prolongación del trabajo. Se estudia inglés en el tren, se escuchan podcasts formativos mientras se corre y hasta las vacaciones se planifican como si fueran proyectos con objetivos medibles. Cabe preguntarse si hemos olvidado una idea muy antigua: que el descanso verdadero consiste en hacer cosas por el simple placer de hacerlas.\nLos filósofos clásicos distinguían entre el tiempo dedicado a lo útil y aquel que se dedica a lo que es valioso en sí mismo. Para ellos, la contemplación, la conversación o el juego no necesitaban justificación alguna. Esa tradición contrasta con la actual obsesión por optimizar cada minuto, que paradójicamente genera más estrés que bienestar.\nLa investigación psicológica ofrece indicios en esa dirección. Las personas que dedican tiempo a actividades «improductivas», como pasear sin rumbo o conversar sin prisa, declaran niveles superiores de satisfacción vital y mayor creatividad. El aburrimiento mismo, tan temido, parece cumplir una función: deja que la mente divague y establezca asociaciones inesperadas.\nPor supuesto, no se trata de menospreciar el esfuerzo ni la disciplina. Pero conviene defender un espacio donde no se rindan cuentas, donde no se mida ni se mejore nada. En una época de agendas saturadas y notificaciones constantes, quizá el gesto más subversivo sea, sencillamente, no hacer nada con sentido útil.",
+   "question_text": "¿Qué defiende el autor al final?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Más notificaciones"
+    },
+    {
+     "id": "b",
+     "text": "Más trabajo"
+    },
+    {
+     "id": "c",
+     "text": "Más agenda"
+    },
+    {
+     "id": "d",
+     "text": "Un espacio donde no se rindan cuentas ni se mida nada"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Lo califica de gesto subversivo.",
+   "topic_tag": "attitude"
+  },
+  {
+   "position": 35,
+   "category": "reading",
+   "group": "r5",
+   "group_title": "Tarea 5: Un artículo de opinión sobre el tiempo libre (C1)",
+   "passage": "En una sociedad que valora la productividad por encima de casi todo, el ocio corre el riesgo de convertirse en una prolongación del trabajo. Se estudia inglés en el tren, se escuchan podcasts formativos mientras se corre y hasta las vacaciones se planifican como si fueran proyectos con objetivos medibles. Cabe preguntarse si hemos olvidado una idea muy antigua: que el descanso verdadero consiste en hacer cosas por el simple placer de hacerlas.\nLos filósofos clásicos distinguían entre el tiempo dedicado a lo útil y aquel que se dedica a lo que es valioso en sí mismo. Para ellos, la contemplación, la conversación o el juego no necesitaban justificación alguna. Esa tradición contrasta con la actual obsesión por optimizar cada minuto, que paradójicamente genera más estrés que bienestar.\nLa investigación psicológica ofrece indicios en esa dirección. Las personas que dedican tiempo a actividades «improductivas», como pasear sin rumbo o conversar sin prisa, declaran niveles superiores de satisfacción vital y mayor creatividad. El aburrimiento mismo, tan temido, parece cumplir una función: deja que la mente divague y establezca asociaciones inesperadas.\nPor supuesto, no se trata de menospreciar el esfuerzo ni la disciplina. Pero conviene defender un espacio donde no se rindan cuentas, donde no se mida ni se mejore nada. En una época de agendas saturadas y notificaciones constantes, quizá el gesto más subversivo sea, sencillamente, no hacer nada con sentido útil.",
+   "question_text": "En el texto, «subversivo» significa...",
+   "options": [
+    {
+     "id": "a",
+     "text": "Que va contra lo establecido"
+    },
+    {
+     "id": "b",
+     "text": "Obediente"
+    },
+    {
+     "id": "c",
+     "text": "Peligroso"
+    },
+    {
+     "id": "d",
+     "text": "Lento"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Es un gesto que desafía la lógica dominante.",
+   "topic_tag": "vocab_in_context"
+  },
+  {
+   "position": 36,
+   "category": "reading",
+   "group": "r5",
+   "group_title": "Tarea 5: Un artículo de opinión sobre el tiempo libre (C1)",
+   "passage": "En una sociedad que valora la productividad por encima de casi todo, el ocio corre el riesgo de convertirse en una prolongación del trabajo. Se estudia inglés en el tren, se escuchan podcasts formativos mientras se corre y hasta las vacaciones se planifican como si fueran proyectos con objetivos medibles. Cabe preguntarse si hemos olvidado una idea muy antigua: que el descanso verdadero consiste en hacer cosas por el simple placer de hacerlas.\nLos filósofos clásicos distinguían entre el tiempo dedicado a lo útil y aquel que se dedica a lo que es valioso en sí mismo. Para ellos, la contemplación, la conversación o el juego no necesitaban justificación alguna. Esa tradición contrasta con la actual obsesión por optimizar cada minuto, que paradójicamente genera más estrés que bienestar.\nLa investigación psicológica ofrece indicios en esa dirección. Las personas que dedican tiempo a actividades «improductivas», como pasear sin rumbo o conversar sin prisa, declaran niveles superiores de satisfacción vital y mayor creatividad. El aburrimiento mismo, tan temido, parece cumplir una función: deja que la mente divague y establezca asociaciones inesperadas.\nPor supuesto, no se trata de menospreciar el esfuerzo ni la disciplina. Pero conviene defender un espacio donde no se rindan cuentas, donde no se mida ni se mejore nada. En una época de agendas saturadas y notificaciones constantes, quizá el gesto más subversivo sea, sencillamente, no hacer nada con sentido útil.",
+   "question_text": "En el texto, «divague» significa que la mente...",
+   "options": [
+    {
+     "id": "a",
+     "text": "Se concentra"
+    },
+    {
+     "id": "b",
+     "text": "Vaga sin rumbo fijo"
+    },
+    {
+     "id": "c",
+     "text": "Se bloquea"
+    },
+    {
+     "id": "d",
+     "text": "Se duerme"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Divagar es pasar de un tema a otro libremente.",
+   "topic_tag": "vocab_in_context"
+  },
+  {
+   "position": 37,
+   "category": "reading",
+   "group": "r5",
+   "group_title": "Tarea 5: Un artículo de opinión sobre el tiempo libre (C1)",
+   "passage": "En una sociedad que valora la productividad por encima de casi todo, el ocio corre el riesgo de convertirse en una prolongación del trabajo. Se estudia inglés en el tren, se escuchan podcasts formativos mientras se corre y hasta las vacaciones se planifican como si fueran proyectos con objetivos medibles. Cabe preguntarse si hemos olvidado una idea muy antigua: que el descanso verdadero consiste en hacer cosas por el simple placer de hacerlas.\nLos filósofos clásicos distinguían entre el tiempo dedicado a lo útil y aquel que se dedica a lo que es valioso en sí mismo. Para ellos, la contemplación, la conversación o el juego no necesitaban justificación alguna. Esa tradición contrasta con la actual obsesión por optimizar cada minuto, que paradójicamente genera más estrés que bienestar.\nLa investigación psicológica ofrece indicios en esa dirección. Las personas que dedican tiempo a actividades «improductivas», como pasear sin rumbo o conversar sin prisa, declaran niveles superiores de satisfacción vital y mayor creatividad. El aburrimiento mismo, tan temido, parece cumplir una función: deja que la mente divague y establezca asociaciones inesperadas.\nPor supuesto, no se trata de menospreciar el esfuerzo ni la disciplina. Pero conviene defender un espacio donde no se rindan cuentas, donde no se mida ni se mejore nada. En una época de agendas saturadas y notificaciones constantes, quizá el gesto más subversivo sea, sencillamente, no hacer nada con sentido útil.",
+   "question_text": "¿Cuál es el propósito del autor?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Vender una agenda"
+    },
+    {
+     "id": "b",
+     "text": "Criticar el trabajo"
+    },
+    {
+     "id": "c",
+     "text": "Reivindicar el valor del ocio sin utilidad"
+    },
+    {
+     "id": "d",
+     "text": "Dar consejos de productividad"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Argumenta contra la optimización total.",
+   "topic_tag": "author_purpose"
+  },
+  {
+   "position": 38,
+   "category": "reading",
+   "group": "r5",
+   "group_title": "Tarea 5: Un artículo de opinión sobre el tiempo libre (C1)",
+   "passage": "En una sociedad que valora la productividad por encima de casi todo, el ocio corre el riesgo de convertirse en una prolongación del trabajo. Se estudia inglés en el tren, se escuchan podcasts formativos mientras se corre y hasta las vacaciones se planifican como si fueran proyectos con objetivos medibles. Cabe preguntarse si hemos olvidado una idea muy antigua: que el descanso verdadero consiste en hacer cosas por el simple placer de hacerlas.\nLos filósofos clásicos distinguían entre el tiempo dedicado a lo útil y aquel que se dedica a lo que es valioso en sí mismo. Para ellos, la contemplación, la conversación o el juego no necesitaban justificación alguna. Esa tradición contrasta con la actual obsesión por optimizar cada minuto, que paradójicamente genera más estrés que bienestar.\nLa investigación psicológica ofrece indicios en esa dirección. Las personas que dedican tiempo a actividades «improductivas», como pasear sin rumbo o conversar sin prisa, declaran niveles superiores de satisfacción vital y mayor creatividad. El aburrimiento mismo, tan temido, parece cumplir una función: deja que la mente divague y establezca asociaciones inesperadas.\nPor supuesto, no se trata de menospreciar el esfuerzo ni la disciplina. Pero conviene defender un espacio donde no se rindan cuentas, donde no se mida ni se mejore nada. En una época de agendas saturadas y notificaciones constantes, quizá el gesto más subversivo sea, sencillamente, no hacer nada con sentido útil.",
+   "question_text": "¿Cuál es la idea principal?",
+   "options": [
+    {
+     "id": "a",
+     "text": "El ocio debe ser productivo"
+    },
+    {
+     "id": "b",
+     "text": "El trabajo es malo"
+    },
+    {
+     "id": "c",
+     "text": "Hay que descansar siempre"
+    },
+    {
+     "id": "d",
+     "text": "Es valioso preservar un tiempo libre sin objetivos ni rendimiento"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Resume la tesis del artículo.",
+   "topic_tag": "main_idea"
+  },
+  {
+   "position": 39,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "Tarea 1: Diálogos breves (A1)",
+   "passage": "Diálogo 1. Hombre: ¿Tienes hambre? Mujer: Sí, un poco. ¿Comemos una pizza?\nDiálogo 2. Mujer: ¿Cuál es tu color favorito? Hombre: El verde.\nDiálogo 3. Hombre: ¿Qué haces los domingos? Mujer: Voy al campo con mi familia.\nDiálogo 4. Mujer: ¿Cuánto cuesta el billete? Hombre: Cuesta tres euros.\nDiálogo 5. Hombre: ¿A qué hora te levantas? Mujer: A las siete.",
+   "question_text": "Diálogo 1: ¿Qué proponen comer?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Una pizza"
+    },
+    {
+     "id": "b",
+     "text": "Una ensalada"
+    },
+    {
+     "id": "c",
+     "text": "Pasta"
+    },
+    {
+     "id": "d",
+     "text": "Pescado"
+    }
+   ],
+   "correct": "a",
+   "explanation": "La mujer propone comer una pizza porque tiene hambre.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 40,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "Tarea 1: Diálogos breves (A1)",
+   "passage": "Diálogo 1. Hombre: ¿Tienes hambre? Mujer: Sí, un poco. ¿Comemos una pizza?\nDiálogo 2. Mujer: ¿Cuál es tu color favorito? Hombre: El verde.\nDiálogo 3. Hombre: ¿Qué haces los domingos? Mujer: Voy al campo con mi familia.\nDiálogo 4. Mujer: ¿Cuánto cuesta el billete? Hombre: Cuesta tres euros.\nDiálogo 5. Hombre: ¿A qué hora te levantas? Mujer: A las siete.",
+   "question_text": "Diálogo 2: ¿Cuál es el color favorito del hombre?",
+   "options": [
+    {
+     "id": "a",
+     "text": "El rojo"
+    },
+    {
+     "id": "b",
+     "text": "El verde"
+    },
+    {
+     "id": "c",
+     "text": "El azul"
+    },
+    {
+     "id": "d",
+     "text": "El negro"
+    }
+   ],
+   "correct": "b",
+   "explanation": "El hombre responde con el color verde.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 41,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "Tarea 1: Diálogos breves (A1)",
+   "passage": "Diálogo 1. Hombre: ¿Tienes hambre? Mujer: Sí, un poco. ¿Comemos una pizza?\nDiálogo 2. Mujer: ¿Cuál es tu color favorito? Hombre: El verde.\nDiálogo 3. Hombre: ¿Qué haces los domingos? Mujer: Voy al campo con mi familia.\nDiálogo 4. Mujer: ¿Cuánto cuesta el billete? Hombre: Cuesta tres euros.\nDiálogo 5. Hombre: ¿A qué hora te levantas? Mujer: A las siete.",
+   "question_text": "Diálogo 3: ¿Qué hace la mujer los domingos?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Estudia"
+    },
+    {
+     "id": "b",
+     "text": "Trabaja"
+    },
+    {
+     "id": "c",
+     "text": "Va al campo con su familia"
+    },
+    {
+     "id": "d",
+     "text": "Duerme"
+    }
+   ],
+   "correct": "c",
+   "explanation": "La mujer sale de la ciudad con su familia.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 42,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "Tarea 1: Diálogos breves (A1)",
+   "passage": "Diálogo 1. Hombre: ¿Tienes hambre? Mujer: Sí, un poco. ¿Comemos una pizza?\nDiálogo 2. Mujer: ¿Cuál es tu color favorito? Hombre: El verde.\nDiálogo 3. Hombre: ¿Qué haces los domingos? Mujer: Voy al campo con mi familia.\nDiálogo 4. Mujer: ¿Cuánto cuesta el billete? Hombre: Cuesta tres euros.\nDiálogo 5. Hombre: ¿A qué hora te levantas? Mujer: A las siete.",
+   "question_text": "Diálogo 4: ¿Cuánto cuesta el billete?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Tres euros"
+    },
+    {
+     "id": "b",
+     "text": "Treinta euros"
+    },
+    {
+     "id": "c",
+     "text": "Un euro"
+    },
+    {
+     "id": "d",
+     "text": "Diez euros"
+    }
+   ],
+   "correct": "a",
+   "explanation": "El hombre indica el precio del billete.",
+   "topic_tag": "numbers_dates"
+  },
+  {
+   "position": 43,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "Tarea 1: Diálogos breves (A1)",
+   "passage": "Diálogo 1. Hombre: ¿Tienes hambre? Mujer: Sí, un poco. ¿Comemos una pizza?\nDiálogo 2. Mujer: ¿Cuál es tu color favorito? Hombre: El verde.\nDiálogo 3. Hombre: ¿Qué haces los domingos? Mujer: Voy al campo con mi familia.\nDiálogo 4. Mujer: ¿Cuánto cuesta el billete? Hombre: Cuesta tres euros.\nDiálogo 5. Hombre: ¿A qué hora te levantas? Mujer: A las siete.",
+   "question_text": "Diálogo 5: ¿A qué hora se levanta la mujer?",
+   "options": [
+    {
+     "id": "a",
+     "text": "A las seis"
+    },
+    {
+     "id": "b",
+     "text": "A las siete"
+    },
+    {
+     "id": "c",
+     "text": "A las ocho"
+    },
+    {
+     "id": "d",
+     "text": "A las nueve"
+    }
+   ],
+   "correct": "b",
+   "explanation": "La mujer dice que se levanta a las siete.",
+   "topic_tag": "numbers_dates"
+  },
+  {
+   "position": 44,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "Tarea 2: Conversación sobre una mudanza (A2)",
+   "passage": "Julia: Hola, Óscar. ¿Es verdad que te mudas?\nÓscar: Sí, el mes que viene. Me voy a un piso más grande, porque en el actual no cabe todo.\nJulia: ¿Dónde está el nuevo?\nÓscar: En el barrio de Chamberí, a quince minutos del trabajo andando. Tiene dos habitaciones, un salón luminoso y una cocina pequeña.\nJulia: ¿Y cuánto vas a pagar?\nÓscar: Setecientos euros al mes, un poco más que ahora, pero merece la pena.\nJulia: ¿Necesitas ayuda con la mudanza?\nÓscar: Sí, el sábado quince vienen dos amigos con una furgoneta. Si puedes venir, te invito a comer después.\nJulia: Claro que sí. Cuenta conmigo.",
+   "question_text": "¿Por qué se muda Óscar?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Por trabajo"
+    },
+    {
+     "id": "b",
+     "text": "Por el ruido"
+    },
+    {
+     "id": "c",
+     "text": "Por el precio"
+    },
+    {
+     "id": "d",
+     "text": "Porque el piso actual es pequeño"
+    }
+   ],
+   "correct": "d",
+   "explanation": "En el piso actual no cabe todo.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 45,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "Tarea 2: Conversación sobre una mudanza (A2)",
+   "passage": "Julia: Hola, Óscar. ¿Es verdad que te mudas?\nÓscar: Sí, el mes que viene. Me voy a un piso más grande, porque en el actual no cabe todo.\nJulia: ¿Dónde está el nuevo?\nÓscar: En el barrio de Chamberí, a quince minutos del trabajo andando. Tiene dos habitaciones, un salón luminoso y una cocina pequeña.\nJulia: ¿Y cuánto vas a pagar?\nÓscar: Setecientos euros al mes, un poco más que ahora, pero merece la pena.\nJulia: ¿Necesitas ayuda con la mudanza?\nÓscar: Sí, el sábado quince vienen dos amigos con una furgoneta. Si puedes venir, te invito a comer después.\nJulia: Claro que sí. Cuenta conmigo.",
+   "question_text": "¿A cuántos minutos del trabajo está el nuevo piso?",
+   "options": [
+    {
+     "id": "a",
+     "text": "A cinco"
+    },
+    {
+     "id": "b",
+     "text": "A diez"
+    },
+    {
+     "id": "c",
+     "text": "A quince andando"
+    },
+    {
+     "id": "d",
+     "text": "A treinta"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Está en el barrio de Chamberí.",
+   "topic_tag": "numbers_dates"
+  },
+  {
+   "position": 46,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "Tarea 2: Conversación sobre una mudanza (A2)",
+   "passage": "Julia: Hola, Óscar. ¿Es verdad que te mudas?\nÓscar: Sí, el mes que viene. Me voy a un piso más grande, porque en el actual no cabe todo.\nJulia: ¿Dónde está el nuevo?\nÓscar: En el barrio de Chamberí, a quince minutos del trabajo andando. Tiene dos habitaciones, un salón luminoso y una cocina pequeña.\nJulia: ¿Y cuánto vas a pagar?\nÓscar: Setecientos euros al mes, un poco más que ahora, pero merece la pena.\nJulia: ¿Necesitas ayuda con la mudanza?\nÓscar: Sí, el sábado quince vienen dos amigos con una furgoneta. Si puedes venir, te invito a comer después.\nJulia: Claro que sí. Cuenta conmigo.",
+   "question_text": "¿Cuánto pagará de alquiler?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Setecientos euros"
+    },
+    {
+     "id": "b",
+     "text": "Quinientos euros"
+    },
+    {
+     "id": "c",
+     "text": "Mil euros"
+    },
+    {
+     "id": "d",
+     "text": "Trescientos euros"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Es un poco más que ahora.",
+   "topic_tag": "numbers_dates"
+  },
+  {
+   "position": 47,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "Tarea 2: Conversación sobre una mudanza (A2)",
+   "passage": "Julia: Hola, Óscar. ¿Es verdad que te mudas?\nÓscar: Sí, el mes que viene. Me voy a un piso más grande, porque en el actual no cabe todo.\nJulia: ¿Dónde está el nuevo?\nÓscar: En el barrio de Chamberí, a quince minutos del trabajo andando. Tiene dos habitaciones, un salón luminoso y una cocina pequeña.\nJulia: ¿Y cuánto vas a pagar?\nÓscar: Setecientos euros al mes, un poco más que ahora, pero merece la pena.\nJulia: ¿Necesitas ayuda con la mudanza?\nÓscar: Sí, el sábado quince vienen dos amigos con una furgoneta. Si puedes venir, te invito a comer después.\nJulia: Claro que sí. Cuenta conmigo.",
+   "question_text": "¿Qué día es la mudanza?",
+   "options": [
+    {
+     "id": "a",
+     "text": "El sábado quince"
+    },
+    {
+     "id": "b",
+     "text": "El domingo"
+    },
+    {
+     "id": "c",
+     "text": "El viernes"
+    },
+    {
+     "id": "d",
+     "text": "El lunes"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Dos amigos irán con una furgoneta.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 48,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "Tarea 2: Conversación sobre una mudanza (A2)",
+   "passage": "Julia: Hola, Óscar. ¿Es verdad que te mudas?\nÓscar: Sí, el mes que viene. Me voy a un piso más grande, porque en el actual no cabe todo.\nJulia: ¿Dónde está el nuevo?\nÓscar: En el barrio de Chamberí, a quince minutos del trabajo andando. Tiene dos habitaciones, un salón luminoso y una cocina pequeña.\nJulia: ¿Y cuánto vas a pagar?\nÓscar: Setecientos euros al mes, un poco más que ahora, pero merece la pena.\nJulia: ¿Necesitas ayuda con la mudanza?\nÓscar: Sí, el sábado quince vienen dos amigos con una furgoneta. Si puedes venir, te invito a comer después.\nJulia: Claro que sí. Cuenta conmigo.",
+   "question_text": "¿Qué ofrece Óscar a Julia?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Dinero"
+    },
+    {
+     "id": "b",
+     "text": "Invitarla a comer después"
+    },
+    {
+     "id": "c",
+     "text": "Un regalo"
+    },
+    {
+     "id": "d",
+     "text": "Un mueble"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Si ella ayuda, la invitará.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 49,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "Tarea 3: Entrevista a un chef (B1)",
+   "passage": "Periodista: Hoy está con nosotros Diego Salinas, chef de un restaurante con una estrella Michelin. Diego, ¿cómo llegó a la cocina?\nDiego: Por casualidad. Estudiaba Derecho, pero trabajaba los fines de semana de camarero para pagarme los estudios. Un día el cocinero faltó y me pidieron que lo sustituyera. Me enamoré de aquel mundo.\nPeriodista: ¿Cómo describiría su estilo?\nDiego: Cocina de producto, con ingredientes locales y de temporada. Respeto la tradición, pero me gusta sorprender con técnicas modernas.\nPeriodista: ¿Cómo es un día en su restaurante?\nDiego: Llego a las ocho de la mañana para recibir el pescado y las verduras. A mediodía servimos la comida, y por la tarde preparamos la cena. Suelo salir de la cocina pasada la medianoche.\nPeriodista: ¿Qué es lo más duro?\nDiego: Sin duda la presión. Un solo error puede estropear la experiencia de un cliente, y eso exige una concentración enorme de todo el equipo.\nPeriodista: ¿Qué recomienda a quienes quieren ser cocineros?\nDiego: Que sean humildes y trabajadores. Hay que empezar desde abajo, pelando patatas, y aprender de todos.",
+   "question_text": "¿Cómo llegó Diego a la cocina?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Por un curso"
+    },
+    {
+     "id": "b",
+     "text": "Por tradición familiar"
+    },
+    {
+     "id": "c",
+     "text": "Por casualidad, al sustituir a un cocinero"
+    },
+    {
+     "id": "d",
+     "text": "Por un concurso"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Estudiaba Derecho y trabajaba de camarero.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 50,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "Tarea 3: Entrevista a un chef (B1)",
+   "passage": "Periodista: Hoy está con nosotros Diego Salinas, chef de un restaurante con una estrella Michelin. Diego, ¿cómo llegó a la cocina?\nDiego: Por casualidad. Estudiaba Derecho, pero trabajaba los fines de semana de camarero para pagarme los estudios. Un día el cocinero faltó y me pidieron que lo sustituyera. Me enamoré de aquel mundo.\nPeriodista: ¿Cómo describiría su estilo?\nDiego: Cocina de producto, con ingredientes locales y de temporada. Respeto la tradición, pero me gusta sorprender con técnicas modernas.\nPeriodista: ¿Cómo es un día en su restaurante?\nDiego: Llego a las ocho de la mañana para recibir el pescado y las verduras. A mediodía servimos la comida, y por la tarde preparamos la cena. Suelo salir de la cocina pasada la medianoche.\nPeriodista: ¿Qué es lo más duro?\nDiego: Sin duda la presión. Un solo error puede estropear la experiencia de un cliente, y eso exige una concentración enorme de todo el equipo.\nPeriodista: ¿Qué recomienda a quienes quieren ser cocineros?\nDiego: Que sean humildes y trabajadores. Hay que empezar desde abajo, pelando patatas, y aprender de todos.",
+   "question_text": "¿Cómo describe su estilo?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Cocina rápida"
+    },
+    {
+     "id": "b",
+     "text": "Cocina extranjera"
+    },
+    {
+     "id": "c",
+     "text": "Cocina fría"
+    },
+    {
+     "id": "d",
+     "text": "Cocina de producto con ingredientes locales y de temporada"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Respeta la tradición y sorprende con técnicas modernas.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 51,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "Tarea 3: Entrevista a un chef (B1)",
+   "passage": "Periodista: Hoy está con nosotros Diego Salinas, chef de un restaurante con una estrella Michelin. Diego, ¿cómo llegó a la cocina?\nDiego: Por casualidad. Estudiaba Derecho, pero trabajaba los fines de semana de camarero para pagarme los estudios. Un día el cocinero faltó y me pidieron que lo sustituyera. Me enamoré de aquel mundo.\nPeriodista: ¿Cómo describiría su estilo?\nDiego: Cocina de producto, con ingredientes locales y de temporada. Respeto la tradición, pero me gusta sorprender con técnicas modernas.\nPeriodista: ¿Cómo es un día en su restaurante?\nDiego: Llego a las ocho de la mañana para recibir el pescado y las verduras. A mediodía servimos la comida, y por la tarde preparamos la cena. Suelo salir de la cocina pasada la medianoche.\nPeriodista: ¿Qué es lo más duro?\nDiego: Sin duda la presión. Un solo error puede estropear la experiencia de un cliente, y eso exige una concentración enorme de todo el equipo.\nPeriodista: ¿Qué recomienda a quienes quieren ser cocineros?\nDiego: Que sean humildes y trabajadores. Hay que empezar desde abajo, pelando patatas, y aprender de todos.",
+   "question_text": "¿A qué hora llega al restaurante?",
+   "options": [
+    {
+     "id": "a",
+     "text": "A las seis"
+    },
+    {
+     "id": "b",
+     "text": "A las ocho de la mañana"
+    },
+    {
+     "id": "c",
+     "text": "A las diez"
+    },
+    {
+     "id": "d",
+     "text": "A mediodía"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Llega para recibir el pescado y las verduras.",
+   "topic_tag": "numbers_dates"
+  },
+  {
+   "position": 52,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "Tarea 3: Entrevista a un chef (B1)",
+   "passage": "Periodista: Hoy está con nosotros Diego Salinas, chef de un restaurante con una estrella Michelin. Diego, ¿cómo llegó a la cocina?\nDiego: Por casualidad. Estudiaba Derecho, pero trabajaba los fines de semana de camarero para pagarme los estudios. Un día el cocinero faltó y me pidieron que lo sustituyera. Me enamoré de aquel mundo.\nPeriodista: ¿Cómo describiría su estilo?\nDiego: Cocina de producto, con ingredientes locales y de temporada. Respeto la tradición, pero me gusta sorprender con técnicas modernas.\nPeriodista: ¿Cómo es un día en su restaurante?\nDiego: Llego a las ocho de la mañana para recibir el pescado y las verduras. A mediodía servimos la comida, y por la tarde preparamos la cena. Suelo salir de la cocina pasada la medianoche.\nPeriodista: ¿Qué es lo más duro?\nDiego: Sin duda la presión. Un solo error puede estropear la experiencia de un cliente, y eso exige una concentración enorme de todo el equipo.\nPeriodista: ¿Qué recomienda a quienes quieren ser cocineros?\nDiego: Que sean humildes y trabajadores. Hay que empezar desde abajo, pelando patatas, y aprender de todos.",
+   "question_text": "¿Qué es lo más duro de su trabajo?",
+   "options": [
+    {
+     "id": "a",
+     "text": "La presión"
+    },
+    {
+     "id": "b",
+     "text": "El sueldo"
+    },
+    {
+     "id": "c",
+     "text": "El frío"
+    },
+    {
+     "id": "d",
+     "text": "Las compras"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Un solo error puede estropear la experiencia.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 53,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "Tarea 3: Entrevista a un chef (B1)",
+   "passage": "Periodista: Hoy está con nosotros Diego Salinas, chef de un restaurante con una estrella Michelin. Diego, ¿cómo llegó a la cocina?\nDiego: Por casualidad. Estudiaba Derecho, pero trabajaba los fines de semana de camarero para pagarme los estudios. Un día el cocinero faltó y me pidieron que lo sustituyera. Me enamoré de aquel mundo.\nPeriodista: ¿Cómo describiría su estilo?\nDiego: Cocina de producto, con ingredientes locales y de temporada. Respeto la tradición, pero me gusta sorprender con técnicas modernas.\nPeriodista: ¿Cómo es un día en su restaurante?\nDiego: Llego a las ocho de la mañana para recibir el pescado y las verduras. A mediodía servimos la comida, y por la tarde preparamos la cena. Suelo salir de la cocina pasada la medianoche.\nPeriodista: ¿Qué es lo más duro?\nDiego: Sin duda la presión. Un solo error puede estropear la experiencia de un cliente, y eso exige una concentración enorme de todo el equipo.\nPeriodista: ¿Qué recomienda a quienes quieren ser cocineros?\nDiego: Que sean humildes y trabajadores. Hay que empezar desde abajo, pelando patatas, y aprender de todos.",
+   "question_text": "¿Qué recomienda a quienes quieren ser cocineros?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Ser famosos"
+    },
+    {
+     "id": "b",
+     "text": "Ser humildes y trabajadores"
+    },
+    {
+     "id": "c",
+     "text": "Estudiar Derecho"
+    },
+    {
+     "id": "d",
+     "text": "Viajar mucho"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Hay que empezar desde abajo.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 54,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "Tarea 3: Entrevista a un chef (B1)",
+   "passage": "Periodista: Hoy está con nosotros Diego Salinas, chef de un restaurante con una estrella Michelin. Diego, ¿cómo llegó a la cocina?\nDiego: Por casualidad. Estudiaba Derecho, pero trabajaba los fines de semana de camarero para pagarme los estudios. Un día el cocinero faltó y me pidieron que lo sustituyera. Me enamoré de aquel mundo.\nPeriodista: ¿Cómo describiría su estilo?\nDiego: Cocina de producto, con ingredientes locales y de temporada. Respeto la tradición, pero me gusta sorprender con técnicas modernas.\nPeriodista: ¿Cómo es un día en su restaurante?\nDiego: Llego a las ocho de la mañana para recibir el pescado y las verduras. A mediodía servimos la comida, y por la tarde preparamos la cena. Suelo salir de la cocina pasada la medianoche.\nPeriodista: ¿Qué es lo más duro?\nDiego: Sin duda la presión. Un solo error puede estropear la experiencia de un cliente, y eso exige una concentración enorme de todo el equipo.\nPeriodista: ¿Qué recomienda a quienes quieren ser cocineros?\nDiego: Que sean humildes y trabajadores. Hay que empezar desde abajo, pelando patatas, y aprender de todos.",
+   "question_text": "¿Cuándo suele salir de la cocina?",
+   "options": [
+    {
+     "id": "a",
+     "text": "A las seis"
+    },
+    {
+     "id": "b",
+     "text": "A las diez"
+    },
+    {
+     "id": "c",
+     "text": "Pasada la medianoche"
+    },
+    {
+     "id": "d",
+     "text": "A mediodía"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Su jornada en el restaurante es muy larga y termina tarde.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 55,
+   "category": "listening",
+   "group": "l4",
+   "group_title": "Tarea 4: Programa de radio sobre la inmigración (B2)",
+   "passage": "Locutora: Hoy hablamos de la integración de los inmigrantes en nuestras ciudades. Según los datos más recientes, cerca de uno de cada siete residentes en España ha nacido en el extranjero, y su contribución a la economía y a la sociedad es cada vez más visible.\nInvitado: Es importante recordar que la mayoría trabaja y paga impuestos, y que muchos ocupan puestos esenciales en sectores como la agricultura, los cuidados o la hostelería. Además, aportan diversidad cultural y contribuyen a rejuvenecer una población que envejece.\nLocutora: ¿Cuáles son los principales retos de la integración?\nInvitado: El idioma, el reconocimiento de títulos y el acceso a una vivienda digna. Muchos inmigrantes con estudios superiores acaban desempeñando trabajos por debajo de su cualificación. También persisten los prejuicios, que dificultan las relaciones cotidianas y el acceso al empleo.\nLocutora: ¿Qué funciona en los programas de integración?\nInvitado: Los que combinan formación lingüística con orientación laboral y espacios de encuentro con la población local. La integración es un proceso de doble sentido: requiere el esfuerzo tanto de quienes llegan como de quienes reciben.\nLocutora: ¿Y qué puede hacer cada uno?\nInvitado: Practicar la empatía, informarse con datos fiables y rechazar los estereotipos. Los gestos pequeños, como conversar con un vecino recién llegado, tienen un efecto enorme.",
+   "question_text": "¿Qué proporción de residentes en España ha nacido en el extranjero?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Uno de cada veinte"
+    },
+    {
+     "id": "b",
+     "text": "La mitad"
+    },
+    {
+     "id": "c",
+     "text": "Casi nadie"
+    },
+    {
+     "id": "d",
+     "text": "Cerca de uno de cada siete"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Es un dato reciente citado por la locutora.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 56,
+   "category": "listening",
+   "group": "l4",
+   "group_title": "Tarea 4: Programa de radio sobre la inmigración (B2)",
+   "passage": "Locutora: Hoy hablamos de la integración de los inmigrantes en nuestras ciudades. Según los datos más recientes, cerca de uno de cada siete residentes en España ha nacido en el extranjero, y su contribución a la economía y a la sociedad es cada vez más visible.\nInvitado: Es importante recordar que la mayoría trabaja y paga impuestos, y que muchos ocupan puestos esenciales en sectores como la agricultura, los cuidados o la hostelería. Además, aportan diversidad cultural y contribuyen a rejuvenecer una población que envejece.\nLocutora: ¿Cuáles son los principales retos de la integración?\nInvitado: El idioma, el reconocimiento de títulos y el acceso a una vivienda digna. Muchos inmigrantes con estudios superiores acaban desempeñando trabajos por debajo de su cualificación. También persisten los prejuicios, que dificultan las relaciones cotidianas y el acceso al empleo.\nLocutora: ¿Qué funciona en los programas de integración?\nInvitado: Los que combinan formación lingüística con orientación laboral y espacios de encuentro con la población local. La integración es un proceso de doble sentido: requiere el esfuerzo tanto de quienes llegan como de quienes reciben.\nLocutora: ¿Y qué puede hacer cada uno?\nInvitado: Practicar la empatía, informarse con datos fiables y rechazar los estereotipos. Los gestos pequeños, como conversar con un vecino recién llegado, tienen un efecto enorme.",
+   "question_text": "¿En qué sectores ocupan puestos esenciales?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Agricultura, cuidados y hostelería"
+    },
+    {
+     "id": "b",
+     "text": "Solo en finanzas"
+    },
+    {
+     "id": "c",
+     "text": "Solo tecnología"
+    },
+    {
+     "id": "d",
+     "text": "Solo educación"
+    }
+   ],
+   "correct": "a",
+   "explanation": "El invitado cita varios ejemplos.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 57,
+   "category": "listening",
+   "group": "l4",
+   "group_title": "Tarea 4: Programa de radio sobre la inmigración (B2)",
+   "passage": "Locutora: Hoy hablamos de la integración de los inmigrantes en nuestras ciudades. Según los datos más recientes, cerca de uno de cada siete residentes en España ha nacido en el extranjero, y su contribución a la economía y a la sociedad es cada vez más visible.\nInvitado: Es importante recordar que la mayoría trabaja y paga impuestos, y que muchos ocupan puestos esenciales en sectores como la agricultura, los cuidados o la hostelería. Además, aportan diversidad cultural y contribuyen a rejuvenecer una población que envejece.\nLocutora: ¿Cuáles son los principales retos de la integración?\nInvitado: El idioma, el reconocimiento de títulos y el acceso a una vivienda digna. Muchos inmigrantes con estudios superiores acaban desempeñando trabajos por debajo de su cualificación. También persisten los prejuicios, que dificultan las relaciones cotidianas y el acceso al empleo.\nLocutora: ¿Qué funciona en los programas de integración?\nInvitado: Los que combinan formación lingüística con orientación laboral y espacios de encuentro con la población local. La integración es un proceso de doble sentido: requiere el esfuerzo tanto de quienes llegan como de quienes reciben.\nLocutora: ¿Y qué puede hacer cada uno?\nInvitado: Practicar la empatía, informarse con datos fiables y rechazar los estereotipos. Los gestos pequeños, como conversar con un vecino recién llegado, tienen un efecto enorme.",
+   "question_text": "¿Qué contribuyen a rejuvenecer?",
+   "options": [
+    {
+     "id": "a",
+     "text": "La economía"
+    },
+    {
+     "id": "b",
+     "text": "Una población que envejece"
+    },
+    {
+     "id": "c",
+     "text": "Las ciudades"
+    },
+    {
+     "id": "d",
+     "text": "Las empresas"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Aportan además diversidad cultural.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 58,
+   "category": "listening",
+   "group": "l4",
+   "group_title": "Tarea 4: Programa de radio sobre la inmigración (B2)",
+   "passage": "Locutora: Hoy hablamos de la integración de los inmigrantes en nuestras ciudades. Según los datos más recientes, cerca de uno de cada siete residentes en España ha nacido en el extranjero, y su contribución a la economía y a la sociedad es cada vez más visible.\nInvitado: Es importante recordar que la mayoría trabaja y paga impuestos, y que muchos ocupan puestos esenciales en sectores como la agricultura, los cuidados o la hostelería. Además, aportan diversidad cultural y contribuyen a rejuvenecer una población que envejece.\nLocutora: ¿Cuáles son los principales retos de la integración?\nInvitado: El idioma, el reconocimiento de títulos y el acceso a una vivienda digna. Muchos inmigrantes con estudios superiores acaban desempeñando trabajos por debajo de su cualificación. También persisten los prejuicios, que dificultan las relaciones cotidianas y el acceso al empleo.\nLocutora: ¿Qué funciona en los programas de integración?\nInvitado: Los que combinan formación lingüística con orientación laboral y espacios de encuentro con la población local. La integración es un proceso de doble sentido: requiere el esfuerzo tanto de quienes llegan como de quienes reciben.\nLocutora: ¿Y qué puede hacer cada uno?\nInvitado: Practicar la empatía, informarse con datos fiables y rechazar los estereotipos. Los gestos pequeños, como conversar con un vecino recién llegado, tienen un efecto enorme.",
+   "question_text": "¿Cuáles son retos de la integración?",
+   "options": [
+    {
+     "id": "a",
+     "text": "La comida"
+    },
+    {
+     "id": "b",
+     "text": "El clima"
+    },
+    {
+     "id": "c",
+     "text": "El idioma, el reconocimiento de títulos y el acceso a la vivienda"
+    },
+    {
+     "id": "d",
+     "text": "Los deportes"
+    }
+   ],
+   "correct": "c",
+   "explanation": "El invitado enumera varios obstáculos.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 59,
+   "category": "listening",
+   "group": "l4",
+   "group_title": "Tarea 4: Programa de radio sobre la inmigración (B2)",
+   "passage": "Locutora: Hoy hablamos de la integración de los inmigrantes en nuestras ciudades. Según los datos más recientes, cerca de uno de cada siete residentes en España ha nacido en el extranjero, y su contribución a la economía y a la sociedad es cada vez más visible.\nInvitado: Es importante recordar que la mayoría trabaja y paga impuestos, y que muchos ocupan puestos esenciales en sectores como la agricultura, los cuidados o la hostelería. Además, aportan diversidad cultural y contribuyen a rejuvenecer una población que envejece.\nLocutora: ¿Cuáles son los principales retos de la integración?\nInvitado: El idioma, el reconocimiento de títulos y el acceso a una vivienda digna. Muchos inmigrantes con estudios superiores acaban desempeñando trabajos por debajo de su cualificación. También persisten los prejuicios, que dificultan las relaciones cotidianas y el acceso al empleo.\nLocutora: ¿Qué funciona en los programas de integración?\nInvitado: Los que combinan formación lingüística con orientación laboral y espacios de encuentro con la población local. La integración es un proceso de doble sentido: requiere el esfuerzo tanto de quienes llegan como de quienes reciben.\nLocutora: ¿Y qué puede hacer cada uno?\nInvitado: Practicar la empatía, informarse con datos fiables y rechazar los estereotipos. Los gestos pequeños, como conversar con un vecino recién llegado, tienen un efecto enorme.",
+   "question_text": "¿Qué ocurre con muchos inmigrantes con estudios superiores?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Se jubilan"
+    },
+    {
+     "id": "b",
+     "text": "Estudian más"
+    },
+    {
+     "id": "c",
+     "text": "Emigran de nuevo"
+    },
+    {
+     "id": "d",
+     "text": "Trabajan por debajo de su cualificación"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Es una consecuencia del no reconocimiento de títulos.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 60,
+   "category": "listening",
+   "group": "l4",
+   "group_title": "Tarea 4: Programa de radio sobre la inmigración (B2)",
+   "passage": "Locutora: Hoy hablamos de la integración de los inmigrantes en nuestras ciudades. Según los datos más recientes, cerca de uno de cada siete residentes en España ha nacido en el extranjero, y su contribución a la economía y a la sociedad es cada vez más visible.\nInvitado: Es importante recordar que la mayoría trabaja y paga impuestos, y que muchos ocupan puestos esenciales en sectores como la agricultura, los cuidados o la hostelería. Además, aportan diversidad cultural y contribuyen a rejuvenecer una población que envejece.\nLocutora: ¿Cuáles son los principales retos de la integración?\nInvitado: El idioma, el reconocimiento de títulos y el acceso a una vivienda digna. Muchos inmigrantes con estudios superiores acaban desempeñando trabajos por debajo de su cualificación. También persisten los prejuicios, que dificultan las relaciones cotidianas y el acceso al empleo.\nLocutora: ¿Qué funciona en los programas de integración?\nInvitado: Los que combinan formación lingüística con orientación laboral y espacios de encuentro con la población local. La integración es un proceso de doble sentido: requiere el esfuerzo tanto de quienes llegan como de quienes reciben.\nLocutora: ¿Y qué puede hacer cada uno?\nInvitado: Practicar la empatía, informarse con datos fiables y rechazar los estereotipos. Los gestos pequeños, como conversar con un vecino recién llegado, tienen un efecto enorme.",
+   "question_text": "¿Cómo es la integración, según el invitado?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Un proceso de doble sentido que requiere esfuerzo de ambas partes"
+    },
+    {
+     "id": "b",
+     "text": "Un trámite"
+    },
+    {
+     "id": "c",
+     "text": "Un proceso de un solo sentido"
+    },
+    {
+     "id": "d",
+     "text": "Un problema"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Lo dice al explicar los programas.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 61,
+   "category": "listening",
+   "group": "l5",
+   "group_title": "Tarea 5: Presentación sobre los idiomas en peligro (B2)",
+   "passage": "Buenas tardes. Hoy les propongo reflexionar sobre un fenómeno silencioso pero de enorme trascendencia: la desaparición de las lenguas. En el mundo se hablan unas siete mil lenguas, pero se calcula que cerca de la mitad podría desaparecer antes de finales de este siglo. Cada dos semanas, aproximadamente, muere una lengua, y con ella se pierde una forma única de entender el mundo.\n¿Por qué desaparecen? Las causas son varias. En primer lugar, la globalización y la presión económica empujan a los hablantes hacia las lenguas dominantes, que ofrecen más oportunidades laborales. En segundo lugar, la escolarización en una sola lengua mayoritaria interrumpe la transmisión entre generaciones. Y, en tercer lugar, la migración a las ciudades dispersa a las comunidades.\nSin embargo, no todo está perdido. Existen experiencias de revitalización que han tenido éxito, como la del maorí en Nueva Zelanda, con escuelas inmersivas y medios de comunicación propios, o la del galés en Gales. Las tecnologías digitales ofrecen también nuevas posibilidades: aplicaciones, diccionarios en línea y redes sociales permiten a los hablantes jóvenes utilizar su lengua en entornos modernos.\nCon todo, los especialistas recuerdan que la clave reside en la voluntad de las propias comunidades y en políticas públicas que reconozcan el valor de la diversidad lingüística. Muchas gracias.",
+   "question_text": "¿Cuántas lenguas se hablan aproximadamente en el mundo?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Setecientas"
+    },
+    {
+     "id": "b",
+     "text": "Siete mil"
+    },
+    {
+     "id": "c",
+     "text": "Setenta mil"
+    },
+    {
+     "id": "d",
+     "text": "Cien"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Cerca de la mitad podría desaparecer este siglo.",
+   "topic_tag": "numbers_dates"
+  },
+  {
+   "position": 62,
+   "category": "listening",
+   "group": "l5",
+   "group_title": "Tarea 5: Presentación sobre los idiomas en peligro (B2)",
+   "passage": "Buenas tardes. Hoy les propongo reflexionar sobre un fenómeno silencioso pero de enorme trascendencia: la desaparición de las lenguas. En el mundo se hablan unas siete mil lenguas, pero se calcula que cerca de la mitad podría desaparecer antes de finales de este siglo. Cada dos semanas, aproximadamente, muere una lengua, y con ella se pierde una forma única de entender el mundo.\n¿Por qué desaparecen? Las causas son varias. En primer lugar, la globalización y la presión económica empujan a los hablantes hacia las lenguas dominantes, que ofrecen más oportunidades laborales. En segundo lugar, la escolarización en una sola lengua mayoritaria interrumpe la transmisión entre generaciones. Y, en tercer lugar, la migración a las ciudades dispersa a las comunidades.\nSin embargo, no todo está perdido. Existen experiencias de revitalización que han tenido éxito, como la del maorí en Nueva Zelanda, con escuelas inmersivas y medios de comunicación propios, o la del galés en Gales. Las tecnologías digitales ofrecen también nuevas posibilidades: aplicaciones, diccionarios en línea y redes sociales permiten a los hablantes jóvenes utilizar su lengua en entornos modernos.\nCon todo, los especialistas recuerdan que la clave reside en la voluntad de las propias comunidades y en políticas públicas que reconozcan el valor de la diversidad lingüística. Muchas gracias.",
+   "question_text": "¿Cada cuánto tiempo, aproximadamente, muere una lengua?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Cada dos semanas"
+    },
+    {
+     "id": "b",
+     "text": "Cada día"
+    },
+    {
+     "id": "c",
+     "text": "Cada año"
+    },
+    {
+     "id": "d",
+     "text": "Cada siglo"
+    }
+   ],
+   "correct": "a",
+   "explanation": "El orador da un ritmo de desaparición.",
+   "topic_tag": "numbers_dates"
+  },
+  {
+   "position": 63,
+   "category": "listening",
+   "group": "l5",
+   "group_title": "Tarea 5: Presentación sobre los idiomas en peligro (B2)",
+   "passage": "Buenas tardes. Hoy les propongo reflexionar sobre un fenómeno silencioso pero de enorme trascendencia: la desaparición de las lenguas. En el mundo se hablan unas siete mil lenguas, pero se calcula que cerca de la mitad podría desaparecer antes de finales de este siglo. Cada dos semanas, aproximadamente, muere una lengua, y con ella se pierde una forma única de entender el mundo.\n¿Por qué desaparecen? Las causas son varias. En primer lugar, la globalización y la presión económica empujan a los hablantes hacia las lenguas dominantes, que ofrecen más oportunidades laborales. En segundo lugar, la escolarización en una sola lengua mayoritaria interrumpe la transmisión entre generaciones. Y, en tercer lugar, la migración a las ciudades dispersa a las comunidades.\nSin embargo, no todo está perdido. Existen experiencias de revitalización que han tenido éxito, como la del maorí en Nueva Zelanda, con escuelas inmersivas y medios de comunicación propios, o la del galés en Gales. Las tecnologías digitales ofrecen también nuevas posibilidades: aplicaciones, diccionarios en línea y redes sociales permiten a los hablantes jóvenes utilizar su lengua en entornos modernos.\nCon todo, los especialistas recuerdan que la clave reside en la voluntad de las propias comunidades y en políticas públicas que reconozcan el valor de la diversidad lingüística. Muchas gracias.",
+   "question_text": "¿Cuál es la primera causa de la desaparición?",
+   "options": [
+    {
+     "id": "a",
+     "text": "La guerra"
+    },
+    {
+     "id": "b",
+     "text": "La globalización y la presión económica hacia lenguas dominantes"
+    },
+    {
+     "id": "c",
+     "text": "El clima"
+    },
+    {
+     "id": "d",
+     "text": "La tecnología"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Esas lenguas ofrecen más oportunidades laborales.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 64,
+   "category": "listening",
+   "group": "l5",
+   "group_title": "Tarea 5: Presentación sobre los idiomas en peligro (B2)",
+   "passage": "Buenas tardes. Hoy les propongo reflexionar sobre un fenómeno silencioso pero de enorme trascendencia: la desaparición de las lenguas. En el mundo se hablan unas siete mil lenguas, pero se calcula que cerca de la mitad podría desaparecer antes de finales de este siglo. Cada dos semanas, aproximadamente, muere una lengua, y con ella se pierde una forma única de entender el mundo.\n¿Por qué desaparecen? Las causas son varias. En primer lugar, la globalización y la presión económica empujan a los hablantes hacia las lenguas dominantes, que ofrecen más oportunidades laborales. En segundo lugar, la escolarización en una sola lengua mayoritaria interrumpe la transmisión entre generaciones. Y, en tercer lugar, la migración a las ciudades dispersa a las comunidades.\nSin embargo, no todo está perdido. Existen experiencias de revitalización que han tenido éxito, como la del maorí en Nueva Zelanda, con escuelas inmersivas y medios de comunicación propios, o la del galés en Gales. Las tecnologías digitales ofrecen también nuevas posibilidades: aplicaciones, diccionarios en línea y redes sociales permiten a los hablantes jóvenes utilizar su lengua en entornos modernos.\nCon todo, los especialistas recuerdan que la clave reside en la voluntad de las propias comunidades y en políticas públicas que reconozcan el valor de la diversidad lingüística. Muchas gracias.",
+   "question_text": "¿Qué interrumpe la escolarización en una sola lengua?",
+   "options": [
+    {
+     "id": "a",
+     "text": "La salud"
+    },
+    {
+     "id": "b",
+     "text": "El empleo"
+    },
+    {
+     "id": "c",
+     "text": "La transmisión entre generaciones"
+    },
+    {
+     "id": "d",
+     "text": "Los viajes"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Es la segunda causa mencionada.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 65,
+   "category": "listening",
+   "group": "l5",
+   "group_title": "Tarea 5: Presentación sobre los idiomas en peligro (B2)",
+   "passage": "Buenas tardes. Hoy les propongo reflexionar sobre un fenómeno silencioso pero de enorme trascendencia: la desaparición de las lenguas. En el mundo se hablan unas siete mil lenguas, pero se calcula que cerca de la mitad podría desaparecer antes de finales de este siglo. Cada dos semanas, aproximadamente, muere una lengua, y con ella se pierde una forma única de entender el mundo.\n¿Por qué desaparecen? Las causas son varias. En primer lugar, la globalización y la presión económica empujan a los hablantes hacia las lenguas dominantes, que ofrecen más oportunidades laborales. En segundo lugar, la escolarización en una sola lengua mayoritaria interrumpe la transmisión entre generaciones. Y, en tercer lugar, la migración a las ciudades dispersa a las comunidades.\nSin embargo, no todo está perdido. Existen experiencias de revitalización que han tenido éxito, como la del maorí en Nueva Zelanda, con escuelas inmersivas y medios de comunicación propios, o la del galés en Gales. Las tecnologías digitales ofrecen también nuevas posibilidades: aplicaciones, diccionarios en línea y redes sociales permiten a los hablantes jóvenes utilizar su lengua en entornos modernos.\nCon todo, los especialistas recuerdan que la clave reside en la voluntad de las propias comunidades y en políticas públicas que reconozcan el valor de la diversidad lingüística. Muchas gracias.",
+   "question_text": "¿Qué ejemplo de revitalización exitosa se menciona?",
+   "options": [
+    {
+     "id": "a",
+     "text": "El chino"
+    },
+    {
+     "id": "b",
+     "text": "El latín"
+    },
+    {
+     "id": "c",
+     "text": "El inglés"
+    },
+    {
+     "id": "d",
+     "text": "El maorí en Nueva Zelanda"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Se logró con escuelas inmersivas y medios propios.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 66,
+   "category": "listening",
+   "group": "l5",
+   "group_title": "Tarea 5: Presentación sobre los idiomas en peligro (B2)",
+   "passage": "Buenas tardes. Hoy les propongo reflexionar sobre un fenómeno silencioso pero de enorme trascendencia: la desaparición de las lenguas. En el mundo se hablan unas siete mil lenguas, pero se calcula que cerca de la mitad podría desaparecer antes de finales de este siglo. Cada dos semanas, aproximadamente, muere una lengua, y con ella se pierde una forma única de entender el mundo.\n¿Por qué desaparecen? Las causas son varias. En primer lugar, la globalización y la presión económica empujan a los hablantes hacia las lenguas dominantes, que ofrecen más oportunidades laborales. En segundo lugar, la escolarización en una sola lengua mayoritaria interrumpe la transmisión entre generaciones. Y, en tercer lugar, la migración a las ciudades dispersa a las comunidades.\nSin embargo, no todo está perdido. Existen experiencias de revitalización que han tenido éxito, como la del maorí en Nueva Zelanda, con escuelas inmersivas y medios de comunicación propios, o la del galés en Gales. Las tecnologías digitales ofrecen también nuevas posibilidades: aplicaciones, diccionarios en línea y redes sociales permiten a los hablantes jóvenes utilizar su lengua en entornos modernos.\nCon todo, los especialistas recuerdan que la clave reside en la voluntad de las propias comunidades y en políticas públicas que reconozcan el valor de la diversidad lingüística. Muchas gracias.",
+   "question_text": "¿Cómo ayudan las tecnologías digitales?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Permiten a los jóvenes usar su lengua en entornos modernos"
+    },
+    {
+     "id": "b",
+     "text": "Reducen costes"
+    },
+    {
+     "id": "c",
+     "text": "Eliminan lenguas"
+    },
+    {
+     "id": "d",
+     "text": "Sustituyen a los profesores"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Se citan aplicaciones y redes sociales.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 67,
+   "category": "listening",
+   "group": "l5",
+   "group_title": "Tarea 5: Presentación sobre los idiomas en peligro (B2)",
+   "passage": "Buenas tardes. Hoy les propongo reflexionar sobre un fenómeno silencioso pero de enorme trascendencia: la desaparición de las lenguas. En el mundo se hablan unas siete mil lenguas, pero se calcula que cerca de la mitad podría desaparecer antes de finales de este siglo. Cada dos semanas, aproximadamente, muere una lengua, y con ella se pierde una forma única de entender el mundo.\n¿Por qué desaparecen? Las causas son varias. En primer lugar, la globalización y la presión económica empujan a los hablantes hacia las lenguas dominantes, que ofrecen más oportunidades laborales. En segundo lugar, la escolarización en una sola lengua mayoritaria interrumpe la transmisión entre generaciones. Y, en tercer lugar, la migración a las ciudades dispersa a las comunidades.\nSin embargo, no todo está perdido. Existen experiencias de revitalización que han tenido éxito, como la del maorí en Nueva Zelanda, con escuelas inmersivas y medios de comunicación propios, o la del galés en Gales. Las tecnologías digitales ofrecen también nuevas posibilidades: aplicaciones, diccionarios en línea y redes sociales permiten a los hablantes jóvenes utilizar su lengua en entornos modernos.\nCon todo, los especialistas recuerdan que la clave reside en la voluntad de las propias comunidades y en políticas públicas que reconozcan el valor de la diversidad lingüística. Muchas gracias.",
+   "question_text": "¿Qué es la clave, según los especialistas?",
+   "options": [
+    {
+     "id": "a",
+     "text": "El dinero"
+    },
+    {
+     "id": "b",
+     "text": "La voluntad de las comunidades y las políticas públicas"
+    },
+    {
+     "id": "c",
+     "text": "La tecnología"
+    },
+    {
+     "id": "d",
+     "text": "El turismo"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Reconocer el valor de la diversidad lingüística.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 68,
+   "category": "listening",
+   "group": "l5",
+   "group_title": "Tarea 5: Presentación sobre los idiomas en peligro (B2)",
+   "passage": "Buenas tardes. Hoy les propongo reflexionar sobre un fenómeno silencioso pero de enorme trascendencia: la desaparición de las lenguas. En el mundo se hablan unas siete mil lenguas, pero se calcula que cerca de la mitad podría desaparecer antes de finales de este siglo. Cada dos semanas, aproximadamente, muere una lengua, y con ella se pierde una forma única de entender el mundo.\n¿Por qué desaparecen? Las causas son varias. En primer lugar, la globalización y la presión económica empujan a los hablantes hacia las lenguas dominantes, que ofrecen más oportunidades laborales. En segundo lugar, la escolarización en una sola lengua mayoritaria interrumpe la transmisión entre generaciones. Y, en tercer lugar, la migración a las ciudades dispersa a las comunidades.\nSin embargo, no todo está perdido. Existen experiencias de revitalización que han tenido éxito, como la del maorí en Nueva Zelanda, con escuelas inmersivas y medios de comunicación propios, o la del galés en Gales. Las tecnologías digitales ofrecen también nuevas posibilidades: aplicaciones, diccionarios en línea y redes sociales permiten a los hablantes jóvenes utilizar su lengua en entornos modernos.\nCon todo, los especialistas recuerdan que la clave reside en la voluntad de las propias comunidades y en políticas públicas que reconozcan el valor de la diversidad lingüística. Muchas gracias.",
+   "question_text": "¿Cuál es la idea principal de la presentación?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Todas las lenguas son iguales"
+    },
+    {
+     "id": "b",
+     "text": "Las lenguas no cambian"
+    },
+    {
+     "id": "c",
+     "text": "Muchas lenguas están en peligro, pero existen vías de revitalización"
+    },
+    {
+     "id": "d",
+     "text": "No hay solución"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Resume causas, ejemplos y claves.",
+   "topic_tag": "main_idea"
+  },
+  {
+   "position": 69,
+   "category": "listening",
+   "group": "l6",
+   "group_title": "Tarea 6: Conferencia sobre el arte y la inteligencia artificial (C1)",
+   "passage": "Buenas tardes. La irrupción de sistemas capaces de generar imágenes, música o textos ha reabierto un debate antiguo con una urgencia renovada: ¿qué es la creatividad y quién puede reclamarla? Para algunos, estas herramientas son un instrumento más, comparable a la cámara fotográfica, que en su momento también fue acusada de matar la pintura. Para otros, representan una amenaza para los artistas, cuyo trabajo ha servido, a menudo sin su consentimiento, para entrenar a esos sistemas.\nConviene separar dos cuestiones. La primera es jurídica y económica: ¿cómo se protegen los derechos de los creadores y cómo se les remunera cuando sus obras se utilizan para alimentar los modelos? Se trata de un terreno todavía en disputa, con litigios en curso y legislaciones desiguales.\nLa segunda es más filosófica: ¿puede considerarse arte lo que produce un sistema sin conciencia ni intención? Quienes responden negativamente sostienen que el arte es comunicación entre seres humanos, y que su valor reside en la experiencia y la intención que lo originan. Quienes responden afirmativamente subrayan que el significado se construye en la recepción: si una obra conmueve a un espectador, poco importa cómo se haya generado.\nProbablemente, la historia del arte sugiere que las nuevas tecnologías no suprimen la creación humana, sino que la transforman, al desplazar el interés hacia nuevas formas de selección, curaduría y concepto. Pero esa transición no será indolora, y exigirá marcos legales que garanticen una distribución justa de sus beneficios. Muchas gracias.",
+   "question_text": "¿Qué debate reabre la irrupción de las herramientas generativas?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Un debate sobre precios"
+    },
+    {
+     "id": "b",
+     "text": "Un debate sobre museos"
+    },
+    {
+     "id": "c",
+     "text": "Un debate sobre la edad"
+    },
+    {
+     "id": "d",
+     "text": "Qué es la creatividad y quién puede reclamarla"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Es la pregunta con la que abre el orador.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 70,
+   "category": "listening",
+   "group": "l6",
+   "group_title": "Tarea 6: Conferencia sobre el arte y la inteligencia artificial (C1)",
+   "passage": "Buenas tardes. La irrupción de sistemas capaces de generar imágenes, música o textos ha reabierto un debate antiguo con una urgencia renovada: ¿qué es la creatividad y quién puede reclamarla? Para algunos, estas herramientas son un instrumento más, comparable a la cámara fotográfica, que en su momento también fue acusada de matar la pintura. Para otros, representan una amenaza para los artistas, cuyo trabajo ha servido, a menudo sin su consentimiento, para entrenar a esos sistemas.\nConviene separar dos cuestiones. La primera es jurídica y económica: ¿cómo se protegen los derechos de los creadores y cómo se les remunera cuando sus obras se utilizan para alimentar los modelos? Se trata de un terreno todavía en disputa, con litigios en curso y legislaciones desiguales.\nLa segunda es más filosófica: ¿puede considerarse arte lo que produce un sistema sin conciencia ni intención? Quienes responden negativamente sostienen que el arte es comunicación entre seres humanos, y que su valor reside en la experiencia y la intención que lo originan. Quienes responden afirmativamente subrayan que el significado se construye en la recepción: si una obra conmueve a un espectador, poco importa cómo se haya generado.\nProbablemente, la historia del arte sugiere que las nuevas tecnologías no suprimen la creación humana, sino que la transforman, al desplazar el interés hacia nuevas formas de selección, curaduría y concepto. Pero esa transición no será indolora, y exigirá marcos legales que garanticen una distribución justa de sus beneficios. Muchas gracias.",
+   "question_text": "¿Con qué compara algunos estas herramientas?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Con la cámara fotográfica"
+    },
+    {
+     "id": "b",
+     "text": "Con la televisión"
+    },
+    {
+     "id": "c",
+     "text": "Con el teléfono"
+    },
+    {
+     "id": "d",
+     "text": "Con la radio"
+    }
+   ],
+   "correct": "a",
+   "explanation": "La cámara también fue acusada de matar la pintura.",
+   "topic_tag": "inference"
+  },
+  {
+   "position": 71,
+   "category": "listening",
+   "group": "l6",
+   "group_title": "Tarea 6: Conferencia sobre el arte y la inteligencia artificial (C1)",
+   "passage": "Buenas tardes. La irrupción de sistemas capaces de generar imágenes, música o textos ha reabierto un debate antiguo con una urgencia renovada: ¿qué es la creatividad y quién puede reclamarla? Para algunos, estas herramientas son un instrumento más, comparable a la cámara fotográfica, que en su momento también fue acusada de matar la pintura. Para otros, representan una amenaza para los artistas, cuyo trabajo ha servido, a menudo sin su consentimiento, para entrenar a esos sistemas.\nConviene separar dos cuestiones. La primera es jurídica y económica: ¿cómo se protegen los derechos de los creadores y cómo se les remunera cuando sus obras se utilizan para alimentar los modelos? Se trata de un terreno todavía en disputa, con litigios en curso y legislaciones desiguales.\nLa segunda es más filosófica: ¿puede considerarse arte lo que produce un sistema sin conciencia ni intención? Quienes responden negativamente sostienen que el arte es comunicación entre seres humanos, y que su valor reside en la experiencia y la intención que lo originan. Quienes responden afirmativamente subrayan que el significado se construye en la recepción: si una obra conmueve a un espectador, poco importa cómo se haya generado.\nProbablemente, la historia del arte sugiere que las nuevas tecnologías no suprimen la creación humana, sino que la transforman, al desplazar el interés hacia nuevas formas de selección, curaduría y concepto. Pero esa transición no será indolora, y exigirá marcos legales que garanticen una distribución justa de sus beneficios. Muchas gracias.",
+   "question_text": "¿Qué denuncian quienes ven una amenaza?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Su precio"
+    },
+    {
+     "id": "b",
+     "text": "Que el trabajo de los artistas ha servido, a menudo sin consentimiento, para entrenarlas"
+    },
+    {
+     "id": "c",
+     "text": "Su velocidad"
+    },
+    {
+     "id": "d",
+     "text": "Su tamaño"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Es una queja sobre el uso de obras.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 72,
+   "category": "listening",
+   "group": "l6",
+   "group_title": "Tarea 6: Conferencia sobre el arte y la inteligencia artificial (C1)",
+   "passage": "Buenas tardes. La irrupción de sistemas capaces de generar imágenes, música o textos ha reabierto un debate antiguo con una urgencia renovada: ¿qué es la creatividad y quién puede reclamarla? Para algunos, estas herramientas son un instrumento más, comparable a la cámara fotográfica, que en su momento también fue acusada de matar la pintura. Para otros, representan una amenaza para los artistas, cuyo trabajo ha servido, a menudo sin su consentimiento, para entrenar a esos sistemas.\nConviene separar dos cuestiones. La primera es jurídica y económica: ¿cómo se protegen los derechos de los creadores y cómo se les remunera cuando sus obras se utilizan para alimentar los modelos? Se trata de un terreno todavía en disputa, con litigios en curso y legislaciones desiguales.\nLa segunda es más filosófica: ¿puede considerarse arte lo que produce un sistema sin conciencia ni intención? Quienes responden negativamente sostienen que el arte es comunicación entre seres humanos, y que su valor reside en la experiencia y la intención que lo originan. Quienes responden afirmativamente subrayan que el significado se construye en la recepción: si una obra conmueve a un espectador, poco importa cómo se haya generado.\nProbablemente, la historia del arte sugiere que las nuevas tecnologías no suprimen la creación humana, sino que la transforman, al desplazar el interés hacia nuevas formas de selección, curaduría y concepto. Pero esa transición no será indolora, y exigirá marcos legales que garanticen una distribución justa de sus beneficios. Muchas gracias.",
+   "question_text": "¿Cómo describe el orador la cuestión jurídica?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Resuelta"
+    },
+    {
+     "id": "b",
+     "text": "Sin importancia"
+    },
+    {
+     "id": "c",
+     "text": "Un terreno en disputa con litigios y legislaciones desiguales"
+    },
+    {
+     "id": "d",
+     "text": "Simple"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Se discute cómo proteger y remunerar a los creadores.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 73,
+   "category": "listening",
+   "group": "l6",
+   "group_title": "Tarea 6: Conferencia sobre el arte y la inteligencia artificial (C1)",
+   "passage": "Buenas tardes. La irrupción de sistemas capaces de generar imágenes, música o textos ha reabierto un debate antiguo con una urgencia renovada: ¿qué es la creatividad y quién puede reclamarla? Para algunos, estas herramientas son un instrumento más, comparable a la cámara fotográfica, que en su momento también fue acusada de matar la pintura. Para otros, representan una amenaza para los artistas, cuyo trabajo ha servido, a menudo sin su consentimiento, para entrenar a esos sistemas.\nConviene separar dos cuestiones. La primera es jurídica y económica: ¿cómo se protegen los derechos de los creadores y cómo se les remunera cuando sus obras se utilizan para alimentar los modelos? Se trata de un terreno todavía en disputa, con litigios en curso y legislaciones desiguales.\nLa segunda es más filosófica: ¿puede considerarse arte lo que produce un sistema sin conciencia ni intención? Quienes responden negativamente sostienen que el arte es comunicación entre seres humanos, y que su valor reside en la experiencia y la intención que lo originan. Quienes responden afirmativamente subrayan que el significado se construye en la recepción: si una obra conmueve a un espectador, poco importa cómo se haya generado.\nProbablemente, la historia del arte sugiere que las nuevas tecnologías no suprimen la creación humana, sino que la transforman, al desplazar el interés hacia nuevas formas de selección, curaduría y concepto. Pero esa transición no será indolora, y exigirá marcos legales que garanticen una distribución justa de sus beneficios. Muchas gracias.",
+   "question_text": "¿Qué sostienen quienes niegan que sea arte?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Que es caro"
+    },
+    {
+     "id": "b",
+     "text": "Que es rápido"
+    },
+    {
+     "id": "c",
+     "text": "Que es nuevo"
+    },
+    {
+     "id": "d",
+     "text": "Que el arte es comunicación entre humanos y su valor reside en la intención"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Su argumento se basa en la experiencia y la intención.",
+   "topic_tag": "inference"
+  },
+  {
+   "position": 74,
+   "category": "listening",
+   "group": "l6",
+   "group_title": "Tarea 6: Conferencia sobre el arte y la inteligencia artificial (C1)",
+   "passage": "Buenas tardes. La irrupción de sistemas capaces de generar imágenes, música o textos ha reabierto un debate antiguo con una urgencia renovada: ¿qué es la creatividad y quién puede reclamarla? Para algunos, estas herramientas son un instrumento más, comparable a la cámara fotográfica, que en su momento también fue acusada de matar la pintura. Para otros, representan una amenaza para los artistas, cuyo trabajo ha servido, a menudo sin su consentimiento, para entrenar a esos sistemas.\nConviene separar dos cuestiones. La primera es jurídica y económica: ¿cómo se protegen los derechos de los creadores y cómo se les remunera cuando sus obras se utilizan para alimentar los modelos? Se trata de un terreno todavía en disputa, con litigios en curso y legislaciones desiguales.\nLa segunda es más filosófica: ¿puede considerarse arte lo que produce un sistema sin conciencia ni intención? Quienes responden negativamente sostienen que el arte es comunicación entre seres humanos, y que su valor reside en la experiencia y la intención que lo originan. Quienes responden afirmativamente subrayan que el significado se construye en la recepción: si una obra conmueve a un espectador, poco importa cómo se haya generado.\nProbablemente, la historia del arte sugiere que las nuevas tecnologías no suprimen la creación humana, sino que la transforman, al desplazar el interés hacia nuevas formas de selección, curaduría y concepto. Pero esa transición no será indolora, y exigirá marcos legales que garanticen una distribución justa de sus beneficios. Muchas gracias.",
+   "question_text": "¿Qué subrayan quienes afirman que sí es arte?",
+   "options": [
+    {
+     "id": "a",
+     "text": "El significado se construye en la recepción"
+    },
+    {
+     "id": "b",
+     "text": "El coste"
+    },
+    {
+     "id": "c",
+     "text": "La técnica"
+    },
+    {
+     "id": "d",
+     "text": "La rapidez"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Si una obra conmueve, poco importa cómo se generó.",
+   "topic_tag": "inference"
+  },
+  {
+   "position": 75,
+   "category": "listening",
+   "group": "l6",
+   "group_title": "Tarea 6: Conferencia sobre el arte y la inteligencia artificial (C1)",
+   "passage": "Buenas tardes. La irrupción de sistemas capaces de generar imágenes, música o textos ha reabierto un debate antiguo con una urgencia renovada: ¿qué es la creatividad y quién puede reclamarla? Para algunos, estas herramientas son un instrumento más, comparable a la cámara fotográfica, que en su momento también fue acusada de matar la pintura. Para otros, representan una amenaza para los artistas, cuyo trabajo ha servido, a menudo sin su consentimiento, para entrenar a esos sistemas.\nConviene separar dos cuestiones. La primera es jurídica y económica: ¿cómo se protegen los derechos de los creadores y cómo se les remunera cuando sus obras se utilizan para alimentar los modelos? Se trata de un terreno todavía en disputa, con litigios en curso y legislaciones desiguales.\nLa segunda es más filosófica: ¿puede considerarse arte lo que produce un sistema sin conciencia ni intención? Quienes responden negativamente sostienen que el arte es comunicación entre seres humanos, y que su valor reside en la experiencia y la intención que lo originan. Quienes responden afirmativamente subrayan que el significado se construye en la recepción: si una obra conmueve a un espectador, poco importa cómo se haya generado.\nProbablemente, la historia del arte sugiere que las nuevas tecnologías no suprimen la creación humana, sino que la transforman, al desplazar el interés hacia nuevas formas de selección, curaduría y concepto. Pero esa transición no será indolora, y exigirá marcos legales que garanticen una distribución justa de sus beneficios. Muchas gracias.",
+   "question_text": "¿Qué sugiere la historia del arte, según el orador?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Que las tecnologías suprimen la creación"
+    },
+    {
+     "id": "b",
+     "text": "Que las tecnologías transforman la creación humana"
+    },
+    {
+     "id": "c",
+     "text": "Que no cambia nada"
+    },
+    {
+     "id": "d",
+     "text": "Que el arte desaparece"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Desplazan el interés hacia selección, curaduría y concepto.",
+   "topic_tag": "attitude"
+  },
+  {
+   "position": 76,
+   "category": "listening",
+   "group": "l6",
+   "group_title": "Tarea 6: Conferencia sobre el arte y la inteligencia artificial (C1)",
+   "passage": "Buenas tardes. La irrupción de sistemas capaces de generar imágenes, música o textos ha reabierto un debate antiguo con una urgencia renovada: ¿qué es la creatividad y quién puede reclamarla? Para algunos, estas herramientas son un instrumento más, comparable a la cámara fotográfica, que en su momento también fue acusada de matar la pintura. Para otros, representan una amenaza para los artistas, cuyo trabajo ha servido, a menudo sin su consentimiento, para entrenar a esos sistemas.\nConviene separar dos cuestiones. La primera es jurídica y económica: ¿cómo se protegen los derechos de los creadores y cómo se les remunera cuando sus obras se utilizan para alimentar los modelos? Se trata de un terreno todavía en disputa, con litigios en curso y legislaciones desiguales.\nLa segunda es más filosófica: ¿puede considerarse arte lo que produce un sistema sin conciencia ni intención? Quienes responden negativamente sostienen que el arte es comunicación entre seres humanos, y que su valor reside en la experiencia y la intención que lo originan. Quienes responden afirmativamente subrayan que el significado se construye en la recepción: si una obra conmueve a un espectador, poco importa cómo se haya generado.\nProbablemente, la historia del arte sugiere que las nuevas tecnologías no suprimen la creación humana, sino que la transforman, al desplazar el interés hacia nuevas formas de selección, curaduría y concepto. Pero esa transición no será indolora, y exigirá marcos legales que garanticen una distribución justa de sus beneficios. Muchas gracias.",
+   "question_text": "¿Cuál es la idea principal?",
+   "options": [
+    {
+     "id": "a",
+     "text": "La IA es buena para el arte"
+    },
+    {
+     "id": "b",
+     "text": "La IA destruye el arte"
+    },
+    {
+     "id": "c",
+     "text": "Es un debate abierto con cuestiones legales y filosóficas que exige marcos justos"
+    },
+    {
+     "id": "d",
+     "text": "La IA no genera arte"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Resume el planteamiento global.",
+   "topic_tag": "main_idea"
+  },
+  {
+   "position": 77,
+   "category": "writing",
+   "group": "w77",
+   "group_title": null,
+   "passage": null,
+   "question_text": "Tarea 1. Usted ha visto un anuncio de un curso de fotografía. Escriba un correo electrónico a la academia. En el correo: diga qué le interesa del curso; pregunte por la duración y el material necesario; cuente qué experiencia tiene. Número de palabras: entre 100 y 120.",
+   "options": {
+    "min_words": 100,
+    "minutes": 25,
+    "rubric": [
+     "Utiliza saludo y despedida adecuados",
+     "Responde a los tres puntos de la tarea",
+     "Escribe frases claras y bien conectadas",
+     "Usa vocabulario adecuado al tema",
+     "Respeta la extensión pedida"
+    ]
+   },
+   "correct": "w",
+   "explanation": "Asunto: Información sobre el curso de fotografía\n\nBuenos días:\n\nHe visto en su página web el anuncio del curso de fotografía digital y me gustaría recibir más información. Me interesa especialmente el módulo de retrato, porque deseo mejorar mis fotografías de familia y de amigos.\n\n¿Podrían decirme cuánto dura el curso y cuántas horas semanales tiene? También quisiera saber si es necesario llevar una cámara réflex o si basta con una cámara sencilla.\n\nRespecto a mi experiencia, hago fotos desde hace unos tres años, pero siempre con el móvil, y nunca he recibido formación.\n\nMuchas gracias de antemano.\n\nUn saludo cordial,\nHugo Salazar",
+   "topic_tag": "writing_task"
+  },
+  {
+   "position": 78,
+   "category": "writing",
+   "group": "w78",
+   "group_title": null,
+   "passage": null,
+   "question_text": "Tarea 2. Escriba un texto para un foro sobre las ventajas e inconvenientes de vivir en el extranjero. Dé su opinión. Número de palabras: entre 120 y 150.",
+   "options": {
+    "min_words": 120,
+    "minutes": 25,
+    "rubric": [
+     "Presenta ventajas e inconvenientes",
+     "Expresa y justifica su opinión",
+     "Organiza el texto en párrafos con conectores",
+     "Usa vocabulario variado",
+     "Respeta la extensión pedida"
+    ]
+   },
+   "correct": "w",
+   "explanation": "Vivir en el extranjero\n\nVivir en otro país es una experiencia que ofrece muchas ventajas. En primer lugar, permite aprender un idioma de forma natural y conocer otra cultura desde dentro. Además, ayuda a ser más independiente y flexible, porque uno tiene que resolver problemas sin el apoyo de la familia. Profesionalmente, también abre puertas, ya que muchas empresas valoran la experiencia internacional.\n\nSin embargo, no todo es positivo. Es inevitable echar de menos a la familia y a los amigos, y los trámites burocráticos pueden ser complicados. Además, al principio es fácil sentirse solo hasta que se crea una nueva red de amistades.\n\nEn mi opinión, las ventajas superan a los inconvenientes. Con una actitud abierta y paciencia, el esfuerzo merece la pena, y uno regresa siendo una persona más madura y tolerante.",
+   "topic_tag": "writing_task"
+  }
+ ]
+}

@@ -1,0 +1,282 @@
+{
+ "groups": [
+  {
+   "key": "r1",
+   "title": "Exercice 1 : Les Français et le sommeil",
+   "passage": "Dormir suffisamment est devenu un luxe pour de nombreux Français. Selon une étude de Santé publique France, les adultes dorment en moyenne sept heures par nuit en semaine, soit environ une heure de moins qu'il y a cinquante ans. Un tiers d'entre eux déclare même dormir moins de six heures, ce qui est insuffisant au regard des recommandations médicales.\nLes causes de ce déficit sont connues. Les horaires de travail, souvent décalés, et les temps de transport allongent la journée. À cela s'ajoute l'usage des écrans le soir : la lumière bleue émise par les téléphones perturbe la production de mélatonine, l'hormone qui régule l'endormissement. Le stress, enfin, est cité par la moitié des personnes interrogées comme la première cause de réveils nocturnes.\nLes conséquences ne sont pas anodines. Un sommeil insuffisant diminue la concentration et augmente le risque d'accidents, notamment au volant. À long terme, il est associé à un risque accru de maladies cardiovasculaires, de diabète et de dépression. Chez les enfants et les adolescents, il nuit aux apprentissages et à la croissance.\nFace à ce constat, les spécialistes recommandent d'adopter une bonne hygiène de sommeil : se coucher et se lever à heures régulières, éviter le café après quinze heures, limiter l'exposition aux écrans une heure avant le coucher et maintenir une chambre fraîche et sombre. Certains conseillent aussi la sieste, à condition qu'elle ne dépasse pas vingt minutes.\nCertaines entreprises commencent à intégrer ces préoccupations. Des salles de repos sont aménagées, et des horaires flexibles sont proposés pour permettre à chacun de respecter son rythme naturel. Reste à convaincre la société tout entière que dormir n'est pas une perte de temps, mais un investissement dans la santé.",
+   "qs": [
+    {
+     "q": "Combien d'heures les adultes dorment-ils en moyenne par nuit en semaine ?",
+     "o": [
+      "Cinq heures",
+      "Sept heures",
+      "Neuf heures",
+      "Dix heures"
+     ],
+     "c": "b",
+     "e": "C'est environ une heure de moins qu'il y a cinquante ans.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Quelle proportion dort moins de six heures ?",
+     "o": [
+      "Un dixième",
+      "La moitié",
+      "Un tiers",
+      "Presque personne"
+     ],
+     "c": "c",
+     "e": "C'est jugé insuffisant par les médecins.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Quel effet ont les écrans le soir ?",
+     "o": [
+      "La lumière bleue perturbe la production de mélatonine",
+      "Ils fatiguent les yeux",
+      "Ils réveillent à minuit",
+      "Ils réchauffent la chambre"
+     ],
+     "c": "a",
+     "e": "La mélatonine régule l'endormissement.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Quelle est la première cause de réveils nocturnes citée ?",
+     "o": [
+      "La chaleur",
+      "Le stress",
+      "Le bruit",
+      "La faim"
+     ],
+     "c": "b",
+     "e": "La moitié des personnes interrogées le dit.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Quel risque est lié au manque de sommeil au volant ?",
+     "o": [
+      "Des amendes",
+      "Des pannes",
+      "Un risque accru d'accidents",
+      "Des retards"
+     ],
+     "c": "c",
+     "e": "La concentration diminue.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "À quelles maladies le manque de sommeil est-il associé ?",
+     "o": [
+      "Maladies cardiovasculaires, diabète et dépression",
+      "Rhume et grippe",
+      "Allergies",
+      "Maladies de peau"
+     ],
+     "c": "a",
+     "e": "Le texte parle du long terme.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Que peut provoquer un sommeil insuffisant chez les enfants ?",
+     "o": [
+      "Une meilleure mémoire",
+      "Des problèmes d'apprentissage et de croissance",
+      "Une plus grande énergie",
+      "Rien de particulier"
+     ],
+     "c": "b",
+     "e": "Les enfants et adolescents sont particulièrement concernés.",
+     "t": "inference"
+    },
+    {
+     "q": "Que recommandent les spécialistes sur le café ?",
+     "o": [
+      "D'en boire plus",
+      "D'en boire le soir",
+      "D'éviter le café après quinze heures",
+      "De le remplacer par du thé"
+     ],
+     "c": "c",
+     "e": "C'est un conseil d'hygiène de sommeil.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Quelle durée maximale est conseillée pour la sieste ?",
+     "o": [
+      "Vingt minutes",
+      "Une heure",
+      "Deux heures",
+      "Cinq minutes"
+     ],
+     "c": "a",
+     "e": "Elle ne doit pas dépasser cette durée.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Que font certaines entreprises ?",
+     "o": [
+      "Elles suppriment les pauses",
+      "Elles aménagent des salles de repos et proposent des horaires flexibles",
+      "Elles interdisent les siestes",
+      "Elles ferment la nuit"
+     ],
+     "c": "b",
+     "e": "Elles tiennent compte du rythme naturel.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Quelle est l'idée principale du texte ?",
+     "o": [
+      "Les Français dorment trop",
+      "Le sommeil est inutile",
+      "Le manque de sommeil est un problème de santé publique qui nécessite de nouvelles habitudes",
+      "Les écrans sont interdits"
+     ],
+     "c": "c",
+     "e": "Le texte présente causes, conséquences et conseils.",
+     "t": "main_idea"
+    }
+   ]
+  },
+  {
+   "key": "r2",
+   "title": "Exercice 2 : Le rôle des musées à l'ère numérique",
+   "passage": "Les musées français ont profondément changé en quelques années. Visites virtuelles, applications interactives, expositions immersives : la technologie envahit les salles. Mais ces innovations servent-elles vraiment le public, ou risquent-elles de dénaturer l'expérience de l'art ?\nLes défenseurs du numérique soulignent d'abord l'élargissement de l'accès. Grâce aux visites en ligne, une personne qui vit loin d'un grand musée, ou qui est en situation de handicap, peut découvrir des chefs-d'œuvre depuis chez elle. Les dispositifs interactifs permettent aussi d'attirer un public plus jeune, habitué aux écrans, et de rendre les explications plus vivantes que les panneaux traditionnels. Pendant la crise sanitaire, ces outils ont d'ailleurs permis aux institutions de rester en contact avec leur public.\nLes critiques, eux, redoutent une dérive vers le spectacle. À force de multiplier les écrans, on risquerait de détourner l'attention des œuvres elles-mêmes. Des conservateurs notent que beaucoup de visiteurs passent plus de temps à photographier un tableau qu'à le regarder. Par ailleurs, la reproduction numérique, aussi fidèle soit-elle, ne remplace pas la présence physique d'une œuvre, avec sa matière, sa taille et son aura.\nUne troisième approche cherche à concilier les deux. Le musée du Louvre, par exemple, propose une application d'aide à la visite qui n'impose pas d'écran à ceux qui n'en veulent pas, et organise des ateliers de dessin où l'on apprend à observer longuement un tableau. L'objectif est de faire du numérique un outil d'accompagnement, non un substitut.\nAu fond, la question n'est pas de choisir entre tradition et modernité, mais de définir ce que l'on attend d'un musée : un lieu de contemplation, d'apprentissage ou de divertissement. Sans doute doit-il être un peu des trois à la fois.",
+   "qs": [
+    {
+     "q": "Quelle question pose le texte au début ?",
+     "o": [
+      "Les musées sont-ils chers ?",
+      "Les innovations servent-elles vraiment le public ou dénaturent-elles l'art ?",
+      "Les musées sont-ils nombreux ?",
+      "Les musées sont-ils fermés ?"
+     ],
+     "c": "b",
+     "e": "C'est la problématique du débat.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Que permettent les visites en ligne ?",
+     "o": [
+      "À des personnes éloignées ou handicapées de découvrir des œuvres",
+      "De vendre des tableaux",
+      "De remplacer les musées",
+      "De supprimer les guides"
+     ],
+     "c": "a",
+     "e": "C'est un élargissement de l'accès.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Quel public attirent les dispositifs interactifs ?",
+     "o": [
+      "Un public plus âgé",
+      "Des experts",
+      "Un public plus jeune, habitué aux écrans",
+      "Des touristes uniquement"
+     ],
+     "c": "c",
+     "e": "Ils rendent aussi les explications plus vivantes.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Quel rôle ont joué ces outils pendant la crise sanitaire ?",
+     "o": [
+      "Ils ont fermé les musées",
+      "Ils ont permis aux institutions de rester en contact avec le public",
+      "Ils ont été interdits",
+      "Ils ont été inutiles"
+     ],
+     "c": "b",
+     "e": "Les musées étaient fermés au public.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Que redoutent les critiques ?",
+     "o": [
+      "Une dérive vers le spectacle qui détourne l'attention des œuvres",
+      "Une baisse du nombre de visiteurs",
+      "Des prix plus élevés",
+      "Un manque d'écrans"
+     ],
+     "c": "a",
+     "e": "Les écrans risquent de prendre la place des œuvres.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Que font beaucoup de visiteurs selon des conservateurs ?",
+     "o": [
+      "Ils lisent les panneaux",
+      "Ils parlent aux gardiens",
+      "Ils passent plus de temps à photographier qu'à regarder",
+      "Ils dessinent"
+     ],
+     "c": "c",
+     "e": "C'est un exemple de la dérive.",
+     "t": "inference"
+    },
+    {
+     "q": "Pourquoi la reproduction numérique ne remplace-t-elle pas l'original ?",
+     "o": [
+      "Elle est moins chère",
+      "Elle n'a ni la matière, ni la taille, ni l'aura de l'œuvre",
+      "Elle est trop grande",
+      "Elle est interdite"
+     ],
+     "c": "b",
+     "e": "Les critiques insistent sur la présence physique.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Que propose le Louvre selon le texte ?",
+     "o": [
+      "Une application d'aide à la visite non imposée et des ateliers de dessin",
+      "Une visite entièrement virtuelle",
+      "La fermeture des salles",
+      "Des écrans partout"
+     ],
+     "c": "a",
+     "e": "C'est un exemple de conciliation.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Quel est l'objectif de cette approche ?",
+     "o": [
+      "Remplacer les guides",
+      "Réduire les coûts",
+      "Faire du numérique un outil d'accompagnement et non un substitut",
+      "Attirer les touristes"
+     ],
+     "c": "c",
+     "e": "Elle cherche à concilier numérique et contemplation.",
+     "t": "inference"
+    },
+    {
+     "q": "Que signifie « dénaturer » ?",
+     "o": [
+      "Améliorer",
+      "Altérer en changeant la nature de quelque chose",
+      "Protéger",
+      "Reproduire"
+     ],
+     "c": "b",
+     "e": "Dénaturer, c'est modifier profondément.",
+     "t": "vocab_in_context"
+    },
+    {
+     "q": "Quel est le but de l'auteur ?",
+     "o": [
+      "Présenter un débat et une approche conciliante",
+      "Défendre le numérique",
+      "Critiquer les musées",
+      "Promouvoir le Louvre"
+     ],
+     "c": "a",
+     "e": "Le texte pèse les arguments et conclut avec nuance.",
+     "t": "author_purpose"
+    }
+   ]
+  }
+ ]
+}

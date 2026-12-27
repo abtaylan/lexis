@@ -1,0 +1,2225 @@
+{
+ "exam_type": "siele",
+ "lang": "es",
+ "field": null,
+ "mock_no": 9,
+ "source": "Lexis ozgun icerik",
+ "questions": [
+  {
+   "position": 1,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "Tarea 1: Textos breves (A1)",
+   "passage": "Texto 1 (cartel en un parque): Zona de juegos para niños de 3 a 10 años. Prohibido fumar.\nTexto 2 (mensaje): Hola, Eva. Llego a las 7. ¿Compro pan? Beso. Dani.\nTexto 3 (anuncio): Se busca niñera para dos niños. Lunes a viernes, de 16:00 a 20:00. Llamar al 633 444 555.\nTexto 4 (cartel): Salida de emergencia. No obstruir la puerta.\nTexto 5 (nota): Vecinos: el jueves se corta el agua de 9:00 a 13:00 por obras en el edificio.",
+   "question_text": "Texto 1: ¿Para qué edades es la zona de juegos?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Para niños de tres a diez años"
+    },
+    {
+     "id": "b",
+     "text": "Para adultos"
+    },
+    {
+     "id": "c",
+     "text": "Para bebés"
+    },
+    {
+     "id": "d",
+     "text": "Para jóvenes"
+    }
+   ],
+   "correct": "a",
+   "explanation": "El cartel indica ese rango de edad infantil.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 2,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "Tarea 1: Textos breves (A1)",
+   "passage": "Texto 1 (cartel en un parque): Zona de juegos para niños de 3 a 10 años. Prohibido fumar.\nTexto 2 (mensaje): Hola, Eva. Llego a las 7. ¿Compro pan? Beso. Dani.\nTexto 3 (anuncio): Se busca niñera para dos niños. Lunes a viernes, de 16:00 a 20:00. Llamar al 633 444 555.\nTexto 4 (cartel): Salida de emergencia. No obstruir la puerta.\nTexto 5 (nota): Vecinos: el jueves se corta el agua de 9:00 a 13:00 por obras en el edificio.",
+   "question_text": "Texto 2: ¿Qué pregunta Dani?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Si llega tarde"
+    },
+    {
+     "id": "b",
+     "text": "Si compra pan"
+    },
+    {
+     "id": "c",
+     "text": "Si cocina"
+    },
+    {
+     "id": "d",
+     "text": "Si llama"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Dani pregunta a Eva si debe comprar pan.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 3,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "Tarea 1: Textos breves (A1)",
+   "passage": "Texto 1 (cartel en un parque): Zona de juegos para niños de 3 a 10 años. Prohibido fumar.\nTexto 2 (mensaje): Hola, Eva. Llego a las 7. ¿Compro pan? Beso. Dani.\nTexto 3 (anuncio): Se busca niñera para dos niños. Lunes a viernes, de 16:00 a 20:00. Llamar al 633 444 555.\nTexto 4 (cartel): Salida de emergencia. No obstruir la puerta.\nTexto 5 (nota): Vecinos: el jueves se corta el agua de 9:00 a 13:00 por obras en el edificio.",
+   "question_text": "Texto 3: ¿Cuándo hay que cuidar a los niños?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Los fines de semana"
+    },
+    {
+     "id": "b",
+     "text": "Por la mañana"
+    },
+    {
+     "id": "c",
+     "text": "De lunes a viernes por la tarde"
+    },
+    {
+     "id": "d",
+     "text": "Por la noche"
+    }
+   ],
+   "correct": "c",
+   "explanation": "El horario del anuncio es de cuatro a ocho de la tarde.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 4,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "Tarea 1: Textos breves (A1)",
+   "passage": "Texto 1 (cartel en un parque): Zona de juegos para niños de 3 a 10 años. Prohibido fumar.\nTexto 2 (mensaje): Hola, Eva. Llego a las 7. ¿Compro pan? Beso. Dani.\nTexto 3 (anuncio): Se busca niñera para dos niños. Lunes a viernes, de 16:00 a 20:00. Llamar al 633 444 555.\nTexto 4 (cartel): Salida de emergencia. No obstruir la puerta.\nTexto 5 (nota): Vecinos: el jueves se corta el agua de 9:00 a 13:00 por obras en el edificio.",
+   "question_text": "Texto 4: ¿Qué no se debe hacer con la puerta?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Pintarla"
+    },
+    {
+     "id": "b",
+     "text": "Abrirla"
+    },
+    {
+     "id": "c",
+     "text": "Cerrarla"
+    },
+    {
+     "id": "d",
+     "text": "Obstruirla"
+    }
+   ],
+   "correct": "d",
+   "explanation": "El cartel de salida de emergencia lo prohíbe.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 5,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "Tarea 1: Textos breves (A1)",
+   "passage": "Texto 1 (cartel en un parque): Zona de juegos para niños de 3 a 10 años. Prohibido fumar.\nTexto 2 (mensaje): Hola, Eva. Llego a las 7. ¿Compro pan? Beso. Dani.\nTexto 3 (anuncio): Se busca niñera para dos niños. Lunes a viernes, de 16:00 a 20:00. Llamar al 633 444 555.\nTexto 4 (cartel): Salida de emergencia. No obstruir la puerta.\nTexto 5 (nota): Vecinos: el jueves se corta el agua de 9:00 a 13:00 por obras en el edificio.",
+   "question_text": "Texto 5: ¿Cuándo no habrá agua?",
+   "options": [
+    {
+     "id": "a",
+     "text": "El lunes"
+    },
+    {
+     "id": "b",
+     "text": "El jueves de nueve a una"
+    },
+    {
+     "id": "c",
+     "text": "El viernes"
+    },
+    {
+     "id": "d",
+     "text": "Todo el día"
+    }
+   ],
+   "correct": "b",
+   "explanation": "La nota anuncia un corte por obras en el edificio.",
+   "topic_tag": "numbers_dates"
+  },
+  {
+   "position": 6,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "Tarea 2: Un correo sobre un viaje de trabajo (A2)",
+   "passage": "Estimada Lucía:\nTe escribo desde Buenos Aires, donde he llegado esta mañana para asistir a un congreso de tres días. El viaje en avión fue largo, unas trece horas, pero pude dormir un poco. El hotel está en el centro, cerca de la Plaza de Mayo, y la habitación es cómoda y tiene vistas a la ciudad.\nHoy hemos tenido la primera reunión. Había personas de diez países diferentes, y todos hablaban español con acentos muy distintos. Me ha resultado difícil entender algunos al principio, pero poco a poco me acostumbro.\nEsta noche tengo una cena con los organizadores en un restaurante de carne, y mañana por la tarde tengo libre, así que quiero visitar el barrio de La Boca, famoso por sus casas de colores. Si me da tiempo, compraré recuerdos para toda la familia.\nVolveré el viernes por la noche. Un abrazo grande, Tomás",
+   "question_text": "¿Cuántos días dura el congreso?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Dos"
+    },
+    {
+     "id": "b",
+     "text": "Tres"
+    },
+    {
+     "id": "c",
+     "text": "Cinco"
+    },
+    {
+     "id": "d",
+     "text": "Siete"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Tomás viaja a un congreso de tres días de duración.",
+   "topic_tag": "numbers_dates"
+  },
+  {
+   "position": 7,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "Tarea 2: Un correo sobre un viaje de trabajo (A2)",
+   "passage": "Estimada Lucía:\nTe escribo desde Buenos Aires, donde he llegado esta mañana para asistir a un congreso de tres días. El viaje en avión fue largo, unas trece horas, pero pude dormir un poco. El hotel está en el centro, cerca de la Plaza de Mayo, y la habitación es cómoda y tiene vistas a la ciudad.\nHoy hemos tenido la primera reunión. Había personas de diez países diferentes, y todos hablaban español con acentos muy distintos. Me ha resultado difícil entender algunos al principio, pero poco a poco me acostumbro.\nEsta noche tengo una cena con los organizadores en un restaurante de carne, y mañana por la tarde tengo libre, así que quiero visitar el barrio de La Boca, famoso por sus casas de colores. Si me da tiempo, compraré recuerdos para toda la familia.\nVolveré el viernes por la noche. Un abrazo grande, Tomás",
+   "question_text": "¿Dónde está el hotel?",
+   "options": [
+    {
+     "id": "a",
+     "text": "En el centro, cerca de la Plaza de Mayo"
+    },
+    {
+     "id": "b",
+     "text": "En La Boca"
+    },
+    {
+     "id": "c",
+     "text": "En el aeropuerto"
+    },
+    {
+     "id": "d",
+     "text": "En las afueras"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Tomás lo describe como cómodo y con vistas.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 8,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "Tarea 2: Un correo sobre un viaje de trabajo (A2)",
+   "passage": "Estimada Lucía:\nTe escribo desde Buenos Aires, donde he llegado esta mañana para asistir a un congreso de tres días. El viaje en avión fue largo, unas trece horas, pero pude dormir un poco. El hotel está en el centro, cerca de la Plaza de Mayo, y la habitación es cómoda y tiene vistas a la ciudad.\nHoy hemos tenido la primera reunión. Había personas de diez países diferentes, y todos hablaban español con acentos muy distintos. Me ha resultado difícil entender algunos al principio, pero poco a poco me acostumbro.\nEsta noche tengo una cena con los organizadores en un restaurante de carne, y mañana por la tarde tengo libre, así que quiero visitar el barrio de La Boca, famoso por sus casas de colores. Si me da tiempo, compraré recuerdos para toda la familia.\nVolveré el viernes por la noche. Un abrazo grande, Tomás",
+   "question_text": "¿Qué le resultó difícil al principio?",
+   "options": [
+    {
+     "id": "a",
+     "text": "La comida"
+    },
+    {
+     "id": "b",
+     "text": "Entender algunos acentos"
+    },
+    {
+     "id": "c",
+     "text": "El trabajo"
+    },
+    {
+     "id": "d",
+     "text": "El hotel"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Había participantes de diez países hablando español.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 9,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "Tarea 2: Un correo sobre un viaje de trabajo (A2)",
+   "passage": "Estimada Lucía:\nTe escribo desde Buenos Aires, donde he llegado esta mañana para asistir a un congreso de tres días. El viaje en avión fue largo, unas trece horas, pero pude dormir un poco. El hotel está en el centro, cerca de la Plaza de Mayo, y la habitación es cómoda y tiene vistas a la ciudad.\nHoy hemos tenido la primera reunión. Había personas de diez países diferentes, y todos hablaban español con acentos muy distintos. Me ha resultado difícil entender algunos al principio, pero poco a poco me acostumbro.\nEsta noche tengo una cena con los organizadores en un restaurante de carne, y mañana por la tarde tengo libre, así que quiero visitar el barrio de La Boca, famoso por sus casas de colores. Si me da tiempo, compraré recuerdos para toda la familia.\nVolveré el viernes por la noche. Un abrazo grande, Tomás",
+   "question_text": "¿Qué tiene esta noche?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Una cena con los organizadores"
+    },
+    {
+     "id": "b",
+     "text": "Un paseo"
+    },
+    {
+     "id": "c",
+     "text": "Una reunión"
+    },
+    {
+     "id": "d",
+     "text": "Un museo"
+    }
+   ],
+   "correct": "c",
+   "explanation": "La cena es en un restaurante de carne.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 10,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "Tarea 2: Un correo sobre un viaje de trabajo (A2)",
+   "passage": "Estimada Lucía:\nTe escribo desde Buenos Aires, donde he llegado esta mañana para asistir a un congreso de tres días. El viaje en avión fue largo, unas trece horas, pero pude dormir un poco. El hotel está en el centro, cerca de la Plaza de Mayo, y la habitación es cómoda y tiene vistas a la ciudad.\nHoy hemos tenido la primera reunión. Había personas de diez países diferentes, y todos hablaban español con acentos muy distintos. Me ha resultado difícil entender algunos al principio, pero poco a poco me acostumbro.\nEsta noche tengo una cena con los organizadores en un restaurante de carne, y mañana por la tarde tengo libre, así que quiero visitar el barrio de La Boca, famoso por sus casas de colores. Si me da tiempo, compraré recuerdos para toda la familia.\nVolveré el viernes por la noche. Un abrazo grande, Tomás",
+   "question_text": "¿Qué quiere visitar mañana por la tarde?",
+   "options": [
+    {
+     "id": "a",
+     "text": "El aeropuerto"
+    },
+    {
+     "id": "b",
+     "text": "Un museo"
+    },
+    {
+     "id": "c",
+     "text": "Un estadio"
+    },
+    {
+     "id": "d",
+     "text": "El barrio de La Boca"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Es famoso por sus casas de colores.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 11,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "Tarea 3: Tres opiniones sobre los deberes escolares (B1)",
+   "passage": "OPINIÓN A: Soy madre de dos niños y creo que los deberes son necesarios. Ayudan a repasar lo aprendido en clase y enseñan a los niños a ser responsables. Eso sí, no deberían ser excesivos: más de una hora diaria me parece demasiado para la primaria.\nOPINIÓN B: Como profesor de secundaria, pienso que los deberes deberían reducirse. Los estudios muestran que más tareas no siempre significan mejores resultados. Los jóvenes necesitan tiempo para descansar, hacer deporte y estar con su familia. Lo importante es la calidad de las tareas, no la cantidad.\nOPINIÓN C: Yo, como estudiante, odio los deberes. Muchos días termino a las nueve de la noche y no tengo tiempo para mis aficiones. Además, a veces no entiendo bien las tareas y mis padres no pueden ayudarme. Creo que deberíamos hacerlos en el colegio, con ayuda de los profesores.",
+   "question_text": "¿Quién cree que los deberes enseñan responsabilidad?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Opinión A"
+    },
+    {
+     "id": "b",
+     "text": "Opinión B"
+    },
+    {
+     "id": "c",
+     "text": "Opinión C"
+    }
+   ],
+   "correct": "a",
+   "explanation": "La opinión A los considera necesarios para ser responsables.",
+   "topic_tag": "matching_info"
+  },
+  {
+   "position": 12,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "Tarea 3: Tres opiniones sobre los deberes escolares (B1)",
+   "passage": "OPINIÓN A: Soy madre de dos niños y creo que los deberes son necesarios. Ayudan a repasar lo aprendido en clase y enseñan a los niños a ser responsables. Eso sí, no deberían ser excesivos: más de una hora diaria me parece demasiado para la primaria.\nOPINIÓN B: Como profesor de secundaria, pienso que los deberes deberían reducirse. Los estudios muestran que más tareas no siempre significan mejores resultados. Los jóvenes necesitan tiempo para descansar, hacer deporte y estar con su familia. Lo importante es la calidad de las tareas, no la cantidad.\nOPINIÓN C: Yo, como estudiante, odio los deberes. Muchos días termino a las nueve de la noche y no tengo tiempo para mis aficiones. Además, a veces no entiendo bien las tareas y mis padres no pueden ayudarme. Creo que deberíamos hacerlos en el colegio, con ayuda de los profesores.",
+   "question_text": "¿Quién dice que más tareas no garantizan mejores resultados?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Opinión A"
+    },
+    {
+     "id": "b",
+     "text": "Opinión B"
+    },
+    {
+     "id": "c",
+     "text": "Opinión C"
+    }
+   ],
+   "correct": "b",
+   "explanation": "La opinión B se apoya en estudios.",
+   "topic_tag": "matching_info"
+  },
+  {
+   "position": 13,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "Tarea 3: Tres opiniones sobre los deberes escolares (B1)",
+   "passage": "OPINIÓN A: Soy madre de dos niños y creo que los deberes son necesarios. Ayudan a repasar lo aprendido en clase y enseñan a los niños a ser responsables. Eso sí, no deberían ser excesivos: más de una hora diaria me parece demasiado para la primaria.\nOPINIÓN B: Como profesor de secundaria, pienso que los deberes deberían reducirse. Los estudios muestran que más tareas no siempre significan mejores resultados. Los jóvenes necesitan tiempo para descansar, hacer deporte y estar con su familia. Lo importante es la calidad de las tareas, no la cantidad.\nOPINIÓN C: Yo, como estudiante, odio los deberes. Muchos días termino a las nueve de la noche y no tengo tiempo para mis aficiones. Además, a veces no entiendo bien las tareas y mis padres no pueden ayudarme. Creo que deberíamos hacerlos en el colegio, con ayuda de los profesores.",
+   "question_text": "¿Quién propone hacer los deberes en el colegio?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Opinión A"
+    },
+    {
+     "id": "b",
+     "text": "Opinión B"
+    },
+    {
+     "id": "c",
+     "text": "Opinión C"
+    }
+   ],
+   "correct": "c",
+   "explanation": "La opinión C pide hacerlos con ayuda de los profesores.",
+   "topic_tag": "matching_info"
+  },
+  {
+   "position": 14,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "Tarea 3: Tres opiniones sobre los deberes escolares (B1)",
+   "passage": "OPINIÓN A: Soy madre de dos niños y creo que los deberes son necesarios. Ayudan a repasar lo aprendido en clase y enseñan a los niños a ser responsables. Eso sí, no deberían ser excesivos: más de una hora diaria me parece demasiado para la primaria.\nOPINIÓN B: Como profesor de secundaria, pienso que los deberes deberían reducirse. Los estudios muestran que más tareas no siempre significan mejores resultados. Los jóvenes necesitan tiempo para descansar, hacer deporte y estar con su familia. Lo importante es la calidad de las tareas, no la cantidad.\nOPINIÓN C: Yo, como estudiante, odio los deberes. Muchos días termino a las nueve de la noche y no tengo tiempo para mis aficiones. Además, a veces no entiendo bien las tareas y mis padres no pueden ayudarme. Creo que deberíamos hacerlos en el colegio, con ayuda de los profesores.",
+   "question_text": "¿Quién menciona un límite de una hora diaria?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Opinión A"
+    },
+    {
+     "id": "b",
+     "text": "Opinión B"
+    },
+    {
+     "id": "c",
+     "text": "Opinión C"
+    }
+   ],
+   "correct": "a",
+   "explanation": "La opinión A habla de la primaria.",
+   "topic_tag": "matching_info"
+  },
+  {
+   "position": 15,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "Tarea 3: Tres opiniones sobre los deberes escolares (B1)",
+   "passage": "OPINIÓN A: Soy madre de dos niños y creo que los deberes son necesarios. Ayudan a repasar lo aprendido en clase y enseñan a los niños a ser responsables. Eso sí, no deberían ser excesivos: más de una hora diaria me parece demasiado para la primaria.\nOPINIÓN B: Como profesor de secundaria, pienso que los deberes deberían reducirse. Los estudios muestran que más tareas no siempre significan mejores resultados. Los jóvenes necesitan tiempo para descansar, hacer deporte y estar con su familia. Lo importante es la calidad de las tareas, no la cantidad.\nOPINIÓN C: Yo, como estudiante, odio los deberes. Muchos días termino a las nueve de la noche y no tengo tiempo para mis aficiones. Además, a veces no entiendo bien las tareas y mis padres no pueden ayudarme. Creo que deberíamos hacerlos en el colegio, con ayuda de los profesores.",
+   "question_text": "¿Quién habla de la calidad frente a la cantidad?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Opinión A"
+    },
+    {
+     "id": "b",
+     "text": "Opinión B"
+    },
+    {
+     "id": "c",
+     "text": "Opinión C"
+    }
+   ],
+   "correct": "b",
+   "explanation": "La opinión B la considera lo importante.",
+   "topic_tag": "matching_info"
+  },
+  {
+   "position": 16,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "Tarea 3: Tres opiniones sobre los deberes escolares (B1)",
+   "passage": "OPINIÓN A: Soy madre de dos niños y creo que los deberes son necesarios. Ayudan a repasar lo aprendido en clase y enseñan a los niños a ser responsables. Eso sí, no deberían ser excesivos: más de una hora diaria me parece demasiado para la primaria.\nOPINIÓN B: Como profesor de secundaria, pienso que los deberes deberían reducirse. Los estudios muestran que más tareas no siempre significan mejores resultados. Los jóvenes necesitan tiempo para descansar, hacer deporte y estar con su familia. Lo importante es la calidad de las tareas, no la cantidad.\nOPINIÓN C: Yo, como estudiante, odio los deberes. Muchos días termino a las nueve de la noche y no tengo tiempo para mis aficiones. Además, a veces no entiendo bien las tareas y mis padres no pueden ayudarme. Creo que deberíamos hacerlos en el colegio, con ayuda de los profesores.",
+   "question_text": "¿Quién dice que sus padres no pueden ayudarle?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Opinión A"
+    },
+    {
+     "id": "b",
+     "text": "Opinión B"
+    },
+    {
+     "id": "c",
+     "text": "Opinión C"
+    }
+   ],
+   "correct": "c",
+   "explanation": "La opinión C no siempre entiende las tareas.",
+   "topic_tag": "matching_info"
+  },
+  {
+   "position": 17,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "Tarea 3: Tres opiniones sobre los deberes escolares (B1)",
+   "passage": "OPINIÓN A: Soy madre de dos niños y creo que los deberes son necesarios. Ayudan a repasar lo aprendido en clase y enseñan a los niños a ser responsables. Eso sí, no deberían ser excesivos: más de una hora diaria me parece demasiado para la primaria.\nOPINIÓN B: Como profesor de secundaria, pienso que los deberes deberían reducirse. Los estudios muestran que más tareas no siempre significan mejores resultados. Los jóvenes necesitan tiempo para descansar, hacer deporte y estar con su familia. Lo importante es la calidad de las tareas, no la cantidad.\nOPINIÓN C: Yo, como estudiante, odio los deberes. Muchos días termino a las nueve de la noche y no tengo tiempo para mis aficiones. Además, a veces no entiendo bien las tareas y mis padres no pueden ayudarme. Creo que deberíamos hacerlos en el colegio, con ayuda de los profesores.",
+   "question_text": "¿Quién habla como profesor de secundaria?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Opinión A"
+    },
+    {
+     "id": "b",
+     "text": "Opinión B"
+    },
+    {
+     "id": "c",
+     "text": "Opinión C"
+    }
+   ],
+   "correct": "b",
+   "explanation": "La opinión B se presenta como profesor.",
+   "topic_tag": "matching_info"
+  },
+  {
+   "position": 18,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "Tarea 3: Tres opiniones sobre los deberes escolares (B1)",
+   "passage": "OPINIÓN A: Soy madre de dos niños y creo que los deberes son necesarios. Ayudan a repasar lo aprendido en clase y enseñan a los niños a ser responsables. Eso sí, no deberían ser excesivos: más de una hora diaria me parece demasiado para la primaria.\nOPINIÓN B: Como profesor de secundaria, pienso que los deberes deberían reducirse. Los estudios muestran que más tareas no siempre significan mejores resultados. Los jóvenes necesitan tiempo para descansar, hacer deporte y estar con su familia. Lo importante es la calidad de las tareas, no la cantidad.\nOPINIÓN C: Yo, como estudiante, odio los deberes. Muchos días termino a las nueve de la noche y no tengo tiempo para mis aficiones. Además, a veces no entiendo bien las tareas y mis padres no pueden ayudarme. Creo que deberíamos hacerlos en el colegio, con ayuda de los profesores.",
+   "question_text": "¿Quién termina los deberes a las nueve de la noche?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Opinión A"
+    },
+    {
+     "id": "b",
+     "text": "Opinión B"
+    },
+    {
+     "id": "c",
+     "text": "Opinión C"
+    }
+   ],
+   "correct": "c",
+   "explanation": "La opinión C no tiene tiempo para sus aficiones.",
+   "topic_tag": "matching_info"
+  },
+  {
+   "position": 19,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "Tarea 4: Un artículo sobre las energías renovables (B2)",
+   "passage": "La transición energética se ha convertido en uno de los grandes desafíos de nuestro tiempo. España, con su abundante sol y viento, está bien situada para liderar la transformación: más de la mitad de la electricidad que se produce procede ya de fuentes renovables, y el país es uno de los principales productores de energía solar de Europa.\nLas ventajas son evidentes: reducción de emisiones, menor dependencia de combustibles importados y creación de empleo en sectores nuevos. Los precios de las tecnologías renovables han caído de forma espectacular en la última década, lo que las ha convertido en la opción más barata para generar electricidad en muchos casos.\nSin embargo, persisten problemas. La producción solar y eólica es intermitente: depende del tiempo, y no siempre coincide con los momentos de mayor consumo. Por ello, el almacenamiento de energía, mediante baterías o centrales hidráulicas de bombeo, resulta clave. Además, la instalación de grandes parques solares y eólicos genera tensiones en algunas comunidades rurales, que temen perder paisaje y tierras agrícolas.\nLos expertos coinciden en que la transición exige planificación, inversión en redes eléctricas y diálogo con los territorios afectados, de modo que los beneficios se repartan de forma justa.",
+   "question_text": "¿Qué proporción de la electricidad española procede de renovables?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Menos de una cuarta parte"
+    },
+    {
+     "id": "b",
+     "text": "Más de la mitad"
+    },
+    {
+     "id": "c",
+     "text": "Casi nada"
+    },
+    {
+     "id": "d",
+     "text": "El cien por cien"
+    }
+   ],
+   "correct": "b",
+   "explanation": "El texto sitúa a España entre los líderes europeos.",
+   "topic_tag": "numbers_dates"
+  },
+  {
+   "position": 20,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "Tarea 4: Un artículo sobre las energías renovables (B2)",
+   "passage": "La transición energética se ha convertido en uno de los grandes desafíos de nuestro tiempo. España, con su abundante sol y viento, está bien situada para liderar la transformación: más de la mitad de la electricidad que se produce procede ya de fuentes renovables, y el país es uno de los principales productores de energía solar de Europa.\nLas ventajas son evidentes: reducción de emisiones, menor dependencia de combustibles importados y creación de empleo en sectores nuevos. Los precios de las tecnologías renovables han caído de forma espectacular en la última década, lo que las ha convertido en la opción más barata para generar electricidad en muchos casos.\nSin embargo, persisten problemas. La producción solar y eólica es intermitente: depende del tiempo, y no siempre coincide con los momentos de mayor consumo. Por ello, el almacenamiento de energía, mediante baterías o centrales hidráulicas de bombeo, resulta clave. Además, la instalación de grandes parques solares y eólicos genera tensiones en algunas comunidades rurales, que temen perder paisaje y tierras agrícolas.\nLos expertos coinciden en que la transición exige planificación, inversión en redes eléctricas y diálogo con los territorios afectados, de modo que los beneficios se repartan de forma justa.",
+   "question_text": "¿Qué ventaja se menciona de las renovables?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Reducción de emisiones y menor dependencia de combustibles importados"
+    },
+    {
+     "id": "b",
+     "text": "Más contaminación"
+    },
+    {
+     "id": "c",
+     "text": "Menos empleo"
+    },
+    {
+     "id": "d",
+     "text": "Precios más altos"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Son varias ventajas evidentes.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 21,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "Tarea 4: Un artículo sobre las energías renovables (B2)",
+   "passage": "La transición energética se ha convertido en uno de los grandes desafíos de nuestro tiempo. España, con su abundante sol y viento, está bien situada para liderar la transformación: más de la mitad de la electricidad que se produce procede ya de fuentes renovables, y el país es uno de los principales productores de energía solar de Europa.\nLas ventajas son evidentes: reducción de emisiones, menor dependencia de combustibles importados y creación de empleo en sectores nuevos. Los precios de las tecnologías renovables han caído de forma espectacular en la última década, lo que las ha convertido en la opción más barata para generar electricidad en muchos casos.\nSin embargo, persisten problemas. La producción solar y eólica es intermitente: depende del tiempo, y no siempre coincide con los momentos de mayor consumo. Por ello, el almacenamiento de energía, mediante baterías o centrales hidráulicas de bombeo, resulta clave. Además, la instalación de grandes parques solares y eólicos genera tensiones en algunas comunidades rurales, que temen perder paisaje y tierras agrícolas.\nLos expertos coinciden en que la transición exige planificación, inversión en redes eléctricas y diálogo con los territorios afectados, de modo que los beneficios se repartan de forma justa.",
+   "question_text": "¿Qué ha ocurrido con los precios de las tecnologías renovables?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Han subido"
+    },
+    {
+     "id": "b",
+     "text": "Han caído de forma espectacular"
+    },
+    {
+     "id": "c",
+     "text": "Se han mantenido"
+    },
+    {
+     "id": "d",
+     "text": "No se conocen"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Son la opción más barata en muchos casos.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 22,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "Tarea 4: Un artículo sobre las energías renovables (B2)",
+   "passage": "La transición energética se ha convertido en uno de los grandes desafíos de nuestro tiempo. España, con su abundante sol y viento, está bien situada para liderar la transformación: más de la mitad de la electricidad que se produce procede ya de fuentes renovables, y el país es uno de los principales productores de energía solar de Europa.\nLas ventajas son evidentes: reducción de emisiones, menor dependencia de combustibles importados y creación de empleo en sectores nuevos. Los precios de las tecnologías renovables han caído de forma espectacular en la última década, lo que las ha convertido en la opción más barata para generar electricidad en muchos casos.\nSin embargo, persisten problemas. La producción solar y eólica es intermitente: depende del tiempo, y no siempre coincide con los momentos de mayor consumo. Por ello, el almacenamiento de energía, mediante baterías o centrales hidráulicas de bombeo, resulta clave. Además, la instalación de grandes parques solares y eólicos genera tensiones en algunas comunidades rurales, que temen perder paisaje y tierras agrícolas.\nLos expertos coinciden en que la transición exige planificación, inversión en redes eléctricas y diálogo con los territorios afectados, de modo que los beneficios se repartan de forma justa.",
+   "question_text": "¿Qué problema tiene la producción solar y eólica?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Es cara"
+    },
+    {
+     "id": "b",
+     "text": "Contamina"
+    },
+    {
+     "id": "c",
+     "text": "Es intermitente"
+    },
+    {
+     "id": "d",
+     "text": "Es peligrosa"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Depende del tiempo y no siempre coincide con el consumo.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 23,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "Tarea 4: Un artículo sobre las energías renovables (B2)",
+   "passage": "La transición energética se ha convertido en uno de los grandes desafíos de nuestro tiempo. España, con su abundante sol y viento, está bien situada para liderar la transformación: más de la mitad de la electricidad que se produce procede ya de fuentes renovables, y el país es uno de los principales productores de energía solar de Europa.\nLas ventajas son evidentes: reducción de emisiones, menor dependencia de combustibles importados y creación de empleo en sectores nuevos. Los precios de las tecnologías renovables han caído de forma espectacular en la última década, lo que las ha convertido en la opción más barata para generar electricidad en muchos casos.\nSin embargo, persisten problemas. La producción solar y eólica es intermitente: depende del tiempo, y no siempre coincide con los momentos de mayor consumo. Por ello, el almacenamiento de energía, mediante baterías o centrales hidráulicas de bombeo, resulta clave. Además, la instalación de grandes parques solares y eólicos genera tensiones en algunas comunidades rurales, que temen perder paisaje y tierras agrícolas.\nLos expertos coinciden en que la transición exige planificación, inversión en redes eléctricas y diálogo con los territorios afectados, de modo que los beneficios se repartan de forma justa.",
+   "question_text": "¿Qué solución se plantea para ese problema?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Dejar de producir"
+    },
+    {
+     "id": "b",
+     "text": "Importar energía"
+    },
+    {
+     "id": "c",
+     "text": "Reducir consumo"
+    },
+    {
+     "id": "d",
+     "text": "El almacenamiento de energía"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Se mencionan baterías y centrales de bombeo.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 24,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "Tarea 4: Un artículo sobre las energías renovables (B2)",
+   "passage": "La transición energética se ha convertido en uno de los grandes desafíos de nuestro tiempo. España, con su abundante sol y viento, está bien situada para liderar la transformación: más de la mitad de la electricidad que se produce procede ya de fuentes renovables, y el país es uno de los principales productores de energía solar de Europa.\nLas ventajas son evidentes: reducción de emisiones, menor dependencia de combustibles importados y creación de empleo en sectores nuevos. Los precios de las tecnologías renovables han caído de forma espectacular en la última década, lo que las ha convertido en la opción más barata para generar electricidad en muchos casos.\nSin embargo, persisten problemas. La producción solar y eólica es intermitente: depende del tiempo, y no siempre coincide con los momentos de mayor consumo. Por ello, el almacenamiento de energía, mediante baterías o centrales hidráulicas de bombeo, resulta clave. Además, la instalación de grandes parques solares y eólicos genera tensiones en algunas comunidades rurales, que temen perder paisaje y tierras agrícolas.\nLos expertos coinciden en que la transición exige planificación, inversión en redes eléctricas y diálogo con los territorios afectados, de modo que los beneficios se repartan de forma justa.",
+   "question_text": "¿Qué temen algunas comunidades rurales?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Perder paisaje y tierras agrícolas"
+    },
+    {
+     "id": "b",
+     "text": "Perder empleos"
+    },
+    {
+     "id": "c",
+     "text": "Subir sus impuestos"
+    },
+    {
+     "id": "d",
+     "text": "Perder agua"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Hay tensiones por los grandes parques.",
+   "topic_tag": "inference"
+  },
+  {
+   "position": 25,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "Tarea 4: Un artículo sobre las energías renovables (B2)",
+   "passage": "La transición energética se ha convertido en uno de los grandes desafíos de nuestro tiempo. España, con su abundante sol y viento, está bien situada para liderar la transformación: más de la mitad de la electricidad que se produce procede ya de fuentes renovables, y el país es uno de los principales productores de energía solar de Europa.\nLas ventajas son evidentes: reducción de emisiones, menor dependencia de combustibles importados y creación de empleo en sectores nuevos. Los precios de las tecnologías renovables han caído de forma espectacular en la última década, lo que las ha convertido en la opción más barata para generar electricidad en muchos casos.\nSin embargo, persisten problemas. La producción solar y eólica es intermitente: depende del tiempo, y no siempre coincide con los momentos de mayor consumo. Por ello, el almacenamiento de energía, mediante baterías o centrales hidráulicas de bombeo, resulta clave. Además, la instalación de grandes parques solares y eólicos genera tensiones en algunas comunidades rurales, que temen perder paisaje y tierras agrícolas.\nLos expertos coinciden en que la transición exige planificación, inversión en redes eléctricas y diálogo con los territorios afectados, de modo que los beneficios se repartan de forma justa.",
+   "question_text": "¿Qué exigen los expertos para la transición?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Rapidez sin control"
+    },
+    {
+     "id": "b",
+     "text": "Planificación, inversión en redes y diálogo con los territorios"
+    },
+    {
+     "id": "c",
+     "text": "Menos regulación"
+    },
+    {
+     "id": "d",
+     "text": "Mayor consumo"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Para que los beneficios se repartan justamente.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 26,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "Tarea 4: Un artículo sobre las energías renovables (B2)",
+   "passage": "La transición energética se ha convertido en uno de los grandes desafíos de nuestro tiempo. España, con su abundante sol y viento, está bien situada para liderar la transformación: más de la mitad de la electricidad que se produce procede ya de fuentes renovables, y el país es uno de los principales productores de energía solar de Europa.\nLas ventajas son evidentes: reducción de emisiones, menor dependencia de combustibles importados y creación de empleo en sectores nuevos. Los precios de las tecnologías renovables han caído de forma espectacular en la última década, lo que las ha convertido en la opción más barata para generar electricidad en muchos casos.\nSin embargo, persisten problemas. La producción solar y eólica es intermitente: depende del tiempo, y no siempre coincide con los momentos de mayor consumo. Por ello, el almacenamiento de energía, mediante baterías o centrales hidráulicas de bombeo, resulta clave. Además, la instalación de grandes parques solares y eólicos genera tensiones en algunas comunidades rurales, que temen perder paisaje y tierras agrícolas.\nLos expertos coinciden en que la transición exige planificación, inversión en redes eléctricas y diálogo con los territorios afectados, de modo que los beneficios se repartan de forma justa.",
+   "question_text": "¿Cuál es la idea principal del texto?",
+   "options": [
+    {
+     "id": "a",
+     "text": "España no tiene sol"
+    },
+    {
+     "id": "b",
+     "text": "Las renovables no funcionan"
+    },
+    {
+     "id": "c",
+     "text": "La transición energética ofrece ventajas pero exige resolver problemas técnicos y sociales"
+    },
+    {
+     "id": "d",
+     "text": "La energía es gratis"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Resume ventajas, problemas y condiciones.",
+   "topic_tag": "main_idea"
+  },
+  {
+   "position": 27,
+   "category": "reading",
+   "group": "r5",
+   "group_title": "Tarea 5: Un ensayo sobre la ética y la ciencia (C1)",
+   "passage": "Cada avance científico importante suscita, junto al entusiasmo, una pregunta inquietante: ¿debe hacerse todo lo que se puede hacer? La edición genética, que permite modificar el ADN con una precisión sin precedentes, ofrece esperanzas extraordinarias en el tratamiento de enfermedades hereditarias, pero también plantea dilemas morales profundos. ¿Hasta qué punto es lícito intervenir en el patrimonio genético de las futuras generaciones?\nUna postura sostiene que la ciencia debe avanzar sin trabas, pues el conocimiento es en sí mismo un bien, y que son los usos concretos los que han de someterse a juicio ético, no la investigación en sí. Según esta visión, frenar un campo de estudio por temor a sus posibles abusos privaría a la humanidad de beneficios inestimables. La postura opuesta, en cambio, recomienda aplicar el principio de precaución: cuando las consecuencias pueden ser irreversibles, conviene avanzar con una cautela extrema, aun a costa de retrasar los beneficios.\nEntre ambos extremos, se abre camino una tercera vía, que propone una regulación flexible y adaptativa, elaborada en diálogo entre científicos, juristas, filósofos y ciudadanos. Esta aproximación admite que ninguna norma puede prever todos los escenarios y que, por tanto, la deliberación pública debe ser continua.\nConviene, además, recordar que la ética de la ciencia no concierne solo a lo que se investiga, sino también a quién se beneficia. Una terapia revolucionaria, accesible únicamente a una minoría privilegiada, agravaría las desigualdades. Por ello, la cuestión de la justicia en el acceso es tan decisiva como la de la seguridad.",
+   "question_text": "¿Qué pregunta inquietante suscita cada avance científico?",
+   "options": [
+    {
+     "id": "a",
+     "text": "¿Cuánto cuesta?"
+    },
+    {
+     "id": "b",
+     "text": "¿Cuándo terminará?"
+    },
+    {
+     "id": "c",
+     "text": "¿Quién lo inventó?"
+    },
+    {
+     "id": "d",
+     "text": "¿Debe hacerse todo lo que se puede hacer?"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Es la pregunta con la que abre el texto.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 28,
+   "category": "reading",
+   "group": "r5",
+   "group_title": "Tarea 5: Un ensayo sobre la ética y la ciencia (C1)",
+   "passage": "Cada avance científico importante suscita, junto al entusiasmo, una pregunta inquietante: ¿debe hacerse todo lo que se puede hacer? La edición genética, que permite modificar el ADN con una precisión sin precedentes, ofrece esperanzas extraordinarias en el tratamiento de enfermedades hereditarias, pero también plantea dilemas morales profundos. ¿Hasta qué punto es lícito intervenir en el patrimonio genético de las futuras generaciones?\nUna postura sostiene que la ciencia debe avanzar sin trabas, pues el conocimiento es en sí mismo un bien, y que son los usos concretos los que han de someterse a juicio ético, no la investigación en sí. Según esta visión, frenar un campo de estudio por temor a sus posibles abusos privaría a la humanidad de beneficios inestimables. La postura opuesta, en cambio, recomienda aplicar el principio de precaución: cuando las consecuencias pueden ser irreversibles, conviene avanzar con una cautela extrema, aun a costa de retrasar los beneficios.\nEntre ambos extremos, se abre camino una tercera vía, que propone una regulación flexible y adaptativa, elaborada en diálogo entre científicos, juristas, filósofos y ciudadanos. Esta aproximación admite que ninguna norma puede prever todos los escenarios y que, por tanto, la deliberación pública debe ser continua.\nConviene, además, recordar que la ética de la ciencia no concierne solo a lo que se investiga, sino también a quién se beneficia. Una terapia revolucionaria, accesible únicamente a una minoría privilegiada, agravaría las desigualdades. Por ello, la cuestión de la justicia en el acceso es tan decisiva como la de la seguridad.",
+   "question_text": "¿Qué permite la edición genética?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Modificar el ADN con gran precisión"
+    },
+    {
+     "id": "b",
+     "text": "Clonar personas"
+    },
+    {
+     "id": "c",
+     "text": "Predecir el futuro"
+    },
+    {
+     "id": "d",
+     "text": "Curar todo"
+    }
+   ],
+   "correct": "a",
+   "explanation": "El texto la presenta como esperanza y dilema.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 29,
+   "category": "reading",
+   "group": "r5",
+   "group_title": "Tarea 5: Un ensayo sobre la ética y la ciencia (C1)",
+   "passage": "Cada avance científico importante suscita, junto al entusiasmo, una pregunta inquietante: ¿debe hacerse todo lo que se puede hacer? La edición genética, que permite modificar el ADN con una precisión sin precedentes, ofrece esperanzas extraordinarias en el tratamiento de enfermedades hereditarias, pero también plantea dilemas morales profundos. ¿Hasta qué punto es lícito intervenir en el patrimonio genético de las futuras generaciones?\nUna postura sostiene que la ciencia debe avanzar sin trabas, pues el conocimiento es en sí mismo un bien, y que son los usos concretos los que han de someterse a juicio ético, no la investigación en sí. Según esta visión, frenar un campo de estudio por temor a sus posibles abusos privaría a la humanidad de beneficios inestimables. La postura opuesta, en cambio, recomienda aplicar el principio de precaución: cuando las consecuencias pueden ser irreversibles, conviene avanzar con una cautela extrema, aun a costa de retrasar los beneficios.\nEntre ambos extremos, se abre camino una tercera vía, que propone una regulación flexible y adaptativa, elaborada en diálogo entre científicos, juristas, filósofos y ciudadanos. Esta aproximación admite que ninguna norma puede prever todos los escenarios y que, por tanto, la deliberación pública debe ser continua.\nConviene, además, recordar que la ética de la ciencia no concierne solo a lo que se investiga, sino también a quién se beneficia. Una terapia revolucionaria, accesible únicamente a una minoría privilegiada, agravaría las desigualdades. Por ello, la cuestión de la justicia en el acceso es tan decisiva como la de la seguridad.",
+   "question_text": "¿Qué defiende la primera postura?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Frenar toda investigación"
+    },
+    {
+     "id": "b",
+     "text": "Que la ciencia avance sin trabas y se juzguen los usos concretos"
+    },
+    {
+     "id": "c",
+     "text": "Prohibir los usos"
+    },
+    {
+     "id": "d",
+     "text": "Detener los avances"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Considera que el conocimiento es un bien en sí mismo.",
+   "topic_tag": "inference"
+  },
+  {
+   "position": 30,
+   "category": "reading",
+   "group": "r5",
+   "group_title": "Tarea 5: Un ensayo sobre la ética y la ciencia (C1)",
+   "passage": "Cada avance científico importante suscita, junto al entusiasmo, una pregunta inquietante: ¿debe hacerse todo lo que se puede hacer? La edición genética, que permite modificar el ADN con una precisión sin precedentes, ofrece esperanzas extraordinarias en el tratamiento de enfermedades hereditarias, pero también plantea dilemas morales profundos. ¿Hasta qué punto es lícito intervenir en el patrimonio genético de las futuras generaciones?\nUna postura sostiene que la ciencia debe avanzar sin trabas, pues el conocimiento es en sí mismo un bien, y que son los usos concretos los que han de someterse a juicio ético, no la investigación en sí. Según esta visión, frenar un campo de estudio por temor a sus posibles abusos privaría a la humanidad de beneficios inestimables. La postura opuesta, en cambio, recomienda aplicar el principio de precaución: cuando las consecuencias pueden ser irreversibles, conviene avanzar con una cautela extrema, aun a costa de retrasar los beneficios.\nEntre ambos extremos, se abre camino una tercera vía, que propone una regulación flexible y adaptativa, elaborada en diálogo entre científicos, juristas, filósofos y ciudadanos. Esta aproximación admite que ninguna norma puede prever todos los escenarios y que, por tanto, la deliberación pública debe ser continua.\nConviene, además, recordar que la ética de la ciencia no concierne solo a lo que se investiga, sino también a quién se beneficia. Una terapia revolucionaria, accesible únicamente a una minoría privilegiada, agravaría las desigualdades. Por ello, la cuestión de la justicia en el acceso es tan decisiva como la de la seguridad.",
+   "question_text": "¿En qué consiste el principio de precaución?",
+   "options": [
+    {
+     "id": "a",
+     "text": "En avanzar sin límites"
+    },
+    {
+     "id": "b",
+     "text": "En no investigar"
+    },
+    {
+     "id": "c",
+     "text": "En ser extremadamente cautos cuando las consecuencias pueden ser irreversibles"
+    },
+    {
+     "id": "d",
+     "text": "En hacer más ensayos"
+    }
+   ],
+   "correct": "c",
+   "explanation": "La postura opuesta acepta retrasar beneficios.",
+   "topic_tag": "inference"
+  },
+  {
+   "position": 31,
+   "category": "reading",
+   "group": "r5",
+   "group_title": "Tarea 5: Un ensayo sobre la ética y la ciencia (C1)",
+   "passage": "Cada avance científico importante suscita, junto al entusiasmo, una pregunta inquietante: ¿debe hacerse todo lo que se puede hacer? La edición genética, que permite modificar el ADN con una precisión sin precedentes, ofrece esperanzas extraordinarias en el tratamiento de enfermedades hereditarias, pero también plantea dilemas morales profundos. ¿Hasta qué punto es lícito intervenir en el patrimonio genético de las futuras generaciones?\nUna postura sostiene que la ciencia debe avanzar sin trabas, pues el conocimiento es en sí mismo un bien, y que son los usos concretos los que han de someterse a juicio ético, no la investigación en sí. Según esta visión, frenar un campo de estudio por temor a sus posibles abusos privaría a la humanidad de beneficios inestimables. La postura opuesta, en cambio, recomienda aplicar el principio de precaución: cuando las consecuencias pueden ser irreversibles, conviene avanzar con una cautela extrema, aun a costa de retrasar los beneficios.\nEntre ambos extremos, se abre camino una tercera vía, que propone una regulación flexible y adaptativa, elaborada en diálogo entre científicos, juristas, filósofos y ciudadanos. Esta aproximación admite que ninguna norma puede prever todos los escenarios y que, por tanto, la deliberación pública debe ser continua.\nConviene, además, recordar que la ética de la ciencia no concierne solo a lo que se investiga, sino también a quién se beneficia. Una terapia revolucionaria, accesible únicamente a una minoría privilegiada, agravaría las desigualdades. Por ello, la cuestión de la justicia en el acceso es tan decisiva como la de la seguridad.",
+   "question_text": "¿Qué propone la tercera vía?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Una norma única"
+    },
+    {
+     "id": "b",
+     "text": "Una prohibición total"
+    },
+    {
+     "id": "c",
+     "text": "Libertad total"
+    },
+    {
+     "id": "d",
+     "text": "Una regulación flexible y adaptativa con diálogo entre varios sectores"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Se elabora entre científicos, juristas, filósofos y ciudadanos.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 32,
+   "category": "reading",
+   "group": "r5",
+   "group_title": "Tarea 5: Un ensayo sobre la ética y la ciencia (C1)",
+   "passage": "Cada avance científico importante suscita, junto al entusiasmo, una pregunta inquietante: ¿debe hacerse todo lo que se puede hacer? La edición genética, que permite modificar el ADN con una precisión sin precedentes, ofrece esperanzas extraordinarias en el tratamiento de enfermedades hereditarias, pero también plantea dilemas morales profundos. ¿Hasta qué punto es lícito intervenir en el patrimonio genético de las futuras generaciones?\nUna postura sostiene que la ciencia debe avanzar sin trabas, pues el conocimiento es en sí mismo un bien, y que son los usos concretos los que han de someterse a juicio ético, no la investigación en sí. Según esta visión, frenar un campo de estudio por temor a sus posibles abusos privaría a la humanidad de beneficios inestimables. La postura opuesta, en cambio, recomienda aplicar el principio de precaución: cuando las consecuencias pueden ser irreversibles, conviene avanzar con una cautela extrema, aun a costa de retrasar los beneficios.\nEntre ambos extremos, se abre camino una tercera vía, que propone una regulación flexible y adaptativa, elaborada en diálogo entre científicos, juristas, filósofos y ciudadanos. Esta aproximación admite que ninguna norma puede prever todos los escenarios y que, por tanto, la deliberación pública debe ser continua.\nConviene, además, recordar que la ética de la ciencia no concierne solo a lo que se investiga, sino también a quién se beneficia. Una terapia revolucionaria, accesible únicamente a una minoría privilegiada, agravaría las desigualdades. Por ello, la cuestión de la justicia en el acceso es tan decisiva como la de la seguridad.",
+   "question_text": "¿Qué reconoce la tercera vía?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Que ninguna norma puede prever todos los escenarios"
+    },
+    {
+     "id": "b",
+     "text": "Que no hace falta regular"
+    },
+    {
+     "id": "c",
+     "text": "Que las normas son perfectas"
+    },
+    {
+     "id": "d",
+     "text": "Que la ciencia es mala"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Por eso la deliberación debe ser continua.",
+   "topic_tag": "attitude"
+  },
+  {
+   "position": 33,
+   "category": "reading",
+   "group": "r5",
+   "group_title": "Tarea 5: Un ensayo sobre la ética y la ciencia (C1)",
+   "passage": "Cada avance científico importante suscita, junto al entusiasmo, una pregunta inquietante: ¿debe hacerse todo lo que se puede hacer? La edición genética, que permite modificar el ADN con una precisión sin precedentes, ofrece esperanzas extraordinarias en el tratamiento de enfermedades hereditarias, pero también plantea dilemas morales profundos. ¿Hasta qué punto es lícito intervenir en el patrimonio genético de las futuras generaciones?\nUna postura sostiene que la ciencia debe avanzar sin trabas, pues el conocimiento es en sí mismo un bien, y que son los usos concretos los que han de someterse a juicio ético, no la investigación en sí. Según esta visión, frenar un campo de estudio por temor a sus posibles abusos privaría a la humanidad de beneficios inestimables. La postura opuesta, en cambio, recomienda aplicar el principio de precaución: cuando las consecuencias pueden ser irreversibles, conviene avanzar con una cautela extrema, aun a costa de retrasar los beneficios.\nEntre ambos extremos, se abre camino una tercera vía, que propone una regulación flexible y adaptativa, elaborada en diálogo entre científicos, juristas, filósofos y ciudadanos. Esta aproximación admite que ninguna norma puede prever todos los escenarios y que, por tanto, la deliberación pública debe ser continua.\nConviene, además, recordar que la ética de la ciencia no concierne solo a lo que se investiga, sino también a quién se beneficia. Una terapia revolucionaria, accesible únicamente a una minoría privilegiada, agravaría las desigualdades. Por ello, la cuestión de la justicia en el acceso es tan decisiva como la de la seguridad.",
+   "question_text": "¿Qué agravaría una terapia solo accesible a una minoría?",
+   "options": [
+    {
+     "id": "a",
+     "text": "La seguridad"
+    },
+    {
+     "id": "b",
+     "text": "Las desigualdades"
+    },
+    {
+     "id": "c",
+     "text": "La investigación"
+    },
+    {
+     "id": "d",
+     "text": "El conocimiento"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Es el argumento sobre justicia en el acceso.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 34,
+   "category": "reading",
+   "group": "r5",
+   "group_title": "Tarea 5: Un ensayo sobre la ética y la ciencia (C1)",
+   "passage": "Cada avance científico importante suscita, junto al entusiasmo, una pregunta inquietante: ¿debe hacerse todo lo que se puede hacer? La edición genética, que permite modificar el ADN con una precisión sin precedentes, ofrece esperanzas extraordinarias en el tratamiento de enfermedades hereditarias, pero también plantea dilemas morales profundos. ¿Hasta qué punto es lícito intervenir en el patrimonio genético de las futuras generaciones?\nUna postura sostiene que la ciencia debe avanzar sin trabas, pues el conocimiento es en sí mismo un bien, y que son los usos concretos los que han de someterse a juicio ético, no la investigación en sí. Según esta visión, frenar un campo de estudio por temor a sus posibles abusos privaría a la humanidad de beneficios inestimables. La postura opuesta, en cambio, recomienda aplicar el principio de precaución: cuando las consecuencias pueden ser irreversibles, conviene avanzar con una cautela extrema, aun a costa de retrasar los beneficios.\nEntre ambos extremos, se abre camino una tercera vía, que propone una regulación flexible y adaptativa, elaborada en diálogo entre científicos, juristas, filósofos y ciudadanos. Esta aproximación admite que ninguna norma puede prever todos los escenarios y que, por tanto, la deliberación pública debe ser continua.\nConviene, además, recordar que la ética de la ciencia no concierne solo a lo que se investiga, sino también a quién se beneficia. Una terapia revolucionaria, accesible únicamente a una minoría privilegiada, agravaría las desigualdades. Por ello, la cuestión de la justicia en el acceso es tan decisiva como la de la seguridad.",
+   "question_text": "¿Qué dos cuestiones considera igual de decisivas el autor?",
+   "options": [
+    {
+     "id": "a",
+     "text": "La fama y el dinero"
+    },
+    {
+     "id": "b",
+     "text": "El precio y el tiempo"
+    },
+    {
+     "id": "c",
+     "text": "La justicia en el acceso y la seguridad"
+    },
+    {
+     "id": "d",
+     "text": "La política y la religión"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Lo afirma en la conclusión.",
+   "topic_tag": "inference"
+  },
+  {
+   "position": 35,
+   "category": "reading",
+   "group": "r5",
+   "group_title": "Tarea 5: Un ensayo sobre la ética y la ciencia (C1)",
+   "passage": "Cada avance científico importante suscita, junto al entusiasmo, una pregunta inquietante: ¿debe hacerse todo lo que se puede hacer? La edición genética, que permite modificar el ADN con una precisión sin precedentes, ofrece esperanzas extraordinarias en el tratamiento de enfermedades hereditarias, pero también plantea dilemas morales profundos. ¿Hasta qué punto es lícito intervenir en el patrimonio genético de las futuras generaciones?\nUna postura sostiene que la ciencia debe avanzar sin trabas, pues el conocimiento es en sí mismo un bien, y que son los usos concretos los que han de someterse a juicio ético, no la investigación en sí. Según esta visión, frenar un campo de estudio por temor a sus posibles abusos privaría a la humanidad de beneficios inestimables. La postura opuesta, en cambio, recomienda aplicar el principio de precaución: cuando las consecuencias pueden ser irreversibles, conviene avanzar con una cautela extrema, aun a costa de retrasar los beneficios.\nEntre ambos extremos, se abre camino una tercera vía, que propone una regulación flexible y adaptativa, elaborada en diálogo entre científicos, juristas, filósofos y ciudadanos. Esta aproximación admite que ninguna norma puede prever todos los escenarios y que, por tanto, la deliberación pública debe ser continua.\nConviene, además, recordar que la ética de la ciencia no concierne solo a lo que se investiga, sino también a quién se beneficia. Una terapia revolucionaria, accesible únicamente a una minoría privilegiada, agravaría las desigualdades. Por ello, la cuestión de la justicia en el acceso es tan decisiva como la de la seguridad.",
+   "question_text": "En el texto, «lícito» significa...",
+   "options": [
+    {
+     "id": "a",
+     "text": "Rápido"
+    },
+    {
+     "id": "b",
+     "text": "Ilegal"
+    },
+    {
+     "id": "c",
+     "text": "Barato"
+    },
+    {
+     "id": "d",
+     "text": "Moralmente o legalmente permitido"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Lícito es lo que está permitido.",
+   "topic_tag": "vocab_in_context"
+  },
+  {
+   "position": 36,
+   "category": "reading",
+   "group": "r5",
+   "group_title": "Tarea 5: Un ensayo sobre la ética y la ciencia (C1)",
+   "passage": "Cada avance científico importante suscita, junto al entusiasmo, una pregunta inquietante: ¿debe hacerse todo lo que se puede hacer? La edición genética, que permite modificar el ADN con una precisión sin precedentes, ofrece esperanzas extraordinarias en el tratamiento de enfermedades hereditarias, pero también plantea dilemas morales profundos. ¿Hasta qué punto es lícito intervenir en el patrimonio genético de las futuras generaciones?\nUna postura sostiene que la ciencia debe avanzar sin trabas, pues el conocimiento es en sí mismo un bien, y que son los usos concretos los que han de someterse a juicio ético, no la investigación en sí. Según esta visión, frenar un campo de estudio por temor a sus posibles abusos privaría a la humanidad de beneficios inestimables. La postura opuesta, en cambio, recomienda aplicar el principio de precaución: cuando las consecuencias pueden ser irreversibles, conviene avanzar con una cautela extrema, aun a costa de retrasar los beneficios.\nEntre ambos extremos, se abre camino una tercera vía, que propone una regulación flexible y adaptativa, elaborada en diálogo entre científicos, juristas, filósofos y ciudadanos. Esta aproximación admite que ninguna norma puede prever todos los escenarios y que, por tanto, la deliberación pública debe ser continua.\nConviene, además, recordar que la ética de la ciencia no concierne solo a lo que se investiga, sino también a quién se beneficia. Una terapia revolucionaria, accesible únicamente a una minoría privilegiada, agravaría las desigualdades. Por ello, la cuestión de la justicia en el acceso es tan decisiva como la de la seguridad.",
+   "question_text": "En el texto, «irreversibles» se refiere a consecuencias que...",
+   "options": [
+    {
+     "id": "a",
+     "text": "No se pueden deshacer"
+    },
+    {
+     "id": "b",
+     "text": "Son rápidas"
+    },
+    {
+     "id": "c",
+     "text": "Son pequeñas"
+    },
+    {
+     "id": "d",
+     "text": "Son positivas"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Irreversible es lo que no tiene vuelta atrás.",
+   "topic_tag": "vocab_in_context"
+  },
+  {
+   "position": 37,
+   "category": "reading",
+   "group": "r5",
+   "group_title": "Tarea 5: Un ensayo sobre la ética y la ciencia (C1)",
+   "passage": "Cada avance científico importante suscita, junto al entusiasmo, una pregunta inquietante: ¿debe hacerse todo lo que se puede hacer? La edición genética, que permite modificar el ADN con una precisión sin precedentes, ofrece esperanzas extraordinarias en el tratamiento de enfermedades hereditarias, pero también plantea dilemas morales profundos. ¿Hasta qué punto es lícito intervenir en el patrimonio genético de las futuras generaciones?\nUna postura sostiene que la ciencia debe avanzar sin trabas, pues el conocimiento es en sí mismo un bien, y que son los usos concretos los que han de someterse a juicio ético, no la investigación en sí. Según esta visión, frenar un campo de estudio por temor a sus posibles abusos privaría a la humanidad de beneficios inestimables. La postura opuesta, en cambio, recomienda aplicar el principio de precaución: cuando las consecuencias pueden ser irreversibles, conviene avanzar con una cautela extrema, aun a costa de retrasar los beneficios.\nEntre ambos extremos, se abre camino una tercera vía, que propone una regulación flexible y adaptativa, elaborada en diálogo entre científicos, juristas, filósofos y ciudadanos. Esta aproximación admite que ninguna norma puede prever todos los escenarios y que, por tanto, la deliberación pública debe ser continua.\nConviene, además, recordar que la ética de la ciencia no concierne solo a lo que se investiga, sino también a quién se beneficia. Una terapia revolucionaria, accesible únicamente a una minoría privilegiada, agravaría las desigualdades. Por ello, la cuestión de la justicia en el acceso es tan decisiva como la de la seguridad.",
+   "question_text": "¿Cuál es el propósito del autor?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Promover la edición genética"
+    },
+    {
+     "id": "b",
+     "text": "Analizar un dilema ético presentando distintas posturas"
+    },
+    {
+     "id": "c",
+     "text": "Atacar la ciencia"
+    },
+    {
+     "id": "d",
+     "text": "Informar de un descubrimiento"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Expone tres enfoques con matices.",
+   "topic_tag": "author_purpose"
+  },
+  {
+   "position": 38,
+   "category": "reading",
+   "group": "r5",
+   "group_title": "Tarea 5: Un ensayo sobre la ética y la ciencia (C1)",
+   "passage": "Cada avance científico importante suscita, junto al entusiasmo, una pregunta inquietante: ¿debe hacerse todo lo que se puede hacer? La edición genética, que permite modificar el ADN con una precisión sin precedentes, ofrece esperanzas extraordinarias en el tratamiento de enfermedades hereditarias, pero también plantea dilemas morales profundos. ¿Hasta qué punto es lícito intervenir en el patrimonio genético de las futuras generaciones?\nUna postura sostiene que la ciencia debe avanzar sin trabas, pues el conocimiento es en sí mismo un bien, y que son los usos concretos los que han de someterse a juicio ético, no la investigación en sí. Según esta visión, frenar un campo de estudio por temor a sus posibles abusos privaría a la humanidad de beneficios inestimables. La postura opuesta, en cambio, recomienda aplicar el principio de precaución: cuando las consecuencias pueden ser irreversibles, conviene avanzar con una cautela extrema, aun a costa de retrasar los beneficios.\nEntre ambos extremos, se abre camino una tercera vía, que propone una regulación flexible y adaptativa, elaborada en diálogo entre científicos, juristas, filósofos y ciudadanos. Esta aproximación admite que ninguna norma puede prever todos los escenarios y que, por tanto, la deliberación pública debe ser continua.\nConviene, además, recordar que la ética de la ciencia no concierne solo a lo que se investiga, sino también a quién se beneficia. Una terapia revolucionaria, accesible únicamente a una minoría privilegiada, agravaría las desigualdades. Por ello, la cuestión de la justicia en el acceso es tan decisiva como la de la seguridad.",
+   "question_text": "¿Cuál es la idea principal?",
+   "options": [
+    {
+     "id": "a",
+     "text": "La ciencia debe detenerse"
+    },
+    {
+     "id": "b",
+     "text": "La ciencia no tiene límites"
+    },
+    {
+     "id": "c",
+     "text": "La ética de la ciencia exige deliberación continua y atención a la justicia"
+    },
+    {
+     "id": "d",
+     "text": "La edición genética es peligrosa"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Resume la tesis del ensayo.",
+   "topic_tag": "main_idea"
+  },
+  {
+   "position": 39,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "Tarea 1: Diálogos breves (A1)",
+   "passage": "Diálogo 1. Hombre: ¿Qué hora es? Mujer: Son las siete y media.\nDiálogo 2. Mujer: ¿Cuántos hijos tienes? Hombre: Tengo tres, dos niñas y un niño.\nDiálogo 3. Hombre: ¿Dónde está el baño? Mujer: Al fondo del pasillo, a la izquierda.\nDiálogo 4. Mujer: ¿Qué estás leyendo? Hombre: Una novela de aventuras.\nDiálogo 5. Hombre: ¿Cómo está hoy el tiempo? Mujer: Hace calor y hay mucho sol.",
+   "question_text": "Diálogo 1: ¿Qué hora es?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Las siete y media"
+    },
+    {
+     "id": "b",
+     "text": "Las ocho"
+    },
+    {
+     "id": "c",
+     "text": "Las seis y media"
+    },
+    {
+     "id": "d",
+     "text": "Las siete"
+    }
+   ],
+   "correct": "a",
+   "explanation": "La mujer dice que son las siete y media.",
+   "topic_tag": "numbers_dates"
+  },
+  {
+   "position": 40,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "Tarea 1: Diálogos breves (A1)",
+   "passage": "Diálogo 1. Hombre: ¿Qué hora es? Mujer: Son las siete y media.\nDiálogo 2. Mujer: ¿Cuántos hijos tienes? Hombre: Tengo tres, dos niñas y un niño.\nDiálogo 3. Hombre: ¿Dónde está el baño? Mujer: Al fondo del pasillo, a la izquierda.\nDiálogo 4. Mujer: ¿Qué estás leyendo? Hombre: Una novela de aventuras.\nDiálogo 5. Hombre: ¿Cómo está hoy el tiempo? Mujer: Hace calor y hay mucho sol.",
+   "question_text": "Diálogo 2: ¿Cuántos hijos tiene el hombre?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Uno"
+    },
+    {
+     "id": "b",
+     "text": "Dos"
+    },
+    {
+     "id": "c",
+     "text": "Tres"
+    },
+    {
+     "id": "d",
+     "text": "Cuatro"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Dos niñas y un niño suman tres hijos en total.",
+   "topic_tag": "numbers_dates"
+  },
+  {
+   "position": 41,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "Tarea 1: Diálogos breves (A1)",
+   "passage": "Diálogo 1. Hombre: ¿Qué hora es? Mujer: Son las siete y media.\nDiálogo 2. Mujer: ¿Cuántos hijos tienes? Hombre: Tengo tres, dos niñas y un niño.\nDiálogo 3. Hombre: ¿Dónde está el baño? Mujer: Al fondo del pasillo, a la izquierda.\nDiálogo 4. Mujer: ¿Qué estás leyendo? Hombre: Una novela de aventuras.\nDiálogo 5. Hombre: ¿Cómo está hoy el tiempo? Mujer: Hace calor y hay mucho sol.",
+   "question_text": "Diálogo 3: ¿Dónde está el baño?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Al fondo del pasillo, a la izquierda"
+    },
+    {
+     "id": "b",
+     "text": "A la derecha de la entrada"
+    },
+    {
+     "id": "c",
+     "text": "Arriba"
+    },
+    {
+     "id": "d",
+     "text": "En el jardín"
+    }
+   ],
+   "correct": "a",
+   "explanation": "La mujer da una indicación precisa.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 42,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "Tarea 1: Diálogos breves (A1)",
+   "passage": "Diálogo 1. Hombre: ¿Qué hora es? Mujer: Son las siete y media.\nDiálogo 2. Mujer: ¿Cuántos hijos tienes? Hombre: Tengo tres, dos niñas y un niño.\nDiálogo 3. Hombre: ¿Dónde está el baño? Mujer: Al fondo del pasillo, a la izquierda.\nDiálogo 4. Mujer: ¿Qué estás leyendo? Hombre: Una novela de aventuras.\nDiálogo 5. Hombre: ¿Cómo está hoy el tiempo? Mujer: Hace calor y hay mucho sol.",
+   "question_text": "Diálogo 4: ¿Qué lee el hombre?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Un periódico"
+    },
+    {
+     "id": "b",
+     "text": "Una novela de aventuras"
+    },
+    {
+     "id": "c",
+     "text": "Una revista"
+    },
+    {
+     "id": "d",
+     "text": "Un cómic"
+    }
+   ],
+   "correct": "b",
+   "explanation": "El hombre menciona el género del libro.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 43,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "Tarea 1: Diálogos breves (A1)",
+   "passage": "Diálogo 1. Hombre: ¿Qué hora es? Mujer: Son las siete y media.\nDiálogo 2. Mujer: ¿Cuántos hijos tienes? Hombre: Tengo tres, dos niñas y un niño.\nDiálogo 3. Hombre: ¿Dónde está el baño? Mujer: Al fondo del pasillo, a la izquierda.\nDiálogo 4. Mujer: ¿Qué estás leyendo? Hombre: Una novela de aventuras.\nDiálogo 5. Hombre: ¿Cómo está hoy el tiempo? Mujer: Hace calor y hay mucho sol.",
+   "question_text": "Diálogo 5: ¿Qué tiempo hace?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Llueve"
+    },
+    {
+     "id": "b",
+     "text": "Hace frío"
+    },
+    {
+     "id": "c",
+     "text": "Hace calor y mucho sol"
+    },
+    {
+     "id": "d",
+     "text": "Hay niebla"
+    }
+   ],
+   "correct": "c",
+   "explanation": "La mujer lo describe en pocas palabras.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 44,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "Tarea 2: Conversación en un hotel (A2)",
+   "passage": "Recepcionista: Buenas tardes, bienvenida al Hotel Mirador. ¿Tiene reserva?\nClienta: Sí, a nombre de Paula Vidal, para tres noches.\nRecepcionista: Un momento... Sí, aquí está. Una habitación doble con vistas al mar. Su habitación es la 305, en la tercera planta. Esta es su tarjeta.\nClienta: Gracias. ¿A qué hora es el desayuno?\nRecepcionista: De siete a diez y media en el comedor de la planta baja. Y la piscina está en la azotea, abierta hasta las nueve de la noche.\nClienta: ¿Hay wifi gratis?\nRecepcionista: Sí, la clave está en la tarjeta. Y recuerde que el día de salida debe dejar la habitación antes de las doce.\nClienta: Perfecto. Muchas gracias.",
+   "question_text": "¿Cuántas noches se queda la clienta?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Dos"
+    },
+    {
+     "id": "b",
+     "text": "Tres"
+    },
+    {
+     "id": "c",
+     "text": "Cinco"
+    },
+    {
+     "id": "d",
+     "text": "Una"
+    }
+   ],
+   "correct": "b",
+   "explanation": "La reserva es para tres noches.",
+   "topic_tag": "numbers_dates"
+  },
+  {
+   "position": 45,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "Tarea 2: Conversación en un hotel (A2)",
+   "passage": "Recepcionista: Buenas tardes, bienvenida al Hotel Mirador. ¿Tiene reserva?\nClienta: Sí, a nombre de Paula Vidal, para tres noches.\nRecepcionista: Un momento... Sí, aquí está. Una habitación doble con vistas al mar. Su habitación es la 305, en la tercera planta. Esta es su tarjeta.\nClienta: Gracias. ¿A qué hora es el desayuno?\nRecepcionista: De siete a diez y media en el comedor de la planta baja. Y la piscina está en la azotea, abierta hasta las nueve de la noche.\nClienta: ¿Hay wifi gratis?\nRecepcionista: Sí, la clave está en la tarjeta. Y recuerde que el día de salida debe dejar la habitación antes de las doce.\nClienta: Perfecto. Muchas gracias.",
+   "question_text": "¿Cuál es el número de su habitación?",
+   "options": [
+    {
+     "id": "a",
+     "text": "La 103"
+    },
+    {
+     "id": "b",
+     "text": "La 503"
+    },
+    {
+     "id": "c",
+     "text": "La 305"
+    },
+    {
+     "id": "d",
+     "text": "La 350"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Está en la tercera planta con vistas al mar.",
+   "topic_tag": "numbers_dates"
+  },
+  {
+   "position": 46,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "Tarea 2: Conversación en un hotel (A2)",
+   "passage": "Recepcionista: Buenas tardes, bienvenida al Hotel Mirador. ¿Tiene reserva?\nClienta: Sí, a nombre de Paula Vidal, para tres noches.\nRecepcionista: Un momento... Sí, aquí está. Una habitación doble con vistas al mar. Su habitación es la 305, en la tercera planta. Esta es su tarjeta.\nClienta: Gracias. ¿A qué hora es el desayuno?\nRecepcionista: De siete a diez y media en el comedor de la planta baja. Y la piscina está en la azotea, abierta hasta las nueve de la noche.\nClienta: ¿Hay wifi gratis?\nRecepcionista: Sí, la clave está en la tarjeta. Y recuerde que el día de salida debe dejar la habitación antes de las doce.\nClienta: Perfecto. Muchas gracias.",
+   "question_text": "¿Dónde se sirve el desayuno?",
+   "options": [
+    {
+     "id": "a",
+     "text": "En la calle"
+    },
+    {
+     "id": "b",
+     "text": "En la habitación"
+    },
+    {
+     "id": "c",
+     "text": "En la azotea"
+    },
+    {
+     "id": "d",
+     "text": "En el comedor de la planta baja"
+    }
+   ],
+   "correct": "d",
+   "explanation": "El horario va de siete a diez y media.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 47,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "Tarea 2: Conversación en un hotel (A2)",
+   "passage": "Recepcionista: Buenas tardes, bienvenida al Hotel Mirador. ¿Tiene reserva?\nClienta: Sí, a nombre de Paula Vidal, para tres noches.\nRecepcionista: Un momento... Sí, aquí está. Una habitación doble con vistas al mar. Su habitación es la 305, en la tercera planta. Esta es su tarjeta.\nClienta: Gracias. ¿A qué hora es el desayuno?\nRecepcionista: De siete a diez y media en el comedor de la planta baja. Y la piscina está en la azotea, abierta hasta las nueve de la noche.\nClienta: ¿Hay wifi gratis?\nRecepcionista: Sí, la clave está en la tarjeta. Y recuerde que el día de salida debe dejar la habitación antes de las doce.\nClienta: Perfecto. Muchas gracias.",
+   "question_text": "¿Dónde está la piscina?",
+   "options": [
+    {
+     "id": "a",
+     "text": "En la azotea"
+    },
+    {
+     "id": "b",
+     "text": "En el sótano"
+    },
+    {
+     "id": "c",
+     "text": "En la planta baja"
+    },
+    {
+     "id": "d",
+     "text": "En el jardín"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Está abierta hasta las nueve de la noche.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 48,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "Tarea 2: Conversación en un hotel (A2)",
+   "passage": "Recepcionista: Buenas tardes, bienvenida al Hotel Mirador. ¿Tiene reserva?\nClienta: Sí, a nombre de Paula Vidal, para tres noches.\nRecepcionista: Un momento... Sí, aquí está. Una habitación doble con vistas al mar. Su habitación es la 305, en la tercera planta. Esta es su tarjeta.\nClienta: Gracias. ¿A qué hora es el desayuno?\nRecepcionista: De siete a diez y media en el comedor de la planta baja. Y la piscina está en la azotea, abierta hasta las nueve de la noche.\nClienta: ¿Hay wifi gratis?\nRecepcionista: Sí, la clave está en la tarjeta. Y recuerde que el día de salida debe dejar la habitación antes de las doce.\nClienta: Perfecto. Muchas gracias.",
+   "question_text": "¿Cuándo debe dejar la habitación el día de salida?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Antes de las diez"
+    },
+    {
+     "id": "b",
+     "text": "Antes de las doce"
+    },
+    {
+     "id": "c",
+     "text": "Antes de las dos"
+    },
+    {
+     "id": "d",
+     "text": "A medianoche"
+    }
+   ],
+   "correct": "b",
+   "explanation": "La recepcionista lo recuerda al final.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 49,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "Tarea 3: Entrevista a una médica (B1)",
+   "passage": "Periodista: Hoy nos acompaña la doctora Elena Prieto, médica de familia. Doctora, ¿qué es lo más importante para mantenerse sano?\nElena: Los hábitos básicos: una alimentación equilibrada, ejercicio regular y dormir lo suficiente. No hay pastillas milagrosas.\nPeriodista: ¿Cuánto ejercicio recomienda?\nElena: Al menos treinta minutos al día, cinco días a la semana. No hace falta ir al gimnasio: caminar a paso rápido es suficiente.\nPeriodista: ¿Cuál es el mayor error de sus pacientes?\nElena: Buscar información en internet y automedicarse. A veces consultan síntomas, se asustan innecesariamente o toman medicamentos sin necesidad.\nPeriodista: ¿Con qué frecuencia debemos hacernos revisiones?\nElena: Una vez al año, aunque nos encontremos bien. Muchas enfermedades, como la hipertensión, no dan síntomas al principio.\nPeriodista: ¿Algún consejo para el estrés?\nElena: Sí. Reservar tiempo para el descanso y las aficiones, y hablar de lo que nos preocupa con alguien de confianza. Si el estrés se prolonga, conviene consultar.",
+   "question_text": "¿Qué es lo más importante para mantenerse sano?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Ir al gimnasio"
+    },
+    {
+     "id": "b",
+     "text": "Tomar vitaminas"
+    },
+    {
+     "id": "c",
+     "text": "Alimentación equilibrada, ejercicio y dormir lo suficiente"
+    },
+    {
+     "id": "d",
+     "text": "Beber mucho"
+    }
+   ],
+   "correct": "c",
+   "explanation": "La doctora insiste en los hábitos básicos.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 50,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "Tarea 3: Entrevista a una médica (B1)",
+   "passage": "Periodista: Hoy nos acompaña la doctora Elena Prieto, médica de familia. Doctora, ¿qué es lo más importante para mantenerse sano?\nElena: Los hábitos básicos: una alimentación equilibrada, ejercicio regular y dormir lo suficiente. No hay pastillas milagrosas.\nPeriodista: ¿Cuánto ejercicio recomienda?\nElena: Al menos treinta minutos al día, cinco días a la semana. No hace falta ir al gimnasio: caminar a paso rápido es suficiente.\nPeriodista: ¿Cuál es el mayor error de sus pacientes?\nElena: Buscar información en internet y automedicarse. A veces consultan síntomas, se asustan innecesariamente o toman medicamentos sin necesidad.\nPeriodista: ¿Con qué frecuencia debemos hacernos revisiones?\nElena: Una vez al año, aunque nos encontremos bien. Muchas enfermedades, como la hipertensión, no dan síntomas al principio.\nPeriodista: ¿Algún consejo para el estrés?\nElena: Sí. Reservar tiempo para el descanso y las aficiones, y hablar de lo que nos preocupa con alguien de confianza. Si el estrés se prolonga, conviene consultar.",
+   "question_text": "¿Cuánto ejercicio recomienda al día?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Diez minutos"
+    },
+    {
+     "id": "b",
+     "text": "Al menos treinta minutos"
+    },
+    {
+     "id": "c",
+     "text": "Dos horas"
+    },
+    {
+     "id": "d",
+     "text": "Cinco horas"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Lo recomienda cinco días por semana.",
+   "topic_tag": "numbers_dates"
+  },
+  {
+   "position": 51,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "Tarea 3: Entrevista a una médica (B1)",
+   "passage": "Periodista: Hoy nos acompaña la doctora Elena Prieto, médica de familia. Doctora, ¿qué es lo más importante para mantenerse sano?\nElena: Los hábitos básicos: una alimentación equilibrada, ejercicio regular y dormir lo suficiente. No hay pastillas milagrosas.\nPeriodista: ¿Cuánto ejercicio recomienda?\nElena: Al menos treinta minutos al día, cinco días a la semana. No hace falta ir al gimnasio: caminar a paso rápido es suficiente.\nPeriodista: ¿Cuál es el mayor error de sus pacientes?\nElena: Buscar información en internet y automedicarse. A veces consultan síntomas, se asustan innecesariamente o toman medicamentos sin necesidad.\nPeriodista: ¿Con qué frecuencia debemos hacernos revisiones?\nElena: Una vez al año, aunque nos encontremos bien. Muchas enfermedades, como la hipertensión, no dan síntomas al principio.\nPeriodista: ¿Algún consejo para el estrés?\nElena: Sí. Reservar tiempo para el descanso y las aficiones, y hablar de lo que nos preocupa con alguien de confianza. Si el estrés se prolonga, conviene consultar.",
+   "question_text": "¿Cuál es el mayor error de sus pacientes?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Fumar"
+    },
+    {
+     "id": "b",
+     "text": "Comer mucho"
+    },
+    {
+     "id": "c",
+     "text": "Dormir poco"
+    },
+    {
+     "id": "d",
+     "text": "Buscar información en internet y automedicarse"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Se asustan innecesariamente.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 52,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "Tarea 3: Entrevista a una médica (B1)",
+   "passage": "Periodista: Hoy nos acompaña la doctora Elena Prieto, médica de familia. Doctora, ¿qué es lo más importante para mantenerse sano?\nElena: Los hábitos básicos: una alimentación equilibrada, ejercicio regular y dormir lo suficiente. No hay pastillas milagrosas.\nPeriodista: ¿Cuánto ejercicio recomienda?\nElena: Al menos treinta minutos al día, cinco días a la semana. No hace falta ir al gimnasio: caminar a paso rápido es suficiente.\nPeriodista: ¿Cuál es el mayor error de sus pacientes?\nElena: Buscar información en internet y automedicarse. A veces consultan síntomas, se asustan innecesariamente o toman medicamentos sin necesidad.\nPeriodista: ¿Con qué frecuencia debemos hacernos revisiones?\nElena: Una vez al año, aunque nos encontremos bien. Muchas enfermedades, como la hipertensión, no dan síntomas al principio.\nPeriodista: ¿Algún consejo para el estrés?\nElena: Sí. Reservar tiempo para el descanso y las aficiones, y hablar de lo que nos preocupa con alguien de confianza. Si el estrés se prolonga, conviene consultar.",
+   "question_text": "¿Con qué frecuencia recomienda las revisiones?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Una vez al año"
+    },
+    {
+     "id": "b",
+     "text": "Cada diez años"
+    },
+    {
+     "id": "c",
+     "text": "Cada mes"
+    },
+    {
+     "id": "d",
+     "text": "Nunca"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Aunque nos encontremos bien.",
+   "topic_tag": "numbers_dates"
+  },
+  {
+   "position": 53,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "Tarea 3: Entrevista a una médica (B1)",
+   "passage": "Periodista: Hoy nos acompaña la doctora Elena Prieto, médica de familia. Doctora, ¿qué es lo más importante para mantenerse sano?\nElena: Los hábitos básicos: una alimentación equilibrada, ejercicio regular y dormir lo suficiente. No hay pastillas milagrosas.\nPeriodista: ¿Cuánto ejercicio recomienda?\nElena: Al menos treinta minutos al día, cinco días a la semana. No hace falta ir al gimnasio: caminar a paso rápido es suficiente.\nPeriodista: ¿Cuál es el mayor error de sus pacientes?\nElena: Buscar información en internet y automedicarse. A veces consultan síntomas, se asustan innecesariamente o toman medicamentos sin necesidad.\nPeriodista: ¿Con qué frecuencia debemos hacernos revisiones?\nElena: Una vez al año, aunque nos encontremos bien. Muchas enfermedades, como la hipertensión, no dan síntomas al principio.\nPeriodista: ¿Algún consejo para el estrés?\nElena: Sí. Reservar tiempo para el descanso y las aficiones, y hablar de lo que nos preocupa con alguien de confianza. Si el estrés se prolonga, conviene consultar.",
+   "question_text": "¿Por qué conviene revisarse aunque uno se encuentre bien?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Porque algunas enfermedades no dan síntomas al principio"
+    },
+    {
+     "id": "b",
+     "text": "Por obligación"
+    },
+    {
+     "id": "c",
+     "text": "Por dinero"
+    },
+    {
+     "id": "d",
+     "text": "Por costumbre"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Menciona la hipertensión como ejemplo.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 54,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "Tarea 3: Entrevista a una médica (B1)",
+   "passage": "Periodista: Hoy nos acompaña la doctora Elena Prieto, médica de familia. Doctora, ¿qué es lo más importante para mantenerse sano?\nElena: Los hábitos básicos: una alimentación equilibrada, ejercicio regular y dormir lo suficiente. No hay pastillas milagrosas.\nPeriodista: ¿Cuánto ejercicio recomienda?\nElena: Al menos treinta minutos al día, cinco días a la semana. No hace falta ir al gimnasio: caminar a paso rápido es suficiente.\nPeriodista: ¿Cuál es el mayor error de sus pacientes?\nElena: Buscar información en internet y automedicarse. A veces consultan síntomas, se asustan innecesariamente o toman medicamentos sin necesidad.\nPeriodista: ¿Con qué frecuencia debemos hacernos revisiones?\nElena: Una vez al año, aunque nos encontremos bien. Muchas enfermedades, como la hipertensión, no dan síntomas al principio.\nPeriodista: ¿Algún consejo para el estrés?\nElena: Sí. Reservar tiempo para el descanso y las aficiones, y hablar de lo que nos preocupa con alguien de confianza. Si el estrés se prolonga, conviene consultar.",
+   "question_text": "¿Qué recomienda para el estrés?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Beber café"
+    },
+    {
+     "id": "b",
+     "text": "Reservar tiempo para descanso y aficiones y hablar con alguien de confianza"
+    },
+    {
+     "id": "c",
+     "text": "Trabajar más"
+    },
+    {
+     "id": "d",
+     "text": "Ver televisión"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Si se prolonga, conviene consultar.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 55,
+   "category": "listening",
+   "group": "l4",
+   "group_title": "Tarea 4: Programa de radio sobre la lectura (B2)",
+   "passage": "Locutor: Nos preguntamos hoy si leemos menos que antes. Según un informe, el sesenta por ciento de los españoles afirma leer por placer al menos una vez al trimestre, una cifra que se ha mantenido estable en la última década.\nInvitada: Los datos, sin embargo, esconden diferencias importantes. Los jóvenes leen más libros que sus padres, aunque lo hacen en formatos distintos. El libro electrónico y el audiolibro han ganado terreno, sobre todo entre los lectores de treinta a cuarenta y cinco años.\nLocutor: ¿Se lee más ficción o no ficción?\nInvitada: La ficción sigue dominando, con la novela a la cabeza, pero crece el interés por los ensayos divulgativos y la novela gráfica. Los clubes de lectura también viven un auge, porque ofrecen un componente social.\nLocutor: ¿Qué influye en los hábitos lectores?\nInvitada: El factor decisivo es el ejemplo en la infancia. Los niños que ven leer a sus padres tienen muchas más probabilidades de convertirse en lectores adultos. Y también influyen las bibliotecas públicas, que cada vez organizan más actividades.\nLocutor: Un consejo para animarse a leer.\nInvitada: Empezar por lo que nos gusta, sin obligaciones, y dedicar unos minutos al día. El hábito se construye poco a poco.",
+   "question_text": "¿Qué proporción de españoles lee por placer al menos una vez al trimestre?",
+   "options": [
+    {
+     "id": "a",
+     "text": "El diez por ciento"
+    },
+    {
+     "id": "b",
+     "text": "El sesenta por ciento"
+    },
+    {
+     "id": "c",
+     "text": "El noventa por ciento"
+    },
+    {
+     "id": "d",
+     "text": "El veinte por ciento"
+    }
+   ],
+   "correct": "b",
+   "explanation": "La cifra se ha mantenido estable.",
+   "topic_tag": "numbers_dates"
+  },
+  {
+   "position": 56,
+   "category": "listening",
+   "group": "l4",
+   "group_title": "Tarea 4: Programa de radio sobre la lectura (B2)",
+   "passage": "Locutor: Nos preguntamos hoy si leemos menos que antes. Según un informe, el sesenta por ciento de los españoles afirma leer por placer al menos una vez al trimestre, una cifra que se ha mantenido estable en la última década.\nInvitada: Los datos, sin embargo, esconden diferencias importantes. Los jóvenes leen más libros que sus padres, aunque lo hacen en formatos distintos. El libro electrónico y el audiolibro han ganado terreno, sobre todo entre los lectores de treinta a cuarenta y cinco años.\nLocutor: ¿Se lee más ficción o no ficción?\nInvitada: La ficción sigue dominando, con la novela a la cabeza, pero crece el interés por los ensayos divulgativos y la novela gráfica. Los clubes de lectura también viven un auge, porque ofrecen un componente social.\nLocutor: ¿Qué influye en los hábitos lectores?\nInvitada: El factor decisivo es el ejemplo en la infancia. Los niños que ven leer a sus padres tienen muchas más probabilidades de convertirse en lectores adultos. Y también influyen las bibliotecas públicas, que cada vez organizan más actividades.\nLocutor: Un consejo para animarse a leer.\nInvitada: Empezar por lo que nos gusta, sin obligaciones, y dedicar unos minutos al día. El hábito se construye poco a poco.",
+   "question_text": "¿Quiénes leen más libros, según la invitada?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Los niños"
+    },
+    {
+     "id": "b",
+     "text": "Los mayores"
+    },
+    {
+     "id": "c",
+     "text": "Los jóvenes, aunque en formatos distintos"
+    },
+    {
+     "id": "d",
+     "text": "Nadie"
+    }
+   ],
+   "correct": "c",
+   "explanation": "La invitada compara a los jóvenes lectores con sus padres.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 57,
+   "category": "listening",
+   "group": "l4",
+   "group_title": "Tarea 4: Programa de radio sobre la lectura (B2)",
+   "passage": "Locutor: Nos preguntamos hoy si leemos menos que antes. Según un informe, el sesenta por ciento de los españoles afirma leer por placer al menos una vez al trimestre, una cifra que se ha mantenido estable en la última década.\nInvitada: Los datos, sin embargo, esconden diferencias importantes. Los jóvenes leen más libros que sus padres, aunque lo hacen en formatos distintos. El libro electrónico y el audiolibro han ganado terreno, sobre todo entre los lectores de treinta a cuarenta y cinco años.\nLocutor: ¿Se lee más ficción o no ficción?\nInvitada: La ficción sigue dominando, con la novela a la cabeza, pero crece el interés por los ensayos divulgativos y la novela gráfica. Los clubes de lectura también viven un auge, porque ofrecen un componente social.\nLocutor: ¿Qué influye en los hábitos lectores?\nInvitada: El factor decisivo es el ejemplo en la infancia. Los niños que ven leer a sus padres tienen muchas más probabilidades de convertirse en lectores adultos. Y también influyen las bibliotecas públicas, que cada vez organizan más actividades.\nLocutor: Un consejo para animarse a leer.\nInvitada: Empezar por lo que nos gusta, sin obligaciones, y dedicar unos minutos al día. El hábito se construye poco a poco.",
+   "question_text": "¿Qué formatos han ganado terreno?",
+   "options": [
+    {
+     "id": "a",
+     "text": "El periódico"
+    },
+    {
+     "id": "b",
+     "text": "La revista"
+    },
+    {
+     "id": "c",
+     "text": "El cómic"
+    },
+    {
+     "id": "d",
+     "text": "El libro electrónico y el audiolibro"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Sobre todo entre treinta y cuarenta y cinco años.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 58,
+   "category": "listening",
+   "group": "l4",
+   "group_title": "Tarea 4: Programa de radio sobre la lectura (B2)",
+   "passage": "Locutor: Nos preguntamos hoy si leemos menos que antes. Según un informe, el sesenta por ciento de los españoles afirma leer por placer al menos una vez al trimestre, una cifra que se ha mantenido estable en la última década.\nInvitada: Los datos, sin embargo, esconden diferencias importantes. Los jóvenes leen más libros que sus padres, aunque lo hacen en formatos distintos. El libro electrónico y el audiolibro han ganado terreno, sobre todo entre los lectores de treinta a cuarenta y cinco años.\nLocutor: ¿Se lee más ficción o no ficción?\nInvitada: La ficción sigue dominando, con la novela a la cabeza, pero crece el interés por los ensayos divulgativos y la novela gráfica. Los clubes de lectura también viven un auge, porque ofrecen un componente social.\nLocutor: ¿Qué influye en los hábitos lectores?\nInvitada: El factor decisivo es el ejemplo en la infancia. Los niños que ven leer a sus padres tienen muchas más probabilidades de convertirse en lectores adultos. Y también influyen las bibliotecas públicas, que cada vez organizan más actividades.\nLocutor: Un consejo para animarse a leer.\nInvitada: Empezar por lo que nos gusta, sin obligaciones, y dedicar unos minutos al día. El hábito se construye poco a poco.",
+   "question_text": "¿Por qué viven un auge los clubes de lectura?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Ofrecen un componente social"
+    },
+    {
+     "id": "b",
+     "text": "Son baratos"
+    },
+    {
+     "id": "c",
+     "text": "Son obligatorios"
+    },
+    {
+     "id": "d",
+     "text": "Son cortos"
+    }
+   ],
+   "correct": "a",
+   "explanation": "La invitada lo señala claramente.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 59,
+   "category": "listening",
+   "group": "l4",
+   "group_title": "Tarea 4: Programa de radio sobre la lectura (B2)",
+   "passage": "Locutor: Nos preguntamos hoy si leemos menos que antes. Según un informe, el sesenta por ciento de los españoles afirma leer por placer al menos una vez al trimestre, una cifra que se ha mantenido estable en la última década.\nInvitada: Los datos, sin embargo, esconden diferencias importantes. Los jóvenes leen más libros que sus padres, aunque lo hacen en formatos distintos. El libro electrónico y el audiolibro han ganado terreno, sobre todo entre los lectores de treinta a cuarenta y cinco años.\nLocutor: ¿Se lee más ficción o no ficción?\nInvitada: La ficción sigue dominando, con la novela a la cabeza, pero crece el interés por los ensayos divulgativos y la novela gráfica. Los clubes de lectura también viven un auge, porque ofrecen un componente social.\nLocutor: ¿Qué influye en los hábitos lectores?\nInvitada: El factor decisivo es el ejemplo en la infancia. Los niños que ven leer a sus padres tienen muchas más probabilidades de convertirse en lectores adultos. Y también influyen las bibliotecas públicas, que cada vez organizan más actividades.\nLocutor: Un consejo para animarse a leer.\nInvitada: Empezar por lo que nos gusta, sin obligaciones, y dedicar unos minutos al día. El hábito se construye poco a poco.",
+   "question_text": "¿Cuál es el factor decisivo en los hábitos lectores?",
+   "options": [
+    {
+     "id": "a",
+     "text": "El dinero"
+    },
+    {
+     "id": "b",
+     "text": "El ejemplo en la infancia"
+    },
+    {
+     "id": "c",
+     "text": "La edad"
+    },
+    {
+     "id": "d",
+     "text": "El clima"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Los niños que ven leer a sus padres leen más.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 60,
+   "category": "listening",
+   "group": "l4",
+   "group_title": "Tarea 4: Programa de radio sobre la lectura (B2)",
+   "passage": "Locutor: Nos preguntamos hoy si leemos menos que antes. Según un informe, el sesenta por ciento de los españoles afirma leer por placer al menos una vez al trimestre, una cifra que se ha mantenido estable en la última década.\nInvitada: Los datos, sin embargo, esconden diferencias importantes. Los jóvenes leen más libros que sus padres, aunque lo hacen en formatos distintos. El libro electrónico y el audiolibro han ganado terreno, sobre todo entre los lectores de treinta a cuarenta y cinco años.\nLocutor: ¿Se lee más ficción o no ficción?\nInvitada: La ficción sigue dominando, con la novela a la cabeza, pero crece el interés por los ensayos divulgativos y la novela gráfica. Los clubes de lectura también viven un auge, porque ofrecen un componente social.\nLocutor: ¿Qué influye en los hábitos lectores?\nInvitada: El factor decisivo es el ejemplo en la infancia. Los niños que ven leer a sus padres tienen muchas más probabilidades de convertirse en lectores adultos. Y también influyen las bibliotecas públicas, que cada vez organizan más actividades.\nLocutor: Un consejo para animarse a leer.\nInvitada: Empezar por lo que nos gusta, sin obligaciones, y dedicar unos minutos al día. El hábito se construye poco a poco.",
+   "question_text": "¿Qué aconseja para animarse a leer?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Leer obligatoriamente"
+    },
+    {
+     "id": "b",
+     "text": "Leer solo clásicos"
+    },
+    {
+     "id": "c",
+     "text": "Empezar por lo que gusta y dedicar unos minutos al día"
+    },
+    {
+     "id": "d",
+     "text": "Leer de noche"
+    }
+   ],
+   "correct": "c",
+   "explanation": "El hábito se construye poco a poco.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 61,
+   "category": "listening",
+   "group": "l5",
+   "group_title": "Tarea 5: Presentación sobre el aprendizaje de idiomas en línea (B2)",
+   "passage": "Buenos días. Hoy voy a hablarles de una tendencia que ha transformado la enseñanza de lenguas: el aprendizaje en línea. En la última década, las aplicaciones y plataformas han democratizado el acceso a los idiomas, permitiendo que millones de personas estudien en cualquier momento y lugar con un coste muy reducido.\nLas ventajas son claras. La flexibilidad horaria permite compatibilizar el estudio con el trabajo. Además, muchas herramientas utilizan técnicas de repetición espaciada, que ayudan a retener el vocabulario, y ofrecen retroalimentación inmediata. La gamificación, es decir, la incorporación de elementos de juego como puntos o rachas, aumenta la motivación.\nSin embargo, el aprendizaje en línea tiene limitaciones. Las aplicaciones destacan en vocabulario y gramática básica, pero son menos eficaces para desarrollar la conversación espontánea. Además, la motivación suele decaer con el tiempo, y se estima que la mayoría de los usuarios abandona antes de los tres meses.\nPor eso, los especialistas recomiendan combinar las plataformas con la práctica real: intercambios con hablantes nativos, clases con un profesor o inmersión en la cultura mediante series, música o lectura. En definitiva, la tecnología es una herramienta valiosa, pero el progreso depende, en última instancia, de la constancia y de la práctica comunicativa del estudiante. Muchas gracias.",
+   "question_text": "¿Qué ha democratizado el acceso a los idiomas?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Los viajes"
+    },
+    {
+     "id": "b",
+     "text": "Los libros"
+    },
+    {
+     "id": "c",
+     "text": "La televisión"
+    },
+    {
+     "id": "d",
+     "text": "Las aplicaciones y plataformas en línea"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Permiten estudiar en cualquier momento con bajo coste.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 62,
+   "category": "listening",
+   "group": "l5",
+   "group_title": "Tarea 5: Presentación sobre el aprendizaje de idiomas en línea (B2)",
+   "passage": "Buenos días. Hoy voy a hablarles de una tendencia que ha transformado la enseñanza de lenguas: el aprendizaje en línea. En la última década, las aplicaciones y plataformas han democratizado el acceso a los idiomas, permitiendo que millones de personas estudien en cualquier momento y lugar con un coste muy reducido.\nLas ventajas son claras. La flexibilidad horaria permite compatibilizar el estudio con el trabajo. Además, muchas herramientas utilizan técnicas de repetición espaciada, que ayudan a retener el vocabulario, y ofrecen retroalimentación inmediata. La gamificación, es decir, la incorporación de elementos de juego como puntos o rachas, aumenta la motivación.\nSin embargo, el aprendizaje en línea tiene limitaciones. Las aplicaciones destacan en vocabulario y gramática básica, pero son menos eficaces para desarrollar la conversación espontánea. Además, la motivación suele decaer con el tiempo, y se estima que la mayoría de los usuarios abandona antes de los tres meses.\nPor eso, los especialistas recomiendan combinar las plataformas con la práctica real: intercambios con hablantes nativos, clases con un profesor o inmersión en la cultura mediante series, música o lectura. En definitiva, la tecnología es una herramienta valiosa, pero el progreso depende, en última instancia, de la constancia y de la práctica comunicativa del estudiante. Muchas gracias.",
+   "question_text": "¿Qué permite la flexibilidad horaria?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Compatibilizar el estudio con el trabajo"
+    },
+    {
+     "id": "b",
+     "text": "Estudiar menos"
+    },
+    {
+     "id": "c",
+     "text": "Dormir más"
+    },
+    {
+     "id": "d",
+     "text": "Viajar"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Es la primera ventaja que se cita.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 63,
+   "category": "listening",
+   "group": "l5",
+   "group_title": "Tarea 5: Presentación sobre el aprendizaje de idiomas en línea (B2)",
+   "passage": "Buenos días. Hoy voy a hablarles de una tendencia que ha transformado la enseñanza de lenguas: el aprendizaje en línea. En la última década, las aplicaciones y plataformas han democratizado el acceso a los idiomas, permitiendo que millones de personas estudien en cualquier momento y lugar con un coste muy reducido.\nLas ventajas son claras. La flexibilidad horaria permite compatibilizar el estudio con el trabajo. Además, muchas herramientas utilizan técnicas de repetición espaciada, que ayudan a retener el vocabulario, y ofrecen retroalimentación inmediata. La gamificación, es decir, la incorporación de elementos de juego como puntos o rachas, aumenta la motivación.\nSin embargo, el aprendizaje en línea tiene limitaciones. Las aplicaciones destacan en vocabulario y gramática básica, pero son menos eficaces para desarrollar la conversación espontánea. Además, la motivación suele decaer con el tiempo, y se estima que la mayoría de los usuarios abandona antes de los tres meses.\nPor eso, los especialistas recomiendan combinar las plataformas con la práctica real: intercambios con hablantes nativos, clases con un profesor o inmersión en la cultura mediante series, música o lectura. En definitiva, la tecnología es una herramienta valiosa, pero el progreso depende, en última instancia, de la constancia y de la práctica comunicativa del estudiante. Muchas gracias.",
+   "question_text": "¿Para qué sirve la repetición espaciada?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Para jugar"
+    },
+    {
+     "id": "b",
+     "text": "Para retener el vocabulario"
+    },
+    {
+     "id": "c",
+     "text": "Para pagar menos"
+    },
+    {
+     "id": "d",
+     "text": "Para viajar"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Es una técnica de muchas herramientas.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 64,
+   "category": "listening",
+   "group": "l5",
+   "group_title": "Tarea 5: Presentación sobre el aprendizaje de idiomas en línea (B2)",
+   "passage": "Buenos días. Hoy voy a hablarles de una tendencia que ha transformado la enseñanza de lenguas: el aprendizaje en línea. En la última década, las aplicaciones y plataformas han democratizado el acceso a los idiomas, permitiendo que millones de personas estudien en cualquier momento y lugar con un coste muy reducido.\nLas ventajas son claras. La flexibilidad horaria permite compatibilizar el estudio con el trabajo. Además, muchas herramientas utilizan técnicas de repetición espaciada, que ayudan a retener el vocabulario, y ofrecen retroalimentación inmediata. La gamificación, es decir, la incorporación de elementos de juego como puntos o rachas, aumenta la motivación.\nSin embargo, el aprendizaje en línea tiene limitaciones. Las aplicaciones destacan en vocabulario y gramática básica, pero son menos eficaces para desarrollar la conversación espontánea. Además, la motivación suele decaer con el tiempo, y se estima que la mayoría de los usuarios abandona antes de los tres meses.\nPor eso, los especialistas recomiendan combinar las plataformas con la práctica real: intercambios con hablantes nativos, clases con un profesor o inmersión en la cultura mediante series, música o lectura. En definitiva, la tecnología es una herramienta valiosa, pero el progreso depende, en última instancia, de la constancia y de la práctica comunicativa del estudiante. Muchas gracias.",
+   "question_text": "¿Qué es la gamificación?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Un libro"
+    },
+    {
+     "id": "b",
+     "text": "Un tipo de examen"
+    },
+    {
+     "id": "c",
+     "text": "La incorporación de elementos de juego como puntos o rachas"
+    },
+    {
+     "id": "d",
+     "text": "Una película"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Aumenta la motivación del estudiante.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 65,
+   "category": "listening",
+   "group": "l5",
+   "group_title": "Tarea 5: Presentación sobre el aprendizaje de idiomas en línea (B2)",
+   "passage": "Buenos días. Hoy voy a hablarles de una tendencia que ha transformado la enseñanza de lenguas: el aprendizaje en línea. En la última década, las aplicaciones y plataformas han democratizado el acceso a los idiomas, permitiendo que millones de personas estudien en cualquier momento y lugar con un coste muy reducido.\nLas ventajas son claras. La flexibilidad horaria permite compatibilizar el estudio con el trabajo. Además, muchas herramientas utilizan técnicas de repetición espaciada, que ayudan a retener el vocabulario, y ofrecen retroalimentación inmediata. La gamificación, es decir, la incorporación de elementos de juego como puntos o rachas, aumenta la motivación.\nSin embargo, el aprendizaje en línea tiene limitaciones. Las aplicaciones destacan en vocabulario y gramática básica, pero son menos eficaces para desarrollar la conversación espontánea. Además, la motivación suele decaer con el tiempo, y se estima que la mayoría de los usuarios abandona antes de los tres meses.\nPor eso, los especialistas recomiendan combinar las plataformas con la práctica real: intercambios con hablantes nativos, clases con un profesor o inmersión en la cultura mediante series, música o lectura. En definitiva, la tecnología es una herramienta valiosa, pero el progreso depende, en última instancia, de la constancia y de la práctica comunicativa del estudiante. Muchas gracias.",
+   "question_text": "¿En qué son menos eficaces las aplicaciones?",
+   "options": [
+    {
+     "id": "a",
+     "text": "En vocabulario"
+    },
+    {
+     "id": "b",
+     "text": "En escritura"
+    },
+    {
+     "id": "c",
+     "text": "En gramática"
+    },
+    {
+     "id": "d",
+     "text": "En desarrollar la conversación espontánea"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Es su principal limitación.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 66,
+   "category": "listening",
+   "group": "l5",
+   "group_title": "Tarea 5: Presentación sobre el aprendizaje de idiomas en línea (B2)",
+   "passage": "Buenos días. Hoy voy a hablarles de una tendencia que ha transformado la enseñanza de lenguas: el aprendizaje en línea. En la última década, las aplicaciones y plataformas han democratizado el acceso a los idiomas, permitiendo que millones de personas estudien en cualquier momento y lugar con un coste muy reducido.\nLas ventajas son claras. La flexibilidad horaria permite compatibilizar el estudio con el trabajo. Además, muchas herramientas utilizan técnicas de repetición espaciada, que ayudan a retener el vocabulario, y ofrecen retroalimentación inmediata. La gamificación, es decir, la incorporación de elementos de juego como puntos o rachas, aumenta la motivación.\nSin embargo, el aprendizaje en línea tiene limitaciones. Las aplicaciones destacan en vocabulario y gramática básica, pero son menos eficaces para desarrollar la conversación espontánea. Además, la motivación suele decaer con el tiempo, y se estima que la mayoría de los usuarios abandona antes de los tres meses.\nPor eso, los especialistas recomiendan combinar las plataformas con la práctica real: intercambios con hablantes nativos, clases con un profesor o inmersión en la cultura mediante series, música o lectura. En definitiva, la tecnología es una herramienta valiosa, pero el progreso depende, en última instancia, de la constancia y de la práctica comunicativa del estudiante. Muchas gracias.",
+   "question_text": "¿Cuándo abandona la mayoría de los usuarios?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Antes de una semana"
+    },
+    {
+     "id": "b",
+     "text": "Antes de un año"
+    },
+    {
+     "id": "c",
+     "text": "Antes de los tres meses"
+    },
+    {
+     "id": "d",
+     "text": "Después de dos años"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Es una estimación mencionada por el orador.",
+   "topic_tag": "numbers_dates"
+  },
+  {
+   "position": 67,
+   "category": "listening",
+   "group": "l5",
+   "group_title": "Tarea 5: Presentación sobre el aprendizaje de idiomas en línea (B2)",
+   "passage": "Buenos días. Hoy voy a hablarles de una tendencia que ha transformado la enseñanza de lenguas: el aprendizaje en línea. En la última década, las aplicaciones y plataformas han democratizado el acceso a los idiomas, permitiendo que millones de personas estudien en cualquier momento y lugar con un coste muy reducido.\nLas ventajas son claras. La flexibilidad horaria permite compatibilizar el estudio con el trabajo. Además, muchas herramientas utilizan técnicas de repetición espaciada, que ayudan a retener el vocabulario, y ofrecen retroalimentación inmediata. La gamificación, es decir, la incorporación de elementos de juego como puntos o rachas, aumenta la motivación.\nSin embargo, el aprendizaje en línea tiene limitaciones. Las aplicaciones destacan en vocabulario y gramática básica, pero son menos eficaces para desarrollar la conversación espontánea. Además, la motivación suele decaer con el tiempo, y se estima que la mayoría de los usuarios abandona antes de los tres meses.\nPor eso, los especialistas recomiendan combinar las plataformas con la práctica real: intercambios con hablantes nativos, clases con un profesor o inmersión en la cultura mediante series, música o lectura. En definitiva, la tecnología es una herramienta valiosa, pero el progreso depende, en última instancia, de la constancia y de la práctica comunicativa del estudiante. Muchas gracias.",
+   "question_text": "¿Qué recomiendan los especialistas?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Combinar las plataformas con práctica real"
+    },
+    {
+     "id": "b",
+     "text": "Abandonar las apps"
+    },
+    {
+     "id": "c",
+     "text": "Usar solo apps"
+    },
+    {
+     "id": "d",
+     "text": "Estudiar solo gramática"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Proponen intercambios, clases o inmersión.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 68,
+   "category": "listening",
+   "group": "l5",
+   "group_title": "Tarea 5: Presentación sobre el aprendizaje de idiomas en línea (B2)",
+   "passage": "Buenos días. Hoy voy a hablarles de una tendencia que ha transformado la enseñanza de lenguas: el aprendizaje en línea. En la última década, las aplicaciones y plataformas han democratizado el acceso a los idiomas, permitiendo que millones de personas estudien en cualquier momento y lugar con un coste muy reducido.\nLas ventajas son claras. La flexibilidad horaria permite compatibilizar el estudio con el trabajo. Además, muchas herramientas utilizan técnicas de repetición espaciada, que ayudan a retener el vocabulario, y ofrecen retroalimentación inmediata. La gamificación, es decir, la incorporación de elementos de juego como puntos o rachas, aumenta la motivación.\nSin embargo, el aprendizaje en línea tiene limitaciones. Las aplicaciones destacan en vocabulario y gramática básica, pero son menos eficaces para desarrollar la conversación espontánea. Además, la motivación suele decaer con el tiempo, y se estima que la mayoría de los usuarios abandona antes de los tres meses.\nPor eso, los especialistas recomiendan combinar las plataformas con la práctica real: intercambios con hablantes nativos, clases con un profesor o inmersión en la cultura mediante series, música o lectura. En definitiva, la tecnología es una herramienta valiosa, pero el progreso depende, en última instancia, de la constancia y de la práctica comunicativa del estudiante. Muchas gracias.",
+   "question_text": "¿Cuál es la idea principal de la presentación?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Las apps son perfectas"
+    },
+    {
+     "id": "b",
+     "text": "El aprendizaje en línea es útil pero requiere práctica real y constancia"
+    },
+    {
+     "id": "c",
+     "text": "Los idiomas no se aprenden"
+    },
+    {
+     "id": "d",
+     "text": "Las clases son inútiles"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Resume ventajas, límites y consejo.",
+   "topic_tag": "main_idea"
+  },
+  {
+   "position": 69,
+   "category": "listening",
+   "group": "l6",
+   "group_title": "Tarea 6: Conferencia sobre la economía colaborativa (C1)",
+   "passage": "Buenas tardes. Quisiera reflexionar hoy sobre un fenómeno que ha cambiado nuestra manera de consumir: la economía colaborativa. Plataformas que permiten alquilar un apartamento, compartir un coche o contratar servicios entre particulares se han extendido con una rapidez notable, y han alterado sectores enteros, desde el turismo hasta el transporte.\nEn su origen, esta economía se presentó con un discurso idealista: aprovechar mejor los recursos infrautilizados, fomentar la confianza entre desconocidos y ofrecer alternativas más baratas y sostenibles. Y, en cierta medida, ha cumplido algunas de esas promesas: ha dado acceso a servicios más asequibles y ha permitido a muchas personas obtener ingresos complementarios.\nNo obstante, su evolución ha puesto de manifiesto contradicciones. Las plataformas más grandes se han convertido en empresas poderosas que concentran los beneficios, mientras que los trabajadores, formalmente autónomos, carecen a menudo de protección social y de estabilidad. En las ciudades turísticas, el alquiler de viviendas a visitantes ha contribuido a encarecer el alquiler residencial y a expulsar a los vecinos de los barrios céntricos.\nEsto plantea un desafío regulatorio: ¿cómo preservar la innovación sin permitir la precarización ni los efectos negativos sobre el entorno? Diferentes ciudades ensayan respuestas: límites al número de días de alquiler, licencias obligatorias o reconocimiento de derechos laborales a los trabajadores de las plataformas. Parece claro que el debate no se ha cerrado, y que el reto consiste en encontrar un equilibrio entre la libertad económica y la protección de lo común. Muchas gracias.",
+   "question_text": "¿Qué ha cambiado la economía colaborativa?",
+   "options": [
+    {
+     "id": "a",
+     "text": "La política"
+    },
+    {
+     "id": "b",
+     "text": "La educación"
+    },
+    {
+     "id": "c",
+     "text": "Nuestra manera de consumir"
+    },
+    {
+     "id": "d",
+     "text": "La medicina"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Ha alterado sectores como el turismo y el transporte.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 70,
+   "category": "listening",
+   "group": "l6",
+   "group_title": "Tarea 6: Conferencia sobre la economía colaborativa (C1)",
+   "passage": "Buenas tardes. Quisiera reflexionar hoy sobre un fenómeno que ha cambiado nuestra manera de consumir: la economía colaborativa. Plataformas que permiten alquilar un apartamento, compartir un coche o contratar servicios entre particulares se han extendido con una rapidez notable, y han alterado sectores enteros, desde el turismo hasta el transporte.\nEn su origen, esta economía se presentó con un discurso idealista: aprovechar mejor los recursos infrautilizados, fomentar la confianza entre desconocidos y ofrecer alternativas más baratas y sostenibles. Y, en cierta medida, ha cumplido algunas de esas promesas: ha dado acceso a servicios más asequibles y ha permitido a muchas personas obtener ingresos complementarios.\nNo obstante, su evolución ha puesto de manifiesto contradicciones. Las plataformas más grandes se han convertido en empresas poderosas que concentran los beneficios, mientras que los trabajadores, formalmente autónomos, carecen a menudo de protección social y de estabilidad. En las ciudades turísticas, el alquiler de viviendas a visitantes ha contribuido a encarecer el alquiler residencial y a expulsar a los vecinos de los barrios céntricos.\nEsto plantea un desafío regulatorio: ¿cómo preservar la innovación sin permitir la precarización ni los efectos negativos sobre el entorno? Diferentes ciudades ensayan respuestas: límites al número de días de alquiler, licencias obligatorias o reconocimiento de derechos laborales a los trabajadores de las plataformas. Parece claro que el debate no se ha cerrado, y que el reto consiste en encontrar un equilibrio entre la libertad económica y la protección de lo común. Muchas gracias.",
+   "question_text": "¿Qué promesas hizo originalmente la economía colaborativa?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Crear grandes empresas"
+    },
+    {
+     "id": "b",
+     "text": "Aumentar los precios"
+    },
+    {
+     "id": "c",
+     "text": "Eliminar el trabajo"
+    },
+    {
+     "id": "d",
+     "text": "Aprovechar recursos infrautilizados y ofrecer alternativas más baratas y sostenibles"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Era un discurso idealista.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 71,
+   "category": "listening",
+   "group": "l6",
+   "group_title": "Tarea 6: Conferencia sobre la economía colaborativa (C1)",
+   "passage": "Buenas tardes. Quisiera reflexionar hoy sobre un fenómeno que ha cambiado nuestra manera de consumir: la economía colaborativa. Plataformas que permiten alquilar un apartamento, compartir un coche o contratar servicios entre particulares se han extendido con una rapidez notable, y han alterado sectores enteros, desde el turismo hasta el transporte.\nEn su origen, esta economía se presentó con un discurso idealista: aprovechar mejor los recursos infrautilizados, fomentar la confianza entre desconocidos y ofrecer alternativas más baratas y sostenibles. Y, en cierta medida, ha cumplido algunas de esas promesas: ha dado acceso a servicios más asequibles y ha permitido a muchas personas obtener ingresos complementarios.\nNo obstante, su evolución ha puesto de manifiesto contradicciones. Las plataformas más grandes se han convertido en empresas poderosas que concentran los beneficios, mientras que los trabajadores, formalmente autónomos, carecen a menudo de protección social y de estabilidad. En las ciudades turísticas, el alquiler de viviendas a visitantes ha contribuido a encarecer el alquiler residencial y a expulsar a los vecinos de los barrios céntricos.\nEsto plantea un desafío regulatorio: ¿cómo preservar la innovación sin permitir la precarización ni los efectos negativos sobre el entorno? Diferentes ciudades ensayan respuestas: límites al número de días de alquiler, licencias obligatorias o reconocimiento de derechos laborales a los trabajadores de las plataformas. Parece claro que el debate no se ha cerrado, y que el reto consiste en encontrar un equilibrio entre la libertad económica y la protección de lo común. Muchas gracias.",
+   "question_text": "¿Qué beneficio real ha tenido?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Ha dado acceso a servicios asequibles e ingresos complementarios"
+    },
+    {
+     "id": "b",
+     "text": "Ha subido los precios"
+    },
+    {
+     "id": "c",
+     "text": "Ha eliminado las plataformas"
+    },
+    {
+     "id": "d",
+     "text": "Ha creado desempleo"
+    }
+   ],
+   "correct": "a",
+   "explanation": "El orador reconoce que cumplió algunas promesas.",
+   "topic_tag": "inference"
+  },
+  {
+   "position": 72,
+   "category": "listening",
+   "group": "l6",
+   "group_title": "Tarea 6: Conferencia sobre la economía colaborativa (C1)",
+   "passage": "Buenas tardes. Quisiera reflexionar hoy sobre un fenómeno que ha cambiado nuestra manera de consumir: la economía colaborativa. Plataformas que permiten alquilar un apartamento, compartir un coche o contratar servicios entre particulares se han extendido con una rapidez notable, y han alterado sectores enteros, desde el turismo hasta el transporte.\nEn su origen, esta economía se presentó con un discurso idealista: aprovechar mejor los recursos infrautilizados, fomentar la confianza entre desconocidos y ofrecer alternativas más baratas y sostenibles. Y, en cierta medida, ha cumplido algunas de esas promesas: ha dado acceso a servicios más asequibles y ha permitido a muchas personas obtener ingresos complementarios.\nNo obstante, su evolución ha puesto de manifiesto contradicciones. Las plataformas más grandes se han convertido en empresas poderosas que concentran los beneficios, mientras que los trabajadores, formalmente autónomos, carecen a menudo de protección social y de estabilidad. En las ciudades turísticas, el alquiler de viviendas a visitantes ha contribuido a encarecer el alquiler residencial y a expulsar a los vecinos de los barrios céntricos.\nEsto plantea un desafío regulatorio: ¿cómo preservar la innovación sin permitir la precarización ni los efectos negativos sobre el entorno? Diferentes ciudades ensayan respuestas: límites al número de días de alquiler, licencias obligatorias o reconocimiento de derechos laborales a los trabajadores de las plataformas. Parece claro que el debate no se ha cerrado, y que el reto consiste en encontrar un equilibrio entre la libertad económica y la protección de lo común. Muchas gracias.",
+   "question_text": "¿Qué contradicción señala el orador?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Los trabajadores tienen mucha protección"
+    },
+    {
+     "id": "b",
+     "text": "Las grandes plataformas concentran los beneficios mientras los trabajadores carecen de protección"
+    },
+    {
+     "id": "c",
+     "text": "Los precios bajan"
+    },
+    {
+     "id": "d",
+     "text": "Las empresas son pequeñas"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Los autónomos no tienen derechos plenos.",
+   "topic_tag": "inference"
+  },
+  {
+   "position": 73,
+   "category": "listening",
+   "group": "l6",
+   "group_title": "Tarea 6: Conferencia sobre la economía colaborativa (C1)",
+   "passage": "Buenas tardes. Quisiera reflexionar hoy sobre un fenómeno que ha cambiado nuestra manera de consumir: la economía colaborativa. Plataformas que permiten alquilar un apartamento, compartir un coche o contratar servicios entre particulares se han extendido con una rapidez notable, y han alterado sectores enteros, desde el turismo hasta el transporte.\nEn su origen, esta economía se presentó con un discurso idealista: aprovechar mejor los recursos infrautilizados, fomentar la confianza entre desconocidos y ofrecer alternativas más baratas y sostenibles. Y, en cierta medida, ha cumplido algunas de esas promesas: ha dado acceso a servicios más asequibles y ha permitido a muchas personas obtener ingresos complementarios.\nNo obstante, su evolución ha puesto de manifiesto contradicciones. Las plataformas más grandes se han convertido en empresas poderosas que concentran los beneficios, mientras que los trabajadores, formalmente autónomos, carecen a menudo de protección social y de estabilidad. En las ciudades turísticas, el alquiler de viviendas a visitantes ha contribuido a encarecer el alquiler residencial y a expulsar a los vecinos de los barrios céntricos.\nEsto plantea un desafío regulatorio: ¿cómo preservar la innovación sin permitir la precarización ni los efectos negativos sobre el entorno? Diferentes ciudades ensayan respuestas: límites al número de días de alquiler, licencias obligatorias o reconocimiento de derechos laborales a los trabajadores de las plataformas. Parece claro que el debate no se ha cerrado, y que el reto consiste en encontrar un equilibrio entre la libertad económica y la protección de lo común. Muchas gracias.",
+   "question_text": "¿Qué efecto tiene el alquiler turístico en las ciudades?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Aumenta las viviendas"
+    },
+    {
+     "id": "b",
+     "text": "Baja los precios"
+    },
+    {
+     "id": "c",
+     "text": "Encarece el alquiler residencial y expulsa a vecinos"
+    },
+    {
+     "id": "d",
+     "text": "Mejora los barrios"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Afecta sobre todo a los barrios céntricos.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 74,
+   "category": "listening",
+   "group": "l6",
+   "group_title": "Tarea 6: Conferencia sobre la economía colaborativa (C1)",
+   "passage": "Buenas tardes. Quisiera reflexionar hoy sobre un fenómeno que ha cambiado nuestra manera de consumir: la economía colaborativa. Plataformas que permiten alquilar un apartamento, compartir un coche o contratar servicios entre particulares se han extendido con una rapidez notable, y han alterado sectores enteros, desde el turismo hasta el transporte.\nEn su origen, esta economía se presentó con un discurso idealista: aprovechar mejor los recursos infrautilizados, fomentar la confianza entre desconocidos y ofrecer alternativas más baratas y sostenibles. Y, en cierta medida, ha cumplido algunas de esas promesas: ha dado acceso a servicios más asequibles y ha permitido a muchas personas obtener ingresos complementarios.\nNo obstante, su evolución ha puesto de manifiesto contradicciones. Las plataformas más grandes se han convertido en empresas poderosas que concentran los beneficios, mientras que los trabajadores, formalmente autónomos, carecen a menudo de protección social y de estabilidad. En las ciudades turísticas, el alquiler de viviendas a visitantes ha contribuido a encarecer el alquiler residencial y a expulsar a los vecinos de los barrios céntricos.\nEsto plantea un desafío regulatorio: ¿cómo preservar la innovación sin permitir la precarización ni los efectos negativos sobre el entorno? Diferentes ciudades ensayan respuestas: límites al número de días de alquiler, licencias obligatorias o reconocimiento de derechos laborales a los trabajadores de las plataformas. Parece claro que el debate no se ha cerrado, y que el reto consiste en encontrar un equilibrio entre la libertad económica y la protección de lo común. Muchas gracias.",
+   "question_text": "¿Qué medidas ensayan algunas ciudades?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Prohibir internet"
+    },
+    {
+     "id": "b",
+     "text": "Eliminar plataformas"
+    },
+    {
+     "id": "c",
+     "text": "Bajar impuestos"
+    },
+    {
+     "id": "d",
+     "text": "Límites de días de alquiler, licencias y derechos laborales"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Son respuestas regulatorias diversas.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 75,
+   "category": "listening",
+   "group": "l6",
+   "group_title": "Tarea 6: Conferencia sobre la economía colaborativa (C1)",
+   "passage": "Buenas tardes. Quisiera reflexionar hoy sobre un fenómeno que ha cambiado nuestra manera de consumir: la economía colaborativa. Plataformas que permiten alquilar un apartamento, compartir un coche o contratar servicios entre particulares se han extendido con una rapidez notable, y han alterado sectores enteros, desde el turismo hasta el transporte.\nEn su origen, esta economía se presentó con un discurso idealista: aprovechar mejor los recursos infrautilizados, fomentar la confianza entre desconocidos y ofrecer alternativas más baratas y sostenibles. Y, en cierta medida, ha cumplido algunas de esas promesas: ha dado acceso a servicios más asequibles y ha permitido a muchas personas obtener ingresos complementarios.\nNo obstante, su evolución ha puesto de manifiesto contradicciones. Las plataformas más grandes se han convertido en empresas poderosas que concentran los beneficios, mientras que los trabajadores, formalmente autónomos, carecen a menudo de protección social y de estabilidad. En las ciudades turísticas, el alquiler de viviendas a visitantes ha contribuido a encarecer el alquiler residencial y a expulsar a los vecinos de los barrios céntricos.\nEsto plantea un desafío regulatorio: ¿cómo preservar la innovación sin permitir la precarización ni los efectos negativos sobre el entorno? Diferentes ciudades ensayan respuestas: límites al número de días de alquiler, licencias obligatorias o reconocimiento de derechos laborales a los trabajadores de las plataformas. Parece claro que el debate no se ha cerrado, y que el reto consiste en encontrar un equilibrio entre la libertad económica y la protección de lo común. Muchas gracias.",
+   "question_text": "¿Qué dice el orador sobre el debate?",
+   "options": [
+    {
+     "id": "a",
+     "text": "No se ha cerrado y exige equilibrio"
+    },
+    {
+     "id": "b",
+     "text": "Está cerrado"
+    },
+    {
+     "id": "c",
+     "text": "Es innecesario"
+    },
+    {
+     "id": "d",
+     "text": "Es sencillo"
+    }
+   ],
+   "correct": "a",
+   "explanation": "El reto es equilibrar libertad económica y protección.",
+   "topic_tag": "attitude"
+  },
+  {
+   "position": 76,
+   "category": "listening",
+   "group": "l6",
+   "group_title": "Tarea 6: Conferencia sobre la economía colaborativa (C1)",
+   "passage": "Buenas tardes. Quisiera reflexionar hoy sobre un fenómeno que ha cambiado nuestra manera de consumir: la economía colaborativa. Plataformas que permiten alquilar un apartamento, compartir un coche o contratar servicios entre particulares se han extendido con una rapidez notable, y han alterado sectores enteros, desde el turismo hasta el transporte.\nEn su origen, esta economía se presentó con un discurso idealista: aprovechar mejor los recursos infrautilizados, fomentar la confianza entre desconocidos y ofrecer alternativas más baratas y sostenibles. Y, en cierta medida, ha cumplido algunas de esas promesas: ha dado acceso a servicios más asequibles y ha permitido a muchas personas obtener ingresos complementarios.\nNo obstante, su evolución ha puesto de manifiesto contradicciones. Las plataformas más grandes se han convertido en empresas poderosas que concentran los beneficios, mientras que los trabajadores, formalmente autónomos, carecen a menudo de protección social y de estabilidad. En las ciudades turísticas, el alquiler de viviendas a visitantes ha contribuido a encarecer el alquiler residencial y a expulsar a los vecinos de los barrios céntricos.\nEsto plantea un desafío regulatorio: ¿cómo preservar la innovación sin permitir la precarización ni los efectos negativos sobre el entorno? Diferentes ciudades ensayan respuestas: límites al número de días de alquiler, licencias obligatorias o reconocimiento de derechos laborales a los trabajadores de las plataformas. Parece claro que el debate no se ha cerrado, y que el reto consiste en encontrar un equilibrio entre la libertad económica y la protección de lo común. Muchas gracias.",
+   "question_text": "¿Cuál es la idea principal de la conferencia?",
+   "options": [
+    {
+     "id": "a",
+     "text": "La economía colaborativa es perfecta"
+    },
+    {
+     "id": "b",
+     "text": "La economía colaborativa trajo beneficios pero también contradicciones que requieren regulación"
+    },
+    {
+     "id": "c",
+     "text": "La economía colaborativa ha fracasado"
+    },
+    {
+     "id": "d",
+     "text": "Hay que prohibirla"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Resume el balance del orador.",
+   "topic_tag": "main_idea"
+  },
+  {
+   "position": 77,
+   "category": "writing",
+   "group": "w77",
+   "group_title": null,
+   "passage": null,
+   "question_text": "Tarea 1. Usted trabaja en una oficina y quiere pedir un día libre. Escriba un correo electrónico a su jefa. En el correo: pida el día libre y diga cuál; explique el motivo; proponga cómo resolverá su trabajo ese día. Número de palabras: entre 100 y 120.",
+   "options": {
+    "min_words": 100,
+    "minutes": 25,
+    "rubric": [
+     "Utiliza saludo y despedida adecuados",
+     "Responde a los tres puntos de la tarea",
+     "Escribe frases claras y bien conectadas",
+     "Usa vocabulario adecuado al tema",
+     "Respeta la extensión pedida"
+    ]
+   },
+   "correct": "w",
+   "explanation": "Asunto: Solicitud de un día libre\n\nEstimada Sra. Ortiz:\n\nLe escribo para solicitarle un día libre el próximo viernes, día 22. Sé que es un día con bastante trabajo, pero me gustaría pedírselo con la antelación suficiente.\n\nEl motivo es que mi hermana se casa ese día en otra ciudad y debo viajar el jueves por la tarde. Se trata de un acontecimiento familiar muy importante para mí.\n\nPara no dejar trabajo pendiente, terminaré el informe de ventas antes del jueves y le dejaré preparados los documentos urgentes. Además, mi compañero Álvaro se ha ofrecido a atender cualquier consulta durante mi ausencia.\n\nLe agradezco de antemano su comprensión.\n\nAtentamente,\nClaudia Reyes",
+   "topic_tag": "writing_task"
+  },
+  {
+   "position": 78,
+   "category": "writing",
+   "group": "w78",
+   "group_title": null,
+   "passage": null,
+   "question_text": "Tarea 2. Escriba un artículo para un blog sobre un lugar de su ciudad o país que recomienda visitar. Describa el lugar, diga qué se puede hacer allí y explique por qué lo recomienda. Número de palabras: entre 120 y 150.",
+   "options": {
+    "min_words": 120,
+    "minutes": 25,
+    "rubric": [
+     "Describe el lugar con claridad",
+     "Explica qué se puede hacer y por qué lo recomienda",
+     "Organiza el texto en párrafos con conectores",
+     "Usa vocabulario variado",
+     "Respeta la extensión pedida"
+    ]
+   },
+   "correct": "w",
+   "explanation": "Un rincón que no debes perderte\n\nSi algún día visitas mi país, te recomiendo que dediques una jornada a conocer el valle de Göreme, en Capadocia. Se trata de una región de paisajes únicos, con formaciones rocosas en forma de chimeneas y casas excavadas en la piedra que parecen sacadas de un cuento.\n\nAllí puedes hacer muchas cosas. Por la mañana, lo mejor es subir en globo aerostático para ver el amanecer sobre el valle. Después, puedes pasear por los senderos, visitar las iglesias rupestres con sus frescos antiguos y probar la cocina local, como el kebab de olla.\n\nLo recomiendo porque combina naturaleza, historia y gastronomía en un solo lugar, y porque la gente es muy acogedora. Es un destino que, una vez visitado, nunca se olvida.",
+   "topic_tag": "writing_task"
+  }
+ ]
+}

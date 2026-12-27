@@ -1,0 +1,487 @@
+{
+ "groups": [
+  {
+   "key": "r1",
+   "title": "Tarea 1: Textos breves (A1)",
+   "passage": "Texto 1 (cartel en un parque): Zona de juegos para niños de 3 a 10 años. Prohibido fumar.\nTexto 2 (mensaje): Hola, Eva. Llego a las 7. ¿Compro pan? Beso. Dani.\nTexto 3 (anuncio): Se busca niñera para dos niños. Lunes a viernes, de 16:00 a 20:00. Llamar al 633 444 555.\nTexto 4 (cartel): Salida de emergencia. No obstruir la puerta.\nTexto 5 (nota): Vecinos: el jueves se corta el agua de 9:00 a 13:00 por obras en el edificio.",
+   "qs": [
+    {
+     "q": "Texto 1: ¿Para qué edades es la zona de juegos?",
+     "o": [
+      "Para niños de tres a diez años",
+      "Para adultos",
+      "Para bebés",
+      "Para jóvenes"
+     ],
+     "c": "a",
+     "e": "El cartel indica ese rango de edad infantil.",
+     "t": "detail"
+    },
+    {
+     "q": "Texto 2: ¿Qué pregunta Dani?",
+     "o": [
+      "Si llega tarde",
+      "Si compra pan",
+      "Si cocina",
+      "Si llama"
+     ],
+     "c": "b",
+     "e": "Dani pregunta a Eva si debe comprar pan.",
+     "t": "detail"
+    },
+    {
+     "q": "Texto 3: ¿Cuándo hay que cuidar a los niños?",
+     "o": [
+      "Los fines de semana",
+      "Por la mañana",
+      "De lunes a viernes por la tarde",
+      "Por la noche"
+     ],
+     "c": "c",
+     "e": "El horario del anuncio es de cuatro a ocho de la tarde.",
+     "t": "detail"
+    },
+    {
+     "q": "Texto 4: ¿Qué no se debe hacer con la puerta?",
+     "o": [
+      "Obstruirla",
+      "Abrirla",
+      "Cerrarla",
+      "Pintarla"
+     ],
+     "c": "a",
+     "e": "El cartel de salida de emergencia lo prohíbe.",
+     "t": "detail"
+    },
+    {
+     "q": "Texto 5: ¿Cuándo no habrá agua?",
+     "o": [
+      "El lunes",
+      "El jueves de nueve a una",
+      "El viernes",
+      "Todo el día"
+     ],
+     "c": "b",
+     "e": "La nota anuncia un corte por obras en el edificio.",
+     "t": "numbers_dates"
+    }
+   ]
+  },
+  {
+   "key": "r2",
+   "title": "Tarea 2: Un correo sobre un viaje de trabajo (A2)",
+   "passage": "Estimada Lucía:\nTe escribo desde Buenos Aires, donde he llegado esta mañana para asistir a un congreso de tres días. El viaje en avión fue largo, unas trece horas, pero pude dormir un poco. El hotel está en el centro, cerca de la Plaza de Mayo, y la habitación es cómoda y tiene vistas a la ciudad.\nHoy hemos tenido la primera reunión. Había personas de diez países diferentes, y todos hablaban español con acentos muy distintos. Me ha resultado difícil entender algunos al principio, pero poco a poco me acostumbro.\nEsta noche tengo una cena con los organizadores en un restaurante de carne, y mañana por la tarde tengo libre, así que quiero visitar el barrio de La Boca, famoso por sus casas de colores. Si me da tiempo, compraré recuerdos para toda la familia.\nVolveré el viernes por la noche. Un abrazo grande, Tomás",
+   "qs": [
+    {
+     "q": "¿Cuántos días dura el congreso?",
+     "o": [
+      "Dos",
+      "Tres",
+      "Cinco",
+      "Siete"
+     ],
+     "c": "b",
+     "e": "Tomás viaja a un congreso de tres días de duración.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "¿Dónde está el hotel?",
+     "o": [
+      "En el centro, cerca de la Plaza de Mayo",
+      "En La Boca",
+      "En el aeropuerto",
+      "En las afueras"
+     ],
+     "c": "a",
+     "e": "Tomás lo describe como cómodo y con vistas.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Qué le resultó difícil al principio?",
+     "o": [
+      "La comida",
+      "El trabajo",
+      "Entender algunos acentos",
+      "El hotel"
+     ],
+     "c": "c",
+     "e": "Había participantes de diez países hablando español.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Qué tiene esta noche?",
+     "o": [
+      "Una cena con los organizadores",
+      "Una reunión",
+      "Un paseo",
+      "Un museo"
+     ],
+     "c": "b",
+     "e": "La cena es en un restaurante de carne.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Qué quiere visitar mañana por la tarde?",
+     "o": [
+      "El barrio de La Boca",
+      "Un museo",
+      "Un estadio",
+      "El aeropuerto"
+     ],
+     "c": "a",
+     "e": "Es famoso por sus casas de colores.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "r3",
+   "title": "Tarea 3: Tres opiniones sobre los deberes escolares (B1)",
+   "passage": "OPINIÓN A: Soy madre de dos niños y creo que los deberes son necesarios. Ayudan a repasar lo aprendido en clase y enseñan a los niños a ser responsables. Eso sí, no deberían ser excesivos: más de una hora diaria me parece demasiado para la primaria.\nOPINIÓN B: Como profesor de secundaria, pienso que los deberes deberían reducirse. Los estudios muestran que más tareas no siempre significan mejores resultados. Los jóvenes necesitan tiempo para descansar, hacer deporte y estar con su familia. Lo importante es la calidad de las tareas, no la cantidad.\nOPINIÓN C: Yo, como estudiante, odio los deberes. Muchos días termino a las nueve de la noche y no tengo tiempo para mis aficiones. Además, a veces no entiendo bien las tareas y mis padres no pueden ayudarme. Creo que deberíamos hacerlos en el colegio, con ayuda de los profesores.",
+   "qs": [
+    {
+     "q": "¿Quién cree que los deberes enseñan responsabilidad?",
+     "o": [
+      "Opinión A",
+      "Opinión B",
+      "Opinión C"
+     ],
+     "c": "a",
+     "e": "La opinión A los considera necesarios para ser responsables.",
+     "t": "matching_info"
+    },
+    {
+     "q": "¿Quién dice que más tareas no garantizan mejores resultados?",
+     "o": [
+      "Opinión A",
+      "Opinión B",
+      "Opinión C"
+     ],
+     "c": "b",
+     "e": "La opinión B se apoya en estudios.",
+     "t": "matching_info"
+    },
+    {
+     "q": "¿Quién propone hacer los deberes en el colegio?",
+     "o": [
+      "Opinión A",
+      "Opinión B",
+      "Opinión C"
+     ],
+     "c": "c",
+     "e": "La opinión C pide hacerlos con ayuda de los profesores.",
+     "t": "matching_info"
+    },
+    {
+     "q": "¿Quién menciona un límite de una hora diaria?",
+     "o": [
+      "Opinión A",
+      "Opinión B",
+      "Opinión C"
+     ],
+     "c": "a",
+     "e": "La opinión A habla de la primaria.",
+     "t": "matching_info"
+    },
+    {
+     "q": "¿Quién habla de la calidad frente a la cantidad?",
+     "o": [
+      "Opinión A",
+      "Opinión B",
+      "Opinión C"
+     ],
+     "c": "b",
+     "e": "La opinión B la considera lo importante.",
+     "t": "matching_info"
+    },
+    {
+     "q": "¿Quién dice que sus padres no pueden ayudarle?",
+     "o": [
+      "Opinión A",
+      "Opinión B",
+      "Opinión C"
+     ],
+     "c": "c",
+     "e": "La opinión C no siempre entiende las tareas.",
+     "t": "matching_info"
+    },
+    {
+     "q": "¿Quién habla como profesor de secundaria?",
+     "o": [
+      "Opinión A",
+      "Opinión B",
+      "Opinión C"
+     ],
+     "c": "b",
+     "e": "La opinión B se presenta como profesor.",
+     "t": "matching_info"
+    },
+    {
+     "q": "¿Quién termina los deberes a las nueve de la noche?",
+     "o": [
+      "Opinión A",
+      "Opinión B",
+      "Opinión C"
+     ],
+     "c": "c",
+     "e": "La opinión C no tiene tiempo para sus aficiones.",
+     "t": "matching_info"
+    }
+   ]
+  },
+  {
+   "key": "r4",
+   "title": "Tarea 4: Un artículo sobre las energías renovables (B2)",
+   "passage": "La transición energética se ha convertido en uno de los grandes desafíos de nuestro tiempo. España, con su abundante sol y viento, está bien situada para liderar la transformación: más de la mitad de la electricidad que se produce procede ya de fuentes renovables, y el país es uno de los principales productores de energía solar de Europa.\nLas ventajas son evidentes: reducción de emisiones, menor dependencia de combustibles importados y creación de empleo en sectores nuevos. Los precios de las tecnologías renovables han caído de forma espectacular en la última década, lo que las ha convertido en la opción más barata para generar electricidad en muchos casos.\nSin embargo, persisten problemas. La producción solar y eólica es intermitente: depende del tiempo, y no siempre coincide con los momentos de mayor consumo. Por ello, el almacenamiento de energía, mediante baterías o centrales hidráulicas de bombeo, resulta clave. Además, la instalación de grandes parques solares y eólicos genera tensiones en algunas comunidades rurales, que temen perder paisaje y tierras agrícolas.\nLos expertos coinciden en que la transición exige planificación, inversión en redes eléctricas y diálogo con los territorios afectados, de modo que los beneficios se repartan de forma justa.",
+   "qs": [
+    {
+     "q": "¿Qué proporción de la electricidad española procede de renovables?",
+     "o": [
+      "Menos de una cuarta parte",
+      "Más de la mitad",
+      "Casi nada",
+      "El cien por cien"
+     ],
+     "c": "b",
+     "e": "El texto sitúa a España entre los líderes europeos.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "¿Qué ventaja se menciona de las renovables?",
+     "o": [
+      "Reducción de emisiones y menor dependencia de combustibles importados",
+      "Más contaminación",
+      "Menos empleo",
+      "Precios más altos"
+     ],
+     "c": "a",
+     "e": "Son varias ventajas evidentes.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué ha ocurrido con los precios de las tecnologías renovables?",
+     "o": [
+      "Han subido",
+      "Se han mantenido",
+      "Han caído de forma espectacular",
+      "No se conocen"
+     ],
+     "c": "c",
+     "e": "Son la opción más barata en muchos casos.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué problema tiene la producción solar y eólica?",
+     "o": [
+      "Es cara",
+      "Es intermitente",
+      "Contamina",
+      "Es peligrosa"
+     ],
+     "c": "b",
+     "e": "Depende del tiempo y no siempre coincide con el consumo.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué solución se plantea para ese problema?",
+     "o": [
+      "Dejar de producir",
+      "Importar energía",
+      "El almacenamiento de energía",
+      "Reducir consumo"
+     ],
+     "c": "c",
+     "e": "Se mencionan baterías y centrales de bombeo.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué temen algunas comunidades rurales?",
+     "o": [
+      "Perder paisaje y tierras agrícolas",
+      "Perder empleos",
+      "Subir sus impuestos",
+      "Perder agua"
+     ],
+     "c": "a",
+     "e": "Hay tensiones por los grandes parques.",
+     "t": "inference"
+    },
+    {
+     "q": "¿Qué exigen los expertos para la transición?",
+     "o": [
+      "Rapidez sin control",
+      "Planificación, inversión en redes y diálogo con los territorios",
+      "Menos regulación",
+      "Mayor consumo"
+     ],
+     "c": "b",
+     "e": "Para que los beneficios se repartan justamente.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Cuál es la idea principal del texto?",
+     "o": [
+      "La transición energética ofrece ventajas pero exige resolver problemas técnicos y sociales",
+      "Las renovables no funcionan",
+      "España no tiene sol",
+      "La energía es gratis"
+     ],
+     "c": "a",
+     "e": "Resume ventajas, problemas y condiciones.",
+     "t": "main_idea"
+    }
+   ]
+  },
+  {
+   "key": "r5",
+   "title": "Tarea 5: Un ensayo sobre la ética y la ciencia (C1)",
+   "passage": "Cada avance científico importante suscita, junto al entusiasmo, una pregunta inquietante: ¿debe hacerse todo lo que se puede hacer? La edición genética, que permite modificar el ADN con una precisión sin precedentes, ofrece esperanzas extraordinarias en el tratamiento de enfermedades hereditarias, pero también plantea dilemas morales profundos. ¿Hasta qué punto es lícito intervenir en el patrimonio genético de las futuras generaciones?\nUna postura sostiene que la ciencia debe avanzar sin trabas, pues el conocimiento es en sí mismo un bien, y que son los usos concretos los que han de someterse a juicio ético, no la investigación en sí. Según esta visión, frenar un campo de estudio por temor a sus posibles abusos privaría a la humanidad de beneficios inestimables. La postura opuesta, en cambio, recomienda aplicar el principio de precaución: cuando las consecuencias pueden ser irreversibles, conviene avanzar con una cautela extrema, aun a costa de retrasar los beneficios.\nEntre ambos extremos, se abre camino una tercera vía, que propone una regulación flexible y adaptativa, elaborada en diálogo entre científicos, juristas, filósofos y ciudadanos. Esta aproximación admite que ninguna norma puede prever todos los escenarios y que, por tanto, la deliberación pública debe ser continua.\nConviene, además, recordar que la ética de la ciencia no concierne solo a lo que se investiga, sino también a quién se beneficia. Una terapia revolucionaria, accesible únicamente a una minoría privilegiada, agravaría las desigualdades. Por ello, la cuestión de la justicia en el acceso es tan decisiva como la de la seguridad.",
+   "qs": [
+    {
+     "q": "¿Qué pregunta inquietante suscita cada avance científico?",
+     "o": [
+      "¿Cuánto cuesta?",
+      "¿Debe hacerse todo lo que se puede hacer?",
+      "¿Quién lo inventó?",
+      "¿Cuándo terminará?"
+     ],
+     "c": "b",
+     "e": "Es la pregunta con la que abre el texto.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué permite la edición genética?",
+     "o": [
+      "Modificar el ADN con gran precisión",
+      "Clonar personas",
+      "Predecir el futuro",
+      "Curar todo"
+     ],
+     "c": "a",
+     "e": "El texto la presenta como esperanza y dilema.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué defiende la primera postura?",
+     "o": [
+      "Frenar toda investigación",
+      "Prohibir los usos",
+      "Que la ciencia avance sin trabas y se juzguen los usos concretos",
+      "Detener los avances"
+     ],
+     "c": "c",
+     "e": "Considera que el conocimiento es un bien en sí mismo.",
+     "t": "inference"
+    },
+    {
+     "q": "¿En qué consiste el principio de precaución?",
+     "o": [
+      "En avanzar sin límites",
+      "En ser extremadamente cautos cuando las consecuencias pueden ser irreversibles",
+      "En no investigar",
+      "En hacer más ensayos"
+     ],
+     "c": "b",
+     "e": "La postura opuesta acepta retrasar beneficios.",
+     "t": "inference"
+    },
+    {
+     "q": "¿Qué propone la tercera vía?",
+     "o": [
+      "Una regulación flexible y adaptativa con diálogo entre varios sectores",
+      "Una prohibición total",
+      "Libertad total",
+      "Una norma única"
+     ],
+     "c": "a",
+     "e": "Se elabora entre científicos, juristas, filósofos y ciudadanos.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué reconoce la tercera vía?",
+     "o": [
+      "Que las normas son perfectas",
+      "Que no hace falta regular",
+      "Que ninguna norma puede prever todos los escenarios",
+      "Que la ciencia es mala"
+     ],
+     "c": "c",
+     "e": "Por eso la deliberación debe ser continua.",
+     "t": "attitude"
+    },
+    {
+     "q": "¿Qué agravaría una terapia solo accesible a una minoría?",
+     "o": [
+      "La seguridad",
+      "Las desigualdades",
+      "La investigación",
+      "El conocimiento"
+     ],
+     "c": "b",
+     "e": "Es el argumento sobre justicia en el acceso.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué dos cuestiones considera igual de decisivas el autor?",
+     "o": [
+      "La justicia en el acceso y la seguridad",
+      "El precio y el tiempo",
+      "La fama y el dinero",
+      "La política y la religión"
+     ],
+     "c": "a",
+     "e": "Lo afirma en la conclusión.",
+     "t": "inference"
+    },
+    {
+     "q": "En el texto, «lícito» significa...",
+     "o": [
+      "Rápido",
+      "Ilegal",
+      "Moralmente o legalmente permitido",
+      "Barato"
+     ],
+     "c": "c",
+     "e": "Lícito es lo que está permitido.",
+     "t": "vocab_in_context"
+    },
+    {
+     "q": "En el texto, «irreversibles» se refiere a consecuencias que...",
+     "o": [
+      "No se pueden deshacer",
+      "Son rápidas",
+      "Son pequeñas",
+      "Son positivas"
+     ],
+     "c": "a",
+     "e": "Irreversible es lo que no tiene vuelta atrás.",
+     "t": "vocab_in_context"
+    },
+    {
+     "q": "¿Cuál es el propósito del autor?",
+     "o": [
+      "Promover la edición genética",
+      "Analizar un dilema ético presentando distintas posturas",
+      "Atacar la ciencia",
+      "Informar de un descubrimiento"
+     ],
+     "c": "b",
+     "e": "Expone tres enfoques con matices.",
+     "t": "author_purpose"
+    },
+    {
+     "q": "¿Cuál es la idea principal?",
+     "o": [
+      "La ciencia debe detenerse",
+      "La ciencia no tiene límites",
+      "La ética de la ciencia exige deliberación continua y atención a la justicia",
+      "La edición genética es peligrosa"
+     ],
+     "c": "c",
+     "e": "Resume la tesis del ensayo.",
+     "t": "main_idea"
+    }
+   ]
+  }
+ ]
+}

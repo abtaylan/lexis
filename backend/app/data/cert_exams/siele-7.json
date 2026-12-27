@@ -1,0 +1,2225 @@
+{
+ "exam_type": "siele",
+ "lang": "es",
+ "field": null,
+ "mock_no": 7,
+ "source": "Lexis ozgun icerik",
+ "questions": [
+  {
+   "position": 1,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "Tarea 1: Textos breves (A1)",
+   "passage": "Texto 1 (cartel en una farmacia): Horario: de lunes a sábado, de 9:00 a 20:00. Domingos cerrado.\nTexto 2 (mensaje): Luis, he comprado las entradas del concierto. Es el viernes a las 21:00. Carmen.\nTexto 3 (anuncio): Se vende sofá de tres plazas. Color gris. Precio: 200 euros.\nTexto 4 (aviso en la escuela): Mañana no hay clase de gimnasia. La profesora está enferma.\nTexto 5 (nota): Pablo, he dejado las llaves en el buzón. Hasta mañana. Rosa.",
+   "question_text": "Texto 1: ¿Cuándo está cerrada la farmacia?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Los domingos"
+    },
+    {
+     "id": "b",
+     "text": "Los sábados"
+    },
+    {
+     "id": "c",
+     "text": "Los lunes"
+    },
+    {
+     "id": "d",
+     "text": "Los viernes"
+    }
+   ],
+   "correct": "a",
+   "explanation": "El cartel indica que los domingos permanece cerrada.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 2,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "Tarea 1: Textos breves (A1)",
+   "passage": "Texto 1 (cartel en una farmacia): Horario: de lunes a sábado, de 9:00 a 20:00. Domingos cerrado.\nTexto 2 (mensaje): Luis, he comprado las entradas del concierto. Es el viernes a las 21:00. Carmen.\nTexto 3 (anuncio): Se vende sofá de tres plazas. Color gris. Precio: 200 euros.\nTexto 4 (aviso en la escuela): Mañana no hay clase de gimnasia. La profesora está enferma.\nTexto 5 (nota): Pablo, he dejado las llaves en el buzón. Hasta mañana. Rosa.",
+   "question_text": "Texto 2: ¿Cuándo es el concierto?",
+   "options": [
+    {
+     "id": "a",
+     "text": "El jueves"
+    },
+    {
+     "id": "b",
+     "text": "El viernes a las 21:00"
+    },
+    {
+     "id": "c",
+     "text": "El sábado"
+    },
+    {
+     "id": "d",
+     "text": "El domingo"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Carmen avisa de que el concierto es el viernes por la noche.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 3,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "Tarea 1: Textos breves (A1)",
+   "passage": "Texto 1 (cartel en una farmacia): Horario: de lunes a sábado, de 9:00 a 20:00. Domingos cerrado.\nTexto 2 (mensaje): Luis, he comprado las entradas del concierto. Es el viernes a las 21:00. Carmen.\nTexto 3 (anuncio): Se vende sofá de tres plazas. Color gris. Precio: 200 euros.\nTexto 4 (aviso en la escuela): Mañana no hay clase de gimnasia. La profesora está enferma.\nTexto 5 (nota): Pablo, he dejado las llaves en el buzón. Hasta mañana. Rosa.",
+   "question_text": "Texto 3: ¿De qué color es el sofá?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Negro"
+    },
+    {
+     "id": "b",
+     "text": "Azul"
+    },
+    {
+     "id": "c",
+     "text": "Gris"
+    },
+    {
+     "id": "d",
+     "text": "Rojo"
+    }
+   ],
+   "correct": "c",
+   "explanation": "El anuncio dice que el sofá de tres plazas es gris.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 4,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "Tarea 1: Textos breves (A1)",
+   "passage": "Texto 1 (cartel en una farmacia): Horario: de lunes a sábado, de 9:00 a 20:00. Domingos cerrado.\nTexto 2 (mensaje): Luis, he comprado las entradas del concierto. Es el viernes a las 21:00. Carmen.\nTexto 3 (anuncio): Se vende sofá de tres plazas. Color gris. Precio: 200 euros.\nTexto 4 (aviso en la escuela): Mañana no hay clase de gimnasia. La profesora está enferma.\nTexto 5 (nota): Pablo, he dejado las llaves en el buzón. Hasta mañana. Rosa.",
+   "question_text": "Texto 4: ¿Por qué no hay clase de gimnasia?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Hay examen"
+    },
+    {
+     "id": "b",
+     "text": "No hay sala"
+    },
+    {
+     "id": "c",
+     "text": "Es fiesta"
+    },
+    {
+     "id": "d",
+     "text": "La profesora está enferma"
+    }
+   ],
+   "correct": "d",
+   "explanation": "La nota explica que la profesora está enferma hoy.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 5,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "Tarea 1: Textos breves (A1)",
+   "passage": "Texto 1 (cartel en una farmacia): Horario: de lunes a sábado, de 9:00 a 20:00. Domingos cerrado.\nTexto 2 (mensaje): Luis, he comprado las entradas del concierto. Es el viernes a las 21:00. Carmen.\nTexto 3 (anuncio): Se vende sofá de tres plazas. Color gris. Precio: 200 euros.\nTexto 4 (aviso en la escuela): Mañana no hay clase de gimnasia. La profesora está enferma.\nTexto 5 (nota): Pablo, he dejado las llaves en el buzón. Hasta mañana. Rosa.",
+   "question_text": "Texto 5: ¿Dónde ha dejado Rosa las llaves?",
+   "options": [
+    {
+     "id": "a",
+     "text": "En el buzón"
+    },
+    {
+     "id": "b",
+     "text": "En la mesa"
+    },
+    {
+     "id": "c",
+     "text": "En el bolso"
+    },
+    {
+     "id": "d",
+     "text": "En el coche"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Rosa dice que ha dejado las llaves en el buzón.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 6,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "Tarea 2: Una postal (A2)",
+   "passage": "Querida abuela:\nTe escribo desde Valencia, donde estoy pasando una semana de vacaciones con mis amigas. El tiempo es magnífico: hace sol todos los días y la temperatura es de unos treinta grados. Por las mañanas vamos a la playa y por las tardes visitamos la ciudad.\nAyer fuimos a la Ciudad de las Artes y las Ciencias, que es un conjunto de edificios muy modernos. Hicimos muchas fotos. Por la noche cenamos paella en un restaurante cerca del mar. Estaba riquísima, aunque Marta dice que la tuya es mejor.\nMañana vamos a visitar el mercado central, donde quiero comprarte un regalo. No te lo digo para que sea sorpresa. Volveré a casa el domingo y te llamaré el lunes.\nMuchos besos de tu nieta,\nBeatriz",
+   "question_text": "¿Con quién viaja Beatriz?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Con su familia"
+    },
+    {
+     "id": "b",
+     "text": "Con sus amigas"
+    },
+    {
+     "id": "c",
+     "text": "Con su novio"
+    },
+    {
+     "id": "d",
+     "text": "Sola"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Beatriz dice que pasa la semana con sus amigas.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 7,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "Tarea 2: Una postal (A2)",
+   "passage": "Querida abuela:\nTe escribo desde Valencia, donde estoy pasando una semana de vacaciones con mis amigas. El tiempo es magnífico: hace sol todos los días y la temperatura es de unos treinta grados. Por las mañanas vamos a la playa y por las tardes visitamos la ciudad.\nAyer fuimos a la Ciudad de las Artes y las Ciencias, que es un conjunto de edificios muy modernos. Hicimos muchas fotos. Por la noche cenamos paella en un restaurante cerca del mar. Estaba riquísima, aunque Marta dice que la tuya es mejor.\nMañana vamos a visitar el mercado central, donde quiero comprarte un regalo. No te lo digo para que sea sorpresa. Volveré a casa el domingo y te llamaré el lunes.\nMuchos besos de tu nieta,\nBeatriz",
+   "question_text": "¿Qué temperatura hace?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Diez grados"
+    },
+    {
+     "id": "b",
+     "text": "Veinte grados"
+    },
+    {
+     "id": "c",
+     "text": "Unos treinta grados"
+    },
+    {
+     "id": "d",
+     "text": "Cuarenta grados"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Hace sol y unos treinta grados de temperatura.",
+   "topic_tag": "numbers_dates"
+  },
+  {
+   "position": 8,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "Tarea 2: Una postal (A2)",
+   "passage": "Querida abuela:\nTe escribo desde Valencia, donde estoy pasando una semana de vacaciones con mis amigas. El tiempo es magnífico: hace sol todos los días y la temperatura es de unos treinta grados. Por las mañanas vamos a la playa y por las tardes visitamos la ciudad.\nAyer fuimos a la Ciudad de las Artes y las Ciencias, que es un conjunto de edificios muy modernos. Hicimos muchas fotos. Por la noche cenamos paella en un restaurante cerca del mar. Estaba riquísima, aunque Marta dice que la tuya es mejor.\nMañana vamos a visitar el mercado central, donde quiero comprarte un regalo. No te lo digo para que sea sorpresa. Volveré a casa el domingo y te llamaré el lunes.\nMuchos besos de tu nieta,\nBeatriz",
+   "question_text": "¿Qué hicieron ayer?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Fueron al cine"
+    },
+    {
+     "id": "b",
+     "text": "Fueron al mercado"
+    },
+    {
+     "id": "c",
+     "text": "Visitaron la Ciudad de las Artes y las Ciencias"
+    },
+    {
+     "id": "d",
+     "text": "Descansaron"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Allí hicieron muchas fotos de los edificios.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 9,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "Tarea 2: Una postal (A2)",
+   "passage": "Querida abuela:\nTe escribo desde Valencia, donde estoy pasando una semana de vacaciones con mis amigas. El tiempo es magnífico: hace sol todos los días y la temperatura es de unos treinta grados. Por las mañanas vamos a la playa y por las tardes visitamos la ciudad.\nAyer fuimos a la Ciudad de las Artes y las Ciencias, que es un conjunto de edificios muy modernos. Hicimos muchas fotos. Por la noche cenamos paella en un restaurante cerca del mar. Estaba riquísima, aunque Marta dice que la tuya es mejor.\nMañana vamos a visitar el mercado central, donde quiero comprarte un regalo. No te lo digo para que sea sorpresa. Volveré a casa el domingo y te llamaré el lunes.\nMuchos besos de tu nieta,\nBeatriz",
+   "question_text": "¿Qué cenaron?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Pizza"
+    },
+    {
+     "id": "b",
+     "text": "Ensalada"
+    },
+    {
+     "id": "c",
+     "text": "Pescado"
+    },
+    {
+     "id": "d",
+     "text": "Paella"
+    }
+   ],
+   "correct": "d",
+   "explanation": "La paella estaba riquísima, según Beatriz.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 10,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "Tarea 2: Una postal (A2)",
+   "passage": "Querida abuela:\nTe escribo desde Valencia, donde estoy pasando una semana de vacaciones con mis amigas. El tiempo es magnífico: hace sol todos los días y la temperatura es de unos treinta grados. Por las mañanas vamos a la playa y por las tardes visitamos la ciudad.\nAyer fuimos a la Ciudad de las Artes y las Ciencias, que es un conjunto de edificios muy modernos. Hicimos muchas fotos. Por la noche cenamos paella en un restaurante cerca del mar. Estaba riquísima, aunque Marta dice que la tuya es mejor.\nMañana vamos a visitar el mercado central, donde quiero comprarte un regalo. No te lo digo para que sea sorpresa. Volveré a casa el domingo y te llamaré el lunes.\nMuchos besos de tu nieta,\nBeatriz",
+   "question_text": "¿Cuándo llamará a su abuela?",
+   "options": [
+    {
+     "id": "a",
+     "text": "El lunes"
+    },
+    {
+     "id": "b",
+     "text": "El domingo"
+    },
+    {
+     "id": "c",
+     "text": "El sábado"
+    },
+    {
+     "id": "d",
+     "text": "Mañana"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Volverá el domingo y la llamará el lunes.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 11,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "Tarea 3: Tres anuncios de empleo (B1)",
+   "passage": "ANUNCIO A: Se busca recepcionista para hotel de cuatro estrellas. Imprescindible hablar inglés y francés. Se valora experiencia previa. Contrato de un año, con posibilidad de renovación. Turnos rotativos, incluidos fines de semana.\nANUNCIO B: Empresa de informática busca programador júnior. No se requiere experiencia, pero sí conocimientos de Python. Ofrecemos formación y horario flexible. Posibilidad de teletrabajo dos días por semana. Salario según valía.\nANUNCIO C: Restaurante familiar necesita ayudante de cocina. Trabajo a tiempo parcial, por las tardes, de lunes a jueves. No es necesaria experiencia. Se ofrece comida gratis durante el turno y un ambiente agradable.",
+   "question_text": "¿Qué anuncio exige hablar idiomas?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Anuncio A"
+    },
+    {
+     "id": "b",
+     "text": "Anuncio B"
+    },
+    {
+     "id": "c",
+     "text": "Anuncio C"
+    }
+   ],
+   "correct": "a",
+   "explanation": "El anuncio A pide inglés y francés.",
+   "topic_tag": "matching_info"
+  },
+  {
+   "position": 12,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "Tarea 3: Tres anuncios de empleo (B1)",
+   "passage": "ANUNCIO A: Se busca recepcionista para hotel de cuatro estrellas. Imprescindible hablar inglés y francés. Se valora experiencia previa. Contrato de un año, con posibilidad de renovación. Turnos rotativos, incluidos fines de semana.\nANUNCIO B: Empresa de informática busca programador júnior. No se requiere experiencia, pero sí conocimientos de Python. Ofrecemos formación y horario flexible. Posibilidad de teletrabajo dos días por semana. Salario según valía.\nANUNCIO C: Restaurante familiar necesita ayudante de cocina. Trabajo a tiempo parcial, por las tardes, de lunes a jueves. No es necesaria experiencia. Se ofrece comida gratis durante el turno y un ambiente agradable.",
+   "question_text": "¿Qué anuncio ofrece teletrabajo?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Anuncio A"
+    },
+    {
+     "id": "b",
+     "text": "Anuncio B"
+    },
+    {
+     "id": "c",
+     "text": "Anuncio C"
+    }
+   ],
+   "correct": "b",
+   "explanation": "El anuncio B permite teletrabajar dos días por semana.",
+   "topic_tag": "matching_info"
+  },
+  {
+   "position": 13,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "Tarea 3: Tres anuncios de empleo (B1)",
+   "passage": "ANUNCIO A: Se busca recepcionista para hotel de cuatro estrellas. Imprescindible hablar inglés y francés. Se valora experiencia previa. Contrato de un año, con posibilidad de renovación. Turnos rotativos, incluidos fines de semana.\nANUNCIO B: Empresa de informática busca programador júnior. No se requiere experiencia, pero sí conocimientos de Python. Ofrecemos formación y horario flexible. Posibilidad de teletrabajo dos días por semana. Salario según valía.\nANUNCIO C: Restaurante familiar necesita ayudante de cocina. Trabajo a tiempo parcial, por las tardes, de lunes a jueves. No es necesaria experiencia. Se ofrece comida gratis durante el turno y un ambiente agradable.",
+   "question_text": "¿Qué anuncio ofrece comida gratis?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Anuncio A"
+    },
+    {
+     "id": "b",
+     "text": "Anuncio B"
+    },
+    {
+     "id": "c",
+     "text": "Anuncio C"
+    }
+   ],
+   "correct": "c",
+   "explanation": "El anuncio C ofrece comida durante el turno.",
+   "topic_tag": "matching_info"
+  },
+  {
+   "position": 14,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "Tarea 3: Tres anuncios de empleo (B1)",
+   "passage": "ANUNCIO A: Se busca recepcionista para hotel de cuatro estrellas. Imprescindible hablar inglés y francés. Se valora experiencia previa. Contrato de un año, con posibilidad de renovación. Turnos rotativos, incluidos fines de semana.\nANUNCIO B: Empresa de informática busca programador júnior. No se requiere experiencia, pero sí conocimientos de Python. Ofrecemos formación y horario flexible. Posibilidad de teletrabajo dos días por semana. Salario según valía.\nANUNCIO C: Restaurante familiar necesita ayudante de cocina. Trabajo a tiempo parcial, por las tardes, de lunes a jueves. No es necesaria experiencia. Se ofrece comida gratis durante el turno y un ambiente agradable.",
+   "question_text": "¿Qué anuncio exige trabajar fines de semana?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Anuncio A"
+    },
+    {
+     "id": "b",
+     "text": "Anuncio B"
+    },
+    {
+     "id": "c",
+     "text": "Anuncio C"
+    }
+   ],
+   "correct": "a",
+   "explanation": "El anuncio A tiene turnos rotativos con fines de semana.",
+   "topic_tag": "matching_info"
+  },
+  {
+   "position": 15,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "Tarea 3: Tres anuncios de empleo (B1)",
+   "passage": "ANUNCIO A: Se busca recepcionista para hotel de cuatro estrellas. Imprescindible hablar inglés y francés. Se valora experiencia previa. Contrato de un año, con posibilidad de renovación. Turnos rotativos, incluidos fines de semana.\nANUNCIO B: Empresa de informática busca programador júnior. No se requiere experiencia, pero sí conocimientos de Python. Ofrecemos formación y horario flexible. Posibilidad de teletrabajo dos días por semana. Salario según valía.\nANUNCIO C: Restaurante familiar necesita ayudante de cocina. Trabajo a tiempo parcial, por las tardes, de lunes a jueves. No es necesaria experiencia. Se ofrece comida gratis durante el turno y un ambiente agradable.",
+   "question_text": "¿Qué anuncio requiere saber Python?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Anuncio A"
+    },
+    {
+     "id": "b",
+     "text": "Anuncio B"
+    },
+    {
+     "id": "c",
+     "text": "Anuncio C"
+    }
+   ],
+   "correct": "b",
+   "explanation": "El anuncio B pide conocimientos de Python.",
+   "topic_tag": "matching_info"
+  },
+  {
+   "position": 16,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "Tarea 3: Tres anuncios de empleo (B1)",
+   "passage": "ANUNCIO A: Se busca recepcionista para hotel de cuatro estrellas. Imprescindible hablar inglés y francés. Se valora experiencia previa. Contrato de un año, con posibilidad de renovación. Turnos rotativos, incluidos fines de semana.\nANUNCIO B: Empresa de informática busca programador júnior. No se requiere experiencia, pero sí conocimientos de Python. Ofrecemos formación y horario flexible. Posibilidad de teletrabajo dos días por semana. Salario según valía.\nANUNCIO C: Restaurante familiar necesita ayudante de cocina. Trabajo a tiempo parcial, por las tardes, de lunes a jueves. No es necesaria experiencia. Se ofrece comida gratis durante el turno y un ambiente agradable.",
+   "question_text": "¿Qué anuncio es de trabajo a tiempo parcial por las tardes?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Anuncio A"
+    },
+    {
+     "id": "b",
+     "text": "Anuncio B"
+    },
+    {
+     "id": "c",
+     "text": "Anuncio C"
+    }
+   ],
+   "correct": "c",
+   "explanation": "El anuncio C es solo por las tardes de lunes a jueves.",
+   "topic_tag": "matching_info"
+  },
+  {
+   "position": 17,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "Tarea 3: Tres anuncios de empleo (B1)",
+   "passage": "ANUNCIO A: Se busca recepcionista para hotel de cuatro estrellas. Imprescindible hablar inglés y francés. Se valora experiencia previa. Contrato de un año, con posibilidad de renovación. Turnos rotativos, incluidos fines de semana.\nANUNCIO B: Empresa de informática busca programador júnior. No se requiere experiencia, pero sí conocimientos de Python. Ofrecemos formación y horario flexible. Posibilidad de teletrabajo dos días por semana. Salario según valía.\nANUNCIO C: Restaurante familiar necesita ayudante de cocina. Trabajo a tiempo parcial, por las tardes, de lunes a jueves. No es necesaria experiencia. Se ofrece comida gratis durante el turno y un ambiente agradable.",
+   "question_text": "¿Qué anuncio ofrece un contrato de un año?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Anuncio A"
+    },
+    {
+     "id": "b",
+     "text": "Anuncio B"
+    },
+    {
+     "id": "c",
+     "text": "Anuncio C"
+    }
+   ],
+   "correct": "a",
+   "explanation": "El anuncio A menciona un contrato renovable anual.",
+   "topic_tag": "matching_info"
+  },
+  {
+   "position": 18,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "Tarea 3: Tres anuncios de empleo (B1)",
+   "passage": "ANUNCIO A: Se busca recepcionista para hotel de cuatro estrellas. Imprescindible hablar inglés y francés. Se valora experiencia previa. Contrato de un año, con posibilidad de renovación. Turnos rotativos, incluidos fines de semana.\nANUNCIO B: Empresa de informática busca programador júnior. No se requiere experiencia, pero sí conocimientos de Python. Ofrecemos formación y horario flexible. Posibilidad de teletrabajo dos días por semana. Salario según valía.\nANUNCIO C: Restaurante familiar necesita ayudante de cocina. Trabajo a tiempo parcial, por las tardes, de lunes a jueves. No es necesaria experiencia. Se ofrece comida gratis durante el turno y un ambiente agradable.",
+   "question_text": "¿Qué anuncio ofrece formación y horario flexible?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Anuncio A"
+    },
+    {
+     "id": "b",
+     "text": "Anuncio B"
+    },
+    {
+     "id": "c",
+     "text": "Anuncio C"
+    }
+   ],
+   "correct": "b",
+   "explanation": "El anuncio B ofrece ambas cosas al nuevo empleado.",
+   "topic_tag": "matching_info"
+  },
+  {
+   "position": 19,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "Tarea 4: Un artículo sobre la vivienda joven (B2)",
+   "passage": "Conseguir una vivienda es, para muchos jóvenes españoles, una meta cada vez más lejana. La edad media de emancipación se sitúa en torno a los treinta años, una de las más altas de Europa. Los expertos coinciden en que el problema combina varios factores: salarios bajos, precarización del empleo y un incremento sostenido de los precios del alquiler y de la compra.\nLas consecuencias van más allá de lo económico. Retrasar la emancipación implica posponer también otros proyectos vitales, como formar una familia, y se asocia con un descenso de la natalidad. Además, muchos jóvenes con formación superior optan por emigrar en busca de mejores condiciones.\nLas administraciones han ensayado diversas respuestas. Algunas han apostado por aumentar el parque de vivienda pública en alquiler asequible, otras por limitar la subida de los alquileres o por ofrecer ayudas directas. Los resultados son controvertidos: los defensores de regular los precios afirman que protege a los inquilinos, mientras que sus detractores advierten de que puede reducir la oferta de pisos.\nPara muchos especialistas, la solución pasa por construir más vivienda y facilitar el acceso al suelo, combinándolo con ayudas dirigidas a quienes más las necesitan. Sin embargo, estos cambios requieren tiempo y consenso político.",
+   "question_text": "¿En torno a qué edad se emancipan los jóvenes españoles de media?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Veinte años"
+    },
+    {
+     "id": "b",
+     "text": "Treinta años"
+    },
+    {
+     "id": "c",
+     "text": "Cuarenta años"
+    },
+    {
+     "id": "d",
+     "text": "Diecisiete años"
+    }
+   ],
+   "correct": "b",
+   "explanation": "El texto señala una de las edades más altas de Europa.",
+   "topic_tag": "numbers_dates"
+  },
+  {
+   "position": 20,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "Tarea 4: Un artículo sobre la vivienda joven (B2)",
+   "passage": "Conseguir una vivienda es, para muchos jóvenes españoles, una meta cada vez más lejana. La edad media de emancipación se sitúa en torno a los treinta años, una de las más altas de Europa. Los expertos coinciden en que el problema combina varios factores: salarios bajos, precarización del empleo y un incremento sostenido de los precios del alquiler y de la compra.\nLas consecuencias van más allá de lo económico. Retrasar la emancipación implica posponer también otros proyectos vitales, como formar una familia, y se asocia con un descenso de la natalidad. Además, muchos jóvenes con formación superior optan por emigrar en busca de mejores condiciones.\nLas administraciones han ensayado diversas respuestas. Algunas han apostado por aumentar el parque de vivienda pública en alquiler asequible, otras por limitar la subida de los alquileres o por ofrecer ayudas directas. Los resultados son controvertidos: los defensores de regular los precios afirman que protege a los inquilinos, mientras que sus detractores advierten de que puede reducir la oferta de pisos.\nPara muchos especialistas, la solución pasa por construir más vivienda y facilitar el acceso al suelo, combinándolo con ayudas dirigidas a quienes más las necesitan. Sin embargo, estos cambios requieren tiempo y consenso político.",
+   "question_text": "¿Qué factores combina el problema?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Falta de interés"
+    },
+    {
+     "id": "b",
+     "text": "Salarios bajos, empleo precario y precios en alza"
+    },
+    {
+     "id": "c",
+     "text": "Exceso de vivienda"
+    },
+    {
+     "id": "d",
+     "text": "Impuestos bajos"
+    }
+   ],
+   "correct": "b",
+   "explanation": "El texto enumera tres factores económicos.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 21,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "Tarea 4: Un artículo sobre la vivienda joven (B2)",
+   "passage": "Conseguir una vivienda es, para muchos jóvenes españoles, una meta cada vez más lejana. La edad media de emancipación se sitúa en torno a los treinta años, una de las más altas de Europa. Los expertos coinciden en que el problema combina varios factores: salarios bajos, precarización del empleo y un incremento sostenido de los precios del alquiler y de la compra.\nLas consecuencias van más allá de lo económico. Retrasar la emancipación implica posponer también otros proyectos vitales, como formar una familia, y se asocia con un descenso de la natalidad. Además, muchos jóvenes con formación superior optan por emigrar en busca de mejores condiciones.\nLas administraciones han ensayado diversas respuestas. Algunas han apostado por aumentar el parque de vivienda pública en alquiler asequible, otras por limitar la subida de los alquileres o por ofrecer ayudas directas. Los resultados son controvertidos: los defensores de regular los precios afirman que protege a los inquilinos, mientras que sus detractores advierten de que puede reducir la oferta de pisos.\nPara muchos especialistas, la solución pasa por construir más vivienda y facilitar el acceso al suelo, combinándolo con ayudas dirigidas a quienes más las necesitan. Sin embargo, estos cambios requieren tiempo y consenso político.",
+   "question_text": "¿Qué proyecto vital se pospone al retrasar la emancipación?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Estudiar"
+    },
+    {
+     "id": "b",
+     "text": "Viajar"
+    },
+    {
+     "id": "c",
+     "text": "Formar una familia"
+    },
+    {
+     "id": "d",
+     "text": "Cambiar de trabajo"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Se menciona un descenso de la natalidad.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 22,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "Tarea 4: Un artículo sobre la vivienda joven (B2)",
+   "passage": "Conseguir una vivienda es, para muchos jóvenes españoles, una meta cada vez más lejana. La edad media de emancipación se sitúa en torno a los treinta años, una de las más altas de Europa. Los expertos coinciden en que el problema combina varios factores: salarios bajos, precarización del empleo y un incremento sostenido de los precios del alquiler y de la compra.\nLas consecuencias van más allá de lo económico. Retrasar la emancipación implica posponer también otros proyectos vitales, como formar una familia, y se asocia con un descenso de la natalidad. Además, muchos jóvenes con formación superior optan por emigrar en busca de mejores condiciones.\nLas administraciones han ensayado diversas respuestas. Algunas han apostado por aumentar el parque de vivienda pública en alquiler asequible, otras por limitar la subida de los alquileres o por ofrecer ayudas directas. Los resultados son controvertidos: los defensores de regular los precios afirman que protege a los inquilinos, mientras que sus detractores advierten de que puede reducir la oferta de pisos.\nPara muchos especialistas, la solución pasa por construir más vivienda y facilitar el acceso al suelo, combinándolo con ayudas dirigidas a quienes más las necesitan. Sin embargo, estos cambios requieren tiempo y consenso político.",
+   "question_text": "¿Qué hacen muchos jóvenes con formación superior?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Se quedan sin trabajo"
+    },
+    {
+     "id": "b",
+     "text": "Estudian más"
+    },
+    {
+     "id": "c",
+     "text": "Compran casa"
+    },
+    {
+     "id": "d",
+     "text": "Optan por emigrar"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Buscan mejores condiciones fuera.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 23,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "Tarea 4: Un artículo sobre la vivienda joven (B2)",
+   "passage": "Conseguir una vivienda es, para muchos jóvenes españoles, una meta cada vez más lejana. La edad media de emancipación se sitúa en torno a los treinta años, una de las más altas de Europa. Los expertos coinciden en que el problema combina varios factores: salarios bajos, precarización del empleo y un incremento sostenido de los precios del alquiler y de la compra.\nLas consecuencias van más allá de lo económico. Retrasar la emancipación implica posponer también otros proyectos vitales, como formar una familia, y se asocia con un descenso de la natalidad. Además, muchos jóvenes con formación superior optan por emigrar en busca de mejores condiciones.\nLas administraciones han ensayado diversas respuestas. Algunas han apostado por aumentar el parque de vivienda pública en alquiler asequible, otras por limitar la subida de los alquileres o por ofrecer ayudas directas. Los resultados son controvertidos: los defensores de regular los precios afirman que protege a los inquilinos, mientras que sus detractores advierten de que puede reducir la oferta de pisos.\nPara muchos especialistas, la solución pasa por construir más vivienda y facilitar el acceso al suelo, combinándolo con ayudas dirigidas a quienes más las necesitan. Sin embargo, estos cambios requieren tiempo y consenso político.",
+   "question_text": "¿Qué ha hecho alguna administración?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Aumentar el parque de vivienda pública en alquiler asequible"
+    },
+    {
+     "id": "b",
+     "text": "Prohibir alquilar"
+    },
+    {
+     "id": "c",
+     "text": "Eliminar ayudas"
+    },
+    {
+     "id": "d",
+     "text": "Subir impuestos"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Es una de las respuestas citadas.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 24,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "Tarea 4: Un artículo sobre la vivienda joven (B2)",
+   "passage": "Conseguir una vivienda es, para muchos jóvenes españoles, una meta cada vez más lejana. La edad media de emancipación se sitúa en torno a los treinta años, una de las más altas de Europa. Los expertos coinciden en que el problema combina varios factores: salarios bajos, precarización del empleo y un incremento sostenido de los precios del alquiler y de la compra.\nLas consecuencias van más allá de lo económico. Retrasar la emancipación implica posponer también otros proyectos vitales, como formar una familia, y se asocia con un descenso de la natalidad. Además, muchos jóvenes con formación superior optan por emigrar en busca de mejores condiciones.\nLas administraciones han ensayado diversas respuestas. Algunas han apostado por aumentar el parque de vivienda pública en alquiler asequible, otras por limitar la subida de los alquileres o por ofrecer ayudas directas. Los resultados son controvertidos: los defensores de regular los precios afirman que protege a los inquilinos, mientras que sus detractores advierten de que puede reducir la oferta de pisos.\nPara muchos especialistas, la solución pasa por construir más vivienda y facilitar el acceso al suelo, combinándolo con ayudas dirigidas a quienes más las necesitan. Sin embargo, estos cambios requieren tiempo y consenso político.",
+   "question_text": "¿Qué advierten los detractores de regular los precios?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Que sube el precio"
+    },
+    {
+     "id": "b",
+     "text": "Que puede reducir la oferta de pisos"
+    },
+    {
+     "id": "c",
+     "text": "Que beneficia a todos"
+    },
+    {
+     "id": "d",
+     "text": "Que no tiene efectos"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Es su principal objeción.",
+   "topic_tag": "inference"
+  },
+  {
+   "position": 25,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "Tarea 4: Un artículo sobre la vivienda joven (B2)",
+   "passage": "Conseguir una vivienda es, para muchos jóvenes españoles, una meta cada vez más lejana. La edad media de emancipación se sitúa en torno a los treinta años, una de las más altas de Europa. Los expertos coinciden en que el problema combina varios factores: salarios bajos, precarización del empleo y un incremento sostenido de los precios del alquiler y de la compra.\nLas consecuencias van más allá de lo económico. Retrasar la emancipación implica posponer también otros proyectos vitales, como formar una familia, y se asocia con un descenso de la natalidad. Además, muchos jóvenes con formación superior optan por emigrar en busca de mejores condiciones.\nLas administraciones han ensayado diversas respuestas. Algunas han apostado por aumentar el parque de vivienda pública en alquiler asequible, otras por limitar la subida de los alquileres o por ofrecer ayudas directas. Los resultados son controvertidos: los defensores de regular los precios afirman que protege a los inquilinos, mientras que sus detractores advierten de que puede reducir la oferta de pisos.\nPara muchos especialistas, la solución pasa por construir más vivienda y facilitar el acceso al suelo, combinándolo con ayudas dirigidas a quienes más las necesitan. Sin embargo, estos cambios requieren tiempo y consenso político.",
+   "question_text": "¿Qué solución proponen muchos especialistas?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Prohibir vender"
+    },
+    {
+     "id": "b",
+     "text": "Subir sueldos solamente"
+    },
+    {
+     "id": "c",
+     "text": "Construir más y facilitar el acceso al suelo, con ayudas dirigidas"
+    },
+    {
+     "id": "d",
+     "text": "Reducir población"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Lo presentan como vía más equilibrada.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 26,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "Tarea 4: Un artículo sobre la vivienda joven (B2)",
+   "passage": "Conseguir una vivienda es, para muchos jóvenes españoles, una meta cada vez más lejana. La edad media de emancipación se sitúa en torno a los treinta años, una de las más altas de Europa. Los expertos coinciden en que el problema combina varios factores: salarios bajos, precarización del empleo y un incremento sostenido de los precios del alquiler y de la compra.\nLas consecuencias van más allá de lo económico. Retrasar la emancipación implica posponer también otros proyectos vitales, como formar una familia, y se asocia con un descenso de la natalidad. Además, muchos jóvenes con formación superior optan por emigrar en busca de mejores condiciones.\nLas administraciones han ensayado diversas respuestas. Algunas han apostado por aumentar el parque de vivienda pública en alquiler asequible, otras por limitar la subida de los alquileres o por ofrecer ayudas directas. Los resultados son controvertidos: los defensores de regular los precios afirman que protege a los inquilinos, mientras que sus detractores advierten de que puede reducir la oferta de pisos.\nPara muchos especialistas, la solución pasa por construir más vivienda y facilitar el acceso al suelo, combinándolo con ayudas dirigidas a quienes más las necesitan. Sin embargo, estos cambios requieren tiempo y consenso político.",
+   "question_text": "¿Cuál es la idea principal del texto?",
+   "options": [
+    {
+     "id": "a",
+     "text": "El alquiler está regulado"
+    },
+    {
+     "id": "b",
+     "text": "La vivienda es barata"
+    },
+    {
+     "id": "c",
+     "text": "Los jóvenes no quieren casa"
+    },
+    {
+     "id": "d",
+     "text": "El acceso a la vivienda joven es un problema complejo sin solución rápida"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Resume problema y respuestas.",
+   "topic_tag": "main_idea"
+  },
+  {
+   "position": 27,
+   "category": "reading",
+   "group": "r5",
+   "group_title": "Tarea 5: Un ensayo sobre el lenguaje y el pensamiento (C1)",
+   "passage": "¿Condiciona la lengua que hablamos la manera en que pensamos? La pregunta, formulada ya en el siglo diecinueve, ha dado lugar a uno de los debates más persistentes de la lingüística. Su versión más radical, conocida como determinismo lingüístico, sostiene que el lenguaje limita lo que podemos pensar: quien carece de una palabra para un concepto no podría concebirlo. Pocos investigadores la defienden hoy.\nLa evidencia ha ido en otra dirección. Se ha demostrado, por ejemplo, que los hablantes de lenguas con muchos términos para los colores discriminan con más rapidez los tonos cercanos, pero esto no significa que los demás no los perciban. Los efectos observados son sutiles: el lenguaje no determina el pensamiento, pero sí orienta la atención hacia ciertos aspectos de la realidad.\nUn ejemplo ilustrativo lo ofrecen las lenguas que obligan a especificar el género de los objetos o la fuente de la información. Los hablantes de estas lenguas desarrollan, al parecer, una sensibilidad particular hacia esos rasgos, aunque la magnitud del efecto sigue siendo objeto de discusión y algunos resultados no se han replicado.\nCabe concluir, entonces, que la relación es bidireccional y compleja. Pensamos con independencia del lenguaje en muchos ámbitos, pero este constituye una herramienta que moldea hábitos de percepción y de razonamiento. Esa interdependencia explica la fascinación de la cuestión, y la prudencia con que conviene tratar sus conclusiones.",
+   "question_text": "¿Qué sostiene el determinismo lingüístico?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Que el lenguaje limita lo que podemos pensar"
+    },
+    {
+     "id": "b",
+     "text": "Que las lenguas son iguales"
+    },
+    {
+     "id": "c",
+     "text": "Que el pensamiento crea las lenguas"
+    },
+    {
+     "id": "d",
+     "text": "Que no hay relación"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Es la versión más radical del debate.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 28,
+   "category": "reading",
+   "group": "r5",
+   "group_title": "Tarea 5: Un ensayo sobre el lenguaje y el pensamiento (C1)",
+   "passage": "¿Condiciona la lengua que hablamos la manera en que pensamos? La pregunta, formulada ya en el siglo diecinueve, ha dado lugar a uno de los debates más persistentes de la lingüística. Su versión más radical, conocida como determinismo lingüístico, sostiene que el lenguaje limita lo que podemos pensar: quien carece de una palabra para un concepto no podría concebirlo. Pocos investigadores la defienden hoy.\nLa evidencia ha ido en otra dirección. Se ha demostrado, por ejemplo, que los hablantes de lenguas con muchos términos para los colores discriminan con más rapidez los tonos cercanos, pero esto no significa que los demás no los perciban. Los efectos observados son sutiles: el lenguaje no determina el pensamiento, pero sí orienta la atención hacia ciertos aspectos de la realidad.\nUn ejemplo ilustrativo lo ofrecen las lenguas que obligan a especificar el género de los objetos o la fuente de la información. Los hablantes de estas lenguas desarrollan, al parecer, una sensibilidad particular hacia esos rasgos, aunque la magnitud del efecto sigue siendo objeto de discusión y algunos resultados no se han replicado.\nCabe concluir, entonces, que la relación es bidireccional y compleja. Pensamos con independencia del lenguaje en muchos ámbitos, pero este constituye una herramienta que moldea hábitos de percepción y de razonamiento. Esa interdependencia explica la fascinación de la cuestión, y la prudencia con que conviene tratar sus conclusiones.",
+   "question_text": "¿Cuál es la situación actual de esta teoría radical?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Es la teoría dominante"
+    },
+    {
+     "id": "b",
+     "text": "Pocos investigadores la defienden"
+    },
+    {
+     "id": "c",
+     "text": "Se ha demostrado"
+    },
+    {
+     "id": "d",
+     "text": "Es nueva"
+    }
+   ],
+   "correct": "b",
+   "explanation": "El autor lo afirma al presentarla.",
+   "topic_tag": "inference"
+  },
+  {
+   "position": 29,
+   "category": "reading",
+   "group": "r5",
+   "group_title": "Tarea 5: Un ensayo sobre el lenguaje y el pensamiento (C1)",
+   "passage": "¿Condiciona la lengua que hablamos la manera en que pensamos? La pregunta, formulada ya en el siglo diecinueve, ha dado lugar a uno de los debates más persistentes de la lingüística. Su versión más radical, conocida como determinismo lingüístico, sostiene que el lenguaje limita lo que podemos pensar: quien carece de una palabra para un concepto no podría concebirlo. Pocos investigadores la defienden hoy.\nLa evidencia ha ido en otra dirección. Se ha demostrado, por ejemplo, que los hablantes de lenguas con muchos términos para los colores discriminan con más rapidez los tonos cercanos, pero esto no significa que los demás no los perciban. Los efectos observados son sutiles: el lenguaje no determina el pensamiento, pero sí orienta la atención hacia ciertos aspectos de la realidad.\nUn ejemplo ilustrativo lo ofrecen las lenguas que obligan a especificar el género de los objetos o la fuente de la información. Los hablantes de estas lenguas desarrollan, al parecer, una sensibilidad particular hacia esos rasgos, aunque la magnitud del efecto sigue siendo objeto de discusión y algunos resultados no se han replicado.\nCabe concluir, entonces, que la relación es bidireccional y compleja. Pensamos con independencia del lenguaje en muchos ámbitos, pero este constituye una herramienta que moldea hábitos de percepción y de razonamiento. Esa interdependencia explica la fascinación de la cuestión, y la prudencia con que conviene tratar sus conclusiones.",
+   "question_text": "¿Qué se ha demostrado sobre los colores?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Que no hay diferencias"
+    },
+    {
+     "id": "b",
+     "text": "Que todos los percibimos igual"
+    },
+    {
+     "id": "c",
+     "text": "Que los hablantes con más términos discriminan más rápido los tonos cercanos, sin que otros no los perciban"
+    },
+    {
+     "id": "d",
+     "text": "Que no existen los colores"
+    }
+   ],
+   "correct": "c",
+   "explanation": "El texto aclara que el efecto observado es sutil y no total.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 30,
+   "category": "reading",
+   "group": "r5",
+   "group_title": "Tarea 5: Un ensayo sobre el lenguaje y el pensamiento (C1)",
+   "passage": "¿Condiciona la lengua que hablamos la manera en que pensamos? La pregunta, formulada ya en el siglo diecinueve, ha dado lugar a uno de los debates más persistentes de la lingüística. Su versión más radical, conocida como determinismo lingüístico, sostiene que el lenguaje limita lo que podemos pensar: quien carece de una palabra para un concepto no podría concebirlo. Pocos investigadores la defienden hoy.\nLa evidencia ha ido en otra dirección. Se ha demostrado, por ejemplo, que los hablantes de lenguas con muchos términos para los colores discriminan con más rapidez los tonos cercanos, pero esto no significa que los demás no los perciban. Los efectos observados son sutiles: el lenguaje no determina el pensamiento, pero sí orienta la atención hacia ciertos aspectos de la realidad.\nUn ejemplo ilustrativo lo ofrecen las lenguas que obligan a especificar el género de los objetos o la fuente de la información. Los hablantes de estas lenguas desarrollan, al parecer, una sensibilidad particular hacia esos rasgos, aunque la magnitud del efecto sigue siendo objeto de discusión y algunos resultados no se han replicado.\nCabe concluir, entonces, que la relación es bidireccional y compleja. Pensamos con independencia del lenguaje en muchos ámbitos, pero este constituye una herramienta que moldea hábitos de percepción y de razonamiento. Esa interdependencia explica la fascinación de la cuestión, y la prudencia con que conviene tratar sus conclusiones.",
+   "question_text": "¿Qué papel tiene el lenguaje, según la evidencia?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Determina el pensamiento"
+    },
+    {
+     "id": "b",
+     "text": "Limita la percepción"
+    },
+    {
+     "id": "c",
+     "text": "Es irrelevante"
+    },
+    {
+     "id": "d",
+     "text": "Orienta la atención hacia ciertos aspectos de la realidad"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Se habla de efectos sutiles.",
+   "topic_tag": "inference"
+  },
+  {
+   "position": 31,
+   "category": "reading",
+   "group": "r5",
+   "group_title": "Tarea 5: Un ensayo sobre el lenguaje y el pensamiento (C1)",
+   "passage": "¿Condiciona la lengua que hablamos la manera en que pensamos? La pregunta, formulada ya en el siglo diecinueve, ha dado lugar a uno de los debates más persistentes de la lingüística. Su versión más radical, conocida como determinismo lingüístico, sostiene que el lenguaje limita lo que podemos pensar: quien carece de una palabra para un concepto no podría concebirlo. Pocos investigadores la defienden hoy.\nLa evidencia ha ido en otra dirección. Se ha demostrado, por ejemplo, que los hablantes de lenguas con muchos términos para los colores discriminan con más rapidez los tonos cercanos, pero esto no significa que los demás no los perciban. Los efectos observados son sutiles: el lenguaje no determina el pensamiento, pero sí orienta la atención hacia ciertos aspectos de la realidad.\nUn ejemplo ilustrativo lo ofrecen las lenguas que obligan a especificar el género de los objetos o la fuente de la información. Los hablantes de estas lenguas desarrollan, al parecer, una sensibilidad particular hacia esos rasgos, aunque la magnitud del efecto sigue siendo objeto de discusión y algunos resultados no se han replicado.\nCabe concluir, entonces, que la relación es bidireccional y compleja. Pensamos con independencia del lenguaje en muchos ámbitos, pero este constituye una herramienta que moldea hábitos de percepción y de razonamiento. Esa interdependencia explica la fascinación de la cuestión, y la prudencia con que conviene tratar sus conclusiones.",
+   "question_text": "¿Qué ejemplo se da de lenguas que obligan a especificar rasgos?",
+   "options": [
+    {
+     "id": "a",
+     "text": "El género de los objetos o la fuente de la información"
+    },
+    {
+     "id": "b",
+     "text": "El tiempo del verbo"
+    },
+    {
+     "id": "c",
+     "text": "La conjugación"
+    },
+    {
+     "id": "d",
+     "text": "La cantidad"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Estas lenguas desarrollarían sensibilidades particulares.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 32,
+   "category": "reading",
+   "group": "r5",
+   "group_title": "Tarea 5: Un ensayo sobre el lenguaje y el pensamiento (C1)",
+   "passage": "¿Condiciona la lengua que hablamos la manera en que pensamos? La pregunta, formulada ya en el siglo diecinueve, ha dado lugar a uno de los debates más persistentes de la lingüística. Su versión más radical, conocida como determinismo lingüístico, sostiene que el lenguaje limita lo que podemos pensar: quien carece de una palabra para un concepto no podría concebirlo. Pocos investigadores la defienden hoy.\nLa evidencia ha ido en otra dirección. Se ha demostrado, por ejemplo, que los hablantes de lenguas con muchos términos para los colores discriminan con más rapidez los tonos cercanos, pero esto no significa que los demás no los perciban. Los efectos observados son sutiles: el lenguaje no determina el pensamiento, pero sí orienta la atención hacia ciertos aspectos de la realidad.\nUn ejemplo ilustrativo lo ofrecen las lenguas que obligan a especificar el género de los objetos o la fuente de la información. Los hablantes de estas lenguas desarrollan, al parecer, una sensibilidad particular hacia esos rasgos, aunque la magnitud del efecto sigue siendo objeto de discusión y algunos resultados no se han replicado.\nCabe concluir, entonces, que la relación es bidireccional y compleja. Pensamos con independencia del lenguaje en muchos ámbitos, pero este constituye una herramienta que moldea hábitos de percepción y de razonamiento. Esa interdependencia explica la fascinación de la cuestión, y la prudencia con que conviene tratar sus conclusiones.",
+   "question_text": "¿Qué dice el autor sobre la magnitud de estos efectos?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Es enorme"
+    },
+    {
+     "id": "b",
+     "text": "Sigue siendo objeto de discusión y algunos resultados no se han replicado"
+    },
+    {
+     "id": "c",
+     "text": "Es nula"
+    },
+    {
+     "id": "d",
+     "text": "Es indiscutible"
+    }
+   ],
+   "correct": "b",
+   "explanation": "El autor se muestra prudente ante la magnitud de los efectos.",
+   "topic_tag": "attitude"
+  },
+  {
+   "position": 33,
+   "category": "reading",
+   "group": "r5",
+   "group_title": "Tarea 5: Un ensayo sobre el lenguaje y el pensamiento (C1)",
+   "passage": "¿Condiciona la lengua que hablamos la manera en que pensamos? La pregunta, formulada ya en el siglo diecinueve, ha dado lugar a uno de los debates más persistentes de la lingüística. Su versión más radical, conocida como determinismo lingüístico, sostiene que el lenguaje limita lo que podemos pensar: quien carece de una palabra para un concepto no podría concebirlo. Pocos investigadores la defienden hoy.\nLa evidencia ha ido en otra dirección. Se ha demostrado, por ejemplo, que los hablantes de lenguas con muchos términos para los colores discriminan con más rapidez los tonos cercanos, pero esto no significa que los demás no los perciban. Los efectos observados son sutiles: el lenguaje no determina el pensamiento, pero sí orienta la atención hacia ciertos aspectos de la realidad.\nUn ejemplo ilustrativo lo ofrecen las lenguas que obligan a especificar el género de los objetos o la fuente de la información. Los hablantes de estas lenguas desarrollan, al parecer, una sensibilidad particular hacia esos rasgos, aunque la magnitud del efecto sigue siendo objeto de discusión y algunos resultados no se han replicado.\nCabe concluir, entonces, que la relación es bidireccional y compleja. Pensamos con independencia del lenguaje en muchos ámbitos, pero este constituye una herramienta que moldea hábitos de percepción y de razonamiento. Esa interdependencia explica la fascinación de la cuestión, y la prudencia con que conviene tratar sus conclusiones.",
+   "question_text": "¿Cómo describe el autor la relación entre lenguaje y pensamiento?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Unilateral"
+    },
+    {
+     "id": "b",
+     "text": "Inexistente"
+    },
+    {
+     "id": "c",
+     "text": "Bidireccional y compleja"
+    },
+    {
+     "id": "d",
+     "text": "Obvia"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Es la conclusión del ensayo.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 34,
+   "category": "reading",
+   "group": "r5",
+   "group_title": "Tarea 5: Un ensayo sobre el lenguaje y el pensamiento (C1)",
+   "passage": "¿Condiciona la lengua que hablamos la manera en que pensamos? La pregunta, formulada ya en el siglo diecinueve, ha dado lugar a uno de los debates más persistentes de la lingüística. Su versión más radical, conocida como determinismo lingüístico, sostiene que el lenguaje limita lo que podemos pensar: quien carece de una palabra para un concepto no podría concebirlo. Pocos investigadores la defienden hoy.\nLa evidencia ha ido en otra dirección. Se ha demostrado, por ejemplo, que los hablantes de lenguas con muchos términos para los colores discriminan con más rapidez los tonos cercanos, pero esto no significa que los demás no los perciban. Los efectos observados son sutiles: el lenguaje no determina el pensamiento, pero sí orienta la atención hacia ciertos aspectos de la realidad.\nUn ejemplo ilustrativo lo ofrecen las lenguas que obligan a especificar el género de los objetos o la fuente de la información. Los hablantes de estas lenguas desarrollan, al parecer, una sensibilidad particular hacia esos rasgos, aunque la magnitud del efecto sigue siendo objeto de discusión y algunos resultados no se han replicado.\nCabe concluir, entonces, que la relación es bidireccional y compleja. Pensamos con independencia del lenguaje en muchos ámbitos, pero este constituye una herramienta que moldea hábitos de percepción y de razonamiento. Esa interdependencia explica la fascinación de la cuestión, y la prudencia con que conviene tratar sus conclusiones.",
+   "question_text": "En el texto, «sutiles» significa...",
+   "options": [
+    {
+     "id": "a",
+     "text": "Rápidos"
+    },
+    {
+     "id": "b",
+     "text": "Enormes"
+    },
+    {
+     "id": "c",
+     "text": "Falsos"
+    },
+    {
+     "id": "d",
+     "text": "Poco evidentes, delicados"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Sutil es lo que apenas se nota.",
+   "topic_tag": "vocab_in_context"
+  },
+  {
+   "position": 35,
+   "category": "reading",
+   "group": "r5",
+   "group_title": "Tarea 5: Un ensayo sobre el lenguaje y el pensamiento (C1)",
+   "passage": "¿Condiciona la lengua que hablamos la manera en que pensamos? La pregunta, formulada ya en el siglo diecinueve, ha dado lugar a uno de los debates más persistentes de la lingüística. Su versión más radical, conocida como determinismo lingüístico, sostiene que el lenguaje limita lo que podemos pensar: quien carece de una palabra para un concepto no podría concebirlo. Pocos investigadores la defienden hoy.\nLa evidencia ha ido en otra dirección. Se ha demostrado, por ejemplo, que los hablantes de lenguas con muchos términos para los colores discriminan con más rapidez los tonos cercanos, pero esto no significa que los demás no los perciban. Los efectos observados son sutiles: el lenguaje no determina el pensamiento, pero sí orienta la atención hacia ciertos aspectos de la realidad.\nUn ejemplo ilustrativo lo ofrecen las lenguas que obligan a especificar el género de los objetos o la fuente de la información. Los hablantes de estas lenguas desarrollan, al parecer, una sensibilidad particular hacia esos rasgos, aunque la magnitud del efecto sigue siendo objeto de discusión y algunos resultados no se han replicado.\nCabe concluir, entonces, que la relación es bidireccional y compleja. Pensamos con independencia del lenguaje en muchos ámbitos, pero este constituye una herramienta que moldea hábitos de percepción y de razonamiento. Esa interdependencia explica la fascinación de la cuestión, y la prudencia con que conviene tratar sus conclusiones.",
+   "question_text": "¿Qué significa «moldea» en el último párrafo?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Da forma gradualmente"
+    },
+    {
+     "id": "b",
+     "text": "Copia"
+    },
+    {
+     "id": "c",
+     "text": "Rompe"
+    },
+    {
+     "id": "d",
+     "text": "Elimina"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Moldear es dar forma a algo.",
+   "topic_tag": "vocab_in_context"
+  },
+  {
+   "position": 36,
+   "category": "reading",
+   "group": "r5",
+   "group_title": "Tarea 5: Un ensayo sobre el lenguaje y el pensamiento (C1)",
+   "passage": "¿Condiciona la lengua que hablamos la manera en que pensamos? La pregunta, formulada ya en el siglo diecinueve, ha dado lugar a uno de los debates más persistentes de la lingüística. Su versión más radical, conocida como determinismo lingüístico, sostiene que el lenguaje limita lo que podemos pensar: quien carece de una palabra para un concepto no podría concebirlo. Pocos investigadores la defienden hoy.\nLa evidencia ha ido en otra dirección. Se ha demostrado, por ejemplo, que los hablantes de lenguas con muchos términos para los colores discriminan con más rapidez los tonos cercanos, pero esto no significa que los demás no los perciban. Los efectos observados son sutiles: el lenguaje no determina el pensamiento, pero sí orienta la atención hacia ciertos aspectos de la realidad.\nUn ejemplo ilustrativo lo ofrecen las lenguas que obligan a especificar el género de los objetos o la fuente de la información. Los hablantes de estas lenguas desarrollan, al parecer, una sensibilidad particular hacia esos rasgos, aunque la magnitud del efecto sigue siendo objeto de discusión y algunos resultados no se han replicado.\nCabe concluir, entonces, que la relación es bidireccional y compleja. Pensamos con independencia del lenguaje en muchos ámbitos, pero este constituye una herramienta que moldea hábitos de percepción y de razonamiento. Esa interdependencia explica la fascinación de la cuestión, y la prudencia con que conviene tratar sus conclusiones.",
+   "question_text": "¿Cuál es el propósito del autor?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Defender una teoría radical"
+    },
+    {
+     "id": "b",
+     "text": "Exponer con prudencia el estado de un debate científico"
+    },
+    {
+     "id": "c",
+     "text": "Criticar a los lingüistas"
+    },
+    {
+     "id": "d",
+     "text": "Enseñar idiomas"
+    }
+   ],
+   "correct": "b",
+   "explanation": "El texto es expositivo y matizado.",
+   "topic_tag": "author_purpose"
+  },
+  {
+   "position": 37,
+   "category": "reading",
+   "group": "r5",
+   "group_title": "Tarea 5: Un ensayo sobre el lenguaje y el pensamiento (C1)",
+   "passage": "¿Condiciona la lengua que hablamos la manera en que pensamos? La pregunta, formulada ya en el siglo diecinueve, ha dado lugar a uno de los debates más persistentes de la lingüística. Su versión más radical, conocida como determinismo lingüístico, sostiene que el lenguaje limita lo que podemos pensar: quien carece de una palabra para un concepto no podría concebirlo. Pocos investigadores la defienden hoy.\nLa evidencia ha ido en otra dirección. Se ha demostrado, por ejemplo, que los hablantes de lenguas con muchos términos para los colores discriminan con más rapidez los tonos cercanos, pero esto no significa que los demás no los perciban. Los efectos observados son sutiles: el lenguaje no determina el pensamiento, pero sí orienta la atención hacia ciertos aspectos de la realidad.\nUn ejemplo ilustrativo lo ofrecen las lenguas que obligan a especificar el género de los objetos o la fuente de la información. Los hablantes de estas lenguas desarrollan, al parecer, una sensibilidad particular hacia esos rasgos, aunque la magnitud del efecto sigue siendo objeto de discusión y algunos resultados no se han replicado.\nCabe concluir, entonces, que la relación es bidireccional y compleja. Pensamos con independencia del lenguaje en muchos ámbitos, pero este constituye una herramienta que moldea hábitos de percepción y de razonamiento. Esa interdependencia explica la fascinación de la cuestión, y la prudencia con que conviene tratar sus conclusiones.",
+   "question_text": "¿Qué actitud recomienda ante las conclusiones sobre el tema?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Rechazo"
+    },
+    {
+     "id": "b",
+     "text": "Entusiasmo ciego"
+    },
+    {
+     "id": "c",
+     "text": "Prudencia"
+    },
+    {
+     "id": "d",
+     "text": "Indiferencia"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Cierra con una nota de cautela.",
+   "topic_tag": "attitude"
+  },
+  {
+   "position": 38,
+   "category": "reading",
+   "group": "r5",
+   "group_title": "Tarea 5: Un ensayo sobre el lenguaje y el pensamiento (C1)",
+   "passage": "¿Condiciona la lengua que hablamos la manera en que pensamos? La pregunta, formulada ya en el siglo diecinueve, ha dado lugar a uno de los debates más persistentes de la lingüística. Su versión más radical, conocida como determinismo lingüístico, sostiene que el lenguaje limita lo que podemos pensar: quien carece de una palabra para un concepto no podría concebirlo. Pocos investigadores la defienden hoy.\nLa evidencia ha ido en otra dirección. Se ha demostrado, por ejemplo, que los hablantes de lenguas con muchos términos para los colores discriminan con más rapidez los tonos cercanos, pero esto no significa que los demás no los perciban. Los efectos observados son sutiles: el lenguaje no determina el pensamiento, pero sí orienta la atención hacia ciertos aspectos de la realidad.\nUn ejemplo ilustrativo lo ofrecen las lenguas que obligan a especificar el género de los objetos o la fuente de la información. Los hablantes de estas lenguas desarrollan, al parecer, una sensibilidad particular hacia esos rasgos, aunque la magnitud del efecto sigue siendo objeto de discusión y algunos resultados no se han replicado.\nCabe concluir, entonces, que la relación es bidireccional y compleja. Pensamos con independencia del lenguaje en muchos ámbitos, pero este constituye una herramienta que moldea hábitos de percepción y de razonamiento. Esa interdependencia explica la fascinación de la cuestión, y la prudencia con que conviene tratar sus conclusiones.",
+   "question_text": "¿Cuál es la idea principal?",
+   "options": [
+    {
+     "id": "a",
+     "text": "El lenguaje determina el pensamiento"
+    },
+    {
+     "id": "b",
+     "text": "El lenguaje no tiene efecto"
+    },
+    {
+     "id": "c",
+     "text": "El pensamiento es independiente"
+    },
+    {
+     "id": "d",
+     "text": "El lenguaje influye sin determinar, en una relación compleja"
+    }
+   ],
+   "correct": "d",
+   "explanation": "La respuesta correcta sintetiza el contenido de todos los párrafos.",
+   "topic_tag": "main_idea"
+  },
+  {
+   "position": 39,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "Tarea 1: Diálogos breves (A1)",
+   "passage": "Diálogo 1. Hombre: ¿Dónde vives? Mujer: Vivo en Sevilla, en un piso pequeño.\nDiálogo 2. Mujer: ¿Cuánto es todo? Hombre: Son ocho euros con cincuenta.\nDiálogo 3. Hombre: ¿Qué tiempo hace hoy? Mujer: Hace mucho viento y está nublado.\nDiálogo 4. Mujer: ¿Qué hora es? Hombre: Son las cuatro menos cuarto.\nDiálogo 5. Hombre: ¿Te gusta el fútbol? Mujer: No mucho. Prefiero el tenis.",
+   "question_text": "Diálogo 1: ¿Dónde vive la mujer?",
+   "options": [
+    {
+     "id": "a",
+     "text": "En Sevilla"
+    },
+    {
+     "id": "b",
+     "text": "En Madrid"
+    },
+    {
+     "id": "c",
+     "text": "En Bilbao"
+    },
+    {
+     "id": "d",
+     "text": "En Córdoba"
+    }
+   ],
+   "correct": "a",
+   "explanation": "La mujer dice que vive en un piso pequeño de Sevilla.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 40,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "Tarea 1: Diálogos breves (A1)",
+   "passage": "Diálogo 1. Hombre: ¿Dónde vives? Mujer: Vivo en Sevilla, en un piso pequeño.\nDiálogo 2. Mujer: ¿Cuánto es todo? Hombre: Son ocho euros con cincuenta.\nDiálogo 3. Hombre: ¿Qué tiempo hace hoy? Mujer: Hace mucho viento y está nublado.\nDiálogo 4. Mujer: ¿Qué hora es? Hombre: Son las cuatro menos cuarto.\nDiálogo 5. Hombre: ¿Te gusta el fútbol? Mujer: No mucho. Prefiero el tenis.",
+   "question_text": "Diálogo 2: ¿Cuánto cuesta todo?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Ocho euros"
+    },
+    {
+     "id": "b",
+     "text": "Ocho euros con cincuenta"
+    },
+    {
+     "id": "c",
+     "text": "Diez euros"
+    },
+    {
+     "id": "d",
+     "text": "Cinco euros"
+    }
+   ],
+   "correct": "b",
+   "explanation": "El hombre indica ocho euros con cincuenta.",
+   "topic_tag": "numbers_dates"
+  },
+  {
+   "position": 41,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "Tarea 1: Diálogos breves (A1)",
+   "passage": "Diálogo 1. Hombre: ¿Dónde vives? Mujer: Vivo en Sevilla, en un piso pequeño.\nDiálogo 2. Mujer: ¿Cuánto es todo? Hombre: Son ocho euros con cincuenta.\nDiálogo 3. Hombre: ¿Qué tiempo hace hoy? Mujer: Hace mucho viento y está nublado.\nDiálogo 4. Mujer: ¿Qué hora es? Hombre: Son las cuatro menos cuarto.\nDiálogo 5. Hombre: ¿Te gusta el fútbol? Mujer: No mucho. Prefiero el tenis.",
+   "question_text": "Diálogo 3: ¿Qué tiempo hace hoy?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Hace sol"
+    },
+    {
+     "id": "b",
+     "text": "Hace viento y está nublado"
+    },
+    {
+     "id": "c",
+     "text": "Llueve"
+    },
+    {
+     "id": "d",
+     "text": "Nieva"
+    }
+   ],
+   "correct": "b",
+   "explanation": "La mujer habla de viento y cielo nublado.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 42,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "Tarea 1: Diálogos breves (A1)",
+   "passage": "Diálogo 1. Hombre: ¿Dónde vives? Mujer: Vivo en Sevilla, en un piso pequeño.\nDiálogo 2. Mujer: ¿Cuánto es todo? Hombre: Son ocho euros con cincuenta.\nDiálogo 3. Hombre: ¿Qué tiempo hace hoy? Mujer: Hace mucho viento y está nublado.\nDiálogo 4. Mujer: ¿Qué hora es? Hombre: Son las cuatro menos cuarto.\nDiálogo 5. Hombre: ¿Te gusta el fútbol? Mujer: No mucho. Prefiero el tenis.",
+   "question_text": "Diálogo 4: ¿Qué hora es?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Las cuatro menos cuarto"
+    },
+    {
+     "id": "b",
+     "text": "Las cuatro y cuarto"
+    },
+    {
+     "id": "c",
+     "text": "Las cinco"
+    },
+    {
+     "id": "d",
+     "text": "Las tres"
+    }
+   ],
+   "correct": "a",
+   "explanation": "El hombre dice que son las cuatro menos cuarto.",
+   "topic_tag": "numbers_dates"
+  },
+  {
+   "position": 43,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "Tarea 1: Diálogos breves (A1)",
+   "passage": "Diálogo 1. Hombre: ¿Dónde vives? Mujer: Vivo en Sevilla, en un piso pequeño.\nDiálogo 2. Mujer: ¿Cuánto es todo? Hombre: Son ocho euros con cincuenta.\nDiálogo 3. Hombre: ¿Qué tiempo hace hoy? Mujer: Hace mucho viento y está nublado.\nDiálogo 4. Mujer: ¿Qué hora es? Hombre: Son las cuatro menos cuarto.\nDiálogo 5. Hombre: ¿Te gusta el fútbol? Mujer: No mucho. Prefiero el tenis.",
+   "question_text": "Diálogo 5: ¿Qué deporte prefiere la mujer?",
+   "options": [
+    {
+     "id": "a",
+     "text": "El fútbol"
+    },
+    {
+     "id": "b",
+     "text": "El baloncesto"
+    },
+    {
+     "id": "c",
+     "text": "El tenis"
+    },
+    {
+     "id": "d",
+     "text": "La natación"
+    }
+   ],
+   "correct": "c",
+   "explanation": "La mujer prefiere el tenis al fútbol.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 44,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "Tarea 2: Conversación en una tienda de ropa (A2)",
+   "passage": "Dependienta: Buenas tardes. ¿Puedo ayudarle?\nCliente: Sí, busco una chaqueta de cuero negra, talla cuarenta y dos.\nDependienta: Tenemos esta, que está en rebajas. Antes costaba ciento veinte euros y ahora está a noventa.\nCliente: ¿Puedo probármela?\nDependienta: Claro. El probador está al fondo, a la izquierda.\nCliente: Me queda un poco grande. ¿Tiene una talla menos?\nDependienta: Un momento, voy a mirar. Sí, tenemos la cuarenta. Aquí tiene.\nCliente: Perfecto, me la quedo. ¿Puedo pagar con tarjeta?\nDependienta: Por supuesto. Y si no le gusta, puede cambiarla durante quince días con el ticket.",
+   "question_text": "¿Qué busca el cliente?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Un abrigo gris"
+    },
+    {
+     "id": "b",
+     "text": "Unos zapatos"
+    },
+    {
+     "id": "c",
+     "text": "Un jersey"
+    },
+    {
+     "id": "d",
+     "text": "Una chaqueta de cuero negra"
+    }
+   ],
+   "correct": "d",
+   "explanation": "El cliente la pide con una talla concreta.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 45,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "Tarea 2: Conversación en una tienda de ropa (A2)",
+   "passage": "Dependienta: Buenas tardes. ¿Puedo ayudarle?\nCliente: Sí, busco una chaqueta de cuero negra, talla cuarenta y dos.\nDependienta: Tenemos esta, que está en rebajas. Antes costaba ciento veinte euros y ahora está a noventa.\nCliente: ¿Puedo probármela?\nDependienta: Claro. El probador está al fondo, a la izquierda.\nCliente: Me queda un poco grande. ¿Tiene una talla menos?\nDependienta: Un momento, voy a mirar. Sí, tenemos la cuarenta. Aquí tiene.\nCliente: Perfecto, me la quedo. ¿Puedo pagar con tarjeta?\nDependienta: Por supuesto. Y si no le gusta, puede cambiarla durante quince días con el ticket.",
+   "question_text": "¿Cuánto cuesta la chaqueta en rebajas?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Ciento veinte euros"
+    },
+    {
+     "id": "b",
+     "text": "Treinta euros"
+    },
+    {
+     "id": "c",
+     "text": "Noventa euros"
+    },
+    {
+     "id": "d",
+     "text": "Doscientos euros"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Antes costaba ciento veinte y ahora noventa.",
+   "topic_tag": "numbers_dates"
+  },
+  {
+   "position": 46,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "Tarea 2: Conversación en una tienda de ropa (A2)",
+   "passage": "Dependienta: Buenas tardes. ¿Puedo ayudarle?\nCliente: Sí, busco una chaqueta de cuero negra, talla cuarenta y dos.\nDependienta: Tenemos esta, que está en rebajas. Antes costaba ciento veinte euros y ahora está a noventa.\nCliente: ¿Puedo probármela?\nDependienta: Claro. El probador está al fondo, a la izquierda.\nCliente: Me queda un poco grande. ¿Tiene una talla menos?\nDependienta: Un momento, voy a mirar. Sí, tenemos la cuarenta. Aquí tiene.\nCliente: Perfecto, me la quedo. ¿Puedo pagar con tarjeta?\nDependienta: Por supuesto. Y si no le gusta, puede cambiarla durante quince días con el ticket.",
+   "question_text": "¿Dónde está el probador?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Al fondo, a la izquierda"
+    },
+    {
+     "id": "b",
+     "text": "En la entrada"
+    },
+    {
+     "id": "c",
+     "text": "Arriba"
+    },
+    {
+     "id": "d",
+     "text": "A la derecha"
+    }
+   ],
+   "correct": "a",
+   "explanation": "La dependienta lo indica con esas palabras.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 47,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "Tarea 2: Conversación en una tienda de ropa (A2)",
+   "passage": "Dependienta: Buenas tardes. ¿Puedo ayudarle?\nCliente: Sí, busco una chaqueta de cuero negra, talla cuarenta y dos.\nDependienta: Tenemos esta, que está en rebajas. Antes costaba ciento veinte euros y ahora está a noventa.\nCliente: ¿Puedo probármela?\nDependienta: Claro. El probador está al fondo, a la izquierda.\nCliente: Me queda un poco grande. ¿Tiene una talla menos?\nDependienta: Un momento, voy a mirar. Sí, tenemos la cuarenta. Aquí tiene.\nCliente: Perfecto, me la quedo. ¿Puedo pagar con tarjeta?\nDependienta: Por supuesto. Y si no le gusta, puede cambiarla durante quince días con el ticket.",
+   "question_text": "¿Qué talla se lleva finalmente?",
+   "options": [
+    {
+     "id": "a",
+     "text": "La cuarenta y dos"
+    },
+    {
+     "id": "b",
+     "text": "La cuarenta"
+    },
+    {
+     "id": "c",
+     "text": "La treinta y ocho"
+    },
+    {
+     "id": "d",
+     "text": "La cuarenta y cuatro"
+    }
+   ],
+   "correct": "b",
+   "explanation": "La cuarenta y dos le queda grande.",
+   "topic_tag": "numbers_dates"
+  },
+  {
+   "position": 48,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "Tarea 2: Conversación en una tienda de ropa (A2)",
+   "passage": "Dependienta: Buenas tardes. ¿Puedo ayudarle?\nCliente: Sí, busco una chaqueta de cuero negra, talla cuarenta y dos.\nDependienta: Tenemos esta, que está en rebajas. Antes costaba ciento veinte euros y ahora está a noventa.\nCliente: ¿Puedo probármela?\nDependienta: Claro. El probador está al fondo, a la izquierda.\nCliente: Me queda un poco grande. ¿Tiene una talla menos?\nDependienta: Un momento, voy a mirar. Sí, tenemos la cuarenta. Aquí tiene.\nCliente: Perfecto, me la quedo. ¿Puedo pagar con tarjeta?\nDependienta: Por supuesto. Y si no le gusta, puede cambiarla durante quince días con el ticket.",
+   "question_text": "¿Cuánto tiempo hay para cambiar la chaqueta?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Una semana"
+    },
+    {
+     "id": "b",
+     "text": "Quince días con el ticket"
+    },
+    {
+     "id": "c",
+     "text": "Un mes"
+    },
+    {
+     "id": "d",
+     "text": "No se puede"
+    }
+   ],
+   "correct": "b",
+   "explanation": "La dependienta explica la política de cambios.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 49,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "Tarea 3: Entrevista a un deportista (B1)",
+   "passage": "Periodista: Hoy está con nosotros Raúl Mena, campeón de ciclismo. Raúl, ¿cuándo empezaste a montar en bicicleta?\nRaúl: A los seis años. Mi padre era aficionado y me llevaba a las carreras los domingos. A los quince entré en un club juvenil.\nPeriodista: ¿Cómo es tu rutina de entrenamiento?\nRaúl: Entreno unas cinco horas al día, seis días a la semana. Combino salidas largas por carretera con ejercicios de fuerza en el gimnasio. El domingo es mi día de descanso.\nPeriodista: ¿Qué es lo más difícil de tu profesión?\nRaúl: Estar lejos de la familia. Paso más de cien días al año fuera de casa, en concentraciones y competiciones. También las lesiones: tuve una caída hace dos años y estuve cuatro meses sin competir.\nPeriodista: ¿Cómo cuidas tu alimentación?\nRaúl: Tengo una nutricionista que me prepara los menús. Como mucha pasta, fruta y verduras, y evito los fritos.\nPeriodista: ¿Qué planes tienes?\nRaúl: Quiero participar en los Juegos Olímpicos del año que viene. Es mi gran sueño.",
+   "question_text": "¿A qué edad empezó a montar en bicicleta?",
+   "options": [
+    {
+     "id": "a",
+     "text": "A los seis años"
+    },
+    {
+     "id": "b",
+     "text": "A los quince"
+    },
+    {
+     "id": "c",
+     "text": "A los diez"
+    },
+    {
+     "id": "d",
+     "text": "A los veinte"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Su padre lo llevaba a las carreras los domingos.",
+   "topic_tag": "numbers_dates"
+  },
+  {
+   "position": 50,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "Tarea 3: Entrevista a un deportista (B1)",
+   "passage": "Periodista: Hoy está con nosotros Raúl Mena, campeón de ciclismo. Raúl, ¿cuándo empezaste a montar en bicicleta?\nRaúl: A los seis años. Mi padre era aficionado y me llevaba a las carreras los domingos. A los quince entré en un club juvenil.\nPeriodista: ¿Cómo es tu rutina de entrenamiento?\nRaúl: Entreno unas cinco horas al día, seis días a la semana. Combino salidas largas por carretera con ejercicios de fuerza en el gimnasio. El domingo es mi día de descanso.\nPeriodista: ¿Qué es lo más difícil de tu profesión?\nRaúl: Estar lejos de la familia. Paso más de cien días al año fuera de casa, en concentraciones y competiciones. También las lesiones: tuve una caída hace dos años y estuve cuatro meses sin competir.\nPeriodista: ¿Cómo cuidas tu alimentación?\nRaúl: Tengo una nutricionista que me prepara los menús. Como mucha pasta, fruta y verduras, y evito los fritos.\nPeriodista: ¿Qué planes tienes?\nRaúl: Quiero participar en los Juegos Olímpicos del año que viene. Es mi gran sueño.",
+   "question_text": "¿Cuántos días a la semana entrena?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Tres"
+    },
+    {
+     "id": "b",
+     "text": "Cinco"
+    },
+    {
+     "id": "c",
+     "text": "Seis"
+    },
+    {
+     "id": "d",
+     "text": "Siete"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Descansa los domingos y entrena el resto.",
+   "topic_tag": "numbers_dates"
+  },
+  {
+   "position": 51,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "Tarea 3: Entrevista a un deportista (B1)",
+   "passage": "Periodista: Hoy está con nosotros Raúl Mena, campeón de ciclismo. Raúl, ¿cuándo empezaste a montar en bicicleta?\nRaúl: A los seis años. Mi padre era aficionado y me llevaba a las carreras los domingos. A los quince entré en un club juvenil.\nPeriodista: ¿Cómo es tu rutina de entrenamiento?\nRaúl: Entreno unas cinco horas al día, seis días a la semana. Combino salidas largas por carretera con ejercicios de fuerza en el gimnasio. El domingo es mi día de descanso.\nPeriodista: ¿Qué es lo más difícil de tu profesión?\nRaúl: Estar lejos de la familia. Paso más de cien días al año fuera de casa, en concentraciones y competiciones. También las lesiones: tuve una caída hace dos años y estuve cuatro meses sin competir.\nPeriodista: ¿Cómo cuidas tu alimentación?\nRaúl: Tengo una nutricionista que me prepara los menús. Como mucha pasta, fruta y verduras, y evito los fritos.\nPeriodista: ¿Qué planes tienes?\nRaúl: Quiero participar en los Juegos Olímpicos del año que viene. Es mi gran sueño.",
+   "question_text": "¿Qué es lo más difícil de su profesión?",
+   "options": [
+    {
+     "id": "a",
+     "text": "El dinero"
+    },
+    {
+     "id": "b",
+     "text": "La comida"
+    },
+    {
+     "id": "c",
+     "text": "Estar lejos de la familia y las lesiones"
+    },
+    {
+     "id": "d",
+     "text": "El clima"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Menciona más de cien días fuera de casa.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 52,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "Tarea 3: Entrevista a un deportista (B1)",
+   "passage": "Periodista: Hoy está con nosotros Raúl Mena, campeón de ciclismo. Raúl, ¿cuándo empezaste a montar en bicicleta?\nRaúl: A los seis años. Mi padre era aficionado y me llevaba a las carreras los domingos. A los quince entré en un club juvenil.\nPeriodista: ¿Cómo es tu rutina de entrenamiento?\nRaúl: Entreno unas cinco horas al día, seis días a la semana. Combino salidas largas por carretera con ejercicios de fuerza en el gimnasio. El domingo es mi día de descanso.\nPeriodista: ¿Qué es lo más difícil de tu profesión?\nRaúl: Estar lejos de la familia. Paso más de cien días al año fuera de casa, en concentraciones y competiciones. También las lesiones: tuve una caída hace dos años y estuve cuatro meses sin competir.\nPeriodista: ¿Cómo cuidas tu alimentación?\nRaúl: Tengo una nutricionista que me prepara los menús. Como mucha pasta, fruta y verduras, y evito los fritos.\nPeriodista: ¿Qué planes tienes?\nRaúl: Quiero participar en los Juegos Olímpicos del año que viene. Es mi gran sueño.",
+   "question_text": "¿Cuántos meses estuvo sin competir tras la caída?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Dos"
+    },
+    {
+     "id": "b",
+     "text": "Cuatro"
+    },
+    {
+     "id": "c",
+     "text": "Seis"
+    },
+    {
+     "id": "d",
+     "text": "Doce"
+    }
+   ],
+   "correct": "b",
+   "explanation": "La caída ocurrió hace dos años.",
+   "topic_tag": "numbers_dates"
+  },
+  {
+   "position": 53,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "Tarea 3: Entrevista a un deportista (B1)",
+   "passage": "Periodista: Hoy está con nosotros Raúl Mena, campeón de ciclismo. Raúl, ¿cuándo empezaste a montar en bicicleta?\nRaúl: A los seis años. Mi padre era aficionado y me llevaba a las carreras los domingos. A los quince entré en un club juvenil.\nPeriodista: ¿Cómo es tu rutina de entrenamiento?\nRaúl: Entreno unas cinco horas al día, seis días a la semana. Combino salidas largas por carretera con ejercicios de fuerza en el gimnasio. El domingo es mi día de descanso.\nPeriodista: ¿Qué es lo más difícil de tu profesión?\nRaúl: Estar lejos de la familia. Paso más de cien días al año fuera de casa, en concentraciones y competiciones. También las lesiones: tuve una caída hace dos años y estuve cuatro meses sin competir.\nPeriodista: ¿Cómo cuidas tu alimentación?\nRaúl: Tengo una nutricionista que me prepara los menús. Como mucha pasta, fruta y verduras, y evito los fritos.\nPeriodista: ¿Qué planes tienes?\nRaúl: Quiero participar en los Juegos Olímpicos del año que viene. Es mi gran sueño.",
+   "question_text": "¿Quién prepara sus menús?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Un entrenador"
+    },
+    {
+     "id": "b",
+     "text": "Su madre"
+    },
+    {
+     "id": "c",
+     "text": "Él mismo"
+    },
+    {
+     "id": "d",
+     "text": "Una nutricionista"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Come mucha pasta, fruta y verduras.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 54,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "Tarea 3: Entrevista a un deportista (B1)",
+   "passage": "Periodista: Hoy está con nosotros Raúl Mena, campeón de ciclismo. Raúl, ¿cuándo empezaste a montar en bicicleta?\nRaúl: A los seis años. Mi padre era aficionado y me llevaba a las carreras los domingos. A los quince entré en un club juvenil.\nPeriodista: ¿Cómo es tu rutina de entrenamiento?\nRaúl: Entreno unas cinco horas al día, seis días a la semana. Combino salidas largas por carretera con ejercicios de fuerza en el gimnasio. El domingo es mi día de descanso.\nPeriodista: ¿Qué es lo más difícil de tu profesión?\nRaúl: Estar lejos de la familia. Paso más de cien días al año fuera de casa, en concentraciones y competiciones. También las lesiones: tuve una caída hace dos años y estuve cuatro meses sin competir.\nPeriodista: ¿Cómo cuidas tu alimentación?\nRaúl: Tengo una nutricionista que me prepara los menús. Como mucha pasta, fruta y verduras, y evito los fritos.\nPeriodista: ¿Qué planes tienes?\nRaúl: Quiero participar en los Juegos Olímpicos del año que viene. Es mi gran sueño.",
+   "question_text": "¿Cuál es su gran sueño?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Participar en los Juegos Olímpicos"
+    },
+    {
+     "id": "b",
+     "text": "Retirarse"
+    },
+    {
+     "id": "c",
+     "text": "Ser entrenador"
+    },
+    {
+     "id": "d",
+     "text": "Vivir en el extranjero"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Lo dice al final de la entrevista.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 55,
+   "category": "listening",
+   "group": "l4",
+   "group_title": "Tarea 4: Programa de radio sobre el voluntariado juvenil (B2)",
+   "passage": "Locutora: Hoy hablamos del voluntariado entre los jóvenes. Un informe indica que uno de cada cuatro menores de treinta años ha colaborado con alguna organización en el último año, una cifra que ha aumentado un diez por ciento desde hace una década.\nInvitado: Es una tendencia muy positiva. Los jóvenes sienten un compromiso creciente con causas como el medio ambiente, la igualdad o la ayuda a los refugiados. Además, el voluntariado les aporta experiencia y habilidades que valoran los empleadores, como el trabajo en equipo.\nLocutora: ¿Qué obstáculos encuentran?\nInvitado: El principal es la falta de tiempo, sobre todo entre quienes estudian y trabajan a la vez. Otros señalan que no saben cómo empezar o que las organizaciones no ofrecen tareas realmente significativas.\nLocutora: ¿Y qué pueden hacer las ONG para atraerlos?\nInvitado: Ofrecer flexibilidad, formatos cortos, como proyectos de fin de semana, y reconocer su labor con certificados útiles para el currículum. También es importante que los jóvenes tengan voz en la toma de decisiones, no solo que ejecuten tareas.\nLocutora: Una última pregunta: ¿cómo empezar?\nInvitado: Buscar causas cercanas a los propios intereses y probar. No hay que comprometerse de por vida desde el primer día.",
+   "question_text": "¿Qué proporción de menores de treinta años ha colaborado con alguna organización?",
+   "options": [
+    {
+     "id": "a",
+     "text": "La mitad"
+    },
+    {
+     "id": "b",
+     "text": "Uno de cada cuatro"
+    },
+    {
+     "id": "c",
+     "text": "Casi nadie"
+    },
+    {
+     "id": "d",
+     "text": "Uno de cada diez"
+    }
+   ],
+   "correct": "b",
+   "explanation": "El informe da esa cifra en el último año.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 56,
+   "category": "listening",
+   "group": "l4",
+   "group_title": "Tarea 4: Programa de radio sobre el voluntariado juvenil (B2)",
+   "passage": "Locutora: Hoy hablamos del voluntariado entre los jóvenes. Un informe indica que uno de cada cuatro menores de treinta años ha colaborado con alguna organización en el último año, una cifra que ha aumentado un diez por ciento desde hace una década.\nInvitado: Es una tendencia muy positiva. Los jóvenes sienten un compromiso creciente con causas como el medio ambiente, la igualdad o la ayuda a los refugiados. Además, el voluntariado les aporta experiencia y habilidades que valoran los empleadores, como el trabajo en equipo.\nLocutora: ¿Qué obstáculos encuentran?\nInvitado: El principal es la falta de tiempo, sobre todo entre quienes estudian y trabajan a la vez. Otros señalan que no saben cómo empezar o que las organizaciones no ofrecen tareas realmente significativas.\nLocutora: ¿Y qué pueden hacer las ONG para atraerlos?\nInvitado: Ofrecer flexibilidad, formatos cortos, como proyectos de fin de semana, y reconocer su labor con certificados útiles para el currículum. También es importante que los jóvenes tengan voz en la toma de decisiones, no solo que ejecuten tareas.\nLocutora: Una última pregunta: ¿cómo empezar?\nInvitado: Buscar causas cercanas a los propios intereses y probar. No hay que comprometerse de por vida desde el primer día.",
+   "question_text": "¿Cuánto ha aumentado esa cifra en una década?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Un cinco por ciento"
+    },
+    {
+     "id": "b",
+     "text": "Un diez por ciento"
+    },
+    {
+     "id": "c",
+     "text": "Un veinte por ciento"
+    },
+    {
+     "id": "d",
+     "text": "Un cuarenta por ciento"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Es un aumento moderado pero sostenido.",
+   "topic_tag": "numbers_dates"
+  },
+  {
+   "position": 57,
+   "category": "listening",
+   "group": "l4",
+   "group_title": "Tarea 4: Programa de radio sobre el voluntariado juvenil (B2)",
+   "passage": "Locutora: Hoy hablamos del voluntariado entre los jóvenes. Un informe indica que uno de cada cuatro menores de treinta años ha colaborado con alguna organización en el último año, una cifra que ha aumentado un diez por ciento desde hace una década.\nInvitado: Es una tendencia muy positiva. Los jóvenes sienten un compromiso creciente con causas como el medio ambiente, la igualdad o la ayuda a los refugiados. Además, el voluntariado les aporta experiencia y habilidades que valoran los empleadores, como el trabajo en equipo.\nLocutora: ¿Qué obstáculos encuentran?\nInvitado: El principal es la falta de tiempo, sobre todo entre quienes estudian y trabajan a la vez. Otros señalan que no saben cómo empezar o que las organizaciones no ofrecen tareas realmente significativas.\nLocutora: ¿Y qué pueden hacer las ONG para atraerlos?\nInvitado: Ofrecer flexibilidad, formatos cortos, como proyectos de fin de semana, y reconocer su labor con certificados útiles para el currículum. También es importante que los jóvenes tengan voz en la toma de decisiones, no solo que ejecuten tareas.\nLocutora: Una última pregunta: ¿cómo empezar?\nInvitado: Buscar causas cercanas a los propios intereses y probar. No hay que comprometerse de por vida desde el primer día.",
+   "question_text": "¿Qué ventaja aporta el voluntariado para el empleo?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Más dinero"
+    },
+    {
+     "id": "b",
+     "text": "Más vacaciones"
+    },
+    {
+     "id": "c",
+     "text": "Experiencia y habilidades como el trabajo en equipo"
+    },
+    {
+     "id": "d",
+     "text": "Menos horas"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Los empleadores valoran estas habilidades.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 58,
+   "category": "listening",
+   "group": "l4",
+   "group_title": "Tarea 4: Programa de radio sobre el voluntariado juvenil (B2)",
+   "passage": "Locutora: Hoy hablamos del voluntariado entre los jóvenes. Un informe indica que uno de cada cuatro menores de treinta años ha colaborado con alguna organización en el último año, una cifra que ha aumentado un diez por ciento desde hace una década.\nInvitado: Es una tendencia muy positiva. Los jóvenes sienten un compromiso creciente con causas como el medio ambiente, la igualdad o la ayuda a los refugiados. Además, el voluntariado les aporta experiencia y habilidades que valoran los empleadores, como el trabajo en equipo.\nLocutora: ¿Qué obstáculos encuentran?\nInvitado: El principal es la falta de tiempo, sobre todo entre quienes estudian y trabajan a la vez. Otros señalan que no saben cómo empezar o que las organizaciones no ofrecen tareas realmente significativas.\nLocutora: ¿Y qué pueden hacer las ONG para atraerlos?\nInvitado: Ofrecer flexibilidad, formatos cortos, como proyectos de fin de semana, y reconocer su labor con certificados útiles para el currículum. También es importante que los jóvenes tengan voz en la toma de decisiones, no solo que ejecuten tareas.\nLocutora: Una última pregunta: ¿cómo empezar?\nInvitado: Buscar causas cercanas a los propios intereses y probar. No hay que comprometerse de por vida desde el primer día.",
+   "question_text": "¿Cuál es el principal obstáculo?",
+   "options": [
+    {
+     "id": "a",
+     "text": "El dinero"
+    },
+    {
+     "id": "b",
+     "text": "El idioma"
+    },
+    {
+     "id": "c",
+     "text": "La edad"
+    },
+    {
+     "id": "d",
+     "text": "La falta de tiempo"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Es sobre todo para quienes estudian y trabajan.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 59,
+   "category": "listening",
+   "group": "l4",
+   "group_title": "Tarea 4: Programa de radio sobre el voluntariado juvenil (B2)",
+   "passage": "Locutora: Hoy hablamos del voluntariado entre los jóvenes. Un informe indica que uno de cada cuatro menores de treinta años ha colaborado con alguna organización en el último año, una cifra que ha aumentado un diez por ciento desde hace una década.\nInvitado: Es una tendencia muy positiva. Los jóvenes sienten un compromiso creciente con causas como el medio ambiente, la igualdad o la ayuda a los refugiados. Además, el voluntariado les aporta experiencia y habilidades que valoran los empleadores, como el trabajo en equipo.\nLocutora: ¿Qué obstáculos encuentran?\nInvitado: El principal es la falta de tiempo, sobre todo entre quienes estudian y trabajan a la vez. Otros señalan que no saben cómo empezar o que las organizaciones no ofrecen tareas realmente significativas.\nLocutora: ¿Y qué pueden hacer las ONG para atraerlos?\nInvitado: Ofrecer flexibilidad, formatos cortos, como proyectos de fin de semana, y reconocer su labor con certificados útiles para el currículum. También es importante que los jóvenes tengan voz en la toma de decisiones, no solo que ejecuten tareas.\nLocutora: Una última pregunta: ¿cómo empezar?\nInvitado: Buscar causas cercanas a los propios intereses y probar. No hay que comprometerse de por vida desde el primer día.",
+   "question_text": "¿Qué sugiere el invitado para atraer a jóvenes?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Flexibilidad, formatos cortos y certificados"
+    },
+    {
+     "id": "b",
+     "text": "Pagar más"
+    },
+    {
+     "id": "c",
+     "text": "Exigir compromiso"
+    },
+    {
+     "id": "d",
+     "text": "Reducir tareas"
+    }
+   ],
+   "correct": "a",
+   "explanation": "También propone voz en las decisiones.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 60,
+   "category": "listening",
+   "group": "l4",
+   "group_title": "Tarea 4: Programa de radio sobre el voluntariado juvenil (B2)",
+   "passage": "Locutora: Hoy hablamos del voluntariado entre los jóvenes. Un informe indica que uno de cada cuatro menores de treinta años ha colaborado con alguna organización en el último año, una cifra que ha aumentado un diez por ciento desde hace una década.\nInvitado: Es una tendencia muy positiva. Los jóvenes sienten un compromiso creciente con causas como el medio ambiente, la igualdad o la ayuda a los refugiados. Además, el voluntariado les aporta experiencia y habilidades que valoran los empleadores, como el trabajo en equipo.\nLocutora: ¿Qué obstáculos encuentran?\nInvitado: El principal es la falta de tiempo, sobre todo entre quienes estudian y trabajan a la vez. Otros señalan que no saben cómo empezar o que las organizaciones no ofrecen tareas realmente significativas.\nLocutora: ¿Y qué pueden hacer las ONG para atraerlos?\nInvitado: Ofrecer flexibilidad, formatos cortos, como proyectos de fin de semana, y reconocer su labor con certificados útiles para el currículum. También es importante que los jóvenes tengan voz en la toma de decisiones, no solo que ejecuten tareas.\nLocutora: Una última pregunta: ¿cómo empezar?\nInvitado: Buscar causas cercanas a los propios intereses y probar. No hay que comprometerse de por vida desde el primer día.",
+   "question_text": "¿Cuál es su consejo final para empezar?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Comprometerse de por vida"
+    },
+    {
+     "id": "b",
+     "text": "Buscar causas cercanas a los propios intereses y probar"
+    },
+    {
+     "id": "c",
+     "text": "Esperar"
+    },
+    {
+     "id": "d",
+     "text": "Evitar organizaciones"
+    }
+   ],
+   "correct": "b",
+   "explanation": "No hay que comprometerse para siempre desde el principio.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 61,
+   "category": "listening",
+   "group": "l5",
+   "group_title": "Tarea 5: Presentación sobre una profesión del futuro (B2)",
+   "passage": "Buenas tardes. Hoy les voy a presentar una de las profesiones con más proyección en las próximas décadas: la de analista de datos. Vivimos rodeados de información: cada día generamos cantidades enormes de datos con nuestros móviles, compras y búsquedas. Pero los datos, por sí solos, no valen nada. Lo que resulta valioso es la capacidad de interpretarlos y extraer conclusiones útiles.\n¿Qué hace un analista de datos? En primer lugar, recopila y limpia la información, una tarea que ocupa buena parte de su tiempo. Después, aplica técnicas estadísticas y herramientas informáticas para detectar patrones. Por último, y esto es fundamental, comunica los resultados a personas que no son expertas, utilizando gráficos y un lenguaje claro.\nLas empresas de todos los sectores, desde la banca hasta la sanidad y el deporte, buscan estos perfiles, y los salarios son superiores a la media. Sin embargo, es una profesión exigente: requiere formación continua porque las tecnologías evolucionan rápidamente.\nPara quien le interese, mi consejo es combinar conocimientos de matemáticas e informática con curiosidad y capacidad de comunicación. Estas cualidades, más que cualquier título, marcan la diferencia. Muchas gracias.",
+   "question_text": "¿Qué profesión presenta el orador?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Médico"
+    },
+    {
+     "id": "b",
+     "text": "Programador de videojuegos"
+    },
+    {
+     "id": "c",
+     "text": "Analista de datos"
+    },
+    {
+     "id": "d",
+     "text": "Profesor"
+    }
+   ],
+   "correct": "c",
+   "explanation": "La presenta como profesión con proyección.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 62,
+   "category": "listening",
+   "group": "l5",
+   "group_title": "Tarea 5: Presentación sobre una profesión del futuro (B2)",
+   "passage": "Buenas tardes. Hoy les voy a presentar una de las profesiones con más proyección en las próximas décadas: la de analista de datos. Vivimos rodeados de información: cada día generamos cantidades enormes de datos con nuestros móviles, compras y búsquedas. Pero los datos, por sí solos, no valen nada. Lo que resulta valioso es la capacidad de interpretarlos y extraer conclusiones útiles.\n¿Qué hace un analista de datos? En primer lugar, recopila y limpia la información, una tarea que ocupa buena parte de su tiempo. Después, aplica técnicas estadísticas y herramientas informáticas para detectar patrones. Por último, y esto es fundamental, comunica los resultados a personas que no son expertas, utilizando gráficos y un lenguaje claro.\nLas empresas de todos los sectores, desde la banca hasta la sanidad y el deporte, buscan estos perfiles, y los salarios son superiores a la media. Sin embargo, es una profesión exigente: requiere formación continua porque las tecnologías evolucionan rápidamente.\nPara quien le interese, mi consejo es combinar conocimientos de matemáticas e informática con curiosidad y capacidad de comunicación. Estas cualidades, más que cualquier título, marcan la diferencia. Muchas gracias.",
+   "question_text": "¿Qué es lo realmente valioso, según el orador?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Tener muchos datos"
+    },
+    {
+     "id": "b",
+     "text": "Las compras"
+    },
+    {
+     "id": "c",
+     "text": "Los móviles"
+    },
+    {
+     "id": "d",
+     "text": "La capacidad de interpretarlos y extraer conclusiones útiles"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Los datos por sí solos no valen nada.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 63,
+   "category": "listening",
+   "group": "l5",
+   "group_title": "Tarea 5: Presentación sobre una profesión del futuro (B2)",
+   "passage": "Buenas tardes. Hoy les voy a presentar una de las profesiones con más proyección en las próximas décadas: la de analista de datos. Vivimos rodeados de información: cada día generamos cantidades enormes de datos con nuestros móviles, compras y búsquedas. Pero los datos, por sí solos, no valen nada. Lo que resulta valioso es la capacidad de interpretarlos y extraer conclusiones útiles.\n¿Qué hace un analista de datos? En primer lugar, recopila y limpia la información, una tarea que ocupa buena parte de su tiempo. Después, aplica técnicas estadísticas y herramientas informáticas para detectar patrones. Por último, y esto es fundamental, comunica los resultados a personas que no son expertas, utilizando gráficos y un lenguaje claro.\nLas empresas de todos los sectores, desde la banca hasta la sanidad y el deporte, buscan estos perfiles, y los salarios son superiores a la media. Sin embargo, es una profesión exigente: requiere formación continua porque las tecnologías evolucionan rápidamente.\nPara quien le interese, mi consejo es combinar conocimientos de matemáticas e informática con curiosidad y capacidad de comunicación. Estas cualidades, más que cualquier título, marcan la diferencia. Muchas gracias.",
+   "question_text": "¿Qué tarea ocupa buena parte del tiempo del analista?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Recopilar y limpiar la información"
+    },
+    {
+     "id": "b",
+     "text": "Dar charlas"
+    },
+    {
+     "id": "c",
+     "text": "Hacer informes"
+    },
+    {
+     "id": "d",
+     "text": "Programar apps"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Es la primera tarea que describe.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 64,
+   "category": "listening",
+   "group": "l5",
+   "group_title": "Tarea 5: Presentación sobre una profesión del futuro (B2)",
+   "passage": "Buenas tardes. Hoy les voy a presentar una de las profesiones con más proyección en las próximas décadas: la de analista de datos. Vivimos rodeados de información: cada día generamos cantidades enormes de datos con nuestros móviles, compras y búsquedas. Pero los datos, por sí solos, no valen nada. Lo que resulta valioso es la capacidad de interpretarlos y extraer conclusiones útiles.\n¿Qué hace un analista de datos? En primer lugar, recopila y limpia la información, una tarea que ocupa buena parte de su tiempo. Después, aplica técnicas estadísticas y herramientas informáticas para detectar patrones. Por último, y esto es fundamental, comunica los resultados a personas que no son expertas, utilizando gráficos y un lenguaje claro.\nLas empresas de todos los sectores, desde la banca hasta la sanidad y el deporte, buscan estos perfiles, y los salarios son superiores a la media. Sin embargo, es una profesión exigente: requiere formación continua porque las tecnologías evolucionan rápidamente.\nPara quien le interese, mi consejo es combinar conocimientos de matemáticas e informática con curiosidad y capacidad de comunicación. Estas cualidades, más que cualquier título, marcan la diferencia. Muchas gracias.",
+   "question_text": "¿Qué es fundamental al final del proceso?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Guardar los datos"
+    },
+    {
+     "id": "b",
+     "text": "Comunicar resultados a no expertos con gráficos y lenguaje claro"
+    },
+    {
+     "id": "c",
+     "text": "Borrar los datos"
+    },
+    {
+     "id": "d",
+     "text": "Vender los datos"
+    }
+   ],
+   "correct": "b",
+   "explanation": "El orador lo destaca como fundamental.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 65,
+   "category": "listening",
+   "group": "l5",
+   "group_title": "Tarea 5: Presentación sobre una profesión del futuro (B2)",
+   "passage": "Buenas tardes. Hoy les voy a presentar una de las profesiones con más proyección en las próximas décadas: la de analista de datos. Vivimos rodeados de información: cada día generamos cantidades enormes de datos con nuestros móviles, compras y búsquedas. Pero los datos, por sí solos, no valen nada. Lo que resulta valioso es la capacidad de interpretarlos y extraer conclusiones útiles.\n¿Qué hace un analista de datos? En primer lugar, recopila y limpia la información, una tarea que ocupa buena parte de su tiempo. Después, aplica técnicas estadísticas y herramientas informáticas para detectar patrones. Por último, y esto es fundamental, comunica los resultados a personas que no son expertas, utilizando gráficos y un lenguaje claro.\nLas empresas de todos los sectores, desde la banca hasta la sanidad y el deporte, buscan estos perfiles, y los salarios son superiores a la media. Sin embargo, es una profesión exigente: requiere formación continua porque las tecnologías evolucionan rápidamente.\nPara quien le interese, mi consejo es combinar conocimientos de matemáticas e informática con curiosidad y capacidad de comunicación. Estas cualidades, más que cualquier título, marcan la diferencia. Muchas gracias.",
+   "question_text": "¿Qué sectores buscan estos perfiles?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Solo la banca"
+    },
+    {
+     "id": "b",
+     "text": "Solo la educación"
+    },
+    {
+     "id": "c",
+     "text": "Muchos sectores, como banca, sanidad y deporte"
+    },
+    {
+     "id": "d",
+     "text": "Solo la tecnología"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Se citan varios ejemplos.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 66,
+   "category": "listening",
+   "group": "l5",
+   "group_title": "Tarea 5: Presentación sobre una profesión del futuro (B2)",
+   "passage": "Buenas tardes. Hoy les voy a presentar una de las profesiones con más proyección en las próximas décadas: la de analista de datos. Vivimos rodeados de información: cada día generamos cantidades enormes de datos con nuestros móviles, compras y búsquedas. Pero los datos, por sí solos, no valen nada. Lo que resulta valioso es la capacidad de interpretarlos y extraer conclusiones útiles.\n¿Qué hace un analista de datos? En primer lugar, recopila y limpia la información, una tarea que ocupa buena parte de su tiempo. Después, aplica técnicas estadísticas y herramientas informáticas para detectar patrones. Por último, y esto es fundamental, comunica los resultados a personas que no son expertas, utilizando gráficos y un lenguaje claro.\nLas empresas de todos los sectores, desde la banca hasta la sanidad y el deporte, buscan estos perfiles, y los salarios son superiores a la media. Sin embargo, es una profesión exigente: requiere formación continua porque las tecnologías evolucionan rápidamente.\nPara quien le interese, mi consejo es combinar conocimientos de matemáticas e informática con curiosidad y capacidad de comunicación. Estas cualidades, más que cualquier título, marcan la diferencia. Muchas gracias.",
+   "question_text": "¿Por qué es una profesión exigente?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Por el horario"
+    },
+    {
+     "id": "b",
+     "text": "Por el lugar"
+    },
+    {
+     "id": "c",
+     "text": "Por el salario bajo"
+    },
+    {
+     "id": "d",
+     "text": "Porque requiere formación continua"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Las tecnologías evolucionan rápido.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 67,
+   "category": "listening",
+   "group": "l5",
+   "group_title": "Tarea 5: Presentación sobre una profesión del futuro (B2)",
+   "passage": "Buenas tardes. Hoy les voy a presentar una de las profesiones con más proyección en las próximas décadas: la de analista de datos. Vivimos rodeados de información: cada día generamos cantidades enormes de datos con nuestros móviles, compras y búsquedas. Pero los datos, por sí solos, no valen nada. Lo que resulta valioso es la capacidad de interpretarlos y extraer conclusiones útiles.\n¿Qué hace un analista de datos? En primer lugar, recopila y limpia la información, una tarea que ocupa buena parte de su tiempo. Después, aplica técnicas estadísticas y herramientas informáticas para detectar patrones. Por último, y esto es fundamental, comunica los resultados a personas que no son expertas, utilizando gráficos y un lenguaje claro.\nLas empresas de todos los sectores, desde la banca hasta la sanidad y el deporte, buscan estos perfiles, y los salarios son superiores a la media. Sin embargo, es una profesión exigente: requiere formación continua porque las tecnologías evolucionan rápidamente.\nPara quien le interese, mi consejo es combinar conocimientos de matemáticas e informática con curiosidad y capacidad de comunicación. Estas cualidades, más que cualquier título, marcan la diferencia. Muchas gracias.",
+   "question_text": "¿Qué cualidades marcan la diferencia, según el consejo final?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Matemáticas, informática, curiosidad y comunicación"
+    },
+    {
+     "id": "b",
+     "text": "Solo un título"
+    },
+    {
+     "id": "c",
+     "text": "Solo la experiencia"
+    },
+    {
+     "id": "d",
+     "text": "La suerte"
+    }
+   ],
+   "correct": "a",
+   "explanation": "El orador enumera estas cualidades al dar su consejo final.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 68,
+   "category": "listening",
+   "group": "l5",
+   "group_title": "Tarea 5: Presentación sobre una profesión del futuro (B2)",
+   "passage": "Buenas tardes. Hoy les voy a presentar una de las profesiones con más proyección en las próximas décadas: la de analista de datos. Vivimos rodeados de información: cada día generamos cantidades enormes de datos con nuestros móviles, compras y búsquedas. Pero los datos, por sí solos, no valen nada. Lo que resulta valioso es la capacidad de interpretarlos y extraer conclusiones útiles.\n¿Qué hace un analista de datos? En primer lugar, recopila y limpia la información, una tarea que ocupa buena parte de su tiempo. Después, aplica técnicas estadísticas y herramientas informáticas para detectar patrones. Por último, y esto es fundamental, comunica los resultados a personas que no son expertas, utilizando gráficos y un lenguaje claro.\nLas empresas de todos los sectores, desde la banca hasta la sanidad y el deporte, buscan estos perfiles, y los salarios son superiores a la media. Sin embargo, es una profesión exigente: requiere formación continua porque las tecnologías evolucionan rápidamente.\nPara quien le interese, mi consejo es combinar conocimientos de matemáticas e informática con curiosidad y capacidad de comunicación. Estas cualidades, más que cualquier título, marcan la diferencia. Muchas gracias.",
+   "question_text": "¿Cuál es la idea principal?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Los datos son inútiles"
+    },
+    {
+     "id": "b",
+     "text": "El analista de datos es una profesión con futuro que exige formación y comunicación"
+    },
+    {
+     "id": "c",
+     "text": "Todos deben programar"
+    },
+    {
+     "id": "d",
+     "text": "Los salarios son bajos"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Resume contenido y consejo.",
+   "topic_tag": "main_idea"
+  },
+  {
+   "position": 69,
+   "category": "listening",
+   "group": "l6",
+   "group_title": "Tarea 6: Conferencia sobre el multilingüismo (C1)",
+   "passage": "Buenos días. Quisiera dedicar esta intervención a un tema que me apasiona: los beneficios del multilingüismo. Durante buena parte del siglo veinte se creyó que criar a un niño en dos lenguas podía confundirle y retrasar su desarrollo. Hoy sabemos que esa creencia carecía de fundamento. Lejos de perjudicarles, los niños bilingües suelen desarrollar una notable flexibilidad cognitiva.\nLa investigación ha descrito lo que se denomina «ventaja bilingüe»: los hablantes de dos lenguas, al tener que seleccionar constantemente cuál usar e inhibir la otra, ejercitan funciones de control de la atención. Algunos estudios han vinculado esta ejercitación con una aparición más tardía de los síntomas de la demencia, aunque conviene señalar que los resultados no son unánimes, y que otros trabajos no han hallado diferencias significativas.\nMás allá de lo cognitivo, existen beneficios sociales y culturales evidentes. Hablar varias lenguas facilita el acceso a otras formas de ver el mundo, fomenta la empatía y abre oportunidades profesionales. Cabe subrayar, además, que no es preciso dominar un idioma a la perfección para obtener ventajas: incluso un conocimiento moderado ensancha nuestra perspectiva.\nPor tanto, mi mensaje es doble: a las familias, que no teman criar a sus hijos en varios idiomas, y a quienes han dejado de estudiar, que nunca es tarde para empezar. Muchas gracias.",
+   "question_text": "¿Qué se creyó durante buena parte del siglo veinte?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Que el bilingüismo mejora la inteligencia"
+    },
+    {
+     "id": "b",
+     "text": "Que solo los adultos aprenden"
+    },
+    {
+     "id": "c",
+     "text": "Que criar a un niño en dos lenguas podía confundirle"
+    },
+    {
+     "id": "d",
+     "text": "Que hay que aprender solo una lengua"
+    }
+   ],
+   "correct": "c",
+   "explanation": "La creencia carecía de fundamento.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 70,
+   "category": "listening",
+   "group": "l6",
+   "group_title": "Tarea 6: Conferencia sobre el multilingüismo (C1)",
+   "passage": "Buenos días. Quisiera dedicar esta intervención a un tema que me apasiona: los beneficios del multilingüismo. Durante buena parte del siglo veinte se creyó que criar a un niño en dos lenguas podía confundirle y retrasar su desarrollo. Hoy sabemos que esa creencia carecía de fundamento. Lejos de perjudicarles, los niños bilingües suelen desarrollar una notable flexibilidad cognitiva.\nLa investigación ha descrito lo que se denomina «ventaja bilingüe»: los hablantes de dos lenguas, al tener que seleccionar constantemente cuál usar e inhibir la otra, ejercitan funciones de control de la atención. Algunos estudios han vinculado esta ejercitación con una aparición más tardía de los síntomas de la demencia, aunque conviene señalar que los resultados no son unánimes, y que otros trabajos no han hallado diferencias significativas.\nMás allá de lo cognitivo, existen beneficios sociales y culturales evidentes. Hablar varias lenguas facilita el acceso a otras formas de ver el mundo, fomenta la empatía y abre oportunidades profesionales. Cabe subrayar, además, que no es preciso dominar un idioma a la perfección para obtener ventajas: incluso un conocimiento moderado ensancha nuestra perspectiva.\nPor tanto, mi mensaje es doble: a las familias, que no teman criar a sus hijos en varios idiomas, y a quienes han dejado de estudiar, que nunca es tarde para empezar. Muchas gracias.",
+   "question_text": "¿Qué desarrollan los niños bilingües, según el orador?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Menos vocabulario"
+    },
+    {
+     "id": "b",
+     "text": "Más confusión"
+    },
+    {
+     "id": "c",
+     "text": "Peor memoria"
+    },
+    {
+     "id": "d",
+     "text": "Una notable flexibilidad cognitiva"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Lo contrario de lo que se creía.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 71,
+   "category": "listening",
+   "group": "l6",
+   "group_title": "Tarea 6: Conferencia sobre el multilingüismo (C1)",
+   "passage": "Buenos días. Quisiera dedicar esta intervención a un tema que me apasiona: los beneficios del multilingüismo. Durante buena parte del siglo veinte se creyó que criar a un niño en dos lenguas podía confundirle y retrasar su desarrollo. Hoy sabemos que esa creencia carecía de fundamento. Lejos de perjudicarles, los niños bilingües suelen desarrollar una notable flexibilidad cognitiva.\nLa investigación ha descrito lo que se denomina «ventaja bilingüe»: los hablantes de dos lenguas, al tener que seleccionar constantemente cuál usar e inhibir la otra, ejercitan funciones de control de la atención. Algunos estudios han vinculado esta ejercitación con una aparición más tardía de los síntomas de la demencia, aunque conviene señalar que los resultados no son unánimes, y que otros trabajos no han hallado diferencias significativas.\nMás allá de lo cognitivo, existen beneficios sociales y culturales evidentes. Hablar varias lenguas facilita el acceso a otras formas de ver el mundo, fomenta la empatía y abre oportunidades profesionales. Cabe subrayar, además, que no es preciso dominar un idioma a la perfección para obtener ventajas: incluso un conocimiento moderado ensancha nuestra perspectiva.\nPor tanto, mi mensaje es doble: a las familias, que no teman criar a sus hijos en varios idiomas, y a quienes han dejado de estudiar, que nunca es tarde para empezar. Muchas gracias.",
+   "question_text": "¿En qué consiste la «ventaja bilingüe»?",
+   "options": [
+    {
+     "id": "a",
+     "text": "En ejercitar el control de la atención al seleccionar una lengua e inhibir la otra"
+    },
+    {
+     "id": "b",
+     "text": "En tener más vocabulario"
+    },
+    {
+     "id": "c",
+     "text": "En hablar más rápido"
+    },
+    {
+     "id": "d",
+     "text": "En viajar más"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Es el mecanismo propuesto por los estudios.",
+   "topic_tag": "inference"
+  },
+  {
+   "position": 72,
+   "category": "listening",
+   "group": "l6",
+   "group_title": "Tarea 6: Conferencia sobre el multilingüismo (C1)",
+   "passage": "Buenos días. Quisiera dedicar esta intervención a un tema que me apasiona: los beneficios del multilingüismo. Durante buena parte del siglo veinte se creyó que criar a un niño en dos lenguas podía confundirle y retrasar su desarrollo. Hoy sabemos que esa creencia carecía de fundamento. Lejos de perjudicarles, los niños bilingües suelen desarrollar una notable flexibilidad cognitiva.\nLa investigación ha descrito lo que se denomina «ventaja bilingüe»: los hablantes de dos lenguas, al tener que seleccionar constantemente cuál usar e inhibir la otra, ejercitan funciones de control de la atención. Algunos estudios han vinculado esta ejercitación con una aparición más tardía de los síntomas de la demencia, aunque conviene señalar que los resultados no son unánimes, y que otros trabajos no han hallado diferencias significativas.\nMás allá de lo cognitivo, existen beneficios sociales y culturales evidentes. Hablar varias lenguas facilita el acceso a otras formas de ver el mundo, fomenta la empatía y abre oportunidades profesionales. Cabe subrayar, además, que no es preciso dominar un idioma a la perfección para obtener ventajas: incluso un conocimiento moderado ensancha nuestra perspectiva.\nPor tanto, mi mensaje es doble: a las familias, que no teman criar a sus hijos en varios idiomas, y a quienes han dejado de estudiar, que nunca es tarde para empezar. Muchas gracias.",
+   "question_text": "¿Qué matiza sobre los estudios de demencia?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Que son concluyentes"
+    },
+    {
+     "id": "b",
+     "text": "Que los resultados no son unánimes"
+    },
+    {
+     "id": "c",
+     "text": "Que son falsos"
+    },
+    {
+     "id": "d",
+     "text": "Que no existen"
+    }
+   ],
+   "correct": "b",
+   "explanation": "El orador es prudente y señala que los resultados no son unánimes.",
+   "topic_tag": "attitude"
+  },
+  {
+   "position": 73,
+   "category": "listening",
+   "group": "l6",
+   "group_title": "Tarea 6: Conferencia sobre el multilingüismo (C1)",
+   "passage": "Buenos días. Quisiera dedicar esta intervención a un tema que me apasiona: los beneficios del multilingüismo. Durante buena parte del siglo veinte se creyó que criar a un niño en dos lenguas podía confundirle y retrasar su desarrollo. Hoy sabemos que esa creencia carecía de fundamento. Lejos de perjudicarles, los niños bilingües suelen desarrollar una notable flexibilidad cognitiva.\nLa investigación ha descrito lo que se denomina «ventaja bilingüe»: los hablantes de dos lenguas, al tener que seleccionar constantemente cuál usar e inhibir la otra, ejercitan funciones de control de la atención. Algunos estudios han vinculado esta ejercitación con una aparición más tardía de los síntomas de la demencia, aunque conviene señalar que los resultados no son unánimes, y que otros trabajos no han hallado diferencias significativas.\nMás allá de lo cognitivo, existen beneficios sociales y culturales evidentes. Hablar varias lenguas facilita el acceso a otras formas de ver el mundo, fomenta la empatía y abre oportunidades profesionales. Cabe subrayar, además, que no es preciso dominar un idioma a la perfección para obtener ventajas: incluso un conocimiento moderado ensancha nuestra perspectiva.\nPor tanto, mi mensaje es doble: a las familias, que no teman criar a sus hijos en varios idiomas, y a quienes han dejado de estudiar, que nunca es tarde para empezar. Muchas gracias.",
+   "question_text": "¿Qué beneficios sociales menciona?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Menos viajes"
+    },
+    {
+     "id": "b",
+     "text": "Más dinero"
+    },
+    {
+     "id": "c",
+     "text": "Acceso a otras visiones del mundo, empatía y oportunidades profesionales"
+    },
+    {
+     "id": "d",
+     "text": "Mejor clima"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Los enumera tras los cognitivos.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 74,
+   "category": "listening",
+   "group": "l6",
+   "group_title": "Tarea 6: Conferencia sobre el multilingüismo (C1)",
+   "passage": "Buenos días. Quisiera dedicar esta intervención a un tema que me apasiona: los beneficios del multilingüismo. Durante buena parte del siglo veinte se creyó que criar a un niño en dos lenguas podía confundirle y retrasar su desarrollo. Hoy sabemos que esa creencia carecía de fundamento. Lejos de perjudicarles, los niños bilingües suelen desarrollar una notable flexibilidad cognitiva.\nLa investigación ha descrito lo que se denomina «ventaja bilingüe»: los hablantes de dos lenguas, al tener que seleccionar constantemente cuál usar e inhibir la otra, ejercitan funciones de control de la atención. Algunos estudios han vinculado esta ejercitación con una aparición más tardía de los síntomas de la demencia, aunque conviene señalar que los resultados no son unánimes, y que otros trabajos no han hallado diferencias significativas.\nMás allá de lo cognitivo, existen beneficios sociales y culturales evidentes. Hablar varias lenguas facilita el acceso a otras formas de ver el mundo, fomenta la empatía y abre oportunidades profesionales. Cabe subrayar, además, que no es preciso dominar un idioma a la perfección para obtener ventajas: incluso un conocimiento moderado ensancha nuestra perspectiva.\nPor tanto, mi mensaje es doble: a las familias, que no teman criar a sus hijos en varios idiomas, y a quienes han dejado de estudiar, que nunca es tarde para empezar. Muchas gracias.",
+   "question_text": "¿Qué ocurre con quienes no dominan un idioma a la perfección?",
+   "options": [
+    {
+     "id": "a",
+     "text": "No obtienen nada"
+    },
+    {
+     "id": "b",
+     "text": "Deben dejarlo"
+    },
+    {
+     "id": "c",
+     "text": "Pierden tiempo"
+    },
+    {
+     "id": "d",
+     "text": "Incluso un conocimiento moderado ensancha la perspectiva"
+    }
+   ],
+   "correct": "d",
+   "explanation": "El orador afirma que no se necesita perfección.",
+   "topic_tag": "inference"
+  },
+  {
+   "position": 75,
+   "category": "listening",
+   "group": "l6",
+   "group_title": "Tarea 6: Conferencia sobre el multilingüismo (C1)",
+   "passage": "Buenos días. Quisiera dedicar esta intervención a un tema que me apasiona: los beneficios del multilingüismo. Durante buena parte del siglo veinte se creyó que criar a un niño en dos lenguas podía confundirle y retrasar su desarrollo. Hoy sabemos que esa creencia carecía de fundamento. Lejos de perjudicarles, los niños bilingües suelen desarrollar una notable flexibilidad cognitiva.\nLa investigación ha descrito lo que se denomina «ventaja bilingüe»: los hablantes de dos lenguas, al tener que seleccionar constantemente cuál usar e inhibir la otra, ejercitan funciones de control de la atención. Algunos estudios han vinculado esta ejercitación con una aparición más tardía de los síntomas de la demencia, aunque conviene señalar que los resultados no son unánimes, y que otros trabajos no han hallado diferencias significativas.\nMás allá de lo cognitivo, existen beneficios sociales y culturales evidentes. Hablar varias lenguas facilita el acceso a otras formas de ver el mundo, fomenta la empatía y abre oportunidades profesionales. Cabe subrayar, además, que no es preciso dominar un idioma a la perfección para obtener ventajas: incluso un conocimiento moderado ensancha nuestra perspectiva.\nPor tanto, mi mensaje es doble: a las familias, que no teman criar a sus hijos en varios idiomas, y a quienes han dejado de estudiar, que nunca es tarde para empezar. Muchas gracias.",
+   "question_text": "¿Cuál es el mensaje doble del orador?",
+   "options": [
+    {
+     "id": "a",
+     "text": "A las familias, no temer criar hijos en varios idiomas; a los adultos, nunca es tarde para empezar"
+    },
+    {
+     "id": "b",
+     "text": "Estudiar y trabajar"
+    },
+    {
+     "id": "c",
+     "text": "Aprender solo inglés"
+    },
+    {
+     "id": "d",
+     "text": "No aprender idiomas"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Cierra con un mensaje de ánimo.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 76,
+   "category": "listening",
+   "group": "l6",
+   "group_title": "Tarea 6: Conferencia sobre el multilingüismo (C1)",
+   "passage": "Buenos días. Quisiera dedicar esta intervención a un tema que me apasiona: los beneficios del multilingüismo. Durante buena parte del siglo veinte se creyó que criar a un niño en dos lenguas podía confundirle y retrasar su desarrollo. Hoy sabemos que esa creencia carecía de fundamento. Lejos de perjudicarles, los niños bilingües suelen desarrollar una notable flexibilidad cognitiva.\nLa investigación ha descrito lo que se denomina «ventaja bilingüe»: los hablantes de dos lenguas, al tener que seleccionar constantemente cuál usar e inhibir la otra, ejercitan funciones de control de la atención. Algunos estudios han vinculado esta ejercitación con una aparición más tardía de los síntomas de la demencia, aunque conviene señalar que los resultados no son unánimes, y que otros trabajos no han hallado diferencias significativas.\nMás allá de lo cognitivo, existen beneficios sociales y culturales evidentes. Hablar varias lenguas facilita el acceso a otras formas de ver el mundo, fomenta la empatía y abre oportunidades profesionales. Cabe subrayar, además, que no es preciso dominar un idioma a la perfección para obtener ventajas: incluso un conocimiento moderado ensancha nuestra perspectiva.\nPor tanto, mi mensaje es doble: a las familias, que no teman criar a sus hijos en varios idiomas, y a quienes han dejado de estudiar, que nunca es tarde para empezar. Muchas gracias.",
+   "question_text": "¿Cuál es la idea principal de la conferencia?",
+   "options": [
+    {
+     "id": "a",
+     "text": "El multilingüismo es peligroso"
+    },
+    {
+     "id": "b",
+     "text": "El multilingüismo aporta beneficios cognitivos, sociales y profesionales"
+    },
+    {
+     "id": "c",
+     "text": "Solo los niños deben aprender idiomas"
+    },
+    {
+     "id": "d",
+     "text": "Un idioma basta"
+    }
+   ],
+   "correct": "b",
+   "explanation": "La respuesta correcta resume los argumentos de la conferencia.",
+   "topic_tag": "main_idea"
+  },
+  {
+   "position": 77,
+   "category": "writing",
+   "group": "w77",
+   "group_title": null,
+   "passage": null,
+   "question_text": "Tarea 1. Usted ha organizado una cena con sus amigos en su casa. Escriba un correo electrónico para invitarlos. En el correo: diga cuándo y dónde es la cena; explique el motivo; pregunte si alguien tiene alguna alergia o restricción alimentaria. Número de palabras: entre 100 y 120.",
+   "options": {
+    "min_words": 100,
+    "minutes": 25,
+    "rubric": [
+     "Utiliza saludo y despedida adecuados",
+     "Responde a los tres puntos de la tarea",
+     "Escribe frases claras y bien conectadas",
+     "Usa vocabulario adecuado al tema",
+     "Respeta la extensión pedida"
+    ]
+   },
+   "correct": "w",
+   "explanation": "Asunto: Cena en mi casa\n\nHola a todos:\n\nOs escribo para invitaros a una cena en mi casa el próximo sábado, día 18, a las nueve de la noche. Vivo en la calle Mayor, número 14, tercero B, muy cerca de la estación de metro.\n\nEl motivo es celebrar que por fin he terminado mis estudios y he conseguido mi primer trabajo. Me gustaría compartir esta alegría con vosotros, porque habéis sido un gran apoyo durante estos años.\n\nAntes de preparar el menú, quisiera saber si alguien tiene alguna alergia o sigue una dieta especial, por ejemplo vegetariana. Contestadme antes del miércoles, por favor.\n\n¡Espero que podáis venir!\n\nUn abrazo,\nSergio",
+   "topic_tag": "writing_task"
+  },
+  {
+   "position": 78,
+   "category": "writing",
+   "group": "w78",
+   "group_title": null,
+   "passage": null,
+   "question_text": "Tarea 2. Escriba un texto para una revista juvenil sobre el uso del móvil en clase. Explique si cree que debe prohibirse o no, y por qué. Número de palabras: entre 120 y 150.",
+   "options": {
+    "min_words": 120,
+    "minutes": 25,
+    "rubric": [
+     "Expresa una opinión clara con argumentos",
+     "Considera la postura contraria",
+     "Organiza el texto en párrafos con conectores",
+     "Usa vocabulario variado",
+     "Respeta la extensión pedida"
+    ]
+   },
+   "correct": "w",
+   "explanation": "¿Móviles en clase: sí o no?\n\nEn mi opinión, el móvil no debería prohibirse del todo en las aulas, aunque sí conviene regular su uso. Por un lado, es cierto que el teléfono distrae. Muchos estudiantes lo miran durante la clase y pierden la concentración, lo que perjudica su rendimiento y molesta a los profesores. Por eso, durante las explicaciones debería estar guardado.\n\nPor otro lado, el móvil también es una herramienta útil. Permite buscar información, usar diccionarios, traducir palabras o consultar aplicaciones educativas. Si el profesor lo propone, puede hacer la clase más dinámica e interesante.\n\nPor todo ello, creo que lo más sensato es establecer normas claras: móvil apagado por defecto y encendido solo cuando se necesite para una actividad concreta. Así se aprovechan las ventajas y se evitan los problemas.",
+   "topic_tag": "writing_task"
+  }
+ ]
+}

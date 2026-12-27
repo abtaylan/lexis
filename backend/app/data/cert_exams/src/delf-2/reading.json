@@ -1,0 +1,282 @@
+{
+ "groups": [
+  {
+   "key": "r1",
+   "title": "Exercice 1 : Le retour du vélo en ville",
+   "passage": "Longtemps considéré comme un simple loisir du dimanche, le vélo est en train de conquérir les villes françaises. À Paris, Lyon ou Strasbourg, les pistes cyclables se multiplient et le nombre de cyclistes a doublé en cinq ans, selon les derniers comptages. Ce succès n'est pas dû au hasard : il résulte d'une politique volontariste menée par les municipalités.\nLes raisons de cet engouement sont multiples. La première est économique : se déplacer à vélo coûte beaucoup moins cher que de posséder une voiture, dont l'entretien, l'assurance et le stationnement pèsent lourd dans le budget des ménages. La deuxième est écologique : dans un contexte de lutte contre la pollution de l'air, le vélo apparaît comme une solution propre et silencieuse. Enfin, la crise sanitaire a conduit beaucoup de personnes à éviter les transports en commun et à redécouvrir le plaisir de pédaler.\nLe développement du vélo électrique a aussi joué un rôle décisif. Grâce à l'assistance, des personnes qui se sentaient incapables d'affronter une côte ou une longue distance peuvent désormais rouler sans effort excessif. Le marché a explosé : les ventes ont été multipliées par dix en dix ans.\nPourtant, tout n'est pas parfait. Les cyclistes se plaignent du manque de stationnements sécurisés et du risque de vol, qui reste élevé. Les conflits avec les automobilistes et les piétons sont fréquents, notamment aux intersections. Quant aux commerçants, certains redoutent que la suppression de places de parking fasse fuir leur clientèle, même si plusieurs études montrent le contraire.\nPour accompagner le mouvement, les villes investissent dans des parkings à vélos, des campagnes de sensibilisation et des aides à l'achat. Les experts estiment que, pour continuer à progresser, il faudra des aménagements continus et sécurisés, car la peur de l'accident reste le premier frein à la pratique.",
+   "qs": [
+    {
+     "q": "De combien le nombre de cyclistes a-t-il évolué en cinq ans ?",
+     "o": [
+      "Il a augmenté de dix pour cent",
+      "Il a doublé",
+      "Il a triplé",
+      "Il a diminué"
+     ],
+     "c": "b",
+     "e": "Les comptages montrent un doublement.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "À quoi le succès du vélo est-il dû ?",
+     "o": [
+      "Au hasard",
+      "À la météo",
+      "À une politique volontariste des municipalités",
+      "À une loi nationale"
+     ],
+     "c": "c",
+     "e": "Le texte l'affirme dès le premier paragraphe.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Quelle est la première raison de l'engouement ?",
+     "o": [
+      "Économique",
+      "Écologique",
+      "Sanitaire",
+      "Culturelle"
+     ],
+     "c": "a",
+     "e": "Le vélo coûte moins cher que la voiture.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Quel effet a eu la crise sanitaire ?",
+     "o": [
+      "Elle a freiné le vélo",
+      "Elle a poussé à éviter les transports en commun",
+      "Elle a fermé les pistes",
+      "Elle a baissé les prix"
+     ],
+     "c": "b",
+     "e": "Beaucoup ont redécouvert le plaisir de pédaler.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Que permet le vélo électrique ?",
+     "o": [
+      "De rouler plus vite que les voitures",
+      "De ne plus payer",
+      "D'affronter des côtes et de longues distances sans effort excessif",
+      "De remplacer le métro"
+     ],
+     "c": "c",
+     "e": "L'assistance rend le vélo accessible à plus de personnes.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Par combien les ventes ont-elles été multipliées en dix ans ?",
+     "o": [
+      "Par dix",
+      "Par deux",
+      "Par cinq",
+      "Par cent"
+     ],
+     "c": "a",
+     "e": "Le marché a littéralement explosé.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Quel problème les cyclistes signalent-ils ?",
+     "o": [
+      "Le manque de pistes",
+      "Le manque de stationnements sécurisés et le vol",
+      "Le prix des vélos",
+      "Le bruit"
+     ],
+     "c": "b",
+     "e": "Le risque de vol reste élevé.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Que redoutent certains commerçants ?",
+     "o": [
+      "Une baisse des prix",
+      "Un manque de livraisons",
+      "Que la suppression de places de parking fasse fuir la clientèle",
+      "Une hausse des loyers"
+     ],
+     "c": "c",
+     "e": "Plusieurs études montrent pourtant le contraire.",
+     "t": "inference"
+    },
+    {
+     "q": "Que font les villes pour accompagner le mouvement ?",
+     "o": [
+      "Elles investissent dans des parkings à vélos et des aides à l'achat",
+      "Elles interdisent la voiture",
+      "Elles baissent les impôts",
+      "Elles ferment des routes"
+     ],
+     "c": "a",
+     "e": "Le texte donne plusieurs exemples d'actions.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Quel est le premier frein à la pratique du vélo selon les experts ?",
+     "o": [
+      "Le prix",
+      "La peur de l'accident",
+      "La météo",
+      "La fatigue"
+     ],
+     "c": "b",
+     "e": "C'est la conclusion de l'article.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Quelle est l'idée principale du texte ?",
+     "o": [
+      "Le vélo est un loisir",
+      "Le vélo est dangereux",
+      "Le vélo progresse en ville mais nécessite des aménagements sécurisés",
+      "Le vélo remplace la voiture"
+     ],
+     "c": "c",
+     "e": "Résume succès, limites et solutions.",
+     "t": "main_idea"
+    }
+   ]
+  },
+  {
+   "key": "r2",
+   "title": "Exercice 2 : Les langues régionales doivent-elles être enseignées à l'école ?",
+   "passage": "Le breton, l'alsacien, le basque, le corse... La France compte une dizaine de langues régionales, parlées par un nombre de plus en plus restreint de locuteurs. Faut-il, pour les sauver, les enseigner à l'école publique ? La question divise.\nPour ses défenseurs, la réponse est oui. Une langue qui n'est plus transmise dans les familles disparaît en quelques générations, et l'école est l'un des rares lieux où elle peut survivre. Ils soulignent aussi que ces langues portent une culture, une histoire, une manière de voir le monde qui constituent un patrimoine collectif. Des études montrent par ailleurs que les enfants bilingues obtiennent souvent de meilleurs résultats dans l'apprentissage des langues étrangères, ce qui plaide en faveur d'un enseignement précoce.\nLes sceptiques font valoir d'autres arguments. Le temps scolaire est limité, et consacrer des heures aux langues régionales risque de se faire au détriment des mathématiques ou de l'anglais, jugé plus utile pour l'avenir professionnel. Certains craignent également que cet enseignement ne coûte cher, alors que le manque d'enseignants qualifiés est déjà un problème. Enfin, ils rappellent que la langue française, symbole de l'unité nationale, a été construite contre les particularismes, et qu'il faut éviter de diviser.\nDans les faits, l'enseignement des langues régionales existe déjà, de façon facultative, dans certaines académies, avec des classes bilingues dont le succès est réel. Le nombre d'élèves concernés progresse légèrement chaque année, mais reste modeste.\nUne solution de compromis serait de proposer cet enseignement à ceux qui le souhaitent, sans l'imposer à tous, tout en formant davantage d'enseignants et en valorisant ces langues dans la vie publique. Reste à savoir si les moyens budgétaires seront à la hauteur de l'ambition.",
+   "qs": [
+    {
+     "q": "Que se passe-t-il quand une langue n'est plus transmise dans les familles ?",
+     "o": [
+      "Elle se renforce",
+      "Elle disparaît en quelques générations",
+      "Elle change",
+      "Elle se diffuse"
+     ],
+     "c": "b",
+     "e": "C'est l'argument de ses défenseurs.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Que portent les langues régionales selon leurs défenseurs ?",
+     "o": [
+      "Une culture et une histoire, un patrimoine collectif",
+      "Une idéologie politique",
+      "Un handicap",
+      "Un coût"
+     ],
+     "c": "a",
+     "e": "Ils parlent d'une manière de voir le monde.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Que montrent certaines études sur les enfants bilingues ?",
+     "o": [
+      "Ils ont plus de difficultés",
+      "Ils sont plus lents",
+      "Ils réussissent souvent mieux dans l'apprentissage des langues étrangères",
+      "Ils lisent moins"
+     ],
+     "c": "c",
+     "e": "Cela plaide pour un enseignement précoce.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Quel risque redoutent les sceptiques ?",
+     "o": [
+      "Un manque de lecture",
+      "Que le temps pris nuise aux mathématiques ou à l'anglais",
+      "Une baisse des élèves",
+      "Une hausse des salaires"
+     ],
+     "c": "b",
+     "e": "Le temps scolaire est limité.",
+     "t": "inference"
+    },
+    {
+     "q": "Quel autre problème est mentionné ?",
+     "o": [
+      "Le manque d'enseignants qualifiés",
+      "Le manque d'élèves",
+      "Le manque de livres",
+      "Le manque de classes"
+     ],
+     "c": "a",
+     "e": "Il s'ajoute au coût de l'enseignement.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Que rappellent les sceptiques sur la langue française ?",
+     "o": [
+      "Qu'elle est menacée",
+      "Qu'elle est facile",
+      "Qu'elle symbolise l'unité nationale et s'est construite contre les particularismes",
+      "Qu'elle est régionale"
+     ],
+     "c": "c",
+     "e": "Ils craignent de diviser.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Comment l'enseignement existe-t-il déjà ?",
+     "o": [
+      "De façon obligatoire",
+      "De façon facultative dans certaines académies",
+      "Dans toutes les écoles",
+      "Seulement à l'université"
+     ],
+     "c": "b",
+     "e": "Il existe des classes bilingues réussies.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Comment évolue le nombre d'élèves concernés ?",
+     "o": [
+      "Il progresse légèrement mais reste modeste",
+      "Il chute",
+      "Il double",
+      "Il est stable"
+     ],
+     "c": "a",
+     "e": "Le texte parle d'une progression lente.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Quel compromis est proposé ?",
+     "o": [
+      "Imposer à tous",
+      "Proposer cet enseignement à ceux qui le souhaitent",
+      "Le supprimer",
+      "Le payer plus"
+     ],
+     "c": "b",
+     "e": "Il faudrait aussi former plus d'enseignants.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "De quoi dépend le succès de cette solution ?",
+     "o": [
+      "De la volonté des élèves",
+      "De la politique européenne",
+      "Des moyens budgétaires",
+      "De la télévision"
+     ],
+     "c": "c",
+     "e": "La dernière phrase pose la question des budgets.",
+     "t": "inference"
+    },
+    {
+     "q": "Quel est le but de l'auteur ?",
+     "o": [
+      "Exposer un débat en présentant les deux positions",
+      "Défendre les langues régionales",
+      "Les critiquer",
+      "Promouvoir l'anglais"
+     ],
+     "c": "a",
+     "e": "Le texte reste équilibré avant de proposer un compromis.",
+     "t": "author_purpose"
+    }
+   ]
+  }
+ ]
+}

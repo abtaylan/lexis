@@ -1,0 +1,502 @@
+{
+ "groups": [
+  {
+   "key": "l1",
+   "title": "Tarea 1: Diálogos breves (A1)",
+   "passage": "Diálogo 1. Mujer: ¿Cómo te llamas? Hombre: Me llamo Tomás Ruiz.\nDiálogo 2. Hombre: ¿Qué quieres de postre? Mujer: Un helado de chocolate.\nDiálogo 3. Mujer: ¿Dónde trabajas? Hombre: En un banco, en el centro.\nDiálogo 4. Hombre: ¿Cuánto tiempo tardas en llegar? Mujer: Media hora en metro.\nDiálogo 5. Mujer: ¿Cuándo es la fiesta? Hombre: El sábado a las ocho.",
+   "qs": [
+    {
+     "q": "Diálogo 1: ¿Cómo se llama el hombre?",
+     "o": [
+      "Tomás Ruiz",
+      "Tomás Pérez",
+      "Pedro Ruiz",
+      "Luis Ruiz"
+     ],
+     "c": "a",
+     "e": "El hombre se presenta con nombre y apellido.",
+     "t": "detail"
+    },
+    {
+     "q": "Diálogo 2: ¿Qué quiere de postre la mujer?",
+     "o": [
+      "Una tarta",
+      "Un helado de chocolate",
+      "Fruta",
+      "Nada"
+     ],
+     "c": "b",
+     "e": "La mujer pide un helado de sabor chocolate.",
+     "t": "detail"
+    },
+    {
+     "q": "Diálogo 3: ¿Dónde trabaja el hombre?",
+     "o": [
+      "En una escuela",
+      "En un hospital",
+      "En un banco",
+      "En una tienda"
+     ],
+     "c": "c",
+     "e": "El hombre trabaja en un banco del centro.",
+     "t": "detail"
+    },
+    {
+     "q": "Diálogo 4: ¿Cuánto tarda la mujer en llegar?",
+     "o": [
+      "Media hora",
+      "Una hora",
+      "Diez minutos",
+      "Dos horas"
+     ],
+     "c": "a",
+     "e": "La mujer tarda media hora en metro.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Diálogo 5: ¿Cuándo es la fiesta?",
+     "o": [
+      "El viernes",
+      "El sábado a las ocho",
+      "El domingo",
+      "El lunes"
+     ],
+     "c": "b",
+     "e": "El hombre indica el día y la hora de la fiesta.",
+     "t": "numbers_dates"
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "Tarea 2: Conversación sobre un cumpleaños (A2)",
+   "passage": "Rosa: Hola, Mario. El sábado es el cumpleaños de Teresa. ¿Vamos a hacerle una fiesta sorpresa?\nMario: ¡Buena idea! ¿Dónde la hacemos?\nRosa: En mi casa, que tiene un jardín grande. Empezamos a las seis de la tarde. Ella cree que vamos a cenar a las ocho en un restaurante.\nMario: Perfecto. ¿Qué compramos de regalo?\nRosa: He pensado en un libro de fotografía, porque le gusta mucho. Yo pongo diez euros y tú otros diez, ¿vale?\nMario: Vale. Yo me encargo de la tarta. Voy a pedirla de chocolate en la pastelería de la esquina.\nRosa: Genial. Y recuerda: no le digas nada a nadie.\nMario: Tranquila, soy una tumba.",
+   "qs": [
+    {
+     "q": "¿De quién es el cumpleaños?",
+     "o": [
+      "De Rosa",
+      "De Teresa",
+      "De Mario",
+      "De Pedro"
+     ],
+     "c": "b",
+     "e": "La fiesta es para Teresa este sábado.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Dónde harán la fiesta?",
+     "o": [
+      "En la casa de Rosa",
+      "En un restaurante",
+      "En el parque",
+      "En casa de Mario"
+     ],
+     "c": "a",
+     "e": "Rosa tiene un jardín grande.",
+     "t": "detail"
+    },
+    {
+     "q": "¿A qué hora empieza la fiesta?",
+     "o": [
+      "A las ocho",
+      "A las cuatro",
+      "A las seis de la tarde",
+      "A las diez"
+     ],
+     "c": "c",
+     "e": "Teresa cree que cenará a las ocho en un restaurante.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "¿Qué regalo comprarán?",
+     "o": [
+      "Un perfume",
+      "Un libro de fotografía",
+      "Una bolsa",
+      "Una joya"
+     ],
+     "c": "b",
+     "e": "Rosa piensa que le gustará mucho.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Qué se encargará de comprar Mario?",
+     "o": [
+      "La tarta de chocolate",
+      "Los globos",
+      "La comida",
+      "La bebida"
+     ],
+     "c": "a",
+     "e": "La pedirá en la pastelería de la esquina.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l3",
+   "title": "Tarea 3: Entrevista a un arquitecto (B1)",
+   "passage": "Periodista: Hoy hablamos con Javier Ortega, arquitecto especializado en edificios sostenibles. Javier, ¿qué significa construir de manera sostenible?\nJavier: Significa diseñar edificios que consuman poca energía, usen materiales de bajo impacto y se integren en su entorno. Por ejemplo, orientar las ventanas hacia el sur para aprovechar la luz del sol en invierno.\nPeriodista: ¿Es más caro?\nJavier: Al principio, entre un cinco y un diez por ciento más. Pero el ahorro en facturas de energía compensa la diferencia en unos ocho años.\nPeriodista: ¿Qué materiales utilizan?\nJavier: Madera certificada, corcho, lana de oveja como aislante y hormigón reciclado. En mi último proyecto, una escuela, usamos paneles solares y recogemos el agua de lluvia para los baños.\nPeriodista: ¿Qué reacción tienen los clientes?\nJavier: Cada vez más interés. Antes, solo los más concienciados pedían estos edificios. Ahora, muchos lo ven como una inversión.\nPeriodista: ¿Qué consejo daría a quien quiera reformar su casa?\nJavier: Que empiece por el aislamiento de ventanas y techos. Es lo que más ahorro produce por euro invertido.",
+   "qs": [
+    {
+     "q": "¿Qué significa construir de manera sostenible?",
+     "o": [
+      "Diseñar edificios que consuman poca energía y se integren en su entorno",
+      "Construir rápido",
+      "Construir alto",
+      "Construir barato"
+     ],
+     "c": "a",
+     "e": "Es la definición del arquitecto.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Cuánto más caro es al principio?",
+     "o": [
+      "Entre un uno y un dos por ciento",
+      "Entre un cinco y un diez por ciento",
+      "Un cincuenta por ciento",
+      "El doble"
+     ],
+     "c": "b",
+     "e": "El arquitecto da esa horquilla de precio.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "¿En cuántos años se compensa la diferencia?",
+     "o": [
+      "En dos",
+      "En cinco",
+      "En unos ocho",
+      "En veinte"
+     ],
+     "c": "c",
+     "e": "El ahorro en facturas amortiza el sobrecoste.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "¿Qué elementos tiene la escuela de su último proyecto?",
+     "o": [
+      "Paneles solares y recogida de agua de lluvia",
+      "Aire acondicionado",
+      "Piscina",
+      "Ascensor"
+     ],
+     "c": "a",
+     "e": "Los usan en los baños y la energía.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Cómo ha cambiado la reacción de los clientes?",
+     "o": [
+      "Hay menos interés",
+      "Muchos lo ven ahora como una inversión",
+      "Nadie lo pide",
+      "Solo piden diseño"
+     ],
+     "c": "b",
+     "e": "Antes solo los concienciados lo pedían.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Qué consejo da para reformar una casa?",
+     "o": [
+      "Cambiar los muebles",
+      "Pintar",
+      "Empezar por el aislamiento de ventanas y techos",
+      "Poner una piscina"
+     ],
+     "c": "c",
+     "e": "Es lo que más ahorro produce por euro.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l4",
+   "title": "Tarea 4: Programa de radio sobre las redes sociales y los adolescentes (B2)",
+   "passage": "Presentador: Hoy analizamos un tema que preocupa a muchas familias: el uso de las redes sociales por parte de los adolescentes. Según una encuesta, los jóvenes de entre trece y diecisiete años pasan, de media, más de tres horas diarias en estas plataformas.\nPsicóloga: Es una cifra elevada, pero conviene matizar. No todo el uso es igual. Hay adolescentes que utilizan las redes para mantener amistades, aprender cosas nuevas o expresar su creatividad. El problema aparece cuando el tiempo desplaza otras actividades, como el sueño, el estudio o el contacto cara a cara.\nPresentador: ¿Qué señales deben preocupar a los padres?\nPsicóloga: Los cambios bruscos de humor, el aislamiento, el descenso del rendimiento escolar o la ansiedad cuando no pueden consultar el teléfono. Si se dan varias a la vez, conviene hablar con el adolescente con calma, sin reproches.\nPresentador: ¿Y qué pueden hacer las familias?\nPsicóloga: Establecer normas claras y pactadas, como no usar el móvil durante las comidas o por la noche en la habitación. Y, sobre todo, dar ejemplo: los jóvenes imitan lo que ven, no lo que se les dice.",
+   "qs": [
+    {
+     "q": "¿Cuántas horas diarias pasan los jóvenes en las redes, de media?",
+     "o": [
+      "Una",
+      "Más de tres",
+      "Diez",
+      "Menos de una"
+     ],
+     "c": "b",
+     "e": "La encuesta se refiere a jóvenes de trece a diecisiete años.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "¿Para qué usan las redes algunos adolescentes?",
+     "o": [
+      "Para mantener amistades, aprender y expresar su creatividad",
+      "Solo para jugar",
+      "Para trabajar",
+      "Para vender"
+     ],
+     "c": "a",
+     "e": "La psicóloga reconoce usos positivos.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Cuándo aparece el problema?",
+     "o": [
+      "Cuando usan mucho el ordenador",
+      "Cuando hay wifi",
+      "Cuando el tiempo desplaza otras actividades como el sueño o el estudio",
+      "Cuando salen"
+     ],
+     "c": "c",
+     "e": "Es lo que preocupa a la psicóloga.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Qué señales deben preocupar a los padres?",
+     "o": [
+      "La alegría y el deporte",
+      "Cambios de humor, aislamiento y descenso escolar",
+      "Dormir bien",
+      "Comer bien"
+     ],
+     "c": "b",
+     "e": "La psicóloga enumera varias señales.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Cómo conviene hablar con el adolescente?",
+     "o": [
+      "Con calma y sin reproches",
+      "Con enfado",
+      "Con castigo",
+      "Con prohibiciones"
+     ],
+     "c": "a",
+     "e": "Es su consejo ante varias señales.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Qué consejo da a las familias?",
+     "o": [
+      "Prohibir todo",
+      "Comprar móviles",
+      "Establecer normas pactadas y dar ejemplo",
+      "Ignorar el tema"
+     ],
+     "c": "c",
+     "e": "Los jóvenes imitan lo que ven.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l5",
+   "title": "Tarea 5: Presentación sobre el cine español (B2)",
+   "passage": "Buenas tardes. Hoy quiero hablarles del cine español, que en las últimas décadas ha alcanzado un reconocimiento internacional notable. Todo comenzó a mediados del siglo veinte con directores como Luis Buñuel, cuyas películas surrealistas influyeron en cineastas de todo el mundo. Más tarde, en los años ochenta, apareció una generación que, con Pedro Almodóvar a la cabeza, mostró una España en plena transformación.\nAlmodóvar es, sin duda, el director español más conocido fuera de nuestras fronteras. Sus películas combinan melodrama, humor y colores intensos, y han ganado varios premios Óscar. Pero el cine español no se limita a él. En los últimos años han destacado otras voces, como la de Alejandro Amenábar, con sus thrillers psicológicos, o Isabel Coixet, que ha dirigido tanto en España como en el extranjero.\nUna característica de nuestro cine es su diversidad: va desde comedias populares hasta dramas sociales y películas de terror que triunfan en festivales. Además, cada vez más producciones españolas llegan a las plataformas de streaming, lo que les permite alcanzar audiencias globales.\nSin embargo, la industria afronta desafíos, como la dependencia de las ayudas públicas y la dificultad para competir con grandes producciones extranjeras. Aun así, el talento y la creatividad de sus profesionales hacen prever un futuro prometedor. Muchas gracias.",
+   "qs": [
+    {
+     "q": "¿Cuándo comenzó el reconocimiento internacional del cine español, según el orador?",
+     "o": [
+      "A mediados del siglo veinte con directores como Buñuel",
+      "En el siglo veintiuno",
+      "En los años noventa",
+      "Hace diez años"
+     ],
+     "c": "a",
+     "e": "Menciona a Luis Buñuel y el surrealismo.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Qué mostró la generación de los ochenta?",
+     "o": [
+      "Una España en guerra",
+      "Una España en plena transformación",
+      "Una España rural",
+      "Una España antigua"
+     ],
+     "c": "b",
+     "e": "Pedro Almodóvar la encabezó.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Cómo son las películas de Almodóvar?",
+     "o": [
+      "Muy serias",
+      "Sin color",
+      "Combinan melodrama, humor y colores intensos",
+      "Silenciosas"
+     ],
+     "c": "c",
+     "e": "El orador las describe así.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Qué tipo de películas dirige Amenábar?",
+     "o": [
+      "Thrillers psicológicos",
+      "Comedias",
+      "Dibujos animados",
+      "Documentales"
+     ],
+     "c": "a",
+     "e": "Es la característica que se le atribuye.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Qué caracteriza al cine español?",
+     "o": [
+      "Su uniformidad",
+      "Su diversidad",
+      "Su brevedad",
+      "Su precio"
+     ],
+     "c": "b",
+     "e": "Va de las comedias al terror.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Qué ayuda a alcanzar audiencias globales?",
+     "o": [
+      "La televisión",
+      "Los cines",
+      "Las plataformas de streaming",
+      "Los libros"
+     ],
+     "c": "c",
+     "e": "Las producciones españolas llegan a ellas.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Qué desafío afronta la industria?",
+     "o": [
+      "La dependencia de las ayudas públicas y la competencia extranjera",
+      "La falta de actores",
+      "La falta de salas",
+      "La censura"
+     ],
+     "c": "a",
+     "e": "Se mencionan dos desafíos.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Cuál es la idea principal?",
+     "o": [
+      "El cine español es solo Almodóvar",
+      "El cine español tiene reconocimiento y diversidad, pero afronta desafíos",
+      "El cine español está en crisis",
+      "El cine español no existe"
+     ],
+     "c": "b",
+     "e": "Resume el recorrido y los retos.",
+     "t": "main_idea"
+    }
+   ]
+  },
+  {
+   "key": "l6",
+   "title": "Tarea 6: Conferencia sobre el envejecimiento (C1)",
+   "passage": "Buenos días. Quisiera hablarles hoy de una de las transformaciones sociales más profundas de nuestro tiempo: el envejecimiento de la población. En España, las personas mayores de sesenta y cinco años representan ya casi una quinta parte de la población, y las proyecciones indican que esa proporción seguirá aumentando durante las próximas décadas.\nEsta realidad suele presentarse como un problema, y es cierto que plantea desafíos importantes: la sostenibilidad de las pensiones, la presión sobre los servicios sanitarios y la necesidad de cuidados de larga duración. Sin embargo, conviene evitar una visión puramente catastrofista. El aumento de la esperanza de vida es, en sí mismo, uno de los grandes logros de la sociedad moderna, y muchas personas mayores disfrutan hoy de una vida activa y saludable durante bastantes años más que sus abuelos.\nLo que se requiere es repensar nuestras instituciones. Por ejemplo, el modelo tradicional que concentra la formación al principio de la vida, el trabajo en el centro y el descanso al final resulta cada vez menos adecuado. Algunos expertos proponen itinerarios vitales más flexibles, con formación continua, jubilaciones graduales y oportunidades para que los mayores sigan aportando su experiencia, por ejemplo mediante la mentoría o el voluntariado.\nAsimismo, es fundamental combatir el edadismo, es decir, los prejuicios hacia las personas por su edad, que limitan sus oportunidades y su bienestar. En definitiva, el desafío no es tanto envejecer como construir una sociedad en la que todas las edades tengan un lugar. Muchas gracias.",
+   "qs": [
+    {
+     "q": "¿Qué proporción de la población española tiene más de sesenta y cinco años?",
+     "o": [
+      "Una décima parte",
+      "Casi una quinta parte",
+      "La mitad",
+      "Una tercera parte"
+     ],
+     "c": "b",
+     "e": "El orador da una cifra aproximada y creciente.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "¿Qué desafíos plantea el envejecimiento?",
+     "o": [
+      "Pensiones, servicios sanitarios y cuidados de larga duración",
+      "Falta de turistas",
+      "Falta de trabajo",
+      "Exceso de natalidad"
+     ],
+     "c": "a",
+     "e": "El orador enumera tres desafíos.",
+     "t": "detail"
+    },
+    {
+     "q": "¿Cómo ve el orador el aumento de la esperanza de vida?",
+     "o": [
+      "Como una catástrofe",
+      "Como un problema",
+      "Como uno de los grandes logros de la sociedad moderna",
+      "Como una moda"
+     ],
+     "c": "c",
+     "e": "Rechaza una visión puramente catastrofista.",
+     "t": "inference"
+    },
+    {
+     "q": "¿Qué modelo considera cada vez menos adecuado?",
+     "o": [
+      "El modelo de formación, trabajo y descanso concentrados en etapas fijas",
+      "El modelo familiar",
+      "El modelo político",
+      "El modelo escolar"
+     ],
+     "c": "b",
+     "e": "Describe el esquema de tres etapas.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué proponen algunos expertos?",
+     "o": [
+      "Itinerarios vitales flexibles, formación continua y jubilaciones graduales",
+      "Jubilar antes",
+      "Prohibir trabajar",
+      "Cerrar hospitales"
+     ],
+     "c": "a",
+     "e": "Es la idea de repensar las instituciones.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué ejemplo da de cómo los mayores pueden seguir aportando?",
+     "o": [
+      "Viajando",
+      "Estudiando",
+      "Mediante la mentoría o el voluntariado",
+      "Descansando"
+     ],
+     "c": "c",
+     "e": "Los menciona como oportunidades.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Qué es el edadismo?",
+     "o": [
+      "El culto a la edad",
+      "Los prejuicios hacia las personas por su edad",
+      "La esperanza de vida",
+      "Un tipo de pensión"
+     ],
+     "c": "b",
+     "e": "El orador lo define al combatirlo.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "¿Cuál es la idea principal de la conferencia?",
+     "o": [
+      "El envejecimiento exige repensar las instituciones para una sociedad que incluya todas las edades",
+      "El envejecimiento es una catástrofe",
+      "Los mayores deben trabajar siempre",
+      "No hay nada que hacer"
+     ],
+     "c": "a",
+     "e": "La respuesta correcta resume el mensaje final de la conferencia.",
+     "t": "main_idea"
+    }
+   ]
+  }
+ ]
+}

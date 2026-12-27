@@ -1,0 +1,87 @@
+=== l1 | Tarea 1: Diálogos breves (A1)
+Diálogo 1. Mujer: ¿Cómo te llamas? Hombre: Me llamo Tomás Ruiz.
+Diálogo 2. Hombre: ¿Qué quieres de postre? Mujer: Un helado de chocolate.
+Diálogo 3. Mujer: ¿Dónde trabajas? Hombre: En un banco, en el centro.
+Diálogo 4. Hombre: ¿Cuánto tiempo tardas en llegar? Mujer: Media hora en metro.
+Diálogo 5. Mujer: ¿Cuándo es la fiesta? Hombre: El sábado a las ocho.
+---
+Q|detail|a|Diálogo 1: ¿Cómo se llama el hombre?|Tomás Ruiz|Tomás Pérez|Pedro Ruiz|Luis Ruiz|El hombre se presenta con nombre y apellido.
+Q|detail|b|Diálogo 2: ¿Qué quiere de postre la mujer?|Una tarta|Un helado de chocolate|Fruta|Nada|La mujer pide un helado de sabor chocolate.
+Q|detail|c|Diálogo 3: ¿Dónde trabaja el hombre?|En una escuela|En un hospital|En un banco|En una tienda|El hombre trabaja en un banco del centro.
+Q|numbers_dates|a|Diálogo 4: ¿Cuánto tarda la mujer en llegar?|Media hora|Una hora|Diez minutos|Dos horas|La mujer tarda media hora en metro.
+Q|numbers_dates|b|Diálogo 5: ¿Cuándo es la fiesta?|El viernes|El sábado a las ocho|El domingo|El lunes|El hombre indica el día y la hora de la fiesta.
+=== l2 | Tarea 2: Conversación sobre un cumpleaños (A2)
+Rosa: Hola, Mario. El sábado es el cumpleaños de Teresa. ¿Vamos a hacerle una fiesta sorpresa?
+Mario: ¡Buena idea! ¿Dónde la hacemos?
+Rosa: En mi casa, que tiene un jardín grande. Empezamos a las seis de la tarde. Ella cree que vamos a cenar a las ocho en un restaurante.
+Mario: Perfecto. ¿Qué compramos de regalo?
+Rosa: He pensado en un libro de fotografía, porque le gusta mucho. Yo pongo diez euros y tú otros diez, ¿vale?
+Mario: Vale. Yo me encargo de la tarta. Voy a pedirla de chocolate en la pastelería de la esquina.
+Rosa: Genial. Y recuerda: no le digas nada a nadie.
+Mario: Tranquila, soy una tumba.
+---
+Q|detail|b|¿De quién es el cumpleaños?|De Rosa|De Teresa|De Mario|De Pedro|La fiesta es para Teresa este sábado.
+Q|detail|a|¿Dónde harán la fiesta?|En la casa de Rosa|En un restaurante|En el parque|En casa de Mario|Rosa tiene un jardín grande.
+Q|numbers_dates|c|¿A qué hora empieza la fiesta?|A las ocho|A las cuatro|A las seis de la tarde|A las diez|Teresa cree que cenará a las ocho en un restaurante.
+Q|detail|b|¿Qué regalo comprarán?|Un perfume|Un libro de fotografía|Una bolsa|Una joya|Rosa piensa que le gustará mucho.
+Q|detail|a|¿Qué se encargará de comprar Mario?|La tarta de chocolate|Los globos|La comida|La bebida|La pedirá en la pastelería de la esquina.
+=== l3 | Tarea 3: Entrevista a un arquitecto (B1)
+Periodista: Hoy hablamos con Javier Ortega, arquitecto especializado en edificios sostenibles. Javier, ¿qué significa construir de manera sostenible?
+Javier: Significa diseñar edificios que consuman poca energía, usen materiales de bajo impacto y se integren en su entorno. Por ejemplo, orientar las ventanas hacia el sur para aprovechar la luz del sol en invierno.
+Periodista: ¿Es más caro?
+Javier: Al principio, entre un cinco y un diez por ciento más. Pero el ahorro en facturas de energía compensa la diferencia en unos ocho años.
+Periodista: ¿Qué materiales utilizan?
+Javier: Madera certificada, corcho, lana de oveja como aislante y hormigón reciclado. En mi último proyecto, una escuela, usamos paneles solares y recogemos el agua de lluvia para los baños.
+Periodista: ¿Qué reacción tienen los clientes?
+Javier: Cada vez más interés. Antes, solo los más concienciados pedían estos edificios. Ahora, muchos lo ven como una inversión.
+Periodista: ¿Qué consejo daría a quien quiera reformar su casa?
+Javier: Que empiece por el aislamiento de ventanas y techos. Es lo que más ahorro produce por euro invertido.
+---
+Q|detail|a|¿Qué significa construir de manera sostenible?|Diseñar edificios que consuman poca energía y se integren en su entorno|Construir rápido|Construir alto|Construir barato|Es la definición del arquitecto.
+Q|numbers_dates|b|¿Cuánto más caro es al principio?|Entre un uno y un dos por ciento|Entre un cinco y un diez por ciento|Un cincuenta por ciento|El doble|El arquitecto da esa horquilla de precio.
+Q|numbers_dates|c|¿En cuántos años se compensa la diferencia?|En dos|En cinco|En unos ocho|En veinte|El ahorro en facturas amortiza el sobrecoste.
+Q|detail|a|¿Qué elementos tiene la escuela de su último proyecto?|Paneles solares y recogida de agua de lluvia|Aire acondicionado|Piscina|Ascensor|Los usan en los baños y la energía.
+Q|detail|b|¿Cómo ha cambiado la reacción de los clientes?|Hay menos interés|Muchos lo ven ahora como una inversión|Nadie lo pide|Solo piden diseño|Antes solo los concienciados lo pedían.
+Q|detail|c|¿Qué consejo da para reformar una casa?|Cambiar los muebles|Pintar|Empezar por el aislamiento de ventanas y techos|Poner una piscina|Es lo que más ahorro produce por euro.
+=== l4 | Tarea 4: Programa de radio sobre las redes sociales y los adolescentes (B2)
+Presentador: Hoy analizamos un tema que preocupa a muchas familias: el uso de las redes sociales por parte de los adolescentes. Según una encuesta, los jóvenes de entre trece y diecisiete años pasan, de media, más de tres horas diarias en estas plataformas.
+Psicóloga: Es una cifra elevada, pero conviene matizar. No todo el uso es igual. Hay adolescentes que utilizan las redes para mantener amistades, aprender cosas nuevas o expresar su creatividad. El problema aparece cuando el tiempo desplaza otras actividades, como el sueño, el estudio o el contacto cara a cara.
+Presentador: ¿Qué señales deben preocupar a los padres?
+Psicóloga: Los cambios bruscos de humor, el aislamiento, el descenso del rendimiento escolar o la ansiedad cuando no pueden consultar el teléfono. Si se dan varias a la vez, conviene hablar con el adolescente con calma, sin reproches.
+Presentador: ¿Y qué pueden hacer las familias?
+Psicóloga: Establecer normas claras y pactadas, como no usar el móvil durante las comidas o por la noche en la habitación. Y, sobre todo, dar ejemplo: los jóvenes imitan lo que ven, no lo que se les dice.
+---
+Q|numbers_dates|b|¿Cuántas horas diarias pasan los jóvenes en las redes, de media?|Una|Más de tres|Diez|Menos de una|La encuesta se refiere a jóvenes de trece a diecisiete años.
+Q|detail|a|¿Para qué usan las redes algunos adolescentes?|Para mantener amistades, aprender y expresar su creatividad|Solo para jugar|Para trabajar|Para vender|La psicóloga reconoce usos positivos.
+Q|detail|c|¿Cuándo aparece el problema?|Cuando usan mucho el ordenador|Cuando hay wifi|Cuando el tiempo desplaza otras actividades como el sueño o el estudio|Cuando salen|Es lo que preocupa a la psicóloga.
+Q|detail|b|¿Qué señales deben preocupar a los padres?|La alegría y el deporte|Cambios de humor, aislamiento y descenso escolar|Dormir bien|Comer bien|La psicóloga enumera varias señales.
+Q|detail|a|¿Cómo conviene hablar con el adolescente?|Con calma y sin reproches|Con enfado|Con castigo|Con prohibiciones|Es su consejo ante varias señales.
+Q|detail|c|¿Qué consejo da a las familias?|Prohibir todo|Comprar móviles|Establecer normas pactadas y dar ejemplo|Ignorar el tema|Los jóvenes imitan lo que ven.
+=== l5 | Tarea 5: Presentación sobre el cine español (B2)
+Buenas tardes. Hoy quiero hablarles del cine español, que en las últimas décadas ha alcanzado un reconocimiento internacional notable. Todo comenzó a mediados del siglo veinte con directores como Luis Buñuel, cuyas películas surrealistas influyeron en cineastas de todo el mundo. Más tarde, en los años ochenta, apareció una generación que, con Pedro Almodóvar a la cabeza, mostró una España en plena transformación.
+Almodóvar es, sin duda, el director español más conocido fuera de nuestras fronteras. Sus películas combinan melodrama, humor y colores intensos, y han ganado varios premios Óscar. Pero el cine español no se limita a él. En los últimos años han destacado otras voces, como la de Alejandro Amenábar, con sus thrillers psicológicos, o Isabel Coixet, que ha dirigido tanto en España como en el extranjero.
+Una característica de nuestro cine es su diversidad: va desde comedias populares hasta dramas sociales y películas de terror que triunfan en festivales. Además, cada vez más producciones españolas llegan a las plataformas de streaming, lo que les permite alcanzar audiencias globales.
+Sin embargo, la industria afronta desafíos, como la dependencia de las ayudas públicas y la dificultad para competir con grandes producciones extranjeras. Aun así, el talento y la creatividad de sus profesionales hacen prever un futuro prometedor. Muchas gracias.
+---
+Q|detail|a|¿Cuándo comenzó el reconocimiento internacional del cine español, según el orador?|A mediados del siglo veinte con directores como Buñuel|En el siglo veintiuno|En los años noventa|Hace diez años|Menciona a Luis Buñuel y el surrealismo.
+Q|detail|b|¿Qué mostró la generación de los ochenta?|Una España en guerra|Una España en plena transformación|Una España rural|Una España antigua|Pedro Almodóvar la encabezó.
+Q|detail|c|¿Cómo son las películas de Almodóvar?|Muy serias|Sin color|Combinan melodrama, humor y colores intensos|Silenciosas|El orador las describe así.
+Q|detail|a|¿Qué tipo de películas dirige Amenábar?|Thrillers psicológicos|Comedias|Dibujos animados|Documentales|Es la característica que se le atribuye.
+Q|detail|b|¿Qué caracteriza al cine español?|Su uniformidad|Su diversidad|Su brevedad|Su precio|Va de las comedias al terror.
+Q|detail|c|¿Qué ayuda a alcanzar audiencias globales?|La televisión|Los cines|Las plataformas de streaming|Los libros|Las producciones españolas llegan a ellas.
+Q|detail|a|¿Qué desafío afronta la industria?|La dependencia de las ayudas públicas y la competencia extranjera|La falta de actores|La falta de salas|La censura|Se mencionan dos desafíos.
+Q|main_idea|b|¿Cuál es la idea principal?|El cine español es solo Almodóvar|El cine español tiene reconocimiento y diversidad, pero afronta desafíos|El cine español está en crisis|El cine español no existe|Resume el recorrido y los retos.
+=== l6 | Tarea 6: Conferencia sobre el envejecimiento (C1)
+Buenos días. Quisiera hablarles hoy de una de las transformaciones sociales más profundas de nuestro tiempo: el envejecimiento de la población. En España, las personas mayores de sesenta y cinco años representan ya casi una quinta parte de la población, y las proyecciones indican que esa proporción seguirá aumentando durante las próximas décadas.
+Esta realidad suele presentarse como un problema, y es cierto que plantea desafíos importantes: la sostenibilidad de las pensiones, la presión sobre los servicios sanitarios y la necesidad de cuidados de larga duración. Sin embargo, conviene evitar una visión puramente catastrofista. El aumento de la esperanza de vida es, en sí mismo, uno de los grandes logros de la sociedad moderna, y muchas personas mayores disfrutan hoy de una vida activa y saludable durante bastantes años más que sus abuelos.
+Lo que se requiere es repensar nuestras instituciones. Por ejemplo, el modelo tradicional que concentra la formación al principio de la vida, el trabajo en el centro y el descanso al final resulta cada vez menos adecuado. Algunos expertos proponen itinerarios vitales más flexibles, con formación continua, jubilaciones graduales y oportunidades para que los mayores sigan aportando su experiencia, por ejemplo mediante la mentoría o el voluntariado.
+Asimismo, es fundamental combatir el edadismo, es decir, los prejuicios hacia las personas por su edad, que limitan sus oportunidades y su bienestar. En definitiva, el desafío no es tanto envejecer como construir una sociedad en la que todas las edades tengan un lugar. Muchas gracias.
+---
+Q|numbers_dates|b|¿Qué proporción de la población española tiene más de sesenta y cinco años?|Una décima parte|Casi una quinta parte|La mitad|Una tercera parte|El orador da una cifra aproximada y creciente.
+Q|detail|a|¿Qué desafíos plantea el envejecimiento?|Pensiones, servicios sanitarios y cuidados de larga duración|Falta de turistas|Falta de trabajo|Exceso de natalidad|El orador enumera tres desafíos.
+Q|inference|c|¿Cómo ve el orador el aumento de la esperanza de vida?|Como una catástrofe|Como un problema|Como uno de los grandes logros de la sociedad moderna|Como una moda|Rechaza una visión puramente catastrofista.
+Q|mcq_detail|b|¿Qué modelo considera cada vez menos adecuado?|El modelo de formación, trabajo y descanso concentrados en etapas fijas|El modelo familiar|El modelo político|El modelo escolar|Describe el esquema de tres etapas.
+Q|mcq_detail|a|¿Qué proponen algunos expertos?|Itinerarios vitales flexibles, formación continua y jubilaciones graduales|Jubilar antes|Prohibir trabajar|Cerrar hospitales|Es la idea de repensar las instituciones.
+Q|mcq_detail|c|¿Qué ejemplo da de cómo los mayores pueden seguir aportando?|Viajando|Estudiando|Mediante la mentoría o el voluntariado|Descansando|Los menciona como oportunidades.
+Q|mcq_detail|b|¿Qué es el edadismo?|El culto a la edad|Los prejuicios hacia las personas por su edad|La esperanza de vida|Un tipo de pensión|El orador lo define al combatirlo.
+Q|main_idea|a|¿Cuál es la idea principal de la conferencia?|El envejecimiento exige repensar las instituciones para una sociedad que incluya todas las edades|El envejecimiento es una catástrofe|Los mayores deben trabajar siempre|No hay nada que hacer|La respuesta correcta resume el mensaje final de la conferencia.

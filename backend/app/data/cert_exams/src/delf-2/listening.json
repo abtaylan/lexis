@@ -1,0 +1,258 @@
+{
+ "groups": [
+  {
+   "key": "l1",
+   "title": "Exercice 1 : Interview d'un astronaute",
+   "passage": "Journaliste : Bonjour Thomas. Vous êtes ingénieur et astronaute. Comment en êtes-vous arrivé là ?\nThomas : Par la passion des étoiles depuis l'enfance. À huit ans, j'ai reçu un télescope et je passais mes soirées à observer la Lune. J'ai fait une école d'ingénieur, puis j'ai travaillé six ans dans l'aéronautique avant de postuler à l'Agence spatiale européenne. Sur plusieurs milliers de candidats, seuls cinq ont été retenus.\nJournaliste : Comment s'est passé l'entraînement ?\nThomas : Il dure plusieurs années. On apprend la médecine de base, le pilotage, le russe, la plongée pour simuler l'apesanteur, et même la réparation de pannes. Le plus dur, c'est la préparation psychologique : il faut vivre six mois à six dans un espace réduit, sans pouvoir s'isoler.\nJournaliste : Qu'avez-vous ressenti en voyant la Terre depuis l'espace ?\nThomas : Une émotion immense. On voit à quel point l'atmosphère est fine, comme une fine pellicule bleue. On prend conscience de la fragilité de notre planète. C'est pour cela que beaucoup d'astronautes deviennent des défenseurs de l'environnement.\nJournaliste : Que vous a manqué le plus là-haut ?\nThomas : La famille, bien sûr, mais aussi des choses simples : l'odeur de la terre après la pluie, une promenade dans un parc. Je suis resté six mois sans sentir le vent.\nJournaliste : Un conseil pour les jeunes qui rêvent de ce métier ?\nThomas : Faire des études scientifiques solides, apprendre des langues et rester curieux. Et ne pas renoncer au premier échec : j'ai été refusé deux fois avant d'être pris.",
+   "qs": [
+    {
+     "q": "Qu'est-ce qui a éveillé la passion de Thomas pour l'espace ?",
+     "o": [
+      "Un télescope reçu à huit ans",
+      "Un film",
+      "Un voyage",
+      "Un livre"
+     ],
+     "c": "a",
+     "e": "Il observait la Lune chaque soir.",
+     "t": "detail"
+    },
+    {
+     "q": "Combien d'années a-t-il travaillé dans l'aéronautique ?",
+     "o": [
+      "Deux",
+      "Six",
+      "Dix",
+      "Quinze"
+     ],
+     "c": "b",
+     "e": "Il a postulé ensuite à l'Agence spatiale européenne.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Combien de candidats ont été retenus ?",
+     "o": [
+      "Un",
+      "Deux",
+      "Cinq",
+      "Dix"
+     ],
+     "c": "c",
+     "e": "Il y avait plusieurs milliers de candidats.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Qu'apprend-on pendant l'entraînement ?",
+     "o": [
+      "La médecine de base, le pilotage, le russe et la plongée",
+      "La cuisine",
+      "La musique",
+      "La peinture"
+     ],
+     "c": "a",
+     "e": "Il dure plusieurs années.",
+     "t": "detail"
+    },
+    {
+     "q": "Qu'y a-t-il de plus difficile dans l'entraînement ?",
+     "o": [
+      "La plongée",
+      "La préparation psychologique",
+      "Le russe",
+      "Le pilotage"
+     ],
+     "c": "b",
+     "e": "Il faut vivre six mois dans un espace réduit.",
+     "t": "detail"
+    },
+    {
+     "q": "Qu'a-t-il ressenti en voyant la Terre ?",
+     "o": [
+      "De la peur",
+      "De l'ennui",
+      "Une émotion immense face à la fragilité de la planète",
+      "De la fatigue"
+     ],
+     "c": "c",
+     "e": "L'atmosphère lui a paru très fine.",
+     "t": "detail"
+    },
+    {
+     "q": "Que deviennent beaucoup d'astronautes ?",
+     "o": [
+      "Des défenseurs de l'environnement",
+      "Des pilotes",
+      "Des écrivains",
+      "Des professeurs"
+     ],
+     "c": "a",
+     "e": "Ils prennent conscience de la fragilité de la Terre.",
+     "t": "detail"
+    },
+    {
+     "q": "Que lui a manqué dans l'espace ?",
+     "o": [
+      "La nourriture",
+      "Des choses simples comme l'odeur de la terre ou le vent",
+      "La musique",
+      "Le travail"
+     ],
+     "c": "b",
+     "e": "Il cite aussi sa famille.",
+     "t": "detail"
+    },
+    {
+     "q": "Combien de fois a-t-il été refusé avant d'être pris ?",
+     "o": [
+      "Une fois",
+      "Trois fois",
+      "Deux fois",
+      "Jamais"
+     ],
+     "c": "c",
+     "e": "Il conseille de ne pas renoncer au premier échec.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Quel message final donne-t-il aux jeunes ?",
+     "o": [
+      "Étudier les sciences, apprendre des langues, rester curieux et persévérer",
+      "Se dépêcher",
+      "Éviter les langues",
+      "Renoncer rapidement"
+     ],
+     "c": "a",
+     "e": "Il résume ses conseils à la fin.",
+     "t": "main_idea"
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "Exercice 2 : Chronique radio sur la lecture",
+   "passage": "Présentateur : Dans notre chronique du matin, nous parlons de lecture. Un sondage publié cette semaine révèle que les Français lisent en moyenne dix-sept livres par an, un chiffre stable depuis cinq ans. Écoutons notre chroniqueuse Léa.\nLéa : Merci. Derrière cette moyenne, il y a de grandes différences. Les femmes lisent davantage que les hommes, et les plus de soixante ans lisent plus que les jeunes. Mais, surprise : la lecture sur écran progresse. Un lecteur sur cinq utilise désormais une liseuse ou son téléphone pour lire, notamment dans les transports.\nPrésentateur : Les jeunes ne lisent donc plus ?\nLéa : Si, mais autrement. Ils lisent beaucoup de textes courts : messages, articles, fictions publiées en ligne. Et le roman graphique, la bande dessinée, connaissent un succès considérable : les ventes de mangas ont doublé en trois ans. Les libraires l'ont bien compris et créent des rayons dédiés.\nPrésentateur : Qu'est-ce qui empêche les gens de lire ?\nLéa : Le manque de temps arrive en tête des réponses, devant le prix des livres. Beaucoup avouent aussi être distraits par les écrans. Face à cela, certaines entreprises proposent des temps de lecture sur le lieu de travail, pour encourager ce loisir.\nPrésentateur : Un conseil pour se remettre à lire ?\nLéa : Choisir des livres courts qui nous passionnent, lire dix minutes avant de dormir et ne pas se forcer à finir un livre qu'on n'aime pas. Le plaisir doit rester la priorité.",
+   "qs": [
+    {
+     "q": "Combien de livres les Français lisent-ils en moyenne par an ?",
+     "o": [
+      "Sept",
+      "Dix-sept",
+      "Vingt-sept",
+      "Cent"
+     ],
+     "c": "b",
+     "e": "Ce chiffre est stable depuis cinq ans.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Qui lit davantage ?",
+     "o": [
+      "Les femmes et les plus de soixante ans",
+      "Les hommes",
+      "Les jeunes",
+      "Les enfants"
+     ],
+     "c": "a",
+     "e": "Léa signale des différences marquées.",
+     "t": "detail"
+    },
+    {
+     "q": "Quelle proportion de lecteurs utilise une liseuse ou un téléphone ?",
+     "o": [
+      "Un sur dix",
+      "Un sur deux",
+      "Un sur cinq",
+      "Tous"
+     ],
+     "c": "c",
+     "e": "La lecture sur écran progresse notamment dans les transports.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Comment lisent les jeunes selon Léa ?",
+     "o": [
+      "Ils ne lisent plus",
+      "Beaucoup de textes courts, de bandes dessinées et de mangas",
+      "Uniquement des romans",
+      "Uniquement des journaux"
+     ],
+     "c": "b",
+     "e": "Les ventes de mangas ont doublé en trois ans.",
+     "t": "detail"
+    },
+    {
+     "q": "En combien de temps les ventes de mangas ont-elles doublé ?",
+     "o": [
+      "En trois ans",
+      "En un an",
+      "En dix ans",
+      "En six mois"
+     ],
+     "c": "a",
+     "e": "Les libraires créent des rayons dédiés.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Quel est le principal obstacle à la lecture ?",
+     "o": [
+      "Le prix des livres",
+      "Le choix limité",
+      "Le manque de temps",
+      "La vue"
+     ],
+     "c": "c",
+     "e": "Il arrive devant le prix des livres.",
+     "t": "detail"
+    },
+    {
+     "q": "Que proposent certaines entreprises ?",
+     "o": [
+      "Des primes",
+      "Des temps de lecture au travail",
+      "Des livres gratuits",
+      "Des bibliothèques"
+     ],
+     "c": "b",
+     "e": "Cela encourage la lecture-loisir.",
+     "t": "detail"
+    },
+    {
+     "q": "Que conseille Léa pour se remettre à lire ?",
+     "o": [
+      "Des livres courts qui passionnent, dix minutes avant de dormir",
+      "De finir tous les livres",
+      "De lire vite",
+      "De lire des classiques"
+     ],
+     "c": "a",
+     "e": "Il faut garder le plaisir en priorité.",
+     "t": "detail"
+    },
+    {
+     "q": "Faut-il finir un livre qu'on n'aime pas ?",
+     "o": [
+      "Oui, toujours",
+      "Oui, par politesse",
+      "Non, il ne faut pas se forcer",
+      "Seulement les classiques"
+     ],
+     "c": "c",
+     "e": "Le plaisir doit rester la priorité.",
+     "t": "detail"
+    },
+    {
+     "q": "Quel est le message principal de la chronique ?",
+     "o": [
+      "Les Français ne lisent plus",
+      "La lecture évolue et se diversifie, et le plaisir est essentiel",
+      "Les jeunes lisent moins",
+      "Les écrans sont inutiles"
+     ],
+     "c": "b",
+     "e": "Léa décrit les pratiques et donne des conseils.",
+     "t": "main_idea"
+    }
+   ]
+  }
+ ]
+}

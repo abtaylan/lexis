@@ -1,0 +1,258 @@
+{
+ "groups": [
+  {
+   "key": "l1",
+   "title": "Exercice 1 : Interview d'un jeune entrepreneur",
+   "passage": "Journaliste : Bonjour Karim. Vous avez créé à vingt-six ans une entreprise de vêtements fabriqués à partir de bouteilles recyclées. Comment est née l'idée ?\nKarim : Pendant mes études de commerce, j'ai fait un stage dans une usine textile. J'ai été choqué par la quantité de déchets produits. J'ai alors cherché une alternative et découvert qu'on pouvait transformer des bouteilles en plastique en fibres pour fabriquer des tissus.\nJournaliste : Quelles ont été les premières difficultés ?\nKarim : Le financement. Les banques ne voulaient pas prêter à un étudiant sans garanties. J'ai finalement obtenu une aide régionale de quinze mille euros et lancé une campagne de financement participatif, qui a rapporté vingt mille euros en un mois.\nJournaliste : Où fabriquez-vous vos vêtements ?\nKarim : Au Portugal, dans un atelier qui respecte des conditions de travail équitables. Je voulais que tout soit éthique, de la matière première à la couture. Cela rend nos produits un peu plus chers, mais nos clients le comprennent.\nJournaliste : Combien de personnes travaillent aujourd'hui avec vous ?\nKarim : Nous sommes douze, dont une moitié de femmes. Nous avons vendu plus de cinquante mille pièces en trois ans, et nous venons d'ouvrir une boutique à Lyon.\nJournaliste : Quels sont vos projets ?\nKarim : Développer une ligne de vêtements pour enfants et proposer un service de reprise des vieux vêtements, afin de les recycler à leur tour. L'objectif est de fermer complètement la boucle.\nJournaliste : Un conseil à ceux qui veulent se lancer ?\nKarim : Ne pas attendre d'avoir une idée parfaite. Il vaut mieux tester rapidement avec un petit produit, apprendre des retours des clients et corriger.",
+   "qs": [
+    {
+     "q": "Que fabrique l'entreprise de Karim ?",
+     "o": [
+      "Des vêtements à partir de bouteilles recyclées",
+      "Des chaussures",
+      "Des meubles",
+      "Des sacs en cuir"
+     ],
+     "c": "a",
+     "e": "Il utilise des bouteilles en plastique transformées en fibres.",
+     "t": "detail"
+    },
+    {
+     "q": "Où a-t-il eu l'idée ?",
+     "o": [
+      "Pendant un voyage",
+      "Lors d'un stage dans une usine textile",
+      "Dans un magasin",
+      "Chez un ami"
+     ],
+     "c": "b",
+     "e": "Il a été choqué par la quantité de déchets.",
+     "t": "detail"
+    },
+    {
+     "q": "Quelle a été la première difficulté ?",
+     "o": [
+      "Trouver des clients",
+      "Trouver une usine",
+      "Le financement",
+      "Trouver un nom"
+     ],
+     "c": "c",
+     "e": "Les banques ne prêtaient pas à un étudiant.",
+     "t": "detail"
+    },
+    {
+     "q": "Combien a rapporté le financement participatif en un mois ?",
+     "o": [
+      "Dix mille euros",
+      "Vingt mille euros",
+      "Quinze mille euros",
+      "Cinquante mille euros"
+     ],
+     "c": "b",
+     "e": "Il a aussi reçu une aide régionale de quinze mille euros.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Où fabrique-t-il ses vêtements ?",
+     "o": [
+      "Au Portugal",
+      "En France",
+      "En Chine",
+      "En Italie"
+     ],
+     "c": "a",
+     "e": "C'est un atelier aux conditions de travail équitables.",
+     "t": "detail"
+    },
+    {
+     "q": "Pourquoi ses produits sont-ils un peu plus chers ?",
+     "o": [
+      "À cause de la taille",
+      "À cause du transport",
+      "Parce que tout est éthique, de la matière à la couture",
+      "À cause des taxes"
+     ],
+     "c": "c",
+     "e": "Ses clients le comprennent.",
+     "t": "detail"
+    },
+    {
+     "q": "Combien de personnes travaillent dans l'entreprise ?",
+     "o": [
+      "Douze",
+      "Cinquante",
+      "Vingt",
+      "Cent"
+     ],
+     "c": "a",
+     "e": "Il y a environ la moitié de femmes.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Combien de pièces ont été vendues en trois ans ?",
+     "o": [
+      "Dix mille",
+      "Vingt mille",
+      "Plus de cinquante mille",
+      "Un million"
+     ],
+     "c": "c",
+     "e": "Ils viennent d'ouvrir une boutique à Lyon.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Quel est l'un de ses projets ?",
+     "o": [
+      "Fabriquer des voitures",
+      "Proposer un service de reprise des vieux vêtements",
+      "Vendre des meubles",
+      "Fermer l'entreprise"
+     ],
+     "c": "b",
+     "e": "Il veut fermer complètement la boucle.",
+     "t": "detail"
+    },
+    {
+     "q": "Quel conseil donne-t-il aux futurs entrepreneurs ?",
+     "o": [
+      "Tester rapidement avec un petit produit sans attendre l'idée parfaite",
+      "Attendre l'idée parfaite",
+      "Emprunter beaucoup",
+      "Éviter les clients"
+     ],
+     "c": "a",
+     "e": "Il conseille d'apprendre des retours.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "Exercice 2 : Débat radio sur les jeux vidéo",
+   "passage": "Présentatrice : Les jeux vidéo sont-ils bons ou mauvais pour les jeunes ? Nous recevons Claire, psychologue, et Hugo, concepteur de jeux. Claire, commençons par vous.\nClaire : Les jeux vidéo ne sont ni bons ni mauvais en soi. Tout dépend de l'usage. Un jeu de stratégie peut développer la réflexion et la coopération, mais un usage excessif, au-delà de trois ou quatre heures par jour, peut entraîner de la fatigue, de l'isolement et une baisse des résultats scolaires.\nHugo : Je suis d'accord, mais j'aimerais souligner leurs aspects positifs. Beaucoup de jeux se jouent en équipe en ligne, ce qui crée des amitiés. Certains sont utilisés à l'hôpital, pour distraire les enfants malades, ou à l'école, pour enseigner l'histoire de façon ludique. Et c'est aujourd'hui une industrie importante : en France, elle emploie plus de vingt mille personnes.\nPrésentatrice : Claire, que pensez-vous de la violence dans certains jeux ?\nClaire : Les études ne montrent pas de lien direct entre jeux violents et comportement violent. En revanche, il faut respecter les indications d'âge. Un enfant de dix ans n'a pas la maturité pour certains contenus.\nHugo : C'est pourquoi le système de classification par âge existe. Mais les parents doivent s'y intéresser. Beaucoup n'osent pas regarder à quoi leurs enfants jouent.\nPrésentatrice : Quel conseil donneriez-vous aux parents ?\nClaire : Fixer des limites claires de temps, jouer avec leurs enfants de temps en temps et parler de ce qu'ils vivent dans les jeux.\nHugo : J'ajouterais : encourager d'autres activités, comme le sport ou la lecture, pour garder un équilibre.",
+   "qs": [
+    {
+     "q": "Que pense Claire des jeux vidéo ?",
+     "o": [
+      "Ils ne sont ni bons ni mauvais en soi, tout dépend de l'usage",
+      "Ils sont dangereux",
+      "Ils sont toujours utiles",
+      "Ils sont inutiles"
+     ],
+     "c": "a",
+     "e": "C'est la thèse qu'elle défend dès le début.",
+     "t": "detail"
+    },
+    {
+     "q": "À partir de combien d'heures par jour l'usage peut-il être excessif ?",
+     "o": [
+      "Une heure",
+      "Trois ou quatre heures",
+      "Dix heures",
+      "Cinq minutes"
+     ],
+     "c": "b",
+     "e": "Elle cite des risques de fatigue et d'isolement.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Quel effet positif les jeux en ligne peuvent-ils avoir ?",
+     "o": [
+      "Ils font gagner de l'argent",
+      "Ils éloignent les amis",
+      "Ils créent des amitiés grâce au jeu en équipe",
+      "Ils remplacent l'école"
+     ],
+     "c": "c",
+     "e": "Hugo souligne cet aspect positif des jeux en équipe en ligne.",
+     "t": "detail"
+    },
+    {
+     "q": "Où certains jeux sont-ils utilisés selon Hugo ?",
+     "o": [
+      "À l'hôpital et à l'école",
+      "Dans les musées",
+      "Dans les banques",
+      "Dans les transports"
+     ],
+     "c": "a",
+     "e": "Ils distraient ou enseignent de façon ludique.",
+     "t": "detail"
+    },
+    {
+     "q": "Combien de personnes l'industrie du jeu vidéo emploie-t-elle en France ?",
+     "o": [
+      "Deux mille",
+      "Deux cents",
+      "Plus de vingt mille",
+      "Un million"
+     ],
+     "c": "c",
+     "e": "Hugo cite l'importance économique de ce secteur.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Que montrent les études sur la violence ?",
+     "o": [
+      "Un lien direct certain",
+      "Pas de lien direct entre jeux violents et comportement violent",
+      "Un lien avec la lecture",
+      "Aucune étude"
+     ],
+     "c": "b",
+     "e": "Elle recommande toutefois de respecter l'âge.",
+     "t": "detail"
+    },
+    {
+     "q": "Pourquoi faut-il respecter les indications d'âge ?",
+     "o": [
+      "Pour payer moins",
+      "Pour jouer plus longtemps",
+      "Parce qu'un jeune enfant n'a pas la maturité pour certains contenus",
+      "Pour les sorties"
+     ],
+     "c": "c",
+     "e": "Claire donne l'exemple d'un enfant de dix ans.",
+     "t": "detail"
+    },
+    {
+     "q": "Que reproche Hugo à beaucoup de parents ?",
+     "o": [
+      "De ne pas oser regarder à quoi jouent leurs enfants",
+      "De trop jouer",
+      "De ne rien acheter",
+      "D'être trop sévères"
+     ],
+     "c": "a",
+     "e": "Il insiste sur l'intérêt des parents.",
+     "t": "detail"
+    },
+    {
+     "q": "Quel conseil donne Claire aux parents ?",
+     "o": [
+      "Interdire les jeux",
+      "Fixer des limites de temps, jouer avec les enfants et en parler",
+      "Les laisser jouer",
+      "Cacher les consoles"
+     ],
+     "c": "b",
+     "e": "Elle recommande le dialogue.",
+     "t": "detail"
+    },
+    {
+     "q": "Quel est le message commun des deux invités ?",
+     "o": [
+      "Il faut interdire les jeux",
+      "Les jeux ne posent aucun problème",
+      "Il faut un usage équilibré et un accompagnement parental",
+      "Il faut jouer plus"
+     ],
+     "c": "c",
+     "e": "Ils s'accordent sur un usage raisonné.",
+     "t": "main_idea"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,90 @@
+=== l1 | Tarea 1: Diálogos breves (A1)
+Diálogo 1. Hombre: ¿Cuántos años tienes? Mujer: Tengo veinticinco.
+Diálogo 2. Mujer: ¿Dónde está la farmacia? Hombre: Está al final de la calle, a la derecha.
+Diálogo 3. Hombre: ¿Qué desayunas? Mujer: Café con leche y una tostada.
+Diálogo 4. Mujer: ¿A qué te dedicas? Hombre: Soy profesor de matemáticas.
+Diálogo 5. Hombre: ¿Cuándo es tu examen? Mujer: El lunes por la mañana.
+---
+Q|numbers_dates|a|Diálogo 1: ¿Cuántos años tiene la mujer?|Veinticinco|Treinta|Quince|Cuarenta|La mujer dice que tiene veinticinco años de edad.
+Q|detail|b|Diálogo 2: ¿Dónde está la farmacia?|Al principio de la calle|Al final de la calle, a la derecha|Al lado del banco|En la plaza|El hombre indica al final de la calle a la derecha.
+Q|detail|c|Diálogo 3: ¿Qué desayuna la mujer?|Té y galletas|Zumo y fruta|Café con leche y una tostada|Nada|La mujer desayuna café con leche y una tostada.
+Q|detail|a|Diálogo 4: ¿A qué se dedica el hombre?|Es profesor de matemáticas|Es médico|Es cocinero|Es policía|El hombre trabaja como profesor de matemáticas.
+Q|detail|b|Diálogo 5: ¿Cuándo es el examen?|El viernes|El lunes por la mañana|El martes|Esta noche|La mujer dice que su examen es el lunes por la mañana.
+=== l2 | Tarea 2: Conversación en un restaurante (A2)
+Camarero: Buenas noches. ¿Tienen reserva?
+Cliente: Sí, a nombre de Gómez, para cuatro personas.
+Camarero: Perfecto. Les he preparado una mesa junto a la ventana. ¿Quieren ver la carta?
+Cliente: Sí, por favor. ¿Cuál es el plato del día?
+Camarero: Hoy tenemos arroz con mariscos. Está muy bueno y es para compartir.
+Cliente: Estupendo. Pediremos dos raciones. Y de beber, una botella de vino blanco y agua sin gas.
+Camarero: ¿Algo de entrante?
+Cliente: Una ensalada mixta y unas croquetas, por favor.
+Camarero: Muy bien. En seguida se lo traigo todo.
+---
+Q|numbers_dates|b|¿Para cuántas personas es la reserva?|Para dos|Para cuatro|Para seis|Para tres|El cliente reserva para cuatro personas a nombre de Gómez.
+Q|detail|c|¿Dónde está la mesa?|Junto a la puerta|En la terraza|Junto a la ventana|En el fondo|El camarero ha preparado una mesa junto a la ventana.
+Q|detail|a|¿Cuál es el plato del día?|Arroz con mariscos|Paella de pollo|Pescado frito|Sopa|El camarero lo ofrece como plato para compartir.
+Q|numbers_dates|b|¿Cuántas raciones del plato del día piden?|Una|Dos|Tres|Cuatro|El cliente dice que pedirán dos raciones.
+Q|detail|c|¿Qué piden de entrante?|Sopa y pan|Jamón|Una ensalada mixta y croquetas|Solo agua|Los entrantes son ensalada y croquetas.
+=== l3 | Tarea 3: Entrevista a una escritora (B1)
+Periodista: Hoy entrevistamos a Lucía Ferrer, autora de la novela «Ciudad de sal». Lucía, ¿cómo empezó a escribir?
+Lucía: De niña. Escribía cuentos en cuadernos que escondía debajo de la cama. Con quince años gané un concurso escolar y desde entonces supe que quería dedicarme a esto.
+Periodista: ¿Siempre ha vivido de la escritura?
+Lucía: Qué va. Durante diez años trabajé como traductora y escribía por las noches. Solo pude dejar el trabajo cuando mi segunda novela tuvo éxito.
+Periodista: ¿Cómo es su proceso de trabajo?
+Lucía: Muy disciplinado. Escribo cada mañana de ocho a doce, aunque no tenga ganas. La inspiración, si llega, tiene que encontrarme trabajando.
+Periodista: ¿Qué consejo daría a los jóvenes escritores?
+Lucía: Que lean mucho y que no tengan miedo de tirar páginas. La mayoría de lo que escribimos al principio es malo, y eso está bien: es parte del aprendizaje.
+Periodista: ¿Está escribiendo algo ahora?
+Lucía: Sí, una novela ambientada en un pueblo de montaña. Espero terminarla el año que viene.
+---
+Q|detail|a|¿Cuándo supo Lucía que quería ser escritora?|Cuando ganó un concurso escolar con quince años|Cuando se jubiló|De adulta|Cuando publicó|Ese premio escolar fue decisivo para su vocación de escritora.
+Q|numbers_dates|b|¿Cuántos años trabajó como traductora?|Cinco|Diez|Quince|Veinte|Durante diez años escribió por las noches.
+Q|detail|c|¿Qué le permitió dejar su trabajo?|Una herencia|Un premio|El éxito de su segunda novela|Un viaje|Lo explica en su respuesta.
+Q|detail|a|¿Cómo es su horario de escritura?|Escribe cada mañana de ocho a doce|Escribe de noche|Escribe cuando quiere|Escribe los fines de semana|Es una rutina disciplinada.
+Q|detail|b|¿Qué consejo da a los jóvenes escritores?|Que publiquen rápido|Que lean mucho y no tengan miedo de tirar páginas|Que escriban poco|Que no corrijan|Considera normal que lo primero sea malo.
+Q|detail|c|¿Dónde está ambientada su nueva novela?|En una ciudad|En el mar|En un pueblo de montaña|En otro país|La novela transcurre en la montaña.
+=== l4 | Tarea 4: Programa de radio sobre el consumo (B2)
+Locutor: Bienvenidos a nuestro espacio sobre economía doméstica. Hoy hablamos del consumo responsable, una tendencia que ha crecido de forma notable en los últimos años.
+Invitada: Así es. Cada vez más consumidores se preguntan de dónde viene lo que compran y en qué condiciones se ha fabricado. Según una encuesta, el sesenta por ciento de los jóvenes afirma que estaría dispuesto a pagar más por productos sostenibles.
+Locutor: Pero ¿hay una diferencia entre lo que se dice y lo que se hace?
+Invitada: Sin duda. Los especialistas hablan de la «brecha entre intención y comportamiento». Muchas personas desean comprar de manera ética, pero a la hora de la verdad pesa más el precio o la comodidad.
+Locutor: ¿Qué gestos sencillos podemos adoptar?
+Invitada: Comprar menos pero mejor, reparar en vez de tirar, y elegir productos de segunda mano cuando sea posible. Además, conviene leer las etiquetas, porque algunas empresas utilizan el «lavado verde», es decir, presumen de ser ecológicas sin serlo realmente.
+Locutor: ¿Y es caro ser un consumidor responsable?
+Invitada: No necesariamente. A menudo implica gastar menos, porque se evitan compras innecesarias.
+---
+Q|numbers_dates|b|¿Qué porcentaje de jóvenes pagaría más por productos sostenibles?|El diez por ciento|El sesenta por ciento|El noventa por ciento|El treinta por ciento|La encuesta cita el sesenta por ciento.
+Q|detail|a|¿Qué es la brecha entre intención y comportamiento?|La diferencia entre lo que se desea y lo que se hace|Una oferta|Un tipo de tienda|Un impuesto|Pesa más el precio o la comodidad.
+Q|detail|c|¿Qué gesto sencillo se recomienda?|Comprar más barato|Comprar online|Reparar en vez de tirar|Cambiar de móvil|Se menciona la reparación como alternativa.
+Q|detail|b|¿Qué es el «lavado verde»?|Lavar ropa ecológica|Presumir de ser ecológico sin serlo|Reciclar|Limpiar el medio ambiente|La invitada lo define de este modo.
+Q|detail|a|¿Qué dice la invitada sobre el coste del consumo responsable?|No necesariamente es caro, porque se evitan compras innecesarias|Siempre es caro|Siempre es barato|No tiene relación|Puede implicar gastar menos.
+Q|detail|c|¿Qué aconseja sobre las etiquetas?|Ignorarlas|Quitarlas|Leerlas con atención|Fotografiarlas|La etiqueta ayuda a detectar el lavado verde.
+=== l5 | Tarea 5: Presentación sobre una ciudad (B2)
+Buenos días a todos. Hoy quiero presentarles una ciudad que muchos viajeros todavía desconocen: Valparaíso, en la costa de Chile. Construida sobre cuarenta y cinco colinas que miran al Pacífico, fue durante el siglo diecinueve el principal puerto del Pacífico sur, hasta la apertura del canal de Panamá en mil novecientos catorce, que desvió el tráfico marítimo.
+Esa decadencia económica trajo consigo, paradójicamente, una gran ventaja: la conservación de su arquitectura. Sus casas de colores, escalonadas en los cerros, y los antiguos ascensores, que todavía funcionan para subir a los barrios altos, le valieron en dos mil tres el reconocimiento de la UNESCO como patrimonio de la humanidad.
+Valparaíso es también un centro cultural de primer orden. Fue la ciudad de Pablo Neruda, cuya casa-museo atrae a miles de visitantes cada año. Sus calles están llenas de murales, que se han convertido en una auténtica galería de arte al aire libre.
+Sin embargo, la ciudad enfrenta retos. Los incendios, frecuentes en la temporada seca, han destruido barrios enteros, y el mantenimiento de su patrimonio exige recursos que a menudo escasean. Aun así, su personalidad singular sigue seduciendo a quienes la visitan. Muchas gracias.
+---
+Q|detail|a|¿Dónde está Valparaíso?|En la costa de Chile|En Argentina|En México|En Perú|Se sitúa frente al Pacífico.
+Q|numbers_dates|b|¿Sobre cuántas colinas está construida?|Veinte|Cuarenta y cinco|Cien|Diez|La ciudad se extiende sobre cuarenta y cinco colinas.
+Q|detail|c|¿Qué desvió el tráfico marítimo?|Una guerra|Un terremoto|La apertura del canal de Panamá|Un nuevo puerto|Ocurrió en mil novecientos catorce.
+Q|inference|a|¿Qué ventaja trajo paradójicamente la decadencia económica?|La conservación de su arquitectura|Más turismo|Más dinero|Más industria|El orador la presenta como una paradoja.
+Q|detail|b|¿Qué reconocimiento recibió en el año dos mil tres?|Capital cultural|Patrimonio de la humanidad de la UNESCO|Ciudad más limpia|Premio de turismo|La UNESCO distinguió su valor.
+Q|detail|c|¿Qué atrae a miles de visitantes cada año?|Su aeropuerto|Su clima|La casa-museo de Pablo Neruda|Sus playas|El orador menciona esta casa-museo.
+Q|detail|a|¿Qué problema enfrenta la ciudad en la temporada seca?|Los incendios|Las inundaciones|Los terremotos|Las huelgas|Han destruido barrios enteros.
+Q|main_idea|b|¿Cuál es la idea principal de la presentación?|Valparaíso es una ciudad moderna|Valparaíso es una ciudad singular por su patrimonio y cultura, pero con retos|Valparaíso es un puerto actual|Chile no tiene ciudades|Resume virtudes y problemas.
+=== l6 | Tarea 6: Conferencia sobre la democracia digital (C1)
+Buenos días. Quisiera plantear hoy una cuestión que se discute con creciente intensidad: ¿puede la tecnología revitalizar la participación democrática? Los entusiastas sostienen que las plataformas digitales permiten consultar a los ciudadanos con una frecuencia y una facilidad impensables hace unas décadas. En diversas ciudades se han ensayado los presupuestos participativos, en los que los vecinos proponen y votan directamente en qué se invierte una parte del dinero público.
+Los resultados, sin embargo, son ambivalentes. Por un lado, estas experiencias han aumentado el sentimiento de pertenencia y han hecho emerger prioridades que las instituciones no habían detectado. Por otro, la participación suele concentrarse en quienes ya están politizados, tienen tiempo y dominan la tecnología, lo que puede reforzar desigualdades en lugar de corregirlas.
+Hay además un riesgo menos visible: la confusión entre participar y deliberar. Votar en línea con un clic no equivale a debatir, ponderar argumentos y escuchar a quien piensa distinto. Una democracia que se limitara a sumar preferencias individuales sin deliberación perdería parte de su capacidad para construir consensos.
+Esto no implica descartar las herramientas digitales, sino diseñarlas con cuidado. Las experiencias más prometedoras combinan lo digital con espacios presenciales de debate, y dedican esfuerzos específicos a incluir a quienes tienden a quedar fuera. En suma, la tecnología puede ser un instrumento valioso, pero no sustituye al trabajo político de fondo. Muchas gracias.
+---
+Q|mcq_detail|b|¿Qué sostienen los entusiastas de la democracia digital?|Que no sirve|Que permite consultar a los ciudadanos con facilidad y frecuencia|Que sustituye a los políticos|Que es peligrosa|Se refieren a una consulta masiva y sencilla.
+Q|mcq_detail|a|¿En qué consisten los presupuestos participativos?|Los vecinos proponen y votan en qué se invierte parte del dinero público|Los políticos deciden solos|Se vota por internet cada día|Se suben los impuestos|El orador los explica como ejemplo.
+Q|inference|c|¿Qué efecto positivo se ha observado?|Más votos nulos|Menos debates|Mayor sentimiento de pertenencia y prioridades detectadas|Menos gasto|Emergieron necesidades antes ignoradas.
+Q|inference|b|¿Qué riesgo plantea que participen sobre todo los ya politizados?|Mejora la igualdad|Puede reforzar desigualdades|Aumenta la deliberación|Reduce el coste|El orador lo menciona como limitación.
+Q|mcq_detail|c|¿Qué confusión señala el orador?|Entre ciudadanos y votantes|Entre ley y norma|Entre participar y deliberar|Entre voto y elección|Votar con un clic no equivale a debatir.
+Q|inference|a|¿Qué perdería una democracia que solo sumara preferencias?|Parte de su capacidad para construir consensos|Todos sus votos|Su presupuesto|Su prensa|Sin deliberación no hay consenso.
+Q|attitude|b|¿Qué recomienda sobre las herramientas digitales?|Descartarlas|Diseñarlas con cuidado combinándolas con debates presenciales|Usarlas solas|Prohibirlas|Las experiencias prometedoras son mixtas.
+Q|main_idea|c|¿Cuál es la conclusión del orador?|La tecnología resuelve todo|La tecnología es inútil|La tecnología es un instrumento valioso pero no sustituye el trabajo político de fondo|Hay que votar más|Cierra con un mensaje matizado.

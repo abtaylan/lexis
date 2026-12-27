@@ -1,0 +1,2225 @@
+{
+ "exam_type": "siele",
+ "lang": "es",
+ "field": null,
+ "mock_no": 8,
+ "source": "Lexis ozgun icerik",
+ "questions": [
+  {
+   "position": 1,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "Tarea 1: Textos breves (A1)",
+   "passage": "Texto 1 (cartel en una piscina): Horario de baño: de 10:00 a 20:00. Los niños deben ir con un adulto.\nTexto 2 (mensaje): Carlos, la reunión es a las 16:00, no a las 15:00. Nos vemos en la sala 3. Ana.\nTexto 3 (anuncio): Clases particulares de matemáticas. Precio: 15 euros la hora. Llamar al 622 333 444.\nTexto 4 (cartel en una tienda): Se admiten tarjetas de crédito. No se aceptan cheques.\nTexto 5 (nota): Cariño, la cena está en la nevera. Caliéntala dos minutos. Besos.",
+   "question_text": "Texto 1: ¿Quién debe ir con un adulto a la piscina?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Los niños"
+    },
+    {
+     "id": "b",
+     "text": "Los jóvenes"
+    },
+    {
+     "id": "c",
+     "text": "Los mayores"
+    },
+    {
+     "id": "d",
+     "text": "Todos"
+    }
+   ],
+   "correct": "a",
+   "explanation": "El cartel exige compañía de un adulto para los niños.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 2,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "Tarea 1: Textos breves (A1)",
+   "passage": "Texto 1 (cartel en una piscina): Horario de baño: de 10:00 a 20:00. Los niños deben ir con un adulto.\nTexto 2 (mensaje): Carlos, la reunión es a las 16:00, no a las 15:00. Nos vemos en la sala 3. Ana.\nTexto 3 (anuncio): Clases particulares de matemáticas. Precio: 15 euros la hora. Llamar al 622 333 444.\nTexto 4 (cartel en una tienda): Se admiten tarjetas de crédito. No se aceptan cheques.\nTexto 5 (nota): Cariño, la cena está en la nevera. Caliéntala dos minutos. Besos.",
+   "question_text": "Texto 2: ¿A qué hora es la reunión?",
+   "options": [
+    {
+     "id": "a",
+     "text": "A las tres"
+    },
+    {
+     "id": "b",
+     "text": "A las cuatro"
+    },
+    {
+     "id": "c",
+     "text": "A las cinco"
+    },
+    {
+     "id": "d",
+     "text": "A las seis"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Ana corrige la hora y dice que es a las 16:00.",
+   "topic_tag": "numbers_dates"
+  },
+  {
+   "position": 3,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "Tarea 1: Textos breves (A1)",
+   "passage": "Texto 1 (cartel en una piscina): Horario de baño: de 10:00 a 20:00. Los niños deben ir con un adulto.\nTexto 2 (mensaje): Carlos, la reunión es a las 16:00, no a las 15:00. Nos vemos en la sala 3. Ana.\nTexto 3 (anuncio): Clases particulares de matemáticas. Precio: 15 euros la hora. Llamar al 622 333 444.\nTexto 4 (cartel en una tienda): Se admiten tarjetas de crédito. No se aceptan cheques.\nTexto 5 (nota): Cariño, la cena está en la nevera. Caliéntala dos minutos. Besos.",
+   "question_text": "Texto 3: ¿Cuánto cuesta una hora de clase?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Diez euros"
+    },
+    {
+     "id": "b",
+     "text": "Veinte euros"
+    },
+    {
+     "id": "c",
+     "text": "Quince euros"
+    },
+    {
+     "id": "d",
+     "text": "Cinco euros"
+    }
+   ],
+   "correct": "c",
+   "explanation": "El anuncio fija quince euros por hora de clase.",
+   "topic_tag": "numbers_dates"
+  },
+  {
+   "position": 4,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "Tarea 1: Textos breves (A1)",
+   "passage": "Texto 1 (cartel en una piscina): Horario de baño: de 10:00 a 20:00. Los niños deben ir con un adulto.\nTexto 2 (mensaje): Carlos, la reunión es a las 16:00, no a las 15:00. Nos vemos en la sala 3. Ana.\nTexto 3 (anuncio): Clases particulares de matemáticas. Precio: 15 euros la hora. Llamar al 622 333 444.\nTexto 4 (cartel en una tienda): Se admiten tarjetas de crédito. No se aceptan cheques.\nTexto 5 (nota): Cariño, la cena está en la nevera. Caliéntala dos minutos. Besos.",
+   "question_text": "Texto 4: ¿Qué no se acepta en la tienda?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Tarjetas"
+    },
+    {
+     "id": "b",
+     "text": "Cheques"
+    },
+    {
+     "id": "c",
+     "text": "Efectivo"
+    },
+    {
+     "id": "d",
+     "text": "Monedas"
+    }
+   ],
+   "correct": "b",
+   "explanation": "El cartel dice que no se aceptan cheques.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 5,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "Tarea 1: Textos breves (A1)",
+   "passage": "Texto 1 (cartel en una piscina): Horario de baño: de 10:00 a 20:00. Los niños deben ir con un adulto.\nTexto 2 (mensaje): Carlos, la reunión es a las 16:00, no a las 15:00. Nos vemos en la sala 3. Ana.\nTexto 3 (anuncio): Clases particulares de matemáticas. Precio: 15 euros la hora. Llamar al 622 333 444.\nTexto 4 (cartel en una tienda): Se admiten tarjetas de crédito. No se aceptan cheques.\nTexto 5 (nota): Cariño, la cena está en la nevera. Caliéntala dos minutos. Besos.",
+   "question_text": "Texto 5: ¿Qué hay que hacer con la cena?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Comerla fría"
+    },
+    {
+     "id": "b",
+     "text": "Congelarla"
+    },
+    {
+     "id": "c",
+     "text": "Calentarla dos minutos"
+    },
+    {
+     "id": "d",
+     "text": "Tirarla"
+    }
+   ],
+   "correct": "c",
+   "explanation": "La nota indica que está en la nevera y hay que calentarla.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 6,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "Tarea 2: Una carta de presentación (A2)",
+   "passage": "Me llamo Andrés Molina y tengo veintiocho años. Nací en Bogotá, pero vivo en Madrid desde hace tres años. Trabajo como camarero en un restaurante italiano, aunque mi sueño es ser cocinero. Por eso, por las tardes estudio un curso de cocina profesional.\nEn mi tiempo libre me gusta practicar deporte. Juego al fútbol con unos amigos los sábados por la mañana y, cuando hace buen tiempo, salgo a correr por el parque del Retiro. También me gusta leer novelas de misterio y ver series en versión original para mejorar mi inglés.\nVivo en un piso compartido con dos compañeros colombianos. Nos llevamos muy bien y cocinamos juntos los domingos. Mi plato estrella es el ajiaco, una sopa típica de mi ciudad. A veces invitamos a otros amigos y hacemos una pequeña fiesta.\nBusco un trabajo en una cocina para empezar mi carrera. Soy responsable, puntual y trabajador, y aprendo con rapidez.",
+   "question_text": "¿Cuántos años tiene Andrés?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Veinticinco"
+    },
+    {
+     "id": "b",
+     "text": "Veintiocho"
+    },
+    {
+     "id": "c",
+     "text": "Treinta"
+    },
+    {
+     "id": "d",
+     "text": "Veintidós"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Andrés dice que tiene veintiocho años de edad.",
+   "topic_tag": "numbers_dates"
+  },
+  {
+   "position": 7,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "Tarea 2: Una carta de presentación (A2)",
+   "passage": "Me llamo Andrés Molina y tengo veintiocho años. Nací en Bogotá, pero vivo en Madrid desde hace tres años. Trabajo como camarero en un restaurante italiano, aunque mi sueño es ser cocinero. Por eso, por las tardes estudio un curso de cocina profesional.\nEn mi tiempo libre me gusta practicar deporte. Juego al fútbol con unos amigos los sábados por la mañana y, cuando hace buen tiempo, salgo a correr por el parque del Retiro. También me gusta leer novelas de misterio y ver series en versión original para mejorar mi inglés.\nVivo en un piso compartido con dos compañeros colombianos. Nos llevamos muy bien y cocinamos juntos los domingos. Mi plato estrella es el ajiaco, una sopa típica de mi ciudad. A veces invitamos a otros amigos y hacemos una pequeña fiesta.\nBusco un trabajo en una cocina para empezar mi carrera. Soy responsable, puntual y trabajador, y aprendo con rapidez.",
+   "question_text": "¿Cuánto tiempo lleva en Madrid?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Un año"
+    },
+    {
+     "id": "b",
+     "text": "Dos años"
+    },
+    {
+     "id": "c",
+     "text": "Diez años"
+    },
+    {
+     "id": "d",
+     "text": "Tres años"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Vive allí desde hace tres años.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 8,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "Tarea 2: Una carta de presentación (A2)",
+   "passage": "Me llamo Andrés Molina y tengo veintiocho años. Nací en Bogotá, pero vivo en Madrid desde hace tres años. Trabajo como camarero en un restaurante italiano, aunque mi sueño es ser cocinero. Por eso, por las tardes estudio un curso de cocina profesional.\nEn mi tiempo libre me gusta practicar deporte. Juego al fútbol con unos amigos los sábados por la mañana y, cuando hace buen tiempo, salgo a correr por el parque del Retiro. También me gusta leer novelas de misterio y ver series en versión original para mejorar mi inglés.\nVivo en un piso compartido con dos compañeros colombianos. Nos llevamos muy bien y cocinamos juntos los domingos. Mi plato estrella es el ajiaco, una sopa típica de mi ciudad. A veces invitamos a otros amigos y hacemos una pequeña fiesta.\nBusco un trabajo en una cocina para empezar mi carrera. Soy responsable, puntual y trabajador, y aprendo con rapidez.",
+   "question_text": "¿Qué estudia por las tardes?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Un curso de cocina profesional"
+    },
+    {
+     "id": "b",
+     "text": "Inglés"
+    },
+    {
+     "id": "c",
+     "text": "Música"
+    },
+    {
+     "id": "d",
+     "text": "Medicina"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Quiere ser cocinero algún día.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 9,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "Tarea 2: Una carta de presentación (A2)",
+   "passage": "Me llamo Andrés Molina y tengo veintiocho años. Nací en Bogotá, pero vivo en Madrid desde hace tres años. Trabajo como camarero en un restaurante italiano, aunque mi sueño es ser cocinero. Por eso, por las tardes estudio un curso de cocina profesional.\nEn mi tiempo libre me gusta practicar deporte. Juego al fútbol con unos amigos los sábados por la mañana y, cuando hace buen tiempo, salgo a correr por el parque del Retiro. También me gusta leer novelas de misterio y ver series en versión original para mejorar mi inglés.\nVivo en un piso compartido con dos compañeros colombianos. Nos llevamos muy bien y cocinamos juntos los domingos. Mi plato estrella es el ajiaco, una sopa típica de mi ciudad. A veces invitamos a otros amigos y hacemos una pequeña fiesta.\nBusco un trabajo en una cocina para empezar mi carrera. Soy responsable, puntual y trabajador, y aprendo con rapidez.",
+   "question_text": "¿Cuándo juega al fútbol?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Los domingos"
+    },
+    {
+     "id": "b",
+     "text": "Los sábados por la mañana"
+    },
+    {
+     "id": "c",
+     "text": "Por las tardes"
+    },
+    {
+     "id": "d",
+     "text": "Los viernes"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Juega con unos amigos esos días.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 10,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "Tarea 2: Una carta de presentación (A2)",
+   "passage": "Me llamo Andrés Molina y tengo veintiocho años. Nací en Bogotá, pero vivo en Madrid desde hace tres años. Trabajo como camarero en un restaurante italiano, aunque mi sueño es ser cocinero. Por eso, por las tardes estudio un curso de cocina profesional.\nEn mi tiempo libre me gusta practicar deporte. Juego al fútbol con unos amigos los sábados por la mañana y, cuando hace buen tiempo, salgo a correr por el parque del Retiro. También me gusta leer novelas de misterio y ver series en versión original para mejorar mi inglés.\nVivo en un piso compartido con dos compañeros colombianos. Nos llevamos muy bien y cocinamos juntos los domingos. Mi plato estrella es el ajiaco, una sopa típica de mi ciudad. A veces invitamos a otros amigos y hacemos una pequeña fiesta.\nBusco un trabajo en una cocina para empezar mi carrera. Soy responsable, puntual y trabajador, y aprendo con rapidez.",
+   "question_text": "¿Qué es el ajiaco?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Un postre"
+    },
+    {
+     "id": "b",
+     "text": "Un deporte"
+    },
+    {
+     "id": "c",
+     "text": "Una sopa típica de su ciudad"
+    },
+    {
+     "id": "d",
+     "text": "Una serie"
+    }
+   ],
+   "correct": "c",
+   "explanation": "El ajiaco es su plato estrella y una sopa típica de Bogotá.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 11,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "Tarea 3: Tres reseñas de un libro (B1)",
+   "passage": "RESEÑA A: Una novela fascinante desde la primera página. La autora construye personajes muy creíbles y una trama llena de giros inesperados. La leí en dos días porque no podía soltarla. Lo único que no me convenció fue el final, demasiado apresurado.\nRESEÑA B: Esperaba mucho más de este libro. El argumento es previsible y los diálogos resultan poco naturales. Además, tiene demasiadas descripciones que ralentizan la lectura. Solo lo recomendaría a quienes disfruten del género histórico, pues está muy bien documentado.\nRESEÑA C: Un libro conmovedor que trata sobre la amistad y la pérdida. El estilo es sencillo, pero muy poético. Me hizo reflexionar sobre mi propia vida y lloré en varios capítulos. Es una lectura ideal para quienes buscan algo emotivo y profundo.",
+   "question_text": "¿Qué reseña elogia la trama con giros inesperados?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Reseña A"
+    },
+    {
+     "id": "b",
+     "text": "Reseña B"
+    },
+    {
+     "id": "c",
+     "text": "Reseña C"
+    }
+   ],
+   "correct": "a",
+   "explanation": "La reseña A destaca los giros de la trama.",
+   "topic_tag": "matching_info"
+  },
+  {
+   "position": 12,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "Tarea 3: Tres reseñas de un libro (B1)",
+   "passage": "RESEÑA A: Una novela fascinante desde la primera página. La autora construye personajes muy creíbles y una trama llena de giros inesperados. La leí en dos días porque no podía soltarla. Lo único que no me convenció fue el final, demasiado apresurado.\nRESEÑA B: Esperaba mucho más de este libro. El argumento es previsible y los diálogos resultan poco naturales. Además, tiene demasiadas descripciones que ralentizan la lectura. Solo lo recomendaría a quienes disfruten del género histórico, pues está muy bien documentado.\nRESEÑA C: Un libro conmovedor que trata sobre la amistad y la pérdida. El estilo es sencillo, pero muy poético. Me hizo reflexionar sobre mi propia vida y lloré en varios capítulos. Es una lectura ideal para quienes buscan algo emotivo y profundo.",
+   "question_text": "¿Qué reseña critica los diálogos poco naturales?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Reseña A"
+    },
+    {
+     "id": "b",
+     "text": "Reseña B"
+    },
+    {
+     "id": "c",
+     "text": "Reseña C"
+    }
+   ],
+   "correct": "b",
+   "explanation": "La reseña B se queja de diálogos artificiales.",
+   "topic_tag": "matching_info"
+  },
+  {
+   "position": 13,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "Tarea 3: Tres reseñas de un libro (B1)",
+   "passage": "RESEÑA A: Una novela fascinante desde la primera página. La autora construye personajes muy creíbles y una trama llena de giros inesperados. La leí en dos días porque no podía soltarla. Lo único que no me convenció fue el final, demasiado apresurado.\nRESEÑA B: Esperaba mucho más de este libro. El argumento es previsible y los diálogos resultan poco naturales. Además, tiene demasiadas descripciones que ralentizan la lectura. Solo lo recomendaría a quienes disfruten del género histórico, pues está muy bien documentado.\nRESEÑA C: Un libro conmovedor que trata sobre la amistad y la pérdida. El estilo es sencillo, pero muy poético. Me hizo reflexionar sobre mi propia vida y lloré en varios capítulos. Es una lectura ideal para quienes buscan algo emotivo y profundo.",
+   "question_text": "¿Qué reseña habla de amistad y pérdida?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Reseña A"
+    },
+    {
+     "id": "b",
+     "text": "Reseña B"
+    },
+    {
+     "id": "c",
+     "text": "Reseña C"
+    }
+   ],
+   "correct": "c",
+   "explanation": "La reseña C resume así el tema del libro.",
+   "topic_tag": "matching_info"
+  },
+  {
+   "position": 14,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "Tarea 3: Tres reseñas de un libro (B1)",
+   "passage": "RESEÑA A: Una novela fascinante desde la primera página. La autora construye personajes muy creíbles y una trama llena de giros inesperados. La leí en dos días porque no podía soltarla. Lo único que no me convenció fue el final, demasiado apresurado.\nRESEÑA B: Esperaba mucho más de este libro. El argumento es previsible y los diálogos resultan poco naturales. Además, tiene demasiadas descripciones que ralentizan la lectura. Solo lo recomendaría a quienes disfruten del género histórico, pues está muy bien documentado.\nRESEÑA C: Un libro conmovedor que trata sobre la amistad y la pérdida. El estilo es sencillo, pero muy poético. Me hizo reflexionar sobre mi propia vida y lloré en varios capítulos. Es una lectura ideal para quienes buscan algo emotivo y profundo.",
+   "question_text": "¿Qué reseña critica el final?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Reseña A"
+    },
+    {
+     "id": "b",
+     "text": "Reseña B"
+    },
+    {
+     "id": "c",
+     "text": "Reseña C"
+    }
+   ],
+   "correct": "a",
+   "explanation": "La reseña A considera el desenlace demasiado rápido.",
+   "topic_tag": "matching_info"
+  },
+  {
+   "position": 15,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "Tarea 3: Tres reseñas de un libro (B1)",
+   "passage": "RESEÑA A: Una novela fascinante desde la primera página. La autora construye personajes muy creíbles y una trama llena de giros inesperados. La leí en dos días porque no podía soltarla. Lo único que no me convenció fue el final, demasiado apresurado.\nRESEÑA B: Esperaba mucho más de este libro. El argumento es previsible y los diálogos resultan poco naturales. Además, tiene demasiadas descripciones que ralentizan la lectura. Solo lo recomendaría a quienes disfruten del género histórico, pues está muy bien documentado.\nRESEÑA C: Un libro conmovedor que trata sobre la amistad y la pérdida. El estilo es sencillo, pero muy poético. Me hizo reflexionar sobre mi propia vida y lloré en varios capítulos. Es una lectura ideal para quienes buscan algo emotivo y profundo.",
+   "question_text": "¿Qué reseña destaca la buena documentación histórica?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Reseña A"
+    },
+    {
+     "id": "b",
+     "text": "Reseña B"
+    },
+    {
+     "id": "c",
+     "text": "Reseña C"
+    }
+   ],
+   "correct": "b",
+   "explanation": "La reseña B reconoce el trabajo de documentación.",
+   "topic_tag": "matching_info"
+  },
+  {
+   "position": 16,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "Tarea 3: Tres reseñas de un libro (B1)",
+   "passage": "RESEÑA A: Una novela fascinante desde la primera página. La autora construye personajes muy creíbles y una trama llena de giros inesperados. La leí en dos días porque no podía soltarla. Lo único que no me convenció fue el final, demasiado apresurado.\nRESEÑA B: Esperaba mucho más de este libro. El argumento es previsible y los diálogos resultan poco naturales. Además, tiene demasiadas descripciones que ralentizan la lectura. Solo lo recomendaría a quienes disfruten del género histórico, pues está muy bien documentado.\nRESEÑA C: Un libro conmovedor que trata sobre la amistad y la pérdida. El estilo es sencillo, pero muy poético. Me hizo reflexionar sobre mi propia vida y lloré en varios capítulos. Es una lectura ideal para quienes buscan algo emotivo y profundo.",
+   "question_text": "¿Qué reseña dice que provocó emoción y llanto?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Reseña A"
+    },
+    {
+     "id": "b",
+     "text": "Reseña B"
+    },
+    {
+     "id": "c",
+     "text": "Reseña C"
+    }
+   ],
+   "correct": "c",
+   "explanation": "La reseña C menciona que lloró varias veces.",
+   "topic_tag": "matching_info"
+  },
+  {
+   "position": 17,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "Tarea 3: Tres reseñas de un libro (B1)",
+   "passage": "RESEÑA A: Una novela fascinante desde la primera página. La autora construye personajes muy creíbles y una trama llena de giros inesperados. La leí en dos días porque no podía soltarla. Lo único que no me convenció fue el final, demasiado apresurado.\nRESEÑA B: Esperaba mucho más de este libro. El argumento es previsible y los diálogos resultan poco naturales. Además, tiene demasiadas descripciones que ralentizan la lectura. Solo lo recomendaría a quienes disfruten del género histórico, pues está muy bien documentado.\nRESEÑA C: Un libro conmovedor que trata sobre la amistad y la pérdida. El estilo es sencillo, pero muy poético. Me hizo reflexionar sobre mi propia vida y lloré en varios capítulos. Es una lectura ideal para quienes buscan algo emotivo y profundo.",
+   "question_text": "¿Qué reseña dice que se leyó en dos días?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Reseña A"
+    },
+    {
+     "id": "b",
+     "text": "Reseña B"
+    },
+    {
+     "id": "c",
+     "text": "Reseña C"
+    }
+   ],
+   "correct": "a",
+   "explanation": "La reseña A no podía dejar de leer.",
+   "topic_tag": "matching_info"
+  },
+  {
+   "position": 18,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "Tarea 3: Tres reseñas de un libro (B1)",
+   "passage": "RESEÑA A: Una novela fascinante desde la primera página. La autora construye personajes muy creíbles y una trama llena de giros inesperados. La leí en dos días porque no podía soltarla. Lo único que no me convenció fue el final, demasiado apresurado.\nRESEÑA B: Esperaba mucho más de este libro. El argumento es previsible y los diálogos resultan poco naturales. Además, tiene demasiadas descripciones que ralentizan la lectura. Solo lo recomendaría a quienes disfruten del género histórico, pues está muy bien documentado.\nRESEÑA C: Un libro conmovedor que trata sobre la amistad y la pérdida. El estilo es sencillo, pero muy poético. Me hizo reflexionar sobre mi propia vida y lloré en varios capítulos. Es una lectura ideal para quienes buscan algo emotivo y profundo.",
+   "question_text": "¿Qué reseña dice que el argumento es previsible?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Reseña A"
+    },
+    {
+     "id": "b",
+     "text": "Reseña B"
+    },
+    {
+     "id": "c",
+     "text": "Reseña C"
+    }
+   ],
+   "correct": "b",
+   "explanation": "La reseña B esperaba más del argumento.",
+   "topic_tag": "matching_info"
+  },
+  {
+   "position": 19,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "Tarea 4: Un artículo sobre el cambio climático y la agricultura (B2)",
+   "passage": "El cambio climático está transformando de manera visible la agricultura española. El aumento de las temperaturas y la reducción de las lluvias, especialmente en el sur y el este peninsular, han hecho que cultivos tradicionales como el olivo o la vid se vean sometidos a un estrés hídrico cada vez mayor. En algunas zonas, los agricultores ya han adelantado la fecha de la vendimia casi un mes respecto a hace cuatro décadas.\nAnte esta situación, el sector busca soluciones. La más extendida es el riego por goteo, que reduce considerablemente el consumo de agua. Otros agricultores están sustituyendo variedades tradicionales por otras más resistentes a la sequía, o cultivando a mayor altitud, donde las temperaturas son más frescas. También se investigan nuevas técnicas, como la agricultura de precisión, que utiliza sensores y datos para aplicar el agua y los fertilizantes solo donde y cuando hacen falta.\nSin embargo, estas adaptaciones requieren inversión, y no todos los agricultores pueden afrontarla. Los pequeños productores, que son mayoría, advierten de que sin ayudas públicas muchos tendrán que abandonar la actividad. Esto plantea un riesgo añadido: el despoblamiento de las zonas rurales, donde la agricultura es a menudo la principal fuente de empleo.\nLos expertos insisten en que la adaptación debe ir acompañada de medidas para reducir las emisiones, pues de lo contrario el problema seguirá agravándose.",
+   "question_text": "¿Qué cultivos sufren estrés hídrico?",
+   "options": [
+    {
+     "id": "a",
+     "text": "El maíz y el trigo"
+    },
+    {
+     "id": "b",
+     "text": "Las naranjas"
+    },
+    {
+     "id": "c",
+     "text": "Las patatas"
+    },
+    {
+     "id": "d",
+     "text": "El olivo y la vid"
+    }
+   ],
+   "correct": "d",
+   "explanation": "El texto cita estos dos cultivos tradicionales.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 20,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "Tarea 4: Un artículo sobre el cambio climático y la agricultura (B2)",
+   "passage": "El cambio climático está transformando de manera visible la agricultura española. El aumento de las temperaturas y la reducción de las lluvias, especialmente en el sur y el este peninsular, han hecho que cultivos tradicionales como el olivo o la vid se vean sometidos a un estrés hídrico cada vez mayor. En algunas zonas, los agricultores ya han adelantado la fecha de la vendimia casi un mes respecto a hace cuatro décadas.\nAnte esta situación, el sector busca soluciones. La más extendida es el riego por goteo, que reduce considerablemente el consumo de agua. Otros agricultores están sustituyendo variedades tradicionales por otras más resistentes a la sequía, o cultivando a mayor altitud, donde las temperaturas son más frescas. También se investigan nuevas técnicas, como la agricultura de precisión, que utiliza sensores y datos para aplicar el agua y los fertilizantes solo donde y cuando hacen falta.\nSin embargo, estas adaptaciones requieren inversión, y no todos los agricultores pueden afrontarla. Los pequeños productores, que son mayoría, advierten de que sin ayudas públicas muchos tendrán que abandonar la actividad. Esto plantea un riesgo añadido: el despoblamiento de las zonas rurales, donde la agricultura es a menudo la principal fuente de empleo.\nLos expertos insisten en que la adaptación debe ir acompañada de medidas para reducir las emisiones, pues de lo contrario el problema seguirá agravándose.",
+   "question_text": "¿Cuánto se ha adelantado la vendimia en algunas zonas?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Casi un mes"
+    },
+    {
+     "id": "b",
+     "text": "Un año"
+    },
+    {
+     "id": "c",
+     "text": "Una semana"
+    },
+    {
+     "id": "d",
+     "text": "Dos días"
+    }
+   ],
+   "correct": "a",
+   "explanation": "El adelanto es respecto a hace cuatro décadas.",
+   "topic_tag": "numbers_dates"
+  },
+  {
+   "position": 21,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "Tarea 4: Un artículo sobre el cambio climático y la agricultura (B2)",
+   "passage": "El cambio climático está transformando de manera visible la agricultura española. El aumento de las temperaturas y la reducción de las lluvias, especialmente en el sur y el este peninsular, han hecho que cultivos tradicionales como el olivo o la vid se vean sometidos a un estrés hídrico cada vez mayor. En algunas zonas, los agricultores ya han adelantado la fecha de la vendimia casi un mes respecto a hace cuatro décadas.\nAnte esta situación, el sector busca soluciones. La más extendida es el riego por goteo, que reduce considerablemente el consumo de agua. Otros agricultores están sustituyendo variedades tradicionales por otras más resistentes a la sequía, o cultivando a mayor altitud, donde las temperaturas son más frescas. También se investigan nuevas técnicas, como la agricultura de precisión, que utiliza sensores y datos para aplicar el agua y los fertilizantes solo donde y cuando hacen falta.\nSin embargo, estas adaptaciones requieren inversión, y no todos los agricultores pueden afrontarla. Los pequeños productores, que son mayoría, advierten de que sin ayudas públicas muchos tendrán que abandonar la actividad. Esto plantea un riesgo añadido: el despoblamiento de las zonas rurales, donde la agricultura es a menudo la principal fuente de empleo.\nLos expertos insisten en que la adaptación debe ir acompañada de medidas para reducir las emisiones, pues de lo contrario el problema seguirá agravándose.",
+   "question_text": "¿Cuál es la solución más extendida para ahorrar agua?",
+   "options": [
+    {
+     "id": "a",
+     "text": "El riego por goteo"
+    },
+    {
+     "id": "b",
+     "text": "Cambiar de oficio"
+    },
+    {
+     "id": "c",
+     "text": "Sembrar menos"
+    },
+    {
+     "id": "d",
+     "text": "Importar agua"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Reduce considerablemente el consumo de agua.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 22,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "Tarea 4: Un artículo sobre el cambio climático y la agricultura (B2)",
+   "passage": "El cambio climático está transformando de manera visible la agricultura española. El aumento de las temperaturas y la reducción de las lluvias, especialmente en el sur y el este peninsular, han hecho que cultivos tradicionales como el olivo o la vid se vean sometidos a un estrés hídrico cada vez mayor. En algunas zonas, los agricultores ya han adelantado la fecha de la vendimia casi un mes respecto a hace cuatro décadas.\nAnte esta situación, el sector busca soluciones. La más extendida es el riego por goteo, que reduce considerablemente el consumo de agua. Otros agricultores están sustituyendo variedades tradicionales por otras más resistentes a la sequía, o cultivando a mayor altitud, donde las temperaturas son más frescas. También se investigan nuevas técnicas, como la agricultura de precisión, que utiliza sensores y datos para aplicar el agua y los fertilizantes solo donde y cuando hacen falta.\nSin embargo, estas adaptaciones requieren inversión, y no todos los agricultores pueden afrontarla. Los pequeños productores, que son mayoría, advierten de que sin ayudas públicas muchos tendrán que abandonar la actividad. Esto plantea un riesgo añadido: el despoblamiento de las zonas rurales, donde la agricultura es a menudo la principal fuente de empleo.\nLos expertos insisten en que la adaptación debe ir acompañada de medidas para reducir las emisiones, pues de lo contrario el problema seguirá agravándose.",
+   "question_text": "¿Qué es la agricultura de precisión?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Cultivar sin agua"
+    },
+    {
+     "id": "b",
+     "text": "Usar sensores y datos para aplicar agua y fertilizantes solo cuando hacen falta"
+    },
+    {
+     "id": "c",
+     "text": "Plantar a mano"
+    },
+    {
+     "id": "d",
+     "text": "Usar más abono"
+    }
+   ],
+   "correct": "b",
+   "explanation": "El texto la describe con detalle.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 23,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "Tarea 4: Un artículo sobre el cambio climático y la agricultura (B2)",
+   "passage": "El cambio climático está transformando de manera visible la agricultura española. El aumento de las temperaturas y la reducción de las lluvias, especialmente en el sur y el este peninsular, han hecho que cultivos tradicionales como el olivo o la vid se vean sometidos a un estrés hídrico cada vez mayor. En algunas zonas, los agricultores ya han adelantado la fecha de la vendimia casi un mes respecto a hace cuatro décadas.\nAnte esta situación, el sector busca soluciones. La más extendida es el riego por goteo, que reduce considerablemente el consumo de agua. Otros agricultores están sustituyendo variedades tradicionales por otras más resistentes a la sequía, o cultivando a mayor altitud, donde las temperaturas son más frescas. También se investigan nuevas técnicas, como la agricultura de precisión, que utiliza sensores y datos para aplicar el agua y los fertilizantes solo donde y cuando hacen falta.\nSin embargo, estas adaptaciones requieren inversión, y no todos los agricultores pueden afrontarla. Los pequeños productores, que son mayoría, advierten de que sin ayudas públicas muchos tendrán que abandonar la actividad. Esto plantea un riesgo añadido: el despoblamiento de las zonas rurales, donde la agricultura es a menudo la principal fuente de empleo.\nLos expertos insisten en que la adaptación debe ir acompañada de medidas para reducir las emisiones, pues de lo contrario el problema seguirá agravándose.",
+   "question_text": "¿Qué dificultad tienen los pequeños productores?",
+   "options": [
+    {
+     "id": "a",
+     "text": "No quieren cambiar"
+    },
+    {
+     "id": "b",
+     "text": "No tienen tierras"
+    },
+    {
+     "id": "c",
+     "text": "No siempre pueden afrontar la inversión necesaria"
+    },
+    {
+     "id": "d",
+     "text": "No tienen clientes"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Sin ayudas públicas, advierten, abandonarán.",
+   "topic_tag": "inference"
+  },
+  {
+   "position": 24,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "Tarea 4: Un artículo sobre el cambio climático y la agricultura (B2)",
+   "passage": "El cambio climático está transformando de manera visible la agricultura española. El aumento de las temperaturas y la reducción de las lluvias, especialmente en el sur y el este peninsular, han hecho que cultivos tradicionales como el olivo o la vid se vean sometidos a un estrés hídrico cada vez mayor. En algunas zonas, los agricultores ya han adelantado la fecha de la vendimia casi un mes respecto a hace cuatro décadas.\nAnte esta situación, el sector busca soluciones. La más extendida es el riego por goteo, que reduce considerablemente el consumo de agua. Otros agricultores están sustituyendo variedades tradicionales por otras más resistentes a la sequía, o cultivando a mayor altitud, donde las temperaturas son más frescas. También se investigan nuevas técnicas, como la agricultura de precisión, que utiliza sensores y datos para aplicar el agua y los fertilizantes solo donde y cuando hacen falta.\nSin embargo, estas adaptaciones requieren inversión, y no todos los agricultores pueden afrontarla. Los pequeños productores, que son mayoría, advierten de que sin ayudas públicas muchos tendrán que abandonar la actividad. Esto plantea un riesgo añadido: el despoblamiento de las zonas rurales, donde la agricultura es a menudo la principal fuente de empleo.\nLos expertos insisten en que la adaptación debe ir acompañada de medidas para reducir las emisiones, pues de lo contrario el problema seguirá agravándose.",
+   "question_text": "¿Qué riesgo añadido se menciona?",
+   "options": [
+    {
+     "id": "a",
+     "text": "La subida de precios"
+    },
+    {
+     "id": "b",
+     "text": "El exceso de producción"
+    },
+    {
+     "id": "c",
+     "text": "La falta de turistas"
+    },
+    {
+     "id": "d",
+     "text": "El despoblamiento de las zonas rurales"
+    }
+   ],
+   "correct": "d",
+   "explanation": "La agricultura es una fuente de empleo en el campo.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 25,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "Tarea 4: Un artículo sobre el cambio climático y la agricultura (B2)",
+   "passage": "El cambio climático está transformando de manera visible la agricultura española. El aumento de las temperaturas y la reducción de las lluvias, especialmente en el sur y el este peninsular, han hecho que cultivos tradicionales como el olivo o la vid se vean sometidos a un estrés hídrico cada vez mayor. En algunas zonas, los agricultores ya han adelantado la fecha de la vendimia casi un mes respecto a hace cuatro décadas.\nAnte esta situación, el sector busca soluciones. La más extendida es el riego por goteo, que reduce considerablemente el consumo de agua. Otros agricultores están sustituyendo variedades tradicionales por otras más resistentes a la sequía, o cultivando a mayor altitud, donde las temperaturas son más frescas. También se investigan nuevas técnicas, como la agricultura de precisión, que utiliza sensores y datos para aplicar el agua y los fertilizantes solo donde y cuando hacen falta.\nSin embargo, estas adaptaciones requieren inversión, y no todos los agricultores pueden afrontarla. Los pequeños productores, que son mayoría, advierten de que sin ayudas públicas muchos tendrán que abandonar la actividad. Esto plantea un riesgo añadido: el despoblamiento de las zonas rurales, donde la agricultura es a menudo la principal fuente de empleo.\nLos expertos insisten en que la adaptación debe ir acompañada de medidas para reducir las emisiones, pues de lo contrario el problema seguirá agravándose.",
+   "question_text": "¿Qué insisten los expertos?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Que la adaptación debe acompañarse de reducir emisiones"
+    },
+    {
+     "id": "b",
+     "text": "Que basta con adaptarse"
+    },
+    {
+     "id": "c",
+     "text": "Que no hay solución"
+    },
+    {
+     "id": "d",
+     "text": "Que se importe más"
+    }
+   ],
+   "correct": "a",
+   "explanation": "De lo contrario, el problema se agrava.",
+   "topic_tag": "attitude"
+  },
+  {
+   "position": 26,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "Tarea 4: Un artículo sobre el cambio climático y la agricultura (B2)",
+   "passage": "El cambio climático está transformando de manera visible la agricultura española. El aumento de las temperaturas y la reducción de las lluvias, especialmente en el sur y el este peninsular, han hecho que cultivos tradicionales como el olivo o la vid se vean sometidos a un estrés hídrico cada vez mayor. En algunas zonas, los agricultores ya han adelantado la fecha de la vendimia casi un mes respecto a hace cuatro décadas.\nAnte esta situación, el sector busca soluciones. La más extendida es el riego por goteo, que reduce considerablemente el consumo de agua. Otros agricultores están sustituyendo variedades tradicionales por otras más resistentes a la sequía, o cultivando a mayor altitud, donde las temperaturas son más frescas. También se investigan nuevas técnicas, como la agricultura de precisión, que utiliza sensores y datos para aplicar el agua y los fertilizantes solo donde y cuando hacen falta.\nSin embargo, estas adaptaciones requieren inversión, y no todos los agricultores pueden afrontarla. Los pequeños productores, que son mayoría, advierten de que sin ayudas públicas muchos tendrán que abandonar la actividad. Esto plantea un riesgo añadido: el despoblamiento de las zonas rurales, donde la agricultura es a menudo la principal fuente de empleo.\nLos expertos insisten en que la adaptación debe ir acompañada de medidas para reducir las emisiones, pues de lo contrario el problema seguirá agravándose.",
+   "question_text": "¿Cuál es la idea principal del texto?",
+   "options": [
+    {
+     "id": "a",
+     "text": "El clima no afecta"
+    },
+    {
+     "id": "b",
+     "text": "El cambio climático obliga a la agricultura a adaptarse, lo que exige inversión y ayudas"
+    },
+    {
+     "id": "c",
+     "text": "La agricultura es rentable"
+    },
+    {
+     "id": "d",
+     "text": "El agua es abundante"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Resume problema, soluciones y límites.",
+   "topic_tag": "main_idea"
+  },
+  {
+   "position": 27,
+   "category": "reading",
+   "group": "r5",
+   "group_title": "Tarea 5: Un artículo de opinión sobre la privacidad (C1)",
+   "passage": "La privacidad, que durante siglos se concibió como el derecho a que nos dejaran en paz, ha cambiado de naturaleza en la era digital. Hoy no se trata solo de impedir que alguien entre en nuestra casa, sino de decidir quién puede acceder a los rastros que dejamos al navegar, comprar o desplazarnos. Aunque muchos aseguran valorarla, sus comportamientos suelen contradecirlos: aceptamos sin leer condiciones interminables a cambio de acceder a un servicio gratuito. Los especialistas hablan de la «paradoja de la privacidad».\nCabe preguntarse por qué ocurre esto. Una explicación apunta a que los costes de ceder datos son difusos y futuros, mientras que los beneficios son inmediatos y tangibles. Otra señala el diseño deliberado de las plataformas, que dificultan la comprensión de lo que se acepta. Y una tercera subraya un sentimiento de resignación: si todo el mundo cede sus datos, ¿qué sentido tiene negarse?\nLas consecuencias, sin embargo, no son banales. La acumulación de información permite elaborar perfiles detallados que se utilizan para orientar la publicidad, pero también para decidir quién obtiene un crédito o un empleo. Y los sesgos que esos sistemas incorporan pueden perjudicar sistemáticamente a ciertos colectivos sin que nadie lo advierta.\nFrente a ello, la respuesta no puede recaer solo en la responsabilidad individual. Exigir a cada usuario que lea y comprenda decenas de políticas de privacidad es, en la práctica, un requisito imposible. Parece más razonable apostar por normas que obliguen a las empresas a recopilar solo lo necesario, a explicar con claridad qué hacen con los datos y a ofrecer al usuario un control efectivo. La privacidad no debería ser un lujo reservado a quienes tienen tiempo y conocimientos para defenderla.",
+   "question_text": "¿Cómo ha cambiado la naturaleza de la privacidad en la era digital?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Ya no importa"
+    },
+    {
+     "id": "b",
+     "text": "Es igual que antes"
+    },
+    {
+     "id": "c",
+     "text": "Ahora implica decidir quién accede a nuestros rastros digitales"
+    },
+    {
+     "id": "d",
+     "text": "Es solo física"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Hoy se centra en los datos que dejamos.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 28,
+   "category": "reading",
+   "group": "r5",
+   "group_title": "Tarea 5: Un artículo de opinión sobre la privacidad (C1)",
+   "passage": "La privacidad, que durante siglos se concibió como el derecho a que nos dejaran en paz, ha cambiado de naturaleza en la era digital. Hoy no se trata solo de impedir que alguien entre en nuestra casa, sino de decidir quién puede acceder a los rastros que dejamos al navegar, comprar o desplazarnos. Aunque muchos aseguran valorarla, sus comportamientos suelen contradecirlos: aceptamos sin leer condiciones interminables a cambio de acceder a un servicio gratuito. Los especialistas hablan de la «paradoja de la privacidad».\nCabe preguntarse por qué ocurre esto. Una explicación apunta a que los costes de ceder datos son difusos y futuros, mientras que los beneficios son inmediatos y tangibles. Otra señala el diseño deliberado de las plataformas, que dificultan la comprensión de lo que se acepta. Y una tercera subraya un sentimiento de resignación: si todo el mundo cede sus datos, ¿qué sentido tiene negarse?\nLas consecuencias, sin embargo, no son banales. La acumulación de información permite elaborar perfiles detallados que se utilizan para orientar la publicidad, pero también para decidir quién obtiene un crédito o un empleo. Y los sesgos que esos sistemas incorporan pueden perjudicar sistemáticamente a ciertos colectivos sin que nadie lo advierta.\nFrente a ello, la respuesta no puede recaer solo en la responsabilidad individual. Exigir a cada usuario que lea y comprenda decenas de políticas de privacidad es, en la práctica, un requisito imposible. Parece más razonable apostar por normas que obliguen a las empresas a recopilar solo lo necesario, a explicar con claridad qué hacen con los datos y a ofrecer al usuario un control efectivo. La privacidad no debería ser un lujo reservado a quienes tienen tiempo y conocimientos para defenderla.",
+   "question_text": "¿Qué es la «paradoja de la privacidad»?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Cobrar por datos"
+    },
+    {
+     "id": "b",
+     "text": "Odiar internet"
+    },
+    {
+     "id": "c",
+     "text": "No usar redes"
+    },
+    {
+     "id": "d",
+     "text": "Valorar la privacidad pero aceptar condiciones sin leerlas"
+    }
+   ],
+   "correct": "d",
+   "explanation": "El comportamiento contradice lo que se dice valorar.",
+   "topic_tag": "inference"
+  },
+  {
+   "position": 29,
+   "category": "reading",
+   "group": "r5",
+   "group_title": "Tarea 5: Un artículo de opinión sobre la privacidad (C1)",
+   "passage": "La privacidad, que durante siglos se concibió como el derecho a que nos dejaran en paz, ha cambiado de naturaleza en la era digital. Hoy no se trata solo de impedir que alguien entre en nuestra casa, sino de decidir quién puede acceder a los rastros que dejamos al navegar, comprar o desplazarnos. Aunque muchos aseguran valorarla, sus comportamientos suelen contradecirlos: aceptamos sin leer condiciones interminables a cambio de acceder a un servicio gratuito. Los especialistas hablan de la «paradoja de la privacidad».\nCabe preguntarse por qué ocurre esto. Una explicación apunta a que los costes de ceder datos son difusos y futuros, mientras que los beneficios son inmediatos y tangibles. Otra señala el diseño deliberado de las plataformas, que dificultan la comprensión de lo que se acepta. Y una tercera subraya un sentimiento de resignación: si todo el mundo cede sus datos, ¿qué sentido tiene negarse?\nLas consecuencias, sin embargo, no son banales. La acumulación de información permite elaborar perfiles detallados que se utilizan para orientar la publicidad, pero también para decidir quién obtiene un crédito o un empleo. Y los sesgos que esos sistemas incorporan pueden perjudicar sistemáticamente a ciertos colectivos sin que nadie lo advierta.\nFrente a ello, la respuesta no puede recaer solo en la responsabilidad individual. Exigir a cada usuario que lea y comprenda decenas de políticas de privacidad es, en la práctica, un requisito imposible. Parece más razonable apostar por normas que obliguen a las empresas a recopilar solo lo necesario, a explicar con claridad qué hacen con los datos y a ofrecer al usuario un control efectivo. La privacidad no debería ser un lujo reservado a quienes tienen tiempo y conocimientos para defenderla.",
+   "question_text": "¿Qué explica la primera razón?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Que los costes son difusos y futuros y los beneficios inmediatos"
+    },
+    {
+     "id": "b",
+     "text": "La resignación"
+    },
+    {
+     "id": "c",
+     "text": "El diseño de las plataformas"
+    },
+    {
+     "id": "d",
+     "text": "La ignorancia"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Es la primera explicación del texto.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 30,
+   "category": "reading",
+   "group": "r5",
+   "group_title": "Tarea 5: Un artículo de opinión sobre la privacidad (C1)",
+   "passage": "La privacidad, que durante siglos se concibió como el derecho a que nos dejaran en paz, ha cambiado de naturaleza en la era digital. Hoy no se trata solo de impedir que alguien entre en nuestra casa, sino de decidir quién puede acceder a los rastros que dejamos al navegar, comprar o desplazarnos. Aunque muchos aseguran valorarla, sus comportamientos suelen contradecirlos: aceptamos sin leer condiciones interminables a cambio de acceder a un servicio gratuito. Los especialistas hablan de la «paradoja de la privacidad».\nCabe preguntarse por qué ocurre esto. Una explicación apunta a que los costes de ceder datos son difusos y futuros, mientras que los beneficios son inmediatos y tangibles. Otra señala el diseño deliberado de las plataformas, que dificultan la comprensión de lo que se acepta. Y una tercera subraya un sentimiento de resignación: si todo el mundo cede sus datos, ¿qué sentido tiene negarse?\nLas consecuencias, sin embargo, no son banales. La acumulación de información permite elaborar perfiles detallados que se utilizan para orientar la publicidad, pero también para decidir quién obtiene un crédito o un empleo. Y los sesgos que esos sistemas incorporan pueden perjudicar sistemáticamente a ciertos colectivos sin que nadie lo advierta.\nFrente a ello, la respuesta no puede recaer solo en la responsabilidad individual. Exigir a cada usuario que lea y comprenda decenas de políticas de privacidad es, en la práctica, un requisito imposible. Parece más razonable apostar por normas que obliguen a las empresas a recopilar solo lo necesario, a explicar con claridad qué hacen con los datos y a ofrecer al usuario un control efectivo. La privacidad no debería ser un lujo reservado a quienes tienen tiempo y conocimientos para defenderla.",
+   "question_text": "¿Qué sugiere el diseño deliberado de las plataformas?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Que es claro"
+    },
+    {
+     "id": "b",
+     "text": "Que dificulta comprender lo que se acepta"
+    },
+    {
+     "id": "c",
+     "text": "Que es gratuito"
+    },
+    {
+     "id": "d",
+     "text": "Que es breve"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Es la segunda explicación.",
+   "topic_tag": "inference"
+  },
+  {
+   "position": 31,
+   "category": "reading",
+   "group": "r5",
+   "group_title": "Tarea 5: Un artículo de opinión sobre la privacidad (C1)",
+   "passage": "La privacidad, que durante siglos se concibió como el derecho a que nos dejaran en paz, ha cambiado de naturaleza en la era digital. Hoy no se trata solo de impedir que alguien entre en nuestra casa, sino de decidir quién puede acceder a los rastros que dejamos al navegar, comprar o desplazarnos. Aunque muchos aseguran valorarla, sus comportamientos suelen contradecirlos: aceptamos sin leer condiciones interminables a cambio de acceder a un servicio gratuito. Los especialistas hablan de la «paradoja de la privacidad».\nCabe preguntarse por qué ocurre esto. Una explicación apunta a que los costes de ceder datos son difusos y futuros, mientras que los beneficios son inmediatos y tangibles. Otra señala el diseño deliberado de las plataformas, que dificultan la comprensión de lo que se acepta. Y una tercera subraya un sentimiento de resignación: si todo el mundo cede sus datos, ¿qué sentido tiene negarse?\nLas consecuencias, sin embargo, no son banales. La acumulación de información permite elaborar perfiles detallados que se utilizan para orientar la publicidad, pero también para decidir quién obtiene un crédito o un empleo. Y los sesgos que esos sistemas incorporan pueden perjudicar sistemáticamente a ciertos colectivos sin que nadie lo advierta.\nFrente a ello, la respuesta no puede recaer solo en la responsabilidad individual. Exigir a cada usuario que lea y comprenda decenas de políticas de privacidad es, en la práctica, un requisito imposible. Parece más razonable apostar por normas que obliguen a las empresas a recopilar solo lo necesario, a explicar con claridad qué hacen con los datos y a ofrecer al usuario un control efectivo. La privacidad no debería ser un lujo reservado a quienes tienen tiempo y conocimientos para defenderla.",
+   "question_text": "¿Para qué se pueden usar los perfiles detallados además de la publicidad?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Para entretener"
+    },
+    {
+     "id": "b",
+     "text": "Para educar"
+    },
+    {
+     "id": "c",
+     "text": "Para decidir quién obtiene un crédito o un empleo"
+    },
+    {
+     "id": "d",
+     "text": "Para viajar"
+    }
+   ],
+   "correct": "c",
+   "explanation": "El texto muestra consecuencias serias.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 32,
+   "category": "reading",
+   "group": "r5",
+   "group_title": "Tarea 5: Un artículo de opinión sobre la privacidad (C1)",
+   "passage": "La privacidad, que durante siglos se concibió como el derecho a que nos dejaran en paz, ha cambiado de naturaleza en la era digital. Hoy no se trata solo de impedir que alguien entre en nuestra casa, sino de decidir quién puede acceder a los rastros que dejamos al navegar, comprar o desplazarnos. Aunque muchos aseguran valorarla, sus comportamientos suelen contradecirlos: aceptamos sin leer condiciones interminables a cambio de acceder a un servicio gratuito. Los especialistas hablan de la «paradoja de la privacidad».\nCabe preguntarse por qué ocurre esto. Una explicación apunta a que los costes de ceder datos son difusos y futuros, mientras que los beneficios son inmediatos y tangibles. Otra señala el diseño deliberado de las plataformas, que dificultan la comprensión de lo que se acepta. Y una tercera subraya un sentimiento de resignación: si todo el mundo cede sus datos, ¿qué sentido tiene negarse?\nLas consecuencias, sin embargo, no son banales. La acumulación de información permite elaborar perfiles detallados que se utilizan para orientar la publicidad, pero también para decidir quién obtiene un crédito o un empleo. Y los sesgos que esos sistemas incorporan pueden perjudicar sistemáticamente a ciertos colectivos sin que nadie lo advierta.\nFrente a ello, la respuesta no puede recaer solo en la responsabilidad individual. Exigir a cada usuario que lea y comprenda decenas de políticas de privacidad es, en la práctica, un requisito imposible. Parece más razonable apostar por normas que obliguen a las empresas a recopilar solo lo necesario, a explicar con claridad qué hacen con los datos y a ofrecer al usuario un control efectivo. La privacidad no debería ser un lujo reservado a quienes tienen tiempo y conocimientos para defenderla.",
+   "question_text": "¿Qué riesgo implican los sesgos de esos sistemas?",
+   "options": [
+    {
+     "id": "a",
+     "text": "No tienen efecto"
+    },
+    {
+     "id": "b",
+     "text": "Aumentan la privacidad"
+    },
+    {
+     "id": "c",
+     "text": "Mejoran la justicia"
+    },
+    {
+     "id": "d",
+     "text": "Pueden perjudicar sistemáticamente a ciertos colectivos sin que nadie lo advierta"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Es una consecuencia no banal.",
+   "topic_tag": "inference"
+  },
+  {
+   "position": 33,
+   "category": "reading",
+   "group": "r5",
+   "group_title": "Tarea 5: Un artículo de opinión sobre la privacidad (C1)",
+   "passage": "La privacidad, que durante siglos se concibió como el derecho a que nos dejaran en paz, ha cambiado de naturaleza en la era digital. Hoy no se trata solo de impedir que alguien entre en nuestra casa, sino de decidir quién puede acceder a los rastros que dejamos al navegar, comprar o desplazarnos. Aunque muchos aseguran valorarla, sus comportamientos suelen contradecirlos: aceptamos sin leer condiciones interminables a cambio de acceder a un servicio gratuito. Los especialistas hablan de la «paradoja de la privacidad».\nCabe preguntarse por qué ocurre esto. Una explicación apunta a que los costes de ceder datos son difusos y futuros, mientras que los beneficios son inmediatos y tangibles. Otra señala el diseño deliberado de las plataformas, que dificultan la comprensión de lo que se acepta. Y una tercera subraya un sentimiento de resignación: si todo el mundo cede sus datos, ¿qué sentido tiene negarse?\nLas consecuencias, sin embargo, no son banales. La acumulación de información permite elaborar perfiles detallados que se utilizan para orientar la publicidad, pero también para decidir quién obtiene un crédito o un empleo. Y los sesgos que esos sistemas incorporan pueden perjudicar sistemáticamente a ciertos colectivos sin que nadie lo advierta.\nFrente a ello, la respuesta no puede recaer solo en la responsabilidad individual. Exigir a cada usuario que lea y comprenda decenas de políticas de privacidad es, en la práctica, un requisito imposible. Parece más razonable apostar por normas que obliguen a las empresas a recopilar solo lo necesario, a explicar con claridad qué hacen con los datos y a ofrecer al usuario un control efectivo. La privacidad no debería ser un lujo reservado a quienes tienen tiempo y conocimientos para defenderla.",
+   "question_text": "¿Qué opina el autor de la responsabilidad individual?",
+   "options": [
+    {
+     "id": "a",
+     "text": "No puede ser la única respuesta"
+    },
+    {
+     "id": "b",
+     "text": "Es suficiente"
+    },
+    {
+     "id": "c",
+     "text": "Es irrelevante"
+    },
+    {
+     "id": "d",
+     "text": "Debe aumentar"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Leer decenas de políticas es un requisito imposible.",
+   "topic_tag": "attitude"
+  },
+  {
+   "position": 34,
+   "category": "reading",
+   "group": "r5",
+   "group_title": "Tarea 5: Un artículo de opinión sobre la privacidad (C1)",
+   "passage": "La privacidad, que durante siglos se concibió como el derecho a que nos dejaran en paz, ha cambiado de naturaleza en la era digital. Hoy no se trata solo de impedir que alguien entre en nuestra casa, sino de decidir quién puede acceder a los rastros que dejamos al navegar, comprar o desplazarnos. Aunque muchos aseguran valorarla, sus comportamientos suelen contradecirlos: aceptamos sin leer condiciones interminables a cambio de acceder a un servicio gratuito. Los especialistas hablan de la «paradoja de la privacidad».\nCabe preguntarse por qué ocurre esto. Una explicación apunta a que los costes de ceder datos son difusos y futuros, mientras que los beneficios son inmediatos y tangibles. Otra señala el diseño deliberado de las plataformas, que dificultan la comprensión de lo que se acepta. Y una tercera subraya un sentimiento de resignación: si todo el mundo cede sus datos, ¿qué sentido tiene negarse?\nLas consecuencias, sin embargo, no son banales. La acumulación de información permite elaborar perfiles detallados que se utilizan para orientar la publicidad, pero también para decidir quién obtiene un crédito o un empleo. Y los sesgos que esos sistemas incorporan pueden perjudicar sistemáticamente a ciertos colectivos sin que nadie lo advierta.\nFrente a ello, la respuesta no puede recaer solo en la responsabilidad individual. Exigir a cada usuario que lea y comprenda decenas de políticas de privacidad es, en la práctica, un requisito imposible. Parece más razonable apostar por normas que obliguen a las empresas a recopilar solo lo necesario, a explicar con claridad qué hacen con los datos y a ofrecer al usuario un control efectivo. La privacidad no debería ser un lujo reservado a quienes tienen tiempo y conocimientos para defenderla.",
+   "question_text": "¿Qué normas considera razonables?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Que se prohíba internet"
+    },
+    {
+     "id": "b",
+     "text": "Que las empresas recopilen solo lo necesario y den control efectivo"
+    },
+    {
+     "id": "c",
+     "text": "Que se cobre"
+    },
+    {
+     "id": "d",
+     "text": "Que se ignore la privacidad"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Son sus propuestas finales.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 35,
+   "category": "reading",
+   "group": "r5",
+   "group_title": "Tarea 5: Un artículo de opinión sobre la privacidad (C1)",
+   "passage": "La privacidad, que durante siglos se concibió como el derecho a que nos dejaran en paz, ha cambiado de naturaleza en la era digital. Hoy no se trata solo de impedir que alguien entre en nuestra casa, sino de decidir quién puede acceder a los rastros que dejamos al navegar, comprar o desplazarnos. Aunque muchos aseguran valorarla, sus comportamientos suelen contradecirlos: aceptamos sin leer condiciones interminables a cambio de acceder a un servicio gratuito. Los especialistas hablan de la «paradoja de la privacidad».\nCabe preguntarse por qué ocurre esto. Una explicación apunta a que los costes de ceder datos son difusos y futuros, mientras que los beneficios son inmediatos y tangibles. Otra señala el diseño deliberado de las plataformas, que dificultan la comprensión de lo que se acepta. Y una tercera subraya un sentimiento de resignación: si todo el mundo cede sus datos, ¿qué sentido tiene negarse?\nLas consecuencias, sin embargo, no son banales. La acumulación de información permite elaborar perfiles detallados que se utilizan para orientar la publicidad, pero también para decidir quién obtiene un crédito o un empleo. Y los sesgos que esos sistemas incorporan pueden perjudicar sistemáticamente a ciertos colectivos sin que nadie lo advierta.\nFrente a ello, la respuesta no puede recaer solo en la responsabilidad individual. Exigir a cada usuario que lea y comprenda decenas de políticas de privacidad es, en la práctica, un requisito imposible. Parece más razonable apostar por normas que obliguen a las empresas a recopilar solo lo necesario, a explicar con claridad qué hacen con los datos y a ofrecer al usuario un control efectivo. La privacidad no debería ser un lujo reservado a quienes tienen tiempo y conocimientos para defenderla.",
+   "question_text": "En el texto, «difusos» significa...",
+   "options": [
+    {
+     "id": "a",
+     "text": "Muy altos"
+    },
+    {
+     "id": "b",
+     "text": "Visibles"
+    },
+    {
+     "id": "c",
+     "text": "Poco claros o dispersos"
+    },
+    {
+     "id": "d",
+     "text": "Falsos"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Un coste difuso no es nítido ni inmediato.",
+   "topic_tag": "vocab_in_context"
+  },
+  {
+   "position": 36,
+   "category": "reading",
+   "group": "r5",
+   "group_title": "Tarea 5: Un artículo de opinión sobre la privacidad (C1)",
+   "passage": "La privacidad, que durante siglos se concibió como el derecho a que nos dejaran en paz, ha cambiado de naturaleza en la era digital. Hoy no se trata solo de impedir que alguien entre en nuestra casa, sino de decidir quién puede acceder a los rastros que dejamos al navegar, comprar o desplazarnos. Aunque muchos aseguran valorarla, sus comportamientos suelen contradecirlos: aceptamos sin leer condiciones interminables a cambio de acceder a un servicio gratuito. Los especialistas hablan de la «paradoja de la privacidad».\nCabe preguntarse por qué ocurre esto. Una explicación apunta a que los costes de ceder datos son difusos y futuros, mientras que los beneficios son inmediatos y tangibles. Otra señala el diseño deliberado de las plataformas, que dificultan la comprensión de lo que se acepta. Y una tercera subraya un sentimiento de resignación: si todo el mundo cede sus datos, ¿qué sentido tiene negarse?\nLas consecuencias, sin embargo, no son banales. La acumulación de información permite elaborar perfiles detallados que se utilizan para orientar la publicidad, pero también para decidir quién obtiene un crédito o un empleo. Y los sesgos que esos sistemas incorporan pueden perjudicar sistemáticamente a ciertos colectivos sin que nadie lo advierta.\nFrente a ello, la respuesta no puede recaer solo en la responsabilidad individual. Exigir a cada usuario que lea y comprenda decenas de políticas de privacidad es, en la práctica, un requisito imposible. Parece más razonable apostar por normas que obliguen a las empresas a recopilar solo lo necesario, a explicar con claridad qué hacen con los datos y a ofrecer al usuario un control efectivo. La privacidad no debería ser un lujo reservado a quienes tienen tiempo y conocimientos para defenderla.",
+   "question_text": "En el texto, «banales» significa...",
+   "options": [
+    {
+     "id": "a",
+     "text": "Recientes"
+    },
+    {
+     "id": "b",
+     "text": "Muy caras"
+    },
+    {
+     "id": "c",
+     "text": "Muy tristes"
+    },
+    {
+     "id": "d",
+     "text": "Poco importantes"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Las consecuencias no son banales: son importantes.",
+   "topic_tag": "vocab_in_context"
+  },
+  {
+   "position": 37,
+   "category": "reading",
+   "group": "r5",
+   "group_title": "Tarea 5: Un artículo de opinión sobre la privacidad (C1)",
+   "passage": "La privacidad, que durante siglos se concibió como el derecho a que nos dejaran en paz, ha cambiado de naturaleza en la era digital. Hoy no se trata solo de impedir que alguien entre en nuestra casa, sino de decidir quién puede acceder a los rastros que dejamos al navegar, comprar o desplazarnos. Aunque muchos aseguran valorarla, sus comportamientos suelen contradecirlos: aceptamos sin leer condiciones interminables a cambio de acceder a un servicio gratuito. Los especialistas hablan de la «paradoja de la privacidad».\nCabe preguntarse por qué ocurre esto. Una explicación apunta a que los costes de ceder datos son difusos y futuros, mientras que los beneficios son inmediatos y tangibles. Otra señala el diseño deliberado de las plataformas, que dificultan la comprensión de lo que se acepta. Y una tercera subraya un sentimiento de resignación: si todo el mundo cede sus datos, ¿qué sentido tiene negarse?\nLas consecuencias, sin embargo, no son banales. La acumulación de información permite elaborar perfiles detallados que se utilizan para orientar la publicidad, pero también para decidir quién obtiene un crédito o un empleo. Y los sesgos que esos sistemas incorporan pueden perjudicar sistemáticamente a ciertos colectivos sin que nadie lo advierta.\nFrente a ello, la respuesta no puede recaer solo en la responsabilidad individual. Exigir a cada usuario que lea y comprenda decenas de políticas de privacidad es, en la práctica, un requisito imposible. Parece más razonable apostar por normas que obliguen a las empresas a recopilar solo lo necesario, a explicar con claridad qué hacen con los datos y a ofrecer al usuario un control efectivo. La privacidad no debería ser un lujo reservado a quienes tienen tiempo y conocimientos para defenderla.",
+   "question_text": "¿Cuál es el propósito del autor?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Analizar un problema y defender una respuesta colectiva"
+    },
+    {
+     "id": "b",
+     "text": "Vender un servicio"
+    },
+    {
+     "id": "c",
+     "text": "Criticar al usuario"
+    },
+    {
+     "id": "d",
+     "text": "Entretener"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Argumenta a favor de normas.",
+   "topic_tag": "author_purpose"
+  },
+  {
+   "position": 38,
+   "category": "reading",
+   "group": "r5",
+   "group_title": "Tarea 5: Un artículo de opinión sobre la privacidad (C1)",
+   "passage": "La privacidad, que durante siglos se concibió como el derecho a que nos dejaran en paz, ha cambiado de naturaleza en la era digital. Hoy no se trata solo de impedir que alguien entre en nuestra casa, sino de decidir quién puede acceder a los rastros que dejamos al navegar, comprar o desplazarnos. Aunque muchos aseguran valorarla, sus comportamientos suelen contradecirlos: aceptamos sin leer condiciones interminables a cambio de acceder a un servicio gratuito. Los especialistas hablan de la «paradoja de la privacidad».\nCabe preguntarse por qué ocurre esto. Una explicación apunta a que los costes de ceder datos son difusos y futuros, mientras que los beneficios son inmediatos y tangibles. Otra señala el diseño deliberado de las plataformas, que dificultan la comprensión de lo que se acepta. Y una tercera subraya un sentimiento de resignación: si todo el mundo cede sus datos, ¿qué sentido tiene negarse?\nLas consecuencias, sin embargo, no son banales. La acumulación de información permite elaborar perfiles detallados que se utilizan para orientar la publicidad, pero también para decidir quién obtiene un crédito o un empleo. Y los sesgos que esos sistemas incorporan pueden perjudicar sistemáticamente a ciertos colectivos sin que nadie lo advierta.\nFrente a ello, la respuesta no puede recaer solo en la responsabilidad individual. Exigir a cada usuario que lea y comprenda decenas de políticas de privacidad es, en la práctica, un requisito imposible. Parece más razonable apostar por normas que obliguen a las empresas a recopilar solo lo necesario, a explicar con claridad qué hacen con los datos y a ofrecer al usuario un control efectivo. La privacidad no debería ser un lujo reservado a quienes tienen tiempo y conocimientos para defenderla.",
+   "question_text": "¿Cuál es la idea principal?",
+   "options": [
+    {
+     "id": "a",
+     "text": "La privacidad ha desaparecido"
+    },
+    {
+     "id": "b",
+     "text": "La privacidad es un derecho amenazado que requiere normas, no solo responsabilidad individual"
+    },
+    {
+     "id": "c",
+     "text": "Nadie la valora"
+    },
+    {
+     "id": "d",
+     "text": "Hay que dejar internet"
+    }
+   ],
+   "correct": "b",
+   "explanation": "La respuesta correcta resume la tesis central del artículo de opinión.",
+   "topic_tag": "main_idea"
+  },
+  {
+   "position": 39,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "Tarea 1: Diálogos breves (A1)",
+   "passage": "Diálogo 1. Mujer: ¿Cómo te llamas? Hombre: Me llamo Tomás Ruiz.\nDiálogo 2. Hombre: ¿Qué quieres de postre? Mujer: Un helado de chocolate.\nDiálogo 3. Mujer: ¿Dónde trabajas? Hombre: En un banco, en el centro.\nDiálogo 4. Hombre: ¿Cuánto tiempo tardas en llegar? Mujer: Media hora en metro.\nDiálogo 5. Mujer: ¿Cuándo es la fiesta? Hombre: El sábado a las ocho.",
+   "question_text": "Diálogo 1: ¿Cómo se llama el hombre?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Tomás Ruiz"
+    },
+    {
+     "id": "b",
+     "text": "Tomás Pérez"
+    },
+    {
+     "id": "c",
+     "text": "Pedro Ruiz"
+    },
+    {
+     "id": "d",
+     "text": "Luis Ruiz"
+    }
+   ],
+   "correct": "a",
+   "explanation": "El hombre se presenta con nombre y apellido.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 40,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "Tarea 1: Diálogos breves (A1)",
+   "passage": "Diálogo 1. Mujer: ¿Cómo te llamas? Hombre: Me llamo Tomás Ruiz.\nDiálogo 2. Hombre: ¿Qué quieres de postre? Mujer: Un helado de chocolate.\nDiálogo 3. Mujer: ¿Dónde trabajas? Hombre: En un banco, en el centro.\nDiálogo 4. Hombre: ¿Cuánto tiempo tardas en llegar? Mujer: Media hora en metro.\nDiálogo 5. Mujer: ¿Cuándo es la fiesta? Hombre: El sábado a las ocho.",
+   "question_text": "Diálogo 2: ¿Qué quiere de postre la mujer?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Una tarta"
+    },
+    {
+     "id": "b",
+     "text": "Un helado de chocolate"
+    },
+    {
+     "id": "c",
+     "text": "Fruta"
+    },
+    {
+     "id": "d",
+     "text": "Nada"
+    }
+   ],
+   "correct": "b",
+   "explanation": "La mujer pide un helado de sabor chocolate.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 41,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "Tarea 1: Diálogos breves (A1)",
+   "passage": "Diálogo 1. Mujer: ¿Cómo te llamas? Hombre: Me llamo Tomás Ruiz.\nDiálogo 2. Hombre: ¿Qué quieres de postre? Mujer: Un helado de chocolate.\nDiálogo 3. Mujer: ¿Dónde trabajas? Hombre: En un banco, en el centro.\nDiálogo 4. Hombre: ¿Cuánto tiempo tardas en llegar? Mujer: Media hora en metro.\nDiálogo 5. Mujer: ¿Cuándo es la fiesta? Hombre: El sábado a las ocho.",
+   "question_text": "Diálogo 3: ¿Dónde trabaja el hombre?",
+   "options": [
+    {
+     "id": "a",
+     "text": "En una escuela"
+    },
+    {
+     "id": "b",
+     "text": "En un hospital"
+    },
+    {
+     "id": "c",
+     "text": "En un banco"
+    },
+    {
+     "id": "d",
+     "text": "En una tienda"
+    }
+   ],
+   "correct": "c",
+   "explanation": "El hombre trabaja en un banco del centro.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 42,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "Tarea 1: Diálogos breves (A1)",
+   "passage": "Diálogo 1. Mujer: ¿Cómo te llamas? Hombre: Me llamo Tomás Ruiz.\nDiálogo 2. Hombre: ¿Qué quieres de postre? Mujer: Un helado de chocolate.\nDiálogo 3. Mujer: ¿Dónde trabajas? Hombre: En un banco, en el centro.\nDiálogo 4. Hombre: ¿Cuánto tiempo tardas en llegar? Mujer: Media hora en metro.\nDiálogo 5. Mujer: ¿Cuándo es la fiesta? Hombre: El sábado a las ocho.",
+   "question_text": "Diálogo 4: ¿Cuánto tarda la mujer en llegar?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Media hora"
+    },
+    {
+     "id": "b",
+     "text": "Una hora"
+    },
+    {
+     "id": "c",
+     "text": "Diez minutos"
+    },
+    {
+     "id": "d",
+     "text": "Dos horas"
+    }
+   ],
+   "correct": "a",
+   "explanation": "La mujer tarda media hora en metro.",
+   "topic_tag": "numbers_dates"
+  },
+  {
+   "position": 43,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "Tarea 1: Diálogos breves (A1)",
+   "passage": "Diálogo 1. Mujer: ¿Cómo te llamas? Hombre: Me llamo Tomás Ruiz.\nDiálogo 2. Hombre: ¿Qué quieres de postre? Mujer: Un helado de chocolate.\nDiálogo 3. Mujer: ¿Dónde trabajas? Hombre: En un banco, en el centro.\nDiálogo 4. Hombre: ¿Cuánto tiempo tardas en llegar? Mujer: Media hora en metro.\nDiálogo 5. Mujer: ¿Cuándo es la fiesta? Hombre: El sábado a las ocho.",
+   "question_text": "Diálogo 5: ¿Cuándo es la fiesta?",
+   "options": [
+    {
+     "id": "a",
+     "text": "El viernes"
+    },
+    {
+     "id": "b",
+     "text": "El sábado a las ocho"
+    },
+    {
+     "id": "c",
+     "text": "El domingo"
+    },
+    {
+     "id": "d",
+     "text": "El lunes"
+    }
+   ],
+   "correct": "b",
+   "explanation": "El hombre indica el día y la hora de la fiesta.",
+   "topic_tag": "numbers_dates"
+  },
+  {
+   "position": 44,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "Tarea 2: Conversación sobre un cumpleaños (A2)",
+   "passage": "Rosa: Hola, Mario. El sábado es el cumpleaños de Teresa. ¿Vamos a hacerle una fiesta sorpresa?\nMario: ¡Buena idea! ¿Dónde la hacemos?\nRosa: En mi casa, que tiene un jardín grande. Empezamos a las seis de la tarde. Ella cree que vamos a cenar a las ocho en un restaurante.\nMario: Perfecto. ¿Qué compramos de regalo?\nRosa: He pensado en un libro de fotografía, porque le gusta mucho. Yo pongo diez euros y tú otros diez, ¿vale?\nMario: Vale. Yo me encargo de la tarta. Voy a pedirla de chocolate en la pastelería de la esquina.\nRosa: Genial. Y recuerda: no le digas nada a nadie.\nMario: Tranquila, soy una tumba.",
+   "question_text": "¿De quién es el cumpleaños?",
+   "options": [
+    {
+     "id": "a",
+     "text": "De Rosa"
+    },
+    {
+     "id": "b",
+     "text": "De Pedro"
+    },
+    {
+     "id": "c",
+     "text": "De Mario"
+    },
+    {
+     "id": "d",
+     "text": "De Teresa"
+    }
+   ],
+   "correct": "d",
+   "explanation": "La fiesta es para Teresa este sábado.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 45,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "Tarea 2: Conversación sobre un cumpleaños (A2)",
+   "passage": "Rosa: Hola, Mario. El sábado es el cumpleaños de Teresa. ¿Vamos a hacerle una fiesta sorpresa?\nMario: ¡Buena idea! ¿Dónde la hacemos?\nRosa: En mi casa, que tiene un jardín grande. Empezamos a las seis de la tarde. Ella cree que vamos a cenar a las ocho en un restaurante.\nMario: Perfecto. ¿Qué compramos de regalo?\nRosa: He pensado en un libro de fotografía, porque le gusta mucho. Yo pongo diez euros y tú otros diez, ¿vale?\nMario: Vale. Yo me encargo de la tarta. Voy a pedirla de chocolate en la pastelería de la esquina.\nRosa: Genial. Y recuerda: no le digas nada a nadie.\nMario: Tranquila, soy una tumba.",
+   "question_text": "¿Dónde harán la fiesta?",
+   "options": [
+    {
+     "id": "a",
+     "text": "En la casa de Rosa"
+    },
+    {
+     "id": "b",
+     "text": "En un restaurante"
+    },
+    {
+     "id": "c",
+     "text": "En el parque"
+    },
+    {
+     "id": "d",
+     "text": "En casa de Mario"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Rosa tiene un jardín grande.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 46,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "Tarea 2: Conversación sobre un cumpleaños (A2)",
+   "passage": "Rosa: Hola, Mario. El sábado es el cumpleaños de Teresa. ¿Vamos a hacerle una fiesta sorpresa?\nMario: ¡Buena idea! ¿Dónde la hacemos?\nRosa: En mi casa, que tiene un jardín grande. Empezamos a las seis de la tarde. Ella cree que vamos a cenar a las ocho en un restaurante.\nMario: Perfecto. ¿Qué compramos de regalo?\nRosa: He pensado en un libro de fotografía, porque le gusta mucho. Yo pongo diez euros y tú otros diez, ¿vale?\nMario: Vale. Yo me encargo de la tarta. Voy a pedirla de chocolate en la pastelería de la esquina.\nRosa: Genial. Y recuerda: no le digas nada a nadie.\nMario: Tranquila, soy una tumba.",
+   "question_text": "¿A qué hora empieza la fiesta?",
+   "options": [
+    {
+     "id": "a",
+     "text": "A las ocho"
+    },
+    {
+     "id": "b",
+     "text": "A las cuatro"
+    },
+    {
+     "id": "c",
+     "text": "A las seis de la tarde"
+    },
+    {
+     "id": "d",
+     "text": "A las diez"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Teresa cree que cenará a las ocho en un restaurante.",
+   "topic_tag": "numbers_dates"
+  },
+  {
+   "position": 47,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "Tarea 2: Conversación sobre un cumpleaños (A2)",
+   "passage": "Rosa: Hola, Mario. El sábado es el cumpleaños de Teresa. ¿Vamos a hacerle una fiesta sorpresa?\nMario: ¡Buena idea! ¿Dónde la hacemos?\nRosa: En mi casa, que tiene un jardín grande. Empezamos a las seis de la tarde. Ella cree que vamos a cenar a las ocho en un restaurante.\nMario: Perfecto. ¿Qué compramos de regalo?\nRosa: He pensado en un libro de fotografía, porque le gusta mucho. Yo pongo diez euros y tú otros diez, ¿vale?\nMario: Vale. Yo me encargo de la tarta. Voy a pedirla de chocolate en la pastelería de la esquina.\nRosa: Genial. Y recuerda: no le digas nada a nadie.\nMario: Tranquila, soy una tumba.",
+   "question_text": "¿Qué regalo comprarán?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Un perfume"
+    },
+    {
+     "id": "b",
+     "text": "Un libro de fotografía"
+    },
+    {
+     "id": "c",
+     "text": "Una bolsa"
+    },
+    {
+     "id": "d",
+     "text": "Una joya"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Rosa piensa que le gustará mucho.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 48,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "Tarea 2: Conversación sobre un cumpleaños (A2)",
+   "passage": "Rosa: Hola, Mario. El sábado es el cumpleaños de Teresa. ¿Vamos a hacerle una fiesta sorpresa?\nMario: ¡Buena idea! ¿Dónde la hacemos?\nRosa: En mi casa, que tiene un jardín grande. Empezamos a las seis de la tarde. Ella cree que vamos a cenar a las ocho en un restaurante.\nMario: Perfecto. ¿Qué compramos de regalo?\nRosa: He pensado en un libro de fotografía, porque le gusta mucho. Yo pongo diez euros y tú otros diez, ¿vale?\nMario: Vale. Yo me encargo de la tarta. Voy a pedirla de chocolate en la pastelería de la esquina.\nRosa: Genial. Y recuerda: no le digas nada a nadie.\nMario: Tranquila, soy una tumba.",
+   "question_text": "¿Qué se encargará de comprar Mario?",
+   "options": [
+    {
+     "id": "a",
+     "text": "La comida"
+    },
+    {
+     "id": "b",
+     "text": "Los globos"
+    },
+    {
+     "id": "c",
+     "text": "La tarta de chocolate"
+    },
+    {
+     "id": "d",
+     "text": "La bebida"
+    }
+   ],
+   "correct": "c",
+   "explanation": "La pedirá en la pastelería de la esquina.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 49,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "Tarea 3: Entrevista a un arquitecto (B1)",
+   "passage": "Periodista: Hoy hablamos con Javier Ortega, arquitecto especializado en edificios sostenibles. Javier, ¿qué significa construir de manera sostenible?\nJavier: Significa diseñar edificios que consuman poca energía, usen materiales de bajo impacto y se integren en su entorno. Por ejemplo, orientar las ventanas hacia el sur para aprovechar la luz del sol en invierno.\nPeriodista: ¿Es más caro?\nJavier: Al principio, entre un cinco y un diez por ciento más. Pero el ahorro en facturas de energía compensa la diferencia en unos ocho años.\nPeriodista: ¿Qué materiales utilizan?\nJavier: Madera certificada, corcho, lana de oveja como aislante y hormigón reciclado. En mi último proyecto, una escuela, usamos paneles solares y recogemos el agua de lluvia para los baños.\nPeriodista: ¿Qué reacción tienen los clientes?\nJavier: Cada vez más interés. Antes, solo los más concienciados pedían estos edificios. Ahora, muchos lo ven como una inversión.\nPeriodista: ¿Qué consejo daría a quien quiera reformar su casa?\nJavier: Que empiece por el aislamiento de ventanas y techos. Es lo que más ahorro produce por euro invertido.",
+   "question_text": "¿Qué significa construir de manera sostenible?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Construir barato"
+    },
+    {
+     "id": "b",
+     "text": "Construir rápido"
+    },
+    {
+     "id": "c",
+     "text": "Construir alto"
+    },
+    {
+     "id": "d",
+     "text": "Diseñar edificios que consuman poca energía y se integren en su entorno"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Es la definición del arquitecto.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 50,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "Tarea 3: Entrevista a un arquitecto (B1)",
+   "passage": "Periodista: Hoy hablamos con Javier Ortega, arquitecto especializado en edificios sostenibles. Javier, ¿qué significa construir de manera sostenible?\nJavier: Significa diseñar edificios que consuman poca energía, usen materiales de bajo impacto y se integren en su entorno. Por ejemplo, orientar las ventanas hacia el sur para aprovechar la luz del sol en invierno.\nPeriodista: ¿Es más caro?\nJavier: Al principio, entre un cinco y un diez por ciento más. Pero el ahorro en facturas de energía compensa la diferencia en unos ocho años.\nPeriodista: ¿Qué materiales utilizan?\nJavier: Madera certificada, corcho, lana de oveja como aislante y hormigón reciclado. En mi último proyecto, una escuela, usamos paneles solares y recogemos el agua de lluvia para los baños.\nPeriodista: ¿Qué reacción tienen los clientes?\nJavier: Cada vez más interés. Antes, solo los más concienciados pedían estos edificios. Ahora, muchos lo ven como una inversión.\nPeriodista: ¿Qué consejo daría a quien quiera reformar su casa?\nJavier: Que empiece por el aislamiento de ventanas y techos. Es lo que más ahorro produce por euro invertido.",
+   "question_text": "¿Cuánto más caro es al principio?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Entre un uno y un dos por ciento"
+    },
+    {
+     "id": "b",
+     "text": "Entre un cinco y un diez por ciento"
+    },
+    {
+     "id": "c",
+     "text": "Un cincuenta por ciento"
+    },
+    {
+     "id": "d",
+     "text": "El doble"
+    }
+   ],
+   "correct": "b",
+   "explanation": "El arquitecto da esa horquilla de precio.",
+   "topic_tag": "numbers_dates"
+  },
+  {
+   "position": 51,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "Tarea 3: Entrevista a un arquitecto (B1)",
+   "passage": "Periodista: Hoy hablamos con Javier Ortega, arquitecto especializado en edificios sostenibles. Javier, ¿qué significa construir de manera sostenible?\nJavier: Significa diseñar edificios que consuman poca energía, usen materiales de bajo impacto y se integren en su entorno. Por ejemplo, orientar las ventanas hacia el sur para aprovechar la luz del sol en invierno.\nPeriodista: ¿Es más caro?\nJavier: Al principio, entre un cinco y un diez por ciento más. Pero el ahorro en facturas de energía compensa la diferencia en unos ocho años.\nPeriodista: ¿Qué materiales utilizan?\nJavier: Madera certificada, corcho, lana de oveja como aislante y hormigón reciclado. En mi último proyecto, una escuela, usamos paneles solares y recogemos el agua de lluvia para los baños.\nPeriodista: ¿Qué reacción tienen los clientes?\nJavier: Cada vez más interés. Antes, solo los más concienciados pedían estos edificios. Ahora, muchos lo ven como una inversión.\nPeriodista: ¿Qué consejo daría a quien quiera reformar su casa?\nJavier: Que empiece por el aislamiento de ventanas y techos. Es lo que más ahorro produce por euro invertido.",
+   "question_text": "¿En cuántos años se compensa la diferencia?",
+   "options": [
+    {
+     "id": "a",
+     "text": "En dos"
+    },
+    {
+     "id": "b",
+     "text": "En cinco"
+    },
+    {
+     "id": "c",
+     "text": "En unos ocho"
+    },
+    {
+     "id": "d",
+     "text": "En veinte"
+    }
+   ],
+   "correct": "c",
+   "explanation": "El ahorro en facturas amortiza el sobrecoste.",
+   "topic_tag": "numbers_dates"
+  },
+  {
+   "position": 52,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "Tarea 3: Entrevista a un arquitecto (B1)",
+   "passage": "Periodista: Hoy hablamos con Javier Ortega, arquitecto especializado en edificios sostenibles. Javier, ¿qué significa construir de manera sostenible?\nJavier: Significa diseñar edificios que consuman poca energía, usen materiales de bajo impacto y se integren en su entorno. Por ejemplo, orientar las ventanas hacia el sur para aprovechar la luz del sol en invierno.\nPeriodista: ¿Es más caro?\nJavier: Al principio, entre un cinco y un diez por ciento más. Pero el ahorro en facturas de energía compensa la diferencia en unos ocho años.\nPeriodista: ¿Qué materiales utilizan?\nJavier: Madera certificada, corcho, lana de oveja como aislante y hormigón reciclado. En mi último proyecto, una escuela, usamos paneles solares y recogemos el agua de lluvia para los baños.\nPeriodista: ¿Qué reacción tienen los clientes?\nJavier: Cada vez más interés. Antes, solo los más concienciados pedían estos edificios. Ahora, muchos lo ven como una inversión.\nPeriodista: ¿Qué consejo daría a quien quiera reformar su casa?\nJavier: Que empiece por el aislamiento de ventanas y techos. Es lo que más ahorro produce por euro invertido.",
+   "question_text": "¿Qué elementos tiene la escuela de su último proyecto?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Paneles solares y recogida de agua de lluvia"
+    },
+    {
+     "id": "b",
+     "text": "Aire acondicionado"
+    },
+    {
+     "id": "c",
+     "text": "Piscina"
+    },
+    {
+     "id": "d",
+     "text": "Ascensor"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Los usan en los baños y la energía.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 53,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "Tarea 3: Entrevista a un arquitecto (B1)",
+   "passage": "Periodista: Hoy hablamos con Javier Ortega, arquitecto especializado en edificios sostenibles. Javier, ¿qué significa construir de manera sostenible?\nJavier: Significa diseñar edificios que consuman poca energía, usen materiales de bajo impacto y se integren en su entorno. Por ejemplo, orientar las ventanas hacia el sur para aprovechar la luz del sol en invierno.\nPeriodista: ¿Es más caro?\nJavier: Al principio, entre un cinco y un diez por ciento más. Pero el ahorro en facturas de energía compensa la diferencia en unos ocho años.\nPeriodista: ¿Qué materiales utilizan?\nJavier: Madera certificada, corcho, lana de oveja como aislante y hormigón reciclado. En mi último proyecto, una escuela, usamos paneles solares y recogemos el agua de lluvia para los baños.\nPeriodista: ¿Qué reacción tienen los clientes?\nJavier: Cada vez más interés. Antes, solo los más concienciados pedían estos edificios. Ahora, muchos lo ven como una inversión.\nPeriodista: ¿Qué consejo daría a quien quiera reformar su casa?\nJavier: Que empiece por el aislamiento de ventanas y techos. Es lo que más ahorro produce por euro invertido.",
+   "question_text": "¿Cómo ha cambiado la reacción de los clientes?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Hay menos interés"
+    },
+    {
+     "id": "b",
+     "text": "Muchos lo ven ahora como una inversión"
+    },
+    {
+     "id": "c",
+     "text": "Nadie lo pide"
+    },
+    {
+     "id": "d",
+     "text": "Solo piden diseño"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Antes solo los concienciados lo pedían.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 54,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "Tarea 3: Entrevista a un arquitecto (B1)",
+   "passage": "Periodista: Hoy hablamos con Javier Ortega, arquitecto especializado en edificios sostenibles. Javier, ¿qué significa construir de manera sostenible?\nJavier: Significa diseñar edificios que consuman poca energía, usen materiales de bajo impacto y se integren en su entorno. Por ejemplo, orientar las ventanas hacia el sur para aprovechar la luz del sol en invierno.\nPeriodista: ¿Es más caro?\nJavier: Al principio, entre un cinco y un diez por ciento más. Pero el ahorro en facturas de energía compensa la diferencia en unos ocho años.\nPeriodista: ¿Qué materiales utilizan?\nJavier: Madera certificada, corcho, lana de oveja como aislante y hormigón reciclado. En mi último proyecto, una escuela, usamos paneles solares y recogemos el agua de lluvia para los baños.\nPeriodista: ¿Qué reacción tienen los clientes?\nJavier: Cada vez más interés. Antes, solo los más concienciados pedían estos edificios. Ahora, muchos lo ven como una inversión.\nPeriodista: ¿Qué consejo daría a quien quiera reformar su casa?\nJavier: Que empiece por el aislamiento de ventanas y techos. Es lo que más ahorro produce por euro invertido.",
+   "question_text": "¿Qué consejo da para reformar una casa?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Cambiar los muebles"
+    },
+    {
+     "id": "b",
+     "text": "Pintar"
+    },
+    {
+     "id": "c",
+     "text": "Empezar por el aislamiento de ventanas y techos"
+    },
+    {
+     "id": "d",
+     "text": "Poner una piscina"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Es lo que más ahorro produce por euro.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 55,
+   "category": "listening",
+   "group": "l4",
+   "group_title": "Tarea 4: Programa de radio sobre las redes sociales y los adolescentes (B2)",
+   "passage": "Presentador: Hoy analizamos un tema que preocupa a muchas familias: el uso de las redes sociales por parte de los adolescentes. Según una encuesta, los jóvenes de entre trece y diecisiete años pasan, de media, más de tres horas diarias en estas plataformas.\nPsicóloga: Es una cifra elevada, pero conviene matizar. No todo el uso es igual. Hay adolescentes que utilizan las redes para mantener amistades, aprender cosas nuevas o expresar su creatividad. El problema aparece cuando el tiempo desplaza otras actividades, como el sueño, el estudio o el contacto cara a cara.\nPresentador: ¿Qué señales deben preocupar a los padres?\nPsicóloga: Los cambios bruscos de humor, el aislamiento, el descenso del rendimiento escolar o la ansiedad cuando no pueden consultar el teléfono. Si se dan varias a la vez, conviene hablar con el adolescente con calma, sin reproches.\nPresentador: ¿Y qué pueden hacer las familias?\nPsicóloga: Establecer normas claras y pactadas, como no usar el móvil durante las comidas o por la noche en la habitación. Y, sobre todo, dar ejemplo: los jóvenes imitan lo que ven, no lo que se les dice.",
+   "question_text": "¿Cuántas horas diarias pasan los jóvenes en las redes, de media?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Una"
+    },
+    {
+     "id": "b",
+     "text": "Más de tres"
+    },
+    {
+     "id": "c",
+     "text": "Diez"
+    },
+    {
+     "id": "d",
+     "text": "Menos de una"
+    }
+   ],
+   "correct": "b",
+   "explanation": "La encuesta se refiere a jóvenes de trece a diecisiete años.",
+   "topic_tag": "numbers_dates"
+  },
+  {
+   "position": 56,
+   "category": "listening",
+   "group": "l4",
+   "group_title": "Tarea 4: Programa de radio sobre las redes sociales y los adolescentes (B2)",
+   "passage": "Presentador: Hoy analizamos un tema que preocupa a muchas familias: el uso de las redes sociales por parte de los adolescentes. Según una encuesta, los jóvenes de entre trece y diecisiete años pasan, de media, más de tres horas diarias en estas plataformas.\nPsicóloga: Es una cifra elevada, pero conviene matizar. No todo el uso es igual. Hay adolescentes que utilizan las redes para mantener amistades, aprender cosas nuevas o expresar su creatividad. El problema aparece cuando el tiempo desplaza otras actividades, como el sueño, el estudio o el contacto cara a cara.\nPresentador: ¿Qué señales deben preocupar a los padres?\nPsicóloga: Los cambios bruscos de humor, el aislamiento, el descenso del rendimiento escolar o la ansiedad cuando no pueden consultar el teléfono. Si se dan varias a la vez, conviene hablar con el adolescente con calma, sin reproches.\nPresentador: ¿Y qué pueden hacer las familias?\nPsicóloga: Establecer normas claras y pactadas, como no usar el móvil durante las comidas o por la noche en la habitación. Y, sobre todo, dar ejemplo: los jóvenes imitan lo que ven, no lo que se les dice.",
+   "question_text": "¿Para qué usan las redes algunos adolescentes?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Para vender"
+    },
+    {
+     "id": "b",
+     "text": "Solo para jugar"
+    },
+    {
+     "id": "c",
+     "text": "Para trabajar"
+    },
+    {
+     "id": "d",
+     "text": "Para mantener amistades, aprender y expresar su creatividad"
+    }
+   ],
+   "correct": "d",
+   "explanation": "La psicóloga reconoce usos positivos.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 57,
+   "category": "listening",
+   "group": "l4",
+   "group_title": "Tarea 4: Programa de radio sobre las redes sociales y los adolescentes (B2)",
+   "passage": "Presentador: Hoy analizamos un tema que preocupa a muchas familias: el uso de las redes sociales por parte de los adolescentes. Según una encuesta, los jóvenes de entre trece y diecisiete años pasan, de media, más de tres horas diarias en estas plataformas.\nPsicóloga: Es una cifra elevada, pero conviene matizar. No todo el uso es igual. Hay adolescentes que utilizan las redes para mantener amistades, aprender cosas nuevas o expresar su creatividad. El problema aparece cuando el tiempo desplaza otras actividades, como el sueño, el estudio o el contacto cara a cara.\nPresentador: ¿Qué señales deben preocupar a los padres?\nPsicóloga: Los cambios bruscos de humor, el aislamiento, el descenso del rendimiento escolar o la ansiedad cuando no pueden consultar el teléfono. Si se dan varias a la vez, conviene hablar con el adolescente con calma, sin reproches.\nPresentador: ¿Y qué pueden hacer las familias?\nPsicóloga: Establecer normas claras y pactadas, como no usar el móvil durante las comidas o por la noche en la habitación. Y, sobre todo, dar ejemplo: los jóvenes imitan lo que ven, no lo que se les dice.",
+   "question_text": "¿Cuándo aparece el problema?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Cuando el tiempo desplaza otras actividades como el sueño o el estudio"
+    },
+    {
+     "id": "b",
+     "text": "Cuando hay wifi"
+    },
+    {
+     "id": "c",
+     "text": "Cuando usan mucho el ordenador"
+    },
+    {
+     "id": "d",
+     "text": "Cuando salen"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Es lo que preocupa a la psicóloga.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 58,
+   "category": "listening",
+   "group": "l4",
+   "group_title": "Tarea 4: Programa de radio sobre las redes sociales y los adolescentes (B2)",
+   "passage": "Presentador: Hoy analizamos un tema que preocupa a muchas familias: el uso de las redes sociales por parte de los adolescentes. Según una encuesta, los jóvenes de entre trece y diecisiete años pasan, de media, más de tres horas diarias en estas plataformas.\nPsicóloga: Es una cifra elevada, pero conviene matizar. No todo el uso es igual. Hay adolescentes que utilizan las redes para mantener amistades, aprender cosas nuevas o expresar su creatividad. El problema aparece cuando el tiempo desplaza otras actividades, como el sueño, el estudio o el contacto cara a cara.\nPresentador: ¿Qué señales deben preocupar a los padres?\nPsicóloga: Los cambios bruscos de humor, el aislamiento, el descenso del rendimiento escolar o la ansiedad cuando no pueden consultar el teléfono. Si se dan varias a la vez, conviene hablar con el adolescente con calma, sin reproches.\nPresentador: ¿Y qué pueden hacer las familias?\nPsicóloga: Establecer normas claras y pactadas, como no usar el móvil durante las comidas o por la noche en la habitación. Y, sobre todo, dar ejemplo: los jóvenes imitan lo que ven, no lo que se les dice.",
+   "question_text": "¿Qué señales deben preocupar a los padres?",
+   "options": [
+    {
+     "id": "a",
+     "text": "La alegría y el deporte"
+    },
+    {
+     "id": "b",
+     "text": "Cambios de humor, aislamiento y descenso escolar"
+    },
+    {
+     "id": "c",
+     "text": "Dormir bien"
+    },
+    {
+     "id": "d",
+     "text": "Comer bien"
+    }
+   ],
+   "correct": "b",
+   "explanation": "La psicóloga enumera varias señales.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 59,
+   "category": "listening",
+   "group": "l4",
+   "group_title": "Tarea 4: Programa de radio sobre las redes sociales y los adolescentes (B2)",
+   "passage": "Presentador: Hoy analizamos un tema que preocupa a muchas familias: el uso de las redes sociales por parte de los adolescentes. Según una encuesta, los jóvenes de entre trece y diecisiete años pasan, de media, más de tres horas diarias en estas plataformas.\nPsicóloga: Es una cifra elevada, pero conviene matizar. No todo el uso es igual. Hay adolescentes que utilizan las redes para mantener amistades, aprender cosas nuevas o expresar su creatividad. El problema aparece cuando el tiempo desplaza otras actividades, como el sueño, el estudio o el contacto cara a cara.\nPresentador: ¿Qué señales deben preocupar a los padres?\nPsicóloga: Los cambios bruscos de humor, el aislamiento, el descenso del rendimiento escolar o la ansiedad cuando no pueden consultar el teléfono. Si se dan varias a la vez, conviene hablar con el adolescente con calma, sin reproches.\nPresentador: ¿Y qué pueden hacer las familias?\nPsicóloga: Establecer normas claras y pactadas, como no usar el móvil durante las comidas o por la noche en la habitación. Y, sobre todo, dar ejemplo: los jóvenes imitan lo que ven, no lo que se les dice.",
+   "question_text": "¿Cómo conviene hablar con el adolescente?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Con castigo"
+    },
+    {
+     "id": "b",
+     "text": "Con enfado"
+    },
+    {
+     "id": "c",
+     "text": "Con calma y sin reproches"
+    },
+    {
+     "id": "d",
+     "text": "Con prohibiciones"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Es su consejo ante varias señales.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 60,
+   "category": "listening",
+   "group": "l4",
+   "group_title": "Tarea 4: Programa de radio sobre las redes sociales y los adolescentes (B2)",
+   "passage": "Presentador: Hoy analizamos un tema que preocupa a muchas familias: el uso de las redes sociales por parte de los adolescentes. Según una encuesta, los jóvenes de entre trece y diecisiete años pasan, de media, más de tres horas diarias en estas plataformas.\nPsicóloga: Es una cifra elevada, pero conviene matizar. No todo el uso es igual. Hay adolescentes que utilizan las redes para mantener amistades, aprender cosas nuevas o expresar su creatividad. El problema aparece cuando el tiempo desplaza otras actividades, como el sueño, el estudio o el contacto cara a cara.\nPresentador: ¿Qué señales deben preocupar a los padres?\nPsicóloga: Los cambios bruscos de humor, el aislamiento, el descenso del rendimiento escolar o la ansiedad cuando no pueden consultar el teléfono. Si se dan varias a la vez, conviene hablar con el adolescente con calma, sin reproches.\nPresentador: ¿Y qué pueden hacer las familias?\nPsicóloga: Establecer normas claras y pactadas, como no usar el móvil durante las comidas o por la noche en la habitación. Y, sobre todo, dar ejemplo: los jóvenes imitan lo que ven, no lo que se les dice.",
+   "question_text": "¿Qué consejo da a las familias?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Prohibir todo"
+    },
+    {
+     "id": "b",
+     "text": "Comprar móviles"
+    },
+    {
+     "id": "c",
+     "text": "Ignorar el tema"
+    },
+    {
+     "id": "d",
+     "text": "Establecer normas pactadas y dar ejemplo"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Los jóvenes imitan lo que ven.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 61,
+   "category": "listening",
+   "group": "l5",
+   "group_title": "Tarea 5: Presentación sobre el cine español (B2)",
+   "passage": "Buenas tardes. Hoy quiero hablarles del cine español, que en las últimas décadas ha alcanzado un reconocimiento internacional notable. Todo comenzó a mediados del siglo veinte con directores como Luis Buñuel, cuyas películas surrealistas influyeron en cineastas de todo el mundo. Más tarde, en los años ochenta, apareció una generación que, con Pedro Almodóvar a la cabeza, mostró una España en plena transformación.\nAlmodóvar es, sin duda, el director español más conocido fuera de nuestras fronteras. Sus películas combinan melodrama, humor y colores intensos, y han ganado varios premios Óscar. Pero el cine español no se limita a él. En los últimos años han destacado otras voces, como la de Alejandro Amenábar, con sus thrillers psicológicos, o Isabel Coixet, que ha dirigido tanto en España como en el extranjero.\nUna característica de nuestro cine es su diversidad: va desde comedias populares hasta dramas sociales y películas de terror que triunfan en festivales. Además, cada vez más producciones españolas llegan a las plataformas de streaming, lo que les permite alcanzar audiencias globales.\nSin embargo, la industria afronta desafíos, como la dependencia de las ayudas públicas y la dificultad para competir con grandes producciones extranjeras. Aun así, el talento y la creatividad de sus profesionales hacen prever un futuro prometedor. Muchas gracias.",
+   "question_text": "¿Cuándo comenzó el reconocimiento internacional del cine español, según el orador?",
+   "options": [
+    {
+     "id": "a",
+     "text": "A mediados del siglo veinte con directores como Buñuel"
+    },
+    {
+     "id": "b",
+     "text": "En el siglo veintiuno"
+    },
+    {
+     "id": "c",
+     "text": "En los años noventa"
+    },
+    {
+     "id": "d",
+     "text": "Hace diez años"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Menciona a Luis Buñuel y el surrealismo.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 62,
+   "category": "listening",
+   "group": "l5",
+   "group_title": "Tarea 5: Presentación sobre el cine español (B2)",
+   "passage": "Buenas tardes. Hoy quiero hablarles del cine español, que en las últimas décadas ha alcanzado un reconocimiento internacional notable. Todo comenzó a mediados del siglo veinte con directores como Luis Buñuel, cuyas películas surrealistas influyeron en cineastas de todo el mundo. Más tarde, en los años ochenta, apareció una generación que, con Pedro Almodóvar a la cabeza, mostró una España en plena transformación.\nAlmodóvar es, sin duda, el director español más conocido fuera de nuestras fronteras. Sus películas combinan melodrama, humor y colores intensos, y han ganado varios premios Óscar. Pero el cine español no se limita a él. En los últimos años han destacado otras voces, como la de Alejandro Amenábar, con sus thrillers psicológicos, o Isabel Coixet, que ha dirigido tanto en España como en el extranjero.\nUna característica de nuestro cine es su diversidad: va desde comedias populares hasta dramas sociales y películas de terror que triunfan en festivales. Además, cada vez más producciones españolas llegan a las plataformas de streaming, lo que les permite alcanzar audiencias globales.\nSin embargo, la industria afronta desafíos, como la dependencia de las ayudas públicas y la dificultad para competir con grandes producciones extranjeras. Aun así, el talento y la creatividad de sus profesionales hacen prever un futuro prometedor. Muchas gracias.",
+   "question_text": "¿Qué mostró la generación de los ochenta?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Una España en guerra"
+    },
+    {
+     "id": "b",
+     "text": "Una España en plena transformación"
+    },
+    {
+     "id": "c",
+     "text": "Una España rural"
+    },
+    {
+     "id": "d",
+     "text": "Una España antigua"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Pedro Almodóvar la encabezó.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 63,
+   "category": "listening",
+   "group": "l5",
+   "group_title": "Tarea 5: Presentación sobre el cine español (B2)",
+   "passage": "Buenas tardes. Hoy quiero hablarles del cine español, que en las últimas décadas ha alcanzado un reconocimiento internacional notable. Todo comenzó a mediados del siglo veinte con directores como Luis Buñuel, cuyas películas surrealistas influyeron en cineastas de todo el mundo. Más tarde, en los años ochenta, apareció una generación que, con Pedro Almodóvar a la cabeza, mostró una España en plena transformación.\nAlmodóvar es, sin duda, el director español más conocido fuera de nuestras fronteras. Sus películas combinan melodrama, humor y colores intensos, y han ganado varios premios Óscar. Pero el cine español no se limita a él. En los últimos años han destacado otras voces, como la de Alejandro Amenábar, con sus thrillers psicológicos, o Isabel Coixet, que ha dirigido tanto en España como en el extranjero.\nUna característica de nuestro cine es su diversidad: va desde comedias populares hasta dramas sociales y películas de terror que triunfan en festivales. Además, cada vez más producciones españolas llegan a las plataformas de streaming, lo que les permite alcanzar audiencias globales.\nSin embargo, la industria afronta desafíos, como la dependencia de las ayudas públicas y la dificultad para competir con grandes producciones extranjeras. Aun así, el talento y la creatividad de sus profesionales hacen prever un futuro prometedor. Muchas gracias.",
+   "question_text": "¿Cómo son las películas de Almodóvar?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Muy serias"
+    },
+    {
+     "id": "b",
+     "text": "Sin color"
+    },
+    {
+     "id": "c",
+     "text": "Combinan melodrama, humor y colores intensos"
+    },
+    {
+     "id": "d",
+     "text": "Silenciosas"
+    }
+   ],
+   "correct": "c",
+   "explanation": "El orador las describe así.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 64,
+   "category": "listening",
+   "group": "l5",
+   "group_title": "Tarea 5: Presentación sobre el cine español (B2)",
+   "passage": "Buenas tardes. Hoy quiero hablarles del cine español, que en las últimas décadas ha alcanzado un reconocimiento internacional notable. Todo comenzó a mediados del siglo veinte con directores como Luis Buñuel, cuyas películas surrealistas influyeron en cineastas de todo el mundo. Más tarde, en los años ochenta, apareció una generación que, con Pedro Almodóvar a la cabeza, mostró una España en plena transformación.\nAlmodóvar es, sin duda, el director español más conocido fuera de nuestras fronteras. Sus películas combinan melodrama, humor y colores intensos, y han ganado varios premios Óscar. Pero el cine español no se limita a él. En los últimos años han destacado otras voces, como la de Alejandro Amenábar, con sus thrillers psicológicos, o Isabel Coixet, que ha dirigido tanto en España como en el extranjero.\nUna característica de nuestro cine es su diversidad: va desde comedias populares hasta dramas sociales y películas de terror que triunfan en festivales. Además, cada vez más producciones españolas llegan a las plataformas de streaming, lo que les permite alcanzar audiencias globales.\nSin embargo, la industria afronta desafíos, como la dependencia de las ayudas públicas y la dificultad para competir con grandes producciones extranjeras. Aun así, el talento y la creatividad de sus profesionales hacen prever un futuro prometedor. Muchas gracias.",
+   "question_text": "¿Qué tipo de películas dirige Amenábar?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Documentales"
+    },
+    {
+     "id": "b",
+     "text": "Comedias"
+    },
+    {
+     "id": "c",
+     "text": "Dibujos animados"
+    },
+    {
+     "id": "d",
+     "text": "Thrillers psicológicos"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Es la característica que se le atribuye.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 65,
+   "category": "listening",
+   "group": "l5",
+   "group_title": "Tarea 5: Presentación sobre el cine español (B2)",
+   "passage": "Buenas tardes. Hoy quiero hablarles del cine español, que en las últimas décadas ha alcanzado un reconocimiento internacional notable. Todo comenzó a mediados del siglo veinte con directores como Luis Buñuel, cuyas películas surrealistas influyeron en cineastas de todo el mundo. Más tarde, en los años ochenta, apareció una generación que, con Pedro Almodóvar a la cabeza, mostró una España en plena transformación.\nAlmodóvar es, sin duda, el director español más conocido fuera de nuestras fronteras. Sus películas combinan melodrama, humor y colores intensos, y han ganado varios premios Óscar. Pero el cine español no se limita a él. En los últimos años han destacado otras voces, como la de Alejandro Amenábar, con sus thrillers psicológicos, o Isabel Coixet, que ha dirigido tanto en España como en el extranjero.\nUna característica de nuestro cine es su diversidad: va desde comedias populares hasta dramas sociales y películas de terror que triunfan en festivales. Además, cada vez más producciones españolas llegan a las plataformas de streaming, lo que les permite alcanzar audiencias globales.\nSin embargo, la industria afronta desafíos, como la dependencia de las ayudas públicas y la dificultad para competir con grandes producciones extranjeras. Aun así, el talento y la creatividad de sus profesionales hacen prever un futuro prometedor. Muchas gracias.",
+   "question_text": "¿Qué caracteriza al cine español?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Su diversidad"
+    },
+    {
+     "id": "b",
+     "text": "Su uniformidad"
+    },
+    {
+     "id": "c",
+     "text": "Su brevedad"
+    },
+    {
+     "id": "d",
+     "text": "Su precio"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Va de las comedias al terror.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 66,
+   "category": "listening",
+   "group": "l5",
+   "group_title": "Tarea 5: Presentación sobre el cine español (B2)",
+   "passage": "Buenas tardes. Hoy quiero hablarles del cine español, que en las últimas décadas ha alcanzado un reconocimiento internacional notable. Todo comenzó a mediados del siglo veinte con directores como Luis Buñuel, cuyas películas surrealistas influyeron en cineastas de todo el mundo. Más tarde, en los años ochenta, apareció una generación que, con Pedro Almodóvar a la cabeza, mostró una España en plena transformación.\nAlmodóvar es, sin duda, el director español más conocido fuera de nuestras fronteras. Sus películas combinan melodrama, humor y colores intensos, y han ganado varios premios Óscar. Pero el cine español no se limita a él. En los últimos años han destacado otras voces, como la de Alejandro Amenábar, con sus thrillers psicológicos, o Isabel Coixet, que ha dirigido tanto en España como en el extranjero.\nUna característica de nuestro cine es su diversidad: va desde comedias populares hasta dramas sociales y películas de terror que triunfan en festivales. Además, cada vez más producciones españolas llegan a las plataformas de streaming, lo que les permite alcanzar audiencias globales.\nSin embargo, la industria afronta desafíos, como la dependencia de las ayudas públicas y la dificultad para competir con grandes producciones extranjeras. Aun así, el talento y la creatividad de sus profesionales hacen prever un futuro prometedor. Muchas gracias.",
+   "question_text": "¿Qué ayuda a alcanzar audiencias globales?",
+   "options": [
+    {
+     "id": "a",
+     "text": "La televisión"
+    },
+    {
+     "id": "b",
+     "text": "Las plataformas de streaming"
+    },
+    {
+     "id": "c",
+     "text": "Los cines"
+    },
+    {
+     "id": "d",
+     "text": "Los libros"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Las producciones españolas llegan a ellas.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 67,
+   "category": "listening",
+   "group": "l5",
+   "group_title": "Tarea 5: Presentación sobre el cine español (B2)",
+   "passage": "Buenas tardes. Hoy quiero hablarles del cine español, que en las últimas décadas ha alcanzado un reconocimiento internacional notable. Todo comenzó a mediados del siglo veinte con directores como Luis Buñuel, cuyas películas surrealistas influyeron en cineastas de todo el mundo. Más tarde, en los años ochenta, apareció una generación que, con Pedro Almodóvar a la cabeza, mostró una España en plena transformación.\nAlmodóvar es, sin duda, el director español más conocido fuera de nuestras fronteras. Sus películas combinan melodrama, humor y colores intensos, y han ganado varios premios Óscar. Pero el cine español no se limita a él. En los últimos años han destacado otras voces, como la de Alejandro Amenábar, con sus thrillers psicológicos, o Isabel Coixet, que ha dirigido tanto en España como en el extranjero.\nUna característica de nuestro cine es su diversidad: va desde comedias populares hasta dramas sociales y películas de terror que triunfan en festivales. Además, cada vez más producciones españolas llegan a las plataformas de streaming, lo que les permite alcanzar audiencias globales.\nSin embargo, la industria afronta desafíos, como la dependencia de las ayudas públicas y la dificultad para competir con grandes producciones extranjeras. Aun así, el talento y la creatividad de sus profesionales hacen prever un futuro prometedor. Muchas gracias.",
+   "question_text": "¿Qué desafío afronta la industria?",
+   "options": [
+    {
+     "id": "a",
+     "text": "La falta de salas"
+    },
+    {
+     "id": "b",
+     "text": "La falta de actores"
+    },
+    {
+     "id": "c",
+     "text": "La dependencia de las ayudas públicas y la competencia extranjera"
+    },
+    {
+     "id": "d",
+     "text": "La censura"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Se mencionan dos desafíos.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 68,
+   "category": "listening",
+   "group": "l5",
+   "group_title": "Tarea 5: Presentación sobre el cine español (B2)",
+   "passage": "Buenas tardes. Hoy quiero hablarles del cine español, que en las últimas décadas ha alcanzado un reconocimiento internacional notable. Todo comenzó a mediados del siglo veinte con directores como Luis Buñuel, cuyas películas surrealistas influyeron en cineastas de todo el mundo. Más tarde, en los años ochenta, apareció una generación que, con Pedro Almodóvar a la cabeza, mostró una España en plena transformación.\nAlmodóvar es, sin duda, el director español más conocido fuera de nuestras fronteras. Sus películas combinan melodrama, humor y colores intensos, y han ganado varios premios Óscar. Pero el cine español no se limita a él. En los últimos años han destacado otras voces, como la de Alejandro Amenábar, con sus thrillers psicológicos, o Isabel Coixet, que ha dirigido tanto en España como en el extranjero.\nUna característica de nuestro cine es su diversidad: va desde comedias populares hasta dramas sociales y películas de terror que triunfan en festivales. Además, cada vez más producciones españolas llegan a las plataformas de streaming, lo que les permite alcanzar audiencias globales.\nSin embargo, la industria afronta desafíos, como la dependencia de las ayudas públicas y la dificultad para competir con grandes producciones extranjeras. Aun así, el talento y la creatividad de sus profesionales hacen prever un futuro prometedor. Muchas gracias.",
+   "question_text": "¿Cuál es la idea principal?",
+   "options": [
+    {
+     "id": "a",
+     "text": "El cine español es solo Almodóvar"
+    },
+    {
+     "id": "b",
+     "text": "El cine español no existe"
+    },
+    {
+     "id": "c",
+     "text": "El cine español está en crisis"
+    },
+    {
+     "id": "d",
+     "text": "El cine español tiene reconocimiento y diversidad, pero afronta desafíos"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Resume el recorrido y los retos.",
+   "topic_tag": "main_idea"
+  },
+  {
+   "position": 69,
+   "category": "listening",
+   "group": "l6",
+   "group_title": "Tarea 6: Conferencia sobre el envejecimiento (C1)",
+   "passage": "Buenos días. Quisiera hablarles hoy de una de las transformaciones sociales más profundas de nuestro tiempo: el envejecimiento de la población. En España, las personas mayores de sesenta y cinco años representan ya casi una quinta parte de la población, y las proyecciones indican que esa proporción seguirá aumentando durante las próximas décadas.\nEsta realidad suele presentarse como un problema, y es cierto que plantea desafíos importantes: la sostenibilidad de las pensiones, la presión sobre los servicios sanitarios y la necesidad de cuidados de larga duración. Sin embargo, conviene evitar una visión puramente catastrofista. El aumento de la esperanza de vida es, en sí mismo, uno de los grandes logros de la sociedad moderna, y muchas personas mayores disfrutan hoy de una vida activa y saludable durante bastantes años más que sus abuelos.\nLo que se requiere es repensar nuestras instituciones. Por ejemplo, el modelo tradicional que concentra la formación al principio de la vida, el trabajo en el centro y el descanso al final resulta cada vez menos adecuado. Algunos expertos proponen itinerarios vitales más flexibles, con formación continua, jubilaciones graduales y oportunidades para que los mayores sigan aportando su experiencia, por ejemplo mediante la mentoría o el voluntariado.\nAsimismo, es fundamental combatir el edadismo, es decir, los prejuicios hacia las personas por su edad, que limitan sus oportunidades y su bienestar. En definitiva, el desafío no es tanto envejecer como construir una sociedad en la que todas las edades tengan un lugar. Muchas gracias.",
+   "question_text": "¿Qué proporción de la población española tiene más de sesenta y cinco años?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Una décima parte"
+    },
+    {
+     "id": "b",
+     "text": "Casi una quinta parte"
+    },
+    {
+     "id": "c",
+     "text": "La mitad"
+    },
+    {
+     "id": "d",
+     "text": "Una tercera parte"
+    }
+   ],
+   "correct": "b",
+   "explanation": "El orador da una cifra aproximada y creciente.",
+   "topic_tag": "numbers_dates"
+  },
+  {
+   "position": 70,
+   "category": "listening",
+   "group": "l6",
+   "group_title": "Tarea 6: Conferencia sobre el envejecimiento (C1)",
+   "passage": "Buenos días. Quisiera hablarles hoy de una de las transformaciones sociales más profundas de nuestro tiempo: el envejecimiento de la población. En España, las personas mayores de sesenta y cinco años representan ya casi una quinta parte de la población, y las proyecciones indican que esa proporción seguirá aumentando durante las próximas décadas.\nEsta realidad suele presentarse como un problema, y es cierto que plantea desafíos importantes: la sostenibilidad de las pensiones, la presión sobre los servicios sanitarios y la necesidad de cuidados de larga duración. Sin embargo, conviene evitar una visión puramente catastrofista. El aumento de la esperanza de vida es, en sí mismo, uno de los grandes logros de la sociedad moderna, y muchas personas mayores disfrutan hoy de una vida activa y saludable durante bastantes años más que sus abuelos.\nLo que se requiere es repensar nuestras instituciones. Por ejemplo, el modelo tradicional que concentra la formación al principio de la vida, el trabajo en el centro y el descanso al final resulta cada vez menos adecuado. Algunos expertos proponen itinerarios vitales más flexibles, con formación continua, jubilaciones graduales y oportunidades para que los mayores sigan aportando su experiencia, por ejemplo mediante la mentoría o el voluntariado.\nAsimismo, es fundamental combatir el edadismo, es decir, los prejuicios hacia las personas por su edad, que limitan sus oportunidades y su bienestar. En definitiva, el desafío no es tanto envejecer como construir una sociedad en la que todas las edades tengan un lugar. Muchas gracias.",
+   "question_text": "¿Qué desafíos plantea el envejecimiento?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Pensiones, servicios sanitarios y cuidados de larga duración"
+    },
+    {
+     "id": "b",
+     "text": "Falta de turistas"
+    },
+    {
+     "id": "c",
+     "text": "Falta de trabajo"
+    },
+    {
+     "id": "d",
+     "text": "Exceso de natalidad"
+    }
+   ],
+   "correct": "a",
+   "explanation": "El orador enumera tres desafíos.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 71,
+   "category": "listening",
+   "group": "l6",
+   "group_title": "Tarea 6: Conferencia sobre el envejecimiento (C1)",
+   "passage": "Buenos días. Quisiera hablarles hoy de una de las transformaciones sociales más profundas de nuestro tiempo: el envejecimiento de la población. En España, las personas mayores de sesenta y cinco años representan ya casi una quinta parte de la población, y las proyecciones indican que esa proporción seguirá aumentando durante las próximas décadas.\nEsta realidad suele presentarse como un problema, y es cierto que plantea desafíos importantes: la sostenibilidad de las pensiones, la presión sobre los servicios sanitarios y la necesidad de cuidados de larga duración. Sin embargo, conviene evitar una visión puramente catastrofista. El aumento de la esperanza de vida es, en sí mismo, uno de los grandes logros de la sociedad moderna, y muchas personas mayores disfrutan hoy de una vida activa y saludable durante bastantes años más que sus abuelos.\nLo que se requiere es repensar nuestras instituciones. Por ejemplo, el modelo tradicional que concentra la formación al principio de la vida, el trabajo en el centro y el descanso al final resulta cada vez menos adecuado. Algunos expertos proponen itinerarios vitales más flexibles, con formación continua, jubilaciones graduales y oportunidades para que los mayores sigan aportando su experiencia, por ejemplo mediante la mentoría o el voluntariado.\nAsimismo, es fundamental combatir el edadismo, es decir, los prejuicios hacia las personas por su edad, que limitan sus oportunidades y su bienestar. En definitiva, el desafío no es tanto envejecer como construir una sociedad en la que todas las edades tengan un lugar. Muchas gracias.",
+   "question_text": "¿Cómo ve el orador el aumento de la esperanza de vida?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Como una catástrofe"
+    },
+    {
+     "id": "b",
+     "text": "Como uno de los grandes logros de la sociedad moderna"
+    },
+    {
+     "id": "c",
+     "text": "Como un problema"
+    },
+    {
+     "id": "d",
+     "text": "Como una moda"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Rechaza una visión puramente catastrofista.",
+   "topic_tag": "inference"
+  },
+  {
+   "position": 72,
+   "category": "listening",
+   "group": "l6",
+   "group_title": "Tarea 6: Conferencia sobre el envejecimiento (C1)",
+   "passage": "Buenos días. Quisiera hablarles hoy de una de las transformaciones sociales más profundas de nuestro tiempo: el envejecimiento de la población. En España, las personas mayores de sesenta y cinco años representan ya casi una quinta parte de la población, y las proyecciones indican que esa proporción seguirá aumentando durante las próximas décadas.\nEsta realidad suele presentarse como un problema, y es cierto que plantea desafíos importantes: la sostenibilidad de las pensiones, la presión sobre los servicios sanitarios y la necesidad de cuidados de larga duración. Sin embargo, conviene evitar una visión puramente catastrofista. El aumento de la esperanza de vida es, en sí mismo, uno de los grandes logros de la sociedad moderna, y muchas personas mayores disfrutan hoy de una vida activa y saludable durante bastantes años más que sus abuelos.\nLo que se requiere es repensar nuestras instituciones. Por ejemplo, el modelo tradicional que concentra la formación al principio de la vida, el trabajo en el centro y el descanso al final resulta cada vez menos adecuado. Algunos expertos proponen itinerarios vitales más flexibles, con formación continua, jubilaciones graduales y oportunidades para que los mayores sigan aportando su experiencia, por ejemplo mediante la mentoría o el voluntariado.\nAsimismo, es fundamental combatir el edadismo, es decir, los prejuicios hacia las personas por su edad, que limitan sus oportunidades y su bienestar. En definitiva, el desafío no es tanto envejecer como construir una sociedad en la que todas las edades tengan un lugar. Muchas gracias.",
+   "question_text": "¿Qué modelo considera cada vez menos adecuado?",
+   "options": [
+    {
+     "id": "a",
+     "text": "El modelo de formación, trabajo y descanso concentrados en etapas fijas"
+    },
+    {
+     "id": "b",
+     "text": "El modelo político"
+    },
+    {
+     "id": "c",
+     "text": "El modelo familiar"
+    },
+    {
+     "id": "d",
+     "text": "El modelo escolar"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Describe el esquema de tres etapas.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 73,
+   "category": "listening",
+   "group": "l6",
+   "group_title": "Tarea 6: Conferencia sobre el envejecimiento (C1)",
+   "passage": "Buenos días. Quisiera hablarles hoy de una de las transformaciones sociales más profundas de nuestro tiempo: el envejecimiento de la población. En España, las personas mayores de sesenta y cinco años representan ya casi una quinta parte de la población, y las proyecciones indican que esa proporción seguirá aumentando durante las próximas décadas.\nEsta realidad suele presentarse como un problema, y es cierto que plantea desafíos importantes: la sostenibilidad de las pensiones, la presión sobre los servicios sanitarios y la necesidad de cuidados de larga duración. Sin embargo, conviene evitar una visión puramente catastrofista. El aumento de la esperanza de vida es, en sí mismo, uno de los grandes logros de la sociedad moderna, y muchas personas mayores disfrutan hoy de una vida activa y saludable durante bastantes años más que sus abuelos.\nLo que se requiere es repensar nuestras instituciones. Por ejemplo, el modelo tradicional que concentra la formación al principio de la vida, el trabajo en el centro y el descanso al final resulta cada vez menos adecuado. Algunos expertos proponen itinerarios vitales más flexibles, con formación continua, jubilaciones graduales y oportunidades para que los mayores sigan aportando su experiencia, por ejemplo mediante la mentoría o el voluntariado.\nAsimismo, es fundamental combatir el edadismo, es decir, los prejuicios hacia las personas por su edad, que limitan sus oportunidades y su bienestar. En definitiva, el desafío no es tanto envejecer como construir una sociedad en la que todas las edades tengan un lugar. Muchas gracias.",
+   "question_text": "¿Qué proponen algunos expertos?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Cerrar hospitales"
+    },
+    {
+     "id": "b",
+     "text": "Jubilar antes"
+    },
+    {
+     "id": "c",
+     "text": "Prohibir trabajar"
+    },
+    {
+     "id": "d",
+     "text": "Itinerarios vitales flexibles, formación continua y jubilaciones graduales"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Es la idea de repensar las instituciones.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 74,
+   "category": "listening",
+   "group": "l6",
+   "group_title": "Tarea 6: Conferencia sobre el envejecimiento (C1)",
+   "passage": "Buenos días. Quisiera hablarles hoy de una de las transformaciones sociales más profundas de nuestro tiempo: el envejecimiento de la población. En España, las personas mayores de sesenta y cinco años representan ya casi una quinta parte de la población, y las proyecciones indican que esa proporción seguirá aumentando durante las próximas décadas.\nEsta realidad suele presentarse como un problema, y es cierto que plantea desafíos importantes: la sostenibilidad de las pensiones, la presión sobre los servicios sanitarios y la necesidad de cuidados de larga duración. Sin embargo, conviene evitar una visión puramente catastrofista. El aumento de la esperanza de vida es, en sí mismo, uno de los grandes logros de la sociedad moderna, y muchas personas mayores disfrutan hoy de una vida activa y saludable durante bastantes años más que sus abuelos.\nLo que se requiere es repensar nuestras instituciones. Por ejemplo, el modelo tradicional que concentra la formación al principio de la vida, el trabajo en el centro y el descanso al final resulta cada vez menos adecuado. Algunos expertos proponen itinerarios vitales más flexibles, con formación continua, jubilaciones graduales y oportunidades para que los mayores sigan aportando su experiencia, por ejemplo mediante la mentoría o el voluntariado.\nAsimismo, es fundamental combatir el edadismo, es decir, los prejuicios hacia las personas por su edad, que limitan sus oportunidades y su bienestar. En definitiva, el desafío no es tanto envejecer como construir una sociedad en la que todas las edades tengan un lugar. Muchas gracias.",
+   "question_text": "¿Qué ejemplo da de cómo los mayores pueden seguir aportando?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Mediante la mentoría o el voluntariado"
+    },
+    {
+     "id": "b",
+     "text": "Estudiando"
+    },
+    {
+     "id": "c",
+     "text": "Viajando"
+    },
+    {
+     "id": "d",
+     "text": "Descansando"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Los menciona como oportunidades.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 75,
+   "category": "listening",
+   "group": "l6",
+   "group_title": "Tarea 6: Conferencia sobre el envejecimiento (C1)",
+   "passage": "Buenos días. Quisiera hablarles hoy de una de las transformaciones sociales más profundas de nuestro tiempo: el envejecimiento de la población. En España, las personas mayores de sesenta y cinco años representan ya casi una quinta parte de la población, y las proyecciones indican que esa proporción seguirá aumentando durante las próximas décadas.\nEsta realidad suele presentarse como un problema, y es cierto que plantea desafíos importantes: la sostenibilidad de las pensiones, la presión sobre los servicios sanitarios y la necesidad de cuidados de larga duración. Sin embargo, conviene evitar una visión puramente catastrofista. El aumento de la esperanza de vida es, en sí mismo, uno de los grandes logros de la sociedad moderna, y muchas personas mayores disfrutan hoy de una vida activa y saludable durante bastantes años más que sus abuelos.\nLo que se requiere es repensar nuestras instituciones. Por ejemplo, el modelo tradicional que concentra la formación al principio de la vida, el trabajo en el centro y el descanso al final resulta cada vez menos adecuado. Algunos expertos proponen itinerarios vitales más flexibles, con formación continua, jubilaciones graduales y oportunidades para que los mayores sigan aportando su experiencia, por ejemplo mediante la mentoría o el voluntariado.\nAsimismo, es fundamental combatir el edadismo, es decir, los prejuicios hacia las personas por su edad, que limitan sus oportunidades y su bienestar. En definitiva, el desafío no es tanto envejecer como construir una sociedad en la que todas las edades tengan un lugar. Muchas gracias.",
+   "question_text": "¿Qué es el edadismo?",
+   "options": [
+    {
+     "id": "a",
+     "text": "El culto a la edad"
+    },
+    {
+     "id": "b",
+     "text": "Los prejuicios hacia las personas por su edad"
+    },
+    {
+     "id": "c",
+     "text": "La esperanza de vida"
+    },
+    {
+     "id": "d",
+     "text": "Un tipo de pensión"
+    }
+   ],
+   "correct": "b",
+   "explanation": "El orador lo define al combatirlo.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 76,
+   "category": "listening",
+   "group": "l6",
+   "group_title": "Tarea 6: Conferencia sobre el envejecimiento (C1)",
+   "passage": "Buenos días. Quisiera hablarles hoy de una de las transformaciones sociales más profundas de nuestro tiempo: el envejecimiento de la población. En España, las personas mayores de sesenta y cinco años representan ya casi una quinta parte de la población, y las proyecciones indican que esa proporción seguirá aumentando durante las próximas décadas.\nEsta realidad suele presentarse como un problema, y es cierto que plantea desafíos importantes: la sostenibilidad de las pensiones, la presión sobre los servicios sanitarios y la necesidad de cuidados de larga duración. Sin embargo, conviene evitar una visión puramente catastrofista. El aumento de la esperanza de vida es, en sí mismo, uno de los grandes logros de la sociedad moderna, y muchas personas mayores disfrutan hoy de una vida activa y saludable durante bastantes años más que sus abuelos.\nLo que se requiere es repensar nuestras instituciones. Por ejemplo, el modelo tradicional que concentra la formación al principio de la vida, el trabajo en el centro y el descanso al final resulta cada vez menos adecuado. Algunos expertos proponen itinerarios vitales más flexibles, con formación continua, jubilaciones graduales y oportunidades para que los mayores sigan aportando su experiencia, por ejemplo mediante la mentoría o el voluntariado.\nAsimismo, es fundamental combatir el edadismo, es decir, los prejuicios hacia las personas por su edad, que limitan sus oportunidades y su bienestar. En definitiva, el desafío no es tanto envejecer como construir una sociedad en la que todas las edades tengan un lugar. Muchas gracias.",
+   "question_text": "¿Cuál es la idea principal de la conferencia?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Los mayores deben trabajar siempre"
+    },
+    {
+     "id": "b",
+     "text": "El envejecimiento es una catástrofe"
+    },
+    {
+     "id": "c",
+     "text": "El envejecimiento exige repensar las instituciones para una sociedad que incluya todas las edades"
+    },
+    {
+     "id": "d",
+     "text": "No hay nada que hacer"
+    }
+   ],
+   "correct": "c",
+   "explanation": "La respuesta correcta resume el mensaje final de la conferencia.",
+   "topic_tag": "main_idea"
+  },
+  {
+   "position": 77,
+   "category": "writing",
+   "group": "w77",
+   "group_title": null,
+   "passage": null,
+   "question_text": "Tarea 1. Usted quiere alquilar un apartamento para las vacaciones. Escriba un correo electrónico al propietario. En el correo: pregunte si está disponible en agosto; pregunte por el precio y qué incluye; explique cuántas personas viajan. Número de palabras: entre 100 y 120.",
+   "options": {
+    "min_words": 100,
+    "minutes": 25,
+    "rubric": [
+     "Utiliza saludo y despedida adecuados",
+     "Responde a los tres puntos de la tarea",
+     "Escribe frases claras y bien conectadas",
+     "Usa vocabulario adecuado al tema",
+     "Respeta la extensión pedida"
+    ]
+   },
+   "correct": "w",
+   "explanation": "Asunto: Consulta sobre el apartamento en agosto\n\nEstimado señor:\n\nHe visto su anuncio en internet y me interesa el apartamento que ofrece cerca de la playa. Me gustaría saber si está disponible durante la segunda quincena de agosto, concretamente del día 15 al día 30.\n\n¿Podría informarme del precio por noche? También quisiera saber qué incluye: si hay que pagar aparte la electricidad, la limpieza o la ropa de cama, y si el apartamento dispone de aire acondicionado.\n\nViajaremos cuatro personas: mi marido, nuestros dos hijos y yo. Los niños tienen siete y diez años.\n\nLe agradecería una respuesta lo antes posible.\n\nUn cordial saludo,\nPatricia Vega",
+   "topic_tag": "writing_task"
+  },
+  {
+   "position": 78,
+   "category": "writing",
+   "group": "w78",
+   "group_title": null,
+   "passage": null,
+   "question_text": "Tarea 2. Escriba un texto para el periódico de su ciudad sobre el transporte público. Explique qué problemas tiene y proponga dos soluciones. Número de palabras: entre 120 y 150.",
+   "options": {
+    "min_words": 120,
+    "minutes": 25,
+    "rubric": [
+     "Describe al menos un problema con claridad",
+     "Propone dos soluciones concretas",
+     "Organiza el texto en párrafos con conectores",
+     "Usa vocabulario variado",
+     "Respeta la extensión pedida"
+    ]
+   },
+   "correct": "w",
+   "explanation": "Un transporte público mejor\n\nEl transporte público de nuestra ciudad necesita mejoras urgentes. Los autobuses pasan con poca frecuencia, sobre todo por las tardes y los fines de semana, y a menudo van llenos. Además, muchas paradas no tienen marquesinas ni información sobre los horarios, lo que resulta incómodo cuando llueve. Todo esto hace que mucha gente prefiera usar el coche, con el consiguiente aumento de tráfico y contaminación.\n\nPara solucionarlo, propongo dos medidas. En primer lugar, aumentar el número de autobuses en las horas punta y crear nuevas líneas hacia los barrios periféricos. En segundo lugar, instalar paneles electrónicos que indiquen en tiempo real cuándo llegará el siguiente vehículo.\n\nEstoy convencido de que, con estas mejoras, más ciudadanos dejarían el coche en casa, y todos viviríamos en una ciudad más agradable.",
+   "topic_tag": "writing_task"
+  }
+ ]
+}

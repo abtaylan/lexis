@@ -1,0 +1,90 @@
+=== l1 | Tarea 1: Diálogos breves (A1)
+Diálogo 1. Hombre: ¿Dónde vives? Mujer: Vivo en Sevilla, en un piso pequeño.
+Diálogo 2. Mujer: ¿Cuánto es todo? Hombre: Son ocho euros con cincuenta.
+Diálogo 3. Hombre: ¿Qué tiempo hace hoy? Mujer: Hace mucho viento y está nublado.
+Diálogo 4. Mujer: ¿Qué hora es? Hombre: Son las cuatro menos cuarto.
+Diálogo 5. Hombre: ¿Te gusta el fútbol? Mujer: No mucho. Prefiero el tenis.
+---
+Q|detail|a|Diálogo 1: ¿Dónde vive la mujer?|En Sevilla|En Madrid|En Bilbao|En Córdoba|La mujer dice que vive en un piso pequeño de Sevilla.
+Q|numbers_dates|b|Diálogo 2: ¿Cuánto cuesta todo?|Ocho euros|Ocho euros con cincuenta|Diez euros|Cinco euros|El hombre indica ocho euros con cincuenta.
+Q|detail|c|Diálogo 3: ¿Qué tiempo hace hoy?|Hace sol|Llueve|Hace viento y está nublado|Nieva|La mujer habla de viento y cielo nublado.
+Q|numbers_dates|a|Diálogo 4: ¿Qué hora es?|Las cuatro menos cuarto|Las cuatro y cuarto|Las cinco|Las tres|El hombre dice que son las cuatro menos cuarto.
+Q|detail|b|Diálogo 5: ¿Qué deporte prefiere la mujer?|El fútbol|El tenis|El baloncesto|La natación|La mujer prefiere el tenis al fútbol.
+=== l2 | Tarea 2: Conversación en una tienda de ropa (A2)
+Dependienta: Buenas tardes. ¿Puedo ayudarle?
+Cliente: Sí, busco una chaqueta de cuero negra, talla cuarenta y dos.
+Dependienta: Tenemos esta, que está en rebajas. Antes costaba ciento veinte euros y ahora está a noventa.
+Cliente: ¿Puedo probármela?
+Dependienta: Claro. El probador está al fondo, a la izquierda.
+Cliente: Me queda un poco grande. ¿Tiene una talla menos?
+Dependienta: Un momento, voy a mirar. Sí, tenemos la cuarenta. Aquí tiene.
+Cliente: Perfecto, me la quedo. ¿Puedo pagar con tarjeta?
+Dependienta: Por supuesto. Y si no le gusta, puede cambiarla durante quince días con el ticket.
+---
+Q|detail|b|¿Qué busca el cliente?|Un abrigo gris|Una chaqueta de cuero negra|Un jersey|Unos zapatos|El cliente la pide con una talla concreta.
+Q|numbers_dates|c|¿Cuánto cuesta la chaqueta en rebajas?|Ciento veinte euros|Treinta euros|Noventa euros|Doscientos euros|Antes costaba ciento veinte y ahora noventa.
+Q|detail|a|¿Dónde está el probador?|Al fondo, a la izquierda|En la entrada|Arriba|A la derecha|La dependienta lo indica con esas palabras.
+Q|numbers_dates|b|¿Qué talla se lleva finalmente?|La cuarenta y dos|La cuarenta|La treinta y ocho|La cuarenta y cuatro|La cuarenta y dos le queda grande.
+Q|detail|c|¿Cuánto tiempo hay para cambiar la chaqueta?|Una semana|Un mes|Quince días con el ticket|No se puede|La dependienta explica la política de cambios.
+=== l3 | Tarea 3: Entrevista a un deportista (B1)
+Periodista: Hoy está con nosotros Raúl Mena, campeón de ciclismo. Raúl, ¿cuándo empezaste a montar en bicicleta?
+Raúl: A los seis años. Mi padre era aficionado y me llevaba a las carreras los domingos. A los quince entré en un club juvenil.
+Periodista: ¿Cómo es tu rutina de entrenamiento?
+Raúl: Entreno unas cinco horas al día, seis días a la semana. Combino salidas largas por carretera con ejercicios de fuerza en el gimnasio. El domingo es mi día de descanso.
+Periodista: ¿Qué es lo más difícil de tu profesión?
+Raúl: Estar lejos de la familia. Paso más de cien días al año fuera de casa, en concentraciones y competiciones. También las lesiones: tuve una caída hace dos años y estuve cuatro meses sin competir.
+Periodista: ¿Cómo cuidas tu alimentación?
+Raúl: Tengo una nutricionista que me prepara los menús. Como mucha pasta, fruta y verduras, y evito los fritos.
+Periodista: ¿Qué planes tienes?
+Raúl: Quiero participar en los Juegos Olímpicos del año que viene. Es mi gran sueño.
+---
+Q|numbers_dates|a|¿A qué edad empezó a montar en bicicleta?|A los seis años|A los quince|A los diez|A los veinte|Su padre lo llevaba a las carreras los domingos.
+Q|numbers_dates|c|¿Cuántos días a la semana entrena?|Tres|Cinco|Seis|Siete|Descansa los domingos y entrena el resto.
+Q|detail|b|¿Qué es lo más difícil de su profesión?|El dinero|Estar lejos de la familia y las lesiones|La comida|El clima|Menciona más de cien días fuera de casa.
+Q|numbers_dates|b|¿Cuántos meses estuvo sin competir tras la caída?|Dos|Cuatro|Seis|Doce|La caída ocurrió hace dos años.
+Q|detail|a|¿Quién prepara sus menús?|Una nutricionista|Su madre|Él mismo|Un entrenador|Come mucha pasta, fruta y verduras.
+Q|detail|c|¿Cuál es su gran sueño?|Ser entrenador|Retirarse|Participar en los Juegos Olímpicos|Vivir en el extranjero|Lo dice al final de la entrevista.
+=== l4 | Tarea 4: Programa de radio sobre el voluntariado juvenil (B2)
+Locutora: Hoy hablamos del voluntariado entre los jóvenes. Un informe indica que uno de cada cuatro menores de treinta años ha colaborado con alguna organización en el último año, una cifra que ha aumentado un diez por ciento desde hace una década.
+Invitado: Es una tendencia muy positiva. Los jóvenes sienten un compromiso creciente con causas como el medio ambiente, la igualdad o la ayuda a los refugiados. Además, el voluntariado les aporta experiencia y habilidades que valoran los empleadores, como el trabajo en equipo.
+Locutora: ¿Qué obstáculos encuentran?
+Invitado: El principal es la falta de tiempo, sobre todo entre quienes estudian y trabajan a la vez. Otros señalan que no saben cómo empezar o que las organizaciones no ofrecen tareas realmente significativas.
+Locutora: ¿Y qué pueden hacer las ONG para atraerlos?
+Invitado: Ofrecer flexibilidad, formatos cortos, como proyectos de fin de semana, y reconocer su labor con certificados útiles para el currículum. También es importante que los jóvenes tengan voz en la toma de decisiones, no solo que ejecuten tareas.
+Locutora: Una última pregunta: ¿cómo empezar?
+Invitado: Buscar causas cercanas a los propios intereses y probar. No hay que comprometerse de por vida desde el primer día.
+---
+Q|detail|a|¿Qué proporción de menores de treinta años ha colaborado con alguna organización?|Uno de cada cuatro|La mitad|Casi nadie|Uno de cada diez|El informe da esa cifra en el último año.
+Q|numbers_dates|b|¿Cuánto ha aumentado esa cifra en una década?|Un cinco por ciento|Un diez por ciento|Un veinte por ciento|Un cuarenta por ciento|Es un aumento moderado pero sostenido.
+Q|detail|c|¿Qué ventaja aporta el voluntariado para el empleo?|Más dinero|Más vacaciones|Experiencia y habilidades como el trabajo en equipo|Menos horas|Los empleadores valoran estas habilidades.
+Q|detail|b|¿Cuál es el principal obstáculo?|El dinero|La falta de tiempo|La edad|El idioma|Es sobre todo para quienes estudian y trabajan.
+Q|detail|a|¿Qué sugiere el invitado para atraer a jóvenes?|Flexibilidad, formatos cortos y certificados|Pagar más|Exigir compromiso|Reducir tareas|También propone voz en las decisiones.
+Q|detail|c|¿Cuál es su consejo final para empezar?|Comprometerse de por vida|Esperar|Buscar causas cercanas a los propios intereses y probar|Evitar organizaciones|No hay que comprometerse para siempre desde el principio.
+=== l5 | Tarea 5: Presentación sobre una profesión del futuro (B2)
+Buenas tardes. Hoy les voy a presentar una de las profesiones con más proyección en las próximas décadas: la de analista de datos. Vivimos rodeados de información: cada día generamos cantidades enormes de datos con nuestros móviles, compras y búsquedas. Pero los datos, por sí solos, no valen nada. Lo que resulta valioso es la capacidad de interpretarlos y extraer conclusiones útiles.
+¿Qué hace un analista de datos? En primer lugar, recopila y limpia la información, una tarea que ocupa buena parte de su tiempo. Después, aplica técnicas estadísticas y herramientas informáticas para detectar patrones. Por último, y esto es fundamental, comunica los resultados a personas que no son expertas, utilizando gráficos y un lenguaje claro.
+Las empresas de todos los sectores, desde la banca hasta la sanidad y el deporte, buscan estos perfiles, y los salarios son superiores a la media. Sin embargo, es una profesión exigente: requiere formación continua porque las tecnologías evolucionan rápidamente.
+Para quien le interese, mi consejo es combinar conocimientos de matemáticas e informática con curiosidad y capacidad de comunicación. Estas cualidades, más que cualquier título, marcan la diferencia. Muchas gracias.
+---
+Q|detail|a|¿Qué profesión presenta el orador?|Analista de datos|Programador de videojuegos|Médico|Profesor|La presenta como profesión con proyección.
+Q|detail|b|¿Qué es lo realmente valioso, según el orador?|Tener muchos datos|La capacidad de interpretarlos y extraer conclusiones útiles|Los móviles|Las compras|Los datos por sí solos no valen nada.
+Q|detail|c|¿Qué tarea ocupa buena parte del tiempo del analista?|Hacer informes|Dar charlas|Recopilar y limpiar la información|Programar apps|Es la primera tarea que describe.
+Q|detail|a|¿Qué es fundamental al final del proceso?|Comunicar resultados a no expertos con gráficos y lenguaje claro|Guardar los datos|Borrar los datos|Vender los datos|El orador lo destaca como fundamental.
+Q|detail|b|¿Qué sectores buscan estos perfiles?|Solo la banca|Muchos sectores, como banca, sanidad y deporte|Solo la educación|Solo la tecnología|Se citan varios ejemplos.
+Q|detail|c|¿Por qué es una profesión exigente?|Por el horario|Por el lugar|Porque requiere formación continua|Por el salario bajo|Las tecnologías evolucionan rápido.
+Q|detail|a|¿Qué cualidades marcan la diferencia, según el consejo final?|Matemáticas, informática, curiosidad y comunicación|Solo un título|Solo la experiencia|La suerte|El orador enumera estas cualidades al dar su consejo final.
+Q|main_idea|b|¿Cuál es la idea principal?|Los datos son inútiles|El analista de datos es una profesión con futuro que exige formación y comunicación|Todos deben programar|Los salarios son bajos|Resume contenido y consejo.
+=== l6 | Tarea 6: Conferencia sobre el multilingüismo (C1)
+Buenos días. Quisiera dedicar esta intervención a un tema que me apasiona: los beneficios del multilingüismo. Durante buena parte del siglo veinte se creyó que criar a un niño en dos lenguas podía confundirle y retrasar su desarrollo. Hoy sabemos que esa creencia carecía de fundamento. Lejos de perjudicarles, los niños bilingües suelen desarrollar una notable flexibilidad cognitiva.
+La investigación ha descrito lo que se denomina «ventaja bilingüe»: los hablantes de dos lenguas, al tener que seleccionar constantemente cuál usar e inhibir la otra, ejercitan funciones de control de la atención. Algunos estudios han vinculado esta ejercitación con una aparición más tardía de los síntomas de la demencia, aunque conviene señalar que los resultados no son unánimes, y que otros trabajos no han hallado diferencias significativas.
+Más allá de lo cognitivo, existen beneficios sociales y culturales evidentes. Hablar varias lenguas facilita el acceso a otras formas de ver el mundo, fomenta la empatía y abre oportunidades profesionales. Cabe subrayar, además, que no es preciso dominar un idioma a la perfección para obtener ventajas: incluso un conocimiento moderado ensancha nuestra perspectiva.
+Por tanto, mi mensaje es doble: a las familias, que no teman criar a sus hijos en varios idiomas, y a quienes han dejado de estudiar, que nunca es tarde para empezar. Muchas gracias.
+---
+Q|mcq_detail|b|¿Qué se creyó durante buena parte del siglo veinte?|Que el bilingüismo mejora la inteligencia|Que criar a un niño en dos lenguas podía confundirle|Que solo los adultos aprenden|Que hay que aprender solo una lengua|La creencia carecía de fundamento.
+Q|mcq_detail|a|¿Qué desarrollan los niños bilingües, según el orador?|Una notable flexibilidad cognitiva|Más confusión|Peor memoria|Menos vocabulario|Lo contrario de lo que se creía.
+Q|inference|c|¿En qué consiste la «ventaja bilingüe»?|En hablar más rápido|En tener más vocabulario|En ejercitar el control de la atención al seleccionar una lengua e inhibir la otra|En viajar más|Es el mecanismo propuesto por los estudios.
+Q|attitude|b|¿Qué matiza sobre los estudios de demencia?|Que son concluyentes|Que los resultados no son unánimes|Que son falsos|Que no existen|El orador es prudente y señala que los resultados no son unánimes.
+Q|mcq_detail|a|¿Qué beneficios sociales menciona?|Acceso a otras visiones del mundo, empatía y oportunidades profesionales|Más dinero|Menos viajes|Mejor clima|Los enumera tras los cognitivos.
+Q|inference|c|¿Qué ocurre con quienes no dominan un idioma a la perfección?|No obtienen nada|Deben dejarlo|Incluso un conocimiento moderado ensancha la perspectiva|Pierden tiempo|El orador afirma que no se necesita perfección.
+Q|mcq_detail|b|¿Cuál es el mensaje doble del orador?|Estudiar y trabajar|A las familias, no temer criar hijos en varios idiomas; a los adultos, nunca es tarde para empezar|Aprender solo inglés|No aprender idiomas|Cierra con un mensaje de ánimo.
+Q|main_idea|a|¿Cuál es la idea principal de la conferencia?|El multilingüismo aporta beneficios cognitivos, sociales y profesionales|El multilingüismo es peligroso|Solo los niños deben aprender idiomas|Un idioma basta|La respuesta correcta resume los argumentos de la conferencia.

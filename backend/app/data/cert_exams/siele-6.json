@@ -1,0 +1,2225 @@
+{
+ "exam_type": "siele",
+ "lang": "es",
+ "field": null,
+ "mock_no": 6,
+ "source": "Lexis ozgun icerik",
+ "questions": [
+  {
+   "position": 1,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "Tarea 1: Textos breves (A1)",
+   "passage": "Texto 1 (cartel en un museo): Prohibido hacer fotos con flash. Entrada gratuita los domingos.\nTexto 2 (mensaje): Javi, llego tarde. El autobús tiene retraso. Empezad sin mí. Miguel.\nTexto 3 (anuncio): Vendo bicicleta de montaña. Muy buen estado. 150 euros. Teléfono: 600 111 222.\nTexto 4 (aviso en un ascensor): En caso de incendio, no use el ascensor. Utilice las escaleras.\nTexto 5 (nota): Mamá, he ido al supermercado. Vuelvo a las seis. Hay pasta en el microondas.",
+   "question_text": "Texto 1: ¿Qué está prohibido en el museo?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Hacer fotos con flash"
+    },
+    {
+     "id": "b",
+     "text": "Entrar con bolso"
+    },
+    {
+     "id": "c",
+     "text": "Hablar"
+    },
+    {
+     "id": "d",
+     "text": "Comer"
+    }
+   ],
+   "correct": "a",
+   "explanation": "El cartel prohíbe usar flash para fotos.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 2,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "Tarea 1: Textos breves (A1)",
+   "passage": "Texto 1 (cartel en un museo): Prohibido hacer fotos con flash. Entrada gratuita los domingos.\nTexto 2 (mensaje): Javi, llego tarde. El autobús tiene retraso. Empezad sin mí. Miguel.\nTexto 3 (anuncio): Vendo bicicleta de montaña. Muy buen estado. 150 euros. Teléfono: 600 111 222.\nTexto 4 (aviso en un ascensor): En caso de incendio, no use el ascensor. Utilice las escaleras.\nTexto 5 (nota): Mamá, he ido al supermercado. Vuelvo a las seis. Hay pasta en el microondas.",
+   "question_text": "Texto 2: ¿Por qué llega tarde Miguel?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Está enfermo"
+    },
+    {
+     "id": "b",
+     "text": "El autobús tiene retraso"
+    },
+    {
+     "id": "c",
+     "text": "Perdió las llaves"
+    },
+    {
+     "id": "d",
+     "text": "Tiene clase"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Miguel explica que su autobús llega con retraso.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 3,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "Tarea 1: Textos breves (A1)",
+   "passage": "Texto 1 (cartel en un museo): Prohibido hacer fotos con flash. Entrada gratuita los domingos.\nTexto 2 (mensaje): Javi, llego tarde. El autobús tiene retraso. Empezad sin mí. Miguel.\nTexto 3 (anuncio): Vendo bicicleta de montaña. Muy buen estado. 150 euros. Teléfono: 600 111 222.\nTexto 4 (aviso en un ascensor): En caso de incendio, no use el ascensor. Utilice las escaleras.\nTexto 5 (nota): Mamá, he ido al supermercado. Vuelvo a las seis. Hay pasta en el microondas.",
+   "question_text": "Texto 3: ¿Cuánto cuesta la bicicleta?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Cincuenta euros"
+    },
+    {
+     "id": "b",
+     "text": "Doscientos euros"
+    },
+    {
+     "id": "c",
+     "text": "Ciento cincuenta euros"
+    },
+    {
+     "id": "d",
+     "text": "Mil euros"
+    }
+   ],
+   "correct": "c",
+   "explanation": "El anuncio pide ciento cincuenta euros por ella.",
+   "topic_tag": "numbers_dates"
+  },
+  {
+   "position": 4,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "Tarea 1: Textos breves (A1)",
+   "passage": "Texto 1 (cartel en un museo): Prohibido hacer fotos con flash. Entrada gratuita los domingos.\nTexto 2 (mensaje): Javi, llego tarde. El autobús tiene retraso. Empezad sin mí. Miguel.\nTexto 3 (anuncio): Vendo bicicleta de montaña. Muy buen estado. 150 euros. Teléfono: 600 111 222.\nTexto 4 (aviso en un ascensor): En caso de incendio, no use el ascensor. Utilice las escaleras.\nTexto 5 (nota): Mamá, he ido al supermercado. Vuelvo a las seis. Hay pasta en el microondas.",
+   "question_text": "Texto 4: ¿Qué hay que usar en caso de incendio?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Las ventanas"
+    },
+    {
+     "id": "b",
+     "text": "El ascensor"
+    },
+    {
+     "id": "c",
+     "text": "Las escaleras"
+    },
+    {
+     "id": "d",
+     "text": "El garaje"
+    }
+   ],
+   "correct": "c",
+   "explanation": "El aviso indica usar las escaleras y no el ascensor.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 5,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "Tarea 1: Textos breves (A1)",
+   "passage": "Texto 1 (cartel en un museo): Prohibido hacer fotos con flash. Entrada gratuita los domingos.\nTexto 2 (mensaje): Javi, llego tarde. El autobús tiene retraso. Empezad sin mí. Miguel.\nTexto 3 (anuncio): Vendo bicicleta de montaña. Muy buen estado. 150 euros. Teléfono: 600 111 222.\nTexto 4 (aviso en un ascensor): En caso de incendio, no use el ascensor. Utilice las escaleras.\nTexto 5 (nota): Mamá, he ido al supermercado. Vuelvo a las seis. Hay pasta en el microondas.",
+   "question_text": "Texto 5: ¿Dónde está la comida?",
+   "options": [
+    {
+     "id": "a",
+     "text": "En la nevera"
+    },
+    {
+     "id": "b",
+     "text": "En el horno"
+    },
+    {
+     "id": "c",
+     "text": "En la mesa"
+    },
+    {
+     "id": "d",
+     "text": "En el microondas"
+    }
+   ],
+   "correct": "d",
+   "explanation": "La nota dice que hay pasta en el microondas.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 6,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "Tarea 2: Un folleto de un gimnasio (A2)",
+   "passage": "GIMNASIO VIDA SANA. Abierto de lunes a viernes de 7:00 a 22:00 y los sábados de 9:00 a 14:00. Los domingos permanece cerrado.\nOfrecemos clases de yoga, baile, natación y entrenamiento personal. Las clases de yoga son los martes y jueves a las 19:00. La cuota mensual es de 35 euros e incluye el uso de todas las instalaciones. Si trae a un amigo, el primer mes es gratis para los dos.\nNuestras instalaciones cuentan con una piscina climatizada, sauna y vestuarios con taquillas. Para usar la piscina es obligatorio llevar gorro de baño. Puede alquilarlo en recepción por un euro.\nSi quiere probar el gimnasio, ofrecemos una clase de prueba gratuita. Solo tiene que llamar al 910 222 333 o pasar por recepción.",
+   "question_text": "¿Cuándo está cerrado el gimnasio?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Los domingos"
+    },
+    {
+     "id": "b",
+     "text": "Los sábados"
+    },
+    {
+     "id": "c",
+     "text": "Los lunes"
+    },
+    {
+     "id": "d",
+     "text": "Los viernes"
+    }
+   ],
+   "correct": "a",
+   "explanation": "El folleto dice que los domingos permanece cerrado.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 7,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "Tarea 2: Un folleto de un gimnasio (A2)",
+   "passage": "GIMNASIO VIDA SANA. Abierto de lunes a viernes de 7:00 a 22:00 y los sábados de 9:00 a 14:00. Los domingos permanece cerrado.\nOfrecemos clases de yoga, baile, natación y entrenamiento personal. Las clases de yoga son los martes y jueves a las 19:00. La cuota mensual es de 35 euros e incluye el uso de todas las instalaciones. Si trae a un amigo, el primer mes es gratis para los dos.\nNuestras instalaciones cuentan con una piscina climatizada, sauna y vestuarios con taquillas. Para usar la piscina es obligatorio llevar gorro de baño. Puede alquilarlo en recepción por un euro.\nSi quiere probar el gimnasio, ofrecemos una clase de prueba gratuita. Solo tiene que llamar al 910 222 333 o pasar por recepción.",
+   "question_text": "¿Cuándo son las clases de yoga?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Lunes y miércoles"
+    },
+    {
+     "id": "b",
+     "text": "Martes y jueves a las siete de la tarde"
+    },
+    {
+     "id": "c",
+     "text": "Fines de semana"
+    },
+    {
+     "id": "d",
+     "text": "Todos los días"
+    }
+   ],
+   "correct": "b",
+   "explanation": "El folleto fija estos días y esta hora.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 8,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "Tarea 2: Un folleto de un gimnasio (A2)",
+   "passage": "GIMNASIO VIDA SANA. Abierto de lunes a viernes de 7:00 a 22:00 y los sábados de 9:00 a 14:00. Los domingos permanece cerrado.\nOfrecemos clases de yoga, baile, natación y entrenamiento personal. Las clases de yoga son los martes y jueves a las 19:00. La cuota mensual es de 35 euros e incluye el uso de todas las instalaciones. Si trae a un amigo, el primer mes es gratis para los dos.\nNuestras instalaciones cuentan con una piscina climatizada, sauna y vestuarios con taquillas. Para usar la piscina es obligatorio llevar gorro de baño. Puede alquilarlo en recepción por un euro.\nSi quiere probar el gimnasio, ofrecemos una clase de prueba gratuita. Solo tiene que llamar al 910 222 333 o pasar por recepción.",
+   "question_text": "¿Cuánto cuesta la cuota mensual?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Treinta y cinco euros"
+    },
+    {
+     "id": "b",
+     "text": "Veinte euros"
+    },
+    {
+     "id": "c",
+     "text": "Cincuenta euros"
+    },
+    {
+     "id": "d",
+     "text": "Un euro"
+    }
+   ],
+   "correct": "a",
+   "explanation": "La cuota mensual es de treinta y cinco euros.",
+   "topic_tag": "numbers_dates"
+  },
+  {
+   "position": 9,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "Tarea 2: Un folleto de un gimnasio (A2)",
+   "passage": "GIMNASIO VIDA SANA. Abierto de lunes a viernes de 7:00 a 22:00 y los sábados de 9:00 a 14:00. Los domingos permanece cerrado.\nOfrecemos clases de yoga, baile, natación y entrenamiento personal. Las clases de yoga son los martes y jueves a las 19:00. La cuota mensual es de 35 euros e incluye el uso de todas las instalaciones. Si trae a un amigo, el primer mes es gratis para los dos.\nNuestras instalaciones cuentan con una piscina climatizada, sauna y vestuarios con taquillas. Para usar la piscina es obligatorio llevar gorro de baño. Puede alquilarlo en recepción por un euro.\nSi quiere probar el gimnasio, ofrecemos una clase de prueba gratuita. Solo tiene que llamar al 910 222 333 o pasar por recepción.",
+   "question_text": "¿Qué es obligatorio para usar la piscina?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Una toalla roja"
+    },
+    {
+     "id": "b",
+     "text": "Un carné especial"
+    },
+    {
+     "id": "c",
+     "text": "Un gorro de baño"
+    },
+    {
+     "id": "d",
+     "text": "Zapatillas"
+    }
+   ],
+   "correct": "c",
+   "explanation": "El gorro puede alquilarse por un euro.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 10,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "Tarea 2: Un folleto de un gimnasio (A2)",
+   "passage": "GIMNASIO VIDA SANA. Abierto de lunes a viernes de 7:00 a 22:00 y los sábados de 9:00 a 14:00. Los domingos permanece cerrado.\nOfrecemos clases de yoga, baile, natación y entrenamiento personal. Las clases de yoga son los martes y jueves a las 19:00. La cuota mensual es de 35 euros e incluye el uso de todas las instalaciones. Si trae a un amigo, el primer mes es gratis para los dos.\nNuestras instalaciones cuentan con una piscina climatizada, sauna y vestuarios con taquillas. Para usar la piscina es obligatorio llevar gorro de baño. Puede alquilarlo en recepción por un euro.\nSi quiere probar el gimnasio, ofrecemos una clase de prueba gratuita. Solo tiene que llamar al 910 222 333 o pasar por recepción.",
+   "question_text": "¿Qué se ofrece a quien quiere probar el gimnasio?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Un descuento"
+    },
+    {
+     "id": "b",
+     "text": "Un regalo"
+    },
+    {
+     "id": "c",
+     "text": "Un mes gratis"
+    },
+    {
+     "id": "d",
+     "text": "Una clase de prueba gratuita"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Se ofrece una clase de prueba sin coste.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 11,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "Tarea 3: Tres opiniones sobre el trabajo desde casa (B1)",
+   "passage": "OPINIÓN A: Trabajo desde casa desde hace dos años y no volvería a la oficina. Me ahorro el tiempo del viaje y puedo organizar mejor mi jornada. Aun así, a veces echo de menos hablar con mis compañeros y me cuesta separar el trabajo de la vida personal.\nOPINIÓN B: Para mí, el teletrabajo no funciona. En casa tengo muchas distracciones: la tele, mis hijos, las tareas domésticas. Necesito la rutina de salir y llegar a un sitio para concentrarme. Además, mi casa es pequeña y no tengo un espacio adecuado.\nOPINIÓN C: Mi empresa ha adoptado un sistema mixto: tres días en la oficina y dos en casa. Creo que es lo mejor de los dos mundos. Puedo concentrarme en casa y reunirme con el equipo en la oficina. Eso sí, hay que organizarse bien para no duplicar el trabajo.",
+   "question_text": "¿Quién valora el ahorro del tiempo de viaje?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Opinión A"
+    },
+    {
+     "id": "b",
+     "text": "Opinión B"
+    },
+    {
+     "id": "c",
+     "text": "Opinión C"
+    }
+   ],
+   "correct": "a",
+   "explanation": "La opinión A menciona el tiempo ahorrado al no viajar.",
+   "topic_tag": "matching_info"
+  },
+  {
+   "position": 12,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "Tarea 3: Tres opiniones sobre el trabajo desde casa (B1)",
+   "passage": "OPINIÓN A: Trabajo desde casa desde hace dos años y no volvería a la oficina. Me ahorro el tiempo del viaje y puedo organizar mejor mi jornada. Aun así, a veces echo de menos hablar con mis compañeros y me cuesta separar el trabajo de la vida personal.\nOPINIÓN B: Para mí, el teletrabajo no funciona. En casa tengo muchas distracciones: la tele, mis hijos, las tareas domésticas. Necesito la rutina de salir y llegar a un sitio para concentrarme. Además, mi casa es pequeña y no tengo un espacio adecuado.\nOPINIÓN C: Mi empresa ha adoptado un sistema mixto: tres días en la oficina y dos en casa. Creo que es lo mejor de los dos mundos. Puedo concentrarme en casa y reunirme con el equipo en la oficina. Eso sí, hay que organizarse bien para no duplicar el trabajo.",
+   "question_text": "¿Quién dice que se distrae en casa?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Opinión A"
+    },
+    {
+     "id": "b",
+     "text": "Opinión B"
+    },
+    {
+     "id": "c",
+     "text": "Opinión C"
+    }
+   ],
+   "correct": "b",
+   "explanation": "La opinión B habla de distracciones como la tele y los niños.",
+   "topic_tag": "matching_info"
+  },
+  {
+   "position": 13,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "Tarea 3: Tres opiniones sobre el trabajo desde casa (B1)",
+   "passage": "OPINIÓN A: Trabajo desde casa desde hace dos años y no volvería a la oficina. Me ahorro el tiempo del viaje y puedo organizar mejor mi jornada. Aun así, a veces echo de menos hablar con mis compañeros y me cuesta separar el trabajo de la vida personal.\nOPINIÓN B: Para mí, el teletrabajo no funciona. En casa tengo muchas distracciones: la tele, mis hijos, las tareas domésticas. Necesito la rutina de salir y llegar a un sitio para concentrarme. Además, mi casa es pequeña y no tengo un espacio adecuado.\nOPINIÓN C: Mi empresa ha adoptado un sistema mixto: tres días en la oficina y dos en casa. Creo que es lo mejor de los dos mundos. Puedo concentrarme en casa y reunirme con el equipo en la oficina. Eso sí, hay que organizarse bien para no duplicar el trabajo.",
+   "question_text": "¿Quién defiende un sistema mixto?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Opinión A"
+    },
+    {
+     "id": "b",
+     "text": "Opinión B"
+    },
+    {
+     "id": "c",
+     "text": "Opinión C"
+    }
+   ],
+   "correct": "c",
+   "explanation": "La opinión C describe tres días de oficina y dos en casa.",
+   "topic_tag": "matching_info"
+  },
+  {
+   "position": 14,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "Tarea 3: Tres opiniones sobre el trabajo desde casa (B1)",
+   "passage": "OPINIÓN A: Trabajo desde casa desde hace dos años y no volvería a la oficina. Me ahorro el tiempo del viaje y puedo organizar mejor mi jornada. Aun así, a veces echo de menos hablar con mis compañeros y me cuesta separar el trabajo de la vida personal.\nOPINIÓN B: Para mí, el teletrabajo no funciona. En casa tengo muchas distracciones: la tele, mis hijos, las tareas domésticas. Necesito la rutina de salir y llegar a un sitio para concentrarme. Además, mi casa es pequeña y no tengo un espacio adecuado.\nOPINIÓN C: Mi empresa ha adoptado un sistema mixto: tres días en la oficina y dos en casa. Creo que es lo mejor de los dos mundos. Puedo concentrarme en casa y reunirme con el equipo en la oficina. Eso sí, hay que organizarse bien para no duplicar el trabajo.",
+   "question_text": "¿Quién echa de menos a sus compañeros?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Opinión A"
+    },
+    {
+     "id": "b",
+     "text": "Opinión B"
+    },
+    {
+     "id": "c",
+     "text": "Opinión C"
+    }
+   ],
+   "correct": "a",
+   "explanation": "En la opinión A se echa de menos el contacto con el equipo.",
+   "topic_tag": "matching_info"
+  },
+  {
+   "position": 15,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "Tarea 3: Tres opiniones sobre el trabajo desde casa (B1)",
+   "passage": "OPINIÓN A: Trabajo desde casa desde hace dos años y no volvería a la oficina. Me ahorro el tiempo del viaje y puedo organizar mejor mi jornada. Aun así, a veces echo de menos hablar con mis compañeros y me cuesta separar el trabajo de la vida personal.\nOPINIÓN B: Para mí, el teletrabajo no funciona. En casa tengo muchas distracciones: la tele, mis hijos, las tareas domésticas. Necesito la rutina de salir y llegar a un sitio para concentrarme. Además, mi casa es pequeña y no tengo un espacio adecuado.\nOPINIÓN C: Mi empresa ha adoptado un sistema mixto: tres días en la oficina y dos en casa. Creo que es lo mejor de los dos mundos. Puedo concentrarme en casa y reunirme con el equipo en la oficina. Eso sí, hay que organizarse bien para no duplicar el trabajo.",
+   "question_text": "¿Quién no tiene espacio adecuado en casa?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Opinión A"
+    },
+    {
+     "id": "b",
+     "text": "Opinión B"
+    },
+    {
+     "id": "c",
+     "text": "Opinión C"
+    }
+   ],
+   "correct": "b",
+   "explanation": "La opinión B tiene una casa pequeña sin espacio apropiado.",
+   "topic_tag": "matching_info"
+  },
+  {
+   "position": 16,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "Tarea 3: Tres opiniones sobre el trabajo desde casa (B1)",
+   "passage": "OPINIÓN A: Trabajo desde casa desde hace dos años y no volvería a la oficina. Me ahorro el tiempo del viaje y puedo organizar mejor mi jornada. Aun así, a veces echo de menos hablar con mis compañeros y me cuesta separar el trabajo de la vida personal.\nOPINIÓN B: Para mí, el teletrabajo no funciona. En casa tengo muchas distracciones: la tele, mis hijos, las tareas domésticas. Necesito la rutina de salir y llegar a un sitio para concentrarme. Además, mi casa es pequeña y no tengo un espacio adecuado.\nOPINIÓN C: Mi empresa ha adoptado un sistema mixto: tres días en la oficina y dos en casa. Creo que es lo mejor de los dos mundos. Puedo concentrarme en casa y reunirme con el equipo en la oficina. Eso sí, hay que organizarse bien para no duplicar el trabajo.",
+   "question_text": "¿Quién advierte de que hay que organizarse bien?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Opinión A"
+    },
+    {
+     "id": "b",
+     "text": "Opinión B"
+    },
+    {
+     "id": "c",
+     "text": "Opinión C"
+    }
+   ],
+   "correct": "c",
+   "explanation": "La opinión C menciona la organización para no duplicar trabajo.",
+   "topic_tag": "matching_info"
+  },
+  {
+   "position": 17,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "Tarea 3: Tres opiniones sobre el trabajo desde casa (B1)",
+   "passage": "OPINIÓN A: Trabajo desde casa desde hace dos años y no volvería a la oficina. Me ahorro el tiempo del viaje y puedo organizar mejor mi jornada. Aun así, a veces echo de menos hablar con mis compañeros y me cuesta separar el trabajo de la vida personal.\nOPINIÓN B: Para mí, el teletrabajo no funciona. En casa tengo muchas distracciones: la tele, mis hijos, las tareas domésticas. Necesito la rutina de salir y llegar a un sitio para concentrarme. Además, mi casa es pequeña y no tengo un espacio adecuado.\nOPINIÓN C: Mi empresa ha adoptado un sistema mixto: tres días en la oficina y dos en casa. Creo que es lo mejor de los dos mundos. Puedo concentrarme en casa y reunirme con el equipo en la oficina. Eso sí, hay que organizarse bien para no duplicar el trabajo.",
+   "question_text": "¿Quién no volvería a la oficina?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Opinión A"
+    },
+    {
+     "id": "b",
+     "text": "Opinión B"
+    },
+    {
+     "id": "c",
+     "text": "Opinión C"
+    }
+   ],
+   "correct": "a",
+   "explanation": "En la opinión A se prefiere seguir trabajando desde casa.",
+   "topic_tag": "matching_info"
+  },
+  {
+   "position": 18,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "Tarea 3: Tres opiniones sobre el trabajo desde casa (B1)",
+   "passage": "OPINIÓN A: Trabajo desde casa desde hace dos años y no volvería a la oficina. Me ahorro el tiempo del viaje y puedo organizar mejor mi jornada. Aun así, a veces echo de menos hablar con mis compañeros y me cuesta separar el trabajo de la vida personal.\nOPINIÓN B: Para mí, el teletrabajo no funciona. En casa tengo muchas distracciones: la tele, mis hijos, las tareas domésticas. Necesito la rutina de salir y llegar a un sitio para concentrarme. Además, mi casa es pequeña y no tengo un espacio adecuado.\nOPINIÓN C: Mi empresa ha adoptado un sistema mixto: tres días en la oficina y dos en casa. Creo que es lo mejor de los dos mundos. Puedo concentrarme en casa y reunirme con el equipo en la oficina. Eso sí, hay que organizarse bien para no duplicar el trabajo.",
+   "question_text": "¿Quién necesita una rutina de salir de casa?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Opinión A"
+    },
+    {
+     "id": "b",
+     "text": "Opinión B"
+    },
+    {
+     "id": "c",
+     "text": "Opinión C"
+    }
+   ],
+   "correct": "b",
+   "explanation": "La opinión B necesita salir y llegar a un sitio para concentrarse.",
+   "topic_tag": "matching_info"
+  },
+  {
+   "position": 19,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "Tarea 4: Un artículo sobre la alimentación (B2)",
+   "passage": "En las últimas décadas, los hábitos alimentarios de los españoles han cambiado de forma notable. La dieta mediterránea, tradicionalmente basada en verduras, legumbres, pescado y aceite de oliva, está siendo desplazada por alimentos ultraprocesados, más baratos y cómodos. Los nutricionistas alertan de que esta transición se asocia con un aumento de la obesidad infantil, que en España es una de las más elevadas de Europa.\nVarios factores explican el cambio. El ritmo de vida acelerado deja poco tiempo para cocinar, mientras que la publicidad dirigida a niños promociona productos azucarados. A esto se suma que los alimentos frescos suelen ser más caros, lo que dificulta la elección saludable en los hogares con menos recursos.\nPara revertir la tendencia, los especialistas proponen educar a los niños sobre nutrición desde pequeños, regular la publicidad de alimentos poco saludables y garantizar menús equilibrados en los comedores escolares. También recomiendan recuperar la costumbre de comer en familia, ya que los estudios muestran que los niños que comen acompañados tienen mejores hábitos.\nLos expertos subrayan, no obstante, que no hay soluciones mágicas: se trata de un cambio cultural que requiere tiempo y el compromiso de familias, escuelas e instituciones.",
+   "question_text": "¿Qué está desplazando a la dieta mediterránea?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Los alimentos ultraprocesados"
+    },
+    {
+     "id": "b",
+     "text": "Los productos ecológicos"
+    },
+    {
+     "id": "c",
+     "text": "Las frutas"
+    },
+    {
+     "id": "d",
+     "text": "Los pescados"
+    }
+   ],
+   "correct": "a",
+   "explanation": "El texto lo atribuye a su precio y comodidad.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 20,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "Tarea 4: Un artículo sobre la alimentación (B2)",
+   "passage": "En las últimas décadas, los hábitos alimentarios de los españoles han cambiado de forma notable. La dieta mediterránea, tradicionalmente basada en verduras, legumbres, pescado y aceite de oliva, está siendo desplazada por alimentos ultraprocesados, más baratos y cómodos. Los nutricionistas alertan de que esta transición se asocia con un aumento de la obesidad infantil, que en España es una de las más elevadas de Europa.\nVarios factores explican el cambio. El ritmo de vida acelerado deja poco tiempo para cocinar, mientras que la publicidad dirigida a niños promociona productos azucarados. A esto se suma que los alimentos frescos suelen ser más caros, lo que dificulta la elección saludable en los hogares con menos recursos.\nPara revertir la tendencia, los especialistas proponen educar a los niños sobre nutrición desde pequeños, regular la publicidad de alimentos poco saludables y garantizar menús equilibrados en los comedores escolares. También recomiendan recuperar la costumbre de comer en familia, ya que los estudios muestran que los niños que comen acompañados tienen mejores hábitos.\nLos expertos subrayan, no obstante, que no hay soluciones mágicas: se trata de un cambio cultural que requiere tiempo y el compromiso de familias, escuelas e instituciones.",
+   "question_text": "¿Con qué problema se asocia esta transición?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Con la desnutrición"
+    },
+    {
+     "id": "b",
+     "text": "Con el aumento de la obesidad infantil"
+    },
+    {
+     "id": "c",
+     "text": "Con menos ejercicio"
+    },
+    {
+     "id": "d",
+     "text": "Con la deshidratación"
+    }
+   ],
+   "correct": "b",
+   "explanation": "España tiene una obesidad infantil elevada.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 21,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "Tarea 4: Un artículo sobre la alimentación (B2)",
+   "passage": "En las últimas décadas, los hábitos alimentarios de los españoles han cambiado de forma notable. La dieta mediterránea, tradicionalmente basada en verduras, legumbres, pescado y aceite de oliva, está siendo desplazada por alimentos ultraprocesados, más baratos y cómodos. Los nutricionistas alertan de que esta transición se asocia con un aumento de la obesidad infantil, que en España es una de las más elevadas de Europa.\nVarios factores explican el cambio. El ritmo de vida acelerado deja poco tiempo para cocinar, mientras que la publicidad dirigida a niños promociona productos azucarados. A esto se suma que los alimentos frescos suelen ser más caros, lo que dificulta la elección saludable en los hogares con menos recursos.\nPara revertir la tendencia, los especialistas proponen educar a los niños sobre nutrición desde pequeños, regular la publicidad de alimentos poco saludables y garantizar menús equilibrados en los comedores escolares. También recomiendan recuperar la costumbre de comer en familia, ya que los estudios muestran que los niños que comen acompañados tienen mejores hábitos.\nLos expertos subrayan, no obstante, que no hay soluciones mágicas: se trata de un cambio cultural que requiere tiempo y el compromiso de familias, escuelas e instituciones.",
+   "question_text": "¿Qué factor explica el cambio relacionado con el tiempo?",
+   "options": [
+    {
+     "id": "a",
+     "text": "El clima"
+    },
+    {
+     "id": "b",
+     "text": "El tamaño de las casas"
+    },
+    {
+     "id": "c",
+     "text": "El ritmo de vida acelerado deja poco tiempo para cocinar"
+    },
+    {
+     "id": "d",
+     "text": "El precio de los coches"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Se menciona expresamente la falta de tiempo.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 22,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "Tarea 4: Un artículo sobre la alimentación (B2)",
+   "passage": "En las últimas décadas, los hábitos alimentarios de los españoles han cambiado de forma notable. La dieta mediterránea, tradicionalmente basada en verduras, legumbres, pescado y aceite de oliva, está siendo desplazada por alimentos ultraprocesados, más baratos y cómodos. Los nutricionistas alertan de que esta transición se asocia con un aumento de la obesidad infantil, que en España es una de las más elevadas de Europa.\nVarios factores explican el cambio. El ritmo de vida acelerado deja poco tiempo para cocinar, mientras que la publicidad dirigida a niños promociona productos azucarados. A esto se suma que los alimentos frescos suelen ser más caros, lo que dificulta la elección saludable en los hogares con menos recursos.\nPara revertir la tendencia, los especialistas proponen educar a los niños sobre nutrición desde pequeños, regular la publicidad de alimentos poco saludables y garantizar menús equilibrados en los comedores escolares. También recomiendan recuperar la costumbre de comer en familia, ya que los estudios muestran que los niños que comen acompañados tienen mejores hábitos.\nLos expertos subrayan, no obstante, que no hay soluciones mágicas: se trata de un cambio cultural que requiere tiempo y el compromiso de familias, escuelas e instituciones.",
+   "question_text": "¿Por qué dificulta la elección saludable en hogares con menos recursos?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Hay demasiada publicidad"
+    },
+    {
+     "id": "b",
+     "text": "No hay tiendas"
+    },
+    {
+     "id": "c",
+     "text": "No saben cocinar"
+    },
+    {
+     "id": "d",
+     "text": "Los alimentos frescos suelen ser más caros"
+    }
+   ],
+   "correct": "d",
+   "explanation": "El texto señala el precio como barrera.",
+   "topic_tag": "inference"
+  },
+  {
+   "position": 23,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "Tarea 4: Un artículo sobre la alimentación (B2)",
+   "passage": "En las últimas décadas, los hábitos alimentarios de los españoles han cambiado de forma notable. La dieta mediterránea, tradicionalmente basada en verduras, legumbres, pescado y aceite de oliva, está siendo desplazada por alimentos ultraprocesados, más baratos y cómodos. Los nutricionistas alertan de que esta transición se asocia con un aumento de la obesidad infantil, que en España es una de las más elevadas de Europa.\nVarios factores explican el cambio. El ritmo de vida acelerado deja poco tiempo para cocinar, mientras que la publicidad dirigida a niños promociona productos azucarados. A esto se suma que los alimentos frescos suelen ser más caros, lo que dificulta la elección saludable en los hogares con menos recursos.\nPara revertir la tendencia, los especialistas proponen educar a los niños sobre nutrición desde pequeños, regular la publicidad de alimentos poco saludables y garantizar menús equilibrados en los comedores escolares. También recomiendan recuperar la costumbre de comer en familia, ya que los estudios muestran que los niños que comen acompañados tienen mejores hábitos.\nLos expertos subrayan, no obstante, que no hay soluciones mágicas: se trata de un cambio cultural que requiere tiempo y el compromiso de familias, escuelas e instituciones.",
+   "question_text": "¿Qué proponen los especialistas para las escuelas?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Garantizar menús equilibrados"
+    },
+    {
+     "id": "b",
+     "text": "Eliminar los comedores"
+    },
+    {
+     "id": "c",
+     "text": "Prohibir las meriendas"
+    },
+    {
+     "id": "d",
+     "text": "Cerrar quioscos"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Es una de las medidas citadas.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 24,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "Tarea 4: Un artículo sobre la alimentación (B2)",
+   "passage": "En las últimas décadas, los hábitos alimentarios de los españoles han cambiado de forma notable. La dieta mediterránea, tradicionalmente basada en verduras, legumbres, pescado y aceite de oliva, está siendo desplazada por alimentos ultraprocesados, más baratos y cómodos. Los nutricionistas alertan de que esta transición se asocia con un aumento de la obesidad infantil, que en España es una de las más elevadas de Europa.\nVarios factores explican el cambio. El ritmo de vida acelerado deja poco tiempo para cocinar, mientras que la publicidad dirigida a niños promociona productos azucarados. A esto se suma que los alimentos frescos suelen ser más caros, lo que dificulta la elección saludable en los hogares con menos recursos.\nPara revertir la tendencia, los especialistas proponen educar a los niños sobre nutrición desde pequeños, regular la publicidad de alimentos poco saludables y garantizar menús equilibrados en los comedores escolares. También recomiendan recuperar la costumbre de comer en familia, ya que los estudios muestran que los niños que comen acompañados tienen mejores hábitos.\nLos expertos subrayan, no obstante, que no hay soluciones mágicas: se trata de un cambio cultural que requiere tiempo y el compromiso de familias, escuelas e instituciones.",
+   "question_text": "¿Qué muestran los estudios sobre comer en familia?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Que sale caro"
+    },
+    {
+     "id": "b",
+     "text": "Que los niños que comen acompañados tienen mejores hábitos"
+    },
+    {
+     "id": "c",
+     "text": "Que es aburrido"
+    },
+    {
+     "id": "d",
+     "text": "Que no sirve"
+    }
+   ],
+   "correct": "b",
+   "explanation": "El texto cita este dato como argumento.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 25,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "Tarea 4: Un artículo sobre la alimentación (B2)",
+   "passage": "En las últimas décadas, los hábitos alimentarios de los españoles han cambiado de forma notable. La dieta mediterránea, tradicionalmente basada en verduras, legumbres, pescado y aceite de oliva, está siendo desplazada por alimentos ultraprocesados, más baratos y cómodos. Los nutricionistas alertan de que esta transición se asocia con un aumento de la obesidad infantil, que en España es una de las más elevadas de Europa.\nVarios factores explican el cambio. El ritmo de vida acelerado deja poco tiempo para cocinar, mientras que la publicidad dirigida a niños promociona productos azucarados. A esto se suma que los alimentos frescos suelen ser más caros, lo que dificulta la elección saludable en los hogares con menos recursos.\nPara revertir la tendencia, los especialistas proponen educar a los niños sobre nutrición desde pequeños, regular la publicidad de alimentos poco saludables y garantizar menús equilibrados en los comedores escolares. También recomiendan recuperar la costumbre de comer en familia, ya que los estudios muestran que los niños que comen acompañados tienen mejores hábitos.\nLos expertos subrayan, no obstante, que no hay soluciones mágicas: se trata de un cambio cultural que requiere tiempo y el compromiso de familias, escuelas e instituciones.",
+   "question_text": "¿Qué significa «revertir la tendencia»?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Acelerarla"
+    },
+    {
+     "id": "b",
+     "text": "Mantenerla"
+    },
+    {
+     "id": "c",
+     "text": "Cambiar la dirección de lo que ocurre"
+    },
+    {
+     "id": "d",
+     "text": "Ignorarla"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Revertir es hacer volver al estado anterior.",
+   "topic_tag": "vocab_in_context"
+  },
+  {
+   "position": 26,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "Tarea 4: Un artículo sobre la alimentación (B2)",
+   "passage": "En las últimas décadas, los hábitos alimentarios de los españoles han cambiado de forma notable. La dieta mediterránea, tradicionalmente basada en verduras, legumbres, pescado y aceite de oliva, está siendo desplazada por alimentos ultraprocesados, más baratos y cómodos. Los nutricionistas alertan de que esta transición se asocia con un aumento de la obesidad infantil, que en España es una de las más elevadas de Europa.\nVarios factores explican el cambio. El ritmo de vida acelerado deja poco tiempo para cocinar, mientras que la publicidad dirigida a niños promociona productos azucarados. A esto se suma que los alimentos frescos suelen ser más caros, lo que dificulta la elección saludable en los hogares con menos recursos.\nPara revertir la tendencia, los especialistas proponen educar a los niños sobre nutrición desde pequeños, regular la publicidad de alimentos poco saludables y garantizar menús equilibrados en los comedores escolares. También recomiendan recuperar la costumbre de comer en familia, ya que los estudios muestran que los niños que comen acompañados tienen mejores hábitos.\nLos expertos subrayan, no obstante, que no hay soluciones mágicas: se trata de un cambio cultural que requiere tiempo y el compromiso de familias, escuelas e instituciones.",
+   "question_text": "¿Cuál es la idea principal del texto?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Los españoles comen mejor ahora"
+    },
+    {
+     "id": "b",
+     "text": "Los niños no comen"
+    },
+    {
+     "id": "c",
+     "text": "La dieta mediterránea es cara"
+    },
+    {
+     "id": "d",
+     "text": "La alimentación ha empeorado y su mejora exige un cambio cultural colectivo"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Resume diagnóstico y propuestas.",
+   "topic_tag": "main_idea"
+  },
+  {
+   "position": 27,
+   "category": "reading",
+   "group": "r5",
+   "group_title": "Tarea 5: Un artículo de opinión sobre los museos (C1)",
+   "passage": "Durante décadas, los museos se concibieron como templos del saber: espacios solemnes, silenciosos, donde el visitante contemplaba con reverencia objetos cuyo valor le venía dictado por los expertos. Esa imagen está cambiando. Hoy, las instituciones culturales compiten por captar la atención de un público acostumbrado a la inmediatez, y muchas han respondido incorporando experiencias interactivas, exposiciones inmersivas y una presencia activa en redes sociales.\nEste giro suscita opiniones encontradas. Sus defensores sostienen que la apertura es imprescindible para que los museos sigan siendo relevantes y accesibles a quienes no se sienten cómodos en entornos tradicionales. Atraer a nuevos visitantes, argumentan, es la condición para que el patrimonio siga teniendo sentido social. Además, la tecnología permite experiencias que antes eran imposibles, como explorar una excavación arqueológica a escala real o ver cómo se restauró una obra.\nLos críticos, por el contrario, temen una deriva hacia el espectáculo. Les preocupa que la búsqueda de la visita fotogénica, destinada a compartirse en redes, sustituya a la contemplación pausada y que las exposiciones se diseñen para impresionar, no para educar. Si el criterio de éxito es el número de entradas vendidas, advierten, la misión de conservar e investigar quedará relegada a un segundo plano.\nQuizá el dilema sea menos radical de lo que parece. Los museos más innovadores demuestran que la accesibilidad y el rigor no son incompatibles: utilizan los recursos digitales como puerta de entrada, no como destino, y mantienen a la vez una sólida labor científica. Más que elegir entre tradición y modernidad, el reto consiste en integrarlas con criterio.",
+   "question_text": "¿Cómo se concebían los museos durante décadas?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Como templos del saber, solemnes y silenciosos"
+    },
+    {
+     "id": "b",
+     "text": "Como centros comerciales"
+    },
+    {
+     "id": "c",
+     "text": "Como parques"
+    },
+    {
+     "id": "d",
+     "text": "Como escuelas"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Se les atribuía un carácter reverencial.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 28,
+   "category": "reading",
+   "group": "r5",
+   "group_title": "Tarea 5: Un artículo de opinión sobre los museos (C1)",
+   "passage": "Durante décadas, los museos se concibieron como templos del saber: espacios solemnes, silenciosos, donde el visitante contemplaba con reverencia objetos cuyo valor le venía dictado por los expertos. Esa imagen está cambiando. Hoy, las instituciones culturales compiten por captar la atención de un público acostumbrado a la inmediatez, y muchas han respondido incorporando experiencias interactivas, exposiciones inmersivas y una presencia activa en redes sociales.\nEste giro suscita opiniones encontradas. Sus defensores sostienen que la apertura es imprescindible para que los museos sigan siendo relevantes y accesibles a quienes no se sienten cómodos en entornos tradicionales. Atraer a nuevos visitantes, argumentan, es la condición para que el patrimonio siga teniendo sentido social. Además, la tecnología permite experiencias que antes eran imposibles, como explorar una excavación arqueológica a escala real o ver cómo se restauró una obra.\nLos críticos, por el contrario, temen una deriva hacia el espectáculo. Les preocupa que la búsqueda de la visita fotogénica, destinada a compartirse en redes, sustituya a la contemplación pausada y que las exposiciones se diseñen para impresionar, no para educar. Si el criterio de éxito es el número de entradas vendidas, advierten, la misión de conservar e investigar quedará relegada a un segundo plano.\nQuizá el dilema sea menos radical de lo que parece. Los museos más innovadores demuestran que la accesibilidad y el rigor no son incompatibles: utilizan los recursos digitales como puerta de entrada, no como destino, y mantienen a la vez una sólida labor científica. Más que elegir entre tradición y modernidad, el reto consiste en integrarlas con criterio.",
+   "question_text": "¿Cómo han respondido muchas instituciones culturales a la competencia por la atención?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Cerrando"
+    },
+    {
+     "id": "b",
+     "text": "Incorporando experiencias interactivas y presencia en redes"
+    },
+    {
+     "id": "c",
+     "text": "Subiendo precios"
+    },
+    {
+     "id": "d",
+     "text": "Eliminando colecciones"
+    }
+   ],
+   "correct": "b",
+   "explanation": "El texto enumera esos cambios.",
+   "topic_tag": "inference"
+  },
+  {
+   "position": 29,
+   "category": "reading",
+   "group": "r5",
+   "group_title": "Tarea 5: Un artículo de opinión sobre los museos (C1)",
+   "passage": "Durante décadas, los museos se concibieron como templos del saber: espacios solemnes, silenciosos, donde el visitante contemplaba con reverencia objetos cuyo valor le venía dictado por los expertos. Esa imagen está cambiando. Hoy, las instituciones culturales compiten por captar la atención de un público acostumbrado a la inmediatez, y muchas han respondido incorporando experiencias interactivas, exposiciones inmersivas y una presencia activa en redes sociales.\nEste giro suscita opiniones encontradas. Sus defensores sostienen que la apertura es imprescindible para que los museos sigan siendo relevantes y accesibles a quienes no se sienten cómodos en entornos tradicionales. Atraer a nuevos visitantes, argumentan, es la condición para que el patrimonio siga teniendo sentido social. Además, la tecnología permite experiencias que antes eran imposibles, como explorar una excavación arqueológica a escala real o ver cómo se restauró una obra.\nLos críticos, por el contrario, temen una deriva hacia el espectáculo. Les preocupa que la búsqueda de la visita fotogénica, destinada a compartirse en redes, sustituya a la contemplación pausada y que las exposiciones se diseñen para impresionar, no para educar. Si el criterio de éxito es el número de entradas vendidas, advierten, la misión de conservar e investigar quedará relegada a un segundo plano.\nQuizá el dilema sea menos radical de lo que parece. Los museos más innovadores demuestran que la accesibilidad y el rigor no son incompatibles: utilizan los recursos digitales como puerta de entrada, no como destino, y mantienen a la vez una sólida labor científica. Más que elegir entre tradición y modernidad, el reto consiste en integrarlas con criterio.",
+   "question_text": "¿Qué argumentan los defensores del giro?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Que el patrimonio no importa"
+    },
+    {
+     "id": "b",
+     "text": "Que hay que cobrar más"
+    },
+    {
+     "id": "c",
+     "text": "Que atraer a nuevos visitantes da sentido social al patrimonio"
+    },
+    {
+     "id": "d",
+     "text": "Que los museos deben cerrar"
+    }
+   ],
+   "correct": "c",
+   "explanation": "La apertura asegura relevancia.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 30,
+   "category": "reading",
+   "group": "r5",
+   "group_title": "Tarea 5: Un artículo de opinión sobre los museos (C1)",
+   "passage": "Durante décadas, los museos se concibieron como templos del saber: espacios solemnes, silenciosos, donde el visitante contemplaba con reverencia objetos cuyo valor le venía dictado por los expertos. Esa imagen está cambiando. Hoy, las instituciones culturales compiten por captar la atención de un público acostumbrado a la inmediatez, y muchas han respondido incorporando experiencias interactivas, exposiciones inmersivas y una presencia activa en redes sociales.\nEste giro suscita opiniones encontradas. Sus defensores sostienen que la apertura es imprescindible para que los museos sigan siendo relevantes y accesibles a quienes no se sienten cómodos en entornos tradicionales. Atraer a nuevos visitantes, argumentan, es la condición para que el patrimonio siga teniendo sentido social. Además, la tecnología permite experiencias que antes eran imposibles, como explorar una excavación arqueológica a escala real o ver cómo se restauró una obra.\nLos críticos, por el contrario, temen una deriva hacia el espectáculo. Les preocupa que la búsqueda de la visita fotogénica, destinada a compartirse en redes, sustituya a la contemplación pausada y que las exposiciones se diseñen para impresionar, no para educar. Si el criterio de éxito es el número de entradas vendidas, advierten, la misión de conservar e investigar quedará relegada a un segundo plano.\nQuizá el dilema sea menos radical de lo que parece. Los museos más innovadores demuestran que la accesibilidad y el rigor no son incompatibles: utilizan los recursos digitales como puerta de entrada, no como destino, y mantienen a la vez una sólida labor científica. Más que elegir entre tradición y modernidad, el reto consiste en integrarlas con criterio.",
+   "question_text": "¿Qué ejemplo tecnológico se da?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Un robot guía"
+    },
+    {
+     "id": "b",
+     "text": "Un cine"
+    },
+    {
+     "id": "c",
+     "text": "Un videojuego"
+    },
+    {
+     "id": "d",
+     "text": "Explorar una excavación a escala real"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Se cita la posibilidad de explorar una excavación.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 31,
+   "category": "reading",
+   "group": "r5",
+   "group_title": "Tarea 5: Un artículo de opinión sobre los museos (C1)",
+   "passage": "Durante décadas, los museos se concibieron como templos del saber: espacios solemnes, silenciosos, donde el visitante contemplaba con reverencia objetos cuyo valor le venía dictado por los expertos. Esa imagen está cambiando. Hoy, las instituciones culturales compiten por captar la atención de un público acostumbrado a la inmediatez, y muchas han respondido incorporando experiencias interactivas, exposiciones inmersivas y una presencia activa en redes sociales.\nEste giro suscita opiniones encontradas. Sus defensores sostienen que la apertura es imprescindible para que los museos sigan siendo relevantes y accesibles a quienes no se sienten cómodos en entornos tradicionales. Atraer a nuevos visitantes, argumentan, es la condición para que el patrimonio siga teniendo sentido social. Además, la tecnología permite experiencias que antes eran imposibles, como explorar una excavación arqueológica a escala real o ver cómo se restauró una obra.\nLos críticos, por el contrario, temen una deriva hacia el espectáculo. Les preocupa que la búsqueda de la visita fotogénica, destinada a compartirse en redes, sustituya a la contemplación pausada y que las exposiciones se diseñen para impresionar, no para educar. Si el criterio de éxito es el número de entradas vendidas, advierten, la misión de conservar e investigar quedará relegada a un segundo plano.\nQuizá el dilema sea menos radical de lo que parece. Los museos más innovadores demuestran que la accesibilidad y el rigor no son incompatibles: utilizan los recursos digitales como puerta de entrada, no como destino, y mantienen a la vez una sólida labor científica. Más que elegir entre tradición y modernidad, el reto consiste en integrarlas con criterio.",
+   "question_text": "¿Qué temen los críticos?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Una deriva hacia el espectáculo que sustituya a la contemplación pausada"
+    },
+    {
+     "id": "b",
+     "text": "La tecnología cara"
+    },
+    {
+     "id": "c",
+     "text": "La falta de visitantes"
+    },
+    {
+     "id": "d",
+     "text": "La pérdida de obras"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Temen que se diseñe para impresionar.",
+   "topic_tag": "inference"
+  },
+  {
+   "position": 32,
+   "category": "reading",
+   "group": "r5",
+   "group_title": "Tarea 5: Un artículo de opinión sobre los museos (C1)",
+   "passage": "Durante décadas, los museos se concibieron como templos del saber: espacios solemnes, silenciosos, donde el visitante contemplaba con reverencia objetos cuyo valor le venía dictado por los expertos. Esa imagen está cambiando. Hoy, las instituciones culturales compiten por captar la atención de un público acostumbrado a la inmediatez, y muchas han respondido incorporando experiencias interactivas, exposiciones inmersivas y una presencia activa en redes sociales.\nEste giro suscita opiniones encontradas. Sus defensores sostienen que la apertura es imprescindible para que los museos sigan siendo relevantes y accesibles a quienes no se sienten cómodos en entornos tradicionales. Atraer a nuevos visitantes, argumentan, es la condición para que el patrimonio siga teniendo sentido social. Además, la tecnología permite experiencias que antes eran imposibles, como explorar una excavación arqueológica a escala real o ver cómo se restauró una obra.\nLos críticos, por el contrario, temen una deriva hacia el espectáculo. Les preocupa que la búsqueda de la visita fotogénica, destinada a compartirse en redes, sustituya a la contemplación pausada y que las exposiciones se diseñen para impresionar, no para educar. Si el criterio de éxito es el número de entradas vendidas, advierten, la misión de conservar e investigar quedará relegada a un segundo plano.\nQuizá el dilema sea menos radical de lo que parece. Los museos más innovadores demuestran que la accesibilidad y el rigor no son incompatibles: utilizan los recursos digitales como puerta de entrada, no como destino, y mantienen a la vez una sólida labor científica. Más que elegir entre tradición y modernidad, el reto consiste en integrarlas con criterio.",
+   "question_text": "¿Qué ocurre si el éxito se mide por entradas vendidas, según los críticos?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Habrá más investigación"
+    },
+    {
+     "id": "b",
+     "text": "La misión de conservar e investigar quedará en segundo plano"
+    },
+    {
+     "id": "c",
+     "text": "Se reducirá el ruido"
+    },
+    {
+     "id": "d",
+     "text": "Mejorará la educación"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Es su advertencia explícita.",
+   "topic_tag": "attitude"
+  },
+  {
+   "position": 33,
+   "category": "reading",
+   "group": "r5",
+   "group_title": "Tarea 5: Un artículo de opinión sobre los museos (C1)",
+   "passage": "Durante décadas, los museos se concibieron como templos del saber: espacios solemnes, silenciosos, donde el visitante contemplaba con reverencia objetos cuyo valor le venía dictado por los expertos. Esa imagen está cambiando. Hoy, las instituciones culturales compiten por captar la atención de un público acostumbrado a la inmediatez, y muchas han respondido incorporando experiencias interactivas, exposiciones inmersivas y una presencia activa en redes sociales.\nEste giro suscita opiniones encontradas. Sus defensores sostienen que la apertura es imprescindible para que los museos sigan siendo relevantes y accesibles a quienes no se sienten cómodos en entornos tradicionales. Atraer a nuevos visitantes, argumentan, es la condición para que el patrimonio siga teniendo sentido social. Además, la tecnología permite experiencias que antes eran imposibles, como explorar una excavación arqueológica a escala real o ver cómo se restauró una obra.\nLos críticos, por el contrario, temen una deriva hacia el espectáculo. Les preocupa que la búsqueda de la visita fotogénica, destinada a compartirse en redes, sustituya a la contemplación pausada y que las exposiciones se diseñen para impresionar, no para educar. Si el criterio de éxito es el número de entradas vendidas, advierten, la misión de conservar e investigar quedará relegada a un segundo plano.\nQuizá el dilema sea menos radical de lo que parece. Los museos más innovadores demuestran que la accesibilidad y el rigor no son incompatibles: utilizan los recursos digitales como puerta de entrada, no como destino, y mantienen a la vez una sólida labor científica. Más que elegir entre tradición y modernidad, el reto consiste en integrarlas con criterio.",
+   "question_text": "¿Cómo utilizan los museos innovadores los recursos digitales?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Como destino final"
+    },
+    {
+     "id": "b",
+     "text": "Para vender más"
+    },
+    {
+     "id": "c",
+     "text": "Como puerta de entrada y no como destino"
+    },
+    {
+     "id": "d",
+     "text": "Para eliminar guías"
+    }
+   ],
+   "correct": "c",
+   "explanation": "El texto distingue claramente entre puerta de entrada y destino.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 34,
+   "category": "reading",
+   "group": "r5",
+   "group_title": "Tarea 5: Un artículo de opinión sobre los museos (C1)",
+   "passage": "Durante décadas, los museos se concibieron como templos del saber: espacios solemnes, silenciosos, donde el visitante contemplaba con reverencia objetos cuyo valor le venía dictado por los expertos. Esa imagen está cambiando. Hoy, las instituciones culturales compiten por captar la atención de un público acostumbrado a la inmediatez, y muchas han respondido incorporando experiencias interactivas, exposiciones inmersivas y una presencia activa en redes sociales.\nEste giro suscita opiniones encontradas. Sus defensores sostienen que la apertura es imprescindible para que los museos sigan siendo relevantes y accesibles a quienes no se sienten cómodos en entornos tradicionales. Atraer a nuevos visitantes, argumentan, es la condición para que el patrimonio siga teniendo sentido social. Además, la tecnología permite experiencias que antes eran imposibles, como explorar una excavación arqueológica a escala real o ver cómo se restauró una obra.\nLos críticos, por el contrario, temen una deriva hacia el espectáculo. Les preocupa que la búsqueda de la visita fotogénica, destinada a compartirse en redes, sustituya a la contemplación pausada y que las exposiciones se diseñen para impresionar, no para educar. Si el criterio de éxito es el número de entradas vendidas, advierten, la misión de conservar e investigar quedará relegada a un segundo plano.\nQuizá el dilema sea menos radical de lo que parece. Los museos más innovadores demuestran que la accesibilidad y el rigor no son incompatibles: utilizan los recursos digitales como puerta de entrada, no como destino, y mantienen a la vez una sólida labor científica. Más que elegir entre tradición y modernidad, el reto consiste en integrarlas con criterio.",
+   "question_text": "¿Qué postura adopta el autor al final?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Rechaza lo digital"
+    },
+    {
+     "id": "b",
+     "text": "Defiende solo lo tradicional"
+    },
+    {
+     "id": "c",
+     "text": "Prefiere el espectáculo"
+    },
+    {
+     "id": "d",
+     "text": "Propone integrar tradición y modernidad con criterio"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Su conclusión es conciliadora.",
+   "topic_tag": "attitude"
+  },
+  {
+   "position": 35,
+   "category": "reading",
+   "group": "r5",
+   "group_title": "Tarea 5: Un artículo de opinión sobre los museos (C1)",
+   "passage": "Durante décadas, los museos se concibieron como templos del saber: espacios solemnes, silenciosos, donde el visitante contemplaba con reverencia objetos cuyo valor le venía dictado por los expertos. Esa imagen está cambiando. Hoy, las instituciones culturales compiten por captar la atención de un público acostumbrado a la inmediatez, y muchas han respondido incorporando experiencias interactivas, exposiciones inmersivas y una presencia activa en redes sociales.\nEste giro suscita opiniones encontradas. Sus defensores sostienen que la apertura es imprescindible para que los museos sigan siendo relevantes y accesibles a quienes no se sienten cómodos en entornos tradicionales. Atraer a nuevos visitantes, argumentan, es la condición para que el patrimonio siga teniendo sentido social. Además, la tecnología permite experiencias que antes eran imposibles, como explorar una excavación arqueológica a escala real o ver cómo se restauró una obra.\nLos críticos, por el contrario, temen una deriva hacia el espectáculo. Les preocupa que la búsqueda de la visita fotogénica, destinada a compartirse en redes, sustituya a la contemplación pausada y que las exposiciones se diseñen para impresionar, no para educar. Si el criterio de éxito es el número de entradas vendidas, advierten, la misión de conservar e investigar quedará relegada a un segundo plano.\nQuizá el dilema sea menos radical de lo que parece. Los museos más innovadores demuestran que la accesibilidad y el rigor no son incompatibles: utilizan los recursos digitales como puerta de entrada, no como destino, y mantienen a la vez una sólida labor científica. Más que elegir entre tradición y modernidad, el reto consiste en integrarlas con criterio.",
+   "question_text": "En el texto, «deriva» significa...",
+   "options": [
+    {
+     "id": "a",
+     "text": "Desviación progresiva hacia algo"
+    },
+    {
+     "id": "b",
+     "text": "Un río"
+    },
+    {
+     "id": "c",
+     "text": "Un descenso"
+    },
+    {
+     "id": "d",
+     "text": "Una pérdida"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Deriva es movimiento gradual hacia otro rumbo.",
+   "topic_tag": "vocab_in_context"
+  },
+  {
+   "position": 36,
+   "category": "reading",
+   "group": "r5",
+   "group_title": "Tarea 5: Un artículo de opinión sobre los museos (C1)",
+   "passage": "Durante décadas, los museos se concibieron como templos del saber: espacios solemnes, silenciosos, donde el visitante contemplaba con reverencia objetos cuyo valor le venía dictado por los expertos. Esa imagen está cambiando. Hoy, las instituciones culturales compiten por captar la atención de un público acostumbrado a la inmediatez, y muchas han respondido incorporando experiencias interactivas, exposiciones inmersivas y una presencia activa en redes sociales.\nEste giro suscita opiniones encontradas. Sus defensores sostienen que la apertura es imprescindible para que los museos sigan siendo relevantes y accesibles a quienes no se sienten cómodos en entornos tradicionales. Atraer a nuevos visitantes, argumentan, es la condición para que el patrimonio siga teniendo sentido social. Además, la tecnología permite experiencias que antes eran imposibles, como explorar una excavación arqueológica a escala real o ver cómo se restauró una obra.\nLos críticos, por el contrario, temen una deriva hacia el espectáculo. Les preocupa que la búsqueda de la visita fotogénica, destinada a compartirse en redes, sustituya a la contemplación pausada y que las exposiciones se diseñen para impresionar, no para educar. Si el criterio de éxito es el número de entradas vendidas, advierten, la misión de conservar e investigar quedará relegada a un segundo plano.\nQuizá el dilema sea menos radical de lo que parece. Los museos más innovadores demuestran que la accesibilidad y el rigor no son incompatibles: utilizan los recursos digitales como puerta de entrada, no como destino, y mantienen a la vez una sólida labor científica. Más que elegir entre tradición y modernidad, el reto consiste en integrarlas con criterio.",
+   "question_text": "¿Cuál es el propósito del autor?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Anunciar una exposición"
+    },
+    {
+     "id": "b",
+     "text": "Analizar un debate y proponer una síntesis"
+    },
+    {
+     "id": "c",
+     "text": "Criticar la tecnología"
+    },
+    {
+     "id": "d",
+     "text": "Contar una visita"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Expone dos posturas y concluye con matices.",
+   "topic_tag": "author_purpose"
+  },
+  {
+   "position": 37,
+   "category": "reading",
+   "group": "r5",
+   "group_title": "Tarea 5: Un artículo de opinión sobre los museos (C1)",
+   "passage": "Durante décadas, los museos se concibieron como templos del saber: espacios solemnes, silenciosos, donde el visitante contemplaba con reverencia objetos cuyo valor le venía dictado por los expertos. Esa imagen está cambiando. Hoy, las instituciones culturales compiten por captar la atención de un público acostumbrado a la inmediatez, y muchas han respondido incorporando experiencias interactivas, exposiciones inmersivas y una presencia activa en redes sociales.\nEste giro suscita opiniones encontradas. Sus defensores sostienen que la apertura es imprescindible para que los museos sigan siendo relevantes y accesibles a quienes no se sienten cómodos en entornos tradicionales. Atraer a nuevos visitantes, argumentan, es la condición para que el patrimonio siga teniendo sentido social. Además, la tecnología permite experiencias que antes eran imposibles, como explorar una excavación arqueológica a escala real o ver cómo se restauró una obra.\nLos críticos, por el contrario, temen una deriva hacia el espectáculo. Les preocupa que la búsqueda de la visita fotogénica, destinada a compartirse en redes, sustituya a la contemplación pausada y que las exposiciones se diseñen para impresionar, no para educar. Si el criterio de éxito es el número de entradas vendidas, advierten, la misión de conservar e investigar quedará relegada a un segundo plano.\nQuizá el dilema sea menos radical de lo que parece. Los museos más innovadores demuestran que la accesibilidad y el rigor no son incompatibles: utilizan los recursos digitales como puerta de entrada, no como destino, y mantienen a la vez una sólida labor científica. Más que elegir entre tradición y modernidad, el reto consiste en integrarlas con criterio.",
+   "question_text": "¿Qué dos cualidades se presentan como compatibles?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Precio y calidad"
+    },
+    {
+     "id": "b",
+     "text": "Rapidez y limpieza"
+    },
+    {
+     "id": "c",
+     "text": "Accesibilidad y rigor"
+    },
+    {
+     "id": "d",
+     "text": "Silencio y diversión"
+    }
+   ],
+   "correct": "c",
+   "explanation": "El texto dice que no son incompatibles.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 38,
+   "category": "reading",
+   "group": "r5",
+   "group_title": "Tarea 5: Un artículo de opinión sobre los museos (C1)",
+   "passage": "Durante décadas, los museos se concibieron como templos del saber: espacios solemnes, silenciosos, donde el visitante contemplaba con reverencia objetos cuyo valor le venía dictado por los expertos. Esa imagen está cambiando. Hoy, las instituciones culturales compiten por captar la atención de un público acostumbrado a la inmediatez, y muchas han respondido incorporando experiencias interactivas, exposiciones inmersivas y una presencia activa en redes sociales.\nEste giro suscita opiniones encontradas. Sus defensores sostienen que la apertura es imprescindible para que los museos sigan siendo relevantes y accesibles a quienes no se sienten cómodos en entornos tradicionales. Atraer a nuevos visitantes, argumentan, es la condición para que el patrimonio siga teniendo sentido social. Además, la tecnología permite experiencias que antes eran imposibles, como explorar una excavación arqueológica a escala real o ver cómo se restauró una obra.\nLos críticos, por el contrario, temen una deriva hacia el espectáculo. Les preocupa que la búsqueda de la visita fotogénica, destinada a compartirse en redes, sustituya a la contemplación pausada y que las exposiciones se diseñen para impresionar, no para educar. Si el criterio de éxito es el número de entradas vendidas, advierten, la misión de conservar e investigar quedará relegada a un segundo plano.\nQuizá el dilema sea menos radical de lo que parece. Los museos más innovadores demuestran que la accesibilidad y el rigor no son incompatibles: utilizan los recursos digitales como puerta de entrada, no como destino, y mantienen a la vez una sólida labor científica. Más que elegir entre tradición y modernidad, el reto consiste en integrarlas con criterio.",
+   "question_text": "¿Cuál es la idea principal del artículo?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Las redes sociales son mejores"
+    },
+    {
+     "id": "b",
+     "text": "Los museos deben volver al pasado"
+    },
+    {
+     "id": "c",
+     "text": "Los museos son inútiles"
+    },
+    {
+     "id": "d",
+     "text": "Los museos pueden ser accesibles e innovadores sin perder rigor"
+    }
+   ],
+   "correct": "d",
+   "explanation": "La respuesta correcta resume la tesis final del autor del artículo.",
+   "topic_tag": "main_idea"
+  },
+  {
+   "position": 39,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "Tarea 1: Diálogos breves (A1)",
+   "passage": "Diálogo 1. Hombre: ¿Cuántos años tienes? Mujer: Tengo veinticinco.\nDiálogo 2. Mujer: ¿Dónde está la farmacia? Hombre: Está al final de la calle, a la derecha.\nDiálogo 3. Hombre: ¿Qué desayunas? Mujer: Café con leche y una tostada.\nDiálogo 4. Mujer: ¿A qué te dedicas? Hombre: Soy profesor de matemáticas.\nDiálogo 5. Hombre: ¿Cuándo es tu examen? Mujer: El lunes por la mañana.",
+   "question_text": "Diálogo 1: ¿Cuántos años tiene la mujer?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Veinticinco"
+    },
+    {
+     "id": "b",
+     "text": "Treinta"
+    },
+    {
+     "id": "c",
+     "text": "Quince"
+    },
+    {
+     "id": "d",
+     "text": "Cuarenta"
+    }
+   ],
+   "correct": "a",
+   "explanation": "La mujer dice que tiene veinticinco años de edad.",
+   "topic_tag": "numbers_dates"
+  },
+  {
+   "position": 40,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "Tarea 1: Diálogos breves (A1)",
+   "passage": "Diálogo 1. Hombre: ¿Cuántos años tienes? Mujer: Tengo veinticinco.\nDiálogo 2. Mujer: ¿Dónde está la farmacia? Hombre: Está al final de la calle, a la derecha.\nDiálogo 3. Hombre: ¿Qué desayunas? Mujer: Café con leche y una tostada.\nDiálogo 4. Mujer: ¿A qué te dedicas? Hombre: Soy profesor de matemáticas.\nDiálogo 5. Hombre: ¿Cuándo es tu examen? Mujer: El lunes por la mañana.",
+   "question_text": "Diálogo 2: ¿Dónde está la farmacia?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Al final de la calle, a la derecha"
+    },
+    {
+     "id": "b",
+     "text": "Al principio de la calle"
+    },
+    {
+     "id": "c",
+     "text": "Al lado del banco"
+    },
+    {
+     "id": "d",
+     "text": "En la plaza"
+    }
+   ],
+   "correct": "a",
+   "explanation": "El hombre indica al final de la calle a la derecha.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 41,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "Tarea 1: Diálogos breves (A1)",
+   "passage": "Diálogo 1. Hombre: ¿Cuántos años tienes? Mujer: Tengo veinticinco.\nDiálogo 2. Mujer: ¿Dónde está la farmacia? Hombre: Está al final de la calle, a la derecha.\nDiálogo 3. Hombre: ¿Qué desayunas? Mujer: Café con leche y una tostada.\nDiálogo 4. Mujer: ¿A qué te dedicas? Hombre: Soy profesor de matemáticas.\nDiálogo 5. Hombre: ¿Cuándo es tu examen? Mujer: El lunes por la mañana.",
+   "question_text": "Diálogo 3: ¿Qué desayuna la mujer?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Té y galletas"
+    },
+    {
+     "id": "b",
+     "text": "Café con leche y una tostada"
+    },
+    {
+     "id": "c",
+     "text": "Zumo y fruta"
+    },
+    {
+     "id": "d",
+     "text": "Nada"
+    }
+   ],
+   "correct": "b",
+   "explanation": "La mujer desayuna café con leche y una tostada.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 42,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "Tarea 1: Diálogos breves (A1)",
+   "passage": "Diálogo 1. Hombre: ¿Cuántos años tienes? Mujer: Tengo veinticinco.\nDiálogo 2. Mujer: ¿Dónde está la farmacia? Hombre: Está al final de la calle, a la derecha.\nDiálogo 3. Hombre: ¿Qué desayunas? Mujer: Café con leche y una tostada.\nDiálogo 4. Mujer: ¿A qué te dedicas? Hombre: Soy profesor de matemáticas.\nDiálogo 5. Hombre: ¿Cuándo es tu examen? Mujer: El lunes por la mañana.",
+   "question_text": "Diálogo 4: ¿A qué se dedica el hombre?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Es cocinero"
+    },
+    {
+     "id": "b",
+     "text": "Es médico"
+    },
+    {
+     "id": "c",
+     "text": "Es profesor de matemáticas"
+    },
+    {
+     "id": "d",
+     "text": "Es policía"
+    }
+   ],
+   "correct": "c",
+   "explanation": "El hombre trabaja como profesor de matemáticas.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 43,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "Tarea 1: Diálogos breves (A1)",
+   "passage": "Diálogo 1. Hombre: ¿Cuántos años tienes? Mujer: Tengo veinticinco.\nDiálogo 2. Mujer: ¿Dónde está la farmacia? Hombre: Está al final de la calle, a la derecha.\nDiálogo 3. Hombre: ¿Qué desayunas? Mujer: Café con leche y una tostada.\nDiálogo 4. Mujer: ¿A qué te dedicas? Hombre: Soy profesor de matemáticas.\nDiálogo 5. Hombre: ¿Cuándo es tu examen? Mujer: El lunes por la mañana.",
+   "question_text": "Diálogo 5: ¿Cuándo es el examen?",
+   "options": [
+    {
+     "id": "a",
+     "text": "El viernes"
+    },
+    {
+     "id": "b",
+     "text": "Esta noche"
+    },
+    {
+     "id": "c",
+     "text": "El martes"
+    },
+    {
+     "id": "d",
+     "text": "El lunes por la mañana"
+    }
+   ],
+   "correct": "d",
+   "explanation": "La mujer dice que su examen es el lunes por la mañana.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 44,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "Tarea 2: Conversación en un restaurante (A2)",
+   "passage": "Camarero: Buenas noches. ¿Tienen reserva?\nCliente: Sí, a nombre de Gómez, para cuatro personas.\nCamarero: Perfecto. Les he preparado una mesa junto a la ventana. ¿Quieren ver la carta?\nCliente: Sí, por favor. ¿Cuál es el plato del día?\nCamarero: Hoy tenemos arroz con mariscos. Está muy bueno y es para compartir.\nCliente: Estupendo. Pediremos dos raciones. Y de beber, una botella de vino blanco y agua sin gas.\nCamarero: ¿Algo de entrante?\nCliente: Una ensalada mixta y unas croquetas, por favor.\nCamarero: Muy bien. En seguida se lo traigo todo.",
+   "question_text": "¿Para cuántas personas es la reserva?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Para dos"
+    },
+    {
+     "id": "b",
+     "text": "Para cuatro"
+    },
+    {
+     "id": "c",
+     "text": "Para seis"
+    },
+    {
+     "id": "d",
+     "text": "Para tres"
+    }
+   ],
+   "correct": "b",
+   "explanation": "El cliente reserva para cuatro personas a nombre de Gómez.",
+   "topic_tag": "numbers_dates"
+  },
+  {
+   "position": 45,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "Tarea 2: Conversación en un restaurante (A2)",
+   "passage": "Camarero: Buenas noches. ¿Tienen reserva?\nCliente: Sí, a nombre de Gómez, para cuatro personas.\nCamarero: Perfecto. Les he preparado una mesa junto a la ventana. ¿Quieren ver la carta?\nCliente: Sí, por favor. ¿Cuál es el plato del día?\nCamarero: Hoy tenemos arroz con mariscos. Está muy bueno y es para compartir.\nCliente: Estupendo. Pediremos dos raciones. Y de beber, una botella de vino blanco y agua sin gas.\nCamarero: ¿Algo de entrante?\nCliente: Una ensalada mixta y unas croquetas, por favor.\nCamarero: Muy bien. En seguida se lo traigo todo.",
+   "question_text": "¿Dónde está la mesa?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Junto a la ventana"
+    },
+    {
+     "id": "b",
+     "text": "En la terraza"
+    },
+    {
+     "id": "c",
+     "text": "Junto a la puerta"
+    },
+    {
+     "id": "d",
+     "text": "En el fondo"
+    }
+   ],
+   "correct": "a",
+   "explanation": "El camarero ha preparado una mesa junto a la ventana.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 46,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "Tarea 2: Conversación en un restaurante (A2)",
+   "passage": "Camarero: Buenas noches. ¿Tienen reserva?\nCliente: Sí, a nombre de Gómez, para cuatro personas.\nCamarero: Perfecto. Les he preparado una mesa junto a la ventana. ¿Quieren ver la carta?\nCliente: Sí, por favor. ¿Cuál es el plato del día?\nCamarero: Hoy tenemos arroz con mariscos. Está muy bueno y es para compartir.\nCliente: Estupendo. Pediremos dos raciones. Y de beber, una botella de vino blanco y agua sin gas.\nCamarero: ¿Algo de entrante?\nCliente: Una ensalada mixta y unas croquetas, por favor.\nCamarero: Muy bien. En seguida se lo traigo todo.",
+   "question_text": "¿Cuál es el plato del día?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Paella de pollo"
+    },
+    {
+     "id": "b",
+     "text": "Arroz con mariscos"
+    },
+    {
+     "id": "c",
+     "text": "Pescado frito"
+    },
+    {
+     "id": "d",
+     "text": "Sopa"
+    }
+   ],
+   "correct": "b",
+   "explanation": "El camarero lo ofrece como plato para compartir.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 47,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "Tarea 2: Conversación en un restaurante (A2)",
+   "passage": "Camarero: Buenas noches. ¿Tienen reserva?\nCliente: Sí, a nombre de Gómez, para cuatro personas.\nCamarero: Perfecto. Les he preparado una mesa junto a la ventana. ¿Quieren ver la carta?\nCliente: Sí, por favor. ¿Cuál es el plato del día?\nCamarero: Hoy tenemos arroz con mariscos. Está muy bueno y es para compartir.\nCliente: Estupendo. Pediremos dos raciones. Y de beber, una botella de vino blanco y agua sin gas.\nCamarero: ¿Algo de entrante?\nCliente: Una ensalada mixta y unas croquetas, por favor.\nCamarero: Muy bien. En seguida se lo traigo todo.",
+   "question_text": "¿Cuántas raciones del plato del día piden?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Una"
+    },
+    {
+     "id": "b",
+     "text": "Dos"
+    },
+    {
+     "id": "c",
+     "text": "Tres"
+    },
+    {
+     "id": "d",
+     "text": "Cuatro"
+    }
+   ],
+   "correct": "b",
+   "explanation": "El cliente dice que pedirán dos raciones.",
+   "topic_tag": "numbers_dates"
+  },
+  {
+   "position": 48,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "Tarea 2: Conversación en un restaurante (A2)",
+   "passage": "Camarero: Buenas noches. ¿Tienen reserva?\nCliente: Sí, a nombre de Gómez, para cuatro personas.\nCamarero: Perfecto. Les he preparado una mesa junto a la ventana. ¿Quieren ver la carta?\nCliente: Sí, por favor. ¿Cuál es el plato del día?\nCamarero: Hoy tenemos arroz con mariscos. Está muy bueno y es para compartir.\nCliente: Estupendo. Pediremos dos raciones. Y de beber, una botella de vino blanco y agua sin gas.\nCamarero: ¿Algo de entrante?\nCliente: Una ensalada mixta y unas croquetas, por favor.\nCamarero: Muy bien. En seguida se lo traigo todo.",
+   "question_text": "¿Qué piden de entrante?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Sopa y pan"
+    },
+    {
+     "id": "b",
+     "text": "Jamón"
+    },
+    {
+     "id": "c",
+     "text": "Una ensalada mixta y croquetas"
+    },
+    {
+     "id": "d",
+     "text": "Solo agua"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Los entrantes son ensalada y croquetas.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 49,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "Tarea 3: Entrevista a una escritora (B1)",
+   "passage": "Periodista: Hoy entrevistamos a Lucía Ferrer, autora de la novela «Ciudad de sal». Lucía, ¿cómo empezó a escribir?\nLucía: De niña. Escribía cuentos en cuadernos que escondía debajo de la cama. Con quince años gané un concurso escolar y desde entonces supe que quería dedicarme a esto.\nPeriodista: ¿Siempre ha vivido de la escritura?\nLucía: Qué va. Durante diez años trabajé como traductora y escribía por las noches. Solo pude dejar el trabajo cuando mi segunda novela tuvo éxito.\nPeriodista: ¿Cómo es su proceso de trabajo?\nLucía: Muy disciplinado. Escribo cada mañana de ocho a doce, aunque no tenga ganas. La inspiración, si llega, tiene que encontrarme trabajando.\nPeriodista: ¿Qué consejo daría a los jóvenes escritores?\nLucía: Que lean mucho y que no tengan miedo de tirar páginas. La mayoría de lo que escribimos al principio es malo, y eso está bien: es parte del aprendizaje.\nPeriodista: ¿Está escribiendo algo ahora?\nLucía: Sí, una novela ambientada en un pueblo de montaña. Espero terminarla el año que viene.",
+   "question_text": "¿Cuándo supo Lucía que quería ser escritora?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Cuando publicó"
+    },
+    {
+     "id": "b",
+     "text": "Cuando se jubiló"
+    },
+    {
+     "id": "c",
+     "text": "De adulta"
+    },
+    {
+     "id": "d",
+     "text": "Cuando ganó un concurso escolar con quince años"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Ese premio escolar fue decisivo para su vocación de escritora.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 50,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "Tarea 3: Entrevista a una escritora (B1)",
+   "passage": "Periodista: Hoy entrevistamos a Lucía Ferrer, autora de la novela «Ciudad de sal». Lucía, ¿cómo empezó a escribir?\nLucía: De niña. Escribía cuentos en cuadernos que escondía debajo de la cama. Con quince años gané un concurso escolar y desde entonces supe que quería dedicarme a esto.\nPeriodista: ¿Siempre ha vivido de la escritura?\nLucía: Qué va. Durante diez años trabajé como traductora y escribía por las noches. Solo pude dejar el trabajo cuando mi segunda novela tuvo éxito.\nPeriodista: ¿Cómo es su proceso de trabajo?\nLucía: Muy disciplinado. Escribo cada mañana de ocho a doce, aunque no tenga ganas. La inspiración, si llega, tiene que encontrarme trabajando.\nPeriodista: ¿Qué consejo daría a los jóvenes escritores?\nLucía: Que lean mucho y que no tengan miedo de tirar páginas. La mayoría de lo que escribimos al principio es malo, y eso está bien: es parte del aprendizaje.\nPeriodista: ¿Está escribiendo algo ahora?\nLucía: Sí, una novela ambientada en un pueblo de montaña. Espero terminarla el año que viene.",
+   "question_text": "¿Cuántos años trabajó como traductora?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Cinco"
+    },
+    {
+     "id": "b",
+     "text": "Diez"
+    },
+    {
+     "id": "c",
+     "text": "Quince"
+    },
+    {
+     "id": "d",
+     "text": "Veinte"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Durante diez años escribió por las noches.",
+   "topic_tag": "numbers_dates"
+  },
+  {
+   "position": 51,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "Tarea 3: Entrevista a una escritora (B1)",
+   "passage": "Periodista: Hoy entrevistamos a Lucía Ferrer, autora de la novela «Ciudad de sal». Lucía, ¿cómo empezó a escribir?\nLucía: De niña. Escribía cuentos en cuadernos que escondía debajo de la cama. Con quince años gané un concurso escolar y desde entonces supe que quería dedicarme a esto.\nPeriodista: ¿Siempre ha vivido de la escritura?\nLucía: Qué va. Durante diez años trabajé como traductora y escribía por las noches. Solo pude dejar el trabajo cuando mi segunda novela tuvo éxito.\nPeriodista: ¿Cómo es su proceso de trabajo?\nLucía: Muy disciplinado. Escribo cada mañana de ocho a doce, aunque no tenga ganas. La inspiración, si llega, tiene que encontrarme trabajando.\nPeriodista: ¿Qué consejo daría a los jóvenes escritores?\nLucía: Que lean mucho y que no tengan miedo de tirar páginas. La mayoría de lo que escribimos al principio es malo, y eso está bien: es parte del aprendizaje.\nPeriodista: ¿Está escribiendo algo ahora?\nLucía: Sí, una novela ambientada en un pueblo de montaña. Espero terminarla el año que viene.",
+   "question_text": "¿Qué le permitió dejar su trabajo?",
+   "options": [
+    {
+     "id": "a",
+     "text": "El éxito de su segunda novela"
+    },
+    {
+     "id": "b",
+     "text": "Un premio"
+    },
+    {
+     "id": "c",
+     "text": "Una herencia"
+    },
+    {
+     "id": "d",
+     "text": "Un viaje"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Lo explica en su respuesta.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 52,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "Tarea 3: Entrevista a una escritora (B1)",
+   "passage": "Periodista: Hoy entrevistamos a Lucía Ferrer, autora de la novela «Ciudad de sal». Lucía, ¿cómo empezó a escribir?\nLucía: De niña. Escribía cuentos en cuadernos que escondía debajo de la cama. Con quince años gané un concurso escolar y desde entonces supe que quería dedicarme a esto.\nPeriodista: ¿Siempre ha vivido de la escritura?\nLucía: Qué va. Durante diez años trabajé como traductora y escribía por las noches. Solo pude dejar el trabajo cuando mi segunda novela tuvo éxito.\nPeriodista: ¿Cómo es su proceso de trabajo?\nLucía: Muy disciplinado. Escribo cada mañana de ocho a doce, aunque no tenga ganas. La inspiración, si llega, tiene que encontrarme trabajando.\nPeriodista: ¿Qué consejo daría a los jóvenes escritores?\nLucía: Que lean mucho y que no tengan miedo de tirar páginas. La mayoría de lo que escribimos al principio es malo, y eso está bien: es parte del aprendizaje.\nPeriodista: ¿Está escribiendo algo ahora?\nLucía: Sí, una novela ambientada en un pueblo de montaña. Espero terminarla el año que viene.",
+   "question_text": "¿Cómo es su horario de escritura?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Escribe de noche"
+    },
+    {
+     "id": "b",
+     "text": "Escribe cada mañana de ocho a doce"
+    },
+    {
+     "id": "c",
+     "text": "Escribe cuando quiere"
+    },
+    {
+     "id": "d",
+     "text": "Escribe los fines de semana"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Es una rutina disciplinada.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 53,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "Tarea 3: Entrevista a una escritora (B1)",
+   "passage": "Periodista: Hoy entrevistamos a Lucía Ferrer, autora de la novela «Ciudad de sal». Lucía, ¿cómo empezó a escribir?\nLucía: De niña. Escribía cuentos en cuadernos que escondía debajo de la cama. Con quince años gané un concurso escolar y desde entonces supe que quería dedicarme a esto.\nPeriodista: ¿Siempre ha vivido de la escritura?\nLucía: Qué va. Durante diez años trabajé como traductora y escribía por las noches. Solo pude dejar el trabajo cuando mi segunda novela tuvo éxito.\nPeriodista: ¿Cómo es su proceso de trabajo?\nLucía: Muy disciplinado. Escribo cada mañana de ocho a doce, aunque no tenga ganas. La inspiración, si llega, tiene que encontrarme trabajando.\nPeriodista: ¿Qué consejo daría a los jóvenes escritores?\nLucía: Que lean mucho y que no tengan miedo de tirar páginas. La mayoría de lo que escribimos al principio es malo, y eso está bien: es parte del aprendizaje.\nPeriodista: ¿Está escribiendo algo ahora?\nLucía: Sí, una novela ambientada en un pueblo de montaña. Espero terminarla el año que viene.",
+   "question_text": "¿Qué consejo da a los jóvenes escritores?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Que publiquen rápido"
+    },
+    {
+     "id": "b",
+     "text": "Que escriban poco"
+    },
+    {
+     "id": "c",
+     "text": "Que lean mucho y no tengan miedo de tirar páginas"
+    },
+    {
+     "id": "d",
+     "text": "Que no corrijan"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Considera normal que lo primero sea malo.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 54,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "Tarea 3: Entrevista a una escritora (B1)",
+   "passage": "Periodista: Hoy entrevistamos a Lucía Ferrer, autora de la novela «Ciudad de sal». Lucía, ¿cómo empezó a escribir?\nLucía: De niña. Escribía cuentos en cuadernos que escondía debajo de la cama. Con quince años gané un concurso escolar y desde entonces supe que quería dedicarme a esto.\nPeriodista: ¿Siempre ha vivido de la escritura?\nLucía: Qué va. Durante diez años trabajé como traductora y escribía por las noches. Solo pude dejar el trabajo cuando mi segunda novela tuvo éxito.\nPeriodista: ¿Cómo es su proceso de trabajo?\nLucía: Muy disciplinado. Escribo cada mañana de ocho a doce, aunque no tenga ganas. La inspiración, si llega, tiene que encontrarme trabajando.\nPeriodista: ¿Qué consejo daría a los jóvenes escritores?\nLucía: Que lean mucho y que no tengan miedo de tirar páginas. La mayoría de lo que escribimos al principio es malo, y eso está bien: es parte del aprendizaje.\nPeriodista: ¿Está escribiendo algo ahora?\nLucía: Sí, una novela ambientada en un pueblo de montaña. Espero terminarla el año que viene.",
+   "question_text": "¿Dónde está ambientada su nueva novela?",
+   "options": [
+    {
+     "id": "a",
+     "text": "En una ciudad"
+    },
+    {
+     "id": "b",
+     "text": "En el mar"
+    },
+    {
+     "id": "c",
+     "text": "En otro país"
+    },
+    {
+     "id": "d",
+     "text": "En un pueblo de montaña"
+    }
+   ],
+   "correct": "d",
+   "explanation": "La novela transcurre en la montaña.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 55,
+   "category": "listening",
+   "group": "l4",
+   "group_title": "Tarea 4: Programa de radio sobre el consumo (B2)",
+   "passage": "Locutor: Bienvenidos a nuestro espacio sobre economía doméstica. Hoy hablamos del consumo responsable, una tendencia que ha crecido de forma notable en los últimos años.\nInvitada: Así es. Cada vez más consumidores se preguntan de dónde viene lo que compran y en qué condiciones se ha fabricado. Según una encuesta, el sesenta por ciento de los jóvenes afirma que estaría dispuesto a pagar más por productos sostenibles.\nLocutor: Pero ¿hay una diferencia entre lo que se dice y lo que se hace?\nInvitada: Sin duda. Los especialistas hablan de la «brecha entre intención y comportamiento». Muchas personas desean comprar de manera ética, pero a la hora de la verdad pesa más el precio o la comodidad.\nLocutor: ¿Qué gestos sencillos podemos adoptar?\nInvitada: Comprar menos pero mejor, reparar en vez de tirar, y elegir productos de segunda mano cuando sea posible. Además, conviene leer las etiquetas, porque algunas empresas utilizan el «lavado verde», es decir, presumen de ser ecológicas sin serlo realmente.\nLocutor: ¿Y es caro ser un consumidor responsable?\nInvitada: No necesariamente. A menudo implica gastar menos, porque se evitan compras innecesarias.",
+   "question_text": "¿Qué porcentaje de jóvenes pagaría más por productos sostenibles?",
+   "options": [
+    {
+     "id": "a",
+     "text": "El diez por ciento"
+    },
+    {
+     "id": "b",
+     "text": "El sesenta por ciento"
+    },
+    {
+     "id": "c",
+     "text": "El noventa por ciento"
+    },
+    {
+     "id": "d",
+     "text": "El treinta por ciento"
+    }
+   ],
+   "correct": "b",
+   "explanation": "La encuesta cita el sesenta por ciento.",
+   "topic_tag": "numbers_dates"
+  },
+  {
+   "position": 56,
+   "category": "listening",
+   "group": "l4",
+   "group_title": "Tarea 4: Programa de radio sobre el consumo (B2)",
+   "passage": "Locutor: Bienvenidos a nuestro espacio sobre economía doméstica. Hoy hablamos del consumo responsable, una tendencia que ha crecido de forma notable en los últimos años.\nInvitada: Así es. Cada vez más consumidores se preguntan de dónde viene lo que compran y en qué condiciones se ha fabricado. Según una encuesta, el sesenta por ciento de los jóvenes afirma que estaría dispuesto a pagar más por productos sostenibles.\nLocutor: Pero ¿hay una diferencia entre lo que se dice y lo que se hace?\nInvitada: Sin duda. Los especialistas hablan de la «brecha entre intención y comportamiento». Muchas personas desean comprar de manera ética, pero a la hora de la verdad pesa más el precio o la comodidad.\nLocutor: ¿Qué gestos sencillos podemos adoptar?\nInvitada: Comprar menos pero mejor, reparar en vez de tirar, y elegir productos de segunda mano cuando sea posible. Además, conviene leer las etiquetas, porque algunas empresas utilizan el «lavado verde», es decir, presumen de ser ecológicas sin serlo realmente.\nLocutor: ¿Y es caro ser un consumidor responsable?\nInvitada: No necesariamente. A menudo implica gastar menos, porque se evitan compras innecesarias.",
+   "question_text": "¿Qué es la brecha entre intención y comportamiento?",
+   "options": [
+    {
+     "id": "a",
+     "text": "La diferencia entre lo que se desea y lo que se hace"
+    },
+    {
+     "id": "b",
+     "text": "Una oferta"
+    },
+    {
+     "id": "c",
+     "text": "Un tipo de tienda"
+    },
+    {
+     "id": "d",
+     "text": "Un impuesto"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Pesa más el precio o la comodidad.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 57,
+   "category": "listening",
+   "group": "l4",
+   "group_title": "Tarea 4: Programa de radio sobre el consumo (B2)",
+   "passage": "Locutor: Bienvenidos a nuestro espacio sobre economía doméstica. Hoy hablamos del consumo responsable, una tendencia que ha crecido de forma notable en los últimos años.\nInvitada: Así es. Cada vez más consumidores se preguntan de dónde viene lo que compran y en qué condiciones se ha fabricado. Según una encuesta, el sesenta por ciento de los jóvenes afirma que estaría dispuesto a pagar más por productos sostenibles.\nLocutor: Pero ¿hay una diferencia entre lo que se dice y lo que se hace?\nInvitada: Sin duda. Los especialistas hablan de la «brecha entre intención y comportamiento». Muchas personas desean comprar de manera ética, pero a la hora de la verdad pesa más el precio o la comodidad.\nLocutor: ¿Qué gestos sencillos podemos adoptar?\nInvitada: Comprar menos pero mejor, reparar en vez de tirar, y elegir productos de segunda mano cuando sea posible. Además, conviene leer las etiquetas, porque algunas empresas utilizan el «lavado verde», es decir, presumen de ser ecológicas sin serlo realmente.\nLocutor: ¿Y es caro ser un consumidor responsable?\nInvitada: No necesariamente. A menudo implica gastar menos, porque se evitan compras innecesarias.",
+   "question_text": "¿Qué gesto sencillo se recomienda?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Comprar más barato"
+    },
+    {
+     "id": "b",
+     "text": "Reparar en vez de tirar"
+    },
+    {
+     "id": "c",
+     "text": "Comprar online"
+    },
+    {
+     "id": "d",
+     "text": "Cambiar de móvil"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Se menciona la reparación como alternativa.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 58,
+   "category": "listening",
+   "group": "l4",
+   "group_title": "Tarea 4: Programa de radio sobre el consumo (B2)",
+   "passage": "Locutor: Bienvenidos a nuestro espacio sobre economía doméstica. Hoy hablamos del consumo responsable, una tendencia que ha crecido de forma notable en los últimos años.\nInvitada: Así es. Cada vez más consumidores se preguntan de dónde viene lo que compran y en qué condiciones se ha fabricado. Según una encuesta, el sesenta por ciento de los jóvenes afirma que estaría dispuesto a pagar más por productos sostenibles.\nLocutor: Pero ¿hay una diferencia entre lo que se dice y lo que se hace?\nInvitada: Sin duda. Los especialistas hablan de la «brecha entre intención y comportamiento». Muchas personas desean comprar de manera ética, pero a la hora de la verdad pesa más el precio o la comodidad.\nLocutor: ¿Qué gestos sencillos podemos adoptar?\nInvitada: Comprar menos pero mejor, reparar en vez de tirar, y elegir productos de segunda mano cuando sea posible. Además, conviene leer las etiquetas, porque algunas empresas utilizan el «lavado verde», es decir, presumen de ser ecológicas sin serlo realmente.\nLocutor: ¿Y es caro ser un consumidor responsable?\nInvitada: No necesariamente. A menudo implica gastar menos, porque se evitan compras innecesarias.",
+   "question_text": "¿Qué es el «lavado verde»?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Lavar ropa ecológica"
+    },
+    {
+     "id": "b",
+     "text": "Reciclar"
+    },
+    {
+     "id": "c",
+     "text": "Presumir de ser ecológico sin serlo"
+    },
+    {
+     "id": "d",
+     "text": "Limpiar el medio ambiente"
+    }
+   ],
+   "correct": "c",
+   "explanation": "La invitada lo define de este modo.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 59,
+   "category": "listening",
+   "group": "l4",
+   "group_title": "Tarea 4: Programa de radio sobre el consumo (B2)",
+   "passage": "Locutor: Bienvenidos a nuestro espacio sobre economía doméstica. Hoy hablamos del consumo responsable, una tendencia que ha crecido de forma notable en los últimos años.\nInvitada: Así es. Cada vez más consumidores se preguntan de dónde viene lo que compran y en qué condiciones se ha fabricado. Según una encuesta, el sesenta por ciento de los jóvenes afirma que estaría dispuesto a pagar más por productos sostenibles.\nLocutor: Pero ¿hay una diferencia entre lo que se dice y lo que se hace?\nInvitada: Sin duda. Los especialistas hablan de la «brecha entre intención y comportamiento». Muchas personas desean comprar de manera ética, pero a la hora de la verdad pesa más el precio o la comodidad.\nLocutor: ¿Qué gestos sencillos podemos adoptar?\nInvitada: Comprar menos pero mejor, reparar en vez de tirar, y elegir productos de segunda mano cuando sea posible. Además, conviene leer las etiquetas, porque algunas empresas utilizan el «lavado verde», es decir, presumen de ser ecológicas sin serlo realmente.\nLocutor: ¿Y es caro ser un consumidor responsable?\nInvitada: No necesariamente. A menudo implica gastar menos, porque se evitan compras innecesarias.",
+   "question_text": "¿Qué dice la invitada sobre el coste del consumo responsable?",
+   "options": [
+    {
+     "id": "a",
+     "text": "No tiene relación"
+    },
+    {
+     "id": "b",
+     "text": "Siempre es caro"
+    },
+    {
+     "id": "c",
+     "text": "Siempre es barato"
+    },
+    {
+     "id": "d",
+     "text": "No necesariamente es caro, porque se evitan compras innecesarias"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Puede implicar gastar menos.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 60,
+   "category": "listening",
+   "group": "l4",
+   "group_title": "Tarea 4: Programa de radio sobre el consumo (B2)",
+   "passage": "Locutor: Bienvenidos a nuestro espacio sobre economía doméstica. Hoy hablamos del consumo responsable, una tendencia que ha crecido de forma notable en los últimos años.\nInvitada: Así es. Cada vez más consumidores se preguntan de dónde viene lo que compran y en qué condiciones se ha fabricado. Según una encuesta, el sesenta por ciento de los jóvenes afirma que estaría dispuesto a pagar más por productos sostenibles.\nLocutor: Pero ¿hay una diferencia entre lo que se dice y lo que se hace?\nInvitada: Sin duda. Los especialistas hablan de la «brecha entre intención y comportamiento». Muchas personas desean comprar de manera ética, pero a la hora de la verdad pesa más el precio o la comodidad.\nLocutor: ¿Qué gestos sencillos podemos adoptar?\nInvitada: Comprar menos pero mejor, reparar en vez de tirar, y elegir productos de segunda mano cuando sea posible. Además, conviene leer las etiquetas, porque algunas empresas utilizan el «lavado verde», es decir, presumen de ser ecológicas sin serlo realmente.\nLocutor: ¿Y es caro ser un consumidor responsable?\nInvitada: No necesariamente. A menudo implica gastar menos, porque se evitan compras innecesarias.",
+   "question_text": "¿Qué aconseja sobre las etiquetas?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Leerlas con atención"
+    },
+    {
+     "id": "b",
+     "text": "Quitarlas"
+    },
+    {
+     "id": "c",
+     "text": "Ignorarlas"
+    },
+    {
+     "id": "d",
+     "text": "Fotografiarlas"
+    }
+   ],
+   "correct": "a",
+   "explanation": "La etiqueta ayuda a detectar el lavado verde.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 61,
+   "category": "listening",
+   "group": "l5",
+   "group_title": "Tarea 5: Presentación sobre una ciudad (B2)",
+   "passage": "Buenos días a todos. Hoy quiero presentarles una ciudad que muchos viajeros todavía desconocen: Valparaíso, en la costa de Chile. Construida sobre cuarenta y cinco colinas que miran al Pacífico, fue durante el siglo diecinueve el principal puerto del Pacífico sur, hasta la apertura del canal de Panamá en mil novecientos catorce, que desvió el tráfico marítimo.\nEsa decadencia económica trajo consigo, paradójicamente, una gran ventaja: la conservación de su arquitectura. Sus casas de colores, escalonadas en los cerros, y los antiguos ascensores, que todavía funcionan para subir a los barrios altos, le valieron en dos mil tres el reconocimiento de la UNESCO como patrimonio de la humanidad.\nValparaíso es también un centro cultural de primer orden. Fue la ciudad de Pablo Neruda, cuya casa-museo atrae a miles de visitantes cada año. Sus calles están llenas de murales, que se han convertido en una auténtica galería de arte al aire libre.\nSin embargo, la ciudad enfrenta retos. Los incendios, frecuentes en la temporada seca, han destruido barrios enteros, y el mantenimiento de su patrimonio exige recursos que a menudo escasean. Aun así, su personalidad singular sigue seduciendo a quienes la visitan. Muchas gracias.",
+   "question_text": "¿Dónde está Valparaíso?",
+   "options": [
+    {
+     "id": "a",
+     "text": "En Argentina"
+    },
+    {
+     "id": "b",
+     "text": "En la costa de Chile"
+    },
+    {
+     "id": "c",
+     "text": "En México"
+    },
+    {
+     "id": "d",
+     "text": "En Perú"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Se sitúa frente al Pacífico.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 62,
+   "category": "listening",
+   "group": "l5",
+   "group_title": "Tarea 5: Presentación sobre una ciudad (B2)",
+   "passage": "Buenos días a todos. Hoy quiero presentarles una ciudad que muchos viajeros todavía desconocen: Valparaíso, en la costa de Chile. Construida sobre cuarenta y cinco colinas que miran al Pacífico, fue durante el siglo diecinueve el principal puerto del Pacífico sur, hasta la apertura del canal de Panamá en mil novecientos catorce, que desvió el tráfico marítimo.\nEsa decadencia económica trajo consigo, paradójicamente, una gran ventaja: la conservación de su arquitectura. Sus casas de colores, escalonadas en los cerros, y los antiguos ascensores, que todavía funcionan para subir a los barrios altos, le valieron en dos mil tres el reconocimiento de la UNESCO como patrimonio de la humanidad.\nValparaíso es también un centro cultural de primer orden. Fue la ciudad de Pablo Neruda, cuya casa-museo atrae a miles de visitantes cada año. Sus calles están llenas de murales, que se han convertido en una auténtica galería de arte al aire libre.\nSin embargo, la ciudad enfrenta retos. Los incendios, frecuentes en la temporada seca, han destruido barrios enteros, y el mantenimiento de su patrimonio exige recursos que a menudo escasean. Aun así, su personalidad singular sigue seduciendo a quienes la visitan. Muchas gracias.",
+   "question_text": "¿Sobre cuántas colinas está construida?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Veinte"
+    },
+    {
+     "id": "b",
+     "text": "Cuarenta y cinco"
+    },
+    {
+     "id": "c",
+     "text": "Cien"
+    },
+    {
+     "id": "d",
+     "text": "Diez"
+    }
+   ],
+   "correct": "b",
+   "explanation": "La ciudad se extiende sobre cuarenta y cinco colinas.",
+   "topic_tag": "numbers_dates"
+  },
+  {
+   "position": 63,
+   "category": "listening",
+   "group": "l5",
+   "group_title": "Tarea 5: Presentación sobre una ciudad (B2)",
+   "passage": "Buenos días a todos. Hoy quiero presentarles una ciudad que muchos viajeros todavía desconocen: Valparaíso, en la costa de Chile. Construida sobre cuarenta y cinco colinas que miran al Pacífico, fue durante el siglo diecinueve el principal puerto del Pacífico sur, hasta la apertura del canal de Panamá en mil novecientos catorce, que desvió el tráfico marítimo.\nEsa decadencia económica trajo consigo, paradójicamente, una gran ventaja: la conservación de su arquitectura. Sus casas de colores, escalonadas en los cerros, y los antiguos ascensores, que todavía funcionan para subir a los barrios altos, le valieron en dos mil tres el reconocimiento de la UNESCO como patrimonio de la humanidad.\nValparaíso es también un centro cultural de primer orden. Fue la ciudad de Pablo Neruda, cuya casa-museo atrae a miles de visitantes cada año. Sus calles están llenas de murales, que se han convertido en una auténtica galería de arte al aire libre.\nSin embargo, la ciudad enfrenta retos. Los incendios, frecuentes en la temporada seca, han destruido barrios enteros, y el mantenimiento de su patrimonio exige recursos que a menudo escasean. Aun así, su personalidad singular sigue seduciendo a quienes la visitan. Muchas gracias.",
+   "question_text": "¿Qué desvió el tráfico marítimo?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Una guerra"
+    },
+    {
+     "id": "b",
+     "text": "Un terremoto"
+    },
+    {
+     "id": "c",
+     "text": "La apertura del canal de Panamá"
+    },
+    {
+     "id": "d",
+     "text": "Un nuevo puerto"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Ocurrió en mil novecientos catorce.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 64,
+   "category": "listening",
+   "group": "l5",
+   "group_title": "Tarea 5: Presentación sobre una ciudad (B2)",
+   "passage": "Buenos días a todos. Hoy quiero presentarles una ciudad que muchos viajeros todavía desconocen: Valparaíso, en la costa de Chile. Construida sobre cuarenta y cinco colinas que miran al Pacífico, fue durante el siglo diecinueve el principal puerto del Pacífico sur, hasta la apertura del canal de Panamá en mil novecientos catorce, que desvió el tráfico marítimo.\nEsa decadencia económica trajo consigo, paradójicamente, una gran ventaja: la conservación de su arquitectura. Sus casas de colores, escalonadas en los cerros, y los antiguos ascensores, que todavía funcionan para subir a los barrios altos, le valieron en dos mil tres el reconocimiento de la UNESCO como patrimonio de la humanidad.\nValparaíso es también un centro cultural de primer orden. Fue la ciudad de Pablo Neruda, cuya casa-museo atrae a miles de visitantes cada año. Sus calles están llenas de murales, que se han convertido en una auténtica galería de arte al aire libre.\nSin embargo, la ciudad enfrenta retos. Los incendios, frecuentes en la temporada seca, han destruido barrios enteros, y el mantenimiento de su patrimonio exige recursos que a menudo escasean. Aun así, su personalidad singular sigue seduciendo a quienes la visitan. Muchas gracias.",
+   "question_text": "¿Qué ventaja trajo paradójicamente la decadencia económica?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Más industria"
+    },
+    {
+     "id": "b",
+     "text": "Más turismo"
+    },
+    {
+     "id": "c",
+     "text": "Más dinero"
+    },
+    {
+     "id": "d",
+     "text": "La conservación de su arquitectura"
+    }
+   ],
+   "correct": "d",
+   "explanation": "El orador la presenta como una paradoja.",
+   "topic_tag": "inference"
+  },
+  {
+   "position": 65,
+   "category": "listening",
+   "group": "l5",
+   "group_title": "Tarea 5: Presentación sobre una ciudad (B2)",
+   "passage": "Buenos días a todos. Hoy quiero presentarles una ciudad que muchos viajeros todavía desconocen: Valparaíso, en la costa de Chile. Construida sobre cuarenta y cinco colinas que miran al Pacífico, fue durante el siglo diecinueve el principal puerto del Pacífico sur, hasta la apertura del canal de Panamá en mil novecientos catorce, que desvió el tráfico marítimo.\nEsa decadencia económica trajo consigo, paradójicamente, una gran ventaja: la conservación de su arquitectura. Sus casas de colores, escalonadas en los cerros, y los antiguos ascensores, que todavía funcionan para subir a los barrios altos, le valieron en dos mil tres el reconocimiento de la UNESCO como patrimonio de la humanidad.\nValparaíso es también un centro cultural de primer orden. Fue la ciudad de Pablo Neruda, cuya casa-museo atrae a miles de visitantes cada año. Sus calles están llenas de murales, que se han convertido en una auténtica galería de arte al aire libre.\nSin embargo, la ciudad enfrenta retos. Los incendios, frecuentes en la temporada seca, han destruido barrios enteros, y el mantenimiento de su patrimonio exige recursos que a menudo escasean. Aun así, su personalidad singular sigue seduciendo a quienes la visitan. Muchas gracias.",
+   "question_text": "¿Qué reconocimiento recibió en el año dos mil tres?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Patrimonio de la humanidad de la UNESCO"
+    },
+    {
+     "id": "b",
+     "text": "Capital cultural"
+    },
+    {
+     "id": "c",
+     "text": "Ciudad más limpia"
+    },
+    {
+     "id": "d",
+     "text": "Premio de turismo"
+    }
+   ],
+   "correct": "a",
+   "explanation": "La UNESCO distinguió su valor.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 66,
+   "category": "listening",
+   "group": "l5",
+   "group_title": "Tarea 5: Presentación sobre una ciudad (B2)",
+   "passage": "Buenos días a todos. Hoy quiero presentarles una ciudad que muchos viajeros todavía desconocen: Valparaíso, en la costa de Chile. Construida sobre cuarenta y cinco colinas que miran al Pacífico, fue durante el siglo diecinueve el principal puerto del Pacífico sur, hasta la apertura del canal de Panamá en mil novecientos catorce, que desvió el tráfico marítimo.\nEsa decadencia económica trajo consigo, paradójicamente, una gran ventaja: la conservación de su arquitectura. Sus casas de colores, escalonadas en los cerros, y los antiguos ascensores, que todavía funcionan para subir a los barrios altos, le valieron en dos mil tres el reconocimiento de la UNESCO como patrimonio de la humanidad.\nValparaíso es también un centro cultural de primer orden. Fue la ciudad de Pablo Neruda, cuya casa-museo atrae a miles de visitantes cada año. Sus calles están llenas de murales, que se han convertido en una auténtica galería de arte al aire libre.\nSin embargo, la ciudad enfrenta retos. Los incendios, frecuentes en la temporada seca, han destruido barrios enteros, y el mantenimiento de su patrimonio exige recursos que a menudo escasean. Aun así, su personalidad singular sigue seduciendo a quienes la visitan. Muchas gracias.",
+   "question_text": "¿Qué atrae a miles de visitantes cada año?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Su aeropuerto"
+    },
+    {
+     "id": "b",
+     "text": "La casa-museo de Pablo Neruda"
+    },
+    {
+     "id": "c",
+     "text": "Su clima"
+    },
+    {
+     "id": "d",
+     "text": "Sus playas"
+    }
+   ],
+   "correct": "b",
+   "explanation": "El orador menciona esta casa-museo.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 67,
+   "category": "listening",
+   "group": "l5",
+   "group_title": "Tarea 5: Presentación sobre una ciudad (B2)",
+   "passage": "Buenos días a todos. Hoy quiero presentarles una ciudad que muchos viajeros todavía desconocen: Valparaíso, en la costa de Chile. Construida sobre cuarenta y cinco colinas que miran al Pacífico, fue durante el siglo diecinueve el principal puerto del Pacífico sur, hasta la apertura del canal de Panamá en mil novecientos catorce, que desvió el tráfico marítimo.\nEsa decadencia económica trajo consigo, paradójicamente, una gran ventaja: la conservación de su arquitectura. Sus casas de colores, escalonadas en los cerros, y los antiguos ascensores, que todavía funcionan para subir a los barrios altos, le valieron en dos mil tres el reconocimiento de la UNESCO como patrimonio de la humanidad.\nValparaíso es también un centro cultural de primer orden. Fue la ciudad de Pablo Neruda, cuya casa-museo atrae a miles de visitantes cada año. Sus calles están llenas de murales, que se han convertido en una auténtica galería de arte al aire libre.\nSin embargo, la ciudad enfrenta retos. Los incendios, frecuentes en la temporada seca, han destruido barrios enteros, y el mantenimiento de su patrimonio exige recursos que a menudo escasean. Aun así, su personalidad singular sigue seduciendo a quienes la visitan. Muchas gracias.",
+   "question_text": "¿Qué problema enfrenta la ciudad en la temporada seca?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Los terremotos"
+    },
+    {
+     "id": "b",
+     "text": "Las inundaciones"
+    },
+    {
+     "id": "c",
+     "text": "Los incendios"
+    },
+    {
+     "id": "d",
+     "text": "Las huelgas"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Han destruido barrios enteros.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 68,
+   "category": "listening",
+   "group": "l5",
+   "group_title": "Tarea 5: Presentación sobre una ciudad (B2)",
+   "passage": "Buenos días a todos. Hoy quiero presentarles una ciudad que muchos viajeros todavía desconocen: Valparaíso, en la costa de Chile. Construida sobre cuarenta y cinco colinas que miran al Pacífico, fue durante el siglo diecinueve el principal puerto del Pacífico sur, hasta la apertura del canal de Panamá en mil novecientos catorce, que desvió el tráfico marítimo.\nEsa decadencia económica trajo consigo, paradójicamente, una gran ventaja: la conservación de su arquitectura. Sus casas de colores, escalonadas en los cerros, y los antiguos ascensores, que todavía funcionan para subir a los barrios altos, le valieron en dos mil tres el reconocimiento de la UNESCO como patrimonio de la humanidad.\nValparaíso es también un centro cultural de primer orden. Fue la ciudad de Pablo Neruda, cuya casa-museo atrae a miles de visitantes cada año. Sus calles están llenas de murales, que se han convertido en una auténtica galería de arte al aire libre.\nSin embargo, la ciudad enfrenta retos. Los incendios, frecuentes en la temporada seca, han destruido barrios enteros, y el mantenimiento de su patrimonio exige recursos que a menudo escasean. Aun así, su personalidad singular sigue seduciendo a quienes la visitan. Muchas gracias.",
+   "question_text": "¿Cuál es la idea principal de la presentación?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Valparaíso es una ciudad moderna"
+    },
+    {
+     "id": "b",
+     "text": "Chile no tiene ciudades"
+    },
+    {
+     "id": "c",
+     "text": "Valparaíso es un puerto actual"
+    },
+    {
+     "id": "d",
+     "text": "Valparaíso es una ciudad singular por su patrimonio y cultura, pero con retos"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Resume virtudes y problemas.",
+   "topic_tag": "main_idea"
+  },
+  {
+   "position": 69,
+   "category": "listening",
+   "group": "l6",
+   "group_title": "Tarea 6: Conferencia sobre la democracia digital (C1)",
+   "passage": "Buenos días. Quisiera plantear hoy una cuestión que se discute con creciente intensidad: ¿puede la tecnología revitalizar la participación democrática? Los entusiastas sostienen que las plataformas digitales permiten consultar a los ciudadanos con una frecuencia y una facilidad impensables hace unas décadas. En diversas ciudades se han ensayado los presupuestos participativos, en los que los vecinos proponen y votan directamente en qué se invierte una parte del dinero público.\nLos resultados, sin embargo, son ambivalentes. Por un lado, estas experiencias han aumentado el sentimiento de pertenencia y han hecho emerger prioridades que las instituciones no habían detectado. Por otro, la participación suele concentrarse en quienes ya están politizados, tienen tiempo y dominan la tecnología, lo que puede reforzar desigualdades en lugar de corregirlas.\nHay además un riesgo menos visible: la confusión entre participar y deliberar. Votar en línea con un clic no equivale a debatir, ponderar argumentos y escuchar a quien piensa distinto. Una democracia que se limitara a sumar preferencias individuales sin deliberación perdería parte de su capacidad para construir consensos.\nEsto no implica descartar las herramientas digitales, sino diseñarlas con cuidado. Las experiencias más prometedoras combinan lo digital con espacios presenciales de debate, y dedican esfuerzos específicos a incluir a quienes tienden a quedar fuera. En suma, la tecnología puede ser un instrumento valioso, pero no sustituye al trabajo político de fondo. Muchas gracias.",
+   "question_text": "¿Qué sostienen los entusiastas de la democracia digital?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Que permite consultar a los ciudadanos con facilidad y frecuencia"
+    },
+    {
+     "id": "b",
+     "text": "Que no sirve"
+    },
+    {
+     "id": "c",
+     "text": "Que sustituye a los políticos"
+    },
+    {
+     "id": "d",
+     "text": "Que es peligrosa"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Se refieren a una consulta masiva y sencilla.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 70,
+   "category": "listening",
+   "group": "l6",
+   "group_title": "Tarea 6: Conferencia sobre la democracia digital (C1)",
+   "passage": "Buenos días. Quisiera plantear hoy una cuestión que se discute con creciente intensidad: ¿puede la tecnología revitalizar la participación democrática? Los entusiastas sostienen que las plataformas digitales permiten consultar a los ciudadanos con una frecuencia y una facilidad impensables hace unas décadas. En diversas ciudades se han ensayado los presupuestos participativos, en los que los vecinos proponen y votan directamente en qué se invierte una parte del dinero público.\nLos resultados, sin embargo, son ambivalentes. Por un lado, estas experiencias han aumentado el sentimiento de pertenencia y han hecho emerger prioridades que las instituciones no habían detectado. Por otro, la participación suele concentrarse en quienes ya están politizados, tienen tiempo y dominan la tecnología, lo que puede reforzar desigualdades en lugar de corregirlas.\nHay además un riesgo menos visible: la confusión entre participar y deliberar. Votar en línea con un clic no equivale a debatir, ponderar argumentos y escuchar a quien piensa distinto. Una democracia que se limitara a sumar preferencias individuales sin deliberación perdería parte de su capacidad para construir consensos.\nEsto no implica descartar las herramientas digitales, sino diseñarlas con cuidado. Las experiencias más prometedoras combinan lo digital con espacios presenciales de debate, y dedican esfuerzos específicos a incluir a quienes tienden a quedar fuera. En suma, la tecnología puede ser un instrumento valioso, pero no sustituye al trabajo político de fondo. Muchas gracias.",
+   "question_text": "¿En qué consisten los presupuestos participativos?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Los políticos deciden solos"
+    },
+    {
+     "id": "b",
+     "text": "Los vecinos proponen y votan en qué se invierte parte del dinero público"
+    },
+    {
+     "id": "c",
+     "text": "Se vota por internet cada día"
+    },
+    {
+     "id": "d",
+     "text": "Se suben los impuestos"
+    }
+   ],
+   "correct": "b",
+   "explanation": "El orador los explica como ejemplo.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 71,
+   "category": "listening",
+   "group": "l6",
+   "group_title": "Tarea 6: Conferencia sobre la democracia digital (C1)",
+   "passage": "Buenos días. Quisiera plantear hoy una cuestión que se discute con creciente intensidad: ¿puede la tecnología revitalizar la participación democrática? Los entusiastas sostienen que las plataformas digitales permiten consultar a los ciudadanos con una frecuencia y una facilidad impensables hace unas décadas. En diversas ciudades se han ensayado los presupuestos participativos, en los que los vecinos proponen y votan directamente en qué se invierte una parte del dinero público.\nLos resultados, sin embargo, son ambivalentes. Por un lado, estas experiencias han aumentado el sentimiento de pertenencia y han hecho emerger prioridades que las instituciones no habían detectado. Por otro, la participación suele concentrarse en quienes ya están politizados, tienen tiempo y dominan la tecnología, lo que puede reforzar desigualdades en lugar de corregirlas.\nHay además un riesgo menos visible: la confusión entre participar y deliberar. Votar en línea con un clic no equivale a debatir, ponderar argumentos y escuchar a quien piensa distinto. Una democracia que se limitara a sumar preferencias individuales sin deliberación perdería parte de su capacidad para construir consensos.\nEsto no implica descartar las herramientas digitales, sino diseñarlas con cuidado. Las experiencias más prometedoras combinan lo digital con espacios presenciales de debate, y dedican esfuerzos específicos a incluir a quienes tienden a quedar fuera. En suma, la tecnología puede ser un instrumento valioso, pero no sustituye al trabajo político de fondo. Muchas gracias.",
+   "question_text": "¿Qué efecto positivo se ha observado?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Más votos nulos"
+    },
+    {
+     "id": "b",
+     "text": "Menos debates"
+    },
+    {
+     "id": "c",
+     "text": "Mayor sentimiento de pertenencia y prioridades detectadas"
+    },
+    {
+     "id": "d",
+     "text": "Menos gasto"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Emergieron necesidades antes ignoradas.",
+   "topic_tag": "inference"
+  },
+  {
+   "position": 72,
+   "category": "listening",
+   "group": "l6",
+   "group_title": "Tarea 6: Conferencia sobre la democracia digital (C1)",
+   "passage": "Buenos días. Quisiera plantear hoy una cuestión que se discute con creciente intensidad: ¿puede la tecnología revitalizar la participación democrática? Los entusiastas sostienen que las plataformas digitales permiten consultar a los ciudadanos con una frecuencia y una facilidad impensables hace unas décadas. En diversas ciudades se han ensayado los presupuestos participativos, en los que los vecinos proponen y votan directamente en qué se invierte una parte del dinero público.\nLos resultados, sin embargo, son ambivalentes. Por un lado, estas experiencias han aumentado el sentimiento de pertenencia y han hecho emerger prioridades que las instituciones no habían detectado. Por otro, la participación suele concentrarse en quienes ya están politizados, tienen tiempo y dominan la tecnología, lo que puede reforzar desigualdades en lugar de corregirlas.\nHay además un riesgo menos visible: la confusión entre participar y deliberar. Votar en línea con un clic no equivale a debatir, ponderar argumentos y escuchar a quien piensa distinto. Una democracia que se limitara a sumar preferencias individuales sin deliberación perdería parte de su capacidad para construir consensos.\nEsto no implica descartar las herramientas digitales, sino diseñarlas con cuidado. Las experiencias más prometedoras combinan lo digital con espacios presenciales de debate, y dedican esfuerzos específicos a incluir a quienes tienden a quedar fuera. En suma, la tecnología puede ser un instrumento valioso, pero no sustituye al trabajo político de fondo. Muchas gracias.",
+   "question_text": "¿Qué riesgo plantea que participen sobre todo los ya politizados?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Mejora la igualdad"
+    },
+    {
+     "id": "b",
+     "text": "Reduce el coste"
+    },
+    {
+     "id": "c",
+     "text": "Aumenta la deliberación"
+    },
+    {
+     "id": "d",
+     "text": "Puede reforzar desigualdades"
+    }
+   ],
+   "correct": "d",
+   "explanation": "El orador lo menciona como limitación.",
+   "topic_tag": "inference"
+  },
+  {
+   "position": 73,
+   "category": "listening",
+   "group": "l6",
+   "group_title": "Tarea 6: Conferencia sobre la democracia digital (C1)",
+   "passage": "Buenos días. Quisiera plantear hoy una cuestión que se discute con creciente intensidad: ¿puede la tecnología revitalizar la participación democrática? Los entusiastas sostienen que las plataformas digitales permiten consultar a los ciudadanos con una frecuencia y una facilidad impensables hace unas décadas. En diversas ciudades se han ensayado los presupuestos participativos, en los que los vecinos proponen y votan directamente en qué se invierte una parte del dinero público.\nLos resultados, sin embargo, son ambivalentes. Por un lado, estas experiencias han aumentado el sentimiento de pertenencia y han hecho emerger prioridades que las instituciones no habían detectado. Por otro, la participación suele concentrarse en quienes ya están politizados, tienen tiempo y dominan la tecnología, lo que puede reforzar desigualdades en lugar de corregirlas.\nHay además un riesgo menos visible: la confusión entre participar y deliberar. Votar en línea con un clic no equivale a debatir, ponderar argumentos y escuchar a quien piensa distinto. Una democracia que se limitara a sumar preferencias individuales sin deliberación perdería parte de su capacidad para construir consensos.\nEsto no implica descartar las herramientas digitales, sino diseñarlas con cuidado. Las experiencias más prometedoras combinan lo digital con espacios presenciales de debate, y dedican esfuerzos específicos a incluir a quienes tienden a quedar fuera. En suma, la tecnología puede ser un instrumento valioso, pero no sustituye al trabajo político de fondo. Muchas gracias.",
+   "question_text": "¿Qué confusión señala el orador?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Entre participar y deliberar"
+    },
+    {
+     "id": "b",
+     "text": "Entre ley y norma"
+    },
+    {
+     "id": "c",
+     "text": "Entre ciudadanos y votantes"
+    },
+    {
+     "id": "d",
+     "text": "Entre voto y elección"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Votar con un clic no equivale a debatir.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 74,
+   "category": "listening",
+   "group": "l6",
+   "group_title": "Tarea 6: Conferencia sobre la democracia digital (C1)",
+   "passage": "Buenos días. Quisiera plantear hoy una cuestión que se discute con creciente intensidad: ¿puede la tecnología revitalizar la participación democrática? Los entusiastas sostienen que las plataformas digitales permiten consultar a los ciudadanos con una frecuencia y una facilidad impensables hace unas décadas. En diversas ciudades se han ensayado los presupuestos participativos, en los que los vecinos proponen y votan directamente en qué se invierte una parte del dinero público.\nLos resultados, sin embargo, son ambivalentes. Por un lado, estas experiencias han aumentado el sentimiento de pertenencia y han hecho emerger prioridades que las instituciones no habían detectado. Por otro, la participación suele concentrarse en quienes ya están politizados, tienen tiempo y dominan la tecnología, lo que puede reforzar desigualdades en lugar de corregirlas.\nHay además un riesgo menos visible: la confusión entre participar y deliberar. Votar en línea con un clic no equivale a debatir, ponderar argumentos y escuchar a quien piensa distinto. Una democracia que se limitara a sumar preferencias individuales sin deliberación perdería parte de su capacidad para construir consensos.\nEsto no implica descartar las herramientas digitales, sino diseñarlas con cuidado. Las experiencias más prometedoras combinan lo digital con espacios presenciales de debate, y dedican esfuerzos específicos a incluir a quienes tienden a quedar fuera. En suma, la tecnología puede ser un instrumento valioso, pero no sustituye al trabajo político de fondo. Muchas gracias.",
+   "question_text": "¿Qué perdería una democracia que solo sumara preferencias?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Todos sus votos"
+    },
+    {
+     "id": "b",
+     "text": "Parte de su capacidad para construir consensos"
+    },
+    {
+     "id": "c",
+     "text": "Su presupuesto"
+    },
+    {
+     "id": "d",
+     "text": "Su prensa"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Sin deliberación no hay consenso.",
+   "topic_tag": "inference"
+  },
+  {
+   "position": 75,
+   "category": "listening",
+   "group": "l6",
+   "group_title": "Tarea 6: Conferencia sobre la democracia digital (C1)",
+   "passage": "Buenos días. Quisiera plantear hoy una cuestión que se discute con creciente intensidad: ¿puede la tecnología revitalizar la participación democrática? Los entusiastas sostienen que las plataformas digitales permiten consultar a los ciudadanos con una frecuencia y una facilidad impensables hace unas décadas. En diversas ciudades se han ensayado los presupuestos participativos, en los que los vecinos proponen y votan directamente en qué se invierte una parte del dinero público.\nLos resultados, sin embargo, son ambivalentes. Por un lado, estas experiencias han aumentado el sentimiento de pertenencia y han hecho emerger prioridades que las instituciones no habían detectado. Por otro, la participación suele concentrarse en quienes ya están politizados, tienen tiempo y dominan la tecnología, lo que puede reforzar desigualdades en lugar de corregirlas.\nHay además un riesgo menos visible: la confusión entre participar y deliberar. Votar en línea con un clic no equivale a debatir, ponderar argumentos y escuchar a quien piensa distinto. Una democracia que se limitara a sumar preferencias individuales sin deliberación perdería parte de su capacidad para construir consensos.\nEsto no implica descartar las herramientas digitales, sino diseñarlas con cuidado. Las experiencias más prometedoras combinan lo digital con espacios presenciales de debate, y dedican esfuerzos específicos a incluir a quienes tienden a quedar fuera. En suma, la tecnología puede ser un instrumento valioso, pero no sustituye al trabajo político de fondo. Muchas gracias.",
+   "question_text": "¿Qué recomienda sobre las herramientas digitales?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Descartarlas"
+    },
+    {
+     "id": "b",
+     "text": "Usarlas solas"
+    },
+    {
+     "id": "c",
+     "text": "Diseñarlas con cuidado combinándolas con debates presenciales"
+    },
+    {
+     "id": "d",
+     "text": "Prohibirlas"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Las experiencias prometedoras son mixtas.",
+   "topic_tag": "attitude"
+  },
+  {
+   "position": 76,
+   "category": "listening",
+   "group": "l6",
+   "group_title": "Tarea 6: Conferencia sobre la democracia digital (C1)",
+   "passage": "Buenos días. Quisiera plantear hoy una cuestión que se discute con creciente intensidad: ¿puede la tecnología revitalizar la participación democrática? Los entusiastas sostienen que las plataformas digitales permiten consultar a los ciudadanos con una frecuencia y una facilidad impensables hace unas décadas. En diversas ciudades se han ensayado los presupuestos participativos, en los que los vecinos proponen y votan directamente en qué se invierte una parte del dinero público.\nLos resultados, sin embargo, son ambivalentes. Por un lado, estas experiencias han aumentado el sentimiento de pertenencia y han hecho emerger prioridades que las instituciones no habían detectado. Por otro, la participación suele concentrarse en quienes ya están politizados, tienen tiempo y dominan la tecnología, lo que puede reforzar desigualdades en lugar de corregirlas.\nHay además un riesgo menos visible: la confusión entre participar y deliberar. Votar en línea con un clic no equivale a debatir, ponderar argumentos y escuchar a quien piensa distinto. Una democracia que se limitara a sumar preferencias individuales sin deliberación perdería parte de su capacidad para construir consensos.\nEsto no implica descartar las herramientas digitales, sino diseñarlas con cuidado. Las experiencias más prometedoras combinan lo digital con espacios presenciales de debate, y dedican esfuerzos específicos a incluir a quienes tienden a quedar fuera. En suma, la tecnología puede ser un instrumento valioso, pero no sustituye al trabajo político de fondo. Muchas gracias.",
+   "question_text": "¿Cuál es la conclusión del orador?",
+   "options": [
+    {
+     "id": "a",
+     "text": "La tecnología resuelve todo"
+    },
+    {
+     "id": "b",
+     "text": "La tecnología es inútil"
+    },
+    {
+     "id": "c",
+     "text": "Hay que votar más"
+    },
+    {
+     "id": "d",
+     "text": "La tecnología es un instrumento valioso pero no sustituye el trabajo político de fondo"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Cierra con un mensaje matizado.",
+   "topic_tag": "main_idea"
+  },
+  {
+   "position": 77,
+   "category": "writing",
+   "group": "w77",
+   "group_title": null,
+   "passage": null,
+   "question_text": "Tarea 1. Usted quiere apuntarse a un curso de cocina. Escriba un correo electrónico a la escuela. En el correo: salude y diga qué curso le interesa; pregunte por los horarios y el precio; indique cuándo podría empezar. Número de palabras: entre 100 y 120.",
+   "options": {
+    "min_words": 100,
+    "minutes": 25,
+    "rubric": [
+     "Utiliza saludo y despedida adecuados",
+     "Responde a los tres puntos de la tarea",
+     "Escribe frases claras y bien conectadas",
+     "Usa vocabulario adecuado al tema",
+     "Respeta la extensión pedida"
+    ]
+   },
+   "correct": "w",
+   "explanation": "Asunto: Información sobre el curso de cocina\n\nBuenos días:\n\nMe llamo Irene Castro y estoy interesada en el curso de cocina mediterránea para principiantes que anuncian en su página web. Siempre me ha gustado cocinar, pero nunca he recibido clases y quiero aprender técnicas básicas.\n\n¿Podrían decirme qué horarios hay disponibles? Trabajo por las mañanas, así que me vendría mejor un grupo de tarde o de fin de semana. También quisiera saber cuánto cuesta el curso completo y si el material está incluido.\n\nMe gustaría empezar el próximo mes, si todavía quedan plazas.\n\nQuedo a la espera de su respuesta.\n\nUn cordial saludo,\nIrene Castro",
+   "topic_tag": "writing_task"
+  },
+  {
+   "position": 78,
+   "category": "writing",
+   "group": "w78",
+   "group_title": null,
+   "passage": null,
+   "question_text": "Tarea 2. Escriba un artículo para la revista de su universidad sobre si los estudiantes deberían trabajar mientras estudian. Dé su opinión con argumentos. Número de palabras: entre 120 y 150.",
+   "options": {
+    "min_words": 120,
+    "minutes": 25,
+    "rubric": [
+     "Expresa una opinión clara con argumentos",
+     "Considera ventajas e inconvenientes",
+     "Organiza el texto en párrafos con conectores",
+     "Usa vocabulario variado",
+     "Respeta la extensión pedida"
+    ]
+   },
+   "correct": "w",
+   "explanation": "¿Estudiar y trabajar a la vez?\n\nCada vez más estudiantes trabajan mientras estudian, y creo que esta combinación puede ser positiva siempre que se mantenga un equilibrio. En primer lugar, trabajar enseña responsabilidad y gestión del tiempo, dos habilidades que no siempre se aprenden en las aulas. Además, la experiencia laboral facilita el acceso al mercado de trabajo después de graduarse, y el dinero ganado ayuda a pagar los gastos sin depender tanto de la familia.\n\nSin embargo, no hay que olvidar los inconvenientes. Trabajar demasiadas horas puede perjudicar el rendimiento académico y provocar cansancio y estrés. Por eso, recomiendo empleos a tiempo parcial o flexibles, preferiblemente relacionados con la carrera.\n\nEn definitiva, trabajar y estudiar es posible y beneficioso si se organiza bien, pero la prioridad debe seguir siendo la formación.",
+   "topic_tag": "writing_task"
+  }
+ ]
+}

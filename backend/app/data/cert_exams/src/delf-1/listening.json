@@ -1,0 +1,258 @@
+{
+ "groups": [
+  {
+   "key": "l1",
+   "title": "Exercice 1 : Interview d'une cheffe pâtissière",
+   "passage": "Journaliste : Bonjour Camille Roussel. Vous êtes cheffe pâtissière et vous venez de publier un livre. Comment est née cette passion ?\nCamille : Très tôt. Dans ma famille, on faisait des gâteaux tous les dimanches. À dix ans, je préparais déjà des tartes toute seule. Mais j'ai d'abord fait des études de droit, pour rassurer mes parents. Après deux ans, j'ai tout arrêté pour entrer dans une école de cuisine.\nJournaliste : Qu'est-ce qui vous plaît dans la pâtisserie ?\nCamille : La précision. En cuisine, on peut rattraper une erreur, mais en pâtisserie, un gramme de trop et le gâteau est raté. Il faut de la rigueur, mais aussi de la créativité : j'aime inventer des associations de saveurs inattendues, comme la betterave et le chocolat.\nJournaliste : Votre livre s'adresse-t-il aux professionnels ?\nCamille : Non, aux amateurs. Je voulais montrer qu'on peut réussir des desserts élégants chez soi, sans matériel compliqué. Il y a quarante recettes, classées par niveau de difficulté, avec des astuces pour éviter les erreurs courantes.\nJournaliste : Quelle est la plus grande difficulté de votre métier ?\nCamille : Les horaires. Je commence à quatre heures du matin pour que les gâteaux soient frais à l'ouverture. Et en période de fêtes, la fatigue est énorme. Mais voir le sourire des clients compense tout.\nJournaliste : Un conseil pour les débutants ?\nCamille : Lire la recette en entier avant de commencer, et peser les ingrédients avec une balance. Et ne pas avoir peur de rater : on apprend beaucoup de ses échecs.",
+   "qs": [
+    {
+     "q": "Quand Camille a-t-elle commencé à faire des gâteaux ?",
+     "o": [
+      "Très jeune, en famille",
+      "Après ses études",
+      "À vingt ans",
+      "À l'école de cuisine"
+     ],
+     "c": "a",
+     "e": "Elle préparait des tartes à dix ans.",
+     "t": "detail"
+    },
+    {
+     "q": "Qu'a-t-elle étudié avant la pâtisserie ?",
+     "o": [
+      "La cuisine",
+      "Le commerce",
+      "Le droit",
+      "La littérature"
+     ],
+     "c": "c",
+     "e": "Elle a étudié pendant deux ans pour rassurer ses parents.",
+     "t": "detail"
+    },
+    {
+     "q": "Qu'est-ce qui lui plaît dans la pâtisserie ?",
+     "o": [
+      "La rapidité",
+      "La précision et la créativité",
+      "Le bruit",
+      "Le contact"
+     ],
+     "c": "b",
+     "e": "Elle aime aussi les associations de saveurs inattendues.",
+     "t": "detail"
+    },
+    {
+     "q": "Quelle association de saveurs cite-t-elle ?",
+     "o": [
+      "La betterave et le chocolat",
+      "La fraise et la menthe",
+      "La vanille et le citron",
+      "Le café et la noix"
+     ],
+     "c": "a",
+     "e": "Elle donne cet exemple d'association inattendue.",
+     "t": "detail"
+    },
+    {
+     "q": "À qui s'adresse son livre ?",
+     "o": [
+      "Aux professionnels",
+      "Aux amateurs",
+      "Aux enfants",
+      "Aux étudiants"
+     ],
+     "c": "b",
+     "e": "Il montre qu'on peut réussir chez soi.",
+     "t": "detail"
+    },
+    {
+     "q": "Combien de recettes contient le livre ?",
+     "o": [
+      "Vingt",
+      "Trente",
+      "Quarante",
+      "Cinquante"
+     ],
+     "c": "c",
+     "e": "Elles sont classées par niveau de difficulté.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Quelle est la plus grande difficulté de son métier ?",
+     "o": [
+      "Les horaires",
+      "Le prix des produits",
+      "La concurrence",
+      "Les clients"
+     ],
+     "c": "a",
+     "e": "Elle commence à quatre heures du matin.",
+     "t": "detail"
+    },
+    {
+     "q": "À quelle heure commence-t-elle à travailler ?",
+     "o": [
+      "À deux heures",
+      "À quatre heures",
+      "À sept heures",
+      "À neuf heures"
+     ],
+     "c": "b",
+     "e": "Les gâteaux doivent être frais à l'ouverture.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Que recommande-t-elle aux débutants ?",
+     "o": [
+      "Acheter du matériel",
+      "Suivre un cours",
+      "Lire la recette en entier et peser les ingrédients",
+      "Faire vite"
+     ],
+     "c": "c",
+     "e": "Elle conseille aussi de ne pas craindre les échecs.",
+     "t": "detail"
+    },
+    {
+     "q": "Quel message principal retenir de l'interview ?",
+     "o": [
+      "La pâtisserie demande rigueur et créativité, mais est accessible",
+      "La pâtisserie est impossible",
+      "Il faut faire des études de droit",
+      "Les professionnels sont meilleurs"
+     ],
+     "c": "a",
+     "e": "Elle résume son parcours et ses conseils.",
+     "t": "main_idea"
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "Exercice 2 : Reportage radio sur les abeilles",
+   "passage": "Présentatrice : Dans notre rubrique environnement, nous parlons des abeilles. En France, la production de miel a chuté de moitié en vingt ans. Notre reporter s'est rendu dans une exploitation de Bourgogne.\nReporter : Bonjour Marc, vous êtes apiculteur depuis trente ans. Qu'est-ce qui a changé ?\nMarc : Beaucoup de choses. Autrefois, je perdais cinq pour cent de mes ruches par hiver. Aujourd'hui, c'est près de trente pour cent. Les causes sont multiples : les pesticides, le varroa, un parasite venu d'Asie, et le changement climatique, qui dérègle les saisons. Les fleurs éclosent trop tôt, avant que les abeilles ne soient prêtes.\nReporter : Pourquoi les abeilles sont-elles si importantes ?\nMarc : Parce qu'elles pollinisent plus des trois quarts des cultures qui nourrissent les humains : fruits, légumes, oléagineux. Sans elles, il y aurait moins de diversité dans nos assiettes, et les prix augmenteraient.\nReporter : Que peut-on faire concrètement ?\nMarc : Chacun peut agir. Planter des fleurs mellifères sur un balcon, ne pas utiliser de produits chimiques dans son jardin, acheter du miel local. Et les agriculteurs doivent réduire les pesticides ; plusieurs essais montrent que c'est possible sans perdre de rendement.\nPrésentatrice : Merci. À noter : la Commission européenne vient de proposer de réduire de moitié l'usage des pesticides d'ici dix ans. Le texte sera débattu au printemps.",
+   "qs": [
+    {
+     "q": "De combien a chuté la production de miel en France en vingt ans ?",
+     "o": [
+      "D'un quart",
+      "De moitié",
+      "De dix pour cent",
+      "De trois quarts"
+     ],
+     "c": "b",
+     "e": "La présentatrice donne ce chiffre au début.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Depuis combien de temps Marc est-il apiculteur ?",
+     "o": [
+      "Trente ans",
+      "Dix ans",
+      "Vingt ans",
+      "Cinq ans"
+     ],
+     "c": "a",
+     "e": "Il le dit à la question du reporter.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Quel pourcentage de ruches perd-il aujourd'hui chaque hiver ?",
+     "o": [
+      "Cinq pour cent",
+      "Dix pour cent",
+      "Près de trente pour cent",
+      "Cinquante pour cent"
+     ],
+     "c": "c",
+     "e": "Autrefois c'était cinq pour cent.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Quel parasite est cité ?",
+     "o": [
+      "Le frelon",
+      "Le varroa",
+      "Le moustique",
+      "Le puceron"
+     ],
+     "c": "b",
+     "e": "Ce parasite, venu d'Asie, affaiblit fortement les ruches.",
+     "t": "detail"
+    },
+    {
+     "q": "Pourquoi le changement climatique pose-t-il problème ?",
+     "o": [
+      "Les fleurs éclosent trop tôt avant que les abeilles soient prêtes",
+      "Il fait trop froid",
+      "Il y a trop de pluie",
+      "Les fleurs disparaissent"
+     ],
+     "c": "a",
+     "e": "Le changement climatique dérègle les saisons et la floraison.",
+     "t": "detail"
+    },
+    {
+     "q": "Quelle proportion de cultures les abeilles pollinisent-elles ?",
+     "o": [
+      "Un quart",
+      "La moitié",
+      "Plus des trois quarts",
+      "Un dixième"
+     ],
+     "c": "c",
+     "e": "Ces cultures nourrissent les humains.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Qu'arriverait-il sans les abeilles ?",
+     "o": [
+      "Plus de diversité",
+      "Moins de diversité alimentaire et des prix plus élevés",
+      "Moins de pesticides",
+      "Plus de miel"
+     ],
+     "c": "b",
+     "e": "Marc évoque les assiettes et les prix.",
+     "t": "detail"
+    },
+    {
+     "q": "Que peut faire chacun, selon Marc ?",
+     "o": [
+      "Planter des fleurs mellifères et acheter du miel local",
+      "Élever des abeilles",
+      "Utiliser des pesticides",
+      "Arrêter de manger"
+     ],
+     "c": "a",
+     "e": "Il cite plusieurs gestes simples.",
+     "t": "detail"
+    },
+    {
+     "q": "Que montrent plusieurs essais sur les pesticides ?",
+     "o": [
+      "Qu'ils sont indispensables",
+      "Qu'ils sont peu utilisés",
+      "Qu'on peut les réduire sans perdre de rendement",
+      "Qu'ils sont inoffensifs"
+     ],
+     "c": "c",
+     "e": "Marc s'appuie sur ces essais.",
+     "t": "detail"
+    },
+    {
+     "q": "Que propose la Commission européenne ?",
+     "o": [
+      "Interdire les abeilles",
+      "Réduire de moitié l'usage des pesticides d'ici dix ans",
+      "Doubler les aides",
+      "Créer des ruches"
+     ],
+     "c": "b",
+     "e": "Le texte sera débattu au printemps.",
+     "t": "numbers_dates"
+    }
+   ]
+  }
+ ]
+}

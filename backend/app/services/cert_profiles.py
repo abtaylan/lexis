@@ -63,6 +63,14 @@ PROFILES: dict[str, dict] = {
             {"key": "writing", "label": "Yazma (Schriftlicher Ausdruck)", "minutes": 60, "count": 1, "writing_tasks": 1},
         ],
     },
+    "delf": {
+        "name": "DELF B2", "lang": "fr",
+        "sections": [
+            {"key": "reading", "label": "Okuma (Compréhension des écrits)", "minutes": 60, "count": 22, "group_sizes": [11, 11]},
+            {"key": "listening", "label": "Dinleme (Compréhension de l'oral)", "minutes": 30, "count": 20, "group_sizes": [10, 10], "tts": True},
+            {"key": "writing", "label": "Yazma (Production écrite)", "minutes": 60, "count": 1, "writing_tasks": 1},
+        ],
+    },
 }
 
 

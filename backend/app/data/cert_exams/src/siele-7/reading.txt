@@ -1,0 +1,70 @@
+=== r1 | Tarea 1: Textos breves (A1)
+Texto 1 (cartel en una farmacia): Horario: de lunes a sábado, de 9:00 a 20:00. Domingos cerrado.
+Texto 2 (mensaje): Luis, he comprado las entradas del concierto. Es el viernes a las 21:00. Carmen.
+Texto 3 (anuncio): Se vende sofá de tres plazas. Color gris. Precio: 200 euros.
+Texto 4 (aviso en la escuela): Mañana no hay clase de gimnasia. La profesora está enferma.
+Texto 5 (nota): Pablo, he dejado las llaves en el buzón. Hasta mañana. Rosa.
+---
+Q|detail|a|Texto 1: ¿Cuándo está cerrada la farmacia?|Los domingos|Los sábados|Los lunes|Los viernes|El cartel indica que los domingos permanece cerrada.
+Q|detail|b|Texto 2: ¿Cuándo es el concierto?|El jueves|El viernes a las 21:00|El sábado|El domingo|Carmen avisa de que el concierto es el viernes por la noche.
+Q|detail|c|Texto 3: ¿De qué color es el sofá?|Negro|Azul|Gris|Rojo|El anuncio dice que el sofá de tres plazas es gris.
+Q|detail|b|Texto 4: ¿Por qué no hay clase de gimnasia?|Hay examen|La profesora está enferma|Es fiesta|No hay sala|La nota explica que la profesora está enferma hoy.
+Q|detail|a|Texto 5: ¿Dónde ha dejado Rosa las llaves?|En el buzón|En la mesa|En el bolso|En el coche|Rosa dice que ha dejado las llaves en el buzón.
+=== r2 | Tarea 2: Una postal (A2)
+Querida abuela:
+Te escribo desde Valencia, donde estoy pasando una semana de vacaciones con mis amigas. El tiempo es magnífico: hace sol todos los días y la temperatura es de unos treinta grados. Por las mañanas vamos a la playa y por las tardes visitamos la ciudad.
+Ayer fuimos a la Ciudad de las Artes y las Ciencias, que es un conjunto de edificios muy modernos. Hicimos muchas fotos. Por la noche cenamos paella en un restaurante cerca del mar. Estaba riquísima, aunque Marta dice que la tuya es mejor.
+Mañana vamos a visitar el mercado central, donde quiero comprarte un regalo. No te lo digo para que sea sorpresa. Volveré a casa el domingo y te llamaré el lunes.
+Muchos besos de tu nieta,
+Beatriz
+---
+Q|detail|b|¿Con quién viaja Beatriz?|Con su familia|Con sus amigas|Con su novio|Sola|Beatriz dice que pasa la semana con sus amigas.
+Q|numbers_dates|c|¿Qué temperatura hace?|Diez grados|Veinte grados|Unos treinta grados|Cuarenta grados|Hace sol y unos treinta grados de temperatura.
+Q|detail|a|¿Qué hicieron ayer?|Visitaron la Ciudad de las Artes y las Ciencias|Fueron al mercado|Fueron al cine|Descansaron|Allí hicieron muchas fotos de los edificios.
+Q|detail|b|¿Qué cenaron?|Pizza|Paella|Pescado|Ensalada|La paella estaba riquísima, según Beatriz.
+Q|detail|c|¿Cuándo llamará a su abuela?|El sábado|El domingo|El lunes|Mañana|Volverá el domingo y la llamará el lunes.
+=== r3 | Tarea 3: Tres anuncios de empleo (B1)
+ANUNCIO A: Se busca recepcionista para hotel de cuatro estrellas. Imprescindible hablar inglés y francés. Se valora experiencia previa. Contrato de un año, con posibilidad de renovación. Turnos rotativos, incluidos fines de semana.
+ANUNCIO B: Empresa de informática busca programador júnior. No se requiere experiencia, pero sí conocimientos de Python. Ofrecemos formación y horario flexible. Posibilidad de teletrabajo dos días por semana. Salario según valía.
+ANUNCIO C: Restaurante familiar necesita ayudante de cocina. Trabajo a tiempo parcial, por las tardes, de lunes a jueves. No es necesaria experiencia. Se ofrece comida gratis durante el turno y un ambiente agradable.
+---
+Q|matching_info|a|¿Qué anuncio exige hablar idiomas?|Anuncio A|Anuncio B|Anuncio C|El anuncio A pide inglés y francés.
+Q|matching_info|b|¿Qué anuncio ofrece teletrabajo?|Anuncio A|Anuncio B|Anuncio C|El anuncio B permite teletrabajar dos días por semana.
+Q|matching_info|c|¿Qué anuncio ofrece comida gratis?|Anuncio A|Anuncio B|Anuncio C|El anuncio C ofrece comida durante el turno.
+Q|matching_info|a|¿Qué anuncio exige trabajar fines de semana?|Anuncio A|Anuncio B|Anuncio C|El anuncio A tiene turnos rotativos con fines de semana.
+Q|matching_info|b|¿Qué anuncio requiere saber Python?|Anuncio A|Anuncio B|Anuncio C|El anuncio B pide conocimientos de Python.
+Q|matching_info|c|¿Qué anuncio es de trabajo a tiempo parcial por las tardes?|Anuncio A|Anuncio B|Anuncio C|El anuncio C es solo por las tardes de lunes a jueves.
+Q|matching_info|a|¿Qué anuncio ofrece un contrato de un año?|Anuncio A|Anuncio B|Anuncio C|El anuncio A menciona un contrato renovable anual.
+Q|matching_info|b|¿Qué anuncio ofrece formación y horario flexible?|Anuncio A|Anuncio B|Anuncio C|El anuncio B ofrece ambas cosas al nuevo empleado.
+=== r4 | Tarea 4: Un artículo sobre la vivienda joven (B2)
+Conseguir una vivienda es, para muchos jóvenes españoles, una meta cada vez más lejana. La edad media de emancipación se sitúa en torno a los treinta años, una de las más altas de Europa. Los expertos coinciden en que el problema combina varios factores: salarios bajos, precarización del empleo y un incremento sostenido de los precios del alquiler y de la compra.
+Las consecuencias van más allá de lo económico. Retrasar la emancipación implica posponer también otros proyectos vitales, como formar una familia, y se asocia con un descenso de la natalidad. Además, muchos jóvenes con formación superior optan por emigrar en busca de mejores condiciones.
+Las administraciones han ensayado diversas respuestas. Algunas han apostado por aumentar el parque de vivienda pública en alquiler asequible, otras por limitar la subida de los alquileres o por ofrecer ayudas directas. Los resultados son controvertidos: los defensores de regular los precios afirman que protege a los inquilinos, mientras que sus detractores advierten de que puede reducir la oferta de pisos.
+Para muchos especialistas, la solución pasa por construir más vivienda y facilitar el acceso al suelo, combinándolo con ayudas dirigidas a quienes más las necesitan. Sin embargo, estos cambios requieren tiempo y consenso político.
+---
+Q|numbers_dates|b|¿En torno a qué edad se emancipan los jóvenes españoles de media?|Veinte años|Treinta años|Cuarenta años|Diecisiete años|El texto señala una de las edades más altas de Europa.
+Q|mcq_detail|a|¿Qué factores combina el problema?|Salarios bajos, empleo precario y precios en alza|Falta de interés|Exceso de vivienda|Impuestos bajos|El texto enumera tres factores económicos.
+Q|mcq_detail|c|¿Qué proyecto vital se pospone al retrasar la emancipación?|Estudiar|Viajar|Formar una familia|Cambiar de trabajo|Se menciona un descenso de la natalidad.
+Q|mcq_detail|b|¿Qué hacen muchos jóvenes con formación superior?|Se quedan sin trabajo|Optan por emigrar|Compran casa|Estudian más|Buscan mejores condiciones fuera.
+Q|mcq_detail|a|¿Qué ha hecho alguna administración?|Aumentar el parque de vivienda pública en alquiler asequible|Prohibir alquilar|Eliminar ayudas|Subir impuestos|Es una de las respuestas citadas.
+Q|inference|c|¿Qué advierten los detractores de regular los precios?|Que sube el precio|Que beneficia a todos|Que puede reducir la oferta de pisos|Que no tiene efectos|Es su principal objeción.
+Q|mcq_detail|b|¿Qué solución proponen muchos especialistas?|Prohibir vender|Construir más y facilitar el acceso al suelo, con ayudas dirigidas|Subir sueldos solamente|Reducir población|Lo presentan como vía más equilibrada.
+Q|main_idea|a|¿Cuál es la idea principal del texto?|El acceso a la vivienda joven es un problema complejo sin solución rápida|La vivienda es barata|Los jóvenes no quieren casa|El alquiler está regulado|Resume problema y respuestas.
+=== r5 | Tarea 5: Un ensayo sobre el lenguaje y el pensamiento (C1)
+¿Condiciona la lengua que hablamos la manera en que pensamos? La pregunta, formulada ya en el siglo diecinueve, ha dado lugar a uno de los debates más persistentes de la lingüística. Su versión más radical, conocida como determinismo lingüístico, sostiene que el lenguaje limita lo que podemos pensar: quien carece de una palabra para un concepto no podría concebirlo. Pocos investigadores la defienden hoy.
+La evidencia ha ido en otra dirección. Se ha demostrado, por ejemplo, que los hablantes de lenguas con muchos términos para los colores discriminan con más rapidez los tonos cercanos, pero esto no significa que los demás no los perciban. Los efectos observados son sutiles: el lenguaje no determina el pensamiento, pero sí orienta la atención hacia ciertos aspectos de la realidad.
+Un ejemplo ilustrativo lo ofrecen las lenguas que obligan a especificar el género de los objetos o la fuente de la información. Los hablantes de estas lenguas desarrollan, al parecer, una sensibilidad particular hacia esos rasgos, aunque la magnitud del efecto sigue siendo objeto de discusión y algunos resultados no se han replicado.
+Cabe concluir, entonces, que la relación es bidireccional y compleja. Pensamos con independencia del lenguaje en muchos ámbitos, pero este constituye una herramienta que moldea hábitos de percepción y de razonamiento. Esa interdependencia explica la fascinación de la cuestión, y la prudencia con que conviene tratar sus conclusiones.
+---
+Q|mcq_detail|b|¿Qué sostiene el determinismo lingüístico?|Que las lenguas son iguales|Que el lenguaje limita lo que podemos pensar|Que el pensamiento crea las lenguas|Que no hay relación|Es la versión más radical del debate.
+Q|inference|a|¿Cuál es la situación actual de esta teoría radical?|Pocos investigadores la defienden|Es la teoría dominante|Se ha demostrado|Es nueva|El autor lo afirma al presentarla.
+Q|mcq_detail|c|¿Qué se ha demostrado sobre los colores?|Que no hay diferencias|Que todos los percibimos igual|Que los hablantes con más términos discriminan más rápido los tonos cercanos, sin que otros no los perciban|Que no existen los colores|El texto aclara que el efecto observado es sutil y no total.
+Q|inference|b|¿Qué papel tiene el lenguaje, según la evidencia?|Determina el pensamiento|Orienta la atención hacia ciertos aspectos de la realidad|Es irrelevante|Limita la percepción|Se habla de efectos sutiles.
+Q|mcq_detail|a|¿Qué ejemplo se da de lenguas que obligan a especificar rasgos?|El género de los objetos o la fuente de la información|El tiempo del verbo|La conjugación|La cantidad|Estas lenguas desarrollarían sensibilidades particulares.
+Q|attitude|c|¿Qué dice el autor sobre la magnitud de estos efectos?|Es enorme|Es nula|Sigue siendo objeto de discusión y algunos resultados no se han replicado|Es indiscutible|El autor se muestra prudente ante la magnitud de los efectos.
+Q|mcq_detail|b|¿Cómo describe el autor la relación entre lenguaje y pensamiento?|Unilateral|Bidireccional y compleja|Inexistente|Obvia|Es la conclusión del ensayo.
+Q|vocab_in_context|a|En el texto, «sutiles» significa...|Poco evidentes, delicados|Enormes|Falsos|Rápidos|Sutil es lo que apenas se nota.
+Q|vocab_in_context|c|¿Qué significa «moldea» en el último párrafo?|Rompe|Copia|Da forma gradualmente|Elimina|Moldear es dar forma a algo.
+Q|author_purpose|b|¿Cuál es el propósito del autor?|Defender una teoría radical|Exponer con prudencia el estado de un debate científico|Criticar a los lingüistas|Enseñar idiomas|El texto es expositivo y matizado.
+Q|attitude|a|¿Qué actitud recomienda ante las conclusiones sobre el tema?|Prudencia|Entusiasmo ciego|Rechazo|Indiferencia|Cierra con una nota de cautela.
+Q|main_idea|c|¿Cuál es la idea principal?|El lenguaje determina el pensamiento|El lenguaje no tiene efecto|El lenguaje influye sin determinar, en una relación compleja|El pensamiento es independiente|La respuesta correcta sintetiza el contenido de todos los párrafos.

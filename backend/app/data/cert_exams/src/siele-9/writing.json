@@ -1,0 +1,32 @@
+{
+ "tasks": [
+  {
+   "prompt": "Tarea 1. Usted trabaja en una oficina y quiere pedir un día libre. Escriba un correo electrónico a su jefa. En el correo: pida el día libre y diga cuál; explique el motivo; proponga cómo resolverá su trabajo ese día. Número de palabras: entre 100 y 120.",
+   "data": null,
+   "min_words": 100,
+   "minutes": 25,
+   "rubric": [
+    "Utiliza saludo y despedida adecuados",
+    "Responde a los tres puntos de la tarea",
+    "Escribe frases claras y bien conectadas",
+    "Usa vocabulario adecuado al tema",
+    "Respeta la extensión pedida"
+   ],
+   "model": "Asunto: Solicitud de un día libre\n\nEstimada Sra. Ortiz:\n\nLe escribo para solicitarle un día libre el próximo viernes, día 22. Sé que es un día con bastante trabajo, pero me gustaría pedírselo con la antelación suficiente.\n\nEl motivo es que mi hermana se casa ese día en otra ciudad y debo viajar el jueves por la tarde. Se trata de un acontecimiento familiar muy importante para mí.\n\nPara no dejar trabajo pendiente, terminaré el informe de ventas antes del jueves y le dejaré preparados los documentos urgentes. Además, mi compañero Álvaro se ha ofrecido a atender cualquier consulta durante mi ausencia.\n\nLe agradezco de antemano su comprensión.\n\nAtentamente,\nClaudia Reyes"
+  },
+  {
+   "prompt": "Tarea 2. Escriba un artículo para un blog sobre un lugar de su ciudad o país que recomienda visitar. Describa el lugar, diga qué se puede hacer allí y explique por qué lo recomienda. Número de palabras: entre 120 y 150.",
+   "data": null,
+   "min_words": 120,
+   "minutes": 25,
+   "rubric": [
+    "Describe el lugar con claridad",
+    "Explica qué se puede hacer y por qué lo recomienda",
+    "Organiza el texto en párrafos con conectores",
+    "Usa vocabulario variado",
+    "Respeta la extensión pedida"
+   ],
+   "model": "Un rincón que no debes perderte\n\nSi algún día visitas mi país, te recomiendo que dediques una jornada a conocer el valle de Göreme, en Capadocia. Se trata de una región de paisajes únicos, con formaciones rocosas en forma de chimeneas y casas excavadas en la piedra que parecen sacadas de un cuento.\n\nAllí puedes hacer muchas cosas. Por la mañana, lo mejor es subir en globo aerostático para ver el amanecer sobre el valle. Después, puedes pasear por los senderos, visitar las iglesias rupestres con sus frescos antiguos y probar la cocina local, como el kebab de olla.\n\nLo recomiendo porque combina naturaleza, historia y gastronomía en un solo lugar, y porque la gente es muy acogedora. Es un destino que, una vez visitado, nunca se olvida."
+  }
+ ]
+}
