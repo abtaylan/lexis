@@ -1,132 +1,61 @@
 // src/components/LevelGoalCard.tsx
 //
-// Kullanıcı isteği (3 Kasım 2026): Ana sayfada "ana seviye durumumuz ->
-// ulaşmak istediğimiz seviye" arasında yüzdesel bir ilerleme göstergesi.
-// Veri: GET/PATCH /me/level-goal (bkz. backend/app/services/
-// level_goal_service.py). StudyProgramCard ile AYNI görsel dil
-// (Card/Bar/pillBtn deseni, bkz. o dosya) — web/src/components/study/
-// LevelGoalCard.tsx ile aynı mantık, RN'e uyarlanmış.
+// "Hedefine Giden Yol" karti (27 Aralik 2026 yeniden tasarim): kapali halde
+// yalnizca yuzde, egilim cizgisi ve seviye seridi; dokununca dort olcut ve
+// sonraki adim acilir. Veri: GET/PATCH /me/level-goal. Web ikizi:
+// web/src/components/study/LevelGoalCard.tsx.
 import React, { useState } from 'react';
 import { Pressable, StyleSheet, Text, View } from 'react-native';
+import { router } from 'expo-router';
+import Svg, { Circle, Polyline } from 'react-native-svg';
+import { ChevronDown, ChevronUp } from 'lucide-react-native';
 import type { Locale } from '@/i18n/locales';
 import type { LevelGoal } from '@/api/levelGoal';
 import { useThemeColors } from '@/hooks/useThemeColors';
 import { radius, spacing } from '@/constants/theme';
 import { Card } from '@/components/ui/Card';
 import { Bar } from '@/components/StudyProgramCard';
+import { LEVEL_GOAL_STRINGS, fillTpl } from '@/components/levelGoalStrings';
 
 type ThemeColors = ReturnType<typeof useThemeColors>;
 
 const CEFR_ORDER = ['a1', 'a2', 'b1', 'b2', 'c1', 'c2'];
+const CHART_W = 130;
+const CHART_H = 46;
 
-type Strings = {
-  title: string;
-  subtitle: string;
-  stepsTpl: string;
-  examLabel: string;
-  gameLabel: string;
-  programLabel: string;
-  changeTarget: string;
-  needsTargetTitle: string;
-  needsTargetDesc: string;
-  setCta: string;
-  saving: string;
-  reachedTpl: string;
-};
-
-const STRINGS: Partial<Record<Locale, Strings>> = {
-  tr: {
-    title: 'Hedefine Giden Yol',
-    subtitle: 'Haftalık sınavlar, oyun puanları ve çalışma programına göre',
-    stepsTpl: '{done}/{total} kademe geçildi',
-    examLabel: 'Seviye sınavı',
-    gameLabel: 'Oyun puanları',
-    programLabel: 'Çalışma programı',
-    changeTarget: 'Hedefi değiştir',
-    needsTargetTitle: 'Bir hedef seviye belirle',
-    needsTargetDesc: 'Ulaşmak istediğin seviyeyi seç, ilerlemeni yüzdesel olarak takip edelim.',
-    setCta: 'Hedefi Belirle',
-    saving: 'Kaydediliyor…',
-    reachedTpl: 'Hedefine ulaştın! 🎉',
-  },
-  en: {
-    title: 'Road to Your Goal',
-    subtitle: 'Based on weekly exams, game scores and your study program',
-    stepsTpl: '{done}/{total} levels climbed',
-    examLabel: 'Level exam',
-    gameLabel: 'Game scores',
-    programLabel: 'Study program',
-    changeTarget: 'Change goal',
-    needsTargetTitle: 'Set a goal level',
-    needsTargetDesc: 'Pick the level you want to reach and we’ll track your progress as a percentage.',
-    setCta: 'Set Goal',
-    saving: 'Saving…',
-    reachedTpl: 'You reached your goal! 🎉',
-  },
-  nl: {
-    title: 'Op weg naar je doel',
-    subtitle: 'Gebaseerd op wekelijkse examens, spelscores en je studieschema',
-    stepsTpl: '{done}/{total} niveaus beklommen',
-    examLabel: 'Niveautest',
-    gameLabel: 'Spelscores',
-    programLabel: 'Studieschema',
-    changeTarget: 'Doel wijzigen',
-    needsTargetTitle: 'Stel een doelniveau in',
-    needsTargetDesc: 'Kies het niveau dat je wilt bereiken en we volgen je voortgang als percentage.',
-    setCta: 'Doel instellen',
-    saving: 'Opslaan…',
-    reachedTpl: 'Je hebt je doel bereikt! 🎉',
-  },
-  ko: {
-    title: '목표까지의 여정',
-    subtitle: '주간 시험, 게임 점수, 학습 프로그램을 바탕으로 합니다',
-    stepsTpl: '{done}/{total}개 레벨 달성',
-    examLabel: '레벨 시험',
-    gameLabel: '게임 점수',
-    programLabel: '학습 프로그램',
-    changeTarget: '목표 변경',
-    needsTargetTitle: '목표 레벨 설정',
-    needsTargetDesc: '도달하고 싶은 레벨을 고르면 진행률을 퍼센트로 추적해 드립니다.',
-    setCta: '목표 설정',
-    saving: '저장 중…',
-    reachedTpl: '목표를 달성했어요! 🎉',
-  },
-  zh: {
-    title: '通往目标之路',
-    subtitle: '基于每周考试、游戏得分和你的学习计划',
-    stepsTpl: '已攀登 {done}/{total} 个等级',
-    examLabel: '等级考试',
-    gameLabel: '游戏得分',
-    programLabel: '学习计划',
-    changeTarget: '更改目标',
-    needsTargetTitle: '设定目标等级',
-    needsTargetDesc: '选择你想达到的等级，我们会以百分比跟踪你的进度。',
-    setCta: '设定目标',
-    saving: '保存中…',
-    reachedTpl: '你达成目标了！🎉',
-  },
-};
-
-const CEFR_NAMES: Partial<Record<Locale, Record<string, string>>> = {
-  tr: { a1: 'Başlangıç', a2: 'Temel', b1: 'Orta', b2: 'Orta-Üstü', c1: 'İleri', c2: 'Uzman' },
-  en: { a1: 'Beginner', a2: 'Elementary', b1: 'Intermediate', b2: 'Upper-Int.', c1: 'Advanced', c2: 'Proficient' },
-  nl: { a1: 'Beginner', a2: 'Basisniveau', b1: 'Gemiddeld', b2: 'Hoger gem.', c1: 'Gevorderd', c2: 'Vloeiend' },
-  ko: { a1: '입문', a2: '초급', b1: '중급', b2: '중상급', c1: '고급', c2: '능숙' },
-  zh: { a1: '入门', a2: '初级', b1: '中级', b2: '中高级', c1: '高级', c2: '精通' },
-};
-
-function fill(tpl: string, vars: Record<string, string | number>): string {
-  return Object.entries(vars).reduce((acc, [k, v]) => acc.replace(`{${k}}`, String(v)), tpl);
+function TrendLine({ values, color }: { values: number[]; color: string }) {
+  if (values.length < 2) return null;
+  const min = Math.min(...values);
+  const span = Math.max(10, Math.max(...values) - min);
+  const points = values.map((v, i) => ({
+    x: 4 + (i * (CHART_W - 8)) / (values.length - 1),
+    y: CHART_H - 4 - ((v - min) / span) * (CHART_H - 8),
+  }));
+  const last = points[points.length - 1];
+  return (
+    <Svg width={CHART_W} height={CHART_H}>
+      <Polyline
+        points={points.map((p) => `${p.x},${p.y}`).join(' ')}
+        fill="none"
+        stroke={color}
+        strokeWidth={2.5}
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      />
+      <Circle cx={last.x} cy={last.y} r={3.5} fill={color} />
+    </Svg>
+  );
 }
 
-function MiniRow({ label, pct, color, c }: { label: string; pct: number; color: string; c: ThemeColors }) {
+function MetricRow({ label, pct, detail, color, c }: { label: string; pct: number | null; detail: string; color: string; c: ThemeColors }) {
   return (
-    <View style={{ marginTop: spacing.xs }}>
-      <View style={{ flexDirection: 'row', justifyContent: 'space-between', marginBottom: 4 }}>
-        <Text style={{ fontSize: 11, color: c.textMuted }}>{label}</Text>
-        <Text style={{ fontSize: 11, color: c.textMuted }}>%{pct}</Text>
+    <View style={[styles.metric, { borderTopColor: c.border }]}>
+      <View style={styles.between}>
+        <Text style={{ fontSize: 13, fontWeight: '600', color: c.text }}>{label}</Text>
+        <Text style={{ fontSize: 13, fontWeight: '600', color: c.text }}>{pct === null ? '—' : `%${pct}`}</Text>
       </View>
-      <Bar value={pct} max={100} color={color} c={c} />
+      <Bar value={pct ?? 0} max={100} color={color} c={c} />
+      <Text style={{ fontSize: 12, color: c.textMuted }}>{detail}</Text>
     </View>
   );
 }
@@ -143,11 +72,11 @@ export function LevelGoalCard({
   settingTarget?: boolean;
 }) {
   const c = useThemeColors();
-  const s = STRINGS[locale] ?? STRINGS.tr!;
-  const names = CEFR_NAMES[locale] ?? CEFR_NAMES.tr!;
+  const s = LEVEL_GOAL_STRINGS[locale] ?? LEVEL_GOAL_STRINGS.en;
   const currentIdx = goal.current_level ? CEFR_ORDER.indexOf(goal.current_level) : -1;
   const [picked, setPicked] = useState(goal.target_level ?? goal.suggested_target_level ?? '');
   const [showPicker, setShowPicker] = useState(false);
+  const [open, setOpen] = useState(false);
 
   if (!goal.available) return null;
 
@@ -155,8 +84,8 @@ export function LevelGoalCard({
     const options = CEFR_ORDER.filter((_, i) => i > currentIdx);
     return (
       <Card style={{ marginTop: spacing.sm }}>
-        <Text style={{ fontSize: 15, fontWeight: '700', color: c.text }}>{s.needsTargetTitle}</Text>
-        <Text style={{ fontSize: 12, color: c.textMuted, marginTop: 2 }}>{s.needsTargetDesc}</Text>
+        <Text style={{ fontSize: 15, fontWeight: '700', color: c.text }}>{s.needsTitle}</Text>
+        <Text style={{ fontSize: 12, color: c.textMuted, marginTop: 2 }}>{s.needsDesc}</Text>
         <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: spacing.xs, marginTop: spacing.sm }}>
           {options.map((lvl) => (
             <Pressable
@@ -167,9 +96,7 @@ export function LevelGoalCard({
                 { borderColor: picked === lvl ? c.primary : c.border, backgroundColor: picked === lvl ? c.primarySoft : 'transparent' },
               ]}
             >
-              <Text style={{ fontSize: 12, fontWeight: '700', color: picked === lvl ? c.primary : c.text }}>
-                {lvl.toUpperCase()} · {names[lvl]}
-              </Text>
+              <Text style={{ fontSize: 13, fontWeight: '700', color: picked === lvl ? c.primary : c.text }}>{lvl.toUpperCase()}</Text>
             </Pressable>
           ))}
         </View>
@@ -181,9 +108,9 @@ export function LevelGoalCard({
               setShowPicker(false);
             }
           }}
-          style={[styles.setCta, { backgroundColor: c.primary, opacity: !picked || settingTarget ? 0.5 : 1 }]}
+          style={[styles.cta, { backgroundColor: c.primary, opacity: !picked || settingTarget ? 0.5 : 1 }]}
         >
-          <Text style={{ color: '#fff', fontSize: 13, fontWeight: '700' }}>{settingTarget ? s.saving : s.setCta}</Text>
+          <Text style={styles.ctaText}>{settingTarget ? s.saving : s.setCta}</Text>
         </Pressable>
       </Card>
     );
@@ -191,50 +118,169 @@ export function LevelGoalCard({
 
   const percent = goal.percent ?? 0;
   const reached = percent >= 100;
-  const b = goal.breakdown;
+  const p = goal.progress;
+  const stale = p?.status === 'stale';
+  const faded = stale || p?.status === 'fading';
+  const accent = reached ? c.success : faded ? c.warning : c.primary;
+  const goalLevel = (goal.next_level ?? goal.target_level ?? '').toUpperCase();
+
+  const chip = !p
+    ? null
+    : stale
+      ? s.verify
+      : p.status === 'fading'
+        ? fillTpl(s.away, { n: p.days_inactive ?? 0 })
+        : p.status === 'new'
+          ? s.isNew
+          : s.fresh;
+
+  const startIdx = Math.max(0, CEFR_ORDER.indexOf(goal.placement_level ?? goal.current_level ?? 'a1'));
+  const targetIdx = CEFR_ORDER.indexOf(goal.target_level ?? 'c2');
+  const levels = CEFR_ORDER.slice(Math.min(startIdx, currentIdx), Math.max(targetIdx, currentIdx) + 1);
+
+  const goStep = () => {
+    if (p && !stale && p.accuracy.more_needed === 0 && p.vocab.due > 0) router.push('/(app)/flashcards');
+    else router.push({ pathname: '/(app)/game', params: { mode: 'multiple_choice' } });
+  };
+  const ctaLabel = !p
+    ? s.ctaPractice
+    : stale
+      ? s.ctaVerify
+      : p.accuracy.more_needed > 0
+        ? fillTpl(s.ctaSolve, { n: p.accuracy.more_needed })
+        : p.vocab.due > 0
+          ? s.ctaReview
+          : s.ctaPractice;
 
   return (
     <Card style={{ marginTop: spacing.sm }}>
-      <View style={{ flexDirection: 'row', alignItems: 'flex-start', justifyContent: 'space-between', gap: spacing.sm }}>
-        <View style={{ flex: 1 }}>
-          <Text style={{ fontSize: 15, fontWeight: '700', color: c.text }}>{s.title}</Text>
-          <Text style={{ fontSize: 12, color: c.textMuted, marginTop: 2 }}>{s.subtitle}</Text>
+      <Pressable
+        onPress={() => setOpen((v) => !v)}
+        accessibilityRole="button"
+        accessibilityState={{ expanded: open }}
+        accessibilityHint={open ? s.hide : s.show}
+        style={{ gap: spacing.sm }}
+      >
+        <View style={styles.between}>
+          <Text style={{ flex: 1, fontSize: 15, fontWeight: '700', color: c.text }}>{fillTpl(s.title, { level: goalLevel })}</Text>
+          {!!chip && (
+            <View style={[styles.statusChip, { backgroundColor: faded ? c.warningSoft : c.primarySoft }]}>
+              <Text style={{ fontSize: 11, fontWeight: '700', color: faded ? c.warning : c.primary }}>{chip}</Text>
+            </View>
+          )}
+          {open ? <ChevronUp size={20} color={c.textMuted} /> : <ChevronDown size={20} color={c.textMuted} />}
         </View>
-        <Text style={{ fontSize: 20, fontWeight: '800', color: reached ? c.success : c.primary }}>%{percent}</Text>
-      </View>
 
-      <View style={{ flexDirection: 'row', alignItems: 'center', gap: spacing.sm, marginTop: spacing.sm }}>
-        <View style={[styles.levelBadge, { backgroundColor: c.primarySoft }]}>
-          <Text style={{ fontSize: 11, fontWeight: '700', color: c.primary }}>{goal.current_level?.toUpperCase()}</Text>
+        <View style={[styles.between, { alignItems: 'flex-end' }]}>
+          <View style={{ flex: 1 }}>
+            <Text style={{ fontSize: 40, fontWeight: '800', color: c.text }}>%{percent}</Text>
+            {reached ? (
+              <Text style={{ fontSize: 12, color: c.success }}>{s.reached}</Text>
+            ) : (
+              !!p && (
+                <Text style={{ fontSize: 12, color: p.delta_7d < 0 ? c.warning : c.textMuted }}>
+                  {fillTpl(s.delta, { d: p.delta_7d > 0 ? `+${p.delta_7d}` : p.delta_7d })}
+                </Text>
+              )
+            )}
+          </View>
+          {!!p && <TrendLine values={p.trend} color={accent} />}
         </View>
-        <View style={{ flex: 1 }}>
-          <Bar value={percent} max={100} color={reached ? c.success : c.primary} c={c} />
-        </View>
-        <View style={[styles.levelBadge, { backgroundColor: c.warningSoft }]}>
-          <Text style={{ fontSize: 11, fontWeight: '700', color: c.warning }}>{goal.target_level?.toUpperCase()}</Text>
-        </View>
-      </View>
-      <Text style={{ fontSize: 12, color: c.textMuted, marginTop: 6 }}>
-        {reached ? s.reachedTpl : fill(s.stepsTpl, { done: goal.completed_steps ?? 0, total: goal.total_steps ?? 1 })}
-      </Text>
 
-      {!!b && !reached && (
-        <View style={{ marginTop: spacing.xs }}>
-          <MiniRow label={s.examLabel} pct={b.exam_accuracy_pct} color={c.primary} c={c} />
-          <MiniRow label={s.gameLabel} pct={b.game_score_pct} color={c.warning} c={c} />
-          <MiniRow label={s.programLabel} pct={b.study_program_pct} color={c.success} c={c} />
+        <View>
+          <View style={{ flexDirection: 'row', gap: 3 }}>
+            {levels.map((lvl) => {
+              const i = CEFR_ORDER.indexOf(lvl);
+              const fillPct = i <= currentIdx ? 100 : i === currentIdx + 1 ? percent : 0;
+              return (
+                <View key={lvl} style={{ flex: 1, height: 6, borderRadius: 3, backgroundColor: c.border, overflow: 'hidden' }}>
+                  <View style={{ width: `${fillPct}%`, height: '100%', backgroundColor: accent }} />
+                </View>
+              );
+            })}
+          </View>
+          <View style={{ flexDirection: 'row', gap: 3, marginTop: 6 }}>
+            {levels.map((lvl) => (
+              <Text
+                key={lvl}
+                numberOfLines={1}
+                style={{ flex: 1, fontSize: 11, color: lvl === goal.current_level ? c.text : c.textMuted, fontWeight: lvl === goal.current_level ? '800' : '400' }}
+              >
+                {lvl === goal.target_level ? `${lvl.toUpperCase()} ${s.goal}` : lvl.toUpperCase()}
+              </Text>
+            ))}
+          </View>
+        </View>
+      </Pressable>
+
+      {open && (
+        <View style={{ marginTop: spacing.sm }}>
+          {stale && (
+            <View style={[styles.note, { backgroundColor: c.warningSoft }]}>
+              <Text style={{ fontSize: 13, color: c.warning }}>{s.staleNote}</Text>
+            </View>
+          )}
+          {!!p && (
+            <>
+              <MetricRow
+                label={s.vocab}
+                pct={p.vocab.pct}
+                detail={p.vocab.due > 0 ? fillTpl(s.due, { n: p.vocab.due }) : fillTpl(s.vocabDetail, { known: p.vocab.known, required: p.vocab.required })}
+                color={accent}
+                c={c}
+              />
+              <MetricRow
+                label={s.accuracy}
+                pct={p.accuracy.pct}
+                detail={[
+                  fillTpl(s.accDetail, { correct: p.accuracy.correct, total: p.accuracy.total }),
+                  stale && p.accuracy.last_answer_days !== null
+                    ? fillTpl(s.lastAnswer, { n: p.accuracy.last_answer_days })
+                    : p.accuracy.more_needed > 0
+                      ? fillTpl(s.more, { n: p.accuracy.more_needed })
+                      : '',
+                ]
+                  .filter(Boolean)
+                  .join(' · ')}
+                color={accent}
+                c={c}
+              />
+              <MetricRow
+                label={s.consistency}
+                pct={p.consistency.pct}
+                detail={fillTpl(s.consDetail, { n: p.consistency.active_days, window: p.consistency.window })}
+                color={accent}
+                c={c}
+              />
+              <MetricRow
+                label={s.program}
+                pct={p.program ? p.program.pct : null}
+                detail={p.program ? fillTpl(s.progDetail, { done: p.program.done, due: p.program.due }) : s.noProgram}
+                color={accent}
+                c={c}
+              />
+            </>
+          )}
+          {!reached && (
+            <Pressable onPress={goStep} style={[styles.cta, { backgroundColor: c.primary }]}>
+              <Text style={styles.ctaText}>{ctaLabel}</Text>
+            </Pressable>
+          )}
+          <Pressable onPress={() => setShowPicker(true)} style={{ marginTop: spacing.sm, paddingVertical: 4 }}>
+            <Text style={{ fontSize: 12, fontWeight: '600', color: c.textMuted, textAlign: 'center' }}>{s.changeTarget}</Text>
+          </Pressable>
         </View>
       )}
-
-      <Pressable onPress={() => setShowPicker(true)} style={{ marginTop: spacing.sm }}>
-        <Text style={{ fontSize: 11, fontWeight: '600', color: c.textMuted }}>{s.changeTarget}</Text>
-      </Pressable>
     </Card>
   );
 }
 
 const styles = StyleSheet.create({
-  levelBadge: { borderRadius: 999, paddingHorizontal: spacing.sm, paddingVertical: 4 },
-  levelChip: { borderWidth: 1, borderRadius: radius.sm, paddingHorizontal: spacing.sm, paddingVertical: 6 },
-  setCta: { marginTop: spacing.sm, borderRadius: radius.md, paddingVertical: 10, alignItems: 'center' },
+  between: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', gap: spacing.sm },
+  statusChip: { borderRadius: radius.sm, paddingHorizontal: spacing.sm, paddingVertical: 3 },
+  metric: { borderTopWidth: StyleSheet.hairlineWidth, paddingVertical: 10, gap: 6 },
+  note: { borderRadius: radius.md, padding: spacing.sm, marginBottom: spacing.sm },
+  levelChip: { borderWidth: 1, borderRadius: radius.sm, paddingHorizontal: spacing.md, paddingVertical: 8 },
+  cta: { marginTop: spacing.sm, borderRadius: radius.md, paddingVertical: 12, alignItems: 'center' },
+  ctaText: { color: '#fff', fontSize: 14, fontWeight: '700' },
 });

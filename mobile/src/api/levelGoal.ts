@@ -14,6 +14,18 @@ export interface LevelGoalBreakdown {
   study_program_topics_total: number | null;
 }
 
+export interface LevelGoalProgress {
+  percent: number;
+  status: 'new' | 'fresh' | 'fading' | 'stale';
+  days_inactive: number | null;
+  delta_7d: number;
+  trend: number[];
+  vocab: { pct: number; known: number; required: number; due: number };
+  accuracy: { pct: number; correct: number; total: number; more_needed: number; last_answer_days: number | null };
+  consistency: { pct: number; active_days: number; window: number };
+  program: { pct: number; done: number; due: number } | null;
+}
+
 export interface LevelGoal {
   available: boolean;
   reason?: 'no_placement';
@@ -29,6 +41,8 @@ export interface LevelGoal {
   completed_steps?: number;
   total_steps?: number;
   breakdown?: LevelGoalBreakdown;
+  next_level?: string | null;
+  progress?: LevelGoalProgress;
 }
 
 export const levelGoalApi = {

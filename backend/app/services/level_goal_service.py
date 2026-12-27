@@ -14,20 +14,8 @@ kademe farkidir. current_level (level_assessment_service.py tarafindan
 periyodik olarak guncellenen "su anki" seviye) placement'tan kac kademe
 yukseldigini gosterir -- bunlar TAMAMLANMIS adimlardir.
 
-Mevcut kademe icindeki (henuz bir ust kademeye GECMEMIS) ilerleme ise uc
-sinyalin agirlikli ortalamasi:
-  - %50 "seviye sinavi" bilesen: level_assessment_service'in bir ust
-    kademeye gecirmek icin zaten kullandigi AYNI dogruluk olcumu
-    (_band_accuracy) -- kullanicinin su anki CEFR bandinda cozdugu
-    sorularin dogruluk orani, bir ust kademeye gecis esigine (
-    UPGRADE_ACCURACY_THRESHOLD) orantilanir. Bu, "haftalik seviye
-    sinavlari"nin karsiligi: ayni rolling-pencere mekanizmasi hem
-    seviyeyi hem bu yuzdeyi besliyor.
-  - %25 "oyun puanlari" bilesen: son 30 gunde oyunlardan (game_* XP
-    kaynaklari) kazanilan toplam XP, sabit bir hedefe (GAME_XP_30D_TARGET)
-    orantilanir.
-  - %25 "calisma programi" bilesen: bu haftanin rolling calisma programinda
-    (study_program_service.py) tamamlanan odak konu orani.
+Yuzde artik BIR SONRAKI seviyeye hazirligi gosterir (27 Aralik 2026); hesap
+ve zamanla solma kurallari level_progress.py dosyasinda.
 
 Her iki ana durum da (henuz hedef secilmemis / henuz hic seviye tespit
 sinavi yapilmamis) "available/needs_target" bayraklariyla ayirt edilir --
@@ -41,14 +29,8 @@ from datetime import UTC, datetime, timedelta
 from typing import Any
 
 from app.core.database import supabase_admin
-from app.services import study_program_service as sps
-from app.services.level_assessment_service import (
-    LEVEL_TO_BAND,
-    REASSESS_WINDOW_DAYS,
-    ROLLING_WINDOW_ATTEMPTS,
-    UPGRADE_ACCURACY_THRESHOLD,
-    _band_accuracy,
-)
+from app.services import level_progress
+from app.services.level_assessment_service import LEVEL_TO_BAND
 
 CEFR_LEVEL_ORDER: list[str] = ["a1", "a2", "b1", "b2", "c1", "c2"]
 CEFR_LEVEL_NAMES_TR: dict[str, str] = {
@@ -56,20 +38,9 @@ CEFR_LEVEL_NAMES_TR: dict[str, str] = {
     "c1": "İleri", "c2": "Uzman",
 }
 
-# Son 30 gunde "iyi bir tempo" sayilacak oyun XP'si -- gunluk ~30 XP
-# (ortalama bir oyun cevabi 3-9 XP arasinda, bkz. xp_service.py::XP_AMOUNTS
-# -- gunde birkac oyun oturumuna karsilik gelir). Bu, bir "basari esigi"
-# degil, sadece yuzde bilesenini 0-100 araligina olceklemek icin bir
-# referans nokta -- asilirsa %100'de sinirlanir.
+# Eski uygulama surumlerindeki kartin "Oyun puanlari" satiri icin.
 GAME_XP_30D_TARGET = 900
 GAME_SCORE_LOOKBACK_DAYS = 30
-
-# Bilesen agirliklari (toplami 1.0) -- kullanicinin sirali verdigi onem
-# (haftalik seviye sinavlari, oyun puanlari, calisma programi) burada da
-# korunuyor: sinav bileseni en agirlikli.
-WEIGHT_EXAM = 0.50
-WEIGHT_GAME = 0.25
-WEIGHT_PROGRAM = 0.25
 
 
 def _idx(level: str) -> int:
@@ -117,59 +88,6 @@ def _game_score_component(user_id: str) -> tuple[float, int]:
     return ratio, game_xp
 
 
-def _study_program_component(user_id: str, learning_lang: str) -> tuple[float, dict[str, Any] | None]:
-    """Calisma programi bileseni.
-
-    3 Kasim 2026 kullanici geri bildirimi: kullanici artik kendi uyguladigi
-    kapsamli YOKDIL programini (study_roadmap_weeks -- Takvim + Program
-    Haritasi) kullaniyor ve o programdaki gunleri "Yapildi" isaretliyor,
-    ama bu bilesen hala eski, ayri/otomatik "rolling" odak-konu sistemini
-    (study_program_service.py) kullandigi icin kullanicinin gercek
-    ilerlemesini yansitmiyordu (0% takilip kaliyordu). Artik ONCELIKLE
-    study_roadmap_weeks'teki (varsa) gercek-tarihli gunlerin
-    schedule_day_completions'a gore tamamlanma oranini kullaniyoruz; roadmap
-    hic kurulmamissa (kullanici hala sadece eski rolling sisteme
-    guveniyorsa) eski sps bilesenine geri dusuyoruz."""
-    roadmap_rows = (
-        supabase_admin.table("study_roadmap_weeks")
-        .select("schedule_items")
-        .eq("user_id", user_id)
-        .execute()
-        .data
-    ) or []
-    if roadmap_rows:
-        planned_dates: set[str] = set()
-        for w in roadmap_rows:
-            for item in w.get("schedule_items") or []:
-                d = item.get("date")
-                if d:
-                    planned_dates.add(d)
-        if planned_dates:
-            completion_rows = (
-                supabase_admin.table("schedule_day_completions")
-                .select("date, is_done")
-                .eq("user_id", user_id)
-                .execute()
-                .data
-            ) or []
-            done_dates = {c["date"] for c in completion_rows if c.get("is_done")}
-            total = len(planned_dates)
-            completed = len(planned_dates & done_dates)
-            ratio = (completed / total) if total else 0.0
-            return ratio, {"completed_topics": completed, "focus_topics": [None] * total}
-
-    try:
-        program = sps.get_or_create_program(user_id, learning_lang)
-        progress = sps.build_progress(user_id, learning_lang, program)
-    except Exception as e:  # odak konu uretilemedi (ornegin icerik yoksa) -- sessizce 0
-        print(f"LEVEL_GOAL_STUDY_PROGRAM_SKIP: {e}")
-        return 0.0, None
-    total = len(progress.get("focus_topics") or [])
-    completed = progress.get("completed_topics") or 0
-    ratio = (completed / total) if total else 0.0
-    return ratio, progress
-
-
 def get_level_goal(user_id: str, learning_lang: str) -> dict[str, Any]:
     row = _learning_lang_row(user_id, learning_lang)
     placement = (row or {}).get("placement_level")
@@ -198,38 +116,13 @@ def get_level_goal(user_id: str, learning_lang: str) -> dict[str, Any]:
     base_idx = _idx(placement)
     current_idx = _idx(current)
     target_idx = _idx(target)
+    reached = target_idx <= current_idx
+    total_steps = max(1, target_idx - base_idx)
+    completed_steps = total_steps if reached else max(0, current_idx - base_idx)
 
-    band_ratio = 0.0
-    band_attempts = 0
-    game_ratio = 0.0
-    game_xp = 0
-    program_ratio = 0.0
-    program_progress = None
-
-    if target_idx <= current_idx:
-        # Hedefe zaten ulasilmis (ya da gecilmis) -- %100, ama bilesenler
-        # yine de merak icin hesaplanip donduruluyor.
-        percent = 100
-        completed_steps = total_steps = max(1, target_idx - base_idx)
-    else:
-        total_steps = target_idx - base_idx
-        completed_steps = max(0, current_idx - base_idx)
-
-        band = LEVEL_TO_BAND.get(current)
-        if band:
-            correct, band_attempts = _band_accuracy(
-                user_id, learning_lang, band, REASSESS_WINDOW_DAYS, window=ROLLING_WINDOW_ATTEMPTS
-            )
-            if band_attempts:
-                band_ratio = min(1.0, (correct / band_attempts) / UPGRADE_ACCURACY_THRESHOLD)
-
-        game_ratio, game_xp = _game_score_component(user_id)
-        program_ratio, program_progress = _study_program_component(user_id, learning_lang)
-
-        partial_step = (
-            WEIGHT_EXAM * band_ratio + WEIGHT_GAME * game_ratio + WEIGHT_PROGRAM * program_ratio
-        )
-        percent = round(100 * min(1.0, (completed_steps + partial_step) / total_steps))
+    progress = level_progress.get_progress(user_id, learning_lang, LEVEL_TO_BAND.get(current))
+    _, game_xp = _game_score_component(user_id)
+    program = progress["program"]
 
     return {
         "available": True,
@@ -240,17 +133,20 @@ def get_level_goal(user_id: str, learning_lang: str) -> dict[str, Any]:
         "current_level_name": CEFR_LEVEL_NAMES_TR.get(current),
         "target_level": target,
         "target_level_name": CEFR_LEVEL_NAMES_TR.get(target),
-        "percent": percent,
+        "next_level": None if reached else CEFR_LEVEL_ORDER[current_idx + 1],
+        "percent": 100 if reached else progress["percent"],
         "completed_steps": completed_steps,
         "total_steps": total_steps,
+        "progress": progress,
+        # Eski uygulama surumleri (1.1.3 ve oncesi) bu alani okuyor.
         "breakdown": {
-            "exam_accuracy_pct": round(band_ratio * 100),
-            "exam_attempts": band_attempts,
-            "game_score_pct": round(game_ratio * 100),
+            "exam_accuracy_pct": progress["accuracy"]["pct"],
+            "exam_attempts": progress["accuracy"]["total"],
+            "game_score_pct": round(min(1.0, game_xp / GAME_XP_30D_TARGET) * 100),
             "game_xp_30d": game_xp,
-            "study_program_pct": round(program_ratio * 100),
-            "study_program_topics_completed": (program_progress or {}).get("completed_topics"),
-            "study_program_topics_total": len((program_progress or {}).get("focus_topics") or []) if program_progress else None,
+            "study_program_pct": program["pct"] if program else 0,
+            "study_program_topics_completed": program["done"] if program else None,
+            "study_program_topics_total": program["due"] if program else None,
         },
     }
 
