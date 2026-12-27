@@ -9,6 +9,7 @@ import { useQuery } from '@tanstack/react-query';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { useLocale } from '@/i18n';
 import { isExamLocale } from '@/i18n/examSoon';
+import { ttsLang } from '@/lib/gameText';
 import { ComingSoon } from '@/components/exams/ComingSoon';
 import ExamAnalysisPanel from '@/components/exams/ExamAnalysisPanel';
 import { certMockApi, type CertQuestion, type CertResult, type CertSessionPayload } from '@/api/mock';
@@ -21,6 +22,9 @@ import { Button } from '@/components/ui/Button';
 
 type Stage = 'list' | 'playing' | 'result';
 type SecKey = 'reading' | 'listening' | 'writing';
+
+// Tam denemesi olan sınavlar ve dilleri (sesli okuma dili için)
+const CERT_LANG: Record<string, string> = { ielts: 'en', toefl: 'en', goethe: 'de' };
 
 const S = {
   tr: {
@@ -88,7 +92,7 @@ function TableText({ text, color, border }: { text: string; color: string; borde
 
 function CertScreenInner() {
   const { exam: examParam } = useLocalSearchParams<{ exam?: string }>();
-  const exam = examParam === 'toefl' ? 'toefl' : 'ielts';
+  const exam = examParam && examParam in CERT_LANG ? examParam : 'ielts';
   const { locale } = useLocale();
   const t = locale === 'tr' ? S.tr : S.en;
   const c = useThemeColors();
@@ -211,7 +215,7 @@ function CertScreenInner() {
     setPlays((p) => ({ ...p, [groupKey]: (p[groupKey] ?? 0) + 1 }));
     setPlayingKey(groupKey);
     chunks.forEach((ch, i) => {
-      Speech.speak(ch, { language: 'en-GB', rate: 0.95, onDone: i === chunks.length - 1 ? () => setPlayingKey(null) : undefined, onStopped: () => setPlayingKey(null), onError: () => setPlayingKey(null) });
+      Speech.speak(ch, { language: CERT_LANG[exam] === 'en' ? 'en-GB' : ttsLang(CERT_LANG[exam]), rate: 0.95, onDone: i === chunks.length - 1 ? () => setPlayingKey(null) : undefined, onStopped: () => setPlayingKey(null), onError: () => setPlayingKey(null) });
     });
   }
 

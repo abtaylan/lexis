@@ -22,7 +22,9 @@ ALLOWED_TAGS = {
 NEED = {
     "ielts": {"reading": 40, "listening": 40, "writing": 2},
     "toefl": {"reading": 30, "listening": 30, "structure": 5, "writing": 2},
+    "goethe": {"reading": 30, "listening": 30, "writing": 2},
 }
+LANG = {"ielts": "en", "toefl": "en", "goethe": "de"}
 
 
 SKIP_SHUFFLE = {"tfng", "ynng", "matching_info", "numbers_dates"}
@@ -91,7 +93,7 @@ def build(exam: str, no: int) -> Path:
         print("HATA:\n - " + "\n - ".join(errs))
         sys.exit(1)
     out = ROOT.parent / f"{exam}-{no}.json"
-    out.write_text(json.dumps({"exam_type": exam, "lang": "en", "field": None, "mock_no": no, "source": "Lexis ozgun icerik",
+    out.write_text(json.dumps({"exam_type": exam, "lang": LANG[exam], "field": None, "mock_no": no, "source": "Lexis ozgun icerik",
                                "questions": rows}, ensure_ascii=False, indent=1), encoding="utf-8")
     dist = {}
     for r in rows:

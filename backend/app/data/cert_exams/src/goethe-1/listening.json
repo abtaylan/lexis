@@ -1,0 +1,399 @@
+{
+ "groups": [
+  {
+   "key": "l1",
+   "title": "Radiobeitrag: Der Wochenmarkt feiert Jubiläum",
+   "passage": "Moderatorin: Guten Morgen, liebe Hörerinnen und Hörer. Heute geht es um ein Jubiläum: Der Wochenmarkt auf dem Rathausplatz wird fünfzig Jahre alt. Dazu begrüße ich Herrn Köhler, den Marktleiter.\nHerr Köhler: Guten Morgen. Ja, am kommenden Samstag feiern wir mit einem kleinen Fest. Es beginnt schon um acht Uhr, wenn die ersten Stände öffnen, und dauert bis ungefähr sechzehn Uhr.\nModeratorin: Was erwartet die Besucher?\nHerr Köhler: Zuerst gibt es eine kostenlose Verkostung regionaler Produkte, zum Beispiel Käse, Brot und Honig. Um elf Uhr spielt eine Blaskapelle, und für die Kinder gibt es eine Bastelecke. Besonders stolz sind wir darauf, dass auch unser ältester Händler, Herr Albrecht, dabei ist. Er steht seit der Eröffnung jeden Samstag am selben Platz.\nModeratorin: Und wie sieht es mit dem Parkplatz aus?\nHerr Köhler: Da müssen wir leider um Verständnis bitten. Der Rathausplatz ist an diesem Tag für Autos gesperrt. Wir empfehlen, mit dem Bus oder dem Fahrrad zu kommen. Direkt neben dem Markt wird zusätzlich ein bewachter Fahrradstellplatz eingerichtet.\nModeratorin: Gibt es auch etwas zu gewinnen?\nHerr Köhler: Ja, jeder Besucher kann an einer Verlosung teilnehmen. Der Hauptpreis ist ein Einkaufskorb mit Produkten von allen Ständen im Wert von hundert Euro. Die Ziehung findet um fünfzehn Uhr statt.",
+   "qs": [
+    {
+     "q": "Wie lange dauert das Fest ungefähr?",
+     "o": [
+      "Von 8 bis 16 Uhr",
+      "Von 11 bis 15 Uhr",
+      "Von 9 bis 12 Uhr",
+      "Den ganzen Abend"
+     ],
+     "c": "a",
+     "e": "Das Fest beginnt um acht Uhr und dauert bis ungefähr sechzehn Uhr.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Was gibt es zu Beginn kostenlos?",
+     "o": [
+      "Kaffee und Kuchen",
+      "Eine Verkostung regionaler Produkte",
+      "Einen Einkaufskorb",
+      "Eine Fahrradreparatur"
+     ],
+     "c": "b",
+     "e": "Zuerst gibt es eine kostenlose Verkostung von Käse, Brot und Honig.",
+     "t": "detail"
+    },
+    {
+     "q": "Was ist das Besondere an Herrn Albrecht?",
+     "o": [
+      "Er hat den Markt gegründet.",
+      "Er spielt in der Blaskapelle.",
+      "Er verkauft seit der Eröffnung am gleichen Platz.",
+      "Er leitet die Verlosung."
+     ],
+     "c": "c",
+     "e": "Herr Albrecht steht seit der Eröffnung jeden Samstag am selben Platz.",
+     "t": "detail"
+    },
+    {
+     "q": "Was gilt für Autos am Festtag?",
+     "o": [
+      "Der Rathausplatz ist gesperrt.",
+      "Das Parken ist kostenlos.",
+      "Es gibt einen bewachten Parkplatz.",
+      "Nur Anwohner dürfen fahren."
+     ],
+     "c": "a",
+     "e": "Der Rathausplatz ist an diesem Tag für Autos gesperrt.",
+     "t": "detail"
+    },
+    {
+     "q": "Was ist der Hauptpreis der Verlosung?",
+     "o": [
+      "Ein Fahrrad",
+      "Ein Gutschein für das Rathaus",
+      "Ein Einkaufskorb mit Produkten",
+      "Eine Reise"
+     ],
+     "c": "c",
+     "e": "Der Hauptpreis ist ein Einkaufskorb mit Produkten von allen Ständen.",
+     "t": "detail"
+    },
+    {
+     "q": "Wann wird der Hauptpreis gezogen?",
+     "o": [
+      "Um elf Uhr",
+      "Um fünfzehn Uhr",
+      "Um sechzehn Uhr",
+      "Um acht Uhr"
+     ],
+     "c": "b",
+     "e": "Die Ziehung findet um fünfzehn Uhr statt.",
+     "t": "numbers_dates"
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "Gespräch: Wohnungssuche",
+   "passage": "Lena: Hallo Max, na, hast du endlich eine Wohnung gefunden?\nMax: Leider noch nicht. Gestern habe ich mir zwei angesehen. Die eine war schön, aber mit 950 Euro Warmmiete einfach zu teuer. Die andere war günstiger, aber direkt an einer lauten Hauptstraße.\nLena: Und wie lange suchst du schon?\nMax: Seit drei Monaten. Mein Vertrag läuft Ende des Monats aus, und die Vermieterin will die Wohnung selbst beziehen. Ich muss also bald etwas finden.\nLena: Hast du schon an eine Wohngemeinschaft gedacht? Ich wohne seit zwei Jahren in einer und bin sehr zufrieden. Man teilt sich die Kosten, und es ist nie langweilig.\nMax: Ehrlich gesagt hatte ich Bedenken. Ich arbeite oft bis spät und brauche abends Ruhe. Aber vielleicht sollte ich es probieren.\nLena: In unserer WG wird im nächsten Monat ein Zimmer frei. Es kostet 420 Euro inklusive Nebenkosten und liegt nur zehn Minuten von deinem Büro entfernt.\nMax: Das klingt interessant. Könnte ich mir das Zimmer mal ansehen?\nLena: Natürlich. Komm doch am Donnerstag um sieben vorbei, dann sind alle da, und du lernst meine Mitbewohner kennen.",
+   "qs": [
+    {
+     "q": "Warum hat Max die erste Wohnung nicht genommen?",
+     "o": [
+      "Sie war zu laut.",
+      "Sie war zu teuer.",
+      "Sie war zu klein.",
+      "Sie war zu weit vom Büro entfernt."
+     ],
+     "c": "b",
+     "e": "Die erste Wohnung kostete 950 Euro warm und war ihm zu teuer.",
+     "t": "detail"
+    },
+    {
+     "q": "Warum muss Max bald umziehen?",
+     "o": [
+      "Die Vermieterin will die Wohnung selbst nutzen.",
+      "Er hat seine Arbeit verloren.",
+      "Die Wohnung wird renoviert.",
+      "Er hat sich mit den Nachbarn gestritten."
+     ],
+     "c": "a",
+     "e": "Die Vermieterin will die Wohnung selbst beziehen, der Vertrag läuft Ende des Monats aus.",
+     "t": "detail"
+    },
+    {
+     "q": "Was spricht aus Lenas Sicht für eine WG?",
+     "o": [
+      "Sie ist immer ruhig.",
+      "Sie ist größer als eine Wohnung.",
+      "Man teilt die Kosten und hat Gesellschaft.",
+      "Sie liegt immer im Zentrum."
+     ],
+     "c": "c",
+     "e": "Lena sagt, man teile sich die Kosten und es sei nie langweilig.",
+     "t": "detail"
+    },
+    {
+     "q": "Was sagt Max zum Leben in einer WG?",
+     "o": [
+      "Er lehnt es grundsätzlich ab.",
+      "Er hatte Bedenken, ist aber bereit, es zu versuchen.",
+      "Er hat schon einmal in einer WG gewohnt.",
+      "Er sucht gezielt nach einer WG."
+     ],
+     "c": "b",
+     "e": "Er hatte Bedenken wegen der Ruhe, sagt aber, er sollte es vielleicht probieren.",
+     "t": "attitude"
+    },
+    {
+     "q": "Wie viel kostet das freie Zimmer?",
+     "o": [
+      "420 Euro inklusive Nebenkosten",
+      "950 Euro warm",
+      "420 Euro ohne Nebenkosten",
+      "Es steht nicht im Gespräch."
+     ],
+     "c": "a",
+     "e": "Das Zimmer kostet 420 Euro inklusive Nebenkosten.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Was vereinbaren Lena und Max?",
+     "o": [
+      "Max zieht sofort ein.",
+      "Lena schickt Max Fotos.",
+      "Max sieht sich das Zimmer am Donnerstag an.",
+      "Max ruft den Vermieter an."
+     ],
+     "c": "c",
+     "e": "Lena lädt Max für Donnerstag um sieben zur Besichtigung ein.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l3",
+   "title": "Vortrag: Warum wir träumen",
+   "passage": "Meine Damen und Herren, willkommen zu unserem Abendvortrag. Heute möchte ich über ein Phänomen sprechen, das uns alle betrifft: das Träumen. Jeder Mensch träumt jede Nacht, auch wenn er sich meist nicht daran erinnert. Die intensivsten Träume treten in der sogenannten REM-Phase auf, in der sich die Augen schnell unter den geschlossenen Lidern bewegen. In einer normalen Nacht durchläuft man diese Phase vier- bis fünfmal.\nWarum wir träumen, ist wissenschaftlich noch nicht abschließend geklärt. Eine verbreitete Theorie besagt, dass das Gehirn im Schlaf Erlebnisse des Tages sortiert und wichtige Erinnerungen von unwichtigen trennt. Eine andere Theorie sieht in Träumen eine Art Training für Gefahrensituationen: Das Gehirn spielt Bedrohungen durch und bereitet uns so darauf vor.\nInteressant sind Studien zu Menschen, denen man den REM-Schlaf gezielt entzogen hat. Sie waren am nächsten Tag deutlich gereizter und konnten sich schlechter konzentrieren. Das zeigt, wie wichtig diese Phase ist. Wer häufig schlecht schläft, sollte daher nicht nur auf die Schlafdauer, sondern auch auf die Schlafqualität achten. Dazu gehören feste Zeiten, ein dunkles Zimmer und der Verzicht auf Bildschirme vor dem Zubettgehen.",
+   "qs": [
+    {
+     "q": "Worum geht es in dem Vortrag hauptsächlich?",
+     "o": [
+      "Um Schlafstörungen und ihre Behandlung",
+      "Um Gründe und Bedeutung des Träumens",
+      "Um die Geschichte der Traumdeutung",
+      "Um die Wirkung von Medikamenten im Schlaf"
+     ],
+     "c": "b",
+     "e": "Der Vortrag erklärt, was Träumen ist, warum wir träumen und warum es wichtig ist.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Wie oft durchläuft man in einer Nacht die REM-Phase?",
+     "o": [
+      "Vier- bis fünfmal",
+      "Nur einmal",
+      "Zehnmal",
+      "Jede Stunde zweimal"
+     ],
+     "c": "a",
+     "e": "Der Sprecher sagt, man durchlaufe diese Phase in einer normalen Nacht vier- bis fünfmal.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Was besagt eine Theorie über den Zweck von Träumen?",
+     "o": [
+      "Träume zeigen die Zukunft.",
+      "Träume sind nur Zufall.",
+      "Das Gehirn sortiert Erlebnisse und Erinnerungen.",
+      "Träume ersetzen den Schlaf."
+     ],
+     "c": "c",
+     "e": "Eine Theorie sagt, das Gehirn sortiere im Schlaf Erlebnisse und trenne wichtige von unwichtigen Erinnerungen.",
+     "t": "detail"
+    },
+    {
+     "q": "Was zeigen die Studien zum entzogenen REM-Schlaf?",
+     "o": [
+      "Die Personen waren gereizter und konzentrierten sich schlechter.",
+      "Die Personen waren am nächsten Tag besonders fit.",
+      "Die Personen träumten gar nicht mehr.",
+      "Die Personen schliefen länger."
+     ],
+     "c": "a",
+     "e": "Menschen ohne REM-Schlaf waren am nächsten Tag gereizter und konnten sich schlechter konzentrieren.",
+     "t": "detail"
+    },
+    {
+     "q": "Was gehört laut Sprecher zu guter Schlafqualität?",
+     "o": [
+      "Ein warmer Raum und lange Schlafzeiten",
+      "Feste Zeiten, ein dunkler Raum und keine Bildschirme vor dem Schlafen",
+      "Viel Sport am späten Abend",
+      "Ein kurzer Mittagsschlaf"
+     ],
+     "c": "b",
+     "e": "Genannt werden feste Zeiten, ein dunkles Zimmer und Verzicht auf Bildschirme.",
+     "t": "detail"
+    },
+    {
+     "q": "Welche Einstellung hat der Sprecher zur Frage, warum wir träumen?",
+     "o": [
+      "Er ist sicher, dass alles geklärt ist.",
+      "Er hält die Frage für unwichtig.",
+      "Er sagt, dass es noch keine endgültige Antwort gibt.",
+      "Er lehnt alle Theorien ab."
+     ],
+     "c": "c",
+     "e": "Er sagt, es sei wissenschaftlich noch nicht abschließend geklärt.",
+     "t": "inference"
+    }
+   ]
+  },
+  {
+   "key": "l4",
+   "title": "Interview: Eine Bäckerin über ihren Beruf",
+   "passage": "Reporter: Frau Stein, Sie stehen jeden Morgen um drei Uhr in der Backstube. Warum tun Sie sich das an?\nFrau Stein: Ach, daran gewöhnt man sich. Ich liebe den Geruch von frischem Brot, und es ist ein ehrliches Handwerk. Man sieht am Ende des Tages, was man geschaffen hat.\nReporter: Sie führen die Bäckerei in dritter Generation. Hat sich viel verändert?\nFrau Stein: Sehr viel. Mein Großvater hat noch alles von Hand gemacht. Heute haben wir Maschinen für das Kneten, aber den Sauerteig setzen wir bis heute nach dem alten Rezept an. Das ist unser Geheimnis, und die Kunden schmecken den Unterschied.\nReporter: Wie geht es dem Handwerk insgesamt?\nFrau Stein: Schwierig. Viele kleine Bäckereien mussten schließen, weil die Supermärkte billiger sind. Und wir finden kaum noch Nachwuchs. Junge Leute scheuen die frühen Arbeitszeiten. Dabei bilden wir gut aus und zahlen anständig.\nReporter: Was würden Sie jungen Menschen raten?\nFrau Stein: Sie sollten ein Praktikum machen, bevor sie urteilen. Viele sind überrascht, wie kreativ der Beruf ist. Wir entwickeln ständig neue Sorten, zum Beispiel ein Brot mit regionalen Kräutern, das gerade sehr beliebt ist.\nReporter: Und wo sehen Sie die Bäckerei in zehn Jahren?\nFrau Stein: Hoffentlich noch an derselben Stelle. Mein Sohn macht gerade seine Meisterprüfung. Wenn alles klappt, übernimmt er in einigen Jahren.",
+   "qs": [
+    {
+     "q": "Was gefällt Frau Stein an ihrem Beruf?",
+     "o": [
+      "Das ehrliche Handwerk und das sichtbare Ergebnis",
+      "Das hohe Einkommen",
+      "Die regelmäßigen Arbeitszeiten",
+      "Die Arbeit mit modernen Maschinen"
+     ],
+     "c": "a",
+     "e": "Sie mag den Geruch von Brot und dass man am Tagesende sieht, was man geschaffen hat.",
+     "t": "detail"
+    },
+    {
+     "q": "Was ist laut Frau Stein das Geheimnis der Bäckerei?",
+     "o": [
+      "Eine besondere Maschine",
+      "Ein Rezept für Kuchen",
+      "Der Sauerteig nach altem Rezept",
+      "Ein spezielles Mehl"
+     ],
+     "c": "c",
+     "e": "Den Sauerteig setzen sie bis heute nach dem alten Rezept an.",
+     "t": "detail"
+    },
+    {
+     "q": "Warum schließen viele kleine Bäckereien?",
+     "o": [
+      "Es gibt zu wenig Mehl.",
+      "Supermärkte sind billiger und Nachwuchs fehlt.",
+      "Die Kunden essen weniger Brot.",
+      "Die Maschinen sind zu teuer."
+     ],
+     "c": "b",
+     "e": "Sie nennt die billigeren Supermärkte und den fehlenden Nachwuchs.",
+     "t": "detail"
+    },
+    {
+     "q": "Was rät Frau Stein jungen Menschen?",
+     "o": [
+      "Sofort eine Ausbildung zu beginnen",
+      "Im Supermarkt zu arbeiten",
+      "Vorher ein Praktikum zu machen",
+      "Ein eigenes Geschäft zu gründen"
+     ],
+     "c": "c",
+     "e": "Sie sollen ein Praktikum machen, bevor sie urteilen.",
+     "t": "detail"
+    },
+    {
+     "q": "Was zeigt das Beispiel mit dem Kräuterbrot?",
+     "o": [
+      "Dass der Beruf kreativ ist",
+      "Dass Kräuter teuer sind",
+      "Dass die Kunden neue Sorten ablehnen",
+      "Dass Maschinen alles übernehmen"
+     ],
+     "c": "a",
+     "e": "Es soll zeigen, dass das Handwerk kreativ ist und ständig neue Sorten entwickelt.",
+     "t": "detail"
+    },
+    {
+     "q": "Wie sieht Frau Stein die Zukunft der Bäckerei?",
+     "o": [
+      "Sie will bald verkaufen.",
+      "Ihr Sohn könnte sie später übernehmen.",
+      "Sie wird in eine andere Stadt umziehen.",
+      "Sie hört bald mit dem Backen auf."
+     ],
+     "c": "b",
+     "e": "Ihr Sohn macht die Meisterprüfung und soll später übernehmen.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l5",
+   "title": "Diskussion: Mehr Radwege in der Stadt?",
+   "passage": "Moderator: Willkommen zu unserer Diskussion. Es geht um den Ausbau von Radwegen. Frau Lorenz, Sie sind Stadtplanerin.\nFrau Lorenz: Der Ausbau ist dringend nötig. Immer mehr Menschen fahren Rad, aber die Wege sind schmal und gefährlich. Ich plane, im nächsten Jahr zehn Kilometer neue, getrennte Radwege zu bauen, damit Radfahrer nicht mehr mit Autos um Platz konkurrieren.\nModerator: Herr Dietrich, Sie vertreten den Einzelhandel.\nHerr Dietrich: Wir haben Sorge, dass Kunden wegbleiben, wenn Parkplätze verschwinden. Viele Geschäfte in der Innenstadt hängen von Autofahrern ab, besonders ältere Kunden, die nicht mit dem Rad kommen können. Wir brauchen eine Lösung, die beides berücksichtigt.\nFrau Lorenz: Studien aus anderen Städten zeigen aber, dass Geschäfte nach dem Umbau oft sogar mehr Umsatz machen, weil mehr Menschen zu Fuß oder mit dem Rad vorbeikommen und anhalten.\nHerr Dietrich: Das mag in anderen Städten stimmen. Bei uns ist der öffentliche Nahverkehr aber schlechter. Deshalb würde ich zuerst den Bus verbessern und dann über Radwege sprechen.\nModerator: Frau Lorenz, könnte man das verbinden?\nFrau Lorenz: Ja, ich bin offen für einen Kompromiss. Wir könnten zum Beispiel ein Parkhaus am Stadtrand bauen und von dort einen Shuttlebus in die Innenstadt einsetzen. Dann bleiben die Geschäfte erreichbar, und die Straßen werden sicherer.\nHerr Dietrich: Wenn die Anbindung wirklich gut ist, könnte ich mir das vorstellen.",
+   "qs": [
+    {
+     "q": "Was plant Frau Lorenz für das nächste Jahr?",
+     "o": [
+      "Zehn Kilometer neue getrennte Radwege",
+      "Ein neues Parkhaus im Zentrum",
+      "Eine Buslinie nach Süden",
+      "Ein Verbot für Autos"
+     ],
+     "c": "a",
+     "e": "Sie will im nächsten Jahr zehn Kilometer getrennte Radwege bauen.",
+     "t": "detail"
+    },
+    {
+     "q": "Wovor hat Herr Dietrich Sorge?",
+     "o": [
+      "Vor zu vielen Radfahrern",
+      "Vor dem Verlust von Kunden durch fehlende Parkplätze",
+      "Vor höheren Steuern",
+      "Vor Lärm in der Innenstadt"
+     ],
+     "c": "b",
+     "e": "Er fürchtet, dass Kunden wegbleiben, wenn Parkplätze verschwinden.",
+     "t": "detail"
+    },
+    {
+     "q": "Womit begründet Frau Lorenz ihre Position?",
+     "o": [
+      "Mit Meinungsumfragen der Händler",
+      "Mit der Erfahrung älterer Kunden",
+      "Mit Studien aus anderen Städten",
+      "Mit Plänen der Regierung"
+     ],
+     "c": "c",
+     "e": "Sie verweist auf Studien aus anderen Städten, nach denen Geschäfte oft mehr Umsatz machen.",
+     "t": "detail"
+    },
+    {
+     "q": "Was möchte Herr Dietrich zuerst verbessern?",
+     "o": [
+      "Den öffentlichen Nahverkehr",
+      "Die Radwege",
+      "Die Parkgebühren",
+      "Die Öffnungszeiten"
+     ],
+     "c": "a",
+     "e": "Er würde zuerst den Bus verbessern und dann über Radwege sprechen.",
+     "t": "detail"
+    },
+    {
+     "q": "Welchen Kompromiss schlägt Frau Lorenz vor?",
+     "o": [
+      "Radwege nur am Wochenende",
+      "Mehr Parkplätze in jeder Straße",
+      "Ein Parkhaus am Stadtrand mit Shuttlebus",
+      "Gar keine neuen Radwege"
+     ],
+     "c": "c",
+     "e": "Sie schlägt ein Parkhaus am Stadtrand mit einem Shuttlebus in die Innenstadt vor.",
+     "t": "detail"
+    },
+    {
+     "q": "Wie reagiert Herr Dietrich auf den Vorschlag?",
+     "o": [
+      "Er lehnt ihn entschieden ab.",
+      "Er kann ihn sich bei guter Anbindung vorstellen.",
+      "Er will den Vorschlag nicht diskutieren.",
+      "Er schlägt etwas völlig Neues vor."
+     ],
+     "c": "b",
+     "e": "Er sagt, wenn die Anbindung wirklich gut ist, könne er sich das vorstellen.",
+     "t": "attitude"
+    }
+   ]
+  }
+ ]
+}

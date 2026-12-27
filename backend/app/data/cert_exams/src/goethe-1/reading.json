@@ -1,0 +1,399 @@
+{
+ "groups": [
+  {
+   "key": "r1",
+   "title": "Blogbeitrag: Ein Jahr ohne Auto",
+   "passage": "Vor genau einem Jahr haben meine Frau und ich unser Auto verkauft. Den Anstoß gab keine große Überzeugung, sondern eine Werkstattrechnung: Fast neunhundert Euro für einen Wagen, den wir im Schnitt nur dreimal pro Woche benutzten. Wir rechneten nach und stellten fest, dass uns das Auto mit Versicherung, Steuer und Parkplatz rund 350 Euro im Monat kostete. Damit ließe sich viel Alternativen finanzieren, dachten wir.\nDie ersten Wochen waren ehrlich gesagt anstrengend. Der Einkauf im Supermarkt am Stadtrand, das Abholen der Kinder von der Musikschule, der Besuch bei den Schwiegereltern auf dem Land – alles musste neu geplant werden. Inzwischen haben wir uns ein Lastenrad angeschafft, mit dem sich erstaunlich viel transportieren lässt, und für längere Strecken nutzen wir einen Carsharing-Anbieter, bei dem wir das Auto stundenweise mieten. Das kostet uns im Durchschnitt nur etwa 60 Euro im Monat.\nWas ich nicht erwartet hatte: Ich bin fitter geworden und kenne meine Nachbarschaft endlich richtig. Man grüßt sich, bleibt stehen und plaudert. Natürlich gibt es Nachteile. Bei schlechtem Wetter oder wenn spontan etwas passiert, wünscht man sich manchmal die Bequemlichkeit von früher zurück. Trotzdem würde ich nicht tauschen wollen. Wer überlegt, es auszuprobieren, sollte vorher ehrlich seine Fahrten aufschreiben – das war für uns der entscheidende Schritt.",
+   "qs": [
+    {
+     "q": "Warum hat die Familie ihr Auto verkauft?",
+     "o": [
+      "Eine teure Reparatur hat sie zum Nachdenken gebracht.",
+      "Sie wollte unbedingt umweltfreundlicher leben.",
+      "Das Auto war bei einem Unfall beschädigt worden.",
+      "Der Parkplatz in der Stadt war zu teuer geworden."
+     ],
+     "c": "a",
+     "e": "Auslöser war die hohe Werkstattrechnung, die zum Nachrechnen der Kosten geführt hat.",
+     "t": "detail"
+    },
+    {
+     "q": "Wie viel zahlt die Familie jetzt ungefähr für Carsharing?",
+     "o": [
+      "Etwa 350 Euro im Monat",
+      "Etwa 60 Euro im Monat",
+      "Etwa 900 Euro im Jahr",
+      "Etwa 30 Euro pro Woche"
+     ],
+     "c": "b",
+     "e": "Im Text steht, dass das Carsharing im Durchschnitt nur etwa 60 Euro im Monat kostet.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Was hat die Familie getan, um Einkäufe und Kindertransport zu bewältigen?",
+     "o": [
+      "Sie hat einen Lieferservice abonniert.",
+      "Sie hat die Musikschule gewechselt.",
+      "Sie hat ein Lastenrad gekauft.",
+      "Sie hat die Schwiegereltern um Hilfe gebeten."
+     ],
+     "c": "c",
+     "e": "Das Lastenrad ermöglicht es, viel zu transportieren, zum Beispiel Einkäufe.",
+     "t": "detail"
+    },
+    {
+     "q": "Welchen unerwarteten Vorteil nennt der Autor?",
+     "o": [
+      "Er ist sportlicher geworden und kennt seine Nachbarn besser.",
+      "Er hat weniger Stress am Arbeitsplatz.",
+      "Er verbringt mehr Zeit mit seinen Schwiegereltern.",
+      "Er spart inzwischen mehr als 350 Euro im Monat."
+     ],
+     "c": "a",
+     "e": "Der Autor sagt, er sei fitter geworden und kenne seine Nachbarschaft endlich richtig.",
+     "t": "detail"
+    },
+    {
+     "q": "Wie bewertet der Autor seine Entscheidung insgesamt?",
+     "o": [
+      "Er bereut sie und denkt über einen neuen Kauf nach.",
+      "Er ist zufrieden, obwohl es Nachteile gibt.",
+      "Er ist unsicher und möchte noch abwarten.",
+      "Er findet sie nur für Familien ohne Kinder sinnvoll."
+     ],
+     "c": "b",
+     "e": "Trotz Nachteilen bei schlechtem Wetter sagt er, er würde nicht tauschen wollen.",
+     "t": "attitude"
+    },
+    {
+     "q": "Was empfiehlt der Autor Menschen, die es ausprobieren wollen?",
+     "o": [
+      "Zuerst ein Lastenrad zu mieten",
+      "Sich bei Nachbarn zu informieren",
+      "Vorher die eigenen Fahrten zu notieren",
+      "Das Auto langsam zu verkaufen"
+     ],
+     "c": "c",
+     "e": "Er rät, ehrlich aufzuschreiben, welche Fahrten man macht, weil das für ihn entscheidend war.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "r2",
+   "title": "Zeitungsartikel: Vier-Tage-Woche im Test",
+   "passage": "In mehreren Unternehmen in Deutschland wird derzeit ein Modell erprobt, das vor Kurzem noch als Utopie galt: die Vier-Tage-Woche bei vollem Gehalt. Ein halbes Jahr lang arbeiten rund 450 Beschäftigte nur noch vier Tage, ohne dass ihr Lohn gekürzt wird. Begleitet wird der Versuch von einem Forschungsteam der Universität Münster, das untersucht, wie sich die kürzere Arbeitszeit auf Gesundheit, Produktivität und Zufriedenheit auswirkt.\nErste Zwischenergebnisse stimmen die Verantwortlichen optimistisch. Die Mehrheit der Teilnehmenden gibt an, weniger gestresst zu sein, und die Krankmeldungen sind leicht zurückgegangen. Auch die Produktivität sei weitgehend stabil geblieben, weil Besprechungen gekürzt und Abläufe vereinfacht wurden. „Wir haben gemerkt, wie viel Zeit bisher mit unnötigen Terminen verloren ging“, sagt eine Personalleiterin eines mittelständischen Betriebs.\nKritiker geben allerdings zu bedenken, dass sich das Modell nicht auf alle Branchen übertragen lasse. In der Pflege oder im Handwerk sei eine Verdichtung der Arbeit kaum möglich, ohne dass die Qualität leide. Außerdem fürchten Arbeitgeberverbände steigende Kosten, wenn zusätzliches Personal eingestellt werden müsse. Das Forschungsteam betont deshalb, dass die Ergebnisse nicht pauschal verallgemeinert werden dürften. Eine endgültige Auswertung soll im Herbst vorliegen. Dann wollen mehrere Unternehmen entscheiden, ob sie das Modell dauerhaft einführen.",
+   "qs": [
+    {
+     "q": "Was wird in dem Versuch getestet?",
+     "o": [
+      "Eine Kürzung des Gehalts bei weniger Arbeitstagen",
+      "Vier Arbeitstage pro Woche bei gleichem Lohn",
+      "Mehr Arbeitsstunden an vier Tagen mit höherem Lohn",
+      "Ein Homeoffice-Modell für alle Beschäftigten"
+     ],
+     "c": "b",
+     "e": "Die Beschäftigten arbeiten vier Tage, ohne dass das Gehalt gekürzt wird.",
+     "t": "detail"
+    },
+    {
+     "q": "Wer begleitet den Versuch wissenschaftlich?",
+     "o": [
+      "Ein Arbeitgeberverband",
+      "Eine Gewerkschaft",
+      "Ein Forschungsteam der Universität Münster",
+      "Das Wirtschaftsministerium"
+     ],
+     "c": "c",
+     "e": "Im Text steht, dass ein Forschungsteam der Universität Münster den Versuch begleitet.",
+     "t": "detail"
+    },
+    {
+     "q": "Was zeigen die ersten Zwischenergebnisse?",
+     "o": [
+      "Die Beschäftigten sind weniger gestresst und die Produktivität ist stabil.",
+      "Die Krankmeldungen sind deutlich gestiegen.",
+      "Die Produktivität ist stark gesunken.",
+      "Die Beschäftigten wollen zur Fünf-Tage-Woche zurück."
+     ],
+     "c": "a",
+     "e": "Es wird von weniger Stress, weniger Krankmeldungen und stabiler Produktivität berichtet.",
+     "t": "detail"
+    },
+    {
+     "q": "Warum blieb die Produktivität laut Text stabil?",
+     "o": [
+      "Weil mehr Personal eingestellt wurde",
+      "Weil Besprechungen gekürzt und Abläufe vereinfacht wurden",
+      "Weil die Arbeitszeit pro Tag verlängert wurde",
+      "Weil weniger Aufträge angenommen wurden"
+     ],
+     "c": "b",
+     "e": "Als Grund werden kürzere Besprechungen und vereinfachte Abläufe genannt.",
+     "t": "inference"
+    },
+    {
+     "q": "Welches Argument bringen die Kritiker vor?",
+     "o": [
+      "Das Modell sei für alle Branchen zu teuer.",
+      "Die Beschäftigten würden zu wenig verdienen.",
+      "In manchen Branchen sei eine Verdichtung der Arbeit kaum möglich.",
+      "Die Studie dauere zu lange."
+     ],
+     "c": "c",
+     "e": "Kritiker nennen Pflege und Handwerk, wo Arbeit nicht verdichtet werden könne, ohne die Qualität zu mindern.",
+     "t": "detail"
+    },
+    {
+     "q": "Was soll im Herbst passieren?",
+     "o": [
+      "Die endgültige Auswertung liegt vor und Unternehmen entscheiden über die Einführung.",
+      "Der Versuch beginnt erst.",
+      "Das Gesetz wird geändert.",
+      "Die Beschäftigten stimmen über das Modell ab."
+     ],
+     "c": "a",
+     "e": "Im Herbst liegt die Auswertung vor, danach entscheiden mehrere Unternehmen über eine dauerhafte Einführung.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "r3",
+   "title": "Leserkommentare: Soll man Handys in der Schule verbieten?",
+   "passage": "Anna: Ich bin Lehrerin und erlebe täglich, wie Handys den Unterricht stören. Selbst wenn sie nur auf dem Tisch liegen, schauen die Schüler ständig darauf. Ein Verbot während der gesamten Schulzeit würde für Ruhe sorgen und wäre für alle klar.\nBoris: Ein generelles Verbot halte ich für unrealistisch. Handys sind heute Wörterbuch, Taschenrechner und Informationsquelle in einem. Man sollte lieber lernen, sie sinnvoll zu nutzen, statt sie wegzusperren. Die Lehrkräfte entscheiden im Unterricht selbst, wann sie erlaubt sind.\nClara: Als Mutter von zwei Kindern bin ich zwiegespalten. Ich möchte meine Tochter in Notfällen erreichen können. Deshalb wäre es für mich in Ordnung, wenn die Geräte in der Schultasche bleiben, aber nicht komplett verboten werden.\nDennis: Das eigentliche Problem sind nicht die Handys, sondern fehlende Regeln zu Hause. Wenn Kinder dort keine Grenzen kennen, nützt ein Verbot in der Schule wenig. Eltern müssen mehr Verantwortung übernehmen, bevor man Verbote beschließt.",
+   "qs": [
+    {
+     "q": "Wer fordert ein vollständiges Verbot während der Schulzeit?",
+     "o": [
+      "Anna",
+      "Boris",
+      "Clara",
+      "Dennis"
+     ],
+     "c": "a",
+     "e": "Anna wünscht sich ein Verbot während der gesamten Schulzeit, damit Ruhe herrscht.",
+     "t": "matching_info"
+    },
+    {
+     "q": "Wer möchte Handys im Unterricht als Lernmittel nutzen?",
+     "o": [
+      "Anna",
+      "Boris",
+      "Clara",
+      "Dennis"
+     ],
+     "c": "b",
+     "e": "Boris sagt, Handys seien Wörterbuch und Informationsquelle und sollten sinnvoll genutzt werden.",
+     "t": "matching_info"
+    },
+    {
+     "q": "Wem ist die Erreichbarkeit des Kindes wichtig?",
+     "o": [
+      "Anna",
+      "Boris",
+      "Clara",
+      "Dennis"
+     ],
+     "c": "c",
+     "e": "Clara möchte ihre Tochter in Notfällen erreichen können.",
+     "t": "matching_info"
+    },
+    {
+     "q": "Wer sieht die Hauptverantwortung bei den Eltern?",
+     "o": [
+      "Anna",
+      "Boris",
+      "Clara",
+      "Dennis"
+     ],
+     "c": "d",
+     "e": "Dennis meint, dass Eltern zu Hause Regeln setzen und mehr Verantwortung übernehmen müssen.",
+     "t": "matching_info"
+    },
+    {
+     "q": "Wer überlässt die Entscheidung den Lehrkräften im Unterricht?",
+     "o": [
+      "Anna",
+      "Boris",
+      "Clara",
+      "Dennis"
+     ],
+     "c": "b",
+     "e": "Boris sagt, die Lehrkräfte entscheiden im Unterricht selbst, wann Handys erlaubt sind.",
+     "t": "matching_info"
+    },
+    {
+     "q": "Wer beobachtet im Alltag direkt, dass Handys den Unterricht stören?",
+     "o": [
+      "Anna",
+      "Boris",
+      "Clara",
+      "Dennis"
+     ],
+     "c": "a",
+     "e": "Anna erlebt als Lehrerin täglich, wie Handys den Unterricht stören.",
+     "t": "matching_info"
+    }
+   ]
+  },
+  {
+   "key": "r4",
+   "title": "Benutzungsordnung der Stadtbibliothek",
+   "passage": "§ 1 Öffnungszeiten und Zugang: Die Stadtbibliothek ist Montag bis Freitag von 9 bis 19 Uhr und samstags von 10 bis 14 Uhr geöffnet. Der Zutritt ist für alle Personen kostenfrei. Für die Ausleihe ist ein gültiger Bibliotheksausweis erforderlich, den Sie gegen Vorlage eines Personalausweises erhalten.\n§ 2 Ausleihe: Bücher können für vier Wochen ausgeliehen werden. Eine zweimalige Verlängerung um jeweils zwei Wochen ist online oder telefonisch möglich, sofern kein anderer Nutzer das Medium vorgemerkt hat. DVDs und Zeitschriften werden für zwei Wochen verliehen.\n§ 3 Gebühren: Bei Überschreitung der Leihfrist wird pro Medium und angefangener Woche eine Säumnisgebühr von 1 Euro erhoben. Für Kinder und Jugendliche unter 18 Jahren entfällt diese Gebühr. Beschädigte oder verlorene Medien müssen ersetzt werden.\n§ 4 Verhalten in den Räumen: In den Leseräumen ist Ruhe zu bewahren. Mobiltelefone sind auszuschalten oder auf lautlos zu stellen. Essen ist nicht gestattet; Getränke dürfen in verschließbaren Flaschen mitgebracht werden. Für Gruppenarbeit stehen Räume im ersten Stock zur Verfügung, die bis zu zwei Wochen im Voraus reserviert werden können.",
+   "qs": [
+    {
+     "q": "Was braucht man, um Medien auszuleihen?",
+     "o": [
+      "Eine Mitgliedschaft im Förderverein",
+      "Eine Anmeldung per Telefon",
+      "Einen gültigen Bibliotheksausweis",
+      "Eine Gebühr von 1 Euro"
+     ],
+     "c": "c",
+     "e": "Für die Ausleihe ist ein Bibliotheksausweis erforderlich, den man mit dem Personalausweis erhält.",
+     "t": "detail"
+    },
+    {
+     "q": "Wie lange kann man ein Buch maximal behalten, wenn es zweimal verlängert wird?",
+     "o": [
+      "Acht Wochen",
+      "Vier Wochen",
+      "Sechs Wochen",
+      "Zwei Wochen"
+     ],
+     "c": "a",
+     "e": "Vier Wochen Ausleihe plus zweimal zwei Wochen Verlängerung ergibt acht Wochen.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Wann ist eine Verlängerung nicht möglich?",
+     "o": [
+      "Wenn man eine DVD ausleiht",
+      "Wenn jemand anderes das Medium vorgemerkt hat",
+      "Wenn man telefonisch anfragt",
+      "Wenn die Bibliothek samstags geschlossen ist"
+     ],
+     "c": "b",
+     "e": "Eine Verlängerung ist nur möglich, wenn kein anderer Nutzer das Medium vorgemerkt hat.",
+     "t": "detail"
+    },
+    {
+     "q": "Wer muss keine Säumnisgebühr bezahlen?",
+     "o": [
+      "Kinder und Jugendliche unter 18 Jahren",
+      "Personen mit Personalausweis",
+      "Nutzer, die online verlängert haben",
+      "Studierende"
+     ],
+     "c": "a",
+     "e": "Für Kinder und Jugendliche unter 18 entfällt die Säumnisgebühr.",
+     "t": "detail"
+    },
+    {
+     "q": "Was gilt für Getränke in den Räumen?",
+     "o": [
+      "Sie sind verboten.",
+      "Sie sind nur im ersten Stock erlaubt.",
+      "Sie sind in verschließbaren Flaschen gestattet.",
+      "Sie werden von der Bibliothek verkauft."
+     ],
+     "c": "c",
+     "e": "Getränke dürfen in verschließbaren Flaschen mitgebracht werden.",
+     "t": "detail"
+    },
+    {
+     "q": "Wie lange im Voraus kann man einen Gruppenraum reservieren?",
+     "o": [
+      "Bis zu einem Tag",
+      "Bis zu zwei Wochen",
+      "Bis zu vier Wochen",
+      "Gar nicht"
+     ],
+     "c": "b",
+     "e": "Die Räume können bis zu zwei Wochen im Voraus reserviert werden.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "r5",
+   "title": "Fachtext: Mehrsprachigkeit im Gehirn",
+   "passage": "Lange Zeit galt die Vorstellung, dass Kinder, die mit zwei Sprachen aufwachsen, in beiden Sprachen langsamer lernen. Neuere Studien zeichnen ein anderes Bild. Zwar kennen zweisprachige Kinder in jeder einzelnen Sprache oft weniger Wörter als einsprachige Gleichaltrige, doch wenn man ihren gesamten Wortschatz betrachtet, liegen sie auf einem vergleichbaren Niveau.\nBesonders interessant ist, was im Gehirn geschieht. Wer zwei Sprachen beherrscht, muss ständig die jeweils nicht benötigte Sprache unterdrücken. Dieses Training scheint die sogenannten exekutiven Funktionen zu stärken, also Fähigkeiten wie Aufmerksamkeit, Planung und das Wechseln zwischen Aufgaben. Einige Untersuchungen deuten sogar darauf hin, dass sich Demenzerkrankungen bei mehrsprachigen Menschen durchschnittlich einige Jahre später zeigen.\nAllerdings warnen Forschende vor übertriebenen Erwartungen. Nicht alle Studien konnten die Vorteile bestätigen, und die Ergebnisse hängen stark davon ab, wie oft und in welchen Situationen die Sprachen tatsächlich verwendet werden. Fest steht jedoch: Mehrsprachigkeit schadet nicht, und sie eröffnet kulturelle und berufliche Möglichkeiten. Eltern sollten daher ermutigt werden, ihre Familiensprache weiterzugeben, statt sie aus Angst vor Nachteilen aufzugeben.",
+   "qs": [
+    {
+     "q": "Worum geht es in dem Text hauptsächlich?",
+     "o": [
+      "Um die Methoden des Sprachunterrichts",
+      "Um die Auswirkungen von Zweisprachigkeit auf Kinder und Gehirn",
+      "Um die Frage, welche Sprache am schwersten ist",
+      "Um die Geschichte der Sprachforschung"
+     ],
+     "c": "b",
+     "e": "Der Text behandelt, wie sich Mehrsprachigkeit auf Spracherwerb, Gehirn und Gesundheit auswirkt.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Was zeigt sich beim Wortschatz zweisprachiger Kinder?",
+     "o": [
+      "Der gesamte Wortschatz ist mit dem einsprachiger Kinder vergleichbar.",
+      "Er ist in jeder Sprache größer als bei einsprachigen Kindern.",
+      "Er ist insgesamt deutlich kleiner.",
+      "Er hängt nur vom Alter der Eltern ab."
+     ],
+     "c": "a",
+     "e": "Pro Sprache kennen sie oft weniger Wörter, insgesamt liegen sie aber auf einem vergleichbaren Niveau.",
+     "t": "detail"
+    },
+    {
+     "q": "Was sind exekutive Funktionen laut Text?",
+     "o": [
+      "Das Auswendiglernen von Vokabeln",
+      "Die Fähigkeit, schnell zu sprechen",
+      "Aufmerksamkeit, Planung und Wechsel zwischen Aufgaben",
+      "Die Kontrolle der Atmung beim Sprechen"
+     ],
+     "c": "c",
+     "e": "Der Text nennt Aufmerksamkeit, Planung und das Wechseln zwischen Aufgaben.",
+     "t": "detail"
+    },
+    {
+     "q": "Warum könnte Zweisprachigkeit das Gehirn trainieren?",
+     "o": [
+      "Weil man die jeweils nicht benötigte Sprache ständig unterdrücken muss",
+      "Weil man doppelt so viel Zeit zum Lernen braucht",
+      "Weil man mehr Bücher liest",
+      "Weil zweisprachige Kinder früher eingeschult werden"
+     ],
+     "c": "a",
+     "e": "Das ständige Unterdrücken der nicht benötigten Sprache gilt als Training.",
+     "t": "inference"
+    },
+    {
+     "q": "Wie stehen die Forschenden zu den möglichen Vorteilen?",
+     "o": [
+      "Sie halten sie für vollständig bewiesen.",
+      "Sie warnen vor übertriebenen Erwartungen.",
+      "Sie lehnen sie völlig ab.",
+      "Sie interessieren sich nicht für das Thema."
+     ],
+     "c": "b",
+     "e": "Sie weisen darauf hin, dass nicht alle Studien die Vorteile bestätigt haben.",
+     "t": "attitude"
+    },
+    {
+     "q": "Was wird Eltern am Ende empfohlen?",
+     "o": [
+      "Die Familiensprache zu vermeiden",
+      "Nur noch Deutsch zu sprechen",
+      "Ihre Familiensprache weiterzugeben",
+      "Einen Sprachtest zu machen"
+     ],
+     "c": "c",
+     "e": "Eltern sollen ermutigt werden, ihre Familiensprache weiterzugeben, statt sie aufzugeben.",
+     "t": "detail"
+    }
+   ]
+  }
+ ]
+}

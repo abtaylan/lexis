@@ -9,6 +9,7 @@ import { useQuery } from '@tanstack/react-query';
 import { CheckCircle2, Clock, Headphones, Loader2, Lock, PenLine, BookOpen, Square, Play, Trophy, XCircle } from 'lucide-react';
 import { certMockApi, type CertQuestion, type CertResult, type CertSessionPayload } from '@/lib/api';
 import { useLocale } from '@/lib/i18n';
+import { ttsLang } from '@/lib/gameText';
 import { ComingSoon } from '@/components/exams/ComingSoon';
 import ExamAnalysisPanel from '@/components/exams/ExamAnalysisPanel';
 import { isExamLocale } from '@/lib/examSoon';
@@ -16,6 +17,9 @@ import { useBackHandler } from '@/lib/navBack';
 
 type Stage = 'list' | 'playing' | 'result';
 type SecKey = 'reading' | 'listening' | 'writing';
+
+// Tam denemesi olan sınavlar ve dilleri (sesli okuma dili için)
+const CERT_LANG: Record<string, string> = { ielts: 'en', toefl: 'en', goethe: 'de' };
 
 const S = {
   tr: {
@@ -95,7 +99,7 @@ function CertInner() {
   const { locale } = useLocale();
   const router = useRouter();
   const t = locale === 'tr' ? S.tr : S.en;
-  if (exam !== 'ielts' && exam !== 'toefl') notFound();
+  if (!(exam in CERT_LANG)) notFound();
 
   const { data: catalog, isLoading } = useQuery({ queryKey: ['cert-catalog'], queryFn: () => certMockApi.catalog() });
   const info = catalog?.exams.find((e) => e.exam === exam);
@@ -221,7 +225,7 @@ function CertInner() {
     setPlayingKey(groupKey);
     chunks.forEach((c, i) => {
       const u = new SpeechSynthesisUtterance(c);
-      u.lang = 'en-GB';
+      u.lang = CERT_LANG[exam] === 'en' ? 'en-GB' : ttsLang(CERT_LANG[exam]);
       u.rate = 0.95;
       if (i === chunks.length - 1) u.onend = () => setPlayingKey(null);
       synth.speak(u);

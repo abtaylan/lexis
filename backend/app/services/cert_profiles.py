@@ -29,6 +29,16 @@ PROFILES: dict[str, dict] = {
             {"key": "writing", "label": "Yazma (Writing)", "minutes": 23, "count": 7, "writing_tasks": 2},
         ],
     },
+    # Goethe-Zertifikat B2 (resmi: Lesen 65 dk, Hoeren ca. 40 dk, Schreiben 75 dk; Sprechen yok). Madde sayilari Lexis uyarlamasi:
+    # Lesen/Hoeren 30'ar secmeli madde, Schreiben 2 gorev (Forumsbeitrag + formelle Nachricht).
+    "goethe": {
+        "name": "Goethe-Zertifikat B2", "lang": "de",
+        "sections": [
+            {"key": "reading", "label": "Okuma (Lesen)", "minutes": 65, "count": 30, "group_sizes": [6, 6, 6, 6, 6]},
+            {"key": "listening", "label": "Dinleme (Hören)", "minutes": 40, "count": 30, "group_sizes": [6, 6, 6, 6, 6], "tts": True},
+            {"key": "writing", "label": "Yazma (Schreiben)", "minutes": 75, "count": 2, "writing_tasks": 2},
+        ],
+    },
 }
 
 

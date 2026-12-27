@@ -1,0 +1,399 @@
+{
+ "groups": [
+  {
+   "key": "r1",
+   "title": "Blogbeitrag: Mein Auslandssemester in Wien",
+   "passage": "Als ich im Herbst nach Wien kam, dachte ich, mit meinem Schuldeutsch käme ich überall durch. Schon am ersten Tag merkte ich, wie falsch ich lag. Im Supermarkt fragte mich die Kassiererin, ob ich ein „Sackerl“ brauche, und ich verstand kein Wort. Später lernte ich, dass man in Österreich viele Dinge anders nennt: Tomaten heißen „Paradeiser“, und eine Brötchen-Mahlzeit am Vormittag ist die „Jause“.\nDie Universität hat mir sehr geholfen. Es gab ein Tutorenprogramm, bei dem ich einer Studentin zugeteilt wurde, die mir die ersten Wochen alles gezeigt hat. Dank ihr habe ich schnell Anschluss gefunden. Weniger gut lief es mit der Wohnungssuche. Ich fand zunächst nur überteuerte Zimmer und landete schließlich in einem Studentenwohnheim, das zwar ohne Küche, aber dafür günstig war.\nTrotz dieser Anlaufschwierigkeiten war das Semester die beste Entscheidung meines Studiums. Mein Deutsch ist deutlich flüssiger geworden, und ich habe Freundschaften geschlossen, die bleiben werden. Meinen Nachfolgern würde ich raten, sich schon vor der Abreise um eine Unterkunft zu kümmern und nicht zu erwarten, dass alles sofort klappt.",
+   "qs": [
+    {
+     "q": "Was war für die Autorin anfangs problematisch?",
+     "o": [
+      "Die Kosten für das Studium",
+      "Sie verstand einige österreichische Wörter nicht.",
+      "Sie fand keine Universität.",
+      "Sie hatte kein Schuldeutsch gelernt."
+     ],
+     "c": "b",
+     "e": "Sie verstand das Wort „Sackerl“ nicht und merkte, dass Begriffe in Österreich anders sind.",
+     "t": "detail"
+    },
+    {
+     "q": "Wie hat die Universität der Autorin geholfen?",
+     "o": [
+      "Durch ein Tutorenprogramm mit einer Studentin",
+      "Durch einen kostenlosen Sprachkurs",
+      "Durch ein Stipendium",
+      "Durch eine Wohnung im Zentrum"
+     ],
+     "c": "a",
+     "e": "Eine Tutorin zeigte ihr in den ersten Wochen alles und half beim Anschluss.",
+     "t": "detail"
+    },
+    {
+     "q": "Wie wohnte die Autorin schließlich?",
+     "o": [
+      "In einer Wohngemeinschaft mit Küche",
+      "Bei einer Gastfamilie",
+      "In einem günstigen Wohnheim ohne Küche",
+      "In einem teuren Zimmer im Zentrum"
+     ],
+     "c": "c",
+     "e": "Sie landete in einem Studentenwohnheim ohne Küche, aber günstig.",
+     "t": "detail"
+    },
+    {
+     "q": "Wie bewertet die Autorin ihr Auslandssemester insgesamt?",
+     "o": [
+      "Als sehr positiv trotz Anfangsschwierigkeiten",
+      "Als enttäuschend",
+      "Als zu teuer",
+      "Als überflüssig"
+     ],
+     "c": "a",
+     "e": "Sie nennt es die beste Entscheidung ihres Studiums.",
+     "t": "attitude"
+    },
+    {
+     "q": "Was hat sich bei der Autorin verbessert?",
+     "o": [
+      "Ihre Mathematikkenntnisse",
+      "Ihr Deutsch und ihr Freundeskreis",
+      "Ihre Noten",
+      "Ihr Englisch"
+     ],
+     "c": "b",
+     "e": "Ihr Deutsch ist flüssiger geworden, und sie hat dauerhafte Freundschaften geschlossen.",
+     "t": "detail"
+    },
+    {
+     "q": "Was empfiehlt sie künftigen Studierenden?",
+     "o": [
+      "Nur online zu studieren",
+      "Nur im Sommer zu fahren",
+      "Sich früh um eine Unterkunft zu kümmern",
+      "Kein Deutsch zu sprechen"
+     ],
+     "c": "c",
+     "e": "Sie rät, sich schon vor der Abreise um eine Unterkunft zu kümmern.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "r2",
+   "title": "Zeitungsartikel: Mehr Menschen mieten statt zu kaufen",
+   "passage": "Immer mehr Haushalte in Deutschland verzichten auf den Kauf von Gegenständen, die sie nur selten brauchen. Statt eine Bohrmaschine oder eine Leiter zu kaufen, leihen sie sich diese im Nachbarschaftsverleih oder bei einem Online-Portal aus. Laut einer aktuellen Umfrage hat bereits jeder dritte Erwachsene im vergangenen Jahr mindestens einen Gegenstand geliehen oder gemietet.\nAls Hauptgrund nennen die Befragten die Kosten: Viele Geräte würden nach dem Kauf jahrelang unbenutzt im Keller liegen. Hinzu komme der Platzmangel in städtischen Wohnungen. Für zwei von fünf Befragten spielt außerdem der Umweltgedanke eine Rolle, weil weniger Produkte hergestellt werden müssen.\nDie Anbieter solcher Plattformen berichten von stark steigenden Zahlen. Allerdings gibt es auch Probleme. Nicht selten werden geliehene Geräte beschädigt zurückgegeben, und die Klärung der Haftung ist aufwendig. Verbraucherschützer raten daher, vorab Zustand und Preis schriftlich festzuhalten und auf Plattformen mit Versicherungsschutz zu achten. Ein Gesetz zum Thema ist bisher nicht geplant.",
+   "qs": [
+    {
+     "q": "Was machen immer mehr Haushalte?",
+     "o": [
+      "Sie leihen Gegenstände aus, statt sie zu kaufen.",
+      "Sie kaufen mehr Werkzeug.",
+      "Sie verkaufen ihre Geräte.",
+      "Sie ziehen aufs Land."
+     ],
+     "c": "a",
+     "e": "Der Text beschreibt, dass viele Haushalte Dinge leihen statt kaufen.",
+     "t": "detail"
+    },
+    {
+     "q": "Wie viele Erwachsene haben laut Umfrage im letzten Jahr etwas geliehen?",
+     "o": [
+      "Jeder Zehnte",
+      "Jeder Fünfte",
+      "Jeder Dritte",
+      "Jeder Zweite"
+     ],
+     "c": "c",
+     "e": "Laut Umfrage hat bereits jeder dritte Erwachsene mindestens einen Gegenstand geliehen oder gemietet.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Was ist laut Befragten der Hauptgrund?",
+     "o": [
+      "Die Qualität der Geräte",
+      "Die Kosten",
+      "Die Lieferzeit",
+      "Der Umweltschutz allein"
+     ],
+     "c": "b",
+     "e": "Als Hauptgrund werden die Kosten genannt.",
+     "t": "detail"
+    },
+    {
+     "q": "Welche Rolle spielt die Umwelt?",
+     "o": [
+      "Für zwei von fünf Befragten ist sie ein Grund.",
+      "Sie spielt keine Rolle.",
+      "Sie ist der wichtigste Grund.",
+      "Nur Plattformbetreiber nennen sie."
+     ],
+     "c": "a",
+     "e": "Für zwei von fünf Befragten spielt der Umweltgedanke eine Rolle.",
+     "t": "detail"
+    },
+    {
+     "q": "Welches Problem wird genannt?",
+     "o": [
+      "Die Plattformen sind zu teuer.",
+      "Es gibt zu wenige Geräte.",
+      "Geliehene Geräte werden manchmal beschädigt.",
+      "Die Plattformen sind verboten."
+     ],
+     "c": "c",
+     "e": "Es wird berichtet, dass Geräte nicht selten beschädigt zurückgegeben werden.",
+     "t": "detail"
+    },
+    {
+     "q": "Was raten Verbraucherschützer?",
+     "o": [
+      "Nur im Geschäft zu kaufen",
+      "Zustand und Preis schriftlich festzuhalten",
+      "Gar nichts zu leihen",
+      "Nur bar zu bezahlen"
+     ],
+     "c": "b",
+     "e": "Sie raten, vorab Zustand und Preis schriftlich festzuhalten.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "r3",
+   "title": "Leserbriefe: Sollen Supermärkte übrig gebliebene Lebensmittel verschenken?",
+   "passage": "Karin: In meinem Viertel gibt es eine Initiative, die Lebensmittel vor dem Wegwerfen rettet. Ich finde, Supermärkte sollten gesetzlich verpflichtet werden, solche Waren abzugeben. Es ist ein Skandal, was täglich im Müll landet.\nLukas: Eine Pflicht halte ich für übertrieben. Die Geschäfte tun doch schon viel und arbeiten mit Tafeln zusammen. Außerdem entstehen Kosten für Transport und Lagerung, die kleine Läden überfordern würden.\nMarie: Ich wäre für Anreize statt Zwang. Wer Lebensmittel spendet, könnte zum Beispiel weniger Steuern zahlen. So würden mehr Geschäfte mitmachen, ohne dass jemand gezwungen wird.\nNils: Das Problem beginnt viel früher. Die Läden bestellen zu große Mengen, weil Kunden volle Regale erwarten. Wenn wir unsere Ansprüche ändern würden, gäbe es gar nicht so viele Reste.",
+   "qs": [
+    {
+     "q": "Wer fordert eine gesetzliche Pflicht?",
+     "o": [
+      "Karin",
+      "Lukas",
+      "Marie",
+      "Nils"
+     ],
+     "c": "a",
+     "e": "Karin findet, Supermärkte sollten gesetzlich verpflichtet werden, die Waren abzugeben.",
+     "t": "matching_info"
+    },
+    {
+     "q": "Wer befürchtet Probleme für kleine Geschäfte?",
+     "o": [
+      "Karin",
+      "Lukas",
+      "Marie",
+      "Nils"
+     ],
+     "c": "b",
+     "e": "Lukas sagt, die Kosten für Transport und Lagerung würden kleine Läden überfordern.",
+     "t": "matching_info"
+    },
+    {
+     "q": "Wer schlägt Steuervorteile vor?",
+     "o": [
+      "Karin",
+      "Lukas",
+      "Marie",
+      "Nils"
+     ],
+     "c": "c",
+     "e": "Marie schlägt vor, dass Spender weniger Steuern zahlen.",
+     "t": "matching_info"
+    },
+    {
+     "q": "Wer sieht die Verantwortung bei den Kunden?",
+     "o": [
+      "Karin",
+      "Lukas",
+      "Marie",
+      "Nils"
+     ],
+     "c": "d",
+     "e": "Nils meint, dass Kunden volle Regale erwarten und ihre Ansprüche ändern sollten.",
+     "t": "matching_info"
+    },
+    {
+     "q": "Wer verweist auf bestehende Zusammenarbeit mit Tafeln?",
+     "o": [
+      "Karin",
+      "Lukas",
+      "Marie",
+      "Nils"
+     ],
+     "c": "b",
+     "e": "Lukas erwähnt, dass Geschäfte schon mit Tafeln zusammenarbeiten.",
+     "t": "matching_info"
+    },
+    {
+     "q": "Wer bezeichnet die Müllmengen als Skandal?",
+     "o": [
+      "Karin",
+      "Lukas",
+      "Marie",
+      "Nils"
+     ],
+     "c": "a",
+     "e": "Karin nennt es einen Skandal, was täglich im Müll landet.",
+     "t": "matching_info"
+    }
+   ]
+  },
+  {
+   "key": "r4",
+   "title": "Hausordnung eines Fitnessstudios",
+   "passage": "1. Zutritt: Der Zutritt zum Studio ist nur mit einem gültigen Mitgliedsausweis möglich. Der Ausweis ist nicht übertragbar. Bei Verlust wird eine Ersatzgebühr von 10 Euro erhoben.\n2. Öffnungszeiten: Montag bis Freitag 6 bis 23 Uhr, Samstag und Sonntag 8 bis 20 Uhr. An Feiertagen gelten die Sonntagszeiten. Der Kursraum ist nur während der Kurszeiten geöffnet.\n3. Kurse: Die Anmeldung zu Kursen ist bis zu 24 Stunden vorher über die App möglich. Wer ohne Abmeldung nicht erscheint, zahlt 5 Euro. Die Abmeldung ist bis zwei Stunden vor Kursbeginn kostenlos.\n4. Sauberkeit: Bitte benutzen Sie beim Training ein Handtuch und reinigen Sie die Geräte nach der Benutzung. Training ohne Sportschuhe ist nicht gestattet. Getränke dürfen nur in unzerbrechlichen Flaschen mitgebracht werden.\n5. Haftung: Für Wertsachen wird keine Haftung übernommen. Schließfächer stehen kostenlos zur Verfügung; das Schloss bringen Sie selbst mit.",
+   "qs": [
+    {
+     "q": "Was passiert bei Verlust des Mitgliedsausweises?",
+     "o": [
+      "Es wird eine Ersatzgebühr von 10 Euro fällig.",
+      "Der Zutritt ist kostenlos möglich.",
+      "Die Mitgliedschaft wird beendet.",
+      "Ein Freund kann den Ausweis benutzen."
+     ],
+     "c": "a",
+     "e": "Bei Verlust wird eine Ersatzgebühr von 10 Euro erhoben.",
+     "t": "detail"
+    },
+    {
+     "q": "Wie sind die Öffnungszeiten am Samstag?",
+     "o": [
+      "6 bis 23 Uhr",
+      "8 bis 22 Uhr",
+      "8 bis 20 Uhr",
+      "10 bis 18 Uhr"
+     ],
+     "c": "c",
+     "e": "Samstag und Sonntag ist von 8 bis 20 Uhr geöffnet.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Bis wann kann man sich kostenlos von einem Kurs abmelden?",
+     "o": [
+      "Bis 24 Stunden vorher",
+      "Bis zwei Stunden vorher",
+      "Bis zum Kursbeginn",
+      "Gar nicht"
+     ],
+     "c": "b",
+     "e": "Die Abmeldung ist bis zwei Stunden vor Kursbeginn kostenlos.",
+     "t": "detail"
+    },
+    {
+     "q": "Was kostet es, wenn man ohne Abmeldung nicht zum Kurs kommt?",
+     "o": [
+      "5 Euro",
+      "10 Euro",
+      "Nichts",
+      "2 Euro"
+     ],
+     "c": "a",
+     "e": "Wer ohne Abmeldung nicht erscheint, zahlt 5 Euro.",
+     "t": "detail"
+    },
+    {
+     "q": "Was gilt für Getränke?",
+     "o": [
+      "Getränke sind verboten.",
+      "Man darf nur Alkohol mitbringen.",
+      "Nur unzerbrechliche Flaschen sind erlaubt.",
+      "Man bekommt sie kostenlos."
+     ],
+     "c": "c",
+     "e": "Getränke dürfen nur in unzerbrechlichen Flaschen mitgebracht werden.",
+     "t": "detail"
+    },
+    {
+     "q": "Was gilt für die Schließfächer?",
+     "o": [
+      "Sie kosten 2 Euro.",
+      "Sie sind kostenlos, das Schloss bringt man selbst mit.",
+      "Sie müssen reserviert werden.",
+      "Es gibt keine Schließfächer."
+     ],
+     "c": "b",
+     "e": "Schließfächer sind kostenlos, das Schloss muss man selbst mitbringen.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "r5",
+   "title": "Fachtext: Warum Bienen so wichtig sind",
+   "passage": "Bienen gehören zu den wichtigsten Nutztieren der Welt, auch wenn man bei diesem Begriff zunächst an Kühe oder Schafe denkt. Rund drei Viertel der weltweit wichtigsten Nutzpflanzen sind zumindest teilweise auf Bestäubung durch Insekten angewiesen. Ohne Bienen würden Äpfel, Mandeln oder Raps deutlich weniger Ertrag bringen. Der wirtschaftliche Nutzen der Bestäubung wird auf mehrere Milliarden Euro pro Jahr geschätzt.\nDennoch sind die Bestände in vielen Regionen rückläufig. Als Ursachen gelten der Einsatz von Pestiziden, der Verlust von Blühflächen durch intensive Landwirtschaft und eine Milbe, die Honigbienenvölker schwächt. Auch der Klimawandel spielt eine Rolle, da sich die Blütezeiten verschieben und Bienen nicht rechtzeitig Nahrung finden.\nWissenschaftler betonen, dass nicht nur die Honigbiene, sondern auch Wildbienen und Hummeln geschützt werden müssen. Maßnahmen wie Blühstreifen am Feldrand oder weniger Pestizide können bereits helfen. Auch jeder Einzelne kann etwas tun, indem er auf dem Balkon oder im Garten heimische Blumen pflanzt. Entscheidend sei, dass politische Entscheidungen den Schutz der Insekten ernst nehmen.",
+   "qs": [
+    {
+     "q": "Worum geht es in dem Text?",
+     "o": [
+      "Um die Herstellung von Honig",
+      "Um die Bedeutung der Bienen und ihren Schutz",
+      "Um die Geschichte der Landwirtschaft",
+      "Um die Haltung von Nutztieren"
+     ],
+     "c": "b",
+     "e": "Der Text erklärt, warum Bienen wichtig sind, was sie bedroht und wie man sie schützen kann.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Wie viele wichtige Nutzpflanzen sind zumindest teilweise von Bestäubung abhängig?",
+     "o": [
+      "Etwa drei Viertel",
+      "Etwa ein Zehntel",
+      "Alle",
+      "Etwa die Hälfte"
+     ],
+     "c": "a",
+     "e": "Rund drei Viertel der weltweit wichtigsten Nutzpflanzen sind teilweise auf Bestäubung angewiesen.",
+     "t": "detail"
+    },
+    {
+     "q": "Was gilt NICHT als Ursache für den Rückgang der Bestände?",
+     "o": [
+      "Pestizide",
+      "Verlust von Blühflächen",
+      "Zu viele Wildbienen",
+      "Eine schädliche Milbe"
+     ],
+     "c": "c",
+     "e": "Der Text nennt Pestizide, fehlende Blühflächen, die Milbe und den Klimawandel, aber nicht zu viele Wildbienen.",
+     "t": "detail"
+    },
+    {
+     "q": "Warum ist der Klimawandel ein Problem für Bienen?",
+     "o": [
+      "Blütezeiten verschieben sich, und Nahrung fehlt zeitweise.",
+      "Es gibt zu viel Regen im Sommer.",
+      "Bienen vertragen keine Wärme.",
+      "Blumen wachsen nicht mehr."
+     ],
+     "c": "a",
+     "e": "Durch verschobene Blütezeiten finden Bienen nicht rechtzeitig Nahrung.",
+     "t": "inference"
+    },
+    {
+     "q": "Welche Maßnahme wird genannt?",
+     "o": [
+      "Mehr Honigbienen zu importieren",
+      "Blühstreifen am Feldrand anzulegen",
+      "Alle Pestizide sofort zu verbieten",
+      "Bienen in Städten zu halten"
+     ],
+     "c": "b",
+     "e": "Als Beispiele werden Blühstreifen am Feldrand und weniger Pestizide genannt.",
+     "t": "detail"
+    },
+    {
+     "q": "Wie sehen die Wissenschaftler die Rolle der Politik?",
+     "o": [
+      "Sie halten sie für unwichtig.",
+      "Sie fordern nur mehr Forschung.",
+      "Sie sagen, politische Entscheidungen müssten den Insektenschutz ernst nehmen.",
+      "Sie kritisieren Imker."
+     ],
+     "c": "c",
+     "e": "Entscheidend sei, dass politische Entscheidungen den Schutz der Insekten ernst nehmen.",
+     "t": "attitude"
+    }
+   ]
+  }
+ ]
+}

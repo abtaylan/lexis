@@ -29,3 +29,10 @@ IELTS 1-10 TAMAM (ielts-1..10.json). Siradaki: TOEFL 1.
 - TOEFL Mock 1–10 yazıldı ve doğrulandı (her biri 67 madde): backend/app/data/cert_exams/toefl-1..10.json
 - Yükleme (kullanıcı çalıştırır, backend/ içinden): `foreach ($i in 1..10) { python scripts/cert/upload_cert_mock.py app/data/cert_exams/toefl-$i.json --yaz }`
 - Sıradaki: diğer 14 sınav (Goethe, TestDaF, DELE, SIELE, DELF, TCF, CELI, CILS, JLPT, HSK, TOPIK, NT2, CAPLE, CELPE-Bras, TORFL, Arapça) için profil + 1–3 mock.
+
+## Diğer 14 sınav — altyapı (27 Aralık 2026)
+- Genel tam deneme altyapısı eklendi: cert_profiles.py (goethe profili, lang=de), build_cert_mock.py (NEED + LANG tablosu), web/mobil CERT_LANG (sesli okuma dili + hasMock listesi).
+- Yeni sınav eklemek için: (1) cert_profiles.py'ye profil, (2) build_cert_mock.py NEED/LANG, (3) web+mobil CERT_LANG ve ExamFlow hasMock listesi, (4) içerik src/<exam>-N/.
+- Goethe B2: resmi süreler doğrulandı (Lesen 65 dk, Hören ~40 dk, Schreiben 75 dk; Sprechen yok). Madde sayıları Lexis uyarlaması (30/30/2).
+- Goethe Mock 1 ve 2 yazıldı ve doğrulandı (62 madde). Yükleme: python scripts/cert/upload_cert_mock.py app/data/cert_exams/goethe-1.json --yaz
+- Kalan: Goethe 3–10, TestDaF, DELE, SIELE, DELF, TCF, CELI, CILS, JLPT, HSK, TOPIK, NT2, CAPLE, CELPE-Bras, TORFL, Arapça. Almanca/İspanyolca vb. metinler için ana dil konuşuru kontrolü önerilir.
