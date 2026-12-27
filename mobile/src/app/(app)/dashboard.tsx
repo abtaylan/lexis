@@ -3,7 +3,9 @@ import type { ScrollView } from 'react-native';
 import { Alert, Pressable, StyleSheet, Text, View } from 'react-native';
 import { router, useFocusEffect } from 'expo-router';
 import { useQuery, useQueryClient } from '@tanstack/react-query';
-import { BookOpen, Plus, Clock, Play, Zap, Layers, BarChart3, Users, GraduationCap, ChevronRight, CalendarDays, Swords, Trophy, Map, FileBarChart2, MessagesSquare, NotebookPen, ScanText, Lightbulb, Printer, Newspaper, Share2, Music, Award, BookMarked, Gamepad2, Sticker, Timer, UserRound, GraduationCap as GradCap, Radio, Wrench } from 'lucide-react-native';
+import { BookOpen, Plus, Clock, Play, Zap, Layers, BarChart3, Users, GraduationCap, ChevronRight, CalendarDays, Swords, Trophy, Map, FileBarChart2, MessagesSquare, NotebookPen, ScanText, Lightbulb, Printer, Newspaper, Share2, Music, Award, BookMarked, Gamepad2, Sticker, Timer, UserRound, GraduationCap as GradCap, Radio, Wrench, ClipboardList } from 'lucide-react-native';
+import { teachApi } from '@/api/teach';
+import { teachT } from '@/i18n/teachStrings';
 import { socialT } from '@/constants/socialLinks';
 import { DashboardMenu, type MenuGroup } from '@/components/DashboardMenu';
 import { clipT } from '@/i18n/clipStrings';
@@ -572,6 +574,9 @@ export default function DashboardScreen() {
     })();
   }, []);
 
+  // Lexis Teach: öğretmen rolü olan hesaba ayrı giriş.
+  const teachMe = useQuery({ queryKey: ['teach-me'], queryFn: teachApi.me, retry: false, staleTime: 5 * 60_000 });
+  const isTeacher = !!teachMe.data?.organizations.some((o) => ['owner', 'admin', 'teacher'].includes(o.role));
   // Gruplu menü (8 Aralık 2026): taç = premium kilitli, ölçer = günlük sınırlı.
   const tr = locale === 'tr';
   const L = (trT: string, enT: string) => (tr ? trT : enT);
@@ -593,6 +598,8 @@ export default function DashboardScreen() {
       mk('scan', ScanText, L('Görsel Tara', 'Scan Image'), '/(app)/image-scan', 'warningSoft', 'warning', 'crown'),
       mk('notes', NotebookPen, L('Çalışma Notlarım', 'Study Notes'), '/(app)/study-notes', 'accentSoft', 'accent', 'gauge'),
       mk('wordCards', Printer, L('Kelime Kartları', 'Word Cards'), '/(app)/word-cards', 'warningSoft', 'warning'),
+      mk('homework', ClipboardList, teachT(locale).homework, '/(app)/homework', 'successSoft', 'success'),
+      ...(isTeacher ? [mk('teach', GradCap, 'Lexis Teach', '/(app)/teach', 'primarySoft', 'primary')] : []),
     ] },
     { key: 'wordlab', title: wordLabT(locale).group, mascots: [], icon: WLGroupIcon, iconBg: c.primarySoft as string, iconFg: c.primary as string, items: [
       mk('wordSets', BookMarked, wordSetT(locale).title, '/(app)/word-sets', 'warningSoft', 'warning'),

@@ -87,6 +87,11 @@ const PARENT: Record<string, string> = {
   'word-set': 'word-sets',
   'word-set-plan': 'word-sets',
   'word-set-study': 'word-set',
+  // Lexis Teach (27 Aralık 2026)
+  homework: 'dashboard',
+  'homework-detail': 'homework',
+  teach: 'dashboard',
+  'teach-results': 'teach',
   // Hesap
   premium: 'profile',
   'offline-content': 'profile',
@@ -101,6 +106,8 @@ export function screenNameOf(pathname: string | null | undefined): string {
 
 /** ÇOCUK MODU üst ekranları (Geri = bir üst menü). Listede yoksa çocuk ana sayfası (Dünya Turu). */
 const KID_PARENT: Record<string, string> = {
+  homework: 'kids-reinforce',
+  'homework-detail': 'homework',
   clip: 'kids-songs',
   'lexo-lexa': 'kids-cartoon',
   'lexo-lexa-hub': 'kids-cartoon',
