@@ -1,0 +1,81 @@
+{
+  "track": "daily",
+  "slug": "daily-description",
+  "title_tr": "Betimleme",
+  "summary_tr": "Okuyana gördür, duyur, hissettir.",
+  "level": "b1",
+  "exam_relevance": [],
+  "sort_order": 6,
+  "steps": {
+    "rule": {
+      "title_tr": "Duyularla yaz",
+      "body_md": "- **Görme, ses, koku, dokunma.**\n- Genel sıfat yerine ayrıntı.\n- Sıfat sırası: *a small old wooden table* (boyut, yaş, malzeme).\n- Yer: *next to, opposite, in the corner*."
+    },
+    "example": {
+      "intro_tr": "Bir yeri betimleme:",
+      "segments": [
+        {
+          "category": "opening",
+          "label_tr": "Genel görünüm",
+          "text": "My grandmother's kitchen is a small, bright room."
+        },
+        {
+          "category": "transition",
+          "label_tr": "Ayrıntı",
+          "text": "In the corner, an old blue kettle whistles softly."
+        },
+        {
+          "category": "transition",
+          "label_tr": "Koku",
+          "text": "What is more, the air always smells of warm bread."
+        },
+        {
+          "category": "conclusion",
+          "label_tr": "His",
+          "text": "Above all, it is the place where I feel calm."
+        }
+      ]
+    },
+    "mistake": {
+      "wrong": "It is a wooden old small table.",
+      "correct": "It is a small old wooden table.",
+      "note_tr": "Sıfat sırası: boyut, yaş, malzeme."
+    },
+    "exercises": [
+      {
+        "type": "choice",
+        "prompt_tr": "Hangisi gösteriyor, söylemiyor?",
+        "sentence": null,
+        "options": [
+          "The room was nice.",
+          "Sunlight fell across the dusty piano keys.",
+          "It was a good day."
+        ],
+        "answer": 1,
+        "explain_tr": "Görülebilir ayrıntı."
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "The lamp is ___ to the sofa. (yanında)",
+        "answers": [
+          "next"
+        ],
+        "explain_tr": "next to."
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Canlandır.",
+        "sentence": "The street was noisy.",
+        "sample_answer": "Horns blared and sellers shouted along the narrow street.",
+        "explain_tr": "Sesleri göster."
+      }
+    ]
+  },
+  "writing_task": {
+    "prompt_en": "Describe a place you love.",
+    "instructions_tr": "En az üç duyu kullan.",
+    "min_words": 70,
+    "template_slug": "daily-blog"
+  }
+}

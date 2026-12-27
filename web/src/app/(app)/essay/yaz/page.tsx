@@ -181,7 +181,7 @@ function Editor({ tpl, phrases, draft }: { tpl: EssayTemplate; phrases: EssayPhr
       </section>
 
       {/* Sağ: kalıp paleti, kontrol listesi, ipucu */}
-      <aside className="flex flex-col gap-2 lg:sticky lg:top-4 lg:max-h-[calc(100vh-2rem)] lg:overflow-y-auto">
+      <aside className="flex flex-col gap-2 lg:sticky lg:top-4 lg:max-h-[calc(100vh-2rem)] lg:overflow-y-auto [&>*]:shrink-0">
         <p className="text-sm font-extrabold text-gray-900 dark:text-white">{t.suggestions}</p>
         <div className="flex flex-wrap gap-1.5">
           {CATEGORIES.map((cat) => {

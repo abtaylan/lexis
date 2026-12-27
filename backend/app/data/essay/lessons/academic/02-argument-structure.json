@@ -1,0 +1,89 @@
+{
+  "track": "academic",
+  "slug": "academic-argument-structure",
+  "title_tr": "Argüman yapısı",
+  "summary_tr": "İddia, gerekçe, kanıt, sınır.",
+  "level": "b2",
+  "exam_relevance": [],
+  "sort_order": 2,
+  "steps": {
+    "rule": {
+      "title_tr": "Dört yapı taşı",
+      "body_md": "1. **Claim:** savunduğun şey.\n2. **Reason:** neden?\n3. **Evidence:** veri, örnek, kaynak.\n4. **Limitation / counter:** hangi durumda geçerli değil?\n\nKanıtsız iddia görüş olarak kalır."
+    },
+    "example": {
+      "intro_tr": "Kısa bir argüman:",
+      "segments": [
+        {
+          "category": "opening",
+          "label_tr": "İddia",
+          "text": "This essay argues that short breaks improve learning in long lectures."
+        },
+        {
+          "category": "transition",
+          "label_tr": "Gerekçe",
+          "text": "This is because attention tends to fall over time."
+        },
+        {
+          "category": "counter",
+          "label_tr": "Sınır",
+          "text": "However, very frequent breaks may interrupt complex explanations."
+        },
+        {
+          "category": "conclusion",
+          "label_tr": "Sonuç",
+          "text": "Therefore, one planned break seems a reasonable compromise."
+        }
+      ]
+    },
+    "mistake": {
+      "wrong": "Breaks are good. Everyone knows this.",
+      "correct": "Breaks may support concentration, particularly in sessions longer than an hour.",
+      "note_tr": "“Everyone knows” kanıt değildir."
+    },
+    "exercises": [
+      {
+        "type": "order",
+        "prompt_tr": "Argümanı sıraya koy.",
+        "items": [
+          "However, this may not suit all subjects.",
+          "Group work can deepen understanding.",
+          "This is because students must explain ideas to each other."
+        ],
+        "answer": [
+          1,
+          2,
+          0
+        ],
+        "explain_tr": "İddia, gerekçe, sınır."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Kanıt hangisi?",
+        "sentence": null,
+        "options": [
+          "I feel it is true.",
+          "A class observation in which pupils asked more questions.",
+          "It is obvious."
+        ],
+        "answer": 1,
+        "explain_tr": "Gözlenebilir bir veri."
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "This is ___ students learn by explaining. (çünkü)",
+        "answers": [
+          "because"
+        ],
+        "explain_tr": "This is because… gerekçe açar."
+      }
+    ]
+  },
+  "writing_task": {
+    "prompt_en": "Argue for or against open-book exams.",
+    "instructions_tr": "İddia, gerekçe, örnek ve sınır yaz.",
+    "min_words": 80,
+    "template_slug": "academic-argument"
+  }
+}

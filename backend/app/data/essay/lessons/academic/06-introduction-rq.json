@@ -1,0 +1,76 @@
+{
+  "track": "academic",
+  "slug": "academic-introduction-rq",
+  "title_tr": "Giriş ve araştırma sorusu",
+  "summary_tr": "Bağlam, boşluk, soru.",
+  "level": "c1",
+  "exam_relevance": [],
+  "sort_order": 6,
+  "steps": {
+    "rule": {
+      "title_tr": "Huni yapısı",
+      "body_md": "1. **Bağlam:** konu neden önemli?\n2. **Boşluk:** ne henüz bilinmiyor? (*However, little attention has been paid to…*)\n3. **Amaç / soru:** *This study therefore asks…*\n\nGenelden özele ilerle; *Since the beginning of time* ile başlama."
+    },
+    "example": {
+      "intro_tr": "Kısa bir giriş:",
+      "segments": [
+        {
+          "category": "opening",
+          "label_tr": "Bağlam",
+          "text": "Online feedback is now common in language courses."
+        },
+        {
+          "category": "counter",
+          "label_tr": "Boşluk",
+          "text": "However, little attention has been paid to how beginners use it."
+        },
+        {
+          "category": "opening",
+          "label_tr": "Soru",
+          "text": "This study therefore asks how beginners respond to written online feedback."
+        }
+      ]
+    },
+    "mistake": {
+      "wrong": "Since the beginning of time, people have learned languages.",
+      "correct": "In recent years, many language courses have moved feedback online.",
+      "note_tr": "Çok geniş açılış yerine konuya yakın başla."
+    },
+    "exercises": [
+      {
+        "type": "choice",
+        "prompt_tr": "Boşluk cümlesi hangisi?",
+        "sentence": null,
+        "options": [
+          "Many people use phones.",
+          "However, few studies have looked at older users.",
+          "I like this topic."
+        ],
+        "answer": 1,
+        "explain_tr": "Eksik olanı gösteriyor."
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "However, little attention has been ___ to this group.",
+        "answers": [
+          "paid"
+        ],
+        "explain_tr": "pay attention to."
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Araştırma sorusuna çevir.",
+        "sentence": "I will look at homework.",
+        "sample_answer": "This study asks how homework affects students' confidence.",
+        "explain_tr": "Neyi, kim üzerinde sorduğun belli olsun."
+      }
+    ]
+  },
+  "writing_task": {
+    "prompt_en": "Introduce a study about a topic in your field and state the question.",
+    "instructions_tr": "Bağlam, boşluk, soru.",
+    "min_words": 100,
+    "template_slug": "academic-introduction"
+  }
+}

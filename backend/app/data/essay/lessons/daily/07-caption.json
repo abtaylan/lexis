@@ -1,0 +1,76 @@
+{
+  "track": "daily",
+  "slug": "daily-caption",
+  "title_tr": "Kısa metin ve caption",
+  "summary_tr": "Az sözcük, tek fikir.",
+  "level": "a2",
+  "exam_relevance": [],
+  "sort_order": 7,
+  "steps": {
+    "rule": {
+      "title_tr": "Caption formülü",
+      "body_md": "**An + his** ya da **an + soru**.\n\n- *First snow, cold hands, happy heart.*\n- *New city, new coffee. Any tips?*\n\nTek fikir, 5-20 sözcük."
+    },
+    "example": {
+      "intro_tr": "Fotoğraf altı:",
+      "segments": [
+        {
+          "category": "opening",
+          "label_tr": "An",
+          "text": "Sunday morning by the sea."
+        },
+        {
+          "category": "transition",
+          "label_tr": "His",
+          "text": "So quiet that I could hear my own thoughts."
+        },
+        {
+          "category": "recommend",
+          "label_tr": "Soru",
+          "text": "Where do you go to slow down?"
+        }
+      ]
+    },
+    "mistake": {
+      "wrong": "Today I went to the sea and then I ate and then I came home.",
+      "correct": "Salt air, warm bread, slow Sunday.",
+      "note_tr": "Caption olayı baştan sona anlatmaz."
+    },
+    "exercises": [
+      {
+        "type": "choice",
+        "prompt_tr": "En iyi caption?",
+        "sentence": null,
+        "options": [
+          "Golden leaves, long walk.",
+          "I am going to tell you about my whole day now.",
+          "Photo."
+        ],
+        "answer": 0,
+        "explain_tr": "Kısa ve görsel."
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "What's your favourite place ___ relax?",
+        "answers": [
+          "to"
+        ],
+        "explain_tr": "place to + fiil."
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Kısalt.",
+        "sentence": "I have just finished reading a very long book and I am happy.",
+        "sample_answer": "Last page. Happy sigh.",
+        "explain_tr": "Tek an, tek his."
+      }
+    ]
+  },
+  "writing_task": {
+    "prompt_en": "Write a caption for a photo from your week.",
+    "instructions_tr": "5-20 sözcük.",
+    "min_words": 5,
+    "template_slug": "daily-blog"
+  }
+}

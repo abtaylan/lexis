@@ -1,0 +1,81 @@
+{
+  "track": "daily",
+  "slug": "daily-personal-message",
+  "title_tr": "Kişisel e-posta ve mesaj",
+  "summary_tr": "Sıcak, kısa, doğal.",
+  "level": "a2",
+  "exam_relevance": [],
+  "sort_order": 4,
+  "steps": {
+    "rule": {
+      "title_tr": "Arkadaşa yazarken",
+      "body_md": "- **Selam:** *Hi Sam,*\n- **Hal hatır:** *How are things?*\n- **Haber / davet:** *Are you free on Saturday?*\n- **Kapanış:** *Talk soon,*\n\nKısaltma serbest: *I'm, can't*."
+    },
+    "example": {
+      "intro_tr": "Davet mesajı:",
+      "segments": [
+        {
+          "category": "opening",
+          "label_tr": "Selam",
+          "text": "Hi Sam, how are things?"
+        },
+        {
+          "category": "transition",
+          "label_tr": "Haber",
+          "text": "By the way, I've finally moved into my new flat."
+        },
+        {
+          "category": "recommend",
+          "label_tr": "Davet",
+          "text": "Why don't you come over on Saturday?"
+        },
+        {
+          "category": "conclusion",
+          "label_tr": "Kapanış",
+          "text": "Let me know. Talk soon!"
+        }
+      ]
+    },
+    "mistake": {
+      "wrong": "Dear Sir Sam, I am writing to invite you to my house.",
+      "correct": "Hi Sam, do you want to come over on Friday?",
+      "note_tr": "Arkadaşa resmî kalıp soğuk durur."
+    },
+    "exercises": [
+      {
+        "type": "choice",
+        "prompt_tr": "Arkadaşa hangisi uygun?",
+        "sentence": null,
+        "options": [
+          "Yours faithfully,",
+          "Talk soon,",
+          "I await your response."
+        ],
+        "answer": 1,
+        "explain_tr": "Samimi kapanış."
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "Why don't you ___ over on Sunday? (gelmek)",
+        "answers": [
+          "come"
+        ],
+        "explain_tr": "come over = evine gelmek."
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Samimi yaz.",
+        "sentence": "I would like to enquire whether you are available.",
+        "sample_answer": "Are you free?",
+        "explain_tr": "Kısa ve doğal."
+      }
+    ]
+  },
+  "writing_task": {
+    "prompt_en": "Invite a friend to a weekend activity.",
+    "instructions_tr": "Selam, haber, davet, kapanış.",
+    "min_words": 40,
+    "template_slug": "daily-blog"
+  }
+}

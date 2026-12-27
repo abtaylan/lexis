@@ -48,7 +48,7 @@ export function insertPhrase(text: string, phrase: string, at: number): { text: 
   return { text: head + after, cursor: head.length };
 }
 
-export interface CheckItem { id: 'ckWords' | 'ckParagraphs' | 'ckOpening' | 'ckConclusion' | 'ckLinkers' | 'ckStarts' | 'ckRepeat' | 'ckVariety' | 'ckCategories'; ok: boolean; vars: Record<string, string | number>; }
+export interface CheckItem { id: 'ckWords' | 'ckParagraphs' | 'ckOpening' | 'ckConclusion' | 'ckLinkers' | 'ckStarts' | 'ckRepeat' | 'ckVariety' | 'ckCategories' | 'ckBlanks'; ok: boolean; vars: Record<string, string | number>; }
 
 const STOP = new Set('that this with have from they their there which will would could should about also more some than them then what when where your been being were very because into only other such many most much while these those just like each over even however'.split(' '));
 
@@ -71,7 +71,8 @@ export function runChecks(blocks: EssayBlock[], contents: Record<string, string>
   const mean = lengths.reduce((a, b) => a + b, 0) / (lengths.length || 1);
   const sd = Math.sqrt(lengths.reduce((a, b) => a + (b - mean) ** 2, 0) / (lengths.length || 1));
   const cats = new Set(matches.map((m) => m.category)).size;
-  return [
+  const blanks = (full.match(/\.{3}|…/g) ?? []).length;
+  const items: CheckItem[] = [
     { id: 'ckWords', ok: words >= wordTarget * 0.9, vars: { n: words, t: wordTarget } },
     { id: 'ckParagraphs', ok: written === blocks.length, vars: { n: written, t: blocks.length } },
     { id: 'ckOpening', ok: opening, vars: {} },
@@ -82,6 +83,9 @@ export function runChecks(blocks: EssayBlock[], contents: Record<string, string>
     { id: 'ckVariety', ok: sentences.length >= 3 && sd >= 3, vars: {} },
     { id: 'ckCategories', ok: cats >= (wordTarget >= 150 ? 3 : 2), vars: { n: cats } },
   ];
+  // Doldurulmamış "..." yalnız varsa gösterilir; kısa metinde tekrar sayısı anlamsız.
+  if (blanks) items.unshift({ id: 'ckBlanks', ok: false, vars: { n: blanks } });
+  return words >= 30 ? items : items.filter((i) => i.id !== 'ckRepeat');
 }
 
 export const EXAM_CRITERIA: Record<string, { name: string; key: 'critTask' | 'critCoherence' | 'critLexis' | 'critGrammar' | 'critContent' | 'critCommunicative' | 'critOrganisation' | 'critLanguage' | 'critToefl' }[]> = {

@@ -1,0 +1,85 @@
+{
+  "track": "business",
+  "slug": "business-short-report",
+  "title_tr": "Kısa rapor",
+  "summary_tr": "Amaç, bulgular, sonuç ve öneri.",
+  "level": "b2",
+  "exam_relevance": [],
+  "sort_order": 8,
+  "steps": {
+    "rule": {
+      "title_tr": "Başlıklı yapı",
+      "body_md": "- **Purpose:** *The aim of this report is to…*\n- **Findings:** olgular; alt başlık ya da maddeler.\n- **Conclusion and recommendations:** bulgulardan çıkan öneri.\n\nRapor dili tarafsızdır; *I think* yerine *It appears that*."
+    },
+    "example": {
+      "intro_tr": "Rapor paragrafı:",
+      "segments": [
+        {
+          "category": "opening",
+          "label_tr": "Amaç",
+          "text": "The aim of this report is to review the use of the staff kitchen."
+        },
+        {
+          "category": "transition",
+          "label_tr": "Bulgu",
+          "text": "In particular, most complaints concern the lunch hour."
+        },
+        {
+          "category": "recommend",
+          "label_tr": "Öneri",
+          "text": "It is recommended that a second microwave be provided."
+        }
+      ]
+    },
+    "mistake": {
+      "wrong": "I think the kitchen is very bad and everybody hates it.",
+      "correct": "The findings suggest that the kitchen is overcrowded at lunchtime.",
+      "note_tr": "Kişisel yargı yerine bulguya dayan."
+    },
+    "exercises": [
+      {
+        "type": "choice",
+        "prompt_tr": "Öneri cümlesi hangisi?",
+        "sentence": null,
+        "options": [
+          "The room was built in 2010.",
+          "It is recommended that the hours be extended.",
+          "Staff use the room."
+        ],
+        "answer": 1,
+        "explain_tr": "It is recommended that…"
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "The ___ of this report is to describe our results. (amaç)",
+        "answers": [
+          "aim",
+          "purpose"
+        ],
+        "explain_tr": "The aim of this report is…"
+      },
+      {
+        "type": "order",
+        "prompt_tr": "Rapor sırasını kur.",
+        "items": [
+          "We recommend adding a second desk.",
+          "This report looks at the reception area.",
+          "Visitors often wait more than one person can handle."
+        ],
+        "answer": [
+          1,
+          2,
+          0
+        ],
+        "explain_tr": "Amaç, bulgu, öneri."
+      }
+    ]
+  },
+  "writing_task": {
+    "prompt_en": "Report on how students or staff use a shared space.",
+    "instructions_tr": "Amaç, iki bulgu, bir öneri.",
+    "min_words": 80,
+    "template_slug": "business-short-report"
+  }
+}

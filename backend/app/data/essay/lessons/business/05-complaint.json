@@ -1,0 +1,92 @@
+{
+  "track": "business",
+  "slug": "business-complaint",
+  "title_tr": "Şikâyet ve özür",
+  "summary_tr": "Sakin, somut, çözüm odaklı.",
+  "level": "b2",
+  "exam_relevance": [],
+  "sort_order": 5,
+  "steps": {
+    "rule": {
+      "title_tr": "Şikâyet ve özürde sıra",
+      "body_md": "**Şikâyet:** ne oldu → ne zaman → etkisi → ne istiyorsun.\n\n**Özür:** özür → kısa açıklama → çözüm → güvence.\n\nSuçlayıcı *you* yerine durumu anlat: *The order has not arrived.*"
+    },
+    "example": {
+      "intro_tr": "Sakin bir şikâyet:",
+      "segments": [
+        {
+          "category": "opening",
+          "label_tr": "Sorun",
+          "text": "I am writing to report a problem with our order of 3 May."
+        },
+        {
+          "category": "transition",
+          "label_tr": "Etki",
+          "text": "As a result, our team has been unable to start work."
+        },
+        {
+          "category": "recommend",
+          "label_tr": "Çözüm",
+          "text": "We would ask you to send replacements this week."
+        },
+        {
+          "category": "conclusion",
+          "label_tr": "Kapanış",
+          "text": "I look forward to your prompt reply."
+        }
+      ]
+    },
+    "mistake": {
+      "wrong": "You sent wrong product! This is terrible!",
+      "correct": "Unfortunately, the item we received is not the one we ordered.",
+      "note_tr": "Duygu yerine olguyu yaz."
+    },
+    "exercises": [
+      {
+        "type": "choice",
+        "prompt_tr": "Özür e-postasının ilk adımı?",
+        "sentence": null,
+        "options": [
+          "Bahane",
+          "Açık özür",
+          "Yeni teklif"
+        ],
+        "answer": 1,
+        "explain_tr": "Önce özür, sonra açıklama."
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "Please accept our ___ for the delay. (özür)",
+        "answers": [
+          "apologies",
+          "apology"
+        ],
+        "explain_tr": "Please accept our apologies."
+      },
+      {
+        "type": "order",
+        "prompt_tr": "Özrü sıraya koy.",
+        "items": [
+          "We will send the goods tomorrow.",
+          "Please accept our apologies for the delay.",
+          "We will check orders twice from now on.",
+          "This was caused by a fault in our system."
+        ],
+        "answer": [
+          1,
+          3,
+          0,
+          2
+        ],
+        "explain_tr": "Özür, neden, çözüm, güvence."
+      }
+    ]
+  },
+  "writing_task": {
+    "prompt_en": "Apologise to a customer for a late delivery.",
+    "instructions_tr": "Özür, neden, çözüm ve güvence yaz.",
+    "min_words": 50,
+    "template_slug": "business-complaint"
+  }
+}

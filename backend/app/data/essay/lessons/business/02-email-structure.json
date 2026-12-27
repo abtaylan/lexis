@@ -1,0 +1,91 @@
+{
+  "track": "business",
+  "slug": "business-email-structure",
+  "title_tr": "E-posta yapısı",
+  "summary_tr": "Selamlama, amaç, ayrıntı, rica, kapanış.",
+  "level": "a2",
+  "exam_relevance": [],
+  "sort_order": 2,
+  "steps": {
+    "rule": {
+      "title_tr": "Beş parçalı iskelet",
+      "body_md": "1. **Selamlama:** *Dear Ms Brown,*\n2. **Amaç:** ilk cümlede neden yazdığın.\n3. **Ayrıntı:** gereken bilgi, kısa paragraflar.\n4. **Rica / sonraki adım:** kim, neyi, ne zamana kadar.\n5. **Kapanış:** *Kind regards,*\n\nBir e-posta, bir konu."
+    },
+    "example": {
+      "intro_tr": "Kısa ve tam bir e-posta:",
+      "segments": [
+        {
+          "category": "opening",
+          "label_tr": "Selamlama ve amaç",
+          "text": "Dear Ms Brown, I am writing to arrange our next meeting."
+        },
+        {
+          "category": "transition",
+          "label_tr": "Ayrıntı",
+          "text": "In addition, I have attached the draft agenda."
+        },
+        {
+          "category": "recommend",
+          "label_tr": "Rica",
+          "text": "Could you please tell me which day suits you?"
+        },
+        {
+          "category": "conclusion",
+          "label_tr": "Kapanış",
+          "text": "I look forward to hearing from you. Kind regards, Deniz"
+        }
+      ]
+    },
+    "mistake": {
+      "wrong": "Dear Sir, how are you? I hope you are fine. My name is Ali. I live in Izmir. I want to ask something.",
+      "correct": "Dear Mr Jones, I am writing to ask about your delivery times.",
+      "note_tr": "Amacı ilk cümlede söyle; uzun giriş yapma."
+    },
+    "exercises": [
+      {
+        "type": "order",
+        "prompt_tr": "E-postayı sıraya koy.",
+        "items": [
+          "Could you send us a quote by Monday?",
+          "Dear Mr Novak,",
+          "Kind regards, Elif",
+          "I am writing about our order of office chairs."
+        ],
+        "answer": [
+          1,
+          3,
+          0,
+          2
+        ],
+        "explain_tr": "Selamlama, amaç, rica, kapanış."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Amaç cümlesi nerede olmalı?",
+        "sentence": null,
+        "options": [
+          "En sonda",
+          "İlk paragrafta",
+          "İmzanın altında"
+        ],
+        "answer": 1,
+        "explain_tr": "Okuyan hemen anlamalı."
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "I am ___ to ask about your prices.",
+        "answers": [
+          "writing"
+        ],
+        "explain_tr": "Kalıp: I am writing to…"
+      }
+    ]
+  },
+  "writing_task": {
+    "prompt_en": "Write an email asking a colleague for the sales figures.",
+    "instructions_tr": "Beş parçayı da kullan.",
+    "min_words": 40,
+    "template_slug": "business-follow-up"
+  }
+}

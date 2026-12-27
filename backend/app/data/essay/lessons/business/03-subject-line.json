@@ -1,0 +1,76 @@
+{
+  "track": "business",
+  "slug": "business-subject-line",
+  "title_tr": "Konu satırı ve açılış",
+  "summary_tr": "Açılmadan anlaşılan konu, hedefe giden ilk cümle.",
+  "level": "b1",
+  "exam_relevance": [],
+  "sort_order": 3,
+  "steps": {
+    "rule": {
+      "title_tr": "Konu satırı formülü",
+      "body_md": "**Konu + eylem/tarih:** *Budget review – reply needed by Friday*\n\n- 4-8 sözcük yeter.\n- *Hello* veya *Important* tek başına konu değildir.\n\n**Açılış:** *I am writing to…*, *Further to our call,…*, *Thank you for your email about…*"
+    },
+    "example": {
+      "intro_tr": "Konu satırı ve açılış:",
+      "segments": [
+        {
+          "category": "opening",
+          "label_tr": "Konu",
+          "text": "Training session on 12 May – please confirm"
+        },
+        {
+          "category": "transition",
+          "label_tr": "Bağlantı",
+          "text": "Further to our conversation on Monday,"
+        },
+        {
+          "category": "opening",
+          "label_tr": "Amaç",
+          "text": "I am writing to confirm the time of the training session."
+        }
+      ]
+    },
+    "mistake": {
+      "wrong": "Subject: Question",
+      "correct": "Subject: Invoice 204 – payment date query",
+      "note_tr": "Konu satırı hangi iş olduğunu söylemeli."
+    },
+    "exercises": [
+      {
+        "type": "choice",
+        "prompt_tr": "En iyi konu satırı hangisi?",
+        "sentence": null,
+        "options": [
+          "Hi",
+          "Very urgent!!!",
+          "Project plan – comments needed by Tuesday"
+        ],
+        "answer": 2,
+        "explain_tr": "Konu, eylem ve tarih var."
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "Further ___ our meeting, I am sending the notes.",
+        "answers": [
+          "to"
+        ],
+        "explain_tr": "Further to = …'ye istinaden."
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Daha doğrudan yaz.",
+        "sentence": "I want to say something about the holiday dates.",
+        "sample_answer": "I am writing to confirm the holiday dates.",
+        "explain_tr": "Kalıp amacı hemen söyler."
+      }
+    ]
+  },
+  "writing_task": {
+    "prompt_en": "Write a subject line and opening sentence to reschedule an interview.",
+    "instructions_tr": "Konu satırı + 1 cümle.",
+    "min_words": 18,
+    "template_slug": "business-follow-up"
+  }
+}

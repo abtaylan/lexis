@@ -1,0 +1,76 @@
+{
+  "track": "academic",
+  "slug": "academic-tone",
+  "title_tr": "Akademik ton",
+  "summary_tr": "Nesnel, açık, resmî.",
+  "level": "b2",
+  "exam_relevance": [],
+  "sort_order": 1,
+  "steps": {
+    "rule": {
+      "title_tr": "Akademik üslup",
+      "body_md": "- Kısaltma yok: *do not*, *it is*.\n- Konuşma dili yok: *a lot of* → **many / a considerable amount of**.\n- Abartı yok: *amazing, obviously*.\n- Kişiden çok konu öne: *This study examines…*"
+    },
+    "example": {
+      "intro_tr": "Aynı fikir, akademik biçimde:",
+      "segments": [
+        {
+          "category": "counter",
+          "label_tr": "Günlük",
+          "text": "Loads of students can't sleep because of phones."
+        },
+        {
+          "category": "opening",
+          "label_tr": "Akademik",
+          "text": "Many students appear to experience poor sleep,"
+        },
+        {
+          "category": "transition",
+          "label_tr": "Devamı",
+          "text": "which may be associated with late phone use."
+        }
+      ]
+    },
+    "mistake": {
+      "wrong": "Kids get a lot of stuff from the internet.",
+      "correct": "Children obtain a considerable amount of information from the internet.",
+      "note_tr": "“stuff” ve “get” gibi belirsiz sözcüklerden kaçın."
+    },
+    "exercises": [
+      {
+        "type": "choice",
+        "prompt_tr": "Hangisi akademik tonda?",
+        "sentence": null,
+        "options": [
+          "This is super important.",
+          "This issue merits further attention.",
+          "You can't ignore this."
+        ],
+        "answer": 1,
+        "explain_tr": "Ölçülü ve nesnel."
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "A considerable ___ of research has examined this topic. (miktar)",
+        "answers": [
+          "amount"
+        ],
+        "explain_tr": "a considerable amount of + sayılamayan."
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Akademik yap.",
+        "sentence": "The results don't look good.",
+        "sample_answer": "The results do not appear promising.",
+        "explain_tr": "Kısaltmayı aç, ölçülü ifade kullan."
+      }
+    ]
+  },
+  "writing_task": {
+    "prompt_en": "Rewrite your opinion about online classes in academic style.",
+    "instructions_tr": "3 cümle, kısaltma ve konuşma dili yok.",
+    "min_words": 40,
+    "template_slug": "academic-argument"
+  }
+}

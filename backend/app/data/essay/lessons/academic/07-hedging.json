@@ -1,0 +1,76 @@
+{
+  "track": "academic",
+  "slug": "academic-hedging",
+  "title_tr": "Temkinli dil (hedging)",
+  "summary_tr": "Kesin değilse kesinmiş gibi yazma.",
+  "level": "c1",
+  "exam_relevance": [],
+  "sort_order": 7,
+  "steps": {
+    "rule": {
+      "title_tr": "Yumuşatma araçları",
+      "body_md": "- Fiil: **may, might, could, suggest, appear, tend to**\n- Zarf: **possibly, generally, often**\n- Kalıp: *The results seem to indicate…*\n\nHer cümleyi yumuşatma; bir iddiaya bir araç yeter."
+    },
+    "example": {
+      "intro_tr": "Kesin ve temkinli:",
+      "segments": [
+        {
+          "category": "counter",
+          "label_tr": "Fazla kesin",
+          "text": "Music improves memory."
+        },
+        {
+          "category": "transition",
+          "label_tr": "Temkinli",
+          "text": "The findings suggest that music may support memory"
+        },
+        {
+          "category": "conclusion",
+          "label_tr": "Sınır",
+          "text": "under certain conditions."
+        }
+      ]
+    },
+    "mistake": {
+      "wrong": "This proves that all students learn better online.",
+      "correct": "This suggests that some students may learn better online.",
+      "note_tr": "Küçük bir bulgu “kanıtlar” demeye yetmez."
+    },
+    "exercises": [
+      {
+        "type": "choice",
+        "prompt_tr": "En uygun temkinli cümle?",
+        "sentence": null,
+        "options": [
+          "This proves it.",
+          "This appears to support the idea.",
+          "This might possibly perhaps be true."
+        ],
+        "answer": 1,
+        "explain_tr": "Tek ve net yumuşatma."
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "Older learners ___ to prefer written instructions. (eğilimindedir)",
+        "answers": [
+          "tend"
+        ],
+        "explain_tr": "tend to + fiil."
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Yumuşat.",
+        "sentence": "Social media causes loneliness.",
+        "sample_answer": "Social media use may be linked to feelings of loneliness.",
+        "explain_tr": "may + linked to nedensellik iddiasını azaltır."
+      }
+    ]
+  },
+  "writing_task": {
+    "prompt_en": "Write three cautious sentences about the effects of working at night.",
+    "instructions_tr": "may, tend to, suggest kullan.",
+    "min_words": 35,
+    "template_slug": "academic-argument"
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "track": "daily",
+  "slug": "daily-blog-hook",
+  "title_tr": "Blog girişi (hook)",
+  "summary_tr": "İlk cümlede okuyanı yakala.",
+  "level": "b1",
+  "exam_relevance": [],
+  "sort_order": 2,
+  "steps": {
+    "rule": {
+      "title_tr": "Üç hook türü",
+      "body_md": "- **Soru:** *Have you ever…?*\n- **Kısa sahne:** *My alarm rang at 5 a.m.*\n- **Beklenmedik cümle:** *I stopped making to-do lists, and I got more done.*\n\nHook sözünü yazı tutmalı."
+    },
+    "example": {
+      "intro_tr": "Bir blog açılışı:",
+      "segments": [
+        {
+          "category": "opening",
+          "label_tr": "Hook",
+          "text": "Have you ever opened your phone and forgotten why?"
+        },
+        {
+          "category": "transition",
+          "label_tr": "Bağlantı",
+          "text": "That happened to me so often last month that I tried something new."
+        },
+        {
+          "category": "recommend",
+          "label_tr": "Vaat",
+          "text": "Here is the small rule that helped me."
+        }
+      ]
+    },
+    "mistake": {
+      "wrong": "Hello everyone, today I will write about sleep.",
+      "correct": "At 2 a.m. I was still counting the cracks in my ceiling.",
+      "note_tr": "Duyuru yerine sahne ya da soru."
+    },
+    "exercises": [
+      {
+        "type": "choice",
+        "prompt_tr": "En güçlü hook?",
+        "sentence": null,
+        "options": [
+          "This blog is about coffee.",
+          "I gave up coffee for a week, and my mornings changed.",
+          "Coffee is a drink."
+        ],
+        "answer": 1,
+        "explain_tr": "Merak uyandırıyor."
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "Have you ever ___ your keys? (lose)",
+        "answers": [
+          "lost"
+        ],
+        "explain_tr": "Have you ever + V3."
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Hook'a çevir.",
+        "sentence": "I will talk about walking.",
+        "sample_answer": "What if ten minutes of walking could rescue your afternoon?",
+        "explain_tr": "Soru merak uyandırır."
+      }
+    ]
+  },
+  "writing_task": {
+    "prompt_en": "Write three different openings for a post about mornings.",
+    "instructions_tr": "Soru, sahne, beklenmedik cümle.",
+    "min_words": 35,
+    "template_slug": "daily-blog"
+  }
+}

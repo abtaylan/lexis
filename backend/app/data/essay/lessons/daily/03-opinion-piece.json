@@ -1,0 +1,91 @@
+{
+  "track": "daily",
+  "slug": "daily-opinion-piece",
+  "title_tr": "Görüş yazısı",
+  "summary_tr": "Net görüş, iki neden, öbür taraf.",
+  "level": "b1",
+  "exam_relevance": [],
+  "sort_order": 3,
+  "steps": {
+    "rule": {
+      "title_tr": "Günlük görüş yazısı",
+      "body_md": "Essay'den daha samimidir: *I think*, *To me* kullanabilirsin.\n\n**Görüş → iki neden → öbür tarafı kabul → son söz.**"
+    },
+    "example": {
+      "intro_tr": "Kısa görüş:",
+      "segments": [
+        {
+          "category": "opening",
+          "label_tr": "Görüş",
+          "text": "I think every neighbourhood needs a small library."
+        },
+        {
+          "category": "transition",
+          "label_tr": "Neden",
+          "text": "For one thing, it gives people a quiet place to sit."
+        },
+        {
+          "category": "counter",
+          "label_tr": "Öbür taraf",
+          "text": "Some might say that everything is online now."
+        },
+        {
+          "category": "conclusion",
+          "label_tr": "Son söz",
+          "text": "All in all, a screen cannot replace a welcoming room."
+        }
+      ]
+    },
+    "mistake": {
+      "wrong": "In my opinion I think that parks are good.",
+      "correct": "I think parks are essential.",
+      "note_tr": "“In my opinion” ile “I think” aynı cümlede tekrar olur."
+    },
+    "exercises": [
+      {
+        "type": "choice",
+        "prompt_tr": "Öbür tarafı tanıtan?",
+        "sentence": null,
+        "options": [
+          "Some might say that…",
+          "For example,",
+          "To sum up,"
+        ],
+        "answer": 0,
+        "explain_tr": "Karşı görüş kalıbı."
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "___ one thing, cycling keeps you fit.",
+        "answers": [
+          "For"
+        ],
+        "explain_tr": "For one thing… ilk nedeni açar."
+      },
+      {
+        "type": "order",
+        "prompt_tr": "Sırala.",
+        "items": [
+          "Still, some people miss the office.",
+          "I believe working from home is great.",
+          "All in all, a mix works best.",
+          "You save time on travel."
+        ],
+        "answer": [
+          1,
+          3,
+          0,
+          2
+        ],
+        "explain_tr": "Görüş, neden, öbür taraf, son söz."
+      }
+    ]
+  },
+  "writing_task": {
+    "prompt_en": "Should phones be banned at the dinner table?",
+    "instructions_tr": "Görüş, iki neden, öbür taraf, son söz.",
+    "min_words": 90,
+    "template_slug": "daily-opinion"
+  }
+}

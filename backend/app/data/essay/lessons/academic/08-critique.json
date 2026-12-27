@@ -1,0 +1,85 @@
+{
+  "track": "academic",
+  "slug": "academic-critique",
+  "title_tr": "Karşılaştırma ve eleştiri",
+  "summary_tr": "Özetleme, tart.",
+  "level": "c1",
+  "exam_relevance": [],
+  "sort_order": 8,
+  "steps": {
+    "rule": {
+      "title_tr": "Eleştiri sırası",
+      "body_md": "1. İki görüşü kısaca ver.\n2. **Ortak ve farklı** yönü söyle.\n3. Güçlü ve zayıf yanı **gerekçeyle** belirt (örneklem, yöntem, kapsam).\n4. Kendi konumunu yaz."
+    },
+    "example": {
+      "intro_tr": "Ölçülü eleştiri (kurgusal isimler):",
+      "segments": [
+        {
+          "category": "transition",
+          "label_tr": "Karşılaştırma",
+          "text": "While Demir (2024) focuses on test scores, Kaya (2023) considers motivation."
+        },
+        {
+          "category": "counter",
+          "label_tr": "Eleştiri",
+          "text": "Nevertheless, both studies rely on very small groups."
+        },
+        {
+          "category": "conclusion",
+          "label_tr": "Konum",
+          "text": "Consequently, their conclusions should be read with caution."
+        }
+      ]
+    },
+    "mistake": {
+      "wrong": "This study is bad and useless.",
+      "correct": "The study is limited by its small sample.",
+      "note_tr": "Yargıyı gerekçeye çevir."
+    },
+    "exercises": [
+      {
+        "type": "choice",
+        "prompt_tr": "Yapıcı eleştiri hangisi?",
+        "sentence": null,
+        "options": [
+          "The author is wrong.",
+          "The method does not account for prior knowledge.",
+          "I did not enjoy it."
+        ],
+        "answer": 1,
+        "explain_tr": "Somut bir eksik gösteriyor."
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "___ Demir focuses on scores, Kaya studies motivation. (iken)",
+        "answers": [
+          "While",
+          "Whereas"
+        ],
+        "explain_tr": "While iki yaklaşımı karşılaştırır."
+      },
+      {
+        "type": "order",
+        "prompt_tr": "Sırala.",
+        "items": [
+          "Both, however, ignore adult learners.",
+          "One view stresses practice.",
+          "Another stresses feedback."
+        ],
+        "answer": [
+          1,
+          2,
+          0
+        ],
+        "explain_tr": "Görüş 1, görüş 2, ortak zayıflık."
+      }
+    ]
+  },
+  "writing_task": {
+    "prompt_en": "Compare two opinions about homework and evaluate them.",
+    "instructions_tr": "Fark, zayıf yan, kendi konumun.",
+    "min_words": 90,
+    "template_slug": "academic-argument"
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "track": "business",
+  "slug": "business-proposal",
+  "title_tr": "Teklif (proposal) yazma",
+  "summary_tr": "İhtiyaç, öneri, fayda, sonraki adım.",
+  "level": "b2",
+  "exam_relevance": [],
+  "sort_order": 6,
+  "steps": {
+    "rule": {
+      "title_tr": "İkna eden teklif",
+      "body_md": "1. **İhtiyaç:** hangi sorunu çözüyorsun?\n2. **Öneri:** tam olarak ne yapılacak?\n3. **Fayda:** okuyana ne kazandırır?\n4. **Talep:** küçük, net bir adım (deneme, toplantı).\n\nÖlçemediğin sayıyı uydurma."
+    },
+    "example": {
+      "intro_tr": "Deneme önerisi:",
+      "segments": [
+        {
+          "category": "opening",
+          "label_tr": "İhtiyaç",
+          "text": "Our team often loses time when booking meeting rooms."
+        },
+        {
+          "category": "recommend",
+          "label_tr": "Öneri",
+          "text": "I would like to propose a three-month trial of an online booking system."
+        },
+        {
+          "category": "transition",
+          "label_tr": "Fayda",
+          "text": "This would help staff see free rooms immediately."
+        },
+        {
+          "category": "conclusion",
+          "label_tr": "Talep",
+          "text": "Could we discuss this at Monday's meeting?"
+        }
+      ]
+    },
+    "mistake": {
+      "wrong": "Our system is the best in the world. Buy it.",
+      "correct": "Our system could reduce the time your staff spend on bookings.",
+      "note_tr": "Abartı yerine okuyanın faydasını ölçülü anlat."
+    },
+    "exercises": [
+      {
+        "type": "choice",
+        "prompt_tr": "Teklifte ilk ne anlatılır?",
+        "sentence": null,
+        "options": [
+          "Fiyat",
+          "İhtiyaç/sorun",
+          "İmza"
+        ],
+        "answer": 1,
+        "explain_tr": "Okuyan önce sorunu tanımalı."
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "I would like to ___ a short trial. (önermek)",
+        "answers": [
+          "propose",
+          "suggest"
+        ],
+        "explain_tr": "I would like to propose…"
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Faydaya çevir.",
+        "sentence": "Our app has a calendar.",
+        "sample_answer": "With our calendar, your team can plan shifts in minutes.",
+        "explain_tr": "Özellik değil, okuyanın kazancı."
+      }
+    ]
+  },
+  "writing_task": {
+    "prompt_en": "Propose a new idea that would save time at work or school.",
+    "instructions_tr": "İhtiyaç, öneri, fayda, talep.",
+    "min_words": 70,
+    "template_slug": "business-proposal-email"
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "track": "academic",
+  "slug": "academic-paraphrase",
+  "title_tr": "Paraphrase ve intihal",
+  "summary_tr": "Anla, kapat, kendi cümlenle yaz, atıf ver.",
+  "level": "c1",
+  "exam_relevance": [],
+  "sort_order": 4,
+  "steps": {
+    "rule": {
+      "title_tr": "Güvenli paraphrase",
+      "body_md": "1. Metni oku ve **kapat**.\n2. Fikri kendi sözlerinle yaz.\n3. Yapıyı da değiştir; yalnız eş anlamlı koymak yetmez.\n4. **Yine atıf ver.**\n\nAynen alıyorsan tırnak + sayfa numarası."
+    },
+    "example": {
+      "intro_tr": "Kaynak cümle ve paraphrase:",
+      "segments": [
+        {
+          "category": "counter",
+          "label_tr": "Kaynak",
+          "text": "Regular exercise can reduce stress among students."
+        },
+        {
+          "category": "opening",
+          "label_tr": "Paraphrase",
+          "text": "Students who are physically active on a regular basis may feel less pressure"
+        },
+        {
+          "category": "transition",
+          "label_tr": "Atıf",
+          "text": "(Arslan, 2023)."
+        }
+      ]
+    },
+    "mistake": {
+      "wrong": "Regular workout can decrease stress among pupils.",
+      "correct": "Arslan (2023) suggests that staying active may help students manage pressure.",
+      "note_tr": "Yalnız sözcük değiştirmek intihal sayılabilir."
+    },
+    "exercises": [
+      {
+        "type": "choice",
+        "prompt_tr": "Paraphrase'da atıf gerekir mi?",
+        "sentence": null,
+        "options": [
+          "Hayır",
+          "Evet",
+          "Yalnız uzun metinde"
+        ],
+        "answer": 1,
+        "explain_tr": "Fikir hâlâ başkasının."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Hangisi daha iyi paraphrase? Kaynak: Cities are growing rapidly.",
+        "sentence": null,
+        "options": [
+          "Cities are expanding quickly.",
+          "Urban areas have been gaining residents at a fast pace.",
+          "Cities are growing fast."
+        ],
+        "answer": 1,
+        "explain_tr": "Sözcük ve yapı birlikte değişmiş."
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Kendi yapınla yaz.",
+        "sentence": "Technology has changed the way people learn.",
+        "sample_answer": "The ways in which people learn have been transformed by technology.",
+        "explain_tr": "Cümle yapısını değiştir."
+      }
+    ]
+  },
+  "writing_task": {
+    "prompt_en": "Paraphrase a sentence from an article and cite it.",
+    "instructions_tr": "Yapıyı değiştir, atıfı unutma.",
+    "min_words": 25,
+    "template_slug": "academic-argument"
+  }
+}

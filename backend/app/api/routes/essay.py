@@ -11,6 +11,7 @@ available=False döner ve istemci "yakında gelecek" yazar (bölüm gizlenmez).
 Uç noktalar `def`: supabase-py senkron, FastAPI bunları threadpool'da çalıştırır.
 """
 
+import re
 from datetime import UTC, datetime
 from uuid import UUID
 
@@ -211,8 +212,12 @@ def list_phrases(
 # ── Taslaklar: service role RLS'i atlar, her sorgu user_id ile süzülmeli ──
 
 
+# İstemcideki countWords (essayCheck.ts) ile aynı kural: "..." ve tek başına noktalama sayılmaz.
+_WORD_RE = re.compile(r"[A-Za-z0-9\u00c0-\u024f]+(?:['\u2019-][A-Za-z0-9\u00c0-\u024f]+)*")
+
+
 def _word_count(blocks: list[dict]) -> int:
-    return sum(len(b.get("text", "").split()) for b in blocks)
+    return sum(len(_WORD_RE.findall(b.get("text", ""))) for b in blocks)
 
 
 def _draft(row: dict) -> EssayDraft:

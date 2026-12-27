@@ -1,0 +1,76 @@
+{
+  "track": "academic",
+  "slug": "academic-citation",
+  "title_tr": "Kaynak ve atıf",
+  "summary_tr": "Kimin fikriyse onu göster.",
+  "level": "b2",
+  "exam_relevance": [],
+  "sort_order": 3,
+  "steps": {
+    "rule": {
+      "title_tr": "İki atıf biçimi",
+      "body_md": "- **Yazar cümlede:** *Demir (2024) argues that…*\n- **Yazar parantezde:** *…improves recall (Demir, 2024).*\n\nBuradaki isimler yalnız biçim örneğidir. Okumadığın kaynağı gösterme; kurumunun istediği stili (APA, MLA, Harvard) kullan."
+    },
+    "example": {
+      "intro_tr": "Atıflı cümleler (kurgusal isimler):",
+      "segments": [
+        {
+          "category": "transition",
+          "label_tr": "Aktarım",
+          "text": "According to Demir (2024), spaced practice supports long-term memory."
+        },
+        {
+          "category": "counter",
+          "label_tr": "Karşı bulgu",
+          "text": "In contrast, Kaya (2023) reports only a small effect."
+        },
+        {
+          "category": "conclusion",
+          "label_tr": "Değerlendirme",
+          "text": "Taken together, these views suggest that context matters."
+        }
+      ]
+    },
+    "mistake": {
+      "wrong": "Scientists say that reading is useful.",
+      "correct": "Aydın (2022) argues that regular reading supports vocabulary growth.",
+      "note_tr": "“Scientists say” kimin söylediğini gizler."
+    },
+    "exercises": [
+      {
+        "type": "choice",
+        "prompt_tr": "Parantez içi atıf hangisi?",
+        "sentence": null,
+        "options": [
+          "Demir 2024 says it.",
+          "Recall improves with practice (Demir, 2024).",
+          "(says Demir) recall improves."
+        ],
+        "answer": 1,
+        "explain_tr": "(Yazar, yıl) cümle sonunda."
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "___ to Kaya (2023), the effect is small.",
+        "answers": [
+          "According"
+        ],
+        "explain_tr": "According to…"
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Yazarı cümleye al.",
+        "sentence": "Sleep affects memory (Yilmaz, 2021).",
+        "sample_answer": "Yilmaz (2021) argues that sleep affects memory.",
+        "explain_tr": "Yazar özne olur, yıl yanında kalır."
+      }
+    ]
+  },
+  "writing_task": {
+    "prompt_en": "Report one idea from a text you have read, with a citation.",
+    "instructions_tr": "Gerçekten okuduğun bir kaynağı kullan.",
+    "min_words": 35,
+    "template_slug": "academic-argument"
+  }
+}

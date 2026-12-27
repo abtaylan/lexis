@@ -1,0 +1,91 @@
+{
+  "track": "daily",
+  "slug": "daily-review-writing",
+  "title_tr": "İnceleme (review) yazma",
+  "summary_tr": "Ne, iyi yan, kötü yan, karar.",
+  "level": "b1",
+  "exam_relevance": [],
+  "sort_order": 5,
+  "steps": {
+    "rule": {
+      "title_tr": "Dürüst inceleme",
+      "body_md": "1. Ne / nerede / ne zaman.\n2. **İyi yanlar** (somut).\n3. **Zayıf yanlar**.\n4. **Karar:** kime önerirsin?\n\n*nice* yerine: **cosy, crowded, tasty, overpriced**."
+    },
+    "example": {
+      "intro_tr": "Kafe incelemesi:",
+      "segments": [
+        {
+          "category": "opening",
+          "label_tr": "Tanıtım",
+          "text": "I visited the corner café near my school last Friday."
+        },
+        {
+          "category": "transition",
+          "label_tr": "İyi yan",
+          "text": "What I liked most was the cosy seating by the window."
+        },
+        {
+          "category": "counter",
+          "label_tr": "Zayıf yan",
+          "text": "However, the service was rather slow."
+        },
+        {
+          "category": "recommend",
+          "label_tr": "Karar",
+          "text": "I would recommend it to anyone who is not in a hurry."
+        }
+      ]
+    },
+    "mistake": {
+      "wrong": "The food was nice and the place was nice.",
+      "correct": "The soup was tasty and the room felt calm.",
+      "note_tr": "Aynı genel sıfat yerine somut sıfat."
+    },
+    "exercises": [
+      {
+        "type": "choice",
+        "prompt_tr": "“overpriced” ne demek?",
+        "sentence": null,
+        "options": [
+          "Ucuz",
+          "Fazla pahalı",
+          "Kalabalık"
+        ],
+        "answer": 1,
+        "explain_tr": "Değerinden pahalı."
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "I would ___ it to families. (tavsiye etmek)",
+        "answers": [
+          "recommend"
+        ],
+        "explain_tr": "I would recommend it to…"
+      },
+      {
+        "type": "order",
+        "prompt_tr": "Sırala.",
+        "items": [
+          "The only problem was the noise.",
+          "I watched the new play on Sunday.",
+          "It is worth seeing if you like comedy.",
+          "The actors were excellent."
+        ],
+        "answer": [
+          1,
+          3,
+          0,
+          2
+        ],
+        "explain_tr": "Ne, iyi, zayıf, karar."
+      }
+    ]
+  },
+  "writing_task": {
+    "prompt_en": "Review a film, app or café you know well.",
+    "instructions_tr": "İyi ve zayıf yan + karar.",
+    "min_words": 80,
+    "template_slug": "daily-review"
+  }
+}

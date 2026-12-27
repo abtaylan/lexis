@@ -1,0 +1,91 @@
+{
+  "track": "business",
+  "slug": "business-executive-summary",
+  "title_tr": "Yönetici özeti",
+  "summary_tr": "Meşgul okuyucu için tek bakışta sonuç.",
+  "level": "c1",
+  "exam_relevance": [],
+  "sort_order": 9,
+  "steps": {
+    "rule": {
+      "title_tr": "Önce sonuç",
+      "body_md": "Yönetici özeti tek başına okunabilmelidir: **durum → ana bulgu → öneri → sonraki adım.**\n\n- Raporun ayrıntısını tekrarlama.\n- En önemli cümle en başta.\n- Özette raporda olmayan bilgi verme."
+    },
+    "example": {
+      "intro_tr": "Dört cümlelik özet:",
+      "segments": [
+        {
+          "category": "opening",
+          "label_tr": "Durum",
+          "text": "This summary presents the results of our recent customer survey."
+        },
+        {
+          "category": "transition",
+          "label_tr": "Bulgu",
+          "text": "Overall, slow replies are the most common complaint."
+        },
+        {
+          "category": "recommend",
+          "label_tr": "Öneri",
+          "text": "We recommend setting a one-day response target."
+        },
+        {
+          "category": "conclusion",
+          "label_tr": "Sonraki adım",
+          "text": "The support team will test this target next month."
+        }
+      ]
+    },
+    "mistake": {
+      "wrong": "This report has many pages. First we will explain the history of the company.",
+      "correct": "Slow replies are the main complaint, and we recommend a one-day response target.",
+      "note_tr": "Tarihçeyle değil sonuçla başla."
+    },
+    "exercises": [
+      {
+        "type": "choice",
+        "prompt_tr": "Özette hangisi olmamalı?",
+        "sentence": null,
+        "options": [
+          "Ana bulgu",
+          "Öneri",
+          "Raporda geçmeyen yeni veri"
+        ],
+        "answer": 2,
+        "explain_tr": "Özet yalnız raporu özetler."
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "___, customers are satisfied with product quality. (genel olarak)",
+        "answers": [
+          "Overall"
+        ],
+        "explain_tr": "Overall, ana sonucu verir."
+      },
+      {
+        "type": "order",
+        "prompt_tr": "Sırala.",
+        "items": [
+          "The team will start in March.",
+          "Our survey looked at staff training needs.",
+          "We suggest short monthly sessions.",
+          "Most people want help with spreadsheets."
+        ],
+        "answer": [
+          1,
+          3,
+          2,
+          0
+        ],
+        "explain_tr": "Durum, bulgu, öneri, adım."
+      }
+    ]
+  },
+  "writing_task": {
+    "prompt_en": "Summarise a report about delays in a delivery service.",
+    "instructions_tr": "Durum, bulgu, öneri, sonraki adım.",
+    "min_words": 60,
+    "template_slug": "business-executive-summary"
+  }
+}

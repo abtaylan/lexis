@@ -1,0 +1,86 @@
+{
+  "track": "academic",
+  "slug": "academic-conclusion",
+  "title_tr": "Sonuç ve sınırlılıklar",
+  "summary_tr": "Yanıtla, sınırla, yön göster.",
+  "level": "c1",
+  "exam_relevance": [],
+  "sort_order": 9,
+  "steps": {
+    "rule": {
+      "title_tr": "Sonuç bölümü",
+      "body_md": "- Araştırma sorusunu **yanıtla**.\n- Ana bulguyu yeni sözlerle ver.\n- **Sınırlılık:** *A limitation of this study is…*\n- **Gelecek çalışma:** *Further research could…*\n\nSonuçta yeni kanıt açma."
+    },
+    "example": {
+      "intro_tr": "Sonuç paragrafı:",
+      "segments": [
+        {
+          "category": "conclusion",
+          "label_tr": "Yanıt",
+          "text": "In conclusion, the beginners in this study generally welcomed online feedback."
+        },
+        {
+          "category": "counter",
+          "label_tr": "Sınır",
+          "text": "Admittedly, only one course was observed."
+        },
+        {
+          "category": "recommend",
+          "label_tr": "Gelecek",
+          "text": "Further research could compare several institutions."
+        }
+      ]
+    },
+    "mistake": {
+      "wrong": "This study has no weaknesses.",
+      "correct": "A limitation of this study is that it covers a single course.",
+      "note_tr": "Sınırı söylemek güvenilirliği artırır."
+    },
+    "exercises": [
+      {
+        "type": "choice",
+        "prompt_tr": "Sonuçta ne olmaz?",
+        "sentence": null,
+        "options": [
+          "Ana bulgu",
+          "Yeni bir veri tablosu",
+          "Sınırlılık"
+        ],
+        "answer": 1,
+        "explain_tr": "Yeni kanıt gövdede verilir."
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "A ___ of this study is its short duration.",
+        "answers": [
+          "limitation"
+        ],
+        "explain_tr": "A limitation of this study is…"
+      },
+      {
+        "type": "order",
+        "prompt_tr": "Sırala.",
+        "items": [
+          "Further research could follow learners for a year.",
+          "The study set out to see whether short quizzes help.",
+          "However, it lasted only four weeks.",
+          "They appeared to help recall."
+        ],
+        "answer": [
+          1,
+          3,
+          2,
+          0
+        ],
+        "explain_tr": "Soru, yanıt, sınır, gelecek."
+      }
+    ]
+  },
+  "writing_task": {
+    "prompt_en": "Write a conclusion with one limitation and one idea for future research.",
+    "instructions_tr": "Yanıt, sınır, gelecek çalışma.",
+    "min_words": 70,
+    "template_slug": "academic-abstract"
+  }
+}

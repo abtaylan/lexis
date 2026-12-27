@@ -1,0 +1,76 @@
+{
+  "track": "business",
+  "slug": "business-plain-english",
+  "title_tr": "Sade İngilizce ve son düzeltme",
+  "summary_tr": "Kısa sözcük, etken cümle, son okuma.",
+  "level": "b2",
+  "exam_relevance": [],
+  "sort_order": 10,
+  "steps": {
+    "rule": {
+      "title_tr": "Sadeleştirme",
+      "body_md": "- *in order to* → **to**\n- *due to the fact that* → **because**\n- *at this point in time* → **now**\n- Etken yaz: *We will review it.*\n\n**Son kontrol:** alıcı adı, tarihler, ekler, yazım. Sesli oku."
+    },
+    "example": {
+      "intro_tr": "Uzun cümleden sade cümleye:",
+      "segments": [
+        {
+          "category": "counter",
+          "label_tr": "Uzun",
+          "text": "Due to the fact that the system is being updated at this point in time,"
+        },
+        {
+          "category": "recommend",
+          "label_tr": "Sade",
+          "text": "Because we are updating the system now,"
+        },
+        {
+          "category": "conclusion",
+          "label_tr": "Sonuç",
+          "text": "you cannot log in until 5 p.m."
+        }
+      ]
+    },
+    "mistake": {
+      "wrong": "We are in the process of making a decision regarding the matter.",
+      "correct": "We are deciding.",
+      "note_tr": "Aynı anlam, daha az sözcük."
+    },
+    "exercises": [
+      {
+        "type": "fill",
+        "prompt_tr": "Sade hali: boşluğu tek sözcükle doldur.",
+        "sentence": "We met ___ discuss prices.",
+        "answers": [
+          "to"
+        ],
+        "explain_tr": "in order to → to."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "“due to the fact that” yerine?",
+        "sentence": null,
+        "options": [
+          "because",
+          "although",
+          "despite"
+        ],
+        "answer": 0,
+        "explain_tr": "because."
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Sadeleştir ve etken yap.",
+        "sentence": "The invoice will be checked by our team in the near future.",
+        "sample_answer": "Our team will check the invoice soon.",
+        "explain_tr": "Etken ve kısa."
+      }
+    ]
+  },
+  "writing_task": {
+    "prompt_en": "Rewrite a long work email you might send, using plain English.",
+    "instructions_tr": "Kısa cümleler, etken yapı.",
+    "min_words": 40,
+    "template_slug": "business-follow-up"
+  }
+}

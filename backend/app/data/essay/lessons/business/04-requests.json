@@ -1,0 +1,81 @@
+{
+  "track": "business",
+  "slug": "business-requests",
+  "title_tr": "Rica ve talep",
+  "summary_tr": "Kibar ama net iste.",
+  "level": "b1",
+  "exam_relevance": [],
+  "sort_order": 4,
+  "steps": {
+    "rule": {
+      "title_tr": "Rica merdiveni",
+      "body_md": "- *Could you…?* (günlük iş)\n- *Would you mind sending…?* (-ing ile)\n- *I would appreciate it if you could…* (resmî)\n\nNet bir **tarih** ve kısa bir **neden** ekle: cevap alma ihtimalin artar."
+    },
+    "example": {
+      "intro_tr": "Rica + neden + tarih:",
+      "segments": [
+        {
+          "category": "transition",
+          "label_tr": "Neden",
+          "text": "We are preparing the budget for next month."
+        },
+        {
+          "category": "recommend",
+          "label_tr": "Rica",
+          "text": "Could you please send us your updated price list?"
+        },
+        {
+          "category": "recommend",
+          "label_tr": "Tarih",
+          "text": "It would be very helpful to receive it by Thursday."
+        },
+        {
+          "category": "conclusion",
+          "label_tr": "Teşekkür",
+          "text": "Thank you in advance for your help."
+        }
+      ]
+    },
+    "mistake": {
+      "wrong": "Would you mind to send the form?",
+      "correct": "Would you mind sending the form?",
+      "note_tr": "Would you mind'den sonra fiil -ing alır."
+    },
+    "exercises": [
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "Would you mind ___ the window? (open)",
+        "answers": [
+          "opening"
+        ],
+        "explain_tr": "mind + -ing."
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Hangisi en resmî rica?",
+        "sentence": null,
+        "options": [
+          "Send it, please.",
+          "Can you send it?",
+          "I would appreciate it if you could send it."
+        ],
+        "answer": 2,
+        "explain_tr": "appreciate it if kalıbı resmîdir."
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Kibar rica yap.",
+        "sentence": "I need the contract today.",
+        "sample_answer": "Could you please send me the contract today?",
+        "explain_tr": "Soru biçimi ricayı yumuşatır."
+      }
+    ]
+  },
+  "writing_task": {
+    "prompt_en": "Ask your manager for two days of leave.",
+    "instructions_tr": "Neden, tarih ve kibar rica olsun.",
+    "min_words": 35,
+    "template_slug": "business-proposal-email"
+  }
+}

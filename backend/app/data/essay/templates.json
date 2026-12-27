@@ -1,1221 +1,1566 @@
 [
- {
-  "slug": "ielts-opinion",
-  "track": "exam",
-  "title_tr": "Görüş essay'i (Opinion)",
-  "description_tr": "Katılıyor musun? Görüşünü söyle ve savun.",
-  "word_target": 270,
-  "time_limit_minutes": 40,
-  "exam": "ielts",
-  "sample_prompt": "Some people think that children should start learning a foreign language at primary school. To what extent do you agree or disagree?",
-  "model_essay": {
-   "segments": [
-    {
-     "block": "intro",
-     "category": "opening",
-     "text": "In recent years, many primary schools have introduced foreign language lessons for young children. I firmly believe that this is a sensible change, provided that the lessons are taught in an enjoyable way. The main reasons are that children are willing to experiment and that they have many years ahead in which to improve."
+  {
+    "slug": "ielts-opinion",
+    "track": "exam",
+    "title_tr": "Görüş essay'i (Opinion)",
+    "description_tr": "Katılıyor musun? Görüşünü söyle ve savun.",
+    "word_target": 270,
+    "time_limit_minutes": 40,
+    "exam": "ielts",
+    "sample_prompt": "Some people think that children should start learning a foreign language at primary school. To what extent do you agree or disagree?",
+    "model_essay": {
+      "segments": [
+        {
+          "block": "intro",
+          "category": "opening",
+          "text": "In recent years, many primary schools have introduced foreign language lessons for young children. I firmly believe that this is a sensible change, provided that the lessons are taught in an enjoyable way. The main reasons are that children are willing to experiment and that they have many years ahead in which to improve."
+        },
+        {
+          "block": "body1",
+          "category": "transition",
+          "text": "Firstly, young learners are usually less afraid of making mistakes than teenagers. They are happy to repeat new sounds, sing songs and play games, which helps them build a natural feel for pronunciation. For example, a seven-year-old who practises greetings through a game may remember them for years. In addition, an early start gives pupils far more time to practise before they face serious exams. This extra time matters because a language is a skill that grows slowly through regular use rather than through last-minute study."
+        },
+        {
+          "block": "body2",
+          "category": "counter",
+          "text": "Admittedly, some parents worry that a second language could distract children from reading and writing in their first language. This concern is understandable, since the school day is short. However, two or three brief lessons a week are unlikely to cause confusion. On the contrary, comparing two languages often makes children notice how sentences work, which can support their literacy. The real risk is not the early start itself but dull lessons that make pupils dislike the subject. For this reason, schools should train their teachers properly and choose activities that suit the age of the class."
+        },
+        {
+          "block": "conclusion",
+          "category": "conclusion",
+          "text": "All things considered, I believe that primary school is a good time to begin a foreign language. If schools keep lessons short, regular and playful, children are likely to gain confidence that will serve them throughout their education."
+        }
+      ]
     },
-    {
-     "block": "body1",
-     "category": "transition",
-     "text": "Firstly, young learners are usually less afraid of making mistakes than teenagers. They are happy to repeat new sounds, sing songs and play games, which helps them build a natural feel for pronunciation. For example, a seven-year-old who practises greetings through a game may remember them for years. In addition, an early start gives pupils far more time to practise before they face serious exams. This extra time matters because a language is a skill that grows slowly through regular use rather than through last-minute study."
-    },
-    {
-     "block": "body2",
-     "category": "counter",
-     "text": "Admittedly, some parents worry that a second language could distract children from reading and writing in their first language. This concern is understandable, since the school day is short. However, two or three brief lessons a week are unlikely to cause confusion. On the contrary, comparing two languages often makes children notice how sentences work, which can support their literacy. The real risk is not the early start itself but dull lessons that make pupils dislike the subject. For this reason, schools should train their teachers properly and choose activities that suit the age of the class."
-    },
-    {
-     "block": "conclusion",
-     "category": "conclusion",
-     "text": "All things considered, I believe that primary school is a good time to begin a foreign language. If schools keep lessons short, regular and playful, children are likely to gain confidence that will serve them throughout their education."
-    }
-   ]
+    "blocks": [
+      {
+        "key": "intro",
+        "type": "intro",
+        "name_tr": "Giriş",
+        "color": "opening",
+        "categories": [
+          "opening"
+        ],
+        "word_target": 45,
+        "hint_tr": "Konuyu kendi sözlerinle aktar, sonra görüşünü tek cümlede söyle."
+      },
+      {
+        "key": "body1",
+        "type": "body",
+        "name_tr": "Gelişme 1",
+        "color": "transition",
+        "categories": [
+          "transition",
+          "recommend"
+        ],
+        "word_target": 95,
+        "hint_tr": "En güçlü nedenin + somut bir örnek."
+      },
+      {
+        "key": "body2",
+        "type": "counter",
+        "name_tr": "Gelişme 2",
+        "color": "counter",
+        "categories": [
+          "counter",
+          "transition"
+        ],
+        "word_target": 90,
+        "hint_tr": "Karşı görüşü kabul et, sonra neden yetersiz olduğunu göster."
+      },
+      {
+        "key": "conclusion",
+        "type": "conclusion",
+        "name_tr": "Sonuç",
+        "color": "conclusion",
+        "categories": [
+          "conclusion",
+          "recommend"
+        ],
+        "word_target": 40,
+        "hint_tr": "Görüşünü farklı kelimelerle yinele. Yeni fikir ekleme."
+      }
+    ],
+    "sort_order": 1
   },
-  "blocks": [
-   {
-    "key": "intro",
-    "type": "intro",
-    "name_tr": "Giriş",
-    "color": "opening",
-    "categories": [
-     "opening"
-    ],
-    "word_target": 45,
-    "hint_tr": "Konuyu kendi sözlerinle aktar, sonra görüşünü tek cümlede söyle."
-   },
-   {
-    "key": "body1",
-    "type": "body",
-    "name_tr": "Gelişme 1",
-    "color": "transition",
-    "categories": [
-     "transition",
-     "recommend"
-    ],
-    "word_target": 95,
-    "hint_tr": "En güçlü nedenin + somut bir örnek."
-   },
-   {
-    "key": "body2",
-    "type": "counter",
-    "name_tr": "Gelişme 2",
-    "color": "counter",
-    "categories": [
-     "counter",
-     "transition"
-    ],
-    "word_target": 90,
-    "hint_tr": "Karşı görüşü kabul et, sonra neden yetersiz olduğunu göster."
-   },
-   {
-    "key": "conclusion",
-    "type": "conclusion",
-    "name_tr": "Sonuç",
-    "color": "conclusion",
-    "categories": [
-     "conclusion",
-     "recommend"
-    ],
-    "word_target": 40,
-    "hint_tr": "Görüşünü farklı kelimelerle yinele. Yeni fikir ekleme."
-   }
-  ],
-  "sort_order": 1
- },
- {
-  "slug": "ielts-discussion",
-  "track": "exam",
-  "title_tr": "Tartışma essay'i (Discussion)",
-  "description_tr": "İki görüşü de tartış, sonra kendi görüşünü ver.",
-  "word_target": 270,
-  "time_limit_minutes": 40,
-  "exam": "ielts",
-  "sample_prompt": "Some people believe that university students should study whatever they like. Others think they should only study subjects that will be useful for the future. Discuss both views and give your own opinion.",
-  "model_essay": {
-   "segments": [
-    {
-     "block": "intro",
-     "category": "opening",
-     "text": "There is ongoing debate about whether students should choose university subjects freely or concentrate on those with clear practical value. This essay will discuss both views before explaining why I favour freedom of choice with good guidance. Both positions have real strengths, so each deserves careful consideration."
+  {
+    "slug": "ielts-discussion",
+    "track": "exam",
+    "title_tr": "Tartışma essay'i (Discussion)",
+    "description_tr": "İki görüşü de tartış, sonra kendi görüşünü ver.",
+    "word_target": 270,
+    "time_limit_minutes": 40,
+    "exam": "ielts",
+    "sample_prompt": "Some people believe that university students should study whatever they like. Others think they should only study subjects that will be useful for the future. Discuss both views and give your own opinion.",
+    "model_essay": {
+      "segments": [
+        {
+          "block": "intro",
+          "category": "opening",
+          "text": "There is ongoing debate about whether students should choose university subjects freely or concentrate on those with clear practical value. This essay will discuss both views before explaining why I favour freedom of choice with good guidance. Both positions have real strengths, so each deserves careful consideration."
+        },
+        {
+          "block": "body1",
+          "category": "transition",
+          "text": "Those who support useful subjects argue that higher education is expensive for both families and governments. Courses such as engineering or nursing lead directly to jobs that society needs. For instance, a country with too few nurses cannot run its hospitals properly. Therefore, it seems reasonable to encourage young people towards fields where graduates are in demand. In addition, students who follow such courses may find it easier to repay their loans and support themselves after graduation."
+        },
+        {
+          "block": "body2",
+          "category": "transition",
+          "text": "On the other hand, students who enjoy their subject tend to work harder and persist when it becomes difficult. Moreover, it is very hard to predict which skills will be valuable in twenty years. A history graduate, for example, learns to weigh evidence and write clearly, and these abilities are useful in business, law and public service. Forcing everyone into a narrow group of courses could therefore waste a great deal of talent. It might also produce unhappy graduates who leave their profession after only a few years, which helps neither them nor the economy."
+        },
+        {
+          "block": "conclusion",
+          "category": "conclusion",
+          "text": "On balance, I believe that students should make the final decision. Nevertheless, universities ought to give honest information about careers, so that this choice is made with open eyes. Clear data on salaries and vacancies would allow young people to follow their interests while still planning sensibly for working life."
+        }
+      ]
     },
-    {
-     "block": "body1",
-     "category": "transition",
-     "text": "Those who support useful subjects argue that higher education is expensive for both families and governments. Courses such as engineering or nursing lead directly to jobs that society needs. For instance, a country with too few nurses cannot run its hospitals properly. Therefore, it seems reasonable to encourage young people towards fields where graduates are in demand. In addition, students who follow such courses may find it easier to repay their loans and support themselves after graduation."
-    },
-    {
-     "block": "body2",
-     "category": "transition",
-     "text": "On the other hand, students who enjoy their subject tend to work harder and persist when it becomes difficult. Moreover, it is very hard to predict which skills will be valuable in twenty years. A history graduate, for example, learns to weigh evidence and write clearly, and these abilities are useful in business, law and public service. Forcing everyone into a narrow group of courses could therefore waste a great deal of talent. It might also produce unhappy graduates who leave their profession after only a few years, which helps neither them nor the economy."
-    },
-    {
-     "block": "conclusion",
-     "category": "conclusion",
-     "text": "On balance, I believe that students should make the final decision. Nevertheless, universities ought to give honest information about careers, so that this choice is made with open eyes. Clear data on salaries and vacancies would allow young people to follow their interests while still planning sensibly for working life."
-    }
-   ]
+    "blocks": [
+      {
+        "key": "intro",
+        "type": "intro",
+        "name_tr": "Giriş",
+        "color": "opening",
+        "categories": [
+          "opening"
+        ],
+        "word_target": 45,
+        "hint_tr": "Tartışmayı tanıt, iki görüşü de ele alacağını ve görüşünü söyle."
+      },
+      {
+        "key": "body1",
+        "type": "body",
+        "name_tr": "Gelişme 1",
+        "color": "transition",
+        "categories": [
+          "transition",
+          "recommend"
+        ],
+        "word_target": 95,
+        "hint_tr": "Birinci görüş: neden savunuluyor? Örnek ver."
+      },
+      {
+        "key": "body2",
+        "type": "body",
+        "name_tr": "Gelişme 2",
+        "color": "transition",
+        "categories": [
+          "transition",
+          "recommend"
+        ],
+        "word_target": 90,
+        "hint_tr": "İkinci görüş: neden savunuluyor? Örnek ver."
+      },
+      {
+        "key": "conclusion",
+        "type": "conclusion",
+        "name_tr": "Sonuç",
+        "color": "conclusion",
+        "categories": [
+          "conclusion",
+          "recommend"
+        ],
+        "word_target": 40,
+        "hint_tr": "Hangi tarafa yakın olduğunu ve nedenini söyle."
+      }
+    ],
+    "sort_order": 2
   },
-  "blocks": [
-   {
-    "key": "intro",
-    "type": "intro",
-    "name_tr": "Giriş",
-    "color": "opening",
-    "categories": [
-     "opening"
-    ],
-    "word_target": 45,
-    "hint_tr": "Tartışmayı tanıt, iki görüşü de ele alacağını ve görüşünü söyle."
-   },
-   {
-    "key": "body1",
-    "type": "body",
-    "name_tr": "Gelişme 1",
-    "color": "transition",
-    "categories": [
-     "transition",
-     "recommend"
-    ],
-    "word_target": 95,
-    "hint_tr": "Birinci görüş: neden savunuluyor? Örnek ver."
-   },
-   {
-    "key": "body2",
-    "type": "body",
-    "name_tr": "Gelişme 2",
-    "color": "transition",
-    "categories": [
-     "transition",
-     "recommend"
-    ],
-    "word_target": 90,
-    "hint_tr": "İkinci görüş: neden savunuluyor? Örnek ver."
-   },
-   {
-    "key": "conclusion",
-    "type": "conclusion",
-    "name_tr": "Sonuç",
-    "color": "conclusion",
-    "categories": [
-     "conclusion",
-     "recommend"
-    ],
-    "word_target": 40,
-    "hint_tr": "Hangi tarafa yakın olduğunu ve nedenini söyle."
-   }
-  ],
-  "sort_order": 2
- },
- {
-  "slug": "ielts-advantages",
-  "track": "exam",
-  "title_tr": "Avantaj–Dezavantaj",
-  "description_tr": "Artıları ve eksileri tart.",
-  "word_target": 270,
-  "time_limit_minutes": 40,
-  "exam": "ielts",
-  "sample_prompt": "More and more people are working from home. Do the advantages of this trend outweigh the disadvantages?",
-  "model_essay": null,
-  "blocks": [
-   {
-    "key": "intro",
-    "type": "intro",
-    "name_tr": "Giriş",
-    "color": "opening",
-    "categories": [
-     "opening"
-    ],
-    "word_target": 45,
-    "hint_tr": "Konuyu aktar; iki tarafı da inceleyeceğini (soruyorsa hangisinin ağır bastığını) söyle."
-   },
-   {
-    "key": "body1",
-    "type": "body",
-    "name_tr": "Gelişme 1",
-    "color": "transition",
-    "categories": [
-     "transition",
-     "recommend"
-    ],
-    "word_target": 95,
-    "hint_tr": "En önemli avantaj(lar) + örnek."
-   },
-   {
-    "key": "body2",
-    "type": "counter",
-    "name_tr": "Gelişme 2",
-    "color": "counter",
-    "categories": [
-     "counter",
-     "transition"
-    ],
-    "word_target": 90,
-    "hint_tr": "En önemli dezavantaj(lar) + örnek."
-   },
-   {
-    "key": "conclusion",
-    "type": "conclusion",
-    "name_tr": "Sonuç",
-    "color": "conclusion",
-    "categories": [
-     "conclusion",
-     "recommend"
-    ],
-    "word_target": 40,
-    "hint_tr": "Hangi taraf ağır basıyor? Net söyle."
-   }
-  ],
-  "sort_order": 3
- },
- {
-  "slug": "ielts-problem-solution",
-  "track": "exam",
-  "title_tr": "Problem–Çözüm",
-  "description_tr": "Sorunun nedenlerini ve çözümlerini yaz.",
-  "word_target": 270,
-  "time_limit_minutes": 40,
-  "exam": "ielts",
-  "sample_prompt": "Many cities suffer from heavy traffic. What problems does this cause, and what measures could be taken to solve them?",
-  "model_essay": null,
-  "blocks": [
-   {
-    "key": "intro",
-    "type": "intro",
-    "name_tr": "Giriş",
-    "color": "opening",
-    "categories": [
-     "opening"
-    ],
-    "word_target": 45,
-    "hint_tr": "Sorunu kendi sözlerinle tanıt ve yazının ne yapacağını söyle."
-   },
-   {
-    "key": "body1",
-    "type": "body",
-    "name_tr": "Gelişme 1",
-    "color": "transition",
-    "categories": [
-     "transition",
-     "recommend"
-    ],
-    "word_target": 95,
-    "hint_tr": "Sorunlar/nedenler: en fazla iki tane, açıklayarak."
-   },
-   {
-    "key": "body2",
-    "type": "body",
-    "name_tr": "Gelişme 2",
-    "color": "transition",
-    "categories": [
-     "transition",
-     "recommend"
-    ],
-    "word_target": 90,
-    "hint_tr": "Her nedene karşılık bir çözüm: kim, ne yapacak?"
-   },
-   {
-    "key": "conclusion",
-    "type": "conclusion",
-    "name_tr": "Sonuç",
-    "color": "conclusion",
-    "categories": [
-     "conclusion",
-     "recommend"
-    ],
-    "word_target": 40,
-    "hint_tr": "Sorunu ve ana çözümü özetle."
-   }
-  ],
-  "sort_order": 4
- },
- {
-  "slug": "ielts-two-part",
-  "track": "exam",
-  "title_tr": "İki parçalı soru",
-  "description_tr": "İki soruya da eşit ve net cevap ver.",
-  "word_target": 270,
-  "time_limit_minutes": 40,
-  "exam": "ielts",
-  "sample_prompt": "Many people today buy things they do not really need. Why is this? Do you think it is a positive or a negative development?",
-  "model_essay": null,
-  "blocks": [
-   {
-    "key": "intro",
-    "type": "intro",
-    "name_tr": "Giriş",
-    "color": "opening",
-    "categories": [
-     "opening"
-    ],
-    "word_target": 45,
-    "hint_tr": "Konuyu aktar, iki soruya da kısa cevabını ver."
-   },
-   {
-    "key": "body1",
-    "type": "body",
-    "name_tr": "Gelişme 1",
-    "color": "transition",
-    "categories": [
-     "transition",
-     "recommend"
-    ],
-    "word_target": 95,
-    "hint_tr": "Birinci sorunun cevabı."
-   },
-   {
-    "key": "body2",
-    "type": "body",
-    "name_tr": "Gelişme 2",
-    "color": "transition",
-    "categories": [
-     "transition",
-     "recommend"
-    ],
-    "word_target": 90,
-    "hint_tr": "İkinci sorunun cevabı."
-   },
-   {
-    "key": "conclusion",
-    "type": "conclusion",
-    "name_tr": "Sonuç",
-    "color": "conclusion",
-    "categories": [
-     "conclusion",
-     "recommend"
-    ],
-    "word_target": 40,
-    "hint_tr": "İki cevabı birer cümleyle özetle."
-   }
-  ],
-  "sort_order": 5
- },
- {
-  "slug": "toefl-academic-discussion",
-  "track": "exam",
-  "title_tr": "TOEFL Academic Discussion",
-  "description_tr": "Sınıf tartışmasına görüşünle katkı yap (en az 100 kelime, 10 dk).",
-  "word_target": 120,
-  "time_limit_minutes": 10,
-  "exam": "toefl",
-  "sample_prompt": "Your professor asks: Should universities require all students to take a course on managing money? Why or why not? Another student, Maya, says students can learn this online by themselves.",
-  "model_essay": {
-   "segments": [
-    {
-     "block": "position",
-     "category": "opening",
-     "text": "I firmly believe that universities should require a short course on managing money."
+  {
+    "slug": "ielts-advantages",
+    "track": "exam",
+    "title_tr": "Avantaj–Dezavantaj",
+    "description_tr": "Artıları ve eksileri tart.",
+    "word_target": 270,
+    "time_limit_minutes": 40,
+    "exam": "ielts",
+    "sample_prompt": "More and more people are working from home. Do the advantages of this trend outweigh the disadvantages?",
+    "model_essay": {
+      "segments": [
+        {
+          "block": "intro",
+          "category": "opening",
+          "text": "Working from home has become a normal arrangement in many countries, and a large number of employees now spend part of the week outside the office. Although this trend creates some real difficulties, I believe that its benefits are greater, especially when workers and managers agree on clear rules."
+        },
+        {
+          "block": "body1",
+          "category": "transition",
+          "text": "The most obvious advantage is the time that people save. An employee who no longer travels across a busy city can use that hour to sleep, exercise or help children get ready for school. In addition, many tasks that require concentration, such as writing a report, are easier to complete in a quiet room than in a crowded office. Companies can also benefit, because they may need less space and can recruit talented people who live far from the main office."
+        },
+        {
+          "block": "body2",
+          "category": "counter",
+          "text": "On the other hand, home working is not ideal for everyone. Some employees feel isolated, while others find it hard to stop working in the evening because the laptop is always nearby. New staff may also learn more slowly if they cannot watch experienced colleagues. Nevertheless, these problems can usually be reduced. For example, a team might meet in the office two days a week, protect those days for training and discussion, and agree that messages sent after working hours do not need an immediate reply."
+        },
+        {
+          "block": "conclusion",
+          "category": "conclusion",
+          "text": "In conclusion, remote work carries risks such as loneliness and blurred boundaries, but these are manageable. Since it offers more time, greater flexibility and better concentration, I think the advantages clearly outweigh the disadvantages."
+        }
+      ]
     },
-    {
-     "block": "reason",
-     "category": "counter",
-     "text": "Maya is right that plenty of information is available online. However, many students do not look for it until they are already in trouble. A required course would make them practise planning a budget before that happens. A class also gives them the chance to ask questions and to compare their choices with those of other students. For example, a first-year student who learns how interest works might think twice before using a credit card for a holiday."
-    },
-    {
-     "block": "wrap",
-     "category": "conclusion",
-     "text": "For these reasons, I believe a few weeks of classes would be time well spent. This would help both confident students and those who usually stay quiet."
-    }
-   ]
+    "blocks": [
+      {
+        "key": "intro",
+        "type": "intro",
+        "name_tr": "Giriş",
+        "color": "opening",
+        "categories": [
+          "opening"
+        ],
+        "word_target": 45,
+        "hint_tr": "Konuyu aktar; iki tarafı da inceleyeceğini (soruyorsa hangisinin ağır bastığını) söyle."
+      },
+      {
+        "key": "body1",
+        "type": "body",
+        "name_tr": "Gelişme 1",
+        "color": "transition",
+        "categories": [
+          "transition",
+          "recommend"
+        ],
+        "word_target": 95,
+        "hint_tr": "En önemli avantaj(lar) + örnek."
+      },
+      {
+        "key": "body2",
+        "type": "counter",
+        "name_tr": "Gelişme 2",
+        "color": "counter",
+        "categories": [
+          "counter",
+          "transition"
+        ],
+        "word_target": 90,
+        "hint_tr": "En önemli dezavantaj(lar) + örnek."
+      },
+      {
+        "key": "conclusion",
+        "type": "conclusion",
+        "name_tr": "Sonuç",
+        "color": "conclusion",
+        "categories": [
+          "conclusion",
+          "recommend"
+        ],
+        "word_target": 40,
+        "hint_tr": "Hangi taraf ağır basıyor? Net söyle."
+      }
+    ],
+    "sort_order": 3
   },
-  "blocks": [
-   {
-    "key": "position",
-    "type": "intro",
-    "name_tr": "Görüşün",
-    "color": "opening",
-    "categories": [
-     "opening"
-    ],
-    "word_target": 25,
-    "hint_tr": "Soruya doğrudan cevap ver."
-   },
-   {
-    "key": "reason",
-    "type": "body",
-    "name_tr": "Neden + örnek",
-    "color": "transition",
-    "categories": [
-     "transition",
-     "recommend"
-    ],
-    "word_target": 75,
-    "hint_tr": "Bir güçlü neden ve somut örnek; başka bir öğrencinin fikrine değinebilirsin."
-   },
-   {
-    "key": "wrap",
-    "type": "conclusion",
-    "name_tr": "Kapanış",
-    "color": "conclusion",
-    "categories": [
-     "conclusion",
-     "recommend"
-    ],
-    "word_target": 20,
-    "hint_tr": "Tek cümleyle noktayı koy."
-   }
-  ],
-  "sort_order": 6
- },
- {
-  "slug": "toefl-email",
-  "track": "exam",
-  "title_tr": "TOEFL Write an Email",
-  "description_tr": "Verilen duruma uygun e-posta (7 dk).",
-  "word_target": 110,
-  "time_limit_minutes": 7,
-  "exam": "toefl",
-  "sample_prompt": "You borrowed a book from the university library, but you will not be able to return it on time. Write to the librarian: explain the reason, ask for an extension, and suggest a new return date.",
-  "model_essay": null,
-  "blocks": [
-   {
-    "key": "greeting",
-    "type": "greeting",
-    "name_tr": "Selamlama",
-    "color": "opening",
-    "categories": [
-     "opening"
-    ],
-    "word_target": 8,
-    "hint_tr": "Dear ... / Hi ..."
-   },
-   {
-    "key": "purpose",
-    "type": "purpose",
-    "name_tr": "Amaç",
-    "color": "opening",
-    "categories": [
-     "opening"
-    ],
-    "word_target": 30,
-    "hint_tr": "Neden yazıyorsun?"
-   },
-   {
-    "key": "details",
-    "type": "body",
-    "name_tr": "Ayrıntı",
-    "color": "transition",
-    "categories": [
-     "transition",
-     "recommend"
-    ],
-    "word_target": 45,
-    "hint_tr": "İstenen her maddeyi tek tek karşıla."
-   },
-   {
-    "key": "request",
-    "type": "request",
-    "name_tr": "Rica",
-    "color": "recommend",
-    "categories": [
-     "recommend"
-    ],
-    "word_target": 20,
-    "hint_tr": "Ne istiyorsun?"
-   },
-   {
-    "key": "closing",
-    "type": "closing",
-    "name_tr": "Kapanış",
-    "color": "conclusion",
-    "categories": [
-     "conclusion"
-    ],
-    "word_target": 7,
-    "hint_tr": "Kind regards + ad."
-   }
-  ],
-  "sort_order": 7
- },
- {
-  "slug": "cambridge-essay",
-  "track": "exam",
-  "title_tr": "Cambridge C1 essay",
-  "description_tr": "Üç maddeden ikisini tartış, hangisinin daha önemli olduğunu gerekçelendir.",
-  "word_target": 240,
-  "time_limit_minutes": 45,
-  "exam": "cambridge",
-  "sample_prompt": "Your class has discussed what local councils could do to help young people stay healthy. Points: sports facilities, health education, affordable fresh food. Write about TWO of the points and say which is more important.",
-  "model_essay": {
-   "segments": [
-    {
-     "block": "intro",
-     "category": "opening",
-     "text": "One issue that deserves attention is the health of young people, who spend an increasing amount of time sitting in front of screens. Local councils cannot solve this alone, but they can make healthy choices much easier. Two measures that deserve particular attention are better sports facilities and stronger health education."
+  {
+    "slug": "ielts-problem-solution",
+    "track": "exam",
+    "title_tr": "Problem–Çözüm",
+    "description_tr": "Sorunun nedenlerini ve çözümlerini yaz.",
+    "word_target": 270,
+    "time_limit_minutes": 40,
+    "exam": "ielts",
+    "sample_prompt": "Many cities suffer from heavy traffic. What problems does this cause, and what measures could be taken to solve them?",
+    "model_essay": {
+      "segments": [
+        {
+          "block": "intro",
+          "category": "opening",
+          "text": "Heavy traffic is part of daily life in many large cities, where roads that were planned for far fewer vehicles are now full from morning until night. This essay will examine the main problems that congestion causes and suggest two practical measures that local authorities could take."
+        },
+        {
+          "block": "body1",
+          "category": "transition",
+          "text": "One serious consequence is the loss of time. People who spend hours in queues arrive at work tired and have less energy for their families in the evening. Furthermore, vehicles that move slowly or stand still continue to burn fuel, which pollutes the air that residents breathe. Congestion also delays ambulances and fire engines, and in an emergency even a few minutes can matter a great deal. Finally, businesses pay more when deliveries take longer than planned."
+        },
+        {
+          "block": "body2",
+          "category": "transition",
+          "text": "The first solution is to make public transport a realistic alternative. If buses had their own lanes and arrived every few minutes, many drivers would be willing to leave their cars at home. The second measure is to reduce unnecessary journeys at peak times. Employers could allow staff to start work at different hours, and schools could encourage walking by providing safe crossings and pavements. Some cities also charge drivers to enter the centre, although this is only fair when good alternatives already exist. Such changes require planning and money, but their benefits would last for many years."
+        },
+        {
+          "block": "conclusion",
+          "category": "conclusion",
+          "text": "To sum up, traffic congestion wastes time, harms health and slows essential services. Better public transport, combined with flexible working hours and safer walking routes, would not remove every queue, but it could make city life noticeably easier."
+        }
+      ]
     },
-    {
-     "block": "body1",
-     "category": "transition",
-     "text": "Firstly, sports facilities matter because motivation is of little use without somewhere to go. Many teenagers cannot afford private gyms, and school halls are often closed in the evenings. Opening them to local clubs at a low price would give young people a safe place to exercise and, just as importantly, to make friends. Those who enjoy an activity with others are also far more likely to keep doing it."
-    },
-    {
-     "block": "body2",
-     "category": "transition",
-     "text": "In addition, health education can shape habits that last into adulthood. Practical cookery sessions, for instance, are likely to be far more effective than leaflets, since participants leave able to prepare a cheap and balanced meal. Nevertheless, knowledge does not automatically change behaviour, especially when fast food is on every corner. Lessons therefore work best when they are practical and repeated, not delivered once a year."
-    },
-    {
-     "block": "conclusion",
-     "category": "conclusion",
-     "text": "All things considered, I would argue that sports facilities should come first. Advice is easy to ignore, whereas an open and affordable sports centre creates a regular routine that teenagers may actually enjoy."
-    }
-   ]
+    "blocks": [
+      {
+        "key": "intro",
+        "type": "intro",
+        "name_tr": "Giriş",
+        "color": "opening",
+        "categories": [
+          "opening"
+        ],
+        "word_target": 45,
+        "hint_tr": "Sorunu kendi sözlerinle tanıt ve yazının ne yapacağını söyle."
+      },
+      {
+        "key": "body1",
+        "type": "body",
+        "name_tr": "Gelişme 1",
+        "color": "transition",
+        "categories": [
+          "transition",
+          "recommend"
+        ],
+        "word_target": 95,
+        "hint_tr": "Sorunlar/nedenler: en fazla iki tane, açıklayarak."
+      },
+      {
+        "key": "body2",
+        "type": "body",
+        "name_tr": "Gelişme 2",
+        "color": "transition",
+        "categories": [
+          "transition",
+          "recommend"
+        ],
+        "word_target": 90,
+        "hint_tr": "Her nedene karşılık bir çözüm: kim, ne yapacak?"
+      },
+      {
+        "key": "conclusion",
+        "type": "conclusion",
+        "name_tr": "Sonuç",
+        "color": "conclusion",
+        "categories": [
+          "conclusion",
+          "recommend"
+        ],
+        "word_target": 40,
+        "hint_tr": "Sorunu ve ana çözümü özetle."
+      }
+    ],
+    "sort_order": 4
   },
-  "blocks": [
-   {
-    "key": "intro",
-    "type": "intro",
-    "name_tr": "Giriş",
-    "color": "opening",
-    "categories": [
-     "opening"
+  {
+    "slug": "ielts-two-part",
+    "track": "exam",
+    "title_tr": "İki parçalı soru",
+    "description_tr": "İki soruya da eşit ve net cevap ver.",
+    "word_target": 270,
+    "time_limit_minutes": 40,
+    "exam": "ielts",
+    "sample_prompt": "Many people today buy things they do not really need. Why is this? Do you think it is a positive or a negative development?",
+    "model_essay": {
+      "segments": [
+        {
+          "block": "intro",
+          "category": "opening",
+          "text": "It is common today for people to own clothes they have never worn and gadgets they rarely use. There are several reasons why consumers buy more than they need, and in my opinion this is largely a negative development, although it does bring some economic benefits."
+        },
+        {
+          "block": "body1",
+          "category": "transition",
+          "text": "One major reason is that shopping has become extremely easy. A person can order almost anything from a phone in a few seconds, often late at night when they are bored or tired. Moreover, advertisements and social media constantly suggest that a new product will make life more enjoyable or make the owner look successful. Sales that last only a few hours add to this pressure, because shoppers feel that they must decide immediately or miss a rare opportunity."
+        },
+        {
+          "block": "body2",
+          "category": "transition",
+          "text": "I consider this trend mostly harmful. To begin with, people may spend money that they could have saved for education, housing or unexpected problems. There is also an environmental cost, since every unwanted item has used materials and energy and may soon be thrown away. It is true that strong spending supports jobs in shops and factories. However, the same money could support employment through services such as repairs, sport or cultural activities, which create less waste."
+        },
+        {
+          "block": "conclusion",
+          "category": "conclusion",
+          "text": "In conclusion, convenience and persuasive marketing encourage people to make purchases they do not really need. While this keeps businesses busy, I believe the damage to personal finances and to the environment is more significant. Shoppers who pause to ask whether they truly need something would benefit, and so would the planet."
+        }
+      ]
+    },
+    "blocks": [
+      {
+        "key": "intro",
+        "type": "intro",
+        "name_tr": "Giriş",
+        "color": "opening",
+        "categories": [
+          "opening"
+        ],
+        "word_target": 45,
+        "hint_tr": "Konuyu aktar, iki soruya da kısa cevabını ver."
+      },
+      {
+        "key": "body1",
+        "type": "body",
+        "name_tr": "Gelişme 1",
+        "color": "transition",
+        "categories": [
+          "transition",
+          "recommend"
+        ],
+        "word_target": 95,
+        "hint_tr": "Birinci sorunun cevabı."
+      },
+      {
+        "key": "body2",
+        "type": "body",
+        "name_tr": "Gelişme 2",
+        "color": "transition",
+        "categories": [
+          "transition",
+          "recommend"
+        ],
+        "word_target": 90,
+        "hint_tr": "İkinci sorunun cevabı."
+      },
+      {
+        "key": "conclusion",
+        "type": "conclusion",
+        "name_tr": "Sonuç",
+        "color": "conclusion",
+        "categories": [
+          "conclusion",
+          "recommend"
+        ],
+        "word_target": 40,
+        "hint_tr": "İki cevabı birer cümleyle özetle."
+      }
     ],
-    "word_target": 40,
-    "hint_tr": "Genel konuyu tanıt."
-   },
-   {
-    "key": "body1",
-    "type": "body",
-    "name_tr": "Gelişme 1",
-    "color": "transition",
-    "categories": [
-     "transition",
-     "recommend"
+    "sort_order": 5
+  },
+  {
+    "slug": "toefl-academic-discussion",
+    "track": "exam",
+    "title_tr": "TOEFL Academic Discussion",
+    "description_tr": "Sınıf tartışmasına görüşünle katkı yap (en az 100 kelime, 10 dk).",
+    "word_target": 120,
+    "time_limit_minutes": 10,
+    "exam": "toefl",
+    "sample_prompt": "Your professor asks: Should universities require all students to take a course on managing money? Why or why not? Another student, Maya, says students can learn this online by themselves.",
+    "model_essay": {
+      "segments": [
+        {
+          "block": "position",
+          "category": "opening",
+          "text": "I firmly believe that universities should require a short course on managing money."
+        },
+        {
+          "block": "reason",
+          "category": "counter",
+          "text": "Maya is right that plenty of information is available online. However, many students do not look for it until they are already in trouble. A required course would make them practise planning a budget before that happens. A class also gives them the chance to ask questions and to compare their choices with those of other students. For example, a first-year student who learns how interest works might think twice before using a credit card for a holiday."
+        },
+        {
+          "block": "wrap",
+          "category": "conclusion",
+          "text": "For these reasons, I believe a few weeks of classes would be time well spent. This would help both confident students and those who usually stay quiet."
+        }
+      ]
+    },
+    "blocks": [
+      {
+        "key": "position",
+        "type": "intro",
+        "name_tr": "Görüşün",
+        "color": "opening",
+        "categories": [
+          "opening"
+        ],
+        "word_target": 25,
+        "hint_tr": "Soruya doğrudan cevap ver."
+      },
+      {
+        "key": "reason",
+        "type": "body",
+        "name_tr": "Neden + örnek",
+        "color": "transition",
+        "categories": [
+          "transition",
+          "recommend"
+        ],
+        "word_target": 75,
+        "hint_tr": "Bir güçlü neden ve somut örnek; başka bir öğrencinin fikrine değinebilirsin."
+      },
+      {
+        "key": "wrap",
+        "type": "conclusion",
+        "name_tr": "Kapanış",
+        "color": "conclusion",
+        "categories": [
+          "conclusion",
+          "recommend"
+        ],
+        "word_target": 20,
+        "hint_tr": "Tek cümleyle noktayı koy."
+      }
     ],
-    "word_target": 80,
-    "hint_tr": "Seçtiğin birinci madde + gerekçe."
-   },
-   {
-    "key": "body2",
-    "type": "body",
-    "name_tr": "Gelişme 2",
-    "color": "transition",
-    "categories": [
-     "transition",
-     "recommend"
+    "sort_order": 6
+  },
+  {
+    "slug": "toefl-email",
+    "track": "exam",
+    "title_tr": "TOEFL Write an Email",
+    "description_tr": "Verilen duruma uygun e-posta (7 dk).",
+    "word_target": 110,
+    "time_limit_minutes": 7,
+    "exam": "toefl",
+    "sample_prompt": "You borrowed a book from the university library, but you will not be able to return it on time. Write to the librarian: explain the reason, ask for an extension, and suggest a new return date.",
+    "model_essay": {
+      "segments": [
+        {
+          "block": "greeting",
+          "category": "opening",
+          "text": "Dear Librarian,"
+        },
+        {
+          "block": "purpose",
+          "category": "opening",
+          "text": "I am writing about the book “Research Methods”, which I borrowed from the university library and which is due this Friday. Unfortunately, I will not be able to return it on time."
+        },
+        {
+          "block": "details",
+          "category": "transition",
+          "text": "The reason for this is that I have been ill for several days and have fallen behind with an assignment. I still need two chapters to finish my work, and I have not been well enough to read them yet."
+        },
+        {
+          "block": "request",
+          "category": "recommend",
+          "text": "Would it be possible to extend the loan by one week? I could return the book next Friday, on the 14th."
+        },
+        {
+          "block": "closing",
+          "category": "conclusion",
+          "text": "Thank you for your help. Kind regards, Deniz"
+        }
+      ]
+    },
+    "blocks": [
+      {
+        "key": "greeting",
+        "type": "greeting",
+        "name_tr": "Selamlama",
+        "color": "opening",
+        "categories": [
+          "opening"
+        ],
+        "word_target": 8,
+        "hint_tr": "Dear ... / Hi ..."
+      },
+      {
+        "key": "purpose",
+        "type": "purpose",
+        "name_tr": "Amaç",
+        "color": "opening",
+        "categories": [
+          "opening"
+        ],
+        "word_target": 30,
+        "hint_tr": "Neden yazıyorsun?"
+      },
+      {
+        "key": "details",
+        "type": "body",
+        "name_tr": "Ayrıntı",
+        "color": "transition",
+        "categories": [
+          "transition",
+          "recommend"
+        ],
+        "word_target": 45,
+        "hint_tr": "İstenen her maddeyi tek tek karşıla."
+      },
+      {
+        "key": "request",
+        "type": "request",
+        "name_tr": "Rica",
+        "color": "recommend",
+        "categories": [
+          "recommend"
+        ],
+        "word_target": 20,
+        "hint_tr": "Ne istiyorsun?"
+      },
+      {
+        "key": "closing",
+        "type": "closing",
+        "name_tr": "Kapanış",
+        "color": "conclusion",
+        "categories": [
+          "conclusion"
+        ],
+        "word_target": 7,
+        "hint_tr": "Kind regards + ad."
+      }
     ],
-    "word_target": 80,
-    "hint_tr": "Seçtiğin ikinci madde + gerekçe."
-   },
-   {
-    "key": "conclusion",
-    "type": "conclusion",
-    "name_tr": "Sonuç",
-    "color": "conclusion",
-    "categories": [
-     "conclusion",
-     "recommend"
+    "sort_order": 7
+  },
+  {
+    "slug": "cambridge-essay",
+    "track": "exam",
+    "title_tr": "Cambridge C1 essay",
+    "description_tr": "Üç maddeden ikisini tartış, hangisinin daha önemli olduğunu gerekçelendir.",
+    "word_target": 240,
+    "time_limit_minutes": 45,
+    "exam": "cambridge",
+    "sample_prompt": "Your class has discussed what local councils could do to help young people stay healthy. Points: sports facilities, health education, affordable fresh food. Write about TWO of the points and say which is more important.",
+    "model_essay": {
+      "segments": [
+        {
+          "block": "intro",
+          "category": "opening",
+          "text": "One issue that deserves attention is the health of young people, who spend an increasing amount of time sitting in front of screens. Local councils cannot solve this alone, but they can make healthy choices much easier. Two measures that deserve particular attention are better sports facilities and stronger health education."
+        },
+        {
+          "block": "body1",
+          "category": "transition",
+          "text": "Firstly, sports facilities matter because motivation is of little use without somewhere to go. Many teenagers cannot afford private gyms, and school halls are often closed in the evenings. Opening them to local clubs at a low price would give young people a safe place to exercise and, just as importantly, to make friends. Those who enjoy an activity with others are also far more likely to keep doing it."
+        },
+        {
+          "block": "body2",
+          "category": "transition",
+          "text": "In addition, health education can shape habits that last into adulthood. Practical cookery sessions, for instance, are likely to be far more effective than leaflets, since participants leave able to prepare a cheap and balanced meal. Nevertheless, knowledge does not automatically change behaviour, especially when fast food is on every corner. Lessons therefore work best when they are practical and repeated, not delivered once a year."
+        },
+        {
+          "block": "conclusion",
+          "category": "conclusion",
+          "text": "All things considered, I would argue that sports facilities should come first. Advice is easy to ignore, whereas an open and affordable sports centre creates a regular routine that teenagers may actually enjoy."
+        }
+      ]
+    },
+    "blocks": [
+      {
+        "key": "intro",
+        "type": "intro",
+        "name_tr": "Giriş",
+        "color": "opening",
+        "categories": [
+          "opening"
+        ],
+        "word_target": 40,
+        "hint_tr": "Genel konuyu tanıt."
+      },
+      {
+        "key": "body1",
+        "type": "body",
+        "name_tr": "Gelişme 1",
+        "color": "transition",
+        "categories": [
+          "transition",
+          "recommend"
+        ],
+        "word_target": 80,
+        "hint_tr": "Seçtiğin birinci madde + gerekçe."
+      },
+      {
+        "key": "body2",
+        "type": "body",
+        "name_tr": "Gelişme 2",
+        "color": "transition",
+        "categories": [
+          "transition",
+          "recommend"
+        ],
+        "word_target": 80,
+        "hint_tr": "Seçtiğin ikinci madde + gerekçe."
+      },
+      {
+        "key": "conclusion",
+        "type": "conclusion",
+        "name_tr": "Sonuç",
+        "color": "conclusion",
+        "categories": [
+          "conclusion",
+          "recommend"
+        ],
+        "word_target": 45,
+        "hint_tr": "Hangisi daha önemli? Nedenini söyle."
+      }
     ],
-    "word_target": 45,
-    "hint_tr": "Hangisi daha önemli? Nedenini söyle."
-   }
-  ],
-  "sort_order": 8
- },
- {
-  "slug": "business-proposal-email",
-  "track": "business",
-  "title_tr": "Teklif e-postası",
-  "description_tr": "Bir fikri ya da hizmeti öner.",
-  "word_target": 150,
-  "time_limit_minutes": null,
-  "exam": null,
-  "sample_prompt": "Propose a three-month trial of a new booking system to your manager.",
-  "model_essay": null,
-  "blocks": [
-   {
-    "key": "greeting",
-    "type": "greeting",
-    "name_tr": "Selamlama",
-    "color": "opening",
-    "categories": [
-     "opening"
+    "sort_order": 8
+  },
+  {
+    "slug": "business-proposal-email",
+    "track": "business",
+    "title_tr": "Teklif e-postası",
+    "description_tr": "Bir fikri ya da hizmeti öner.",
+    "word_target": 150,
+    "time_limit_minutes": null,
+    "exam": null,
+    "sample_prompt": "Propose a three-month trial of a new booking system to your manager.",
+    "model_essay": {
+      "segments": [
+        {
+          "block": "greeting",
+          "category": "opening",
+          "text": "Dear Ms Carter,"
+        },
+        {
+          "block": "purpose",
+          "category": "opening",
+          "text": "I am writing to propose a three-month trial of an online booking system for our meeting rooms. At present, we arrange rooms by email, which often leads to double bookings."
+        },
+        {
+          "block": "benefit",
+          "category": "transition",
+          "text": "The new system would show every free room on one screen, so staff could reserve a space in less than a minute. It would also send a reminder before each meeting and release rooms that are no longer needed. As a result, we would spend less time on messages and avoid awkward interruptions. The trial would involve only our floor, which keeps the risk low."
+        },
+        {
+          "block": "request",
+          "category": "recommend",
+          "text": "Would you be willing to approve the trial from 1 March? I would collect feedback from the team each month and present a short summary at the end, so that you can decide whether to continue."
+        },
+        {
+          "block": "closing",
+          "category": "conclusion",
+          "text": "I would be happy to discuss the details this week. Thank you for considering the idea. Kind regards, Emre"
+        }
+      ]
+    },
+    "blocks": [
+      {
+        "key": "greeting",
+        "type": "greeting",
+        "name_tr": "Selamlama",
+        "color": "opening",
+        "categories": [
+          "opening"
+        ],
+        "word_target": 8,
+        "hint_tr": "Kişiye adıyla hitap et."
+      },
+      {
+        "key": "purpose",
+        "type": "purpose",
+        "name_tr": "Amaç",
+        "color": "opening",
+        "categories": [
+          "opening"
+        ],
+        "word_target": 30,
+        "hint_tr": "Neden yazdığını ilk cümlede söyle."
+      },
+      {
+        "key": "benefit",
+        "type": "body",
+        "name_tr": "Fayda",
+        "color": "transition",
+        "categories": [
+          "transition",
+          "recommend"
+        ],
+        "word_target": 60,
+        "hint_tr": "Karşı tarafın kazancını somut anlat."
+      },
+      {
+        "key": "request",
+        "type": "request",
+        "name_tr": "Talep",
+        "color": "recommend",
+        "categories": [
+          "recommend"
+        ],
+        "word_target": 35,
+        "hint_tr": "Tek ve net bir sonraki adım iste."
+      },
+      {
+        "key": "closing",
+        "type": "closing",
+        "name_tr": "Kapanış",
+        "color": "conclusion",
+        "categories": [
+          "conclusion"
+        ],
+        "word_target": 17,
+        "hint_tr": "Teşekkür et."
+      }
     ],
-    "word_target": 8,
-    "hint_tr": "Kişiye adıyla hitap et."
-   },
-   {
-    "key": "purpose",
-    "type": "purpose",
-    "name_tr": "Amaç",
-    "color": "opening",
-    "categories": [
-     "opening"
+    "sort_order": 9
+  },
+  {
+    "slug": "business-executive-summary",
+    "track": "business",
+    "title_tr": "Yönetici özeti",
+    "description_tr": "Uzun bir raporu karar vericiye özetle.",
+    "word_target": 160,
+    "time_limit_minutes": null,
+    "exam": null,
+    "sample_prompt": "Summarise a customer survey showing that slow replies are the main complaint.",
+    "model_essay": {
+      "segments": [
+        {
+          "block": "situation",
+          "category": "opening",
+          "text": "This summary presents the findings of our recent customer survey, which asked clients about their experience of our support service. The aim was to identify the main cause of dissatisfaction."
+        },
+        {
+          "block": "findings",
+          "category": "transition",
+          "text": "Overall, customers described our staff as polite and well informed. However, slow replies were clearly the most frequent complaint. Many respondents said that they had to send a second message before receiving an answer, particularly after weekends, when requests tend to build up."
+        },
+        {
+          "block": "recommendation",
+          "category": "recommend",
+          "text": "We recommend introducing a target of replying to every enquiry within one working day. An automatic message should confirm that each request has arrived, and one team member should be responsible for checking the weekend queue every Monday morning."
+        },
+        {
+          "block": "next",
+          "category": "conclusion",
+          "text": "The support manager will test this approach for two months, starting in April. We will then compare response times and customer comments before deciding whether to make the change permanent."
+        }
+      ]
+    },
+    "blocks": [
+      {
+        "key": "situation",
+        "type": "purpose",
+        "name_tr": "Durum",
+        "color": "opening",
+        "categories": [
+          "opening"
+        ],
+        "word_target": 35,
+        "hint_tr": "Ne incelendi, neden?"
+      },
+      {
+        "key": "findings",
+        "type": "body",
+        "name_tr": "Bulgu",
+        "color": "transition",
+        "categories": [
+          "transition",
+          "recommend"
+        ],
+        "word_target": 50,
+        "hint_tr": "En önemli 2–3 sonuç, sayılarla."
+      },
+      {
+        "key": "recommendation",
+        "type": "request",
+        "name_tr": "Öneri",
+        "color": "recommend",
+        "categories": [
+          "recommend"
+        ],
+        "word_target": 45,
+        "hint_tr": "Ne yapılmalı?"
+      },
+      {
+        "key": "next",
+        "type": "closing",
+        "name_tr": "Sonraki adım",
+        "color": "conclusion",
+        "categories": [
+          "conclusion"
+        ],
+        "word_target": 30,
+        "hint_tr": "Kim, ne zaman?"
+      }
     ],
-    "word_target": 30,
-    "hint_tr": "Neden yazdığını ilk cümlede söyle."
-   },
-   {
-    "key": "benefit",
-    "type": "body",
-    "name_tr": "Fayda",
-    "color": "transition",
-    "categories": [
-     "transition",
-     "recommend"
-    ],
-    "word_target": 60,
-    "hint_tr": "Karşı tarafın kazancını somut anlat."
-   },
-   {
-    "key": "request",
-    "type": "request",
-    "name_tr": "Talep",
-    "color": "recommend",
-    "categories": [
-     "recommend"
-    ],
-    "word_target": 35,
-    "hint_tr": "Tek ve net bir sonraki adım iste."
-   },
-   {
-    "key": "closing",
-    "type": "closing",
-    "name_tr": "Kapanış",
-    "color": "conclusion",
-    "categories": [
-     "conclusion"
-    ],
-    "word_target": 17,
-    "hint_tr": "Teşekkür et."
-   }
-  ],
-  "sort_order": 9
- },
- {
-  "slug": "business-executive-summary",
-  "track": "business",
-  "title_tr": "Yönetici özeti",
-  "description_tr": "Uzun bir raporu karar vericiye özetle.",
-  "word_target": 160,
-  "time_limit_minutes": null,
-  "exam": null,
-  "sample_prompt": "Summarise a customer survey showing that slow replies are the main complaint.",
-  "model_essay": null,
-  "blocks": [
-   {
-    "key": "situation",
-    "type": "purpose",
-    "name_tr": "Durum",
-    "color": "opening",
-    "categories": [
-     "opening"
-    ],
-    "word_target": 35,
-    "hint_tr": "Ne incelendi, neden?"
-   },
-   {
-    "key": "findings",
-    "type": "body",
-    "name_tr": "Bulgu",
-    "color": "transition",
-    "categories": [
-     "transition",
-     "recommend"
-    ],
-    "word_target": 50,
-    "hint_tr": "En önemli 2–3 sonuç, sayılarla."
-   },
-   {
-    "key": "recommendation",
-    "type": "request",
-    "name_tr": "Öneri",
-    "color": "recommend",
-    "categories": [
-     "recommend"
-    ],
-    "word_target": 45,
-    "hint_tr": "Ne yapılmalı?"
-   },
-   {
-    "key": "next",
-    "type": "closing",
-    "name_tr": "Sonraki adım",
-    "color": "conclusion",
-    "categories": [
-     "conclusion"
-    ],
-    "word_target": 30,
-    "hint_tr": "Kim, ne zaman?"
-   }
-  ],
-  "sort_order": 10
- },
- {
-  "slug": "business-complaint",
-  "track": "business",
-  "title_tr": "Şikâyet / özür e-postası",
-  "description_tr": "Sorunu sakin anlat ya da özür dile.",
-  "word_target": 140,
-  "time_limit_minutes": null,
-  "exam": null,
-  "sample_prompt": "A printer you ordered for your office arrived damaged. Write to the supplier.",
-  "model_essay": null,
-  "blocks": [
-   {
-    "key": "greeting",
-    "type": "greeting",
-    "name_tr": "Selamlama",
-    "color": "opening",
-    "categories": [
-     "opening"
-    ],
-    "word_target": 8,
-    "hint_tr": "Resmî hitap."
-   },
-   {
-    "key": "purpose",
-    "type": "purpose",
-    "name_tr": "Sorun",
-    "color": "opening",
-    "categories": [
-     "opening"
-    ],
-    "word_target": 35,
-    "hint_tr": "Ne oldu, ne zaman?"
-   },
-   {
-    "key": "details",
-    "type": "body",
-    "name_tr": "Etki / açıklama",
-    "color": "transition",
-    "categories": [
-     "transition",
-     "recommend"
-    ],
-    "word_target": 50,
-    "hint_tr": "Suçlamadan, olgularla yaz."
-   },
-   {
-    "key": "request",
-    "type": "request",
-    "name_tr": "Çözüm",
-    "color": "recommend",
-    "categories": [
-     "recommend"
-    ],
-    "word_target": 35,
-    "hint_tr": "Ne bekliyorsun ya da ne yapacaksın?"
-   },
-   {
-    "key": "closing",
-    "type": "closing",
-    "name_tr": "Kapanış",
-    "color": "conclusion",
-    "categories": [
-     "conclusion"
-    ],
-    "word_target": 12,
-    "hint_tr": "Nazik bitir."
-   }
-  ],
-  "sort_order": 11
- },
- {
-  "slug": "business-follow-up",
-  "track": "business",
-  "title_tr": "Takip e-postası",
-  "description_tr": "Toplantı sonrası kararları netleştir.",
-  "word_target": 120,
-  "time_limit_minutes": null,
-  "exam": null,
-  "sample_prompt": "Follow up on a project meeting where three tasks were assigned.",
-  "model_essay": null,
-  "blocks": [
-   {
-    "key": "greeting",
-    "type": "greeting",
-    "name_tr": "Selamlama",
-    "color": "opening",
-    "categories": [
-     "opening"
-    ],
-    "word_target": 8,
-    "hint_tr": "Ekibe hitap et."
-   },
-   {
-    "key": "purpose",
-    "type": "purpose",
-    "name_tr": "Hatırlatma",
-    "color": "opening",
-    "categories": [
-     "opening"
-    ],
-    "word_target": 20,
-    "hint_tr": "Hangi toplantı?"
-   },
-   {
-    "key": "decisions",
-    "type": "body",
-    "name_tr": "Kararlar ve görevler",
-    "color": "transition",
-    "categories": [
-     "transition",
-     "recommend"
-    ],
-    "word_target": 65,
-    "hint_tr": "Kim, neyi, ne zamana?"
-   },
-   {
-    "key": "closing",
-    "type": "closing",
-    "name_tr": "Kapanış",
-    "color": "conclusion",
-    "categories": [
-     "conclusion"
-    ],
-    "word_target": 27,
-    "hint_tr": "Eksik varsa bildirmelerini iste."
-   }
-  ],
-  "sort_order": 12
- },
- {
-  "slug": "business-short-report",
-  "track": "business",
-  "title_tr": "Kısa rapor",
-  "description_tr": "Başlıklı, kısa ve net rapor.",
-  "word_target": 200,
-  "time_limit_minutes": null,
-  "exam": null,
-  "sample_prompt": "Report on how staff use the new meeting rooms.",
-  "model_essay": null,
-  "blocks": [
-   {
-    "key": "intro",
-    "type": "purpose",
-    "name_tr": "Amaç",
-    "color": "opening",
-    "categories": [
-     "opening"
-    ],
-    "word_target": 35,
-    "hint_tr": "Raporun amacı."
-   },
-   {
-    "key": "findings",
-    "type": "body",
-    "name_tr": "Bulgular",
-    "color": "transition",
-    "categories": [
-     "transition",
-     "recommend"
-    ],
-    "word_target": 90,
-    "hint_tr": "Alt başlık kullanabilirsin."
-   },
-   {
-    "key": "conclusion",
-    "type": "conclusion",
-    "name_tr": "Sonuç ve öneri",
-    "color": "conclusion",
-    "categories": [
-     "conclusion",
-     "recommend"
-    ],
-    "word_target": 75,
-    "hint_tr": "Bulgulara dayan."
-   }
-  ],
-  "sort_order": 13
- },
- {
-  "slug": "academic-abstract",
-  "track": "academic",
-  "title_tr": "Abstract",
-  "description_tr": "Çalışmanı tek paragrafta özetle.",
-  "word_target": 180,
-  "time_limit_minutes": null,
-  "exam": null,
-  "sample_prompt": "Write an abstract for a small study on phone use and sleep among students.",
-  "model_essay": null,
-  "blocks": [
-   {
-    "key": "background",
-    "type": "intro",
-    "name_tr": "Arka plan ve amaç",
-    "color": "opening",
-    "categories": [
-     "opening"
-    ],
-    "word_target": 50,
-    "hint_tr": "Boşluk ve amaç."
-   },
-   {
-    "key": "method",
-    "type": "body",
-    "name_tr": "Yöntem",
-    "color": "transition",
-    "categories": [
-     "transition",
-     "recommend"
-    ],
-    "word_target": 45,
-    "hint_tr": "Kim, nasıl?"
-   },
-   {
-    "key": "results",
-    "type": "body",
-    "name_tr": "Bulgular",
-    "color": "transition",
-    "categories": [
-     "transition",
-     "recommend"
-    ],
-    "word_target": 55,
-    "hint_tr": "Ana sonuç."
-   },
-   {
-    "key": "conclusion",
-    "type": "conclusion",
-    "name_tr": "Çıkarım",
-    "color": "conclusion",
-    "categories": [
-     "conclusion",
-     "recommend"
-    ],
-    "word_target": 30,
-    "hint_tr": "Ne anlama geliyor? Temkinli dil kullan."
-   }
-  ],
-  "sort_order": 14
- },
- {
-  "slug": "academic-introduction",
-  "track": "academic",
-  "title_tr": "Giriş + araştırma sorusu",
-  "description_tr": "Genelden özele in.",
-  "word_target": 220,
-  "time_limit_minutes": null,
-  "exam": null,
-  "sample_prompt": "Introduce a study about online feedback in language courses.",
-  "model_essay": null,
-  "blocks": [
-   {
-    "key": "context",
-    "type": "intro",
-    "name_tr": "Bağlam",
-    "color": "opening",
-    "categories": [
-     "opening"
-    ],
-    "word_target": 70,
-    "hint_tr": "Konu neden önemli?"
-   },
-   {
-    "key": "gap",
-    "type": "counter",
-    "name_tr": "Boşluk",
-    "color": "counter",
-    "categories": [
-     "counter",
-     "transition"
-    ],
-    "word_target": 80,
-    "hint_tr": "Neyi henüz bilmiyoruz?"
-   },
-   {
-    "key": "question",
-    "type": "purpose",
-    "name_tr": "Araştırma sorusu",
-    "color": "opening",
-    "categories": [
-     "opening"
-    ],
-    "word_target": 70,
-    "hint_tr": "Amaç ve soru."
-   }
-  ],
-  "sort_order": 15
- },
- {
-  "slug": "academic-argument",
-  "track": "academic",
-  "title_tr": "Argüman paragrafı",
-  "description_tr": "Tek iddia, kanıt, karşı görüş.",
-  "word_target": 160,
-  "time_limit_minutes": null,
-  "exam": null,
-  "sample_prompt": "Argue for or against short breaks during lectures.",
-  "model_essay": null,
-  "blocks": [
-   {
-    "key": "claim",
-    "type": "intro",
-    "name_tr": "İddia",
-    "color": "opening",
-    "categories": [
-     "opening"
-    ],
-    "word_target": 25,
-    "hint_tr": "Tek cümle."
-   },
-   {
-    "key": "evidence",
-    "type": "body",
-    "name_tr": "Kanıt",
-    "color": "transition",
-    "categories": [
-     "transition",
-     "recommend"
-    ],
-    "word_target": 60,
-    "hint_tr": "Kaynak ya da veri."
-   },
-   {
-    "key": "limit",
-    "type": "counter",
-    "name_tr": "Sınırlılık",
-    "color": "counter",
-    "categories": [
-     "counter",
-     "transition"
-    ],
-    "word_target": 45,
-    "hint_tr": "Hangi itiraz olabilir?"
-   },
-   {
-    "key": "wrap",
-    "type": "conclusion",
-    "name_tr": "Bağlama",
-    "color": "conclusion",
-    "categories": [
-     "conclusion",
-     "recommend"
-    ],
-    "word_target": 30,
-    "hint_tr": "İddiaya dön."
-   }
-  ],
-  "sort_order": 16
- },
- {
-  "slug": "daily-blog",
-  "track": "daily",
-  "title_tr": "Blog yazısı",
-  "description_tr": "Okuru ilk cümlede yakala.",
-  "word_target": 220,
-  "time_limit_minutes": null,
-  "exam": null,
-  "sample_prompt": "Write about a small habit that changed your week.",
-  "model_essay": null,
-  "blocks": [
-   {
-    "key": "hook",
-    "type": "intro",
-    "name_tr": "Giriş (hook)",
-    "color": "opening",
-    "categories": [
-     "opening"
-    ],
-    "word_target": 40,
-    "hint_tr": "Soru, sahne ya da itiraf."
-   },
-   {
-    "key": "story",
-    "type": "body",
-    "name_tr": "Ana bölüm",
-    "color": "transition",
-    "categories": [
-     "transition",
-     "recommend"
-    ],
+    "sort_order": 10
+  },
+  {
+    "slug": "business-complaint",
+    "track": "business",
+    "title_tr": "Şikâyet / özür e-postası",
+    "description_tr": "Sorunu sakin anlat ya da özür dile.",
     "word_target": 140,
-    "hint_tr": "Kısa paragraflar, kişisel örnek."
-   },
-   {
-    "key": "closing",
-    "type": "closing",
-    "name_tr": "Kapanış",
-    "color": "conclusion",
-    "categories": [
-     "conclusion"
+    "time_limit_minutes": null,
+    "exam": null,
+    "sample_prompt": "A printer you ordered for your office arrived damaged. Write to the supplier.",
+    "model_essay": {
+      "segments": [
+        {
+          "block": "greeting",
+          "category": "opening",
+          "text": "Dear Sir or Madam,"
+        },
+        {
+          "block": "purpose",
+          "category": "opening",
+          "text": "I am writing to report a problem with the printer we ordered from your company on 3 May. Unfortunately, it arrived yesterday with a broken paper tray and a large crack in the cover."
+        },
+        {
+          "block": "details",
+          "category": "transition",
+          "text": "The outer box was also badly damaged, so it appears that the problem occurred during delivery. We have attached photographs. Because our old printer no longer works, the office is currently unable to print contracts and invoices."
+        },
+        {
+          "block": "request",
+          "category": "recommend",
+          "text": "We would ask you to send a replacement by Friday and to arrange collection of the damaged machine at no cost to us. If this is not possible, we would like a full refund."
+        },
+        {
+          "block": "closing",
+          "category": "conclusion",
+          "text": "I look forward to your prompt reply. Yours faithfully, Seda Aydın"
+        }
+      ]
+    },
+    "blocks": [
+      {
+        "key": "greeting",
+        "type": "greeting",
+        "name_tr": "Selamlama",
+        "color": "opening",
+        "categories": [
+          "opening"
+        ],
+        "word_target": 8,
+        "hint_tr": "Resmî hitap."
+      },
+      {
+        "key": "purpose",
+        "type": "purpose",
+        "name_tr": "Sorun",
+        "color": "opening",
+        "categories": [
+          "opening"
+        ],
+        "word_target": 35,
+        "hint_tr": "Ne oldu, ne zaman?"
+      },
+      {
+        "key": "details",
+        "type": "body",
+        "name_tr": "Etki / açıklama",
+        "color": "transition",
+        "categories": [
+          "transition",
+          "recommend"
+        ],
+        "word_target": 50,
+        "hint_tr": "Suçlamadan, olgularla yaz."
+      },
+      {
+        "key": "request",
+        "type": "request",
+        "name_tr": "Çözüm",
+        "color": "recommend",
+        "categories": [
+          "recommend"
+        ],
+        "word_target": 35,
+        "hint_tr": "Ne bekliyorsun ya da ne yapacaksın?"
+      },
+      {
+        "key": "closing",
+        "type": "closing",
+        "name_tr": "Kapanış",
+        "color": "conclusion",
+        "categories": [
+          "conclusion"
+        ],
+        "word_target": 12,
+        "hint_tr": "Nazik bitir."
+      }
     ],
-    "word_target": 40,
-    "hint_tr": "Okura soru sor."
-   }
-  ],
-  "sort_order": 17
- },
- {
-  "slug": "daily-opinion",
-  "track": "daily",
-  "title_tr": "Görüş yazısı",
-  "description_tr": "Samimi ama dayanaklı görüş.",
-  "word_target": 220,
-  "time_limit_minutes": null,
-  "exam": null,
-  "sample_prompt": "Should shops be closed one day a week?",
-  "model_essay": null,
-  "blocks": [
-   {
-    "key": "hook",
-    "type": "intro",
-    "name_tr": "Görüş",
-    "color": "opening",
-    "categories": [
-     "opening"
+    "sort_order": 11
+  },
+  {
+    "slug": "business-follow-up",
+    "track": "business",
+    "title_tr": "Takip e-postası",
+    "description_tr": "Toplantı sonrası kararları netleştir.",
+    "word_target": 120,
+    "time_limit_minutes": null,
+    "exam": null,
+    "sample_prompt": "Follow up on a project meeting where three tasks were assigned.",
+    "model_essay": {
+      "segments": [
+        {
+          "block": "greeting",
+          "category": "opening",
+          "text": "Dear all,"
+        },
+        {
+          "block": "purpose",
+          "category": "opening",
+          "text": "Thank you for joining yesterday's project meeting. I am writing to confirm what we agreed."
+        },
+        {
+          "block": "decisions",
+          "category": "transition",
+          "text": "To summarise, the launch will move to 10 June so that there is enough time for testing. Mert will update the project timeline by Wednesday. Selin will contact the supplier about the delayed materials and report back on Thursday. I will prepare a draft of the customer announcement and share it with everyone by Friday, so that you have the weekend to think about it."
+        },
+        {
+          "block": "closing",
+          "category": "conclusion",
+          "text": "Please let me know by tomorrow if I have missed anything or if any date is difficult for you. Our next meeting is on Monday at 10 a.m. Best regards, Ece"
+        }
+      ]
+    },
+    "blocks": [
+      {
+        "key": "greeting",
+        "type": "greeting",
+        "name_tr": "Selamlama",
+        "color": "opening",
+        "categories": [
+          "opening"
+        ],
+        "word_target": 8,
+        "hint_tr": "Ekibe hitap et."
+      },
+      {
+        "key": "purpose",
+        "type": "purpose",
+        "name_tr": "Hatırlatma",
+        "color": "opening",
+        "categories": [
+          "opening"
+        ],
+        "word_target": 20,
+        "hint_tr": "Hangi toplantı?"
+      },
+      {
+        "key": "decisions",
+        "type": "body",
+        "name_tr": "Kararlar ve görevler",
+        "color": "transition",
+        "categories": [
+          "transition",
+          "recommend"
+        ],
+        "word_target": 65,
+        "hint_tr": "Kim, neyi, ne zamana?"
+      },
+      {
+        "key": "closing",
+        "type": "closing",
+        "name_tr": "Kapanış",
+        "color": "conclusion",
+        "categories": [
+          "conclusion"
+        ],
+        "word_target": 27,
+        "hint_tr": "Eksik varsa bildirmelerini iste."
+      }
     ],
-    "word_target": 40,
-    "hint_tr": "Net söyle."
-   },
-   {
-    "key": "reasons",
-    "type": "body",
-    "name_tr": "Nedenler",
-    "color": "transition",
-    "categories": [
-     "transition",
-     "recommend"
+    "sort_order": 12
+  },
+  {
+    "slug": "business-short-report",
+    "track": "business",
+    "title_tr": "Kısa rapor",
+    "description_tr": "Başlıklı, kısa ve net rapor.",
+    "word_target": 200,
+    "time_limit_minutes": null,
+    "exam": null,
+    "sample_prompt": "Report on how staff use the new meeting rooms.",
+    "model_essay": {
+      "segments": [
+        {
+          "block": "intro",
+          "category": "opening",
+          "text": "The aim of this report is to describe how staff use the new meeting rooms and to suggest improvements. The information comes from the booking calendar and short conversations with employees."
+        },
+        {
+          "block": "findings",
+          "category": "transition",
+          "text": "In general, the rooms are popular and staff appreciate the quiet space and the large screens. However, use is uneven. The two small rooms are fully booked on most mornings, while the large room is often empty or occupied by only two or three people. Several employees also reported that bookings are sometimes made and then not used. In addition, new colleagues are not always sure how to connect their laptops to the screens, which delays the start of meetings."
+        },
+        {
+          "block": "conclusion",
+          "category": "conclusion",
+          "text": "The findings suggest that the main problem is organisation rather than a lack of space. It is recommended that the large room be divided with a movable wall, giving staff a third small room when needed. Unused bookings should be cancelled automatically after ten minutes. Finally, a one-page guide to the screens should be placed in every room. These changes are inexpensive and could be reviewed after three months."
+        }
+      ]
+    },
+    "blocks": [
+      {
+        "key": "intro",
+        "type": "purpose",
+        "name_tr": "Amaç",
+        "color": "opening",
+        "categories": [
+          "opening"
+        ],
+        "word_target": 35,
+        "hint_tr": "Raporun amacı."
+      },
+      {
+        "key": "findings",
+        "type": "body",
+        "name_tr": "Bulgular",
+        "color": "transition",
+        "categories": [
+          "transition",
+          "recommend"
+        ],
+        "word_target": 90,
+        "hint_tr": "Alt başlık kullanabilirsin."
+      },
+      {
+        "key": "conclusion",
+        "type": "conclusion",
+        "name_tr": "Sonuç ve öneri",
+        "color": "conclusion",
+        "categories": [
+          "conclusion",
+          "recommend"
+        ],
+        "word_target": 75,
+        "hint_tr": "Bulgulara dayan."
+      }
     ],
-    "word_target": 100,
-    "hint_tr": "İki neden + örnek."
-   },
-   {
-    "key": "other",
-    "type": "counter",
-    "name_tr": "Öbür taraf",
-    "color": "counter",
-    "categories": [
-     "counter",
-     "transition"
+    "sort_order": 13
+  },
+  {
+    "slug": "academic-abstract",
+    "track": "academic",
+    "title_tr": "Abstract",
+    "description_tr": "Çalışmanı tek paragrafta özetle.",
+    "word_target": 180,
+    "time_limit_minutes": null,
+    "exam": null,
+    "sample_prompt": "Write an abstract for a small study on phone use and sleep among students.",
+    "model_essay": {
+      "segments": [
+        {
+          "block": "background",
+          "category": "opening",
+          "text": "Many university students use their phones shortly before going to sleep, and this habit may affect the quality of their rest. This small exploratory study examines how students describe the relationship between evening phone use and their sleep."
+        },
+        {
+          "block": "method",
+          "category": "transition",
+          "text": "Participants from one university department completed an anonymous questionnaire about the time they usually stopped using their phones, the activities they did on them and how rested they felt in the morning. The answers were grouped and compared."
+        },
+        {
+          "block": "results",
+          "category": "transition",
+          "text": "Students who reported using their phones in bed tended to describe later bedtimes and greater tiredness the next day. Social media and short videos were mentioned more often than study activities, and several participants said that they had not intended to stay awake so long."
+        },
+        {
+          "block": "conclusion",
+          "category": "conclusion",
+          "text": "The findings suggest that simple evening routines may help students, although a larger study with direct sleep measures is needed."
+        }
+      ]
+    },
+    "blocks": [
+      {
+        "key": "background",
+        "type": "intro",
+        "name_tr": "Arka plan ve amaç",
+        "color": "opening",
+        "categories": [
+          "opening"
+        ],
+        "word_target": 50,
+        "hint_tr": "Boşluk ve amaç."
+      },
+      {
+        "key": "method",
+        "type": "body",
+        "name_tr": "Yöntem",
+        "color": "transition",
+        "categories": [
+          "transition",
+          "recommend"
+        ],
+        "word_target": 45,
+        "hint_tr": "Kim, nasıl?"
+      },
+      {
+        "key": "results",
+        "type": "body",
+        "name_tr": "Bulgular",
+        "color": "transition",
+        "categories": [
+          "transition",
+          "recommend"
+        ],
+        "word_target": 55,
+        "hint_tr": "Ana sonuç."
+      },
+      {
+        "key": "conclusion",
+        "type": "conclusion",
+        "name_tr": "Çıkarım",
+        "color": "conclusion",
+        "categories": [
+          "conclusion",
+          "recommend"
+        ],
+        "word_target": 30,
+        "hint_tr": "Ne anlama geliyor? Temkinli dil kullan."
+      }
     ],
-    "word_target": 50,
-    "hint_tr": "Dürüstçe yer ver."
-   },
-   {
-    "key": "wrap",
-    "type": "conclusion",
-    "name_tr": "Son söz",
-    "color": "conclusion",
-    "categories": [
-     "conclusion",
-     "recommend"
+    "sort_order": 14
+  },
+  {
+    "slug": "academic-introduction",
+    "track": "academic",
+    "title_tr": "Giriş + araştırma sorusu",
+    "description_tr": "Genelden özele in.",
+    "word_target": 220,
+    "time_limit_minutes": null,
+    "exam": null,
+    "sample_prompt": "Introduce a study about online feedback in language courses.",
+    "model_essay": {
+      "segments": [
+        {
+          "block": "context",
+          "category": "opening",
+          "text": "Feedback plays an important role in language learning because it shows learners what they can already do and what they still need to practise. In recent years, many courses have moved part of this feedback online, where comments can be delivered quickly and read more than once. Teachers may write notes on a shared document, record short audio messages or use platforms that mark exercises automatically. These options have changed how and when students receive advice."
+        },
+        {
+          "block": "gap",
+          "category": "counter",
+          "text": "However, much of the discussion about online feedback focuses on what teachers provide rather than on what learners actually do with it. Less attention has been paid to beginners, who may have difficulty understanding comments written in the language they are studying. A quick response is of limited value if the student cannot interpret it, or reads the mark and ignores the explanation. It is therefore unclear whether the advantages described for advanced learners also apply to those at an early stage."
+        },
+        {
+          "block": "question",
+          "category": "opening",
+          "text": "This study therefore asks how adult beginners respond to written online feedback. In particular, it examines which types of comment they report understanding, which changes they make after reading them and what difficulties they experience. By addressing these questions, the study aims to offer practical guidance for teachers who design feedback for new learners."
+        }
+      ]
+    },
+    "blocks": [
+      {
+        "key": "context",
+        "type": "intro",
+        "name_tr": "Bağlam",
+        "color": "opening",
+        "categories": [
+          "opening"
+        ],
+        "word_target": 70,
+        "hint_tr": "Konu neden önemli?"
+      },
+      {
+        "key": "gap",
+        "type": "counter",
+        "name_tr": "Boşluk",
+        "color": "counter",
+        "categories": [
+          "counter",
+          "transition"
+        ],
+        "word_target": 80,
+        "hint_tr": "Neyi henüz bilmiyoruz?"
+      },
+      {
+        "key": "question",
+        "type": "purpose",
+        "name_tr": "Araştırma sorusu",
+        "color": "opening",
+        "categories": [
+          "opening"
+        ],
+        "word_target": 70,
+        "hint_tr": "Amaç ve soru."
+      }
     ],
-    "word_target": 30,
-    "hint_tr": "Akılda kalıcı bitir."
-   }
-  ],
-  "sort_order": 18
- },
- {
-  "slug": "daily-review",
-  "track": "daily",
-  "title_tr": "İnceleme (review)",
-  "description_tr": "Film, mekân ya da ürün değerlendir.",
-  "word_target": 160,
-  "time_limit_minutes": null,
-  "exam": null,
-  "sample_prompt": "Review a café you visited recently.",
-  "model_essay": null,
-  "blocks": [
-   {
-    "key": "intro",
-    "type": "intro",
-    "name_tr": "Ne, nerede?",
-    "color": "opening",
-    "categories": [
-     "opening"
+    "sort_order": 15
+  },
+  {
+    "slug": "academic-argument",
+    "track": "academic",
+    "title_tr": "Argüman paragrafı",
+    "description_tr": "Tek iddia, kanıt, karşı görüş.",
+    "word_target": 160,
+    "time_limit_minutes": null,
+    "exam": null,
+    "sample_prompt": "Argue for or against short breaks during lectures.",
+    "model_essay": {
+      "segments": [
+        {
+          "block": "claim",
+          "category": "opening",
+          "text": "This paper argues that a short, planned break can make long lectures more effective, provided that it is used with a clear purpose."
+        },
+        {
+          "block": "evidence",
+          "category": "transition",
+          "text": "Listening and taking notes for a long period requires sustained attention, which tends to weaken as a session continues. A pause of a few minutes gives students a chance to organise their notes and notice what they have not understood. For example, a lecturer might ask pairs to summarise the last idea before moving on."
+        },
+        {
+          "block": "limit",
+          "category": "counter",
+          "text": "However, a break is not automatically useful. If students simply check their phones, it may be difficult to regain their attention, and frequent interruptions could weaken a complex explanation. The timing should therefore follow the structure of the content."
+        },
+        {
+          "block": "wrap",
+          "category": "conclusion",
+          "text": "On balance, one carefully placed pause appears to be a modest change that supports learning without reducing what a lecture can cover."
+        }
+      ]
+    },
+    "blocks": [
+      {
+        "key": "claim",
+        "type": "intro",
+        "name_tr": "İddia",
+        "color": "opening",
+        "categories": [
+          "opening"
+        ],
+        "word_target": 25,
+        "hint_tr": "Tek cümle."
+      },
+      {
+        "key": "evidence",
+        "type": "body",
+        "name_tr": "Kanıt",
+        "color": "transition",
+        "categories": [
+          "transition",
+          "recommend"
+        ],
+        "word_target": 60,
+        "hint_tr": "Kaynak ya da veri."
+      },
+      {
+        "key": "limit",
+        "type": "counter",
+        "name_tr": "Sınırlılık",
+        "color": "counter",
+        "categories": [
+          "counter",
+          "transition"
+        ],
+        "word_target": 45,
+        "hint_tr": "Hangi itiraz olabilir?"
+      },
+      {
+        "key": "wrap",
+        "type": "conclusion",
+        "name_tr": "Bağlama",
+        "color": "conclusion",
+        "categories": [
+          "conclusion",
+          "recommend"
+        ],
+        "word_target": 30,
+        "hint_tr": "İddiaya dön."
+      }
     ],
-    "word_target": 30,
-    "hint_tr": "Neyi denedin?"
-   },
-   {
-    "key": "good",
-    "type": "body",
-    "name_tr": "Güçlü yanlar",
-    "color": "transition",
-    "categories": [
-     "transition",
-     "recommend"
+    "sort_order": 16
+  },
+  {
+    "slug": "daily-blog",
+    "track": "daily",
+    "title_tr": "Blog yazısı",
+    "description_tr": "Okuru ilk cümlede yakala.",
+    "word_target": 220,
+    "time_limit_minutes": null,
+    "exam": null,
+    "sample_prompt": "Write about a small habit that changed your week.",
+    "model_essay": {
+      "segments": [
+        {
+          "block": "hook",
+          "category": "opening",
+          "text": "I used to start every morning by reaching for my phone. Last week it stayed in the kitchen, and something small but surprising happened."
+        },
+        {
+          "block": "story",
+          "category": "transition",
+          "text": "On Monday, I felt a bit lost. I lay in bed, looked at the ceiling and wondered what people did before screens. Then I got up, made a cup of tea and opened the window. By Wednesday, I had started writing three lines in an old notebook: how I felt, one thing I wanted to do and one thing I was grateful for. None of it was deep. One morning I simply wrote that the bread smelled good. What is more, I noticed that I was no longer rushing. Because I had not read any messages yet, the first half hour belonged to me. On Friday I slept late and checked my phone in bed again, and the difference was obvious. My head filled with other people's news before my feet touched the floor."
+        },
+        {
+          "block": "closing",
+          "category": "conclusion",
+          "text": "All in all, I did not become a new person. I did find a calmer way to begin the day. Why not leave your phone in another room tonight and see what happens?"
+        }
+      ]
+    },
+    "blocks": [
+      {
+        "key": "hook",
+        "type": "intro",
+        "name_tr": "Giriş (hook)",
+        "color": "opening",
+        "categories": [
+          "opening"
+        ],
+        "word_target": 40,
+        "hint_tr": "Soru, sahne ya da itiraf."
+      },
+      {
+        "key": "story",
+        "type": "body",
+        "name_tr": "Ana bölüm",
+        "color": "transition",
+        "categories": [
+          "transition",
+          "recommend"
+        ],
+        "word_target": 140,
+        "hint_tr": "Kısa paragraflar, kişisel örnek."
+      },
+      {
+        "key": "closing",
+        "type": "closing",
+        "name_tr": "Kapanış",
+        "color": "conclusion",
+        "categories": [
+          "conclusion"
+        ],
+        "word_target": 40,
+        "hint_tr": "Okura soru sor."
+      }
     ],
-    "word_target": 60,
-    "hint_tr": "Somut ayrıntı."
-   },
-   {
-    "key": "bad",
-    "type": "counter",
-    "name_tr": "Zayıf yanlar",
-    "color": "counter",
-    "categories": [
-     "counter",
-     "transition"
+    "sort_order": 17
+  },
+  {
+    "slug": "daily-opinion",
+    "track": "daily",
+    "title_tr": "Görüş yazısı",
+    "description_tr": "Samimi ama dayanaklı görüş.",
+    "word_target": 220,
+    "time_limit_minutes": null,
+    "exam": null,
+    "sample_prompt": "Should shops be closed one day a week?",
+    "model_essay": {
+      "segments": [
+        {
+          "block": "hook",
+          "category": "opening",
+          "text": "I think closing shops one day a week is a good idea, even though it would not always be convenient. A city, like a person, needs a day to breathe."
+        },
+        {
+          "block": "reasons",
+          "category": "transition",
+          "text": "For one thing, many people who work in shops rarely have the same free day as their families. A shared day off would make it easier for them to eat together, visit relatives or simply rest without changing shifts. For another, we might use that day differently. When the shops are open, it is easy to spend an afternoon buying things we do not need. If the doors were closed, more of us might walk in the park, play sport or invite a neighbour for coffee. Streets would probably be quieter too."
+        },
+        {
+          "block": "other",
+          "category": "counter",
+          "text": "Some might say that customers who work all week need that day for shopping, and that small businesses would lose money. This is a fair concern. However, longer opening hours on one evening and an exception for pharmacies and bakeries could solve much of the problem."
+        },
+        {
+          "block": "wrap",
+          "category": "conclusion",
+          "text": "All things considered, one quieter day seems a small price for more time together."
+        }
+      ]
+    },
+    "blocks": [
+      {
+        "key": "hook",
+        "type": "intro",
+        "name_tr": "Görüş",
+        "color": "opening",
+        "categories": [
+          "opening"
+        ],
+        "word_target": 40,
+        "hint_tr": "Net söyle."
+      },
+      {
+        "key": "reasons",
+        "type": "body",
+        "name_tr": "Nedenler",
+        "color": "transition",
+        "categories": [
+          "transition",
+          "recommend"
+        ],
+        "word_target": 100,
+        "hint_tr": "İki neden + örnek."
+      },
+      {
+        "key": "other",
+        "type": "counter",
+        "name_tr": "Öbür taraf",
+        "color": "counter",
+        "categories": [
+          "counter",
+          "transition"
+        ],
+        "word_target": 50,
+        "hint_tr": "Dürüstçe yer ver."
+      },
+      {
+        "key": "wrap",
+        "type": "conclusion",
+        "name_tr": "Son söz",
+        "color": "conclusion",
+        "categories": [
+          "conclusion",
+          "recommend"
+        ],
+        "word_target": 30,
+        "hint_tr": "Akılda kalıcı bitir."
+      }
     ],
-    "word_target": 40,
-    "hint_tr": "Ölçülü ol."
-   },
-   {
-    "key": "verdict",
-    "type": "conclusion",
-    "name_tr": "Karar",
-    "color": "conclusion",
-    "categories": [
-     "conclusion",
-     "recommend"
+    "sort_order": 18
+  },
+  {
+    "slug": "daily-review",
+    "track": "daily",
+    "title_tr": "İnceleme (review)",
+    "description_tr": "Film, mekân ya da ürün değerlendir.",
+    "word_target": 160,
+    "time_limit_minutes": null,
+    "exam": null,
+    "sample_prompt": "Review a café you visited recently.",
+    "model_essay": {
+      "segments": [
+        {
+          "block": "intro",
+          "category": "opening",
+          "text": "Last Saturday I visited a small café called The Corner Table, just behind the public library, to have lunch and do some reading."
+        },
+        {
+          "block": "good",
+          "category": "transition",
+          "text": "What I liked most was the atmosphere. The room is bright, the wooden tables are spacious and the music is quiet enough for a conversation. I ordered lentil soup with fresh bread and a slice of apple cake. The soup was thick and full of flavour, and the cake was not too sweet. The woman at the counter also remembered to ask whether I needed a socket for my laptop."
+        },
+        {
+          "block": "bad",
+          "category": "counter",
+          "text": "However, the service was rather slow when the café filled up at one o'clock. I waited about twenty minutes for my food. The menu is also very short, so there is little choice for people who do not eat dairy."
+        },
+        {
+          "block": "verdict",
+          "category": "conclusion",
+          "text": "Overall, I would recommend it for a relaxed lunch, but not if you are in a hurry. Four stars out of five."
+        }
+      ]
+    },
+    "blocks": [
+      {
+        "key": "intro",
+        "type": "intro",
+        "name_tr": "Ne, nerede?",
+        "color": "opening",
+        "categories": [
+          "opening"
+        ],
+        "word_target": 30,
+        "hint_tr": "Neyi denedin?"
+      },
+      {
+        "key": "good",
+        "type": "body",
+        "name_tr": "Güçlü yanlar",
+        "color": "transition",
+        "categories": [
+          "transition",
+          "recommend"
+        ],
+        "word_target": 60,
+        "hint_tr": "Somut ayrıntı."
+      },
+      {
+        "key": "bad",
+        "type": "counter",
+        "name_tr": "Zayıf yanlar",
+        "color": "counter",
+        "categories": [
+          "counter",
+          "transition"
+        ],
+        "word_target": 40,
+        "hint_tr": "Ölçülü ol."
+      },
+      {
+        "key": "verdict",
+        "type": "conclusion",
+        "name_tr": "Karar",
+        "color": "conclusion",
+        "categories": [
+          "conclusion",
+          "recommend"
+        ],
+        "word_target": 30,
+        "hint_tr": "Kime önerirsin?"
+      }
     ],
-    "word_target": 30,
-    "hint_tr": "Kime önerirsin?"
-   }
-  ],
-  "sort_order": 19
- }
+    "sort_order": 19
+  }
 ]

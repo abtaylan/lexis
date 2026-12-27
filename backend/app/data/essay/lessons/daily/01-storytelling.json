@@ -1,0 +1,84 @@
+{
+  "track": "daily",
+  "slug": "daily-storytelling",
+  "title_tr": "Hikâye anlatımı",
+  "summary_tr": "Sahne, olay, dönüm, sonuç.",
+  "level": "a2",
+  "exam_relevance": [],
+  "sort_order": 1,
+  "steps": {
+    "rule": {
+      "title_tr": "Dört adım",
+      "body_md": "1. **Ne zaman, nerede?**\n2. **Ne oldu?** (past simple)\n3. **Dönüm:** *Suddenly, …*\n4. **Sonuç / his.**\n\nArka plan için past continuous: *It was raining when I left.*"
+    },
+    "example": {
+      "intro_tr": "Kısa bir hikâye:",
+      "segments": [
+        {
+          "category": "opening",
+          "label_tr": "Sahne",
+          "text": "Last winter, I was waiting for a bus late at night."
+        },
+        {
+          "category": "transition",
+          "label_tr": "Olay",
+          "text": "After a while, a small dog sat down next to me."
+        },
+        {
+          "category": "counter",
+          "label_tr": "Dönüm",
+          "text": "Suddenly, I realised that it was wearing my neighbour's collar."
+        },
+        {
+          "category": "conclusion",
+          "label_tr": "Sonuç",
+          "text": "In the end, we walked home together."
+        }
+      ]
+    },
+    "mistake": {
+      "wrong": "Yesterday I go to the market and I see my friend.",
+      "correct": "Yesterday I went to the market and saw my friend.",
+      "note_tr": "Geçmiş olayda fiil past simple olur."
+    },
+    "exercises": [
+      {
+        "type": "order",
+        "prompt_tr": "Hikâyeyi sırala.",
+        "items": [
+          "Then the lights went out.",
+          "We were having dinner.",
+          "In the end, we ate by candlelight."
+        ],
+        "answer": [
+          1,
+          0,
+          2
+        ],
+        "explain_tr": "Sahne, olay, sonuç."
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "It ___ raining when I left home.",
+        "answers": [
+          "was"
+        ],
+        "explain_tr": "Arka plan: was + -ing."
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Geçmişe çevir.",
+        "sentence": "I open the door and a cat runs in.",
+        "sample_answer": "I opened the door and a cat ran in.",
+        "explain_tr": "open → opened, run → ran."
+      }
+    ]
+  },
+  "writing_task": {
+    "prompt_en": "Tell a short story about a day that surprised you.",
+    "instructions_tr": "Sahne, olay, dönüm, sonuç.",
+    "min_words": 70,
+    "template_slug": "daily-blog"
+  }
+}

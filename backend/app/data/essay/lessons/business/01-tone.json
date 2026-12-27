@@ -1,0 +1,76 @@
+{
+  "track": "business",
+  "slug": "business-tone",
+  "title_tr": "Ton ve resmiyet",
+  "summary_tr": "Alıcıya göre doğru tonu seç.",
+  "level": "b1",
+  "exam_relevance": [],
+  "sort_order": 1,
+  "steps": {
+    "rule": {
+      "title_tr": "Üç resmiyet seviyesi",
+      "body_md": "- **Resmî:** tanımadığın kişi, müşteri, üst yönetim. *I would be grateful if…*\n- **Nötr:** iş arkadaşı, düzenli tedarikçi. *Could you please…*\n- **Samimi:** yakın ekip. *Can you…?*\n\nKarşı taraf nasıl yazıyorsa bir basamak daha resmî başla. Resmî metinde kısaltma (*can't, ASAP*) kullanma."
+    },
+    "example": {
+      "intro_tr": "Aynı rica, üç ton:",
+      "segments": [
+        {
+          "category": "opening",
+          "label_tr": "Samimi",
+          "text": "Can you send me the file today?"
+        },
+        {
+          "category": "transition",
+          "label_tr": "Nötr",
+          "text": "Could you please send me the file today?"
+        },
+        {
+          "category": "recommend",
+          "label_tr": "Resmî",
+          "text": "I would be grateful if you could send me the file today."
+        }
+      ]
+    },
+    "mistake": {
+      "wrong": "Send me the report now.",
+      "correct": "Could you please send me the report by 3 p.m.?",
+      "note_tr": "Emir cümlesi İngilizcede kaba durur; soru biçimi ve net bir saat kullan."
+    },
+    "exercises": [
+      {
+        "type": "choice",
+        "prompt_tr": "Yeni bir müşteriye hangisi uygun?",
+        "sentence": null,
+        "options": [
+          "Hey, what's up?",
+          "I would be grateful if you could confirm the date.",
+          "Confirm the date ASAP."
+        ],
+        "answer": 1,
+        "explain_tr": "Resmî ve kibar."
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "I would be ___ if you could reply by Friday.",
+        "answers": [
+          "grateful"
+        ],
+        "explain_tr": "Kalıp: I would be grateful if…"
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Daha resmî yaz.",
+        "sentence": "I can't come to the meeting.",
+        "sample_answer": "Unfortunately, I will not be able to attend the meeting.",
+        "explain_tr": "Kısaltmayı aç, yumuşatıcı ekle."
+      }
+    ]
+  },
+  "writing_task": {
+    "prompt_en": "Ask a new client to confirm the meeting time.",
+    "instructions_tr": "Resmî tonda 2-3 cümle yaz.",
+    "min_words": 25,
+    "template_slug": "business-follow-up"
+  }
+}

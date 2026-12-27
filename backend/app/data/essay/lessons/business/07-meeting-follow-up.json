@@ -1,0 +1,81 @@
+{
+  "track": "business",
+  "slug": "business-meeting-follow-up",
+  "title_tr": "Toplantı notu ve takip",
+  "summary_tr": "Kararları ve görevleri yazıya dök.",
+  "level": "b1",
+  "exam_relevance": [],
+  "sort_order": 7,
+  "steps": {
+    "rule": {
+      "title_tr": "Kim, neyi, ne zaman",
+      "body_md": "- Teşekkür + toplantının konusu.\n- **Kararlar** madde madde.\n- **Görevler:** isim + fiil + tarih (*Ayşe will update the plan by Friday.*)\n- Düzeltme için kapı bırak: *Please let me know if I have missed anything.*"
+    },
+    "example": {
+      "intro_tr": "Takip e-postası:",
+      "segments": [
+        {
+          "category": "opening",
+          "label_tr": "Teşekkür",
+          "text": "Thank you all for joining today's project meeting."
+        },
+        {
+          "category": "transition",
+          "label_tr": "Karar",
+          "text": "To summarise, we agreed to move the launch to June."
+        },
+        {
+          "category": "recommend",
+          "label_tr": "Görev",
+          "text": "Mert will share the new timeline by Friday."
+        },
+        {
+          "category": "conclusion",
+          "label_tr": "Kapanış",
+          "text": "Please let me know if I have missed anything."
+        }
+      ]
+    },
+    "mistake": {
+      "wrong": "We talked many things and someone will do them.",
+      "correct": "Selin will contact the supplier by Wednesday.",
+      "note_tr": "Görevin sahibi ve tarihi olmalı."
+    },
+    "exercises": [
+      {
+        "type": "choice",
+        "prompt_tr": "İyi bir görev satırı hangisi?",
+        "sentence": null,
+        "options": [
+          "The report should be done.",
+          "Cem will write the report by 5 June.",
+          "We need a report soon."
+        ],
+        "answer": 1,
+        "explain_tr": "İsim, fiil, tarih."
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "We agreed ___ hire one more person.",
+        "answers": [
+          "to"
+        ],
+        "explain_tr": "agree to + fiil."
+      },
+      {
+        "type": "rewrite",
+        "prompt_tr": "Netleştir.",
+        "sentence": "Someone will book the room later.",
+        "sample_answer": "Ece will book the room by Tuesday.",
+        "explain_tr": "İsim ve tarih ekle."
+      }
+    ]
+  },
+  "writing_task": {
+    "prompt_en": "Write a follow-up email after a meeting with three tasks.",
+    "instructions_tr": "Üç görevi isim ve tarihle yaz.",
+    "min_words": 60,
+    "template_slug": "business-follow-up"
+  }
+}

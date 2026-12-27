@@ -1,0 +1,93 @@
+{
+  "track": "academic",
+  "slug": "academic-abstract-writing",
+  "title_tr": "Abstract yazma",
+  "summary_tr": "Çalışmanın küçük haritası.",
+  "level": "c1",
+  "exam_relevance": [],
+  "sort_order": 5,
+  "steps": {
+    "rule": {
+      "title_tr": "Dört hamle",
+      "body_md": "- **Arka plan ve amaç** (1-2 cümle)\n- **Yöntem** (kim, ne, nasıl)\n- **Bulgular** (en önemlisi)\n- **Çıkarım** (ne anlama geliyor?)\n\nAtıf ve ayrıntı koyma; bulgusu olmayan abstract eksiktir."
+    },
+    "example": {
+      "intro_tr": "Kurgusal bir çalışmanın özeti:",
+      "segments": [
+        {
+          "category": "opening",
+          "label_tr": "Amaç",
+          "text": "This study examines how students use phones before sleep."
+        },
+        {
+          "category": "transition",
+          "label_tr": "Yöntem",
+          "text": "A short survey was completed by a group of university students."
+        },
+        {
+          "category": "transition",
+          "label_tr": "Bulgu",
+          "text": "In particular, late use was often linked with later bedtimes."
+        },
+        {
+          "category": "conclusion",
+          "label_tr": "Çıkarım",
+          "text": "These results suggest that simple evening routines may help."
+        }
+      ]
+    },
+    "mistake": {
+      "wrong": "In this paper many interesting things will be discussed.",
+      "correct": "This paper examines the link between phone use and bedtime.",
+      "note_tr": "Abstract vaat değil, içerik verir."
+    },
+    "exercises": [
+      {
+        "type": "order",
+        "prompt_tr": "Abstract sırası:",
+        "items": [
+          "Interviews were held with ten teachers.",
+          "The findings indicate that time is the main barrier.",
+          "This study explores why teachers avoid new tools.",
+          "Schools may need to plan training time."
+        ],
+        "answer": [
+          2,
+          0,
+          1,
+          3
+        ],
+        "explain_tr": "Amaç, yöntem, bulgu, çıkarım."
+      },
+      {
+        "type": "fill",
+        "prompt_tr": "Boşluğu doldur.",
+        "sentence": "This study ___ the effect of noise on reading. (inceler)",
+        "answers": [
+          "examines",
+          "investigates",
+          "explores"
+        ],
+        "explain_tr": "This study examines…"
+      },
+      {
+        "type": "choice",
+        "prompt_tr": "Abstract'ta genellikle ne olmaz?",
+        "sentence": null,
+        "options": [
+          "Bulgu",
+          "Yöntem",
+          "Uzun alıntılar"
+        ],
+        "answer": 2,
+        "explain_tr": "Özet kendi sözlerindir."
+      }
+    ]
+  },
+  "writing_task": {
+    "prompt_en": "Write an abstract for a small study you would like to do.",
+    "instructions_tr": "Amaç, yöntem, beklenen bulgu, çıkarım.",
+    "min_words": 90,
+    "template_slug": "academic-abstract"
+  }
+}
